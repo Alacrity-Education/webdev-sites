@@ -1,0 +1,943 @@
+{
+  "id": 13,
+  "title": "AirBox V2",
+  "hero": {
+    "type": "highImpact",
+    "richText": {
+      "root": {
+        "type": "root",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+          {
+            "tag": "h1",
+            "type": "heading",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "$": {
+                  "color": "primary"
+                },
+                "mode": "normal",
+                "text": "Alacrity AirBox V2",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": null
+          },
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "The AirBox V2 Station is an open source air quality monitoring station based on the Sensirion SEN66 sensor. It measures particulate matter, CO2, VOC and NOx, runs on a solar charged lithium cell, and reports over Wi-Fi.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": null,
+            "textStyle": "",
+            "textFormat": 0
+          }
+        ],
+        "direction": null
+      }
+    },
+    "links": [
+      {
+        "id": "6aa58d8430f52f4f42e55be0",
+        "link": {
+          "type": "custom",
+          "newTab": null,
+          "reference": {
+            "relationTo": "pages",
+            "value": {
+              "id": 1,
+              "title": "Home",
+              "slug": "home"
+            }
+          },
+          "url": "https://airbox.alacrity.ro",
+          "label": "AirBox Platform",
+          "appearance": "primary"
+        }
+      }
+    ],
+    "media": {
+      "$ref": "media/32"
+    },
+    "imageVariant": "circle",
+    "mediaFit": "cover",
+    "imageFit": null
+  },
+  "layout": [
+    {
+      "id": "6ac0acbdebcd154035170041",
+      "blockName": "Spacer",
+      "columns": [],
+      "blockType": "content"
+    },
+    {
+      "id": "6aa58e1f30f52f4f42e55be4",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6aa58e2230f52f4f42e55be5",
+          "size": "half",
+          "richText": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "tag": "h2",
+                  "type": "heading",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Why another air quality monitor?",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The AirBox-class monitors are meant to be educational devices first and ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "foremost",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": ". Although they are just as capable to measure air quality as any other device, they were also meant to be built by aspiring engineers, scientists and enthusiasts alike. From the ground up.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Commercial monitors are usually sealed opaque boxes. ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "AirBox was meant to be soldered, opened, flashed, inspected, broken and fixed again.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "We have an entire ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": "5 weeks long bootcamp",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 1,
+                      "version": 1
+                    },
+                    {
+                      "mode": "normal",
+                      "text": " dedicated to ALL the information that goes into making an AirBox (legit from the atom up).",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "centerContent": true
+        },
+        {
+          "id": "6aa58e3230f52f4f42e55be6",
+          "size": "half",
+          "richText": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "id": "6aaced45752f4f280a83f092",
+                  "type": "upload",
+                  "value": {
+                    "$ref": "media/36"
+                  },
+                  "fields": null,
+                  "format": "",
+                  "version": 3,
+                  "relationTo": "media"
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "centerContent": true
+        }
+      ],
+      "blockType": "content"
+    },
+    {
+      "id": "6ac0acecebcd154035170042",
+      "variant": "regular",
+      "layout": "grid",
+      "title": "Features",
+      "blockName": null,
+      "cards": [
+        {
+          "id": "6ac0acf5ebcd154035170043",
+          "title": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "tag": "h2",
+                  "type": "heading",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Open Source",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                }
+              ],
+              "direction": null
+            }
+          },
+          "description": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": " From the PCB to the Source Code running on the entire AirBox infrastructure, the entire AirBox Framework is Open Source.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "image": {
+            "$ref": "media/74"
+          },
+          "backgroundType": "full",
+          "showLink": true,
+          "link": {
+            "type": "custom",
+            "newTab": null,
+            "reference": {
+              "relationTo": "pages",
+              "value": {
+                "id": 1,
+                "title": "Home",
+                "slug": "home"
+              }
+            },
+            "url": "https://github.com/Alacrity-Education/AirBoxV2",
+            "label": "Github Repo"
+          }
+        },
+        {
+          "id": "6ac0ad4cebcd154035170044",
+          "title": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "tag": "h2",
+                  "type": "heading",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Educational ",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                }
+              ],
+              "direction": null
+            }
+          },
+          "description": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "AirBox is designed to be able to be manufactured and programmed end-to-end by aspiring engineers. Check the courses for AirBox on Alacrity Wiki.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "image": {
+            "$ref": "media/37"
+          },
+          "backgroundType": "full",
+          "showLink": true,
+          "link": {
+            "type": "custom",
+            "newTab": null,
+            "reference": {
+              "relationTo": "pages",
+              "value": {
+                "id": 1,
+                "title": "Home",
+                "slug": "home"
+              }
+            },
+            "url": "https://wiki.alacrity.ro/en/Courses/courses_breakdown",
+            "label": "Alacrity wiki"
+          }
+        },
+        {
+          "id": "6ac0ad84ebcd154035170045",
+          "title": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "tag": "h2",
+                  "type": "heading",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Open Access",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                }
+              ],
+              "direction": null
+            }
+          },
+          "description": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "We believe that the research data should be available to anyone. Download all the data you need from the AirBox framework. For larger downloads contact us.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "image": {
+            "$ref": "media/49"
+          },
+          "backgroundType": "full",
+          "showLink": true,
+          "link": {
+            "type": "custom",
+            "newTab": null,
+            "url": "https://airbox.alacrity.ro",
+            "label": "AirBox platform"
+          }
+        }
+      ],
+      "featuredCards": [],
+      "blockType": "cardBlock"
+    },
+    {
+      "id": "6aa58f4330f52f4f42e55be7",
+      "variant": "primary",
+      "richText": {
+        "root": {
+          "type": "root",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "tag": "h2",
+              "type": "heading",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "AirBox v3, coming soon",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null
+            },
+            {
+              "type": "paragraph",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "mode": "normal",
+                  "text": "Powered by super-efficient Nordic Semiconductors MCUs, featuring LTE connectivity and a sleek new and improved outer case. ",
+                  "type": "text",
+                  "style": "",
+                  "detail": 0,
+                  "format": 0,
+                  "version": 1
+                }
+              ],
+              "direction": null,
+              "textStyle": "",
+              "textFormat": 0
+            }
+          ],
+          "direction": null
+        }
+      },
+      "media": {
+        "$ref": "media/75"
+      },
+      "blockName": null,
+      "links": [
+        {
+          "id": "6aa58f5830f52f4f42e55be8",
+          "ctaType": "form",
+          "link": {
+            "type": "custom",
+            "newTab": null,
+            "reference": {
+              "relationTo": "pages",
+              "value": {
+                "id": 1,
+                "title": "Home",
+                "slug": "home"
+              }
+            },
+            "url": "https://github.com/Alacrity-Education",
+            "label": "Join the waitlist",
+            "appearance": "default"
+          },
+          "formCta": {
+            "label": "Join the waitlist",
+            "appearance": "default",
+            "form": {
+              "$ref": "forms/1"
+            }
+          }
+        }
+      ],
+      "blockType": "cta"
+    },
+    {
+      "id": "6aabdf6bd0581950ecb5efa6",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6aabdf6fd0581950ecb5efa7",
+          "size": "full",
+          "richText": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "tag": "h2",
+                  "type": "heading",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "How an AirBox sees the world:",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                }
+              ],
+              "direction": null
+            }
+          },
+          "centerContent": false
+        }
+      ],
+      "blockType": "content"
+    },
+    {
+      "id": "6aabdf3fd0581950ecb5efa5",
+      "media": {
+        "$ref": "media/33"
+      },
+      "disableCaption": true,
+      "scale": 80,
+      "blockName": null,
+      "blockType": "mediaBlock"
+    },
+    {
+      "id": "6ab14af19de6953242e5abe5",
+      "blockName": null,
+      "columns": [
+        {
+          "id": "6ab14c2d9de6953242e5abe7",
+          "size": "half",
+          "richText": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "tag": "h2",
+                  "type": "heading",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The Specs",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "An AirBox V2 features a Sensirion SEN66, I2C air quality sensor, chosen because it features the ability to read a more varied array of particles, increasing the collected data's variety. This can be regarded as futureproofing because scientists and people who are interested in collating information for different uses can select from more than just the relevant items of the past. It is based on the ESP32-S2 Mini (WEMOS board).",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The other sensors such as DS18B20 external temperature probe (over temp protection) are there for reliability, in order for the AirBox to avoid overheating.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "start",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "It features Wi-Fi 802.11 b/g/n, 2.4 GHz connectivity. The 3000 mAh Li-ion (single 18650 cell) battery can last for up to 3 days of bad weather when implemented in a power mode in which it draws power only from the built-in 6V, 2W solar panel. However, the Airborne can be plugged into a wall if it is convenient to the user.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                }
+              ],
+              "direction": null
+            }
+          },
+          "centerContent": false
+        },
+        {
+          "id": "6ab14b1b9de6953242e5abe6",
+          "size": "half",
+          "richText": {
+            "root": {
+              "type": "root",
+              "format": "",
+              "indent": 0,
+              "version": 1,
+              "children": [
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The case is fully 3D-printed in ASA plastic, a material highly resistant to shock as well as the elements and extreme weather phenomena. The rigid build assures function in spite of any conditions that may affect it.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "type": "paragraph",
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "The AirBox can connect to the internet and transmit its collected information roughly every 10 minutes. This data is displayed on a user-friendly dashboard page which shows relevant and up-to-date information about the air quality of wherever the unit has been set up.",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null,
+                  "textStyle": "",
+                  "textFormat": 0
+                },
+                {
+                  "tag": "h3",
+                  "type": "heading",
+                  "format": "start",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "mode": "normal",
+                      "text": "Known Limitations",
+                      "type": "text",
+                      "style": "",
+                      "detail": 0,
+                      "format": 0,
+                      "version": 1
+                    }
+                  ],
+                  "direction": null
+                },
+                {
+                  "tag": "ul",
+                  "type": "list",
+                  "start": 1,
+                  "format": "",
+                  "indent": 0,
+                  "version": 1,
+                  "children": [
+                    {
+                      "type": "listitem",
+                      "value": 1,
+                      "format": "start",
+                      "indent": 0,
+                      "version": 1,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "The SEN66 is specified down to -10 °C. Winter temps go below that, so outdoor readings in January may be out of spec or unavailable.",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "type": "listitem",
+                      "value": 2,
+                      "format": "start",
+                      "indent": 0,
+                      "version": 1,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "The station depends on a local Wi-Fi network. Many locations will not put an unmanaged device on their network/may not have WiFi at all, which is the main reason V3 moves to cellular.",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    },
+                    {
+                      "type": "listitem",
+                      "value": 3,
+                      "format": "start",
+                      "indent": 0,
+                      "version": 1,
+                      "children": [
+                        {
+                          "mode": "normal",
+                          "text": "VOC and NOx are indices, not concentrations.",
+                          "type": "text",
+                          "style": "",
+                          "detail": 0,
+                          "format": 0,
+                          "version": 1
+                        }
+                      ],
+                      "direction": null
+                    }
+                  ],
+                  "listType": "bullet",
+                  "direction": null
+                }
+              ],
+              "direction": null
+            }
+          },
+          "centerContent": false
+        }
+      ],
+      "blockType": "content"
+    }
+  ],
+  "meta": {
+    "title": "AirBox V2 Air Quality Monitor | Alacrity Education",
+    "image": {
+      "$ref": "media/32"
+    },
+    "description": "AirBox V2 is an open-source, solar-powered air quality station built on the Sensirion SEN66 and ESP32-S2, measuring PM, CO2, VOC and NOx over Wi-Fi.",
+    "keywords": "AirBox V2, air quality monitor, open source, Sensirion SEN66, ESP32-S2, PM2.5, CO2, VOC, NOx, solar powered"
+  },
+  "background": {
+    "image": null,
+    "opacity": 10
+  },
+  "publishedAt": "2026-11-07T12:56:28.406Z",
+  "generateSlug": false,
+  "slug": "airbox-v2",
+  "updatedAt": "2026-11-07T12:56:28.422Z",
+  "createdAt": "2026-09-17T11:22:57.014Z",
+  "_status": "published"
+}

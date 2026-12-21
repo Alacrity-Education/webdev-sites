@@ -1,0 +1,133 @@
+'use client'
+
+import type { StaticImageData } from 'next/image'
+
+import { cn } from '@/utilities/ui'
+import NextImage from 'next/image'
+import React from 'react'
+
+import type { Props as MediaProps } from '../types'
+
+import { cssVariables } from '@/cssVariables'
+import { getDisplayMediaUrl, getResponsiveImage } from '@/utilities/getMediaUrl'
+
+const { breakpoints } = cssVariables
+
+
+/**
+ * ImageMedia
+ *
+ * This component passes a **relative** `src` (e.g. `/media/...`) to Next.js Image.
+ * The `getMediaUrl` utility constructs the full URL by prepending the base URL from env vars
+ * (NEXT_PUBLIC_SERVER_URL). Next.js then optimizes this using `remotePatterns` configured
+ * in next.config.js — no custom `loader` needed.
+ *
+ * Flow:
+ *   1. Resource URL from Payload: `/media/image-123.jpg`
+ *   2. getMediaUrl() adds base URL: `https://yourdomain.com/media/image-123.jpg`
+ *   3. Next.js Image optimizes via remotePatterns: `/_next/image?url=...&w=1200&q=75`
+ *
+ * If your storage/plugin returns **external CDN URLs** (e.g. `https://cdn.example.com/...`),
+ * choose ONE of the following:
+ *   A) Allow the remote host in next.config.js:
+ *      images: { remotePatterns: [{ protocol: 'https', hostname: 'cdn.example.com' }] }
+ *   B) Provide a **custom loader** for CDN-specific transforms:
+ *      const imageLoader: ImageLoader = ({ src, width, quality }) =>
+ *        `https://cdn.example.com${src}?w=${width}&q=${quality ?? 75}`
+ *      <Image loader={imageLoader} src="/media/hero.jpg" width={1200} height={600} alt="" />
+ *   C) Skip optimization:
+ *      <Image unoptimized src="https://cdn.example.com/hero.jpg" width={1200} height={600} alt="" />
+ *
+ * TL;DR: Template uses relative URLs + getMediaUrl() to construct full URLs, then relies on
+ * remotePatterns for optimization. Only add `loader` if using external CDNs with custom transforms.
+ */
+
+export const ImageMedia: React.FC<MediaProps> = (props) => {
+  const {
+    alt: altFromProps,
+    fill,
+    pictureClassName,
+    imgClassName,
+    priority,
+    resource,
+    size: sizeFromProps,
+    src: srcFromProps,
+    loading: loadingFromProps,
+  } = props
+
+  let width: number | undefined
+  let height: number | undefined
+  let alt = altFromProps
+  let src: StaticImageData | string = srcFromProps || ''
+  let responsive: ReturnType<typeof getResponsiveImage> = null
+
+  if (!src && resource && typeof resource === 'object') {
+    const { alt: altFromResource, height: fullHeight, width: fullWidth } = resource
+
+    width = fullWidth!
+    height = fullHeight!
+    alt = altFromResource || ''
+
+    src = getDisplayMediaUrl(resource)
+    responsive = getResponsiveImage(resource)
+  }
+
+  const loading = loadingFromProps || (!priority ? 'lazy' : undefined)
+
+  // NOTE: this is used by the browser to determine which image to download at different screen sizes
+  const sizes = sizeFromProps
+    ? sizeFromProps
+    : Object.entries(breakpoints)
+        .map(([, value]) => `(max-width: ${value}px) ${value * 2}w`)
+        .join(', ')
+
+  // Static site: no optimiser to resize per request, so hand the browser every
+  // generated size and let it choose. `sizes` from the caller says how wide the
+  // slot is; without one the image is assumed to span the viewport.
+  if (responsive) {
+    return (
+      <picture className={cn({ 'relative block h-full w-full': fill }, pictureClassName)}>
+        <img
+          alt={alt || ''}
+          className={cn(imgClassName)}
+          decoding="async"
+          fetchPriority={priority ? 'high' : undefined}
+          height={!fill ? height : undefined}
+          loading={priority ? 'eager' : loading}
+          sizes={sizeFromProps || '100vw'}
+          src={responsive.src}
+          srcSet={responsive.srcSet}
+          style={
+            fill
+              ? { position: 'absolute', inset: 0, width: '100%', height: '100%' }
+              : undefined
+          }
+          width={!fill ? width : undefined}
+        />
+      </picture>
+    )
+  }
+
+  return (
+    // `fill` makes NextImage absolutely positioned, so the <picture> it sits in
+    // has to be a positioned, sized block — inline/static is the default and
+    // collapses the image to zero height.
+    <picture className={cn({ 'relative block h-full w-full': fill }, pictureClassName)}>
+      <NextImage
+        alt={alt || ''}
+        className={cn(imgClassName)}
+        fill={fill}
+        height={!fill ? height : undefined}
+        // Next 16 deprecated `priority`. For the image that decides LCP (the
+        // hero), what matters is that the request starts early and at high
+        // priority — `fetchPriority` on the <img>, which is in the HTML anyway.
+        fetchPriority={priority ? 'high' : undefined}
+        quality={100}
+        loading={priority ? 'eager' : loading}
+        sizes={sizes}
+        src={src}
+        width={!fill ? width : undefined}
+      />
+    </picture>
+  )
+}

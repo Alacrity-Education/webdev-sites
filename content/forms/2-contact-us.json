@@ -1,0 +1,83 @@
+{
+  "id": 2,
+  "title": "Contact us",
+  "fields": [
+    {
+      "id": "6ac2b016de8ed8199be85c59",
+      "name": "name",
+      "label": "Name",
+      "width": null,
+      "defaultValue": null,
+      "required": true,
+      "blockName": null,
+      "blockType": "text"
+    },
+    {
+      "id": "6ac2b007de8ed8199be85c57",
+      "name": "email",
+      "label": "Email",
+      "width": null,
+      "required": true,
+      "blockName": null,
+      "blockType": "email"
+    },
+    {
+      "id": "6ac2b023de8ed8199be85c5a",
+      "name": "message",
+      "label": "Message",
+      "width": null,
+      "defaultValue": null,
+      "required": null,
+      "blockName": null,
+      "blockType": "textarea"
+    },
+    {
+      "id": "6ac2b078de8ed8199be85c5b",
+      "name": "privacy",
+      "label": "I agree to the privacy prolicy: https://alacrity.ro/privacy",
+      "width": null,
+      "required": true,
+      "defaultValue": true,
+      "blockName": null,
+      "blockType": "checkbox"
+    }
+  ],
+  "submitButtonLabel": "Submit",
+  "confirmationType": "message",
+  "confirmationMessage": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Thank you for your message. We will reach to you as soon as possible.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "redirect": {
+    "url": null
+  },
+  "updatedAt": "2026-10-04T20:02:02.164Z",
+  "createdAt": "2026-10-04T20:02:02.164Z"
+}

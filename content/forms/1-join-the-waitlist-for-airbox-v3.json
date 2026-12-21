@@ -1,0 +1,73 @@
+{
+  "id": 1,
+  "title": "Join the waitlist for AirBox V3",
+  "fields": [
+    {
+      "id": "6aabdc68d0581950ecb5efa2",
+      "name": "email",
+      "label": "Your Email Address",
+      "width": null,
+      "required": true,
+      "blockName": null,
+      "blockType": "email"
+    },
+    {
+      "id": "6aabdc7cd0581950ecb5efa3",
+      "name": "namesurname",
+      "label": "Name + Surname",
+      "width": null,
+      "defaultValue": "John Doe",
+      "required": null,
+      "blockName": null,
+      "blockType": "text"
+    },
+    {
+      "id": "6aabdc97d0581950ecb5efa4",
+      "name": "privacy",
+      "label": "I agree to the privacy policy",
+      "width": null,
+      "required": true,
+      "defaultValue": true,
+      "blockName": null,
+      "blockType": "checkbox"
+    }
+  ],
+  "submitButtonLabel": "Submit",
+  "confirmationType": "message",
+  "confirmationMessage": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Thank you for registering for the AirBox V3 Waitlist. You now may close the form.",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "redirect": {
+    "url": null
+  },
+  "updatedAt": "2026-09-17T12:28:04.537Z",
+  "createdAt": "2026-09-17T12:28:04.536Z"
+}

@@ -1,0 +1,73 @@
+{
+  "id": 3,
+  "title": "Subscribe to our newsletter",
+  "fields": [
+    {
+      "id": "6acfb9fe9bddb5f15a3b0486",
+      "name": "namesurname",
+      "label": "Name & Surname",
+      "width": null,
+      "defaultValue": null,
+      "required": true,
+      "blockName": null,
+      "blockType": "text"
+    },
+    {
+      "id": "6acfb9e89bddb5f15a3b0485",
+      "name": "email",
+      "label": "Email",
+      "width": null,
+      "required": true,
+      "blockName": null,
+      "blockType": "email"
+    },
+    {
+      "id": "6acfba829bddb5f15a3b0487",
+      "name": "privacy",
+      "label": "I agree to the privacy policy",
+      "width": null,
+      "required": null,
+      "defaultValue": null,
+      "blockName": null,
+      "blockType": "checkbox"
+    }
+  ],
+  "submitButtonLabel": "Subscribe",
+  "confirmationType": "message",
+  "confirmationMessage": {
+    "root": {
+      "type": "root",
+      "format": "",
+      "indent": 0,
+      "version": 1,
+      "children": [
+        {
+          "type": "paragraph",
+          "format": "",
+          "indent": 0,
+          "version": 1,
+          "children": [
+            {
+              "mode": "normal",
+              "text": "Thank you for subscription",
+              "type": "text",
+              "style": "",
+              "detail": 0,
+              "format": 0,
+              "version": 1
+            }
+          ],
+          "direction": null,
+          "textStyle": "",
+          "textFormat": 0
+        }
+      ],
+      "direction": null
+    }
+  },
+  "redirect": {
+    "url": null
+  },
+  "updatedAt": "2026-10-14T17:24:22.997Z",
+  "createdAt": "2026-10-14T17:24:10.861Z"
+}
