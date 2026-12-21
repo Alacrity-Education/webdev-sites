@@ -100,7 +100,10 @@ for await (const file of walk(OUT)) {
   }
 }
 
-const CACHE = path.join(process.env.XDG_CACHE_HOME || path.join(os.homedir(), '.cache'), 'webdev-media')
+const CACHE = path.join(
+  process.env.XDG_CACHE_HOME || path.join(os.homedir(), '.cache'),
+  'webdev-media',
+)
 await mkdir(CACHE, { recursive: true })
 let bytes = 0
 const failures = []

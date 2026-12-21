@@ -20,9 +20,7 @@ const get = async (p) => {
   return res.json()
 }
 const lists = Object.fromEntries(
-  await Promise.all(
-    COLLECTIONS.map(async (c) => [c, (await get(`${c}?limit=0&depth=1`)).docs]),
-  ),
+  await Promise.all(COLLECTIONS.map(async (c) => [c, (await get(`${c}?limit=0&depth=1`)).docs])),
 )
 const globals = Object.fromEntries(
   await Promise.all(GLOBALS.map(async (g) => [g, await get(`globals/${g}?depth=1`)])),
@@ -38,6 +36,9 @@ const unknown = new Set()
 const toRefs = (v, top) => {
   if (Array.isArray(v)) return v.map((x) => toRefs(x))
   if (!v || typeof v !== 'object') return v
+  // Links to pages and posts arrive as a short summary without createdAt.
+  if (COLLECTIONS.includes(v.relationTo) && v.value?.id !== undefined)
+    return { ...toRefs({ ...v, value: null }), value: { $ref: `${v.relationTo}/${v.value.id}` } }
   if (!top && v.id !== undefined && v.createdAt) {
     const ref = known.get(`${v.id}|${v.createdAt}`)
     if (ref) return { $ref: ref }
@@ -55,10 +56,17 @@ for (const c of COLLECTIONS) {
   for (const doc of lists[c]) {
     delete doc.emails // forms: who gets notified; not part of the site
     const name = String(doc.slug || doc.filename || doc.name || doc.title || '')
-      .normalize('NFKD').replace(/[^\w.-]+/g, '-').replace(/^[-.]+|-+$/g, '').toLowerCase()
-    await save(path.join(OUT, c, c === 'pages' ? `${name}.json` : `${doc.id}-${name}.json`), toRefs(doc, true))
+      .normalize('NFKD')
+      .replace(/[^\w.-]+/g, '-')
+      .replace(/^[-.]+|-+$/g, '')
+      .toLowerCase()
+    await save(
+      path.join(OUT, c, c === 'pages' ? `${name}.json` : `${doc.id}-${name}.json`),
+      toRefs(doc, true),
+    )
   }
   console.log(`${c}: ${lists[c].length}`)
 }
-for (const g of GLOBALS) await save(path.join(OUT, 'globals', `${g}.json`), toRefs(globals[g], true))
+for (const g of GLOBALS)
+  await save(path.join(OUT, 'globals', `${g}.json`), toRefs(globals[g], true))
 if (unknown.size) console.warn(`left embedded (unknown type): ${[...unknown].join(' | ')}`)

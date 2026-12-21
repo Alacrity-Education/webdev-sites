@@ -17,6 +17,13 @@ type Doc = Record<string, unknown> & { id: number | string }
 type Where = Record<string, unknown>
 
 const ROOT = path.join(process.cwd(), 'content')
+
+/** What a link to one of these carries, instead of the whole linked page. */
+const SUMMARY: Record<string, string[]> = {
+  pages: ['id', 'title', 'slug'],
+  posts: ['id', 'title', 'slug', 'categories', 'meta'],
+}
+
 const readJSON = (file: string) => {
   try {
     return JSON.parse(fs.readFileSync(file, 'utf8'))
@@ -54,7 +61,12 @@ const reader = () => {
       const [collection, id] = ref.split('/') as [string, string]
       const doc = all(collection).get(id)
       if (!doc) throw new Error(`content: "$ref": "${ref}" does not exist`)
-      return depth > 0 ? resolve(doc, depth - 1) : doc.id
+      if (depth <= 0) return doc.id
+      const keys = SUMMARY[collection]
+      const linked = keys
+        ? Object.fromEntries(Object.entries(doc).filter(([k]) => keys.includes(k)))
+        : doc
+      return resolve(linked, depth - 1)
     }
     return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, resolve(v, depth)]))
   }
@@ -116,7 +128,9 @@ export const data = {
     const page = args.page ?? 1
     const all = limit === 0 || args.pagination === false
     const size = limit || docs.length || 1
-    const slice = all ? docs.slice(0, limit || undefined) : docs.slice((page - 1) * size, page * size)
+    const slice = all
+      ? docs.slice(0, limit || undefined)
+      : docs.slice((page - 1) * size, page * size)
     const totalPages = all ? 1 : Math.max(1, Math.ceil(docs.length / size))
     return {
       docs: slice.map((d) => r.resolve(d, args.depth ?? 2)),

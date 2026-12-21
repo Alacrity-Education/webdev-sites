@@ -86,9 +86,7 @@
           "reference": {
             "relationTo": "pages",
             "value": {
-              "id": 1,
-              "title": "Home",
-              "slug": "home"
+              "$ref": "pages/1"
             }
           },
           "url": null,
@@ -169,9 +167,7 @@
                         "doc": {
                           "label": "Home",
                           "value": {
-                            "id": 1,
-                            "title": "Home",
-                            "slug": "home"
+                            "$ref": "pages/1"
                           },
                           "relationTo": "pages"
                         },
@@ -266,9 +262,7 @@
                         "doc": {
                           "label": "Home",
                           "value": {
-                            "id": 1,
-                            "title": "Home",
-                            "slug": "home"
+                            "$ref": "pages/1"
                           },
                           "relationTo": "pages"
                         },
