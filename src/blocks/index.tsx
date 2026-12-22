@@ -63,7 +63,7 @@ const Split = ({ b, lang }: Props<B.SplitBlock>) => (
   <section className={cls(b, `split${b.flip ? ' flip' : ''}`)} id={b.id}>
     <div className="wrap">
       <figure>
-        <Img lang={lang} media={b.image} sizes="(max-width: 800px) 100vw, 45vw" />
+        <Img lang={lang} media={b.image} whole={b.image.height > b.image.width} sizes="(max-width: 800px) 100vw, 45vw" />
         {b.caption && <figcaption>{joined(b.caption)}</figcaption>}
       </figure>
       <div className="prose">
@@ -160,7 +160,7 @@ const Events = ({ b, lang }: Props<B.EventsBlock>) => {
       end: e.end ?? e.start,
       year: e.start.slice(0, 4),
       date: formatRange(e.start, e.end, lang) + (e.time ? `, ${e.time}` : ''),
-      note: joined(`${pick(e.place, lang).value}${e.report ? '' : `. ${T[lang].announced}.`}`),
+      note: joined(`${pick(e.place, lang).value}${e.report ? '' : `${pick(e.place, lang).value.endsWith('.') ? '' : '.'} ${T[lang].announced}.`}`),
       report: e.report,
       lang: foreign(title.lang, lang),
       link: to.lang === lang
@@ -188,7 +188,7 @@ const Calls = ({ b, lang }: Props<B.CallsBlock>) => {
               {to.lang !== lang && <p className="lang-tag" lang={lang}>{T[lang].notIn[to.lang]}</p>}
               <dl>
                 <dt lang={lang}>{t.deadline}</dt>
-                <dd>{formatDate(c.deadline, title.lang)}{c.deadlineNote && pick(c.deadlineNote, lang).value}</dd>
+                <dd lang={lang}>{formatDate(c.deadline, lang)}{c.deadlineNote && pick(c.deadlineNote, lang).value}</dd>
                 <dt lang={lang}>{t.who}</dt>
                 <dd>{joined(pick(c.who, lang).value)}</dd>
                 {c.prizes && <><dt lang={lang}>{t.prizes}</dt><dd>{joined(pick(c.prizes, lang).value)}</dd></>}

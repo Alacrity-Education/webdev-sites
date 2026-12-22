@@ -54,6 +54,7 @@ English: Current, About us (About the institute, Fields) and Publications are ke
 ## For the next site
 
 - Three languages, some content in only one or two: posts and other records hold `hu`, `ro`, `en` only where the text exists (`Loc` in `src/lib/types.ts`). `pagePaths()` and `postPaths()` return the versions that exist, so `hreflang` and the language switch cannot promise a missing one.
+- Before saying that an item exists in one language only, read the news lists of every language: the same event can have another title and date there. Two items were found this way (Perkő 2025 and the workshop of 2025).
 - `LangSwitch.tsx` shows a missing version lighter and says so. The `others` block lists news of the other languages with a language label.
 - `EventList.tsx` writes "ended" only for events with a later report; for the others it says that the date has passed.
 - The member lists of ensembles hold private phone numbers: only names and towns are shown, with a link to the official page.
