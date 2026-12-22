@@ -463,6 +463,10 @@ figcaption {
   background: var(--night);
   color: var(--white);
 }
+/* The description of a photo that has not loaded must not widen the column. */
+.home-hero > * {
+  min-width: 0;
+}
 .home-hero figure {
   position: absolute;
   inset: 0 0 0 auto;
