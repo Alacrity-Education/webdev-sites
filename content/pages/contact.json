@@ -1,107 +1,49 @@
 {
-  "id": 21,
+  "id": 8,
+  "slug": "contact",
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "_status": "published",
+  "meta": {
+    "title": "Contact",
+    "description": "Adresele și telefoanele Școlii Populare de Arte Tulcea și ale Centrului Cultural „Jean Bart”."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "pageHead",
+      "title": "Contact",
+      "lead": "Cursurile se țin în două clădiri. Verificați locul pe pagina fiecărui curs."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "places",
+      "items": [
+        {
+          "title": "Sediul școlii",
+          "image": {
+            "$ref": "media/2"
+          },
+          "address": "Str. Scării nr. 2, Tulcea",
+          "text": "Reper pe str. Isaccei, în centru, vizavi de pașapoarte: în spatele pizzeriei Passo Doble, pe alee, spre dreapta. Aici se țin pictura, icoanele, canto, orga și acordeonul.",
+          "phone": "0240 514 675",
+          "phoneLabel": "Telefon / fax",
+          "map": "https://www.openstreetmap.org/way/41862041"
+        },
+        {
+          "title": "Centrul Cultural „Jean Bart”",
+          "image": {
+            "$ref": "media/9"
+          },
+          "address": "Str. Progresului nr. 34, 820029 Tulcea",
+          "text": "Secretariatul unde se plătesc cursurile. Atelierul de design vestimentar este la etajul 2, cu intrarea din str. Mircea Vodă.",
+          "phone": "0240 519 329",
+          "phoneLabel": "Telefon / fax",
+          "email": "secretariat@teatruljeanbart.ro",
+          "site": "https://teatruljeanbart.ro/contact/"
+        }
+      ]
+    },
+    {
+      "blockType": "todo",
+      "text": "adresa de e-mail a școlii și programul de lucru cu publicul al școlii și al secretariatului."
+    }
+  ]
 }

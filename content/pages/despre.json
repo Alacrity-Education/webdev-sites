@@ -1,0 +1,79 @@
+{
+  "id": 2,
+  "slug": "despre",
+  "title": "Despre noi",
+  "_status": "published",
+  "meta": {
+    "title": "Despre noi",
+    "description": "Istoricul, cursurile și felul în care se învață la Școala Populară de Arte Tulcea, departament al Centrului Cultural „Jean Bart”."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Despre noi",
+      "lead": "O școală de stat cu profil artistic, deschisă copiilor, tinerilor și adulților din toate categoriile sociale care au calități evidente pentru artă.",
+      "image": {
+        "$ref": "media/2"
+      }
+    },
+    {
+      "blockType": "facts",
+      "title": "Pe scurt",
+      "items": [
+        {
+          "term": "1978",
+          "text": "Se înființează școala."
+        },
+        {
+          "term": "2010",
+          "text": "În baza Hotărârii nr. 31 a Consiliului Județean Tulcea, cu aprobarea Ministerului Culturii, școala devine departament de pregătire și perfecționare al Centrului Cultural „Jean Bart” Tulcea."
+        },
+        {
+          "term": "Astăzi",
+          "text": "Școala formează și cultivă talente în arte plastice și muzică. Cursurile de chitară, pian și dansuri populare sunt suspendate."
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Cum se învață",
+      "image": {
+        "$ref": "media/9"
+      },
+      "flip": true,
+      "paragraphs": [
+        "Cursurile pot fi individuale sau colective, iar durata lor este de 1, 2 sau 3 ani, în funcție de disciplină."
+      ],
+      "list": [
+        "ore de curs susținute de cadre didactice cu pregătire de specialitate",
+        "expoziții în foaierul Teatrului „Jean Bart”",
+        "spectacole pe scena mare a teatrului",
+        "posibilitatea de a participa la concursuri din țară"
+      ],
+      "links": [
+        {
+          "label": "Toate cursurile",
+          "href": "/cursuri"
+        }
+      ]
+    },
+    {
+      "blockType": "teachers",
+      "title": "Profesorii"
+    },
+    {
+      "blockType": "prose",
+      "title": "Admitere și diplomă",
+      "paragraphs": [
+        "Pentru admitere se susține o testare practică, în care se verifică aptitudinile, nu cunoștințele teoretice din domeniul ales. La absolvire se eliberează o diplomă care atestă nivelul de pregătire al absolventului."
+      ],
+      "todo": "numele persoanei care coordonează școala și un istoric mai amplu al anilor 1978–2010.",
+      "links": [
+        {
+          "label": "Înscrieri",
+          "href": "/inscrieri"
+        }
+      ]
+    }
+  ]
+}

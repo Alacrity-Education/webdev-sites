@@ -1,0 +1,42 @@
+{
+  "id": 3,
+  "slug": "cursuri",
+  "title": "Cursuri",
+  "_status": "published",
+  "meta": {
+    "title": "Cursuri",
+    "description": "Toate cursurile Școlii Populare de Arte Tulcea: profesor, vârstă minimă, durată și program săptămânal."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Cursuri",
+      "lead": "Scrieți vârsta cursantului și vedeți la ce cursuri se poate înscrie."
+    },
+    {
+      "blockType": "courseList",
+      "finder": true
+    },
+    {
+      "blockType": "courseList",
+      "suspended": true,
+      "title": "Cursuri suspendate",
+      "lead": "Aceste cursuri nu se țin acum. Descrierile rămân aici pentru cei interesați."
+    },
+    {
+      "blockType": "prose",
+      "title": "Zile și ore",
+      "todo": "orarul fiecărui curs (ziua și ora).",
+      "links": [
+        {
+          "label": "Structura anului școlar",
+          "href": "/inscrieri#an-scolar"
+        },
+        {
+          "label": "Taxe",
+          "href": "/taxe"
+        }
+      ]
+    }
+  ]
+}
