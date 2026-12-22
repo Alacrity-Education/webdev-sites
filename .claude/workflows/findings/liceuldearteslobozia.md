@@ -54,4 +54,5 @@ Result lists and class lists carry pupils' names: linked or left out, never copi
 - `SiteMenu` with headed groups: use `grid-auto-flow: column`, one column per group. A fixed three-column grid left an empty third in the group with two.
 - With seven groups the bar needs 1200 px, not 1024: change both breakpoints in `site-menu.css`.
 - A word joiner in a tile title such as „Matematică-informatică” pushes it out of narrow tiles. Leave it out of titles in small boxes.
+- Keep „a X-a”, „56 de locuri” and „nr. 3” on one line with non-breaking spaces (`nb` in `src/components/arte/ui.tsx`); on phones they broke in the middle.
 - Eight photos are linked; four are changed copies (cropped, resized or converted from PDF).

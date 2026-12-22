@@ -33,7 +33,7 @@ export const Contact = async ({
           </address>
           <p className="buttons">
             {short && <Button link={{ label: 'Contact', href: '/contact' }} />}
-            <Button link={{ label: 'Traseu pe hartă', href: contact.map }} line />
+            <Button link={{ label: 'Vezi pe hartă', href: contact.map }} line />
           </p>
         </div>
         <div>

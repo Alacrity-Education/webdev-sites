@@ -3,8 +3,13 @@ import React from 'react'
 
 import type { Img, LinkItem } from './content'
 
-/** Keeps "într-o" and "2026-2027" on one line: browsers break after the hyphen. */
-export const nb = (s: string) => s.replace(/([\p{L}\d])-(?=[\p{L}\d])/gu, '$1-⁠')
+/** Keeps "într-o", "2026-2027", "a X-a", "56 de locuri" and "nr. 3" on one line. */
+export const nb = (s: string) =>
+  s
+    .replace(/([\p{L}\d])-(?=[\p{L}\d])/gu, '$1-⁠')
+    .replace(/(^|\s)a (?=[IVX]+-)/g, '$1a\u00a0')
+    .replace(/(\d) de (?=\p{L})/gu, '$1\u00a0de\u00a0')
+    .replace(/\bnr\. (?=\d)/g, 'nr.\u00a0')
 
 export const Photo: React.FC<{
   image: Img
