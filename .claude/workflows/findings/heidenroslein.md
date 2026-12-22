@@ -46,6 +46,8 @@ Romanian only, as the original. 17 pages, plain CSS, own blocks in `src/blocks/s
 - Logo: the AH monogram is redrawn in `public/sigla.svg` from the 299 px logo in the project's PDF files (`pdfimages`). The original vector is needed. The dog rose in `public/maces.svg` is our drawing: the association's name means that flower.
 - All 22 pictures are linked. Photos with children, and field photos with GPS coordinates of protected animals, are not used.
 - The caption „Arbust cu fructe roșii” is ours; the album gives no species.
+- `/raport-activitate` lists every programme of each yearly report from 2010 to 2015; do not shorten one year only, the years are compared.
+- `/publicatii` keeps the titles of the report, with the diacritics corrected.
 - `SiteMenu` fits seven items from 1024 px.
 
 ## For the next site
