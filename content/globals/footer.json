@@ -2,7 +2,7 @@
   "id": 1,
   "navColumns": [
     {
-      "title": "Pentru părinți și elevi",
+      "title": "Informații",
       "links": [
         {
           "link": {
@@ -10,70 +10,10 @@
             "reference": {
               "relationTo": "pages",
               "value": {
-                "$ref": "pages/2"
+                "$ref": "pages/1"
               }
             },
-            "label": "Toate cercurile"
-          }
-        },
-        {
-          "link": {
-            "type": "reference",
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/3"
-              }
-            },
-            "label": "Cum te înscrii"
-          }
-        },
-        {
-          "link": {
-            "type": "custom",
-            "url": "https://www.palatulcopiilorbacau.ro/wp-content/uploads/2026/07/cerere-final-mare21-1.pdf",
-            "label": "Cererea de înscriere (PDF)"
-          }
-        },
-        {
-          "link": {
-            "type": "reference",
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/7"
-              }
-            },
-            "label": "Contact și adrese"
-          }
-        }
-      ]
-    },
-    {
-      "title": "Instituția",
-      "links": [
-        {
-          "link": {
-            "type": "reference",
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/4"
-              }
-            },
-            "label": "Despre noi"
-          }
-        },
-        {
-          "link": {
-            "type": "reference",
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/5"
-              }
-            },
-            "label": "Proiecte"
+            "label": "Prima pagină"
           }
         },
         {
@@ -94,10 +34,22 @@
             "reference": {
               "relationTo": "pages",
               "value": {
-                "$ref": "pages/8"
+                "$ref": "pages/3"
               }
             },
-            "label": "Informații de interes public"
+            "label": "Cerere de înscriere"
+          }
+        },
+        {
+          "link": {
+            "type": "reference",
+            "reference": {
+              "relationTo": "pages",
+              "value": {
+                "$ref": "pages/7"
+              }
+            },
+            "label": "Contact"
           }
         },
         {
@@ -109,7 +61,14 @@
                 "$ref": "pages/9"
               }
             },
-            "label": "Confidențialitate"
+            "label": "Politica de confidențialitate"
+          }
+        },
+        {
+          "link": {
+            "type": "custom",
+            "url": "https://www.palatulcopiilorbacau.ro/politica-cookies/",
+            "label": "Politica „Cookies”"
           }
         }
       ]

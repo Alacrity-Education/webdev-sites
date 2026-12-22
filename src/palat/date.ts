@@ -12,6 +12,8 @@ export type Cerc = {
   domeniu: string
   loc: string
   profesor: string
+  /** The teacher's page on the official site, when it has any content. */
+  paginaProfesor: string | null
   /** Key of a drawing in Desen.tsx. Circles with the same drawing are the same subject. */
   desen: string
   sursa: string | null
@@ -32,13 +34,17 @@ export type Loc = {
   lon: number
   casa: string
   nota: string | null
+  /** This place's page on the official site. */
+  sursa: string
+  /** Circles and teachers in the official menu that are not in the 2026-2027 offer. */
+  alteCercuri: string | null
+  altiProfesori: string | null
 }
-export type Domeniu = { id: string; nume: string; culoare: string }
+export type Domeniu = { id: string; nume: string }
 export type Stire = {
   slug: string
   titlu: string
   data: string
-  domeniu: string
   desen: string
   rezumat: string
   text: string[]
@@ -52,7 +58,6 @@ export const noutati = (noutatiJson as Stire[])
   .slice()
   .sort((a, b) => b.data.localeCompare(a.data))
 
-export const culoareDomeniu = (id: string) => domenii.find((d) => d.id === id)?.culoare ?? 'albastru'
 export const numeLoc = (id: string) => locuri.find((l) => l.id === id)?.nume ?? id
 
 const LUNI = [

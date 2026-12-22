@@ -8,50 +8,248 @@
         "reference": {
           "relationTo": "pages",
           "value": {
-            "$ref": "pages/2"
-          }
-        },
-        "label": "Cercuri"
-      }
-    },
-    {
-      "itemType": "link",
-      "link": {
-        "type": "reference",
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/4"
-          }
-        },
-        "label": "Despre noi"
-      }
-    },
-    {
-      "itemType": "link",
-      "link": {
-        "type": "reference",
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/5"
-          }
-        },
-        "label": "Proiecte"
-      }
-    },
-    {
-      "itemType": "link",
-      "link": {
-        "type": "reference",
-        "reference": {
-          "relationTo": "pages",
-          "value": {
             "$ref": "pages/6"
           }
         },
         "label": "Noutăți"
       }
+    },
+    {
+      "itemType": "parent",
+      "label": "Cercuri",
+      "columns": [
+        {
+          "links": [
+            {
+              "link": {
+                "type": "reference",
+                "reference": {
+                  "relationTo": "pages",
+                  "value": {
+                    "$ref": "pages/2"
+                  }
+                },
+                "label": "Toate cercurile"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/cercuri/bacau",
+                "label": "Bacău"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/cercuri/buhusi",
+                "label": "Buhuși"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/cercuri/comanesti",
+                "label": "Comănești"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/cercuri/moinesti",
+                "label": "Moinești"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/cercuri/onesti",
+                "label": "Onești"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/cercuri/targu-ocna",
+                "label": "Târgu Ocna"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/cercuri#orar",
+                "label": "Orar"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemType": "parent",
+      "label": "Instituția",
+      "columns": [
+        {
+          "links": [
+            {
+              "link": {
+                "type": "reference",
+                "reference": {
+                  "relationTo": "pages",
+                  "value": {
+                    "$ref": "pages/4"
+                  }
+                },
+                "label": "Despre noi"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "https://www.palatulcopiilorbacau.ro/hotarari-ale-consiliului-de-administratie/",
+                "label": "Hotărâri ale Consiliului de Administrație"
+              }
+            },
+            {
+              "link": {
+                "type": "reference",
+                "reference": {
+                  "relationTo": "pages",
+                  "value": {
+                    "$ref": "pages/8"
+                  }
+                },
+                "label": "Informații de interes public"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "https://www.palatulcopiilorbacau.ro/presa-despre-noi/",
+                "label": "Presa despre noi"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "https://www.palatulcopiilorbacau.ro/calitate/proceduri-documente/",
+                "label": "Calitate: proceduri și documente"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "https://www.palatulcopiilorbacau.ro/posturi-vacante/",
+                "label": "Posturi vacante"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemType": "parent",
+      "label": "Profesori",
+      "columns": [
+        {
+          "links": [
+            {
+              "link": {
+                "type": "custom",
+                "url": "/profesori#bacau",
+                "label": "Profesori Bacău"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/profesori#buhusi",
+                "label": "Profesori Buhuși"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/profesori#comanesti",
+                "label": "Profesori Comănești"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/profesori#moinesti",
+                "label": "Profesori Moinești"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/profesori#onesti",
+                "label": "Profesori Onești"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/profesori#targu-ocna",
+                "label": "Profesori Târgu Ocna"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "itemType": "parent",
+      "label": "Proiecte",
+      "columns": [
+        {
+          "links": [
+            {
+              "link": {
+                "type": "custom",
+                "url": "/proiecte#caeri",
+                "label": "Proiecte CAERI"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/proiecte#europene",
+                "label": "Proiecte europene cu finanțare"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/proiecte#etwinning",
+                "label": "Proiecte europene eTwinning"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/proiecte#nationale",
+                "label": "Proiecte naționale"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/proiecte#red",
+                "label": "RED (resurse educaționale deschise)"
+              }
+            },
+            {
+              "link": {
+                "type": "custom",
+                "url": "/proiecte#alte",
+                "label": "Alte proiecte"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "itemType": "link",
@@ -76,7 +274,7 @@
           "$ref": "pages/3"
         }
       },
-      "label": "Cum te înscrii"
+      "label": "Cerere de înscriere"
     }
   }
 }

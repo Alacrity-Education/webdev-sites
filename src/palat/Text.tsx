@@ -1,9 +1,18 @@
 import Link from 'next/link'
 import React from 'react'
 
-/** Next's Link for this site's pages, a plain link for everything else. */
-export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, ...rest }) =>
-  href.startsWith('/') ? <Link href={href} {...rest} /> : <a href={href} {...rest} />
+/** Next's Link for this site's pages, a plain link for everything else (globals.css marks those with an arrow). */
+export const A: React.FC<React.ComponentProps<'a'> & { href: string }> = ({ href, children, ...rest }) =>
+  href.startsWith('/') ? (
+    <Link href={href} {...rest}>
+      {children}
+    </Link>
+  ) : (
+    <a href={href} {...rest}>
+      {children}
+      {href.startsWith('https://www.palatulcopiilorbacau.ro') && <span className="ascuns"> (site-ul oficial)</span>}
+    </a>
+  )
 
 /** Romanian line breaking: no line starts with a dash, and "site-ul", "1 iulie", "2026–2027" stay whole. */
 export const tipo = (s: string) =>

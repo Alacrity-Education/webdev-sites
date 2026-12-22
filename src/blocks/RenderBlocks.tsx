@@ -9,7 +9,7 @@ const blocuri: Record<string, React.ComponentType<any>> = {
   pasi: palat.Pasi,
   domenii: palat.Domenii,
   cercuri: palat.Cercurile,
-  harta: palat.Harta,
+  localitati: palat.Localitati,
   citat: palat.Citat,
   stiri: palat.Stiri,
   text: palat.TextSimplu,
@@ -17,6 +17,7 @@ const blocuri: Record<string, React.ComponentType<any>> = {
   istoric: palat.Istoric,
   case: palat.Case,
   proiecte: palat.Proiecte,
+  profesori: palat.Profesori,
 }
 
 export const RenderBlocks: React.FC<{ blocks: { blockType: string }[] }> = ({ blocks }) => (

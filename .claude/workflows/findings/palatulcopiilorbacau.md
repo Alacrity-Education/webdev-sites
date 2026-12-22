@@ -15,23 +15,24 @@
 | --- | --- |
 | A circle: teacher, age, description, drawing | `content/cercuri.json` (`nume` is the display name, `oferta` the name in the official offer) |
 | Addresses, coordinates, building text | `content/locuri.json` |
-| Areas and their colours | `content/domenii.json` |
+| Areas | `content/domenii.json` |
 | News | `content/noutati.json` (newest first; `/noutati/<slug>` is generated) |
 | Page text and block order | `content/pages/<slug>.json` |
-| Menu, footer links | `content/globals/header.json`, `content/globals/footer.json` |
+| Menu groups, repeated as footer columns | `content/globals/header.json` |
+| The last footer column | `content/globals/footer.json` |
+| Projects, in the official menu's groups | `content/pages/proiecte.json` |
 | Site name, tagline | `src/utilities/siteMetadata.ts` |
 | Colours, type, layout | `src/app/globals.css` (plain CSS; Tailwind is not imported) |
-| Hero disc positions | `src/palat/asezare.ts` (percentages; `mare` from 640 px up, `mic` below) |
 
-`/cercuri/<slug>` and `/noutati/<slug>` come from `src/app/cercuri/[cerc]/page.tsx` and `src/app/noutati/[stire]/page.tsx`.
+`/cercuri/<circle>`, `/cercuri/<town>` and `/noutati/<slug>` come from `src/app/cercuri/[cerc]/page.tsx` and `src/app/noutati/[stire]/page.tsx`.
 
 ## Content shapes that worked
 
 - Page: `{"id", "slug", "title", "_status": "published", "hero": {"type": "none"}, "layout": [{"blockType": "antet", ...}], "meta": {"title", "description"}}`.
-- Block types: `erou`, `antet`, `pasi`, `domenii`, `cercuri`, `harta`, `citat`, `stiri`, `text`, `fapte`, `istoric`, `case`, `proiecte`. Their fields are the prop types in `src/blocks/palat.tsx`. An unknown type fails the build in `src/blocks/RenderBlocks.tsx`.
+- Block types: `erou`, `antet`, `pasi`, `domenii`, `cercuri`, `localitati`, `citat`, `stiri`, `text`, `fapte`, `istoric`, `case`, `proiecte`, `profesori`. Their fields are the prop types in `src/blocks/palat.tsx`. An unknown type fails the build in `src/blocks/RenderBlocks.tsx`.
 - Text is plain strings with `**bold**` and `[label](url)`, drawn by `T` in `src/palat/Text.tsx`. This avoids Lexical JSON.
 - A gap: `"lipsa"` on a `fapte` row or `text` block draws a dashed "De completat" box.
-- Header and footer keep the original `{"$ref": "pages/N"}` links, so a removed page still fails the build.
+- Header and footer keep the original `{"$ref": "pages/N"}` links, so a removed page still fails the build. Menu links to a section (`/proiecte#red`) are plain addresses; `menucheck.mjs` checks that the anchor exists.
 - Lists used by several pages (circles, places) are flat JSON imported in `src/palat/date.ts`, with types there.
 
 ## Build and publish
@@ -43,9 +44,10 @@
 ## Reusable
 
 - `src/palat/Desen.tsx`: drawings of activity objects on a 200 x 200 grid (guitar, bulb, compass, masks, judo jacket, handball goal and others).
-- `src/palat/Disc.tsx`: `Disc` (coloured disc, optional name along the rim) and `Lant` (paper chain of linked figures).
+- `src/palat/Lant.tsx`: paper chain of linked figures, the site's motif.
+- `src/palat/Card.tsx`: the one card. `scund` puts the drawing beside the text on phones, so 39 cards stay short.
+- `src/Header/Component.client.tsx`: bar with disclosure groups that becomes a phone menu; passes the shared menu test.
 - `src/palat/Cautator.tsx`: list with two filters kept in the address (`?loc=&domeniu=`). The full list is in the exported HTML, so it works without JavaScript.
-- `Harta` in `src/blocks/palat.tsx`: small map from latitude and longitude, with no map service.
 - `Lipsa` in `src/palat/Text.tsx`: the marked placeholder.
 
 ## What the instructions should have said
@@ -84,3 +86,95 @@ What a crawl and an overflow test do not find; each was found by reading the pag
 - Age limits for most circles.
 - Descriptions for 13 circles: Dans modern, Educație rutieră, Handbal 1, Judo, Muzică folk, Pictură de șevalet and Teatru (Bacău); Atelierul fanteziei and Sculptură (Buhuși); Muzică și dansuri populare and Protecția mediului (Moinești); Muzică vocal-instrumentală (Onești); Pictură (Târgu Ocna).
 - To confirm: Informatică and Canto are in the official menu but not in the 2026-2027 offer. Some descriptions were written by earlier coordinators.
+
+## Second pass: menu
+
+### Original menu (22 December 2026)
+
+25 items on six lines of the bar, the first nine in alphabetical order. Items after a colon are in that item's dropdown.
+
+1. Blog
+2. Cercurile Palatului Copiilor Bacau
+   - Bacău: Artă decorativă; Artă textilă / Design vestimentar; Chitară / pian; Cultură şi civilizaţie engleză; Dans modern; Educație plastică/pictură; Educaţie rutieră/Karting; Electrotehnică; Handbal 1; Handbal 2; Informatică; Judo 1; Judo 2; Muzică populară; Muzică uşoară şi folk (> Canto, Chitară / pian); Pictură / desen; Protecţia mediului – Ecologie; Redacţie presă/Radio/TV; Sanitarii pricepuţi (> Move on a new green planet! Robotics and STEAM)
+   - Buhuşi: Atelierul fanteziei; Electrotehnică; Muzică populară; Sculptură; Teatru
+   - Comăneşti: Cenaclu literar; Dans modern; Muzică vocal-instrumentală; Orientare turistica
+   - Moineşti: Dans modern; Muzică folk; Muzică populară; Pictură / Desen; Protecția Mediului-Ecologie
+   - Oneşti: Dans modern; Design vestimentar; Muzică vocal-instrumentală; Pictură / Desen; Protecția mediului / Ecologie
+   - Tg. Ocna: Electrotehnică; Karting; Muzică folk; Pictură / Desen; Protecția mediului / Ecologie
+3. CERERE DE ÎNSCRIERE 2026 – 2027
+4. Home
+5. Hotarâri ale Consiliului de Administrație
+6. Informații de interes public
+7. Politica “Cookies”
+8. Politica de Confidentialitate
+9. Presa despre noi
+10. Profesori Bacău: Alina Elena Drăghici; Andreea Mihaela Bezărău; Claudiu Filip; Constantin Narcis Ostahie; Cristian Bandi; Dorin Mihail Cruceanu; Emma Camelia Grecia; Eugen Diac; Geanina Elena Gugleș; Laura Candet; Laura Huiban; Laura Magdalena Dumitru; Nicoleta Olaru; Petrică Radu
+11. Profesori Buhuși: Maria Vlad; Nicolae Dorinel Livadă; Popa Petrică; Stefan Zaharia; Vasile Ciprian Bejenaru
+12. Profesori Comănești: Alexandra Elena Mitroiu; Alice Bianca Dima; Elena Țuglea; Gaman George
+13. Profesori Moinești: Ana Maria Balan; Găvănaş Pahome Roxana Petronela; Lavinia Petronela Ardeleanu; Marinica Ifrim; Răducanu Vasile
+14. Profesori Onești: Adriana Olteanu; Anca Daniela Rotaru; Elena Beatris Pâsoi; Gheorghe Culiuc; Mariana Oșteanu
+15. Profesori Târgu Ocna: Alin Dobrea; Elena Lăcrămioara Serea; Irina Calinciuc
+16. Proiecte CAERI: Arta refolosirii textilelor – tradiţie şi creativitate; În armonie cu natura; Universul literar în creaţia plastică a copiilor; Voluntar pentru pădure
+17. Proiecte europene cu finantare: “Biodiversity conservation – the only path of our survival”; Acreditare Erasmus+; European Patterns – Migration of Birds and People; Intercultural awareness by photography; Joacă și digitalizare într-o școală primitoare; Later is too late: Say NO to obesity now; Reduce, Reuse, Recycle; SHORE – Our Ocean, Our Planet. Explore, Protect, Create; We Can not Change The Whole World, but We Can at Least Make The Change
+18. Proiecte europene eTwinning: eTwinners are Global Citizens; Guardians of the Blue Planet; Mystery of the sky; Ring the Rhyme, Break the Spell; Short tales, long tailes; Silent Guests of Deep Waters (S-Guests)
+19. Proiecte naționale: Eco – reporteri în acţiune; Meridianele Dansului; Moinesteanca
+20. RED (resurse educaționale deschise)
+21. Alte proiecte: Așchiuță; Fluturi de zăpada – decembrie 2020; Hai să fim mai selectivi!; Junior Journalists; Parada costumelor de Halloween; Poftim în natură… cu bicicleta!; PRACTIC – Curios și motivat I; PRACTIC – Curios și motivat II; Scenete de Craciun – decembrie 2020
+22. Calitate: Proceduri/documente
+23. Contact
+24. Orar
+25. Posturi vacante
+
+### New menu
+
+- Noutăți
+- Cercuri: Toate cercurile; Bacău; Buhuși; Comănești; Moinești; Onești; Târgu Ocna; Orar
+- Instituția: Despre noi; Hotărâri ale Consiliului de Administrație (official); Informații de interes public; Presa despre noi (official); Calitate: proceduri și documente (official); Posturi vacante (official)
+- Profesori: one entry per town
+- Proiecte: Proiecte CAERI; Proiecte europene cu finanțare; Proiecte europene eTwinning; Proiecte naționale; RED (resurse educaționale deschise); Alte proiecte
+- Contact
+- Cerere de înscriere (the one button)
+
+The order follows the original's. The footer has the same groups as columns, read from the same file.
+
+### Where each original item went
+
+| Original | New address |
+| --- | --- |
+| Blog | `/noutati`; the posts themselves are filed under "Noutăți" on the official site |
+| Cercurile Palatului Copiilor Bacău | `/cercuri` |
+| The six towns | `/cercuri/<town>`: circles, house, address. The third level of the menu is this page, so no panel holds more than eight links |
+| Every circle in the 2026-2027 offer | `/cercuri/<circle>`, from its town's page and from the finder |
+| Judo 1, Muzică ușoară și folk, Educație plastică/pictură, Educație rutieră/Karting (Bacău) | merged into the circle of the current offer: Judo, Muzică folk, Pictură de șevalet, Educație rutieră |
+| Informatică (Bacău), Muzică vocal-instrumentală (Comănești), Dans modern (Onești) | not in the offer; linked to the official page from the town's page |
+| Judo 2, Canto, Chitară / pian (twice) | not in the offer and their official pages are empty; named without a link on `/cercuri/bacau` |
+| Move on a new green planet! Robotics and STEAM | a project under Sanitarii pricepuți; now in `/proiecte#etwinning`, with a link to the official page |
+| Cerere de înscriere 2026 – 2027 | `/inscriere` |
+| Home | the logo, and "Prima pagină" in the footer |
+| Hotărâri ale CA, Presa despre noi, Calitate > Proceduri/documente, Posturi vacante | links to the official pages, marked with an arrow |
+| Calitate | its page only links two documents (Viziune, Misiune); linked from `/documente` |
+| Informații de interes public | `/documente` |
+| Politica "Cookies" | official page, from the footer and `/confidentialitate` |
+| Politica de confidențialitate | `/confidentialitate`, which links to the official text |
+| Profesori <town> (six items) | `/profesori#<town>`: the teachers in the offer, their circles, and a link to the official page where that page has content |
+| Teachers in the official menu but not in the offer | named under their town on `/profesori`; linked only when the page has content |
+| The project groups and every project | `/proiecte#caeri`, `#europene`, `#etwinning`, `#nationale`, `#red`, `#alte`, each with a link to its official page |
+| În armonie cu natura, Universul literar în creația plastică a copiilor, Așchiuță | listed with a "De completat" note; their official pages are empty |
+| Contact | `/contact` |
+| Orar | `/cercuri#orar`, with a link to the official page |
+
+### What cost time
+
+- **A menu item is not proof of a page.** Many official pages behind the menu load normally and have no text: about half of the teachers, several circles, three projects, and all parent pages. Fetch each one and measure the text inside `entry-content` before linking to it, and look for embedded films: two project pages have only those.
+- A page address may not match its title (a teacher's page can carry a predecessor's name in the address, "Moineșteanca" is at `parada-costumelor-de-halloween`). Take addresses from the menu's links, never from the title.
+- The saved menu can be read offline: load the saved HTML in Playwright with scripts removed and walk `ul > li > a`.
+
+## Second pass: style
+
+- First screen: headline, one sentence, one button and the five figures of the logo, large. Before: 14 labelled discs in six colours. Width of the drawing is tied to the window's height, so the feet stay on screen on short laptops.
+- Removed: discs and rim text, hero animation, yellow and blue bands, bubble map, drawings at the top of general pages, pill buttons, special rows for areas, news and houses. All their text is kept.
+- One card (`src/palat/Card.tsx`), one button shape in two versions, 8 px corners, `--pal` as the only tint. Drawings sit on one flat blue; the other logo colours appear only in the paper chain.
+- Circle pages showed up to 16 neighbours; now four, and a button to the town's page.
+- Drawings made for discs of several colours all worked on the one blue. Check this before redrawing.
+- At 1024 px the bar with seven items needed tighter spacing and a no-wrap button. Test the exact breakpoint width.
+- A footer with one column per menu group leaves no room for an e-mail address in the same row. The address now has its own row.

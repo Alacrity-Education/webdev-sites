@@ -1,17 +1,27 @@
 import React from 'react'
 
 import { resolveLinkHref } from '@/components/Link'
-import { Lant } from '@/palat/Disc'
+import { citesteMeniul } from '@/Header/meniu'
+import { Lant } from '@/palat/Lant'
 import { A } from '@/palat/Text'
 import type { Footer as FooterType } from '@/payload-types'
 import { getCachedGlobal } from '@/utilities/getGlobals'
 
+/** The menu's groups as columns, then the column in content/globals/footer.json. */
 export async function Footer() {
   const footer = (await getCachedGlobal('footer', 1)()) as FooterType
+  const { elemente } = await citesteMeniul()
+  const coloane = [
+    ...elemente.flatMap((e) => (e.linkuri ? [{ titlu: e.label, linkuri: e.linkuri }] : [])),
+    ...(footer.navColumns ?? []).map((c) => ({
+      titlu: c.title,
+      linkuri: (c.links ?? []).map(({ link }) => ({ href: resolveLinkHref(link) ?? '/', label: link.label })),
+    })),
+  ]
   return (
     <footer className="subsol">
       <div className="subsol-lant">
-        <Lant figuri={24} />
+        <Lant figuri={60} />
       </div>
       <div className="subsol-corp">
         <div className="container subsol-coloane">
@@ -23,13 +33,13 @@ export async function Footer() {
             <br />
             <a href="mailto:director@palatulcopiilorbacau.ro">director@palatulcopiilorbacau.ro</a>
           </address>
-          {(footer.navColumns ?? []).map((col) => (
-            <nav key={col.title} aria-label={col.title ?? undefined}>
-              <h2>{col.title}</h2>
+          {coloane.map((c) => (
+            <nav key={c.titlu} aria-label={c.titlu}>
+              <h2>{c.titlu}</h2>
               <ul>
-                {(col.links ?? []).map(({ link }) => (
-                  <li key={link.label}>
-                    <A href={resolveLinkHref(link) ?? '/'}>{link.label}</A>
+                {c.linkuri.map((l) => (
+                  <li key={l.href}>
+                    <A href={l.href}>{l.label}</A>
                   </li>
                 ))}
               </ul>

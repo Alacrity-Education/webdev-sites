@@ -3,23 +3,46 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import React from 'react'
 
-import { cercuri, culoareDomeniu, domenii, locuri, numeLoc, type Cerc } from '@/palat/date'
-import { Disc } from '@/palat/Disc'
+import { Antet } from '@/blocks/palat'
+import { CardCerc } from '@/palat/Card'
+import { cercuri, domenii, locuri, numeLoc, type Cerc } from '@/palat/date'
+import { PaginaLoc } from '@/palat/PaginaLoc'
 import { Lipsa } from '@/palat/Text'
 import { generateMeta } from '@/utilities/generateMeta'
 
 type Args = { params: Promise<{ cerc: string }> }
 
-export const generateStaticParams = () => cercuri.map((c) => ({ cerc: c.slug }))
+/** /cercuri/<circle> and /cercuri/<town>. */
+export const generateStaticParams = () => [
+  ...cercuri.map((c) => ({ cerc: c.slug })),
+  ...locuri.map((l) => ({ cerc: l.id })),
+]
 
 const dupaSlug = async (params: Args['params']) => {
   const { cerc: slug } = await params
   return cercuri.find((c) => c.slug === slug)
 }
 
+const dupaLoc = async (params: Args['params']) => {
+  const { cerc: slug } = await params
+  return locuri.find((l) => l.id === slug)
+}
+
 export async function generateMetadata({ params }: Args): Promise<Metadata> {
   const c = await dupaSlug(params)
-  if (!c) return {}
+  if (!c) {
+    const loc = await dupaLoc(params)
+    if (!loc) return {}
+    return generateMeta({
+      path: `/cercuri/${loc.id}`,
+      doc: {
+        meta: {
+          title: `Cercuri la ${loc.nume}`,
+          description: `Cercurile gratuite de la ${loc.titlu} în anul școlar 2026–2027, cu profesori și adresă.`,
+        },
+      },
+    })
+  }
   const loc = numeLoc(c.loc)
   return generateMeta({
     path: `/cercuri/${c.slug}`,
@@ -32,50 +55,47 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   })
 }
 
-const Vecini: React.FC<{ titlu: string; lista: Cerc[]; cuLoc?: boolean }> = ({ titlu, lista, cuLoc }) =>
-  lista.length ? (
-    <section className="container sectiune-strans">
-      <h2>{titlu}</h2>
-      <ul className="vecini">
-        {lista.map((c) => (
-          <li key={c.slug}>
-            <Link href={`/cercuri/${c.slug}`}>
-              <Disc desen={c.desen} culoare={culoareDomeniu(c.domeniu)} />
-              {cuLoc ? `${c.nume}, ${numeLoc(c.loc)}` : c.nume}
-            </Link>
-          </li>
+/** At most four neighbours; the town's page has the rest. */
+const Vecini: React.FC<{ titlu: string; lista: Cerc[]; faraLoc?: boolean; children?: React.ReactNode }> = (p) =>
+  p.lista.length ? (
+    <section className="container sectiune">
+      <h2>{p.titlu}</h2>
+      <ul className="carduri carduri-4">
+        {p.lista.slice(0, 4).map((c) => (
+          <CardCerc key={c.slug} cerc={c} faraLoc={p.faraLoc} />
         ))}
       </ul>
+      {p.children}
     </section>
   ) : null
 
 export default async function PaginaCerc({ params }: Args) {
   const c = await dupaSlug(params)
-  if (!c) notFound()
+  if (!c) {
+    const loc = await dupaLoc(params)
+    if (!loc) notFound()
+    return <PaginaLoc loc={loc} />
+  }
   const loc = locuri.find((l) => l.id === c.loc)!
   const domeniu = domenii.find((d) => d.id === c.domeniu)!
 
   return (
     <article>
-      <header className="antet">
-        <div className="container">
-          <div>
-            <p className="inapoi">
-              <Link href="/cercuri">Toate cercurile</Link>
-            </p>
-            <h1>{c.nume}</h1>
-            <p className="intro">
-              <strong>{loc.nume}.</strong> {c.rezumat ?? `Un cerc din domeniul „${domeniu.nume}”.`}
-            </p>
-            <p className="actiuni">
-              <Link href="/inscriere" className="buton">
-                Cum te înscrii
-              </Link>
-            </p>
-          </div>
-          <Disc desen={c.desen} culoare={domeniu.culoare} className="antet-disc" />
-        </div>
-      </header>
+      <Antet
+        sus={
+          <>
+            <Link href="/cercuri">Cercuri</Link> / <Link href={`/cercuri/${loc.id}`}>{loc.nume}</Link>
+          </>
+        }
+        titlu={c.nume}
+        text={
+          <>
+            <strong>{loc.nume}.</strong> {c.rezumat ?? `Un cerc din domeniul „${domeniu.nume}”.`}
+          </>
+        }
+        desen={c.desen}
+        actiuni={[{ label: 'Cum te înscrii', url: '/inscriere' }]}
+      />
 
       <div className="container cerc-detalii">
         <div className="proza">
@@ -108,7 +128,14 @@ export default async function PaginaCerc({ params }: Args) {
         <dl className="fapte fapte-lateral">
           <div>
             <dt>Profesor coordonator</dt>
-            <dd>{c.profesor}</dd>
+            <dd>
+              {c.profesor}
+              {c.paginaProfesor && (
+                <p className="mic">
+                  <a href={c.paginaProfesor}>Pagina profesorului</a>
+                </p>
+              )}
+            </dd>
           </div>
           <div>
             <dt>Denumirea din ofertă</dt>
@@ -151,11 +178,20 @@ export default async function PaginaCerc({ params }: Args) {
       </div>
 
       <Vecini
+        titlu={`Alte cercuri la ${loc.nume}`}
+        lista={cercuri.filter((x) => x.loc === c.loc && x !== c)}
+        faraLoc
+      >
+        <p className="actiuni">
+          <Link href={`/cercuri/${loc.id}`} className="buton buton-simplu">
+            Toate cercurile din {loc.nume}
+          </Link>
+        </p>
+      </Vecini>
+      <Vecini
         titlu="Cercuri asemănătoare, în alte localități"
         lista={cercuri.filter((x) => x.desen === c.desen && x.loc !== c.loc)}
-        cuLoc
       />
-      <Vecini titlu={`Alte cercuri la ${loc.nume}`} lista={cercuri.filter((x) => x.loc === c.loc && x !== c)} />
     </article>
   )
 }

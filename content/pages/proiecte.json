@@ -9,14 +9,42 @@
   "layout": [
     {
       "blockType": "antet",
-      "titlu": "Proiecte cu Europa",
-      "text": "Elevii și profesorii noștri lucrează cu școli din Italia, Turcia, Franța, Polonia, Malta și alte țări. Mediul este tema care revine cel mai des.",
-      "desen": "frunza",
-      "culoare": "verde"
+      "titlu": "Proiecte",
+      "text": "Elevii și profesorii noștri lucrează cu școli din Italia, Turcia, Franța, Polonia, Malta și alte țări. Mediul este tema care revine cel mai des."
     },
     {
       "blockType": "proiecte",
-      "titlu": "Acum și de curând",
+      "id": "caeri",
+      "titlu": "Proiecte CAERI",
+      "proiecte": [
+        {
+          "nume": "Arta refolosirii textilelor – tradiție și creativitate",
+          "perioada": "6 luni, în două etape",
+          "program": "Clubul Copiilor Onești",
+          "text": "Concurs cu etape de Crăciun și de Paște, cu trei secțiuni: felicitări, colaje și ornamente din materiale reciclabile și din natură.",
+          "url": "https://www.palatulcopiilorbacau.ro/proiecte-caeri/arta-refolosirii-textilelor-traditie-si-creativitate/"
+        },
+        {
+          "nume": "În armonie cu natura",
+          "lipsa": "descrierea proiectului (pagina de pe site-ul oficial nu are încă text)"
+        },
+        {
+          "nume": "Universul literar în creația plastică a copiilor",
+          "lipsa": "descrierea proiectului (pagina de pe site-ul oficial nu are încă text)"
+        },
+        {
+          "nume": "Voluntar pentru pădure",
+          "perioada": "5 decembrie",
+          "program": "Ziua Internațională a Voluntariatului",
+          "text": "Echipe de unul sau doi elevi din școlile băcăuane prezintă filme, afișe și postere despre pădure, pe trei categorii de vârstă, de la clasele primare la liceu.",
+          "url": "https://www.palatulcopiilorbacau.ro/proiecte-caeri/voluntar-pentru-padure/"
+        }
+      ]
+    },
+    {
+      "blockType": "proiecte",
+      "id": "europene",
+      "titlu": "Proiecte europene cu finanțare",
       "proiecte": [
         {
           "nume": "Acreditare Erasmus+ în domeniul școlar",
@@ -40,33 +68,7 @@
           "text": "Cel puțin 100 de elevi de 8–16 ani din Bacău, Târgu Ocna și Comănești, împreună cu familiile lor, au învățat despre protejarea apelor: igienizarea malurilor, vizite la stații de epurare, la Muzeul „Grigore Antipa” și în Parcul Natural Balta Mică a Brăilei.",
           "parteneri": "două școli din Istanbul și una din Napoli",
           "url": "https://www.palatulcopiilorbacau.ro/proiecte-europene/shore-our-ocean-our-planet-explore-protect-create/"
-        }
-      ]
-    },
-    {
-      "blockType": "proiecte",
-      "titlu": "În fiecare an",
-      "proiecte": [
-        {
-          "nume": "Voluntar pentru pădure",
-          "perioada": "5 decembrie",
-          "program": "Ziua Internațională a Voluntariatului",
-          "text": "Echipe de unul sau doi elevi din școlile băcăuane prezintă filme, afișe și postere despre pădure, pe trei categorii de vârstă, de la clasele primare la liceu.",
-          "url": "https://www.palatulcopiilorbacau.ro/proiecte-caeri/voluntar-pentru-padure/"
         },
-        {
-          "nume": "Arta refolosirii textilelor – tradiție și creativitate",
-          "perioada": "6 luni, în două etape",
-          "program": "Clubul Copiilor Onești",
-          "text": "Concurs cu etape de Crăciun și de Paște, cu trei secțiuni: felicitări, colaje și ornamente din materiale reciclabile și din natură.",
-          "url": "https://www.palatulcopiilorbacau.ro/proiecte-caeri/arta-refolosirii-textilelor-traditie-si-creativitate/"
-        }
-      ]
-    },
-    {
-      "blockType": "proiecte",
-      "titlu": "Proiecte încheiate",
-      "proiecte": [
         {
           "nume": "Intercultural awareness by photography",
           "perioada": "septembrie 2019 – august 2022",
@@ -117,16 +119,159 @@
       ]
     },
     {
+      "blockType": "proiecte",
+      "id": "etwinning",
+      "titlu": "Proiecte europene eTwinning",
+      "text": "Instituția a purtat titlul de „eTwinning School” 2024–2025 și este membră a Rețelei Europene a Școlilor Albastre din 2023.",
+      "proiecte": [
+        {
+          "nume": "Ring the Rhyme, Break the Spell",
+          "perioada": "2025–2026",
+          "program": "eTwinning",
+          "text": "Copii de 6–9 ani scriu, împreună cu școli partenere, basme scurte inspirate din folclorul local, rime și obiecte magice.",
+          "url": "https://www.palatulcopiilorbacau.ro/proiecte-europene-etwinning/ring-the-rhyme-break-the-spell/"
+        },
+        {
+          "nume": "Guardians of the Blue Planet",
+          "perioada": "2024–2025",
+          "program": "eTwinning",
+          "text": "Elevii de gimnaziu de la cercul de ecologie învață de ce contează apele curate. Proiect fondat împreună cu o școală din Zadar, Croația.",
+          "url": "https://www.palatulcopiilorbacau.ro/proiecte-europene-etwinning/guardians-of-the-blue-planet/"
+        },
+        {
+          "nume": "Short tales, long tailes",
+          "perioada": "2024–2025",
+          "program": "eTwinning",
+          "text": "Elevi de 6–9 ani exersează limba engleză desenând și descriind pisici, împreună cu colegi din alte țări europene.",
+          "url": "https://www.palatulcopiilorbacau.ro/proiecte-europene-etwinning/short-tales-long-tailes/"
+        },
+        {
+          "nume": "Silent Guests of Deep Waters (S-Guests)",
+          "program": "eTwinning",
+          "text": "Pentru elevi de 9–14 ani: viețuitoarele marine, amenințările la adresa lor și acțiuni de curățare a malurilor.",
+          "url": "https://www.palatulcopiilorbacau.ro/proiecte-europene-etwinning/silent-guests-of-deep-waters-s-guests/"
+        },
+        {
+          "nume": "eTwinners are Global Citizens",
+          "program": "eTwinning",
+          "text": "Liceeni de la cercul de ecologie, într-un proiect de cetățenie activă fondat împreună cu un liceu din Silifke, Turcia.",
+          "url": "https://www.palatulcopiilorbacau.ro/proiecte-europene-etwinning/etwinners-are-global-citizens/"
+        },
+        {
+          "nume": "Mystery of the sky",
+          "program": "eTwinning",
+          "text": "Două echipe, mai ales din clasele primare, au descoperit sistemul solar, constelațiile și sateliții. Au vizitat și Observatorul Astronomic „Victor Anestin” din Bacău.",
+          "url": "https://www.palatulcopiilorbacau.ro/proiecte-europene-etwinning/mystery-of-the-sky/"
+        },
+        {
+          "nume": "Move on a new green planet! Robotics and STEAM",
+          "perioada": "2023–2024",
+          "program": "eTwinning",
+          "text": "Elevii cercurilor Sanitarii pricepuți și Artă textilă și-au imaginat propria planetă, cu steag, orașe și mașini care produc energie, împreună cu elevi din Spania, Turcia și Polonia.",
+          "url": "https://www.palatulcopiilorbacau.ro/cercurile-palatului-copiilor-bacau/bacau/sanitarii-priceputi/move-on-a-new-green-planet-robotics-and-steam/"
+        }
+      ]
+    },
+    {
+      "blockType": "proiecte",
+      "id": "nationale",
+      "titlu": "Proiecte naționale",
+      "proiecte": [
+        {
+          "nume": "Eco – reporteri în acțiune",
+          "perioada": "din 2011",
+          "program": "Palatul Copiilor Bacău",
+          "text": "Proiect de ecologie cu activități pe durata a șase luni și un concurs cu investigații de mediu, caligrame și afișe. La ediția a IX-a au participat 400 de elevi din 16 județe.",
+          "url": "https://www.palatulcopiilorbacau.ro/proiecte-nationale/eco-reporteri-in-actiune/"
+        },
+        {
+          "nume": "Meridianele dansului",
+          "perioada": "din 2003",
+          "program": "Clubul Copiilor Onești",
+          "text": "Concurs de dans pe genuri și categorii de vârstă, la Casa de Cultură din Onești. La ediția a XVII-a, din 2019, au evoluat 1.000 de copii din 23 de județe.",
+          "url": "https://www.palatulcopiilorbacau.ro/proiecte-nationale/meridianele-dansului/"
+        },
+        {
+          "nume": "Moineșteanca",
+          "perioada": "din 2011",
+          "program": "Moinești",
+          "text": "Festival de muzică și dans popular pentru copii și tineri de 5–19 ani, cu participanți din toată țara și din străinătate.",
+          "url": "https://www.palatulcopiilorbacau.ro/proiecte-nationale/parada-costumelor-de-halloween/"
+        }
+      ]
+    },
+    {
       "blockType": "text",
-      "titlu": "Și pe eTwinning",
+      "id": "red",
+      "titlu": "RED (resurse educaționale deschise)",
       "text": [
-        "Cercurile lucrează la distanță cu elevi din alte țări. Printre proiecte: „eTwinners are Global Citizens”, „Guardians of the Blue Planet”, „Mystery of the sky”, „Ring the Rhyme, Break the Spell”, „Short tales, long tailes” și „Silent Guests of Deep Waters”.",
-        "Instituția a purtat titlul de „eTwinning School” 2024–2025 și este membră a Rețelei Europene a Școlilor Albastre din 2023."
+        "Profesorii au adunat fișe de lucru, proiecte de lecție și descrieri de activități în colecția „De la joc la învățare”, realizată în proiectul „Joacă și digitalizare într-o școală primitoare”."
       ],
       "actiuni": [
         {
           "label": "Resurse educaționale deschise",
           "url": "https://www.palatulcopiilorbacau.ro/red-resurse-educationale-deschise/"
+        }
+      ]
+    },
+    {
+      "blockType": "proiecte",
+      "id": "alte",
+      "titlu": "Alte proiecte",
+      "proiecte": [
+        {
+          "nume": "Așchiuță",
+          "lipsa": "descrierea proiectului (pagina de pe site-ul oficial nu are încă text)"
+        },
+        {
+          "nume": "Fluturi de zăpadă",
+          "perioada": "decembrie 2020",
+          "text": "Filmele sunt pe pagina oficială.",
+          "url": "https://www.palatulcopiilorbacau.ro/alte-proiecte/fluturi-de-zapada-decembrie-2020/"
+        },
+        {
+          "nume": "Hai să fim mai selectivi!",
+          "text": "Despre colectarea selectivă a deșeurilor din Bacău, pentru elevi și pentru adulți, împreună cu Asociația Vernal.",
+          "url": "https://www.palatulcopiilorbacau.ro/alte-proiecte/hai-sa-fim-mai-selectivi/"
+        },
+        {
+          "nume": "Junior Journalists",
+          "perioada": "2017",
+          "program": "Cercul de jurnalism",
+          "text": "Concurs de jurnalism școlar pentru elevi de 7–19 ani: presă scrisă, foto și video.",
+          "url": "https://www.palatulcopiilorbacau.ro/alte-proiecte/junior-journalists/"
+        },
+        {
+          "nume": "Parada costumelor de Halloween",
+          "perioada": "31 octombrie",
+          "program": "Cercul de artă textilă",
+          "text": "Paradă de costume create de elevi, spectacol și expoziție de desene. În 2020 s-a ținut online.",
+          "url": "https://www.palatulcopiilorbacau.ro/alte-proiecte/parada-costumelor-de-halloween/"
+        },
+        {
+          "nume": "Poftim în natură… cu bicicleta!",
+          "text": "Lecții de ecologie pe malul lacului Bacău II și în Parcul Gherăiești, cu deplasarea pe bicicletă, apoi un concurs în Parcul Cancicov.",
+          "url": "https://www.palatulcopiilorbacau.ro/alte-proiecte/practic-curios-si-motivat-ii/"
+        },
+        {
+          "nume": "PRACTIC – Curios și motivat I",
+          "perioada": "2016–2017",
+          "program": "Fondul Științescu",
+          "text": "Aparatură pentru analiza apei, cu care elevii de la cercul de ecologie fac determinări proprii.",
+          "url": "https://www.palatulcopiilorbacau.ro/alte-proiecte/practic-curios-si-motivat-i/"
+        },
+        {
+          "nume": "PRACTIC – Curios și motivat II",
+          "perioada": "2017–2018",
+          "program": "Fondul Științescu",
+          "text": "Aparatură pentru analiza aerului și a solului și pentru măsurarea intensității luminii solare.",
+          "url": "https://www.palatulcopiilorbacau.ro/alte-proiecte/practic-curios-si-motivat-ii-2/"
+        },
+        {
+          "nume": "Scenete de Crăciun",
+          "perioada": "decembrie 2020",
+          "text": "Filmele sunt pe pagina oficială.",
+          "url": "https://www.palatulcopiilorbacau.ro/alte-proiecte/scenete-de-craciun-decembrie-2020/"
         }
       ]
     }

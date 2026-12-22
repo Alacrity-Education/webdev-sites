@@ -3,8 +3,8 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import React from 'react'
 
-import { culoareDomeniu, dataRo, noutati } from '@/palat/date'
-import { Disc } from '@/palat/Disc'
+import { Antet } from '@/blocks/palat'
+import { dataRo, noutati } from '@/palat/date'
 import { T } from '@/palat/Text'
 import { generateMeta } from '@/utilities/generateMeta'
 
@@ -31,21 +31,12 @@ export default async function PaginaStire({ params }: Args) {
   if (!s) notFound()
   return (
     <article>
-      <header className="antet antet-stire">
-        <div className="container">
-          <div>
-            <p className="inapoi">
-              <Link href="/noutati">Toate noutățile</Link>
-            </p>
-            <h1>{s.titlu}</h1>
-            <p className="intro">
-              <time dateTime={s.data}>{dataRo(s.data)}</time>
-            </p>
-          </div>
-          <Disc desen={s.desen} culoare={culoareDomeniu(s.domeniu)} className="antet-disc" />
-        </div>
-      </header>
-      <div className="container sectiune-strans">
+      <Antet
+        sus={<Link href="/noutati">Toate noutățile</Link>}
+        titlu={s.titlu}
+        text={<time dateTime={s.data}>{dataRo(s.data)}</time>}
+      />
+      <div className="container sectiune">
         <div className="proza">
           {s.text.map((p) => (
             <p key={p}>

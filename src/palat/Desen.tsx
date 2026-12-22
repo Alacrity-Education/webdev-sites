@@ -2,13 +2,11 @@ import React from 'react'
 
 /**
  * Drawings for the circles, all in a 200x200 field and inside about 58 units of
- * its centre (100,106), so the name can run around the rim (see Disc.tsx).
- * Flat shapes only, like cut paper: white, ink and yellow. On a yellow disc,
- * yellow parts take the colour given by --accent.
+ * its centre (100,106). Flat shapes only: white, ink and yellow, on blue.
  */
 const W = '#fff'
 const N = '#14215c'
-const Y = 'var(--accent, #ffc21a)'
+const Y = '#ffc21a'
 const line = (w: number, c = N) => ({
   fill: 'none', stroke: c, strokeWidth: w, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const,
 })
@@ -246,4 +244,9 @@ const desene: Record<string, React.ReactNode> = {
   ),
 }
 
-export const Desen: React.FC<{ nume: string }> = ({ nume }) => <>{desene[nume] ?? desene.creion}</>
+/** The picture of a card: one drawing on flat blue. The text beside it carries the name. */
+export const Desen: React.FC<{ nume: string }> = ({ nume }) => (
+  <svg viewBox="30 36 140 140" className="desen" aria-hidden="true" focusable="false">
+    {desene[nume] ?? desene.creion}
+  </svg>
+)

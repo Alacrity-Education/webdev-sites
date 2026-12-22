@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: 'Pagina nu există | Palatul Copiilor
 
 export default function NotFound() {
   return (
-    <div className="container negasit">
+    <div className="container sectiune">
       <div>
         <h1>Aici nu e niciun cerc.</h1>
         <p className="intro">
@@ -21,9 +21,6 @@ export default function NotFound() {
           </Link>
         </p>
       </div>
-      <p className="negasit-disc" aria-hidden="true">
-        404
-      </p>
     </div>
   )
 }

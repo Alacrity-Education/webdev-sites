@@ -1,26 +1,9 @@
 'use client'
 
-import Link from 'next/link'
 import React, { useEffect, useState } from 'react'
 
-import { cercuri, culoareDomeniu, domenii, locuri, numeLoc, type Cerc } from './date'
-import { Disc } from './Disc'
-
-const Element: React.FC<{ cerc: Cerc }> = ({ cerc }) => (
-  <li>
-    <Link href={`/cercuri/${cerc.slug}`} className="cerc-rand">
-      <Disc desen={cerc.desen} culoare={culoareDomeniu(cerc.domeniu)} />
-      <span>
-        <span className="cerc-nume">{cerc.nume}</span>
-        <span className="cerc-loc">
-          {numeLoc(cerc.loc)}
-          {cerc.varsta && `, ${cerc.varsta}`}
-        </span>
-        <span className="cerc-prof">{cerc.profesor}</span>
-      </span>
-    </Link>
-  </li>
-)
+import { CardCerc } from './Card'
+import { cercuri, domenii, locuri, numeLoc } from './date'
 
 const Filtru: React.FC<{
   intrebare: string
@@ -105,9 +88,9 @@ export const Cautator: React.FC = () => {
         return (
           <section key={d.id} className="grupa">
             <h2>{d.nume}</h2>
-            <ul className="cerc-lista">
+            <ul className="carduri carduri-4">
               {aici.map((c) => (
-                <Element key={c.slug} cerc={c} />
+                <CardCerc key={c.slug} cerc={c} />
               ))}
             </ul>
           </section>
