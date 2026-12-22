@@ -1,0 +1,112 @@
+{
+  "id": 2,
+  "slug": "servicii-medicale",
+  "title": "Servicii medicale",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii medicale",
+    "lead": "Lista publicată de clinică. Pentru o consultație sau o întrebare, sunați."
+  },
+  "layout": [
+    {
+      "blockType": "services",
+      "rows": [
+        {
+          "id": "chirurgie",
+          "title": "Consultații și tratamente boli chirurgicale",
+          "items": [
+            "chirurgie generală",
+            "chirurgie în boli obstetrico-ginecologice",
+            "chirurgie ortopedică",
+            "chirurgie estetică"
+          ]
+        },
+        {
+          "id": "consultatii",
+          "title": "Consultații și tratamente",
+          "items": [
+            "boli digestive",
+            "boli respiratorii",
+            "boli cardiovasculare",
+            "urogenitale",
+            "neurologice",
+            "endocrinologie",
+            "tulburări de comportament"
+          ]
+        },
+        {
+          "id": "diagnostic",
+          "title": "Metode speciale de diagnostic",
+          "parts": [
+            {
+              "title": "Analize de laborator",
+              "items": [
+                "examene hematologice",
+                "examene biochimice sanguine",
+                "examene de urină (sumar și sediment)",
+                "examene micologice",
+                "examene bacteriologice",
+                "examene parazitologice"
+              ]
+            },
+            {
+              "title": "Diagnostic ecografic",
+              "items": [
+                "ecografie abdominală",
+                "ecografie genitală",
+                "ecocardiografie"
+              ]
+            },
+            {
+              "title": "Endoscopie",
+              "items": [
+                "genitală",
+                "citoscopie",
+                "colono-rectoscopie",
+                "otorinolaringologie (o.r.l.)"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "profilaxie",
+          "title": "Servicii profilactice și curative",
+          "items": [
+            "programe vaccinare",
+            "deparazitări interne",
+            "deparazitări externe"
+          ]
+        },
+        {
+          "id": "stomatologie",
+          "title": "Stomatologie",
+          "items": [
+            "detartraj",
+            "extracții dentare",
+            "chirurgie stomatologică"
+          ]
+        },
+        {
+          "id": "terapie-intensiva",
+          "title": "Terapie intensivă",
+          "missing": "ce cuprinde serviciul. Până atunci, întrebați la telefon."
+        },
+        {
+          "id": "oftalmologie",
+          "title": "Oftalmologie",
+          "missing": "ce cuprinde serviciul. Până atunci, întrebați la telefon."
+        }
+      ]
+    },
+    {
+      "blockType": "call"
+    },
+    {
+      "blockType": "placeholder",
+      "text": "numele medicilor, tarifele, animalele tratate, cum se face o programare și ce fac proprietarii în afara programului."
+    }
+  ],
+  "meta": {
+    "description": "Servicii medicale la Clinica Veterinară Canivet din București: chirurgie, consultații, analize de laborator, ecografie, endoscopie, vaccinare, deparazitare, stomatologie."
+  }
+}
