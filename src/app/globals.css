@@ -608,6 +608,11 @@ figcaption {
     align-content: start;
   }
 }
+@media (min-width: 1000px) {
+  .places--one dl {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
 .places dt {
   font-weight: 600;
 }
