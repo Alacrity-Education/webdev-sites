@@ -7,7 +7,8 @@ import { Photo } from '@/components/site/ui'
 export const GalleryGrid: React.FC<{ images: Img[]; name: string }> = ({ images, name }) => {
   const dialog = useRef<HTMLDialogElement>(null)
   const [at, setAt] = useState<number | null>(null)
-  const step = (n: number) => setAt((i) => (i === null ? i : (i + n + images.length) % images.length))
+  const step = (n: number) =>
+    setAt((i) => (i === null ? i : (i + n + images.length) % images.length))
   const shown = at === null ? null : images[at]!
   return (
     <>
@@ -21,7 +22,14 @@ export const GalleryGrid: React.FC<{ images: Img[]; name: string }> = ({ images,
                 dialog.current?.showModal()
               }}
             >
-              <Photo image={image} sizes="(min-width: 640px) 330px, 50vw" />
+              <Photo
+                image={image}
+                sizes={
+                  i === 0
+                    ? '(min-width: 1240px) 1200px, 100vw'
+                    : '(min-width: 1240px) 600px, (min-width: 640px) 50vw, 100vw'
+                }
+              />
               <span className="sr-only"> (mărește fotografia)</span>
             </button>
           </li>

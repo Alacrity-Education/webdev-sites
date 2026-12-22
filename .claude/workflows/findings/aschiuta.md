@@ -1,7 +1,7 @@
 # aschiuta: Grădinița Așchiuță, Pitești
 
 Source: https://www.gradinitaaschiuta.ro/, read on 22 December 2026. `robots.txt` allows reading (only `/wp-admin/`
-is closed). There is no terms page and no notice of a new website. One language: Romanian.
+is closed). There is no terms page (the footer has a general copyright line) and no notice of a new website. One language: Romanian.
 
 ## Original menu and where each item went
 
