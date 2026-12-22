@@ -1,0 +1,74 @@
+{
+  "id": "booking",
+  "_status": "published",
+  "slug": {
+    "ro": "rezervare-online",
+    "en": "book-online"
+  },
+  "title": {
+    "ro": "Rezervare online",
+    "en": "Book online"
+  },
+  "lead": {
+    "ro": "Rezervarea se face direct la hotel: prin formularul de pe hotelmaxim.ro, la telefon sau prin e-mail.",
+    "en": "You book directly with the hotel: through the form on hotelmaxim.ro, by phone or by e-mail."
+  },
+  "description": {
+    "ro": "Cum rezervați o cameră la Hotel Maxim din Arad: formularul hotelului, telefon, e-mail.",
+    "en": "How to book a room at Hotel Maxim in Arad: the hotel’s form, phone, e-mail."
+  },
+  "layout": [
+    {
+      "blockType": "booking",
+      "form": {
+        "title": {
+          "ro": "Formularul hotelului",
+          "en": "The hotel’s form"
+        },
+        "body": {
+          "ro": [
+            "Completați numele, telefonul, tipul camerei, data sosirii și data plecării. În cel mai scurt timp, un angajat al Hotelului Maxim vă contactează pentru a confirma rezervarea.",
+            "Pentru o cameră single, sunați la hotel."
+          ],
+          "en": [
+            "Fill in your name, phone, room type, arrival date and departure date. A member of the Hotel Maxim staff will contact you to confirm the reservation.",
+            "For a single room, please phone the hotel."
+          ]
+        },
+        "action": {
+          "label": {
+            "ro": "Deschide formularul",
+            "en": "Open the form"
+          },
+          "href": {
+            "ro": "https://hotelmaxim.ro/php/rezervari-online.php?lang=ro",
+            "en": "https://hotelmaxim.ro/php/rezervari-online.php?lang=en"
+          }
+        }
+      },
+      "phoneText": {
+        "ro": "Pentru rezervări și orice întrebare.",
+        "en": "For reservations and any question."
+      },
+      "emailText": {
+        "ro": "Scrieți perioada și tipul camerei.",
+        "en": "Tell us the dates and the room type."
+      }
+    },
+    {
+      "blockType": "gap",
+      "text": {
+        "ro": "ora de sosire și de plecare, dacă micul dejun intră în tarif, modul de plată, condițiile de anulare. Hotelul nu le publică pe site; întrebați înainte de a rezerva.",
+        "en": "check-in and check-out times, whether breakfast is included, payment and cancellation terms. The hotel does not publish them on its website; please ask before you book."
+      }
+    },
+    {
+      "blockType": "rates",
+      "tone": "tint",
+      "title": {
+        "ro": "Tarife publicate",
+        "en": "Published rates"
+      }
+    }
+  ]
+}

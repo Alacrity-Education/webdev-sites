@@ -1,0 +1,104 @@
+{
+  "id": "rates",
+  "_status": "published",
+  "slug": {
+    "ro": "facilitati-si-tarife",
+    "en": "facilities-and-rates"
+  },
+  "title": {
+    "ro": "Facilități și tarife",
+    "en": "Facilities and rates"
+  },
+  "lead": {
+    "ro": "32 de camere climatizate, spațioase și confortabile, amenajate pentru liniștea și relaxarea clienților.",
+    "en": "32 spacious, air-conditioned rooms, furnished for a quiet, relaxing stay."
+  },
+  "description": {
+    "ro": "Camerele Hotelului Maxim din Arad: facilități, fotografii și tarifele publicate de hotel.",
+    "en": "The rooms of Hotel Maxim in Arad: facilities, photos and the rates published by the hotel."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "camere",
+      "title": {
+        "ro": "Interiorul",
+        "en": "Interior"
+      },
+      "image": {
+        "$ref": "media/6"
+      },
+      "body": {
+        "ro": [
+          "Accesul în cameră se face cu cartelă magnetică. Aveți la dispoziție minibar, TV LCD, telefon și internet gratuit.",
+          "Băile au cabină de duș cu hidromasaj, uscător de păr și priză pentru aparatul de ras.",
+          "Hotelul are camere pentru nefumători și cameră pentru persoanele cu dizabilități fizice."
+        ],
+        "en": [
+          "Rooms open with a magnetic card. Each has a minibar, LCD TV, phone and free internet.",
+          "Bathrooms have a hydromassage shower, hairdryer and shaver socket.",
+          "The hotel has non-smoking rooms and facilities for guests with physical disabilities."
+        ]
+      }
+    },
+    {
+      "blockType": "rates",
+      "id": "tarife",
+      "tone": "tint",
+      "title": {
+        "ro": "Tarife publicate",
+        "en": "Published rates"
+      },
+      "actions": [
+        {
+          "label": {
+            "ro": "Rezervare online",
+            "en": "Book online"
+          },
+          "href": "page:booking"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "facilitati",
+      "flip": true,
+      "title": {
+        "ro": "Facilități",
+        "en": "Facilities"
+      },
+      "list": "facilities",
+      "image": {
+        "$ref": "media/8"
+      }
+    },
+    {
+      "blockType": "gallery",
+      "id": "fotografii",
+      "title": {
+        "ro": "Fotografii",
+        "en": "Photos"
+      },
+      "images": [
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/11"
+        }
+      ]
+    }
+  ]
+}

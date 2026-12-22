@@ -1,0 +1,131 @@
+{
+  "id": "location",
+  "_status": "published",
+  "slug": {
+    "ro": "locatie-si-servicii",
+    "en": "location-and-services"
+  },
+  "title": {
+    "ro": "Locație și servicii",
+    "en": "Location & services"
+  },
+  "lead": {
+    "ro": "Hotel Maxim este conceput și construit pentru clasa business: cazare, restaurant, sală de evenimente și parcare în același loc.",
+    "en": "Hotel Maxim was designed and built for the business class: rooms, restaurant, event hall and parking in one place."
+  },
+  "description": {
+    "ro": "Serviciile Hotelului Maxim din Arad, restaurantul High Line, evenimente, harta și traseele spre hotel.",
+    "en": "Services at Hotel Maxim in Arad, the High Line restaurant, events, the map and the routes to the hotel."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "servicii",
+      "title": {
+        "ro": "Servicii",
+        "en": "Services"
+      },
+      "list": "services",
+      "image": {
+        "$ref": "media/2"
+      }
+    },
+    {
+      "blockType": "split",
+      "id": "restaurant",
+      "tone": "tint",
+      "flip": true,
+      "title": {
+        "ro": "Restaurantul High Line",
+        "en": "High Line restaurant"
+      },
+      "image": {
+        "$ref": "media/10"
+      },
+      "body": {
+        "ro": [
+          "Cele 90 de locuri sunt împărțite în două zone distincte. Meniurile, la alegere, sunt inspirate din bucătăria românească și internațională.",
+          "Micul dejun este tip bufet."
+        ],
+        "en": [
+          "The 90 seats are divided into two separate areas. The menus, at your choice, are inspired by Romanian and international cuisine.",
+          "Breakfast is a buffet."
+        ]
+      }
+    },
+    {
+      "blockType": "gap",
+      "tone": "tint",
+      "text": {
+        "ro": "programul restaurantului și meniul cu prețuri. Hotelul nu le publică pe site; până atunci, întrebați la telefon.",
+        "en": "the restaurant’s opening hours and the menu with prices. The hotel does not publish them on its website; until then, please ask by phone."
+      }
+    },
+    {
+      "blockType": "split",
+      "id": "evenimente",
+      "title": {
+        "ro": "Nunți, botezuri, petreceri",
+        "en": "Weddings, baptisms, parties"
+      },
+      "image": {
+        "$ref": "media/9"
+      },
+      "phones": true,
+      "body": {
+        "ro": [
+          "Nunțile, botezurile și petrecerile aniversare, private sau de afaceri, se pot organiza în restaurant. Pentru rezervare, sunați la unul dintre numere:"
+        ],
+        "en": [
+          "Weddings, baptisms and anniversary parties, private or business, can be held in the restaurant. To book, call one of these numbers:"
+        ]
+      }
+    },
+    {
+      "blockType": "directions",
+      "id": "harta",
+      "tone": "tint",
+      "title": {
+        "ro": "Cum ajungeți",
+        "en": "How to get here"
+      },
+      "image": {
+        "$ref": "media/13"
+      },
+      "routes": [
+        {
+          "from": "Nădlac",
+          "via": {
+            "ro": "Calea Aurel Vlaicu, Piața Gării, intersecția Podgoria, Calea Radnei",
+            "en": "Calea Aurel Vlaicu, Piața Gării, Podgoria junction, Calea Radnei"
+          }
+        },
+        {
+          "from": "Curtici",
+          "via": {
+            "ro": "Strada Petru Rareș, intersecția Podgoria, Calea Radnei",
+            "en": "Strada Petru Rareș, Podgoria junction, Calea Radnei"
+          }
+        },
+        {
+          "from": "Timișoara",
+          "via": {
+            "ro": "Calea Timișorii, Calea Romanilor, Bulevardul Revoluției, intersecția Podgoria, Calea Radnei",
+            "en": "Calea Timișorii, Calea Romanilor, Bulevardul Revoluției, Podgoria junction, Calea Radnei"
+          }
+        },
+        {
+          "from": "Deva",
+          "via": {
+            "ro": "Calea Radnei",
+            "en": "Calea Radnei"
+          }
+        }
+      ],
+      "note": {
+        "ro": "Traseele sunt cele de pe harta hotelului, care nu are dată. Verificați⁠-⁠le în aplicația de navigație înainte de plecare.",
+        "en": "The routes are those on the hotel’s own map, which has no date. Check them in your navigation app before you leave."
+      }
+    }
+  ]
+}
