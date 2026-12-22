@@ -16,6 +16,7 @@ Biblioteca Județeană „Panait Cerna” Tulcea. Romanian only. Official site: 
 - Playwright's own browser download hung. `playwright-core` with `executablePath: '/usr/bin/brave'` works. Stop stray processes by PID only: other agents run the same commands.
 - Serve `out/` with something that tries `<path>.html`, as Cloudflare does; `python -m http.server` does not.
 - Sofia Sans Extra Condensed needs `line-height` of at least .94 or `ț` and `Î` collide between lines. Load `latin-ext`, otherwise `ș` and `ț` come from another font.
+- `scripts/webdev ship` can fail at `cf deploy` with "No authentication token found" after earlier publishes worked: the account's `cf` login was gone (`cf auth whoami` shows it). The commit is already pushed by then and the old version stays online. Someone has to sign in to `cf` again; then run `scripts/webdev ship` with no message.
 
 ## What to edit for what
 
