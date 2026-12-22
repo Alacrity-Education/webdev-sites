@@ -57,7 +57,7 @@ export const Sun = ({ className }: { className?: string }) => (
 
 /** A photo with its place, date and source underneath. */
 export const Fig = ({ photo, children, eager }: { photo: Photo; children: React.ReactNode; eager?: boolean }) => (
-  <figure className="fig" style={{ maxWidth: Math.min(photo.width * 1.35, 740) }}>
+  <figure className="fig" style={{ maxWidth: Math.min(photo.width * 1.2, 740) }}>
     <Pic className="shot" eager={eager} photo={photo} sizes="(min-width: 900px) 560px, 92vw" />
     <figcaption>{children}</figcaption>
   </figure>

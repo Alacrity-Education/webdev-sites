@@ -116,7 +116,9 @@ figcaption { margin-top: 0.6rem; font-size: 1.0625rem; color: var(--soft); }
 .card-date { position: relative; display: grid; place-content: center; height: 100%; color: #fff; text-align: center; line-height: 1; }
 .card-date svg { position: absolute; inset: 0; margin: auto; width: 84%; color: var(--sun); }
 .card-date b { font-size: 4.5rem; font-weight: 700; line-height: 0.9; }
-.card-date span { font-size: 1.25rem; font-weight: 400; }
+.card-date span { font-size: 1.25rem; font-weight: 600; }
+.card-date > b, .card-date > span { position: relative; color: var(--night); }
+.sm-cta a { white-space: nowrap; }
 .card-text { display: block; padding-top: 0.85rem; }
 .card-text > * { display: block; }
 .when, .where { font-size: 1.0625rem; line-height: 1.35; color: var(--soft); }
@@ -135,7 +137,7 @@ figcaption { margin-top: 0.6rem; font-size: 1.0625rem; color: var(--soft); }
 .rows { list-style: none; padding: 0; }
 .rows li { border-top: 1px solid var(--line); }
 .tint .rows li { border-color: #c5d3e0; }
-@media (min-width: 800px) { .rows li { padding-block: 0.7rem; }
+.rows li { padding-block: 0.7rem; }
 .docs > section + section { margin-top: 3rem; }
 .docs > section { max-width: 52rem; }
 
@@ -187,3 +189,7 @@ figcaption { margin-top: 0.6rem; font-size: 1.0625rem; color: var(--soft); }
 .latest { display: grid; gap: 2rem 3rem; }
 .latest .cover { max-width: 19rem; }
 @media (min-width: 700px) { .latest { grid-template-columns: 17rem minmax(0, 1fr); align-items: center; } }
+.prose > * + h2, .notice + h2 { margin-top: 2.5rem; }
+.prose > * + h3 { margin-top: 1.75rem; }
+.docs > nav { margin-top: 3rem; }
+.docs > nav + section { margin-top: 3rem; }

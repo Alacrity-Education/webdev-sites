@@ -14,7 +14,7 @@ const sans = Source_Sans_3({
 export const metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
   robots: { index: false, follow: false },
-  icons: { icon: '/sigla.webp' },
+  icons: { icon: '/sigla-cjcd.webp' },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
