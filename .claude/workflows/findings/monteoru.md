@@ -13,11 +13,13 @@ Source: https://monteoruspa.ro/ (read on 22 December 2026). Romanian only.
 | Strand PARADIS: Imagini, Tarife | `/strand-paradis` with `#tarife`, `#imagini` |
 | Oferte Speciale: Monte Mare, CNPAS, Oferte Speciale, Oferte de Sezon | `/oferte-speciale` with `#monte-mare`, `#recuperare`, `#cnpas` and a seasonal note |
 | Contact: Cum ne găsiți, Întrebări | `/contact`, `/contact/cum-ne-gasiti`, `/contact/intrebari` |
-| Contact: Carte de oaspeți, Impresii | Not brought over: they need a form |
+| Contact: Impresii | Link in the Contact menu to the form on the official site |
+| Contact: Carte de oaspeți | Not brought over: the page has only its title |
+| Rezervări online (box on the contact and rates pages) | `/rezervari` links to the form on the official site |
 | Anunțuri pentru acționari | `/actionari`, linked in the footer; documents open on the official site |
 | Politica de confidențialitate (PDF), Plan risipă alimentară (PDF) | Footer links |
 
-Added: `/rezervari`, which gathers the phones, the cancellation rule and what to ask. Booking stays by phone and e-mail.
+Added: `/rezervari`, which gathers the phones, the cancellation rule and what to ask. Booking stays as it is today: phone, e-mail and the official form.
 
 ## Choices where official pages differ
 
@@ -43,3 +45,5 @@ treatment centre; the doctor's name; a confirmed list of contraindications; bus 
 - Brackets in photo addresses are written `%5B` and `%5D`.
 - The map is drawn from OpenStreetMap data (`public/harta.svg`), with labels in HTML.
 - The motif is the glass mosaic on the edge of the salt pools (`public/mozaic.svg`); the logo was traced from the 144 px original.
+- A booking form can sit in the side column of only a few pages: search the saved pages for `<form` before writing how to book.
+- `Rich` in `src/components/site/ui.tsx` turns phone numbers in text into links, except after "Fax: ".

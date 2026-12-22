@@ -55,10 +55,10 @@ export const A: React.FC<
     </a>
   )
 
-/** Text from JSON; the only markup understood is [label](href) and **bold**. */
+/** Text from JSON: [label](href) and **bold**. Phone numbers become links by themselves, fax numbers do not. */
 export const Rich: React.FC<{ text: string }> = ({ text }) => (
   <>
-    {text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g).map((part, i) => {
+    {text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*|(?<!Fax: )\b0\d{3} \d{3} \d{3}\b)/g).map((part, i) => {
       const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
       if (link)
         return (
@@ -67,6 +67,12 @@ export const Rich: React.FC<{ text: string }> = ({ text }) => (
           </A>
         )
       if (part.startsWith('**')) return <strong key={i}>{nb(part.slice(2, -2))}</strong>
+      if (/^0\d{3} \d{3} \d{3}$/.test(part))
+        return (
+          <a key={i} href={`tel:+4${part.replace(/ /g, '')}`}>
+            {nb(part)}
+          </a>
+        )
       return nb(part)
     })}
   </>
