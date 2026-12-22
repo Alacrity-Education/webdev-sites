@@ -89,6 +89,8 @@ export function ShowPage({ lang, show }: { lang: Lang; show: Show }) {
   const ro = lang === 'ro'
   const played = linesOf(lang, (p) => p.show === show.slug)
   const [first, ...more] = show.photos
+  const credits = show.credits.length > 0 && <dl className="credits">{show.credits.map(([k, v]) => <div key={k.ro}><dt>{k[lang]}</dt><dd>{v}</dd></div>)}</dl>
+  const team = ro ? 'Echipa' : 'Alkotók'
   const others = shows.filter((s) => s.slug !== show.slug && s.photos.length).slice(0, 3)
   return (
     <>
@@ -109,15 +111,12 @@ export function ShowPage({ lang, show }: { lang: Lang; show: Show }) {
           <h2>{ro ? 'Despre spectacol' : 'Az előadásról'}</h2>
           {show.body[lang].map((p) => <p key={p}>{p}</p>)}
           {show.video && <p className="after"><Ext className="btn btn-second" to={show.video.url} lang={lang}>{ro ? 'Vezi filmul' : 'Videó'}</Ext></p>}
+          {!first && credits && <><h2>{team}</h2>{credits}</>}
           {more.length > 0 && <ul className="shots">{more.map((n) => <li key={n}><Photo name={n} lang={lang} sizes="(min-width: 1000px) 24rem, 94vw" /></li>)}</ul>}
         </div>
         <aside className="side">
           {show.poster && <img className="poster" src={show.poster.src} width={show.poster.width} height={show.poster.height} alt={ro ? `Afișul spectacolului „${show.title}”` : `${show.title}: plakát`} loading="lazy" />}
-          {show.credits.length > 0 && (
-            <Side title={ro ? 'Echipa' : 'Alkotók'}>
-              <dl className="credits">{show.credits.map(([k, v]) => <div key={k.ro}><dt>{k[lang]}</dt><dd>{v}</dd></div>)}</dl>
-            </Side>
-          )}
+          {first && credits && <Side title={team}>{credits}</Side>}
           {played.length > 0 && (
             <Side title={ro ? 'Reprezentații recente' : 'Legutóbbi előadások'}>
               <ul className="plain">

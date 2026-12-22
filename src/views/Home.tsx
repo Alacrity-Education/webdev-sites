@@ -73,7 +73,7 @@ export function Home({ lang }: { lang: Lang }) {
         <h2>{ro ? 'La spectacol' : 'Hasznos tudnivalók'}</h2>
         <dl className="facts">
           <div><dt>{ro ? 'Unde' : 'Hol'}</dt><dd>{contact.street[lang]}, {ro ? 'Târgu Mureș' : 'Marosvásárhely'}. <a href={contact.map}>{ro ? 'Vezi pe hartă' : 'Térkép'}</a></dd></div>
-          <div><dt>{ro ? 'Rezervări' : 'Jegyfoglalás'}</dt><dd><a href={`tel:${contact.booking.tel}`}>{contact.booking.label}</a>, {ro ? 'de luni până vineri, 8:00–16:00' : 'hétköznap 8–16 óra között'}</dd></div>
+          <div><dt>{ro ? 'Rezervări' : 'Jegyfoglalás'}</dt><dd><a href={`tel:${contact.booking.tel}`}>{contact.booking.label}</a>, {ro ? 'de luni până vineri, 8:00⁠–⁠16:00' : 'hétköznap 8–16 óra között'}</dd></div>
           <div><dt>{ro ? 'Prețuri' : 'Jegyárak'}</dt><dd>{ro
             ? `${prices.rows[0].adult} lei adulți, ${prices.rows[0].senior} lei pensionari, ${prices.rows[0].pupil} lei elevi și studenți. `
             : `Felnőtt ${prices.rows[0].adult} lej, nyugdíjas ${prices.rows[0].senior} lej, diák ${prices.rows[0].pupil} lej. `}<a href={href('tickets', lang)}>{ro ? 'Toate prețurile' : 'Minden jegyár'}</a></dd></div>

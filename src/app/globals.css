@@ -170,7 +170,18 @@ section.wrap[id] { scroll-margin-top: -1rem; }
 .text > .shots { margin-top: 2rem; }
 .shots img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }
 @media (min-width: 640px) { .shots { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1000px) { .shots-3 { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 640px) { .shots:not(.shots-3) > li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+/* Rows of three; four pictures make two rows of two, and two left over share a row. */
+@media (min-width: 1000px) {
+  .shots-3 { grid-template-columns: repeat(6, 1fr); }
+  .shots-3 > li { grid-column: span 2; }
+  .shots-3 > li:first-child:nth-last-child(4), .shots-3 > li:first-child:nth-last-child(4) ~ li,
+  .shots-3 > li:nth-last-child(2):nth-child(3n + 1), .shots-3 > li:nth-last-child(2):nth-child(3n + 1) + li { grid-column: span 3; }
+}
+.text > .credits { margin-top: 1rem; }
+.text > h2 + .credits { margin-top: 0; }
+.text > p + h2 { margin-top: 2.25rem; }
+@media (min-width: 640px) { .text > .credits { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem 2rem; } .text > .credits > div { margin: 0; } }
 
 /* History */
 .timeline { max-width: 52rem; }
@@ -194,7 +205,7 @@ section.wrap[id] { scroll-margin-top: -1rem; }
 .people a { overflow-wrap: anywhere; }
 @media (min-width: 640px) { .people { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 1000px) { .people { grid-template-columns: repeat(4, 1fr); } }
-.roster { columns: 15rem; column-gap: 2.5rem; }
+.roster { columns: 11rem; column-gap: 2rem; }
 .roster section + section { margin-top: 1.5rem; }
 .roster h3 { break-after: avoid; }
 .company + .company { margin-top: 2.25rem; }

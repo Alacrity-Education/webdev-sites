@@ -28,7 +28,7 @@ export function Tickets({ lang }: { lang: Lang }) {
         <section>
           <h2>{ro ? 'La telefon' : 'Telefonon'}</h2>
           <p className="big"><Tel n={contact.booking} /></p>
-          <p>{ro ? 'De luni până vineri, 8:00–16:00. Biletele rezervate se plătesc la casă, în numerar sau cu cardul.' : 'Hétköznap 8 és 16 óra között. A lefoglalt jegyek a jegypénztárnál válthatók ki, készpénzzel vagy bankkártyával.'}</p>
+          <p>{ro ? 'De luni până vineri, 8:00⁠–⁠16:00. Biletele rezervate se plătesc la casă, în numerar sau cu cardul.' : 'Hétköznap 8 és 16 óra között. A lefoglalt jegyek a jegypénztárnál válthatók ki, készpénzzel vagy bankkártyával.'}</p>
         </section>
       </div>
       <section className="wrap section">
@@ -172,7 +172,7 @@ export function Contact({ lang }: { lang: Lang }) {
           <div><dt>{ro ? 'Sediul și sala' : 'Székház és terem'}</dt><dd>{contact.street[lang]}<br />{contact.city[lang]}<br /><a href={contact.map}>{ro ? 'Vezi pe hartă' : 'Térkép'}</a></dd></div>
           <div><dt>{ro ? 'Sediul administrativ' : 'Iroda'}</dt><dd>{contact.office[lang]}</dd></div>
           <div><dt>{ro ? 'Secretariat' : 'Titkárság'}</dt><dd><Tel n={contact.phone} /> ({ro ? 'telefon și fax' : 'telefon és fax'})<br /><a href={`mailto:${contact.email}`}>{contact.email}</a></dd></div>
-          <div><dt>{ro ? 'Rezervări de bilete' : 'Jegyfoglalás'}</dt><dd><Tel n={contact.booking} />, {ro ? 'de luni până vineri, 8:00–16:00' : 'hétköznap 8–16 óra között'}<br /><a href={href('tickets', lang)}>{ro ? 'Prețuri și bilete online' : 'Jegyárak és online jegyek'}</a></dd></div>
+          <div><dt>{ro ? 'Rezervări de bilete' : 'Jegyfoglalás'}</dt><dd><Tel n={contact.booking} />, {ro ? 'de luni până vineri, 8:00⁠–⁠16:00' : 'hétköznap 8–16 óra között'}<br /><a href={href('tickets', lang)}>{ro ? 'Prețuri și bilete online' : 'Jegyárak és online jegyek'}</a></dd></div>
         </dl>
         <h2 className="after-l">{ro ? 'Persoane de contact' : 'Munkatársak'}</h2>
         <ul className="people">

@@ -17,7 +17,7 @@ export const contact = {
 }
 
 export const people: { name: Text; role: Text; email?: string }[] = [
-  { name: { ro: 'Ștefan Moldovan-Horvath', hu: 'Moldován-Horváth István' }, role: { ro: 'director', hu: 'igazgató' }, email: 'office@ansamblulmuresul.ro' },
+  { name: { ro: 'Moldován-Horváth István (Ștefan)', hu: 'Moldován-Horváth István' }, role: { ro: 'director', hu: 'igazgató' }, email: 'office@ansamblulmuresul.ro' },
   { name: { ro: 'Teodor Togorean', hu: 'Teodor Togorean' }, role: { ro: 'director adjunct', hu: 'aligazgató' } },
   { name: { ro: 'Adelina Maria Moldovan', hu: 'Adelina Maria Moldovan' }, role: { ro: 'consilier', hu: 'tanácsadó' }, email: 'ans@ansamblulmuresul.ro' },
   { name: { ro: 'Győri Kinga', hu: 'Győri Kinga' }, role: { ro: 'consilier artistic, secția maghiară', hu: 'művészeti tanácsadó' }, email: 'consilier@ansamblulmuresul.ro' },

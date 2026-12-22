@@ -41,7 +41,6 @@ export const images = {
   hiddenCircle: linked(hidden, '175-_A3A5143.jpg', { ro: 'Dansatoare aplecate spre mijlocul cercului', hu: 'A kör közepe felé hajló táncosnők' }),
 
   marbleViolins: linked(marble, wa('37 (1)'), { ro: 'Trei violoniști cântând în semiîntuneric', hu: 'Három hegedűs félhomályban' }, 973),
-  marbleLeap: linked(marble, wa('37 (2)'), { ro: 'Dansator în săritură lângă un acordeonist', hu: 'Ugró táncos egy harmonikás mellett' }, 1066),
   marbleBand: linked(marble, wa('37 (3)'), { ro: 'Orchestra: vioară, violă și contrabas, pe scenă', hu: 'A zenekar a színpadon: hegedű, brácsa és nagybőgő' }, 1066),
   marbleGroup: linked(marble, wa('37 (4)'), { ro: 'Dansatorii și dansatoarele în port din Țara Călatei', hu: 'A táncosok kalotaszegi viseletben' }, 1066),
   marbleWindow: linked(marble, wa('37 (5)'), { ro: 'Interpretă în cămașă brodată, la o fereastră', hu: 'Énekesnő hímzett ingben egy ablaknál' }, 1066),
@@ -74,7 +73,7 @@ export type ImageName = keyof typeof images
 /** The albums of the gallery page, newest first, with the official page that holds all their photos. */
 export const albums: { id: string; title: string; year: string; page: string; photos: ImageName[] }[] = [
   { id: 'lathatatlan-unnepek', title: 'Láthatatlan ünnepek', year: '2025', page: album(hidden), photos: ['hiddenBlue', 'hiddenFlags', 'hiddenCouples', 'hiddenRibbons', 'hiddenBread', 'hiddenCircle'] },
-  { id: 'marvanyfoldbol-gyongyviragok', title: 'Márványföldből gyöngyvirágok', year: '2024', page: album(marble), photos: ['marbleViolins', 'marbleDance', 'marbleWindow', 'marbleLeap', 'marbleGroup', 'marbleBand', 'marbleWhirl'] },
+  { id: 'marvanyfoldbol-gyongyviragok', title: 'Márványföldből gyöngyvirágok', year: '2024', page: album(marble), photos: ['marbleViolins', 'marbleDance', 'marbleWindow', 'marbleGroup', 'marbleBand', 'marbleWhirl'] },
   { id: 'sarga-rozsa', title: 'Sárga rózsa', year: '2023', page: album(rose), photos: ['roseCircle', 'roseBand', 'roseDance', 'roseWomen', 'roseFamily'] },
   { id: 'radio-65', title: '65 éves a marosvásárhelyi rádió', year: '2023', page: album(radio), photos: ['radioField', 'radioDance', 'radioMen', 'radioGirl'] },
   { id: 'janos-vitez', title: 'János vitéz', year: '2022', page: album(john), photos: ['johnHussars', 'johnIluska', 'johnFight', 'johnFinale'] },
