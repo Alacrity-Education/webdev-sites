@@ -55,3 +55,8 @@ former circles (Judo, Radioclub, Karting and others).
 - Set the menu buttons' `min-height` to the height of the bar, so that panels start at its lower edge.
 - `position: sticky` headers and `scripts/webdev build`: `serve.mjs` stops when `out/` is replaced. Restart it after each build.
 - `contrast.mjs` takes the origin, not the address of a page. `overflow-wrap: anywhere` on `main` stops long e-mail addresses from widening phones.
+
+## Source of the attendance rules
+
+The first 10 days and the three absences in a row are in the notes at the end of the 2026–2027 application form
+(`cerere-inscriere-Palat-si-structuri-2026-2027.pdf`), not in the ROF or ROI. The 2025–2026 form had a different absence rule.
