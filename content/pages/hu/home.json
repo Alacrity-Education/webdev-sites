@@ -1,0 +1,96 @@
+{
+  "id": "home",
+  "key": "home",
+  "slug": "home",
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Szeretettel várunk a könyvtárban",
+      "text": "Magyar, román és angol nyelvű könyvek gyerekeknek és felnőtteknek, a székelyhídi színház emeletén.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "links": [
+        {
+          "label": "Nyitvatartás és kapcsolat",
+          "href": "/hu/kapcsolat"
+        },
+        {
+          "label": "A legolvasottabb könyvek",
+          "href": "/hu/top-10"
+        }
+      ]
+    },
+    {
+      "blockType": "strip",
+      "items": [
+        {
+          "title": "Nyitvatartás",
+          "text": "Hétköznap 8–16. A könyvtár 2022-ben hirdette meg, megerősítésre vár."
+        },
+        {
+          "title": "Hol vagyunk",
+          "text": "Székelyhíd, Szabó Ódzsa Városi Színház, emelet.",
+          "link": {
+            "label": "Így találsz ide",
+            "href": "/hu/kapcsolat#hol"
+          }
+        },
+        {
+          "title": "Így lehetsz olvasó",
+          "text": "Beiratkozni a könyvtárban lehet.",
+          "link": {
+            "label": "Olvasóknak",
+            "href": "/hu/olvasoknak"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "news",
+      "title": "Hírek",
+      "limit": 6,
+      "more": {
+        "label": "Minden hír",
+        "href": "/hu/hirek"
+      }
+    },
+    {
+      "blockType": "top",
+      "tone": "tint",
+      "title": "A legolvasottabb könyvek",
+      "intro": "A könyvtár havonta közzéteszi a tíz legtöbbet kölcsönzött könyv listáját. Ez a legfrissebb.",
+      "latest": true,
+      "more": {
+        "label": "Minden hónap TOP 10 könyve",
+        "href": "/hu/top-10"
+      }
+    },
+    {
+      "blockType": "split",
+      "title": "Újjászületett könyvtár, 1952 óta a városban",
+      "body": [
+        "2021 júniusa óta újra a régi helyén, a felújított színház emeletén várja olvasóit a könyvtár. A termek világosabbak, a polcokon új jelzőtáblák segítenek megtalálni a keresett szerzőt.",
+        "A könyvtárhoz vezető folyosó kiállítótér is: ide kerülnek a gyerekek versenyekre és látogatásokon készült rajzai, munkái."
+      ],
+      "image": {
+        "$ref": "media/40"
+      },
+      "links": [
+        {
+          "label": "A könyvtárról",
+          "href": "/hu/a-konyvtarrol"
+        },
+        {
+          "label": "Kiállítások",
+          "href": "/hu/programok#kiallitasok"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Székelyhídi Városi Könyvtár",
+    "description": "Magyar, román és angol nyelvű könyvek, hírek, TOP 10 és programok a Székelyhídi Városi Könyvtárban, Bihar megyében."
+  },
+  "_status": "published"
+}

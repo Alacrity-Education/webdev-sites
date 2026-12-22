@@ -1,0 +1,79 @@
+{
+  "id": "readers",
+  "key": "readers",
+  "slug": "cititori",
+  "head": {
+    "title": "Pentru cititori",
+    "lead": "Cum vă înscrieți, cum împrumutați și cum veniți cu clasa sau cu grupa."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Cum deveniți cititor",
+      "body": [
+        "Înscrierea se face la bibliotecă. Primiți o fișă de împrumut, alegeți cărțile de la raft și le luați acasă.",
+        "Copiii se pot înscrie și în timpul unei vizite cu clasa: mulți pleacă atunci cu prima lor carte de la bibliotecă."
+      ],
+      "image": {
+        "$ref": "media/45"
+      },
+      "caption": "Fișă de împrumut făcută de copii la vizita din septembrie 2026",
+      "links": [
+        {
+          "label": "Program și contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "actele necesare la înscriere, vârsta minimă, eventuala taxă, câte cărți se pot împrumuta și pentru câte zile, prelungirea termenului."
+    },
+    {
+      "blockType": "cards",
+      "id": "vizite",
+      "tone": "tint",
+      "title": "Vizite cu clasa sau cu grupa",
+      "intro": "Biblioteca primește grădinițe și clase din Săcueni și din localitățile vecine. O vizită are, de obicei, trei părți.",
+      "items": [
+        {
+          "title": "Cunoașterea bibliotecii",
+          "body": [
+            "Copiii află cum sunt așezate cărțile, de ce are fiecare un număr și care sunt regulile de împrumut."
+          ]
+        },
+        {
+          "title": "O poveste",
+          "body": [
+            "Se citește cu voce tare, apoi urmează întrebări, adesea cu mici premii."
+          ]
+        },
+        {
+          "title": "Un joc sau un atelier",
+          "body": [
+            "Bingo, măști, frunze, semne de carte. Lucrările ajung deseori într-o expoziție pe coridor."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "news",
+      "title": "Vizite recente",
+      "tag": "cititori",
+      "limit": 3,
+      "more": {
+        "label": "Toate noutățile",
+        "href": "/noutati"
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "text": "cum se programează o vizită și câți copii pot veni odată."
+    }
+  ],
+  "meta": {
+    "title": "Pentru cititori",
+    "description": "Cum deveniți cititor la Biblioteca Orășenească Săcueni și cum veniți în vizită cu clasa sau cu grupa de grădiniță."
+  },
+  "_status": "published"
+}

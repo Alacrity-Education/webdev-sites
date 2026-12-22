@@ -1,0 +1,100 @@
+{
+  "id": "books",
+  "key": "books",
+  "slug": "carti",
+  "head": {
+    "title": "Cărți noi și colecții",
+    "lead": "Ce a sosit de curând și ce găsiți la raft, în română, maghiară și engleză."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Cărți noi",
+      "body": [
+        "Cărțile noi ajung la bibliotecă pe trei căi: prin programul Márai, de la Biblioteca Județeană „Gheorghe Șincai” Bihor și din donații.",
+        {
+          "list": [
+            "[Programul Márai](/noutati/carti-noi-prin-programul-marai): cărți în maghiară, ianuarie 2026",
+            "[Donația din primăvara lui 2026](/noutati/carti-noi-din-donatie)",
+            "[Donația din ianuarie 2026](/noutati/carti-din-donatii-la-biblioteca)",
+            "[Cărțile de la biblioteca județeană](https://bibliotecasacueni.blogspot.com/2024/11/carti-noi-de-la-biblioteca-judeteana.html), noiembrie 2024"
+          ]
+        }
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "caption": "Cărțile din programul Márai, ianuarie 2026"
+    },
+    {
+      "blockType": "cards",
+      "id": "raft",
+      "tone": "tint",
+      "title": "Ce găsiți la raft",
+      "items": [
+        {
+          "title": "Pentru copii",
+          "body": [
+            "Povești ilustrate, basme, cărți de știință pentru cei mici și cărți din care se învață desenul. Raftul poartă numele „Gyermek könyvek”."
+          ]
+        },
+        {
+          "title": "Pentru tineri",
+          "body": [
+            "Seriile de care vorbesc toți colegii: Leiner Laura, Tavi Kata, Cassandra Clare. Mai multe titluri în [TOP 10](/top-10)."
+          ]
+        },
+        {
+          "title": "Pentru adulți",
+          "body": [
+            "Romane de dragoste, thrillere, istorie, literatură clasică și albume. Pe raft, literatura este împărțită pe țări și pe autori."
+          ]
+        },
+        {
+          "title": "În trei limbi",
+          "body": [
+            "Cărți în maghiară și în română, plus cărți în engleză, folosite și la ora de engleză."
+          ]
+        },
+        {
+          "title": "Cărți audio",
+          "body": [
+            "Povești citite de actori, pe CD, în limba maghiară. [Titlurile prezentate în 2015](https://ofertebibliotecasacueni.blogspot.com/2015/10/carti-audio-pemtru-copii.html)"
+          ]
+        },
+        {
+          "title": "Istorie locală",
+          "body": [
+            "Biblioteca a prezentat, între altele, cartea [„Érmelléki népmondák”](https://bibliotecasacueni.blogspot.com/2025/07/kepzomuveszeti-kiallitas-es.html) de Magyar Zoltán, cu 705 povestiri populare din Valea Ierului."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "title": "Cum găsiți o carte",
+      "body": [
+        "Rafturile au plăcuțe cu domeniul și cu literele autorilor, reînnoite în 2023. Dacă nu găsiți titlul, întrebați bibliotecarul: fiecare carte are un cod și un număr de inventar."
+      ],
+      "image": {
+        "$ref": "media/25"
+      },
+      "links": [
+        {
+          "label": "Pentru cititori",
+          "href": "/cititori"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "catalogul online, dacă există, și numărul de cărți din colecție."
+    }
+  ],
+  "meta": {
+    "title": "Cărți noi și colecții",
+    "description": "De unde vin cărțile noi și ce găsiți la raft la Biblioteca Orășenească Săcueni: română, maghiară, engleză, copii, tineret, adulți."
+  },
+  "_status": "published"
+}

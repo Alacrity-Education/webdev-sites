@@ -1,0 +1,96 @@
+{
+  "id": "home",
+  "key": "home",
+  "slug": "home",
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Vă așteptăm cu drag la bibliotecă",
+      "text": "Cărți în română, maghiară și engleză, pentru copii și adulți, la etajul teatrului din Săcueni.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "links": [
+        {
+          "label": "Program și contact",
+          "href": "/contact"
+        },
+        {
+          "label": "Cele mai citite cărți",
+          "href": "/top-10"
+        }
+      ]
+    },
+    {
+      "blockType": "strip",
+      "items": [
+        {
+          "title": "Program",
+          "text": "Zilele lucrătoare, 8–16. Program anunțat în 2022, de confirmat de bibliotecă."
+        },
+        {
+          "title": "Unde",
+          "text": "Săcueni, Teatrul „Szabó Ódzsa”, la etaj.",
+          "link": {
+            "label": "Cum ajungeți",
+            "href": "/contact#unde"
+          }
+        },
+        {
+          "title": "Cum deveniți cititor",
+          "text": "Înscrierea se face la bibliotecă.",
+          "link": {
+            "label": "Pentru cititori",
+            "href": "/cititori"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "news",
+      "title": "Noutăți",
+      "limit": 6,
+      "more": {
+        "label": "Toate noutățile",
+        "href": "/noutati"
+      }
+    },
+    {
+      "blockType": "top",
+      "tone": "tint",
+      "title": "Cele mai citite cărți",
+      "intro": "Biblioteca publică lunar lista celor mai împrumutate zece cărți. Aceasta este cea mai nouă.",
+      "latest": true,
+      "more": {
+        "label": "TOP 10 din fiecare lună",
+        "href": "/top-10"
+      }
+    },
+    {
+      "blockType": "split",
+      "title": "O bibliotecă renăscută, din 1952 în oraș",
+      "body": [
+        "Din iunie 2021, biblioteca este din nou la locul ei, la etajul teatrului renovat. Sălile sunt mai luminoase, iar rafturile au plăcuțe noi, după care se găsește ușor autorul căutat.",
+        "Coridorul care duce la bibliotecă este și sală de expoziții: aici ajung desenele și lucrările făcute de copii la concursuri și vizite."
+      ],
+      "image": {
+        "$ref": "media/40"
+      },
+      "links": [
+        {
+          "label": "Despre bibliotecă",
+          "href": "/despre"
+        },
+        {
+          "label": "Expoziții",
+          "href": "/activitati#expozitii"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Biblioteca Orășenească Săcueni",
+    "description": "Cărți în română, maghiară și engleză, noutăți, TOP 10 și activități la Biblioteca Orășenească Săcueni, județul Bihor."
+  },
+  "_status": "published"
+}

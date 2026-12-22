@@ -84,6 +84,9 @@ const nextConfig = {
     // lift in. See src/components/PageTransition and the view-transition rules
     // in globals.css. Without browser support navigation simply isn't animated.
     viewTransition: true,
+    // Two root layouts (Romanian and Hungarian) share no layout for the 404 page, so
+    // src/app/global-not-found.tsx is a whole document of its own.
+    globalNotFound: true,
     // Static site only: the stylesheets go into each page's <head> instead of
     // six render-blocking requests. Tailwind keeps the CSS small, and on a
     // first visit over a slow connection those requests were most of the time

@@ -1,0 +1,100 @@
+{
+  "id": "books",
+  "key": "books",
+  "slug": "konyvek",
+  "head": {
+    "title": "Új könyvek és gyűjtemény",
+    "lead": "Ami nemrég érkezett, és ami a polcokon vár, magyarul, románul és angolul."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Új könyvek",
+      "body": [
+        "Az új könyvek három úton érkeznek: a Márai-programból, a Bihar megyei „Gheorghe Șincai” Megyei Könyvtártól és adományokból.",
+        {
+          "list": [
+            "[A Márai-program könyvei](/hu/hirek/marai-konyvek), 2026. január",
+            "[A 2026 tavaszi adomány](/hu/hirek/uj-adomanykonyvek)",
+            "[A 2026. januári adomány](/hu/hirek/adomanykonyvek-a-konyvtarban)",
+            "[A megyei könyvtár könyvei](https://bibliotecasacueni.blogspot.com/2024/11/carti-noi-de-la-biblioteca-judeteana.html), 2024. november"
+          ]
+        }
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "caption": "A Márai-program könyvei, 2026. január"
+    },
+    {
+      "blockType": "cards",
+      "id": "polcok",
+      "tone": "tint",
+      "title": "Mi van a polcokon",
+      "items": [
+        {
+          "title": "Gyerekeknek",
+          "body": [
+            "Képeskönyvek, mesék, ismeretterjesztő könyvek a kicsiknek, és olyanok is, amelyekből rajzolni lehet tanulni. A „Gyermek könyvek” feliratú polcon."
+          ]
+        },
+        {
+          "title": "Fiataloknak",
+          "body": [
+            "A sorozatok, amelyekről mindenki beszél: Leiner Laura, Tavi Kata, Cassandra Clare. További címek a [TOP 10](/hu/top-10) listákon."
+          ]
+        },
+        {
+          "title": "Felnőtteknek",
+          "body": [
+            "Szerelmes regények, thrillerek, történelem, klasszikusok és albumok. A szépirodalom országok és szerzők szerint sorakozik."
+          ]
+        },
+        {
+          "title": "Három nyelven",
+          "body": [
+            "Magyar és román nyelvű könyvek, mellettük angolok is, amelyek angolórán is előkerülnek."
+          ]
+        },
+        {
+          "title": "Hangoskönyvek",
+          "body": [
+            "Színészek által felolvasott mesék CD-n, magyarul. [A 2015-ben ajánlott címek](https://ofertebibliotecasacueni.blogspot.com/2015/10/carti-audio-pemtru-copii.html)"
+          ]
+        },
+        {
+          "title": "Helytörténet",
+          "body": [
+            "A könyvtár többek között Magyar Zoltán [„Érmelléki népmondák”](https://bibliotecasacueni.blogspot.com/2025/07/kepzomuveszeti-kiallitas-es.html) című kötetét mutatta be, 705 érmelléki folklórszöveggel."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "title": "Így találsz meg egy könyvet",
+      "body": [
+        "A polcokon a szakterületet és a szerzők kezdőbetűjét jelző táblák segítenek, ezek 2023-ban újultak meg. Ha nem találod a címet, kérdezd a könyvtárost: minden könyvnek van kódja és leltári száma."
+      ],
+      "image": {
+        "$ref": "media/25"
+      },
+      "links": [
+        {
+          "label": "Olvasóknak",
+          "href": "/hu/olvasoknak"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "az online katalógus, ha van, és az állomány nagysága."
+    }
+  ],
+  "meta": {
+    "title": "Új könyvek és gyűjtemény",
+    "description": "Honnan érkeznek az új könyvek, és mi van a Székelyhídi Városi Könyvtár polcain: magyar, román, angol, gyerek-, ifjúsági és felnőttkönyvek."
+  },
+  "_status": "published"
+}

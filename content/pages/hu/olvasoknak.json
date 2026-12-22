@@ -1,0 +1,79 @@
+{
+  "id": "readers",
+  "key": "readers",
+  "slug": "olvasoknak",
+  "head": {
+    "title": "Olvasóknak",
+    "lead": "Beiratkozás, kölcsönzés, látogatás osztállyal vagy óvodáscsoporttal."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Így lehetsz olvasó",
+      "body": [
+        "Beiratkozni a könyvtárban lehet. Kapsz egy kölcsönzőlapot, választasz a polcokról, és hazaviszed a könyveket.",
+        "A gyerekek osztálylátogatáskor is beiratkozhatnak: sokan ilyenkor viszik haza első könyvtári könyvüket."
+      ],
+      "image": {
+        "$ref": "media/45"
+      },
+      "caption": "Kölcsönzőlap, amelyet a gyerekek készítettek a 2026. szeptemberi látogatáson",
+      "links": [
+        {
+          "label": "Nyitvatartás és kapcsolat",
+          "href": "/hu/kapcsolat"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "a beiratkozáshoz szükséges iratok, a korhatár, az esetleges díj, a kölcsönözhető könyvek száma, a határidő és a hosszabbítás."
+    },
+    {
+      "blockType": "cards",
+      "id": "latogatas",
+      "tone": "tint",
+      "title": "Osztály- és csoportlátogatás",
+      "intro": "A könyvtár óvodáscsoportokat és osztályokat fogad Székelyhídról és a környező településekről. Egy látogatás többnyire három részből áll.",
+      "items": [
+        {
+          "title": "Ismerkedés a könyvtárral",
+          "body": [
+            "A gyerekek megtudják, hogyan sorakoznak a könyvek, miért van mindegyiknek száma, és mik a kölcsönzés szabályai."
+          ]
+        },
+        {
+          "title": "Egy mese",
+          "body": [
+            "Közös felolvasás, utána kérdések, gyakran apró ajándékokkal."
+          ]
+        },
+        {
+          "title": "Játék vagy kézműveskedés",
+          "body": [
+            "Bingó, maszkok, falevelek, könyvjelzők. A munkák gyakran a folyosó kiállítására kerülnek."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "news",
+      "title": "Legutóbbi látogatások",
+      "tag": "cititori",
+      "limit": 3,
+      "more": {
+        "label": "Minden hír",
+        "href": "/hu/hirek"
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "text": "hogyan lehet időpontot kérni, és hány gyerek jöhet egyszerre."
+    }
+  ],
+  "meta": {
+    "title": "Olvasóknak",
+    "description": "Hogyan lehetsz a Székelyhídi Városi Könyvtár olvasója, és hogyan látogathat el hozzánk egy osztály vagy óvodáscsoport."
+  },
+  "_status": "published"
+}
