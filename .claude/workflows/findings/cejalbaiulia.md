@@ -15,6 +15,8 @@ No terms page; the footer has a plain copyright line. Romanian only.
 | Pagina colegilor | external link (members only) |
 | Legislatie: Lege, Statut, Regulament, Documente | `/legislatie`, one section each; „Plângeri” added to the group |
 | Home boxes: Despre noi, Cauta executori dupa nume, Societati in insolventa | `/despre-noi`, the search on the front page, a link under „Adrese utile” |
+| Home box: Program legislativ | the legislation portal of the Ministry of Justice, on `/legislatie` |
+| „Adrese utile”: electronic register of enforcement sales | not linked: the address showed only an "under construction" page on 22 December 2026; check again |
 
 ## Register of bailiffs
 
