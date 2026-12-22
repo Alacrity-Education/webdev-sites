@@ -55,3 +55,5 @@ robots.txt closes `/adrese/`: nothing there was read or linked.
 - Names were published without diacritics. Only spellings found on the chamber's own pages were restored; the page says so.
 - An OpenStreetMap search for a town's name can return the county or a river: check the coordinates.
 - Labels on an SVG map stay readable on phones only if the font grows below 600 px; dark text on a pale map may cross borders.
+- The contact page has no opening hours: they are on the service pages, so both are named as sources.
+- A `<caption>` needs `display: block` when a table is stacked on phones, and no later rule may set it back: otherwise it wraps after every word.
