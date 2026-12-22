@@ -31,7 +31,7 @@ Official site: https://www.scoalapostlicealahipocrate.com/ (Romanian only).
 ## Which source was used
 
 - Accreditation: internal regulation 2025–2026 (O.M. 5424 of 23.09.2008, Monitorul Oficial 701 of 15.10.2008, O.M. 5000 of 23.08.2021). Other pages give 15.09.2008 for the journal, and the P.A.S. gives 23.11.2008 for the order.
-- Hours: the same regulation (8–16 and 12–20; secretariat 8–16 / 10–18). "Despre noi" gives 8–15 and 13–20 for classes.
+- Hours: the same regulation (8–16 and 12–20; secretariat 8–16 / 10–18, without saying what the two ranges are). "Despre noi" gives 8–15 and 13–20 for classes.
 - Fees and file: notice of 9 July 2026. It gives 2500 lei "for the theory courses"; an older page says the school fee includes the practice stages. Both are quoted on `/inscriere`.
 - Enrolment year: 2026–2027 (July 2026), the newest notice.
 - Graduates: 3128, from the P.A.S. of October 2024, not the older "about 3000". The 85% employment rate and the claim about the county hospital's staff were left out, because they are undated.
