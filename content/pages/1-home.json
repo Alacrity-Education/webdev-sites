@@ -1,0 +1,124 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "layout": [
+    {
+      "blockType": "homeHero",
+      "title": "Casa de Cultură „Liviu Rebreanu” Năsăud",
+      "lead": "Teatru, concerte, folclor și expoziții, în Piața Unirii.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "links": [
+        {
+          "label": "Evenimente",
+          "href": "/evenimente"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "title": "Unde",
+          "text": "Piața Unirii nr. 7, Năsăud, județul Bistrița-Năsăud.",
+          "link": {
+            "label": "Vezi harta",
+            "href": "/contact#harta"
+          }
+        },
+        {
+          "title": "Contact",
+          "text": "[0765 515 724](tel:+40765515724), [casadecultura@primarianasaud.ro](mailto:casadecultura@primarianasaud.ro)"
+        },
+        {
+          "title": "Program și bilete",
+          "text": "Întreabă la telefon sau prin e-mail înainte de vizită.",
+          "missing": "orarul instituției, locul de unde se cumpără biletele și prețurile."
+        }
+      ]
+    },
+    {
+      "blockType": "agenda",
+      "heading": "Evenimente",
+      "tint": true,
+      "limit": 4,
+      "link": {
+        "label": "Toate evenimentele",
+        "href": "/evenimente"
+      }
+    },
+    {
+      "blockType": "prose",
+      "heading": "Un an la Casa de Cultură",
+      "paragraphs": [
+        "În 2024, Casa de Cultură a organizat teatru pentru copii și pentru adulți, o seară de muzică folk, lansări de carte, o expoziție de pictură și cinci seri de colinde.",
+        "În iunie s-a ținut Festivalul folcloric „De Ispas la Năsăud”, iar în mai Maialul elevilor năsăudeni."
+      ],
+      "image": {
+        "$ref": "media/4"
+      },
+      "caption": "Scena mare, la spectacolul „Miorița”, 20 februarie 2023",
+      "link": {
+        "label": "Calendarul anului 2024",
+        "href": "/evenimente#anul-2024"
+      }
+    },
+    {
+      "blockType": "academicians",
+      "heading": "Academicienii năsăudeni",
+      "tint": true,
+      "lead": "21 de membri ai Academiei Române au învățat, o vreme, la Năsăud.",
+      "only": [
+        "liviu-rebreanu",
+        "george-cosbuc",
+        "florian-porcius",
+        "elie-miron-cristea",
+        "virgil-sotropa",
+        "sever-pop"
+      ],
+      "link": {
+        "label": "Toți cei 21",
+        "href": "/academicienii-nasaudeni"
+      }
+    },
+    {
+      "blockType": "prose",
+      "heading": "Numele de pe fațadă",
+      "flip": true,
+      "paragraphs": [
+        "Liviu Rebreanu, autorul romanelor „Ion” și „Pădurea spânzuraților”, a învățat doi ani la gimnaziul din Năsăud. Casa de Cultură îi poartă numele din anul 2000, iar bustul său se află în fața clădirii."
+      ],
+      "image": {
+        "$ref": "media/3"
+      },
+      "caption": "Bustul lui Liviu Rebreanu, în fața intrării",
+      "links": [
+        {
+          "label": "Viața lui Liviu Rebreanu",
+          "href": "/academicienii-nasaudeni/liviu-rebreanu"
+        },
+        {
+          "label": "Istoricul instituției",
+          "href": "/istoric"
+        }
+      ]
+    },
+    {
+      "blockType": "visit",
+      "variant": "short",
+      "heading": "Unde ne găsești",
+      "tint": true
+    }
+  ],
+  "meta": {
+    "title": null,
+    "description": "Casa de Cultură „Liviu Rebreanu” Năsăud: teatru, concerte, folclor și expoziții în Piața Unirii, istoria instituției și academicienii năsăudeni."
+  },
+  "_status": "published"
+}

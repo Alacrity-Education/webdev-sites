@@ -11,6 +11,7 @@ const defaultOpenGraph: Metadata['openGraph'] = {
     },
   ],
   siteName: SITE_NAME,
+  locale: 'ro_RO',
   title: SITE_TITLE,
 }
 

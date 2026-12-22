@@ -6,28 +6,23 @@
  * titles — which is how they drifted out of sync in the first place.
  */
 
-export const SITE_NAME = 'Alacrity Education'
+export const SITE_NAME = 'Casa de Cultură „Liviu Rebreanu” Năsăud'
 
-export const SITE_TAGLINE = 'Chaotic curiosity, rigorous engineering'
+export const SITE_TAGLINE = 'Teatru, concerte, folclor și expoziții în Piața Unirii'
 
 /** Used where there is no document of its own to name. */
-export const SITE_TITLE = `${SITE_NAME} | ${SITE_TAGLINE}`
+export const SITE_TITLE = SITE_NAME
+
+/** Social card image, 1200x630: the building. */
+export const SITE_OG_IMAGE = '/og.jpg'
 
 /**
- * Social card image, relative to the site root. The navbar mark doubles as the
- * social image; it is square rather than the 1200x630 the platforms prefer, so
- * cards render it small rather than full-bleed.
- */
-export const SITE_OG_IMAGE = '/logo.png'
-
-/**
- * Titles a page. A document gets `Its Title | Alacrity Education` rather than
+ * Titles a page. A document gets `Its Title | site name` rather than
  * the full tagline appended, which would run past what search results show.
  */
 export const titleFor = (docTitle?: string | null): string => {
   if (!docTitle) return SITE_TITLE
-  // SEO titles written in the CMS often carry the brand already
-  // ("About Us | Alacrity Education"); appending it again doubles it.
+  // Titles may carry the name already; appending it again doubles it.
   return docTitle.toLowerCase().includes(SITE_NAME.toLowerCase())
     ? docTitle
     : `${docTitle} | ${SITE_NAME}`
