@@ -27,6 +27,7 @@ The contact form is replaced by a mail link, since nothing can be sent from thes
 - Secția Franceză: number 30–32, as on the contact page; other pages say 30, 31 or 32.
 - Computers: one hour a day, from the current questions and answers; an older page says at least one hour.
 - 1868, 1952 and 1974 are three different events (public library, present library, county library), all shown. 1995 for the German section follows from its 20th anniversary in October 2015.
+- 2014, decision no. 42 of 27 February on the present name: art. 3 of the regulation approved in 2024 (scanned PDF, page 1, linked from `/documente-proprii`). A text search of the official site does not find it.
 - „Dis-moi dix mots” 2023: award on 19 May, from the later poster; the first announcement said 9 May.
 - Printing: the 2024 regulation mentions it, with tariffs; an older services page says no printing. Left as a placeholder.
 
