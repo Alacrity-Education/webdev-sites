@@ -20,19 +20,15 @@ export async function Footer() {
               Telefon: <a href="tel:+40240514675">0240 514 675</a>
             </address>
             <p>Departament al Centrului Cultural „Jean Bart” Tulcea.</p>
-            <ul>
-              {items.map(
-                (item) =>
-                  item.href && (
-                    <li key={item.href}>
-                      <A href={item.href}>{item.label}</A>
-                    </li>
-                  ),
-              )}
-            </ul>
           </div>
-          {items.map(
-            (item) =>
+          {items.map((item) =>
+            item.href ? (
+              <nav aria-label={`${item.label}, în subsol`} key={item.label}>
+                <h2>
+                  <A href={item.href}>{item.label}</A>
+                </h2>
+              </nav>
+            ) : (
               item.children && (
                 <nav aria-label={`${item.label}, în subsol`} key={item.label}>
                   <h2>{item.label}</h2>
@@ -46,7 +42,8 @@ export async function Footer() {
                       ))}
                   </ul>
                 </nav>
-              ),
+              )
+            ),
           )}
         </div>
         <p className="disclaimer">

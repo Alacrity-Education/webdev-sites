@@ -26,7 +26,11 @@ export const Hero: React.FC<{ title: string; lead: string; image: Img; links: Li
   </div>
 )
 
-export const PageHead: React.FC<{ title: string; lead?: string; image?: Img }> = ({ title, lead, image }) => (
+export const PageHead: React.FC<{ title: string; lead?: string; image?: Img }> = ({
+  title,
+  lead,
+  image,
+}) => (
   <div className={image ? 'page-head with-photo' : 'page-head'}>
     <div className="wrap">
       <div>
@@ -99,12 +103,12 @@ export const Split: React.FC<{
   </section>
 )
 
-export const Works: React.FC<{ title: string; lead?: string; images: Img[]; links?: LinkItem[] }> = ({
-  title,
-  lead,
-  images,
-  links,
-}) => (
+export const Works: React.FC<{
+  title: string
+  lead?: string
+  images: Img[]
+  links?: LinkItem[]
+}> = ({ title, lead, images, links }) => (
   <Section lead={lead} title={title}>
     <ul className="works">
       {images.map((img) => (
@@ -117,7 +121,10 @@ export const Works: React.FC<{ title: string; lead?: string; images: Img[]; link
   </Section>
 )
 
-export const Facts: React.FC<{ title: string; items: { term: string; text: string }[] }> = ({ title, items }) => (
+export const Facts: React.FC<{ title: string; items: { term: string; text: string }[] }> = ({
+  title,
+  items,
+}) => (
   <Section title={title}>
     <dl className="facts">
       {items.map((f) => (
@@ -147,12 +154,12 @@ export const Teachers: React.FC<{ title: string }> = async ({ title }) => (
   </Section>
 )
 
-export const Prose: React.FC<{ title: string; paragraphs?: string[]; todo?: string; links?: LinkItem[] }> = ({
-  title,
-  paragraphs,
-  todo,
-  links,
-}) => (
+export const Prose: React.FC<{
+  title: string
+  paragraphs?: string[]
+  todo?: string
+  links?: LinkItem[]
+}> = ({ title, paragraphs, todo, links }) => (
   <Section title={title}>
     <div className="prose">
       <Paras items={paragraphs} />
@@ -168,12 +175,12 @@ export const Todo: React.FC<{ text: string }> = ({ text }) => (
   </div>
 )
 
-export const Table: React.FC<{ title: string; head: string[]; rows: string[][]; note?: string }> = ({
-  title,
-  head,
-  rows,
-  note,
-}) => (
+export const Table: React.FC<{
+  title: string
+  head: string[]
+  rows: string[][]
+  note?: string
+}> = ({ title, head, rows, note }) => (
   <Section title={title}>
     <table className="data">
       <thead>
@@ -204,12 +211,12 @@ export const Table: React.FC<{ title: string; head: string[]; rows: string[][]; 
   </Section>
 )
 
-export const Payment: React.FC<{ title: string; paragraphs: string[]; rows: [string, string][]; note: string }> = ({
-  title,
-  paragraphs,
-  rows,
-  note,
-}) => (
+export const Payment: React.FC<{
+  title: string
+  paragraphs: string[]
+  rows: [string, string][]
+  note: string
+}> = ({ title, paragraphs, rows, note }) => (
   <Section title={title}>
     <div className="prose">
       <Paras items={paragraphs} />
@@ -259,9 +266,9 @@ export const EventList: React.FC<{ title: string }> = async ({ title }) => (
   </Section>
 )
 
-export const Archive: React.FC<{ sections: { id: string; title: string; items: ArchiveItem[] }[] }> = ({
-  sections,
-}) => (
+export const Archive: React.FC<{
+  sections: { id: string; title: string; items: ArchiveItem[] }[]
+}> = ({ sections }) => (
   <>
     <nav aria-label="Pe această pagină" className="wrap">
       <ul className="jump">
@@ -328,7 +335,10 @@ export const Places: React.FC<{ items: Place[] }> = ({ items }) => (
             <div>
               <dt>E-mail</dt>
               <dd>
-                <a href={`mailto:${p.email}`}>{p.email}</a>
+                <a href={`mailto:${p.email}`}>
+                  {p.email.split('@')[0]}
+                  <wbr />@{p.email.split('@')[1]}
+                </a>
               </dd>
             </div>
           )}

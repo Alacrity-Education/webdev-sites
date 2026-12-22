@@ -806,6 +806,12 @@ table.data {
   line-height: 1.35;
   letter-spacing: 0;
 }
+.site-footer h2 a {
+  text-decoration: none;
+}
+.site-footer h2 a:hover {
+  text-decoration: underline;
+}
 .site-footer li a {
   display: inline-block;
   padding-block: 0.25rem;
@@ -834,8 +840,8 @@ table.data {
 }
 @media (min-width: 64rem) {
   .footer-grid {
-    grid-template-columns: 1.35fr 0.7fr 1.9fr 1.5fr;
-    gap: 2.5rem;
+    grid-template-columns: 1.3fr 0.65fr 1.85fr 0.7fr 1.5fr;
+    gap: 2rem;
   }
   .footer-grid nav:nth-child(3) ul {
     columns: 2;
