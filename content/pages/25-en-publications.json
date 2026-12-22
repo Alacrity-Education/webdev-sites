@@ -1,0 +1,60 @@
+{
+  "id": 25,
+  "slug": "en/publications",
+  "title": "Publications",
+  "lang": "en",
+  "other": "/publicatii",
+  "meta": {
+    "title": "Publications",
+    "description": "The magazine Drumuri Poduri (Roads-Bridges), subscriptions, archive and Transportation Research Record."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Publications",
+      "lead": "APDP publishes the magazine Drumuri Poduri (Roads-Bridges), in Romanian.",
+      "image": {
+        "$ref": "media/4"
+      }
+    },
+    {
+      "blockType": "prose",
+      "id": "magazine",
+      "heading": "Roads-Bridges Magazine",
+      "image": {
+        "$ref": "media/6"
+      },
+      "portrait": true,
+      "caption": "No. 349, October 2026",
+      "body": [
+        "The magazine has 12 issues a year. The latest announced issue is no. 349, October 2026.",
+        {
+          "h": "Subscriptions"
+        },
+        "Fill in the [subscription form, in Romanian (PDF)](https://apdp.ro/documents/talon_revista_2023.pdf) and send it to [office@apdp.ro](mailto:office@apdp.ro). The published form dates from 2023 and gives a price of 324 lei for one year (12 months)."
+      ],
+      "missing": "the subscription price for 2026 and 2027, and the issues after 2021 in the online archive.",
+      "links": [
+        {
+          "label": "Archive 1991–2021",
+          "href": "/publicatii/drumuri-poduri#arhiva"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "id": "trr",
+      "heading": "Transportation Research Record",
+      "body": [
+        "Tables of contents of the issues received by the association in 2009 and 2010. Articles are available on request."
+      ],
+      "links": [
+        {
+          "label": "See the issues",
+          "href": "/publicatii/transportation-research-record"
+        }
+      ]
+    }
+  ]
+}

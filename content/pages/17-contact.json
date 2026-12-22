@@ -1,0 +1,66 @@
+{
+  "id": 17,
+  "slug": "contact",
+  "title": "Contact",
+  "lang": "ro",
+  "other": "/en/contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Adresa, telefonul, faxul și e-mailul APDP, București."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Contact",
+      "image": {
+        "$ref": "media/5"
+      }
+    },
+    {
+      "blockType": "contact",
+      "missing": "programul de lucru cu publicul."
+    },
+    {
+      "blockType": "directory",
+      "tint": true,
+      "heading": "Alte întrebări",
+      "items": [
+        {
+          "title": "Filiale teritoriale",
+          "text": "Adresa și e-mailul fiecărei filiale.",
+          "href": "/despre-noi/filiale-teritoriale"
+        },
+        {
+          "title": "Abonamente la revistă",
+          "text": "Talonul și prețul publicat.",
+          "href": "/publicatii/drumuri-poduri#abonamente"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "heading": "Date de identificare",
+      "items": [
+        {
+          "title": "Cod de identificare fiscală",
+          "body": [
+            "RO 4631659"
+          ]
+        },
+        {
+          "title": "Înființare",
+          "body": [
+            "Sentința civilă nr. 1568/04.06.1990"
+          ]
+        },
+        {
+          "title": "Registrul asociațiilor și fundațiilor",
+          "body": [
+            "Judecătoria Sectorului 1, poziția 212/17.07.2002"
+          ]
+        }
+      ],
+      "source": "Sursa: [politica de confidențialitate a APDP](https://apdp.ro/ro/politica-de-confidentialitate/)."
+    }
+  ]
+}
