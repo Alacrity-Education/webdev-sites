@@ -42,6 +42,9 @@ The CMS blocks (`src/blocks`) are not used for drawing. `src/site/data.ts` reads
 
 - `scripts/webdev ship "message"` commits with only that message, without the `Co-Authored-By` line. Commit yourself first (`git commit -m "..." -m "Co-Authored-By: ..."`), then run `scripts/webdev ship` with nothing left to commit. The first commit on this branch lacks the line for this reason.
 - The old site's slides are fixed at 980x500 or 1960x1000 and pad narrower photos with black. Look at each one and crop before `node scripts/add-image.mjs`, or half the frame is black. Some have a watermark in the bottom 40 px, or fade to black at the edge (`5` was cropped a second time for this).
+- For under a minute after `ship` reports the site live, some requests still get the old HTML, whose CSS, JS and images were just removed: pages without styles, a dead menu, broken images. Wait and check again before looking for a bug.
+- When serving `out/` locally, pick a free port and check the page `<title>`. Several sites are built on this machine at once, and a taken port shows you another site.
+- When you replace a picture, give the file a new name in `public/images/` and update `filename`, `url`, `width` and `height` in `content/media/`, so no cache serves the old one.
 - Paths containing `(frontend)` or `[slug]` need quotes in zsh.
 - **The 404 page.** With `layout.tsx` and `not-found.tsx` inside `src/app/(frontend)/`, as on `main`, the dev server shows the site's own 404 page but the published site shows the English Next.js one, without header or footer. Moving `layout.tsx`, `not-found.tsx`, `globals.css` and `css.d.ts` to `src/app/` fixes it. Check with `grep '<title>' out/404.html` after `scripts/webdev build`.
 - Deleting the original content leaves many unreachable source files. After removing them, `npx tsc --noEmit` reports 11 errors, all in the original CMS code, instead of the 16 in AGENTS.md.
