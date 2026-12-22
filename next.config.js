@@ -84,6 +84,9 @@ const nextConfig = {
     // lift in. See src/components/PageTransition and the view-transition rules
     // in globals.css. Without browser support navigation simply isn't animated.
     viewTransition: true,
+    // The only root layout sits in a route group, so not-found.tsx never reaches
+    // out/404.html; src/app/global-not-found.tsx does.
+    globalNotFound: true,
     // Static site only: the stylesheets go into each page's <head> instead of
     // six render-blocking requests. Tailwind keeps the CSS small, and on a
     // first visit over a slow connection those requests were most of the time

@@ -1,134 +1,53 @@
 import type { Metadata } from 'next'
+import { notFound } from 'next/navigation'
+import React from 'react'
 
-import { PayloadRedirects } from '@/components/PayloadRedirects'
-import type { RequiredDataFromCollectionSlug } from 'payload'
-import React, { cache } from 'react'
-
-import { RenderBlocks } from '@/blocks/RenderBlocks'
-import { RenderHero } from '@/heros/RenderHero'
-import { PageTransition } from '@/components/PageTransition'
-import { generateMeta, pathFor } from '@/utilities/generateMeta'
-import { JsonLd } from '@/components/JsonLd'
-import { homeStructuredData } from '@/utilities/structuredData'
-import { getCachedGlobal } from '@/utilities/getGlobals'
-import type { Footer } from '@/payload-types'
-import PageClient from './page.client'
-import { LivePreviewListener } from '@/components/LivePreviewListener'
-import { PageBackground } from '@/components/PageBackground'
+import { InnerPage } from '@/blocks/site/InnerPage'
+import { RenderBlocks, type Block } from '@/blocks/RenderBlocks'
 import { data } from '@/data'
-import { getDisplayMediaUrl } from '@/utilities/getMediaUrl'
-import { IS_STATIC_EXPORT } from '@/utilities/buildTarget'
-import { isDraftEnabled } from '@/utilities/draft'
+import { generateMeta, pathFor } from '@/utilities/generateMeta'
 
-/**
- * The export prerenders every published page; the server build prerenders
- * none. Returning [] there keeps `next build` off the database — the routes
- * render on demand instead, which is what the layout's force-dynamic says.
- */
+type Args = { params: Promise<{ slug?: string }> }
+type PageDoc = {
+  slug: string
+  title: string
+  lead?: string
+  layout: Block[]
+  meta: { title: string; description: string }
+}
+
+const findPages = async (where?: Record<string, unknown>) => {
+  const res = await data.find({
+    collection: 'pages',
+    pagination: false,
+    limit: 0,
+    depth: 3,
+    where: where as never,
+  })
+  return res.docs as unknown as PageDoc[]
+}
+
+export const dynamicParams = false
+
 export async function generateStaticParams() {
-  if (!IS_STATIC_EXPORT) return []
+  return (await findPages()).filter((p) => p.slug !== 'home').map(({ slug }) => ({ slug }))
+}
 
-  const pages = await data.find({
-    collection: 'pages',
-    draft: false,
-    limit: 1000,
-    pagination: false,
-    select: { slug: true },
-  })
-
+export default async function Page({ params }: Args) {
+  const { slug = 'home' } = await params
+  const [page] = await findPages({ slug: { equals: slug } })
+  if (!page) notFound()
+  const blocks = <RenderBlocks blocks={page.layout} />
+  if (slug === 'home') return <main id="continut">{blocks}</main>
   return (
-    pages.docs?.filter((doc) => doc.slug !== 'home').map(({ slug }) => ({ slug })) ?? []
+    <InnerPage path={`/${slug}`} title={page.title} lead={page.lead}>
+      {blocks}
+    </InnerPage>
   )
 }
 
-type Args = {
-  params: Promise<{
-    slug?: string
-  }>
+export async function generateMetadata({ params }: Args): Promise<Metadata> {
+  const { slug = 'home' } = await params
+  const [page] = await findPages({ slug: { equals: slug } })
+  return generateMeta({ doc: (page ?? null) as never, path: pathFor('pages', slug) })
 }
-
-export default async function Page({ params: paramsPromise }: Args) {
-
-  const draft = await isDraftEnabled()
-  const { slug = 'home' } = await paramsPromise
-  // Decode to support slugs with special characters
-  const decodedSlug = decodeURIComponent(slug)
-  const url = '/' + decodedSlug
-  const page: RequiredDataFromCollectionSlug<'pages'> | null = await queryPageBySlug({
-    slug: decodedSlug,
-  })
-
-  if (!page) {
-    return <PayloadRedirects url={url} />
-  }
-
-  const { hero, layout, background } = page
-  const bgMedia = background?.image
-  const bgUrl =
-    typeof bgMedia === 'object' && bgMedia !== null
-      ? getDisplayMediaUrl(bgMedia)
-      : null
-
-  // Organization + WebSite structured data belongs on the home page only.
-  const structuredData =
-    decodedSlug === 'home'
-      ? homeStructuredData({
-          description: page.meta?.description,
-          socialLinks: ((await getCachedGlobal('footer', 1)()) as Footer | null)?.socialLinks,
-        })
-      : null
-
-  return (
-    // Keyed by slug: one page to another is a page leaving and a page arriving.
-    <PageTransition key={decodedSlug}>
-    <article className="pt-16 pb-24">
-      <PageClient />
-      {/* Allows redirects for valid pages too */}
-      <PayloadRedirects disableNotFound url={url} />
-
-      {draft && <LivePreviewListener />}
-      {structuredData && <JsonLd data={structuredData} />}
-
-      {bgUrl && <PageBackground url={bgUrl} opacity={background?.opacity ?? 10} />}
-
-      <RenderHero hero={hero} />
-      {/* The hero is a positioned layer (`relative z-0`) and its image may
-          spill past its bottom edge (the circle shape scales it 150%). Unless
-          the blocks are a layer above it, that overflow paints over the first
-          section's text and photos. */}
-      <div className="relative z-10">
-        <RenderBlocks blocks={layout} />
-      </div>
-    </article>
-    </PageTransition>
-  )
-}
-
-export async function generateMetadata({ params: paramsPromise }: Args): Promise<Metadata> {
-  const { slug = 'home' } = await paramsPromise
-  // Decode to support slugs with special characters
-  const decodedSlug = decodeURIComponent(slug)
-  const page = await queryPageBySlug({
-    slug: decodedSlug,
-  })
-
-  return generateMeta({ doc: page, path: pathFor('pages', decodedSlug) })
-}
-
-const queryPageBySlug = cache(async ({ slug }: { slug: string }) => {
-  const draft = await isDraftEnabled()
-
-  const result = await data.find({
-    collection: 'pages',
-    draft,
-    limit: 1,
-    pagination: false,
-    where: {
-      slug: {
-        equals: slug,
-      },
-    },
-  })
-
-  return result.docs?.[0] || null
-})
