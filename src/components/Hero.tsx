@@ -16,7 +16,7 @@ export const Hero: React.FC<{ hero: HeroData; front?: boolean }> = ({ hero, fron
       </div>
       {hero.image && (
         <figure>
-          <Picture first media={hero.image} sizes={front ? '(min-width: 80rem) 80rem, 100vw' : '(min-width: 60rem) 36rem, 100vw'} />
+          <Picture className={hero.framed ? 'framed' : undefined} first media={hero.image} sizes={front ? '(min-width: 80rem) 80rem, 100vw' : '(min-width: 60rem) 36rem, 100vw'} />
           {hero.caption && <figcaption>{hero.caption}</figcaption>}
         </figure>
       )}

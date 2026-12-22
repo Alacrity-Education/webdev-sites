@@ -1,7 +1,7 @@
 export type Variant = { url: string; width: number; height: number }
 export type Media = { id: number; alt: string; url: string; width: number; height: number; focus?: string; variants?: Variant[] }
 export type Action = { label: string; href: string }
-export type Hero = { title: string; lead?: string; actions?: Action[]; image?: Media; caption?: string }
+export type Hero = { title: string; lead?: string; actions?: Action[]; image?: Media; /** A small photograph with square corners in the file. */ framed?: boolean; caption?: string }
 export type Block = { blockType: string } & Record<string, unknown>
 export type Page = {
   id: number

@@ -84,7 +84,9 @@ export const Points: React.FC<SectionProps> = async (section) => {
             </address>
             <p className="point-links">
               <a href={`mailto:${p.email}`}>{p.email}</a>
-              <A href={maps(`${p.street}, ${p.city}`)}>Traseu</A>
+              <A href={maps(`${p.street}, ${p.city}`)}>
+                Traseu<span className="sr"> spre {p.city}</span>
+              </A>
             </p>
           </li>
         ))}
