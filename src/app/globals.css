@@ -105,7 +105,7 @@ h2 + .lead { margin-top: 0.75rem; }
   .hero img { aspect-ratio: 3 / 2; }
 }
 @media (min-width: 60rem) {
-  .hero { grid-template-columns: minmax(24rem, 36%) 1fr; }
+  .hero { grid-template-columns: minmax(24rem, 36%) minmax(0, 1fr); }
   .hero-text { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; padding-left: max(var(--pad), calc((100vw - 86rem) / 2 + var(--pad))); }
   .hero img { height: min(41rem, 76vh); min-height: 30rem; }
 }
@@ -170,7 +170,7 @@ h2 + .lead { margin-top: 0.75rem; }
 .bigquote blockquote p { font-size: clamp(1.75rem, 1.3rem + 1.7vw, 2.625rem); line-height: 1.18; font-weight: 650; text-wrap: balance; color: #fff; }
 .bigquote footer { color: #d9d7ee; }
 @media (min-width: 60rem) {
-  .bigquote { grid-template-columns: 1fr 1fr; }
+  .bigquote { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .bigquote > div { padding-left: clamp(2.5rem, 5vw, 5rem); max-width: 46rem; }
   .bigquote img { min-height: 30rem; }
 }
@@ -197,7 +197,7 @@ h2 + .lead { margin-top: 0.75rem; }
   .ev > li { grid-template-columns: 17rem minmax(0, 46rem); }
   .steps li { grid-template-columns: 10.5rem minmax(0, 1fr); }
 }
-@media (min-width: 60rem) { .rows > li { grid-template-columns: 5fr 6fr 3fr; } }
+@media (min-width: 60rem) { .rows > li { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr) minmax(0, 3fr); } }
 
 /* Text */
 .page-head { padding-block: clamp(2.25rem, 5vw, 4.25rem) 0; }
@@ -232,7 +232,7 @@ blockquote footer { margin-top: 0.35rem; color: var(--muted); }
 .museum-head figcaption { position: absolute; right: 0; bottom: 0; margin: 0; padding: 0.3rem 0.8rem; background: #fff; color: var(--ink); }
 @media (max-width: 59.99rem) { .museum-head figure { order: -1; } }
 @media (min-width: 60rem) {
-  .museum-head { grid-template-columns: 1fr 1fr; }
+  .museum-head { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .museum-head > div { align-self: end; padding-left: max(var(--pad), calc((100vw - 86rem) / 2 + var(--pad))); }
   .museum-head img { aspect-ratio: auto; height: min(34rem, 68vh); min-height: 26rem; }
 }
@@ -316,4 +316,4 @@ blockquote footer { margin-top: 0.35rem; color: var(--muted); }
   .site-header .sm-cta a { padding-inline: 0.85rem; white-space: nowrap; }
 }
 @media (min-width: 1024px) and (max-width: 1139.98px) { .site-header .wrap { padding-inline: 1.25rem; } }
-@media (min-width: 100rem) { .hero { grid-template-columns: 43% 1fr; } }
+@media (min-width: 100rem) { .hero { grid-template-columns: 43% minmax(0, 1fr); } }
