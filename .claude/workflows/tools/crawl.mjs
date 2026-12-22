@@ -1,5 +1,5 @@
 // node crawl.mjs <origin>   every internal page, link target, #fragment and image; page basics
-const origin = process.argv[2].replace(/\/$/, ''); const seen = new Map(), assets = new Map(), ext = new Set(); let bad = 0
+const origin = process.argv[2].replace(/\/$/, ''); const seen = new Map(), assets = new Map(), ext = new Set(), linked = new Map(); let bad = 0
 const say = (m) => { bad++; console.log('BAD', m) }
 let q = ['/']; seen.set('/', '')
 const frag = []
@@ -18,10 +18,18 @@ while (q.length) {
       const k = v.pathname; if (v.hash.length > 1) frag.push([u, k, decodeURIComponent(v.hash.slice(1))])
       if (/\.(pdf|webp|jpe?g|png|svg|docx?)$/i.test(k)) assets.set(k, u); else if (!seen.has(k)) { seen.set(k, u); q.push(k) } }
     for (const m of h.matchAll(/<(?:img|source)\b[^>]*>/g)) { if (m[0].startsWith('<img') && !/\salt=/.test(m[0])) say(`${u} img without alt`)
-      for (const s of m[0].matchAll(/\ssrc(?:set)?="([^"]+)"/gi)) for (const c of s[1].split(/,\s+/)) { const v = new URL(c.trim().split(' ')[0].replaceAll('&amp;', '&'), origin); v.origin === origin ? assets.set(v.pathname, u) : say(`${u} hotlinks ${v.href}`) } }
+      for (const s of m[0].matchAll(/\ssrc(?:set)?="([^"]+)"/gi)) for (const c of s[1].split(/,\s+/)) { const v = new URL(c.trim().split(' ')[0].replaceAll('&amp;', '&'), origin); v.origin === origin ? assets.set(v.pathname, u) : /^https?:$/.test(v.protocol) && linked.set(v.href, u) } }
   }))
 }
 for (const [u, k, f] of frag) { const ids = seen.get(k); if (ids?.has && !ids.has(f)) say(`${u} -> ${k}#${f} missing`) }
 const a = [...assets]; while (a.length) await Promise.all(a.splice(0, 12).map(async ([k, u]) => { const r = await fetch(origin + k, { method: 'HEAD' }); if (!r.ok) say(`${r.status} ${k} on ${u}`) }))
+// Photos linked from other websites: ask as a browser on our page would, a few at a time.
+const l = [...linked]; while (l.length) await Promise.all(l.splice(0, 3).map(async ([k, u]) => {
+  if (k.startsWith('http:')) return say(`${u} photo over http, browsers block it: ${k}`)
+  try { const r = await fetch(k, { headers: { referer: origin + '/' }, signal: AbortSignal.timeout(20000) }); const t = r.headers.get('content-type') || '', n = (await r.arrayBuffer()).byteLength
+    if (!r.ok || !t.startsWith('image/')) return say(`${u} linked photo gives ${r.status} ${t}: ${k}`)
+    if (/same-(origin|site)/.test(r.headers.get('cross-origin-resource-policy') || '')) return say(`${u} linked photo may not be shown on other sites: ${k}`)
+    if (n > 1e6) say(`${u} linked photo is ${(n / 1e6).toFixed(1)} MB, make a smaller copy: ${k}`)
+  } catch (e) { say(`${u} linked photo does not load (${e.name}): ${k}`) } }))
 const nf = await fetch(origin + '/pagina-inexistenta-xyz'); if (nf.status !== 404) say(`missing page gives ${nf.status}`)
-console.log(`${seen.size} pages, ${assets.size} files, ${ext.size} external links; ${bad} problems`); if (process.argv[3] === 'ext') console.log([...ext].sort().join('\n'))
+console.log(`${seen.size} pages, ${assets.size} files, ${linked.size} linked photos, ${ext.size} external links; ${bad} problems`); if (process.argv[3] === 'ext') console.log([...ext].sort().join('\n'))

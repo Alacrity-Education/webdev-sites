@@ -65,6 +65,8 @@ Menu notes:
 - Load `latin` and `latin-ext` for ș, ț and ă; for Hungarian also check ő and ű. Marcellus has no ș or ț.
 - Browsers break "Alege-ți" and "într-o" after the hyphen. Insert a word joiner (U+2060). Put a soft hyphen in long Hungarian compounds.
 - Hungarian dates put the year first.
+- Photos are linked by default (see "Images and people" in `AGENTS.md`). Check the file size first: originals are often camera files of several MB, and those need a smaller copy.
+- Linked photos break when the organisation changes its website. Run `crawl.mjs` again shortly before a presentation.
 - `scripts/add-image.mjs` makes one 1920 px file. Add smaller copies with `srcset`, or use `add-photos.mjs`.
 - `sizes="100vw"` is wrong for a wide photo cropped into a tall box: the browser picks a file that is too small.
 - Small logos: enlarge the largest published copy 10 to 16 times, threshold it, and trace it with `potrace`.
@@ -79,7 +81,7 @@ Run these from a checkout that has `node_modules`:
 | Command | What it does |
 | --- | --- |
 | `node .claude/workflows/tools/serve.mjs out <port>` | Serves a build like the live host, including the 404 page |
-| `node .claude/workflows/tools/crawl.mjs <origin>` | Every page, link, `#section` and image; title, language, noindex and the unofficial-site notice |
+| `node .claude/workflows/tools/crawl.mjs <origin>` | Every page, link, `#section` and image; whether linked photos load on our pages and are under 1 MB; title, language, noindex and the unofficial-site notice |
 | `node .claude/workflows/tools/menu-test.mjs <url> <outdir>` | Every dropdown by mouse, touch and keyboard at three widths. Only for `SiteMenu` |
 | `node .claude/workflows/tools/contrast.mjs <origin>` | Text contrast on plain backgrounds |
 | `node .claude/workflows/tools/shot.mjs <outdir> <name> <url>` | Screenshots at 1440 and 375 px |

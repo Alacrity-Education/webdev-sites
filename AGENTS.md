@@ -43,7 +43,10 @@ deleted after the presentation, so the coordinating agent moves what applies to 
 
 ## Images and people
 
-- An image may be committed if we made it or modified it, and only on the site's branch, never on `main`.
+- Link photos from the organisation's own website by default: use their address there and do not copy the file.
+- If a photo needs a change, commit the changed copy. Cropping, resizing and converting count as changes. Typical reasons: the file is too heavy, it needs smaller sizes, or its address is only `http://`, which browsers block on our pages.
+- Commit only images that we made or modified, and only on the site's branch, never on `main`.
+- If the website refuses to have its photos shown elsewhere, treat that as a refusal (see above).
 - Staff names and staff photos that the organisation publishes may be shown.
 - Leave out recognisable children, pupils' and students' names, and personal phone numbers and e-mail addresses.
 
@@ -103,7 +106,8 @@ running any `cf` command that touches other domains, DNS records or Workers.
 Rules for content files:
 
 - Relations are `{"$ref": "media/12"}`, meaning the file in `content/media/` whose `id` is 12. Ids are unique within a folder. A broken reference fails the build and names it.
-- Add images with `node scripts/add-image.mjs <file> "<alt text>"`; it prints the reference to use.
+- A linked photo is a file in `content/media/` with `id`, `alt`, `url` (the full `https://` address), `width`, `height`, `mimeType` and `"sizes": {}`. Leave out `updatedAt`: it is added to the address.
+- Add a changed copy with `node scripts/add-image.mjs <file> "<alt text>"`; it resizes and converts the file, and prints the reference to use.
 - Only `"_status": "published"` documents are built.
 - Rich text is Lexical JSON. Copy the shape from an existing page.
 
