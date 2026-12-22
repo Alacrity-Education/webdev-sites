@@ -1,11 +1,11 @@
 {
   "id": 6,
   "slug": "despre",
-  "title": "Despre casă",
+  "title": "Despre noi",
   "layout": [
     {
       "blockType": "pageHero",
-      "title": "Despre casă",
+      "title": "Despre noi",
       "lead": "Un loc făcut pentru timpul liber al studenților, devenit repede reper cultural și rampă de lansare.",
       "image": {
         "$ref": "media/23"
@@ -24,7 +24,7 @@
       }
     },
     {
-      "blockType": "timeline",
+      "blockType": "rows",
       "heading": "Repere",
       "items": [
         [
@@ -71,7 +71,8 @@
           "2018",
           "La 40 de ani, Teatrul Ludic devine Teatrul Studențesc „XL”"
         ]
-      ]
+      ],
+      "tint": true
     },
     {
       "blockType": "people",
@@ -117,7 +118,7 @@
       ]
     },
     {
-      "blockType": "nameCloud",
+      "blockType": "names",
       "heading": "Formații născute în casă",
       "items": [
         "Doina Carpaților",
@@ -144,14 +145,14 @@
       "text": "Casa de Cultură a Studenților funcționează după HG 801/2004. În raportul pe 2024 figurează în subordinea Ministerului Familiei, Tineretului și Egalității de Șanse, iar anunțurile ei din vara lui 2026 poartă antetul Ministerului Muncii, Familiei, Tineretului și Solidarității Sociale.",
       "links": [
         {
-          "label": "Informații publice",
+          "label": "Informare publică",
           "href": "/informatii-publice"
         }
       ]
     }
   ],
   "meta": {
-    "title": "Despre casă",
+    "title": "Despre noi",
     "description": "Istoria Casei de Cultură a Studenților Iași: înființată în 1957, în sediul actual din 1962, loc de debut pentru scriitori, actori, muzicieni și grupul Divertis."
   },
   "_status": "published"

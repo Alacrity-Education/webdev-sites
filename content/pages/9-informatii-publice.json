@@ -1,73 +1,27 @@
 {
   "id": 9,
   "slug": "informatii-publice",
-  "title": "Informații publice",
+  "title": "Informare publică",
   "layout": [
     {
       "blockType": "pageHero",
-      "title": "Informații publice",
+      "title": "Informare publică",
       "lead": "Trimiteri către documentele publicate pe site-ul oficial al instituției."
     },
     {
       "blockType": "docs",
-      "heading": "Anunțuri recente",
-      "lead": "Luna este cea în care documentul a fost încărcat pe site-ul oficial.",
-      "groups": [
-        {
-          "title": "2026",
-          "items": [
-            {
-              "label": "Anunț publicitar: servicii de pază",
-              "href": "https://www.ccsiasi.ro/wp-content/uploads/2026/07/anuntpublicitar-paza-2026.pdf",
-              "note": "iulie 2026, PDF"
-            },
-            {
-              "label": "Tabere studențești 2026: calendar, locuri și cerere",
-              "href": "/tabere-studentesti",
-              "note": "iunie 2026"
-            },
-            {
-              "label": "Anunț publicitar: cazare și masă pentru proiectul Tabere pentru persoane cu handicap",
-              "href": "https://www.ccsiasi.ro/wp-content/uploads/2026/06/Anunt-publicitar-servicii-tabere-pentru-persoane-cu-handicap.pdf",
-              "note": "iunie 2026, PDF"
-            },
-            {
-              "label": "Raport privind transparența decizională 2025 (Legea 52/2003)",
-              "href": "https://www.ccsiasi.ro/wp-content/uploads/2026/02/transparenta1.pdf",
-              "note": "februarie 2026, PDF"
-            },
-            {
-              "label": "Raport de evaluare 2025 (Legea 544/2001)",
-              "href": "https://www.ccsiasi.ro/wp-content/uploads/2026/02/raport-evaluare.pdf",
-              "note": "februarie 2026, PDF"
-            }
-          ]
-        },
-        {
-          "title": "Toate anunțurile",
-          "items": [
-            {
-              "label": "Noutăți: concursuri, achiziții, tabere",
-              "href": "https://www.ccsiasi.ro/noutati",
-              "note": "pagina oficială"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "blockType": "docs",
-      "heading": "Documente permanente",
+      "id": "conducerea-ccs",
+      "heading": "Conducerea CCS",
       "groups": [
         {
           "title": "Conducere",
           "items": [
             {
-              "label": "Conducerea instituției",
+              "label": "Conducerea CCS",
               "href": "https://www.ccsiasi.ro/transparenta/conducere-2"
             },
             {
-              "label": "Consiliul de administrație",
+              "label": "Consiliul de administrație: componență și declarații",
               "href": "https://www.ccsiasi.ro/consiliu-de-administratie-componenta-si-declaratii"
             },
             {
@@ -99,7 +53,90 @@
               "note": "PDF"
             }
           ]
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "id": "alte-informatii",
+      "heading": "Alte informații",
+      "tint": true,
+      "groups": [
+        {
+          "title": "Săli și tabere",
+          "items": [
+            {
+              "label": "Săli",
+              "href": "/sali"
+            },
+            {
+              "label": "Tabere studențești",
+              "href": "/tabere-studentesti"
+            }
+          ]
         },
+        {
+          "title": "Administrație",
+          "items": [
+            {
+              "label": "Situația drepturilor salariale",
+              "href": "https://www.ccsiasi.ro/situatie-drepturi-salariale-2"
+            },
+            {
+              "label": "Achiziții publice",
+              "href": "https://www.ccsiasi.ro/transparenta/achizitii"
+            },
+            {
+              "label": "SCMI: cod etic, control intern, integritate",
+              "href": "https://www.ccsiasi.ro/scmi"
+            }
+          ]
+        },
+        {
+          "title": "Bugete",
+          "items": [
+            {
+              "label": "Buget 2020",
+              "href": "https://www.ccsiasi.ro/buget-2020"
+            },
+            {
+              "label": "Buget 2019",
+              "href": "https://www.ccsiasi.ro/altele/buget-2019-2"
+            },
+            {
+              "label": "Buget 2018",
+              "href": "https://www.ccsiasi.ro/altele/buget-2018"
+            },
+            {
+              "label": "Buget 2017",
+              "href": "https://www.ccsiasi.ro/altele/buget-2017"
+            },
+            {
+              "label": "Buget 2016",
+              "href": "https://www.ccsiasi.ro/altele/buget-2016"
+            }
+          ]
+        },
+        {
+          "title": "Acțiuni culturale",
+          "items": [
+            {
+              "label": "Metodologie acțiuni culturale",
+              "href": "https://www.ccsiasi.ro/metodologie-actiuni-culturale"
+            },
+            {
+              "label": "Calendare acțiuni culturale 2016–2019",
+              "href": "https://www.ccsiasi.ro/calendare-actiuni-culturale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "id": "legislatie",
+      "heading": "Legislație",
+      "groups": [
         {
           "title": "Acces la informații",
           "items": [
@@ -108,17 +145,42 @@
               "href": "https://www.ccsiasi.ro/legea-5442001"
             },
             {
-              "label": "Formular de cerere",
-              "href": "https://www.ccsiasi.ro/transparenta/descarca-cerere"
-            },
-            {
               "label": "Raport de aplicare a Legii 544",
               "href": "https://www.ccsiasi.ro/transparenta/conducere-4"
+            },
+            {
+              "label": "Principii CEDO",
+              "href": "https://www.ccsiasi.ro/transparenta/conducere-4-3"
             }
           ]
         },
         {
-          "title": "Regulamente",
+          "title": "Organizare",
+          "items": [
+            {
+              "label": "HG 801/2004",
+              "href": "https://www.ccsiasi.ro/hot-8012004"
+            },
+            {
+              "label": "OMTS 1411/2017",
+              "href": "https://www.ccsiasi.ro/transparenta/conducere-4-3-2-2"
+            },
+            {
+              "label": "Adresa 1411/2017",
+              "href": "https://www.ccsiasi.ro/transparenta/conducere-4-3-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "id": "regulamente",
+      "heading": "Regulamente",
+      "tint": true,
+      "groups": [
+        {
+          "title": "Instituția",
           "items": [
             {
               "label": "Regulament de ordine interioară (ROI)",
@@ -129,42 +191,39 @@
               "href": "https://www.ccsiasi.ro/regulament-de-organizare-si-functionare-rof"
             },
             {
-              "label": "HG 801/2004",
-              "href": "https://www.ccsiasi.ro/hot-8012004"
-            },
+              "label": "Stat de funcții",
+              "href": "https://www.ccsiasi.ro/stat-de-functii"
+            }
+          ]
+        },
+        {
+          "title": "Concursuri și gale",
+          "items": [
             {
               "label": "Gala Studentului Voluntar Ieșean",
               "href": "https://www.ccsiasi.ro/regulament-gala-studentului-voluntar-iesean"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "id": "descarca-cerere",
+      "heading": "Descarcă cerere",
+      "lead": "Cererile se trimit la [contact@ccsiasi.ro](mailto:contact@ccsiasi.ro) sau se depun la secretariat, luni–vineri, 8:00–16:00.",
+      "groups": [
         {
-          "title": "Bani publici",
           "items": [
             {
-              "label": "Bugete",
-              "href": "https://www.ccsiasi.ro/bugete-2"
+              "label": "Cerere de închiriere ocazională: săli de repetiții și sala de spectacole",
+              "href": "https://www.ccsiasi.ro/wp-content/uploads/2021/06/cerere-inchiriere-spatii.pdf",
+              "note": "PDF"
             },
             {
-              "label": "Achiziții publice",
-              "href": "https://www.ccsiasi.ro/transparenta/achizitii"
-            },
-            {
-              "label": "Situația drepturilor salariale",
-              "href": "https://www.ccsiasi.ro/situatie-drepturi-salariale-2"
-            }
-          ]
-        },
-        {
-          "title": "Acțiuni culturale",
-          "items": [
-            {
-              "label": "Metodologii",
-              "href": "https://www.ccsiasi.ro/metodologie-actiuni-culturale"
-            },
-            {
-              "label": "Calendare 2016–2019",
-              "href": "https://www.ccsiasi.ro/calendare-actiuni-culturale"
+              "label": "Cerere de parteneriat pentru ONG-uri",
+              "href": "https://www.ccsiasi.ro/wp-content/uploads/2021/06/CERERE-PARTENERIAT.pdf",
+              "note": "PDF"
             }
           ]
         }
@@ -172,8 +231,8 @@
     }
   ],
   "meta": {
-    "title": "Informații publice",
-    "description": "Documente și informații de interes public ale Casei de Cultură a Studenților Iași: conducere, rapoarte, regulamente, bugete, achiziții, anunțuri."
+    "title": "Informare publică",
+    "description": "Documentele de interes public ale Casei de Cultură a Studenților Iași: conducere, rapoarte, bugete, legislație, regulamente și cereri."
   },
   "_status": "published"
 }

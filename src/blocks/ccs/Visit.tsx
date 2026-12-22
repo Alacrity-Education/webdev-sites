@@ -49,9 +49,7 @@ const MapFigure = () => (
     </svg>
     <figcaption>
       Date hartă ©{' '}
-      <a href="https://www.openstreetmap.org/copyright" rel="noopener">
-        contribuitorii OpenStreetMap
-      </a>
+      <A href="https://www.openstreetmap.org/copyright">contribuitorii OpenStreetMap</A>
     </figcaption>
   </figure>
 )
@@ -59,61 +57,58 @@ const MapFigure = () => (
 export const Visit = async ({
   variant,
   heading,
+  tint,
 }: {
   variant: 'short' | 'full'
   heading: string
+  tint?: boolean
 }) => {
   const { contact } = await getGlobal<FooterData>('footer')
   return (
-    <section className="section wrap visit">
-      <div className="visit__text">
-        <h2 className="display">{heading}</h2>
-        <address>
-          <p className="visit__big">
-            Str. Vasile Conta nr. 30
-            <br />
-            700106 Iași
+    <section className={tint ? 'section section--tint' : 'section'}>
+      <div className="wrap split split--top">
+        <div className="prose">
+          <h2 className="heading">{heading}</h2>
+          <address className="visit__address">
+            <p>
+              Str. Vasile Conta nr. 30
+              <br />
+              700106 Iași
+            </p>
+            <p>
+              <a href={contact.phoneHref}>{contact.phone}</a>
+              <br />
+              <a href={`mailto:${contact.email}`}>{contact.email}</a>
+            </p>
+          </address>
+          <p>
+            Stația de tramvai și autobuz Piața Mihai Eminescu este la câteva minute de mers pe jos.
           </p>
-          <p className="visit__big">
-            <a href={contact.phoneHref}>{contact.phone}</a>
-            <br />
-            <a href={`mailto:${contact.email}`}>{contact.email}</a>
+          <p>
+            <A href="https://www.openstreetmap.org/directions?to=47.1702%2C27.5771#map=17/47.1702/27.5771">
+              Calculează traseul
+            </A>
           </p>
-        </address>
-        <p>
-          Stația de tramvai și autobuz Piața Mihai Eminescu este la câteva minute de mers pe jos.
-        </p>
-        <p className="more">
-          <a
-            href="https://www.openstreetmap.org/directions?to=47.1702%2C27.5771#map=17/47.1702/27.5771"
-            rel="noopener"
-          >
-            Calculează traseul
-          </a>
-        </p>
-        {variant === 'short' && (
-          <p className="more">
-            <A href="/contact">Contact și audiențe</A>
-          </p>
-        )}
+          {variant === 'short' && (
+            <p className="more">
+              <A href="/contact" className="button button--line">
+                Contact și audiențe
+              </A>
+            </p>
+          )}
+        </div>
+        <MapFigure />
       </div>
-      <MapFigure />
       {variant === 'full' && (
-        <div className="visit__more">
-          <section>
-            <h3>Alte căi de contact</h3>
+        <div className="wrap columns columns--after">
+          <div>
+            <h3>Secretariat</h3>
+            <p>Cererile se depun luni–vineri, 8:00–16:00, sau se trimit la {contact.email}.</p>
             <p>
-              Al doilea număr publicat este <a href="tel:+40232276240">0232 276 240</a>; în antetul
-              documentelor instituției apare ca fax.
+              <A href="/informatii-publice#descarca-cerere">Descarcă cererea de închiriere</A>
             </p>
-            <p>Petițiile se trimit la {contact.email}.</p>
-            <p>
-              <a href={contact.facebook} rel="noopener">
-                Facebook CCS Iași
-              </a>
-            </p>
-          </section>
-          <section id="audiente">
+          </div>
+          <div id="audiente">
             <h3>Audiențe</h3>
             <dl>
               <dt>Director</dt>
@@ -122,15 +117,22 @@ export const Visit = async ({
               <dd>joi, 11:00–14:00</dd>
             </dl>
             <p>Programarea se face la 0232 410 615 sau la {contact.email}.</p>
-          </section>
-          <section>
-            <h3>Program</h3>
-            <Missing>Programul de lucru cu publicul nu este publicat pe site-ul oficial.</Missing>
             <Missing>
               Numele directorului: pagina „Conducerea CCS”, pagina „Program audiență” și anunțurile
               din vara lui 2026 indică persoane diferite.
             </Missing>
-          </section>
+          </div>
+          <div>
+            <h3>Alte căi de contact</h3>
+            <p>
+              Al doilea număr publicat este <a href="tel:+40232276240">0232 276 240</a>; în antetul
+              documentelor instituției apare ca fax.
+            </p>
+            <p>Petițiile se trimit la {contact.email}.</p>
+            <p>
+              <A href={contact.facebook}>Facebook CCS Iași</A>
+            </p>
+          </div>
         </div>
       )}
     </section>

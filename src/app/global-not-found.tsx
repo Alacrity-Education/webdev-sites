@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import React from 'react'
 
-import { PageHero } from '@/blocks/ccs/PageHero'
+import { PageHero } from '@/blocks/ccs/Heroes'
 import { Shell } from '@/components/ccs/Shell'
 import { A } from '@/components/ccs/ui'
 
@@ -23,7 +23,7 @@ export default function GlobalNotFound() {
           lead="Adresa nu există sau s-a schimbat (eroarea 404)."
         />
         <div className="wrap section">
-          <ul className="notfound">
+          <ul>
             {[
               ['Cluburi', '/cluburi'],
               ['Evenimente', '/evenimente'],

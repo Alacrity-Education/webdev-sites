@@ -4,11 +4,9 @@ import React from 'react'
 import { Footer } from '@/Footer/Component'
 import { Header } from '@/Header/Component'
 
-// One family; its width axis separates the rooftop lettering from the text.
-// latin-ext carries ă, ș and ț.
+// One family for everything; latin-ext carries ă, ș and ț.
 const archivo = Archivo({
   subsets: ['latin', 'latin-ext'],
-  axes: ['wdth'],
   variable: '--font-archivo',
   display: 'swap',
 })

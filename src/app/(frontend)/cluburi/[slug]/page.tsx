@@ -3,9 +3,9 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import React from 'react'
 
-import { PageHero } from '@/blocks/ccs/PageHero'
-import { getClubs, getEvents, GROUPS } from '@/components/ccs/content'
-import { ClubPicture, Missing, Photo } from '@/components/ccs/ui'
+import { PageHero } from '@/blocks/ccs/Heroes'
+import { getClubs, getEvents, GROUP_NAMES } from '@/components/ccs/content'
+import { A, ClubCard, EventCard, Missing, Photo, Section } from '@/components/ccs/ui'
 import { generateMeta } from '@/utilities/generateMeta'
 
 type Args = { params: Promise<{ slug: string }> }
@@ -25,7 +25,6 @@ export default async function ClubPage({ params }: Args) {
 
   const { upcoming, past } = await getEvents()
   const events = [...upcoming, ...past].filter((e) => e.clubs.some((c) => c.slug === slug))
-  const group = GROUPS.find((g) => g.id === club.group)!
   const others = [
     ...clubs.filter((c) => c.group === club.group && c.slug !== slug),
     ...[...clubs.slice(index + 1), ...clubs.slice(0, index)].filter((c) => c.group !== club.group),
@@ -37,107 +36,89 @@ export default async function ClubPage({ params }: Args) {
         title={club.name}
         kicker={
           <>
-            <Link href="/cluburi">Cluburi</Link> /{' '}
-            <Link href={`/cluburi#${group.id}`}>{group.name}</Link>
+            <Link href="/cluburi">Cluburi</Link> / {GROUP_NAMES[club.group]}
           </>
         }
         lead={club.kind + (club.since ? `, din ${club.since}` : '')}
-      >
-        <div className="page-hero__windows">
-          <ClubPicture club={club} eager sizes="(max-width: 900px) 100vw, 640px" />
-        </div>
-      </PageHero>
+        image={club.image}
+      />
 
-      <div className="wrap section club">
-        <div className="club__body">
-          <p className="lead">{club.lead}</p>
-          {club.body.map(([heading, text]) => (
-            <section key={heading}>
-              <h2>{heading}</h2>
-              <p>{text}</p>
-            </section>
-          ))}
-        </div>
-        <aside className="club__aside">
-          <h2>Ce găsești aici</h2>
-          <ul>
-            {club.learn.map((l) => (
-              <li key={l}>{l}</li>
+      <div className="section">
+        <div className="wrap with-aside">
+          <div className="prose">
+            <p className="lead">{club.lead}</p>
+            {club.body.map(([heading, text]) => (
+              <section key={heading}>
+                <h2>{heading}</h2>
+                <p>{text}</p>
+              </section>
             ))}
-          </ul>
-          {club.facts?.map(([k, v]) => (
-            <p key={k}>
-              <strong>{k}:</strong> {v}
+          </div>
+          <aside className="box">
+            <h2>Ce găsești aici</h2>
+            <ul className="bullets bullets--one">
+              {club.learn.map((l) => (
+                <li key={l}>{l}</li>
+              ))}
+            </ul>
+            {club.facts?.map(([k, v]) => (
+              <p key={k}>
+                <strong>{k}:</strong> {v}
+              </p>
+            ))}
+            <p>
+              <Link href="/inscrieri" className="button">
+                Cum te înscrii
+              </Link>
             </p>
-          ))}
-          <Link href="/inscrieri" className="button button--big button--yellow">
-            Cum te înscrii
-          </Link>
-          {club.links.length > 0 && (
-            <ul className="club__links">
-              {club.links.map(([label, href]) => (
+            <Missing>
+              {club.placeholder ??
+                'Orarul și tarifele nu sunt publicate pe pagina oficială a clubului.'}
+            </Missing>
+            <ul>
+              {[...club.links, ['Pagina oficială a clubului', club.source]].map(([label, href]) => (
                 <li key={href}>
-                  <a href={href} rel="noopener">
-                    {label}
-                  </a>
+                  <A href={href!}>{label}</A>
                 </li>
               ))}
             </ul>
-          )}
-          <Missing>
-            {club.placeholder ??
-              'Orarul și tarifele nu sunt publicate pe pagina oficială a clubului.'}
-          </Missing>
-          <p className="small">
-            <a href={club.source} rel="noopener">
-              Pagina oficială a clubului
-            </a>
-          </p>
-        </aside>
+          </aside>
+        </div>
       </div>
 
       {!!club.gallery?.length && (
-        <div className={`wrap gallery gallery--${club.gallery.length}`}>
-          {club.gallery.map((img) => (
-            <Photo
-              key={img.id}
-              image={img}
-              sizes={club.gallery!.length > 1 ? '(max-width: 700px) 100vw, 640px' : '100vw'}
-            />
-          ))}
-        </div>
+        <Section heading="Fotografii">
+          <div className={club.gallery.length > 1 ? 'gallery gallery--pair' : 'gallery'}>
+            {club.gallery.map((img) => (
+              <Photo
+                key={img.id}
+                image={img}
+                className="rounded"
+                crop={club.gallery!.length > 1 ? 3 / 2 : undefined}
+                sizes={club.gallery!.length > 1 ? '(max-width: 640px) 100vw, 620px' : '100vw'}
+              />
+            ))}
+          </div>
+        </Section>
       )}
 
       {events.length > 0 && (
-        <section className="section wrap">
-          <h2 className="display">Pe scenă</h2>
-          <ul className="club-events">
+        <Section heading="Pe scenă">
+          <ul className="cards">
             {events.map((e) => (
-              <li key={e.slug}>
-                <time dateTime={e.start}>{e.dateText}</time>
-                <Link href={`/evenimente#${e.slug}`}>{e.title}</Link>
-              </li>
+              <EventCard key={e.slug} event={e} />
             ))}
           </ul>
-        </section>
+        </Section>
       )}
 
-      <section className="section band-mist">
-        <div className="wrap">
-          <h2 className="display">Vezi și</h2>
-          <ul className="others">
-            {others.map((c) => (
-              <li key={c.slug}>
-                <ClubPicture club={c} sizes="(max-width: 700px) 100vw, 400px" />
-                <h3>
-                  <Link href={`/cluburi/${c.slug}`}>{c.name}</Link>
-                </h3>
-                <p>{c.kind}</p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      <Section heading="Vezi și" tint>
+        <ul className="cards">
+          {others.map((c) => (
+            <ClubCard key={c.slug} club={c} short />
+          ))}
+        </ul>
+      </Section>
     </main>
   )
 }

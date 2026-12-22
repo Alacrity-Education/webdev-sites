@@ -1,42 +1,28 @@
 import React from 'react'
 
 import { Agenda } from './ccs/Agenda'
-import { ClubIndex } from './ccs/ClubIndex'
-import { Facade } from './ccs/Facade'
-import { HallList, HallScale } from './ccs/Halls'
-import {
-  Callout,
-  Courses,
-  Docs,
-  Festivals,
-  NameCloud,
-  People,
-  PhotoStory,
-  Prose,
-  Steps,
-  Timeline,
-} from './ccs/Misc'
-import { PageHero } from './ccs/PageHero'
+import { ClubCards } from './ccs/ClubCards'
+import { HallCards, HallList } from './ccs/Halls'
+import { HomeHero, PageHero } from './ccs/Heroes'
+import { Callout, Courses, Docs, Names, People, Prose, Rows, TextCards } from './ccs/Text'
 import { Visit } from './ccs/Visit'
 
 /** blockType in content/pages/*.json -> component. Each block draws its own section. */
 const blocks = {
   agenda: Agenda,
   callout: Callout,
-  clubIndex: ClubIndex,
+  clubCards: ClubCards,
   courses: Courses,
   docs: Docs,
-  facade: Facade,
-  festivals: Festivals,
+  hallCards: HallCards,
   hallList: HallList,
-  hallScale: HallScale,
-  nameCloud: NameCloud,
+  homeHero: HomeHero,
+  names: Names,
   pageHero: PageHero,
   people: People,
-  photoStory: PhotoStory,
   prose: Prose,
-  steps: Steps,
-  timeline: Timeline,
+  rows: Rows,
+  textCards: TextCards,
   visit: Visit,
 }
 
@@ -45,7 +31,9 @@ export type Block = { blockType: keyof typeof blocks } & Record<string, unknown>
 export const RenderBlocks: React.FC<{ blocks: Block[] }> = ({ blocks: layout }) => (
   <>
     {layout.map(({ blockType, ...props }, i) => {
-      const Component = blocks[blockType] as React.ComponentType<Record<string, unknown>> | undefined
+      const Component = blocks[blockType] as
+        | React.ComponentType<Record<string, unknown>>
+        | undefined
       if (!Component) throw new Error(`Unknown blockType "${blockType}" in content/pages`)
       return <Component key={i} {...props} />
     })}

@@ -1,82 +1,66 @@
 import React from 'react'
 
-import { getHalls, type LinkItem } from '@/components/ccs/content'
-import { A, Photo } from '@/components/ccs/ui'
+import { getHalls, type Hall, type LinkItem } from '@/components/ccs/content'
+import { A, Card, Photo, Section } from '@/components/ccs/ui'
 
-/** Every hall as a square with its real floor area, all at one scale. */
-export const HallScale = async ({
-  heading,
-  lead,
-  link,
-}: {
+const size = (h: Hall) => [h.areaText, h.seats].filter(Boolean).join(', ')
+
+/** The halls listed in `halls`, each linking to its entry on /sali. */
+export const HallCards: React.FC<{
   heading: string
   lead?: string
+  halls: Hall[]
   link?: LinkItem
-}) => {
-  const halls = await getHalls()
-  const sorted = [...halls].sort((a, b) => (b.area ?? 0) - (a.area ?? 0))
-  return (
-    <section className="section wrap">
-      <h2 className="display">{heading}</h2>
-      {lead && <p className="lead">{lead}</p>}
-      <ul className="hall-scale">
-        {sorted.map((h) => (
-          <li
-            key={h.slug}
-            style={{ '--side': Math.sqrt(h.area ?? 64).toFixed(2) } as React.CSSProperties}
-          >
-            <A href={`/sali#${h.slug}`}>
-              <span
-                className={`hall-scale__square${h.area ? '' : ' hall-scale__square--unknown'}`}
-                aria-hidden="true"
-              />
-              <span className="hall-scale__label">
-                <strong>{h.name}</strong>
-                <span>{h.areaText ?? 'suprafață nepublicată'}</span>
-                {h.seats && <span>{h.seats}</span>}
-              </span>
-            </A>
-          </li>
-        ))}
-      </ul>
-      {link && (
-        <p className="more">
-          <A href={link.href}>{link.label}</A>
-        </p>
-      )}
-    </section>
-  )
-}
-
-export const HallList = async () => {
-  const halls = await getHalls()
-  return (
-    <div className="wrap halls">
+}> = ({ heading, lead, halls, link }) => (
+  <Section heading={heading} lead={lead} link={link}>
+    <ul className="cards">
       {halls.map((h) => (
-        <section key={h.slug} id={h.slug} className="hall" aria-labelledby={`${h.slug}-titlu`}>
-          <div className="hall__text">
-            <h2 id={`${h.slug}-titlu`}>{h.name}</h2>
-            <p className="hall__kind">{h.kind}</p>
-            <p className="hall__size">{[h.areaText, h.seats].filter(Boolean).join(', ')}</p>
-            <p>{h.text}</p>
-            {h.note && <p className="small">{h.note}</p>}
-            <p className="small">
-              <a href={h.source} rel="noopener" aria-label={`Pagina oficială: ${h.name}`}>
-                Pagina oficială a sălii
-              </a>
-            </p>
-          </div>
-          <div className="hall__photos">
-            {h.images.map((img, i) => (
-              <Photo
-                key={img.id}
-                image={img}
-                sizes={i ? '(max-width: 900px) 50vw, 300px' : '(max-width: 900px) 100vw, 620px'}
-              />
-            ))}
-          </div>
-        </section>
+        <Card
+          key={h.slug}
+          title={h.name}
+          href={`/sali#${h.slug}`}
+          meta={size(h)}
+          picture={
+            <Photo
+              image={h.images[0]!}
+              sizes="(max-width: 640px) 100vw, (max-width: 1000px) 50vw, 410px"
+            />
+          }
+        >
+          <p>{h.kind}</p>
+        </Card>
       ))}
-    </div>
-  )
-}
+    </ul>
+  </Section>
+)
+
+export const HallList = async () => (
+  <Section>
+    <ul className="cards cards--wide">
+      {(await getHalls()).map((h) => (
+        <Card
+          key={h.slug}
+          id={h.slug}
+          as="h2"
+          title={h.name}
+          meta={size(h)}
+          picture={h.images.map((img) => (
+            <Photo key={img.id} image={img} sizes="(max-width: 900px) 50vw, 310px" />
+          ))}
+        >
+          <p>
+            <strong>{h.kind}.</strong> {h.text}
+          </p>
+          {h.note && <p className="small">{h.note}</p>}
+          <ul className="card__links">
+            <li>
+              <A href={h.source} aria-label={`Pagina oficială: ${h.name} (pe alt site)`}>
+                Pagina oficială a sălii
+              </A>
+            </li>
+          </ul>
+        </Card>
+      ))}
+    </ul>
+  </Section>
+)

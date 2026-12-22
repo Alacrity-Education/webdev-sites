@@ -1,25 +1,151 @@
 {
   "id": 1,
-  "nav": [
+  "items": [
+    {
+      "label": "Despre noi",
+      "href": "/despre"
+    },
     {
       "label": "Cluburi",
-      "href": "/cluburi"
+      "children": [
+        {
+          "label": "Toate cluburile",
+          "href": "/cluburi"
+        },
+        {
+          "label": "Colaboratori",
+          "children": [
+            {
+              "label": "Trupa Hometown",
+              "href": "/cluburi/hometown-dance"
+            },
+            {
+              "label": "Tazu Dance",
+              "href": "/cluburi/tazu-dance"
+            },
+            {
+              "label": "Petran Music School",
+              "href": "/cluburi/petran-music-school"
+            }
+          ]
+        },
+        {
+          "label": "Cluburile casei",
+          "children": [
+            {
+              "label": "Fabrica de voluntari",
+              "href": "/cluburi/fabrica-de-voluntari"
+            },
+            {
+              "label": "Clubul de muzică Richard Oschanitzky",
+              "href": "/cluburi/richard-oschanitzky"
+            },
+            {
+              "label": "Ansamblul folcloric Doina Carpaților",
+              "href": "/cluburi/doina-carpatilor"
+            },
+            {
+              "label": "Clubul de chitară Petran",
+              "href": "/cluburi/clubul-de-chitara-petran"
+            },
+            {
+              "label": "Trupa de dans The Sky",
+              "href": "/cluburi/the-sky"
+            },
+            {
+              "label": "Clubul de teatru Ludic",
+              "href": "/cluburi/teatrul-ludic"
+            },
+            {
+              "label": "Revista de cultură Junimea Studențească",
+              "href": "/cluburi/junimea-studenteasca"
+            },
+            {
+              "label": "ConceptART",
+              "href": "/cluburi/conceptart"
+            }
+          ]
+        }
+      ]
     },
     {
       "label": "Evenimente",
-      "href": "/evenimente"
+      "children": [
+        {
+          "label": "Toate evenimentele",
+          "href": "/evenimente"
+        },
+        {
+          "label": "Au avut loc",
+          "children": [
+            {
+              "label": "Gaudeamus 2025",
+              "href": "/evenimente#gaudeamus-2025"
+            },
+            {
+              "label": "Mărțișoare folclorice",
+              "href": "/evenimente#martisoare-folclorice-2024"
+            },
+            {
+              "label": "Gaudeamus 2024",
+              "href": "/evenimente#gaudeamus-2024"
+            },
+            {
+              "label": "Spectacolul de dans „Epopeea dansului”",
+              "href": "/evenimente#epopeea-dansului-2024"
+            },
+            {
+              "label": "Tabăra ConceptART „Purple Experience”",
+              "href": "/evenimente#tabara-conceptart-2024"
+            },
+            {
+              "label": "Art East Fashion Weekend, ediția a IX-a",
+              "href": "/evenimente#art-east-2024"
+            },
+            {
+              "label": "Concert de jazz Richard Oschanitzky ’85",
+              "href": "/evenimente#concert-oschanitzky-85"
+            }
+          ]
+        }
+      ]
     },
     {
-      "label": "Săli",
-      "href": "/sali"
+      "label": "Informare publică",
+      "children": [
+        {
+          "label": "Conducerea CCS",
+          "href": "/informatii-publice#conducerea-ccs"
+        },
+        {
+          "label": "Săli",
+          "href": "/sali"
+        },
+        {
+          "label": "Tabere studențești",
+          "href": "/tabere-studentesti"
+        },
+        {
+          "label": "Alte informații",
+          "href": "/informatii-publice#alte-informatii"
+        },
+        {
+          "label": "Legislație",
+          "href": "/informatii-publice#legislatie"
+        },
+        {
+          "label": "Regulamente",
+          "href": "/informatii-publice#regulamente"
+        },
+        {
+          "label": "Descarcă cerere",
+          "href": "/informatii-publice#descarca-cerere"
+        }
+      ]
     },
     {
-      "label": "Tabere",
-      "href": "/tabere-studentesti"
-    },
-    {
-      "label": "Despre casă",
-      "href": "/despre"
+      "label": "Noutăți",
+      "href": "/noutati"
     },
     {
       "label": "Contact",

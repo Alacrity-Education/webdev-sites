@@ -1,4 +1,5 @@
 import { data } from '@/data'
+import type { MenuItem, MenuLink } from '@/components/SiteMenu/SiteMenu'
 import type { GlyphName } from './glyphs'
 
 /** Shapes of this site's own collections in content/. See .claude/workflows/findings/ccsiasi.md. */
@@ -19,9 +20,8 @@ export type Club = {
   name: string
   kind: string
   group: Group
+  /** Drawing from the logo, shown when there is no photo. */
   glyph: GlyphName
-  /** Colour of the drawn tile used when there is no photo. */
-  tone?: 'petrol' | 'rosu' | 'galben'
   since?: string
   short: string
   lead: string
@@ -59,19 +59,20 @@ export type EventDoc = {
   note?: string
   summary: string
   image?: Img
+  /** Drawing from the logo, for an event without a poster. */
+  glyph?: GlyphName
   clubs: Club[]
   source: string
 }
 
-/** What a student wants to do, in the order the groups are listed. */
-export const GROUPS: { id: Group; verb: string; name: string; glyph: GlyphName }[] = [
-  { id: 'dans', verb: 'dansez', name: 'Dans', glyph: 'dans' },
-  { id: 'muzica', verb: 'cânt', name: 'Muzică', glyph: 'chitara' },
-  { id: 'teatru', verb: 'joc teatru', name: 'Teatru', glyph: 'masca' },
-  { id: 'arte', verb: 'desenez și fotografiez', name: 'Arte vizuale', glyph: 'foto' },
-  { id: 'litere', verb: 'scriu', name: 'Literatură', glyph: 'pana' },
-  { id: 'voluntariat', verb: 'organizez', name: 'Voluntariat', glyph: 'mana' },
-]
+export const GROUP_NAMES: Record<Group, string> = {
+  dans: 'Dans',
+  muzica: 'Muzică',
+  teatru: 'Teatru',
+  arte: 'Arte vizuale',
+  litere: 'Literatură',
+  voluntariat: 'Voluntariat',
+}
 
 const all = async <T>(collection: string, sort = 'id'): Promise<T[]> => {
   const res = await data.find({
@@ -100,9 +101,10 @@ export const getEvents = async () => {
 export const getGlobal = async <T>(slug: string) =>
   (await data.findGlobal({ slug: slug as 'header' })) as unknown as T
 
-export type HeaderData = { nav: LinkItem[]; cta: LinkItem }
+/** header.json feeds both the menu and the footer columns. */
+export type HeaderData = { items: MenuItem[]; cta: MenuLink }
 export type FooterData = {
-  columns: { title: string; links: LinkItem[] }[]
   contact: { address: string; phone: string; phoneHref: string; email: string; facebook: string }
   disclaimer: { text: string; label: string; href: string }
+  about: LinkItem
 }
