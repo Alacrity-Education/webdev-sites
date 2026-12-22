@@ -130,6 +130,7 @@ export default async function PaginaCerc({ params }: Args) {
                 Cum te înscrii
               </Link>
             </p>
+            {c.loc !== 'satu-mare' && <Lipsa>{`unde se fac înscrierile pentru ${l.nume}. Până atunci, întreabă la Palat.`}</Lipsa>}
             <p>
               Întrebări: <a href="tel:+40361802171">0361 802 171</a>
             </p>

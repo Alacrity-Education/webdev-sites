@@ -233,7 +233,7 @@ export const Contact = () => (
       <div>
         <dt>Adresa</dt>
         <dd>
-          Bulevardul Traian nr.&nbsp;20, Satu Mare
+          Bulevardul Traian nr.&nbsp;20, Satu&nbsp;Mare
           <A href="https://www.openstreetmap.org/search?query=Bulevardul%20Traian%2C%20Satu%20Mare">Caută strada pe hartă</A>
         </dd>
       </div>

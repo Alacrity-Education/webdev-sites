@@ -36,6 +36,7 @@ pages hold several separate topics that parents look for.
 - The folk dance teacher is Magyar Daniel in the list and Magyar David in the timetable.
 - The medical certificate is asked for in the enrolment form, not in the list of documents on the page.
 - Ages come from the 2026-2027 timetable, not from older club presentations.
+- The people in charge of the two clubs come from the 2024-2028 development plan; the current list of clubs does not name Fanea Aurel.
 
 ## For the next site
 
