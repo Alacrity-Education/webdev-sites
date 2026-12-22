@@ -139,6 +139,8 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .facts > div { display: grid; gap: .125rem 1.5rem; padding-block: .75rem; border-top: 1px solid var(--line); }
 .facts > div:last-child { border-bottom: 1px solid var(--line); }
 .facts dt { font-weight: 700; color: var(--ink); }
+/* Taller targets for a finger; the rows keep their height. */
+.facts dd a, .placeholder a { padding-block: .25rem; }
 .facts dd { grid-column: -2 / -1; overflow-wrap: anywhere; }
 @media (min-width: 40rem) { .facts > div { grid-template-columns: 14rem minmax(0, 1fr); } }
 

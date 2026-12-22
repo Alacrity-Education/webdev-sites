@@ -21,10 +21,10 @@ The three pages under "Despre noi" were outside the reading list for this site: 
 ## Open placeholders
 
 - Opening hours.
-- Which timber and building materials are sold.
+- Which timber and building materials are sold. The film names only one product: wood chips "de diferite calități".
 - Vacancies.
 - CUI and trade register number.
-- E-mail: it stands only in the 2017 presentation film, and is shown with that note.
+- E-mail: it stands only in the presentation film (uploaded in July 2017, by its address), and is shown with that note.
 
 ## Decisions
 
@@ -33,6 +33,7 @@ The three pages under "Despre noi" were outside the reading list for this site: 
 - "Eschlböck" is spelled as on the machine.
 - The contact form is linked, not copied.
 - Films play from the official address with `preload="none"`. Four stills from them are in `public/images/`: no gallery photo shows a chipper.
+- Gaps are worded "on the official pages read", because three official pages were only linked.
 - Colours: near-black from the logo, red from the trucks. The three stripes of the logo appear once, on the first screen.
 
 ## For the next site
