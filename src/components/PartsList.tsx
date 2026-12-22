@@ -28,6 +28,15 @@ export const PartsList = () => {
           {wanted.length ? (total === 1 ? 'O poziție găsită' : total ? `Poziții găsite: ${total}` : 'Nicio poziție găsită. Întrebați la telefon.') : ''}
         </p>
       </div>
+      <ul aria-label="Mergeți la listă" className="jump lists-jump">
+        {found.map((l) => (
+          <li key={l.id}>
+            <a href={`#${l.id}`}>
+              {l.title} ({l.hits.length})
+            </a>
+          </li>
+        ))}
+      </ul>
       <div className="lists">
         {found.map((l) => (
           <section aria-labelledby={l.id} key={l.id}>

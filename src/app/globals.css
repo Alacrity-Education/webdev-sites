@@ -119,6 +119,8 @@ figcaption { margin-top: 0.5rem; }
 .search input { width: min(100%, 30rem); font: inherit; min-height: 48px; padding: 0.5rem 0.8rem; border: 2px solid var(--ink); border-radius: 0; background: #fff; color: var(--ink); }
 .search input::placeholder { color: #666; }
 .search [role='status'] { min-height: 1.6em; margin-top: 0.4rem; }
+/* side by side from 800 px, where the links are not needed */
+@media (min-width: 800px) { .lists-jump { display: none; } }
 .lists { display: grid; gap: 2.5rem; align-items: start; }
 .lists table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; }
 .lists th { text-align: left; border-bottom: 2px solid var(--ink); }
