@@ -27,7 +27,7 @@ The original has five items, and a second row that depends on the open page. Tho
 
 ## Choices to check
 
-- Fântânele: number 168 A in Romanian and Hungarian, 168 in English. 168 A is used.
+- Fântânele: number 168 A in Romanian and Hungarian, 168 in English. 168 A is used. The contact page says so in its source line.
 - Street: "Câmpu Sărat" on the page about the laboratory, "Câmpul Sărat" on the certificate's annex and the English contact page. The first is used.
 - Insurance marks: 70 tests in the Romanian list, 73 in the other two (rows 17, 59 and 103 differ). The Romanian list is used in all languages.
 - Standard: the opinion page cites SR EN ISO 15189:2013, the certificate 15189:2023. The certificate is used.
@@ -39,6 +39,7 @@ The original has five items, and a second row that depends on the open page. Tho
 
 ## For other sisters: several languages
 
+- Share images: `public/share-ro.png`, `share-hu.png`, `share-en.png`. The first one was a screenshot of an inner page, because React put the page back after the script had replaced it. Take such pictures with JavaScript off, and look at the file.
 - `src/i18n.ts` has the languages, one address table and the words of the components. `src/components/Shell.tsx` is the document; each root layout calls it with its language.
 - Content files keep the translations together: `{"ro": …, "hu": …, "en": …}` anywhere in a page or global. `"@contact#sovata"` is a link to that page in the same language.
 - The 404 page is `src/app/global-not-found.tsx`, with `experimental.globalNotFound` in `next.config.js`.

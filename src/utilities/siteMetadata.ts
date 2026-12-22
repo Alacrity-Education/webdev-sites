@@ -26,6 +26,6 @@ export const pageMetadata = (page: Page, lang: Lang): Metadata => {
     title,
     description,
     alternates: { canonical: path, languages },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: UI[lang].locale, title, description, url: path, images: ['/og.png'] },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: UI[lang].locale, title, description, url: path, images: [{ url: `/share-${lang}.png`, width: 1200, height: 630 }] },
   }
 }
