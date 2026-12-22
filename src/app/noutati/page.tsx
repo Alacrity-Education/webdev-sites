@@ -31,21 +31,21 @@ export default async function News() {
           <Ext href={FACEBOOK}>pagina de Facebook</Ext>.
         </p>
       </PageHead>
-      <Section title="La Teatrul Vasilache vine Dodo, elefănțelul curios">
+      <Section title="Ultimul spectacol anunțat: „Elefănțelul curios”">
         <DateList sessions={dodo.sessions!} />
         <p>
           <Status sessions={dodo.sessions!} />
         </p>
         <p>
           <a href={`/spectacole/${dodo.slug}`}>„{dodo.title}”</a>, spectacol muzical și interactiv de
-          Valentin Dobrescu, după o idee de Rudyard Kipling. Au jucat Ana Apetrei, Andrei Bordianu, Oana
+          Valentin Dobrescu, după o idee de Rudyard Kipling. În distribuția anunțată: Ana Apetrei, Andrei Bordianu, Oana
           Asofiei și Cosmin Tanasă. Preț bilet: 20 de lei.
         </p>
       </Section>
       <Section title="„Povestiri din copilărie”, martie 2026" tint>
         <p>
-          Program pentru aniversarea zilei de naștere a lui Ion Creangă (1 martie 1837). Preșcolarii și
-          școlarii mici care au venit la toate spectacolele au fost așteptați cu premii.
+          Program pentru aniversarea zilei de naștere a lui Ion Creangă (1 martie 1837). Teatrul a
+          anunțat recompense pentru preșcolarii și școlarii mici care vin la toate spectacolele.
         </p>
         <ul className="programme">
           {CREANGA.map((slug) => (
@@ -94,9 +94,7 @@ export default async function News() {
           <li>
             <strong>Interviu cu actrița Marcela Motoc</strong>, de Sorin Ciociu, despre teatru și
             spectacolul „Fata din Curcubeu”, jucat la Botoșani.{' '}
-            <Ext href="https://easteuropeanculturalcentre.org/projects/fata-din-curcubeu/#interviu">
-              Citește interviul
-            </Ext>
+            <Ext href="https://teatrulvasilache.ro/noutati.html">Fragmentul publicat de teatru</Ext>
           </li>
         </ul>
       </Section>

@@ -26,13 +26,16 @@ export const Footer = () => (
         </p>
       </div>
       <nav aria-label="Meniu din subsol">
-        <ul>
-          {[...single, CTA].map((l) => (
-            <li key={l.label}>
-              <a href={l.href}>{l.label}</a>
-            </li>
-          ))}
-        </ul>
+        <div>
+          <h3>Teatrul</h3>
+          <ul>
+            {[...single, CTA].map((l) => (
+              <li key={l.label}>
+                <a href={l.href}>{l.label}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
         {groups.map((g) => (
           <div key={g.label}>
             <h3>{g.label}</h3>

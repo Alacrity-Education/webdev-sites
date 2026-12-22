@@ -9,7 +9,11 @@ export const ShowCard = ({ show, level = 2 }: { show: CardShow; level?: 2 | 3 })
   const { poster } = show
   return (
     <article className="card">
-      <div className="card-img" data-wide={(poster && poster.width > poster.height) || undefined}>
+      <div
+        className="card-img"
+        data-whole={poster?.bg && (poster.width > poster.height * 1.2 ? 'middle' : 'bottom')}
+        style={{ background: poster?.bg }}
+      >
         {poster ? (
           <Pic photo={poster} sizes="(min-width: 1024px) 280px, (min-width: 640px) 33vw, 50vw" alt="" />
         ) : (

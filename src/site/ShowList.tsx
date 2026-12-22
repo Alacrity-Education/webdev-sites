@@ -46,7 +46,9 @@ export function ShowList({ shows }: { shows: CardShow[] }) {
         </ul>
       </nav>
       <p className="count" aria-live="polite">
-        {list.length} spectacole{id !== 'toate' && ', începând cu cele mai apropiate de această vârstă'}
+        {list.length}
+        {list.length > 19 && ' de'} spectacole
+        {id !== 'toate' && ', începând cu cele mai apropiate de această vârstă'}
       </p>
       <div className="cards">
         {list.map((s) => (

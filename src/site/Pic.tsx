@@ -25,6 +25,7 @@ export const Pic = ({
     height={photo.height}
     alt={alt ?? photo.alt}
     className={className}
+    style={{ objectPosition: photo.focus }}
     loading={eager ? 'eager' : 'lazy'}
   />
 )

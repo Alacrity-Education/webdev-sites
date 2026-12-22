@@ -7,6 +7,10 @@ export type Photo = {
   url: string
   width: number
   height: number
+  /** Shown whole on this colour in cards, for posters wider than the card. */
+  bg?: string
+  /** The part that must survive a crop, as CSS object-position. */
+  focus?: string
   variants?: { url: string; width: number; height: number }[]
 }
 /** `date` is YYYY-MM-DD and `time` HH:MM, in Romanian time. */

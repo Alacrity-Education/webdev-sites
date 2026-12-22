@@ -45,17 +45,18 @@ export default async function Home() {
             <Pic photo={latest.poster!} sizes="(min-width: 768px) 420px, 90vw" alt="" />
           </a>
           <div>
-            <h2>La Teatrul Vasilache vine Dodo, elefănțelul curios</h2>
+            <h2>Ultimul spectacol anunțat: „{latest.title}”</h2>
             <DateList sessions={latest.sessions!} />
             <p>
               <Status sessions={latest.sessions!} />
             </p>
             <p>
-              „{latest.title}” este un spectacol muzical și interactiv de Valentin Dobrescu, după o idee
-              de Rudyard Kipling, pentru copii de {latest.age}. Prețul biletului: 20 de lei.
+              Povestea lui Dodo, un pui de elefant care vrea să știe tot. Spectacol muzical și interactiv de
+              Valentin Dobrescu, după o idee de Rudyard Kipling, pentru copii de {latest.age}. Prețul
+              biletului: 20 de lei.
             </p>
             <p className="note">
-              Este ultima reprezentație anunțată de teatru. La 22 decembrie 2026 nu era publicată o dată
+              La 22 decembrie 2026 nu era publicată o dată
               următoare; anunțurile noi apar pe <Ext href={FACEBOOK}>pagina de Facebook</Ext> și se pot
               afla la <a href={PHONE.href}>{PHONE.label}</a>.
             </p>
