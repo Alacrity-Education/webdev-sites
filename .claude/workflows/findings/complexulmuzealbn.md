@@ -19,7 +19,7 @@ Site: https://complexulmuzealbn.webdev.alacrity.ro, branch `site/complexulmuzeal
 | A page | `content/pages/<slug>.json` (block list in `layout`) |
 | Menu and footer links | `content/globals/header.json`, `footer.json` |
 | Block fields | `src/site/types.ts`; drawing in `src/site/blocks.tsx` |
-| Colours, fonts, spacing | `src/app/(frontend)/globals.css`, `layout.tsx` |
+| Colours, fonts, spacing | `src/app/globals.css`, `src/app/layout.tsx` (moved out of `(frontend)`, see Traps) |
 | Opening hours for the whole network | `src/site/Hours.tsx` and the `seasons` block |
 
 The CMS blocks (`src/blocks`) are not used for drawing. `src/site/data.ts` reads the JSON straight through `src/data/index.ts`.
@@ -41,7 +41,7 @@ The CMS blocks (`src/blocks`) are not used for drawing. `src/site/data.ts` reads
 - `scripts/webdev ship "message"` commits with only that message, without the `Co-Authored-By` line. Commit yourself first (`git commit -m "..." -m "Co-Authored-By: ..."`), then run `scripts/webdev ship` with nothing left to commit. The first commit on this branch lacks the line for this reason.
 - The old site's slides are fixed at 980x500 or 1960x1000 and pad narrower photos with black. Look at each one and crop before `node scripts/add-image.mjs`, or half the frame is black. Some have a watermark in the bottom 40 px.
 - Paths containing `(frontend)` or `[slug]` need quotes in zsh.
-- `next dev` returned 500 once on a missing page while it was compiling; judge the 404 page on the published site. Its Next.js badge also appears in screenshots of the dev server.
+- **The 404 page.** With `layout.tsx` and `not-found.tsx` inside `src/app/(frontend)/`, as on `main`, the dev server shows the site's own 404 page but the published site shows the English Next.js one, without header or footer. Moving `layout.tsx`, `not-found.tsx`, `globals.css` and `css.d.ts` to `src/app/` fixes it. Check with `grep '<title>' out/404.html` after `scripts/webdev build`.
 - Deleting the original content leaves many unreachable source files. After removing them, `npx tsc --noEmit` reports 11 errors, all in the original CMS code, instead of the 16 in AGENTS.md.
 - `public/_redirects` and `public/_headers` held rules for alacrity.education; both were deleted. The noindex header is not in them.
 
@@ -49,6 +49,7 @@ The CMS blocks (`src/blocks`) are not used for drawing. `src/site/data.ts` reads
 
 - To check whether the organisation has moved, and to read its latest news item first.
 - That `ship` does not add the commit trailer.
+- That the 404 page has to be checked on the published site, not on the dev server.
 - Which contact details to skip: the old contact page lists staff mobiles and personal e-mails. Only landlines and the two institutional addresses are used; the other museums show the central number with a note.
 
 ## Open placeholders

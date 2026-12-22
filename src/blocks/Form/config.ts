@@ -109,7 +109,7 @@ export const FormBlock: Block = {
               type: 'text',
               label: 'Phone Link (tel: format)',
               admin: {
-                placeholder: 'e.g., tel:+40736382448',
+                placeholder: 'e.g., tel:+40700000000',
               },
               required: false,
             },
