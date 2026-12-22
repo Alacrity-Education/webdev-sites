@@ -196,6 +196,7 @@ table { width: 100%; max-width: 60rem; border-collapse: collapse; }
 th, td { padding: 0.7rem 1rem 0.7rem 0; border-bottom: 1px solid var(--linie); text-align: left; vertical-align: top; }
 thead th { border-bottom: 3px solid var(--rosu); vertical-align: bottom; font-weight: 600; }
 tbody th { font-weight: 600; }
+.cols-2 th:first-child { width: 42%; }
 @media (max-width: 719px) {
   .cols-4 :is(tbody, tr, th, td) { display: block; }
   .cols-4 thead { display: none; }

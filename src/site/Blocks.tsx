@@ -86,7 +86,7 @@ async function Contact() {
       </div>
       <div>
         <dt>Program cu publicul</dt>
-        <dd className="is-missing">De completat de instituție</dd>
+        <dd className="is-missing">De completat de instituție: orele clădirii și ale secretariatului</dd>
       </div>
       <div>
         <dt>Rețele sociale</dt>

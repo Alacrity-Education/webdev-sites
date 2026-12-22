@@ -24,6 +24,7 @@ The original menu is flat, with six items. Order and labels are kept.
 - public opening hours of the building and the secretariat
 - how to join a circle: steps, period, timetable, fees, who may join
 - coordinators of Cenaclub, Cenaclul Pavel Dan, NAVA C2 and E-stage
+- a photo of the building's facade
 - hall hire: rooms, capacity, equipment, prices, procedure, contact person
 
 ## Choices
@@ -36,6 +37,7 @@ The original menu is flat, with six items. Order and labels are kept.
 - Room names on the hire page come from event posts; whether they can be hired is not confirmed.
 - Document labels: diacritics and small typing slips corrected, and the month and year added to the salary tables.
 - Two posters are converted copies in `public/images/`, because the originals are about 1 MB. The logo is redrawn as SVG from the published PNG. All other pictures are linked.
+- The facade photo of the official site carries a street-map capture date, so it is probably not the institution's own. It is not used; a facade photo is needed.
 - The website of Doina Timișului refuses Claude in robots.txt: it is linked and was not read.
 
 ## For the next site
