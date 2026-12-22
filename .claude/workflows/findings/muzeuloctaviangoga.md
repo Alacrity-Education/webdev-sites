@@ -23,12 +23,13 @@ The museum has been closed to the public since 1 September 2025 for rehabilitati
 
 ## Official pages that disagree, and what is used
 
-- Founding: 1966 (2025 regulations, with the act numbers), not 1967.
-- Land: 33.551 m² (2025 regulations), not 28.000 m².
-- Phone: 0264-259003 (2025 regulations). Mobile numbers are left out.
+- Founding: 1966 (organisation regulations approved by decision 123/2024, with the act numbers), not 1967, for both the donation and the museum.
+- Land: 33.551 m² (same regulations), not 28.000 m².
+- Phone: 0264-259003 (same regulations). The official Contact page and top bar show other, mobile numbers; they are left out, and Contact links to that page. Ask the museum which number to publish.
 - Years of work on the Mausoleum: "aproape două decenii" (Mausoleum page), not 15 years.
 - Annexes are named without letters: A and B in one place, A, B and C in another.
 - The Castle's style is described, not named.
+- Berta Boncza's age when widowed: the page says 25, but its own dates (7 June 1894, 27 January 1919) give 24. The year is used instead.
 
 Goga's politics: the page repeats what the museum itself publishes about his antisemitic policy and the far-right drift of the 1930s, with attribution. Do not soften or extend it without a source.
 
@@ -57,5 +58,6 @@ When the museum reopens: change `closure` in `museum.json`, remove the strip in 
 - `EventPage` is served by the `[...slug]` route, so two lists (events and exhibitions) need no routes of their own.
 - `.loggia` in `globals.css`: portraits in the five arches of the Castle's loggia, the site's motif.
 - `Picture` in `ui.tsx` reads `variants[]` from `add-photos.mjs`. Figures are capped at 1.35 times the picture's own width, so small historic photographs stay sharp.
+- `focusPhone` in a media file: a second focal point for the narrow card picture on phones. Photos of two books side by side otherwise show the empty table between them.
 - Alegreya Sans has old-style figures by default: set `font-variant-numeric: lining-nums`.
 - The emblem `public/castel.svg` is redrawn from the museum's own.

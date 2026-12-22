@@ -129,7 +129,7 @@ async function Residents({ intro, current, links }: Of<'residents'>) {
                 <A href={r.href}>{r.name}</A>
               </h3>
               <p className="years">{keepRanges(r.years)}</p>
-              <p>{r.text}</p>
+              <p>{keepRanges(r.text)}</p>
             </li>
           ))}
       </ul>

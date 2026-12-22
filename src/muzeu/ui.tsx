@@ -21,7 +21,14 @@ export const Picture: React.FC<{
     width={image.width}
     height={image.height}
     alt={alt ?? image.alt}
-    style={image.focus ? { objectPosition: image.focus } : undefined}
+    style={
+      image.focus || image.focusPhone
+        ? ({
+            objectPosition: image.focus,
+            '--focus-phone': image.focusPhone ?? image.focus,
+          } as React.CSSProperties)
+        : undefined
+    }
     loading={eager ? 'eager' : 'lazy'}
     fetchPriority={eager ? 'high' : undefined}
     decoding="async"

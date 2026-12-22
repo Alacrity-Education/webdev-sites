@@ -8,6 +8,8 @@ export type Img = {
   width: number
   height: number
   focus?: string
+  /** The focal point in the narrow picture of a card on a phone, when it differs. */
+  focusPhone?: string
   variants?: { url: string; width: number; height: number }[]
 }
 export type LinkItem = { label: string; href: string; note?: string }

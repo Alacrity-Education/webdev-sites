@@ -19,7 +19,7 @@ export const EventPage: React.FC<{ event: EventDoc }> = ({ event: e }) => (
       }}
     >
       <dl className="event-facts">
-        <dt>{e.end || e.time ? 'Când' : 'Publicat'}</dt>
+        <dt>{e.end || e.time || e.place ? 'Când' : 'Publicat'}</dt>
         <dd>
           <time dateTime={e.start}>{keepRanges(formatRange(e.start, e.end))}</time>
           {e.time && `, ${keepRanges(e.time)}`}
@@ -53,7 +53,7 @@ export const EventPage: React.FC<{ event: EventDoc }> = ({ event: e }) => (
           list: e.list,
           limit: 3,
           except: e.id,
-          links: [{ label: `Toate: ${LISTS[e.list].toLowerCase()}`, href: `/${e.list}` }],
+          links: [{ label: e.list === 'expozitii' ? 'Toate expozițiile' : 'Toate evenimentele', href: `/${e.list}` }],
         },
       ]}
     />

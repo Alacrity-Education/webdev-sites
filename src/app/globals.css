@@ -122,7 +122,7 @@ main > .tone-nisip:last-child { margin-bottom: calc(var(--spatiu) * -1); }
 @media (max-width: 639px) {
   .cards { gap: 1rem; }
   .card.has-image { display: grid; grid-template-columns: 7.5rem 1fr; }
-  .card.has-image > img { height: 0; min-height: max(100%, 8rem); aspect-ratio: auto; }
+  .card.has-image > img { height: 0; min-height: max(100%, 8rem); aspect-ratio: auto; object-position: var(--focus-phone, 50% 50%) !important; }
   .card.has-image > div { padding: 0.9rem 1rem 1rem; }
 }
 @media (min-width: 640px) { .cards { grid-template-columns: repeat(2, 1fr); } }
