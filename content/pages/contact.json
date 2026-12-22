@@ -1,107 +1,83 @@
 {
-  "id": 21,
+  "id": 23,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "title": "Contact",
+    "description": "Contact A.J.V.P.S. Bacău: str. Mihai Viteazu nr. 4, telefon 0234 543 800, e-mail, date fiscale și telefoanele cluburilor."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Sediul este în Bacău, pe str. Mihai Viteazu nr. 4."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "heading": "Sediu",
+      "items": [
+        [
+          "Adresă",
+          "Str. Mihai Viteazu nr. 4, cod 600055, Bacău"
+        ],
+        [
+          "Telefon/fax",
+          "[0234 543 800](tel:+40234543800)"
+        ],
+        [
+          "Mobil",
+          "[0748 118 832](tel:+40748118832)"
+        ],
+        [
+          "E-mail",
+          "[ajvpsbc@yahoo.com](mailto:ajvpsbc@yahoo.com)"
+        ],
+        [
+          "Program",
+          "Luni și miercuri 7:30–15:00; marți și joi 7:30–17:00; vineri 7:30–13:30. [Programul casieriei](/organizare/cluburi/bacau)"
+        ]
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "heading": "Cluburi",
+      "items": [
+        [
+          "Comănești",
+          "[0743 207 230](tel:+40743207230), Aleea Parcului E/6/4. [Program](/organizare/cluburi/comanesti)"
+        ],
+        [
+          "Onești",
+          "[0748 118 833](tel:+40748118833), str. Republicii, bl. 38, sc. B, apt. 23. [Program](/organizare/cluburi/onesti)"
+        ],
+        [
+          "Podu Turcului",
+          "[0748 118 834](tel:+40748118834), sat Frumușelu, com. Glăvănești. [Program](/organizare/cluburi/podu-turcului)"
+        ]
+      ]
+    },
+    {
+      "blockType": "facts",
+      "heading": "Date fiscale",
+      "items": [
+        [
+          "CUI",
+          "RO 3632478"
+        ],
+        [
+          "Cont",
+          "RO90 BRDE 040S V036 7806 0400"
+        ],
+        [
+          "Atenție",
+          "**Nu plătiți cotizația de membru pescar în acest cont.** Se plătește la [Bacău, Comănești sau Onești](/tarife/cotizatii-pescuit#unde-platiti)."
+        ],
+        [
+          "Înregistrare",
+          "Registrul național nr. 34/A/2001; Registrul Judecătoriei Bacău nr. 4/A/2001"
+        ]
+      ],
+      "note": "Sursa: [Contact](https://ajvpsbc.ro/contact), actualizat la 18 august 2026."
+    }
+  ]
 }
