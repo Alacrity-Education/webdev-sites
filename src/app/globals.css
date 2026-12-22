@@ -1,0 +1,201 @@
+/* Colours: the logo's dark green for flat areas and headings, its orange as the one accent on the
+   main button, kraft brown only inside the drawings. Motif: the wave of corrugated board, seen only
+   where board is drawn (the sheets, the sections). */
+:root {
+  --ink: #1f2a23;
+  --green: #066c2e;
+  --green-deep: #04471f;
+  --orange: #f08a06;
+  --orange-deep: #d97a00;
+  --pale: #f4f5f1;
+  --line: #d8ddd5;
+  --muted: #56615a;
+  --radius: .375rem;
+  --header: 5.25rem;
+  --gutter: clamp(1.125rem, 4vw, 3.5rem);
+  --space: clamp(2.75rem, 5vw, 4.75rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + .5rem); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 1.0625rem/1.6 var(--f-sans), Verdana, sans-serif; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+img, svg { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { font-weight: 700; line-height: 1.2; text-wrap: balance; color: var(--green); }
+h1 { font-size: clamp(2.125rem, 4vw, 3.5rem); line-height: 1.08; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.5rem, 2.4vw, 2.125rem); letter-spacing: -.01em; }
+h3 { font-size: 1.25rem; line-height: 1.3; }
+p { text-wrap: pretty; }
+:where(a:not(.sm a)) { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+:where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--green); outline-offset: 3px; }
+:is(.hero-home, .offer, .site-footer) :focus-visible { outline-color: #fff; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.wrap { width: min(100% - 2 * var(--gutter), 74rem); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 90; background: #fff; padding: .75rem 1rem; }
+.skip:focus { top: 1rem; }
+.lead { font-size: clamp(1.125rem, 1.5vw, 1.3125rem); line-height: 1.5; }
+.ext { font-size: .85em; }
+.more { color: var(--green); font-weight: 600; }
+a[href^='tel:'] { white-space: nowrap; }
+figcaption, .note { color: var(--muted); font-size: 1rem; line-height: 1.45; }
+figcaption { margin-top: .75rem; }
+
+/* Buttons: orange first, then outlined */
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .5rem 1.375rem; border: 2px solid var(--orange); border-radius: var(--radius); background: var(--orange); color: #1b1200; font-weight: 600; line-height: 1.25; text-decoration: none; }
+.btn:hover { background: #ffa22b; border-color: #ffa22b; }
+.btn-line { border-color: currentColor; background: none; color: var(--green); }
+.btn-line:hover { background: var(--pale); border-color: currentColor; }
+:is(.hero-home, .offer) .btn-line { color: #fff; }
+:is(.hero-home, .offer) .btn-line:hover { background: var(--green-deep); }
+
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+.header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header); }
+.brand { flex: none; }
+.brand .logo { width: 6.5rem; }
+.site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--green); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); --sm-button: var(--orange); --sm-button-ink: #1b1200; }
+.site-header .sm-burger { min-width: 6.75rem; justify-content: flex-end; }
+.site-header .sm-group > ul a { padding-left: 1.75rem; }
+/* The box types sit under "Cutii carton", as in the firm's own menu; their heading is for screen readers. */
+.site-header .sm-group-title { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+@media (min-width: 1024px) {
+  .site-header .sm-list { gap: .75rem; }
+  .site-header .sm-cta { margin-left: .75rem; }
+  .site-header .sm-panel { max-height: calc(100dvh - var(--header) - 1rem); }
+}
+
+/* First screens */
+.hero { padding-block: clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem); }
+.hero-text { max-width: 44rem; }
+.hero .lead { margin-top: 1rem; }
+.hero .actions { margin-top: 1.75rem; }
+.crumb { margin-bottom: .375rem; }
+.crumb a { display: inline-block; padding-block: .25rem; }
+.crumb a::before { content: '←\00a0'; }
+.hero-grid { display: grid; gap: 2rem clamp(2rem, 5vw, 5rem); align-items: center; }
+.hero figure { width: 100%; max-width: 30rem; margin-inline: auto; }
+.hero-home { background: var(--green); color: #fff; padding-block: clamp(2.25rem, 4vw, 3.5rem); }
+.hero-home h1 { color: #fff; }
+.hero-home figure { max-width: 44rem; }
+@media (min-width: 56rem) {
+  .hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+  .hero-home .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); min-height: min(36rem, 74vh); }
+}
+
+/* Drawings */
+.drawing { width: 100%; }
+.dim line { stroke: var(--green); stroke-width: .7; }
+.dim circle { fill: var(--green); }
+.dim text { fill: var(--green); font-size: 7.5px; font-weight: 600; }
+.board { width: 100%; }
+.board path, .board line { fill: none; }
+.board-flat { stroke: #a8743a; stroke-width: 5; }
+.board-wave { stroke: #d2a66c; stroke-width: 4; }
+
+/* Sections */
+.band { padding-block: var(--space); }
+.band:not(.tone-pale, .offer) + .band:not(.tone-pale, .offer), .placeholder-wrap + .band:not(.tone-pale, .offer), .hero:not(.hero-home) + .band:not(.tone-pale, .offer) { padding-top: 0; }
+.tone-pale { background: var(--pale); }
+.stack > * + * { margin-top: 1.75rem; }
+.section-head, .prose { max-width: 45rem; }
+.section-head > * + *, .prose > * + * { margin-top: .875rem; }
+.prose .actions { margin-top: 1.5rem; }
+.bullets > li { position: relative; padding-left: 1.375rem; }
+.bullets > li + li { margin-top: .375rem; }
+.bullets > li::before { content: ''; position: absolute; left: 0; top: .78em; width: .75rem; height: 2px; background: var(--orange); }
+.split { display: grid; gap: 2rem clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.split > * { min-width: 0; }
+.split .drawing { max-width: 27rem; margin-inline: auto; }
+@media (min-width: 56rem) { .split { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
+
+/* The firm's photos: white background, at their own size */
+.photos { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1.5rem 2rem; padding: 1.75rem 1.25rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); font-size: 1rem; }
+.photos img { max-width: 100%; overflow-wrap: anywhere; }
+
+/* Product cards */
+.products { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); }
+.product { position: relative; display: grid; gap: .5rem 1.5rem; align-content: start; padding: 1.25rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+.product > * { min-width: 0; }
+.product-photo { display: grid; place-items: center start; min-height: 9rem; font-size: .9375rem; line-height: 1.3; }
+.product h2, .product h3 { font-size: 1.375rem; letter-spacing: 0; }
+.product-link { text-decoration: none; }
+.product-link::after { content: ''; position: absolute; inset: 0; border-radius: var(--radius); }
+.product:hover .product-link { text-decoration: underline; text-decoration-thickness: 2px; }
+.product:has(.product-link):hover { border-color: var(--green); }
+.product-link:focus-visible { outline: none; }
+.product-link:focus-visible::after { outline: 3px solid var(--green); outline-offset: 2px; }
+.product p { margin-top: .375rem; line-height: 1.5; }
+.product-links { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin-top: .375rem; width: fit-content; }
+.product-links a { display: inline-block; padding-block: .3125rem; color: var(--green); font-weight: 600; }
+.product-note { background: var(--pale); border-color: var(--pale); align-content: center; }
+@media (min-width: 30rem) { .product:not(.product-note) { grid-template-columns: 150px minmax(0, 1fr); align-items: center; } .product-photo { place-items: center; } }
+@media (min-width: 60rem) { .products { grid-template-columns: repeat(2, minmax(0, 1fr)); } .product { padding: 1.5rem; } }
+
+/* Types of board */
+.boards { display: grid; }
+.boards > li { display: grid; gap: 1.25rem clamp(2rem, 5vw, 4.5rem); align-items: center; padding-block: 1.75rem; border-top: 1px solid var(--line); }
+.boards > li:last-child { border-bottom: 1px solid var(--line); }
+.boards > li > * { min-width: 0; }
+.board-text > * + * { margin-top: .375rem; }
+.board-text dl { margin-top: .75rem; }
+.board-text dl > div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0 1rem; padding-block: .25rem; }
+.board-text dt { font-weight: 600; }
+.board-sections { display: grid; gap: 1.5rem; }
+.board-sections figcaption { margin-top: .5rem; color: var(--ink); }
+@media (min-width: 56rem) { .boards > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+
+.columns { display: grid; gap: 1.75rem 3rem; }
+.columns p { margin-top: .375rem; }
+@media (min-width: 52rem) { .columns { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+.steps { counter-reset: s; display: grid; gap: .75rem 2rem; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); align-items: baseline; }
+.steps li::before { content: counter(s) '.'; color: var(--green); font-weight: 700; font-size: 1.25rem; }
+@media (min-width: 40rem) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .steps { grid-template-columns: repeat(5, auto); } .steps li { grid-template-columns: 1.75rem minmax(0, 1fr); } }
+
+/* Rows */
+.facts { max-width: 58rem; }
+.facts > div { display: grid; gap: .125rem 1.5rem; padding-block: .75rem; border-top: 1px solid var(--line); }
+.facts > div:last-child { border-bottom: 1px solid var(--line); }
+.facts dt { font-weight: 600; color: var(--green); }
+.facts dd { grid-column: -2 / -1; overflow-wrap: anywhere; }
+@media (min-width: 40rem) { .facts > div { grid-template-columns: 14rem minmax(0, 1fr); } }
+
+/* Ask for an offer */
+.offer { background: var(--green); color: #fff; }
+.offer h2 { color: #fff; }
+.offer .wrap > p { max-width: 45rem; margin-top: .875rem; }
+.offer .wrap > .actions { max-width: none; margin-top: 1.5rem; }
+
+/* Something the company still has to supply */
+.placeholder-wrap { padding-bottom: var(--space); }
+.placeholder-wrap + .placeholder-wrap { margin-top: calc(1.25rem - var(--space)); }
+.tone-pale + .placeholder-wrap { padding-top: var(--space); }
+.placeholder { max-width: 58rem; padding: 1rem 1.25rem; border: 2px dashed #9a6700; border-radius: var(--radius); }
+.placeholder strong { color: #7d5300; }
+
+.sources { padding-block: 1.5rem; color: var(--muted); font-size: 1rem; }
+
+/* Footer */
+.site-footer { background: var(--green-deep); color: #fff; padding-block: clamp(2.5rem, 5vw, 4rem) 2rem; font-size: 1rem; }
+.slogan { margin-bottom: clamp(2rem, 4vw, 3.25rem); font-size: clamp(1.5rem, 3.6vw, 2.75rem); font-weight: 700; line-height: 1.15; letter-spacing: -.015em; }
+.slogan span { display: block; }
+.slogan span + span { color: var(--orange); }
+.footer-grid { display: grid; gap: 2.25rem 4rem; }
+.site-footer address { font-style: normal; }
+.site-footer .logo { width: 8rem; margin-bottom: 1.25rem; }
+.site-footer address strong { display: block; margin-bottom: .375rem; }
+.site-footer address a { display: inline-block; padding-block: .1875rem; }
+.site-footer h2 { color: #fff; font-size: 1.1875rem; letter-spacing: 0; margin-bottom: .25rem; }
+.site-footer nav a { display: inline-block; padding-block: .25rem; line-height: 1.35; text-decoration-color: transparent; }
+.site-footer nav a:hover { text-decoration-color: currentColor; }
+.footer-tree ul { padding-left: 1rem; }
+.footer-notice { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / .3); }
+@media (min-width: 40rem) { .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (min-width: 60rem) { .footer-grid { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr) minmax(0, 1fr); } }

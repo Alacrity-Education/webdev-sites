@@ -1,0 +1,119 @@
+{
+  "id": 3,
+  "slug": "produse",
+  "title": "Produse",
+  "_status": "published",
+  "meta": {
+    "description": "Produsele Picoral: carton ondulat, separatoare, cutii clasice, ștanțate și caserate, lădițe din carton și paleți din lemn."
+  },
+  "hero": {
+    "title": "Ambalaje de carton și paleți",
+    "lead": "Alege produsul ca să vezi din ce este făcut, la ce folosește și ce date trimiți pentru ofertă."
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "items": [
+        {
+          "title": "Carton ondulat",
+          "href": "/carton-ondulat",
+          "image": {
+            "$ref": "media/2"
+          },
+          "text": "Cu două, trei sau cinci straturi. TIP 3 și TIP 5 se livrează în plăci."
+        },
+        {
+          "title": "Separatoare carton",
+          "href": "/separatoare-carton",
+          "image": {
+            "$ref": "media/1"
+          },
+          "text": "Plăci puse între rândurile de pe palet sau între produsele din aceeași cutie."
+        },
+        {
+          "title": "Cutii carton",
+          "href": "/cutii-carton",
+          "image": {
+            "$ref": "media/4"
+          },
+          "text": "Modele standard sau la cerere, în tiraje mari și mici.",
+          "links": [
+            {
+              "label": "Clasice",
+              "href": "/cutii-carton#cutii-clasice"
+            },
+            {
+              "label": "Ștanțate",
+              "href": "/cutii-carton#cutii-stantate"
+            },
+            {
+              "label": "Caserate",
+              "href": "/cutii-carton#cutii-caserate"
+            }
+          ]
+        },
+        {
+          "title": "Lădițe carton",
+          "href": "/ladite-carton",
+          "image": {
+            "$ref": "media/12"
+          },
+          "text": "Pentru transportul și expunerea fructelor și legumelor."
+        },
+        {
+          "title": "Paleți lemn",
+          "href": "/paleti-lemn",
+          "image": {
+            "$ref": "media/14"
+          },
+          "text": "Tip Euro, noi sau folosiți, și paleți noi la orice dimensiuni."
+        }
+      ],
+      "note": {
+        "title": "Nu știi ce ambalaj ți se potrivește?",
+        "text": "Picoral oferă consultanță pentru forma, calitatea și eficiența ambalajului. Sună la [0334 405 816](tel:+40334405816)."
+      }
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "De ce carton",
+      "text": [
+        "Avantajele ambalajelor din carton, așa cum le prezintă Picoral:"
+      ],
+      "list": [
+        "capacitate mare de ambalare, cu volum redus când sunt pline",
+        "protecție bună, datorită foii ondulate",
+        "se pliază, deci ocupă mult mai puțin loc la transport",
+        "se personalizează ușor, fiindcă au suprafețe plane, ușor de imprimat",
+        "sunt 100% biodegradabile și reciclabile"
+      ],
+      "after": [
+        "Un ambalaj protejează și conservă produsul, îi ușurează transportul, manipularea și depozitarea și îl informează pe cumpărător."
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Cere o ofertă",
+      "text": [
+        "Picoral poate livra ambalajele comandate și la depozitul tău."
+      ],
+      "subject": "Cerere de ofertă",
+      "fields": [
+        "Produsul",
+        "Dimensiunile",
+        "Cantitatea"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Produse",
+      "href": "https://www.picoral.ro/produse.html"
+    },
+    {
+      "label": "pagina de început",
+      "href": "https://www.picoral.ro/"
+    }
+  ]
+}

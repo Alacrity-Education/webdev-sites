@@ -1,107 +1,80 @@
 {
-  "id": 21,
+  "id": 9,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "description": "Contact Picoral, Bacău: telefon 0334 405 816, mobil 0722 504 572, e-mail picoral@picoral.ro, Str. Prieteniei nr. 18."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Pentru oferte și întrebări, sună sau scrie un e-mail."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0334 405 816](tel:+40334405816)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0722 504 572](tel:+40722504572)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0334 405 817](tel:+40334405817)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[picoral@picoral.ro](mailto:picoral@picoral.ro)\n[picoral@yahoo.com](mailto:picoral@yahoo.com)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Prieteniei nr. 18, Bacău"
+        },
+        {
+          "label": "Date firmă",
+          "value": "S.C. PICORAL S.R.L.\nRegistrul Comerțului: J04/2755/1992\nCod fiscal: RO 3632516"
+        },
+        {
+          "label": "Cont bancar",
+          "value": "Conturile sunt pe [pagina de contact a site-ului oficial](https://www.picoral.ro/contact.html). Confirmă-le la telefon înainte de plată."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "site-ul oficial nu îl publică. Sună înainte să vii."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "condiții de comandă",
+      "text": "prețuri, comandă minimă, termene și zonă de livrare. Până atunci, întreabă la telefon."
+    },
+    {
+      "blockType": "offer",
+      "id": "oferta",
+      "title": "Cere o ofertă",
+      "text": [
+        "Scrie ce produs vrei, dimensiunile, tipul de carton și cantitatea. Pentru cutii, dimensiunile înseamnă lungime, lățime și înălțime.",
+        "Poți folosi și formularul „Cerere ofertă” din coloana din dreapta a [site-ului oficial](https://www.picoral.ro/)."
+      ],
+      "subject": "Cerere de ofertă",
+      "fields": [
+        "Produsul",
+        "Dimensiunile",
+        "Tipul de carton",
+        "Cantitatea"
+      ]
     }
   ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  "sources": [
+    {
+      "label": "Contact",
+      "href": "https://www.picoral.ro/contact.html"
+    }
+  ]
 }
