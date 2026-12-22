@@ -1,0 +1,135 @@
+{
+  "id": 4,
+  "_status": "published",
+  "lang": "hu",
+  "slug": "hu/termekek",
+  "alternate": "/produse",
+  "title": "Termékek",
+  "meta": {
+    "description": "A GEALAN profilrendszerek, a vasalatok és az üvegek, amelyekből a Nokiplast műanyag ablakokat és ajtókat készít, a közzétett adatokkal."
+  },
+  "hero": {
+    "title": "Termékek",
+    "lead": "Ablakok, bejárati ajtók, emelő-toló és bukó-toló ajtók. Egy ablaknál három részt kell kiválasztani: a profilt, a vasalatot és az üveget.",
+    "image": {
+      "$ref": "media/5"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "title": "Profilrendszerek",
+      "items": [
+        {
+          "title": "GEALAN-LINEAR",
+          "href": "/hu/termekek/gealan-linear",
+          "text": "74 mm. Egyenes vonalak, új épületekhez és felújításhoz.",
+          "image": {
+            "$ref": "media/6"
+          }
+        },
+        {
+          "title": "S 9000",
+          "href": "/hu/termekek/s-9000",
+          "text": "82,5 mm. Hat kamra és akár három tömítési sík.",
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "title": "S 8000 IQ",
+          "href": "/hu/termekek/s-8000-iq",
+          "text": "74 mm. Öt vagy hat kamra, egyetlen merevítőtípus.",
+          "image": {
+            "$ref": "media/10"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "compare",
+      "title": "Adatok egymás mellett",
+      "columns": [
+        "GEALAN-LINEAR",
+        "S 9000",
+        "S 8000 IQ"
+      ],
+      "rows": [
+        {
+          "label": "Beépítési mélység",
+          "values": [
+            "74 mm",
+            "82,5 mm",
+            "74 mm"
+          ]
+        },
+        {
+          "label": "Kamrák",
+          "values": [
+            "több, a szám nincs közzétéve",
+            "6",
+            "5 vagy 6"
+          ]
+        },
+        {
+          "label": "Uf (a profil hővesztesége)",
+          "values": [
+            "akár 1,0 W/(m²K)",
+            "0,92 W/(m²K), fejlesztési célként, acélt használó alapkombinációban",
+            "nincs közzétéve"
+          ]
+        },
+        {
+          "label": "Üvegvastagság",
+          "values": [
+            "nincs közzétéve",
+            "legfeljebb 52 mm, STV-vel 54 mm",
+            "nincs közzétéve"
+          ]
+        }
+      ],
+      "note": "Minél kisebb az Uf, annál kevesebb hő vész el. Az értékek a profilgyártó adatai, a Nokiplast közlésében."
+    },
+    {
+      "blockType": "catalog",
+      "tone": "pale",
+      "title": "Vasalat és üveg",
+      "items": [
+        {
+          "title": "Roto NX vasalat",
+          "href": "/hu/termekek/roto-nx",
+          "text": "Bukó-nyíló vasalat legfeljebb 150 kg-os szárnyakhoz.",
+          "image": {
+            "$ref": "media/15"
+          }
+        },
+        {
+          "title": "Winkhaus vasalatok",
+          "href": "/hu/termekek/winkhaus",
+          "text": "Active Pilot rendszer, hibás működtetés elleni védelemmel.",
+          "image": {
+            "$ref": "media/18"
+          }
+        },
+        {
+          "title": "Üveg",
+          "href": "/hu/termekek/uveg",
+          "text": "Hőszigetelés, biztonság, zaj, napsütés, intimitás.",
+          "image": {
+            "$ref": "media/13"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "a termékek tanúsítványai",
+      "text": "A cég azt írja, hogy termékei megfelelnek a minőségi, biztonsági és energiahatékonysági szabványoknak. A ma érvényes tanúsítványok és dátumuk ide kerül."
+    },
+    {
+      "blockType": "source",
+      "text": "Az adatok forrása a [Termékek oldal](https://nokiplast.ro/hu/termekek/mId138) és az egyes termékek oldala, 2026. december 22-i állapot."
+    }
+  ],
+  "offer": true
+}

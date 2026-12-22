@@ -1,0 +1,135 @@
+{
+  "id": 3,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "produse",
+  "alternate": "/hu/termekek",
+  "title": "Produse",
+  "meta": {
+    "description": "Sistemele de profile GEALAN, feroneria și sticla din care Nokiplast face ferestre și uși din PVC, cu cifrele publicate alăturate."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Ferestre, uși pentru locuințe și uși culisante cu ridicare. O fereastră are trei părți de ales: profilul, feroneria și sticla.",
+    "image": {
+      "$ref": "media/5"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "title": "Sisteme de profile",
+      "items": [
+        {
+          "title": "GEALAN-LINEAR",
+          "href": "/produse/gealan-linear",
+          "text": "74 mm. Linii drepte, pentru construcții noi și renovări.",
+          "image": {
+            "$ref": "media/6"
+          }
+        },
+        {
+          "title": "S 9000",
+          "href": "/produse/s-9000",
+          "text": "82,5 mm. Șase camere și până la trei planuri de etanșare.",
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "title": "S 8000 IQ",
+          "href": "/produse/s-8000-iq",
+          "text": "74 mm. Cinci sau șase camere, un singur tip de armătură.",
+          "image": {
+            "$ref": "media/10"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "compare",
+      "title": "Cifrele, alăturate",
+      "columns": [
+        "GEALAN-LINEAR",
+        "S 9000",
+        "S 8000 IQ"
+      ],
+      "rows": [
+        {
+          "label": "Adâncimea profilului",
+          "values": [
+            "74 mm",
+            "82,5 mm",
+            "74 mm"
+          ]
+        },
+        {
+          "label": "Camere",
+          "values": [
+            "mai multe, număr nepublicat",
+            "6",
+            "5 sau 6"
+          ]
+        },
+        {
+          "label": "Uf (pierderea de căldură prin profil)",
+          "values": [
+            "până la 1,0 W/(m²K)",
+            "0,92 W/(m²K), ca obiectiv de dezvoltare, în combinația standard cu oțel",
+            "nepublicat"
+          ]
+        },
+        {
+          "label": "Grosimea geamului",
+          "values": [
+            "nepublicată",
+            "până la 52 mm, cu STV 54 mm",
+            "nepublicată"
+          ]
+        }
+      ],
+      "note": "Cu cât Uf este mai mic, cu atât se pierde mai puțină căldură. Valorile sunt cele ale producătorului de profile, publicate de Nokiplast."
+    },
+    {
+      "blockType": "catalog",
+      "tone": "pale",
+      "title": "Feronerie și sticlă",
+      "items": [
+        {
+          "title": "Feronerie Roto NX",
+          "href": "/produse/roto-nx",
+          "text": "Oscilo-batantă, pentru canaturi de până la 150 kg.",
+          "image": {
+            "$ref": "media/15"
+          }
+        },
+        {
+          "title": "Feronerie Winkhaus",
+          "href": "/produse/winkhaus",
+          "text": "Sistemul Active Pilot, cu protecție la manevrarea greșită.",
+          "image": {
+            "$ref": "media/18"
+          }
+        },
+        {
+          "title": "Sticlă",
+          "href": "/produse/sticla",
+          "text": "Termoizolare, siguranță, zgomot, soare, intimitate.",
+          "image": {
+            "$ref": "media/13"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "certificatele produselor",
+      "text": "Firma scrie că produsele respectă standarde de calitate, siguranță și eficiență energetică. Certificatele valabile astăzi și datele lor sunt de adăugat aici."
+    },
+    {
+      "blockType": "source",
+      "text": "Date de pe [pagina Produse](https://nokiplast.ro/produse/mId129) și de pe paginile fiecărui produs, citite pe 22 decembrie 2026."
+    }
+  ],
+  "offer": true
+}

@@ -1,107 +1,43 @@
 {
-  "id": 21,
+  "id": 25,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "contact",
+  "alternate": "/hu/kapcsolat",
   "title": "Contact",
+  "meta": {
+    "description": "Nokiplast, str. Iosif Vulcan 20A, Salonta, județul Bihor. Telefon 0722 399 454, e-mail nokiplast@nokiplast.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
+    "title": "Contact",
+    "lead": "Punctul de lucru este în Salonta, pe strada Iosif Vulcan nr. 20A. Sunați înainte de a veni: programul nu este publicat.",
+    "image": {
+      "$ref": "media/2"
     },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "wide": true,
+    "caption": "Clădirea Nokiplast. Fotografie de pe site-ul firmei, din setul publicat în 2022."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
+      "blockType": "contact",
+      "title": "Date de contact",
+      "labels": {
+        "person": "Persoană de contact",
+        "seat": "Sediul",
+        "seatNote": "Adresa din pagina de protecție a datelor. Pagina Contact a firmei indică punctul de lucru.",
+        "register": "Registrul comerțului",
+        "vat": "Cod fiscal",
+        "map": "Căutați pe hartă"
       }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele la care puteți veni la punctul de lucru."
+    },
+    {
+      "blockType": "source",
+      "text": "Date de pe [pagina Contact](https://nokiplast.ro/contact/mId133), citite pe 22 decembrie 2026. Tot acolo este și formularul de contact."
+    }
+  ]
 }
