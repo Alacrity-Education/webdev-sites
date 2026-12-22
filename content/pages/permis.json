@@ -1,0 +1,150 @@
+{
+  "id": 6,
+  "slug": "permis",
+  "title": "Permis și împrumut",
+  "meta": {
+    "description": "Cum obțineți permisul bibliotecii, câte cărți puteți lua acasă, pentru cât timp și ce se întâmplă la întârziere."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Permis și împrumut",
+      "lead": "Primul permis este gratuit. Aveți nevoie doar de actul de identitate.",
+      "image": {
+        "$ref": "media/6"
+      },
+      "links": [
+        {
+          "label": "Regulamentul utilizatorilor (PDF)",
+          "href": "https://www.bjdb.ro/docs/resurse_bibliotecari/Regulamentul%20utilizatorilor2021.pdf"
+        }
+      ],
+      "toc": [
+        {
+          "label": "Cum obțin permisul",
+          "href": "#permis"
+        },
+        {
+          "label": "Câte cărți și cât timp",
+          "href": "#imprumut"
+        },
+        {
+          "label": "Copii",
+          "href": "#copii"
+        },
+        {
+          "label": "Internet",
+          "href": "#internet"
+        },
+        {
+          "label": "Întârzieri și pierderi",
+          "href": "#intarzieri"
+        },
+        {
+          "label": "Date personale",
+          "href": "#date"
+        }
+      ]
+    },
+    {
+      "blockType": "steps",
+      "id": "permis",
+      "title": "Cum obțin permisul",
+      "items": [
+        {
+          "title": "Aduceți actul",
+          "text": "Cartea de identitate sau pașaportul."
+        },
+        {
+          "title": "Completați fișa",
+          "text": "Fișa contract de împrumut se completează și se semnează la înscriere."
+        },
+        {
+          "title": "Primiți permisul",
+          "text": "Este valabil cinci ani, se vizează în fiecare an și nu poate fi folosit de altcineva."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "unde și în ce interval orar se eliberează permisele la sediul central."
+    },
+    {
+      "blockType": "table",
+      "id": "imprumut",
+      "title": "Câte cărți și cât timp",
+      "columns": [
+        "Cine",
+        "Câte titluri",
+        "Pentru cât timp"
+      ],
+      "rows": [
+        [
+          "Domiciliu stabil în județul Dâmbovița",
+          "2",
+          "14 zile, cu prelungire"
+        ],
+        [
+          "Elevi și studenți flotanți",
+          "1",
+          "14 zile, cu prelungire"
+        ],
+        [
+          "Din afara județului, în cazuri speciale, pe baza unei cereri aprobate",
+          "1",
+          "14 zile"
+        ]
+      ],
+      "note": "Prelungirea este de încă 14 zile, cu acordul bibliotecarului. Nu se prelungesc cărțile existente într-un singur exemplar și cele foarte cerute. Din lucrările de specialitate cu valoare mare se împrumută câte una."
+    },
+    {
+      "blockType": "prose",
+      "title": "Ce se citește doar în bibliotecă",
+      "text": [
+        "Dicționarele, albumele, enciclopediile, lucrările într-un singur exemplar, colecțiile speciale, depozitul legal și periodicele. Din depozitul Secției Periodice puteți cere două publicații pe zi; pentru mai multe se face o cerere scrisă, rezolvată în 24 de ore."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "copii",
+      "title": "Permisul copiilor",
+      "text": [
+        "Înscrierea se face la [Filiala pentru Copii](/sectii#copii), împreună cu un părinte, un bunic sau altă rudă. Adultul vine cu cartea de identitate și devine girantul copilului."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "internet",
+      "title": "Internet la bibliotecă",
+      "text": [
+        "În Secția Multimedia, calculatoarele se folosesc gratuit, pe baza permisului, cel mult o oră. Pentru proiecte școlare timpul se poate prelungi cu 30 de minute.",
+        "Se pot face programări săptămânale."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "intarzieri",
+      "title": "Întârzieri și pierderi",
+      "list": [
+        "După 30 de zile de la expirarea termenului, biblioteca trimite o înștiințare, apoi, după alte 30 de zile, o somație.",
+        "Întârzierea se sancționează gradual, pentru fiecare carte, cu până la 50% din prețul mediu de achiziție al cărților din anul precedent.",
+        "O carte pierdută sau distrusă se înlocuiește cu una identică ori se plătește la valoarea de inventar actualizată, la care se adaugă de una până la cinci ori acest preț.",
+        "O pierdere sau o deteriorare suspendă dreptul de împrumut pentru 6 luni; două la rând, pentru un an."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "date",
+      "title": "Date personale",
+      "text": [
+        "Prin folosirea serviciilor de bibliotecă și participarea la activitățile organizate de instituție, vă exprimați acordul liber consimțit pentru prelucrarea datelor personale (R.E. 679/2016)."
+      ],
+      "links": [
+        {
+          "label": "Regulamentul privind GDPR (PDF)",
+          "href": "https://www.bjdb.ro/docs/2018/regGDPR2018.pdf"
+        }
+      ]
+    }
+  ]
+}

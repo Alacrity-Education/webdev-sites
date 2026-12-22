@@ -1,0 +1,214 @@
+{
+  "id": 5,
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Serviciile bibliotecii: împrumut, internet, împrumut interbibliotecar, bibliografii, cărți electronice, Întreabă bibliotecarul și tarifele pentru 2026."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Servicii",
+      "lead": "Colecțiile numărau 376.706 unități de bibliotecă la 31 decembrie 2025: cărți, periodice, audiobookuri, discuri, manuscrise, hărți, vederi și microfilme.",
+      "image": {
+        "$ref": "media/12"
+      },
+      "toc": [
+        {
+          "label": "Gratuit, cu permis",
+          "href": "#gratuit"
+        },
+        {
+          "label": "Tarife 2026",
+          "href": "#tarife"
+        },
+        {
+          "label": "Cărți electronice",
+          "href": "#carti-electronice"
+        },
+        {
+          "label": "Întreabă bibliotecarul",
+          "href": "#intreaba"
+        },
+        {
+          "label": "Împrumut interbibliotecar",
+          "href": "#interbibliotecar"
+        },
+        {
+          "label": "Noutăți",
+          "href": "#noutati"
+        },
+        {
+          "label": "Donații",
+          "href": "#donatii"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "gratuit",
+      "title": "Gratuit, cu permisul de utilizator",
+      "list": [
+        "împrumut pentru acasă și pentru sala de lectură",
+        "asistență de specialitate în folosirea cataloagelor tradiționale și informatizate",
+        "internet pe calculatoarele bibliotecii și Wi-Fi, la sediul central și la filiale",
+        "împrumut interbibliotecar",
+        "bibliografii la cerere",
+        "referințe prin e-mail și telefon",
+        "acces la baza de date cu legislația României",
+        "îndrumarea lecturii pentru copii și adolescenți, împreună cu profesorii",
+        "expoziții, activități culturale și educație nonformală pentru toate vârstele",
+        "informații despre Uniunea Europeană"
+      ],
+      "links": [
+        {
+          "label": "Cum obțin permisul",
+          "href": "/permis"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "id": "tarife",
+      "title": "Tarife 2026",
+      "columns": [
+        "Serviciu",
+        "Tarif"
+      ],
+      "rows": [
+        [
+          "Fotocopiere alb-negru A4",
+          "1,00 lei/pagină"
+        ],
+        [
+          "Fotocopiere alb-negru A3",
+          "2,00 lei/pagină"
+        ],
+        [
+          "Printare alb-negru",
+          "1,00 lei/pagină"
+        ],
+        [
+          "Scanare A4",
+          "1,00 lei/pagină"
+        ],
+        [
+          "Scanare A3",
+          "1,50 lei/pagină"
+        ],
+        [
+          "Înlocuirea permisului pierdut sau deteriorat",
+          "20,00 lei"
+        ]
+      ],
+      "note": "Cel mult 10 pagini pentru copiere, printare și scanare. Sursa: [tarifele aplicate în 2026](https://www.bjdb.ro/docs/2026/tarife%20aplicate-2026.pdf), anexa nr. 12 la HCJD nr. 531/2025."
+    },
+    {
+      "blockType": "steps",
+      "id": "carti-electronice",
+      "title": "Cărți electronice din Cloud Library",
+      "intro": "Puteți avea împrumutate cel mult două titluri, pentru 14 zile. Împrumutul expiră singur.",
+      "items": [
+        {
+          "title": "Intrați în cont",
+          "text": "Apăsați „Conectare” și scrieți numărul permisului (în forma BJDB000000) și parola."
+        },
+        {
+          "title": "Alegeți cartea",
+          "text": "„Răsfoiți” arată toate cărțile cumpărate de bibliotecă. Deschideți coperta și apăsați „Împrumutare”."
+        },
+        {
+          "title": "Citiți",
+          "text": "Pe calculator aveți nevoie de Adobe Digital Editions, gratuit. Pe telefon, instalați aplicația Cloud Library și alegeți România, Dâmbovița, Biblioteca Județeană Dâmbovița."
+        }
+      ],
+      "links": [
+        {
+          "label": "Deschide Cloud Library",
+          "href": "http://ebook.bjdb.ro/"
+        },
+        {
+          "label": "Tutorialul complet (PDF)",
+          "href": "https://www.bjdb.ro/docs/TUTORIAL%20-%20Cloud%20Library.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "intreaba",
+      "title": "Întreabă bibliotecarul",
+      "text": [
+        "Biblioteca vă trimite, ca imagini sau PDF, cel mult 20 de pagini din orice lucrare a sa, în afara colecțiilor speciale. Răspunsul vine în cel mult 3 zile lucrătoare.",
+        "Căutați lucrarea în [catalogul online](http://catalog.bjdb.ro), apoi scrieți la [office@bjdb.ro](mailto:office@bjdb.ro):"
+      ],
+      "list": [
+        "autorul, titlul și anul apariției",
+        "secțiunea dorită",
+        "numele și numărul permisului dumneavoastră"
+      ],
+      "links": [
+        {
+          "label": "Scrie bibliotecii",
+          "href": "mailto:office@bjdb.ro?subject=%C3%8Entreab%C4%83%20bibliotecarul"
+        },
+        {
+          "label": "Formularul de pe site-ul oficial",
+          "href": "https://www.bjdb.ro/bj.php?meniu=intreaba"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "interbibliotecar",
+      "title": "Împrumut interbibliotecar",
+      "text": [
+        "Dacă o lucrare nu se află în colecțiile bibliotecii, o puteți cere din altă bibliotecă din țară, printr-o cerere tip. Lucrarea se consultă în sala de lectură.",
+        "Cititorii din județ pot cere cărți ale Bibliotecii Județene și prin biblioteca din oraș sau comună, pentru cel mult 15 zile."
+      ]
+    },
+    {
+      "blockType": "linkGroups",
+      "id": "noutati",
+      "title": "Noutăți și abonamente",
+      "intro": "Listele publicate de bibliotecă.",
+      "groups": [
+        {
+          "title": "Cărți noi",
+          "links": [
+            {
+              "label": "Noutăți de carte, aprilie 2020 (PDF)",
+              "href": "https://www.bjdb.ro/pdf/noutati_carte_10april2020.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Ziare și reviste",
+          "links": [
+            {
+              "label": "Abonamente periodice 2023 (PDF)",
+              "href": "https://www.bjdb.ro/pdf/abonamente_periodice_2023.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "lista cărților noi și abonamentele la ziare și reviste pentru 2026."
+    },
+    {
+      "blockType": "prose",
+      "id": "donatii",
+      "title": "Donații de cărți",
+      "text": [
+        "Biblioteca primește donații după o procedură proprie."
+      ],
+      "links": [
+        {
+          "label": "Procedura de donație (PDF)",
+          "href": "https://www.bjdb.ro/docs/acte/procedura_donatie_documente.pdf"
+        }
+      ]
+    }
+  ]
+}

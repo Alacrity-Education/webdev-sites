@@ -1,107 +1,84 @@
 {
-  "id": 21,
+  "id": 22,
+  "slug": "contact",
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "meta": {
+    "description": "Adresa, telefonul și e-mailul Bibliotecii Județene „Ion Heliade Rădulescu” Dâmbovița, din Târgoviște."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
+      "blockType": "pageHead",
+      "title": "Contact",
+      "lead": "Strada Stelea nr. 2, 130018 Târgoviște, județul Dâmbovița.",
+      "image": {
+        "$ref": "media/16"
       },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "links": [
+        {
+          "label": "Scrie un e-mail",
+          "href": "mailto:office@bjdb.ro"
+        },
+        {
+          "label": "Program de lucru",
+          "href": "/program"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "table",
+      "title": "Secretariat și conducere",
+      "columns": [
+        "Ce",
+        "Contact"
+      ],
+      "rows": [
+        [
+          "Telefon (secretariat)",
+          "[0245 612 316](tel:+40245612316)"
+        ],
+        [
+          "Fax",
+          "0372 870 442"
+        ],
+        [
+          "E-mail",
+          "[office@bjdb.ro](mailto:office@bjdb.ro)"
+        ],
+        [
+          "Director",
+          "Prof. univ. dr. Agnes Erich, [CV (PDF)](https://www.bjdb.ro/docs/cv_erich.pdf)"
+        ],
+        [
+          "Informații de interes public",
+          "Jr. Izabela Dobre, [cum cer informații](/transparenta#informatii)"
+        ]
+      ],
+      "note": "Documentele cu semnătură electronică se primesc pe e-mail, la office@bjdb.ro."
+    },
+    {
+      "blockType": "contacts",
+      "title": "Telefoanele secțiilor"
+    },
+    {
+      "blockType": "split",
+      "title": "Filiala pentru Copii",
+      "image": {
+        "$ref": "media/2"
+      },
+      "text": [
+        "Strada Locotenent Major Dragomirescu Liviu, cartier „Matei Basarab” – Micro 3, lângă Bazinul Sportiv de Înot.",
+        "Telefon [0736 652 306](tel:+40736652306), e-mail [copii@bjdb.ro](mailto:copii@bjdb.ro)."
+      ],
+      "links": [
+        {
+          "label": "Deschide harta",
+          "href": "https://goo.gl/maps/x4RYFJcGPnUqZxrz9"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "harta sediului central și detalii despre accesul cu scaunul rulant și parcare."
+    }
+  ]
 }

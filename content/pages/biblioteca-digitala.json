@@ -1,0 +1,115 @@
+{
+  "id": 14,
+  "slug": "biblioteca-digitala",
+  "title": "Biblioteca digitală",
+  "meta": {
+    "description": "Colecțiile digitale ale bibliotecii: carte veche, periodice dâmbovițene, manuscrise, ex-libris, maximafilie."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Biblioteca digitală",
+      "lead": "Cărți vechi, gazete dâmbovițene, manuscrise și imagini din colecțiile bibliotecii.",
+      "image": {
+        "$ref": "media/5"
+      }
+    },
+    {
+      "blockType": "linkGroups",
+      "title": "Colecțiile",
+      "groups": [
+        {
+          "title": "Cărți",
+          "links": [
+            {
+              "label": "Carte românească bibliofilă (sec. XIX)",
+              "href": "/carte-bibliofila#romaneasca-xix",
+              "note": "40 de titluri, între care 11 de Ion Heliade Rădulescu"
+            },
+            {
+              "label": "Carte străină bibliofilă (sec. XVII–XVIII)",
+              "href": "/carte-bibliofila#straina-xvii-xviii",
+              "note": "5 titluri"
+            },
+            {
+              "label": "Carte străină bibliofilă (sec. XIX)",
+              "href": "/carte-bibliofila#straina-xix",
+              "note": "31 de titluri"
+            },
+            {
+              "label": "Miscellanea",
+              "href": "https://www.bjdb.ro/bj.php?meniu=carti_misc",
+              "note": "linkuri către cărți online, mai ales de la Editura Humanitas"
+            }
+          ]
+        },
+        {
+          "title": "Periodice",
+          "links": [
+            {
+              "label": "Periodice dâmbovițene (sec. XX)",
+              "href": "/periodice-dambovitene",
+              "note": "145 de documente în format PDF"
+            },
+            {
+              "label": "Periodice românești vechi (sec. XIX)",
+              "href": "/carte-bibliofila#periodice-xix",
+              "note": "un calendar din 1852"
+            }
+          ]
+        },
+        {
+          "title": "Imagini",
+          "links": [
+            {
+              "label": "Maximafilie",
+              "href": "https://www.bjdb.ro/bj.php?meniu=maximafilie",
+              "note": "44 de pagini cu ilustrate maxime"
+            },
+            {
+              "label": "Ex-libris",
+              "href": "https://www.bjdb.ro/bj.php?meniu=ex-libris",
+              "note": "120 de pagini"
+            }
+          ]
+        },
+        {
+          "title": "Manuscrise",
+          "links": [
+            {
+              "label": "Manuscrise",
+              "href": "https://www.bjdb.ro/bj.php?meniu=manuscrise",
+              "note": "157 de pagini"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "cartofilie",
+      "title": "Cartofilie",
+      "text": [
+        "Biblioteca are și cărți poștale ilustrate din Dâmbovița și din alte regiuni. Ele sunt protejate de legea dreptului de autor și nu se pot vedea online; pot fi cerute la [Secția Colecții Speciale](/sectii#colectii-speciale)."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "in-pregatire",
+      "title": "În pregătire",
+      "text": [
+        "Patru colecții urmează să fie completate:"
+      ],
+      "list": [
+        "Carte românească bibliofilă (sec. XVII–XVIII)",
+        "Memorie locală dâmbovițeană",
+        "Periodice românești (prima jumătate a sec. XX)",
+        "Periodice românești (a doua jumătate a sec. XX)"
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "documentele pentru aceste patru colecții, sau data la care vor fi publicate."
+    }
+  ]
+}
