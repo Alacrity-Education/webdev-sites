@@ -1,72 +1,39 @@
-import type { Metadata } from 'next'
-
-import { cn } from '@/utilities/ui'
-import { GeistMono } from 'geist/font/mono'
-import { GeistSans } from 'geist/font/sans'
+import type { Metadata, Viewport } from 'next'
+import { Archivo, Caudex } from 'next/font/google'
 import React from 'react'
-
-import { AdminBar } from '@/components/AdminBar'
-import { Footer } from '@/Footer/Component'
-import { Header } from '@/Header/Component'
-import { PageLoader } from '@/components/PageLoader'
-import { Providers } from '@/providers'
-import { InitTheme } from '@/providers/Theme/InitTheme'
-import { mergeOpenGraph } from '@/utilities/mergeOpenGraph'
-import { Lexend, Lexend_Deca } from 'next/font/google'
-import { IS_STATIC_EXPORT } from '@/utilities/buildTarget'
-import { isDraftEnabled } from '@/utilities/draft'
-
-const lexend = Lexend({ subsets: ['latin'], variable: '--font-lexend', display: 'swap' })
-const lexendDeca = Lexend_Deca({ subsets: ['latin'], variable: '--font-lexend-deca', display: 'swap' })
-import './globals.css'
+import { SiteFooter, SiteHeader } from '@/muzeu/Chrome'
 import { getSiteURL } from '@/utilities/getURL'
 import { SITE_TAGLINE, SITE_TITLE } from '@/utilities/siteMetadata'
+import './globals.css'
 
-export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  // Always false in the static build, where there is no server to preview from
-  // and nothing for the admin bar to link back to.
-  const isEnabled = await isDraftEnabled()
+// latin-ext carries ă, ș and ț. Several display faces (Marcellus, for one) have
+// no ș or ț at all: check before changing these.
+const display = Caudex({ subsets: ['latin', 'latin-ext'], weight: ['400', '700'], variable: '--font-display', display: 'swap' })
+const text = Archivo({ subsets: ['latin', 'latin-ext'], axes: ['wdth'], variable: '--font-text', display: 'swap' })
 
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html className={`${lexend.variable} ${lexendDeca.variable}`} lang="en" suppressHydrationWarning>
-      <head>
-        <InitTheme />
-        <link href="/favicon.ico" rel="icon" sizes="32x32" />
-        <link href="/favicon.svg" rel="icon" type="image/svg+xml" />
-      </head>
+    <html lang="ro" className={`${display.variable} ${text.variable}`}>
       <body>
-        <Providers>
-          {!IS_STATIC_EXPORT && (
-            <AdminBar
-              adminBarProps={{
-                preview: isEnabled,
-              }}
-            />
-          )}
-
-          <PageLoader />
-          <Header />
-          {children}
-          <Footer />
-        </Providers>
+        <a href="#continut" className="skip">
+          Sari la conținut
+        </a>
+        <SiteHeader />
+        {children}
+        <SiteFooter />
       </body>
     </html>
   )
 }
 
+export const viewport: Viewport = { themeColor: '#16130f', colorScheme: 'light' }
+
 export const metadata: Metadata = {
-  // Relative canonicals and og:urls resolve against the public site, not the
-  // host that rendered the page.
   metadataBase: new URL(getSiteURL()),
-  // Only the static export is the public website. The server build renders the
-  // same pages on the CMS host for previews; indexing them would compete with
-  // the real site, so they say noindex (next.config.js adds the header form for
-  // non-HTML responses such as media files).
-  robots: IS_STATIC_EXPORT ? undefined : { index: false, follow: false },
-  openGraph: mergeOpenGraph(),
+  // An unofficial proposal: it must never compete with the museum's own site.
+  robots: { index: false, follow: false },
   title: SITE_TITLE,
-  description: `${SITE_TAGLINE}.`,
-  twitter: {
-    card: 'summary_large_image',
-  },
+  description: `Muzeul de Istorie Turda: ${SITE_TAGLINE}.`,
+  icons: { icon: [{ url: '/favicon.ico', sizes: '48x48' }], apple: '/apple-touch-icon.png' },
+  twitter: { card: 'summary_large_image' },
 }

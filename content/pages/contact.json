@@ -1,107 +1,74 @@
 {
-  "id": 21,
+  "id": 22,
+  "slug": "contact",
   "title": "Contact",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "type": "plain",
+    "title": "Contact",
+    "lead": "Cel mai sigur este telefonul, în timpul programului: marți–duminică, 09:00–17:00.",
+    "links": []
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "table",
+      "heading": "Muzeul de Istorie Turda",
+      "head": [
+        "",
+        "Date de contact"
+      ],
+      "rows": [
+        [
+          "Telefon",
+          "0264 311 826"
+        ],
+        [
+          "E-mail",
+          "office@muzeulturda.com"
+        ],
+        [
+          "Adresă",
+          "Str. B. P. Hașdeu nr. 2, Turda, jud. Cluj"
+        ],
+        [
+          "Program",
+          "Marți–duminică, 09:00–17:00. Luni: închis. Ultimul acces la 16:20."
+        ]
+      ]
+    },
+    {
+      "blockType": "locations",
+      "tone": "piatra",
+      "heading": "Cele trei adrese"
+    },
+    {
+      "blockType": "links",
+      "heading": "Pentru ce ne scrieți?",
+      "items": [
+        {
+          "label": "Un atelier pentru clasa mea",
+          "href": "/scoli",
+          "note": "programare cu două săptămâni înainte"
+        },
+        {
+          "label": "Studiul unei piese sau fotografii",
+          "href": "/cercetare#formulare"
+        },
+        {
+          "label": "Cercetare arheologică pe un teren",
+          "href": "/cercetare"
+        },
+        {
+          "label": "Închirierea unui spațiu",
+          "href": "/vizita#tarife",
+          "note": "de la 170 lei/oră"
+        }
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
+    "title": "Contact",
+    "description": "Adresa, telefonul, e-mailul și programul Muzeului de Istorie Turda, str. B. P. Hașdeu nr. 2, plus adresele castrului roman și ale Secției Etnografice."
   },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z"
 }

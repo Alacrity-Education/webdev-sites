@@ -3,15 +3,19 @@
  * Adds an image to this site: a resized copy in public/images/ and its record
  * in content/media/. Prints the reference to use in page JSON.
  *
- * Usage: node scripts/add-image.mjs <file> "<alt text>"
+ * Also writes an 800 px copy next to it, recorded as sizes.small, which
+ * src/muzeu/Picture.tsx uses in srcset. The third argument is the public page
+ * the picture was taken from; it is stored as "source".
+ *
+ * Usage: node scripts/add-image.mjs <file> "<alt text>" [source page]
  */
 import { mkdir, readdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import sharp from 'sharp'
 
-const [file, alt] = process.argv.slice(2)
+const [file, alt, source] = process.argv.slice(2)
 if (!file || !alt) {
-  console.error('usage: node scripts/add-image.mjs <file> "<alt text>"')
+  console.error('usage: node scripts/add-image.mjs <file> "<alt text>" [source page]')
   process.exit(1)
 }
 await mkdir('content/media', { recursive: true })
@@ -30,6 +34,7 @@ const svg = path.extname(file).toLowerCase() === '.svg'
 const filename = `${id}-${base}.${svg ? 'svg' : 'webp'}`
 const dest = `public/images/${filename}`
 let info
+const sizes = {}
 if (svg) {
   await writeFile(dest, await readFile(file))
   info = { ...(await sharp(file).metadata()), size: (await readFile(file)).length }
@@ -39,6 +44,15 @@ if (svg) {
     .resize({ width: 1920, withoutEnlargement: true })
     .webp({ quality: 82 })
     .toFile(dest)
+  if (info.width > 800) {
+    const name = filename.replace(/\.webp$/, '-800.webp')
+    const small = await sharp(file)
+      .rotate()
+      .resize({ width: 800 })
+      .webp({ quality: 78 })
+      .toFile(`public/images/${name}`)
+    sizes.small = { url: `/images/${name}`, width: small.width, height: small.height }
+  }
 }
 const now = new Date().toISOString()
 await writeFile(
@@ -54,7 +68,8 @@ await writeFile(
       filesize: info.size,
       width: info.width,
       height: info.height,
-      sizes: {},
+      sizes,
+      source: source ?? null,
       createdAt: now,
       updatedAt: now,
     },
