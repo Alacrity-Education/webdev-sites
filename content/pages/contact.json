@@ -1,107 +1,56 @@
 {
-  "id": 21,
+  "id": 4,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "S.M. Prodesk Exim S.R.L.: Intrarea Dușului nr. 23A, Sector 6, București. Telefon 021 220 33 33, 0722 387 958, 0723 184 586."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru prețuri, comenzi și metalizare sub vid, sunați la firmă. Sunați și înainte de o vizită, ca să aflați programul.",
+    "actions": [
+      {
+        "label": "Sunați: 021 220 33 33",
+        "href": "tel:+40212203333"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "S.M. Prodesk Exim S.R.L."
+        },
+        {
+          "label": "Adresa",
+          "value": "Intrarea Dușului nr. 23A\nSector 6, București\n[Strada pe hartă, fără număr](https://www.openstreetmap.org/way/670217804)"
+        },
+        {
+          "label": "Telefon",
+          "value": "[021 220 33 33](tel:+40212203333)\n[0722 387 958](tel:+40722387958)\n[0723 184 586](tel:+40723184586)"
+        },
+        {
+          "label": "Fax",
+          "value": "021 220 33 33"
+        },
+        {
+          "label": "Mesaj scris",
+          "value": "[Formularul de contact de pe site-ul oficial](https://smprodesk.ro/contact.php)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru și adresa de e-mail",
+      "text": "Se completează cu datele de la firmă."
+    },
+    {
+      "blockType": "source",
+      "text": "Sursa: [Contact, smprodesk.ro](https://smprodesk.ro/contact.php), citit la 22 decembrie 2026. Textele firmei nu au dată; confirmați la telefon ce vă interesează."
+    }
+  ]
 }
