@@ -135,6 +135,7 @@ tbody th { font-weight: 600; }
 /* Trasee */
 .marcaj { width: 44px; height: 44px; flex: none; }
 .marcaj-mare { width: 76px; height: 76px; }
+.text > .trasee { margin-top: 1.75rem; }
 .filtre { display: flex; flex-wrap: wrap; gap: 0.6rem; }
 .filtre button { font: inherit; font-weight: 600; min-height: 44px; padding: 0.35rem 1.05rem; border: 1px solid #7d93a1; border-radius: var(--raza); background: #fff; color: var(--cerneala); cursor: pointer; }
 .filtre button[aria-pressed='true'] { background: var(--albastru); border-color: var(--albastru); color: #fff; }

@@ -22,6 +22,7 @@ export default function Page() {
         <li>camparea în zonele de protecție integrală</li>
         <li>focul în pădure, în poieni, pe pajiști și în zonele de protecție integrală</li>
         <li>accesul cu mașini, motociclete, ATV-uri sau mopede în afara drumurilor publice și a drumurilor forestiere fără restricții</li>
+        <li>accesul cu câini neținuți în lesă în zonele de protecție integrală</li>
         <li>spălarea mașinilor și deversarea de substanțe poluante în ape</li>
         <li>deșeurile lăsate în locuri neautorizate</li>
         <li>distrugerea panourilor, a marcajelor, a refugiilor și a mobilierului</li>

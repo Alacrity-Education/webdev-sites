@@ -67,6 +67,7 @@ export default function Page() {
           <tr><th scope="row">Fotografie comercială</th><td className="numar">100 euro</td></tr>
         </tbody>
       </table></div>
+      <p>Regulile de vizitare trimit, pentru aceste tarife, la un act din 2017 (nr. 1433/2017), mai nou decât lista. Confirmați suma înainte de filmare.</p>
       <p>Cercetătorii sunt scutiți dacă materialele nu sunt folosite în scop comercial.</p>
 
       <h2 id="avize">Analiza documentațiilor pentru avize</h2>

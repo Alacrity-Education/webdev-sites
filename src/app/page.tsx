@@ -43,7 +43,7 @@ export default function Acasa() {
           <ul className="linkuri" style={{ marginTop: '1.25rem' }}>
             <li><h3><a href="/restrictii-si-avertizari">Luați actul de identitate</a></h3><p>Tot parcul se află în regim de frontieră.</p></li>
             <li><h3><a href="/restrictii-si-avertizari#vipera">Atenție la vipera cu corn</a></h3><p>Purtați bocanci și priviți unde puneți piciorul și mâna.</p></li>
-            <li><h3><a href="/reguli-de-vizitare">Rămâneți pe traseul marcat</a></h3><p>Accesul în parc este liber. În zonele de protecție integrală, în afara traseelor omologate, intrați numai cu un angajat al parcului sau cu permis de acces.</p></li>
+            <li><h3><a href="/reguli-de-vizitare">Rămâneți pe traseul marcat</a></h3><p>Accesul în parc este liber. Pentru zonele de protecție integrală, întrebați întâi administrația: poate fi nevoie de însoțitor sau de permis de acces.</p></li>
             <li><h3><a href="/tarife">Tarife de vizitare și ghidaj</a></h3><p>Tarife din 2013 și 2022, publicate de administrație.</p></li>
             <li><h3><a href="/avize">Cerere de aviz</a></h3><p>Pentru construcții, proiecte, cercetare și activități organizate.</p></li>
           </ul>
@@ -55,7 +55,7 @@ export default function Acasa() {
             <p><strong>Starea traseelor</strong><br /><Tel /> sau <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
           </Nota>
           <div style={{ marginTop: '1.25rem' }}>
-            <Lipsa>starea la zi a traseelor (deschis, închis, porțiuni avariate) și zilele de deschidere ale Centrului de Vizitare.</Lipsa>
+            <Lipsa>starea la zi a traseelor (deschis, închis, porțiuni avariate) și zilele de deschidere și adresa confirmată ale Centrului de Vizitare. <a href="/contact#centrul-de-vizitare">Cele două adrese publicate</a>.</Lipsa>
           </div>
         </div>
       </section>

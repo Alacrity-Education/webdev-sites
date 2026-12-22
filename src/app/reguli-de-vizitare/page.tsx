@@ -4,7 +4,7 @@ export const metadata = meta('Reguli de vizitare', 'Reguli pentru trasee, ambarc
 
 export default function Page() {
   return (
-    <Pagina cale="/reguli-de-vizitare" titlu="Reguli de vizitare" intro="Accesul în parc este liber, cu excepția zonelor de protecție integrală, unde intrați numai însoțiți de reprezentanții administrației parcului." sursa={[['Reguli de vizitare', 'regulii_de_vizitare.html']]}>
+    <Pagina cale="/reguli-de-vizitare" titlu="Reguli de vizitare" intro="Accesul în parc este liber, cu excepția zonelor de protecție integrală, unde intrați numai însoțiți de reprezentanții administrației parcului." sursa={[['Reguli de vizitare', 'regulii_de_vizitare.html'], ['Regulamentul din planul de management, varianta din 15.10.2025 (PDF, 71 MB)', 'PM%20PNPF%20revizuit_final_2025.pdf']]}>
       <Nota titlu="Pe scurt">
         <ul>
           <li>Aveți la dumneavoastră actul de identitate: zona este în regim de frontieră.</li>
@@ -18,7 +18,12 @@ export default function Page() {
 
       <h2 id="acces">Accesul în parc</h2>
       <p>Intrările sunt pe DN6 la Drobeta-Turnu Severin și la Orșova, pe DN57 la Naidăș și pe DN57A la Socol.</p>
-      <p>În zonele de protecție integrală accesul este permis doar în prezența reprezentanților administrației. Regulamentul din planul de management prevede că, pe traseele omologate și semnalizate, puteți trece respectând panourile de la intrare; în afara lor aveți nevoie de un angajat al parcului sau de un <a href="/regulament#permis">permis de acces individual</a>.</p>
+      <p>Pentru zonele de protecție integrală, sursele oficiale nu spun același lucru:</p>
+      <ul>
+        <li><strong>Regulile de vizitare</strong>, pagină actualizată la 18 decembrie 2026: accesul este permis doar în prezența reprezentanților administrației.</li>
+        <li><strong>Regulamentul din planul de management</strong> (varianta din 15 octombrie 2025): pe traseele omologate puteți merge respectând panourile de la intrare; în afara lor aveți nevoie de un angajat al parcului sau de un <a href="/regulament#permis">permis de acces individual</a>.</li>
+      </ul>
+      <Lipsa>ce regulă se aplică pe traseele marcate care trec prin zone de protecție integrală. Până atunci, întrebați la <Tel /> înainte de plecare.</Lipsa>
 
       <h2 id="informare">Puncte de informare</h2>
       <div className="tabel"><table className="stivuit">

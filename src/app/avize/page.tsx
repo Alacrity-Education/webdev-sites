@@ -13,7 +13,7 @@ export default function Page() {
         <li>Achitați <a href="/tarife#avize">tariful de analiză</a>. Primiți avizul după plată.</li>
       </ol>
       <Nota titlu="Termen: 30 de zile">
-        <p>Termenul curge de la primirea documentației complete sau a informațiilor suplimentare, dacă alt act normativ nu prevede altfel. Avizul poate fi favorabil, favorabil cu condiții sau nefavorabil.</p>
+        <p>Termenul curge de la primirea documentației complete sau a informațiilor suplimentare, dacă alt act normativ nu prevede altfel. Avizul poate fi favorabil, favorabil cu condiții sau nefavorabil. Pentru recoltarea ori capturarea de plante și animale sălbatice în scop comercial, termenul este de 5 zile.</p>
         <p>Întrebări: <Tel />, <a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
       </Nota>
 
