@@ -1,7 +1,7 @@
 import { EventList } from '@/site/components/Events'
 import { Ext, PageHead, Todo } from '@/site/components/ui'
 import { cards } from '@/site/content'
-import { AGENDA, ARIEL, CHECKED, CINEMA, FID, PHONE_CINEMA, TICKETS } from '@/site/facts'
+import { AGENDA, CHECKED, CINEMA, FID, PHONE_CINEMA, TICKETS } from '@/site/facts'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -37,8 +37,7 @@ export default async function Program() {
               <Todo>spectacolele Teatrului Ariel din ianuarie 2027</Todo>
             </p>
             <p>
-              Spectacolele din decembrie 2026 s-⁠au jucat la Cinema Geo Saizescu. Anunțurile noi
-              apar pe <Ext href={ARIEL}>site-⁠ul teatrului</Ext>, iar biletele pe{' '}
+              Întreabă la <a href={PHONE_CINEMA.href}>{PHONE_CINEMA.label}</a> sau vezi biletele pe{' '}
               <Ext href={TICKETS.ariel}>bilete.ro</Ext>.
             </p>
           </div>

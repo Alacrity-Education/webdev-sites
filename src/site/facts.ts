@@ -2,7 +2,6 @@ import type { MenuItem } from './components/SiteMenu'
 
 export const OFFICIAL = 'https://centrulculturalvalcea.ro'
 export const FID = 'https://filarmonica-valcea.ro'
-export const ARIEL = 'https://www.arieltheatre.ro/'
 export const CINEMA = 'https://www.cinemageosaizescu.ro'
 
 export const SITE_NAME = 'Centrul Cultural Municipal Râmnicu Vâlcea'
@@ -18,11 +17,11 @@ export const FACEBOOK = 'https://www.facebook.com/filarmonica.valcea/'
 export const FACEBOOK_CINEMA = 'https://www.facebook.com/cinemageosaizescuvl'
 export const YOUTUBE = 'https://www.youtube.com/channel/UCdEpQF95YNzkEDzjLjKm88g'
 
-/** The theatre plays at Cinema Geo Saizescu, so both share that hall's page on bilete.ro. */
+/** The ticket links as they stand on the official pages. */
 export const TICKETS = {
-  filarmonica: 'https://www.bilete.ro/organizatori/V2M7OR2RC3/filarmonica-ramnicu-valcea',
-  ariel: 'https://www.bilete.ro/locatii/MK735GW7ZC/cinema-geo-saizescu-ramnicu-valcea',
-  cinema: 'https://www.bilete.ro/locatii/MK735GW7ZC/cinema-geo-saizescu-ramnicu-valcea',
+  filarmonica: 'https://www.bilete.ro/categorii/cultura/filarmonica-ramnicu-valcea/',
+  ariel: 'https://www.bilete.ro/ramnicu-valcea/teatrul-ariel/',
+  cinema: 'https://www.bilete.ro/ramnicu-valcea/cinema-geo-saizescu/',
   abonamente: 'https://www.bilete.ro/abonamente-filarmonica-ramnicu-valcea/',
 }
 export const AGENDA = `${FID}/wp-content/uploads/2026/11/AGENDA-CULTURALA-VALCEANA-DECEMBRIE-2026.pdf`

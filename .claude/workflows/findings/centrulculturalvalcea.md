@@ -3,7 +3,8 @@
 Site: Centrul Cultural Municipal Râmnicu Vâlcea, Romanian only (the original has one language).
 Sources, read on 22 December 2026: https://centrulculturalvalcea.ro/ , https://filarmonica-valcea.ro/ and
 https://www.cinemageosaizescu.ro/ . Their robots.txt files allow these pages, no crawl delay.
-The theatre's own website was not used as a source; it is only linked.
+The theatre's own website was not used as a source and is not linked. Its shows are taken
+from the philharmonic's calendar and the December 2026 cultural agenda (PDF).
 
 ## Name and structure
 
@@ -18,6 +19,7 @@ Both documents are scans: look at the page images.
 |---|---|
 | Acasă | `/` |
 | Home panels: Filarmonica, Teatrul Ariel, Cinema | Centrul Cultural ▾ `/filarmonica`, `/teatrul-ariel`, `/cinema`, and the home page |
+| Home, Teatrul Ariel: Spre Website | `/teatrul-ariel` instead; check the theatre's own address before linking to it |
 | Home: Unde ne găsești | `/unde-ne-gasesti` and the home page |
 | Home: Agenții de bilete, Bilete.ro | Button „Bilete” `/bilete`, and the home page |
 | Informații publice | Informații publice ▾ `/informatii-publice` |
@@ -45,6 +47,7 @@ label of the same group in the original footer.
 - Cinema desk: the prices page says daily except Monday from 10:00; the contact and home pages say Monday to Friday
   12:00–19:00 and weekends 11:00–19:00. The second is used: it appears twice and is the more specific.
 - Seat: Calea lui Traian 138 B in the decision and regulation; the offices are at Bd. Tudor Vladimirescu 15. Both shown.
+- Regulation: the official list dates it 1 September 2026; the stamp on its first page is from May 2026. The list's date is used.
 - Choir conductor: older pages name Aurel Poenaru; Marian Stroe since November 2024 is used.
 
 ## How this branch is built
@@ -73,5 +76,5 @@ The template's CMS layer and blocks were deleted; plain React and one stylesheet
 - Check that a port is free before `serve.mjs`: another site may answer on it. Compare the page title first.
 - WordPress photo sizes are not always the same set: ask for each address once before using it in `srcset`.
 - WordPress sites with The Events Calendar list events as JSON at `/wp-json/tribe/events/v1/events`.
-- Request ticket-shop links once and use the address they end at.
+- Take ticket-shop links as they stand on the official pages: bilete.ro asks AI crawlers to stay away, so do not open it.
 - `SiteMenu.tsx`: pages reached by the highlighted button need `(!!cta && at(cta)) ||` in `whole`, or a group is marked.

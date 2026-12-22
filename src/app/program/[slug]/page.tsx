@@ -1,4 +1,4 @@
-import { Ended } from '@/site/components/Events'
+import { Ended, UntilOver } from '@/site/components/Events'
 import { Arc, Ext, PageHead, Pic } from '@/site/components/ui'
 import { events } from '@/site/content'
 import { DAYS, formatDate, weekday } from '@/site/lib/dates'
@@ -66,9 +66,11 @@ export default async function EventPage({ params }: Props) {
           )}
           <p className="actions">
             {e.tickets && (
-              <Ext className="btn" href={e.tickets}>
-                Bilete pe bilete.ro
-              </Ext>
+              <UntilOver start={e.start} time={e.time}>
+                <Ext className="btn" href={e.tickets}>
+                  Bilete pe bilete.ro
+                </Ext>
+              </UntilOver>
             )}
             <Ext className="btn btn-line" href={e.source}>
               {e.source.endsWith('.pdf') ? 'Agenda culturală (PDF)' : 'Anunțul oficial'}

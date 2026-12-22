@@ -95,6 +95,20 @@ export function EventList({
   )
 }
 
+/** Hides its contents once the event is over: no ticket button for a past concert. */
+export function UntilOver({
+  start,
+  time,
+  children,
+}: {
+  start: string
+  time: string
+  children: React.ReactNode
+}) {
+  const now = useNow()
+  return now && over({ start, time }, now) ? null : <>{children}</>
+}
+
 /** Shown on an event's page once it is over. */
 export function Ended({ start, time }: { start: string; time: string }) {
   const now = useNow()

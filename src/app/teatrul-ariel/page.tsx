@@ -1,7 +1,7 @@
 import { EventList } from '@/site/components/Events'
 import { Ext, Figure, PageHead, Todo } from '@/site/components/ui'
 import { cards, photo } from '@/site/content'
-import { ARIEL, CHECKED, PHONE_CINEMA, TICKETS } from '@/site/facts'
+import { CHECKED, PHONE_CINEMA, TICKETS } from '@/site/facts'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -24,9 +24,9 @@ export default async function Ariel() {
           <Ext className="btn" href={TICKETS.ariel}>
             Bilete online
           </Ext>
-          <Ext className="btn btn-line" href={ARIEL}>
-            Site-ul teatrului
-          </Ext>
+          <a className="btn btn-line" href="/unde-ne-gasesti">
+            Unde ne găsești
+          </a>
         </p>
       </PageHead>
       <section className="band">
@@ -38,7 +38,7 @@ export default async function Ariel() {
               <>
                 <Todo>spectacolele din ianuarie 2027</Todo> Întreabă la{' '}
                 <a href={PHONE_CINEMA.href}>{PHONE_CINEMA.label}</a> sau vezi{' '}
-                <Ext href={ARIEL}>site-⁠ul teatrului</Ext>.
+                <Ext href={TICKETS.ariel}>biletele puse în vânzare</Ext>.
               </>
             }
             events={all}

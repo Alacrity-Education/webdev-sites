@@ -3,7 +3,7 @@ import { Offices } from '@/site/components/Offices'
 import { Places } from '@/site/components/Places'
 import { Arc, Docs, Ext, Pic, Todo } from '@/site/components/ui'
 import { cards, documents, photo } from '@/site/content'
-import { ARIEL, CHECKED, CINEMA, EXAMS, TICKETS } from '@/site/facts'
+import { CHECKED, CINEMA, EXAMS, TICKETS } from '@/site/facts'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -106,7 +106,7 @@ export default async function Home() {
                   <Todo>spectacolele din ianuarie 2027</Todo>
                 </p>
                 <p>
-                  <Ext href={ARIEL}>Site-⁠ul Teatrului Ariel</Ext>
+                  <a href="/teatrul-ariel">Despre teatru și bilete</a>
                 </p>
               </div>
               <div>
