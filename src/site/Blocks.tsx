@@ -86,7 +86,12 @@ async function Contact() {
       </div>
       <div>
         <dt>Program cu publicul</dt>
-        <dd className="is-missing">De completat de instituție: orele clădirii și ale secretariatului</dd>
+        <dd>
+          <span className="is-missing">De completat de instituție: orele de lucru cu publicul</span>
+          <br />
+          {keep('Regulamentul intern din 2019 prevede: secretariat luni–vineri, 8:00–16:00; acces în clădire, 8:00–22:00.')}{' '}
+          <A href="https://ccs-tm.ro/wp-content/uploads/2021/05/Regulament-intern-CCST.pdf">Regulament intern</A>
+        </dd>
       </div>
       <div>
         <dt>Rețele sociale</dt>

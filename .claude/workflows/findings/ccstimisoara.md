@@ -21,7 +21,7 @@ The original menu is flat, with six items. Order and labels are kept.
 ## Open placeholders
 
 - upcoming events (none announced on 22 December 2026)
-- public opening hours of the building and the secretariat
+- public opening hours of the building and the secretariat; the page cites the staff hours and building access of the 2019 internal regulation, to be confirmed
 - how to join a circle: steps, period, timetable, fees, who may join
 - coordinators of Cenaclub, Cenaclul Pavel Dan, NAVA C2 and E-stage
 - a photo of the building's facade
@@ -40,9 +40,13 @@ The original menu is flat, with six items. Order and labels are kept.
 - The facade photo of the official site carries a street-map capture date, so it is probably not the institution's own. It is not used; a facade photo is needed.
 - The website of Doina Timișului refuses Claude in robots.txt: it is linked and was not read.
 
+- Arts Do is the only circle with its own published phone and e-mail; both are read from the poster of its official page.
+- The Arts Do group photo with a reception desk was not taken in the hall of the building (whose floor is black and white squares), so it is no longer captioned as such.
+
 ## For the next site
 
 - Started from `site/centrulculturalvrancea` (plain CSS, root layout in `src/app/`).
 - New blocks: `facts` (label and value, with marked gaps), `documents` (years and search), `logos`, and `side` on `cards`.
+- Do not caption a photo with a place unless the source names it or another photo confirms it.
 - Look at the posters before calling an event undated.
 - For screenshots, serve linked photos from a local cache with Playwright's `page.route`, so checking does not load the official server.
