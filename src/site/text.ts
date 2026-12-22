@@ -1,6 +1,6 @@
 import { formatDate, monthName } from './dates'
 
-export const ageRo = (s: { min: number; max?: number }) => (s.max ? `${s.min}–${s.max} ani` : `de la ${s.min} ani`)
+export const ageRo = (s: { min: number; max?: number }) => (s.max ? `${s.min}–${s.max}\u00a0ani` : `de la ${s.min}\u00a0ani`)
 export const ageEn = (s: { min: number; max?: number }) => (s.max ? `ages ${s.min}–${s.max}` : `ages ${s.min}+`)
 export const minutesRo = (m?: number) => (m ? `${m}${m > 19 ? ' de' : ''} minute` : 'durată nepublicată')
 export const minutesEn = (m?: number) => (m ? `${m} minutes` : 'running time not published')

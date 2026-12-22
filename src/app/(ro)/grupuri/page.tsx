@@ -67,7 +67,7 @@ export default async function Groups() {
         <ul className="list">
           {outdoor.map((s) => (
             <li key={s.slug}>
-              <a href={`/spectacole/${s.slug}`}>{s.title}</a>, {ageRo(s)}, {s.minutes} min
+              <a href={`/spectacole/${s.slug}`}>{s.title}</a>, {ageRo(s)}, {`${s.minutes}\u00a0min`}
             </li>
           ))}
         </ul>

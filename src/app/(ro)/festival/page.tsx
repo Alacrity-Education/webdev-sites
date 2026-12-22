@@ -8,7 +8,7 @@ import { Pic } from '@/site/Pic'
 export const metadata = pageMeta(
   '/festival',
   'Festivalul „Povești”',
-  'Festivalul Internațional de Teatru „Povești” din Alba Iulia: ediția a XIX-a, 16–22 mai 2026, program pe zile și edițiile din trecut.',
+  'Festivalul Internațional de Teatru „Povești” din Alba Iulia: ediția a XIX-⁠a, 16–22 mai 2026, program pe zile și edițiile din trecut.',
 )
 
 /** Theatre, circus, dance and concerts from the festival's own programme. [hour, title, kind, place] */
@@ -84,7 +84,7 @@ export default async function Festival() {
           </div>
         </div>
       </Section>
-      <Section title="Ediția a XIX-a, 16–22 mai 2026" tint>
+      <Section title="Ediția a XIX-⁠a, 16–22 mai 2026" tint>
         <p>
           Festivalul a anunțat peste 47 de evenimente: spectacole în sală și în aer liber, dans contemporan, teatru-circ,
           expoziții, ateliere, conferințe, lansări de carte și concerte. Mai jos sunt spectacolele și concertul din
@@ -136,10 +136,10 @@ export default async function Festival() {
             { label: 'Fotografii 2025', href: `${FITAB}galerie-foto-2025/` },
             { label: 'Fotografii 2024', href: `${FITAB}galerie-foto-2024/` },
             { label: 'Fotografii 2019', href: `${FITAB}galerie-foto-2019/` },
-            { label: 'Film: ediția a XVIII-a, 17–23 mai 2025', href: yt('MlDUU-mHlRg') },
-            { label: 'Film: ediția a XVII-a, 19–25 mai 2024', href: yt('uRWRng-8tY4') },
-            { label: 'Film: ediția a XVI-a, 14–20 mai 2023', href: yt('LvaquHM-iyQ') },
-            { label: 'Film: ediția a XV-a, 15–21 mai 2022', href: yt('19bHH2zi1W4') },
+            { label: 'Film: ediția a XVIII-⁠a, 17–23 mai 2025', href: yt('MlDUU-mHlRg') },
+            { label: 'Film: ediția a XVII-⁠a, 19–25 mai 2024', href: yt('uRWRng-8tY4') },
+            { label: 'Film: ediția a XVI-⁠a, 14–20 mai 2023', href: yt('LvaquHM-iyQ') },
+            { label: 'Film: ediția a XV-⁠a, 15–21 mai 2022', href: yt('19bHH2zi1W4') },
             { label: 'Afișele din 2006–2025', href: `${OFFICIAL}wp-content/uploads/2026/01/Afise-2006-2025.jpg` },
           ]}
         />

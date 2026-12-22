@@ -111,7 +111,7 @@ export default async function Home() {
           <div>
             <h2>Festivalul Internațional de Teatru „Povești”</h2>
             <p>
-              Ediția a XIX-a a fost programată între 16 și 22 mai 2026, la Alba Iulia, cu spectacole pentru copii, tineri
+              Ediția a XIX-⁠a a fost programată între 16 și 22 mai 2026, la Alba Iulia, cu spectacole pentru copii, tineri
               și adulți. Datele ediției din 2027 nu erau publicate la 22 decembrie 2026.
             </p>
             <p className="buttons">
