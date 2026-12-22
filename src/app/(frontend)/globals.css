@@ -369,6 +369,9 @@ a:hover {
   height: auto;
   gap: 0.1rem;
 }
+.pin.is-active a {
+  gap: 0.6rem;
+}
 .pin-second a {
   top: 1.35rem;
 }
@@ -750,6 +753,10 @@ figcaption {
   .text.has-image figure {
     margin-top: 0.5rem;
   }
+  .text.has-image figure img {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
 }
 .see > div {
   padding-block: 0.9rem;
@@ -989,7 +996,7 @@ figcaption {
 }
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.75rem;
   margin-top: 1.5rem;
 }
@@ -1008,9 +1015,29 @@ figcaption {
 .gallery button:hover img {
   filter: brightness(1.12);
 }
+@media (max-width: 47.99rem) {
+  /* număr impar: prima fotografie pe toată lățimea */
+  .gallery li:first-child:nth-last-child(odd) {
+    grid-column: span 2;
+  }
+}
 @media (min-width: 48rem) {
   .gallery {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .gallery li {
+    grid-column: span 2;
+  }
+  /* 2, 4 și 5 fotografii: fără locuri goale pe ultimul rând */
+  .gallery[data-count='2'] li,
+  .gallery[data-count='4'] li,
+  .gallery[data-count='5'] li:nth-child(-n + 2) {
+    grid-column: span 3;
+  }
+  .gallery[data-count='2'] img,
+  .gallery[data-count='4'] img,
+  .gallery[data-count='5'] li:nth-child(-n + 2) img {
+    aspect-ratio: 3 / 2;
   }
 }
 .lightbox {

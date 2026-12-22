@@ -118,7 +118,7 @@ export const FormBlock: Block = {
               type: 'email',
               label: 'Contact Email',
               admin: {
-                placeholder: 'e.g., contact@alacrity.ro',
+                placeholder: 'e.g., contact@example.org',
               },
               required: false,
             },

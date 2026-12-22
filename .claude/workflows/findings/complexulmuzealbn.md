@@ -1,0 +1,101 @@
+# complexulmuzealbn: findings
+
+Site: https://complexulmuzealbn.webdev.alacrity.ro, branch `site/complexulmuzealbn`. Checked on 22 December 2026.
+
+## Read this first
+
+- The institution moved to a new official site, https://cmbn.ro, on 2 June 2026 (announced on the old site's agenda). The brief names only complexulmuzealbn.ro, which is no longer updated.
+- `https://cmbn.ro/robots.txt` disallows Claude agents. Nothing from it is used here: the site only links to it (home, `/tarife/`, `/events/`, `/informatii-de-interes-public/`). Current ticket prices, 2026 events and any location added since are therefore missing. Get them from the institution, not from an agent.
+- Read `robots.txt` in its own request before the home page. Fetching both in one command means the page is already fetched when you see the rule.
+- complexulmuzealbn.ro allows access with `Crawl-delay: 10`. Around 45 pages and 120 images take over 25 minutes at that pace. Start the image downloads in the background as soon as you know the URLs, then write content while they run.
+- Two addresses on the old contact page, `pesteratausoare.ro` and `centrulgermanbistrita.ro`, no longer carry museum content. Do not link them.
+
+## Where things are
+
+| To change | Edit |
+| --- | --- |
+| A museum: text, address, phone, hours note, gallery, map pin | `content/locations/NN-<slug>.json` |
+| An event | `content/events/*.json` |
+| A page | `content/pages/<slug>.json` (block list in `layout`) |
+| Menu and footer links | `content/globals/header.json`, `footer.json` |
+| Block fields | `src/site/types.ts`; drawing in `src/site/blocks.tsx` |
+| Colours, fonts, spacing | `src/app/(frontend)/globals.css`, `layout.tsx` |
+| Opening hours for the whole network | `src/site/Hours.tsx` and the `seasons` block |
+
+The CMS blocks (`src/blocks`) are not used for drawing. `src/site/data.ts` reads the JSON straight through `src/data/index.ts`.
+
+- A new folder under `content/` (here `locations` and `events`) is a new collection with no configuration. It needs `id`, `slug` and `"_status": "published"`; `{"$ref": "media/12"}` works at any depth.
+- Location shape that works: `{id, slug, name, mapName, place, area, themes[], map: {x, y, side: "left"|"right"|"top", ly?, second?}, lead, address, mapsQuery, phone, phoneNote?, tour?, see: [{title, text}], sections: [{title, body[], image?, quote?}], gallery: [ref], missing?, image?, imageMissing?, source}`. `missing` draws the marked placeholder; `source` is the page the facts came from.
+- Text block: `{blockType: "text", title?, id?, body?[], items?: [{title, text}], image?, links?: [{label, href}], todo?}`. `todo` draws a dashed "De completat de instituție" box.
+- Events split into upcoming and archive by comparing dates at build time, so a finished event stays "upcoming" until the next publish.
+
+## Reusable components
+
+- `src/site/NetworkMap.tsx` + `countyMap.ts`: a to-scale county map with HTML links as pins. The outline and rivers come from OpenStreetMap; the credit line must stay. `overpass-api.de` returned 502 repeatedly, `overpass.kumi.systems` answered the same query. Labels collide where places are close: fix with `side` and `ly`, and check 1024, 1200 and 1440 px.
+- `src/site/Gallery.tsx`: thumbnails and a native `<dialog>` lightbox with arrow keys and Escape. The CSS lays out 2 to 6 photos without gaps; Escape returns focus to the thumbnail.
+- `src/site/LocationList.tsx`: list with a theme filter. `src/site/Hours.tsx`: marks the current season in the browser.
+- `src/site/Mark.tsx`: the institution's "M" traced from its logo with `potrace`.
+
+## Traps
+
+- `scripts/webdev ship "message"` commits with only that message, without the `Co-Authored-By` line. Commit yourself first (`git commit -m "..." -m "Co-Authored-By: ..."`), then run `scripts/webdev ship` with nothing left to commit. The first commit on this branch lacks the line for this reason.
+- The old site's slides are fixed at 980x500 or 1960x1000 and pad narrower photos with black. Look at each one and crop before `node scripts/add-image.mjs`, or half the frame is black. Some have a watermark in the bottom 40 px.
+- Paths containing `(frontend)` or `[slug]` need quotes in zsh.
+- `next dev` returned 500 once on a missing page while it was compiling; judge the 404 page on the published site. Its Next.js badge also appears in screenshots of the dev server.
+- Deleting the original content leaves many unreachable source files. After removing them, `npx tsc --noEmit` reports 11 errors, all in the original CMS code, instead of the 16 in AGENTS.md.
+- `public/_redirects` and `public/_headers` held rules for alacrity.education; both were deleted. The noindex header is not in them.
+
+## What the brief or AGENTS.md should have said
+
+- To check whether the organisation has moved, and to read its latest news item first.
+- That `ship` does not add the commit trailer.
+- Which contact details to skip: the old contact page lists staff mobiles and personal e-mails. Only landlines and the two institutional addresses are used; the other museums show the central number with a note.
+
+## Open placeholders
+
+- Ticket prices, reductions, free days; accessibility, parking, toilets.
+- Upcoming events; current school offer (the last one found is from 2020 and is dated on the page); school contact.
+- Own phone number: Casa Argintarului, Herina, Teleki castle, Monor, Rodna, Reteag, Spermezeu, Tăușoare cave.
+- Street address: Livezile, Monor, Năsăud, Coșbuc.
+- Whether the village museums close on Mondays. The old site lists only Bistrița, Năsăud, Sângeorz-Băi and Posmuș.
+- Sângeorz-Băi hours: the network says 10-18 and 9-17, the museum's own site says 9-17 and 8-16. Both are shown.
+- Tăușoare cave: description, access, photos. Teleki castle and Casa Argintarului: photos.
+- Text for the natural sciences section; status of the history section in Năsăud, announced for 2011.
+- Access rules for storage, archive and library; current management and organisation chart.
+
+## Image sources
+
+All photos are the institution's own, cropped and converted to WebP. Number = id in `content/media/`, then the source file name. No photo shows a visitor, a child or an identifiable private person; mannequins and portraits of historical writers do appear. The logo is from the header of https://complexulmuzealbn.ro.
+
+- https://complexulmuzealbn.ro/ro/sectii/casa-saseasca-livezile
+  `1` 2_9.jpg, `15` 18-b-374bc4676cd9565494be75d45a982c4c.jpg, `16` 11_10.jpg, `17` 16_2.jpg, `18` 3_10.jpg, `19` 5_7.jpg
+- https://complexulmuzealbn.ro/ro/sectii/casa-traditionala-de-pe-vaile-tiblesului-amenajata-si-donata-de-episcopul-macarie-dragoi
+  `2` 1-b6021c188349ada2c68126d3b225e930.jpg, `20` 2-a297121c55adeb2fb0903f65a7539cf7.jpg, `21` 4-c0ca1655af62275dcb5cb9b7a51d1aae.jpg, `22` 8-51c0d08b380bc26ca683e631bde2755e.jpg, `23` 10-3cb6f4153400cdc99f268ea9cc2471ec.jpg, `53` 6-38aacaa40c16b02d110d3264184fe2a6.jpg
+- https://complexulmuzealbn.ro/ro/sectii/muzeul-graniceresc-nasaudean
+  `3` 1_20.jpg, `24` 12_9.jpg, `25` 2_12.jpg, `26` 9_12.jpg, `27` 6_14.jpg, `55` 15_3.jpg
+- https://complexulmuzealbn.ro/ro/sectii/muzeul-memorial-liviu-rebreanu
+  `4` 1_23.jpg, `28` 10-c-1b026df23130e7eb65b5cd5f12e336d8.jpg, `29` 14-c-1f27ba5a78669fa53c966cd810fcd8b2.jpg, `30` 2_19.jpg, `31` 4_20.jpg, `56` 20_4.jpg, `68` 37.jpg
+- https://complexulmuzealbn.ro/ro/sectii/muzeul-memorial-george-cosbuc-cosbuc
+  `5` 2_13.jpg, `32` 5_10.jpg, `33` 7_9.jpg, `34` 9-c-9888c601d62cbcb6c87e26a91efa30a0.jpg, `35` 3_13.jpg, `54` 12-c-9c20060eca724cd37992e713018da427.jpg
+- https://complexulmuzealbn.ro/ro/sectii/biserica-evanghelica-herina
+  `6` 3-f3dd3fd24da378b8d3be895b4917265f.jpg, `11` 5-f94ef3e69ad51b65674e5fed45babbac.jpg, `12` 6-5fb8a4d053f0fa907e580d95f4a9b9b4.jpg, `13` 2-55a2bb446ef4a748b196d1c2cd5901ac.jpg, `14` 1-3c66f214a0949b6336816fe33101d6b9.jpg
+- https://complexulmuzealbn.ro/ro/sectii/muzeul-memorial-ion-pop-reteganul-reteag
+  `7` 2_17.jpg, `36` 11-c-e4af65c777207e6e8b80ac4f1f439a4b.jpg, `38` 16_7.jpg, `39` 4_18.jpg, `71` 25_2.jpg
+- https://macsb.ro/ro
+  `8` 5, `48` 7, `49` 6, `50` 3
+- https://complexulmuzealbn.ro/ro/sectii/muzeul-mineritului-rodna
+  `9` 5_13.jpg, `43` 8-c-d77a423d5c6a1d6f93f0e46fa2c68710.jpg, `44` 13_8.jpg, `57` 17_5.jpg, `70` 24_3.jpg
+- https://complexulmuzealbn.ro/ro/sectii/muzeul-literar-teodor-tanco-monor
+  `10` 5_11.jpg, `45` 7_11.jpg, `46` 10_10.jpg, `47` 3_14.jpg
+- https://complexulmuzealbn.ro/ro/sectii/muzeul-cuibul-visurilor-maieru
+  `40` 12_8.jpg, `41` 6_10.jpg, `42` 9_10.jpg, `51` 19_0.jpg, `52` 16_3.jpg
+- https://complexulmuzealbn.ro/ro/sectii/istorie-arheologie/viata-economica-si-culturala-secolele-xv-xviii
+  `58` 4_1.jpg, `63` 1_4.jpg, `64` 8_0.jpg, `65` 10_0.jpg
+- https://complexulmuzealbn.ro/ro/sectii/istorie-arheologie/colonizarea-germana
+  `59` 1-b-0b8a53d76dfb417fcd50f6d26dbd4998.jpg
+- https://complexulmuzealbn.ro/ro/sectii/etnografie-arta-populara/costume-populare
+  `60` 8_17.jpg, `62` 1_30.jpg
+- https://complexulmuzealbn.ro/ro/sectii/arta-contemporana/sculptura-lemn
+  `61` 5_17.jpg, `66` 1_24.jpg
+- https://complexulmuzealbn.ro/ro/sectii/stiintele-naturii
+  `67` th-stiintele-naturii-2.jpg

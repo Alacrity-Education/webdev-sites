@@ -12,7 +12,7 @@ export const Gallery: React.FC<{ images: Img[] }> = ({ images }) => {
 
   return (
     <>
-      <ul className="gallery">
+      <ul className="gallery" data-count={images.length}>
         {images.map((m, n) => (
           <li key={m.id}>
             <button
