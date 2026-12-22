@@ -13,6 +13,8 @@ content of alacrity.education.
 
 `scripts/webdev` alone lists every command. It needs `gh` and `cf` (package
 `cloudflare-cf`), both signed in, and Node 22 or newer.
+Only Alex and Luchian are signed in to `cf`; agents on other accounts ask theirs to
+publish, as described in AGENTS.md.
 
 ## With agents
 

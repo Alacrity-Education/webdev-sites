@@ -23,7 +23,7 @@ const RESULT = {
   type: 'object',
   required: ['published', 'folder', 'url', 'summary', 'placeholders', 'problems'],
   properties: {
-    published: { type: 'boolean', description: 'true only if the last `webdev ship` printed the address' },
+    published: { type: 'boolean', description: 'true only if the last publish was confirmed with the live address' },
     folder: { type: 'string' },
     url: { type: 'string' },
     summary: { type: 'string', description: 'what the site contains or what was fixed, in two or three sentences' },
@@ -42,7 +42,7 @@ Brief from the user:
 ${s.brief}
 
 Read AGENTS.md in the repository root first and follow it. Run \`scripts/webdev new ${s.name}\` from the repository root; if it says the folder already exists, continue in that folder. Then work only in that folder.
-Plan the pages, then change the content, navigation, footer, site name, colours, logo and components to fit the brief. It should read as its own website, not as Alacrity's with new text. Publish with \`scripts/webdev ship\` early, then improve and publish again until the brief is met.`,
+Plan the pages, then change the content, navigation, footer, site name, colours, logo and components to fit the brief. It should read as its own website, not as Alacrity's with new text. Publish with \`scripts/webdev ship\` early, then improve and publish again until the brief is met. If AGENTS.md says your account cannot publish, ask for each publish the way it describes.`,
       { label: `build:${s.name}`, phase: 'Build', schema: RESULT },
     ),
   (built, s) => {
@@ -53,7 +53,7 @@ Plan the pages, then change the content, navigation, footer, site name, colours,
 The brief was:
 ${s.brief}
 
-Check the published site, not the source alone: fetch every page, follow every internal link and image, and view the pages at phone and desktop width if you have a browser available. Look for parts of the brief that are missing, leftover Alacrity content, invented facts, broken links or images, placeholder text that looks real, and layout or contrast problems. Fix what you find and publish with \`scripts/webdev ship\`. Report what you fixed and what remains; carry over these open placeholders if they still apply: ${JSON.stringify(built.placeholders)}`,
+Check the published site, not the source alone: fetch every page, follow every internal link and image, and view the pages at phone and desktop width if you have a browser available. Look for parts of the brief that are missing, leftover Alacrity content, invented facts, broken links or images, placeholder text that looks real, and layout or contrast problems. Fix what you find and publish with \`scripts/webdev ship\`, or by asking as AGENTS.md describes if your account cannot publish. Report what you fixed and what remains; carry over these open placeholders if they still apply: ${JSON.stringify(built.placeholders)}`,
       { label: `check:${s.name}`, phase: 'Check', schema: RESULT },
     ).then((r) => (r ? { name: s.name, checked: true, ...r } : { name: s.name, checked: false, ...built }))
   },

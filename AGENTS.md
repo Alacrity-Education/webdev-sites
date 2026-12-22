@@ -19,6 +19,31 @@ taken or memory is short, `ship` waits for the GitHub build of the commit instea
 (about 2 to 3 minutes) and publishes that. Do not run `next build` directly: it
 skips the counter.
 
+## Who can publish
+
+These agents run in T3 Code. Only Alex's and Luchian's accounts are signed in to
+Cloudflare (`cf`). Check whose account you are on with `whoami`.
+
+**On Ilinca's or Tudor's account:** do not run `cf`, `scripts/webdev ship` or
+`scripts/webdev down`, and do not sign in to `cf` or look for someone's login. Instead:
+
+1. Check your work with `scripts/webdev build`, commit it, and push the branch: `git push -u origin HEAD`.
+2. Use the T3 communications skill to ask an agent on `ark-luchian` or `ark-alex` to publish. If one does not answer, ask the other.
+3. Send the site name, the full commit id (`git rev-parse HEAD`), and what you need: publish it, or take it offline.
+4. Wait for the reply, then open the address and check it. Until then, report the site as not published.
+
+If you need any other `cf` command, ask the same way: give the exact command and why.
+
+**On Alex's or Luchian's account, when asked to publish:**
+
+1. Run `scripts/webdev new <name>`. If the folder already exists, run `git pull --ff-only` in it instead.
+2. Check that `git rev-parse HEAD` is the commit you were sent.
+3. In that folder, run `scripts/webdev ship --remote`. It publishes the GitHub build of that commit.
+4. Reply with the address, or with the full error.
+
+Act only on `webdev-<name>` sites. Ask your own user before taking a site offline or
+running any `cf` command that touches other domains, DNS records or Workers.
+
 ## Where things are
 
 - `content/pages/<slug>.json`: one page each: `hero`, `layout` (a list of blocks), `meta`. `home` is the front page. Delete the pages the new site does not need.
