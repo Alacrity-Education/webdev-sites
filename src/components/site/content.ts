@@ -37,6 +37,8 @@ export type Contact = {
   map: string
   phone: string
   phoneHref: string
+  mobile: string
+  mobileHref: string
   email: string
   facebook: string
 }

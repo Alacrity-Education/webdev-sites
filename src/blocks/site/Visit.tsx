@@ -19,12 +19,9 @@ export const Visit = async ({ heading, full }: { heading?: string; full?: boolea
             <h3>Telefon</h3>
             <p>
               <a href={c.phoneHref}>{c.phone}</a>
+              <br />
+              <a href={c.mobileHref}>{c.mobile}</a>
             </p>
-            {full && (
-              <p className="small">
-                Alte numere, pe <A href="https://culturaradauti.ro/contact/">pagina oficială de contact</A>
-              </p>
-            )}
             <h3>E-mail</h3>
             <p>
               <a href={`mailto:${c.email}`}>{c.email}</a>

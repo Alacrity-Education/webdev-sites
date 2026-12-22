@@ -74,7 +74,7 @@ Linked from the official sites, with the sizes they already serve as `srcset`. C
 
 - Take the year of a linked video from its own description or publishing date, not from the page that lists it.
 - Check what pictures and sliders link to: the hall's 360° tour opens from one.
-- Mobile numbers appear on the official pages and posters without saying whose they are: left out.
+- Mobile numbers appear on the official pages and posters without saying whose they are. The one on the contact page, 0745 868 930, is shown; the others are left out.
 - The date fields of the events plugin can differ from the text and the poster. Compare all three.
 - WordPress sizes: `/wp-json/wp/v2/media?search=<file name>&_fields=source_url,media_details`. When that finds nothing, the `srcset` of the event page has them.
 - An announcement proves what was planned, so the past list is called "Din programul", not "Au avut loc".
