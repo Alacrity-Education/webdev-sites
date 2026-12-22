@@ -217,7 +217,7 @@ main > .wrap > .small {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  width: min(100% - 2.5rem, 84rem);
+  width: min(100% - 2.5rem, 76rem); /* as .wrap, so the logo stands over the text */
   min-height: 5.5rem;
   margin-inline: auto;
 }

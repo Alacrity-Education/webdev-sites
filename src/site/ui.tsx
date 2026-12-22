@@ -28,11 +28,13 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
     </a>
   )
 
-/** Keeps "e-mail", "s-a" and "într-un" on one line: browsers may break after a hyphen. */
+/** Keeps "e-mail", "într-un", "8:00–10:00", "nr. 1" and "interior 101" on one line. */
 const tie = (s: string) =>
   s
     .replace(/(?<!\p{L})(\p{L}{1,3})-(?=\p{L})/gu, '$1\u2060-\u2060')
     .replace(/(?<=\p{L})-(?=\p{L}{1,2}(?!\p{L}))/gu, '\u2060-\u2060')
+    .replace(/(?<=\d)–(?=\d)/g, '\u2060–\u2060')
+    .replace(/(?<=nr\.|interior|V\.A\.) (?=[\dU])/g, '\u00a0')
 
 /** Inline marks for text fields: [text](url), **bold**, {{De completat: …}}. */
 export const Rich: React.FC<{ text: string }> = ({ text }) => (
@@ -41,7 +43,7 @@ export const Rich: React.FC<{ text: string }> = ({ text }) => (
       const link = part.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/)
       if (link)
         return (
-          <A href={link[2]!} key={i}>
+          <A className={link[2]!.startsWith('tel:') ? 'tel' : undefined} href={link[2]!} key={i}>
             {tie(link[1]!)}
           </A>
         )

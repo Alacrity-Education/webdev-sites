@@ -49,3 +49,5 @@ Source: https://www.bvau.ro, read on 22 December 2026. Base: the code of `site/b
 - The catalogue is only linked. It is left out of automated checks.
 - Palace photos are shown at several sizes, so resized copies are in `public/images/`. Covers, the 1971 photo, the medals and logos are linked.
 - `crawl.mjs` asks for linked photos three at a time. For a one-request-per-second rule, run a copy that asks one at a time with a pause.
+- Romanian text on phones: phone numbers, "8:00–10:00", "nr. 1" and "interior 101" break across lines. `tie()` and `.tel` in `src/site/ui.tsx` keep them together.
+- Tariff tables: check the limits in the description column ("maxim 10 pagini") as well as the prices.
