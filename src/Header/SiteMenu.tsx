@@ -88,6 +88,8 @@ export function SiteMenu({
   const link = (l: MenuLink) => (
     <a
       href={l.href}
+      rel={l.external ? 'noopener' : undefined}
+      target={l.external ? '_blank' : undefined}
       aria-current={!l.external && clean(l.href) === path && !l.href.includes('#') ? 'page' : undefined}
       onClick={() => {
         close()

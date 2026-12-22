@@ -5,11 +5,11 @@ export const UI = {
   ro: {
     skip: 'Sari la conținut',
     homePage: 'pagina principală',
-    menu: { nav: 'Meniu principal', open: 'Meniu', close: 'Închide', external: 'pe alt site' },
+    menu: { nav: 'Meniu principal', open: 'Meniu', close: 'Închide', external: 'pe alt site, în filă nouă' },
     footerMenu: 'Pagini',
     home: 'Acasă',
     office: 'Sediu',
-    external: 'pe alt site',
+    external: 'pe alt site, în filă nouă',
     call: 'Sunați la',
     address: 'Adresa',
     phone: 'Telefon',

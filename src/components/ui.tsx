@@ -5,11 +5,11 @@ import { tel } from '@/utilities/site'
 
 const t = UI.ro
 
-/** Links to other sites carry an arrow and say so to screen readers. */
+/** Links to other sites carry an arrow, open in a new tab and say so to screen readers. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) => {
   const out = href.startsWith('http')
   return (
-    <a className={className} href={href} rel={out ? 'noopener' : undefined}>
+    <a className={className} href={href} rel={out ? 'noopener' : undefined} target={out ? '_blank' : undefined}>
       {children}
       {out && (
         <>

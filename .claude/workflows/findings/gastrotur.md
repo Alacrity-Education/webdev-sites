@@ -7,8 +7,8 @@ Romanian only, as on the original. Six pages. The code started from `pensiuneasi
 
 - gastrotur.ro has no `robots.txt` and no terms page; its footer has a plain copyright line. All six pages were read.
 - Dates of the pages: first page December 2020, Kaviar, Catering Expres and Contact October 2009, Zori de Zi January 2010. Every page here says so and asks visitors to phone first.
-- hotel-crisana.ro has terms that allow links but no copies. It is only linked: no text, price, photo or phone number was taken from it.
-- hotelparcmoneasa.ro names Hospitality Moneasa SRL as operator in its privacy policy. The hotel is linked, with that note, and is not presented as a Gastrotur unit.
+- hotel-crisana.ro has terms that allow links but no copies. It is only linked: no text, price, photo or phone number was taken from it. The terms ask commercial sites to open such links in a new window, so every external link here does.
+- hotelparcmoneasa.ro gives Hospitality Moneasa SRL as its contact company in the cookie policy. The hotel is linked, with that note, and is not presented as a Gastrotur unit.
 
 ## Original menu and where each item went
 
@@ -38,6 +38,7 @@ The original menu is flat, so this one is flat too, in the same order.
 
 - Address of the office: B-dul Revoluției 26-38 on the first page and on Catering Expres, 26-28 on Contact. The first page is newer and is used.
 - Kaviar: its own page gives Ștrandul Neptun; the Contact page gives another address. The first is used, with a note. Ask the firm.
+- Zori de Zi: its own page and the Contact page give different phones. The number from its own page is used, with a note, because the other one is listed under a person's name.
 - "Peste 100 camere" and "opt săli de conferințe" are left out: the total seems to include hotels that have their own websites.
 - "Prima firmă din Arad" for catering is left out, as a comparison with others.
 - Names, personal mobiles and personal addresses on the Contact page are left out. Only the general numbers and mailboxes of each unit are shown.
