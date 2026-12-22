@@ -43,7 +43,8 @@ export default async function Page() {
               <Fees fees={v.pass} caption={`Abonament, valabil pe durata anului ${v.feesYear}`} />
             </div>
           </div>
-          <p>Se poate plăti cu cardul. Abonamentul se prezintă la intrare și dă acces la expozițiile permanente și temporare din ambele locații, dar nu la evenimentele organizate de parteneri.</p>
+          <p>Din iunie 2020, la ambele sedii <Ext href="https://etnografie-maramures.ro/plata-cu-cardul-la-muzeu/">se poate plăti cu cardul</Ext>.</p>
+          <p>Abonamentul se prezintă la intrare și dă acces la expozițiile permanente și temporare din ambele locații, dar nu la evenimentele organizate de parteneri.</p>
           <Missing><p>Tarifele pentru 2026 și 2027. Ultima listă publicată este din {v.feesYear}.</p></Missing>
         </div>
       </section>

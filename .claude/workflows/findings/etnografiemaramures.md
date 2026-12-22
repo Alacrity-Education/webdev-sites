@@ -10,7 +10,7 @@ Site: https://etnografiemaramures.webdev.alacrity.ro, branch `site/etnografiemar
 | Opening hours, prices, free entry | `content/globals/visit.json`; the line about today is in `src/components/Today.tsx` |
 | Events | `content/events/<date>-<id>.json`, where `id` is the official event number |
 | Articles (Povești din sat, Obiecte cu poveste, temporary exhibitions) | `content/articles/`, by `group` |
-| Publications, documents, virtual tours, gallery and films | `content/globals/publications.json`, `documents.json`, `tours.json`, `multimedia.json` |
+| Publications, documents, virtual tours, gallery and films, older articles of Obiecte cu poveste | `content/globals/publications.json`, `documents.json`, `tours.json`, `multimedia.json`, `older-objects.json` |
 | Menu (the footer uses the same data) | `content/globals/header.json` |
 | Phone, e-mail, address, date of the last check (`CHECKED`) | `src/site/meta.ts` |
 | Colours, spacing | `src/app/globals.css` |
@@ -26,10 +26,10 @@ Site: https://etnografiemaramures.webdev.alacrity.ro, branch `site/etnografiemar
 | Informaţii de interes public | `/informatii-de-interes-public`; every document is a link to the official site |
 | Informaţii utile | `/informatii-utile`, also the highlighted button "Program și tarife" |
 | Expoziţii | group "Expoziții", page `/expozitii` |
-| Povești din sat, Obiecte cu poveste | `/povesti-din-sat`, `/obiecte-cu-poveste`; the articles open on the official site |
+| Povești din sat, Obiecte cu poveste | `/povesti-din-sat` (all 7), `/obiecte-cu-poveste` (all 36: nine with a photo, the others as a list); the articles open on the official site |
 | Multimedia | `/multimedia` |
 | Tur virtual | `/tur-virtual`; the six tours open on the official site |
-| Evenimente | `/evenimente`: 15 events since June 2026, each linked |
+| Evenimente | `/evenimente`: the whole 2026 calendar, each linked (21 entries; the conference and its workshop are shown as one) |
 | Calendar | external link in "Evenimente" |
 | Catalog online | `/catalog-online`, with the link to Qulto |
 | Publicații | `/publicatii` |
@@ -53,6 +53,8 @@ Site: https://etnografiemaramures.webdev.alacrity.ro, branch `site/etnografiemar
 
 ## For the next site
 
+- The official lists show one page at a time. Ask `/wp-json/wp/v2/categories` for the real number of posts, and `/wp-json/tribe/events/v1/events?start_date=…` for the whole calendar.
+- Give the date of an undated service fact: card payment is known from an announcement of June 2020.
 - Look at the small print of posters: these carried newer opening hours than the information page.
 - WordPress sites often publish `/wp-json/wp/v2/`: a few requests give every page, project and photo size.
 - The original already has a 510 × 382 version of each photo. Cards use it (`thumb` in `content/media/`), pages use the full one, so nothing had to be copied.

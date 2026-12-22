@@ -88,6 +88,7 @@ export const getEvents = () => all<Event>('events', '-start')
 export const getArticles = async (group: Article['group']) => (await all<Article>('articles')).filter((a) => a.group === group)
 export const getVisit = () => global<Visit>('visit')
 export const getDocuments = () => global<Documents>('documents')
+export const getOlderObjects = async () => (await global<{ items: Doc[] }>('older-objects')).items
 export const getPublications = () => global<Publications>('publications')
 export const getTours = async () => (await global<{ items: Tour[] }>('tours')).items
 export const getMultimedia = () => global<Multimedia>('multimedia')

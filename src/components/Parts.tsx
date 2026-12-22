@@ -6,7 +6,7 @@ import { formatDate, formatRange, monthName } from '@/site/dates'
 export const Ext = ({ href, children, className }: { href: string; children: ReactNode; className?: string }) => (
   <a href={href} className={className}>
     {children}
-    <span aria-hidden="true" className="ext"> ↗</span>
+    <span aria-hidden="true" className="ext">&nbsp;↗</span>
     <span className="sr"> (pe alt site)</span>
   </a>
 )
@@ -58,7 +58,7 @@ export const Card = ({ href, img, title, note, year, external }: { href: string;
       {title}
       {external && (
         <>
-          <span aria-hidden="true" className="ext"> ↗</span>
+          <span aria-hidden="true" className="ext">&nbsp;↗</span>
           <span className="sr"> (pe alt site)</span>
         </>
       )}
@@ -129,7 +129,7 @@ export const ArticleRow = ({ a }: { a: Article }) => (
         <Ext href={a.url}>{a.title}</Ext>
       </h2>
       <p>{a.text}</p>
-      {a.date && <p className="muted">{when(a.date)}</p>}
+      {a.date && <p className="muted">Publicat: {when(a.date)}</p>}
     </div>
   </article>
 )
