@@ -1,78 +1,112 @@
-import React, { Fragment } from 'react'
+import React from 'react'
+import { Drawing } from '@/components/Drawing'
+import { A, joined, Md, Paragraphs } from '@/components/Md'
+import { Message } from '@/components/Message'
+import { Places } from '@/components/Places'
+import { getGlobal, getRanges } from '@/data/site'
+import type { Block, Contact, Range } from '@/types'
 
-import type { Page } from '@/payload-types'
+type Props = { block: Block; c: Contact; ranges: Range[]; row?: boolean }
 
-import { ArchiveBlock } from '@/blocks/ArchiveBlock/Component'
-import { CallToActionBlock } from '@/blocks/CallToAction/Component'
-import { ContentBlock } from '@/blocks/Content/Component'
-import { FormBlock } from '@/blocks/Form/Component'
-import { MediaBlock } from '@/blocks/MediaBlock/Component'
-import { CarouselLogoBlock } from '@/blocks/CarouselLogoBlock/Component'
-import { GalleryBlock } from '@/blocks/GalleryBlock/Component'
-import { CardBlock } from './CardBlock/Component'
-import { Timeline } from '@/blocks/Timeline/Component'
-import { StatsBlock } from '@/blocks/StatsBlock/Component'
-import { PersonCardBlock } from '@/blocks/PersonCardBlock/Component'
-import ContactMap from '@/blocks/Form/Map'
-import { MapBlockComponent } from '@/blocks/Map/Component'
-import { ContactBlockComponent } from '@/blocks/Contact/Component'
-
-const blockComponents = {
-  archive: ArchiveBlock,
-  content: ContentBlock,
-  cta: CallToActionBlock,
-  formBlock: FormBlock,
-  mediaBlock: MediaBlock,
-  carouselLogoBlock: CarouselLogoBlock,
-  galleryBlock: GalleryBlock,
-  cardBlock: CardBlock,
-  timeline: Timeline,
-  statsBlock: StatsBlock,
-  personCardBlock: PersonCardBlock,
-  mapBlock: MapBlockComponent,
-  contactBlock: ContactBlockComponent,
+const Render: React.FC<Props> = ({ block: b, c, ranges, row }) => {
+  switch (b.blockType) {
+    case 'ranges':
+      return row ? (
+        <ul className="row">
+          {ranges.map((r, i) => (
+            <li className={i > 2 ? 'high' : undefined} key={r.id}>
+              <a href={`/produse#${r.id}`}>
+                <Drawing id={r.id} row={i} />
+                <span>{joined(r.title)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <ul className="ranges">
+          {ranges.map((r) => (
+            <li id={r.id} key={r.id}>
+              <Drawing id={r.id} />
+              <h2>{joined(r.title)}</h2>
+              <a href={`/contact#mesaj-${r.id}`}>
+                Întrebați ce este în ofertă<span className="sr">: {r.title}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    case 'about':
+      return (
+        <div className="split">
+          <section>
+            <h2>{b.title}</h2>
+            <Paragraphs text={b.text} />
+            <p>
+              <A href={b.link.href}>{b.link.label}</A>
+            </p>
+          </section>
+          <section>
+            <h2>Puncte de lucru</h2>
+            <Places map places={c.places} />
+            <p className="muted">Programul nu este publicat. Sunați înainte de a veni.</p>
+          </section>
+        </div>
+      )
+    case 'text':
+      return (
+        <div className="prose">
+          <Paragraphs text={b.text} />
+        </div>
+      )
+    case 'placeholder':
+      return (
+        <p className="placeholder">
+          <strong>De completat:</strong> <Md>{b.text}</Md>
+        </p>
+      )
+    case 'contact':
+      return (
+        <div className="split">
+          <section>
+            <h2>Telefon</h2>
+            {c.phones.map((p) => (
+              <p className="big" key={p.href}>
+                <a href={p.href}>{p.label}</a>
+              </p>
+            ))}
+            <h2>E-mail</h2>
+            <p className="big">
+              <a href={`mailto:${c.email}`}>{c.email}</a>
+            </p>
+            <h2>Fax</h2>
+            <p>{c.fax.label}</p>
+          </section>
+          <section>
+            <h2>Puncte de lucru</h2>
+            <Places map places={c.places} />
+            <p className="placeholder">
+              <strong>De completat:</strong> programul de lucru și ce se găsește la fiecare adresă. Sunați înainte de a veni.
+            </p>
+          </section>
+        </div>
+      )
+    case 'message':
+      return (
+        <>
+          <h2>Scrieți un mesaj</h2>
+          <Message email={c.email} ranges={ranges} />
+        </>
+      )
+  }
 }
 
-export const RenderBlocks: React.FC<{
-  blocks: Page['layout'][0][]
-}> = (props) => {
-  const { blocks } = props
-
-  const hasBlocks = blocks && Array.isArray(blocks) && blocks.length > 0
-
-  if (hasBlocks) {
-    return (
-      <Fragment>
-        {blocks.map((block, index) => {
-          const { blockType } = block
-
-          if (blockType && blockType in blockComponents) {
-            const Block = blockComponents[blockType]
-
-            if (Block) {
-              // Special handling for FormBlock to include map component
-              if (blockType === 'formBlock') {
-                return (
-                  <div className="my-16" key={index}>
-                    {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                    <FormBlock {...block} disableInnerContainer mapComponent={ContactMap} />
-                  </div>
-                )
-              }
-
-              return (
-                <div className="my-16" key={index}>
-                  {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                  <Block {...block} disableInnerContainer />
-                </div>
-              )
-            }
-          }
-          return null
-        })}
-      </Fragment>
-    )
-  }
-
-  return null
+export const RenderBlocks: React.FC<{ blocks: Block[]; row?: boolean }> = async ({ blocks, row }) => {
+  const [c, ranges] = await Promise.all([getGlobal<Contact>('contact'), getRanges()])
+  return blocks.map((b, i) => (
+    <div className={`band band-${row ? 'row' : b.blockType}`} id={b.blockType === 'message' ? 'mesaj' : undefined} key={i}>
+      <div className="wrap">
+        <Render block={b} c={c} ranges={ranges} row={row} />
+      </div>
+    </div>
+  ))
 }
