@@ -528,8 +528,8 @@ export async function Contact(p: { address: string; map: string; email: string; 
         rows={sections.map((s) => [
           `[${s.name}](/sali-si-program#${s.slug})`,
           s.floor!,
-          `${s.noDays ? '' : 'Luni–vineri, '}${s.hours!.join('–')}`,
-          `[${s.phone}](tel:+4${s.phone!.replace(/\D/g, '')})${s.ext ? `, int. ${s.ext}` : ''}`,
+          `${s.noDays ? '' : 'Luni–vineri, '}${s.hours!.join('\u2060–\u2060')}`,
+          `[${s.phone}](tel:+4${s.phone!.replace(/\D/g, '')})${s.ext ? `, int.\u00a0${s.ext}` : ''}`,
           s.people!.join(', '),
         ])}
         title="Pe secții"

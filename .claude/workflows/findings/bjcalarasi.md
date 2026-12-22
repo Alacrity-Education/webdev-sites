@@ -21,7 +21,7 @@ Original main menu, 22 December 2026: Acasă, Despre noi, Informații publice, T
 | Despre noi > Legislație | `/organizare#legislatie`, `#regulamente` |
 | Despre noi > Conducere | `/conducere` |
 | Despre noi > Organizare (regulation, chart, code of ethics) | `/organizare#regulamente` |
-| Despre noi > Organizare > Carieră | `/organizare#cariera`: the three notices of 2026, the rest on the official page |
+| Despre noi > Organizare > Carieră | `/organizare#cariera`: the four notices of 2026, the rest on the official page |
 | Despre noi > Programe și strategii | `/proiecte`, with the yearly calendars at `#calendare` |
 | Despre noi > Rapoarte și studii | `/organizare#rapoarte` |
 | Informații publice > Solicitare informații | `/informatii-publice#legea-544` |
@@ -70,3 +70,8 @@ Purple and red from the logo, Albert Sans, white pages. One motif, the red bookm
 - Children: birth certificate (conditions page), or a parent's identity card under 14 (internal rules, used).
 - Names: Maria or Mariana Bratu, Maereanu or Măereanu. The contact page is used.
 - Iulia Ivănescu is an adviser on the staff page and deputy economic director in the 2025 declarations. The staff page is used.
+
+## Links
+
+- The catalogue is linked at `https://tinread.bjcalarasi.ro/opac`, without `www`.
+- `sgg.gov.ro`, `sts.ro` and the catalogue answer 403 to scripts, so open those three by hand before a presentation.

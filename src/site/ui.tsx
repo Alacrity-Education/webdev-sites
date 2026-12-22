@@ -29,8 +29,9 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
     </a>
   )
 
-/** Keeps "dintr-un" and "să-i" on one line: browsers break after the hyphen. */
-const glue = (s: string) => s.replace(/(\p{L})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+/** Keeps "dintr-un", "să-i" and "trim. IV" on one line. */
+const glue = (s: string) =>
+  s.replace(/(\p{L})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060').replace(/\btrim\. /g, 'trim.\u00a0')
 
 /** Inline marks for text fields: [text](url), **bold**, {{De completat: …}}. */
 export const Rich: React.FC<{ text: string }> = ({ text }) => (
@@ -39,7 +40,7 @@ export const Rich: React.FC<{ text: string }> = ({ text }) => (
       const link = part.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/)
       if (link)
         return (
-          <A href={link[2]!} key={i}>
+          <A className={link[2]!.startsWith('tel:') ? 'nowrap' : undefined} href={link[2]!} key={i}>
             {glue(link[1]!)}
           </A>
         )

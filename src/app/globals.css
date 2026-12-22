@@ -464,7 +464,7 @@ main > .hero + .notice {
   background: var(--tint);
 }
 @media (min-width: 40rem) and (max-width: 59.99rem) {
-  .card {
+  .card:has(.poster-thumb) {
     display: grid;
     grid-template-columns: 14rem minmax(0, 1fr);
   }
@@ -644,6 +644,7 @@ main > .hero + .notice {
   color: var(--ink);
 }
 .placeholder {
+  display: inline-block;
   padding: 0.05rem 0.4rem;
 }
 .todo {

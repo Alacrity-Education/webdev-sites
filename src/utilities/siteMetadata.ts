@@ -12,7 +12,7 @@ export const SITE_OG_IMAGE = '/og.png'
 
 /** The institution's own website and catalogue. */
 export const OFFICIAL_SITE = 'https://www.bjcalarasi.ro'
-export const CATALOG_URL = 'https://www.tinread.bjcalarasi.ro/opac'
+export const CATALOG_URL = 'https://tinread.bjcalarasi.ro/opac'
 
 /** The full name would not fit in search results. */
 export const titleFor = (docTitle?: string | null): string =>
