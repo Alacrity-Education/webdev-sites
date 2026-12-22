@@ -10,7 +10,7 @@ export const nb = (s: string) =>
     .replace(/(\d)-(?=\d)/g, '$1-\u2060')
     .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
     .replace(
-      /(\d) (?=(?:de|lei|euro|ha|ani|luni|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/giu,
+      /(\d) (?=(?:de|lei|euro|ha|km|ani|luni|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/giu,
       '$1 ',
     )
     .replace(/0262 224 166/g, '0262\u00a0224\u00a0166')
