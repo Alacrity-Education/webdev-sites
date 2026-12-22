@@ -162,7 +162,7 @@ export const Academicians = async ({
                 <A href={`/academicienii-nasaudeni/${p.slug}`}>{p.name}</A>
               </Name>
               <p className="small">
-                {p.field}, <span className="nowrap">{p.years}</span>
+                {nb(p.field)}, <span className="nowrap">{p.years}</span>
               </p>
             </div>
           </li>

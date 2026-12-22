@@ -81,3 +81,5 @@ house's own „Someșana”; the captions say so.
 - Overpass answered 406 to curl's default User-Agent; the main OpenStreetMap API gave the same data for a small area.
 - The mayor's yearly report can also list a cultural house's events, with dates.
 - `menu-test.mjs` needs at least one dropdown. For a flat menu, test the phone list by hand.
+- At 320 px measure the header with the menu open too: "Închide" is wider than "Meniu", and the overflow check runs with it closed.
+- An announcement proves what was planned, not what took place: write "a fost anunțat" unless a later report confirms it.

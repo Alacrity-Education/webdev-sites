@@ -510,6 +510,19 @@ figcaption {
   .person > img {
     width: 10rem;
   }
+  /* The two neighbours share a row; the button to the whole list is below them. */
+  .pager {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .pager > :last-child {
+    text-align: right;
+  }
+  .pager > .button {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    text-align: center;
+  }
   .person .rows > div {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -573,6 +586,12 @@ figcaption {
   --sm-line: var(--line);
   --sm-radius: var(--radius);
   font-size: 1rem;
+}
+@media (min-width: 1024px) {
+  /* Balances the line under the current item, so the labels sit level with the button. */
+  .sm-plain > a {
+    border-top: 3px solid transparent;
+  }
 }
 @media (min-width: 1024px) and (max-width: 1240px) {
   .sm {
@@ -823,6 +842,16 @@ figcaption {
     font-size: 0.75rem;
   }
   .site-header .logo img {
-    width: 2.5rem;
+    width: 2.25rem;
+  }
+  .site-header__bar {
+    gap: 0.5rem;
+  }
+  .sm-burger {
+    gap: 0.4rem;
+    font-size: 0.875rem !important;
+  }
+  .sm-bars {
+    width: 18px;
   }
 }

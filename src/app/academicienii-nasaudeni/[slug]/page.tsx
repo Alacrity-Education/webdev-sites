@@ -37,7 +37,7 @@ export default async function AcademicianPage(args: Args) {
         <div className="prose">
           <h1>{p.name}</h1>
           <p className="lead">
-            {p.field}, {p.years}
+            {nb(p.field)}, {p.years}
           </p>
           <dl className="rows">
             {facts.map(
