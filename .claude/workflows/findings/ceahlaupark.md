@@ -44,7 +44,8 @@ robots.txt closes only `/wp-admin/`.
 - Trail times and difficulty: the trail pages. The 2014 certificates differ for some trails; `/omologari` shows theirs.
 - Road numbers are given only where the contact page and the access map agree.
 - The two peaks named on the front page panorama were identified from the park's map and other photographs. The administration should confirm them.
-- News lists every notice of 2025 and 2026 in the official archive, including the three of June and July 2025 for the head ranger post.
+- News lists every notice of 2025 and 2026 in the official archive, read month by month.
+- POIM project: period and value from the closing notices of February 2025, not from the 2020 project page. Both are shown on `/proiecte`.
 
 ## Useful for other sites
 
