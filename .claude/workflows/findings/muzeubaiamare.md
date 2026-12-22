@@ -45,3 +45,4 @@ Added to the menu because the original pages link to them from their text: archa
 - PDF sizes come from a `HEAD` request (`content-length`); the site shows them beside each download.
 - For a venue that is closed, put the notice above the header in the layout, and keep "open now" for the place that is really open. 24 and 31 December are not legal holidays: `OpenNow` here asks visitors to call on those days too.
 - A square photo beside the text shows a tower whole; a wide crop cut off its roof.
+- A `white-space: nowrap` on table figures ("aproximativ 1.500 de piese") widened one page at 320 px only. Measure every page at 320 px, not just the home page.
