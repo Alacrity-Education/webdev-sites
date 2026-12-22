@@ -49,6 +49,22 @@ export const keep = (t: string) =>
     .replace(/(\d{4}) (\d{3}) (\d{3})/g, '$1\u00a0$2\u00a0$3')
     .replace(/(\d) (lei|ani)\b/g, '$1\u00a0$2')
 
+/** Phone numbers and the museum's e-mail addresses in running text become links. */
+const contacts = (t: string) =>
+  t.split(/(\b0\d{3} \d{3} \d{3}\b|\b[a-z]+@mncr\.ro\b)/g).map((part, i) =>
+    /^0\d{3} \d{3} \d{3}$/.test(part) ? (
+      <a key={i} href={`tel:+4${part.replace(/ /g, '')}`}>
+        {keep(part)}
+      </a>
+    ) : /^[a-z]+@mncr\.ro$/.test(part) ? (
+      <a key={i} href={`mailto:${part}`}>
+        {part}
+      </a>
+    ) : (
+      keep(part)
+    ),
+  )
+
 /** Inline marks allowed in content strings: **bold**, *italic*, [text](address). */
 export const Inline: React.FC<{ text: string }> = ({ text }) => (
   <>
@@ -61,7 +77,7 @@ export const Inline: React.FC<{ text: string }> = ({ text }) => (
           {keep(link[1]!)}
         </A>
       ) : (
-        keep(part)
+        <React.Fragment key={i}>{contacts(part)}</React.Fragment>
       )
     })}
   </>

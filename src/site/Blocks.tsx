@@ -17,7 +17,7 @@ const Intro: React.FC<{ text?: string }> = ({ text }) =>
 
 /** The dates as the museum gives them; a machine-readable date only when they are exact. */
 export const When: React.FC<{ e: EventDoc }> = ({ e }) =>
-  e.when ? <>{keep(e.when)}</> : <time dateTime={e.start}>{keep(formatRange(e.start, e.end))}</time>
+  e.when ? <>{keep(e.when[0]!.toUpperCase() + e.when.slice(1))}</> : <time dateTime={e.start}>{keep(formatRange(e.start, e.end))}</time>
 
 /** News: one row each, with a picture only where there is one. */
 export const EventRows: React.FC<{ events: EventDoc[] }> = ({ events }) => (

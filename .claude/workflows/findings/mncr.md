@@ -15,16 +15,17 @@ The original has a main bar with seven groups, a top bar and a left box that rep
 | Patrimoniu and its six pages | Muzeul, group Patrimoniu → `/patrimoniu`, `/patrimoniu/*` |
 | Expoziții: Permanente, Temporare | Same group and labels → `/expozitii/permanente`, `/expozitii/temporare`, plus one page per museum site and `/expozitii/tururi-virtuale` (links from the original home page) |
 | Evenimente Culturale: Sesiuni, Lecții deschise, Programe | Same group and labels → `/evenimente-culturale/*`; Noutăți 2026 → `/evenimente` |
-| Cercetări: four items | Same group and labels → `/cercetari/*` |
-| Pedagogie Muzeală | Evenimente culturale → `/evenimente-culturale/pedagogie-muzeala` |
+| Cercetări: four items | Same group and labels → `/cercetari/*`; the seven sites and eight ethnography topics of the left menu are sections or cards there, with links to the official articles |
+| Pedagogie Muzeală | Evenimente culturale → `/evenimente-culturale/pedagogie-muzeala`, with the yearly archive at the bottom |
 | Publicații: Angustia, Cataloage, Cărți, Broșuri | Same group → sections of `/publicatii`; Broșuri has no content on the original, so it is left out |
 | Comunicate de presă, Rapoarte de activitate | Informații publice → `/informatii-publice#comunicate`, `#rapoarte`; documents open on the official site |
 | Informații publice and its subsections | Same label → sections of `/informatii-publice`, every item a link to the official site |
 | Informații utile (hours, prices, access) | Button Vizitare → `/vizitare` |
 | Informații utile: Museum Shop | `/publicatii#comanda` |
 | Informații utile: Articole despre MNCR, Vă recomandăm, Carte de oaspeți, Ce ne place | `/informatii-publice`, last list, external links |
-| Informații utile: Personal, Sponsori, Pliante, Souveniruri | No content on the original, left out; the manager is on `/contact` |
+| Informații utile: Personal, Sponsori, Pliante, Souveniruri | Only Director has content, reached through Conducere in `/informatii-publice#institutie`; the manager is named on `/contact`. The others are empty and left out |
 | Termeni și condiții, GDPR, Hartă site, Declarație accesibilitate | `/informatii-publice`, last list, external links |
+| Informații publice: Date de contact ale punctelor muzeale, Formulare tip | `/contact`; the forms are in `/informatii-publice#solicitari` |
 | Contact | Same label → `/contact` |
 
 ## Where to change what
@@ -59,11 +60,13 @@ The original has a main bar with seven groups, a top bar and a left box that rep
 | Audiences | Tuesday 14–16 | Also Wednesday and Thursday 10–14 |
 | Inventory | About 28.872 items (Istoric) | 16.735 at the end of 2009 (Patrimoniu), shown with its year |
 | Băile Figa exhibition | By appointment (news of July 2026) | Poster: Tue–Sun 10–18 |
+| Latest Angvstia | Nr. 29, on the journal's own site | Nr. 26 (2022), on the museum's Publicații page |
 
 ## For the next site
 
 - Opening hours and prices were only in two pictures on the home page.
 - Addresses on the source contain runs of two or three spaces and `+`. Encode the spaces, keep their number.
+- The left menu of an inner page can hold more than the main menu: 13 research articles, the 1998–2011 exhibitions and the yearly education archive were only there. Collect the links of every page and compare them with those of the new site.
 - An archive year with a single article shows the article itself, not a list. Look for the sentence that says there are no articles, and open every archive year before linking to it: only the years with content are linked here.
 - `museum.json` closes the museum on every legal holiday: `hoursOn` in `src/site/dates.ts` checks `isHoliday`.
 - Object photos with their own grey background look cut when cropped. `ground` in `content/media` holds the colour of that background, so the object is shown whole on it.
