@@ -4,7 +4,7 @@ import type { ShownPhoto } from '@/types'
 
 /**
  * A photo linked from the company's website, cropped to its frame. The drawing given as `children`
- * takes its place when there is no photo or when it does not load.
+ * takes its place when there is no photo or when it does not load; without a drawing, nothing is shown instead of an empty frame.
  */
 export const Photo: React.FC<{ photo?: ShownPhoto; className?: string; eager?: boolean; children?: React.ReactNode }> = ({
   photo,
@@ -19,6 +19,7 @@ export const Photo: React.FC<{ photo?: ShownPhoto; className?: string; eager?: b
     const el = img.current
     if (el?.complete && !el.naturalWidth) el.src = el.src
   }, [])
+  if (gone && !children) return null
   return (
     <span className={`photo ${className ?? ''}`} data-gone={gone || undefined}>
       {gone && children}
