@@ -1,72 +1,36 @@
 import type { Metadata } from 'next'
-
-import { cn } from '@/utilities/ui'
-import { GeistMono } from 'geist/font/mono'
-import { GeistSans } from 'geist/font/sans'
+import { Archivo, Literata } from 'next/font/google'
 import React from 'react'
 
-import { AdminBar } from '@/components/AdminBar'
-import { Footer } from '@/Footer/Component'
-import { Header } from '@/Header/Component'
-import { PageLoader } from '@/components/PageLoader'
-import { Providers } from '@/providers'
-import { InitTheme } from '@/providers/Theme/InitTheme'
-import { mergeOpenGraph } from '@/utilities/mergeOpenGraph'
-import { Lexend, Lexend_Deca } from 'next/font/google'
-import { IS_STATIC_EXPORT } from '@/utilities/buildTarget'
-import { isDraftEnabled } from '@/utilities/draft'
-
-const lexend = Lexend({ subsets: ['latin'], variable: '--font-lexend', display: 'swap' })
-const lexendDeca = Lexend_Deca({ subsets: ['latin'], variable: '--font-lexend-deca', display: 'swap' })
+import { Footer } from '@/components/Footer'
+import { Header } from '@/components/Header'
+import { getSite } from '@/data'
+import { SITE_URL } from '@/lib/meta'
 import './globals.css'
-import { getSiteURL } from '@/utilities/getURL'
-import { SITE_TAGLINE, SITE_TITLE } from '@/utilities/siteMetadata'
 
-export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  // Always false in the static build, where there is no server to preview from
-  // and nothing for the admin bar to link back to.
-  const isEnabled = await isDraftEnabled()
+// latin-ext carries ă, ș and ț.
+const sans = Archivo({ subsets: ['latin', 'latin-ext'], axes: ['wdth'], variable: '--font-sans', display: 'swap' })
+const serif = Literata({ subsets: ['latin', 'latin-ext'], style: ['normal', 'italic'], variable: '--font-serif', display: 'swap' })
 
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html className={`${lexend.variable} ${lexendDeca.variable}`} lang="en" suppressHydrationWarning>
+    <html lang="ro" className={`${sans.variable} ${serif.variable}`}>
       <head>
-        <InitTheme />
         <link href="/favicon.ico" rel="icon" sizes="32x32" />
         <link href="/favicon.svg" rel="icon" type="image/svg+xml" />
       </head>
       <body>
-        <Providers>
-          {!IS_STATIC_EXPORT && (
-            <AdminBar
-              adminBarProps={{
-                preview: isEnabled,
-              }}
-            />
-          )}
-
-          <PageLoader />
-          <Header />
-          {children}
-          <Footer />
-        </Providers>
+        <a href="#continut" className="skip">Sari la conținut</a>
+        <Header nav={getSite().nav} />
+        <main id="continut" tabIndex={-1}>{children}</main>
+        <Footer />
       </body>
     </html>
   )
 }
 
 export const metadata: Metadata = {
-  // Relative canonicals and og:urls resolve against the public site, not the
-  // host that rendered the page.
-  metadataBase: new URL(getSiteURL()),
-  // Only the static export is the public website. The server build renders the
-  // same pages on the CMS host for previews; indexing them would compete with
-  // the real site, so they say noindex (next.config.js adds the header form for
-  // non-HTML responses such as media files).
-  robots: IS_STATIC_EXPORT ? undefined : { index: false, follow: false },
-  openGraph: mergeOpenGraph(),
-  title: SITE_TITLE,
-  description: `${SITE_TAGLINE}.`,
-  twitter: {
-    card: 'summary_large_image',
-  },
+  metadataBase: new URL(SITE_URL),
+  // A prototype carrying a real institution's name stays out of search results.
+  robots: { index: false, follow: false },
 }

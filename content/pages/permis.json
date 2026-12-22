@@ -1,0 +1,119 @@
+{
+  "id": 3,
+  "slug": "permis",
+  "title": "Permis",
+  "head": {
+    "title": "Permisul de cititor",
+    "lead": "Gratuit, valabil cinci ani, făcut pe baza actului de identitate.",
+    "image": {
+      "$ref": "media/4"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "title": "Cum obții permisul",
+      "steps": [
+        {
+          "title": "Vino cu un act de identitate",
+          "text": "Buletin, carte de identitate sau pașaport. Atât este necesar."
+        },
+        {
+          "title": "Completează contractul",
+          "text": "La înscriere se completează Contractul de utilizator și afli regulile de împrumut."
+        },
+        {
+          "title": "Primești permisul, gratuit",
+          "text": "Este valabil cinci ani și se vizează o dată pe an. Permisul este personal, nu se transmite altcuiva."
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "ink",
+      "title": "Cât poți împrumuta",
+      "items": [
+        {
+          "value": "3",
+          "unit": "titluri odată",
+          "text": "Din colecțiile care se împrumută la domiciliu."
+        },
+        {
+          "value": "14",
+          "unit": "zile de împrumut",
+          "text": "Cu acordul bibliotecarului, termenul se poate prelungi până la cel mult 30 de zile."
+        },
+        {
+          "value": "0",
+          "unit": "lei",
+          "text": "Primul permis și împrumutul sunt gratuite. Doar înlocuirea unui permis pierdut se plătește."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Înscrierea copiilor",
+      "body": [
+        "Contractul de utilizator se completează pe numele copilului, în prezența obligatorie a unui părinte, bunic sau a unei rude.",
+        "Adultul vine cu **cartea de identitate** și devine girantul copilului."
+      ],
+      "links": [
+        {
+          "label": "Secția pentru copii",
+          "href": "/sectii#copii"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "title": "Reguli de împrumut",
+      "intro": "Pe scurt, din Regulamentul utilizatorilor nr. 837 din 30 octombrie 2024.",
+      "items": [
+        {
+          "title": "Ce nu se împrumută acasă",
+          "text": "Dicționarele, albumele, enciclopediile, colecțiile speciale, periodicele și lucrările într-un singur exemplar se consultă în sălile de lectură."
+        },
+        {
+          "title": "Lucrări de specialitate cu valoare mare",
+          "text": "Se împrumută un singur titlu odată."
+        },
+        {
+          "title": "Prelungirea termenului",
+          "text": "Cere prelungirea la expirarea celor 14 zile. Nu se prelungesc cărțile foarte solicitate sau aflate într-un singur exemplar."
+        },
+        {
+          "title": "Întârzieri",
+          "text": "Biblioteca te anunță telefonic sau prin poștă. Pentru o întârziere de până la 6 luni primești avertisment verbal; între 7 luni și un an, permisul se suspendă un an. Legea bibliotecilor prevede și plata unei sume, de până la 50% din prețul mediu de achiziție al cărților din anul precedent."
+        },
+        {
+          "title": "Cărți pierdute sau deteriorate",
+          "text": "Aduci un exemplar identic sau plătești valoarea de inventar actualizată, la care se adaugă de 1 până la 5 ori prețul astfel calculat. Dreptul de împrumut se suspendă 6 luni, iar la a doua abatere, un an."
+        },
+        {
+          "title": "În sălile de lectură",
+          "text": "Hainele groase și bagajele rămân în hol, la intrare. Telefoanele mobile nu se folosesc în sală."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "tariful pentru înlocuirea unui permis pierdut. Regulamentul spune că serviciul se plătește, dar nu precizează suma."
+    },
+    {
+      "blockType": "docs",
+      "title": "Documentul integral",
+      "items": [
+        {
+          "label": "Regulamentul utilizatorilor, pe bjteleorman.ro",
+          "href": "https://bjteleorman.ro/regulamentul-utilizatorilor/",
+          "date": "publicat 6 decembrie 2024"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Permis de bibliotecă și împrumut",
+    "description": "Permisul Bibliotecii Județene Teleorman este gratuit și se face cu buletinul. Poți împrumuta 3 titluri pentru 14 zile."
+  },
+  "_status": "published"
+}

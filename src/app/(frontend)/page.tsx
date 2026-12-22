@@ -1,5 +1,11 @@
-import PageTemplate, { generateMetadata } from './[slug]/page'
+import type { Metadata } from 'next'
 
-export default PageTemplate
+import Page, { generateMetadata as metaFor } from './[slug]/page'
 
-export { generateMetadata }
+const params = Promise.resolve({})
+
+export default function Home() {
+  return <Page params={params} />
+}
+
+export const generateMetadata = (): Promise<Metadata> => metaFor({ params })

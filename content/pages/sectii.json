@@ -1,0 +1,100 @@
+{
+  "id": 7,
+  "slug": "sectii",
+  "title": "Secții și servicii",
+  "head": {
+    "title": "Secții și servicii",
+    "lead": "O sală de lectură și două secții de împrumut, în același sediu, pe strada București.",
+    "image": {
+      "$ref": "media/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Sala de lectură „Ștefan Mitroi”",
+      "image": {
+        "$ref": "media/1"
+      },
+      "body": [
+        "Consulți pe loc lucrările care nu se împrumută: dicționare, enciclopedii, albume, colecții speciale și periodice. Poți folosi internetul de pe propriul laptop.",
+        "În fiecare lună, o expoziție prezintă cărțile nou intrate. Tot aici se țin lansările, conferințele și întâlnirile cluburilor.",
+        "Sala poartă din august 2026 numele scriitorului Ștefan Mitroi, prin hotărâre a Consiliului Județean Teleorman."
+      ],
+      "links": [
+        {
+          "label": "Noutățile lunii decembrie",
+          "href": "/noutati/noutati-editoriale-decembrie-2026"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "copii",
+      "tone": "grey",
+      "flip": true,
+      "title": "Împrumut la domiciliu pentru copii",
+      "image": {
+        "$ref": "media/3"
+      },
+      "body": [
+        "Secția pentru cei mici, cu rafturi cu acces liber și locuri de citit pe măsura lor. Aici se țin atelierele de lectură și vizitele claselor.",
+        "Copilul se înscrie împreună cu un părinte, un bunic sau o rudă."
+      ],
+      "links": [
+        {
+          "label": "Înscrierea copiilor",
+          "href": "/permis"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "adulti",
+      "title": "Împrumut la domiciliu pentru tineri și adulți",
+      "image": {
+        "$ref": "media/4"
+      },
+      "body": [
+        "Literatură și cărți din toate domeniile, pe care le alegi direct de la raft. Bibliotecarii te ajută cu recomandări și cu căutarea în catalog.",
+        "Poți lua acasă trei titluri, pentru 14 zile."
+      ],
+      "links": [
+        {
+          "label": "Reguli de împrumut",
+          "href": "/permis"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "grey",
+      "title": "Servicii gratuite",
+      "body": [
+        "Potrivit Regulamentului utilizatorilor, nu plătești pentru:",
+        {
+          "list": [
+            "primul permis de cititor",
+            "consultarea publicațiilor în sălile de lectură",
+            "împrumutul la domiciliu",
+            "rezervarea publicațiilor",
+            "accesul la bazele de date și la colecțiile proprii",
+            "accesul la internet de pe propriul laptop",
+            "îndrumare la raft și în folosirea cataloagelor",
+            "participarea la expoziții, conferințe, ateliere și lansări de carte"
+          ]
+        },
+        "Singurul serviciu cu tarif este înlocuirea unui permis pierdut."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "programul pe secții, dacă diferă de programul general, și informații despre accesul persoanelor cu dizabilități."
+    }
+  ],
+  "meta": {
+    "title": "Secții și servicii",
+    "description": "Sala de lectură „Ștefan Mitroi”, împrumut pentru copii, împrumut pentru tineri și adulți și serviciile gratuite ale bibliotecii."
+  },
+  "_status": "published"
+}

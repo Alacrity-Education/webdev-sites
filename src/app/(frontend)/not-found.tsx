@@ -1,21 +1,24 @@
-import Link from 'next/link'
-import React from 'react'
+import type { Metadata } from 'next'
 
-import { Button } from '@/components/ui/button'
-import { PageTransition } from '@/components/PageTransition'
+import { PageHead } from '@/components/PageHead'
+import { Links } from '@/components/Text'
+
+export const metadata: Metadata = { title: 'Pagina nu a fost găsită | Biblioteca Județeană Teleorman' }
 
 export default function NotFound() {
   return (
-    <PageTransition>
-    <div className="container py-28">
-      <div className="prose max-w-none">
-        <h1 style={{ marginBottom: 0 }}>404</h1>
-        <p className="mb-4">This page could not be found.</p>
+    <>
+      <PageHead title="Pagina asta nu e pe raft" lead="Adresa nu există sau a fost mutată. Încearcă una dintre paginile de mai jos." />
+      <div className="wrap not-found">
+        <Links
+          links={[
+            { label: 'Pagina principală', href: '/' },
+            { label: 'Catalogul de cărți', href: '/catalog' },
+            { label: 'Evenimente', href: '/evenimente' },
+            { label: 'Contact și program', href: '/contact' },
+          ]}
+        />
       </div>
-      <Button asChild variant="default">
-        <Link href="/">Go home</Link>
-      </Button>
-    </div>
-    </PageTransition>
+    </>
   )
 }

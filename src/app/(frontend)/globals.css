@@ -1,988 +1,307 @@
-@import 'tailwindcss';
-@import 'tw-animate-css';
-
-@plugin "@tailwindcss/typography";
-
-/* ============================================================
-   daisyUI theme
-   Controls daisyUI COMPONENTS only (btn, card, input, modal...).
-   It has no effect on raw Tailwind utilities written in JSX —
-   a div with `rounded-2xl shadow-lg` ignores every token below.
-   ============================================================ */
-
-@plugin "daisyui/theme" {
-  name: "alacrity";
-  default: true;
-  prefersdark: false;
-  color-scheme: "light";
-
-  /* Surfaces — cool paper, not cream, not pure white */
-  --color-base-100: #FBFBFD;
-  --color-base-200: #F2F2F6;
-  --color-base-300: #E4E4EC;      /* hairline rules and card borders */
-  --color-base-content: #16141F;  /* near-black with a violet cast */
-
-  /* Brand */
-  --color-primary: #3F3170;
-  --color-primary-content: #FFFFFF;
-
-  /* Secondary is a quiet neutral, not a second bright hue */
-  --color-secondary: #E4E4EC;
-  --color-secondary-content: #16141F;
-
-  /* Accent is the light emphasis step of the same hue, not a new colour */
-  --color-accent: #6550A3;
-  --color-accent-content: #FFFFFF;
-
-  --color-neutral: #16141F;
-  --color-neutral-content: #FBFBFD;
-
-  /* Semantic states. These are allowed their own hues because the
-     colour carries meaning — but info folds back into the brand. */
-  --color-info: #3F3170;
-  --color-info-content: #FFFFFF;
-  --color-success: #1F7A4D;
-  --color-success-content: #FFFFFF;
-  --color-warning: #A85A00;
-  --color-warning-content: #FFFFFF;
-  --color-error: #B3261E;
-  --color-error-content: #FFFFFF;
-
-  /* Geometry — near-square across the board */
-  --radius-selector: 0.125rem;
-  --radius-field: 0.125rem;
-  --radius-box: 1rem;
-
-  --size-selector: 0.25rem;
-  --size-field: 0.25rem;
-
-  --border: 1px;
-  --depth: 0;    /* 1 adds a glossy pseudo-3D sheen to buttons */
-  --noise: 0;
-}
-
-@plugin "daisyui" {
-  themes: alacrity --default, alacrity --prefersdark;
-}
-
-/* ============================================================
-   Design tokens
-   ============================================================ */
-
-@theme {
-  --color-ink: #16141F;
-  --color-ink-muted: #55525F;
-  --color-rule: #E4E4EC;
-
-  /* One hue, five steps. A single hex cannot be both an authoritative
-     button fill and a text emphasis colour — opposite jobs. */
-  --color-brand-900: #241C42;   /* rare, full-headline treatment */
-  --color-brand-700: #3F3170;   /* buttons, links, active nav */
-  --color-brand-500: #6550A3;   /* emphasis, 24px and above only */
-  --color-brand-200: #D8D2EA;   /* highlighter wash, chart fills */
-  --color-brand-100: #EEEBF6;   /* section tints */
-
-  /* Lexend throughout. Deca is the tightest cut in the family, which
-     is what lets headings read serious; plain Lexend keeps its own
-     default spacing for body, where the legibility design operates. */
-  --font-display: var(--font-lexend-deca), ui-sans-serif, system-ui, sans-serif;
-  --font-body: var(--font-lexend), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-}
-
+/*
+ * The look comes from the library building in Alexandria: a brick-red wall with thin horizontal
+ * ribs, a round window, a white slab with a curved end, black shelves on a pale grey floor.
+ */
 :root {
-  --grid-line: rgb(22 20 31 / 0.045);
+  --brick: #93202b;
+  --brick-dark: #7d1822;
+  --ink: #17181a;
+  --text: #2b2d31;
+  --muted: #565b62;
+  --floor: #f0f1f3;
+  --line: #cfd3d8;
+  --white: #fff;
+  --open: #1c6b43;
+  --pad: clamp(1.25rem, 4.5vw, 4rem);
+  --gap: clamp(3.5rem, 8vw, 7rem);
+  --ribs: repeating-linear-gradient(to bottom, var(--brick) 0 20px, var(--brick-dark) 20px 22px);
+  --bars: repeating-linear-gradient(to bottom, var(--brick) 0 12px, var(--white) 12px 20px);
 }
 
-/* ============================================================
-   Base
-   ============================================================ */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 1.5rem; }
+body {
+  font: 400 1.0625rem/1.6 var(--font-sans), system-ui, sans-serif;
+  color: var(--text);
+  background: var(--white);
+  overflow-wrap: break-word;
+}
+img { display: block; max-width: 100%; height: auto; }
+ul, ol { list-style: none; }
+address, cite { font-style: normal; }
+button, input { font: inherit; color: inherit; border-radius: 0; }
 
-@layer base {
-  body {
-    @apply min-h-[100vh] flex flex-col;
-    font-family: var(--font-body);
-    color: var(--color-ink);
-    background-color: var(--color-base-100);
-    -webkit-font-smoothing: antialiased;
-  }
+h1, h2, h3, h4 { color: var(--ink); font-stretch: 108%; line-height: 1.12; text-wrap: balance; }
+h1 { font-weight: 780; font-size: clamp(2.1rem, 4.6vw, 3.9rem); line-height: 1.02; letter-spacing: -0.025em; }
+h2 { font-weight: 740; font-size: clamp(1.65rem, 2.7vw, 2.4rem); letter-spacing: -0.018em; }
+h3, h4 { font-weight: 680; font-size: 1.25rem; line-height: 1.25; letter-spacing: -0.008em; }
 
-  h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-display);
-    text-wrap: balance;
-  }
+a { color: var(--brick); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 3px; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.wall :focus-visible, .site-footer :focus-visible { outline-color: var(--white); }
+main:focus { outline: none; }
 
-  /* Lexend ships loose by design. Tracking tightens as size grows —
-     at display sizes that default looseness is what reads juvenile. */
-  h1 { letter-spacing: -0.045em; line-height: 0.95; font-weight: 500; }
-  h2 { letter-spacing: -0.035em; line-height: 1.05; font-weight: 600; }
-  h3 { letter-spacing: -0.02em;  line-height: 1.25; font-weight: 600; }
-  h4 { letter-spacing: -0.01em;  line-height: 1.3;  font-weight: 600; }
+.wrap { max-width: 84rem; margin-inline: auto; padding-inline: var(--pad); }
+.block { padding-block: calc(var(--gap) / 2); }
+.tone-grey { background: var(--floor); padding-block: var(--gap); margin-block: calc(var(--gap) / 2); }
+.tone-ink { background: var(--ink); color: #dfe1e4; padding-block: var(--gap); margin-block: calc(var(--gap) / 2); }
+.tone-ink :is(h1, h2, h3, h4, a, b, strong) { color: var(--white); }
+.tone-ink :focus-visible { outline-color: var(--white); }
+main > .block:last-child:not(.tone-grey, .tone-ink) { padding-bottom: var(--gap); }
+main > .block.tone-grey:last-child, main > .block.tone-ink:last-child { margin-bottom: 0; }
+.intro, .side-head p { max-width: 38rem; margin-top: 0.9rem; color: var(--muted); }
+.meta { font-size: 0.9375rem; color: var(--muted); }
+.sr, .skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip:focus { position: absolute; z-index: 20; top: 0.75rem; left: 0.75rem; padding: 0.75rem 1.25rem; background: var(--ink); color: var(--white); }
 
-  :focus-visible {
-    outline: 2px solid var(--color-brand-700);
-    outline-offset: 2px;
-  }
+.links { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; margin-top: 1.75rem; }
+.more { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; font-weight: 640; }
+.arrow { flex: none; transition: translate 0.2s; }
+.more:hover .arrow { translate: 6px 0; }
+
+/* ── Header ─────────────────────────────────────────────── */
+.site-header .wrap { display: flex; align-items: center; gap: 1rem 2rem; min-height: 5.25rem; }
+.brand { display: flex; align-items: center; gap: 0.8rem; margin-right: auto; color: var(--ink); text-decoration: none; font-weight: 720; font-stretch: 104%; line-height: 1.2; }
+.brand small { display: block; font-size: 0.875rem; font-weight: 480; }
+.mark { flex: none; }
+.site-header nav ul { display: flex; gap: 0.25rem 1.5rem; }
+.site-header nav a { display: block; padding-block: 0.7rem; color: var(--ink); text-decoration: none; font-weight: 560; border-bottom: 3px solid transparent; }
+.site-header nav a:hover { border-color: var(--line); }
+.site-header nav a[aria-current] { border-color: var(--brick); }
+.menu-button { display: none; min-height: 2.75rem; padding: 0 1rem; background: var(--ink); color: var(--white); border: 0; font-weight: 600; cursor: pointer; }
+@media (max-width: 1080px) {
+  .site-header .wrap { flex-wrap: wrap; column-gap: 1rem; padding-block: 1rem; min-height: 0; }
+  .brand { flex: 1 1 0; min-width: 0; }
+  .menu-button { display: block; }
+  .site-header nav { display: none; flex-basis: 100%; }
+  .site-header nav[data-open='true'] { display: block; }
+  .site-header nav ul { display: block; border-top: 1px solid var(--line); }
+  .site-header nav a { padding-block: 0.85rem; font-size: 1.125rem; border-bottom: 1px solid var(--line); }
+  .site-header nav a[aria-current] { color: var(--brick); border-color: var(--line); }
+}
+@media (max-width: 420px) { .brand { font-size: 0.9375rem; } .brand small { font-size: 0.8125rem; } }
+
+/* ── Home hero ──────────────────────────────────────────── */
+.wall { background: var(--ribs); color: var(--white); }
+.wall :is(h1, h2, a, strong) { color: var(--white); }
+.hero { position: relative; overflow: hidden; }
+.hero .wall { position: relative; padding-block: clamp(2.5rem, 5vw, 4.5rem) calc(10rem + 2vw); }
+.hero-text { width: min(100%, 39rem); }
+.hero h1 { font-size: clamp(2.75rem, 6vw, 5.4rem); line-height: 0.96; }
+.lead { font-size: clamp(1.125rem, 1.5vw, 1.3125rem); line-height: 1.5; }
+.hero .lead { margin-top: 1.4rem; max-width: 32rem; }
+.porthole { position: absolute; top: clamp(2rem, 3.5vw, 3.5rem); right: max(4vw, calc(50vw - 42rem)); width: min(41vw, 37rem); aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: clamp(10px, 1.1vw, 16px) solid var(--white); background: var(--ink); }
+.porthole img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+
+.catalog-form { margin-top: 2rem; max-width: 37rem; }
+.catalog-form label { display: block; margin-bottom: 0.5rem; font-weight: 640; }
+.catalog-form > div { display: flex; background: var(--white); padding: 6px; }
+.catalog-form input { flex: 1; min-width: 0; height: 3.25rem; padding: 0 1rem; border: 0; background: var(--white); color: var(--ink); font-size: 1.125rem; }
+.catalog-form button { height: 3.25rem; padding: 0 1.5rem; border: 0; background: var(--ink); color: var(--white); font-weight: 660; cursor: pointer; }
+.catalog-form button:hover { background: #3a3d42; }
+.catalog-form input:focus-visible, .catalog-form button:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
+.catalog-form button:focus-visible { outline-color: var(--white); outline-offset: -6px; }
+.hint { margin-top: 0.7rem; font-size: 0.9375rem; }
+.popular { margin-top: 1.4rem; max-width: 34rem; font-size: 0.9375rem; }
+
+.slab { position: absolute; left: 0; bottom: 0; display: flex; align-items: center; gap: 1rem clamp(1.5rem, 3.5vw, 3.5rem); width: min(74%, 74rem); min-height: 8.5rem; padding: 1.5rem clamp(4rem, 9vw, 8rem) 1rem max(var(--pad), calc(50vw - 42rem + var(--pad))); background: var(--white); border-top-right-radius: 8.5rem; }
+.open-now { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 0.65rem; line-height: 1.35; }
+.open-now::before { content: ''; width: 0.85rem; height: 0.85rem; border-radius: 50%; border: 3px solid var(--muted); }
+.open-now[data-open='true']::before { background: var(--open); border-color: var(--open); }
+.open-now[data-open='false']::before { border-color: var(--brick); }
+.open-now strong { font-size: 1.25rem; font-weight: 720; color: var(--ink); }
+.open-now span { grid-column: 2; font-size: 0.9375rem; }
+.week { display: grid; gap: 0.1rem; font-variant-numeric: tabular-nums; }
+.week div { display: flex; gap: 0.9rem; }
+.week dt { min-width: 4.8rem; }
+.week dd { font-weight: 660; color: var(--ink); white-space: nowrap; }
+.slab-address { font-size: 0.9375rem; }
+
+@media (max-width: 900px) {
+  .hero .wall { padding-bottom: 0; }
+  .hero-text { width: auto; }
+  .porthole { position: relative; inset: auto; width: min(64vw, 24rem); margin: 1.5rem calc(var(--pad) * -0.4) -3.5rem auto; }
+  .slab { position: relative; z-index: 1; width: 100%; flex-direction: column; align-items: flex-start; padding: 2.25rem var(--pad) 0; border-top-right-radius: 5rem; }
+}
+@media (max-width: 480px) {
+  .catalog-form > div { flex-direction: column; gap: 6px; }
+  .catalog-form input { flex: none; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
-  }
+/* ── Holiday schedule ───────────────────────────────────── */
+.holiday-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 2rem; }
+.days { display: grid; grid-template-columns: repeat(15, 1fr); gap: 4px; margin-top: 1.75rem; }
+.days li { display: grid; justify-items: start; align-content: start; gap: 0.1rem; padding: 0.7rem 0.6rem 0.8rem; background: var(--floor); font-size: 0.875rem; line-height: 1.3; }
+.days .num { font-size: 1.9rem; font-weight: 740; line-height: 1.05; color: var(--ink); font-stretch: 100%; }
+.days .time { margin-top: 0.7rem; font-variant-numeric: tabular-nums; }
+.days .closed { background: var(--ribs); color: var(--white); }
+.days .closed .num { color: var(--white); }
+.days [data-past]:not(.closed) { background: none; box-shadow: inset 0 0 0 1px var(--line); }
+.days [aria-current='date'] { box-shadow: inset 0 0 0 3px var(--ink); }
+.holiday .links { margin-top: 1rem; }
+@media (max-width: 1150px) { .days { grid-template-columns: repeat(5, 1fr); } }
+@media (max-width: 420px) { .days li { padding: 0.55rem 0.4rem 0.6rem; font-size: 0.8125rem; } .days .num { font-size: 1.6rem; } }
+
+/* ── Agenda ─────────────────────────────────────────────── */
+.with-image { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 2.5rem clamp(2rem, 6vw, 6rem); align-items: start; }
+.with-image figure { position: sticky; top: 2rem; }
+figcaption { margin-top: 0.7rem; font-size: 0.9375rem; color: var(--muted); }
+.agenda { margin-top: 2rem; }
+.agenda > section + section { margin-top: 3rem; }
+.agenda-label { padding-bottom: 0.7rem; border-bottom: 3px solid var(--brick); color: var(--brick); font-size: 1.125rem; }
+.past .agenda-label { color: var(--muted); border-color: var(--muted); }
+.event { display: grid; grid-template-columns: 4.5rem 1fr; gap: 0 1.25rem; padding-block: 1.5rem; border-bottom: 1px solid var(--line); }
+.event .date { line-height: 1.1; }
+.event .date b { display: block; font-size: 2.6rem; font-weight: 740; letter-spacing: -0.03em; line-height: 0.95; color: var(--ink); font-variant-numeric: tabular-nums; }
+.event .date span { color: var(--muted); }
+.event .date .until { display: block; margin-bottom: 0.3rem; font-size: 0.875rem; }
+.event .date .word { font-size: 1.9rem; }
+.event h4 { margin-block: 0.2rem 0.4rem; }
+.event h4 a { color: inherit; text-decoration-color: var(--line); }
+.event h4 a:hover { color: var(--brick); text-decoration-color: currentColor; }
+.event p { max-width: 42rem; }
+.event .when { white-space: normal; color: var(--ink); font-weight: 600; }
+.event .place { margin-top: 0.4rem; font-size: 0.9375rem; color: var(--muted); }
+.past .date b { font-size: 1.7rem; color: var(--muted); }
+.past .event { padding-block: 1.1rem; }
+.past .event h4 { font-size: 1.125rem; }
+.past summary { padding-block: 1rem; font-weight: 640; font-size: 1.125rem; color: var(--ink); cursor: pointer; border-bottom: 1px solid var(--line); }
+@media (max-width: 900px) {
+  .with-image { grid-template-columns: minmax(0, 1fr); }
+  .with-image figure { position: static; }
+  .event { grid-template-columns: 3.4rem 1fr; gap: 0 0.9rem; }
+  .event .date b { font-size: 2.1rem; }
 }
 
-/* ============================================================
-   Utilities
-   ============================================================ */
+/* ── Steps, facts ───────────────────────────────────────── */
+.steps ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2rem clamp(1.5rem, 3vw, 3rem); margin-top: 2.5rem; counter-reset: s; }
+.steps li { counter-increment: s; padding-top: 1.1rem; border-top: 3px solid var(--ink); }
+.steps li::before { content: counter(s) '.'; display: block; margin-bottom: 0.4rem; font-weight: 740; font-size: 1.5rem; color: var(--brick); }
+.steps h3 { margin-bottom: 0.45rem; }
+.facts dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 2.25rem clamp(1.5rem, 3vw, 3rem); margin-top: 2.25rem; }
+.facts dt { font-size: 1.25rem; font-weight: 660; line-height: 1.15; color: var(--ink); }
+.facts dt b { display: block; font-size: clamp(3rem, 5.4vw, 4.8rem); font-weight: 780; font-stretch: 112%; letter-spacing: -0.04em; line-height: 0.95; }
+.tone-ink .facts dt, .tone-ink dt { color: var(--white); }
+.facts dd { margin-top: 0.6rem; max-width: 22rem; }
 
-@layer utilities {
-  .container {
-    width: 100%;
-    margin-inline: auto;
-    padding-inline: 1rem;
-  }
-
-  @variant sm { .container { max-width: var(--breakpoint-sm); } }
-  @variant md { .container { max-width: var(--breakpoint-md); padding-inline: 2rem; } }
-  @variant lg { .container { max-width: var(--breakpoint-lg); } }
-  @variant xl { .container { max-width: var(--breakpoint-xl); } }
-  @variant 2xl { .container { max-width: var(--breakpoint-2xl); } }
-
-  /* A row that spans the page but starts where .container's content starts, so
-     it lines up with the copy above it at rest and only reaches the screen edge
-     once scrolled. The start padding reproduces what margin-inline:auto gives
-     .container, which is why the two sit together — change them together.
-
-     Percentages resolve against this element's own width, i.e. the page width.
-     A 100vw break-out cannot do that: vw counts the scrollbar the page width
-     does not, so it lands half a scrollbar off and overflows by the same. */
-  .bleed-row {
-    --bleed-max: 100%;
-    --bleed-gutter: 1rem;
-    --bleed-inset: calc((100% - min(100%, var(--bleed-max))) / 2 + var(--bleed-gutter));
-
-    padding-inline-start: var(--bleed-inset);
-    padding-inline-end: var(--bleed-gutter);
-    /* Must match the start padding, or a snapped card parks underneath it. */
-    scroll-padding-inline-start: var(--bleed-inset);
-  }
-
-  @variant sm { .bleed-row { --bleed-max: var(--breakpoint-sm); } }
-  @variant md { .bleed-row { --bleed-max: var(--breakpoint-md); --bleed-gutter: 2rem; } }
-  @variant lg { .bleed-row { --bleed-max: var(--breakpoint-lg); } }
-  @variant xl { .bleed-row { --bleed-max: var(--breakpoint-xl); } }
-  @variant 2xl { .bleed-row { --bleed-max: var(--breakpoint-2xl); } }
-
-  /* Reading measure. Put this on text columns, not on the container. */
-  .measure { max-width: 68ch; }
-
-  /* Small caps label. Replaces the monospace utility face —
-     uppercase Lexend with wide tracking reads technical enough. */
-  .eyebrow {
-    font-family: var(--font-display);
-    font-size: 0.75rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    line-height: 1;
-    color: var(--color-ink-muted);
-  }
-
-  /* Stat and project-record figures. */
-  .stat {
-    font-family: var(--font-display);
-    font-size: clamp(2.5rem, 4vw, 3.75rem);
-    font-weight: 500;
-    letter-spacing: -0.03em;
-    line-height: 1;
-    font-variant-numeric: tabular-nums;
-  }
-
-  /* Highlighter wash. One per page, maximum. */
-  .mark {
-    background-image: linear-gradient(var(--color-brand-200), var(--color-brand-200));
-    background-size: 100% 0.42em;
-    background-position: 0 88%;
-    background-repeat: no-repeat;
-    color: var(--color-ink);
-  }
-
-  /* Optional drafting grid. Hero only — it is the one accessory. */
-  .grid-field {
-    background-image:
-      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
-    background-size: 32px 32px;
-    mask-image: linear-gradient(to bottom, black, transparent 85%);
-  }
+/* ── Pictures with text ─────────────────────────────────── */
+.split .wrap { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 2rem clamp(2rem, 6vw, 6rem); align-items: center; }
+.split img { width: 100%; }
+/* Posters are portrait: keep them at a readable size instead of filling the column. */
+.split .portrait { max-width: 25rem; margin-inline: auto; }
+.split.flip .wrap { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); }
+.split.flip figure { order: 2; }
+.rooms ul { display: grid; grid-template-columns: 7fr 5fr; gap: 2.5rem clamp(1.5rem, 3vw, 3rem); margin-top: 2.25rem; }
+.rooms li:first-child { grid-row: span 2; }
+.rooms img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.rooms li:first-child img { aspect-ratio: 8 / 7.1; object-position: 20% 40%; }
+.rooms h3 { margin-block: 1rem 0.35rem; }
+.rooms h3 a { color: inherit; }
+@media (max-width: 800px) {
+  .split .wrap, .split.flip .wrap, .rooms ul { grid-template-columns: minmax(0, 1fr); }
+  .split.flip figure { order: 0; }
+  .rooms li:first-child img { aspect-ratio: 4 / 3; }
 }
 
-/* ============================================================
-   Components
-   ============================================================ */
+/* ── Heading left, content right ────────────────────────── */
+.side .wrap { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 1.75rem clamp(2rem, 5vw, 5rem); }
+@media (max-width: 900px) { .side .wrap { grid-template-columns: minmax(0, 1fr); } }
+.prose > * + * { margin-top: 1rem; }
+.prose > h3 { margin-top: 2rem; }
+.prose p, .prose li { max-width: 42rem; }
+.prose .links { margin-top: 1.75rem; }
+.prose ul:not(.links) { padding-left: 1.2rem; list-style: square; }
+.prose ul li::marker { color: var(--brick); }
+.prose li + li { margin-top: 0.35rem; }
+.rows > li, .news > li { padding-block: 1.6rem; border-top: 1px solid var(--line); }
+.rows > li:first-child, .news > li:first-child { border-top: 3px solid var(--ink); }
+.tone-ink .rows > li { border-color: #4a4e55; }
+.tone-ink .meta, .tone-ink .side-head p, .tone-ink .intro { color: #b9bec5; }
+.rows .meta { margin-top: 0.15rem; }
+.rows p:not(.meta, .links), .news p:not(.meta) { margin-top: 0.4rem; max-width: 42rem; }
+.rows .links { margin-top: 0.4rem; }
+.news h3 { margin-top: 0.2rem; font-size: 1.375rem; }
+.news h3 a { color: inherit; text-decoration-color: var(--line); }
+.news h3 a:hover { color: var(--brick); }
+.timeline li { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0.25rem 1.5rem; padding-block: 1.1rem; border-top: 1px solid var(--line); }
+.timeline b { font-size: 1.375rem; font-weight: 740; line-height: 1.2; color: var(--brick); font-variant-numeric: tabular-nums; }
+.docs li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding-block: 0.85rem; border-top: 1px solid var(--line); }
+.docs span { font-size: 0.9375rem; color: var(--muted); }
+.books { columns: 2 17rem; column-gap: 3rem; }
+.books li { break-inside: avoid; padding-block: 0.8rem; border-top: 1px solid var(--line); line-height: 1.35; }
+.books cite { display: block; font-family: var(--font-serif), serif; font-size: 1.125rem; color: var(--ink); }
+.books span { font-size: 0.9375rem; color: var(--muted); }
+@media (max-width: 560px) { .timeline li { grid-template-columns: 1fr; } }
 
-@layer components {
-  .has-external-arrow {
-    @apply inline-flex items-baseline;
-  }
+/* ── Inner page heading ─────────────────────────────────── */
+.page-head { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) clamp(12rem, 27vw, 30rem); align-items: stretch; min-height: clamp(15rem, 25vw, 23rem); border-top: 1px solid var(--line); }
+.page-head .wrap { width: 100%; max-width: none; padding-block: clamp(2rem, 4vw, 3.5rem); padding-left: max(var(--pad), calc(50vw - 42rem + var(--pad))); align-self: center; }
+.page-head h1 { max-width: 17ch; hyphens: manual; }
+.page-head .lead { margin-top: 1.1rem; max-width: 40rem; }
+.ribs { position: relative; background: var(--bars); }
+.ribs i { position: absolute; top: 50%; left: 6%; width: min(72%, 16.5rem); overflow: hidden; aspect-ratio: 1; border-radius: 50%; translate: -50% -50%; background: var(--white); border: clamp(14px, 1.8vw, 26px) solid var(--brick); outline: 10px solid var(--white); }
+.ribs img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 760px) {
+  .page-head { grid-template-columns: minmax(0, 1fr); min-height: 0; border: 0; }
+  .ribs { order: -1; height: 7rem; margin-left: 42%; }
+  .ribs i { left: 0; width: 7rem; border-width: 9px; outline-width: 7px; }
+  .page-head .wrap { padding-block: 1.75rem 1.25rem; }
+}
+.search-block { padding-block: clamp(2.5rem, 5vw, 4.5rem); margin-bottom: calc(var(--gap) / 2); }
+.search-block .lead { margin-top: 0.9rem; max-width: 40rem; }
 
-  .has-external-arrow::after {
-    content: "";
-    @apply ml-1 h-[0.8em] w-[0.8em] text-xl self-center bg-current;
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' viewBox='0 0 24 24'%3E%3Cline x1='7' y1='17' x2='17' y2='7'%3E%3C/line%3E%3Cpolyline points='7 7 17 7 17 17'%3E%3C/polyline%3E%3C/svg%3E");
-    mask-size: contain;
-    mask-repeat: no-repeat;
-    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' stroke='currentColor' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' viewBox='0 0 24 24'%3E%3Cline x1='7' y1='17' x2='17' y2='7'%3E%3C/line%3E%3Cpolyline points='7 7 17 7 17 17'%3E%3C/polyline%3E%3C/svg%3E");
-    -webkit-mask-size: contain;
-    -webkit-mask-repeat: no-repeat;
-  }
+/* ── Article ────────────────────────────────────────────── */
+.post { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 7fr) minmax(0, 4fr); gap: 2.5rem clamp(1.5rem, 4vw, 4rem); align-items: start; padding-block: calc(var(--gap) / 2) var(--gap); }
+.post:not(:has(figure)) { grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); }
+.post aside { font-size: 0.9375rem; }
+.post dl { border-top: 3px solid var(--ink); }
+.post dl div { padding-block: 0.7rem; border-bottom: 1px solid var(--line); }
+.post dt { color: var(--muted); }
+.post dd { font-weight: 600; color: var(--ink); }
+.post aside p { margin-top: 1rem; }
+.reading { font-family: var(--font-serif), serif; font-size: 1.125rem; line-height: 1.68; }
+.reading .links { font-family: var(--font-sans), sans-serif; font-size: 1.0625rem; }
+@media (max-width: 1000px) {
+  .post, .post:not(:has(figure)) { grid-template-columns: minmax(0, 1fr); }
+  .post figure { max-width: 30rem; }
 }
 
-/* ============================================================
-   Rich text — .prose-alacrity
-
-   NOTE THE LEADING DOT. The previous version of this file had
-   `prose-alacrity {` with no dot, which is a type selector for a
-   non-existent <prose-alacrity> element — the whole block was inert.
-
-   Kept UNLAYERED on purpose: unlayered CSS outranks everything
-   Tailwind emits, so these beat the typography plugin's
-   :where()-wrapped rules without a single !important.
-   ============================================================ */
-
-.prose-alacrity {
-  /* Colour. These variables are the ONLY thing the typography plugin
-     exposes — there is no --tw-prose-* for weight, size or family. */
-  --tw-prose-body: var(--color-ink);
-  --tw-prose-headings: var(--color-ink);
-  --tw-prose-lead: var(--color-ink-muted);
-  --tw-prose-links: var(--color-brand-700);
-  --tw-prose-bold: var(--color-ink);
-  --tw-prose-counters: var(--color-ink-muted);
-  --tw-prose-bullets: var(--color-brand-500);
-  --tw-prose-hr: var(--color-rule);
-  --tw-prose-quotes: var(--color-ink-muted);
-  --tw-prose-quote-borders: var(--color-brand-500);
-  --tw-prose-captions: var(--color-ink-muted);
-  --tw-prose-code: var(--color-brand-700);
-  --tw-prose-pre-code: var(--color-base-100);
-  --tw-prose-pre-bg: var(--color-ink);
-  --tw-prose-th-borders: var(--color-ink);
-  --tw-prose-td-borders: var(--color-rule);
-
-  /* Body sits at Lexend's own defaults, deliberately.
-     Only the base size and leading move across the breakpoint; everything
-     downstream is in em — h3 1.5em, h4 1em, .lead 1.2em, code and table
-     0.9em — so it rescales on its own.
-     At lg+ the leading is 1.6 rather than prose-xl's own 1.8: 20px x 1.6 is
-     the 2rem the app's old `leading-8` toggle set, and that pairing is what
-     the rest of the styles assume. */
-  font-family: var(--font-body);
-  font-size: 1rem;
-  font-weight: 400;
-  line-height: 1.75;
-  letter-spacing: 0;
-}
-
-/* Everything below lg reads at the plugin's regular base; lg and up step to
-   its xl size. The step was at md until md was handed the small-screen
-   treatment elsewhere — a 20px body is wide copy's size, and at md the
-   container is still narrow enough that it runs short of words per line.
-   Same shape as the .prose-md rule further down, which this now makes
-   redundant — that class was the opt-in for exactly this behaviour before it
-   became the default. */
-@variant lg {
-  .prose-alacrity {
-    font-size: 1.25rem;
-    line-height: 1.6;
-  }
-}
-
-.prose-alacrity :is(h1, h2, h3, h4) {
-  font-family: var(--font-display);
-  text-wrap: balance;
-}
-
-.prose-alacrity h1 {
-  font-size: clamp(2.75rem, 6vw, 5rem);
-  font-weight: 500;          /* not 700 — large + bold is where Lexend goes bubbly */
-  letter-spacing: -0.045em;
-  line-height: 0.95;
-  margin-bottom: 1.5rem;
-}
-
-.prose-alacrity h2 {
-  font-size: clamp(2.25rem, 3vw, 2.75rem);
-  font-weight: 600;
-  letter-spacing: -0.035em;
-  line-height: 1.05;
-  margin-top: 4rem;
-  margin-bottom: 1.25rem;
-  /* Purple by default — h2 is the section heading, and this is the one place
-     the brand colour carries a whole line without fighting the body copy.
-     Set on the element rather than through --tw-prose-headings, which the
-     plugin applies to h1-h4 alike.
-
-     This cannot be overridden by a `prose-h2:text-*` utility. Those live in
-     Tailwind's utilities layer, and everything in this file is unlayered —
-     unlayered beats any layer regardless of specificity. A block that needs a
-     different h2 colour needs an unlayered rule here, like the one below. */
-  color: var(--color-primary);
-}
-
-/* Over a primary ground the heading cannot also be primary. This has to come
-   after the rule above and outrank it — (0,2,1) against (0,1,1) — because
-   .prose-on-primary only sets --tw-prose-headings, which the explicit colour
-   above would otherwise win against. */
-.prose-alacrity.prose-on-primary h2 {
-  color: var(--color-primary-content);
-}
-
-.prose-alacrity h3 {
-  font-size: 1.5em;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  line-height: 1.25;
-  margin-top: 2.5rem;
-  margin-bottom: 0.75rem;
-}
-
-.prose-alacrity h4 {
-  font-size: 1em;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  line-height: 1.6;
-  margin-top: 2rem;
-  margin-bottom: 0.5rem;
-}
-
-.prose-alacrity :is(h1, h2, h3, h4):first-child {
-  margin-top: 0;
-}
-
-/* Emphasis. Weight contrast rather than italics — against a 500
-   heading an <em> at 800 is a real departure. Delete if your editors
-   expect italics to render as italics. */
-.prose-alacrity em {
-  font-style: normal;
-  font-weight: 800;
-  color: var(--color-ink);
-}
-
-.prose-alacrity strong {
-  font-weight: 600;
-}
-
-.prose-alacrity p {
-  margin-block: 1.25rem;
-}
-
-/* Lexical keeps a trailing empty paragraph whenever an editor presses Enter
-   after a block — inserting an image and hitting return leaves one behind. It
-   converts to `<p><br></p>`, which is NOT :empty (the <br> is a child), so it
-   still claims a line box plus the 1.25rem margins above and below.
-   Most visible in the content block's image column, where it was adding dead
-   space under the picture.
-
-   Two selectors because CSS cannot ask "has no text": :empty covers a <p> with
-   no children at all, and the :has() covers the <br>-only case. A paragraph
-   holding real text has no element children, so it can never match either. */
-.prose-alacrity p:empty,
-.prose-alacrity p:has(> br:only-child) {
-  display: none;
-}
-
-.prose-alacrity .lead {
-  font-size: 1.2em;
-  font-weight: 400;
-  line-height: 1.5;
-  color: var(--color-ink-muted);
-}
-
-.prose-alacrity a {
-  font-weight: 500;
-  text-decoration-line: underline;
-  text-decoration-thickness: 2px;
-  text-decoration-color: var(--color-brand-200);
-  text-underline-offset: 3px;
-  transition: text-decoration-color 150ms ease-out;
-}
-
-.prose-alacrity a:hover {
-  text-decoration-color: var(--color-brand-700);
-}
-
-.prose-alacrity :is(ul, ol) {
-  margin-block: 1.25rem;
-  padding-inline-start: 1.25rem;
-}
-
-.prose-alacrity li {
-  margin-block: 0.375rem;
-  padding-inline-start: 0.375rem;
-}
-
-.prose-alacrity blockquote {
-  margin-block: 2rem;
-  border-inline-start-width: 2px;
-  padding-inline-start: 1.25rem;
-  font-style: normal;
-  font-weight: 400;
-}
-
-/* The plugin injects curly quotes into blockquotes. Remove them. */
-.prose-alacrity blockquote p::before,
-.prose-alacrity blockquote p::after {
-  content: none;
-}
-
-.prose-alacrity hr {
-  margin-block: 4rem;
-}
-
-/* Rich-text uploads render as a bare <img>, or as a <picture> wrapping
-   <source>s plus an <img> once the media doc has generated sizes. <picture> is
-   inline by default, so it has to become a block before it can carry spacing. */
-.prose-alacrity picture {
-  display: block;
-}
-
-.prose-alacrity :is(img, picture) {
-  /* Two values: start then end. Bottom is half the top, so an image sits
-     closer to the text it introduces than to the text it follows. */
-  margin-block: 5rem 2.5rem;
-}
-
-/* The outer <picture> owns the spacing; without this the inner <img> adds its
-   own on top and the gap doubles. */
-.prose-alacrity picture img {
-  margin-block: 0;
-}
-
-.prose-alacrity img {
-  border-radius: var(--radius-box);
-}
-
-/* An image that opens its block has nothing above it to be separated from, so
-   the 5rem lands as dead space. Most visible in the content block, whose
-   columns stack on mobile: a copy column followed by an image column showed a
-   ~130px hole. Mirrors the :first-child rule the headings already use. */
-.prose-alacrity :is(img, picture):first-child {
-  margin-top: 0;
-}
-
-.prose-alacrity figcaption {
-  margin-top: 0.75rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-}
-
-/* Code keeps a real monospace — alignment carries meaning there. */
-.prose-alacrity :is(code, pre) {
-  font-family: var(--font-mono);
-}
-
-.prose-alacrity code {
-  font-weight: 500;
-  font-size: 0.9em;
-  background-color: var(--color-brand-100);
-  padding: 0.125rem 0.375rem;
-  border-radius: 2px;
-}
-
-/* The plugin wraps inline code in literal backticks. Remove them. */
-.prose-alacrity code::before,
-.prose-alacrity code::after {
-  content: none;
-}
-
-.prose-alacrity pre {
-  margin-block: 2rem;
-  padding: 1.25rem;
-  border-radius: 2px;
-  font-size: 0.9em;
-  line-height: 1.7777778;
-}
-
-.prose-alacrity pre code {
-  background-color: transparent;
-  padding: 0;
-  font-size: inherit;
-}
-
-.prose-alacrity table {
-  font-size: 0.9em;
-  line-height: 1.5555556;
-  font-variant-numeric: tabular-nums;
-}
-
-.prose-alacrity th {
-  padding-block: 0.75rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--color-ink-muted);
-}
-
-.prose-alacrity td {
-  padding-block: 0.75rem;
-}
-
-/* Lexical wraps each table cell's content in a paragraph, and the rule above
-   gives every paragraph 1.25rem of block margin — inside a cell that reads as
-   a blank line above and below each value. The cell's own padding is what
-   should space a row. */
-.prose-alacrity :is(th, td) > p {
-  margin-block: 0;
-}
-
-/* ------------------------------------------------------------------
-   .prose-md — responsive body scale.
-
-   .prose-alacrity is pinned to the xl step (20px) at every width, which
-   is heavy on a phone. This drops it to the plugin's default step below
-   lg and restores xl from lg up.
-
-   Only the base font-size and leading move. Everything downstream is
-   already expressed in em — h3 1.5em, h4 1em, .lead 1.2em, code and
-   table 0.9em — so it rescales on its own. h1 and h2 are viewport
-   clamps and are deliberately left alone.
-
-   Leading is 1.6 at lg+, matching .prose-alacrity, NOT the plugin's xl
-   value of 1.8 — 20px x 1.6 is the 2rem the old `leading-8` toggle set,
-   and that pairing is what the app standardised on.
-
-   Same unlayered placement and doubled-class specificity as
-   .prose-on-primary, for the same reason: a Tailwind utility can never
-   override .prose-alacrity's unlayered declarations.
-   ------------------------------------------------------------------ */
-.prose-alacrity.prose-md {
-  font-size: 1rem;      /* plugin `prose` base */
-  line-height: 1.75;
-}
-
-@variant lg {
-  .prose-alacrity.prose-md {
-    font-size: 1.25rem; /* plugin `prose-xl` size, app leading */
-    line-height: 1.6;
-  }
-}
-
-/* ------------------------------------------------------------------
-   .prose-on-primary — rich text sitting on a primary/dark surface.
-
-   COLOUR ONLY. Every size, weight, leading and margin stays with
-   .prose-alacrity so text matches the rest of the app; this just
-   repoints the palette so it is legible on primary.
-
-   Must live here, unlayered, next to .prose-alacrity: those --tw-prose-*
-   declarations are unlayered too, so a Tailwind utility could never
-   override them no matter how specific — the utilities layer always
-   loses to unlayered CSS. Doubling the class gives (0,2,0) > (0,1,0).
-   ------------------------------------------------------------------ */
-.prose-alacrity.prose-on-primary {
-  --tw-prose-body: var(--color-primary-content);
-  --tw-prose-headings: var(--color-primary-content);
-  --tw-prose-lead: var(--color-primary-content);
-  --tw-prose-links: var(--color-primary-content);
-  --tw-prose-bold: var(--color-primary-content);
-  --tw-prose-counters: var(--color-primary-content);
-  --tw-prose-bullets: var(--color-primary-content);
-  --tw-prose-hr: var(--color-primary-content);
-  --tw-prose-quotes: var(--color-primary-content);
-  --tw-prose-quote-borders: var(--color-primary-content);
-  --tw-prose-captions: var(--color-primary-content);
-  --tw-prose-th-borders: var(--color-primary-content);
-  --tw-prose-td-borders: var(--color-primary-content);
-}
-
-/* ------------------------------------------------------------------
-   .prose-card — rich text scaled down to a regular card.
-
-   The card's title is an h2 and its description is body copy, which at
-   .prose-alacrity's own sizes means a clamp(2.25rem, 3vw, 2.75rem)
-   heading with 4rem above it inside a 280px card. This keeps the h2 an
-   h2 — display family, its weight, its tracking — and only resets what
-   the card cannot afford: size, leading and the block margins.
-
-   The sizes are the ones the card used before the fields became rich
-   text: text-lg stepping to text-3xl for the title, text-sm to text-lg
-   for the description.
-
-   Unlayered and doubled-class for the usual reason: .prose-alacrity's
-   own declarations are unlayered, so a Tailwind utility — prose-h2:text-lg
-   included — can never override them.
-   ------------------------------------------------------------------ */
-.prose-alacrity.prose-card :is(h1, h2, h3, h4) {
-  font-size: 1.125rem;
-  line-height: 1.25;
-  margin-block: 0;
-}
-
-.prose-alacrity.prose-card p {
-  font-size: 0.875rem;
-  line-height: 1.5;
-  margin-block: 0;
-}
-
-/* A description can hold more than one paragraph; only the gap between
-   them needs space, never the edges — the card's padding owns those. */
-.prose-alacrity.prose-card p + p {
-  margin-top: 0.5rem;
-}
-
-@variant lg {
-  .prose-alacrity.prose-card :is(h1, h2, h3, h4) {
-    font-size: 1.875rem;
-  }
-
-  .prose-alacrity.prose-card p {
-    font-size: 1.125rem;
-  }
-}
-
-/* .prose-big-card — a big card's copy spaced exactly like a regular card's
-   (.prose-card above): no block margins on headings or paragraphs, only the
-   gap between consecutive paragraphs, and the card's own padding owns the
-   edges. What it does not take from .prose-card is the size — a big card
-   keeps .prose-alacrity's type scale. Unlayered and doubled-class for the
-   same reason as .prose-card. */
-.prose-alacrity.prose-big-card :is(h1, h2, h3, h4, p) {
-  margin-block: 0;
-}
-
-.prose-alacrity.prose-big-card p + p {
-  margin-top: 0.5rem;
-}
-
-/* Headings are link targets (ids from RichText's headingConverter). Land them
-   below the fixed header rather than underneath it. */
-.prose-alacrity :is(h1, h2, h3, h4)[id] {
-  scroll-margin-top: 7.5rem;
-}
-
-/* On a phone a single long word in a big heading can be wider than the screen
-   — "Implementing" in the about-us hero, once Android's larger text setting is
-   on — and it was clipped. Hyphenate instead, but only words of 10+ letters
-   and only below sm, so headings that already fit never change. `anywhere`
-   (not break-word) is the fallback where no hyphenation dictionary exists, and
-   it also lets a centred, shrink-to-fit heading block narrow to the screen —
-   break-word does not change how wide such a block thinks it must be. */
-@media (max-width: 39.99rem) {
-  .prose-alacrity :is(h1, h2, h3) {
-    hyphens: auto;
-    hyphenate-limit-chars: 10 4 4;
-    overflow-wrap: anywhere;
-  }
-}
-
-/* The description sat at primary-content/70 as plain markup. Only the body
-   colour moves — a link inside it still reads at full strength. */
-.prose-alacrity.prose-card-muted {
-  --tw-prose-body: color-mix(in oklab, var(--color-primary-content) 70%, transparent);
-}
-
-/* The few places .prose-alacrity paints a colour directly rather than
-   through a --tw-prose-* variable. */
-.prose-alacrity.prose-on-primary :is(em, strong) {
-  color: var(--color-primary-content);
-}
-
-.prose-alacrity.prose-on-primary .lead {
-  color: var(--color-primary-content);
-}
-
-.prose-alacrity.prose-on-primary a {
-  text-decoration-color: color-mix(in oklab, var(--color-primary-content) 50%, transparent);
-}
-
-.prose-alacrity.prose-on-primary a:hover {
-  text-decoration-color: var(--color-primary-content);
-}
-
-/* brand-100 on primary is invisible; borrow the ink surface instead. */
-.prose-alacrity.prose-on-primary code {
-  background-color: color-mix(in oklab, var(--color-primary-content) 15%, transparent);
-  color: var(--color-primary-content);
-}
-
-/* .mark-burn — heat travelling through the letterforms */
-
-.mark-burn {
-  --burn-speed: 5s;
-
-  /* 100deg rather than 90deg — the slight diagonal makes the pass
-     read as heat moving through, not a bar sliding across. */
-  background-image: linear-gradient(
-    100deg,
-    var(--color-brand-900) 0%,
-    var(--color-brand-900) 34%,
-    var(--color-brand-700) 42%,
-    var(--color-brand-500) 50%,
-    var(--color-brand-700) 58%,
-    var(--color-brand-900) 66%,
-    var(--color-brand-900) 100%
-  );
-
-  /* Both ends are brand-900, so the loop wraps invisibly. */
-  background-size: 320% 100%;
-  background-position: 0% 0;
-  background-repeat: no-repeat;
-
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-
-  /* Faint bloom following the glyph shapes. Uses the element's own
-     alpha, so no duplicated text for a screen reader to read twice. */
-  filter: drop-shadow(0 0 0.14em rgb(101 80 163 / 0.28));
-
-  padding-inline: 0.04em;
-}
-
-@keyframes burn-sweep {
-  from { background-position: 0% 0; }
-  to   { background-position: 100% 0; }
-}
-
+/* ── Contact, placeholder, 404 ──────────────────────────── */
+.contact .wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 2.5rem clamp(1.5rem, 4vw, 4rem); }
+.contact .wrap > div { padding-top: 1.1rem; border-top: 3px solid var(--ink); }
+.contact h2 { font-size: 1.375rem; margin-bottom: 1rem; }
+.contact address { font-size: 1.375rem; line-height: 1.4; color: var(--ink); }
+.contact .open-now { margin-bottom: 1rem; }
+.contact p:not(.open-now, .links) { margin-top: 1rem; color: var(--muted); }
+.phones div { padding-block: 0.5rem; }
+.phones dt { font-size: 0.9375rem; color: var(--muted); }
+.phones dd { font-size: 1.1875rem; font-weight: 620; }
+.placeholder { padding-block: 1rem; }
+.placeholder p { max-width: 52rem; padding: 1rem 1.25rem; border: 2px dashed var(--muted); }
+.not-found { padding-bottom: var(--gap); }
+.not-found .links { flex-direction: column; margin-top: 0.5rem; }
+
+/* ── Footer ─────────────────────────────────────────────── */
+.site-footer { background: var(--ink); color: #d5d8dc; padding-block: clamp(3rem, 6vw, 5rem) 2rem; }
+.site-footer a { color: var(--white); }
+.site-footer h2 { font-size: 1.0625rem; letter-spacing: 0; color: var(--white); margin-bottom: 0.9rem; }
+.footer-grid { display: grid; grid-template-columns: 1.4fr 1.4fr 1fr 1fr; gap: 2.5rem clamp(1.5rem, 4vw, 4rem); }
+.footer-id p { margin-top: 1.1rem; max-width: 15rem; font-size: 1.25rem; font-weight: 680; line-height: 1.25; color: var(--white); }
+.site-footer .week { margin-top: 1rem; }
+.site-footer .week dd { color: var(--white); }
+.site-footer li a, .site-footer address a { display: inline-block; padding-block: 0.3rem; text-decoration-color: #767b83; }
+.disclaimer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #4a4e55; font-size: 0.9375rem; }
+@media (max-width: 1000px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .footer-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* ── One entrance: the window opens, the slab slides in ─── */
 @media (prefers-reduced-motion: no-preference) {
-  .mark-burn {
-    animation: burn-sweep var(--burn-speed) linear infinite;
-  }
+  .porthole { animation: open 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+  .slab { animation: slide 0.8s 0.1s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
 }
-
-/* Transparent fill kills the selection highlight. Restore it. */
-.mark-burn::selection {
-  -webkit-text-fill-color: var(--color-brand-900);
-  color: var(--color-brand-900);
-  background: var(--color-brand-200);
-}
-
-/* Without background-clip:text the text renders invisible.
-   Never let the fallback be nothing. */
-@supports not ((-webkit-background-clip: text) or (background-clip: text)) {
-  .mark-burn {
-    color: var(--color-brand-700);
-    -webkit-text-fill-color: var(--color-brand-700);
-    background-image: none;
-    filter: none;
-  }
-}
-
-/* Slower in body copy than in a headline. */
-.prose-alacrity .mark-burn {
-  --burn-speed: 7.5s;
-}
-
-
-/* .mark-primary — the plain house colour for a run of text.
-
-   The descendant selector is doing real work: inside .prose-alacrity the
-   typography plugin sets its own colour on strong, em and code, and a rule on
-   the element beats a colour inherited from the span wrapping it. Without it,
-   bolding part of a coloured run silently drops the colour. */
-
-.mark-primary,
-.mark-primary * {
-  color: var(--color-primary);
-}
-
-
-/* .mark-highlight — .mark-burn's lighter, stiller sibling.
-
-   Every stop sits a step up the scale from the burn, and nothing animates it.
-   Both are deliberate: this one goes in body copy, where heat travelling
-   through the words pulls the eye off the sentence it is meant to be reading. */
-
-.mark-highlight {
-  /* A step lighter than the scale goes, so brand-500 is lifted toward the
-     brand-200 wash. 4.83:1 on base-100 — the lightest this can be and still
-     clear AA for body text, which binds harder here than on .mark-burn:
-     the gradient never moves, so whichever glyphs land on the peak stay
-     there. */
-  --highlight-peak: color-mix(in srgb, var(--color-brand-500) 85%, var(--color-brand-200));
-
-  /* Same 100deg tilt as the burn, so the two read as one family. */
-  background-image: linear-gradient(
-    100deg,
-    var(--color-brand-700) 0%,
-    var(--color-brand-500) 30%,
-    var(--highlight-peak) 50%,
-    var(--color-brand-500) 70%,
-    var(--color-brand-700) 100%
-  );
-
-  /* 100%, not the burn's 320%: the gradient spans the run once and stops
-     there. No background-size headroom means there is nothing to sweep. */
-  background-size: 100% 100%;
-  background-position: 0 0;
-  background-repeat: no-repeat;
-
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  -webkit-text-fill-color: transparent;
-
-  padding-inline: 0.04em;
-}
-
-/* Transparent fill kills the selection highlight. Restore it. */
-.mark-highlight::selection {
-  -webkit-text-fill-color: var(--color-brand-900);
-  color: var(--color-brand-900);
-  background: var(--color-brand-200);
-}
-
-/* Without background-clip:text the text renders invisible.
-   Never let the fallback be nothing. */
-@supports not ((-webkit-background-clip: text) or (background-clip: text)) {
-  .mark-highlight {
-    color: var(--color-brand-500);
-    -webkit-text-fill-color: var(--color-brand-500);
-    background-image: none;
-  }
-}
-
-
-.progressive-blur-container > .blur-filter:nth-child(7) {
-  backdrop-filter: blur(2px);
-  mask: linear-gradient(rgba(0, 0, 0, 0) 10%, rgba(0, 0, 0, 1) 20%, rgba(0, 0, 0, 1) 40%, rgba(0, 0, 0, 0) 50%);
-}
-
-.progressive-blur-container > .blur-filter:nth-child(6) {
-  backdrop-filter: blur(4px);
-  mask: linear-gradient(rgba(0, 0, 0, 0) 15%, rgba(0, 0, 0, 1) 30%, rgba(0, 0, 0, 1) 50%, rgba(0, 0, 0, 0) 60%);
-}
-
-.progressive-blur-container > .blur-filter:nth-child(5) {
-  backdrop-filter: blur(8px);
-  mask: linear-gradient(rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 1) 40%, rgba(0, 0, 0, 1) 60%, rgba(0, 0, 0, 0) 70%);
-}
-
-.progressive-blur-container > .blur-filter:nth-child(4) {
-  backdrop-filter: blur(16px);
-  mask: linear-gradient(rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, 1) 60%, rgba(0, 0, 0, 1) 80%, rgba(0, 0, 0, 0) 90%);
-}
-
-.progressive-blur-container > .blur-filter:nth-child(3) {
-  backdrop-filter: blur(32px);
-  mask: linear-gradient(rgba(0, 0, 0, 0) 60%, rgba(0, 0, 0, 1) 80%);
-}
-
-.progressive-blur-container > .blur-filter:nth-child(2) {
-  z-index: 10;
-  backdrop-filter: blur(64px);
-  mask: linear-gradient(rgba(0, 0, 0, 0) 70%, rgba(0, 0, 0, 1) 100%)
-}
-
-
-
-.progressive-blur-container > .blur-filter {
-  position: absolute;
-  top: 0;
-  left: 0;
-  bottom: 0;
-  right: 0;
-}
-
-.prose-alacrity p:empty,
-.prose-alacrity p:has(> br:only-child) {
-  display: none;
-}
-
-/* ------------------------------------------------------------------
-   View transitions.
-
-   Driven by React's <ViewTransition> through Next's experimental
-   viewTransition flag (next.config.js). Every page's content lifts in: the
-   old page fades out fast, the new one fades in a beat later while rising
-   12px. Old leaves quickly so it does not compete; new arrives more gently
-   so it registers. (PageTransition.)
-
-   Everything else holds still: the root snapshot swaps instantly instead of
-   cross-fading, and the header is pinned above the moving content.
-   ------------------------------------------------------------------ */
-
-:root {
-  --vt-exit: 140ms;
-  --vt-enter: 300ms;
-  --vt-enter-delay: 90ms;
-  --vt-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-@keyframes vt-fade-out {
-  to {
-    opacity: 0;
-  }
-}
-
-@keyframes vt-lift-in {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-}
-
-/* Only named things animate. Without this the browser cross-fades the whole
-   page as well, so the footer and backdrop would ghost under the content. */
-::view-transition-old(root) {
-  display: none;
-}
-::view-transition-new(root) {
-  animation: none;
-}
-
-/* Pinned: no animation of its own, and painted above the content groups,
-   which would otherwise draw over it as they lift in. `display: none` on the
-   old snapshot stops both headers showing for a frame. */
-::view-transition-group(site-header) {
-  animation: none;
-  z-index: 100;
-}
-::view-transition-old(site-header) {
-  display: none;
-}
-::view-transition-new(site-header) {
-  animation: none;
-}
-
-/* The page loader (components/PageLoader) is a fixed cover over the content.
-   The lift draws content groups above the page, cover included, so the cover
-   is pinned the same way as the header — above the content, below the header —
-   or the new page would show through it for the length of the lift. */
-::view-transition-group(page-loader) {
-  animation: none;
-  z-index: 90;
-}
-::view-transition-old(page-loader) {
-  display: none;
-}
-::view-transition-new(page-loader) {
-  animation: none;
-}
-
-/* Page content (the classes PageTransition gives its <ViewTransition>). */
-::view-transition-old(.page-exit) {
-  animation: var(--vt-exit) ease-in both vt-fade-out;
-}
-::view-transition-new(.page-enter) {
-  animation: var(--vt-enter) var(--vt-ease) var(--vt-enter-delay) both vt-lift-in;
-}
-
-/* Reduced motion: no movement and no fades — the page simply changes, which
-   is what navigating does without any of this. */
-@media (prefers-reduced-motion: reduce) {
-  ::view-transition-group(*),
-  ::view-transition-old(*),
-  ::view-transition-new(*) {
-    animation-duration: 0s !important;
-    animation-delay: 0s !important;
-  }
-}
+@keyframes open { from { clip-path: circle(12% at 50% 50%); } to { clip-path: circle(51% at 50% 50%); } }
+@keyframes slide { from { transform: translateX(-3rem); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .arrow { transition: none; } }
+@media print { .site-header nav, .menu-button, .catalog-form, .ribs { display: none; } }

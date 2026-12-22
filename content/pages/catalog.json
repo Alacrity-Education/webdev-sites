@@ -1,0 +1,132 @@
+{
+  "id": 2,
+  "slug": "catalog",
+  "title": "Catalog",
+  "head": {
+    "title": "Catalogul bibliotecii",
+    "lead": "Verifică de acasă dacă o carte există, apoi vino după ea sau rezerv-o.",
+    "image": {
+      "$ref": "media/9"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "search",
+      "title": "Caută o carte",
+      "text": "Scrie un titlu, un autor sau un subiect."
+    },
+    {
+      "blockType": "books",
+      "title": "Cele mai împrumutate titluri",
+      "intro": "Din topul afișat în catalogul bibliotecii la 22 decembrie 2026.",
+      "items": [
+        {
+          "title": "Ultima noapte de dragoste, întâia noapte de război",
+          "author": "Camil Petrescu"
+        },
+        {
+          "title": "Moara cu noroc",
+          "author": "Ioan Slavici"
+        },
+        {
+          "title": "Maitreyi",
+          "author": "Mircea Eliade"
+        },
+        {
+          "title": "Baltagul",
+          "author": "Mihail Sadoveanu"
+        },
+        {
+          "title": "Totul se termină cu noi",
+          "author": "Colleen Hoover"
+        },
+        {
+          "title": "Matilda",
+          "author": "Roald Dahl"
+        },
+        {
+          "title": "Ion",
+          "author": "Liviu Rebreanu"
+        },
+        {
+          "title": "Oamenii fericiți citesc și beau cafea",
+          "author": "Agnès Martin-Lugand"
+        },
+        {
+          "title": "Viața e ușoară, nu-ți face griji",
+          "author": "Agnès Martin-Lugand"
+        },
+        {
+          "title": "Amintiri din copilărie. Povești. Povestiri",
+          "author": "Ion Creangă"
+        },
+        {
+          "title": "Mara",
+          "author": "Ioan Slavici"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "tone": "grey",
+      "title": "N-ai găsit titlul?",
+      "items": [
+        {
+          "title": "Rezervă o carte împrumutată",
+          "text": "Dacă exemplarul este la alt cititor, poți cere să fie rezervat pentru tine. Rezervarea este gratuită."
+        },
+        {
+          "title": "Împrumut interbibliotecar",
+          "text": "Pentru documente care nu există în colecții, completezi o cerere tip la Compartimentul Completare, prelucrare, organizare colecții. Cărțile aduse de la alte biblioteci din țară se consultă în sălile de lectură."
+        },
+        {
+          "title": "Din alte localități ale județului",
+          "text": "Poți cere cărți și prin biblioteca orășenească sau comunală, pe bază de cerere tip, pentru cel mult 15 zile."
+        },
+        {
+          "title": "Întreabă un bibliotecar",
+          "text": "Sună la relații cu publicul, [0347 804 402](tel:+40347804402), sau scrie la [bjmarinpreda@yahoo.com](mailto:bjmarinpreda@yahoo.com). La e-mail primești răspuns în 3 zile lucrătoare."
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Ce găsești în colecții",
+      "items": [
+        {
+          "value": "163.000",
+          "unit": "de volume, aproximativ",
+          "text": "Cât număra fondul în 2023. În 1949 biblioteca avea 3.000 de volume, iar în 1974, 44.000."
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "title": "Fonduri speciale",
+      "intro": "Pe lângă cartea curentă, cu caracter enciclopedic.",
+      "items": [
+        {
+          "title": "Fondul Localya",
+          "text": "Opere ale scriitorilor și publiciștilor din Teleorman."
+        },
+        {
+          "title": "Periodice teleormănene",
+          "text": "Ziare și reviste locale. Din depozit se pot cere cel mult 2 unități pe zi. Pentru mai multe se face o cerere scrisă, rezolvată în 24 de ore."
+        },
+        {
+          "title": "Carte în limbi străine",
+          "text": "Un fond separat de carte în limbă străină."
+        },
+        {
+          "title": "Lucrări de referință",
+          "text": "Dicționare, enciclopedii și albume din diferite domenii, pentru consultare în sala de lectură."
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Catalog online și colecții",
+    "description": "Caută cărți în catalogul online al bibliotecii județene din Alexandria, rezervă titluri și află ce colecții speciale există."
+  },
+  "_status": "published"
+}

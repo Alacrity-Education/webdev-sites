@@ -1,0 +1,39 @@
+{
+  "id": 4,
+  "slug": "evenimente",
+  "title": "Evenimente",
+  "head": {
+    "title": "Evenimente",
+    "lead": "Expoziții de carte, lansări, cluburi și întâlniri pentru toate vârstele.",
+    "image": {
+      "$ref": "media/8"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "agenda",
+      "title": "Agenda",
+      "show": "all",
+      "image": {
+        "$ref": "media/12"
+      },
+      "caption": "Afișul săptămânii „Sărbătoarea Crăciunului”, 14–18 decembrie 2026."
+    },
+    {
+      "blockType": "news",
+      "tone": "grey",
+      "title": "Pe larg",
+      "intro": "Articole despre evenimentele recente.",
+      "limit": 5,
+      "more": {
+        "label": "Toate noutățile",
+        "href": "/noutati"
+      }
+    }
+  ],
+  "meta": {
+    "title": "Evenimente și agendă culturală",
+    "description": "Expoziții, lansări de carte, cluburi și activități pentru școli la Biblioteca Județeană „Marin Preda” Teleorman, cu date și ore."
+  },
+  "_status": "published"
+}
