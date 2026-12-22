@@ -68,7 +68,7 @@ export const Prose: React.FC<
       {image && (
         <figure className={poster ? 'figure figure--poster' : 'figure'}>
           <Photo image={image} sizes="(max-width: 900px) 100vw, 640px" />
-          {caption && <figcaption>{caption}</figcaption>}
+          {caption && <figcaption>{nb(caption)}</figcaption>}
         </figure>
       )}
     </div>
@@ -90,13 +90,13 @@ export const Petals: React.FC<
           <Petal art={p.art} />
           <div>
             <h3>{nb(p.title)}</h3>
-            {p.meta && <p className="meta">{p.meta}</p>}
+            {p.meta && <p className="meta">{nb(p.meta)}</p>}
             <p>
               <Rich text={p.text} />
             </p>
             {p.links?.map((l) => (
               <p key={l.href}>
-                <A href={l.href}>{l.label}</A>
+                <A href={l.href}>{nb(l.label)}</A>
               </p>
             ))}
           </div>
@@ -114,7 +114,7 @@ export const Rows: React.FC<
     <dl className="rows">
       {items.map(([k, v]) => (
         <div key={k}>
-          <dt>{k}</dt>
+          <dt>{nb(k)}</dt>
           <dd>
             <Rich text={v} />
           </dd>

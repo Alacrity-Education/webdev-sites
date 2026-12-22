@@ -1,7 +1,7 @@
 import React from 'react'
 
 import { getFooter } from '@/components/site/content'
-import { A, Button, Missing, tel } from '@/components/site/ui'
+import { A, Button, Missing, nb, tel } from '@/components/site/ui'
 
 /** Names over public/harta.svg, in that file's 1200 x 763 space. */
 const LABELS: { text: string; x: number; y: number; rotate?: number; className?: string }[] = [
@@ -78,7 +78,7 @@ export const Visit = async ({
             <div>
               <dt>Adresa</dt>
               <dd>
-                Str. 1 Decembrie 1918, nr. 62, 805300 Tecuci, județul Galați
+                {nb('Str. 1 Decembrie 1918, nr. 62, 805300 Tecuci, județul Galați')}
                 <span>
                   <A href="https://www.openstreetmap.org/way/247439547">Deschide harta</A>
                 </span>

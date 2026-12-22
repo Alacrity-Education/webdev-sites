@@ -3,8 +3,16 @@ import React from 'react'
 
 import type { Img, LinkItem, Text } from './content'
 
-/** Keeps "într-o" on one line: browsers break after the hyphen. */
-export const nb = (s: string) => s.replace(/(\p{L})-(?=\p{L})/gu, '$1-\u2060')
+const MONTHS =
+  'ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie'
+
+/** Keeps "într-o", "2–3 septembrie", "Str. 1 Decembrie", "nr. 62" and "1.000 lei" on one line. */
+export const nb = (s: string) =>
+  s
+    .replace(/(\p{L})-(?=\p{L})/gu, '$1-\u2060')
+    .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
+    .replace(new RegExp(`(\\d) (?=(?:${MONTHS}|lei|MB)(?!\\p{L}))`, 'giu'), '$1\u00a0')
+    .replace(/(?<!\p{L})(nr\.|str\.|ISSN|a) (?=\d|[IVXL]+-)/giu, '$1\u00a0')
 
 const day = new Intl.DateTimeFormat('ro-RO', {
   day: 'numeric',
@@ -67,7 +75,7 @@ export const Rich: React.FC<{ text: string }> = ({ text }) => (
       const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
       return m ? (
         <A key={i} href={m[2]!}>
-          {m[1]}
+          {nb(m[1]!)}
         </A>
       ) : (
         nb(part)
@@ -108,7 +116,7 @@ export const Missing: React.FC<{ text?: string }> = ({ text }) =>
 
 export const Button: React.FC<{ link: LinkItem; line?: boolean }> = ({ link, line }) => (
   <A href={link.href} className={line ? 'button button--line' : 'button'}>
-    {link.label}
+    {nb(link.label)}
   </A>
 )
 

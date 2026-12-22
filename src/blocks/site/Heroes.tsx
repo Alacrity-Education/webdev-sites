@@ -25,7 +25,7 @@ export const HomeHero: React.FC<{
       <div className="home-hero__photo">
         <Photo image={image} eager sizes="(max-width: 900px) 110vw, 75vw" />
       </div>
-      <figcaption>{caption}</figcaption>
+      <figcaption>{nb(caption)}</figcaption>
     </figure>
   </section>
 )

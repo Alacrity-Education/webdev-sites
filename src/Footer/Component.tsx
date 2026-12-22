@@ -1,7 +1,7 @@
 import React from 'react'
 
 import { getFooter, getHeader, type LinkItem } from '@/components/site/content'
-import { A, tel } from '@/components/site/ui'
+import { A, nb, tel } from '@/components/site/ui'
 import { Logo } from '@/components/Logo/Logo'
 
 const Column: React.FC<{ title: string; links: LinkItem[] }> = ({ title, links }) => (
@@ -27,7 +27,7 @@ export async function Footer() {
         <div>
           <Logo />
           <address>
-            Str. 1 Decembrie 1918, nr. 62, 805300 Tecuci
+            {nb('Str. 1 Decembrie 1918, nr. 62, 805300 Tecuci')}
             <br />
             Secretariat: <a href={tel(contact.secretariat)}>{contact.secretariat}</a>
             <br />

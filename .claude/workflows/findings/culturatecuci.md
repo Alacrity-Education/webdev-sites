@@ -31,6 +31,8 @@ The original menu is flat, with seven items. Their labels (diacritics added) and
 `/activitati` is new. It gathers what issue 81 of the magazine says about summer 2026, plus the groups and the library.
 It is linked from the home page and the footer, not from the menu, which already has seven items.
 Two posts with preselection results are not listed here; the festivals archive link leads to them.
+The 2019 and 2020 rules that the original festivals page links to are under „Ediții anterioare”. Its link for „Cântă de răsună lunca”
+(2021 edition) leads to a page that no longer exists, so the 2022 article is used.
 
 ## Official pages that differ
 
@@ -55,6 +57,8 @@ Two posts with preselection results are not listed here; the festivals archive l
 
 ## For the next site
 
+- `nb()` in `src/components/site/ui.tsx` keeps „2–3 septembrie”, „Str. 1 Decembrie”, „nr. 62” and „1.000 lei” on one line. Useful on any Romanian site.
+- Check that registration texts say when the deadline has passed.
 - The newer logo exists only inside posters and photos. Its petals were redrawn by hand and the white signs traced from the
   largest photo with `potrace`. They hold at header size only; large uses need the original file.
 - Seven long labels need 1240 px, so the breakpoint in this copy of `site-menu.css` is 1240 px instead of 1024 px.
