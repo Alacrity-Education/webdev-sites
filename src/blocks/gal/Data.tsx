@@ -2,7 +2,7 @@ import React from 'react'
 
 import { euro, getGlobal, getInterventions, type FooterData, type Intervention } from '@/components/gal/content'
 import { TerritoryMap } from '@/components/gal/TerritoryMap'
-import { A, Missing, Part } from '@/components/gal/ui'
+import { A, Missing, Part, Rich } from '@/components/gal/ui'
 
 export const TerritoryBlock: React.FC = () => <TerritoryMap />
 
@@ -70,7 +70,11 @@ export const InterventionList: React.FC = async () => {
   )
 }
 
-export const ContactCard: React.FC<{ hours: string; missing: string }> = async ({ hours, missing }) => {
+export const ContactCard: React.FC<{ hours: string; hoursNote?: string; missing: string }> = async ({
+  hours,
+  hoursNote,
+  missing,
+}) => {
   const { contact } = await getGlobal<FooterData>('footer')
   return (
     <Part>
@@ -105,6 +109,11 @@ export const ContactCard: React.FC<{ hours: string; missing: string }> = async (
           <dt>Program de lucru</dt>
           <dd>
             {hours}
+            {hoursNote && (
+              <p className="small">
+                <Rich text={hoursNote} />
+              </p>
+            )}
             <Missing>{missing}</Missing>
           </dd>
         </div>

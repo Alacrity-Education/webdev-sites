@@ -50,3 +50,10 @@ and `pns.galsiretmoldova.ro` (2023–2027, the current one). robots.txt allows r
   Clip rivers at the viewBox: `overflow: visible` on the svg makes phones scroll sideways.
 - Six dropdowns plus a button need smaller spacing between 1024 and 1240 px.
 - `crawl.mjs` asks for linked photos three at a time; use one at a time with a pause for a one-request-per-second limit.
+
+## Fixes after the independent check, 22 December 2026
+
+- Office hours: 8:00–12:00 on the 2023–2027 site, 12:00–16:00 on the 2014–2020 site. `/contact` says so (`hoursNote`).
+- Area: 359,09 km² is also the sum of the seven communes. The same official page gives 33.928 ha in its chapter on farmland. Both are on `/teritoriul-gal`.
+- Young people and women among the partners: 27,59% on the page and on page 1 of the PDF, 31,03% in the table on page 4 of the same PDF. Both are on `/componenta-parteneriatului`.
+- The home page names the financing plan and the annual report behind its figures.
