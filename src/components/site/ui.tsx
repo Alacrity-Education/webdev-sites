@@ -9,7 +9,7 @@ export const nb = (s: string) => s.replace(/(\p{L})-(?=\p{L})/gu, '$1-\u2060')
 
 /** "17–19 iulie 2026", "22 decembrie 2026, ora 16:30". */
 export const when = (e: Pick<EventDoc, 'start' | 'end' | 'time'>) =>
-  formatRange(e.start, e.end) + (e.time ? `, ora ${e.time}` : '')
+  formatRange(e.start, e.end) + (e.time ? `, ora\u00a0${e.time}` : '')
 
 export const Photo: React.FC<{
   image: Img

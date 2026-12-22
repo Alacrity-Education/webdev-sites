@@ -77,7 +77,7 @@ const Featured: React.FC<{ event: EventDoc; today: string }> = ({ event: e, toda
           {one ? (
             <time dateTime={e.start}>
               <b>{day[0]!.toUpperCase() + day.slice(1)}</b>, {formatDate(e.start)}
-              {e.time && `, ora ${e.time}`}
+              {e.time && `, ora\u00a0${e.time}`}
             </time>
           ) : (
             when(e)

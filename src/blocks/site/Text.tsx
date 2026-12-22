@@ -147,31 +147,29 @@ export const Spaces: React.FC<
   }
 > = ({ items, images, note, missing, ...section }) => (
   <Section {...section}>
-    <div className="split split--top">
-      <dl className="rows">
-        {items.map((s) => (
-          <div key={s.title}>
-            <dt>{s.title}</dt>
-            <dd>
-              {s.meta && <b>{s.meta}</b>}
-              <span>{s.text}</span>
-            </dd>
-          </div>
-        ))}
-      </dl>
-      <div className="stack">
-        {images.map(({ image, caption }) => (
-          <figure key={image.id} className="figure">
-            <Photo image={image} crop={1.5} sizes="(max-width: 900px) 100vw, 600px" />
-            <figcaption>{caption}</figcaption>
-          </figure>
-        ))}
-      </div>
-    </div>
+    <dl className="rows">
+      {items.map((s) => (
+        <div key={s.title}>
+          <dt>{s.title}</dt>
+          <dd>
+            {s.meta && <b>{s.meta}</b>}
+            <span>{s.text}</span>
+          </dd>
+        </div>
+      ))}
+    </dl>
     <p className="small note">
       <Rich text={note} />
     </p>
     <Missing text={missing} />
+    <div className="split more">
+      {images.map(({ image, caption }) => (
+        <figure key={image.id} className="figure">
+          <Photo image={image} crop={1.5} sizes="(max-width: 900px) 100vw, 600px" />
+          <figcaption>{caption}</figcaption>
+        </figure>
+      ))}
+    </div>
   </Section>
 )
 

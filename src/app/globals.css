@@ -160,9 +160,6 @@ a:hover {
   gap: 2rem clamp(2rem, 6vw, 5rem);
   align-items: center;
 }
-.split--top {
-  align-items: start;
-}
 @media (max-width: 900px) {
   .split {
     grid-template-columns: minmax(0, 1fr);
@@ -182,10 +179,6 @@ figcaption {
   font-size: 0.9375rem;
   line-height: 1.45;
   color: var(--muted);
-}
-.stack {
-  display: grid;
-  gap: 1.5rem;
 }
 
 .buttons {
@@ -591,18 +584,6 @@ figcaption {
   --sm-line: var(--line);
   --sm-radius: var(--radius);
   font-size: 1rem;
-}
-@media (min-width: 1024px) and (max-width: 1200px) {
-  .sm {
-    font-size: 0.9375rem;
-  }
-  .sm-top,
-  .sm-plain > a {
-    padding-inline: 0.4rem;
-  }
-  .sm-list {
-    gap: 0;
-  }
 }
 @media (max-width: 400px) {
   .site-header .logo {

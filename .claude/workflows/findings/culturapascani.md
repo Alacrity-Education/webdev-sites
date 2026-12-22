@@ -12,7 +12,7 @@ The original menu is flat: Acasă, Evenimente, Teatru, InfoCenter, G.D.P.R., Con
 | Acasă | the logo; its "Povestea noastră" section became the page `/povestea-noastra` |
 | Evenimente | dropdown: `/evenimente`, `/festivaluri-si-traditii`, tickets, archive |
 | Evenimente > Arhivă (2021–2025) | `/evenimente#arhiva`, links to the official year pages |
-| Teatru (covers theatre, dance and brass band) | dropdown "Teatru și ansambluri": `/teatru` and the three group pages, with their original addresses |
+| Teatru (covers theatre, dance and brass band) | dropdown "Teatru" (page title "Teatru și ansambluri"): `/teatru` and the three group pages, with their original addresses |
 | InfoCenter | dropdown; `/infocenter` lists the documents by subject, each linking to the official page |
 | G.D.P.R. | `/infocenter#gdpr`, linking to the official text |
 | Contact | `/contact`, the one highlighted button |
@@ -54,6 +54,7 @@ Copies in `public/images/`, only where changed:
 | Rapsozii, founding | spring 2016 (group page, home), ten years celebrated in May 2025 | 2016 |
 | Rapsozii, earlier group | 2002–2006 (group page), 2002–2005 (management project) | 2002–2006 |
 | Singer's name, 3 March | Oatu (text), Ouatu (poster) | Ouatu |
+| „Domnul cu camelii”, 2025 | 5 May (text), 10 April (poster) | only the year |
 | Icons exhibition | the dates are only on the poster | 6 April – 4 May |
 | Rampa Teatrală | "național" (file name), "internațional" (regulation, poster) | internațional |
 | Zilele Mihail Sadoveanu | held every year since 1961 (home), LV edition of the symposium in 2026 | both stated, no edition count for Zile |
@@ -64,13 +65,14 @@ Copies in `public/images/`, only where changed:
 - Joining the theatre troupe and the brass band; rehearsal timetable; free places in the dance groups.
 - Hall equipment, rental terms and fees, accessibility.
 - Staff list and organisation chart; budget, annual report, internal regulation, Law 544/2001 form.
-- Repertoire of Prometeu 2019–2025 and prizes of Rapsozii after 2019.
+- Repertoire of Prometeu in 2019 and 2020 and its prizes after 2019; prizes of Rapsozii in 2020 and after 2021.
 - End of the „Configurații” exhibition; company and price for „Mizerabilii”; dates of the 2027 festivals.
 - A photo of the whole brass band without recognisable children.
 
 ## For the next site
 
 - Hall names, the 309 seats and most of the timeline were only in a scanned 47-page management project linked from InfoCenter. Look through such PDFs before calling a fact missing.
+- A group's own page can stop years ago while the archived event posts go on: Prometeu's shows of 2021–2025 and a 2021 prize of Rapsozii came from there. Search all pages of `/wp-json/wp/v2/posts`.
 - Sign-up hours (Monday to Friday, 9–12) were only on a workshop poster.
 - A cropped poster keeps the title and date and loses phone numbers and pupils' names.
 - In zsh `"$B:src/..."` is read as a modifier and stops the script; run such loops with `bash`.
