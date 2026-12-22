@@ -80,6 +80,8 @@ const nextConfig = {
   outputFileTracingRoot: root,
   reactStrictMode: true,
   experimental: {
+    // One root layout for each language: only src/app/global-not-found.tsx reaches out/404.html.
+    globalNotFound: true,
     // Hooks route navigations into React's <ViewTransition>, which is how pages
     // lift in. See src/components/PageTransition and the view-transition rules
     // in globals.css. Without browser support navigation simply isn't animated.

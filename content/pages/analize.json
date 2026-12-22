@@ -1,0 +1,78 @@
+{
+  "id": 6,
+  "key": "tests",
+  "slug": "analize",
+  "title": {
+    "ro": "Lista analize",
+    "hu": "Vizsgálatok",
+    "en": "Investigations"
+  },
+  "_status": "published",
+  "hero": {
+    "title": {
+      "ro": "Lista analize",
+      "hu": "Vizsgálatok",
+      "en": "Investigations"
+    },
+    "lead": {
+      "ro": "194 de poziții în opt grupe. Cele 70 marcate „CJAS Mureș” apar în lista laboratorului ca fiind contractate cu casa județeană de asigurări de sănătate.",
+      "hu": "194 tétel nyolc csoportban. A „CJAS Mureș” jelölésű 70 tétel a laboratórium listája szerint szerződött a Maros megyei egészségbiztosítóval.",
+      "en": "194 entries in eight groups. The 70 marked “CJAS Mureș” are shown in the laboratory’s list as contracted with the county health insurance house."
+    }
+  },
+  "layout": [
+    {
+      "blockType": "tests",
+      "source": {
+        "ro": "Sursa: [pagina oficială „Lista analize”](https://agimed.ro/?lang=ro&menu=investigations), citită la {{checked}}. Lista nu are dată; am corectat doar greșeli de scriere. Confirmați la telefon analiza și decontarea.",
+        "hu": "Forrás: [a hivatalos „Vizsgálatok” oldal](https://agimed.ro/?lang=hu&menu=investigations), megtekintve {{checked}}. A lista nincs keltezve; csak elírásokat javítottunk. A laboratórium csak a leggyakoribb vizsgálatokat fordította le, a többi román nyelven szerepel. A biztosítói jelölés a román nyelvű listát követi. A vizsgálatot és a térítést telefonon egyeztesse.",
+        "en": "Source: [the official page “Investigations”](https://agimed.ro/?lang=en&menu=investigations), read on {{checked}}. The list carries no date; we corrected only spelling. The laboratory translated only the most common tests, so the others are in Romanian. The insurance marks follow the Romanian list. Confirm the test and the coverage by phone."
+      }
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": {
+        "ro": "Analize decontate",
+        "hu": "Térített vizsgálatok",
+        "en": "Tests covered by health insurance"
+      },
+      "text": {
+        "ro": [
+          "Pagina oficială trimite și la un document național, „Anexa 17”, cu lista analizelor decontate de casa de asigurări. Fișierul este din iulie 2018: lista și tarifele se pot fi schimbat între timp. Nu este lista de prețuri a laboratorului."
+        ],
+        "hu": [
+          "A hivatalos oldal egy országos dokumentumra („Anexa 17”) is hivatkozik, amely a biztosító által térített vizsgálatokat sorolja fel. A fájl 2018. júliusi: a lista és a díjak azóta változhattak. Nem a laboratórium árlistája."
+        ],
+        "en": [
+          "The official page also links to a national document, “Anexa 17”, listing the tests covered by the insurance house. The file is from July 2018: the list and the rates may have changed since. It is not the laboratory’s price list."
+        ]
+      },
+      "actions": [
+        {
+          "label": {
+            "ro": "Anexa 17, din 2018 (PDF)",
+            "hu": "Anexa 17, 2018 (PDF, román nyelvű)",
+            "en": "Anexa 17, 2018 (PDF, in Romanian)"
+          },
+          "href": "https://agimed.ro/downloads/norme.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "missing": {
+        "ro": "prețurile, pregătirea pentru fiecare analiză și în cât timp sunt gata rezultatele. Întrebați la telefon, [{{contact.phone}}](tel:{{contact.tel}}).",
+        "hu": "az árak, a vizsgálatok előtti felkészülés és az eredmények elkészülési ideje. Érdeklődjön telefonon: [{{contact.phone}}](tel:{{contact.tel}}).",
+        "en": "prices, preparation for each test and how long results take. Ask by phone, [{{contact.phone}}](tel:{{contact.tel}})."
+      }
+    }
+  ],
+  "meta": {
+    "description": {
+      "ro": "Lista analizelor medicale de la Agimed Sovata, cu căutare: hematologie, biochimie, imunologie, markeri, microbiologie, vitamine. Analize contractate cu CJAS Mureș.",
+      "hu": "Az Agimed Szováta vizsgálatainak kereshető listája: hematológia, biokémia, immunológia, markerek, mikrobiológia, vitaminok.",
+      "en": "Searchable list of tests at Agimed Sovata: haematology, biochemistry, immunology, markers, microbiology, vitamins."
+    }
+  }
+}

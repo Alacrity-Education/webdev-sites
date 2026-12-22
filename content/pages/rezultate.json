@@ -1,0 +1,132 @@
+{
+  "id": 8,
+  "key": "results",
+  "slug": "rezultate",
+  "title": {
+    "ro": "Rezultate",
+    "hu": "Eredmények",
+    "en": "Results"
+  },
+  "_status": "published",
+  "hero": {
+    "title": {
+      "ro": "Rezultate",
+      "hu": "Eredmények",
+      "en": "Results"
+    },
+    "lead": {
+      "ro": "Rezultatele se văd online pe site-ul oficial al laboratorului. Medicii și pacienții intră prin aceeași pagină.",
+      "hu": "Az eredmények a laboratórium hivatalos oldalán tekinthetők meg. Az orvosok és a páciensek ugyanazon az oldalon lépnek be.",
+      "en": "Results can be read online on the laboratory’s official website. Doctors and patients sign in on the same page."
+    },
+    "actions": [
+      {
+        "label": {
+          "ro": "Deschideți rezultatele",
+          "hu": "Eredmények megnyitása",
+          "en": "Open the results page"
+        },
+        "href": {
+          "ro": "https://agimed.ro/?lang=ro&menu=results",
+          "hu": "https://agimed.ro/?lang=hu&menu=results",
+          "en": "https://agimed.ro/?lang=en&menu=results"
+        }
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": {
+        "ro": "Ce vă trebuie",
+        "hu": "Mire lesz szüksége",
+        "en": "What you need"
+      },
+      "items": [
+        {
+          "label": {
+            "ro": "Pacienți",
+            "hu": "Páciensek",
+            "en": "Patients"
+          },
+          "text": {
+            "ro": "CNP și cod",
+            "hu": "Személyi szám (CNP) és kód",
+            "en": "Personal code (CNP) and code"
+          }
+        },
+        {
+          "label": {
+            "ro": "Medici",
+            "hu": "Orvosok",
+            "en": "Doctors"
+          },
+          "text": {
+            "ro": "Cod parafă și parolă",
+            "hu": "Parafakód és jelszó",
+            "en": "Stamp code and password"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": {
+        "ro": "De la laborator",
+        "hu": "Személyesen a laboratóriumban",
+        "en": "At the laboratory"
+      },
+      "items": [
+        {
+          "label": {
+            "ro": "Eliberare rezultate",
+            "hu": "Eredmények kiadása",
+            "en": "Collecting results"
+          },
+          "text": "{{points.0.hours.2.time}}"
+        },
+        {
+          "label": {
+            "ro": "Adresă",
+            "hu": "Cím",
+            "en": "Address"
+          },
+          "text": "{{points.0.address.0}}, {{points.0.address.1}}"
+        },
+        {
+          "label": {
+            "ro": "Telefon",
+            "hu": "Telefon",
+            "en": "Phone"
+          },
+          "text": {
+            "ro": "[{{contact.phone}}](tel:{{contact.tel}}) sau [{{contact.mobile}}](tel:{{contact.mobileTel}})",
+            "hu": "[{{contact.phone}}](tel:{{contact.tel}}) vagy [{{contact.mobile}}](tel:{{contact.mobileTel}})",
+            "en": "[{{contact.phone}}](tel:{{contact.tel}}) or [{{contact.mobile}}](tel:{{contact.mobileTel}})"
+          }
+        }
+      ],
+      "source": {
+        "ro": "Sursa: paginile oficiale [Rezultate](https://agimed.ro/?lang=ro&menu=results) și [Contact](https://agimed.ro/?lang=ro&menu=contact), citite la {{checked}}. Programul nu are dată, sunați înainte de a veni.",
+        "hu": "Forrás: a hivatalos [Eredmények](https://agimed.ro/?lang=hu&menu=results) és [Kapcsolat](https://agimed.ro/?lang=hu&menu=contact) oldal, megtekintve {{checked}}. A program nincs keltezve, indulás előtt telefonáljon.",
+        "en": "Source: the official pages [Results](https://agimed.ro/?lang=en&menu=results) and [Contact](https://agimed.ro/?lang=en&menu=contact), read on {{checked}}. The hours carry no date, so call before you come."
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "missing": {
+        "ro": "de unde primiți codul și în cât timp sunt gata rezultatele. Întrebați la telefon, [{{contact.phone}}](tel:{{contact.tel}}).",
+        "hu": "honnan kapja meg a kódot, és mikorra készülnek el az eredmények. Érdeklődjön telefonon: [{{contact.phone}}](tel:{{contact.tel}}).",
+        "en": "where you get the code and how long results take. Ask by phone, [{{contact.phone}}](tel:{{contact.tel}})."
+      }
+    }
+  ],
+  "meta": {
+    "description": {
+      "ro": "Rezultatele analizelor de la Agimed Sovata: legătura către pagina oficială pentru pacienți și medici și programul de eliberare.",
+      "hu": "Az Agimed Szováta vizsgálati eredményei: hivatkozás a páciensek és orvosok hivatalos oldalára, és az eredmények kiadásának programja.",
+      "en": "Test results from Agimed Sovata: the link to the official page for patients and doctors, and the hours for collecting them."
+    }
+  }
+}

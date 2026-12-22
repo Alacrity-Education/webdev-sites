@@ -1,0 +1,133 @@
+{
+  "id": 7,
+  "key": "opinion",
+  "slug": "parerea-dumneavoastra",
+  "title": {
+    "ro": "Părerea dumneavoastră",
+    "hu": "Az Önök véleménye",
+    "en": "Your opinion"
+  },
+  "_status": "published",
+  "hero": {
+    "title": {
+      "ro": "Părerea dumneavoastră",
+      "hu": "Az Önök véleménye",
+      "en": "Your opinion"
+    },
+    "lead": {
+      "ro": "„Opinia dumneavoastră contează pentru noi.”",
+      "hu": "„Véleményed számít nekünk.”",
+      "en": "“Your opinion matters to us.”"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "id": "chestionar",
+      "title": {
+        "ro": "Chestionar de satisfacție",
+        "hu": "Elégedettségi kérdőív",
+        "en": "Satisfaction questionnaire"
+      },
+      "text": {
+        "ro": [
+          "„Pentru a ne îmbunătăți în permanență calitatea serviciilor, pentru a vă respecta cerințele, pentru a fi mai aproape de necesitățile dumneavoastră, avem nevoie de părerea dumneavoastră.”",
+          "Dați câte un calificativ (slab, satisfăcător, bine, foarte bine) și puteți lăsa un mesaj, pentru:"
+        ],
+        "hu": [
+          "A szolgáltatások javítása érdekében a laboratóriumnak szüksége van az Önök véleményére.",
+          "Az alábbiakat lehet értékelni (gyenge, elégséges, jó, nagyon jó), és üzenetet is lehet hagyni:"
+        ],
+        "en": [
+          "To keep improving its services and to be closer to your needs, the laboratory asks for your opinion.",
+          "You can rate the following (bad, satisfactory, good, very good) and leave a message:"
+        ]
+      },
+      "items": [
+        {
+          "ro": "Informarea pacientului",
+          "hu": "A páciens tájékoztatása",
+          "en": "Patient information"
+        },
+        {
+          "ro": "Recoltarea probelor",
+          "hu": "Mintavétel",
+          "en": "Sample collection"
+        },
+        {
+          "ro": "Conduita personalului",
+          "hu": "A személyzet magatartása",
+          "en": "Staff conduct"
+        },
+        {
+          "ro": "Eliberarea rezultatelor",
+          "hu": "Eredmények kiadása",
+          "en": "Handing over of results"
+        },
+        {
+          "ro": "Curățenia",
+          "hu": "Tisztaság",
+          "en": "Cleanliness"
+        }
+      ],
+      "actions": [
+        {
+          "label": {
+            "ro": "Completați chestionarul",
+            "hu": "Kérdőív kitöltése",
+            "en": "Fill in the questionnaire"
+          },
+          "href": {
+            "ro": "https://agimed.ro/?lang=ro&menu=satisfaction",
+            "hu": "https://agimed.ro/?lang=hu&menu=satisfaction",
+            "en": "https://agimed.ro/?lang=en&menu=satisfaction"
+          }
+        },
+        {
+          "label": {
+            "ro": "Statistică chestionare",
+            "hu": "Kérdőív-statisztika",
+            "en": "Questionnaire statistics"
+          },
+          "href": {
+            "ro": "https://agimed.ro/?lang=ro&menu=statistic",
+            "hu": "https://agimed.ro/?lang=hu&menu=statistic",
+            "en": "https://agimed.ro/?lang=en&menu=statistic"
+          }
+        }
+      ],
+      "source": {
+        "ro": "Chestionarul se completează pe site-ul oficial. Sursa: [pagina oficială „Părerea dumneavoastră”](https://agimed.ro/?lang=ro&menu=opinion), citită la {{checked}}.",
+        "hu": "A kérdőív a hivatalos oldalon tölthető ki. Forrás: [a hivatalos „Az önök véleménye” oldal](https://agimed.ro/?lang=hu&menu=opinion), megtekintve {{checked}}.",
+        "en": "The questionnaire is filled in on the official website. Source: [the official page “Your opinion”](https://agimed.ro/?lang=en&menu=opinion), read on {{checked}}."
+      }
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": {
+        "ro": "Preferați să ne scrieți?",
+        "hu": "Inkább írna?",
+        "en": "Would you rather write?"
+      },
+      "text": {
+        "ro": [
+          "Laboratorul are adresa [{{contact.email}}](mailto:{{contact.email}}) și un [formular de contact](https://agimed.ro/?lang=ro&menu=contact) pe site-ul oficial."
+        ],
+        "hu": [
+          "A laboratórium címe [{{contact.email}}](mailto:{{contact.email}}), a hivatalos oldalon pedig [kapcsolati űrlap](https://agimed.ro/?lang=hu&menu=contact) is van."
+        ],
+        "en": [
+          "The laboratory’s address is [{{contact.email}}](mailto:{{contact.email}}), and there is a [contact form](https://agimed.ro/?lang=en&menu=contact) on the official website."
+        ]
+      }
+    }
+  ],
+  "meta": {
+    "description": {
+      "ro": "Chestionarul de satisfacție al laboratorului Agimed Sovata: ce puteți evalua și legătura către formularul oficial.",
+      "hu": "Az Agimed Szováta laboratórium elégedettségi kérdőíve: mit lehet értékelni, és hivatkozás a hivatalos űrlapra.",
+      "en": "The satisfaction questionnaire of the Agimed laboratory in Sovata: what you can rate and the link to the official form."
+    }
+  }
+}

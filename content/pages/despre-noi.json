@@ -1,0 +1,111 @@
+{
+  "id": 2,
+  "key": "about",
+  "slug": "despre-noi",
+  "title": {
+    "ro": "Despre noi",
+    "hu": "Rólunk",
+    "en": "About"
+  },
+  "_status": "published",
+  "hero": {
+    "title": {
+      "ro": "Despre noi",
+      "hu": "Rólunk",
+      "en": "About"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "photo",
+      "image": {
+        "$ref": "media/1"
+      },
+      "title": {
+        "ro": "Un laborator pentru Sovata și împrejurimi",
+        "hu": "Laboratórium Szovátának és környékének",
+        "en": "A laboratory for Sovata and its surroundings"
+      },
+      "text": {
+        "ro": [
+          "Agimed SRL s-a înființat la inițiativa medicului de laborator Furjes Adriana și a asistentei de laborator Erdélyi Gizella.",
+          "Scopul, în cuvintele laboratorului: „dorința de a oferi cetățenilor orașului Sovata, dar și celor din împrejurimi, servicii medicale de laborator la cel mai ridicat nivel”.",
+          "„Cu fiecare an ce trece ne gândim cum să ne îmbunătățim performanțele profesionale, calitatea serviciilor oferite, precum și modalitatea de a fi cât mai aproape de cerințele clienților noștri.”"
+        ],
+        "hu": [
+          "Az Agimed laboratórium dr. Fürjes Adriana és Erdélyi Gizella laboratóriumi asszisztens kezdeményezésére jött létre.",
+          "A cél a laboratórium szavaival: Szováta város és a környék lakóinak magas színvonalú laboratóriumi vizsgálatokat nyújtani.",
+          "Évről évre azon törekednek, hogy emeljék a szakmai teljesítmény színvonalát és a szolgáltatások minőségét, és közelebb kerüljenek pácienseik igényeihez."
+        ],
+        "en": [
+          "Agimed SRL was founded at the initiative of the laboratory doctor Furjes Adriana and the laboratory assistant Erdélyi Gizella.",
+          "The aim, in the laboratory’s own words: to provide medical laboratory services “at highest level” to the citizens of Sovata and of the area around it.",
+          "Each year they think about how to improve their professional skills and the quality of their services, and how to be closer to their customers’ needs."
+        ]
+      }
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": {
+        "ro": "Pe scurt",
+        "hu": "Röviden",
+        "en": "In short"
+      },
+      "items": [
+        {
+          "label": {
+            "ro": "15 martie 2005",
+            "hu": "2005. március 15.",
+            "en": "15 March 2005"
+          },
+          "text": {
+            "ro": "Se înființează Agimed SRL.",
+            "hu": "Megalakul az Agimed SRL.",
+            "en": "Agimed SRL is founded."
+          }
+        },
+        {
+          "label": {
+            "ro": "1 septembrie 2005",
+            "hu": "2005. szeptember 1.",
+            "en": "1 September 2005"
+          },
+          "text": {
+            "ro": "Inaugurarea oficială a laboratorului din str. Câmpu Sărat nr. 17, în prezența medicilor de familie, a medicilor specialiști, a oficialităților orașului și a reprezentanților furnizorului de echipamente de laborator.",
+            "hu": "A Sómező utca 17. szám alatti laboratórium hivatalos megnyitója, a családorvosok, a szakorvosok, a város elöljárói és a laboratóriumi berendezéseket forgalmazó cég képviselőinek jelenlétében.",
+            "en": "Official opening of the laboratory at str. Câmpu Sărat nr. 17, in the presence of family doctors, specialists, town officials and representatives of the laboratory equipment supplier."
+          }
+        },
+        {
+          "label": "2014",
+          "text": {
+            "ro": "Se deschide punctul de recoltare din Sângeorgiu de Pădure, p-ța Claudia Redey nr. 9, în laboratorul medical al Spitalului Orășenesc. Acum este [suspendat temporar](@contact#sangeorgiu-de-padure).",
+            "hu": "Megnyílik az erdőszentgyörgyi mintavételi pont a Rédey Klaudia tér 9. szám alatt, a városi kórház orvosi laboratóriumában. Jelenleg [ideiglenesen fel van függesztve](@contact#sangeorgiu-de-padure).",
+            "en": "The collection point in Sângeorgiu de Pădure opens at P-ța Claudia Redey nr. 9, in the medical laboratory of the town hospital. It is now [temporarily suspended](@contact#sangeorgiu-de-padure)."
+          }
+        },
+        {
+          "label": "2023",
+          "text": {
+            "ro": "Începe să funcționeze punctul de recoltare din [Fântânele nr. 168 A](@contact#fantanele), în clădirea cabinetelor medicilor de familie, pe bază de programare prealabilă.",
+            "hu": "Megnyílik a mintavételi pont [Gyulakután, a 168 A szám alatt](@contact#fantanele), a családorvosi rendelők épületében, előzetes időpont-egyeztetéssel.",
+            "en": "The collection point at [Fântânele no. 168 A](@contact#fantanele) starts working in the family doctors’ surgery building, by prior appointment."
+          }
+        }
+      ],
+      "source": {
+        "ro": "Sursa: [pagina oficială „Despre noi”](https://agimed.ro/?lang=ro&menu=about), citită la {{checked}}. Suspendarea punctului din Sângeorgiu de Pădure apare pe pagina de contact.",
+        "hu": "Forrás: [a hivatalos „Rólunk” oldal](https://agimed.ro/?lang=hu&menu=about), megtekintve {{checked}}. Az erdőszentgyörgyi munkapont felfüggesztése a kapcsolati oldalon szerepel.",
+        "en": "Source: [the official page “About”](https://agimed.ro/?lang=en&menu=about), read on {{checked}}. The suspension of the Sângeorgiu de Pădure point is given on the contact page."
+      }
+    }
+  ],
+  "meta": {
+    "description": {
+      "ro": "Laboratorul Agimed din Sovata: înființat la 15 martie 2005, deschis la 1 septembrie 2005. Fondatori și puncte de recoltare.",
+      "hu": "A szovátai Agimed laboratórium: 2005. március 15-én alakult, 2005. szeptember 1-jén nyílt meg. Alapítók és mintavételi pontok.",
+      "en": "The Agimed laboratory in Sovata: founded on 15 March 2005, opened on 1 September 2005. Founders and collection points."
+    }
+  }
+}

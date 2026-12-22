@@ -1,0 +1,178 @@
+{
+  "name": "AGIMED",
+  "legalName": "AGIMED SRL",
+  "kind": {
+    "ro": "Laborator medical, Sovata",
+    "hu": "Orvosi laboratórium, Szováta",
+    "en": "Medical laboratory, Sovata"
+  },
+  "official": {
+    "url": "https://agimed.ro/",
+    "label": "agimed.ro",
+    "contact": {
+      "ro": "https://agimed.ro/?lang=ro&menu=contact",
+      "hu": "https://agimed.ro/?lang=hu&menu=contact",
+      "en": "https://agimed.ro/?lang=en&menu=contact"
+    },
+    "results": {
+      "ro": "https://agimed.ro/?lang=ro&menu=results",
+      "hu": "https://agimed.ro/?lang=hu&menu=results",
+      "en": "https://agimed.ro/?lang=en&menu=results"
+    }
+  },
+  "checked": {
+    "ro": "22 decembrie 2026",
+    "hu": "2026. december 22-én",
+    "en": "22 December 2026"
+  },
+  "contact": {
+    "phone": "0265-570 285",
+    "mobile": "0787-669 768",
+    "email": "agimedlab@yahoo.com"
+  },
+  "theme": {
+    "brand": "#005a7e",
+    "deep": "#0b3a50",
+    "ink": "#1d2b33",
+    "muted": "#51626c",
+    "pale": "#eef5f8",
+    "line": "#cddde5",
+    "accent": "#ff6600"
+  },
+  "points": [
+    {
+      "id": "sovata",
+      "name": {
+        "ro": "Laboratorul din Sovata",
+        "hu": "Szovátai laboratórium",
+        "en": "Sovata laboratory"
+      },
+      "address": {
+        "ro": [
+          "Str. Câmpu Sărat nr. 17",
+          "Sovata, județul Mureș"
+        ],
+        "hu": [
+          "Sómező utca 17. (Str. Câmpu Sărat nr. 17)",
+          "Szováta, Maros megye"
+        ],
+        "en": [
+          "Str. Câmpu Sărat nr. 17",
+          "Sovata, Mureș county"
+        ]
+      },
+      "hours": [
+        {
+          "label": {
+            "ro": "Program de lucru",
+            "hu": "Munkaprogram",
+            "en": "Working hours"
+          },
+          "time": {
+            "ro": "luni–vineri 7:30–11:00",
+            "hu": "hétfő–péntek 7:30–11:00",
+            "en": "Monday–Friday 7:30–11:00"
+          }
+        },
+        {
+          "label": {
+            "ro": "Recoltări",
+            "hu": "Mintavétel",
+            "en": "Sample collection"
+          },
+          "time": {
+            "ro": "luni–vineri 7:30–10:00",
+            "hu": "hétfő–péntek 7:30–10:00",
+            "en": "Monday–Friday 7:30–10:00"
+          }
+        },
+        {
+          "label": {
+            "ro": "Eliberare rezultate",
+            "hu": "Eredmények kiadása",
+            "en": "Collecting results"
+          },
+          "time": {
+            "ro": "luni–vineri 8:00–11:00",
+            "hu": "hétfő–péntek 8:00–11:00",
+            "en": "Monday–Friday 8:00–11:00"
+          }
+        }
+      ],
+      "phone": "0265-570 285",
+      "mobile": "0787-669 768",
+      "route": "Agimed, Strada Câmpu Sărat 17, Sovata, Mureș"
+    },
+    {
+      "id": "fantanele",
+      "name": {
+        "ro": "Fântânele",
+        "hu": "Gyulakuta (Fântânele)",
+        "en": "Fântânele"
+      },
+      "status": {
+        "ro": "Doar cu programare prealabilă",
+        "hu": "Csak előzetes időpont-egyeztetéssel",
+        "en": "By prior appointment only"
+      },
+      "address": {
+        "ro": [
+          "Fântânele nr. 168 A, județul Mureș",
+          "Clădirea cabinetelor medicilor de familie"
+        ],
+        "hu": [
+          "Gyulakuta 168 A szám, Maros megye",
+          "A családorvosi rendelők épülete"
+        ],
+        "en": [
+          "Fântânele no. 168 A, Mureș county",
+          "Family doctors’ surgery building"
+        ]
+      },
+      "note": {
+        "ro": "Punct de recoltare din 2023.",
+        "hu": "Mintavételi pont 2023 óta.",
+        "en": "Collection point since 2023."
+      },
+      "missing": {
+        "ro": "zilele, orele și telefonul de programare. Întrebați la laboratorul din Sovata, [{{contact.phone}}](tel:{{contact.tel}}).",
+        "hu": "a napok, az órák és az időpontkérés telefonszáma. Érdeklődjön a szovátai laboratóriumban: [{{contact.phone}}](tel:{{contact.tel}}).",
+        "en": "days, hours and the number for appointments. Ask the Sovata laboratory, [{{contact.phone}}](tel:{{contact.tel}})."
+      }
+    },
+    {
+      "id": "sangeorgiu-de-padure",
+      "name": {
+        "ro": "Sângeorgiu de Pădure",
+        "hu": "Erdőszentgyörgy (Sângeorgiu de Pădure)",
+        "en": "Sângeorgiu de Pădure"
+      },
+      "status": {
+        "ro": "Punct de lucru suspendat temporar",
+        "hu": "Ideiglenesen felfüggesztett munkapont",
+        "en": "Temporarily suspended"
+      },
+      "address": {
+        "ro": [
+          "P-ța Claudia Redey nr. 9",
+          "Sângeorgiu de Pădure, județul Mureș"
+        ],
+        "hu": [
+          "Rédey Klaudia tér 9. (P-ța Claudia Redey nr. 9)",
+          "Erdőszentgyörgy, Maros megye"
+        ],
+        "en": [
+          "P-ța Claudia Redey nr. 9",
+          "Sângeorgiu de Pădure, Mureș county"
+        ]
+      },
+      "phone": "0265-578 642",
+      "mobile": "0787-667 328",
+      "note": {
+        "ro": "Pagina oficială păstrează și programul punctului, luni, miercuri și vineri 9:00–10:00, dar nu spune de când sau până când este suspendat. Sunați înainte de a veni.",
+        "hu": "A hivatalos oldalon a munkapont programja is szerepel (hétfő, szerda, péntek 9:00–10:00), de az nem, hogy mikortól meddig van felfüggesztve. Indulás előtt telefonáljon.",
+        "en": "The official page still lists this point’s hours, Monday, Wednesday and Friday 9:00–10:00, but does not say since when or until when it is suspended. Call before you come."
+      }
+    }
+  ]
+}
