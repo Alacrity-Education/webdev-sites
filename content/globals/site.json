@@ -1,0 +1,32 @@
+{
+  "official": "https://www.pizza-dragus.ro/",
+  "phone": { "ro": "0725 999 499", "en": "+40 725 999 499", "de": "+40 725 999 499" },
+  "email": "pizza.dragus@gmail.com",
+  "company": "S.C. Avem Pizzerie S.R.L.",
+  "cui": "RO34570669",
+  "register": "J08/835/2015",
+  "gps": "N 45° 41′ 39.808″, E 24° 46′ 44.45″",
+  "map": "https://www.google.com/maps/search/?api=1&query=45.694391,24.779014",
+  "photo": { "$ref": "media/1" },
+  "featured": ["Pizza Drăguș", "Pizza Prosciutto e Funghi", "Pizza Quattro Stagioni", "Pizza Quattro Formaggi", "Pizza Diavola", "Pizza Margherita"],
+  "zones": [
+    { "places": ["Drăguș", "Viștea de Sus", "Viștișoara", "Sâmbăta de Sus", "Victoria"], "min": 130 },
+    { "places": ["Olteț", "Rucăr", "Viștea de Jos", "Ucea de Sus", "Lisa"], "min": 180 },
+    { "places": ["Sâmbăta de Jos", "Voievodeni", "Ucea de Jos", "Valea Lisei", "Cabana Poienița", "Acasă la Lisa", { "ro": "Zona turistică", "en": "Tourist area (Zona turistică)", "de": "Touristengebiet (Zona turistică)" }], "min": 250 },
+    { "places": ["Breaza", "Gura Văii", "Posorta"], "min": 280 },
+    { "places": ["Cârța", "Dejani", "Făgăraș", "Recea"], "min": 380 }
+  ],
+  "social": [
+    { "label": "Facebook", "href": "https://www.facebook.com/Pizza-Dragus-366215840429626/" },
+    { "label": "Instagram", "href": "https://www.instagram.com/pizzadragus/" },
+    { "label": "Twitter", "href": "https://twitter.com/pizzadragus" }
+  ],
+  "links": {
+    "park": "https://www.aventura-dragus.ro/",
+    "neotour": "https://www.neo-tour.ro/",
+    "pdf": "https://www.pizza-dragus.ro/download/informatii-nutritionale-meniu.pdf",
+    "privacy": "https://www.pizza-dragus.ro/politica-de-confidentialitate/",
+    "cookies": "https://www.pizza-dragus.ro/despre-cookie-uri/",
+    "anpc": "https://anpc.ro/"
+  }
+}
