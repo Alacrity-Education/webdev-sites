@@ -10,14 +10,13 @@ export async function VillageMap({ places }: { places?: boolean }) {
       m.places.filter((p) => p.county === b).length - m.places.filter((p) => p.county === a).length ||
       a.localeCompare(b, 'ro'),
   )
-  const span = (y: number[]) => (y.length > 2 ? `${y[0]}, ${y[1]}, … ${y.at(-1)}` : y.join(', '))
   return (
     <div className="map">
       <figure>
         <svg
           viewBox={`0 0 ${m.width} ${m.height}`}
           role="img"
-          aria-label={`Harta României cu ${m.places.length} de localități din ${counties.length} județe în care a jucat Cultură’n Șură`}
+          aria-label={`Harta României cu ${m.places.length} de localități din ${counties.length - 1} județe și din București, în care a jucat Cultură’n Șură`}
         >
           <image href="/harta-judete.svg" width={m.width} height={m.height} />
           {m.places.map((p) => (
@@ -48,7 +47,7 @@ export async function VillageMap({ places }: { places?: boolean }) {
                     .sort((a, b) => a.name.localeCompare(b.name, 'ro'))
                     .map((p) => (
                       <li key={p.name}>
-                        {keep(p.name)} <span>{p.years.length > 3 ? span(p.years) : p.years.join(', ')}</span>
+                        {keep(p.name)} <span>{p.years.join(', ')}</span>
                       </li>
                     ))}
                 </ul>

@@ -140,6 +140,7 @@ const render = (b: Block) => {
                 </div>
               ))}
             </dl>
+            <p className="note">Sursa: pagina proiectului pe site-ul oficial, decembrie 2026.</p>
             <Actions links={[b.source]} />
           </div>
           <Picture image={b.image} />
