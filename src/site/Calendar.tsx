@@ -68,7 +68,7 @@ export const Calendar: React.FC<{ events: EventDoc[]; checked: string; short?: b
             </>
           )}
           <h3 className="list-title" id="trecute">
-            Luni trecute, după calendar
+            Manifestări încheiate, după calendar
           </h3>
           <div className="months">
             {past.map((m) => (

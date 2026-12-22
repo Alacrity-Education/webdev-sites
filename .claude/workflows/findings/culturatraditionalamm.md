@@ -53,3 +53,10 @@ Official site: https://cultura-traditionala.ro/ (Romanian only). Facts checked o
 - Photos are linked. The logo is redrawn as SVG from the published 512 px file; `og.jpg` is a crop with a title.
 - With six entries and a long name, the bar needs 1320 px; below that the menu is a list.
 - In zsh, `"$R:src/..."` is read as a modifier. Write `"${R}:src/..."`.
+
+## Second check, 22 December 2026
+
+- Themes and aims on `/cercetare` come from the 2020 plan, so their headings now carry the year.
+- A book cover with recognisable young people was replaced by another cover. Look at covers at full size, not only as thumbnails.
+- The film list and the library figure on `/despre-noi` come from the official pages „Participări și rezultate” and „Despre noi”.
+- Zone names on the county map are larger on every width: text in an SVG shrinks in a half-width column too, not only on phones.
