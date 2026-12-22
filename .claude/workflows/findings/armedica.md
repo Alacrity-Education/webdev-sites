@@ -29,7 +29,7 @@ Official website: https://armedicalaborator.ro/ (read 22 December 2026, Romanian
 
 - The days for sampling and results: the official page gives the hours and says Saturday and Sunday are closed; Monday to Friday is taken from the general hours.
 - A sign in one official photo shows other booking hours and more specialities than the Contact and Cabinete pages. Those pages were followed, and the photo is cropped above that part of the sign.
-- The mobile numbers of the two psychologists are left on the official page.
+- The official page prints two mobile numbers under the two psychologists without saying whose is whose; both are shown together.
 - Photos have no captions on the official site, so none here names an address.
 - The county insurance house and the insured-status check are linked through cnas.ro; the consumer authority through anpc.ro.
 - Names of people and devices are written as published. Test names have diacritics here.
