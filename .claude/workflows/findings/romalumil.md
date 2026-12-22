@@ -30,6 +30,7 @@ The original has two lists in the left column, without dropdowns.
 - The offer and the job notice have no date. Their terms and figures are not repeated; the visitor is asked to phone.
 - The opening hours have no date either. Every page that shows them says so and asks to phone first.
 - Fitting is mentioned only in the flyer ("Montăm acum"), so it is listed with "ask about terms".
+- The glass maker Guardian appears only as a logo on the flyer, beside GEALAN and Roto. The home page says so and gives no glass types.
 - The locality of the workshop is not named: the official address is only "DN26, KM 6, incinta Iricad". It is written as published.
 - The official map has three markers, used for the map links. The shop in Str. 1 Decembrie 1918 has none, so its link is a search for the address and is labelled so.
 - All addresses, hours and phones are in `content/globals/places.json`; the home page, `/localizare`, `/contact` and the footer read them from there.
