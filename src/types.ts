@@ -1,6 +1,8 @@
 export type Media = {
   id: number
   alt: string
+  /** Used on English pages */
+  altEn?: string
   url: string
   width: number
   height: number

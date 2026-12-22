@@ -6,7 +6,7 @@ import { pageMetadata } from '@/utilities/siteMetadata'
 export default async function EnglishPage() {
   const page = await getPage('en')
   if (!page) notFound()
-  return <RenderPage page={page} />
+  return <RenderPage page={page} lang="en" />
 }
 
 export async function generateMetadata() {

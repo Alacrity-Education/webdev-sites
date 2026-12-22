@@ -265,6 +265,7 @@ figcaption { margin-top: .5rem; }
 @media (max-width: 40rem) {
   .map-place text, .map-scale text, .map-north text { font-size: 44px; stroke-width: 9px; }
   .map-scale text, .map-north text { stroke: none; }
+  .map-north text { transform: translateY(18px); }
   .map-loc { display: none; }
   .map-number circle { r: 22px; }
   .map-number text { font-size: 32px; transform: translateY(4px); }

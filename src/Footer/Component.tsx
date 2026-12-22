@@ -14,7 +14,7 @@ export const Footer: React.FC<{ lang?: 'ro' | 'en' }> = async ({ lang = 'ro' }) 
         <div className="footer-grid">
           <address>
             {f.address.map((l, i) => (i ? <span key={l}>{l}</span> : <strong key={l}>{l}</strong>))}
-            <a href="tel:+40723071648">0723 071 648</a>
+            <a href="tel:+40723071648">{lang === 'en' ? '+40 723 071 648' : '0723 071 648'}</a>
             <a href="mailto:office@kogayon.ro">office@kogayon.ro</a>
           </address>
           {f.groups.map((g) => (

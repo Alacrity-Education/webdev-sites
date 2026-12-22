@@ -3,12 +3,12 @@ import type { Hero as HeroData } from '@/types'
 import { A, Md } from './Md'
 import { Picture } from './Picture'
 
-export const Hero: React.FC<{ hero: HeroData; children?: React.ReactNode }> = ({ hero, children }) => (
+export const Hero: React.FC<{ hero: HeroData; lang?: 'ro' | 'en'; children?: React.ReactNode }> = ({ hero, lang = 'ro', children }) => (
   <section className={`hero hero-${hero.type}`}>
     {hero.image && (
       <div className="hero-image">
-        <Picture media={hero.image} priority focus={hero.focus} />
-        {hero.image.credit && <p className="credit">Foto: {hero.image.credit}</p>}
+        <Picture media={lang === 'en' && hero.image.altEn ? { ...hero.image, alt: hero.image.altEn } : hero.image} priority focus={hero.focus} />
+        {hero.image.credit && <p className="credit">{lang === 'en' ? 'Photo' : 'Foto'}: {hero.image.credit}</p>}
       </div>
     )}
     <div className="wrap hero-text">

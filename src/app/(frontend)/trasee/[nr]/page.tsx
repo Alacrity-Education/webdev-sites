@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Facts } from '@/blocks/Facts/Component'
+import { Paragraphs } from '@/components/Md'
 import { TrailMap } from '@/components/TrailMap'
 import { Waymark, waymarkName } from '@/components/Waymark'
 import { getTrailMap, getTrails } from '@/data/site'
@@ -44,9 +45,7 @@ export default async function TrailPage({ params }: Args) {
             </p>
           )}
           <div className="prose">
-            {t.summary.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
+            <Paragraphs text={t.summary} />
           </div>
           <Facts
             items={[

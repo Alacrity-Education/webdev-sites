@@ -58,7 +58,7 @@ const Drawing: React.FC<{ peaks: Peak[]; labels: string[]; width: number; height
       {s
         .filter((p) => labels.includes(p.name))
         .map((p) => {
-          const x = Math.min(Math.max(p.x, 25), width - 25)
+          const x = Math.min(Math.max(p.x, 36), width - 36)
           const words = wrap ? p.name.split(' ') : [p.name]
           // On the narrow drawing the outermost names stand above their taller neighbour, with a line down to the summit
           const i = s.indexOf(p)

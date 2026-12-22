@@ -65,6 +65,9 @@ photo).
 ## Build, publish and image traps
 
 - `scripts/webdev build` can pass with type errors; run `npx tsc --noEmit` too.
+- Full-page screenshots at 1440 px showed blank thumbnails on `/noutati`. The images were fine: the capture ran before
+  they were painted. Before treating a blank image as broken, scroll to it, wait 1 to 2 seconds and capture only the viewport.
+- To test the filters on `/trasee` in a browser script, click the `label` with `.chip`; the inputs are transparent.
 - `out/` is rebuilt from nothing. Screenshot tools must serve `out/<page>.html` for `/<page>`.
 - Screenshots of one element miss lazy images further down. Scroll the page first.
 - Automatic contrast checks give false alarms for `.arrow` and `.plate`: their colour is drawn by `::before`.
@@ -72,6 +75,21 @@ photo).
 - The official gallery images are at most 800 px wide. Use them in columns, not full width. The large photos come from
   the association's second site, discover-oltenia.ro.
 - The official logo exists only as a 203 x 142 px PNG on a cream ground, so the header shows it on a cream plate.
+
+## Found by the check of the published site
+
+- **Dashed SVG lines closed up.** With `stroke-linecap: round`, each dash grows by the stroke width, so `14 6` at width 7
+  is a solid line and the map key was wrong. The gap must be at least twice the stroke width (`TrailMap.tsx`, `VillageMap`).
+- **Safety facts on long source pages are easy to lose.** The page of trail 11 says, near its end, that the ridge beyond
+  Vânturarița Mare is closed. Read each `traseul-<n>` page to the last paragraph. All lengths, altitudes, times and winter
+  rules in `content/trails/` were compared with those pages by script, with no differences.
+- **English pages need English image text.** `altEn` in `content/media/*.json` and `lang` on `Hero` cover alt and credit.
+- **Multi-column galleries fill in source order.** Order the images in `parcul.json` so each run of about three has a
+  similar total height, or the last column stays nearly empty.
+- News and programme text on discover-oltenia.ro can differ for one event (four dates announced, three days reported).
+  Use the report for what happened and the programme for place and hour.
+- Poveștile Pădurii: kogayon.ro gives 2 to 4 hours, discover-oltenia.ro 3 to 5. The site shows 2 to 4.
+- `Toamna cu gust` (24 October 2026) was left out: a guesthouse held it, and the association only recommended it.
 
 ## What the brief or AGENTS.md should have said
 

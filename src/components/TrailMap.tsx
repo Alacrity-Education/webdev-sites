@@ -85,7 +85,7 @@ export const VillageMap: React.FC<{ map: TrailMapData['village']; title: string 
       {map.loops.map((l: VillageLoop) => (
         <g key={l.name} className="map-trail">
           <path d={l.path} className="map-casing" />
-          <path d={l.path} stroke={LOOP[l.colour]} className="map-line" strokeDasharray={l.symbol === 'ghinda' ? '14 6' : l.symbol === 'mar' ? undefined : '3 8'} />
+          <path d={l.path} stroke={LOOP[l.colour]} className="map-line" strokeDasharray={l.symbol === 'ghinda' ? '16 15' : l.symbol === 'mar' ? undefined : '1 13'} />
         </g>
       ))}
       <Scale x={w - map.unitsPerKm - 20} y={h - 18} perKm={map.unitsPerKm} km={1} />
