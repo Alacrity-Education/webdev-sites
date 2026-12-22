@@ -98,7 +98,7 @@ export const newsItems: News[] = [
       { day: { ro: 'Miercuri, 21 mai', hu: 'Május 21., szerda' }, items: [
         { ro: '16:00 Flashmob cu toate cele șase ansambluri, Piața Teatrului', hu: '16.00 Flashmob a hat erdélyi hivatásos táncegyüttessel, Színház tér' },
         { ro: '18:00 Vernisajul expoziției de gravură Domján József, sediul ansamblului', hu: '18.00 Kiállításmegnyitó: Domján József grafikai művei, Székház' },
-        { ro: '19:00 Deschiderea festivă și „Láthatatlan ünnepek”', hu: '19.00 Ünnepi megnyitó, Maros Művészegyüttes: Láthatatlan ünnepek' }] },
+        { ro: '19:00 Deschiderea festivă și „Láthatatlan ünnepek”, cu invitație', hu: '19.00 Ünnepi megnyitó, Maros Művészegyüttes: Láthatatlan ünnepek (zártkörű)' }] },
       { day: { ro: 'Joi, 22 mai, Teatrul Național', hu: 'Május 22., csütörtök, Nemzeti Színház' }, items: [
         { ro: '12:00 Bekecs: „Táncolva öröklődik”', hu: '12.00 Bekecs Táncszínház: Táncolva öröklődik' },
         { ro: '19:00 Hargita: „Pásztoroké”', hu: '19.00 Hargita Székely Néptáncszínház: Pásztoroké' }] },

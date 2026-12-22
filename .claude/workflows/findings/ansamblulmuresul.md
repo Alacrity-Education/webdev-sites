@@ -36,10 +36,12 @@ Both languages have the same pages. The menu is in `src/site/menu.ts`, all addre
 
 ## Placeholders and things to confirm
 
-- Romanian section: descriptions and photos of the shows, current list of members with portraits, biographies of the choreographers.
+- Romanian section: descriptions and photos of the shows, current list of members (the names and portraits shown are those of the official Romanian page, which has no date and still names the previous director), biographies of the choreographers.
 - No upcoming performance was announced on 22 December 2026, on either website or on bilete.visitmures.com.
-- Director: the 2025 report has him signing as manager and the Hungarian site says director; the Romanian contact page and the council's page still say interim. Shown as „director”.
-- Box office hours: the Hungarian site says weekdays 8–16, the Romanian contact page daily 13–14 and 17–18. The first is shown, as the more recent.
+- Director: the 2025 report cites his management contract of 31 October 2025; the contact pages still say interim or appointed. Shown as „director”. He took over in September 2024 (interview of 20 January 2025, in the report's press file).
+- Hours: the Hungarian site gives the booking telephone, weekdays 8–16; the Romanian contact page gives the box office, daily 13–14 and 17–18, without a date. Both are shown, the second with its source. To be confirmed.
+- The 2025 report prints „09 martie” for a „Szép Palkó” listed between 28 March and 10 April; the date is uncertain, so it is left out.
+- The map link searches for the address on OpenStreetMap; no point on the map has been confirmed for the hall.
 - One folklore show in Sovata has two dates in two 2025 reports (12 October, 12 November); it is left out.
 - The Romanian texts about the Hungarian section, and the Hungarian ones about the Romanian section, are translations or summaries made for the proposal. Native speakers should read them.
 - Mobile numbers of staff are not shown; the booking line is the institution's own.

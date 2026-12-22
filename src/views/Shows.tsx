@@ -44,7 +44,7 @@ export function Shows({ lang }: { lang: Lang }) {
         {rest.map((s) => (
           <li key={s.slug}>
             <a href={href('shows', lang, s.slug)} lang="hu">{s.title}</a>
-            <span>{s.kind[lang]}</span>
+            <span>{ro && s.meaning ? `„${s.meaning}”. ` : ''}{s.kind[lang]}</span>
           </li>
         ))}
       </ul>
@@ -58,7 +58,7 @@ export function Shows({ lang }: { lang: Lang }) {
     <section className={ro ? 'wrap section' : 'tint'} key="ro" id="sectia-romana">
       <div className={ro ? undefined : 'wrap'}>
         <h2>{sectionName[lang].ro}</h2>
-        <p className="intro">{ro ? 'Spectacole de folclor din județul Mureș și din alte zone ale țării, prezentate în ultimii trei ani.' : 'Az utóbbi három év román folklórműsorai Maros megyéből és az ország más vidékeiről.'}</p>
+        <p className="intro">{ro ? 'Spectacole de folclor din județul Mureș și din alte zone ale țării, din anii 2023–2025, după rapoartele de activitate.' : 'Román folklórműsorok Maros megyéből és az ország más vidékeiről, a 2023–2025-ös tevékenységi jelentések alapján.'}</p>
         <div className="columns-3">
           {romanian.map((y) => (
             <section key={y.year}>
@@ -162,6 +162,7 @@ export function Programme({ lang }: { lang: Lang }) {
           lines={lines}
           built={built}
           label={ro ? 'Alege secția' : 'Tagozat'}
+          more={ro ? 'Arată și restul' : 'A többi fellépés'}
           filters={[['', ro ? 'Ambele secții' : 'Mindkét tagozat'], ['ro', sectionName[lang].ro], ['hu', sectionName[lang].hu]]}
         />
       </section>

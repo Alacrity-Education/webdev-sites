@@ -73,12 +73,63 @@ export const hungarian: { name: Text; members: Member[] }[] = [
   },
 ]
 
-/** The Romanian section, from the company page of ansamblulmuresul.ro. That page still shows the previous management. */
-export const romanianSection: { name: Text; members: string[] }[] = [
-  { name: { ro: 'Soliști vocali', hu: 'Énekes szólisták' }, members: ['Dorina Grad', 'Dorina Oprea', 'Leontina Pop', 'Maria Sântean Faghiura'] },
-  { name: { ro: 'Corpul de dans', hu: 'Tánckar' }, members: ['Petru Aștelean', 'Rodica Maria Botîrcă', 'Cornelia Cîmpian', 'Silviu Cîrcu', 'Carmen Crișan', 'Raluca Maria Faghiura', 'Cristian Farcas', 'Irina Florea', 'Ioan Doru Gherasim', 'Rodica Maria Gherendi', 'Ramona Maier', 'Cornelia Mihaly', 'Florin Minișan', 'Ioan Marius Pop', 'Lucia Florentina Rat', 'Larisa Andreea Trifu'] },
-  { name: { ro: 'Orchestra', hu: 'Zenekar' }, members: ['Florin Cismaș', 'Remus Faghiură', 'Tibor Gondos', 'Tünde Graf', 'József Gyárfás', 'Lucian Molnar', 'Béla Rácz', 'Marcel Râmbă', 'Viorel Reghian', 'Gyula Vidám'] },
-  { name: { ro: 'Organizare', hu: 'Szervezés' }, members: ['Aurel Mailat'] },
+const portraitRo = (file: string) => `https://ansamblulmuresul.ro/img/${file}.jpg`
+
+/** The Romanian section, names and portraits (100 x 150) from the company page of ansamblulmuresul.ro. Its date is not given: it names a director "2010-2024". */
+export const romanianSection: { name: Text; members: Member[] }[] = [
+  {
+    name: { ro: 'Soliști vocali', hu: 'Énekes szólisták' },
+    members: [
+      { name: 'Dorina Grad', role: { ro: '', hu: '' }, photo: portraitRo('grad') },
+      { name: 'Dorina Oprea', role: { ro: '', hu: '' }, photo: portraitRo('oprea') },
+      { name: 'Leontina Pop', role: { ro: '', hu: '' }, photo: portraitRo('pop') },
+      { name: 'Maria Sântean Faghiura', role: { ro: '', hu: '' }, photo: portraitRo('mfaghiura') },
+    ],
+  },
+  {
+    name: { ro: 'Corpul de dans', hu: 'Tánckar' },
+    members: [
+      { name: 'Petru Aștelean', role: { ro: '', hu: '' }, photo: portraitRo('astelean') },
+      { name: 'Rodica Maria Botîrcă', role: { ro: '', hu: '' }, photo: portraitRo('botirca') },
+      { name: 'Cornelia Cîmpian', role: { ro: '', hu: '' }, photo: portraitRo('cimpian') },
+      { name: 'Silviu Cîrcu', role: { ro: '', hu: '' }, photo: portraitRo('circu') },
+      { name: 'Carmen Crișan', role: { ro: '', hu: '' }, photo: portraitRo('crisan') },
+      { name: 'Raluca Maria Faghiura', role: { ro: '', hu: '' }, photo: portraitRo('faghiura') },
+      { name: 'Cristian Farcas', role: { ro: '', hu: '' }, photo: portraitRo('farcas') },
+      { name: 'Irina Florea', role: { ro: '', hu: '' }, photo: portraitRo('florea') },
+      { name: 'Ioan Doru Gherasim', role: { ro: '', hu: '' }, photo: portraitRo('gherasim') },
+      { name: 'Rodica Maria Gherendi', role: { ro: '', hu: '' }, photo: portraitRo('gherendi') },
+      { name: 'Ramona Maier', role: { ro: '', hu: '' }, photo: portraitRo('maier') },
+      { name: 'Cornelia Mihaly', role: { ro: '', hu: '' }, photo: portraitRo('mihaly') },
+      { name: 'Florin Minișan', role: { ro: '', hu: '' }, photo: portraitRo('minisan') },
+      { name: 'Ioan Marius Pop', role: { ro: '', hu: '' }, photo: portraitRo('ipop') },
+      { name: 'Lucia Florentina Rat', role: { ro: '', hu: '' }, photo: portraitRo('rat') },
+      { name: 'Larisa Andreea Trifu', role: { ro: '', hu: '' }, photo: portraitRo('trifu') },
+    ],
+  },
+  {
+    name: { ro: 'Orchestra', hu: 'Zenekar' },
+    members: [
+      { name: 'Florin Cismaș', role: { ro: '', hu: '' }, photo: portraitRo('cismas') },
+      { name: 'Remus Faghiură', role: { ro: '', hu: '' }, photo: portraitRo('rfaghiura') },
+      { name: 'Tibor Gondos', role: { ro: '', hu: '' }, photo: portraitRo('gondos') },
+      { name: 'Tünde Graf', role: { ro: '', hu: '' }, photo: portraitRo('graf') },
+      { name: 'József Gyárfás', role: { ro: '', hu: '' }, photo: portraitRo('gyarfas') },
+      { name: 'Lucian Molnar', role: { ro: '', hu: '' }, photo: portraitRo('molnar') },
+      { name: 'Béla Rácz', role: { ro: '', hu: '' }, photo: portraitRo('racz') },
+      { name: 'Marcel Râmbă', role: { ro: '', hu: '' }, photo: portraitRo('ramba') },
+      { name: 'Viorel Reghian', role: { ro: '', hu: '' }, photo: portraitRo('reghian') },
+      { name: 'Gyula Vidám', role: { ro: '', hu: '' }, photo: portraitRo('vidam') },
+    ],
+  },
+  {
+    name: { ro: 'Organizare și personal tehnic', hu: 'Szervezés és műszaki személyzet' },
+    members: [
+      { name: 'Aurel Mailat', role: { ro: 'organizator', hu: 'szervező' }, photo: portraitRo('mailat') },
+      { name: 'Elena Silvășan', role: { ro: 'contabilă', hu: 'könyvelő' }, photo: portraitRo('esilvasan') },
+      { name: 'Florean Vultur', role: { ro: 'muncitor de scenă', hu: 'színpadi munkás' }, photo: portraitRo('vultur') },
+    ],
+  },
 ]
 
 /** Choreographers' page of the Hungarian website, shortened. */

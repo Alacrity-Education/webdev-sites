@@ -1,4 +1,4 @@
-import { choreographers, hungarian, romanianSection } from '@content/people'
+import { choreographers, hungarian, romanianSection, type Member } from '@content/people'
 import { contact, people } from '@content/info'
 import { premieres } from '@content/premieres'
 import { shows } from '@content/shows'
@@ -13,6 +13,7 @@ const TIMELINE: { year: string; text: Text }[] = [
   { year: '1990', text: { ro: 'Ansamblul se organizează în două secții, română și maghiară, fiecare cu dansatorii și orchestra ei.', hu: 'Az együttes két tagozattal, románnal és magyarral működik tovább, mindkettő saját tánckarral és zenekarral.' } },
   { year: '1997', text: { ro: 'Trece în subordinea Consiliului Județean Mureș.', hu: 'Az intézmény a Maros Megyei Tanács fennhatósága alá kerül.' } },
   { year: '2018', text: { ro: 'Se înființează Asociația Pro Folk Dance, care sprijină activitatea ansamblului.', hu: 'Megalakul a háttéregyesület, a Pro Folk Dance Egyesület.' } },
+  { year: '2024', text: { ro: 'În septembrie, Moldován-Horváth István preia conducerea ansamblului. Înaintea lui au fost directori Iosif Titi Boantă (1990–2010) și Barabási Attila Csaba (2010–2024).', hu: 'Szeptemberben az együttes vezetését Moldován-Horváth István veszi át. Elődei Iosif Titi Boantă (1990–2010) és Barabási Attila Csaba (2010–2024) voltak.' } },
   { year: '2025', text: { ro: '110 spectacole, 63 la sediu și 47 în turnee și deplasări. Ansamblul primește premiul „Magyar Művészetért”.', hu: '110 előadás, 63 a Székházban és 47 turnékon, kiszállásokon. Az együttes megkapja a Magyar Művészetért Díjat.' } },
   { year: '2026', text: { ro: 'Ansamblul împlinește 70 de ani, cu o premieră pe 28 octombrie.', hu: 'Az együttes október 28-án bemutatóval ünnepli 70. évfordulóját.' } },
 ]
@@ -56,14 +57,14 @@ export function History({ lang }: { lang: Lang }) {
         </div>
       </section>
       <section className="wrap section">
-        <h2>{ro ? 'Mărturii' : 'Az együttesről írták'}</h2>
+        <h2>{ro ? 'Despre folclor și despre ansamblu' : 'A népművészetről és az együttesről'}</h2>
         <div className="halves">
           <figure className="quote">
-            <blockquote lang="ro"><p>„Trebuie să veghem lângă această comoară, căci ea fiind a poporului este și a noastră, este a întregii suflări românești și apoi cine nu păstrează ce are, nu-i vrednic să aibă nimic.”</p></blockquote>
+            <blockquote lang="ro"><p>„[…] trebuie să veghem lângă această comoară, căci ea fiind a poporului este și a noastră, este a întregii suflări românești și apoi cine nu păstrează ce are, nu-i vrednic să aibă nimic.”</p></blockquote>
             <figcaption>Simion C. Mândrescu, 1895</figcaption>
           </figure>
           <figure className="quote">
-            <blockquote lang="hu"><p>„Az együttes legfőbb ihletforrása a népdal és a néptánc. […] Testvérnépek szellemvilágára nyit ablakot, ha román, avagy német dallamot énekel, sajátosságunk méltóságának jegyében szólal meg, ha csíki vagy bihari magyar balladát elevenít fel.”</p></blockquote>
+            <blockquote lang="hu"><p>„Az együttes legfőbb ihletforrása a népdal és a néptánc. […] Testvérnépek szellemvilágára nyit ablakot, ha román, avagy német dallamot énekel, sajátosságunk méltóságának jegyében szólal meg, ha csíki vagy bihari magyar balladát elevenít fel régmúlt századok homályából.”</p></blockquote>
             <figcaption>Sütő András, Új Élet, 1982</figcaption>
           </figure>
         </div>
@@ -90,35 +91,35 @@ export function History({ lang }: { lang: Lang }) {
   )
 }
 
+const Faces = ({ group, lang, names }: { group: { name: Text; members: Member[] }; lang: Lang; names: Lang }) => (
+  <section className="company">
+    <h3>{group.name[lang]}</h3>
+    <ul className="faces">
+      {group.members.map((m) => (
+        <li key={m.name}>
+          {m.photo ? <img src={m.photo} width={150} height={200} alt="" loading="lazy" /> : <span className="face-none">{lang === 'ro' ? 'Fotografie de completat' : 'Hiányzó fénykép'}</span>}
+          <span lang={names}>{m.name}</span>
+          {m.role[lang] && <small>{m.role[lang]}</small>}
+        </li>
+      ))}
+    </ul>
+  </section>
+)
+
 export function Team({ lang }: { lang: Lang }) {
   const ro = lang === 'ro'
   const romanian = (
     <section className="wrap section" key="ro" id="sectia-romana">
       <h2>{ro ? 'Secția română' : 'Román tagozat'}</h2>
       <p className="intro">{ro ? 'Coregraf: Florin Cerghedi.' : 'Koreográfus: Florin Cerghedi.'}</p>
-      <div className="roster">
-        {romanianSection.map((g) => <section key={g.name.ro}><h3>{g.name[lang]}</h3><ul>{g.members.map((m) => <li key={m}>{m}</li>)}</ul></section>)}
-      </div>
-      <Placeholder>{ro ? 'De confirmat de ansamblu: componența actuală a secției române și fotografiile membrilor.' : 'Az együttes megerősítésére vár: a román tagozat jelenlegi névsora és a tagok fényképei.'}</Placeholder>
+      {romanianSection.map((g) => <Faces key={g.name.ro} group={g} lang={lang} names="ro" />)}
+      <Placeholder>{ro ? 'De confirmat de ansamblu: componența actuală a secției române. Lista și portretele sunt cele de pe site-ul oficial, care nu au dată.' : 'Az együttes megerősítésére vár: a román tagozat jelenlegi névsora. A lista és az arcképek a hivatalos román honlapról valók, keltezés nélkül.'}</Placeholder>
     </section>
   )
   const magyar = (
     <section className="wrap section" key="hu" id="sectia-maghiara">
       <h2>{ro ? 'Secția maghiară' : 'Magyar tagozat'}</h2>
-      {hungarian.slice(1).map((g) => (
-        <section key={g.name.ro} className="company">
-          <h3>{g.name[lang]}</h3>
-          <ul className="faces">
-            {g.members.map((m) => (
-              <li key={m.name}>
-                {m.photo ? <img src={m.photo} width={150} height={200} alt="" loading="lazy" /> : <span className="face-none" aria-hidden="true" />}
-                <span lang="hu">{m.name}</span>
-                {m.role[lang] && <small>{m.role[lang]}</small>}
-              </li>
-            ))}
-          </ul>
-        </section>
-      ))}
+      {hungarian.slice(1).map((g) => <Faces key={g.name.ro} group={g} lang={lang} names="hu" />)}
     </section>
   )
   return (

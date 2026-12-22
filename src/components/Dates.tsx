@@ -30,10 +30,15 @@ export function Upcoming({ lines, built, none }: { lines: Line[]; built: string;
   return next.length ? <ul className="rows">{next.map((l) => <Row key={l.key} line={l} />)}</ul> : <p className="note">{none}</p>
 }
 
-export function Past({ lines, built, filters, label }: { lines: Line[]; built: string; filters: [string, string][]; label: string }) {
+/** The past programme starts with its latest lines; a button shows the rest. */
+const FIRST = 15
+
+export function Past({ lines, built, filters, label, more }: { lines: Line[]; built: string; filters: [string, string][]; label: string; more: string }) {
   const day = useToday(built)
   const [section, setSection] = useState('')
-  const shown = lines.filter((l) => l.date < day && (!section || l.section === section || l.section === 'both'))
+  const [all, setAll] = useState(false)
+  const found = lines.filter((l) => l.date < day && (!section || l.section === section || l.section === 'both'))
+  const shown = all ? found : found.slice(0, FIRST)
   const years = [...new Set(shown.map((l) => l.year))]
   return (
     <>
@@ -48,6 +53,7 @@ export function Past({ lines, built, filters, label }: { lines: Line[]; built: s
           <ul className="rows">{shown.filter((l) => l.year === y).map((l) => <Row key={l.key} line={l} />)}</ul>
         </section>
       ))}
+      {found.length > shown.length && <p className="actions"><button type="button" className="btn btn-second" onClick={() => setAll(true)}>{more} ({found.length - shown.length})</button></p>}
     </>
   )
 }

@@ -54,7 +54,7 @@ export const images = {
   roseDance: copy('trandafirul-dans', rose, { ro: 'Pereche în mijlocul scenei, fusta albă în rotire', hu: 'Pár a színpad közepén, forgó fehér szoknyával' }, 1019),
 
   johnHussars: copy('janos-husari', john, { ro: 'Husari în tunici roșii, în „János vitéz”', hu: 'Piros dolmányos huszárok a János vitézben' }, 1067),
-  johnIluska: copy('janos-ilona', john, { ro: 'Personaj cu o coroană mare de paie și husari', hu: 'Nagy szalmakoronás szereplő és huszárok' }, 1067),
+  johnIluska: copy('janos-ilona', john, { ro: 'Personaj feminin cu diademă roșie, între un flăcău în genunchi și husari', hu: 'Piros pártás nőalak egy térdelő legény és huszárok között' }, 1067),
   johnFight: copy('janos-lupta', john, { ro: 'Scenă de luptă cu bastoane din „János vitéz”', hu: 'Botos küzdelem a János vitézben' }, 1067),
   johnFinale: copy('janos-final', john, { ro: 'Finalul spectacolului „János vitéz”, cu toți dansatorii', hu: 'A János vitéz fináléja, az összes táncossal' }, 1025),
 

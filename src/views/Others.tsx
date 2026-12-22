@@ -8,7 +8,7 @@ import { LinkRows } from './News'
 
 const Tel = ({ n }: { n: { label: string; tel: string } }) => <a href={`tel:${n.tel}`}>{n.label}</a>
 
-export const Price = ({ v }: { v: string }) => <>{v}{' '}lei</>
+export const Price = ({ v, lang }: { v: string; lang: Lang }) => <>{v}{' '}{lang === 'ro' ? 'lei' : 'lej'}</>
 
 export function Tickets({ lang }: { lang: Lang }) {
   const ro = lang === 'ro'
@@ -29,6 +29,7 @@ export function Tickets({ lang }: { lang: Lang }) {
           <h2>{ro ? 'La telefon' : 'Telefonon'}</h2>
           <p className="big"><Tel n={contact.booking} /></p>
           <p>{ro ? 'De luni până vineri, 8:00⁠–⁠16:00. Biletele rezervate se plătesc la casă, în numerar sau cu cardul.' : 'Hétköznap 8 és 16 óra között. A lefoglalt jegyek a jegypénztárnál válthatók ki, készpénzzel vagy bankkártyával.'}</p>
+          <p>{contact.desk[lang]}</p>
         </section>
       </div>
       <section className="wrap section">
@@ -46,7 +47,7 @@ export function Tickets({ lang }: { lang: Lang }) {
             {prices.rows.map((r) => (
               <tr key={r.name.ro}>
                 <th scope="row">{r.name[lang]}{r.note[lang] && <small>{r.note[lang]}</small>}</th>
-                <td><Price v={r.adult} /></td><td><Price v={r.senior} /></td><td><Price v={r.pupil} /></td>
+                <td><Price v={r.adult} lang={lang} /></td><td><Price v={r.senior} lang={lang} /></td><td><Price v={r.pupil} lang={lang} /></td>
               </tr>
             ))}
           </tbody>
@@ -72,7 +73,7 @@ export function Tickets({ lang }: { lang: Lang }) {
               <li>{ro ? 'Pentru spectacole: 15% din încasări, cel puțin 900 lei pe oră.' : 'Előadásokra: a bevétel 15%-a, de legalább 900 lej óránként.'}</li>
               <li>{ro ? 'Pentru alte evenimente: 600 lei pe oră.' : 'Más rendezvényekre: 600 lej óránként.'}</li>
             </ul>
-            <p className="actions"><a className="btn btn-second" href={contact.map}>{ro ? 'Vezi pe hartă' : 'Térkép'}</a></p>
+            <p className="actions"><a className="btn btn-second" href={contact.map}>{ro ? 'Caută adresa pe hartă' : 'A cím keresése a térképen'}</a></p>
           </Duo>
         </div>
       </section>
@@ -169,10 +170,10 @@ export function Contact({ lang }: { lang: Lang }) {
       <PageHead lang={lang} title={ro ? 'Contact' : 'Kapcsolat'} />
       <section className="wrap section">
         <dl className="facts">
-          <div><dt>{ro ? 'Sediul și sala' : 'Székház és terem'}</dt><dd>{contact.street[lang]}<br />{contact.city[lang]}<br /><a href={contact.map}>{ro ? 'Vezi pe hartă' : 'Térkép'}</a></dd></div>
+          <div><dt>{ro ? 'Sediul și sala' : 'Székház és terem'}</dt><dd>{contact.street[lang]}<br />{contact.city[lang]}<br /><a href={contact.map}>{ro ? 'Caută adresa pe hartă' : 'A cím keresése a térképen'}</a></dd></div>
           <div><dt>{ro ? 'Sediul administrativ' : 'Iroda'}</dt><dd>{contact.office[lang]}</dd></div>
           <div><dt>{ro ? 'Secretariat' : 'Titkárság'}</dt><dd><Tel n={contact.phone} /> ({ro ? 'telefon și fax' : 'telefon és fax'})<br /><a href={`mailto:${contact.email}`}>{contact.email}</a></dd></div>
-          <div><dt>{ro ? 'Rezervări de bilete' : 'Jegyfoglalás'}</dt><dd><Tel n={contact.booking} />, {ro ? 'de luni până vineri, 8:00⁠–⁠16:00' : 'hétköznap 8–16 óra között'}<br /><a href={href('tickets', lang)}>{ro ? 'Prețuri și bilete online' : 'Jegyárak és online jegyek'}</a></dd></div>
+          <div><dt>{ro ? 'Rezervări de bilete' : 'Jegyfoglalás'}</dt><dd><Tel n={contact.booking} />, {ro ? 'de luni până vineri, 8:00⁠–⁠16:00' : 'hétköznap 8–16 óra között'}<br />{contact.desk[lang]}<br /><a href={href('tickets', lang)}>{ro ? 'Prețuri și bilete online' : 'Jegyárak és online jegyek'}</a></dd></div>
         </dl>
         <h2 className="after-l">{ro ? 'Persoane de contact' : 'Munkatársak'}</h2>
         <ul className="people">
