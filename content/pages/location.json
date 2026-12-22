@@ -1,0 +1,57 @@
+{
+  "id": "location",
+  "_status": "published",
+  "slug": "locatie",
+  "title": "Locație",
+  "lead": "Hanul este în nordul județului Dâmbovița, pe malul stâng al râului Ialomița, într⁠-⁠o zonă deluroasă și liniștită, înconjurat de o livadă de meri.",
+  "description": "Cum ajungeți la Hanul din Meri, în Buciumeni, pe DN71, și ce puteți vizita în zonă.",
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "acces",
+      "title": "Cum ajungeți",
+      "image": {
+        "$ref": "media/306"
+      },
+      "body": [
+        "Accesul se face din două direcții, pe Drumul Național 71 (DN71). Pensiunea este la 30 km de Sinaia și la 30 km de Târgoviște.",
+        "Coordonate GPS: 45.14534 N, 25.45866 E."
+      ],
+      "source": "Sursa: [Locație](http://hanuldinmeri.ro/index_files/locatie.html) pe hanuldinmeri.ro, citită la {checked}.",
+      "actions": [
+        {
+          "label": "Deschide punctul GPS în Google Maps",
+          "href": "https://www.google.com/maps/search/?api=1&query=45.14534%2C25.45866"
+        },
+        {
+          "label": "Sunați la 0726 966 866",
+          "href": "tel:+40726966866"
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "text": "strada și numărul. Pensiunea publică localitatea, codul poștal și coordonatele GPS."
+    },
+    {
+      "blockType": "split",
+      "id": "atractii",
+      "tone": "tint",
+      "flip": true,
+      "title": "Ce puteți vizita",
+      "image": {
+        "$ref": "media/312"
+      },
+      "list": [
+        "Babele și Sfinxul, în munții Bucegi",
+        "Mănăstirea Peștera Ialomicioarei",
+        "Telecabina Bușteni – Babele",
+        "Lacul și barajul Bolboci",
+        "Barajul din stațiunea Pucioasa",
+        "Mănăstirea Dealu, Târgoviște, 30 km",
+        "Turnul Chindiei, 30 km"
+      ],
+      "source": "Distanțele sunt cele date de pensiune. Sursa: [Locație](http://hanuldinmeri.ro/index_files/locatie.html) pe hanuldinmeri.ro, citită la {checked}."
+    }
+  ]
+}

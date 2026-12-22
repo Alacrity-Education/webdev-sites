@@ -1,0 +1,106 @@
+{
+  "id": "services",
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "lead": "Servicii de calitate, specialități culinare, personal calificat și condiții excelente de cazare, în care tradiționalul se îmbină cu modernul.",
+  "description": "Camerele, restaurantul, terasa și dotările pensiunii Hanul din Meri din Buciumeni, județul Dâmbovița.",
+  "layout": [
+    {
+      "blockType": "pair",
+      "id": "camere",
+      "title": "Camere",
+      "items": [
+        {
+          "title": "7 camere cu balcon propriu",
+          "image": {
+            "$ref": "media/436"
+          },
+          "body": []
+        },
+        {
+          "title": "7 camere mansardate",
+          "image": {
+            "$ref": "media/429"
+          },
+          "body": []
+        }
+      ],
+      "list": [
+        "Mobilier din lemn",
+        "TV color și cablu",
+        "Internet wireless",
+        "Baie proprie",
+        "Apă caldă și căldură permanent"
+      ],
+      "source": "Sursa: [Servicii](http://hanuldinmeri.ro/index_files/servicii.html) pe hanuldinmeri.ro, citită la {checked}. Pagina nu are dată, așa că sunați pentru confirmare."
+    },
+    {
+      "blockType": "gap",
+      "text": "tarifele, tipurile de paturi, dacă micul dejun este inclus și clasificarea pensiunii. Până atunci, întrebați la telefon."
+    },
+    {
+      "blockType": "split",
+      "id": "restaurant",
+      "tone": "tint",
+      "title": "Restaurant",
+      "image": {
+        "$ref": "media/426"
+      },
+      "body": [
+        "Restaurantul are 100 de locuri și este decorat pentru a crea o atmosferă autentic românească. Pensiunea oferă specialități culinare."
+      ],
+      "actions": [
+        {
+          "label": "Sunați la 0726 966 866",
+          "href": "tel:+40726966866"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "terasa",
+      "tone": "tint",
+      "flip": true,
+      "title": "Terasă",
+      "image": {
+        "$ref": "media/207"
+      },
+      "body": [
+        "Terasa are 80 de locuri și grătar și este organizată în același stil. Este potrivită pentru o după⁠-⁠amiază calmă, dar și pentru evenimente alături de cei dragi."
+      ],
+      "source": "Sursa: [Servicii](http://hanuldinmeri.ro/index_files/servicii.html) pe hanuldinmeri.ro, citită la {checked}. Pagina nu are dată, așa că sunați pentru confirmare."
+    },
+    {
+      "blockType": "gap",
+      "tone": "tint",
+      "text": "programul restaurantului și meniul cu prețuri. Până atunci, întrebați la telefon."
+    },
+    {
+      "blockType": "split",
+      "id": "dotari",
+      "title": "Alte dotări",
+      "image": {
+        "$ref": "media/314"
+      },
+      "list": [
+        "Parcare iluminată, 25 de locuri",
+        "Grădină cu balansoar",
+        "Lac pentru cei interesați de pescuit",
+        "Livadă",
+        "Jocuri de interior: tenis de masă, minifotbal, darts, șah"
+      ],
+      "actions": [
+        {
+          "label": "Rezervări",
+          "href": "page:booking"
+        },
+        {
+          "label": "Vedeți fotografiile",
+          "href": "page:gallery"
+        }
+      ],
+      "source": "Sursa: [Servicii](http://hanuldinmeri.ro/index_files/servicii.html) pe hanuldinmeri.ro, citită la {checked}. Pagina nu are dată, așa că sunați pentru confirmare."
+    }
+  ]
+}

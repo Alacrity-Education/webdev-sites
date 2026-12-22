@@ -1,0 +1,31 @@
+{
+  "id": "booking",
+  "_status": "published",
+  "slug": "rezervari",
+  "title": "Rezervări",
+  "lead": "Rezervarea se face direct la pensiune: prin formularul de pe hanuldinmeri.ro, la telefon sau prin e⁠-⁠mail.",
+  "description": "Cum rezervați o cameră la Hanul din Meri: formularul pensiunii, telefon 0726 966 866, e-mail.",
+  "layout": [
+    {
+      "blockType": "booking",
+      "form": {
+        "title": "Formularul pensiunii",
+        "body": [
+          "Completați numele, prenumele, telefonul, perioada și numărul de persoane. Adresa de e⁠-⁠mail și mesajul sunt opționale.",
+          "În următoarele 48 de ore vă contactează un operator pentru validarea rezervării. Rezervările făcute în weekend sunt onorate luni.",
+          "Pensiunea nu își asumă răspunderea pentru problemele care ar împiedica primirea rezervărilor."
+        ],
+        "action": {
+          "label": "Deschide formularul",
+          "href": "http://hanuldinmeri.ro/index_files/rezervari.html"
+        }
+      },
+      "phoneText": "Pentru rezervări și orice întrebare, inclusiv despre restaurant.",
+      "emailText": "Scrieți perioada și numărul de persoane."
+    },
+    {
+      "blockType": "gap",
+      "text": "tarifele, ora de sosire și de plecare, micul dejun, modul de plată și condițiile de anulare. Întrebați înainte de a rezerva."
+    }
+  ]
+}
