@@ -38,3 +38,4 @@ A flat menu of five items, so there are no dropdowns here either. Same order and
 - One SVG file serves both the first screen (inlined) and the pictures of the services: `<img src="/cladire.svg#svgView(viewBox(x y w h))">` shows a part of it.
 - A ground line that runs across the whole screen: draw the ground from -3000 to 3760 in the SVG, `overflow: visible` on the SVG and `overflow: clip` on the section.
 - Leave SVG labels out below about 700 px and name the same parts in a list under the drawing.
+- A button drawn with `inline-flex` pushes the arrow of an external link to the far side when its label wraps at 320 px. `inline-block` keeps it after the last word.

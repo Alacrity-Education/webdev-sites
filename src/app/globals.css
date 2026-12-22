@@ -39,7 +39,7 @@ p { text-wrap: pretty; }
 .ext { text-decoration: none; }
 a:is([href^='tel:'], [href^='mailto:']) { white-space: nowrap; }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .5rem 1.375rem; border: 2px solid var(--navy); background: var(--navy); color: #fff; font-weight: 700; line-height: 1.25; text-decoration: none; }
+.btn { display: inline-block; min-height: 3rem; padding: .6875rem 1.375rem; text-align: center; border: 2px solid var(--navy); background: var(--navy); color: #fff; font-weight: 700; line-height: 1.25; text-decoration: none; }
 .btn:hover { background: var(--navy-deep); border-color: var(--navy-deep); }
 .btn-line { background: transparent; color: var(--navy); }
 .btn-line:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
@@ -97,6 +97,7 @@ a:is([href^='tel:'], [href^='mailto:']) { white-space: nowrap; }
 .stack > * + * { margin-top: 1.75rem; }
 .section-head, .prose { max-width: 44rem; min-width: 0; }
 .prose > * + * { margin-top: .875rem; }
+.section-head > * + * { margin-top: .625rem; }
 .bullets > li { padding-block: .625rem; border-top: 1px solid var(--line); }
 .bullets > li:last-child { border-bottom: 1px solid var(--line); }
 /* Heading beside the text on wide screens */
@@ -129,6 +130,7 @@ a:is([href^='tel:'], [href^='mailto:']) { white-space: nowrap; }
 .facts { max-width: 60rem; }
 .facts dt { font-weight: 700; color: var(--navy); }
 .facts dd { grid-column: -2 / -1; overflow-wrap: anywhere; }
+.facts dd a { display: inline-block; padding-block: .25rem; }
 @media (min-width: 48rem) {
   .works > li { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: baseline; }
   .facts > div { grid-template-columns: 15rem minmax(0, 1fr); align-items: baseline; }
