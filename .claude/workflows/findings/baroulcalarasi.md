@@ -33,6 +33,7 @@ Romanian only, like the original.
 
 - Leadership: from the table published as a picture on the Conducere page. It has no date; the dean's name matches the decisions signed in 2026.
 - Fees: Decision 15 of 8 July 2026 is a scan. It sets the enrolment fees, not the monthly contribution, so the 200 lei from 1 April 2024 stay valid beside it. The monthly wording comes from Decision 2/2024.
+- The fee table spells out the cases that the decision names only by letter (d¹ and k).
 - The amount at letter f¹) has two values in the decision; both are shown.
 - The CAA rates are those for 2024, the newest published. They are labelled so.
 - The lawyers' list was read on 22 December 2026. The newest entry has a decision of 25 November 2026. Names keep the published spelling; street and town names got their diacritics. The joint office is listed apart from the persons.
