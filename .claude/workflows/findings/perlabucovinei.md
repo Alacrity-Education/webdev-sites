@@ -23,7 +23,7 @@ Read: home, Locatie, Servicii, Tarife, Galerie, Obiective, Contact, Rezervari, C
 | Offertă Specială (side button), three offer links | `/oferte`, one section per offer; cards on the home page and on `/tarife` |
 | Carte de Oaspeti (side button) | `/carte-de-oaspeti` (footer): four dated messages without names |
 | PROIECT POR, Prezentare proiect POR | footer, links to the documents |
-| Abonare Newsletter (side button) | left out: the address could not be checked |
+| Abonare Newsletter (side button), Facebook box | left out: the addresses could not be checked |
 
 The original menu has no groups, so this one is flat too.
 
@@ -39,6 +39,8 @@ Not published either, and said in the text: the date of the rate table, rates fo
 - Capacity: the home page says 10 rooms, the rates page 12 double rooms and one apartment (30 places). The rates page is used; `/tarife` says so.
 - Apartment: the Christmas offer lists a double bed in the living room, the New Year one does not. `/tarife` says so.
 - Voroneț monastery is 300 m away according to the autumn 2026 offer; the location page says "in the immediate vicinity".
+- Distances: the text of the location page gives one range for the painted monasteries, its table gives one figure for each. The table is used.
+- Prices and hours from the undated rates page carry a request to phone first on every page that repeats them.
 - The indoor pool at Ariniș has two different sizes in the sources, so its size is left out.
 - Four stars: stated by the pension on its pages, in its logo and in its offers.
 - The logo is traced from the published file. Its small third line is left out because it cannot be read at this size.
