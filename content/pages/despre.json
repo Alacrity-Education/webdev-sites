@@ -1,0 +1,138 @@
+{
+  "id": 5,
+  "slug": "despre",
+  "title": "Despre",
+  "_status": "published",
+  "hero": {
+    "title": "Despre AnimaDok",
+    "lead": "Cabinet veterinar, magazin cu hrană și accesorii și pensiune pentru animale, în Făgăraș.",
+    "actions": [
+      {
+        "label": "Servicii",
+        "href": "/despre#servicii"
+      },
+      {
+        "label": "Magazin",
+        "href": "/despre#magazin"
+      },
+      {
+        "label": "Pensiune",
+        "href": "/despre#pensiune"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "id": "servicii",
+      "title": "Servicii pentru animale de companie",
+      "items": [
+        {
+          "label": "Consultații",
+          "text": "Consultații periodice pentru animale de companie."
+        },
+        {
+          "label": "Analize de laborator",
+          "text": "Pentru depistarea unor boli ca diabet, sindrom Cushing, sindrom Addison, insuficiență renală, insuficiență hepatică, pancreatită, hipocalcemii și hipercalcemii."
+        },
+        {
+          "label": "Deparazitări",
+          "text": "Interne și externe, pentru câini, pisici, dihori și alte animale."
+        },
+        {
+          "label": "Vaccinări",
+          "text": "Pentru câini, pisici, dihori și păsări."
+        },
+        {
+          "label": "Ecografii",
+          "text": "Diagnostic de gestație, depistarea pietrelor la rinichi și altele."
+        },
+        {
+          "label": "Operații",
+          "text": "Sterilizări, castrări, chirurgie generală, chirurgia anexelor globului ocular, chirurgie abdominală, chirurgie toracică, ortopedie."
+        },
+        {
+          "label": "Însămânțări artificiale",
+          "text": "La cățea, pe baza dozării progesteronului."
+        },
+        {
+          "label": "Alte servicii",
+          "text": "Îngrijire nou-născuți și reproducție asistată. Site-ul oficial le numește, fără detalii."
+        },
+        {
+          "label": "Radiografii",
+          "text": "Anunțate pe [29 decembrie 2015](/informatii-practice#radiografii). Sunați să confirmați că se fac și acum."
+        }
+      ],
+      "source": "După pagina oficială [Despre](http://animadok.ro/despre-cabinet-veterinar-fagaras-animadok/), modificată ultima dată pe 22 august 2012, și lista de servicii de pe [site-ul oficial](http://animadok.ro/). Citite la {{checked}}. Site-ul nu publică tarife."
+    },
+    {
+      "blockType": "groups",
+      "id": "magazin",
+      "tone": "pale",
+      "title": "Magazin",
+      "groups": [
+        {
+          "title": "Hrană",
+          "text": "Uscată și umedă, în gamele economie, premium și super premium.",
+          "items": [
+            "Hrană pentru câini",
+            "Hrană pentru pisici",
+            "Hrană pentru păsări de colivie",
+            "Hrană pentru păsări de curte"
+          ]
+        },
+        {
+          "title": "Accesorii",
+          "items": [
+            "Hamuri, lese și zgărzi pentru câini și pisici",
+            "Perii pentru câini cu păr lung, sârmos sau scurt",
+            "Vase pentru hrană din inox, ceramică sau plastic",
+            "Cuști de transport"
+          ]
+        },
+        {
+          "title": "Îngrijire și cosmetică",
+          "items": [
+            "Șampoane uscate",
+            "Șampoane pentru păr lung, alb sau negru",
+            "Șampoane pentru deparazitare",
+            "Șampoane antialergice",
+            "Gel pentru curățat părul din jurul ochilor și părul oxidat"
+          ]
+        },
+        {
+          "title": "Jucării și odihnă",
+          "items": [
+            "Jucării pentru câini și pisici, de culori și mărimi diverse",
+            "Jucării care produc zgomote",
+            "Paturi și perne pentru câini și pisici"
+          ]
+        }
+      ],
+      "source": "După pagina oficială [Despre](http://animadok.ro/despre-cabinet-veterinar-fagaras-animadok/), modificată ultima dată pe 22 august 2012 și citită la {{checked}}. Sunați pentru produsele aflate acum în magazin."
+    },
+    {
+      "blockType": "placeholder",
+      "id": "pensiune",
+      "title": "Pensiune pentru animale",
+      "text": [
+        "Pensiunea este în lista de servicii a clinicii. Pentru locuri, condiții și tarif, sunați la [{{contact.phone}}](tel:{{contact.tel}}) sau [{{contact.phone2}}](tel:{{contact.tel2}})."
+      ],
+      "missing": "ce animale sunt primite, câte locuri sunt, ce vaccinuri se cer și cât costă o zi."
+    },
+    {
+      "blockType": "placeholder",
+      "id": "echipa",
+      "title": "Echipa și clinica",
+      "text": [
+        "Anunțurile de pe site-ul oficial sunt semnate de Dr. Palko. Alte nume nu sunt publicate."
+      ],
+      "missing": "medicii, cu nume complet și specializare, și fotografii din cabinet, din magazin și din pensiune."
+    }
+  ],
+  "meta": {
+    "title": "Despre: servicii, magazin și pensiune",
+    "description": "Ce servicii veterinare are AnimaDok Făgăraș și ce găsiți în magazin: consultații, analize, ecografii, operații, hrană, accesorii, pensiune pentru animale."
+  }
+}

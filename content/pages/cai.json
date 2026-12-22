@@ -1,0 +1,44 @@
+{
+  "id": 3,
+  "slug": "cai",
+  "title": "Cai",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii pentru cai",
+    "lead": "Pentru o consultație sau o întrebare despre calul dumneavoastră, sunați la clinică.",
+    "actions": [
+      {
+        "label": "Sunați la {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      },
+      {
+        "label": "{{contact.phone2}}",
+        "href": "tel:{{contact.tel2}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "title": "Ce face clinica",
+      "items": [
+        "Consultații",
+        "Deparazitări",
+        "Vaccinări",
+        "Diagnostic de șchiopătură",
+        "Diagnostic de gestație",
+        "Castrări",
+        "Chirurgie",
+        "Consultanță"
+      ],
+      "source": "Lista completă de pe pagina oficială [Cai](http://animadok.ro/cabaline-eqvine/), modificată ultima dată pe 22 august 2012 și citită la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "missing": "dacă medicul vine la grajd sau calul trebuie adus la clinică, zona în care se deplasează și tarifele."
+    }
+  ],
+  "meta": {
+    "description": "Servicii veterinare pentru cai la AnimaDok Făgăraș: consultații, vaccinări, deparazitări, diagnostic de șchiopătură și de gestație, castrări, chirurgie."
+  }
+}
