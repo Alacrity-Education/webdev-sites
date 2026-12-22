@@ -75,6 +75,13 @@ main:focus { outline: none; }
   .lang { display: inline-flex; margin-top: 1.2rem; }
   .lang > * { padding: 0.55rem 1.1rem; }
 }
+@media (max-width: 359px) {
+  .header-row { gap: 0.5rem; }
+  .brand { gap: 0.5rem; }
+  .brand-1 { font-size: 1.15rem; }
+  .brand-2 { font-size: 1rem; }
+  .menu-button { padding-inline: 0.8rem; }
+}
 
 /* Buttons and links */
 .btn { display: inline-block; font-weight: 700; text-decoration: none; padding: 0.75rem 1.35rem; border-radius: 3px; border: 2px solid transparent; line-height: 1.2; transition: background-color 0.15s, color 0.15s; }
@@ -303,6 +310,7 @@ main:focus { outline: none; }
   .prices tr { display: grid; grid-template-columns: minmax(0, 1fr) 3rem 4rem 5rem; column-gap: 0.7rem; align-items: end; }
   .prices thead tr { border-bottom: 3px solid var(--ink); padding-bottom: 0.4rem; }
   .prices thead th { border: 0; padding: 0; font-size: 0.85rem; line-height: 1.2; white-space: normal; }
+  .prices thead th.num { white-space: normal; }
   .prices thead th:first-child { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
   .prices tbody { padding: 0.8rem 0 0.6rem; }
   .prices tbody th { grid-column: 1 / -1; width: auto; padding: 0 0 0.25rem; }

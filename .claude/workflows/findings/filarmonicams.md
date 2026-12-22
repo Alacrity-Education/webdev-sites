@@ -96,6 +96,9 @@ How to check faster:
 
 - `preview_evaluate` stops after 15 s. For an audit of all pages start an async function that writes to `window.__R`, return at once, and poll it. One same-origin iframe, set to 375 and then 1440 px wide, covers all 94 pages and the 404 without reloading the tab.
 - To look at several pages in one screenshot, replace the body with same-origin iframes side by side (five at 375 px, or two at 1440 px scaled to 0.66) in a 1920 x 3600 viewport, and set lazy images to eager inside each.
+- `.prices .num` sets `nowrap` and outranks `.prices thead th`, so header wrapping on phones needs `.prices thead th.num`.
+- Right after a publish one edge copy of a page can still be the old one and point at chunks that are gone. Fetch the page again before calling it broken.
+- If `cf auth whoami` says "Not logged in", `ship` still commits and pushes; send the pushed commit id to the publisher on the other account and watch `/webdev-build.txt` for it.
 - Several agents share the preview browser and the scratchpad: open a tab with `reuseExistingTab: false`, pass its `tabId` on every call, and keep files in a folder named after the site.
 
 ## Open placeholders
