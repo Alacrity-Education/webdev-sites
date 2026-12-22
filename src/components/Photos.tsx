@@ -28,7 +28,7 @@ export const Photos: React.FC<{ images: Media[]; email: string }> = ({ images, e
                 setAt(i)
               }}
             >
-              <Picture media={p} sizes="(min-width: 76rem) 18rem, (min-width: 44rem) 33vw, 50vw" />
+              <Picture media={p} sizes={`(min-width: 76rem) ${images.length === 6 ? 26 : 19}rem, (min-width: 44rem) ${images.length === 4 ? 50 : 33}vw, 50vw`} />
               <span className="sr">, vedeți fotografia mare</span>
             </a>
           </li>
