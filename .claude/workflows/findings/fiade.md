@@ -29,7 +29,7 @@ Source: https://fiade.ro/, read on 22 December 2026. Romanian only. No robots.tx
 - The company text (undated) says 47 machines, the hire list adds up to 71. The home page gives both, and says so.
 - The text names JCB and Case; no entry of the list has these makes. Our list of makes follows the hire list.
 - 0762 236 644 is in the official footer but not on the official contact page. It is shown last.
-- The contact page has a second e-mail address on a free mail service; only office@fiade.ro is shown.
+- The contact page lists a second e-mail address; only office@fiade.ro is shown.
 
 ## Choices
 
@@ -41,7 +41,9 @@ Source: https://fiade.ro/, read on 22 December 2026. Romanian only. No robots.tx
 
 ## For the next site
 
-- When all photos are tiny, a row of simple drawings makes a sharper first screen than an enlarged photo, and it can double as the menu of machine types.
+- When only small photos are available, a row of simple drawings makes a sharper first screen than an enlarged photo, and it can double as the menu of machine types.
 - `subgrid` keeps drawings on one ground line while the labels under them wrap differently.
 - For a small map, `https://api.openstreetmap.org/api/0.6/map.json?bbox=…` gives everything in one request.
+- Rows of labels in narrow cells: look at the first width of each breakpoint. At 1280 px the longest label was cut by its neighbour, and no tool reported it.
+- A map cropped to a square on phones needs its own `object-position`, or the street name ends at the edge.
 - `shot.mjs` pictures wider than the window (378 instead of 375 px) reveal sideways overflow that the other tools do not report.

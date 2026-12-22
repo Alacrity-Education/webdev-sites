@@ -91,6 +91,8 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .count { font-variant-numeric: tabular-nums; }
 @media (min-width: 40rem) { .lineup ul { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 @media (min-width: 80rem) { .lineup ul { grid-template-columns: repeat(10, minmax(0, 1fr)); } }
+/* Ten narrow cells: "Buldoexcavatoare" must fit in 128 px. */
+@media (min-width: 80rem) and (max-width: 91.98rem) { .lineup-label { padding-inline: .125rem; font-size: .875rem; } }
 @media (max-width: 39.98rem) { .lineup .drawing { max-width: 11rem; } }
 
 /* Sections */
@@ -110,7 +112,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .map figure img { width: 100%; }
 .map .address { font-size: 1.25rem; font-weight: 700; line-height: 1.4; }
 .map .address span { display: block; }
-@media (max-width: 47.98rem) { .map figure img { aspect-ratio: 1; object-fit: cover; } }
+@media (max-width: 47.98rem) { .map figure img { aspect-ratio: 1; object-fit: cover; object-position: 78% 50%; } }
 
 .names { display: grid; grid-template-columns: minmax(0, 1fr); border-top: 1px solid var(--line); }
 .names li { padding-block: .625rem; border-bottom: 1px solid var(--line); font-weight: 600; }
@@ -154,6 +156,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
   .fleet-nav ul { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 29.98rem) { .fleet-head .drawing { width: calc(var(--w) * .5px); } }
+@media (max-width: 24.98rem) { .fleet-head { gap: .5rem; } .fleet-head h2 { font-size: 1.25rem; } }
 
 /* Photos */
 .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1.25rem; padding-bottom: var(--space); }
