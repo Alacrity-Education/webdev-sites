@@ -1,0 +1,115 @@
+{
+  "id": 9,
+  "slug": "cursuri",
+  "title": "Cursuri",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Cursuri",
+    "description": "Cursurile EMC 2026–2027 ale {{shortName}}, cu credite și lectori, și platforma națională de cursuri online."
+  },
+  "hero": {
+    "title": "Cursuri",
+    "group": "Cursuri și examene",
+    "lead": "Cursuri în sală, cu înscriere la sediul filialei, și cursuri online gratuite pe platforma națională.",
+    "links": [
+      {
+        "label": "Cursuri în sală",
+        "href": "#sala"
+      },
+      {
+        "label": "Platforma online",
+        "href": "#online"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "table",
+      "heading": "Cursuri EMC 2026–2027, în sală",
+      "anchor": "sala",
+      "head": [
+        "Curs",
+        "Credite",
+        "Lector"
+      ],
+      "rows": [
+        [
+          "Resuscitarea cardio-respiratorie",
+          "18",
+          "Cioplea Alexandru Daniel"
+        ],
+        [
+          "Îngrijiri paliative",
+          "15",
+          "Kinczel Maria-Gyongyi"
+        ],
+        [
+          "Anxietatea în practica medicală",
+          "15",
+          "Teodorescu Cornelia"
+        ],
+        [
+          "Îngrijirea pacienților cu periartrită scapulo-humerală",
+          "15",
+          "Tigora Gilda Maricica"
+        ],
+        [
+          "Tipuri de injecții, utilizarea lor, incidentele cele mai frecvente",
+          "15",
+          "Florea Adriana"
+        ],
+        [
+          "Îngrijirea pacientelor cu cancer de col uterin",
+          "15",
+          "Scurtu Floarea"
+        ],
+        [
+          "Îngrijirea pacientului chirurgical",
+          "15",
+          "Cebuc Georgeta"
+        ]
+      ],
+      "note": "Înscrierea se poate face la sediu, {{contact.address}}. Sursa: [Cursuri](https://www.oammr-mh.ro/?page_id=71), pagină actualizată la 30 septembrie 2026."
+    },
+    {
+      "blockType": "missing",
+      "body": "Datele, locul și taxa fiecărui curs. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Platforma de cursuri online",
+      "anchor": "online",
+      "tint": true,
+      "body": [
+        "Pe platforma națională a Ordinului găsiți cursuri EMC creditate, gratuite. Aceste cursuri nu sunt obligatorii: filiala ține în continuare și cursuri în sală.",
+        "După ce vă conectați, alegeți cursul și apăsați „înscrie-mă”. La finalul testului, cu nota minimă 7, puteți descărca certificatul."
+      ],
+      "links": [
+        {
+          "label": "Deschideți emc.oamr.ro",
+          "href": "{{national.emc}}"
+        },
+        {
+          "label": "Instrucțiuni de conectare",
+          "href": "https://www.oammr-mh.ro/wp-content/uploads/2020/06/Instructiuni-de-conectare-OAMGMAMR.pdf"
+        },
+        {
+          "label": "Ghid de utilizare",
+          "href": "https://www.oammr-mh.ro/wp-content/uploads/2020/06/Ghid-de-utilizare-a-platformei-de-cursuri-online.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Direcționarea a 2% din impozit",
+      "body": [
+        "Filiala scrie, într-un text din 2020–2021, că prin direcționarea a 2% din impozitul pe veniturile din salarii (declarația 230, disponibilă la sediu) se asigură gratuitatea participării la cursuri. Sursa: [Platforma cursuri online](https://www.oammr-mh.ro/?page_id=857)."
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Procentul, formularul și termenul valabile acum pentru direcționarea impozitului."
+    }
+  ]
+}

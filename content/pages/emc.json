@@ -1,0 +1,102 @@
+{
+  "id": 10,
+  "slug": "emc",
+  "title": "Credite EMC",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Credite EMC",
+    "description": "Câte credite de educație medicală continuă sunt necesare pe an și cum se acordă, după paginile {{shortName}}."
+  },
+  "hero": {
+    "title": "Credite EMC",
+    "group": "Cursuri și examene",
+    "lead": "Pentru avizul anual aveți nevoie de 30 de credite din anul anterior."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Ce trebuie să acumulați",
+      "items": [
+        "**30 de credite** pe an, dintre care cel puțin 15 din cursuri.",
+        "Un curs de resuscitare cardio-respiratorie la 5 ani.",
+        "Cel puțin un curs pe an în specialitatea în care lucrați."
+      ],
+      "note": "Sursa: [Informații utile]({{official}}), „Cursuri EMC obligatorii”. Pagina EMC, din 2012, cere resuscitarea la 3 ani; am folosit pagina actualizată la 18 decembrie 2026.",
+      "links": [
+        {
+          "label": "Cursurile filialei",
+          "href": "/cursuri"
+        }
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Cine este exceptat",
+      "items": [
+        "Membrii care au profesat mai puțin de șase luni în anul respectiv.",
+        "Asistenții medicali nevăzători."
+      ]
+    },
+    {
+      "blockType": "table",
+      "heading": "Punctajul din programul EMC publicat în 2012",
+      "tint": true,
+      "head": [
+        "Activitate",
+        "Credite"
+      ],
+      "rows": [
+        [
+          "Curs",
+          "1 credit pe oră, cel mult 30 pentru un curs"
+        ],
+        [
+          "Simpozion sau conferință locală ori județeană",
+          "0,75 pe oră"
+        ],
+        [
+          "Simpozion, conferință sau congres, național ori internațional",
+          "1 pe oră"
+        ],
+        [
+          "Masă rotundă",
+          "0,5 pe oră, cel mult 6 ore"
+        ],
+        [
+          "Articol în revistele Ordinului",
+          "5"
+        ],
+        [
+          "Abonament anual la revista Ars Medica",
+          "9"
+        ],
+        [
+          "Toate abonamentele la publicații, într-un an",
+          "cel mult 14"
+        ]
+      ],
+      "note": "Sursa: [EMC](https://www.oammr-mh.ro/?page_id=61). Programul este din 2012. Pentru un eveniment anume contează creditele scrise pe anunțul lui."
+    },
+    {
+      "blockType": "list",
+      "heading": "Acreditare EMC",
+      "anchor": "acreditare",
+      "intro": "Pentru furnizorii de cursuri: instituții, organizații, spitale sau formatori persoane fizice.",
+      "items": [
+        "Dosarul se depune la Comisia Națională de Educație Medicală Continuă.",
+        "Cererile se soluționează în cel mult 60 de zile de la depunere.",
+        "Acreditarea se reînnoiește pentru fiecare an, până la 31 octombrie pentru anul următor.",
+        "Filialele sunt informate cu cel puțin 15 zile înainte de începerea unui curs.",
+        "Firmele de medicamente și materiale sanitare nu pot fi furnizori."
+      ],
+      "note": "Rezumat al normelor de acreditare de pe site-ul filialei, pagină din 2017.",
+      "links": [
+        {
+          "label": "Normele complete și actele din dosar",
+          "href": "https://www.oammr-mh.ro/?page_id=63"
+        }
+      ]
+    }
+  ]
+}

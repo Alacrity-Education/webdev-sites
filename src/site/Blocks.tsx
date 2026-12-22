@@ -1,0 +1,291 @@
+import React from 'react'
+import { getBranch } from './content'
+import { ClosureNote, Notices } from './Office'
+import type { Block, LinkItem, Row } from './types'
+import { A, Actions, Inline, Paragraphs, Picture, keep } from './ui'
+
+type Of<T extends Block['blockType']> = Extract<Block, { blockType: T }>
+
+const Intro: React.FC<{ text?: string }> = ({ text }) =>
+  text ? (
+    <p className="intro">
+      <Inline text={text} />
+    </p>
+  ) : null
+
+const Note: React.FC<{ text?: string }> = ({ text }) =>
+  text ? (
+    <p className="note after">
+      <Inline text={text} />
+    </p>
+  ) : null
+
+const LinkList: React.FC<{ items: LinkItem[]; columns?: boolean }> = ({ items, columns }) => (
+  <ul className={`link-list${columns ? ' is-columns' : ''}`}>
+    {items.map((l) => (
+      <li key={l.href + l.label}>
+        <A href={l.href}>{keep(l.label)}</A>
+        {l.note && <p className="note">{keep(l.note)}</p>}
+      </li>
+    ))}
+  </ul>
+)
+
+const Rows: React.FC<{ items: Row[] }> = ({ items }) => (
+  <ol className="rows">
+    {items.map((r) => (
+      <li key={r.when + r.title}>
+        <p className="when">{keep(r.when)}</p>
+        <div>
+          <h3>{r.href ? <A href={r.href}>{keep(r.title)}</A> : keep(r.title)}</h3>
+          {r.text && (
+            <p>
+              <Inline text={r.text} />
+            </p>
+          )}
+        </div>
+      </li>
+    ))}
+  </ol>
+)
+
+const Items: React.FC<{ items: string[]; ordered?: boolean; columns?: boolean }> = ({ items, ordered, columns }) => {
+  const List = ordered ? 'ol' : 'ul'
+  return (
+    <List className={`plain-list${ordered ? ' is-ordered' : ''}${columns ? ' is-columns' : ''}`}>
+      {items.map((t, i) => (
+        <li key={i}>
+          <Inline text={t} />
+        </li>
+      ))}
+    </List>
+  )
+}
+
+const Facts: React.FC<{ rows: [string, string][] }> = ({ rows }) => (
+  <dl className="facts">
+    {rows.map(([k, v]) => (
+      <div key={k}>
+        <dt>{keep(k)}</dt>
+        <dd>
+          <Inline text={v} />
+        </dd>
+      </div>
+    ))}
+  </dl>
+)
+
+/** On phones each row becomes a small block, with the column name before every value. */
+const Table: React.FC<{ head: string[]; rows: string[][] }> = ({ head, rows }) => (
+  <table>
+    <thead>
+      <tr>
+        {head.map((h) => (
+          <th scope="col" key={h}>
+            {h}
+          </th>
+        ))}
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((r) => (
+        <tr key={r[0]}>
+          <th scope="row">
+            <Inline text={r[0]!} />
+          </th>
+          {r.slice(1).map((c, i) => (
+            <td key={i} data-label={head[i + 1]}>
+              <Inline text={c} />
+            </td>
+          ))}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+)
+
+async function Render(b: Block) {
+  const f = await getBranch()
+  switch (b.blockType) {
+    case 'prose': {
+      const { heading, body, image, caption, links } = b as Of<'prose'>
+      return (
+        <div className={image ? 'split' : undefined}>
+          <div className="prose">
+            {heading && <h2>{keep(heading)}</h2>}
+            <Paragraphs body={body} />
+            <Actions links={links} />
+          </div>
+          {image && (
+            <figure>
+              <Picture image={image} />
+              {caption && <figcaption>{keep(caption)}</figcaption>}
+            </figure>
+          )}
+        </div>
+      )
+    }
+    case 'list':
+      return (
+        <>
+          <Intro text={b.intro} />
+          <Items items={b.items} ordered={b.ordered} columns={b.columns} />
+          <Note text={b.note} />
+          <Actions links={b.links} />
+        </>
+      )
+    case 'tasks':
+      return (
+        <>
+          <Intro text={b.intro} />
+          <ul className="tasks">
+            {b.items.map((t) => (
+              <li key={t.href}>
+                <h3>
+                  <A href={t.href}>{keep(t.title)}</A>
+                </h3>
+                <p>{keep(t.text)}</p>
+              </li>
+            ))}
+          </ul>
+        </>
+      )
+    case 'rows':
+      return (
+        <>
+          <Intro text={b.intro} />
+          <Rows items={b.items} />
+          <Actions links={b.links} />
+        </>
+      )
+    case 'links':
+      return (
+        <>
+          <Intro text={b.intro} />
+          <LinkList items={b.items} columns={b.columns} />
+          {b.more && (
+            <details>
+              <summary>{b.more.label}</summary>
+              <LinkList items={b.more.items} />
+            </details>
+          )}
+        </>
+      )
+    case 'table':
+      return (
+        <>
+          <Intro text={b.intro} />
+          <Table head={b.head} rows={b.rows} />
+          <Note text={b.note} />
+        </>
+      )
+    case 'missing':
+      return (
+        <p className="todo">
+          <strong>De completat de filială:</strong> <Inline text={b.body} />
+        </p>
+      )
+    case 'office':
+      return (
+        <>
+          <ClosureNote closure={f.closure} />
+          <dl className="facts">
+            <div>
+              <dt>Secretariat</dt>
+              <dd>
+                <a href={f.contact.phoneHref}>{f.contact.phone}</a>
+              </dd>
+            </div>
+            <div>
+              <dt>E-mail</dt>
+              <dd>
+                <a href={`mailto:${f.contact.email}`}>{f.contact.email}</a>
+              </dd>
+            </div>
+            <div>
+              <dt>Sediul</dt>
+              <dd>
+                {keep(f.contact.address)}
+                <span className="note">
+                  <A href={f.contact.map}>Căutați adresa pe hartă</A>
+                </span>
+              </dd>
+            </div>
+            <div>
+              <dt>Program cu publicul</dt>
+              <dd>
+                De completat de filială
+                <span className="note">Site-ul oficial nu afișează zilele și orele. Sunați înainte să veniți.</span>
+              </dd>
+            </div>
+            <div>
+              <dt>Președinte</dt>
+              <dd>{f.contact.president}</dd>
+            </div>
+          </dl>
+        </>
+      )
+    case 'avizFacts':
+      return (
+        <>
+          <ClosureNote closure={f.closure} />
+          <Facts rows={f.aviz.facts} />
+        </>
+      )
+    case 'avizGroups':
+      return (
+        <div className="groups">
+          {f.aviz.groups.map((g) => (
+            <section key={g.id} id={g.id}>
+              <div>
+                <h3>{keep(g.title)}</h3>
+                <p>{keep(g.text)}</p>
+              </div>
+              <div>
+                <Items items={g.items} ordered />
+                {g.note && (
+                  <p className="check">
+                    <strong>De confirmat cu filiala:</strong> <Inline text={g.note} />
+                  </p>
+                )}
+              </div>
+            </section>
+          ))}
+        </div>
+      )
+    case 'notices':
+      return (
+        <>
+          <Intro text={b.intro} />
+          <Notices notices={f.notices} state={b.state} checked={f.checked} />
+          <Actions links={b.links} />
+        </>
+      )
+    case 'exam':
+      return <LinkList items={f.exam.links} columns />
+    case 'council':
+      return (
+        <>
+          <Intro text={f.leadership.election} />
+          <Facts rows={f.leadership.roles} />
+          <Note text={f.leadership.source} />
+        </>
+      )
+    default:
+      // A misspelt blockType must not silently drop content.
+      throw new Error(`unknown blockType "${(b as { blockType: string }).blockType}"`)
+  }
+}
+
+export const Blocks: React.FC<{ blocks: Block[] }> = ({ blocks }) => (
+  <>
+    {blocks.map((b, i) => (
+      <section key={i} id={b.anchor} className={`block${b.tint ? ' is-tint' : ''}${i > 0 && !b.heading ? ' is-more' : ''}`}>
+        <div className="wrap">
+          {b.heading && b.blockType !== 'prose' && <h2>{keep(b.heading)}</h2>}
+          <Render {...b} />
+        </div>
+      </section>
+    ))}
+  </>
+)

@@ -1,0 +1,67 @@
+{
+  "id": 4,
+  "slug": "cotizatie",
+  "title": "Cotizație și taxe",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Cotizație și taxe",
+    "description": "Ce publică {{shortName}} despre cotizația de membru, taxe și contul bancar."
+  },
+  "hero": {
+    "title": "Cotizație și taxe",
+    "group": "Informații utile",
+    "lead": "Filiala publică puține sume. Confirmați suma și contul la secretariat înainte de a plăti."
+  },
+  "layout": [
+    {
+      "blockType": "table",
+      "heading": "Cotizația de membru",
+      "head": [
+        "Situația",
+        "Cotizația",
+        "Unde este scris"
+      ],
+      "rows": [
+        [
+          "Salariat",
+          "1% din valoarea salariului de încadrare, lunar, pe statul de plată",
+          "[Statutul OAMGMAMR](https://www.oammr-mh.ro/?page_id=136), în forma publicată de filială"
+        ],
+        [
+          "Independent (PFI sau titular de cabinet)",
+          "10 lei pe lună, cu regularizare după declarația anuală de venit",
+          "[Informații utile]({{official}}), lista mai veche de documente pentru aviz"
+        ]
+      ],
+      "note": "Statutul de pe site-ul filialei este în forma valabilă până la 30 august 2016. Verificați dacă procentul este neschimbat."
+    },
+    {
+      "blockType": "missing",
+      "body": "Contul bancar complet, cotizația pentru cei care nu profesează și taxele de înscriere, de certificat, de reatestare și de examen. Contul de pe pagina PCUe are ultimele două caractere mascate, de aceea nu îl reproducem. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+    },
+    {
+      "blockType": "list",
+      "heading": "Cotizația și avizul",
+      "tint": true,
+      "items": [
+        "Dacă angajatorul oprește cotizația, adeverința lui trebuie să confirme că o oprește și o virează lunar.",
+        "Dacă nu o oprește, aduceți raportul per salariat din REVISAL. Lista mai veche cere și dovada cotizației la zi.",
+        "Voluntarii aduc dovada cotizației achitate la zi."
+      ],
+      "links": [
+        {
+          "label": "Documentele pentru aviz",
+          "href": "/aviz-anual"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Dacă nu plătiți 6 luni",
+      "body": [
+        "Neplata cotizației pe o perioadă de 6 luni se sancționează cu suspendarea calității de membru, până la plata sumei datorate. După 6 luni se pot adăuga majorări de întârziere. Sursa: [OUG nr. 144/2008](https://www.oammr-mh.ro/?page_id=44), în forma publicată de filială."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": 3,
+  "slug": "certificat-de-membru",
+  "title": "Certificat de membru",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Certificat de membru",
+    "description": "Actele necesare pentru înscrierea în Ordin și certificatul de membru la {{shortName}}, schimbarea numelui și parafa profesională."
+  },
+  "hero": {
+    "title": "Certificat de membru",
+    "group": "Informații utile",
+    "lead": "Certificatul se eliberează o singură dată, la înscrierea în Ordin, și se avizează apoi în fiecare an."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Acte necesare",
+      "ordered": true,
+      "items": [
+        "Diploma de bacalaureat: copie.",
+        "Certificatul de absolvire a școlii de specialitate (postliceală, facultate etc.): copie legalizată.",
+        "Certificatul de căsătorie, dacă este cazul: copie simplă.",
+        "Buletinul sau cartea de identitate: copie simplă.",
+        "Asigurarea de malpraxis.",
+        "Certificatul de cazier judiciar.",
+        "Certificatul de sănătate fizică și psihică.",
+        "Adeverința de la medicul de familie, din care să rezulte că sunteți apt pentru exercitarea profesiei.",
+        "Declarația pe propria răspundere că îndepliniți condițiile din art. 14 și 15 din OUG nr. 144/2008."
+      ],
+      "note": "Sursa: [Informații utile]({{official}}), „Acte necesare pentru obținerea certificatului de membru”."
+    },
+    {
+      "blockType": "missing",
+      "body": "Taxa de înscriere, formularele de cerere și de declarație și în cât timp se eliberează certificatul. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Unde vă înscrieți",
+      "tint": true,
+      "body": [
+        "La filiala din județul în care se află unitatea unde veți lucra sau în care aveți domiciliul ori reședința. La înscriere se depune [jurământul profesional]({{national.oath}}). Sursa: [OUG nr. 144/2008](https://www.oammr-mh.ro/?page_id=44), art. 42.",
+        "Pentru a profesa aveți nevoie și de avizul anual."
+      ],
+      "links": [
+        {
+          "label": "Avizul anual {{aviz.year}}",
+          "href": "/aviz-anual"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Dacă v-ați schimbat numele",
+      "body": [
+        "Certificatul se schimbă la cerere. Certificatul vechi se predă în original și rămâne la dosarul personal. Avizul în curs rămâne valabil."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Parafa profesională",
+      "anchor": "parafa",
+      "intro": "Asistenții medicali și moașele semnează și aplică parafa pe documentele care atestă activitățile profesionale executate.",
+      "items": [
+        "Cereți filialei datele pentru parafă, pe modelul din anexa 2 a hotărârii.",
+        "Filiala verifică datele și eliberează o adeverință. Cu ea vă faceți parafa.",
+        "Parafa cuprinde numele, titlul profesional sau specialitatea, gradul profesional și un cod de 6 cifre din Registrul Național Unic.",
+        "La schimbarea datelor, pierderea, furtul sau deteriorarea parafei anunțați filiala și cereți o nouă adeverință. Pentru pierdere sau furt atașați și anunțul publicat într-un ziar local."
+      ],
+      "note": "Sursa: [Hotărârea nr. 26 din 12 octombrie 2023](https://www.oammr-mh.ro/wp-content/uploads/2023/11/Hot-nr.26-Parafa-asistenti-medicali.pdf)."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": 5,
+  "slug": "suspendare-transfer",
+  "title": "Suspendare și transfer",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Suspendare și transfer",
+    "description": "Suspendarea calității de membru și transferul între filiale, pentru membrii {{shortName}}."
+  },
+  "hero": {
+    "title": "Suspendare și transfer",
+    "group": "Informații utile",
+    "lead": "Pentru o pauză în exercitarea profesiei sau pentru mutarea în alt județ.",
+    "links": [
+      {
+        "label": "Suspendare",
+        "href": "#suspendare"
+      },
+      {
+        "label": "Transfer",
+        "href": "#transfer"
+      },
+      {
+        "label": "Pensionare",
+        "href": "#pensionare"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Suspendarea la cerere",
+      "anchor": "suspendare",
+      "items": [
+        "O pot cere membrii care, din motive obiective, întrerup profesia pe o durată de până la 5 ani.",
+        "Pe durata suspendării la cerere se suspendă toate drepturile și obligațiile de membru.",
+        "O întrerupere mai mare de 4 ani înaintea cererii de aviz duce la [reatestare](/reatestare)."
+      ],
+      "note": "Surse: [OUG nr. 144/2008](https://www.oammr-mh.ro/?page_id=44), art. 43, și pagina [Informații utile]({{official}})."
+    },
+    {
+      "blockType": "missing",
+      "body": "Cererea de suspendare și de reluare, actele care o însoțesc și termenul de răspuns. Filiala nu le publică. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+    },
+    {
+      "blockType": "list",
+      "heading": "Transferul între filiale",
+      "anchor": "transfer",
+      "tint": true,
+      "intro": "Se face la cerere, când vă schimbați locul de muncă sau domiciliul dintr-un județ în altul.",
+      "ordered": true,
+      "items": [
+        "**La filiala unde sunteți înscris** depuneți cererea de transfer și copia actului de identitate, conformă cu originalul. Obligațiile profesionale trebuie achitate la zi.",
+        "După aprobare, filiala vă dă nota de transfer și o copie a dosarului de înscriere și transmite datele către noua filială.",
+        "**La filiala unde vă mutați** depuneți nota de transfer și copia dosarului de înscriere. Păstrați același număr din Registrul unic."
+      ],
+      "note": "Sursa: [procedura națională de transfer]({{national.transfer}}), pe site-ul Ordinului.",
+      "links": [
+        {
+          "label": "Modelul de cerere",
+          "href": "{{national.transferForm}}"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Dacă Filiala Mehedinți cere și alte acte sau o taxă pentru transfer și în cât timp răspunde."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Pensionare și retragere",
+      "anchor": "pensionare",
+      "body": [
+        "Pensionarii pot rămâne membri, la cerere ([OUG nr. 144/2008](https://www.oammr-mh.ro/?page_id=44), art. 44)."
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Pașii pentru cine renunță la calitatea de membru."
+    }
+  ]
+}

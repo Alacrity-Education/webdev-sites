@@ -1,0 +1,76 @@
+{
+  "id": 21,
+  "slug": "linkuri",
+  "title": "Linkuri",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Linkuri",
+    "description": "Instituții medicale și publice utile membrilor {{shortName}}."
+  },
+  "hero": {
+    "title": "Linkuri",
+    "group": "Filiala",
+    "lead": "Adrese verificate la {{checkedText}}."
+  },
+  "layout": [
+    {
+      "blockType": "links",
+      "heading": "Ordinul",
+      "items": [
+        {
+          "label": "OAMGMAMR, site-ul național",
+          "href": "{{national.site}}"
+        },
+        {
+          "label": "Platforma de cursuri EMC",
+          "href": "{{national.emc}}"
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "heading": "Instituții naționale",
+      "items": [
+        {
+          "label": "Guvernul României",
+          "href": "https://www.gov.ro/"
+        },
+        {
+          "label": "Ministerul Sănătății",
+          "href": "https://www.ms.ro/"
+        },
+        {
+          "label": "Ministerul Educației și Cercetării",
+          "href": "https://www.edu.ro/"
+        },
+        {
+          "label": "Casa Națională de Asigurări de Sănătate",
+          "href": "https://cnas.ro/"
+        },
+        {
+          "label": "Colegiul Medicilor din România",
+          "href": "https://www.cmr.ro/"
+        },
+        {
+          "label": "Institutul Național de Management al Serviciilor de Sănătate",
+          "href": "https://inmss.ro/"
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "heading": "Instituții internaționale",
+      "items": [
+        {
+          "label": "Organizația Mondială a Sănătății",
+          "href": "https://www.who.int/"
+        },
+        {
+          "label": "CDC, Centers for Disease Control and Prevention",
+          "href": "https://www.cdc.gov/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": 8,
+  "slug": "recunoastere-ue",
+  "title": "PCUe: recunoașterea calificării în UE",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "PCUe: recunoașterea calificării în UE",
+    "description": "Documentele pentru recunoașterea în alte state UE a calificării de asistent medical sau moașă, la {{shortName}}, online prin PCUe sau pe hârtie."
+  },
+  "hero": {
+    "title": "PCUe: recunoașterea calificării în UE",
+    "group": "Informații utile",
+    "lead": "Pentru cei care vor să profeseze în alt stat UE, în Spațiul Economic European sau în Elveția cu o calificare obținută în România."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Cererea online",
+      "ordered": true,
+      "intro": "Din 2 martie 2026 documentele se eliberează și în format electronic. Filiala primește în continuare și cereri pe hârtie.",
+      "items": [
+        "Deschideți [platforma PCUe]({{national.pcue}}) și mergeți la „Caută procedura”.",
+        "La „Alege instituția” scrieți filiala la care sunteți membru. Dacă nu sunteți membru, scrieți filiala din județul de domiciliu.",
+        "Trimiteți cererea și documentele. Dacă dosarul este incomplet, primiți o notificare și aveți 15 zile să îl completați. Altfel, dosarul se clasează automat."
+      ],
+      "note": "Surse: [Informații utile]({{official}}) și [Descriere procedură pentru PCUe](https://www.oammr-mh.ro/?page_id=2032)."
+    },
+    {
+      "blockType": "table",
+      "heading": "Termene",
+      "tint": true,
+      "head": [
+        "Etapa",
+        "Termen"
+      ],
+      "rows": [
+        [
+          "Completarea dosarului",
+          "15 zile de la notificare"
+        ],
+        [
+          "Transmiterea documentelor",
+          "90 de zile de la înregistrarea dosarului electronic complet"
+        ],
+        [
+          "Contestarea documentelor, la instanța competentă",
+          "30 de zile de la comunicare"
+        ]
+      ],
+      "note": "Pe aceeași pagină, fișa procedurii dă un timp de soluționare de 120 de zile calendaristice."
+    },
+    {
+      "blockType": "links",
+      "heading": "Acte necesare, după titlul de calificare",
+      "items": [
+        {
+          "label": "Asistent medical generalist, fără dovada experienței",
+          "href": "https://www.oammr-mh.ro/wp-content/uploads/2016/01/Titluri-de-calificare-de-Asistent-Medical-Generalist-pentru-care-NU-se-cere-experienta-profesionala.doc",
+          "note": "Printre altele, studii postliceale începute în septembrie 2007 sau mai târziu și studii superioare începute în octombrie 2003 sau mai târziu."
+        },
+        {
+          "label": "Asistent medical generalist, cu dovada experienței",
+          "href": "https://www.oammr-mh.ro/wp-content/uploads/2016/01/Titluri-de-calificare-de-Asistent-Medical-Generalist-pentru-care-SE-CERE-experienta-profesionala.doc",
+          "note": "Pentru formarea începută înainte de aceste date."
+        },
+        {
+          "label": "Moașă, fără dovada experienței",
+          "href": "https://www.oammr-mh.ro/wp-content/uploads/2016/01/Titlul-de-calificare-Moasa-pentru-care-NU-se-cere-experienta-profesionala.docx"
+        },
+        {
+          "label": "Asistent medical de obstetrică-ginecologie, cu dovada experienței",
+          "href": "https://www.oammr-mh.ro/wp-content/uploads/2016/01/Titlul-de-calificare-de-Asistent-medical-de-Obstetrica-Ginecologie-OG-pentru-care-SE-CERE-experienta-profesionala.doc"
+        },
+        {
+          "label": "Celelalte specialități",
+          "href": "https://www.oammr-mh.ro/wp-content/uploads/2016/01/Alte-titluri-de-calificare-de-asistent-medical.doc"
+        },
+        {
+          "label": "Cererea-tip",
+          "href": "https://www.oammr-mh.ro/wp-content/uploads/2016/01/Cerere-tip.doc"
+        },
+        {
+          "label": "Modelul de adeverință de la angajator",
+          "href": "https://www.oammr-mh.ro/wp-content/uploads/2016/01/Model-adeverinta-angajator.doc"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Dacă listele de acte și cererea-tip, publicate în ianuarie 2016, sunt neschimbate și dacă există o taxă. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+    },
+    {
+      "blockType": "links",
+      "heading": "Reguli",
+      "items": [
+        {
+          "label": "Hotărârea nr. 7/2016, metodologia documentelor de atestare",
+          "href": "https://www.oammr-mh.ro/wp-content/uploads/2023/01/HOTARARE-Nr.7-2016A-Atestare-titluri-pt-recunoasterea-prof-in-state-UE.doc"
+        },
+        {
+          "label": "Pagina Ordinului național despre recunoașterea în UE",
+          "href": "{{national.titles}}"
+        }
+      ]
+    }
+  ]
+}

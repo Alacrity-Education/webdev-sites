@@ -1,0 +1,96 @@
+{
+  "id": 2,
+  "slug": "aviz-anual",
+  "title": "Aviz anual {{aviz.year}}",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Aviz anual {{aviz.year}}",
+    "description": "Documentele pentru avizul anual {{aviz.year}} la {{shortName}}: salariați, independenți și voluntari, asigurare de malpraxis și perioadă."
+  },
+  "hero": {
+    "title": "Aviz anual {{aviz.year}}",
+    "group": "Informații utile",
+    "lead": "Alegeți forma în care lucrați și pregătiți documentele din listă.",
+    "links": [
+      {
+        "label": "Salariat",
+        "href": "#salariat"
+      },
+      {
+        "label": "Independent",
+        "href": "#independent"
+      },
+      {
+        "label": "Voluntar",
+        "href": "#voluntar"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "avizFacts",
+      "heading": "Pe scurt"
+    },
+    {
+      "blockType": "missing",
+      "body": "Cererea-tip pentru aviz, dacă documentele se pot trimite pe e-mail și dacă o cerere trimisă în perioada de sărbători contează de la data trimiterii. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+    },
+    {
+      "blockType": "avizGroups",
+      "heading": "Documente, după forma în care lucrați"
+    },
+    {
+      "blockType": "table",
+      "heading": "Asigurarea de malpraxis: sume minime",
+      "anchor": "asigurare",
+      "tint": true,
+      "intro": "Valorile minime ale riscului asigurat, în echivalent lei, după Hotărârea nr. 37 din 9 decembrie 2024.",
+      "head": [
+        "Unde lucrați",
+        "Suma minimă"
+      ],
+      "rows": [
+        [
+          "Unități sanitare cu paturi, inclusiv spitalizare de zi, laboratoare, ambulatorii integrate și de specialitate și primirea urgențelor; unități de urgență și transport sanitar; centre și unități de transfuzii",
+          "10 000 euro"
+        ],
+        [
+          "Medicină primară, cabinete de medicină școlară, unități ambulatorii de specialitate care funcționează independent, cabinete medicale individuale, cabinete și unități mobile, unități medico-sociale",
+          "4000 euro"
+        ],
+        [
+          "Asistenți de farmacie, în farmacii cu circuit închis sau deschis",
+          "2000 euro"
+        ],
+        [
+          "Igienă și sănătate publică; direcții, institute și centre de sănătate publică; institute de medicină legală",
+          "2000 euro"
+        ],
+        [
+          "Regim independent: PFI sau titular de cabinet individual",
+          "20 000 euro"
+        ]
+      ],
+      "note": "Mai jos pe aceeași pagină oficială apar și categoriile din Hotărârea nr. 5/2018. Aici sunt cele din hotărârea mai nouă. Sursa: [Informații utile]({{official}})."
+    },
+    {
+      "blockType": "list",
+      "heading": "Situații speciale",
+      "items": [
+        "**Se schimbă datele profesionale:** la cerere, dacă este necesar, primiți un nou aviz, valabil de la data solicitării până la 31 decembrie.",
+        "**Vă schimbați numele:** avizul rămâne valabil. Certificatul de membru se schimbă la cerere, iar cel vechi se predă în original.",
+        "**Lucrați în specialități diferite:** primiți avize diferite, fiecare cu propria poliță de asigurare.",
+        "**Profesați după 65 de ani:** adăugați la cerere certificatul de sănătate fizică și psihică, în termen de valabilitate."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Dacă avizul expiră",
+      "body": [
+        "Filiala amintește, cu trimitere la Codul muncii, că un contract individual de muncă se suspendă de drept de la data la care expiră avizul necesar profesiei. Dacă avizul nu este reînnoit în 6 luni, contractul încetează de drept.",
+        "Sursa: [Informații utile]({{official}}), „Atenționare privind suspendarea de drept a contractului de muncă”."
+      ]
+    }
+  ]
+}

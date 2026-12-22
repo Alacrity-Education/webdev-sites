@@ -1,0 +1,35 @@
+{
+  "id": 16,
+  "slug": "noutati",
+  "title": "Noutăți",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Noutăți",
+    "description": "Anunțurile {{shortName}}: cele valabile acum și cele încheiate."
+  },
+  "hero": {
+    "title": "Noutăți",
+    "lead": "Întâi ce vă folosește acum, apoi anunțurile încheiate."
+  },
+  "layout": [
+    {
+      "blockType": "notices",
+      "heading": "Valabile acum",
+      "state": "current",
+      "intro": "Site-ul oficial nu pune o dată pe fiecare anunț. Unde anunțul nu numește o perioadă, data este cea la care pagina oficială a fost actualizată."
+    },
+    {
+      "blockType": "notices",
+      "heading": "Încheiate",
+      "tint": true,
+      "state": "past"
+    },
+    {
+      "blockType": "prose",
+      "body": [
+        "Surse: paginile [Informații utile]({{official}}), [Cursuri](https://www.oammr-mh.ro/?page_id=71), [Simpozioane, conferințe](https://www.oammr-mh.ro/?page_id=240), [Examen grad principal](https://www.oammr-mh.ro/?page_id=1414) și [Știri la zi](https://www.oammr-mh.ro/?page_id=1261), citite la {{checkedText}}."
+      ]
+    }
+  ]
+}
