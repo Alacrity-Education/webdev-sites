@@ -1,34 +1,45 @@
-/**
- * Site-wide metadata defaults.
- *
- * Kept in one module because the same name previously appeared as a literal in
- * six places — the SEO plugin, the OG defaults, generateMeta and three page
- * titles — which is how they drifted out of sync in the first place.
- */
+import type { Metadata } from 'next'
+import type { Media } from '@/types'
 
-export const SITE_NAME = 'Alacrity Education'
+export const SITE_NAME = 'Asociația Kogayon'
+export const SITE_TAGLINE = 'natură și ecoturism în jurul Parcului Național Buila-Vânturarița'
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
+/** The organisation's own site, linked from the footer of every page. */
+export const OFFICIAL_URL = 'https://kogayon.ro'
+const OG_IMAGE = '/og.jpg'
 
-export const SITE_TAGLINE = 'Chaotic curiosity, rigorous engineering'
+/** Prototype: kept out of search engines, like the X-Robots-Tag header scripts/build.sh writes. */
+export const baseMetadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  robots: { index: false, follow: false },
+  icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }, { url: '/favicon.ico', sizes: '32x32' }] },
+  twitter: { card: 'summary_large_image' },
+}
 
-/** Used where there is no document of its own to name. */
-export const SITE_TITLE = `${SITE_NAME} | ${SITE_TAGLINE}`
-
-/**
- * Social card image, relative to the site root. The navbar mark doubles as the
- * social image; it is square rather than the 1200x630 the platforms prefer, so
- * cards render it small rather than full-bleed.
- */
-export const SITE_OG_IMAGE = '/logo.png'
-
-/**
- * Titles a page. A document gets `Its Title | Alacrity Education` rather than
- * the full tagline appended, which would run past what search results show.
- */
-export const titleFor = (docTitle?: string | null): string => {
-  if (!docTitle) return SITE_TITLE
-  // SEO titles written in the CMS often carry the brand already
-  // ("About Us | Alacrity Education"); appending it again doubles it.
-  return docTitle.toLowerCase().includes(SITE_NAME.toLowerCase())
-    ? docTitle
-    : `${docTitle} | ${SITE_NAME}`
+export const pageMetadata = (args: {
+  title?: string
+  description: string
+  path: string
+  image?: Media
+  locale?: string
+}): Metadata => {
+  const title = args.title
+    ? args.title.includes('Kogayon')
+      ? args.title
+      : `${args.title} | ${SITE_NAME}`
+    : `${SITE_NAME}: ${SITE_TAGLINE}`
+  return {
+    title,
+    description: args.description,
+    alternates: { canonical: args.path },
+    openGraph: {
+      type: 'website',
+      siteName: SITE_NAME,
+      locale: args.locale ?? 'ro_RO',
+      title,
+      description: args.description,
+      url: args.path,
+      images: [{ url: args.image?.url ?? OG_IMAGE }],
+    },
+  }
 }
