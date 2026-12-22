@@ -83,7 +83,7 @@ Dropped: the second "Buget" (same label and address as its parent), the empty pa
 
 ## Style
 
-- One photograph on the first screen (`concert-februarie`, now also 2400 px wide), chosen because the dark front of the stage gives the title a quiet background. Title contrast was measured on the brightest pixels behind it: at least 5:1 at 375, 1024, 1440 and 1920 px.
+- One photograph on the first screen (`concert-februarie`, now also 2400 px wide), chosen because the dark front of the stage gives the title a quiet background. Title contrast was measured on the brightest pixels behind it: about 5:1 or better at 375, 1024, 1440 and 1920 px (Romanian title).
 - One card (`Card.tsx`) for concerts, festivals, news, ensembles, contact desks and document groups. One text-and-photo layout (`Duo` in `Parts.tsx`) for page heads, the Palace, access and conductors. One label-and-text list (`.facts`) for history, visitor rules, performers and discography. One section spacing (`--space`).
 - Burgundy with a light tint; gold only in the footer frieze and focus rings on dark areas. The colour per kind of concert is gone: the kind is written on the card.
 - Piazzolla for headings, Alegreya Sans for everything else.
