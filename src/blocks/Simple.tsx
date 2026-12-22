@@ -52,7 +52,9 @@ export const List: React.FC<SectionProps & { items: string[]; source?: string }>
     <ul className="rows">
       {items.map((i) => (
         <li key={i}>
-          <Md>{i}</Md>
+          <span>
+            <Md>{i}</Md>
+          </span>
         </li>
       ))}
     </ul>

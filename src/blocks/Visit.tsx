@@ -25,7 +25,7 @@ export const Phones: React.FC<{ point: Point }> = ({ point }) =>
 
 /** Hours on one line; nothing published gives a link to the page with the hours. */
 export const Time: React.FC<{ service: Service; href: string }> = ({ service: s, href }) =>
-  s.time ?? ((s.hours && weekInShort(s.hours, s.unknown).replace(/(?<=\d)–(?=\d)/g, '\u2060–\u2060')) || <A href={href}>vedeți programul</A>)
+  s.time ?? ((s.hours && weekInShort(s.hours, s.unknown).replace(/–/g, '\u2060–\u2060')) || <A href={href}>vedeți programul</A>)
 
 /** Front page: when to come, where, and which number to call. With several collection points, one column for each. */
 export const Visit: React.FC<{ note: string; more: { label: string; href: string } }> = async ({ note, more }) => {

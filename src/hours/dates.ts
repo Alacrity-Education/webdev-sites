@@ -94,21 +94,24 @@ export const todayInWeek = (now: Now, hours: Hours): { row: number; usual: boole
   return { row: weekday(now.ymd), usual: kind === 'usual', note }
 }
 
+/** "07:00" is shown as 7:00, as in the tables. */
+const clock = (hhmm: string) => hhmm.replace(/^0/, '')
+
 export const openStatus = (now: Now, hours: Hours): { open: boolean; label: string; detail: string } => {
   const { hours: today, kind } = dayOn(now.ymd, hours)
   if (kind === 'holiday' && hours.holidays !== 'closed')
     return { open: false, label: 'Sărbătoare legală', detail: holidayNote(hours) }
   const closed = kind === 'holiday' ? 'Închis azi, sărbătoare legală' : 'Închis acum'
   if (today && now.minutes >= minutes(today[0]) && now.minutes < minutes(today[1]))
-    return { open: true, label: 'Deschis acum', detail: `până la ${today[1]}` }
+    return { open: true, label: 'Deschis acum', detail: `până la ${clock(today[1])}` }
   if (today && now.minutes < minutes(today[0]))
-    return { open: false, label: 'Închis acum', detail: `deschidem azi, la ${today[0]}` }
+    return { open: false, label: 'Închis acum', detail: `deschidem azi, la ${clock(today[0])}` }
   for (let i = 1; i <= 21; i++) {
     const ymd = addDays(now.ymd, i)
     const next = hoursOn(ymd, hours)
     if (next) {
       const day = i === 1 ? 'mâine' : `${DAYS[weekday(ymd)]}, ${dayNumber(ymd)} ${monthName(ymd)}`
-      return { open: false, label: closed, detail: `deschidem ${day}, la ${next[0]}` }
+      return { open: false, label: closed, detail: `deschidem ${day}, la ${clock(next[0])}` }
     }
   }
   return { open: false, label: closed, detail: '' }

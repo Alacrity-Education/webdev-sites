@@ -32,7 +32,7 @@ Official website: https://armedicalaborator.ro/ (read 22 December 2026, Romanian
 - The mobile numbers of the two psychologists are left on the official page.
 - Photos have no captions on the official site, so none here names an address.
 - The county insurance house and the insured-status check are linked through cnas.ro; the consumer authority through anpc.ro.
-- Names of people and devices are written as published. Spelling of test names was corrected.
+- Names of people and devices are written as published. Test names have diacritics here.
 
 ## What differs from the model in the code
 
@@ -42,3 +42,4 @@ Official website: https://armedicalaborator.ro/ (read 22 December 2026, Romanian
 - A test can have `time` (release time); a point can have `mobile`; a device needs no description.
 - The three photos are changed copies: cropped inside the drawn frame of the originals (`images/image4.png`, `image5.png`, `image1.png`). The logo was traced from the header picture.
 - The menu is a bar from 1200 px.
+- Fixed in the shared code after the check, worth copying to the sisters: `.rows` list items wrap their text in a `span` (a link inside a sentence was pushed to the right edge), week days stay on one line, the logo is 8rem wide below 22rem.
