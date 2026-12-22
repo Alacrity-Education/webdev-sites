@@ -84,7 +84,7 @@ export const Inline: React.FC<{ text: string }> = ({ text }) => (
 /** A fact the museum still has to supply. */
 export const Missing: React.FC<{ body: string }> = ({ body }) => (
   <p className="todo">
-    <strong>De completat de muzeu:</strong> {keep(body)}
+    <strong>De completat de muzeu:</strong> <Inline text={body} />
   </p>
 )
 

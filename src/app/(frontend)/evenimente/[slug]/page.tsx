@@ -41,7 +41,7 @@ export default async function EventPage({ params }: Args) {
             <dd>{keep(e.place)}</dd>
             {e.curator && (
               <>
-                <dt>Curator</dt>
+                <dt>{e.curator.includes(',') ? 'Curatori' : 'Curator'}</dt>
                 <dd>{keep(e.curator)}</dd>
               </>
             )}

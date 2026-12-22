@@ -1,6 +1,6 @@
 'use client'
 import React from 'react'
-import { DAYS, clock, openStatus, weekday, type Hours } from './dates'
+import { DAYS, clock, dayOn, openStatus, weekday, type Hours } from './dates'
 import { useNow } from './useNow'
 
 // Everything here depends on today's date, so it is worked out in the browser, in Romanian time.
@@ -18,6 +18,13 @@ export const OpenNow: React.FC<{ hours: Hours }> = ({ hours }) => {
   )
 }
 
+/** Today's row follows the holiday list, so it never shows ordinary hours on a day that differs. */
+const EXCEPTION = {
+  closed: 'închis',
+  'open-unsaid': 'deschis, ore neprecizate',
+  unknown: 'sărbătoare legală, program nepublicat',
+}
+
 export const Week: React.FC<{ hours: Hours }> = ({ hours }) => {
   const now = useNow()
   const today = now && weekday(now.ymd)
@@ -32,13 +39,14 @@ export const Week: React.FC<{ hours: Hours }> = ({ hours }) => {
       <tbody>
         {DAYS.map((d, i) => {
           const h = hours.week[i]
+          const on = now && i === today ? dayOn(now.ymd, hours) : null
           return (
             <tr key={d} data-current={i === today || undefined}>
               <th scope="row">
                 {d[0]!.toUpperCase() + d.slice(1)}
                 {i === today && <span> (azi)</span>}
               </th>
-              <td>{h ? `${clock(h[0])}–${clock(h[1])}` : 'închis'}</td>
+              <td>{on && on.is !== 'open' ? EXCEPTION[on.is] : h ? `${clock(h[0])}–${clock(h[1])}` : 'închis'}</td>
             </tr>
           )
         })}

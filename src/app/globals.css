@@ -55,7 +55,7 @@ a[href^='tel:'] { white-space: nowrap; }
   .site-header .sm-list { gap: 0; }
   .site-header .sm-top, .site-header .sm-plain > a { padding-inline: 0.45rem; }
 }
-@media (max-width: 1023.98px) { .site-header .wrap { min-height: 4.5rem; } .logo img { width: 184px; } }
+@media (max-width: 1023.98px) { .site-header .wrap { min-height: 4.5rem; } .logo img { width: 184px; } .site-header .sm-list :focus-visible { outline-offset: 0; } }
 
 /* Buttons */
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
@@ -133,8 +133,7 @@ figcaption { padding-top: 0.6rem; font-size: 0.9375rem; line-height: 1.45; color
 
 /* Pictures of the rooms */
 .gallery { display: grid; gap: 1.5rem; }
-@media (min-width: 600px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 960px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 600px) { .gallery { grid-template-columns: repeat(3, 1fr); gap: clamp(0.75rem, 2vw, 1.5rem); } }
 
 /* Hours, tickets, address */
 .visit { display: grid; gap: 2.25rem clamp(2rem, 5vw, 4rem); }
@@ -145,7 +144,7 @@ figcaption { padding-top: 0.6rem; font-size: 0.9375rem; line-height: 1.45; color
 .visit p.big + p + p { margin-top: 0.75rem; }
 @media (min-width: 820px) { .visit { grid-template-columns: repeat(3, 1fr); } }
 .fees > div { display: flex; justify-content: space-between; align-items: baseline; gap: 1.25rem; padding-block: 0.6rem; border-bottom: 1px solid var(--linie); }
-.fees dd { font-weight: 700; text-align: right; }
+.fees dd { font-weight: 700; text-align: right; text-wrap: balance; }
 @media (min-width: 560px) { .fees dd { white-space: nowrap; } }
 .fees dd.role { font-weight: 400; }
 .fee-group { max-width: 46rem; }

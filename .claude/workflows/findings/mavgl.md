@@ -52,10 +52,13 @@ The original has two menus: a bar at the top and a permanent column on the left,
 - The declarations page lists two deputy economic directors, the staff page one. The staff page is used.
 - End dates of three exhibitions (Radu, Coman, Cocoș) and Meridianul Brâncuși are only on the posters or invitations.
 - The biennial's opening hour differs within the same page, so it is left out.
+- Two first names with swapped letters in the official artist list are written correctly here (Marius, Gheorghe).
 - Six names appear twice in the official artist list; here once each (794 names).
 
 ## For the next site
 
+- Placeholder boxes must accept links too: one printed the link as raw `[text](address)`. Search the built pages for `](`.
+- A weekly table that marks „azi” must follow the holiday list, like „open now”.
 - `Picture` in `src/mav/ui.tsx` takes `crop: [left, top, width, height]` from the media file and shows only that part of a linked picture. It removes baked-in margins and text on posters without a copy in git.
 - Posters often hold the dates that the page text leaves out. Look at each one.
 - `dates.ts` here knows days that are open without published hours, and legal holidays with nothing published.
