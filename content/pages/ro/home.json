@@ -1,0 +1,157 @@
+{
+  "id": "ro-home",
+  "key": "home",
+  "slug": "home",
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Moștenirea Scaunului Odorhei, într-o vilă din 1900",
+      "text": "Muzeul Haáz Rezső colecționează, păstrează și prezintă valorile culturale din vechiul Scaun Odorhei.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "links": [
+        {
+          "label": "Expozițiile de acum",
+          "href": "/ro#kiallitasok"
+        },
+        {
+          "label": "Program și bilete",
+          "href": "/ro/program-si-bilete"
+        }
+      ]
+    },
+    {
+      "blockType": "strip",
+      "hours": {
+        "title": "Program",
+        "link": {
+          "label": "Programul complet",
+          "href": "/ro/program-si-bilete"
+        }
+      },
+      "items": [
+        {
+          "title": "Bilete",
+          "text": "Adulți 10 RON, studenți și pensionari 5 RON, elevi 4 RON. Gratuit sub 6 ani.",
+          "link": {
+            "label": "Toate tarifele",
+            "href": "/ro/program-si-bilete#jegyek"
+          }
+        },
+        {
+          "title": "Unde suntem",
+          "text": "Vila Haberstumpf, str. Beclean nr. 2–6, Odorheiu Secuiesc. Telefon: [+40 266 218 375](tel:+40266218375)",
+          "link": {
+            "label": "Contact și celelalte sedii",
+            "href": "/ro/contact"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "exhibitions",
+      "id": "kiallitasok",
+      "title": "Expoziții temporare",
+      "links": [
+        {
+          "label": "Toate expozițiile",
+          "href": "/ro/expozitii"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "title": "Noutăți și publicații noi",
+      "items": [
+        {
+          "id": "lustra",
+          "title": "A apărut Lustra nr. 2/2026",
+          "body": [
+            "Unsprezece articole de istorie locală, de la arheologie și istoria familiilor la etnografie și artă. Apariția a fost sprijinită de Fondul Bethlen Gábor."
+          ],
+          "image": {
+            "$ref": "media/37"
+          }
+        },
+        {
+          "id": "evszazadok",
+          "title": "Székelyudvarhely évszázadai. Studii de istorie a orașului, vol. I",
+          "body": [
+            "14 studii în 344 de pagini: primul volum al seriei de istorie a orașului, în maghiară, cu rezumate în română. A fost prezentat la 7 noiembrie 2026, la a doua conferință de istorie a orașului."
+          ],
+          "image": {
+            "$ref": "media/38"
+          },
+          "more": {
+            "label": "Volumul în webshop",
+            "href": "https://webshop.hrmuzeum.ro/products?category=konyvek"
+          }
+        },
+        {
+          "id": "isis",
+          "title": "A apărut volumul 25 al revistei ISIS",
+          "body": [
+            "Revista Restauratorilor Maghiari din Transilvania: 10 studii de 17 autori, în maghiară și română, cu rezumate în engleză."
+          ],
+          "image": {
+            "$ref": "media/39"
+          },
+          "more": {
+            "label": "Descărcare, PDF, 16 MB",
+            "href": "https://www.hrmuzeum.ro/files/kcfinder/files/ISIS%202026%20kisebb%20kimentes2.pdf"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "Toate noutățile",
+          "href": "/ro/actualitati"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Muzeul Apelor Minerale, la Băile Szejke",
+      "body": [
+        "O clădire din lemn, pe două niveluri, despre izvoarele și băile minerale din Ținutul Secuiesc. Aici se văd ulcioarele pentru apa de Szejke și căruța trasă de bivoli care o transporta, devenite simboluri ale orașului.",
+        "**Deschis între 1 mai și 30 septembrie.**"
+      ],
+      "image": {
+        "$ref": "media/15"
+      },
+      "links": [
+        {
+          "label": "Despre muzeul apelor minerale",
+          "href": "/ro/muzeul-apelor-minerale"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Zece colecții, cu un trecut care ajunge la 1797",
+      "body": [
+        "Primul inventar păstrat al colegiului reformat, din 1797, consemnează deja antichități, monede și minerale. Baza muzeului a devenit colecția de artă populară a lui Haáz Rezső, de aproape patru mii de obiecte, deschisă publicului din 1913."
+      ],
+      "image": {
+        "$ref": "media/26"
+      },
+      "flip": true,
+      "links": [
+        {
+          "label": "Colecții",
+          "href": "/ro/colectii"
+        },
+        {
+          "label": "Istoria muzeului",
+          "href": "/ro/istoria-muzeului"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Muzeul Haáz Rezső, Odorheiu Secuiesc",
+    "description": "Muzeul fostului Scaun Odorhei, la Odorheiu Secuiesc: expoziții temporare, galerie de artă, Muzeul Apelor Minerale, biblioteca științifică. Program, bilete, contact."
+  }
+}

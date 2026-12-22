@@ -1,0 +1,72 @@
+{
+  "id": "en-gallery",
+  "key": "gallery",
+  "slug": "permanent-gallery",
+  "head": {
+    "title": "Permanent gallery",
+    "lead": "Str. Kossuth Lajos 42. Phone: +40 266 210 019"
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "An art gallery in the town centre since 1979",
+      "body": [
+        "The building on Kossuth Lajos Street came to the museum in 1978. The gallery opened on 7 October 1979 with a collection donated by the journal _Korunk_ of Cluj. The painter Maszelka János played a decisive part in creating it.",
+        "For years it worked with permanent displays; today it hosts 8 or 9 temporary fine art exhibitions a year."
+      ],
+      "image": {
+        "$ref": "media/10"
+      },
+      "links": [
+        {
+          "label": "Zepeczaner Jenő’s memories of founding the gallery, in Hungarian",
+          "href": "https://www.hrmuzeum.ro/allando-keptar"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "In the gallery now",
+      "body": [
+        "The retrospective [Space – Time](/en/space-time) by Török Ferenc is on view until 19 January 2027."
+      ]
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "title": "Two main parts of the collection",
+      "items": [
+        {
+          "title": "Korunk gallery",
+          "image": {
+            "$ref": "media/11"
+          },
+          "href": "/en/korunk-gallery",
+          "body": [
+            "The donated collection organised by the journal Korunk."
+          ]
+        },
+        {
+          "title": "Barabás Miklós exhibition",
+          "image": {
+            "$ref": "media/12"
+          },
+          "href": "/en/barabas-miklos-exhibition",
+          "body": [
+            "Seven portraits of founders and teachers of the Reformed College."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "Which works from the Korunk collection and which Barabás portraits are on view now; the gallery’s own opening hours."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Permanent gallery",
+    "description": "The Art Gallery of the Haáz Rezső Museum at str. Kossuth Lajos 42: the Korunk gallery, the Barabás Miklós exhibition and temporary shows."
+  }
+}

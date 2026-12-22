@@ -1,0 +1,43 @@
+{
+  "id": "ro-contact",
+  "key": "contact",
+  "slug": "contact",
+  "head": {
+    "title": "Contact",
+    "lead": "Așteptăm cu drag întrebările și observațiile dumneavoastră."
+  },
+  "layout": [
+    {
+      "blockType": "places",
+      "title": "Sedii",
+      "map": "Muzeul pe hartă"
+    },
+    {
+      "blockType": "split",
+      "tone": "tint",
+      "title": "Scrieți muzeului",
+      "body": [
+        "În locul formularului din pagina originală, puteți scrie la [info@hrmuzeum.ro](mailto:info@hrmuzeum.ro). Muzeul este și pe [Facebook](https://www.facebook.com/haaz.muzeum/)."
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "links": [
+        {
+          "label": "Pagina originală",
+          "href": "https://www.hrmuzeum.ro/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "Telefonul Muzeului Apelor Minerale și al Camerei memoriale Tompa László."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Contact",
+    "description": "Adresele și telefoanele Muzeului Haáz Rezső, ale galeriei, bibliotecii și Muzeului Apelor Minerale."
+  }
+}

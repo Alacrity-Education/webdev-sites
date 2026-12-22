@@ -1,0 +1,86 @@
+{
+  "id": "en-exhibitions",
+  "key": "exhibitions",
+  "slug": "exhibitions",
+  "head": {
+    "title": "Exhibitions",
+    "lead": "Temporary exhibitions in the Haberstumpf Villa and the Art Gallery, two memorial rooms, the permanent gallery and the Mineral Water Museum."
+  },
+  "layout": [
+    {
+      "blockType": "exhibitions",
+      "title": "Temporary exhibitions"
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "title": "Permanent exhibitions",
+      "items": [
+        {
+          "title": "Bányai János memorial room",
+          "image": {
+            "$ref": "media/5"
+          },
+          "href": "/en/banyai-janos-memorial-room",
+          "body": [
+            "The room of the geologist and mineral water researcher, in the Haberstumpf Villa."
+          ]
+        },
+        {
+          "title": "Tompa László memorial room",
+          "image": {
+            "$ref": "media/6"
+          },
+          "href": "/en/tompa-laszlo-memorial-room",
+          "body": [
+            "The poet’s room at str. Tompa László 10."
+          ]
+        },
+        {
+          "title": "Permanent gallery",
+          "image": {
+            "$ref": "media/11"
+          },
+          "href": "/en/permanent-gallery",
+          "body": [
+            "The Korunk gallery and the Barabás Miklós exhibition at str. Kossuth Lajos 42."
+          ]
+        },
+        {
+          "title": "Mineral Water Museum",
+          "image": {
+            "$ref": "media/13"
+          },
+          "href": "/en/mineral-water-museum",
+          "body": [
+            "At Szejke Spa, from 1 May to 30 September."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Archive",
+      "body": [
+        "Titles of past exhibitions, with links to the original pages."
+      ],
+      "links": [
+        {
+          "label": "Exhibition archive",
+          "href": "/en/exhibition-archive"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "A description of the permanent exhibition in the villa, if there is one: the present website lists only the two memorial rooms.",
+        "Opening hours of the memorial rooms."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Exhibitions",
+    "description": "Temporary and permanent exhibitions of the Haáz Rezső Museum: dates, places, memorial rooms."
+  }
+}

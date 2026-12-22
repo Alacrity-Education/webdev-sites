@@ -1,0 +1,147 @@
+{
+  "id": "hu-library",
+  "key": "library",
+  "slug": "tudomanyos-konyvtar",
+  "head": {
+    "title": "Tudományos könyvtár",
+    "lead": "Márton Áron tér 2. Telefon: +40 266 213 246. Az állomány az olvasóteremben kutatható."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "bemutatkozo",
+      "title": "Az 1670-ben alapított kollégium könyvtára",
+      "body": [
+        "A könyvtár a székelyudvarhelyi református kollégium könyvtárának jogutódja, 1990 óta a múzeum részlege. A kollégium 1912-ben felépült épületében működik.",
+        "Egy 1698-as bejegyzés még 23 címet említ; a gyűjtemény főként adományokból nőtt közel 78 000 kötetre. Az állomány 1944-gyel zárul.",
+        "A református kollégium könyvei mellett itt vannak a katolikus gimnázium, az állami főreáliskola és a kő- és agyagipari szakiskola könyvtárának megmaradt részei, valamint Tóth Kálmán mintegy 4000 kötetes hagyatéka."
+      ],
+      "image": {
+        "$ref": "media/19"
+      }
+    },
+    {
+      "blockType": "rows",
+      "tone": "tint",
+      "title": "A könyvtár számokban",
+      "items": [
+        {
+          "key": "Közel 78 000",
+          "text": "kötet összesen"
+        },
+        {
+          "key": "8300",
+          "text": "régi könyv: 2600 külföldi nyomtatvány 1700 előttről, közel 4500 az 1701–1800 közötti évekből, közel 950 erdélyi kiadvány"
+        },
+        {
+          "key": "245",
+          "text": "kézirat"
+        },
+        {
+          "key": "3",
+          "text": "ősnyomtatvány: 1489, 1490 és 1492"
+        },
+        {
+          "key": "Közel 9000",
+          "text": "iskolai évkönyv, az Osztrák–Magyar Monarchia majdnem 800 iskolájából"
+        }
+      ],
+      "intro": "Forrás: a könyvtár [bemutatkozó oldala](https://www.hrmuzeum.ro/bemutatkozo)."
+    },
+    {
+      "blockType": "split",
+      "id": "katalogus",
+      "title": "Online katalógus",
+      "body": [
+        "A katalógus a SZIRÉN integrált könyvtári rendszerben készül, és folyamatosan bővül. Az olvasóteremben a hagyományos, szerző szerinti cédulakatalógus is használható."
+      ],
+      "image": {
+        "$ref": "media/18"
+      },
+      "flip": true,
+      "links": [
+        {
+          "label": "Keresés a katalógusban",
+          "href": "http://94.199.48.18/sziren_0972.htm"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "digitalis",
+      "title": "Digitális könyvtár",
+      "body": [
+        "A könyvtár kiadványainak digitalizált változata a Magyar Elektronikus Könyvtárral együttműködésben érhető el."
+      ],
+      "links": [
+        {
+          "label": "A digitális könyvtár megnyitása",
+          "href": "http://mek.oszk.hu/html/vgi/kereses/kereses_p.phtml?partner=PARTNER0043"
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "id": "adatbazis",
+      "tone": "tint",
+      "title": "Adatbázis",
+      "intro": "A hivatkozások a múzeum és a partnerek oldalaira vezetnek.",
+      "items": [
+        {
+          "label": "Régi színes (előzék)papírok",
+          "href": "https://www.hrmuzeum.ro/regi-szines-elzekpapirok"
+        },
+        {
+          "label": "Székelység",
+          "href": "https://www.hrmuzeum.ro/szekelyseg"
+        },
+        {
+          "label": "Székelység – új folyam",
+          "href": "https://www.hrmuzeum.ro/szekelyseg-uj-folyam"
+        },
+        {
+          "label": "Cédulakatalógus, próbaverzió (PDF)",
+          "href": "https://www.hrmuzeum.ro/katzip/cedulakatalogus.pdf"
+        },
+        {
+          "label": "Könyvkötők, könyvkereskedők",
+          "href": "https://www.hrmuzeum.ro/KONYVKOTOK_KONYVKERESKEDOK/index.html"
+        },
+        {
+          "label": "A székelyudvarhelyi nyomdák jelentősebb kiadványai (MEK)",
+          "href": "http://mek.oszk.hu/07200/07233/"
+        },
+        {
+          "label": "Propuneri privind dezvoltarea economică a RAM pe perioada de la 1958 la 1975 (PDF)",
+          "href": "http://adatbank.transindex.ro/html/cim_pdf1921.pdf"
+        },
+        {
+          "label": "Propuneri privind dezvoltarea economică și social-culturală a RAM pe perioada 1959–1975 (PDF)",
+          "href": "http://adatbank.transindex.ro/html/cim_pdf1922.pdf"
+        },
+        {
+          "label": "Propunerea privind schița program de dezvoltare economică și social-culturală a RAM până în 1975 (PDF)",
+          "href": "http://adatbank.transindex.ro/html/cim_pdf1923.pdf"
+        },
+        {
+          "label": "Farkas Árpád: Erdély mezőgazdasága. Kolozsvár, 1944 (PDF)",
+          "href": "http://adatbank.transindex.ro/html/cim_pdf1895.pdf"
+        },
+        {
+          "label": "Vámszer Géza: Ízlés – modor – divat. Székelyudvarhely, 1928 (PDF)",
+          "href": "http://adatbank.transindex.ro/html/cim_pdf1864.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "Az olvasóterem nyitvatartása, a beiratkozás vagy kutatási engedély feltételei."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Tudományos könyvtár",
+    "description": "A Haáz Rezső Múzeum Tudományos Könyvtára Székelyudvarhelyen: az 1670-ben alapított református kollégium könyvtárának jogutódja, közel 78 000 kötettel."
+  }
+}

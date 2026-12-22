@@ -1,0 +1,43 @@
+{
+  "id": "hu-contact",
+  "key": "contact",
+  "slug": "kapcsolat",
+  "head": {
+    "title": "Kapcsolat",
+    "lead": "Örömmel fogadjuk kérdéseit, észrevételeit, megjegyzéseit."
+  },
+  "layout": [
+    {
+      "blockType": "places",
+      "title": "Helyszínek",
+      "map": "A múzeum a térképen"
+    },
+    {
+      "blockType": "split",
+      "tone": "tint",
+      "title": "Írjon a múzeumnak",
+      "body": [
+        "Az eredeti oldal kapcsolati űrlapja helyett itt e-mailben írhat: [info@hrmuzeum.ro](mailto:info@hrmuzeum.ro). A múzeum a [Facebookon](https://www.facebook.com/haaz.muzeum/) is elérhető."
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "links": [
+        {
+          "label": "Az eredeti oldal",
+          "href": "https://www.hrmuzeum.ro/kapcsolat"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "A Borvízmúzeum és a Tompa László emlékszoba telefonszáma."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Kapcsolat",
+    "description": "A Haáz Rezső Múzeum, a képtár, a tudományos könyvtár és a Borvízmúzeum címe és telefonszáma."
+  }
+}

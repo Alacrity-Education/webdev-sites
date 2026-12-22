@@ -1,0 +1,86 @@
+{
+  "id": "ro-exhibitions",
+  "key": "exhibitions",
+  "slug": "expozitii",
+  "head": {
+    "title": "Expoziții",
+    "lead": "Expoziții temporare la Vila Haberstumpf și la Galeria de Artă, două camere memoriale, galeria permanentă și Muzeul Apelor Minerale."
+  },
+  "layout": [
+    {
+      "blockType": "exhibitions",
+      "title": "Expoziții temporare"
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "title": "Expoziții permanente",
+      "items": [
+        {
+          "title": "Camera memorială Bányai János",
+          "image": {
+            "$ref": "media/5"
+          },
+          "href": "/ro/camera-memoriala-banyai-janos",
+          "body": [
+            "Camera geologului și cercetătorului apelor minerale, la Vila Haberstumpf."
+          ]
+        },
+        {
+          "title": "Camera memorială Tompa László",
+          "image": {
+            "$ref": "media/6"
+          },
+          "href": "/ro/camera-memoriala-tompa-laszlo",
+          "body": [
+            "Camera poetului, în str. Tompa László nr. 10."
+          ]
+        },
+        {
+          "title": "Galeria permanentă",
+          "image": {
+            "$ref": "media/11"
+          },
+          "href": "/ro/galeria-permanenta",
+          "body": [
+            "Galeria Korunk și expoziția Barabás Miklós, în str. Kossuth Lajos nr. 42."
+          ]
+        },
+        {
+          "title": "Muzeul Apelor Minerale",
+          "image": {
+            "$ref": "media/13"
+          },
+          "href": "/ro/muzeul-apelor-minerale",
+          "body": [
+            "La Băile Szejke, între 1 mai și 30 septembrie."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Arhivă",
+      "body": [
+        "Titlurile expozițiilor anterioare, cu legături spre paginile originale."
+      ],
+      "links": [
+        {
+          "label": "Arhiva expozițiilor",
+          "href": "/ro/arhiva-expozitiilor"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "Descrierea expoziției permanente din vilă, dacă există: site-ul actual menționează doar cele două camere memoriale.",
+        "Programul camerelor memoriale."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Expoziții",
+    "description": "Expozițiile temporare și permanente ale Muzeului Haáz Rezső: perioade, sedii, camere memoriale."
+  }
+}

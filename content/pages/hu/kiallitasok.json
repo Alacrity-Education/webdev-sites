@@ -1,0 +1,86 @@
+{
+  "id": "hu-exhibitions",
+  "key": "exhibitions",
+  "slug": "kiallitasok",
+  "head": {
+    "title": "Kiállítások",
+    "lead": "Időszakos kiállítások a Haberstumpf-villában és a képtárban, két emlékszoba, állandó képtár és a Borvízmúzeum."
+  },
+  "layout": [
+    {
+      "blockType": "exhibitions",
+      "title": "Időszakos kiállítások"
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "title": "Állandó kiállítások",
+      "items": [
+        {
+          "title": "Bányai János emlékszoba",
+          "image": {
+            "$ref": "media/5"
+          },
+          "href": "/banyai-janos-emlekszoba",
+          "body": [
+            "A geológus és ásványvízkutató emlékszobája a Haberstumpf-villában."
+          ]
+        },
+        {
+          "title": "Tompa László emlékszoba",
+          "image": {
+            "$ref": "media/6"
+          },
+          "href": "/tompa-laszlo-emlekszoba",
+          "body": [
+            "A költő emlékszobája a Tompa László utca 10. szám alatt."
+          ]
+        },
+        {
+          "title": "Állandó képtár",
+          "image": {
+            "$ref": "media/11"
+          },
+          "href": "/allando-keptar",
+          "body": [
+            "A Korunk galéria és a Barabás Miklós terem a Kossuth Lajos utca 42. szám alatt."
+          ]
+        },
+        {
+          "title": "Borvízmúzeum",
+          "image": {
+            "$ref": "media/13"
+          },
+          "href": "/borvizmuzeum",
+          "body": [
+            "Szejkefürdőn, május 1. és szeptember 30. között."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Archívum",
+      "body": [
+        "Több mint kétszáz korábbi kiállítás címe, az eredeti oldalakra mutató hivatkozásokkal."
+      ],
+      "links": [
+        {
+          "label": "Kiállítás-archívum",
+          "href": "/kiallitas-archivum"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "A villa állandó kiállításának leírása, ha van ilyen: a jelenlegi oldal csak a két emlékszobát sorolja fel.",
+        "Az emlékszobák nyitvatartása."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Kiállítások",
+    "description": "A Haáz Rezső Múzeum időszakos és állandó kiállításai: időpontok, helyszínek, emlékszobák."
+  }
+}

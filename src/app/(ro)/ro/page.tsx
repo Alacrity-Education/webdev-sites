@@ -1,0 +1,6 @@
+import { PageView, pageMeta } from '@/components/views'
+
+export default function Home() {
+  return <PageView lang="ro" slug="home" />
+}
+export const metadata = pageMeta('ro', 'home')

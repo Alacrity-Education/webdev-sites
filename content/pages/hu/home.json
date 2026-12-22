@@ -1,0 +1,157 @@
+{
+  "id": "hu-home",
+  "key": "home",
+  "slug": "home",
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Udvarhelyszék öröksége egy 1900-ban épült villában",
+      "text": "A Haáz Rezső Múzeum gyűjti, őrzi és mutatja be a történelmi Udvarhelyszék kulturális hagyatékát.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "links": [
+        {
+          "label": "Mai kiállítások",
+          "href": "/#kiallitasok"
+        },
+        {
+          "label": "Nyitvatartás és jegyek",
+          "href": "/nyitvatartas-es-jegyek"
+        }
+      ]
+    },
+    {
+      "blockType": "strip",
+      "hours": {
+        "title": "Nyitvatartás",
+        "link": {
+          "label": "Teljes nyitvatartás",
+          "href": "/nyitvatartas-es-jegyek"
+        }
+      },
+      "items": [
+        {
+          "title": "Jegyek",
+          "text": "Felnőttek 10 RON, egyetemisták és nyugdíjasok 5 RON, diákok 4 RON. 6 év alatt ingyenes.",
+          "link": {
+            "label": "Minden jegyár",
+            "href": "/nyitvatartas-es-jegyek#jegyek"
+          }
+        },
+        {
+          "title": "Helyszín",
+          "text": "Haberstumpf-villa, Bethlenfalvi út 2–6., Székelyudvarhely. Telefon: [+40 266 218 375](tel:+40266218375)",
+          "link": {
+            "label": "Kapcsolat és további helyszínek",
+            "href": "/kapcsolat"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "exhibitions",
+      "id": "kiallitasok",
+      "title": "Időszakos kiállításaink",
+      "links": [
+        {
+          "label": "Minden kiállítás",
+          "href": "/kiallitasok"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "title": "Hírek és új kiadványok",
+      "items": [
+        {
+          "id": "lustra",
+          "title": "Megjelent a Lustra 2026. évi második száma",
+          "body": [
+            "Tizenegy helyismereti cikk a régészettől a családtörténetig, a néprajztól a képzőművészetig. A lap megjelenését a Bethlen Gábor Alap támogatta."
+          ],
+          "image": {
+            "$ref": "media/37"
+          }
+        },
+        {
+          "id": "evszazadok",
+          "title": "Székelyudvarhely évszázadai. Várostörténeti tanulmányok I.",
+          "body": [
+            "14 tanulmány 344 oldalon: a várostörténeti sorozat első kötete. A második várostörténeti konferencián, 2026. november 7-én mutatták be."
+          ],
+          "image": {
+            "$ref": "media/38"
+          },
+          "more": {
+            "label": "A kötet a webshopban",
+            "href": "https://webshop.hrmuzeum.ro/products?category=konyvek"
+          }
+        },
+        {
+          "id": "isis",
+          "title": "Megjelent az ISIS 25. kötete",
+          "body": [
+            "Erdélyi Magyar Restaurátor Füzetek: 10 tanulmány 17 szerzőtől, magyarul és románul, angol összefoglalókkal."
+          ],
+          "image": {
+            "$ref": "media/39"
+          },
+          "more": {
+            "label": "Letöltés, PDF, 16 MB",
+            "href": "https://www.hrmuzeum.ro/files/kcfinder/files/ISIS%202026%20kisebb%20kimentes2.pdf"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "Minden hír",
+          "href": "/aktualis"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Borvízmúzeum Szejkefürdőn",
+      "body": [
+        "Kétszintes faépület a székelyföldi borvízforrásokról és fürdőkről. Itt láthatók a Szejke-vizes korsók és a vizet szállító bivalyos szekér, amelyek a város jelképeivé váltak.",
+        "**Május 1. és szeptember 30. között látogatható.**"
+      ],
+      "image": {
+        "$ref": "media/15"
+      },
+      "links": [
+        {
+          "label": "A Borvízmúzeumról",
+          "href": "/borvizmuzeum"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Tízféle gyűjtemény, 1797-ig visszavezethető múlt",
+      "body": [
+        "A református kollégium első fennmaradt leltárkönyve 1797-ből már régiségeket, érmeket és ásványokat sorol fel. A múzeum alapja Haáz Rezső közel négyezer tárgyas népművészeti gyűjteménye lett, amely 1913-tól nyilvános."
+      ],
+      "image": {
+        "$ref": "media/26"
+      },
+      "flip": true,
+      "links": [
+        {
+          "label": "Gyűjtemények",
+          "href": "/gyujtemenyek"
+        },
+        {
+          "label": "Múzeumtörténet",
+          "href": "/muzeumtortenet"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Haáz Rezső Múzeum, Székelyudvarhely",
+    "description": "A történelmi Udvarhelyszék múzeuma Székelyudvarhelyen: időszakos kiállítások, képtár, borvízmúzeum, tudományos könyvtár. Nyitvatartás, jegyárak, elérhetőség."
+  }
+}

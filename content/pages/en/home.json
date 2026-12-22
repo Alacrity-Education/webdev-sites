@@ -1,0 +1,157 @@
+{
+  "id": "en-home",
+  "key": "home",
+  "slug": "home",
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "The heritage of Udvarhelyszék in a villa built in 1900",
+      "text": "The Haáz Rezső Museum collects, preserves and shows the cultural heritage of Udvarhelyszék, the historical region around the town.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "links": [
+        {
+          "label": "Current exhibitions",
+          "href": "/en#kiallitasok"
+        },
+        {
+          "label": "Opening hours and tickets",
+          "href": "/en/opening-hours-and-tickets"
+        }
+      ]
+    },
+    {
+      "blockType": "strip",
+      "hours": {
+        "title": "Opening hours",
+        "link": {
+          "label": "Full opening hours",
+          "href": "/en/opening-hours-and-tickets"
+        }
+      },
+      "items": [
+        {
+          "title": "Tickets",
+          "text": "Adults 10 RON, students and pensioners 5 RON, pupils 4 RON. Free under 6.",
+          "link": {
+            "label": "All prices",
+            "href": "/en/opening-hours-and-tickets#jegyek"
+          }
+        },
+        {
+          "title": "Where to find us",
+          "text": "Haberstumpf Villa, str. Beclean 2–6, Odorheiu Secuiesc. Phone: [+40 266 218 375](tel:+40266218375)",
+          "link": {
+            "label": "Contact and other places",
+            "href": "/en/contact"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "exhibitions",
+      "id": "kiallitasok",
+      "title": "Temporary exhibitions",
+      "links": [
+        {
+          "label": "All exhibitions",
+          "href": "/en/exhibitions"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "title": "News and new publications",
+      "items": [
+        {
+          "id": "lustra",
+          "title": "Lustra 2026, no. 2 is out",
+          "body": [
+            "Eleven articles on local history, from archaeology and family history to ethnography and fine art. Published with support from the Bethlen Gábor Fund."
+          ],
+          "image": {
+            "$ref": "media/37"
+          }
+        },
+        {
+          "id": "evszazadok",
+          "title": "Székelyudvarhely évszázadai. Studies in Town History I",
+          "body": [
+            "14 studies on 344 pages: the first volume of a series on the town’s history, in Hungarian with Romanian summaries. It was presented on 7 November 2026 at the second conference on the town’s history."
+          ],
+          "image": {
+            "$ref": "media/38"
+          },
+          "more": {
+            "label": "The book in the webshop",
+            "href": "https://webshop.hrmuzeum.ro/products?category=konyvek"
+          }
+        },
+        {
+          "id": "isis",
+          "title": "ISIS, volume 25",
+          "body": [
+            "The journal of Hungarian conservators in Transylvania: 10 studies by 17 authors, in Hungarian and Romanian with English summaries."
+          ],
+          "image": {
+            "$ref": "media/39"
+          },
+          "more": {
+            "label": "Download, PDF, 16 MB",
+            "href": "https://www.hrmuzeum.ro/files/kcfinder/files/ISIS%202026%20kisebb%20kimentes2.pdf"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "All news",
+          "href": "/en/news"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Mineral Water Museum at Szejke Spa",
+      "body": [
+        "A two-storey wooden building about the mineral springs and spas of Szeklerland. It shows the Szejke water jugs and the buffalo wagon that carried the water, which have become symbols of the town.",
+        "**Open from 1 May to 30 September.**"
+      ],
+      "image": {
+        "$ref": "media/15"
+      },
+      "links": [
+        {
+          "label": "About the Mineral Water Museum",
+          "href": "/en/mineral-water-museum"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Ten collections with a past that reaches back to 1797",
+      "body": [
+        "The first surviving inventory of the Reformed College, from 1797, already lists antiquities, coins and minerals. The museum itself grew from Haáz Rezső’s folk art collection of almost four thousand objects, open to the public since 1913."
+      ],
+      "image": {
+        "$ref": "media/26"
+      },
+      "flip": true,
+      "links": [
+        {
+          "label": "Collections",
+          "href": "/en/collections"
+        },
+        {
+          "label": "History of the museum",
+          "href": "/en/history-of-the-museum"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Haáz Rezső Museum, Odorheiu Secuiesc",
+    "description": "The museum of the historical Udvarhely region in Odorheiu Secuiesc, Transylvania: temporary exhibitions, art gallery, mineral water museum, scientific library. Hours, tickets, contact."
+  }
+}

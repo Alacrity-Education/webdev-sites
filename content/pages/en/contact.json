@@ -1,0 +1,43 @@
+{
+  "id": "en-contact",
+  "key": "contact",
+  "slug": "contact",
+  "head": {
+    "title": "Contact",
+    "lead": "We are glad to receive your questions and comments."
+  },
+  "layout": [
+    {
+      "blockType": "places",
+      "title": "Places",
+      "map": "The museum on the map"
+    },
+    {
+      "blockType": "split",
+      "tone": "tint",
+      "title": "Write to the museum",
+      "body": [
+        "In place of the contact form on the original page, please write to [info@hrmuzeum.ro](mailto:info@hrmuzeum.ro). The museum is also on [Facebook](https://www.facebook.com/haaz.muzeum/)."
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "links": [
+        {
+          "label": "Original page",
+          "href": "https://www.hrmuzeum.ro/contact-us"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "Phone numbers for the Mineral Water Museum and the Tompa László memorial room."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Contact",
+    "description": "Addresses and phone numbers of the Haáz Rezső Museum, its gallery, library and Mineral Water Museum."
+  }
+}
