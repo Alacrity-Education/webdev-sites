@@ -23,7 +23,7 @@ export function Footer() {
           <h2>Contact</h2>
           <ul>
             <li>Str. Al. Ioan Cuza nr.{' '}15, 130007 Târgoviște</li>
-            <li>Luni–vineri, 8:00–16:00</li>
+            <li>Luni–vineri, 8:00–⁠16:00</li>
             <li>
               Telefon/fax: <a href={PHONE.href}>{PHONE.label}</a>
             </li>

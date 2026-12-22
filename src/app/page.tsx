@@ -52,14 +52,14 @@ export default async function Home() {
           <h2>Evenimente</h2>
           <EventGroups checked={CHECKED} events={await events()} facebook={FACEBOOK} limit={4} />
           <p className="more">
-            <a href="/programul-anual">Ce organizează centrul de-a lungul anului</a>
+            <a href="/programul-anual">Ce organizează centrul de-⁠a lungul anului</a>
           </p>
         </div>
       </section>
 
       <section className="band tint">
         <div className="wrap split">
-          <Fig photo={pupils!}>Elevi de la clasa de pian, 2022. Foto: revista Armonia nr. 11</Fig>
+          <Fig photo={pupils!}>Elevi de la clasa de pian, 2022. Foto: revista Armonia nr. 11</Fig>
           <div>
             <h2>Școala Populară de Arte „Octav Enigărescu”</h2>
             <p>Pian, canto, chitară, vioară, orgă, acordeon, pictură, design vestimentar, teatru, balet și dans modern.</p>
@@ -124,7 +124,7 @@ export default async function Home() {
             <ContactFacts />
           </div>
           <Fig photo={yard!}>
-            Sextetul Orchestrei Simfonice „Muntenia”, în curtea instituției, 29 iulie 2022. Foto: revista Armonia nr. 11
+            Sextetul Orchestrei Simfonice „Muntenia”, în curtea instituției, 29 iulie 2022. Foto: revista Armonia nr. 11
           </Fig>
         </div>
       </section>

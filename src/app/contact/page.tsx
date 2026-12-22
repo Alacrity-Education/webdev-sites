@@ -6,7 +6,7 @@ import { pageMeta } from '@/site/meta'
 export const metadata = pageMeta(
   '/contact',
   'Contact',
-  'Str. Al. Ioan Cuza nr. 15, Târgoviște. Telefon 0245 613 112, luni–vineri, 8:00–16:00.',
+  'Str. Al. Ioan Cuza nr. 15, Târgoviște. Telefon 0245 613 112, luni–vineri, 8:00–⁠16:00.',
 )
 
 export default function Contact() {

@@ -66,7 +66,7 @@ export default async function School() {
             <h2>Înscriere în anul școlar 2026–2027</h2>
             <ol className="steps">
               <li>
-                Întreabă de locuri libere la <a href={PHONE.href}>{PHONE.label}</a>, luni–vineri, 8:00–16:00.
+                Întreabă de locuri libere la <a href={PHONE.href}>{PHONE.label}</a>, luni–vineri, 8:00–⁠16:00.
               </li>
               <li>Descarcă și completează fișa. Pentru minori semnează reprezentantul legal.</li>
               <li>Depune fișa la școală.</li>
@@ -89,7 +89,7 @@ export default async function School() {
               <li>Cursanții admiși vin la cursuri și participă la audiții, spectacole și concursuri.</li>
               <li>Taxa de școlarizare se plătește la termenele stabilite.</li>
             </ul>
-            <Fig photo={building!}>Clădirea școlii, 2022. Foto: revista Armonia nr. 11</Fig>
+            <Fig photo={building!}>Clădirea școlii, 2022. Foto: revista Armonia nr. 11</Fig>
           </div>
         </div>
       </section>
@@ -102,7 +102,7 @@ export default async function School() {
             <span>RO88 TREZ</span> <span>2712 1G33</span> <span>0800 XXXX</span>
           </p>
           <p className="note">
-            Contul este publicat pe site-ul oficial exact așa, cu „XXXX” la final. Centrul Județean de Cultură Dâmbovița, CUI
+            Contul este publicat pe site-⁠ul oficial exact așa, cu „XXXX” la final. Centrul Județean de Cultură Dâmbovița, CUI
             26955672.
           </p>
           <p>
@@ -136,14 +136,14 @@ export default async function School() {
           </div>
           <div className="prose">
             <Fig photo={pupils!}>
-              Elevi de la clasa de pian a profesoarei Andreea Andrei, 2022. Foto: revista Armonia nr. 11
+              Elevi de la clasa de pian a profesoarei Andreea Andrei, 2022. Foto: revista Armonia nr. 11
             </Fig>
             <h3>Pe scenă</h3>
             <p>
               În primăvara lui 2022, elevii de la pian și canto au avut trei concerte la Muzeul de Istorie din Târgoviște.
               Programul pe 2025 a prevăzut și o serbare de Crăciun a școlii.
             </p>
-            <p>La absolvirea cursurilor, școala eliberează diplome de participare.</p>
+            <p>Școala eliberează diplome de participare la cursuri.</p>
           </div>
         </div>
       </section>

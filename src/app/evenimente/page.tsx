@@ -24,11 +24,11 @@ export default async function Events() {
         <div className="wrap prose">
           <h2>De unde se cumpără bilete</h2>
           <p>
-            La ultimul concert cu bilete, Concertul de Crăciun din 8 decembrie 2026, biletele s-au vândut la sediul
-            centrului, Str. Al. Ioan Cuza nr. 15, Târgoviște. Un bilet a costat 30 de lei.
+            La ultimul concert cu bilete, Concertul de Crăciun din 8 decembrie 2026, biletele s-⁠au vândut la sediul
+            centrului, Str. Al. Ioan Cuza nr. 15, Târgoviște. Un bilet a costat 30 de lei.
           </p>
           <p>
-            Sediul este deschis luni–vineri, 8:00–16:00. Pentru bilete la concertele viitoare sună la{' '}
+            Sediul este deschis luni–vineri, 8:00–⁠16:00. Pentru bilete la concertele viitoare sună la{' '}
             <a href={PHONE.href}>{PHONE.label}</a>.
           </p>
           <p className="more">

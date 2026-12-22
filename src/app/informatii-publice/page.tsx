@@ -13,12 +13,12 @@ export const metadata = pageMeta(
 export default function PublicInfo() {
   return (
     <>
-      <PageHead lead="Documentele se deschid de pe site-ul oficial." title="Informații publice" />
+      <PageHead lead="Documentele se deschid de pe site-⁠ul oficial." title="Informații publice" />
       <div className="wrap band docs">
         <section>
           <h2>Cum ceri o informație de interes public</h2>
           <p>
-            Completează <a href="#formulare-tip">formularul tip</a> și trimite-l la{' '}
+            Completează <a href="#formulare-tip">formularul tip</a> și trimite-⁠l la{' '}
             <a href={`mailto:${EMAIL}`}>{EMAIL}</a>, în baza Legii 544/2001. Persoana responsabilă cu difuzarea informațiilor
             publice este Cristina Dragomir.
           </p>

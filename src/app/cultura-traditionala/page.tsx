@@ -63,9 +63,9 @@ export default async function Tradition() {
         </div>
         <div className="prose">
           <Fig photo={plates!}>
-            Ceramică la Târgul Meșterilor Populari, Parcul Chindia, septembrie 2022. Foto: revista Armonia nr. 11
+            Ceramică la Târgul Meșterilor Populari, Parcul Chindia, septembrie 2022. Foto: revista Armonia nr. 11
           </Fig>
-          <Fig photo={clay!}>Atelier de olărit în tabăra „O vară de poveste”, iulie 2022. Foto: revista Armonia nr. 11</Fig>
+          <Fig photo={clay!}>Atelier de olărit în tabăra „O vară de poveste”, iulie 2022. Foto: revista Armonia nr. 11</Fig>
         </div>
       </div>
     </>

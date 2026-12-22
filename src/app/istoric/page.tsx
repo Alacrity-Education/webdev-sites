@@ -21,7 +21,7 @@ export default async function History() {
         <div className="prose">
           <h2>Patru instituții într-una</h2>
           <p>
-            Centrul a fost înființat prin Hotărârea Consiliului Județean Dâmbovița nr. 64 din 26 martie 2010. A preluat
+            Centrul a fost înființat prin Hotărârea Consiliului Județean Dâmbovița nr. 64 din 26 martie 2010. A preluat
             integral patrimoniul:
           </p>
           <ul className="plain">
@@ -56,8 +56,8 @@ export default async function History() {
           </ul>
         </div>
         <Fig photo={building}>
-          Curtea instituției, Str. Al. Ioan Cuza nr. 15, la concertul „Classic Summer” din 29 iulie 2022. Foto:{' '}
-          <Ext href={ARMONIA_2022}>revista Armonia nr. 11</Ext>
+          Curtea instituției, Str. Al. Ioan Cuza nr. 15, la concertul „Classic Summer” din 29 iulie 2022. Foto:{' '}
+          <Ext href={ARMONIA_2022}>revista Armonia nr. 11</Ext>
         </Fig>
       </div>
     </>

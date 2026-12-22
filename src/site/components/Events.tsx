@@ -84,7 +84,7 @@ export function EventGroups({
       ) : (
         <div className="notice">
           <p>
-            <strong>Niciun eveniment viitor nu este anunțat pe site-ul oficial.</strong> {seen}
+            <strong>Niciun eveniment viitor nu este anunțat pe site-⁠ul oficial.</strong> {seen}
           </p>
         </div>
       )}

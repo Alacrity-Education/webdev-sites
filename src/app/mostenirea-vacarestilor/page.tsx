@@ -79,7 +79,7 @@ export default async function Contest() {
             </p>
             <p style={{ marginTop: '1rem' }}>
               La ediția din 2022, concurenții au ales una dintre cele patru secțiuni: poezie, proză, teatru sau eseu.
-              Lucrările s-au primit până la 30 octombrie. Condițiile se pot schimba de la un an la altul: întreabă la{' '}
+              Lucrările s-⁠au primit până la 30 octombrie. Condițiile se pot schimba de la un an la altul: întreabă la{' '}
               <a href={PHONE.href}>{PHONE.label}</a>.
             </p>
           </section>
@@ -116,16 +116,16 @@ export default async function Contest() {
             </p>
             <p className="note">
               Sursa:{' '}
-              <Ext href={ARMONIA_2022}>revista Armonia nr. 11/2022, paginile 54–55</Ext>
+              <Ext href={ARMONIA_2022}>revista Armonia nr. 11/2022, paginile 54–55</Ext>
             </p>
           </section>
         </div>
         <aside className="prose">
           <Pic className="shot" photo={poster!} />
           <p>
-            <Ext href={`${OFFICIAL}/`}>Afișul pe site-ul oficial</Ext>
+            <Ext href={`${OFFICIAL}/`}>Afișul pe site-⁠ul oficial</Ext>
           </p>
-          <Fig photo={jury!}>Membri ai juriului, noiembrie 2022. Foto: revista Armonia nr. 11</Fig>
+          <Fig photo={jury!}>Membri ai juriului, noiembrie 2022. Foto: revista Armonia nr. 11</Fig>
         </aside>
       </div>
     </>

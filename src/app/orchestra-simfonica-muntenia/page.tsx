@@ -61,7 +61,7 @@ export default async function Muntenia() {
         </div>
         <Fig photo={main} eager>
           Instrumentiști ai orchestrei la recitalul „La vie en rose”, Muzeul de Istorie din Târgoviște, februarie 2022.
-          Foto: revista Armonia nr. 11
+          Foto: revista Armonia nr. 11
         </Fig>
       </div>
     </>

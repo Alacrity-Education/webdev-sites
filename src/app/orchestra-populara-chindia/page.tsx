@@ -28,7 +28,7 @@ export default async function Chindia() {
             srcSet={main.variants!.map((v) => `${v.url} ${v.width}w`).join(', ')}
             width={main.width}
           />
-          <figcaption>La Zilele Județului Dâmbovița, iunie 2022. Foto: revista Armonia nr. 11</figcaption>
+          <figcaption>La Zilele Județului Dâmbovița, iunie 2022. Foto: revista Armonia nr. 11</figcaption>
         </figure>
         <h2>Unde o asculți</h2>
         <p>

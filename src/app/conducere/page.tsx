@@ -22,22 +22,22 @@ export default function Leadership() {
             </div>
             <div>
               <dt>Director adjunct</dt>
-              <dd>
-                <Todo>numele</Todo>
-              </dd>
+              <dd>Ionuț Dumitrescu</dd>
             </div>
             <div>
               <dt>Contabil-șef</dt>
               <dd>Emilia Bocin</dd>
             </div>
             <div>
-              <dt>Șef serviciu</dt>
+              <dt>Șefi de serviciu</dt>
               <dd>
-                Monica Maria Haram <Todo>care dintre cele două servicii</Todo>
+                Monica Maria Haram și Mariana Adriana Ion <Todo>ce serviciu conduce fiecare</Todo>
               </dd>
             </div>
           </dl>
-          <p className="note">Numele sunt cele semnate pe documentele centrului din 2026.</p>
+          <p className="note">
+            Funcțiile sunt cele din declarațiile de interese și din documentele semnate în 2026.
+          </p>
         </section>
         <section>
           <h2>Cum este organizat centrul</h2>
@@ -45,28 +45,31 @@ export default function Leadership() {
             <div>
               <dt>Managerul</dt>
               <dd>
-                conduce instituția și este sprijinit de două organisme consultative: Consiliul Administrativ și Consiliul de
-                Specialitate
+                conduce instituția și este sprijinit de două organisme consultative: Consiliul
+                Administrativ și Consiliul de Specialitate
               </dd>
             </div>
             <div>
               <dt>Directorul adjunct</dt>
               <dd>
-                coordonează <a href="/scoala-populara-de-arte">Școala Populară de Arte „Octav Enigărescu”</a> și{' '}
+                coordonează{' '}
+                <a href="/scoala-populara-de-arte">Școala Populară de Arte „Octav Enigărescu”</a> și{' '}
                 <a href="/orchestra-simfonica-muntenia">Orchestra Simfonică „Muntenia”</a>
               </dd>
             </div>
             <div>
               <dt>Conservarea și Promovarea Culturii Tradiționale</dt>
               <dd>
-                serviciu cu două compartimente: <a href="/cultura-traditionala">cercetarea și promovarea tradițiilor</a> și{' '}
+                serviciu cu două compartimente:{' '}
+                <a href="/cultura-traditionala">cercetarea și promovarea tradițiilor</a> și{' '}
                 <a href="/orchestra-populara-chindia">Orchestra Populară „Chindia”</a>
               </dd>
             </div>
             <div>
               <dt>Comunicare, Strategii și Asistență în Teritoriu</dt>
               <dd>
-                serviciu cu trei compartimente: <a href="/comunicare-strategii">comunicare, strategii</a> și administrativ
+                serviciu cu trei compartimente:{' '}
+                <a href="/comunicare-strategii">comunicare, strategii</a> și administrativ
               </dd>
             </div>
             <div>
@@ -79,10 +82,14 @@ export default function Leadership() {
               <Ext href={`${LIB}/ORGANIGRAMA-mazca59p.jpg`}>Organigrama, 2024</Ext>
             </li>
             <li>
-              <Ext href={`${LIB}/ROF-CJCD-2024-mazb9hzo.pdf`}>Regulamentul de organizare și funcționare, 2024</Ext>
+              <Ext href={`${LIB}/ROF-CJCD-2024-mazb9hzo.pdf`}>
+                Regulamentul de organizare și funcționare, 2024
+              </Ext>
             </li>
             <li>
-              <Ext href={`${OFFICIAL}/declaratii-de-avere-si-interese`}>Declarațiile de avere și interese</Ext>
+              <Ext href={`${OFFICIAL}/declaratii-de-avere-si-interese`}>
+                Declarațiile de avere și interese
+              </Ext>
             </li>
           </ul>
         </section>

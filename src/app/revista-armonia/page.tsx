@@ -10,12 +10,12 @@ export const metadata = pageMeta(
 )
 
 const ISSUES = [
-  [2021, 'Anul VII, nr. 10', 36],
-  [2020, 'Anul VI, nr. 8 și 9', 35],
-  [2018, 'Anul IV, nr. 6 și 7', 34],
-  [2017, 'Anul III, nr. 4 și 5', 33],
-  [2016, 'Anul II, nr. 2 și 3', 32],
-  [2015, 'Anul I, nr. 1', 31],
+  [2021, 'Anul VII, nr. 10', 36],
+  [2020, 'Anul VI, nr. 8 și 9', 35],
+  [2018, 'Anul IV, nr. 6 și 7', 34],
+  [2017, 'Anul III, nr. 4 și 5', 33],
+  [2016, 'Anul II, nr. 2 și 3', 32],
+  [2015, 'Anul I, nr. 1', 31],
 ] as const
 
 export default async function Magazine() {
@@ -30,7 +30,7 @@ export default async function Magazine() {
           <div className="prose">
             <h2>Ultimul număr publicat pe site</h2>
             <p>
-              <strong>Anul VIII, nr. 11, 2022.</strong> „Cultură, artă, educație, teme cu relevanță în viața dâmbovițeană”:
+              <strong>Anul VIII, nr. 11, 2022.</strong> „Cultură, artă, educație, teme cu relevanță în viața dâmbovițeană”:
               acțiunile centrului din 2022, Enciclopedia etnografică a județului și Festivalul „Moștenirea Văcăreștilor”.
             </p>
             <p className="actions">
@@ -48,7 +48,7 @@ export default async function Magazine() {
         <div className="wrap">
           <h2>Numerele anterioare</h2>
           <p>
-            <Todo>fișierele PDF ale acestor numere, care nu se pot descărca de pe site-ul oficial</Todo>
+            <Todo>fișierele PDF ale acestor numere</Todo>
           </p>
           <ul className="issues">
             {ISSUES.map(([year, label], i) => (
@@ -71,7 +71,7 @@ export default async function Magazine() {
             </p>
             <p>Primul număr al seriei noi a apărut în 2015, ca revistă a Centrului Județean de Cultură Dâmbovița.</p>
           </div>
-          <Fig photo={stack!}>Numărul din 2021. Foto: revista Armonia nr. 11</Fig>
+          <Fig photo={stack!}>Numărul din 2021. Foto: revista Armonia nr. 11</Fig>
         </div>
       </section>
     </>

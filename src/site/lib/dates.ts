@@ -64,7 +64,7 @@ export const dayOn = (ymd: string, hours: Hours): { hours: DayHours; kind: 'usua
 }
 export const hoursOn = (ymd: string, hours: Hours): DayHours => dayOn(ymd, hours).hours
 
-const holidayNote = (hours: Hours) => (hours.holidays === 'closed' ? 'închis' : 'sunați înainte de vizită')
+const holidayNote = (hours: Hours) => (hours.holidays === 'closed' ? 'închis' : 'sună înainte de vizită')
 
 /** For a table of the usual week: which row is today (0 is Monday) and what to write beside it.
  *  When `usual` is false the hours in that row do not apply today, so do not highlight them. */

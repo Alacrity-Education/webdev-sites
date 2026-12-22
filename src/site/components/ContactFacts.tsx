@@ -21,7 +21,7 @@ export const ContactFacts = () => (
     </dd>
     <dt>Program</dt>
     <dd>
-      Luni–vineri, 8:00–16:00
+      Luni–vineri, 8:00–⁠16:00
       <OpenNow />
     </dd>
   </dl>
