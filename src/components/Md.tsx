@@ -12,6 +12,8 @@ export const joined = (s: string) =>
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/(C(?:R)?\d)-(?=\d{4})/g, '$1-\u2060')
+    .replace(/PT (?=C)/g, 'PT\u00a0')
+    .replace(/SR EN ISO (?=\d)/g, 'SR\u00a0EN\u00a0ISO\u00a0')
     .replace(/((?:Sector|nr\.|et\.|ap\.|art\.)) (?=\d)/g, '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */

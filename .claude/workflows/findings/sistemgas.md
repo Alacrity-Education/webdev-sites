@@ -45,4 +45,5 @@ Pages outside the original menu:
 - The logo and favicon are traced from the company's own picture with `potrace`.
 - The two photographs are cropped copies in `public/images/`. No larger ones are published.
 - The map point comes from the Stereo 70 coordinates in the public notice, converted to WGS 84. Notices under Law 59/2016 can give coordinates: a good source for a confirmed point.
+- `/autogas` has no menu entry. `also` in `header.json` marks "Servicii" while it is open.
 - The home page drawing is CSS and real text: the telephone number on the tank is a link.
