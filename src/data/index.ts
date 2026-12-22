@@ -8,8 +8,6 @@
  * Relations are stored as {"$ref": "media/12"} and filled in up to `depth`
  * levels, like Payload does; past that they become the bare id.
  */
-import type { Config } from '@/payload-types'
-import type { PayloadSDK } from '@payloadcms/sdk'
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -154,4 +152,4 @@ export const data = {
   findGlobal: async (args: { slug: string; depth?: number }) =>
     reader().resolve(readJSON(path.join(ROOT, 'globals', `${args.slug}.json`)), args.depth ?? 2),
   count: async (args: FindArgs) => ({ totalDocs: query(args).docs.length }),
-} as unknown as PayloadSDK<Config>
+}
