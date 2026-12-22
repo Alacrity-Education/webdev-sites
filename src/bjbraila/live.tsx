@@ -23,12 +23,18 @@ export const EventStatus: React.FC<{ start: string; end?: string }> = ({ start, 
 
 const minutes = (hhmm: string) => Number(hhmm.slice(0, 2)) * 60 + Number(hhmm.slice(3))
 
+/** Weeks for which the library has announced no hours yet. Then the usual hours are
+ *  shown as such, without "deschis acum". Remove once the holiday hours are known. */
+const UNCONFIRMED = [{ from: '2026-12-21', to: '2027-01-06' }]
+
 const todayFor = (now: Now, week: DayHours[]): { text: string; note?: string; open?: boolean } => {
   // The library closes on public holidays and says so week by week, so the
   // usual hours are not promised on such a day.
   if (isHoliday(now.ymd)) return { text: 'Sărbătoare legală', note: 'program neconfirmat' }
   const today = week[weekday(now.ymd)]
   if (!today) return { text: 'Fără program anunțat azi' }
+  if (UNCONFIRMED.some((p) => p.from <= now.ymd && now.ymd <= p.to))
+    return { text: span(today), note: 'program obișnuit, sunați înainte' }
   const open = now.minutes >= minutes(today[0]) && now.minutes < minutes(today[1])
   return {
     text: span(today),

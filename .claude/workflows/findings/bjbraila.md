@@ -18,6 +18,8 @@ Official site: https://www.bjbraila.ro. Language: Romanian only, as there.
 | Contact | `/contact` |
 | Footer "Interes public": Anunțuri, Administrativ, Transparență, Activitate | sections of `/interes-public`; documents link to the official PDFs |
 | Footer: Persoane de contact, Misiune, Istoric, Cărți editate, Lucrări despre Brăila | a page each, Interes public menu |
+| Home: "Cercetare/Educație" (opens the list of reviews) | `/recenzii` |
+| Home: "Activități în bibliotecă" (19 workshop posters from March 2024, with pupils in the photos) | link on `/evenimente`; the current workshops are in the weekly table there |
 | Home: Ex Libris and Luceafărul archives | Resurse online > `/reviste` |
 | Home: Servicii și tarife (a picture) | `/servicii-si-tarife`, typed as tables |
 
@@ -30,6 +32,8 @@ Changes: Interes public moved from the footer to the bar; catalogue items groupe
 - Section hours from the section pages, not from the 2023 regulation.
 - Founding decree: 23 August 1881, as on the history page and the facsimile.
 - Prices: the 2026 list.
+- Panait Istrati quote on the front page: printed on the cover of every Ex Libris issue.
+- Workshop hours: the weekly posters from 16 November to 19 December 2026.
 
 ## Open placeholders
 
@@ -42,7 +46,7 @@ parking and Facebook address. In the pages they are `placeholder` blocks or `{{�
 
 - Hours, address, phone of a building: `content/places/`. `special.periods` holds temporary hours.
 - A section page: `content/sections/`. An event: `content/events/`. Menu and footer: `content/globals/`.
-- Blocks and "open now": `src/bjbraila/`. Text marks: `[text](url)`, `**bold**`, `{{De completat: …}}`.
+- Blocks and "open now": `src/bjbraila/`. `UNCONFIRMED` in `live.tsx` lists periods without announced hours, when "deschis acum" is not shown. Text marks: `[text](url)`, `**bold**`, `{{De completat: …}}`.
 
 ## Style
 

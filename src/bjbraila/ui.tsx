@@ -28,6 +28,12 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
     </a>
   )
 
+/** Keeps "e-mail", "s-a" and "într-un" on one line: browsers may break after a hyphen. */
+const tie = (s: string) =>
+  s
+    .replace(/(?<!\p{L})(\p{L}{1,3})-(?=\p{L})/gu, '$1\u2060-\u2060')
+    .replace(/(?<=\p{L})-(?=\p{L}{1,2}(?!\p{L}))/gu, '\u2060-\u2060')
+
 /** Inline marks for text fields: [text](url), **bold**, {{De completat: …}}. */
 export const Rich: React.FC<{ text: string }> = ({ text }) => (
   <>
@@ -36,17 +42,17 @@ export const Rich: React.FC<{ text: string }> = ({ text }) => (
       if (link)
         return (
           <A href={link[2]!} key={i}>
-            {link[1]}
+            {tie(link[1]!)}
           </A>
         )
-      if (part.startsWith('**')) return <strong key={i}>{part.slice(2, -2)}</strong>
+      if (part.startsWith('**')) return <strong key={i}>{tie(part.slice(2, -2))}</strong>
       if (part.startsWith('{{'))
         return (
           <mark className="placeholder" key={i}>
-            {part.slice(2, -2)}
+            {tie(part.slice(2, -2))}
           </mark>
         )
-      return <React.Fragment key={i}>{part}</React.Fragment>
+      return <React.Fragment key={i}>{tie(part)}</React.Fragment>
     })}
   </>
 )
