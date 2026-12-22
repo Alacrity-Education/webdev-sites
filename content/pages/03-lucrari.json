@@ -1,0 +1,107 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "lucrari",
+  "title": "Lucrări",
+  "meta": {
+    "description": "Lucrări TUMACO IMPEX: platforme, canalizare și construcții civile, cu numele lucrărilor și fotografii de pe șantier."
+  },
+  "hero": {
+    "title": "Lucrări",
+    "lead": "Construcții civile, edilitare și pavaje. Fotografiile arată felul lucrărilor; site-ul firmei nu spune de la care lucrare din listă este fiecare."
+  },
+  "layout": [
+    {
+      "blockType": "beside",
+      "id": "platforme",
+      "title": "Platforme",
+      "list": [
+        "Praktiker Militari",
+        "Facultatea de Drept",
+        "Drumuri Maillis – Fabrica ambalaje",
+        "Intrarom",
+        "Lukoil"
+      ],
+      "narrow": true,
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "beside",
+      "id": "canalizare",
+      "tone": "pale",
+      "title": "Canalizare",
+      "list": [
+        "Praktiker Militari",
+        "En-Gros Militari",
+        "Primăria Chitila",
+        "Sicomed"
+      ],
+      "narrow": true,
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/6"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "beside",
+      "id": "civile",
+      "title": "Civile",
+      "list": [
+        "Praktiker Militari",
+        "Facultatea de Drept",
+        "Drumuri Maillis – Fabrica ambalaje"
+      ],
+      "narrow": true,
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/8"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "date despre lucrări",
+      "text": "Anul, locul, suprafața sau lungimea și beneficiarul fiecărei lucrări, și fotografii mai mari."
+    },
+    {
+      "blockType": "source",
+      "text": "Sursa: [Platforme](https://tumaco.ro/lucrari.htm), [Canalizare](https://tumaco.ro/lucrari1.htm) și [Civile](https://tumaco.ro/lucrari2.htm) pe tumaco.ro, citite la 22 decembrie 2026. Listele nu poartă o dată."
+    }
+  ]
+}

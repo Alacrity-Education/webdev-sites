@@ -1,0 +1,159 @@
+/* Colours from the company's site: the coral of the paving behind its name, and the teal of its menu arrows.
+   Coral stays on flat areas (paving, markers); text, links and buttons are teal. Motif: the interlocking paver,
+   on the first screen, in the logo and as one row on the edge of the footer. */
+:root {
+  --ink: #26292b;
+  --teal: #0f5e5e;
+  --teal-deep: #0b4444;
+  --coral: #ea6752;
+  --pale: #f5f2ef;
+  --line: #d8d2cd;
+  --muted: #5b5f61;
+  --radius: 2px;
+  --header: 4.75rem;
+  --gutter: clamp(1.125rem, 4vw, 3.5rem);
+  --space: clamp(2.75rem, 5vw, 4.5rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--header); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 1.125rem/1.55 var(--f-sans), 'Century Gothic', sans-serif; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+img { display: block; color: var(--muted); font-size: .9375rem; max-width: 100%; height: auto; background: var(--pale); }
+h1, h2, h3 { font-weight: 700; line-height: 1.15; text-wrap: balance; color: var(--teal); }
+h1 { font-size: clamp(2.125rem, 4.4vw, 3.5rem); line-height: 1.06; letter-spacing: -.01em; }
+h2 { font-size: clamp(1.75rem, 2.6vw, 2.25rem); }
+h3 { font-size: 1.375rem; }
+p { text-wrap: pretty; }
+strong { font-weight: 600; }
+:where(a:not(.sm a)) { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+:where(main a) { color: var(--teal); }
+:where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
+.site-footer :focus-visible { outline-color: #fff; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.wrap { width: min(100% - 2 * var(--gutter), 74rem); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 90; background: #fff; padding: .75rem 1rem; }
+.skip:focus { top: 1rem; }
+.lead { font-size: clamp(1.1875rem, 1.6vw, 1.375rem); line-height: 1.45; }
+.ext { font-size: .85em; }
+a[href^='tel:'] { white-space: nowrap; }
+figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-height: 1.4; }
+
+/* Buttons */
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .5rem 1.375rem; border: 2px solid var(--teal); border-radius: var(--radius); background: var(--teal); color: #fff; font: inherit; font-weight: 600; line-height: 1.25; text-decoration: none; }
+.btn:hover { background: var(--teal-deep); border-color: var(--teal-deep); }
+.btn-line { background: #fff; color: var(--teal); }
+.btn-line:hover { background: var(--pale); border-color: var(--teal); }
+
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+.header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header); }
+.brand { flex: none; margin-right: auto; text-decoration: none; }
+.logo { display: flex; align-items: center; gap: .75rem; font-weight: 700; font-size: 1.5rem; line-height: 1; letter-spacing: .01em; color: var(--ink); white-space: nowrap; }
+.logo img { width: 2.75rem; background: none; }
+.site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--teal); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); }
+.sm-cta a { white-space: nowrap; }
+.sm-burger { min-width: 6.5rem; }
+.call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius); background: var(--teal); color: #fff; }
+.call:hover { background: var(--teal-deep); }
+@media (min-width: 1100px) { .call { display: none; } .sm-cta { margin-left: .75rem; } }
+@media (max-width: 479.98px) {
+  .header-row { gap: .5rem; }
+  .logo { font-size: 1.0625rem; line-height: 1.1; gap: .5rem; white-space: normal; max-width: 7.5rem; }
+  .logo img { width: 2.25rem; }
+}
+
+/* First screens. On the home page the paving is laid from the right, up to the text; on phones, from below. */
+.hero .lead { margin-top: 1.125rem; }
+.hero .actions { margin-top: 1.75rem; }
+.hero-plain { padding-top: clamp(2.25rem, 4vw, 3.5rem); }
+.hero-plain:last-child { padding-bottom: calc(var(--space) * 1.5); }
+.hero-plain .hero-text { max-width: 46rem; }
+.hero-home { position: relative; padding-top: 2.25rem; overflow: hidden; }
+.hero-home .wrap { position: relative; z-index: 1; }
+.paving { height: clamp(9rem, 40vw, 17rem); margin-top: -.5rem; background: url('/pavaj-lat.svg') 50% 100% / cover no-repeat; }
+@media (min-width: 60rem) {
+  .hero-home { display: grid; align-items: center; min-height: min(39rem, 100svh - var(--header) - 3rem); padding-block: 3.5rem; }
+  .hero-home .hero-text { width: min(33rem, 46%); }
+  .paving { position: absolute; inset: 0 0 0 auto; width: 58%; height: auto; margin: 0; background: url('/pavaj.svg') 0 100% / cover no-repeat; }
+}
+
+/* Sections */
+.band { padding-block: var(--space); }
+.band:not(.tone-pale) + .band:not(.tone-pale), .placeholder-wrap + .band:not(.tone-pale) { padding-top: 0; }
+.hero-plain + .band:not(.tone-pale) { padding-top: 2.25rem; }
+.tone-pale { background: var(--pale); }
+.stack > * + * { margin-top: 1.75rem; }
+.section-head, .prose { max-width: 44rem; min-width: 0; }
+.section-head > * + *, .prose > * + * { margin-top: .875rem; }
+.prose .actions { margin-top: 1.5rem; }
+.pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem clamp(2rem, 5vw, 4.5rem); }
+@media (min-width: 52rem) { .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Lists marked with one paver */
+.pavers > li { position: relative; padding: .5rem 0 .5rem 2.25rem; border-bottom: 1px solid var(--line); font-weight: 600; }
+.pavers > li:first-child { border-top: 1px solid var(--line); }
+.pavers > li::before, .works li li::before { content: ''; background: var(--coral); clip-path: polygon(0 0, 50% 0, 50% 27%, 100% 27%, 100% 100%, 50% 100%, 50% 73%, 0 73%); }
+.pavers > li::before { position: absolute; left: 0; top: 1em; width: 1.375rem; height: .75rem; }
+
+/* A list with small photos beside it. The photos are 290 px wide and stay near that size. */
+.beside { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(2rem, 4vw, 3.5rem); align-items: start; }
+.photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.25rem; min-width: 0; }
+.photos li { min-width: 0; max-width: 21rem; }
+.photos img { aspect-ratio: 290 / 200; object-fit: cover; clip-path: inset(3px); margin: -3px; max-width: none; width: calc(100% + 6px); }
+@media (min-width: 60rem) {
+  .beside { grid-template-columns: minmax(0, 1fr) minmax(0, 38rem); }
+  .beside .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .beside-narrow { grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); }
+}
+@media (min-width: 74rem) { .beside-narrow .photos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Works: name, then one column for each kind of work */
+.works { max-width: 60rem; border-top: 1px solid var(--line); }
+.works > li { display: grid; gap: .125rem 2rem; padding-block: .75rem; border-bottom: 1px solid var(--line); }
+.works strong { font-size: 1.1875rem; line-height: 1.35; }
+.works ul { display: flex; flex-wrap: wrap; gap: .125rem 1.25rem; }
+.works li li { display: flex; align-items: center; gap: .625rem; }
+.works li li::before { flex: none; width: 1.375rem; height: .75rem; }
+@media (min-width: 48rem) {
+  .works > li { grid-template-columns: minmax(0, 1fr) minmax(0, 28rem); align-items: center; }
+  .works ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+/* Contact data */
+.facts { max-width: 60rem; }
+.facts > div { display: grid; gap: .125rem 1.5rem; padding-block: .75rem; border-top: 1px solid var(--line); }
+.facts > div:last-child { border-bottom: 1px solid var(--line); }
+.facts dt { font-weight: 600; color: var(--teal); }
+.facts dd { grid-column: -2 / -1; overflow-wrap: anywhere; }
+@media (min-width: 40rem) { .facts > div { grid-template-columns: 14rem minmax(0, 1fr); } }
+
+/* Something the company still has to supply */
+.placeholder-wrap { padding-block: var(--space); }
+.band:not(.tone-pale) + .placeholder-wrap { padding-top: 0; }
+.placeholder { max-width: 60rem; padding: 1rem 1.25rem; border: 2px dashed #9a6700; border-radius: var(--radius); }
+.placeholder strong { color: #7d5300; }
+.placeholder-wrap:has(+ .source) { padding-bottom: 1.5rem; }
+.source { color: var(--muted); font-size: 1rem; padding-bottom: var(--space); }
+
+/* Footer, with one row of pavers half on the page and half on the footer */
+main { padding-bottom: 2rem; }
+main > .tone-pale:last-child { margin-bottom: -2rem; padding-bottom: calc(var(--space) + 2rem); }
+.site-footer { position: relative; background: var(--teal-deep); color: #fff; padding-block: 4rem 2rem; font-size: 1.0625rem; }
+.site-footer::before { content: ''; position: absolute; inset: -1.125rem 0 auto; height: 2.25rem; background: url('/bordura.svg') 50% 0 / auto 100% repeat-x; }
+.footer-grid { display: grid; gap: 2.25rem 3rem; }
+.site-footer address { font-style: normal; max-width: 26rem; }
+.site-footer .logo { color: #fff; margin-bottom: 1.25rem; max-width: none; font-size: 1.5rem; }
+.site-footer address strong { display: block; margin-bottom: .375rem; }
+.site-footer address a { display: inline-block; padding-block: .1875rem; }
+.site-footer h2 { color: #fff; font-size: 1.25rem; margin-bottom: .25rem; }
+.site-footer nav a { display: inline-block; padding-block: .25rem; line-height: 1.35; text-decoration-color: transparent; }
+.site-footer nav a:hover { text-decoration-color: currentColor; }
+.footer-notice { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / .3); }
+@media (min-width: 20rem) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-grid address { grid-column: 1 / -1; } }
+@media (min-width: 60rem) { .footer-grid { grid-template-columns: 1fr auto auto; gap: 2rem 6rem; } .footer-grid address { grid-column: auto; } }
