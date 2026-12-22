@@ -168,7 +168,7 @@ h2 + .plain { margin-top: 0.75rem; }
 .people strong, .people span { display: block; line-height: 1.35; }
 .people strong { color: var(--navy); font-weight: 600; }
 .people span { color: var(--soft); }
-.table-wrap { overflow-x: auto; }
+.table-wrap { position: relative; overflow-x: auto; }
 table { border-collapse: collapse; width: 100%; }
 th, td { padding: 0.7rem 1rem 0.7rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 thead th { color: var(--soft); font-weight: 500; }
@@ -242,6 +242,8 @@ h2 + .day { margin-top: 1rem; border-top: 1px solid var(--line); }
   .brand img { height: 58px; }
 }
 @media (max-width: 420px) {
+  th, td { padding-right: 0.6rem; font-size: 0.95rem; }
+  .day li { grid-template-columns: 3.75rem 1fr; }
   .count { width: 100%; margin-left: 0; }
   .filter label, .filter input { width: 100%; min-width: 0; }
 }

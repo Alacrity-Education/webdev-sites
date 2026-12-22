@@ -32,7 +32,7 @@ export const intervalText = ([a, b]: Interval) => `${hour(a)}–${hour(b)}`
 
 export const boxOffice = (now: Now): { open: boolean | null; text: string } => {
   const unsure = (ymd: string) => isHoliday(ymd) || (ymd >= UNKNOWN.from && ymd <= UNKNOWN.to)
-  if (unsure(now.ymd)) return { open: null, text: 'Zi de sărbătoare sau vacanță: sunați înainte de a veni la casa de bilete' }
+  if (unsure(now.ymd)) return { open: null, text: 'Programul casei de bilete pentru azi nu este publicat: sunați înainte de a veni' }
   for (const i of BOX_OFFICE[weekday(now.ymd)] ?? []) {
     if (now.minutes < minutes(i[0])) return { open: false, text: `Casa de bilete deschide azi, la ${hour(i[0])}` }
     if (now.minutes < minutes(i[1])) return { open: true, text: `Casa de bilete este deschisă până la ${hour(i[1])}` }
