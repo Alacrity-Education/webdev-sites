@@ -19,7 +19,7 @@ Source: http://www.imaxim.ro/, read on 22 December 2026. Romanian only. Model: a
 - The date of the opening hours and of the ITP tariffs. Both are shown with a request to phone first.
 - The exact point on a map. The address is a street corner without a number, and the map link is a search for it.
 - Photos of the premises and the workshop.
-- The current quality certification. The page gives the certificate of 2014 with the end of its validity, 23 January 2017.
+- The current quality certification. The official site has a certificate (SR EN ISO 9001:2008, C 1965) valid from 24 January 2014 to 23 January 2017 and an ISO 9001:2000 seal; neither is shown, because both are out of date.
 
 ## Choices
 

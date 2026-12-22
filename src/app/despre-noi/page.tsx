@@ -4,7 +4,7 @@ import { PageHead } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Despre noi',
-  description: 'Imaxim, firmă de servicii auto din Ploiești, înființată în 1994: misiune, obiective și certificarea calității.',
+  description: 'Imaxim, firmă de servicii auto din Ploiești, înființată în 1994: misiunea și obiectivele ei.',
 }
 
 export default function About() {
@@ -35,17 +35,7 @@ export default function About() {
           </p>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img alt="Farul și aripa unei mașini argintii" height={185} src="/foto/far-masina.webp" width={336} />
-      </section>
-      <section className="tint">
-        <div className="wrap block">
-          <h2>Certificarea calității</h2>
-          <p>
-            Certificat SR EN ISO 9001:2008, seria C nr. 1965, emis la <span className="nb">24 ianuarie 2014</span> și valabil
-            până la <span className="nb">23 ianuarie 2017</span>. Pentru situația actuală, întrebați firma.
-          </p>
-          <p className="source">Pe site-ul firmei apare și sigla ISO 9001:2000, versiunea din anul 2000 a standardului.</p>
-        </div>
+        <img alt="Farul și aripa unei mașini argintii" height={122} src="/foto/far-masina.webp" width={336} />
       </section>
     </>
   )
