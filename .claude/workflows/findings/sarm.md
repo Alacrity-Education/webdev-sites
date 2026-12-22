@@ -40,6 +40,7 @@ Added, from the announcements on the original front page: `/evenimente`, `/patag
 - Affiliations after 2013, office hours, a phone number of the society, tax code and bank account.
 - Issues of the magazine Noi și Cerul, meteor guide, brochures, sky map, Astroshop products.
 - Observation reports, active observing points, Info-news, photos for comets, eclipses, occultations, deep sky, zodiacal light.
+- Astrofoto 2012 (7th edition): date and place.
 - Expeditions of 2017, 2019 and 2024: only the country and year are published.
 
 ## Where official pages disagree
@@ -68,3 +69,5 @@ Personal phone numbers and personal e-mail addresses are left out. Registration 
 - `crawl.mjs` fetches linked photos three at a time. For a source with a low request rate, run a copy that takes one at a time with a pause.
 - A media record may have `focus` (an `object-position`) for photos that lose their subject when cropped.
 - Six menu groups and a button fit at 1024 px only with a smaller logo and tighter padding (see `globals.css`).
+- Open every external link and read what comes back, not only the status code: check that the page has the content its label promises (a "PDF" may be a page listing the chapters, a gallery may only link to another site).
+- Compare every table of past editions with each year's official calendar; two editions of Perseide (2022, 2023) were missing at first.
