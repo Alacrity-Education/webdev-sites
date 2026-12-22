@@ -34,7 +34,7 @@ New pages made from facts scattered in posts: Despre bibliotecă, Pentru cititor
 ## Open placeholders
 
 - Street address, map, phone, Facebook page, holiday hours, step-free access.
-- Confirmation of the hours and of the e-mail address (last seen on a poster of 2021).
+- Confirmation of the hours and of the e-mail address (on the poster of the photo contest, post of 20 April 2021).
 - Joining: documents, minimum age, fee, number of books, loan period, extension.
 - How to book a class visit and the group size.
 - Upcoming activities.
