@@ -48,3 +48,4 @@ Parent institution, with the current announcements: https://centrulculturalbucov
 - Two uploads in different months can share a file name (`2020/09/2-1.jpg`, `2020/12/2-1.jpg`). Match portraits by the whole path, then look at every face and name.
 - `tools/crawl.mjs` asks for three linked photos at a time. To keep to one request per second, use a copy that asks for one at a time.
 - For screenshots, answer photo requests from local copies (Playwright `route`), so tests do not load the source site.
+- Put the word joiner (U+2060) only in visible text: inside a `[text](url)` address it breaks the link, and only `crawl.mjs` shows it.
