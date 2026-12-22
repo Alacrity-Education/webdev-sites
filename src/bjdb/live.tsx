@@ -2,7 +2,7 @@
 
 import React from 'react'
 
-import { DAYS, dayNumber, formatDate, hoursOn, isHoliday, monthName, weekday, type Now } from './dates'
+import { DAYS, dayNumber, hoursOn, isHoliday, monthName, weekday, type Now } from './dates'
 import { clock, periodText, span, weekLines } from './hours'
 import type { SectionHours } from './types'
 import { useNow } from './useNow'
@@ -43,7 +43,7 @@ const todayFor = (now: Now, hours: SectionHours): { text: string; note?: string;
   // announcement the usual hours are not promised on such a day.
   if (!special && isHoliday(now.ymd)) return { text: 'Sărbătoare legală', note: 'program neanunțat' }
   const today = hoursOn(now.ymd, { week: hours.week, special: { periods: hours.periods } })
-  if (!today) return { text: 'Închis', note: special ? `până pe ${formatDate(special.to)}` : undefined }
+  if (!today) return { text: 'Închis', note: special ? `până pe ${dayNumber(special.to)} ${monthName(special.to)}` : undefined }
   const open = now.minutes >= minutes(today[0]) && now.minutes < minutes(today[1])
   return {
     text: span(today),

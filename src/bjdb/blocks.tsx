@@ -384,12 +384,14 @@ export function Issues(p: {
   id?: string
   /** What every link is, for people who hear it out of context: "Buget 2024". */
   prefix: string
+  /** Few links per group: set the groups side by side. */
+  compact?: boolean
   groups: { title?: string; prefix?: string; links: LinkItem[] }[]
 }) {
   return (
     <section className="wrap" id={p.id}>
       <Head intro={p.intro} title={p.title} />
-      <div className="issues">
+      <div className={p.compact ? 'issues compact' : 'issues'}>
         {p.groups.map((g, i) => (
           <div key={g.title ?? i}>
             {g.title && <h3>{g.title}</h3>}
