@@ -49,6 +49,7 @@ p, li, dd { text-wrap: pretty; }
 .brand { display: flex; align-items: center; gap: 0.75rem; color: var(--green); font-weight: 700; font-size: 1.0625rem; line-height: 1.2; text-decoration: none; }
 .brand img { height: 50px; width: auto; flex: none; }
 .sm { --sm-brand: var(--green); --sm-ink: var(--ink); --sm-tint: var(--tint); --sm-line: var(--line); --sm-button: var(--orange); --sm-button-ink: var(--ink); font-size: 1rem; }
+@media (min-width: 1240px) { .sm-top, .sm-plain > a { border-top: 3px solid transparent; } } /* level with the button */
 .sm-burger { flex: none; min-width: 6.8rem; justify-content: flex-end; }
 @media (min-width: 1240px) { .brand span { white-space: nowrap; } }
 @media (max-width: 420px) { .brand { font-size: 0.9375rem; gap: 0.5rem; } .brand img { height: 42px; } .head-row { gap: 0.4rem; } }

@@ -13,7 +13,7 @@ export default async function Page() {
   return (
     <>
       <PageHead
-        lead="Din 1995 am derulat peste 30 de proiecte. Mai jos sunt cele despre care fundația a publicat informații."
+        lead="Din 1995 am derulat peste 30 de proiecte. Iată câteva dintre ele."
         title="Proiecte"
       />
       <div className="wrap band">

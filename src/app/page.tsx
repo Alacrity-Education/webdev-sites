@@ -34,7 +34,7 @@ export default async function Home() {
         <Pic className="hero-pic" eager photo={hero} sizes="(min-width: 900px) 62vw, 100vw" />
         <div className="hero-text">
           <h1>O comunitate implicată, responsabilă și incluzivă</h1>
-          <p>Din 1995, la Târgu Neamț, sprijinim persoanele cu dizabilități și lucrăm alături de comunitate.</p>
+          <p>Lucrăm din 1995 alături de comunitatea din Târgu Neamț. Din 2005 sprijinim persoanele cu dizabilități prin servicii sociale.</p>
           <p className="actions">
             <a className="btn btn-orange" href="/sustine">
               Susține fundația

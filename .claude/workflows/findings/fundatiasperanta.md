@@ -39,7 +39,10 @@ The original groups its pages only in the sidebar, so those groups became the dr
 - Protected unit: Impact Plus lost the status in 2017; the 2025 report shows Secția Accept authorised in April 2025. Both are shown that way.
 - Day centre ages: 18–54 on "Cine suntem?", 16–55 in the category text. Used 18–54, since later reports call it a centre for adults.
 - Cost: one text says the services are free, the reports show a co-payment from 2018. The page follows the reports.
-- Mission and vision are swapped between the website and the 2019–2022 report. Used the report, which is newer; the list of values too.
+- Mission and vision: the website and the 2017–2018 report call "O comunitate implicată…" the vision; the 2019–2022 report calls it the mission. Used the newest report, also for the list of values. Ask the foundation which one it wants.
+- First protected unit: 2007 on the "Secția Impact Plus" page and in the 2019–2022 report, 2006 on fapteverzi.ro. Used 2007.
+- Social services for people with disabilities started in 2005, not with the foundation in 1995. Keep the two dates apart.
+- The contact page also lists a mobile number. It is left out, because its owner is not stated.
 - „Biodiversitatea” ends on 17 July 2022 in the first release and 19 June 2022 in the report. Used the report.
 - „A doua migrație”: the parts of the budget do not add up to the total. Only the total and the grant are shown.
 - Company tax rules on the sponsorship page date from 2016, so no limits are quoted.
