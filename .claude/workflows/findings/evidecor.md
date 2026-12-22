@@ -6,7 +6,8 @@ Redesign proposal for EVIDECOR Company SRL (Giarmata, Timiș), https://www.evide
 
 `robots.txt` allows all robots (only `/wp-admin/` and `/wp-includes/` are closed). The footer has a plain copyright line; no terms page is in the menu.
 Read: home, Contact, Referințe, Despre noi, Decorațiuni and its seven product pages.
-Not read yet: every other page, the language versions, the cookie page, the stylesheet with the logo, the colour list (PDF). Photo addresses come from the pages; the photos themselves were not opened.
+Not read yet: every other page, the language versions, the cookie page, the stylesheet with the logo, the colour list (PDF). Photo addresses come from the pages; the photos themselves were not opened, so check each one before a presentation.
+Texts for the pages not read come only from menu labels, page addresses, the contact page and the references page. The yellow boxes say that those official pages have not been carried over yet: they may well hold the missing data.
 
 ## Original menu and where each item went
 
@@ -44,6 +45,9 @@ The English text here is our translation of the Romanian pages, not the company'
 - "First" producer on the home page, "only" producer on two others. Only "first" is used, as the company's own statement.
 - The references page gives 1,000,000 m² beside "over 14 years of activity", undated. Shown as undated.
 - Artists' names and private e-mail addresses on the sand picture page are left out, as is the claim about allergies.
+
+- White sand for cichlids: the same picture is titled 0,4–0,9 mm and 0,5–1,0 mm. Both are shown.
+- "Over 50 colours" is said of sand, quartz and stones together, but the coloured stones page gives at most 18. The home page says both.
 
 ## For the next site
 

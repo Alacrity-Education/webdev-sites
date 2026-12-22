@@ -141,6 +141,7 @@ address { font-style: normal; }
 .photos { display: grid; gap: 1.5rem 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); }
 .photos li { min-width: 0; }
 .section:has(.photos):not(:has(.photos li:not([hidden]))) { display: none; }
+.tint + .section:has(.photos):not(:has(.photos li:not([hidden]))) + .section:not(.tint) { padding-top: clamp(2.5rem, 2rem + 2.5vw, 4.5rem); }
 .frame { display: block; aspect-ratio: 4 / 3; background: var(--tint); border-radius: 8px; overflow: hidden; }
 .photos figcaption { margin-top: 0.5rem; font-size: 0.9375rem; }
 
