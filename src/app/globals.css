@@ -76,7 +76,7 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-heigh
 .hero-plain .hero-text { max-width: 46rem; }
 .hero-home { position: relative; padding-top: 2.25rem; overflow: hidden; }
 .hero-home .wrap { position: relative; z-index: 1; }
-.paving { height: clamp(9rem, 40vw, 17rem); margin-top: -.5rem; background: url('/pavaj-lat.svg') 50% 100% / cover no-repeat; }
+.paving { height: clamp(9rem, 40vw, 17rem); margin-top: .5rem; background: url('/pavaj-lat.svg') 50% 100% / cover no-repeat; }
 @media (min-width: 60rem) {
   .hero-home { display: grid; align-items: center; min-height: min(39rem, 100svh - var(--header) - 3rem); padding-block: 3.5rem; }
   .hero-home .hero-text { width: min(33rem, 46%); }
