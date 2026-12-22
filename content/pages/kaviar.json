@@ -1,0 +1,53 @@
+{
+  "id": "kaviar",
+  "_status": "published",
+  "slug": "kaviar",
+  "title": "Restaurantul Kaviar",
+  "description": "Restaurantul Kaviar, Ștrandul Neptun, Arad: preparate din pește, pasăre, porc și vită, evenimente de până la 140 de persoane. Telefon 0257 210 119.",
+  "lead": "La Ștrandul Neptun din Arad, cu preparate din pește și spații pentru evenimente.",
+  "layout": [
+    {
+      "blockType": "unit",
+      "unit": "kaviar",
+      "image": {
+        "$ref": "media/kaviar-lat"
+      },
+      "title": "Mese și rezervări"
+    },
+    {
+      "blockType": "facts",
+      "tone": "tint",
+      "title": "Ce găsiți la Kaviar",
+      "items": [
+        {
+          "term": "Pește",
+          "text": "„Nu mai puțin de 99 de preparate din pește de apă dulce, marin sau oceanic.”"
+        },
+        {
+          "term": "Carne",
+          "text": "Preparate din carne de pasăre, porc sau vită."
+        },
+        {
+          "term": "Evenimente",
+          "text": "Nunți, botezuri și alte evenimente, cu până la 140 de persoane și personal specializat."
+        },
+        {
+          "term": "Atmosferă",
+          "text": "Spații modern amenajate și atmosferă intimă, după descrierea restaurantului."
+        }
+      ],
+      "source": "Sursa: pagina [Kaviar](https://gastrotur.ro/kaviar.html) de pe gastrotur.ro, din octombrie 2009, citită la {checked}. Întrebați la telefon ce se servește acum.",
+      "actions": [
+        {
+          "label": "Alte locuri pentru evenimente",
+          "href": "page:events"
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "tone": "tint",
+      "text": "programul, meniul cu prețuri și fotografii cu sălile."
+    }
+  ]
+}

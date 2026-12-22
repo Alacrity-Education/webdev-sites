@@ -1,11 +1,36 @@
-import { HeaderClient } from './Component.client'
-import { getCachedGlobal } from '@/utilities/getGlobals'
 import React from 'react'
+import { Wordmark } from '@/components/ui'
+import { getMenu, getSite } from '@/data/site'
+import { UI } from '@/i18n'
+import { tel } from '@/utilities/site'
+import { SiteMenu } from './SiteMenu'
+import './site-menu.css'
 
-import type { Header } from '@/payload-types'
+const t = UI.ro
 
 export async function Header() {
-  const headerData: Header = await getCachedGlobal('header', 1)()
-
-  return <HeaderClient data={headerData} />
+  const [site, menu] = [await getSite(), await getMenu()]
+  return (
+    <header className="site-header">
+      <a className="skip" href="#continut">
+        {t.skip}
+      </a>
+      <div className="wrap bar">
+        <a aria-label={`${site.name}, ${t.homePage}`} className="logo" href={site.home}>
+          <Wordmark name={site.name} />
+        </a>
+        <a className="header-phone" href={tel(site.phone)}>
+          <svg aria-hidden="true" height="20" viewBox="0 0 24 24" width="20">
+            <path
+              d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"
+              fill="currentColor"
+            />
+          </svg>
+          <span className="sr">{t.call} </span>
+          <span className="header-phone-number">{site.phone}</span>
+        </a>
+        <SiteMenu cta={menu.cta} items={menu.items} strings={t.menu} />
+      </div>
+    </header>
+  )
 }

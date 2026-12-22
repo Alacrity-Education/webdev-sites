@@ -1,0 +1,53 @@
+{
+  "id": "catering",
+  "_status": "published",
+  "slug": "catering-expres",
+  "title": "Catering Expres",
+  "description": "Catering în Arad: meniuri calde și semipreparate, pregătite, transportate și livrate la birou, acasă sau la eveniment. Telefon 0257 212 339.",
+  "lead": "Meniuri calde și semipreparate, livrate la birou, acasă sau la eveniment.",
+  "layout": [
+    {
+      "blockType": "unit",
+      "unit": "catering",
+      "image": {
+        "$ref": "media/catering-lat"
+      },
+      "title": "Comenzi și oferte",
+      "flip": true
+    },
+    {
+      "blockType": "facts",
+      "tone": "tint",
+      "title": "Ce livrează și pentru cine",
+      "columns": 3,
+      "items": [
+        {
+          "term": "Firme",
+          "text": "Meniuri livrate la birou."
+        },
+        {
+          "term": "Acasă",
+          "text": "Comenzi pentru gospodărie."
+        },
+        {
+          "term": "Evenimente",
+          "text": "Meniuri pentru organizatori, livrate în zona evenimentului."
+        },
+        {
+          "term": "Ce se livrează",
+          "text": "Meniuri calde și semipreparate. Catering Expres se ocupă de preparare, transport și livrare."
+        },
+        {
+          "term": "Capacitate",
+          "text": "Peste 300 de meniuri zilnic, după pagina din 2009."
+        }
+      ],
+      "source": "Sursa: pagina [Catering Expres](https://gastrotur.ro/catering_express.html) de pe gastrotur.ro, din octombrie 2009, citită la {checked}. Cereți la telefon oferta de acum."
+    },
+    {
+      "blockType": "gap",
+      "tone": "tint",
+      "text": "meniurile și prețurile, zona și orele de livrare, comanda minimă, cu câte zile înainte se comandă și fotografii cu preparatele."
+    }
+  ]
+}
