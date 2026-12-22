@@ -1,107 +1,52 @@
 {
-  "id": 21,
+  "id": 15,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Contact",
+    "description": "Contact CJCPCT Bacău: str. Caișilor nr. 7, telefon 0234 513 356, cjcpct_bacau@yahoo.com, program și audiențe."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "lead": "Sunați, scrieți sau treceți pe la sediu.",
+    "links": [
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:cjcpct_bacau@yahoo.com"
+      },
+      {
+        "label": "Sunați: 0234 513 356",
+        "href": "tel:+40234513356"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ],
+    "title": "Contact"
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "contact"
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "missing",
+      "body": "ora de închidere de luni până joi. Regulamentul intern din octombrie 2025 spune 16:00, buletinul informativ din ianuarie 2025 spune 16:30."
+    },
+    {
+      "blockType": "map",
+      "heading": "Cum ajungeți"
+    },
+    {
+      "blockType": "links",
+      "heading": "Pentru cereri oficiale",
+      "items": [
+        {
+          "label": "Informații de interes public și petiții",
+          "href": "/interes-public"
+        },
+        {
+          "label": "Avertizori în interes public",
+          "href": "/interes-public#avertizori"
+        }
+      ]
+    }
+  ]
 }
