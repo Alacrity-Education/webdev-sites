@@ -26,6 +26,7 @@ Nine items plus Contact and Galerie, no groups. To stay near seven, Membri, Even
 - Fees: the list for season 2023, the newest one published. The page gives no separate year for membership fees.
 - TGC Back Nine: the Club page says planned, the Teren page says under construction. The site says planned and names both.
 - Phones: the two on the contact page everywhere; the shop's own list only on `/magazin`.
+- Shop in Cluj-Napoca: Calea Baciului 2-4, as on the shop page. A letter to the club from 2014, linked on `/academy`, has number 204.
 - Support form: it is form 230 (personal income tax), filled in for 2019, and is linked with that year.
 - The 2019 and 2020 CAV events both carry number six in the source; copied as published.
 

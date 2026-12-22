@@ -379,6 +379,10 @@ figcaption {
 .row:last-child {
   padding-bottom: 0;
 }
+.rows + .buttons,
+.rows + .missing {
+  margin-top: 2.25rem;
+}
 @media (min-width: 860px) {
   .row {
     grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
