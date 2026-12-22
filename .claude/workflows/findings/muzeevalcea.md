@@ -1,6 +1,6 @@
 # muzeevalcea: findings
 
-Site: https://muzeevalcea.webdev.alacrity.ro, branch `site/muzeevalcea`. Official site: https://muzee-valcea.ro, read on 22 December 2026 (it has no `robots.txt`). Romanian only: the original has English versions of three museum pages, not of the site.
+Site: https://muzeevalcea.webdev.alacrity.ro, branch `site/muzeevalcea`. Official site: https://muzee-valcea.ro, read on 22 December 2026. Romanian only: the original has English versions of three museum pages, not of the site.
 
 ## Where things are
 
@@ -37,7 +37,7 @@ Site: https://muzeevalcea.webdev.alacrity.ro, branch `site/muzeevalcea`. Officia
 
 ## Open placeholders
 
-- Muzeul Viei și Vinului, Drăgășani: description, photos, hours, price. The website the menu links to does not answer, so it is not linked.
+- Muzeul Viei și Vinului, Drăgășani: description, photos, hours, price. The museum's own page here takes the place of the outside link in the original menu.
 - When the summer and winter hours start; holiday hours. The home page therefore says only whether today is a visiting day.
 - Price for pupils and students who come alone (only groups of 10 or more are listed).
 - Booking, wheelchair access, parking.
@@ -51,7 +51,7 @@ Site: https://muzeevalcea.webdev.alacrity.ro, branch `site/muzeevalcea`. Officia
 - Anton Pann house: the English page adds Thursday as a closing day in summer. The Romanian page is used.
 - Cula Greceanu: 16th-century beginnings and a late 18th-century building are told as tradition and as evidence.
 - Two Facebook addresses: the one on the home page is used.
-- The village museum lists a mobile number that other pages give as one employee's. The site shows the central number.
+- The village museum has a mobile number; the site shows the central number instead.
 - Exhibition n=2 ("8–25 martie") has no year; it sits under 2005 because of its place in the list.
 
 ## For the next site

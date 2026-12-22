@@ -22,7 +22,7 @@ export async function Shell({ children }: { children: ReactNode }) {
             <img src="/emblema.svg" width={66} height={44} alt="" />
             <span>
               Muzeul Județean
-              <small>„Aurelian Sacerdoțeanu” Vâlcea</small>
+              <small><span className="brand-long">„Aurelian Sacerdoțeanu” </span>Vâlcea</small>
             </span>
           </a>
           <SiteMenu items={items} cta={cta} />
