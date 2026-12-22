@@ -95,7 +95,7 @@ figcaption { padding-top: 0.45rem; font-size: 0.9375rem; line-height: 1.4; color
 .intro { max-width: 44rem; margin-bottom: 1.25rem; }
 .prose { max-width: 42rem; }
 .prose p + p { margin-top: 0.8em; }
-.split { display: grid; gap: 2rem; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; }
 .split img { width: 486px; }
 @media (min-width: 900px) { .split { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; } }
 .note { font-size: 1rem; line-height: 1.5; color: var(--secundar); }
