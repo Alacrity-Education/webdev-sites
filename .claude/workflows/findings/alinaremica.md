@@ -26,7 +26,7 @@ New page: `/primire` (who is admitted and how), put together from the hospice pa
 - Visiting hours, phone hours, contact person for families.
 - Meal programme: how to apply, area covered, delivery time.
 - Loans: duration, deposit or fee, papers.
-- Donations: tax code, whether form 230 is still accepted, with rate and deadline, contact for sponsors.
+- Donations: whether form 230 is still accepted, with rate and deadline, contact for sponsors.
 - Annual reports after 2019, financial statements.
 - Photos of the rooms without residents, or with their written consent.
 
@@ -38,6 +38,7 @@ New page: `/primire` (who is admitted and how), put together from the hospice pa
 
 ## For the next site
 
+- The tax code was not on any page, but inside the pre-filled 230 and 200 forms linked from the donation pages (`pdftotext -layout`). Open linked forms before calling a tax code missing.
 - People on a balcony are easy to miss in a photo of a building: enlarge every photo three times before using it. Here that part is blurred in our copy.
 - A gallery that shows patients should not be linked either; say in the report that it was left out.
 - A partner organisation's site can show whether a small centre is still active when its own pages are old.
