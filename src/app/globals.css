@@ -262,7 +262,17 @@ a.small {
 @media (max-width: 1279.98px) {
   .sm-burger {
     width: 6.6rem;
+    flex: none;
     white-space: nowrap;
+  }
+}
+@media (max-width: 420px) {
+  .logo {
+    gap: 0.5rem;
+    font-size: 0.9375rem;
+  }
+  .logo img {
+    height: 3rem;
   }
 }
 @media (min-width: 1280px) {
@@ -283,6 +293,7 @@ a.small {
 }
 .page-hero h1 {
   max-width: 24em;
+  color: var(--navy);
 }
 .page-hero .lead {
   margin-top: 1rem;
