@@ -80,7 +80,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .hero-home { background: var(--sky); padding-top: 2.5rem; }
 .hero-home .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem clamp(2rem, 5vw, 4.5rem); }
 .hero-home .lead { max-width: 34rem; }
-.arches img { width: 100%; max-width: 26rem; aspect-ratio: 1; margin-inline: auto; object-fit: cover; background: var(--sun); clip-path: url(#arches); }
+.arches img { width: 100%; max-width: 26rem; aspect-ratio: 1; margin-inline: auto; object-fit: cover; background: var(--sun); color: transparent; clip-path: url(#arches); }
 @media (min-width: 56rem) {
   .hero-home { padding-top: 3.5rem; }
   .hero-home .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
