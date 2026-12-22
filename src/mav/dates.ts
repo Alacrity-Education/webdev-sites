@@ -94,15 +94,17 @@ export const openStatus = (now: Now, hours: Hours): Status => {
     if (now.minutes < minutes(today.hours[1]))
       return { open: true, label: 'Deschis acum', detail: `până la ${clock(today.hours[1])}` }
   }
+  let gap = false // a legal holiday with nothing published lies in between
   for (let i = 1; i <= 21; i++) {
     const ymd = addDays(now.ymd, i)
     const next = dayOn(ymd, hours)
+    if (next.is === 'unknown') gap = true
     if (next.is !== 'open' && next.is !== 'open-unsaid') continue
     const day = i === 1 ? 'mâine' : `${DAYS[weekday(ymd)]}, ${dayNumber(ymd)} ${monthName(ymd)}`
     return {
       open: false,
       label: today.is === 'closed' ? 'Închis azi' : 'Închis acum',
-      detail: `se deschide ${day}${next.is === 'open' ? `, la ${clock(next.hours[0])}` : ''}`,
+      detail: `${gap ? 'următoarea zi cu program publicat:' : 'se deschide'} ${day}${next.is === 'open' ? `, la ${clock(next.hours[0])}` : ''}`,
     }
   }
   return { open: false, label: 'Închis acum', detail: '' }
