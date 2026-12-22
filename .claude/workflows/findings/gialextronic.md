@@ -1,0 +1,35 @@
+# gialextronic
+
+Source: https://gialextronic.ro/ (Romanian only, five pages, read in December 2026; pages last changed in February 2015).
+
+## Menu
+
+The original menu is flat, so this one is too. Same labels, same order.
+
+| Original | Here |
+| --- | --- |
+| ACASA (`index.html`) | `/` |
+| DESPRE NOI (`despre_noi.html`) | `/despre-noi` |
+| SERVICII (`servicii.html`) | `/servicii`, the 12 services in five groups with `#anchors` |
+| PORTOFOLIU (`clienti.html`) | `/portofoliu`: clients first, then the captioned photos from the page headers |
+| CONTACT (`contact.html`) | `/contact`; the message form is linked on the official site |
+
+## Open placeholders
+
+- ANRE attestation: type, number, validity (`/despre-noi`).
+- Working hours and hours for urgent faults (`/contact`).
+
+## Choices
+
+- Design is not described as covered by the attestation: the firm lists only execution and testing there.
+- "Toate zonele din Galați" is the firm's own wording for the area it covers. No 24-hour service is claimed.
+- Clients are listed as text, with the date of the page, without links.
+- Photos of the company cars are left out: number plates are readable.
+- Every page that gives contact data or services says to confirm by phone, with the date of the source.
+
+## For the next site
+
+- Originals only 466 px wide: use them in cards and beside text, at most at their own size, and draw the first screen instead. `src/components/PowerLine.tsx` is one SVG that keeps its scale and runs past the edges; `--w` and `--c` in `globals.css` choose which part a phone shows.
+- `public/images/electrician-tablou.webp` is a crop of `image/poza03.jpg`; all other photos are linked.
+- Logo in `src/components/Logo.tsx`: arc redrawn, letters from Liberation Sans outlines, coloured by CSS.
+- The menu fits from 1024 px with five short items and the phone button.

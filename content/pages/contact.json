@@ -1,107 +1,71 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Gialextronic: telefon 0745 886 015, e-mail, adresa Str. Nae Leonard nr. 4, Galați. Estimare de preț gratuită, la cerere."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Dacă aveți orice nelămurire sau doriți informații suplimentare, sunați-ne sau scrieți-ne un e-mail.",
+    "actions": [
+      {
+        "label": "Sunați: 0745 886 015",
+        "href": "tel:+40745886015"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:gialextronic@yahoo.com"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0745 886 015](tel:+40745886015)"
+        },
+        {
+          "label": "Fax",
+          "value": "0336 803 931"
+        },
+        {
+          "label": "E-mail",
+          "value": "[gialextronic@yahoo.com](mailto:gialextronic@yahoo.com)\n[gialextronic2004@gmail.com](mailto:gialextronic2004@gmail.com)"
+        },
+        {
+          "label": "Adresă",
+          "value": "I.C. Frimu, Str. Nae Leonard nr. 4\n800242 Galați, județul Galați\n[Căutați strada pe hartă](https://www.openstreetmap.org/search?query=Strada%20Nae%20Leonard%2C%20Gala%C8%9Bi)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de mesaje de pe site-ul oficial](https://gialextronic.ro/contact.html)"
+        }
+      ],
+      "note": "Date publicate pe gialextronic.ro, pagină actualizată în februarie 2015. Sunați înainte de a veni la adresă."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "points",
+      "tone": "pale",
+      "small": true,
+      "title": "Estimare de preț gratuită",
+      "intro": [
+        "În urma solicitării dumneavoastră vă oferim gratuit o estimare de preț. Spuneți-ne ce lucrare aveți și unde."
+      ],
+      "items": [
+        "Veți cunoaște prețul lucrării înainte să începem.",
+        "Vom fi prezenți la locul și ora stabilite împreună.",
+        "Echipamentele și componentele se aleg de comun acord."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Programul și intervalul în care se răspunde la urgențe nu sunt publicate pe site-ul firmei. Le va completa firma."
+    }
+  ]
 }
