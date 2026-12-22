@@ -26,12 +26,13 @@ Official website: https://tahimed.ro/ (read 22 December 2026, Romanian only, no 
 - Prices for tests on request.
 - When results are ready, and where a patient gets the code.
 - Names and functions in the laboratory.
-- Hours of the family medicine practice, and whether it is at the same address.
 - Weekend and holiday hours of the laboratory; whether the entrance is still bl. B, sc. E, ap. 1, as on the 2017 certificate.
-- Current addresses of the Arad county insurance house and of the insured-status check.
 
 ## Choices to check
 
+- The family practice has its own menu on `cabinete.php`. Its contact page (`?menu=8`) gives the hours, the address and 0257 252 833, which is also the laboratory's fax; its presentation (`?menu=7`) gives 0257 257 833. Both numbers are shown with their page.
+- The links to the county insurance house and the insured-status check follow the pattern of the sister sites and were not opened.
+- Do not link to `index.php` or `index.php?menu=1`.
 - Test names have diacritics added and spelling made uniform (Rujeolic, Borrelia burgdorferi, ANA Screen, Homocisteină, Glicemie, Sideremie). Sample notes stand under the name.
 - The official list has 166 numbers; here are 162 rows. "Acid uric seric", "PSA" and FT4 are listed twice there and once here, and number 144 has no name.
 - "ARN virus hepatita B" is kept as published.
@@ -44,7 +45,7 @@ Official website: https://tahimed.ro/ (read 22 December 2026, Romanian only, no 
 ## For the next site
 
 - Results links: open them as a visitor does. The address in a login form's `action` only takes the submitted form; link to the page that shows the form.
-- `lab.json` has `contact.fax` and `practice.phone`; `{{practice.tel}}` is worked out like `{{contact.tel}}`.
+- `lab.json` has `contact.fax` and `practice` (two phones and the week, drawn by `practiceWeek`); `{{practice.tel}}` is worked out like `{{contact.tel}}`.
 - `Contact.tsx` shows the week tables, `Visit.tsx` the hours with the days under them, `cards` in `Simple.tsx` two equal choices.
 - The microscope's table runs across the whole screen: a very wide `rect`, `overflow: visible` on the drawing and `overflow: hidden` on `.hero`.
 - Small logo: straight letters are quicker to draw from coordinates than to trace; only the emblem needs `potrace`.

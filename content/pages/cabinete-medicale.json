@@ -5,7 +5,7 @@
   "_status": "published",
   "hero": {
     "title": "Medicină de familie",
-    "lead": "Cabinetul de medicină de familie Tahimed, în Arad.",
+    "lead": "Cabinetul de medicină de familie Tahimed, în Arad, str. Miron Costin 16-22.",
     "actions": [
       {
         "label": "Sunați {{practice.phone}}",
@@ -27,9 +27,18 @@
         },
         {
           "label": "Telefon",
-          "text": "[{{practice.phone}}](tel:{{practice.tel}})"
+          "text": "[{{practice.phone}}](tel:{{practice.tel}}), pe pagina de contact a cabinetului; [{{practice.phone2}}](tel:{{practice.tel2}}), pe pagina lui de prezentare"
+        },
+        {
+          "label": "Adresă",
+          "text": "{{points.0.address.0}}, {{city}}"
         }
       ]
+    },
+    {
+      "blockType": "practiceWeek",
+      "id": "program",
+      "title": "Programul cabinetului"
     },
     {
       "blockType": "list",
@@ -44,15 +53,11 @@
         "Curs de puericultură pentru tatăl nou-născutului, conform Legii nr. 210/1999",
         "Certificat prenupțial"
       ],
-      "source": "Datele cabinetului sunt de pe [pagina oficială](https://tahimed.ro/cabinete.php), citită la {{checked}}."
-    },
-    {
-      "blockType": "placeholder",
-      "text": "programul cabinetului și confirmarea adresei. Sunați înainte de a veni."
+      "source": "Medicul, asistentul și serviciile sunt de pe [pagina de prezentare a cabinetului](https://tahimed.ro/cabinete.php?menu=7), citită la {{checked}}."
     }
   ],
   "meta": {
     "title": "Cabinete medicale",
-    "description": "Cabinetul de medicină de familie Tahimed din Arad: medic, servicii și telefon."
+    "description": "Cabinetul de medicină de familie Tahimed din Arad, str. Miron Costin 16-22: medic, program, servicii și telefon."
   }
 }

@@ -14,7 +14,7 @@ import type { Accreditation, Block, Equipment, Lab, Page, Questionnaire, Tests }
 import { tel } from '@/utilities/phone'
 import { data } from '.'
 
-type Facts = Lab & { contact: { tel: string }; practice: { tel: string }; has: string[] }
+type Facts = Lab & { contact: { tel: string }; practice: { tel: string; tel2: string }; has: string[] }
 type Dict = Record<string, unknown>
 
 const getFacts = cache(async (): Promise<Facts> => {
@@ -22,7 +22,7 @@ const getFacts = cache(async (): Promise<Facts> => {
   return {
     ...lab,
     contact: { ...lab.contact, tel: tel(lab.contact.phone).slice(4) },
-    practice: { ...lab.practice, tel: tel(lab.practice.phone).slice(4) },
+    practice: { ...lab.practice, tel: tel(lab.practice.phone).slice(4), tel2: tel(lab.practice.phone2).slice(4) },
     has: [...(lab.departments ?? []), ...(lab.points.length > 1 ? ['mai-multe-puncte'] : [])],
   }
 })

@@ -172,6 +172,10 @@ p { text-wrap: pretty; }
 .services > * + * { margin-top: 1.5rem; }
 .time { font-size: 2rem; font-weight: 700; line-height: 1.3; font-variant-numeric: tabular-nums; }
 .open-now[data-open] strong { color: var(--brand); }
+.practice-week { width: 100%; max-width: 40rem; border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums; }
+.practice-week :is(th, td) { padding: .5625rem .75rem .5625rem 0; border-bottom: 1px solid var(--line); }
+.practice-week th { color: var(--brand); }
+.practice-week td { white-space: nowrap; }
 .week { margin-top: .5rem; border-top: 1px solid var(--line); }
 .week > div { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem; border-bottom: 1px solid var(--line); }
 .week dd { white-space: nowrap; font-variant-numeric: tabular-nums; }

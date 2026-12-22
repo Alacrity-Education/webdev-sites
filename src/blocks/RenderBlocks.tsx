@@ -3,6 +3,7 @@ import type { Block } from '@/types'
 import { AccreditationBlock } from './Accreditation'
 import { Contact } from './Contact'
 import { EquipmentBlock } from './Equipment'
+import { PracticeWeek } from './PracticeWeek'
 import { Questionnaires } from './Questionnaires'
 import { Results } from './Results'
 import { Cards, Clauses, Facts, List, Placeholder, Text } from './Simple'
@@ -19,6 +20,7 @@ const BLOCKS: Record<string, unknown> = {
   facts: Facts,
   list: List,
   placeholder: Placeholder,
+  practiceWeek: PracticeWeek,
   questionnaires: Questionnaires,
   results: Results,
   tests: TestsBlock,

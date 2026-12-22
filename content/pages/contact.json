@@ -18,13 +18,23 @@
       "items": [
         {
           "label": "Telefon",
-          "text": "[{{practice.phone}}](tel:{{practice.tel}})"
+          "text": "[{{practice.phone}}](tel:{{practice.tel}}), pe pagina de contact a cabinetului; [{{practice.phone2}}](tel:{{practice.tel2}}), pe pagina lui de prezentare"
+        },
+        {
+          "label": "Adresă",
+          "text": "{{points.0.address.0}}, {{city}}"
         },
         {
           "label": "Servicii",
           "text": "[Cabinete medicale](/cabinete-medicale)"
         }
-      ]
+      ],
+      "id": "cabinet"
+    },
+    {
+      "blockType": "practiceWeek",
+      "tone": "pale",
+      "title": "Programul cabinetului"
     },
     {
       "blockType": "placeholder",

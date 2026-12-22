@@ -56,8 +56,8 @@ export type Lab = {
   checked: string
   /** `phone` as published. The dial form, {{contact.tel}}, is worked out from it in src/data/site.ts. */
   contact: { phone: string; fax?: string; email?: string }
-  /** The family medicine practice has its own number. */
-  practice: { phone: string }
+  /** The family medicine practice: `phone` from its contact page, `phone2` from its presentation, `week`: day, at the practice, home visits. */
+  practice: { phone: string; phone2: string; source: string; week: [string, string, string][] }
   /** Services where results are read, the main one first. */
   results?: ResultsService[]
   logo: { src: string; light: string; width: number; height: number }
