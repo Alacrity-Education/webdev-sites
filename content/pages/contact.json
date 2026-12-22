@@ -1,107 +1,58 @@
 {
-  "id": 21,
+  "id": 8,
+  "slug": "contact",
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "_status": "published",
+  "meta": {
+    "title": "Contact",
+    "description": "Contact și înscrieri la Grădinița Așchiuță: mobil 0745 324 698, telefon/fax 0248 252 577, Intrarea Ion Bălăceanu nr. 5, Prelungirea Craiovei, Pitești."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "pageHero",
+      "title": "Contact",
+      "lead": "Pentru înscrieri, întrebări sau o vizită, sunați-ne ori scrieți-ne."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "contact",
+      "full": true,
+      "heading": "Date de contact"
+    },
+    {
+      "blockType": "rows",
+      "tint": true,
+      "heading": "Înscrieri și vizite",
+      "items": [
+        {
+          "title": "Vizitați grădinița",
+          "body": [
+            "Copiii sunt bineveniți să viziteze grădinița împreună cu părinții, cu o programare prealabilă. Stabiliți ziua la telefon."
+          ]
+        },
+        {
+          "title": "Înscrieți copilul",
+          "body": [
+            "Înscrierile se fac luând legătura cu grădinița, la telefon sau prin e-mail."
+          ]
+        },
+        {
+          "title": "Cum ajungeți",
+          "body": [
+            "Pe Prelungirea Craiovei, la 100 m stânga după LUKOIL Craiovei, pe Intrarea Ion Bălăceanu nr. 5."
+          ]
+        },
+        {
+          "title": "Pe Facebook",
+          "body": [
+            "[Pagina de Facebook a grădiniței](https://www.facebook.com/profile.php?id=100011401039432)"
+          ]
+        }
+      ],
+      "missing": "actele necesare la înscriere, vârsta copiilor primiți, numărul de locuri și orele pentru vizite; site-ul oficial nu le publică."
+    },
+    {
+      "blockType": "source",
+      "text": "Surse: pagina [Contact](https://www.gradinitaaschiuta.ro/contact/) de pe site-ul oficial, modificată ultima dată la 17 februarie 2020, și paginile [Despre noi](https://www.gradinitaaschiuta.ro/despre-noi/) și [Home](https://www.gradinitaaschiuta.ro/). Verificat la 22 decembrie 2026."
+    }
+  ]
 }

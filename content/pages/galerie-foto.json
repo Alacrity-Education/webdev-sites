@@ -1,0 +1,42 @@
+{
+  "id": 7,
+  "slug": "galerie-foto",
+  "title": "Galerie foto",
+  "_status": "published",
+  "meta": {
+    "title": "Galerie foto",
+    "description": "Imagini de la Grădinița Așchiuță din Pitești: decorul de serbare cu soare, curcubeu și fluturi din hârtie."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Galerie foto",
+      "lead": "Decorul unei serbări: soare, curcubeu și fluturi din hârtie."
+    },
+    {
+      "blockType": "gallery",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        }
+      ],
+      "missing": "fotografii cu clădirea, sălile de grupă și curtea, fără copii. În această propunere nu arătăm fotografii în care se pot recunoaște copii.",
+      "links": [
+        {
+          "label": "Galeria de pe site-ul oficial",
+          "href": "https://www.gradinitaaschiuta.ro/galerie-foto/"
+        }
+      ]
+    },
+    {
+      "blockType": "source",
+      "text": "Imaginile sunt decupate dintr-o fotografie din [Galerie foto](https://www.gradinitaaschiuta.ro/galerie-foto/), pagină de pe site-ul oficial modificată ultima dată la 26 februarie 2020."
+    }
+  ]
+}
