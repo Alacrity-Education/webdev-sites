@@ -13,7 +13,7 @@ Source: https://monteoruspa.ro/ (read on 22 December 2026). Romanian only.
 | Strand PARADIS: Imagini, Tarife | `/strand-paradis` with `#tarife`, `#imagini` |
 | Oferte Speciale: Monte Mare, CNPAS, Oferte Speciale, Oferte de Sezon | `/oferte-speciale` with `#monte-mare`, `#recuperare`, `#cnpas` and a seasonal note |
 | Contact: Cum ne găsiți, Întrebări | `/contact`, `/contact/cum-ne-gasiti`, `/contact/intrebari` |
-| Contact: Carte de oaspeți, Impresii | Not brought over: an empty page and a comment form |
+| Contact: Carte de oaspeți, Impresii | Not brought over: they need a form |
 | Anunțuri pentru acționari | `/actionari`, linked in the footer; documents open on the official site |
 | Politica de confidențialitate (PDF), Plan risipă alimentară (PDF) | Footer links |
 
