@@ -6,10 +6,10 @@ robots.txt closes `/adrese/`: nothing there was read or linked.
 
 ## For a sister site (another chamber)
 
-- `content/globals/chamber.json` holds every fact of the chamber: name, offices, hours, fees, bank account, council, audiences, leaves, duty roster, notary offices by town, sources, date read.
-- Page texts take figures from it with `{{path.to.value}}`, for example `{{offices.0.phone}}` or `{{services.succesiuni.fees.3.fee}}`. A wrong path fails the build.
+- `content/globals/chamber.json` holds every fact of the chamber: name, offices, hours, fees, bank account, council, audiences, leaves, duty roster, notary offices by town, exams, archives, in memoriam, sources, date read.
+- Page texts take figures from it with `{{path.to.value}}`, for example `{{offices.0.phone}}` or `{{services.succesiuni.fees.3.fee}}`. A wrong path fails the build. A path alone in a string, such as `"items": "{{exams}}"`, stands for the whole list.
 - `content/globals/map.json` holds the outline of the counties and the towns. It comes from OpenStreetMap (Nominatim, `polygon_threshold=0.008`), projected to a width of 760.
-- To change by hand: those two files, `public/semn.svg`, `semn-alb.svg`, `favicon.*`, `og.png` (outline of the counties), the document links in `content/pages/`, the county names in a few leads and descriptions, `content/globals/header.json`.
+- To change by hand: those two files, `public/semn.svg`, `semn-alb.svg`, `favicon.*`, `og.png` (outline of the counties), the links to request forms and laws in `content/pages/`, the county names in a few leads and descriptions, `content/globals/header.json`.
 - `roster` is empty. Fill it with `{from, to, name, phone}` and the list replaces the placeholder. Entries that have ended disappear by themselves, like the leaves.
 
 ## Original menu and where each item went

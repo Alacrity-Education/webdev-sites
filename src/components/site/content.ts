@@ -72,6 +72,12 @@ export const getMap = () => getGlobal<MapDoc>('map')
 
 /** Replaces {{offices.0.phone}} in page text with the value from chamber.json. */
 const fill = (value: unknown, facts: unknown): unknown => {
+  // "{{exams}}" alone in a string stands for that whole list.
+  const list = typeof value === 'string' && value.match(/^\{\{([\w.]+)\}\}$/)
+  if (list) {
+    const found = list[1].split('.').reduce<unknown>((o, k) => (o as Record<string, unknown> | undefined)?.[k], facts)
+    if (Array.isArray(found)) return fill(found, facts)
+  }
   if (typeof value === 'string')
     return value.replace(/\{\{([\w.]+)\}\}/g, (_, path: string) => {
       const found = path.split('.').reduce<unknown>((o, k) => (o as Record<string, unknown> | undefined)?.[k], facts)
