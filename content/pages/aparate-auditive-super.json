@@ -1,0 +1,72 @@
+{
+  "id": 11,
+  "slug": "aparate-auditive/super",
+  "title": "Widex Super",
+  "_status": "published",
+  "hero": {
+    "title": "Widex Super",
+    "lead": "Aparat auditiv RITE cu o calitate a sunetului excelentă, realizat pentru persoanele cu hipoacuzie severă spre profundă.",
+    "image": {
+      "$ref": "media/1"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "„Super” putere",
+          "text": "Super vă oferă mai multă putere și o înțelegere mai bună a vorbirii."
+        },
+        {
+          "label": "„Super” mic",
+          "text": "Puterea unui aparat tradițional BTE este împachetată armonios în una dintre cele mai mici carcase, pentru ca utilizatorii să se bucure de stil și confort, fără a compromite calitatea sunetului."
+        },
+        {
+          "label": "Orientarea sunetului",
+          "text": "Aparatul include sistemul unic de compresie IE, destinat localizării surselor sonore, și o funcție specială (digital pinna) care vă ajută să localizați sunetele mai ușor, atât din față, cât și din spate."
+        }
+      ]
+    },
+    {
+      "blockType": "models",
+      "title": "Modele Super",
+      "items": [
+        {
+          "title": "RIC/RITE",
+          "image": {
+            "$ref": "media/9"
+          },
+          "models": "Modele: VS/VSD-P, VS/VSD-SP. Baterie tip 675",
+          "action": {
+            "label": "Fișa modelelor (PDF)",
+            "href": "http://sonorom.ro/SuperRIC.RITE.pdf"
+          }
+        }
+      ],
+      "source": "Numele modelelor sunt din fișele publicate de Sonorom, din octombrie 2015. Textele sunt de pe [pagina oficială Super](http://sonorom.ro/super.html), citită la {{checked}}."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Luați legătura cu cel mai apropiat punct de lucru Sonorom",
+      "text": [
+        "Oferta de pe această pagină este cea publicată pe site-ul Sonorom, fără dată și fără prețuri. Sunați ca să aflați ce modele sunt disponibile și cât costă."
+      ],
+      "actions": [
+        {
+          "label": "Găsiți punctul de lucru",
+          "href": "/contact"
+        },
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Widex Super",
+    "description": "Widex Super la Sonorom: aparat RITE pentru hipoacuzie severă spre profundă."
+  }
+}

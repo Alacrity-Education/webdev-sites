@@ -1,0 +1,85 @@
+{
+  "id": 8,
+  "slug": "aparate-auditive/mind",
+  "title": "Widex Mind",
+  "_status": "published",
+  "hero": {
+    "title": "Widex Mind",
+    "lead": "Plăcerea de a auzi. Pentru cei care caută un aparat cu care să asculte diverse sunete oricând și oriunde.",
+    "image": {
+      "$ref": "media/12"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "text": [
+        "Calitatea de neegalat a sunetului a fost întotdeauna o ambiție. Lăsați-ne să descoperim nevoile dumneavoastră și să aflăm cum vă putem ajuta cu aparatele noastre."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Tinnitus Management ZEN",
+          "text": "Acest program produce tonuri armonice aleatorii, pe care le puteți asculta pentru relaxare."
+        },
+        {
+          "label": "Smart-Speak",
+          "text": "Sistemul vorbește cu dumneavoastră, atenționându-vă vocal asupra programelor, nivelului bateriei și a volumului."
+        }
+      ]
+    },
+    {
+      "blockType": "models",
+      "title": "Modele Mind",
+      "items": [
+        {
+          "title": "BTE, în spatele urechii",
+          "image": {
+            "$ref": "media/20"
+          },
+          "models": "Modele: M, M CB, 9, 19",
+          "action": {
+            "label": "Fișa modelelor (PDF)",
+            "href": "http://sonorom.ro/MindBTE.pdf"
+          }
+        },
+        {
+          "title": "ITE, CIC și IIC, în ureche",
+          "image": {
+            "$ref": "media/25"
+          },
+          "models": "Modele: X (ITE/ITC), CIC, IIC",
+          "action": {
+            "label": "Fișa modelelor (PDF)",
+            "href": "http://sonorom.ro/MindX.CIC.IIC.pdf"
+          }
+        }
+      ],
+      "source": "Numele modelelor sunt din fișele publicate de Sonorom, din octombrie 2015. Textele sunt de pe [pagina oficială Mind](http://sonorom.ro/mind.html), citită la {{checked}}."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Luați legătura cu cel mai apropiat punct de lucru Sonorom",
+      "text": [
+        "Oferta de pe această pagină este cea publicată pe site-ul Sonorom, fără dată și fără prețuri. Sunați ca să aflați ce modele sunt disponibile și cât costă."
+      ],
+      "actions": [
+        {
+          "label": "Găsiți punctul de lucru",
+          "href": "/contact"
+        },
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Widex Mind",
+    "description": "Widex Mind la Sonorom: programul ZEN, Smart-Speak și modelele BTE, ITE, CIC și IIC."
+  }
+}

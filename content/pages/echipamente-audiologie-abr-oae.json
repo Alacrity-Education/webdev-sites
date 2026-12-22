@@ -1,0 +1,76 @@
+{
+  "id": 16,
+  "slug": "echipamente-audiologie/abr-oae",
+  "title": "ABR – OAE",
+  "_status": "published",
+  "hero": {
+    "title": "ABR – OAE",
+    "lead": "Eclipse este platforma de la Interacoustics pentru potențiale evocate auditive și otoemisiuni acustice.",
+    "image": {
+      "$ref": "media/48"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "title": "O unitate, mai multe module",
+      "text": [
+        "O singură unitate hardware controlată de PC, cu o mare varietate de module software, pentru a putea decide dumneavoastră configurația optimă. Permite și adăugarea de module noi, inclusiv a celor care vor fi proiectate în viitor."
+      ],
+      "actions": [
+        {
+          "label": "Specificații tehnice (PDF)",
+          "href": "http://sonorom.ro/technical_specification_eclipse.pdf"
+        },
+        {
+          "label": "Broșură (PDF)",
+          "href": "http://sonorom.ro/brochure_eclipse.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "ABR – EP 15",
+          "text": "Tradiționalul sistem ABR. Înregistrează și analizează primele 15 ms ale răspunsului cortical, pentru stabilirea pragului auditiv, screening neonatal și monitorizare intraoperatorie. Testele preprogramate sunt foarte ușor de folosit, dar utilizatorii experimentați pot realiza și propriile teste."
+        },
+        {
+          "label": "ABR – EP 25",
+          "text": "Măsoară și analizează întregul domeniu al potențialelor evocate auditive, până la 980 ms, și se sincronizează cu implantul cohlear. Conține toate funcționalitățile modulului EP15 și, în plus, teste pentru potențiale de latență medie și mare (AMLR, ALR, MMN, P300), ECochG și EABR."
+        },
+        {
+          "label": "TEOAE 25",
+          "text": "Înregistrează și analizează otoemisiuni acustice tranzitorii. Poate fi programat să dea răspuns automat pass/refer, mai ales în programele de screening, dar poate fi folosit și pentru diagnostic detaliat."
+        },
+        {
+          "label": "DPOAE 20",
+          "text": "Pachet clinic complet pentru măsurarea otoemisiunilor acustice cu Eclipse. Include o sondă și software pentru testarea și raportarea rezultatelor DP-gram. Poate testa o singură frecvență, ca test de screening de 30 de secunde."
+        }
+      ],
+      "source": "Text de pe [pagina oficială](http://sonorom.ro/abroae.html), citită la {{checked}}. Documentele se deschid de pe site-ul Sonorom."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Site-ul Sonorom nu publică prețuri. Sunați sau scrieți la [{{contact.email}}](mailto:{{contact.email}}) și spuneți ce echipament vă interesează."
+      ],
+      "actions": [
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        },
+        {
+          "label": "Date de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "ABR – OAE",
+    "description": "Platforma Interacoustics Eclipse cu modulele EP15, EP25, TEOAE25 și DPOAE20, la Sonorom."
+  }
+}

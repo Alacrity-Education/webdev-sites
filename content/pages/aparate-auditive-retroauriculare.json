@@ -1,0 +1,89 @@
+{
+  "id": 5,
+  "slug": "aparate-auditive/retroauriculare",
+  "title": "Aparate retroauriculare",
+  "_status": "published",
+  "hero": {
+    "title": "Aparate retroauriculare",
+    "lead": "Aparatele auditive care stau în spatele urechii sunt alegerea perfectă dacă doriți un plus de putere într-un design elegant.",
+    "image": {
+      "$ref": "media/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "text": [
+        "Toate componentele electronice sunt integrate eficient într-o carcasă în spatele urechii. Pe lângă aceasta, aveți și posibilitatea de a alege dintr-o gamă variată de dimensiuni și forme."
+      ]
+    },
+    {
+      "blockType": "models",
+      "title": "Trei tipuri",
+      "items": [
+        {
+          "title": "BTE, retroauricular",
+          "image": {
+            "$ref": "media/20"
+          },
+          "text": [
+            "Pentru cei cu o pierdere de auz moderată spre severă sau pentru cei cu conduct auditiv mai mic, aparatele auditive de tip BTE sunt soluția potrivită."
+          ],
+          "action": {
+            "label": "Modele BTE (PDF)",
+            "href": "http://sonorom.ro/Retroauriculare-BTE.pdf"
+          }
+        },
+        {
+          "title": "RIC, cu receptor în conduct",
+          "image": {
+            "$ref": "media/21"
+          },
+          "text": [
+            "Modelul de aparat auditiv cu receptor în canal este similar cu modelul BTE ca formă și stil, dar într-o variantă mai mică. Acest lucru se datorează situării receptorului în conductul auditiv, nu în carcasă."
+          ],
+          "action": {
+            "label": "Modele RIC (PDF)",
+            "href": "http://sonorom.ro/Retroauriculare-RIC.pdf"
+          }
+        },
+        {
+          "title": "RITE",
+          "image": {
+            "$ref": "media/22"
+          },
+          "text": [
+            "În cazul în care doriți o carcasă mai mică decât cea BTE, atunci aparatele auditive RITE sunt alegerea perfectă pentru dumneavoastră."
+          ],
+          "action": {
+            "label": "Modele RITE (PDF)",
+            "href": "http://sonorom.ro/Retroauriculare-RITE.pdf"
+          }
+        }
+      ],
+      "source": "Text de pe [pagina oficială](http://sonorom.ro/retroauricular.html), citită la {{checked}}. Fișele sunt din octombrie 2015."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Luați legătura cu cel mai apropiat punct de lucru Sonorom",
+      "text": [
+        "Oferta de pe această pagină este cea publicată pe site-ul Sonorom, fără dată și fără prețuri. Sunați ca să aflați ce modele sunt disponibile și cât costă."
+      ],
+      "actions": [
+        {
+          "label": "Găsiți punctul de lucru",
+          "href": "/contact"
+        },
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Aparate retroauriculare",
+    "description": "Aparate auditive retroauriculare Widex: BTE, RIC și RITE, cu fișele modelelor."
+  }
+}

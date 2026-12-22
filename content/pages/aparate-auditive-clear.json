@@ -1,0 +1,96 @@
+{
+  "id": 9,
+  "slug": "aparate-auditive/clear",
+  "title": "Widex Clear",
+  "_status": "published",
+  "hero": {
+    "title": "Widex Clear",
+    "lead": "Lin și confortabil. Un sunet cât se poate de natural, fie în liniște, fie într-un mediu zgomotos.",
+    "image": {
+      "$ref": "media/13"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "text": [
+        "Gama de aparate auditive Clear folosește o tehnologie unică, proiectată special pentru proteze auditive, lăsându-le să se coordoneze și să se sincronizeze între ele, instantaneu.",
+        "Comunică „wireless” (fără fir) între ele, folosind tehnologie de ultimă generație, astfel încât să nu pierdeți niciun cuvânt.",
+        "Puteți auzi clar tot timpul, chiar și atunci când treceți de la un ambient liniștit la unul zgomotos."
+      ]
+    },
+    {
+      "blockType": "models",
+      "title": "Modele Clear",
+      "items": [
+        {
+          "title": "BTE, în spatele urechii",
+          "image": {
+            "$ref": "media/20"
+          },
+          "models": "Modele: M, M CB, 9",
+          "action": {
+            "label": "Fișa modelelor (PDF)",
+            "href": "http://sonorom.ro/ClearBTE.pdf"
+          }
+        },
+        {
+          "title": "RIC, cu receptor în conduct",
+          "image": {
+            "$ref": "media/21"
+          },
+          "models": "Modele: Passion S, Passion M",
+          "action": {
+            "label": "Fișa modelelor (PDF)",
+            "href": "http://sonorom.ro/ClearRIC.pdf"
+          }
+        },
+        {
+          "title": "RIC/RITE",
+          "image": {
+            "$ref": "media/22"
+          },
+          "models": "Modele: Fusion M, Fusion P, Fusion HP",
+          "action": {
+            "label": "Fișa modelelor (PDF)",
+            "href": "http://sonorom.ro/ClearRIC.RITE.pdf"
+          }
+        },
+        {
+          "title": "ITE și CIC, în ureche",
+          "image": {
+            "$ref": "media/24"
+          },
+          "models": "Modele: XP (ITE/ITC), CIC, CIC TR",
+          "action": {
+            "label": "Fișa modelelor (PDF)",
+            "href": "http://sonorom.ro/ClearXP.CIC.CICtr.pdf"
+          }
+        }
+      ],
+      "source": "Numele modelelor sunt din fișele publicate de Sonorom, din octombrie 2015. Textele sunt de pe [pagina oficială Clear](http://sonorom.ro/clear.html), citită la {{checked}}."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Luați legătura cu cel mai apropiat punct de lucru Sonorom",
+      "text": [
+        "Oferta de pe această pagină este cea publicată pe site-ul Sonorom, fără dată și fără prețuri. Sunați ca să aflați ce modele sunt disponibile și cât costă."
+      ],
+      "actions": [
+        {
+          "label": "Găsiți punctul de lucru",
+          "href": "/contact"
+        },
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Widex Clear",
+    "description": "Widex Clear la Sonorom: aparate care comunică fără fir între ele, modele BTE, RIC, RITE și CIC."
+  }
+}

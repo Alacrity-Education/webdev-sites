@@ -1,0 +1,71 @@
+{
+  "id": 3,
+  "slug": "sera",
+  "title": "SERA",
+  "_status": "published",
+  "hero": {
+    "title": "SERA",
+    "lead": "Dispozitiv de screening auditiv pentru nou-născuți, de la Interacoustics.",
+    "image": {
+      "$ref": "media/51"
+    },
+    "caption": "Imagine din filmul de prezentare.",
+    "actions": [
+      {
+        "label": "Vedeți filmul (703 MB)",
+        "href": "http://www.sonorom.ro/Film%20SERA.mp4"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Filmul de prezentare",
+      "items": [
+        {
+          "label": "Durată",
+          "text": "20 de minute"
+        },
+        {
+          "label": "Limbă",
+          "text": "engleză, cu subtitrare în română"
+        },
+        {
+          "label": "Ce arată",
+          "text": "aparatul, piesele și accesoriile din cutie și folosirea lui"
+        },
+        {
+          "label": "Înainte să îl deschideți",
+          "text": "fișierul are 703 MB; folosiți o conexiune Wi-Fi"
+        }
+      ],
+      "source": "Filmul este publicat pe [pagina SERA](http://sonorom.ro/sera.html) a site-ului oficial, citită la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "o descriere scrisă, fișa tehnică și broșura SERA. Pagina oficială conține doar filmul."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Site-ul Sonorom nu publică prețuri. Sunați sau scrieți la [{{contact.email}}](mailto:{{contact.email}}) și spuneți ce echipament vă interesează."
+      ],
+      "actions": [
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        },
+        {
+          "label": "Date de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "SERA",
+    "description": "SERA de la Interacoustics: dispozitiv de screening auditiv pentru nou-născuți, prezentat într-un film subtitrat în română."
+  }
+}

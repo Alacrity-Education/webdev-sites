@@ -1,0 +1,97 @@
+{
+  "id": 12,
+  "slug": "aparate-auditive/vital",
+  "title": "Widex Vital",
+  "_status": "published",
+  "hero": {
+    "title": "Widex Vital",
+    "lead": "Modern, flexibil și rezistent. Vorbirea în șoaptă este mult mai ușor de înțeles.",
+    "image": {
+      "$ref": "media/15"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "text": [
+        "Pentru a vă ajuta să vă bucurați de un sunet amplu și bogat, Widex Vital amplifică sunetele ușoare. În același timp, sunetele puternice sunt gestionate și amplificate în așa fel încât să nu atingă pragul de disconfort."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Protecție",
+          "text": "împotriva prafului și a apei"
+        },
+        {
+          "label": "Ușor de purtat",
+          "text": "doar îl pui la ureche și auzi"
+        },
+        {
+          "label": "Construit pentru a rezista",
+          "text": "robust și rezistent în timp"
+        },
+        {
+          "label": "Materiale",
+          "text": "moderne și non-alergice"
+        },
+        {
+          "label": "Decontare",
+          "text": "„Acum inclus în prețul deciziei și decontat integral de către CAS”, scrie pagina oficială, fără dată. Întrebați la telefon dacă este valabil și astăzi."
+        }
+      ]
+    },
+    {
+      "blockType": "models",
+      "title": "Modele Vital",
+      "items": [
+        {
+          "title": "BTE, în spatele urechii",
+          "image": {
+            "$ref": "media/20"
+          },
+          "models": "Modele: 9, 19. Baterie tip 13",
+          "action": {
+            "label": "Fișa modelelor (PDF)",
+            "href": "http://sonorom.ro/VitalBTE.pdf"
+          }
+        },
+        {
+          "title": "ITE și CIC, în ureche",
+          "image": {
+            "$ref": "media/24"
+          },
+          "models": "Modele: XP (ITE/ITC), CIC",
+          "action": {
+            "label": "Fișa modelelor (PDF)",
+            "href": "http://sonorom.ro/VitalXP.CIC.pdf"
+          }
+        }
+      ],
+      "source": "Numele modelelor sunt din fișele publicate de Sonorom, din octombrie 2015. Textele sunt de pe [pagina oficială Vital](http://sonorom.ro/vital.html), citită la {{checked}}."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Luați legătura cu cel mai apropiat punct de lucru Sonorom",
+      "text": [
+        "Oferta de pe această pagină este cea publicată pe site-ul Sonorom, fără dată și fără prețuri. Sunați ca să aflați ce modele sunt disponibile și cât costă."
+      ],
+      "actions": [
+        {
+          "label": "Găsiți punctul de lucru",
+          "href": "/contact"
+        },
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Widex Vital",
+    "description": "Widex Vital la Sonorom: aparat robust, modele BTE, ITE și CIC."
+  }
+}

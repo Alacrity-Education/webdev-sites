@@ -1,0 +1,65 @@
+{
+  "id": 17,
+  "slug": "echipamente-audiologie/vng",
+  "title": "VNG",
+  "_status": "published",
+  "hero": {
+    "title": "VNG",
+    "lead": "Trei module Interacoustics pentru testarea echilibrului, cu ochelari cu cameră video.",
+    "image": {
+      "$ref": "media/49"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "VN 415",
+          "text": "Proiectat pentru analiza computerizată a testelor poziționale și calorice. Rezultatele sunt stocate în baza de date OtoAccess. Este un sistem complet portabil, fără echipamente voluminoase: porniți software-ul, poziționați ochelarii pe pacient și sunteți gata de test."
+        },
+        {
+          "label": "VF 405",
+          "text": "Condiții ideale pentru observarea și înregistrarea mișcării ochilor în timpul testării spontane, poziționale, al testării Dix-Hallpike, la impuls și al testelor definite de utilizator."
+        },
+        {
+          "label": "VO 425",
+          "text": "Pentru clinici care efectuează evaluări detaliate ale echilibrului. Conține toate facilitățile VN 415 și, în plus, o analiză computerizată a testelor oculomotrice, cu transfer rapid de date (105 Hz binocular, 174 Hz monocular)."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Curs de patologie vestibulară",
+          "href": "/echipamente-audiologie/curs-vestibular"
+        }
+      ],
+      "source": "Text de pe [pagina oficială](http://sonorom.ro/vng.html), citită la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "specificațiile tehnice și broșurile pentru VN 415, VF 405 și VO 425."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Site-ul Sonorom nu publică prețuri. Sunați sau scrieți la [{{contact.email}}](mailto:{{contact.email}}) și spuneți ce echipament vă interesează."
+      ],
+      "actions": [
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        },
+        {
+          "label": "Date de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "VNG",
+    "description": "Sisteme VNG Interacoustics VN 415, VF 405 și VO 425 pentru testarea echilibrului, la Sonorom."
+  }
+}

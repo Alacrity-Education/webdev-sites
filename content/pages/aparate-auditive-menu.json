@@ -1,0 +1,95 @@
+{
+  "id": 10,
+  "slug": "aparate-auditive/menu",
+  "title": "Widex Menu",
+  "_status": "published",
+  "hero": {
+    "title": "Widex Menu",
+    "lead": "Calitate flexibilă. Alegeți caracteristicile de care aveți nevoie, cu programe și în limba română.",
+    "image": {
+      "$ref": "media/14"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "text": [
+        "Aparatele Menu sunt o soluție flexibilă, care nu au doar o calitate înaltă a sunetului. Pot fi personalizate după modul dumneavoastră de viață, dar și în funcție de pierderea de auz.",
+        "Dacă doriți programul unic de relaxare sau noua tehnologie care vă oferă o calitate mai ridicată a discursului în zgomot, acestea se pot adăuga cu ușurință."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Opțiuni din care puteți alege",
+      "items": [
+        {
+          "label": "Extinderea audibilității",
+          "text": "Vă ajută să auziți sunete ascuțite."
+        },
+        {
+          "label": "Intensificarea discursului",
+          "text": "Reduce zgomotele nedorite și face discursul inteligibil."
+        },
+        {
+          "label": "ZEN",
+          "text": "Vă oferă posibilitatea de a controla efectele tinnitusului."
+        },
+        {
+          "label": "Sistemul de localizare HD",
+          "text": "Vă ajută să distingeți din ce direcție vine sunetul."
+        }
+      ]
+    },
+    {
+      "blockType": "models",
+      "title": "Modele Menu",
+      "items": [
+        {
+          "title": "BTE, în spatele urechii",
+          "image": {
+            "$ref": "media/20"
+          },
+          "models": "Modele: M, 9, 19",
+          "action": {
+            "label": "Fișa modelelor (PDF)",
+            "href": "http://sonorom.ro/MenuBTE.pdf"
+          }
+        },
+        {
+          "title": "ITE, CIC și IIC, în ureche",
+          "image": {
+            "$ref": "media/25"
+          },
+          "models": "Modele: X (ITE/ITC), CIC, IIC",
+          "action": {
+            "label": "Fișa modelelor (PDF)",
+            "href": "http://sonorom.ro/MenuX.CIC.IIC.pdf"
+          }
+        }
+      ],
+      "source": "Numele modelelor sunt din fișele publicate de Sonorom, din octombrie 2015. Textele sunt de pe [pagina oficială Menu](http://sonorom.ro/menu.html), citită la {{checked}}."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Luați legătura cu cel mai apropiat punct de lucru Sonorom",
+      "text": [
+        "Oferta de pe această pagină este cea publicată pe site-ul Sonorom, fără dată și fără prețuri. Sunați ca să aflați ce modele sunt disponibile și cât costă."
+      ],
+      "actions": [
+        {
+          "label": "Găsiți punctul de lucru",
+          "href": "/contact"
+        },
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Widex Menu",
+    "description": "Widex Menu la Sonorom: opțiuni din care puteți alege și modelele BTE, ITE, CIC și IIC."
+  }
+}
