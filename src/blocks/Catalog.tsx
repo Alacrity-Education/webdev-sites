@@ -4,7 +4,7 @@ import { Picture } from '@/components/Picture'
 import type { Action, Media } from '@/types'
 import { Section, type SectionProps } from './Section'
 
-type Item = { title: string; href: string; text: string; place?: string; image: Media; links?: Action[] }
+type Item = { title: string; href: string; text: string; place?: string; image: Media; /** Show all of the picture: for products on white. */ whole?: boolean; links?: Action[] }
 
 /** Cards with a photo: product groups and works. `links` lists the parts of the page the card leads to. */
 export const Catalog: React.FC<SectionProps & { items: Item[]; actions?: Action[] }> = ({ items, actions, ...section }) => (
@@ -12,7 +12,7 @@ export const Catalog: React.FC<SectionProps & { items: Item[]; actions?: Action[
     <ul className="cards">
       {items.map((i) => (
         <li key={i.href}>
-          <A bare className="card" href={i.href}>
+          <A bare className={i.whole ? 'card whole' : 'card'} href={i.href}>
             <Picture media={i.image} />
             <h3>
               {joined(i.title)}

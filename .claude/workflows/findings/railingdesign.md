@@ -29,7 +29,7 @@ Source: https://www.railingdesign.ro/ (Romanian, read on 22 December 2026).
 
 ## Choices to confirm with the company
 
-- Product 6915: the Romanian text says floor fixing, the maker's name says Fascia Mount (side). Products 0561, 51/52 and 4752: a dimension in the description differs from the table. These cards carry a note.
+- Product 6915: the Romanian text says floor fixing, the maker's name says Fascia Mount (side). Products 0561, 51/52, 4752 and 0754: a dimension in the description differs from the table. These cards carry a note.
 - The newest catalogue is titled 2017/2018 on the site, while its cover says 2018/2019. We use the cover.
 - "Partener exclusiv" is quoted as the company's own words, only on `/despre-noi`.
 - Works abroad: the site does not say what part the company had in them, and `/portofoliu` says so.

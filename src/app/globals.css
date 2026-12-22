@@ -53,6 +53,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .brand { flex: none; margin-right: auto; }
 .brand .logo { width: clamp(8.25rem, 12vw, 9.75rem); }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--purple); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); }
+.site-header .sm-cta a[aria-current] { background: var(--purple-deep); box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--purple-deep); }
 .sm-burger { min-width: 6.25rem; }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius); background: var(--purple); color: #fff; }
 .call:hover { background: var(--purple-deep); }
@@ -107,6 +108,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .card { display: block; text-decoration: none; }
 /* The square copies carry the company's watermark at the bottom, so the crop keeps the top. */
 .card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 0; border-radius: var(--radius); margin-bottom: .875rem; }
+.card.whole img { object-fit: contain; object-position: 50% 50%; background: #fff; border: 1px solid var(--line); }
 .card:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
 .cards p { margin-top: .25rem; font-size: 1rem; line-height: 1.5; }
 .cards .place { color: var(--muted); font-size: .9375rem; }

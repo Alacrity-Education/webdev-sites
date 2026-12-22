@@ -4,8 +4,14 @@ import React, { useState } from 'react'
 
 type Item = { name: string; code: string; text: string; group: string; href: string; more: string }
 
-/** Without diacritics, so "clema" finds "Clemă". */
-const plain = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+/** Without diacritics, so "clema" finds "Clemă"; "40 x 40" and "42.4" are read like "40 × 40" and "42,4". */
+const plain = (s: string) =>
+  s
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/(\d)\s*[x×]\s*(?=\d)/g, '$1x')
+    .replace(/(\d)\.(?=\d)/g, '$1,')
 const SHOWN = 12
 
 export function ProductSearch({ items }: { items: Item[] }) {
