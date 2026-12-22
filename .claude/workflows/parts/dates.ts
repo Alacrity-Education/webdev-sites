@@ -1,7 +1,13 @@
 /** ["08:00", "16:30"], or null when closed. */
 export type DayHours = [string, string] | null
-/** `week` starts on Monday. `special.periods` override it, for example at Christmas. */
-export type Hours = { week: DayHours[]; special: { periods: { from: string; to: string; hours: DayHours }[] } }
+/** `week` starts on Monday. `special.periods` override it, for example at Christmas.
+ *  On other legal holidays the usual hours are never shown as valid: set `holidays: 'closed'` only
+ *  if the organisation says it is closed then. Otherwise the visitor is asked to call first. */
+export type Hours = {
+  week: DayHours[]
+  special: { periods: { from: string; to: string; hours: DayHours }[] }
+  holidays?: 'closed' | 'ask'
+}
 
 const MONTHS = [
   'ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie',
@@ -48,13 +54,34 @@ export const nowInRomania = (date = new Date()): Now => {
 
 const minutes = (hhmm: string) => Number(hhmm.split(':')[0]) * 60 + Number(hhmm.split(':')[1])
 
-export const hoursOn = (ymd: string, hours: Hours): DayHours => {
+/** The hours of one day and why: the usual week, a special period, or a legal holiday that falls
+ *  on a working day and has no hours of its own (`hours` is then null). */
+export const dayOn = (ymd: string, hours: Hours): { hours: DayHours; kind: 'usual' | 'special' | 'holiday' } => {
   const special = hours.special.periods.find((p) => p.from <= ymd && ymd <= p.to)
-  return special ? special.hours : (hours.week[weekday(ymd)] ?? null)
+  if (special) return { hours: special.hours, kind: 'special' }
+  const usual = hours.week[weekday(ymd)] ?? null
+  return usual && isHoliday(ymd) ? { hours: null, kind: 'holiday' } : { hours: usual, kind: 'usual' }
+}
+export const hoursOn = (ymd: string, hours: Hours): DayHours => dayOn(ymd, hours).hours
+
+const holidayNote = (hours: Hours) => (hours.holidays === 'closed' ? 'închis' : 'sunați înainte de vizită')
+
+/** For a table of the usual week: which row is today (0 is Monday) and what to write beside it.
+ *  When `usual` is false the hours in that row do not apply today, so do not highlight them. */
+export const todayInWeek = (now: Now, hours: Hours): { row: number; usual: boolean; note: string } => {
+  const { hours: today, kind } = dayOn(now.ymd, hours)
+  const note =
+    kind === 'usual' ? 'azi'
+    : kind === 'holiday' ? `azi, sărbătoare legală: ${holidayNote(hours)}`
+    : `azi, program special: ${today ? today.join('–') : 'închis'}`
+  return { row: weekday(now.ymd), usual: kind === 'usual', note }
 }
 
 export const openStatus = (now: Now, hours: Hours): { open: boolean; label: string; detail: string } => {
-  const today = hoursOn(now.ymd, hours)
+  const { hours: today, kind } = dayOn(now.ymd, hours)
+  if (kind === 'holiday' && hours.holidays !== 'closed')
+    return { open: false, label: 'Sărbătoare legală', detail: holidayNote(hours) }
+  const closed = kind === 'holiday' ? 'Închis azi, sărbătoare legală' : 'Închis acum'
   if (today && now.minutes >= minutes(today[0]) && now.minutes < minutes(today[1]))
     return { open: true, label: 'Deschis acum', detail: `până la ${today[1]}` }
   if (today && now.minutes < minutes(today[0]))
@@ -64,10 +91,10 @@ export const openStatus = (now: Now, hours: Hours): { open: boolean; label: stri
     const next = hoursOn(ymd, hours)
     if (next) {
       const day = i === 1 ? 'mâine' : `${DAYS[weekday(ymd)]}, ${dayNumber(ymd)} ${monthName(ymd)}`
-      return { open: false, label: 'Închis acum', detail: `deschidem ${day}, la ${next[0]}` }
+      return { open: false, label: closed, detail: `deschidem ${day}, la ${next[0]}` }
     }
   }
-  return { open: false, label: 'Închis acum', detail: '' }
+  return { open: false, label: closed, detail: '' }
 }
 
 /** Legal holidays (Labour Code, art. 139), as MM-DD. Easter and Pentecost follow

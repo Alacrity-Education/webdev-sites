@@ -1,4 +1,5 @@
 // node crawl.mjs <origin>   every internal page, link target, #fragment and image; page basics
+import { gapOf, politeFetch, siteOf } from './lib.mjs'
 const origin = process.argv[2].replace(/\/$/, ''); const seen = new Map(), assets = new Map(), ext = new Set(), linked = new Map(); let bad = 0
 const say = (m) => { bad++; console.log('BAD', m) }
 let q = ['/']; seen.set('/', '')
@@ -6,7 +7,7 @@ const frag = []
 while (q.length) {
   const batch = q.splice(0, 8)
   await Promise.all(batch.map(async (u) => {
-    const r = await fetch(origin + u); if (!r.ok) return say(`${r.status} ${u} linked from ${seen.get(u)}`)
+    const r = await politeFetch(origin + u); if (!r.ok) return say(`${r.status} ${u} linked from ${seen.get(u)}`)
     const h = await r.text(); const ids = new Set([...h.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1])); seen.set(u, ids)
     if (!/<html[^>]*lang="/.test(h)) say(`${u} no lang`); if (!/<title>[^<]+/.test(h)) say(`${u} no title`)
     if (!/name="description" content="[^"]+/.test(h)) say(`${u} no description`); if ((h.match(/<h1[\s>]/g) || []).length !== 1) say(`${u} h1 count`)
@@ -22,14 +23,27 @@ while (q.length) {
   }))
 }
 for (const [u, k, f] of frag) { const ids = seen.get(k); if (ids?.has && !ids.has(f)) say(`${u} -> ${k}#${f} missing`) }
-const a = [...assets]; while (a.length) await Promise.all(a.splice(0, 12).map(async ([k, u]) => { const r = await fetch(origin + k, { method: 'HEAD' }); if (!r.ok) say(`${r.status} ${k} on ${u}`) }))
-// Photos linked from other websites: ask as a browser on our page would, a few at a time.
-const l = [...linked]; while (l.length) await Promise.all(l.splice(0, 3).map(async ([k, u]) => {
-  if (k.startsWith('http:')) return say(`${u} photo over http, browsers block it: ${k}`)
-  try { const r = await fetch(k, { headers: { referer: origin + '/' }, signal: AbortSignal.timeout(20000) }); const t = r.headers.get('content-type') || '', n = (await r.arrayBuffer()).byteLength
-    if (!r.ok || !t.startsWith('image/')) return say(`${u} linked photo gives ${r.status} ${t}: ${k}`)
-    if (/same-(origin|site)/.test(r.headers.get('cross-origin-resource-policy') || '')) return say(`${u} linked photo may not be shown on other sites: ${k}`)
-    if (n > 1e6) say(`${u} linked photo is ${(n / 1e6).toFixed(1)} MB, make a smaller copy: ${k}`)
-  } catch (e) { say(`${u} linked photo does not load (${e.name}): ${k}`) } }))
-const nf = await fetch(origin + '/pagina-inexistenta-xyz'); if (nf.status !== 404) say(`missing page gives ${nf.status}`)
+const a = [...assets]; while (a.length) await Promise.all(a.splice(0, 12).map(async ([k, u]) => { const r = await politeFetch(origin + k, { method: 'HEAD' }); if (!r.ok) say(`${r.status} ${k} on ${u}`) }))
+// Photos linked from other websites: ask as a browser on our page would, one after the other per site,
+// at most one request a second (see lib.mjs). HEAD is enough where it gives type and size.
+const sites = new Map(); for (const [k, u] of linked) {
+  if (k.startsWith('http:')) say(`${u} photo over http, browsers block it: ${k}`)
+  else sites.set(siteOf(k), [...(sites.get(siteOf(k)) || []), [k, u]]) }
+await Promise.all([...sites].map(async ([site, list]) => {
+  const gap = await gapOf(list[0][0]); let head = true
+  if (gap) console.log(`${site}: ${list.length} linked photos, one every ${gap / 1000} s, about ${Math.ceil((list.length * gap) / 1000)} s`)
+  const ask = async (k, method) => {
+    const r = await politeFetch(k, { method, headers: { referer: origin + '/' }, timeout: 20000 }), type = r.headers.get('content-type') || ''
+    const size = method === 'GET' ? (await r.arrayBuffer()).byteLength : +r.headers.get('content-length')
+    return { r, type, size, good: r.ok && type.startsWith('image/') }
+  }
+  for (const [k, u] of list) try {
+    let a = head ? await ask(k, 'HEAD') : null
+    if (!a?.good || !a.size) { const b = await ask(k, 'GET'); if (a && b.good) head = false; a = b } // HEAD is no use on this site
+    if (!a.good) say(`${u} linked photo gives ${a.r.status} ${a.type}: ${k}`)
+    else if (/same-(origin|site)/.test(a.r.headers.get('cross-origin-resource-policy') || '')) say(`${u} linked photo may not be shown on other sites: ${k}`)
+    else if (a.size > 1e6) say(`${u} linked photo is ${(a.size / 1e6).toFixed(1)} MB, make a smaller copy: ${k}`)
+  } catch (e) { say(`${u} linked photo does not load (${e.name}): ${k}`) }
+}))
+const nf = await politeFetch(origin + '/pagina-inexistenta-xyz'); if (nf.status !== 404) say(`missing page gives ${nf.status}`)
 console.log(`${seen.size} pages, ${assets.size} files, ${linked.size} linked photos, ${ext.size} external links; ${bad} problems`); if (process.argv[3] === 'ext') console.log([...ext].sort().join('\n'))

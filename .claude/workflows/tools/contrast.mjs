@@ -1,9 +1,9 @@
 // node contrast.mjs <origin> [path...]  text contrast on solid backgrounds (text over images is listed, not judged)
-import { launch } from './lib.mjs'
+import { launch, photos } from './lib.mjs'
 const [origin, ...paths] = process.argv.slice(2)
 if (!paths.length) { const s = await (await fetch(origin + '/')).text(); paths.push('/', ...new Set([...s.matchAll(/<a\b[^>]*\shref="(\/[^"#?]*)/g)].map((m) => m[1]).filter((p) => !/\.\w+$/.test(p) && p !== '/'))) }
 const b = await launch(); let bad = 0; const q = [...paths]
-await Promise.all([1, 2, 3].map(async () => { const p = await b.newPage({ viewport: { width: 1440, height: 900 } })
+await Promise.all([1, 2, 3].map(async () => { const p = await b.newPage({ viewport: { width: 1440, height: 900 } }); await photos(p, { off: true })
   for (let u; (u = q.shift()); ) { await p.goto(origin + u, { waitUntil: 'load' }); await p.waitForTimeout(400)
     const r = await p.evaluate(() => { const cv = document.createElement('canvas').getContext('2d', { willReadFrequently: true })
       const rgba = (c) => { cv.clearRect(0, 0, 1, 1); cv.fillStyle = c; cv.fillRect(0, 0, 1, 1); const d = cv.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255] }

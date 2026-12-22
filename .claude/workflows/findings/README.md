@@ -8,11 +8,15 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 1. Read `/robots.txt` of every source site in its own request, before opening any page. Follow "Reading existing websites" in `AGENTS.md`.
 2. Look for a "we have a new website" notice and for a second official site. Two of the 11 organisations had moved; another kept its current news on a second domain.
 3. Write down the original menu as a tree, then design. Skipping this cost the whole batch a second pass.
-4. A menu item is not proof of a page. Many load normally and are empty: fetch each one before linking to it. Take addresses from the links, not from the titles.
-5. Facts are often only in pictures or scanned PDFs (opening hours, fees, rules). Look at them (`pdftoppm -r 80 -png file.pdf out`) before calling a fact missing.
-6. Official pages contradict each other on prices, hours and founding years. Use the most recent or most specific page, and report the difference.
-7. If no upcoming event is published, say so with the date you checked, and show past events with full dates.
-8. Check that the account can push, uses its GitHub noreply commit address and, if it publishes, is signed in to `cf`. The `cf` sign-in stopped working mid-run once.
+4. Look for copyright and terms notices too: in the footer, on a separate legal page, or as a picture. A notice that forbids reuse counts as a refusal (see `AGENTS.md`).
+5. Test one photo early, from the host that really serves it: it can refuse although the site opens. Read that host's `robots.txt` first.
+6. A menu item is not proof of a page. Many load normally and are empty: fetch each one before linking to it. Take addresses from the links, not from the titles.
+7. Facts are often only in posters or scanned PDFs (dates, opening hours, fees, rules). Look at them (`pdftoppm -r 80 -png file.pdf out`) before calling a fact missing, then try activity reports and the reports of the parent body (town hall, county council).
+8. Official pages contradict each other on prices, hours and founding years. Use the most recent or most specific page, and report the difference.
+9. An announcement proves a plan, not that the event took place. Write "announced for", unless a report or photos confirm it.
+10. If no upcoming event is published, say so with the date you checked, and show past events with full dates.
+11. Give each site its own subfolder in the scratch folder: agents that share one overwrite each other's files.
+12. Check that the account can push, uses its GitHub noreply commit address and, if it publishes, is signed in to `cf`. The `cf` sign-in stopped working mid-run once.
 
 ## Faults that independent checks found on finished sites
 
@@ -26,6 +30,8 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 - Tables with four or more columns hide figures on a phone. Stack the rows there.
 - Links to other sites that now lead somewhere else. Request every external link and look where it ends.
 - Copied titles with cedilla letters (ş, ţ). Write ș and ț.
+- "Today" marked in a weekly table on a legal holiday, while "open now" said closed. Use `todayInWeek` from `dates.ts` for the mark.
+- Markdown left in the text. Search the built pages for `](`.
 
 ## What must not end up in the repository
 
@@ -61,13 +67,16 @@ In `.claude/workflows/parts/`. Copy them into the site and set the colours.
 | File | What it is |
 | --- | --- |
 | `SiteMenu.tsx`, `site-menu.css` | Dropdown menu: mouse, touch, keyboard, phone list. `menu-test.mjs` tests it |
-| `dates.ts`, `useNow.ts` | Romanian dates, "open now", special opening hours, legal holidays including Orthodox Easter, all in Romanian time |
+| `dates.ts`, `useNow.ts` | Romanian dates, "open now", the "today" mark for weekly tables, special opening hours, legal holidays including Orthodox Easter, all in Romanian time |
 | `add-photos.mjs` | Adds many photos at three widths, with alt text, focal point and source page |
 
 Menu notes:
 
 - A group's button only opens the group. Put the group's own page first inside the panel.
 - Panels must touch the bar. With a gap, the panel closes while the mouse moves down to it.
+- Menu buttons must be as tall as the bar, or an open panel covers the button beside it. `site-menu.css` does this if the header row has a `min-height` and no vertical padding.
+- The phone menu starts below 1280 px. With seven items or a long name try 1320 px; with up to four short items 1024 px is enough.
+- Measure the header at 320 px with the menu open, and at 1920 px.
 - A bare `a { color }` in the site's CSS beats the menu's colours. Use `:where(a:not(.sm a))`.
 - With three groups and more than 30 links, set three columns. In one site a column fell outside the panel while the test passed.
 - Links to a section need an `id` and `scroll-padding-top` equal to the sticky header's height.
@@ -78,6 +87,9 @@ Menu notes:
 - Browsers break "Alege-ți" and "într-o" after the hyphen. Insert a word joiner (U+2060). Put a soft hyphen in long Hungarian compounds.
 - Hungarian dates put the year first.
 - Photos are linked by default (see "Images and people" in `AGENTS.md`). Check the file size first: originals are often camera files of several MB, and those need a smaller copy.
+- Smaller photos often exist already; use them in `srcset` instead of a copy in git. WordPress: `name-768x<height>.jpg` (request it first, not every size exists). WordPress.com: `?w=960`. Blogger: `/w640/` instead of `/s320/`.
+- Keep phone numbers, hours and "nr. 1" on one line (`white-space: nowrap` or U+00A0). Look at long e-mail addresses between 700 and 1100 px.
+- Grid columns that hold photos need `minmax(0, 1fr)`. A plain `1fr` overflowed when the photos did not load.
 - Linked photos break when the organisation changes its website. Run `crawl.mjs` again shortly before a presentation.
 - `scripts/add-image.mjs` makes one 1920 px file. Add smaller copies with `srcset`, or use `add-photos.mjs`.
 - `sizes="100vw"` is wrong for a wide photo cropped into a tall box: the browser picks a file that is too small.
@@ -93,17 +105,19 @@ Run these from a checkout that has `node_modules`:
 | Command | What it does |
 | --- | --- |
 | `node .claude/workflows/tools/serve.mjs out <port>` | Serves a build like the live host, including the 404 page |
-| `node .claude/workflows/tools/crawl.mjs <origin>` | Every page, link, `#section` and image; whether linked photos load on our pages and are under 1 MB; title, language, noindex and the unofficial-site notice |
-| `node .claude/workflows/tools/menu-test.mjs <url> <outdir>` | Every dropdown by mouse, touch and keyboard at three widths. Only for `SiteMenu` |
+| `node .claude/workflows/tools/crawl.mjs <origin>` | Every page, link, `#section` and image; linked photos one per second and site; whether linked photos load on our pages and are under 1 MB; title, language, noindex and the unofficial-site notice |
+| `node .claude/workflows/tools/menu-test.mjs <url> <outdir>` | Every dropdown by mouse, touch and keyboard from 1920 to 320 px, and whether a panel covers a button in the bar. Without dropdowns, the bar and the phone list. Screenshots start with the site's name, or with a third argument. Only for `SiteMenu` |
 | `node .claude/workflows/tools/contrast.mjs <origin>` | Text contrast on plain backgrounds |
 | `node .claude/workflows/tools/shot.mjs <outdir> <name> <url>` | Screenshots at 1440 and 375 px |
 
+- The browser tools ask other websites for photos once a second and keep them for a day, so a first run can take a minute or two. In your own Playwright scripts, call `photos(page)` from `tools/lib.mjs` before `goto()`.
+- Test once with linked photos blocked: put `PHOTOS=off` before the `menu-test.mjs` or `shot.mjs` command.
 - Look at 320, 375, 768, 1024 and 1440 px. Several faults showed only between phone and desktop.
 - Open every dropdown and look at the longest panel yourself.
 - Blank pictures in full-page screenshots are usually lazy loading, not a fault. Scroll to the picture and capture the viewport before reporting it.
 - The tools use Brave or Chromium if installed; otherwise set `BROWSER_PATH`.
 - Use a free port and check the page title: other sites are built on the same machine.
-- Dates go stale in a static site. Compute "open now", "next" and "ended" in the browser, in Romanian time, and test with Playwright's `page.clock.setFixedTime`.
+- Dates go stale in a static site. Compute "open now", "next" and "ended" in the browser, in Romanian time, and test with Playwright's `page.clock.setFixedTime`, including 25 December and 1, 6 and 7 January.
 
 ## Publishing
 
