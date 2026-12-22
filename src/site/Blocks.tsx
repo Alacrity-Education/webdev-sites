@@ -125,8 +125,8 @@ const render = (b: Block) => {
       return (
         <>
           <div className="prose">
-            {b.body.map((p) => (
-              <p key={p}>
+            {b.body.map((p, i) => (
+              <p key={i}>
                 <Inline text={p} />
               </p>
             ))}
