@@ -33,7 +33,7 @@ export type Texts = {
   home: Strings<'metaTitle' | 'metaDescription' | 'title' | 'lead' | 'hours' | 'menuButton' | 'menuTitle' | 'pizzaTitle' | 'pizzaButton' | 'newButton' | 'whereTitle'>
   pages: Record<NavKey | 'meniu' | 'despre', PageText>
   menu: Strings<'priceNote' | 'priceShort' | 'allergenLink' | 'allergenTitle' | 'allergenWarning' | 'allergenMissing' | 'pdf' | 'pdfNote' | 'wednesday'>
-  delivery: Strings<'title' | 'zone' | 'min' | 'fee' | 'other' | 'strip' | 'link'>
+  delivery: Strings<'title' | 'zone' | 'min' | 'fee' | 'other' | 'note' | 'strip' | 'link'>
   contact: Strings<'phone' | 'email' | 'address' | 'addressText' | 'hours' | 'hoursText' | 'hoursNote' | 'gps' | 'map' | 'company' | 'register' | 'directionsTitle' | 'directions' | 'missingTitle' | 'missing' | 'form' | 'formLink' | 'formHref'>
   about: Strings<'source' | 'partnersTitle' | 'park' | 'neotour' | 'docsTitle' | 'privacy' | 'cookies' | 'anpc'> & { text: string[] }
   footer: Strings<'about' | 'menu' | 'contact' | 'aboutLink' | 'social' | 'notice'>

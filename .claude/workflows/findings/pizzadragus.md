@@ -22,7 +22,7 @@ Flat, nine items, in Romanian, English and German. The remake keeps the order, t
 | Confidențialitate, Cookie-uri, A.N.P.C. (footer) | external links in the footer and on the about page |
 | Contact form | external link on the contact page; not copied |
 | Social networks | Facebook, Instagram and Twitter in the footer. Google+ and the EU online dispute platform (S.O.L.) are left out: both services have ended |
-| Partners | Aventura Parc Drăguș and Neo Tour on the about page |
+| Partners | Aventura Parc Drăguș and Neo Tour on the about page. Incoming Romania is left out: its address could not be opened on 22 December 2026 |
 
 ## Facts and choices
 
@@ -30,6 +30,7 @@ Flat, nine items, in Romanian, English and German. The remake keeps the order, t
 - Date of the prices: the sitemap gives 20 July 2026 for the menu pages. The pages say this and the date they were read.
 - Spelling only: diacritics, Penne Arrabbiata, Prosciutto, chorizo, nutella, Cappy, Café Latte, Weihenstephan. English ingredients follow the official English text, completed from the Romanian where it is shorter. German ingredients are translated from Romanian, and the pages say so.
 - Cider: `/meniu/` lists pear and blueberry, the drinks page also apple and blackberry. The row says both.
+- The delivery zones carry the date they were read and the advice to confirm by phone, like the prices.
 - The nutrition sheet (PDF) is dated 31 March 2023. It is linked with that date; prices and allergens come only from the menu pages.
 - The home page of the official site lists Pizza Drăguș without bacon; the menu pages list it with bacon, and that is used here.
 - The Wednesday special pizza is on `/nou`, with the advice to call first.

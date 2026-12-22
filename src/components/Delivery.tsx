@@ -29,6 +29,7 @@ export const Delivery: React.FC<{ site: Site; t: Texts; lang: Lang }> = ({ site,
       <div className="zones-after">
         <p>{joined(t.delivery.fee)}</p>
         <p>{joined(t.delivery.other)}</p>
+        <p className="small">{joined(t.delivery.note)}</p>
         <CallButton site={site} t={t} />
       </div>
     </div>
