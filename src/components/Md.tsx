@@ -1,5 +1,7 @@
 import Link from 'next/link'
 import React from 'react'
+import type { Action } from '@/types'
+import { External } from './External'
 
 /** Text from the content files: **bold** and [link](address). Nothing else. */
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
@@ -16,6 +18,7 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
   ) : (
     <a href={href} className={className}>
       {children}
+      {/^https?:/.test(href) && <External />}
     </a>
   )
 
@@ -48,3 +51,15 @@ export const Paragraphs: React.FC<{ text?: string[] }> = ({ text }) => (
     ))}
   </>
 )
+
+/** The first button is filled (orange with `accent`), the others outlined. */
+export const Buttons: React.FC<{ actions?: Action[]; accent?: boolean }> = ({ actions, accent }) =>
+  actions?.length ? (
+    <p className="actions">
+      {actions.map((a, i) => (
+        <A key={a.href} href={a.href} className={`btn${i ? ' btn-line' : accent ? ' btn-accent' : ''}`}>
+          {a.label}
+        </A>
+      ))}
+    </p>
+  ) : null

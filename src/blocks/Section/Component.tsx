@@ -1,31 +1,19 @@
 import React from 'react'
 import { Paragraphs } from '@/components/Md'
 
-export type SectionProps = { title?: string; id?: string; intro?: string[]; tone?: 'mint' | 'deep' }
+export type SectionProps = { title?: string; id?: string; intro?: string[]; tone?: 'mint' }
 
-/** Heading in the left column, content in the right one; stacked on phones. */
-export const Section: React.FC<SectionProps & { className?: string; wide?: boolean; children?: React.ReactNode }> = ({
-  title,
-  id,
-  intro,
-  tone,
-  wide,
-  className = '',
-  children,
-}) => (
-  <section id={id} className={`band${tone ? ` tone-${tone}` : ''} ${className}`}>
-    <div className={`wrap ${wide ? 'stack' : 'columns'}`}>
+/** Every section of a page: heading, optional intro, content, on white or on pale green. */
+export const Section: React.FC<SectionProps & { children?: React.ReactNode }> = ({ title, id, intro, tone, children }) => (
+  <section id={id} className={`band${tone ? ` tone-${tone}` : ''}`}>
+    <div className="wrap stack">
       {(title || intro) && (
         <div className="section-head">
           {title && <h2>{title}</h2>}
-          {intro && (
-            <div className="intro">
-              <Paragraphs text={intro} />
-            </div>
-          )}
+          <Paragraphs text={intro} />
         </div>
       )}
-      <div className="section-body">{children}</div>
+      {children}
     </div>
   </section>
 )

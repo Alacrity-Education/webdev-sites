@@ -1,32 +1,41 @@
 import React from 'react'
 import type { Hero as HeroData } from '@/types'
-import { A, Md } from './Md'
+import { Buttons, Md } from './Md'
 import { Picture } from './Picture'
 
-export const Hero: React.FC<{ hero: HeroData; lang?: 'ro' | 'en'; children?: React.ReactNode }> = ({ hero, lang = 'ro', children }) => (
-  <section className={`hero hero-${hero.type}`}>
-    {hero.image && (
-      <div className="hero-image">
-        <Picture media={lang === 'en' && hero.image.altEn ? { ...hero.image, alt: hero.image.altEn } : hero.image} priority focus={hero.focus} />
-        {hero.image.credit && <p className="credit">{lang === 'en' ? 'Photo' : 'Foto'}: {hero.image.credit}</p>}
-      </div>
-    )}
-    <div className="wrap hero-text">
-      <h1>{hero.title}</h1>
-      {hero.lead && (
-        <p className="lead">
-          <Md>{hero.lead}</Md>
-        </p>
-      )}
-      {!!hero.actions?.length && (
-        <p className="actions">
-          {hero.actions.map((a, i) => (
-            <A key={a.href} href={a.href} className={`arrow ${i ? 'arrow-line' : 'arrow-smile'}`}>
-              {a.label}
-            </A>
-          ))}
-        </p>
-      )}
+/** home: full first screen, title and one button. photo: lower photo with the title, lead below. plain: flat green band. */
+export const Hero: React.FC<{ hero: HeroData; lang?: 'ro' | 'en' }> = ({ hero, lang = 'ro' }) => {
+  const lead = hero.lead && (
+    <p className="lead">
+      <Md>{hero.lead}</Md>
+    </p>
+  )
+  if (!hero.image) return <PlainHero title={hero.title}>{lead}</PlainHero>
+  const image = lang === 'en' && hero.image.altEn ? { ...hero.image, alt: hero.image.altEn } : hero.image
+  return (
+    <>
+      <section className={`hero hero-${hero.type}`}>
+        <Picture media={image} priority focus={hero.focus} className="hero-image" />
+        <div className="wrap hero-text">
+          <h1>{hero.title}</h1>
+          <Buttons actions={hero.actions} accent />
+        </div>
+        {image.credit && (
+          <p className="credit">
+            {lang === 'en' ? 'Photo' : 'Foto'}: {image.credit}
+          </p>
+        )}
+      </section>
+      {lead && <div className="wrap hero-lead">{lead}</div>}
+    </>
+  )
+}
+
+export const PlainHero: React.FC<{ title: React.ReactNode; crumb?: React.ReactNode; children?: React.ReactNode }> = ({ title, crumb, children }) => (
+  <section className="hero-plain">
+    <div className="wrap">
+      {crumb && <p className="crumb">{crumb}</p>}
+      <h1>{title}</h1>
       {children}
     </div>
   </section>

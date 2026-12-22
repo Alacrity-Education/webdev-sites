@@ -13,6 +13,31 @@
   },
   "layout": [
     {
+      "blockType": "split",
+      "title": "O creastă de calcar",
+      "images": [
+        {
+          "media": {
+            "$ref": "media/15"
+          },
+          "caption": "Creasta, iarna"
+        }
+      ],
+      "text": [
+        "Creasta principală a Munților Căpățânii merge de la est la vest. Buila-Vânturarița iese din rând: este calcaroasă și orientată de la sud-vest la nord-est. Râurile au tăiat-o doar la capete, prin Cheile Bistriței și Costeștiului, respectiv prin cheile râurilor Cheia și Olănești."
+      ],
+      "actions": [
+        {
+          "label": "Trasee turistice",
+          "href": "/trasee"
+        },
+        {
+          "label": "Vizitează parcul",
+          "href": "/vizitare"
+        }
+      ]
+    },
+    {
       "blockType": "facts",
       "title": "Pe scurt",
       "items": [
@@ -33,6 +58,10 @@
           "value": "circa 14 km lungime, între 0,5 și 2,5 km lățime"
         },
         {
+          "label": "Vârfuri, de la sud-vest la nord-est",
+          "value": "Arnota (1183,7 m), Cacova (1525,1 m), Piatra (1643 m), Albu (1658,9 m), Buila (1848,6 m), Ștevioara (1847 m), Vânturarița Mare (1885,2 m), Vioreanu (1866 m), Vânturarița Mică (1655 m), Stogu (981 m)"
+        },
+        {
           "label": "Cel mai înalt punct",
           "value": "Vârful Vânturarița Mare, 1885 m"
         },
@@ -43,235 +72,143 @@
       ]
     },
     {
-      "blockType": "ridge",
-      "title": "Zece vârfuri, de la Arnota la Stogu",
-      "peaks": [
-        {
-          "name": "Arnota",
-          "alt": 1183.7,
-          "valley": 690
-        },
-        {
-          "name": "Cacova",
-          "alt": 1525.1
-        },
-        {
-          "name": "Piatra",
-          "alt": 1643
-        },
-        {
-          "name": "Albu",
-          "alt": 1658.9
-        },
-        {
-          "name": "Buila",
-          "alt": 1848.6
-        },
-        {
-          "name": "Ștevioara",
-          "alt": 1847
-        },
-        {
-          "name": "Vânturarița Mare",
-          "alt": 1885.2
-        },
-        {
-          "name": "Vioreanu",
-          "alt": 1866
-        },
-        {
-          "name": "Vânturarița Mică",
-          "alt": 1655,
-          "valley": 680
-        },
-        {
-          "name": "Stogu",
-          "alt": 981
-        }
-      ],
-      "short": [
-        "Arnota",
-        "Piatra",
-        "Buila",
-        "Vânturarița Mare",
-        "Stogu"
-      ],
-      "text": [
-        "Creasta principală a Munților Căpățânii merge de la est la vest. Buila-Vânturarița iese din rând: este calcaroasă și orientată de la sud-vest la nord-est. Râurile au tăiat-o doar la capete, prin Cheile Bistriței și Costeștiului, respectiv prin cheile râurilor Cheia și Olănești."
-      ],
-      "caption": "Desen schematic: altitudinile vârfurilor sunt la scară, distanțele și văile sunt aproximative."
-    },
-    {
       "blockType": "list",
       "title": "Ce protejează parcul",
       "items": [
         {
           "title": "Peste 100 de peșteri",
-          "text": "Zece dintre ele sunt arii protejate prin Legea 5/2000, printre care Peștera Liliecilor, din Cheile Bistriței, și Peștera Munteanu-Murgoci, cercetată încă din 1898."
+          "text": "Zece dintre ele sunt arii protejate prin Legea 5/2000, printre care Peștera Liliecilor, din Cheile Bistriței, și Peștera Munteanu-Murgoci, cercetată încă din 1898.",
+          "image": {
+            "$ref": "media/16"
+          }
         },
         {
           "title": "Fosile de mare caldă",
-          "text": "Calcarul păstrează amoniți, corali și colonii de alge."
+          "text": "Calcarul păstrează amoniți, corali și colonii de alge.",
+          "image": {
+            "$ref": "media/17"
+          }
         },
         {
           "title": "17 tipuri de habitate europene",
-          "text": "Pajiști alpine, stâncării, păduri de fag și de molid. În masiv au fost inventariate 28 de specii de orhidee (Popescu, 1974)."
+          "text": "Pajiști alpine, stâncării, păduri de fag și de molid. În masiv au fost inventariate 28 de specii de orhidee (Popescu, 1974).",
+          "image": {
+            "$ref": "media/19"
+          }
         },
         {
           "title": "Capre negre, urși, râși, lupi",
-          "text": "Pe abrupturi trăiește și fluturașul de stâncă, iar în pădurile de limită, cocoșul de munte."
+          "text": "Pe abrupturi trăiește și fluturașul de stâncă, iar în pădurile de limită, cocoșul de munte.",
+          "image": {
+            "$ref": "media/5"
+          }
+        }
+      ],
+      "id": "natura",
+      "tone": "mint"
+    },
+    {
+      "blockType": "documents",
+      "title": "Mai multe despre natura parcului",
+      "id": "studii",
+      "intro": [
+        "Descrierile complete sunt pe kogayon.ro."
+      ],
+      "items": [
+        {
+          "label": "Localizarea geografică",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/localizarea-geografica/",
+          "note": "limite și vârfuri"
+        },
+        {
+          "label": "Geologie",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/geologie/",
+          "note": "roci, straturi, fosile"
+        },
+        {
+          "label": "Geomorfologie",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/geomorfologie/",
+          "note": "formele de relief"
+        },
+        {
+          "label": "Hidrologie",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/hidrologie/",
+          "note": "râuri și izvoare"
+        },
+        {
+          "label": "Pedologie",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/pedologie/",
+          "note": "soluri"
+        },
+        {
+          "label": "Speologie",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/speologie/",
+          "note": "zece peșteri descrise"
+        },
+        {
+          "label": "Clima",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/clima/",
+          "note": "pe etaje de altitudine"
+        },
+        {
+          "label": "Habitate",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/habitate/",
+          "note": "17 tipuri, cu harta vegetației"
+        },
+        {
+          "label": "Floră",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/flora/",
+          "note": "specii și etaje de vegetație"
+        },
+        {
+          "label": "Faună",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/fauna/",
+          "note": "nevertebrate și vertebrate"
         }
       ]
     },
     {
-      "blockType": "gallery",
-      "title": "Din parc",
+      "blockType": "split",
+      "title": "Comunități",
+      "id": "comunitati",
+      "tone": "mint",
       "images": [
         {
           "media": {
-            "$ref": "media/5"
+            "$ref": "media/20"
           },
-          "caption": "Capre negre pe calcar, toamna."
-        },
-        {
-          "media": {
-            "$ref": "media/12"
-          },
-          "caption": "„Străjerul hornurilor Popii”."
-        },
-        {
-          "media": {
-            "$ref": "media/16"
-          },
-          "caption": "Apă în chei."
-        },
-        {
-          "media": {
-            "$ref": "media/15"
-          },
-          "caption": "Creasta, iarna."
-        },
-        {
-          "media": {
-            "$ref": "media/17"
-          },
-          "caption": "Amonit prins în stâncă."
-        },
-        {
-          "media": {
-            "$ref": "media/18"
-          },
-          "caption": "Urme de urs."
-        },
-        {
-          "media": {
-            "$ref": "media/19"
-          },
-          "caption": "Brândușe."
-        },
-        {
-          "media": {
-            "$ref": "media/13"
-          },
-          "caption": "La marginea abruptului."
+          "caption": "Ceramică de Horezu"
         }
+      ],
+      "text": [
+        "La poalele masivului sunt localități străvechi: orașele Horezu și Băile Olănești, comunele Costești, Bărbătești, Stoenești și Păușești. Oamenii de aici au trăit din păstorit, prelucrarea lemnului și a pietrei, pomicultură și apicultură.",
+        "Zona este cunoscută pentru ceramica de Horezu, covoarele oltenești și obiectele din lemn. Casele vechi au temelie de piatră, pereți din bârne și acoperiș de șindrilă."
       ]
     },
     {
-      "blockType": "facts",
-      "title": "Cum ajungi",
-      "id": "acces",
-      "tone": "mint",
+      "blockType": "documents",
+      "title": "Despre satele din zonă",
       "intro": [
-        "Parcul are șase puncte de intrare. Distanțele sunt din Râmnicu Vâlcea."
+        "Pe kogayon.ro."
       ],
       "items": [
         {
-          "label": "Bistrița (Costești)",
-          "value": "DN67 spre Târgu Jiu, 38 km până la Costești, apoi 7 km de asfalt spre nord"
+          "label": "Localitățile din zonă, scurt istoric",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/comunitai/localitaile-din-zona-scurt-istoric/"
         },
         {
-          "label": "Pietreni (Costești)",
-          "value": "38 km până la Costești, apoi 5 km de asfalt și 2 km de drum pietruit. De aici pornesc două intrări: Prislop și Valea Morii."
+          "label": "Arhitectură, tradiții, obiceiuri, meșteșuguri",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/comunitai/specificul-zonei-arhitectura-tradiii-obiceiuri-mestesuguri/"
         },
         {
-          "label": "Bărbătești",
-          "value": "DN67, 30 km până la Bârzești, apoi 5 km de asfalt și 3 km de drum forestier pe Valea Otăsăului"
+          "label": "Legende",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/comunitai/legende/"
         },
         {
-          "label": "Cheia",
-          "value": "drumul spre Băile Olănești, 15 km, apoi 7 km de asfalt până în sat și drum forestier mai departe"
-        },
-        {
-          "label": "Băile Olănești",
-          "value": "15 km, apoi 6 km până în stațiune și 14 km de drum forestier până în Cheile Olănești"
+          "label": "Manifestări periodice",
+          "href": "https://kogayon.ro/ro/parcul-national-buila-vanturarita/comunitai/manifestari-periodice/"
         }
       ]
-    },
-    {
-      "blockType": "list",
-      "title": "Unde dormi",
-      "id": "cazare",
-      "intro": [
-        "În parc există o singură cabană. Refugiile oferă condiții de bivuac."
-      ],
-      "items": [
-        {
-          "title": "Cabana Cheia",
-          "text": "Pe Valea Cheia, la intrarea râului în chei."
-        },
-        {
-          "title": "Patru refugii",
-          "text": "Curmătura Builei, Poiana Scărișoara, Piscul cu Brazi și La Troiță."
-        },
-        {
-          "title": "Opt locuri de campare",
-          "text": "Valea Bistriței, Prislop, Poiana Scărișoara, Poiana Pătrunsa, Pahomie, Valea Cheia (la sud de tunel), Cabana Cheia și Valea Olănești."
-        },
-        {
-          "title": "Pensiuni la poale",
-          "text": "În Costești, Bărbătești, Cheia, Horezu și Băile Olănești. [Lista de pe discover-oltenia.ro](https://discover-oltenia.ro/)"
-        }
-      ]
-    },
-    {
-      "blockType": "list",
-      "title": "Reguli de vizitare",
-      "id": "reguli",
-      "intro": [
-        "Rezumat din Regulamentul parcului, așa cum este publicat pe kogayon.ro. [Capitolul complet](https://kogayon.ro/ro/parcul-national-buila-vanturarita/turism/reguli-de-vizitare/)"
-      ],
-      "items": [
-        {
-          "title": "Bilet de vizitare",
-          "text": "Accesul se face pe bază de bilet. Copiii sub 7 ani intră gratuit. Plătesc jumătate copiii de 7–14 ani, elevii, studenții, pensionarii și grupurile organizate de peste 10 persoane."
-        },
-        {
-          "title": "Doar pe marcaj",
-          "text": "Se merge numai pe traseele turistice marcate și pe traseele de alpinism aprobate."
-        },
-        {
-          "title": "Cort doar în locurile amenajate",
-          "text": "Fără șanțuri în jurul cortului și fără cetină, ferigi sau mușchi sub el. Bivuacul de o noapte este permis doar în caz de urgență, fără foc."
-        },
-        {
-          "title": "Foc doar în vetre",
-          "text": "Cu lemn asigurat de administratorul locului de campare. Tăierea vegetației pentru foc este strict interzisă."
-        },
-        {
-          "title": "Câinii, în lesă",
-          "text": "Permanent, ca să nu tulbure animalele sălbatice și turmele. Pentru câine se plătește jumătate din prețul biletului și se arată actele de vaccinare."
-        },
-        {
-          "title": "Fără gunoi, zgomot și motoare",
-          "text": "Sporturile cu motor și colectarea de plante, animale, roci sau fosile nu sunt permise."
-        }
-      ]
-    },
-    {
-      "blockType": "placeholder",
-      "title": "prețul biletului de vizitare",
-      "text": "Tariful este stabilit de Administrația Parcului și nu este publicat pe kogayon.ro. Informații la [buila.ro](https://www.buila.ro/)."
     }
   ],
   "meta": {

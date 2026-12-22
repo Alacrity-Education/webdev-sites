@@ -1,4 +1,5 @@
-import Link from 'next/link'
+import { PlainHero } from '@/components/Hero'
+import { Buttons } from '@/components/Md'
 import { baseMetadata } from '@/utilities/siteMetadata'
 import { Shell } from './shell'
 
@@ -11,30 +12,18 @@ export const metadata = {
 export default function NotFound() {
   return (
     <Shell lang="ro">
-      <section className="wrap lost">
-        <p className="lost-code" aria-hidden="true">
-          404
-        </p>
-        <h1>Ai ieșit de pe traseu</h1>
-        <p className="lead">Adresa căutată nu există. Întoarce-te la un drum marcat.</p>
-        <ul className="plates">
-          <li>
-            <Link href="/" className="plate">
-              <strong>Pagina de început</strong>
-            </Link>
-          </li>
-          <li>
-            <Link href="/trasee" className="plate">
-              <strong>Trasee marcate</strong>
-            </Link>
-          </li>
-          <li>
-            <Link href="/contact" className="plate">
-              <strong>Contact</strong>
-            </Link>
-          </li>
-        </ul>
-      </section>
+      <PlainHero title="Ai ieșit de pe traseu">
+        <p className="lead">Eroare 404: adresa căutată nu există. Întoarce-te la un drum marcat.</p>
+      </PlainHero>
+      <div className="wrap band">
+        <Buttons
+          actions={[
+            { label: 'Pagina de început', href: '/' },
+            { label: 'Trasee turistice', href: '/trasee' },
+            { label: 'Contact', href: '/contact' },
+          ]}
+        />
+      </div>
     </Shell>
   )
 }

@@ -1,12 +1,53 @@
 {
   "nav": [
-    { "label": "Parcul", "href": "/parcul" },
-    { "label": "Trasee", "href": "/trasee" },
-    { "label": "Proiecte", "href": "/proiecte" },
-    { "label": "Noutăți", "href": "/noutati" },
-    { "label": "Asociația", "href": "/asociatia" },
-    { "label": "Contact", "href": "/contact" }
-  ],
-  "action": { "label": "Fii voluntar", "href": "/voluntariat" },
-  "language": { "label": "English", "href": "/en" }
+    {
+      "label": "Asociația",
+      "en": "Association",
+      "links": [
+        { "label": "Cine suntem", "en": "About us", "href": "/asociatia" },
+        { "label": "Echipa", "en": "Team", "href": "/asociatia#echipa" },
+        { "label": "Galerie Kogayon", "en": "Gallery", "href": "/galerie" },
+        { "label": "Documente", "en": "Documents and reports", "href": "/rapoarte" },
+        { "label": "Parteneri", "en": "Partners", "href": "/asociatia#parteneri" }
+      ]
+    },
+    {
+      "label": "Parcul",
+      "en": "Park",
+      "links": [
+        { "label": "Parcul Național Buila-Vânturarița", "en": "The national park", "href": "/parcul", "enHref": "/en#park" },
+        { "label": "Natura parcului", "en": "Nature", "href": "/parcul#natura" },
+        { "label": "Comunități", "en": "Communities", "href": "/parcul#comunitati" },
+        { "label": "Trasee turistice", "en": "Trails", "href": "/trasee" },
+        { "label": "Puncte de intrare și acces", "en": "Getting there", "href": "/vizitare#acces" },
+        { "label": "Hărți", "en": "Maps", "href": "/vizitare#harti" },
+        { "label": "Reguli de vizitare", "en": "Visiting rules", "href": "/vizitare#reguli", "enHref": "/en#before-you-hike" },
+        { "label": "Cazare, refugii, campare", "en": "Where to stay", "href": "/vizitare#cazare" },
+        { "label": "Obiective turistice", "en": "What to see", "href": "/vizitare#obiective" }
+      ]
+    },
+    {
+      "label": "Ce facem",
+      "en": "What we do",
+      "links": [
+        { "label": "Management arii naturale protejate", "en": "Managing protected areas", "href": "/arii-protejate" },
+        { "label": "Conservarea geodiversității și biodiversității", "en": "Conserving geodiversity and biodiversity", "href": "/arii-protejate#conservare" },
+        { "label": "Educație ecologică – Ranger Junior", "en": "Environmental education: Ranger Junior", "href": "/ranger-junior" },
+        { "label": "Ecoturism – Oltenia de sub Munte", "en": "Ecotourism: Oltenia de sub Munte", "href": "/proiecte" },
+        { "label": "Proiecte încheiate", "en": "Past projects", "href": "/proiecte#arhiva" }
+      ]
+    },
+    { "label": "Noutăți", "en": "News", "href": "/noutati" },
+    {
+      "label": "Implică-te",
+      "en": "Get involved",
+      "links": [
+        { "label": "Fii voluntar", "en": "Volunteer", "href": "/voluntariat" },
+        { "label": "Informează-ne", "en": "Report what you see", "href": "/voluntariat#informeaza-ne" },
+        { "label": "Sprijină financiar", "en": "Financial support", "href": "/voluntariat#sprijin" },
+        { "label": "Donează 3,5%", "en": "Redirect 3.5% of income tax", "href": "https://kogayon.ro/ro/doneaza-2/" }
+      ]
+    },
+    { "label": "Contact", "en": "Contact", "href": "/contact", "enHref": "/en#contact" }
+  ]
 }

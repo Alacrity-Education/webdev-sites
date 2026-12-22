@@ -2,7 +2,10 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Facts } from '@/blocks/Facts/Component'
-import { Paragraphs } from '@/components/Md'
+import { Section } from '@/blocks/Section/Component'
+import { PostCard } from '@/components/Card'
+import { PlainHero } from '@/components/Hero'
+import { A, Paragraphs } from '@/components/Md'
 import { Figure } from '@/components/Picture'
 import { getPosts } from '@/data/site'
 import { pageMetadata } from '@/utilities/siteMetadata'
@@ -19,16 +22,14 @@ export default async function PostPage({ params }: Args) {
   if (!post) notFound()
   const others = (await getPosts()).filter((p) => p.kind === post.kind && p.slug !== post.slug).slice(0, 3)
   return (
-    <>
-      <article className="wrap article">
-        <p className="crumb">
-          <Link href="/noutati">Noutăți și drumeții</Link>
-        </p>
-        <h1>{post.title}</h1>
-        <p className="meta">
+    <article>
+      <PlainHero title={post.title} crumb={<Link href="/noutati">Noutăți și drumeții</Link>}>
+        <p className="lead">
           {post.dateLabel}
           {post.kind === 'eveniment' && ', eveniment încheiat'}
         </p>
+      </PlainHero>
+      <div className="wrap band article">
         {post.image && <Figure media={post.image} sizes="(min-width: 900px) 60vw, 100vw" />}
         <div className="article-body">
           <div className="prose">
@@ -36,26 +37,18 @@ export default async function PostPage({ params }: Args) {
           </div>
           {post.facts && <Facts items={post.facts} />}
           <p className="note">
-            Sursa: <a href={post.source.href}>{post.source.label}</a>
+            Sursa: <A href={post.source.href}>{post.source.label}</A>
           </p>
         </div>
-      </article>
-      <section className="band tone-mint">
-        <div className="wrap">
-          <h2>{post.kind === 'eveniment' ? 'Alte drumeții și evenimente' : 'Alte noutăți'}</h2>
-          <ul className="post-rows post-rows-three">
-            {others.map((p) => (
-              <li key={p.slug}>
-                <p className="meta">{p.dateLabel}</p>
-                <h3>
-                  <Link href={`/noutati/${p.slug}`}>{p.title}</Link>
-                </h3>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-    </>
+      </div>
+      <Section title={post.kind === 'eveniment' ? 'Alte drumeții și evenimente' : 'Alte noutăți'} tone="mint">
+        <ul className="cards">
+          {others.map((p) => (
+            <PostCard key={p.slug} post={p} />
+          ))}
+        </ul>
+      </Section>
+    </article>
   )
 }
 

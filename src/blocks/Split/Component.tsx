@@ -1,31 +1,23 @@
 import React from 'react'
 import type { Action, Media } from '@/types'
-import { A, Paragraphs } from '@/components/Md'
+import { Buttons, Paragraphs } from '@/components/Md'
 import { Figure } from '@/components/Picture'
 
+/** Text beside one or two photos. */
 export const SplitBlock: React.FC<{
   title: string
   id?: string
   text: string[]
   images: { media: Media; caption?: string }[]
   actions?: Action[]
-  flip?: boolean
-  tone?: 'mint' | 'deep'
-}> = ({ title, id, text, images, actions, flip, tone }) => (
+  tone?: 'mint'
+}> = ({ title, id, text, images, actions, tone }) => (
   <section id={id} className={`band${tone ? ` tone-${tone}` : ''}`}>
-    <div className={`wrap split${flip ? ' is-flipped' : ''}`}>
-      <div className="split-text">
+    <div className="wrap split">
+      <div className="prose">
         <h2>{title}</h2>
         <Paragraphs text={text} />
-        {!!actions?.length && (
-          <p className="actions">
-            {actions.map((a, i) => (
-              <A key={a.href} href={a.href} className={`arrow ${i ? 'arrow-line' : ''}`}>
-                {a.label}
-              </A>
-            ))}
-          </p>
-        )}
+        <Buttons actions={actions} />
       </div>
       <div className={`split-images split-images-${images.length}`}>
         {images.map((i) => (

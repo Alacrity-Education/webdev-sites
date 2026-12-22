@@ -3,7 +3,7 @@ import { Md } from '@/components/Md'
 
 /** Something the organisation still has to supply. Marked so nobody takes it for content. */
 export const PlaceholderBlock: React.FC<{ title: string; text: string }> = ({ title, text }) => (
-  <div className="wrap">
+  <div className="wrap placeholder-wrap">
     <aside className="placeholder">
       <strong>De completat: {title}</strong>
       <p>

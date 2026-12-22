@@ -1,22 +1,19 @@
 import React from 'react'
-import { A, Md } from '@/components/Md'
+import type { Action, Media } from '@/types'
+import { Card } from '@/components/Card'
+import { Buttons } from '@/components/Md'
 import { Section, type SectionProps } from '../Section/Component'
 
-/** Titled entries in one or two columns: projects, people, rules, thematic trails. */
-export const ListBlock: React.FC<SectionProps & { columns?: 1 | 2; items: { title: string; text?: string; meta?: string; href?: string }[] }> = ({ items, columns = 2, ...section }) => (
+type Item = { title: string; text?: string; meta?: string; href?: string; image?: Media }
+
+/** Titled entries as cards: projects, people, rules, thematic trails. */
+export const ListBlock: React.FC<SectionProps & { items: Item[]; actions?: Action[] }> = ({ items, actions, ...section }) => (
   <Section {...section}>
-    <ul className={`entries entries-${columns}`}>
+    <ul className="cards">
       {items.map((i) => (
-        <li key={i.title}>
-          <h3>{i.href ? <A href={i.href}>{i.title}</A> : i.title}</h3>
-          {i.meta && <p className="meta">{i.meta}</p>}
-          {i.text && (
-            <p>
-              <Md>{i.text}</Md>
-            </p>
-          )}
-        </li>
+        <Card key={i.title} {...i} />
       ))}
     </ul>
+    <Buttons actions={actions} />
   </Section>
 )

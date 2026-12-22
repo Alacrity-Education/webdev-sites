@@ -6,8 +6,8 @@ export const TrailsBlock: React.FC<{ title: string; text: string }> = async ({ t
   const [trails, { village: _village, ...map }] = await Promise.all([getTrails(), getTrailMap()])
   return (
     <section className="band" id="lista">
-      <div className="wrap">
-        <div className="section-head section-head-row">
+      <div className="wrap stack">
+        <div className="section-head">
           <h2>{title}</h2>
           <p>{text}</p>
         </div>

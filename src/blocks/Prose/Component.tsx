@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Action } from '@/types'
-import { A, Paragraphs } from '@/components/Md'
+import { Buttons, Paragraphs } from '@/components/Md'
 import { Section, type SectionProps } from '../Section/Component'
 
 export const ProseBlock: React.FC<SectionProps & { text: string[]; actions?: Action[] }> = ({ text, actions, ...section }) => (
@@ -8,14 +8,6 @@ export const ProseBlock: React.FC<SectionProps & { text: string[]; actions?: Act
     <div className="prose">
       <Paragraphs text={text} />
     </div>
-    {!!actions?.length && (
-      <p className="actions">
-        {actions.map((a, i) => (
-          <A key={a.href} href={a.href} className={`arrow ${i ? 'arrow-line' : ''}`}>
-            {a.label}
-          </A>
-        ))}
-      </p>
-    )}
+    <Buttons actions={actions} />
   </Section>
 )

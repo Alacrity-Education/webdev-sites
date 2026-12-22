@@ -2,7 +2,10 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Facts } from '@/blocks/Facts/Component'
-import { Paragraphs } from '@/components/Md'
+import { Section } from '@/blocks/Section/Component'
+import { TrailCard } from '@/components/Card'
+import { PlainHero } from '@/components/Hero'
+import { Buttons, Paragraphs } from '@/components/Md'
 import { TrailMap } from '@/components/TrailMap'
 import { Waymark, waymarkName } from '@/components/Waymark'
 import { getTrailMap, getTrails } from '@/data/site'
@@ -23,21 +26,22 @@ export default async function TrailPage({ params }: Args) {
   const near = trails.filter((o) => o.number !== t.number && o.area === t.area)
   return (
     <>
-      <section className="wrap trail-head">
-        <p className="crumb">
-          <Link href="/trasee">Trasee marcate</Link>
-        </p>
-        <h1>
-          <Waymark mark={t.waymark} />
-          <span>
-            {t.from} – {t.to}
+      <PlainHero
+        crumb={<Link href="/trasee">Trasee turistice</Link>}
+        title={
+          <span className="trail-title">
+            <Waymark mark={t.waymark} />
+            <span>
+              {t.from} – {t.to}
+            </span>
           </span>
-        </h1>
+        }
+      >
         <p className="lead">
           Traseul {t.number}, marcat cu {waymarkName(t.waymark)}. {t.via.length > 0 && <>Trece prin {t.via.join(', ')}.</>}
         </p>
-      </section>
-      <section className="wrap trail-body">
+      </PlainHero>
+      <section className="wrap band trail-body">
         <div className="trail-text">
           {t.winterKind !== 'ok' && (
             <p className="warning">
@@ -59,11 +63,7 @@ export default async function TrailPage({ params }: Args) {
               { label: 'Apă', value: t.water.join(', ') },
             ]}
           />
-          <p className="actions">
-            <a href={t.source} className="arrow">
-              Descriere pas cu pas și track GPS
-            </a>
-          </p>
+          <Buttons actions={[{ label: 'Descriere pas cu pas și track GPS', href: t.source }]} />
           <p className="note">
             Link către pagina oficială a traseului, pe kogayon.ro. Descrierile de acolo nu sunt datate, iar trei trasee care pornesc din Costești au fost remarcate în toamna lui 2026: întreabă la asociație despre starea marcajelor înainte de plecare.
           </p>
@@ -74,23 +74,13 @@ export default async function TrailPage({ params }: Args) {
         </div>
       </section>
       {near.length > 0 && (
-        <section className="band tone-mint">
-          <div className="wrap">
-            <h2>{t.area.startsWith('Din') ? 'Alte trasee din interiorul parcului' : `Alte trasee din ${t.area.replace('Satul ', '')}`}</h2>
-            <ul className="plates plates-row">
-              {near.map((o) => (
-                <li key={o.number}>
-                  <Link href={`/trasee/${o.number}`} className="plate">
-                    <Waymark mark={o.waymark} />
-                    <strong>{o.to}</strong>
-                    <span className="plate-from">din {o.from}</span>
-                    <span className="plate-time">{o.summer}</span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
+        <Section title={t.area.startsWith('Din') ? 'Alte trasee din interiorul parcului' : `Alte trasee din ${t.area.replace('Satul ', '')}`} tone="mint">
+          <ul className="cards">
+            {near.map((o) => (
+              <TrailCard key={o.number} trail={o} />
+            ))}
+          </ul>
+        </Section>
       )}
     </>
   )
