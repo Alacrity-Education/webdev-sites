@@ -36,6 +36,7 @@ Added: „Toate festivalurile” (`/festivaluri`). Pages that have an address on
 - School fees: 2025–2026 and 2026–2027 are both linked. 2026–2027 used.
 - Ansamblul „Mara”: 55, 57 and 58 years. 58 used (November 2026).
 - „Marmația”: 55th edition on one page, 58th in the 2026 announcement. 58 used.
+- Medieval festival: the calendar gives 14–17 May for all of „Sighet 700”; the announcement of 13 May gives 16–17 May for the festival and 14 May for the parade. The announcement is used.
 - Poetry festival: 23–25 September and 15–17 October in the calendar; 24–26 September in the programme and in the report of the opening. 24–26 September used.
 - „Viorel Costin”: 12–13 November in the calendar, 13 November in the last announcement and on the poster. 13 November used.
 - „Cântecul Neamului”: the calendar has „Festivalul Național de Cântece de Cătănie și Cântece Patriotice”, 28–29 May. The regulations, the poster and the report say 28 May and use the name „Cântecul Neamului” for the same two sections. Those are used.
