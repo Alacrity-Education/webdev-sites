@@ -12,9 +12,9 @@ import { useNow } from './useNow'
 
 const GROUPS = ['all', 'simfonic', 'cameral', 'coral'] as const
 
-const ConcertCard = ({ r, lang, level }: { r: Row; lang: Lang; level: 3 | 4 }) => (
+const ConcertCard = ({ r, lang, level, past }: { r: Row; lang: Lang; level: 3 | 4; past?: boolean }) => (
   <Card href={r.href} external={r.external ? t(lang).external : undefined} title={r.title} level={level}
-    meta={r.time ? `${r.when}, ${atTime(lang, r.time)}` : r.when}
+    meta={past ? r.dateLabel : `${r.when}, ${atTime(lang, r.time!)}`}
     image={<Banner name={r.banner} alt="" sizes="(min-width: 1000px) 26rem, (min-width: 640px) 50vw, 100vw" />}>
     {r.people && <p>{r.people}</p>}
     {r.works && <p className="quiet">{r.works}</p>}
@@ -29,7 +29,7 @@ export function Programme({ rows, lang, builtAt, mode, skip = 0, limit }: {
   const now = useNow(builtAt)
   const [group, setGroup] = useState<'all' | Group>('all')
   const inTime = rows.filter((r) => isPast(r.iso, now) === (mode === 'past')).slice(mode === 'upcoming' ? skip : 0)
-  if (mode === 'past') return <ol className="cards">{inTime.reverse().slice(0, limit).map((r) => <ConcertCard key={r.id} r={r} lang={lang} level={3} />)}</ol>
+  if (mode === 'past') return <ol className="cards">{inTime.reverse().slice(0, limit).map((r) => <ConcertCard key={r.id} r={r} lang={lang} level={3} past />)}</ol>
   if (!inTime.length) return <p className="quiet">{s.noneUpcoming}</p>
   if (limit) return <ol className="cards">{inTime.slice(0, limit).map((r) => <ConcertCard key={r.id} r={r} lang={lang} level={3} />)}</ol>
   const shown = inTime.filter((r) => group === 'all' || r.group === group)

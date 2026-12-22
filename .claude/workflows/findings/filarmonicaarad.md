@@ -72,6 +72,11 @@ Built from the structure of `site/filarmonicams`: own `src/` and plain CSS inste
 - `crawl.mjs` asks for linked photos three at a time and does not know the English notice. A copy with one request per second and "Unofficial website" in the pattern was used here.
 - Concerts given twice can have a page for each evening, with its own ticket link (7 and 8 January). Go through the listing pages, not only the calendar.
 
+- Romanian texts here contain an invisible word joiner (U+2060) after the hyphen in "Scrieți-ne", "într-o" and similar words. Searching for them needs the joiner too.
+- `contrast.mjs` reads only the pages linked from `/`. Pass the English paths as arguments.
+
 ## Checks done
 
 54 pages, no broken links, sections or pictures; every linked official page and document answers. Menu test in both languages at 1440, 1024 and 375 px. No sideways scroll from 320 to 1920 px. Text contrast. "Next concert" tested with the clock at 7 January, 24 February and 10 March 2027. Ticket links on bilete.ro are copied from the official event pages and were not opened.
+
+Second check, 22 December 2026: names and roles, prices, box office hours, all twelve concerts (text, poster, ticket link), history and biographies were compared again with the official pages. Changed: subscription prices at 320 px, contrast of the title over the hall photograph, full dates for past concerts, the marked placeholder of the New Year's Concert, and the wording about recruitment on "Cariere".

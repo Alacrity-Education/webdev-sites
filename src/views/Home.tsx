@@ -89,7 +89,7 @@ export function Home({ lang }: { lang: Lang }) {
       </section>
 
       <section className="wrap section">
-        <Duo image={<Plain path="2015/05/Inaugurarea-Palatului-Cultural.jpg" alt={ro ? 'Palatul Cultural din Arad într-o fotografie veche: fațada cu coloane și turnul central' : 'The Palace of Culture in Arad in an old photograph: the columned front and the central tower'} />}>
+        <Duo image={<Plain path="2015/05/Inaugurarea-Palatului-Cultural.jpg" alt={ro ? 'Palatul Cultural din Arad într-⁠o fotografie veche: fațada cu coloane și turnul central' : 'The Palace of Culture in Arad in an old photograph: the columned front and the central tower'} />}>
           <h2>{ro ? '200 de ani de muzică' : '200 years of music'}</h2>
           <p>{ro
             ? 'În 1833 se înființa la Arad primul conservator de pe teritoriul României. Au urmat concertele lui Liszt, Johann Strauss, Brahms, Enescu și Bartók.'

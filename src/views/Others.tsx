@@ -56,11 +56,11 @@ export function Education({ lang }: { lang: Lang }) {
         <div className="wrap halves">
           <div>
             <h2>{ro ? 'De ce muzica' : 'Why music'}</h2>
-            <p>{ro ? 'Credem în potențialul muzicii clasice de a-și influența în mod pozitiv publicul de toate vârstele. Muzica e parte esențială a unei educații care încurajează curiozitatea, creativitatea, descoperirea.' : 'We believe in the positive influence of classical music on people of all ages. Music is an essential part of an education that encourages curiosity, creativity and discovery.'}</p>
+            <p>{ro ? 'Credem în potențialul muzicii clasice de a-⁠și influența în mod pozitiv publicul de toate vârstele. Muzica e parte esențială a unei educații care încurajează curiozitatea, creativitatea, descoperirea.' : 'We believe in the positive influence of classical music on people of all ages. Music is an essential part of an education that encourages curiosity, creativity and discovery.'}</p>
           </div>
           <div>
             <h2>{ro ? 'Mai multe informații' : 'More information'}</h2>
-            <p>{ro ? 'Întrebați-ne despre programele educative actuale sau viitoare: ' : 'Ask us about current and future educational programmes: '}<a href="mailto:office@filarmonicaarad.ro">office@filarmonicaarad.ro</a>, <a href="tel:+40730643696">0730 643 696</a>.</p>
+            <p>{ro ? 'Întrebați-⁠ne despre programele educative actuale sau viitoare: ' : 'Ask us about current and future educational programmes: '}<a href="mailto:office@filarmonicaarad.ro">office@filarmonicaarad.ro</a>, <a href="tel:+40730643696">0730 643 696</a>.</p>
           </div>
         </div>
       </section>
@@ -112,7 +112,7 @@ export function Hire({ lang }: { lang: Lang }) {
         <section>
           <h2>{ro ? 'Sala de concerte' : 'Concert hall'}</h2>
           <ol className="steps">
-            <li>{ro ? <>Completați cererea și depuneți-o la registratura Filarmonicii sau trimiteți-o la {mail}.</> : <>Fill in the request and hand it in at the Philharmonic’s registry or send it to {mail}.</>}</li>
+            <li>{ro ? <>Completați cererea și depuneți-⁠o la registratura Filarmonicii sau trimiteți-⁠o la {mail}.</> : <>Fill in the request and hand it in at the Philharmonic’s registry or send it to {mail}.</>}</li>
             <li>{ro ? 'Atașați copia actului de înregistrare la Registrul Comerțului (SRL, PFA, II, IF) sau copia CIF (asociații) și acordul privind prelucrarea datelor.' : 'Attach a copy of the trade register certificate (companies and sole traders) or of the tax registration certificate (associations), and the data processing consent.'}</li>
             <li>{ro ? 'Pe baza cererii aprobate se întocmesc contractul și factura.' : 'Once the request is approved you receive a contract and an invoice.'}</li>
             <li>{ro ? 'Plătiți prin virament cu cel puțin 4 zile lucrătoare înainte de eveniment.' : 'Pay by bank transfer at least 4 working days before the event.'}</li>
@@ -124,7 +124,7 @@ export function Hire({ lang }: { lang: Lang }) {
           <h2>{ro ? 'Ședințe foto în foyer' : 'Photo sessions in the foyer'}</h2>
           <p className="price">200 lei/{ro ? 'oră' : 'hour'}</p>
           <ol className="steps">
-            <li>{ro ? <>Depuneți cererea la registratură sau trimiteți-o la {mail}. Menționați numărul de ore.</> : <>Hand in the request at the registry or send it to {mail}. State the number of hours.</>}</li>
+            <li>{ro ? <>Depuneți cererea la registratură sau trimiteți-⁠o la {mail}. Menționați numărul de ore.</> : <>Hand in the request at the registry or send it to {mail}. State the number of hours.</>}</li>
             <li>{ro ? 'Atașați copia actului de identitate (persoane fizice) sau a actului de înregistrare ori CIF (persoane juridice) și acordul privind prelucrarea datelor.' : 'Attach a copy of your identity card (individuals) or of the registration certificate (organisations), and the data processing consent.'}</li>
             <li>{ro ? 'Plătiți factura prin virament cu cel puțin 2 zile lucrătoare înainte.' : 'Pay the invoice by bank transfer at least 2 working days before.'}</li>
           </ol>
@@ -151,7 +151,7 @@ export function Contact({ lang }: { lang: Lang }) {
   return (
     <>
       <PageHead title="Contact"
-        lead={ro ? 'Aveți întrebări, idei sau sugestii? Scrieți-ne și vă vom răspunde în scurt timp.' : 'Do you have questions, ideas or suggestions? Write to us and we will answer in due time.'} />
+        lead={ro ? 'Aveți întrebări, idei sau sugestii? Scrieți-⁠ne și vă vom răspunde în scurt timp.' : 'Do you have questions, ideas or suggestions? Write to us and we will answer shortly.'} />
       <div className="wrap section halves">
         <section>
           <h2>{ro ? 'Telefon și e-mail' : 'Phone and e-mail'}</h2>

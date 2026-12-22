@@ -86,7 +86,7 @@ main > .tint:last-child { margin-bottom: calc(-1 * var(--space)); }
 .hero > * { grid-area: 1 / 1; }
 .hero img { width: 100%; height: clamp(30rem, 74vh, 44rem); object-fit: cover; object-position: 60% 62%; }
 .hero-text { position: relative; align-self: center; }
-@media (min-width: 900px) { .hero::after { content: ''; grid-area: 1 / 1; background: linear-gradient(90deg, rgb(23 20 19 / 0.6) 25%, transparent 55%); } .hero-text { z-index: 1; } }
+@media (min-width: 900px) { .hero::after { content: ''; grid-area: 1 / 1; background: linear-gradient(90deg, rgb(23 20 19 / 0.7) 30%, transparent 70%); } .hero-text { z-index: 1; } }
 .hero h1 { font-size: clamp(2.7rem, 6.4vw, 5rem); }
 .hero-text > p:not(.actions) { max-width: 25rem; margin-top: 1.1rem; font-size: 1.1875rem; line-height: 1.5; }
 .hero .btn-second { border-color: #fff; color: #fff; }
@@ -193,7 +193,7 @@ h1 + .lead { margin-top: 1rem; }
   .prices tbody :is(th, td) { padding: 0; width: auto; text-align: left; }
   .prices tbody th { width: 2rem; margin-right: -1rem; }
   .prices .seats { flex: 1 1 calc(100% - 4rem); }
-  .prices td.num { margin-left: 0; }
+  .prices tbody td.num { padding: 0; text-align: left; }
   .prices td.num:nth-child(3) { margin-left: 2.75rem; }
   .prices td.num::before { content: attr(data-label); display: block; font-weight: 400; font-size: 0.9375rem; color: var(--muted); }
 }

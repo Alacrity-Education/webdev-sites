@@ -17,7 +17,7 @@ export default function NotFound() {
       <Shell lang="ro" page="home">
         <div className="wrap section">
           <h1>Pagina nu există</h1>
-          <p className="lead">Poate că adresa s-a schimbat.</p>
+          <p className="lead">Poate că adresa s-⁠a schimbat.</p>
           <p className="actions">
             <a className="btn" href={href('events', 'ro')}>Calendar evenimente</a>
             <a className="btn btn-second" href="/">Prima pagină</a>

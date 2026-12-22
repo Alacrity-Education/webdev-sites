@@ -109,7 +109,7 @@ export function Careers({ lang }: { lang: Lang }) {
             <p>{ro ? 'Angajare prin negociere directă, pe perioadă determinată, a personalului artistic.' : 'Fixed-term employment of artistic staff, by direct negotiation.'}</p>
           </Card>
         </ul>
-        <p className="after quiet">{ro ? `La ${longDate(lang, READ_ON)} nu era publicat niciun alt concurs. ` : `No other competition was published on ${longDate(lang, READ_ON)}. `}<Ext to={`${OFFICIAL}/despre-noi/cariere/`} lang={lang}>{ro ? 'Toate anunțurile de angajare' : 'All recruitment notices'}</Ext></p>
+        <p className="after quiet">{ro ? `La ${longDate(lang, READ_ON)} nu era publicat niciun concurs mai nou. ` : `No newer competition had been published by ${longDate(lang, READ_ON)}. `}<Ext to={`${OFFICIAL}/despre-noi/cariere/`} lang={lang}>{ro ? 'Toate anunțurile de angajare' : 'All recruitment notices'}</Ext></p>
       </section>
       <section className="wrap section">
         <h2>{ro ? 'Întrebări despre angajare' : 'Questions'}</h2>
