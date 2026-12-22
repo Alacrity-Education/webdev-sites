@@ -1,0 +1,130 @@
+{
+  "id": 2,
+  "_status": "published",
+  "key": "activities",
+  "title": {
+    "en": "Main Activities",
+    "ro": "Activități principale"
+  },
+  "meta": {
+    "description": {
+      "en": "Sistem Euroteh's two main directions: research, design and development, and production of windings and special electric machines.",
+      "ro": "Cele două direcții principale ale Sistem Euroteh: cercetare, proiectare și dezvoltare, respectiv producție de bobinaje și mașini electrice speciale."
+    }
+  },
+  "hero": {
+    "title": {
+      "en": "Main Activities",
+      "ro": "Activități principale"
+    },
+    "lead": {
+      "en": "Starting from its technical and material possibilities and its human resources, Sistem Euroteh has two main activity directions.",
+      "ro": "Pornind de la posibilitățile tehnice și materiale și de la resursele umane, Sistem Euroteh are două direcții principale de activitate."
+    },
+    "drawing": {
+      "src": "/drawings/servomotor.svg",
+      "width": 320,
+      "height": 240,
+      "alt": {
+        "en": "Drawing of a servomotor in lengthwise section",
+        "ro": "Desenul unui servomotor în secțiune prin lung"
+      },
+      "caption": {
+        "en": "Explanatory drawing, not a product of the company.",
+        "ro": "Desen explicativ, nu un produs al firmei."
+      }
+    }
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "columns": [
+        {
+          "title": {
+            "en": "Research, design and development",
+            "ro": "Cercetare, proiectare și dezvoltare"
+          },
+          "items": [
+            {
+              "en": "Cooperation under national scientific research programs with specialists from research, design and development institutions in the electrical engineering field.",
+              "ro": "Cooperare în cadrul programelor naționale de cercetare cu specialiști din instituții de cercetare, proiectare și dezvoltare în domeniul ingineriei electrice."
+            },
+            {
+              "en": "Activities financed with own resources or by business partners, in order to develop new special electric machines.",
+              "ro": "Activități finanțate din resurse proprii sau de parteneri de afaceri, pentru a dezvolta mașini electrice speciale noi."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Production",
+            "ro": "Producție"
+          },
+          "items": [
+            {
+              "en": "Winding manufacturing for special electric machines.",
+              "ro": "Fabricarea bobinajelor pentru mașini electrice speciale."
+            },
+            {
+              "en": "Manufacturing of special electric machines, low and medium power, and of integrated systems based on electric machines.",
+              "ro": "Fabricarea mașinilor electrice speciale, de putere mică și medie, și a sistemelor integrate bazate pe mașini electrice."
+            }
+          ]
+        }
+      ],
+      "after": {
+        "en": "The company has a complex and professional team of specialists for R&D activities, as well as for production.",
+        "ro": "Compania are o echipă complexă și profesionistă atât pentru activitățile de C&D, cât și pentru producție."
+      },
+      "actions": [
+        {
+          "label": {
+            "en": "Products",
+            "ro": "Produse"
+          },
+          "href": "@products"
+        },
+        {
+          "label": {
+            "en": "Research & development",
+            "ro": "Cercetare și dezvoltare"
+          },
+          "href": "@research"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "tone": "brand",
+      "title": {
+        "en": "Prices and lead times",
+        "ro": "Prețuri și termene"
+      },
+      "text": [
+        {
+          "en": "The company does not publish prices or lead times. Write or call and say which machine you need.",
+          "ro": "Firma nu publică prețuri sau termene de livrare. Scrieți sau sunați și spuneți de ce mașină aveți nevoie."
+        }
+      ],
+      "actions": [
+        {
+          "label": {
+            "en": "Ask for an offer by e-mail",
+            "ro": "Cereți o ofertă prin e-mail"
+          },
+          "href": {
+            "en": "mailto:{{contact.email}}?subject=Request%20for%20an%20offer",
+            "ro": "mailto:{{contact.email}}?subject=Cerere%20de%20ofert%C4%83"
+          }
+        },
+        {
+          "label": {
+            "en": "Call {{contact.phone}}",
+            "ro": "Sunați: {{contact.phone}}"
+          },
+          "href": "tel:{{contact.phone}}"
+        }
+      ]
+    }
+  ]
+}

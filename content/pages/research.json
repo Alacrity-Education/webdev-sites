@@ -1,0 +1,110 @@
+{
+  "id": 5,
+  "_status": "published",
+  "key": "research",
+  "title": {
+    "en": "Research & development",
+    "ro": "Cercetare și dezvoltare"
+  },
+  "meta": {
+    "description": {
+      "en": "Research and development at Sistem Euroteh: new electric machines of low and medium power and integrated systems based on electric machines.",
+      "ro": "Cercetare și dezvoltare la Sistem Euroteh: mașini electrice noi de putere mică și medie și sisteme integrate bazate pe mașini electrice."
+    }
+  },
+  "hero": {
+    "title": {
+      "en": "Research & development",
+      "ro": "Cercetare și dezvoltare"
+    },
+    "lead": {
+      "en": "The research activity ensures the premises to develop and produce any type of requested electric machine, low and medium power, on the market.",
+      "ro": "Activitatea de cercetare asigură premisele de a dezvolta și produce orice tip de mașină electrică, de putere mică și medie, cerută pe piață."
+    },
+    "drawing": {
+      "src": "/drawings/limited-angle.svg",
+      "width": 320,
+      "height": 240,
+      "alt": {
+        "en": "Drawing of a limited angle torque motor",
+        "ro": "Desenul unui motor de cuplu cu unghi limitat"
+      },
+      "caption": {
+        "en": "Explanatory drawing, not a product of the company.",
+        "ro": "Desen explicativ, nu un produs al firmei."
+      }
+    }
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "columns": [
+        {
+          "title": {
+            "en": "Two conditions",
+            "ro": "Două condiții"
+          },
+          "items": [
+            {
+              "en": "To satisfy the customer's needs.",
+              "ro": "Satisfacerea nevoilor clientului."
+            },
+            {
+              "en": "To meet Sistem Euroteh's efficiency criteria.",
+              "ro": "Îndeplinirea criteriului de eficiență al Sistem Euroteh."
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Team and programs",
+            "ro": "Echipă și programe"
+          },
+          "items": [
+            {
+              "en": "Research activity allows the company to be a partner in national and international research programs.",
+              "ro": "Activitatea de cercetare permite firmei să fie partener în programe de cercetare naționale și internaționale."
+            },
+            {
+              "en": "The experience of the R&D specialists and the technical facilities allow a quick development of new electric machines and of integrated systems based on electric machines.",
+              "ro": "Experiența specialiștilor din departamentul de C&D și structura facilităților tehnice de bază permit o dezvoltare rapidă a unor noi mașini electrice și sisteme integrate bazate pe mașini electrice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "tone": "brand",
+      "title": {
+        "en": "Prices and lead times",
+        "ro": "Prețuri și termene"
+      },
+      "text": [
+        {
+          "en": "The company does not publish prices or lead times. Write or call and say which machine you need.",
+          "ro": "Firma nu publică prețuri sau termene de livrare. Scrieți sau sunați și spuneți de ce mașină aveți nevoie."
+        }
+      ],
+      "actions": [
+        {
+          "label": {
+            "en": "Ask for an offer by e-mail",
+            "ro": "Cereți o ofertă prin e-mail"
+          },
+          "href": {
+            "en": "mailto:{{contact.email}}?subject=Request%20for%20an%20offer",
+            "ro": "mailto:{{contact.email}}?subject=Cerere%20de%20ofert%C4%83"
+          }
+        },
+        {
+          "label": {
+            "en": "Call {{contact.phone}}",
+            "ro": "Sunați: {{contact.phone}}"
+          },
+          "href": "tel:{{contact.phone}}"
+        }
+      ]
+    }
+  ]
+}

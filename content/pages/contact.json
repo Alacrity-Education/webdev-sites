@@ -1,107 +1,74 @@
 {
-  "id": 21,
-  "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
+  "id": 6,
+  "_status": "published",
+  "key": "contact",
+  "title": {
+    "en": "Contact Us",
+    "ro": "Contactați-ne"
+  },
+  "meta": {
+    "title": {
+      "en": "Contact",
+      "ro": "Contact"
     },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "description": {
+      "en": "Phone, e-mail and address of Sistem Euroteh SRL in Mărăcineni, Buzău county, Romania.",
+      "ro": "Telefonul, adresa de e-mail și adresa Sistem Euroteh SRL din Mărăcineni, județul Buzău."
+    }
+  },
+  "hero": {
+    "title": {
+      "en": "Contact Us",
+      "ro": "Contactați-ne"
+    },
+    "lead": {
+      "en": "For an offer, write or call and say which machine you need.",
+      "ro": "Pentru o ofertă, scrieți sau sunați și spuneți de ce mașină aveți nevoie."
+    },
+    "actions": [
+      {
+        "label": {
+          "en": "Ask for an offer by e-mail",
+          "ro": "Cereți o ofertă prin e-mail"
+        },
+        "href": {
+          "en": "mailto:{{contact.email}}?subject=Request%20for%20an%20offer",
+          "ro": "mailto:{{contact.email}}?subject=Cerere%20de%20ofert%C4%83"
+        }
+      },
+      {
+        "label": {
+          "en": "Call {{contact.phone}}",
+          "ro": "Sunați: {{contact.phone}}"
+        },
+        "href": "tel:{{contact.phone}}"
+      }
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
+      "blockType": "contactFacts",
+      "title": "Sistem Euroteh SRL",
       "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
+        "en": "Search for the address in Google Maps",
+        "ro": "Căutați adresa în Google Maps"
       },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
+      "source": {
+        "en": "From the [official contact page](https://sistemeuroteh.ro/index.php?option=com_contact&view=contact&id=1&Itemid=59&lang=en), read on {{checked}}.",
+        "ro": "De pe [pagina oficială de contact](https://sistemeuroteh.ro/index.php?option=com_contact&view=contact&id=1&Itemid=59&lang=ro), citită la {{checked}}."
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "tone": "pale",
+      "title": {
+        "en": "Opening hours",
+        "ro": "Program"
+      },
+      "missing": {
+        "en": "opening hours and company registration data, from the company. Call before you visit.",
+        "ro": "programul de lucru și datele de înregistrare ale firmei, de la firmă. Sunați înainte de vizită."
       }
     }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  ]
 }

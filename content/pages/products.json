@@ -1,0 +1,92 @@
+{
+  "id": 4,
+  "_status": "published",
+  "key": "products",
+  "title": {
+    "en": "Products",
+    "ro": "Produse"
+  },
+  "meta": {
+    "description": {
+      "en": "Electric machines developed and produced by Sistem Euroteh: brushless servomotors, DC brushless machines, resolvers, torque motors, tacho-generators, electromagnetic brakes.",
+      "ro": "Mașini electrice dezvoltate și produse de Sistem Euroteh: servomotoare și mașini fără perii, resolvere, motoare de cuplu, tahogeneratoare, frâne electromagnetice."
+    }
+  },
+  "hero": {
+    "title": {
+      "en": "Products",
+      "ro": "Produse"
+    },
+    "lead": {
+      "en": "The main types of electric machines developed and produced by Sistem Euroteh.",
+      "ro": "Principalele tipuri de mașini electrice dezvoltate și produse de Sistem Euroteh."
+    }
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "source": {
+        "en": "The drawings explain the type of machine; they are not products of the company. Product list from the [official products page](https://sistemeuroteh.ro/index.php?option=com_content&view=article&id=49&Itemid=56&lang=en), which also shows photographs, read on {{checked}}.",
+        "ro": "Desenele explică tipul de mașină și nu arată produse ale firmei. Lista este de pe [pagina oficială de produse](https://sistemeuroteh.ro/index.php?option=com_content&view=article&id=49&Itemid=56&lang=ro), unde se află și fotografii, citită la {{checked}}."
+      }
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": {
+        "en": "Linear motors and service",
+        "ro": "Motoare liniare și întreținere"
+      },
+      "text": [
+        {
+          "en": "Besides this list, the company's [quality statement](@quality) also names linear motors, and service for the machines it makes.",
+          "ro": "Pe lângă această listă, [declarația firmei privind calitatea](@quality) numește și motoarele liniare, precum și întreținerea mașinilor pe care le produce."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": {
+        "en": "Technical data",
+        "ro": "Date tehnice"
+      },
+      "missing": {
+        "en": "product photographs, technical data and data sheets, from the company. Until then, ask for the data of a product by [e-mail or phone](@contact).",
+        "ro": "fotografii de produs, date tehnice și fișe de catalog, de la firmă. Până atunci, cereți datele unui produs [prin e-mail sau la telefon](@contact)."
+      }
+    },
+    {
+      "blockType": "text",
+      "tone": "brand",
+      "title": {
+        "en": "Prices and lead times",
+        "ro": "Prețuri și termene"
+      },
+      "text": [
+        {
+          "en": "The company does not publish prices or lead times. Write or call and say which machine you need.",
+          "ro": "Firma nu publică prețuri sau termene de livrare. Scrieți sau sunați și spuneți de ce mașină aveți nevoie."
+        }
+      ],
+      "actions": [
+        {
+          "label": {
+            "en": "Ask for an offer by e-mail",
+            "ro": "Cereți o ofertă prin e-mail"
+          },
+          "href": {
+            "en": "mailto:{{contact.email}}?subject=Request%20for%20an%20offer",
+            "ro": "mailto:{{contact.email}}?subject=Cerere%20de%20ofert%C4%83"
+          }
+        },
+        {
+          "label": {
+            "en": "Call {{contact.phone}}",
+            "ro": "Sunați: {{contact.phone}}"
+          },
+          "href": "tel:{{contact.phone}}"
+        }
+      ]
+    }
+  ]
+}
