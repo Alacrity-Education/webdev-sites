@@ -13,6 +13,8 @@ export type Festival = {
   month: string
   place: string
   entry?: string
+  /** Source of the dates, where official pages differ. */
+  note?: string
   lead: string
   about: string[]
   program: Program[]
@@ -137,6 +139,7 @@ export const FESTIVALS: Festival[] = [
     time: '18:30',
     month: 'august',
     place: 'Parcul „Grădina Morii”',
+    note: 'Orele sunt cele de pe afișul festivalului, publicat pe 22 iulie 2026.',
     lead: 'Festivalul Național-Concurs de Muzică Folk: două seri cu tineri interpreți și artiști consacrați, în aer liber.',
     about: [
       'Prima seară este a concursului, a doua aduce premiile. În ambele seri urcă pe scenă și invitați în recital.',
@@ -177,6 +180,7 @@ export const FESTIVALS: Festival[] = [
     time: '22:15',
     month: 'mai',
     place: 'Parcul „Grădina Morii”',
+    note: 'Zilele sunt cele din anunțul festivalului, 13 mai 2026. Calendarul anului dă 14–17 mai pentru toată sărbătoarea „Sighet 700”.',
     lead: 'Un sat medieval în parc, cu ateliere, lupte, dansuri de curte și concerte.',
     about: [
       'Ediția 2026 a făcut parte din „Sighet 700”, sărbătoarea celor 700 de ani de la prima atestare documentară a orașului, între 14 și 17 mai.',
@@ -229,6 +233,7 @@ export const FESTIVALS: Festival[] = [
     time: '14:30',
     month: 'septembrie',
     place: 'Centrul Cultural, Memorialul Sighet și Muzeul Satului',
+    note: 'Zilele sunt cele din programul publicat pe 18 septembrie 2026. Calendarul aprobat în martie dădea 23–25 septembrie și 15–17 octombrie.',
     lead: 'Unul dintre cele mai vechi festivaluri de poezie din România: trei zile de recitaluri, dezbateri și premii.',
     about: [
       'La Sighet vin poeți din țară și de peste hotare. Programul din 2026 a dus de la Centrul Cultural la Memorialul Sighet, la Muzeul Satului și, în ultima seară, la Desești, la Serile de Poezie „Nichita Stănescu”.',

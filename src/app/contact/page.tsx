@@ -31,6 +31,7 @@ const PLACES = [
     href: '/scoala-de-arta',
     name: 'Școala de Artă „Gheorghe Chivu”',
     head: 'prof. Ioan Dunca',
+    note: 'Numele este cel din fișa de taxe din 2 octombrie 2026. Pagina oficială de contact o indică pe Cristina Kovy. De confirmat.',
     address: 'Str. Traian nr. 1-3, etajul 1',
     q: 'Strada Traian 1-3',
     mail: EMAIL,
@@ -57,7 +58,16 @@ export default function Contact() {
             big
             rows={[
               ['Telefon', <a href={PHONE.href}>{PHONE.label}</a>],
-              ['E-mail', <Mail to={EMAIL} />],
+              [
+                'E-mail',
+                <>
+                  <Mail to={EMAIL} />
+                  <span className="source">
+                    Fișa de taxe a Școlii de Artă, 2 octombrie 2026, dă și adresa{' '}
+                    <Mail to="centrulculturalsighet@yahoo.com" />.
+                  </span>
+                </>,
+              ],
               [
                 'Adresă',
                 <>
@@ -97,7 +107,10 @@ export default function Contact() {
                   <br />
                   <Ext href={map(p.q)}>Vezi pe hartă</Ext>
                 </p>
-                <p>Șef serviciu: {p.head}</p>
+                <p>
+                  Șef serviciu: {p.head}
+                  {p.note && <span className="source">{p.note}</span>}
+                </p>
                 <p>
                   <Mail subject={p.subject} to={p.mail} />
                 </p>

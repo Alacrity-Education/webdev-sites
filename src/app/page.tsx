@@ -100,7 +100,7 @@ export default async function Home() {
               photo={medieval!}
               sizes="(min-width: 900px) 700px, 92vw"
             />
-            <figcaption>Parada medievală „Eternul Maramureș”, mai 2026.</figcaption>
+            <figcaption>Parada medievală „Eternul Maramureș”, 14 mai 2026.</figcaption>
           </figure>
         </div>
       </section>

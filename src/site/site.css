@@ -124,6 +124,12 @@ p {
   font-size: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
   line-height: 1.4;
 }
+.source {
+  display: block;
+  color: var(--soft);
+  font-size: 1rem;
+  line-height: 1.45;
+}
 .todo {
   display: inline-block;
   padding: 0.05rem 0.6rem;

@@ -42,7 +42,7 @@ export const CALENDAR: CalItem[] = [
   {
     start: '2026-05-14',
     end: '2026-05-17',
-    title: 'Sighet 700 și Festivalul Medieval „Eternul Maramureș”',
+    title: '„Sighet 700”, cu Festivalul Medieval „Eternul Maramureș” pe 16 și 17 mai',
     by: `Primăria, Consiliul Local și ${CC}`,
     href: '/festivaluri/medieval-eternul-maramures',
   },

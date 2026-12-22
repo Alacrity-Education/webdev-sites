@@ -52,6 +52,7 @@ export default async function FestivalPage({ params }: Props) {
                 : []),
             ]}
           />
+          {f.note && <p className="source">{f.note}</p>}
           {f.program.length > 0 && (
             <dl className="steps">
               {days.map((d) => (
