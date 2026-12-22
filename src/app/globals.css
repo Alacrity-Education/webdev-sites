@@ -104,9 +104,9 @@ main:focus { outline: none; }
 .trips caption { text-align: left; font-weight: 700; padding-bottom: 0.3rem; }
 .trips th, .trips td { text-align: left; width: 50%; padding: 0.3rem 0; }
 .trips th { font-size: 1rem; font-weight: 400; color: var(--soft); }
-.trips td { font-size: 1.25rem; border-top: 1px solid var(--line); }
+.trips td { white-space: nowrap; font-size: 1.25rem; border-top: 1px solid var(--line); }
 .trips td:first-child { font-weight: 700; }
-.trips td a { display: inline-block; padding-inline: 0.35rem 0.6rem; font-weight: 700; text-decoration: none; }
+.trips td a { display: inline-block; padding-inline: 0.2rem; font-weight: 700; text-decoration: none; }
 .route .note { grid-column: 2 / -1; font-size: 1rem; max-width: 44rem; }
 
 /* two columns, price lines, cards, photographs */
@@ -150,13 +150,15 @@ main:focus { outline: none; }
 .disclaimer { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / 0.3); font-size: 1rem; }
 
 @media (max-width: 1000px) {
+  .departures ul { grid-template-columns: repeat(auto-fill, 5.2rem); }
   .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 860px) {
   .head-row, .head-home .head-row, .two, .contact { grid-template-columns: minmax(0, 1fr); }
   .head:not(.head-home) img { aspect-ratio: 16 / 9; }
   .head-small img { max-width: 367px; }
-  .cards { grid-template-columns: minmax(0, 1fr); max-width: 34rem; }
+  .cards { gap: 1rem; }
+  .card h3, .card p { padding-inline: 0.9rem; }
   .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
   .shots img:first-child:nth-last-child(3) { grid-column: span 2; aspect-ratio: 16 / 9; }
   .route { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem 1.5rem; }
@@ -164,6 +166,8 @@ main:focus { outline: none; }
   .route h3 span { display: inline; margin-left: 0.4rem; }
 }
 @media (max-width: 760px) {
+  .cards { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .card h3, .card p { padding-inline: 1.25rem; }
   .phones { grid-template-columns: minmax(0, 1fr); }
   .phone { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1rem; padding: 0.8rem 1.25rem; }
   .phone p { font-size: 1.6rem; margin: 0; }
