@@ -60,13 +60,15 @@ figcaption { margin-top: .75rem; }
 .brand .logo { width: 6.5rem; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--green); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); --sm-button: var(--orange); --sm-button-ink: #1b1200; }
 .site-header .sm-burger { min-width: 6.75rem; justify-content: flex-end; }
-.site-header .sm-group > ul a { padding-left: 1.75rem; }
+.site-header .sm .sm-group > ul a { padding-left: 1.75rem; }
 /* The box types sit under "Cutii carton", as in the firm's own menu; their heading is for screen readers. */
 .site-header .sm-group-title { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
 @media (min-width: 1024px) {
   .site-header .sm-list { gap: .75rem; }
   .site-header .sm-cta { margin-left: .75rem; }
-  .site-header .sm-panel { max-height: calc(100dvh - var(--header) - 1rem); }
+  /* One column, so the box types stay under their parent. */
+  .site-header .sm-panel[data-panel] { columns: 1; max-height: calc(100dvh - var(--header) - 1rem); }
+  .site-header .sm-panel a { padding-block: .45rem; }
 }
 
 /* First screens */
