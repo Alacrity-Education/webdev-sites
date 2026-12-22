@@ -1,107 +1,69 @@
 {
-  "id": 21,
+  "id": 6,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Alfa Con, Str. Industriilor nr. 17, Curtea de Argeș. Telefon/fax 0248 722 250, e-mail alfacon.ro@gmail.com."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru informații suplimentare, contracte și comenzi, contactați firma la sediu, la telefon sau prin e-mail.",
+    "actions": [
+      {
+        "label": "Sunați: 0248 722 250",
+        "href": "tel:+40248722250"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:alfacon.ro@gmail.com"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Adresă",
+          "value": "Str. Industriilor nr. 17\nCurtea de Argeș, jud. Argeș"
+        },
+        {
+          "label": "Telefon/fax",
+          "value": "[0248 722 250](tel:+40248722250)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[alfacon.ro@gmail.com](mailto:alfacon.ro@gmail.com)"
+        },
+        {
+          "label": "Persoane de contact",
+          "value": "Dumitru Giuclea, administrator\nEcaterina Lazarescu, director\nDupă [pagina de contact a firmei](http://alfacon.ro/contact.htm) din aprilie 2012, unde sunt și numerele directe."
+        },
+        {
+          "label": "Firma",
+          "value": "S.C. Alfa Con S.R.L.\nReg. Com. J03/105/1991\nCod fiscal 157189"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele în care sediul este deschis. Până atunci, sunați înainte de a veni."
+    },
+    {
+      "blockType": "map",
+      "tone": "pale",
+      "title": "Cum ajungeți",
+      "caption": "Schiță refăcută după planul de pe site-ul firmei. Nu este la scară.",
+      "actions": [
+        {
+          "label": "Căutați strada pe Google Maps",
+          "href": "https://www.google.com/maps/search/?api=1&query=Strada%20Industriilor%2C%20Curtea%20de%20Arge%C8%99"
+        }
+      ]
+    }
+  ]
 }
