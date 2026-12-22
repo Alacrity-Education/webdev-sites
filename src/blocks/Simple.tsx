@@ -164,9 +164,14 @@ export const Sights = ({ items, ...section }: SectionProps & { items: { title: s
   </Section>
 )
 
-export const Gallery = ({ images, ...section }: SectionProps & { images: Media[] }) => (
+export const Gallery = ({ images, note, ...section }: SectionProps & { images: Media[]; note?: string }) => (
   <Section {...section}>
     <Photos images={images} />
+    {note && (
+      <p className="photos-note">
+        <Text>{note}</Text>
+      </p>
+    )}
   </Section>
 )
 

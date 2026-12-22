@@ -36,15 +36,17 @@ The original menu is flat, so this one is flat too, in the same order. Only Reze
 
 ## Choices to know
 
-- Restaurant: the page gives 120 seats in all and two rooms of 80 and 25. The two rooms are shown; the difference is in the placeholder.
-- Conference room: 20 seats on its own page and on the home page, 30 on Servicii. 20 is used.
+- Restaurant: the page gives 120 seats in all and two rooms of 80 and 25. The two rooms are shown; ask the firm for the total.
+- Conference room: 20 seats on its own page and on the home page, 30 on Servicii. 20 is used; larger groups are asked to phone.
 - The two large rooms are "suite" on the home and rates pages and "apartamente" on Servicii and in the gallery. "Suite" is used here.
-- Parking: the home page is the most exact (motorcycles and bicycles at the guest house, cars in the paid town car park). Servicii lists parking under both free and paid services.
+- Parking: the home page is the most exact (motorcycles and bicycles at the guest house, cars in the paid town car park). Servicii lists parking under both free and paid services: ask the firm.
 - Phone: 0733 032 941 is on every page about rooms, food and contact. The two policy pages and one picture show another number, which is left out.
 - The policy mentions bookings through Booking.com, but the site has no such link, so none is given.
 - Three stars appear only in the logo and on the street sign. No text here mentions a category.
 - Coaches: the home page names the departure towns without times, so visitors are asked to check with Normandia.
 - `microbuz-vito.jpg` is cropped from the picture on the car hire page, without the persons in it.
+- The fair at Bistrița (8 September) is named by its place, not by the wording of the official page.
+- Pizzas come from the nutrition file; the poster also shows Prosciutto e Funghi: ask the firm whether it is on the menu.
 - Events: "team-building" and festive meals stand only in the picture of the home page tile ("poate gazdui"), so the home page is named as a source too.
 - The gallery leaves out near duplicates, the oven photo with the maker's address and the small food pictures.
 
