@@ -12,8 +12,9 @@ export type Vehicle = {
   slug: string
   year: number | null
   prices: Price[]
-  /** An offer whose dates have passed. */
-  promo?: { amount: number; from: string; to: string }
+  /** The official page still prints this offer price under the struck-through usual one, after the offer's dates.
+   *  Neither is presented as valid. `head`: the VAT basis the page's own title line gives for the offer price. */
+  promo?: { amount: number; head: 'inc' | 'ex'; from: string; to: string }
   /** The price before the reduction, when the official page shows both. */
   was?: number
   warranty?: boolean

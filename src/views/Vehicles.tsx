@@ -47,7 +47,11 @@ export function Card({ v, lang, level = 3 }: { v: Vehicle; lang: Lang; level?: 2
         <span className="card-text">
           <H>{fullName(v)}</H>
           <span className="card-facts">{[v.year, p.v && !v.prices.some((q) => q.v === 'Black Metallic') ? p.v : null, ...(s.seats === '6/4' ? facts.slice(0, -1) : facts)].filter(Boolean).join(' · ')}</span>
-          <span className="price">{v.prices.length > 1 && x('de la ', '')}<strong>{euro(lang, Math.min(...v.prices.map((q) => q.amount)))}</strong>{v.prices.length > 1 && x('', '-tól')} <small>{vat(lang, p.vat)}</small></span>
+          {v.promo ? (
+            <span className="price"><strong>{euro(lang, p.amount)}</strong> {x('sau', 'vagy')} <strong>{euro(lang, v.promo.amount)}</strong> <small>{vat(lang, p.vat)}. {x('A doua sumă era o ofertă din 2025: întrebați prețul de azi.', 'A második egy 2025-ös akciós ár volt: a mai árról érdeklődjön.')}</small></span>
+          ) : (
+            <span className="price">{v.prices.length > 1 && x('de la ', '')}<strong>{euro(lang, Math.min(...v.prices.map((q) => q.amount)))}</strong>{v.prices.length > 1 && x('', '-tól')} <small>{vat(lang, p.vat)}</small></span>
+          )}
         </span>
       </a>
     </li>
@@ -92,6 +96,29 @@ const PARTS: Record<string, [string, string]> = {
 }
 const COOL: Record<string, [string, string]> = { liquid: ['lichid', 'folyadék'], oil: ['ulei', 'olaj'], air: ['aer', 'levegő'] }
 
+/** Both prices the official model page prints, with the offer's dates. It is not ours to say which one applies. */
+function Offer({ lang, v }: { lang: Lang; v: Vehicle }) {
+  const x = pick(lang)
+  const p = v.prices[0]!
+  const o = v.promo!
+  const dates = `${longDate(lang, o.from)} – ${longDate(lang, o.to)}`
+  return (
+    <>
+      <dl className="prices">
+        <div><dt>{x('Tăiat pe pagina oficială', 'A hivatalos oldalon áthúzva')}</dt><dd><strong>{euro(lang, p.amount)}</strong> {vat(lang, p.vat)}</dd></div>
+        <div><dt>{x(`Preț promoțional, ${dates}`, `Akciós ár, ${dates}`)}</dt><dd><strong>{euro(lang, o.amount)}</strong> {vat(lang, p.vat)}</dd></div>
+      </dl>
+      <p>
+        {x(
+          `Pagina oficială a modelului afișează încă ambele prețuri, cu oferta valabilă în perioada de mai sus, în limita stocului. În titlul ei scrie ${euro('ro', o.amount)} ${vat('ro', o.head)}. Cereți prețul de azi la `,
+          `A modell hivatalos román oldalán ma is mindkét ár szerepel; az akció a fenti időszakra és a készlet erejéig szólt. Az oldal címsorában ${euro('hu', o.amount)} (${vat('hu', o.head)}) áll. A mai árról érdeklődjön: `,
+        )}
+        <Tel to="atv" />.
+      </p>
+    </>
+  )
+}
+
 export function Detail({ lang, v }: { lang: Lang; v: Vehicle }) {
   const x = pick(lang)
   const s = v.specs
@@ -124,13 +151,12 @@ export function Detail({ lang, v }: { lang: Lang; v: Vehicle }) {
         </div>
         <div className="vehicle-buy">
           <h2>{x('Preț', 'Ár')}</h2>
-          <dl className="prices">
+          {v.promo ? <Offer lang={lang} v={v} /> : <dl className="prices">
             {v.prices.map((p) => (
               <div key={p.v}><dt>{/^(T3b|T1b|L7e|Euro 5)$/.test(p.v) ? x(`Omologare ${p.v}`, `${p.v} homologáció`) : p.v || x('Preț afișat', 'Közzétett ár')}</dt><dd><strong>{euro(lang, p.amount)}</strong> {vat(lang, p.vat)}</dd></div>
             ))}
-          </dl>
+          </dl>}
           {v.was && <p>{x(`Redus de la ${euro(lang, v.was)} cu TVA.`, `${euro(lang, v.was)} (ÁFÁ-val) helyett.`)}</p>}
-          {v.promo && <p>{x(`Oferta de ${euro(lang, v.promo.amount)} cu TVA a fost valabilă până la ${longDate('ro', v.promo.to)}.`, `A ${euro(lang, v.promo.amount)} (ÁFÁ-val) akciós ár ${longDate('hu', v.promo.to).replace(/\.$/, '')}-ig volt érvényes.`)}</p>}
           <ul className="ticks">
             {v.warranty && <li>{x('Garanție 2 ani, fără limită de kilometri', '2 év garancia, kilométer-korlátozás nélkül')}</li>}
             {v.included && <li>{x('Incluse: ', 'Az ár tartalmazza: ')}{v.included.map((i) => PARTS[i]![lang === 'ro' ? 0 : 1]).join(', ')}</li>}
@@ -139,7 +165,7 @@ export function Detail({ lang, v }: { lang: Lang; v: Vehicle }) {
           <p className="call">
             {x('Cereți o ofertă', 'Kérjen ajánlatot')}<Tel to={v.brand === 'Indian' ? 'indian' : 'atv'} className="big" />
           </p>
-          <p className="small">{x(`Preț afișat pe site-⁠ul oficial la ${READ.ro}. Întrebați ce este pe stoc.`, `A hivatalos oldalon ${READ_ON} látható ár. A készletről érdeklődjön.`)}</p>
+          <p className="small">{x(`${v.promo ? 'Prețuri afișate' : 'Preț afișat'} pe site-⁠ul oficial la ${READ.ro}. Întrebați ce este pe stoc.`, `A hivatalos oldalon ${READ_ON} látható ár. A készletről érdeklődjön.`)}</p>
         </div>
         <div className="vehicle-specs">
           <h2>{x('Date tehnice', 'Műszaki adatok')}</h2>

@@ -1,4 +1,4 @@
-import { city, mails, places } from '@content/contact'
+import { city, atvMail, mails, places } from '@content/contact'
 import { accessories, atvTyres, batteries, gear, oils, terra } from '@content/shop'
 import { byCategory, vehicles, type Category } from '@content/vehicles'
 import { Gap, Head, Mail, Out, Tel } from '@/components/Bits'
@@ -22,7 +22,7 @@ const ShopBox = ({ lang, atv }: { lang: Lang; atv?: boolean }) => {
           </>
         )}
       </dl>
-      <p><Mail to={mails.shop} /></p>
+      <p><Mail to={atv ? atvMail[lang] : mails.shop} /></p>
       <p>{places.shop.street[lang]}, {city[lang]}<br /><Out to={places.shop.map} lang={lang}>{x('Vezi pe hartă', 'Térképen')}</Out></p>
       <p className="small">{x('Magazinul este la altă adresă decât service-⁠ul.', 'Az üzlet más címen van, mint a szerviz.')}</p>
     </aside>

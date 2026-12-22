@@ -1,4 +1,4 @@
-import { mails } from '@content/contact'
+import { atvMail, mails } from '@content/contact'
 import { Head, Mail, Tel } from '@/components/Bits'
 import { Status } from '@/components/Status'
 import { NAMES } from '@/site/names'
@@ -23,12 +23,19 @@ export function Contact({ lang }: { lang: Lang }) {
         <h2>{x('Scrieți-ne', 'Írjon nekünk')}</h2>
         <ul className="mails">
           <li>{x('Service și ITP', 'Szerviz és műszaki vizsga')}: <Mail to={mails.service} /></li>
-          <li>{x('Magazin și ATV', 'Üzlet és ATV')}: <Mail to={mails.shop} /></li>
+          {lang === 'ro' ? (
+            <li>Magazin și ATV: <Mail to={mails.shop} /></li>
+          ) : (
+            <>
+              <li>Üzlet: <Mail to={mails.shop} /></li>
+              <li>ATV, Quad: <Mail to={atvMail.hu} /></li>
+            </>
+          )}
           <li>{x('Piese', 'Alkatrészek')}: <Mail to={mails.parts} /></li>
           <li>{x('Firma', 'A cég')}: <Mail to={mails.office} /></li>
         </ul>
         <h2>{x('Date firmă', 'Cégadatok')}</h2>
-        <p>AUTOSPORT SRL, {x('530321 Miercurea-⁠Ciuc, Str. Harghita nr.\u00a077', '530321 Csíkszereda, Hargita utca 77.\u00a0szám')}</p>
+        <p>{x('AUTOSPORT SRL', 'AUTOSPORT KFT')}, {x('530321 Miercurea-⁠Ciuc, Str. Harghita nr.\u00a077', '530321 Csíkszereda, Hargita utca 77.\u00a0szám')}</p>
       </div>
     </>
   )

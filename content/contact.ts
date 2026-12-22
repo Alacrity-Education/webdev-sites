@@ -23,6 +23,9 @@ export const mails = {
   parts: 'piese@autosport-service.ro',
 }
 
+/** The two official contact pages print different ATV addresses; each language keeps its own page's. */
+export const atvMail: Text = { ro: mails.shop, hu: 'birozsolt@autosport-service.ro' }
+
 export const city: Text = { ro: 'Miercurea-\u2060Ciuc', hu: 'Csíkszereda' }
 export const places = {
   service: { street: { ro: 'Str. Harghita nr.\u00a077', hu: 'Hargita utca 77.\u00a0szám' }, map: 'https://goo.gl/maps/CNYh66tM78DUaCys8' },
