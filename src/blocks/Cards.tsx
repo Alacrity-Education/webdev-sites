@@ -1,17 +1,20 @@
 import Link from 'next/link'
 import React from 'react'
-import { getModels } from '@/data/site'
+import { Photo } from '@/components/Photo'
+import { getModels, getPhoto } from '@/data/site'
 import { Drawing } from '@/drawings'
 import { BANDS, t } from '@/strings'
+import type { PhotoRef } from '@/types'
 import { Section, type SectionProps, Source } from './Section'
 
-type Card = { title: string; text?: string; href: string; drawing: string; count?: string[]; band?: number }
+type Card = { title: string; text?: string; href: string; drawing: string; photo?: PhotoRef; count?: string[]; band?: number }
 
 /** Links with a drawing. `count` and `band` add how many models the lists hold, so the figures cannot drift apart. */
 export const Cards = async ({ items, source, ...section }: SectionProps & { items: Card[]; source?: string }) => {
   const { models } = t(section.lang)
   const cards = await Promise.all(
-    items.map(async (c) => {
+    items.map(async ({ photo, ...rest }) => {
+      const c = { ...rest, shown: await getPhoto(photo, section.lang) }
       if (c.band !== undefined) {
         const { min, max } = BANDS[c.band]!
         const houses = await getModels('houses')
@@ -27,7 +30,13 @@ export const Cards = async ({ items, source, ...section }: SectionProps & { item
       <ul className={cards.length === 4 ? 'cards cards-4' : 'cards'}>
         {cards.map((c) => (
           <li className="card" key={c.title}>
-            <Drawing name={c.drawing} />
+            {c.shown ? (
+              <Photo photo={c.shown}>
+                <Drawing name={c.drawing} />
+              </Photo>
+            ) : (
+              <Drawing name={c.drawing} />
+            )}
             <h3>
               <Link href={c.href}>{c.title}</Link>
             </h3>

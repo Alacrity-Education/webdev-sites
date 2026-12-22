@@ -18,13 +18,12 @@
       "blockType": "houses",
       "list": "houses",
       "filter": true,
-      "source": "Az alapterületek [a cég oldaláról](https://www.tibsil.ro/hu/fahazak.php) valók, 2026. december 22-i állapot. A négyzetek az alapterületet mutatják azonos méretarányban, nem a ház alakját. A fényképek és a tervek szintén ott láthatók."
+      "source": "Az alapterületek és a fényképek [a cég oldaláról](https://www.tibsil.ro/hu/fahazak.php) valók, 2026. december 22-i állapot."
     },
     {
       "blockType": "split",
       "tone": "pale",
       "title": "Kétféle építési mód",
-      "drawing": "house-l",
       "body": [
         "**Blockhouse gerendaház.** 40 vagy 70 mm vastag gerendafalak, a sarkokon grótolva. Maradhatnak szigetelés nélkül, vagy kaphatnak 100, illetve 150 mm hőszigetelést.",
         "**Könnyűszerkezetes, szendvics típus.** 150 mm-es favázszerkezet kőzetgyapottal, belül burkolva, kívül szigetelve."
@@ -38,14 +37,17 @@
           "label": "Házak közzétett árral",
           "href": "/hu/promociok"
         }
-      ]
+      ],
+      "image": {
+        "list": "houses",
+        "name": "Casa Tudor"
+      }
     },
     {
       "blockType": "split",
-      "title": "A házak fényképei",
-      "photo": "a cég által épített ház, a modell nevével és alapterületével",
+      "title": "További fényképek és tervek",
       "body": [
-        "A cég honlapján a legtöbb modellnek van fényképe és szintenkénti alaprajza."
+        "A cég honlapján a legtöbb modellnek több fényképe és szintenkénti alaprajza van."
       ],
       "actions": [
         {
@@ -56,7 +58,11 @@
           "label": "3D ház modellek",
           "href": "/hu/3d-haz-modellek"
         }
-      ]
+      ],
+      "image": {
+        "list": "houses",
+        "name": "Casa Țărănească"
+      }
     },
     {
       "blockType": "ask",

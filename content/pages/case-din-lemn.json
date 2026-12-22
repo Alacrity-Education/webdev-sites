@@ -18,13 +18,12 @@
       "blockType": "houses",
       "list": "houses",
       "filter": true,
-      "source": "Suprafețele sunt cele publicate pe [pagina oficială](https://www.tibsil.ro/case-din-lemn.php), citite la 22 decembrie 2026. Pătratele arată suprafața la aceeași scară, nu forma casei. Fotografiile și planurile sunt tot acolo."
+      "source": "Suprafețele și fotografiile sunt cele de pe [pagina oficială](https://www.tibsil.ro/case-din-lemn.php), citite la 22 decembrie 2026."
     },
     {
       "blockType": "split",
       "tone": "pale",
       "title": "Două feluri de a construi",
-      "drawing": "house-l",
       "body": [
         "**Blockhouse.** Pereți din grinzi de 40 sau 70 mm, încrucișate la colțuri. Se pot lăsa simpli sau se pot izola cu 100 ori 150 mm.",
         "**Structură ușoară, tip sandwich.** Schelet de lemn de 150 mm umplut cu vată minerală, placat la interior și izolat la exterior."
@@ -38,14 +37,17 @@
           "label": "Case cu preț publicat",
           "href": "/promotii"
         }
-      ]
+      ],
+      "image": {
+        "list": "houses",
+        "name": "Casa Tudor"
+      }
     },
     {
       "blockType": "split",
-      "title": "Fotografiile caselor",
-      "photo": "o casă construită de firmă, cu numele modelului și suprafața",
+      "title": "Mai multe fotografii și planuri",
       "body": [
-        "Pe site-ul oficial, cele mai multe modele au fotografii și planul fiecărui nivel."
+        "Pe site-ul oficial, cele mai multe modele au mai multe fotografii și planul fiecărui nivel."
       ],
       "actions": [
         {
@@ -56,7 +58,11 @@
           "label": "Modele case 3D",
           "href": "/modele-case-3d"
         }
-      ]
+      ],
+      "image": {
+        "list": "houses",
+        "name": "Casa Țărănească"
+      }
     },
     {
       "blockType": "ask",

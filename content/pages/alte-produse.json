@@ -21,31 +21,93 @@
       "drawing": "attic",
       "body": [
         "Firma face acoperișuri, șarpante și mansarde. Cea mai nouă lucrare arătată pe [pagina oficială](https://www.tibsil.ro/mansarde.php) este Mansarda Ialomița."
-      ]
+      ],
+      "image": {
+        "src": "https://www.tibsil.ro/photos/attic-rooms/big/mansarda-ialomita-01.jpg",
+        "width": 900,
+        "height": 600,
+        "alt": "Casă cu mansardă și acoperiș din lemn: Mansarda Ialomița"
+      }
     },
     {
-      "blockType": "split",
-      "tone": "pale",
-      "title": "Lucrări arătate de firmă",
-      "drawing": "play",
-      "body": [
-        "Fotografiile lor sunt pe [pagina oficială](https://www.tibsil.ro/alte-produse.php)."
-      ]
-    },
-    {
-      "blockType": "list",
+      "blockType": "gallery",
       "tone": "pale",
       "items": [
-        "Complex de joacă (nou)",
-        "Grajd Eden",
-        "Gard din lemn, două modele",
-        "Scară din lemn Adrian",
-        "Scară din lemn Gal",
-        "Biserica din Deva",
-        "Biserica din Popești-Leordeni",
-        "Ștrand, două lucrări"
+        {
+          "title": "Complex de joacă (nou)",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/other-products/big/complex-de-joaca-din%20lemn-01.jpg",
+            "width": 1024,
+            "height": 642,
+            "alt": "Fotografie: Complex de joacă (nou)"
+          }
+        },
+        {
+          "title": "Grajd Eden",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/other-products/big/grajd-eden-01.jpg",
+            "width": 900,
+            "height": 600,
+            "alt": "Fotografie: Grajd Eden"
+          }
+        },
+        {
+          "title": "Gard din lemn, două modele",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/other-products/big/grad-din-lemn-01.jpg",
+            "width": 900,
+            "height": 600,
+            "alt": "Fotografie: Gard din lemn, două modele"
+          }
+        },
+        {
+          "title": "Scară din lemn Adrian",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/other-products/big/scara-din-lemn-adrian-01.jpg",
+            "width": 900,
+            "height": 600,
+            "alt": "Fotografie: Scară din lemn Adrian"
+          }
+        },
+        {
+          "title": "Scară din lemn Gal",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/other-products/big/scara-din-lemn-gal-01.jpg",
+            "width": 900,
+            "height": 600,
+            "alt": "Fotografie: Scară din lemn Gal"
+          }
+        },
+        {
+          "title": "Biserica din Deva",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/other-products/big/biserica-din-lemn-deva.jpg",
+            "width": 900,
+            "height": 600,
+            "alt": "Fotografie: Biserica din Deva"
+          }
+        },
+        {
+          "title": "Biserica din Popești-Leordeni",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/other-products/big/biserica-din-lemn-popesti-leordeni.jpg",
+            "width": 900,
+            "height": 600,
+            "alt": "Fotografie: Biserica din Popești-Leordeni"
+          }
+        },
+        {
+          "title": "Ștrand, două lucrări",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/other-products/big/strand-01.jpg",
+            "width": 900,
+            "height": 600,
+            "alt": "Fotografie: Ștrand, două lucrări"
+          }
+        }
       ],
-      "source": "Sursa: [pagina oficială](https://www.tibsil.ro/alte-produse.php), citită la 22 decembrie 2026."
+      "source": "Sursa: [pagina oficială](https://www.tibsil.ro/alte-produse.php), citită la 22 decembrie 2026.",
+      "title": "Lucrări arătate de firmă"
     },
     {
       "blockType": "placeholder",

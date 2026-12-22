@@ -1,5 +1,7 @@
 import React from 'react'
-import { getModels } from '@/data/site'
+import { Photo } from '@/components/Photo'
+import { getModels, photoOf } from '@/data/site'
+import { DrawingSprite, DrawingUse } from '@/drawings'
 import { t } from '@/strings'
 import type { Lang, Model, Size } from '@/types'
 import { Section, type SectionProps, Source } from './Section'
@@ -27,6 +29,11 @@ const lines = (sizes: Size[], lang: Lang) => {
 }
 
 const long = (z: Size) => (z.kind === 'rect' ? Math.max(z.w, z.d) : z.kind === 'text' ? 0 : z.d)
+/** The drawing that stands in for a missing photo, by list. */
+const ART: Record<string, string> = {
+  carports: 'carport', furniture: 'furniture', garages: 'garage', garden: 'garden', gazebos: 'gazebo',
+  pavilions: 'pavilion', pergolas: 'pergola', saunas: 'sauna', terraces: 'terrace', tubs: 'tub',
+}
 const BOX = 96
 
 /** The outlines of all published sizes, one inside the other, at the same scale for the whole list. */
@@ -58,7 +65,7 @@ const Plan: React.FC<{ sizes: Size[]; max: number }> = ({ sizes, max }) => {
   )
 }
 
-/** Models with their published sizes; those without sizes follow as a list of names. */
+/** Models with photo and published sizes; those without sizes follow with photo and name. */
 export const Models = async ({ list, source, ...section }: SectionProps & { list: string; source?: string }) => {
   const { lang } = section
   const s = t(lang)
@@ -66,12 +73,21 @@ export const Models = async ({ list, source, ...section }: SectionProps & { list
   const sized = items.filter((m): m is Model & { sizes: Size[] } => !!m.sizes)
   const names = items.filter((m) => !m.sizes)
   const max = Math.max(...sized.flatMap((m) => m.sizes.map(long)))
+  const art = ART[list]
+  if (!art) throw new Error(`src/blocks/Models.tsx: no drawing for "${list}"`)
+  const picture = (m: Model) => (
+    <Photo photo={photoOf(m, lang)}>
+      <DrawingUse name={art} />
+    </Photo>
+  )
   return (
     <Section {...section}>
+      <DrawingSprite name={art} />
       {sized.length > 0 && (
         <ul className="models">
           {sized.map((m) => (
             <li key={m.name[lang]}>
+              {picture(m)}
               {m.sizes.some((z) => z.kind !== 'text') ? <Plan max={max} sizes={m.sizes} /> : <span className="plan" />}
               <div>
                 <h3>
@@ -88,17 +104,16 @@ export const Models = async ({ list, source, ...section }: SectionProps & { list
           ))}
         </ul>
       )}
-      {sized.length > 0 && names.length > 0 && (
-        <p className="without">
-          <strong>{s.noSize}:</strong> {names.map((m) => m.name[lang] + (m.new ? ` (${s.isNew.toLowerCase()})` : '')).join(', ')}.
-        </p>
-      )}
-      {!sized.length && (
-        <ul className="beams">
+      {sized.length > 0 && names.length > 0 && <h3 className="tiles-title">{s.noSize}</h3>}
+      {names.length > 0 && (
+        <ul className="tiles">
           {names.map((m) => (
             <li key={m.name[lang]}>
-              {m.name[lang]}
-              {m.new && <em className="new">{s.isNew}</em>}
+              {picture(m)}
+              <h3>
+                {m.name[lang]}
+                {m.new && <em className="new">{s.isNew}</em>}
+              </h3>
             </li>
           ))}
         </ul>

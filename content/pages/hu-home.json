@@ -18,7 +18,11 @@
         "label": "Így rendelhet",
         "href": "/hu/igy-rendelhet"
       }
-    ]
+    ],
+    "photo": {
+      "list": "houses",
+      "name": "Casa Mureș"
+    }
   },
   "layout": [
     {
@@ -32,7 +36,11 @@
           "drawing": "house-m",
           "count": [
             "houses"
-          ]
+          ],
+          "photo": {
+            "list": "houses",
+            "name": "Casa Deva"
+          }
         },
         {
           "title": "Kerti házak",
@@ -40,7 +48,11 @@
           "drawing": "garden",
           "count": [
             "garden"
-          ]
+          ],
+          "photo": {
+            "list": "garden",
+            "name": "Căsuța Simona"
+          }
         },
         {
           "title": "Garázsok",
@@ -49,13 +61,23 @@
           "count": [
             "garages",
             "carports"
-          ]
+          ],
+          "photo": {
+            "list": "garages",
+            "name": "Garaj Gigi"
+          }
         },
         {
           "title": "Tetőtéri beépítések",
           "href": "/hu/egyeb-termekek#mansarde",
           "drawing": "attic",
-          "text": "Tetőterek kialakítása"
+          "text": "Tetőterek kialakítása",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/attic-rooms/big/mansarda-ialomita-01.jpg",
+            "width": 900,
+            "height": 600,
+            "alt": "Tetőtér-beépítés egy házon: Ialomița"
+          }
         },
         {
           "title": "Pavilonok, filagóriák",
@@ -64,7 +86,11 @@
           "count": [
             "pavilions",
             "gazebos"
-          ]
+          ],
+          "photo": {
+            "list": "gazebos",
+            "name": "Foișor Saletli"
+          }
         },
         {
           "title": "Kerti bútorok",
@@ -72,7 +98,11 @@
           "drawing": "furniture",
           "count": [
             "furniture"
-          ]
+          ],
+          "photo": {
+            "list": "furniture",
+            "name": "Set Angela"
+          }
         },
         {
           "title": "Pergolák, teraszok",
@@ -81,13 +111,21 @@
           "count": [
             "pergolas",
             "terraces"
-          ]
+          ],
+          "photo": {
+            "list": "pergolas",
+            "name": "Pergola Arc"
+          }
         },
         {
           "title": "Szaunák",
           "href": "/hu/szaunak",
           "drawing": "sauna",
-          "text": "Kerti szaunaházak"
+          "text": "Kerti szaunaházak",
+          "photo": {
+            "list": "saunas",
+            "name": "Căsuța Sauna Lux"
+          }
         },
         {
           "title": "Fürdődézsa",
@@ -95,13 +133,23 @@
           "drawing": "tub",
           "count": [
             "tubs"
-          ]
+          ],
+          "photo": {
+            "list": "tubs",
+            "name": "Model 1"
+          }
         },
         {
           "title": "Egyéb termékek",
           "href": "/hu/egyeb-termekek",
           "drawing": "play",
-          "text": "Játszóterek, kapuk, lépcsők"
+          "text": "Játszóterek, kapuk, lépcsők",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/other-products/big/complex-de-joaca-din%20lemn-01.jpg",
+            "width": 1024,
+            "height": 642,
+            "alt": "Fából készült játszókomplexum egy udvaron"
+          }
         }
       ],
       "source": "A modellek száma a [cég honlapja](https://www.tibsil.ro/hu/) szerint, 2026. december 22-én."
@@ -190,7 +238,6 @@
     {
       "blockType": "split",
       "title": "A cégről",
-      "photo": "a gyergyószentmiklósi műhely vagy a csapat munka közben",
       "body": [
         "A Tibsil Kft. 1993-ban alakult, teljes magántőkével, és kezdettől fogva faszerkezetű épületeket készít.",
         "Alapítása óta több mint 5000 terméket készített Magyarországra, Olaszországba, Franciaországba, Németországba, Spanyolországba, Belgiumba, Hollandiába, Írországba és Bulgáriába."
@@ -201,7 +248,12 @@
           "href": "/hu/rolunk"
         }
       ],
-      "source": "Forrás: [a cég bemutatkozása](https://www.tibsil.ro/hu/index.php), 2026. december 22-i állapot."
+      "source": "Forrás: [a cég bemutatkozása](https://www.tibsil.ro/hu/index.php), 2026. december 22-i állapot.",
+      "image": {
+        "list": "houses",
+        "name": "Casa Adrian",
+        "alt": "Az Adrian ház, mellette a Tibsil furgonja"
+      }
     },
     {
       "blockType": "ask",

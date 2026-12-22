@@ -1,11 +1,13 @@
 import Link from 'next/link'
 import React from 'react'
+import { getPhoto } from '@/data/site'
 import { HeroScene } from '@/drawings/HeroScene'
 import type { Hero as HeroData, Lang } from '@/types'
 import { Buttons, joined } from './Md'
+import { Photo } from './Photo'
 
-/** First screen. On the front page: the text beside one drawing of a log house. */
-export const Hero: React.FC<{ hero: HeroData; lang: Lang }> = ({ hero, lang }) => (
+/** First screen. On the front page: the text beside one photo of a house, with a drawing in reserve. */
+export const Hero = async ({ hero, lang }: { hero: HeroData; lang: Lang }) => (
   <section className={hero.art ? 'hero' : 'page-head'}>
     <div className="wrap">
       <div className="hero-text">
@@ -19,6 +21,10 @@ export const Hero: React.FC<{ hero: HeroData; lang: Lang }> = ({ hero, lang }) =
         <Buttons actions={hero.actions} lang={lang} />
       </div>
     </div>
-    {hero.art && <HeroScene />}
+    {hero.art && (
+      <Photo className="hero-photo" eager photo={await getPhoto(hero.photo, lang)}>
+        <HeroScene />
+      </Photo>
+    )}
   </section>
 )

@@ -1,8 +1,10 @@
 import React from 'react'
 import { A, Buttons, Md, Paragraphs } from '@/components/Md'
+import { Photo } from '@/components/Photo'
+import { getPhoto } from '@/data/site'
 import { Drawing } from '@/drawings'
 import { t } from '@/strings'
-import type { Action } from '@/types'
+import type { Action, PhotoRef, ShownPhoto } from '@/types'
 import { Section, type SectionProps, Source } from './Section'
 
 /** A marked place for a photo the company still has to supply. */
@@ -13,17 +15,19 @@ const PhotoSlot: React.FC<{ lang: SectionProps['lang']; text: string }> = ({ lan
   </p>
 )
 
-export const Split: React.FC<SectionProps & { body: string[]; drawing?: string; photo?: string; actions?: Action[]; source?: string }> = ({
+/** Text beside a photo (`image`), a drawing, or a marked place for a photo (`photo`). A photo falls back to the drawing. */
+export const Split = async ({
   lang,
   title,
   body,
-  drawing,
+  drawing = 'house-m',
+  image,
   photo,
   tone,
   id,
   actions,
   source,
-}) => (
+}: SectionProps & { body: string[]; drawing?: string; image?: PhotoRef; photo?: string; actions?: Action[]; source?: string }) => (
   <Section id={id} lang={lang} tone={tone}>
     <div className="split">
       <div className="stack">
@@ -32,7 +36,15 @@ export const Split: React.FC<SectionProps & { body: string[]; drawing?: string; 
         <Buttons actions={actions} lang={lang} />
         <Source lang={lang}>{source}</Source>
       </div>
-      {photo ? <PhotoSlot lang={lang} text={photo} /> : <Drawing className="split-drawing" name={drawing!} />}
+      {image ? (
+        <Photo photo={await getPhoto(image, lang)}>
+          <Drawing name={drawing} />
+        </Photo>
+      ) : photo ? (
+        <PhotoSlot lang={lang} text={photo} />
+      ) : (
+        <Drawing className="split-drawing" name={drawing} />
+      )}
     </div>
   </Section>
 )
@@ -58,6 +70,23 @@ export const List: React.FC<SectionProps & { items: string[]; source?: string }>
     <ul className="beams">
       {items.map((i) => (
         <li key={i}>{i}</li>
+      ))}
+    </ul>
+    <Source lang={section.lang}>{source}</Source>
+  </Section>
+)
+
+/** Works without data of their own: a photo and a name. */
+export const Gallery: React.FC<SectionProps & { items: { title: string; photo: ShownPhoto }[]; source?: string }> = ({ items, source, ...section }) => (
+  <Section {...section}>
+    <ul className="tiles">
+      {items.map((i) => (
+        <li key={i.title}>
+          <Photo photo={i.photo}>
+            <Drawing name="notch" />
+          </Photo>
+          <h3>{i.title}</h3>
+        </li>
       ))}
     </ul>
     <Source lang={section.lang}>{source}</Source>

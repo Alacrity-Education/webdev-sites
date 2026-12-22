@@ -1,5 +1,6 @@
 import React from 'react'
-import { getPromos } from '@/data/site'
+import { Photo } from '@/components/Photo'
+import { getPromos, photoOf } from '@/data/site'
 import { num, t } from '@/strings'
 import type { Lang } from '@/types'
 import { Buttons } from '@/components/Md'
@@ -43,6 +44,7 @@ export const Prices = async ({
       <ul className={only ? 'prices prices-short' : 'prices'}>
         {items.map((p) => (
           <li key={p.name.ro}>
+            {!only && <Photo photo={photoOf(p, lang)} />}
             <div className="price-row">
               <div>
                 <h3>{p.name[lang]}</h3>

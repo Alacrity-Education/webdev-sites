@@ -15,33 +15,19 @@
   },
   "layout": [
     {
-      "blockType": "split",
-      "title": "Pergolák",
-      "drawing": "pergola",
-      "body": [
-        "A modellek fényképei [a cég oldalán](https://www.tibsil.ro/hu/pergolak-teraszok.php) láthatók. Itt rajzok állnak a helyükön, amíg a cég kiválasztja a képeket."
-      ]
-    },
-    {
       "blockType": "models",
       "list": "pergolas",
-      "id": "pergole"
-    },
-    {
-      "blockType": "split",
-      "tone": "pale",
-      "title": "Teraszok",
-      "drawing": "terrace",
-      "body": [
-        "A lista három legújabb darabja a Flávia, a Klaudiu és az István."
-      ]
+      "id": "pergole",
+      "title": "Pergolák"
     },
     {
       "blockType": "models",
       "tone": "pale",
       "list": "terraces",
       "id": "terase",
-      "source": "Forrás: [a cég oldala](https://www.tibsil.ro/hu/pergolak-teraszok.php), 2026. december 22-i állapot."
+      "source": "Forrás: [a cég oldala](https://www.tibsil.ro/hu/pergolak-teraszok.php), 2026. december 22-i állapot.",
+      "title": "Teraszok",
+      "text": "A lista három legújabb darabja a Flávia, a Klaudiu és az István."
     },
     {
       "blockType": "placeholder",

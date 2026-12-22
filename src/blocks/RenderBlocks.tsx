@@ -6,7 +6,7 @@ import { Contact } from './Contact'
 import { Houses } from './Houses'
 import { Models } from './Models'
 import { Prices } from './Prices'
-import { Facts, List, Placeholder, Related, Split, Steps } from './Simple'
+import { Facts, Gallery, List, Placeholder, Related, Split, Steps } from './Simple'
 import { Walls } from './Walls'
 
 /** `blockType` in content/pages/*.json → component. The other fields are the component's props. */
@@ -15,6 +15,7 @@ const BLOCKS = {
   cards: Cards,
   contact: Contact,
   facts: Facts,
+  gallery: Gallery,
   houses: Houses,
   list: List,
   models: Models,

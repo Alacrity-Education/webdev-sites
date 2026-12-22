@@ -24,7 +24,7 @@ English is linked, not copied: its price list differs from the Romanian and Hung
 
 ## Open placeholders
 
-- Photos: workshop or team, a finished house, a house during assembly; the company's logo (we use our own sign and the name in text).
+- The company's logo (we use our own sign and the name in text); photos of two pieces of furniture, Scaun Bella and Pat din lemn Bella.
 - Opening hours and whether visits are possible.
 - How long the promotion lasts and whether prices include VAT.
 - Usual delivery time, advance payment, warranty.
@@ -40,8 +40,11 @@ English is linked, not copied: its price list differs from the Romanian and Hung
 
 ## For the next site
 
-- `robots.txt` closes `/images/` and `/fancybox/`: nothing there was opened, linked or copied. All drawings are ours (`src/drawings/`).
-- No photos: outlines at one common scale, computed from published sizes, are a useful picture for a catalogue (`src/blocks/Models.tsx`, `HouseGrid.tsx`).
+- `robots.txt` closes `/images/` and `/fancybox/`: nothing there was opened, linked or copied. The photos come from `/photos/`, which is open, and are linked. All drawings are ours (`src/drawings/`).
+- Each model has its photo in `content/models/`. Pages name a model (`{"list": "houses", "name": "Casa Deva"}`) and get its photo and alt text. `src/components/Photo.tsx` shows the drawing when a photo is missing or does not load.
+- Photos with people in swimwear or towels were left out (saunas, two pieces of furniture). Look at every photo before linking it.
+- Where two models share a row on a page, take the photo by its link title and file name, not by the nearest heading.
+- Outlines at one common scale, computed from published sizes, are a useful picture for a catalogue (`src/blocks/Models.tsx`, `HouseGrid.tsx`).
 - Counts on the cards are computed from `content/models/`, so the home page cannot disagree with the lists.
 - Two languages without a wrong 404 page: `src/app/(ro)`, `src/app/hu`, `global-not-found.tsx` and `experimental.globalNotFound`.
 - Pages laid out as tables lose the pairing of name and size in extracted text. Match them by position on screen.

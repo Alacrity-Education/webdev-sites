@@ -18,7 +18,11 @@
         "label": "Cum comandați",
         "href": "/cum-comandati"
       }
-    ]
+    ],
+    "photo": {
+      "list": "houses",
+      "name": "Casa Mureș"
+    }
   },
   "layout": [
     {
@@ -32,7 +36,11 @@
           "drawing": "house-m",
           "count": [
             "houses"
-          ]
+          ],
+          "photo": {
+            "list": "houses",
+            "name": "Casa Deva"
+          }
         },
         {
           "title": "Căsuțe de grădină",
@@ -40,7 +48,11 @@
           "drawing": "garden",
           "count": [
             "garden"
-          ]
+          ],
+          "photo": {
+            "list": "garden",
+            "name": "Căsuța Simona"
+          }
         },
         {
           "title": "Garaje din lemn",
@@ -49,13 +61,23 @@
           "count": [
             "garages",
             "carports"
-          ]
+          ],
+          "photo": {
+            "list": "garages",
+            "name": "Garaj Gigi"
+          }
         },
         {
           "title": "Mansarde",
           "href": "/alte-produse#mansarde",
           "drawing": "attic",
-          "text": "Amenajări sub acoperiș"
+          "text": "Amenajări sub acoperiș",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/attic-rooms/big/mansarda-ialomita-01.jpg",
+            "width": 900,
+            "height": 600,
+            "alt": "Casă cu mansardă și acoperiș din lemn: Mansarda Ialomița"
+          }
         },
         {
           "title": "Pavilioane, foișoare",
@@ -64,7 +86,11 @@
           "count": [
             "pavilions",
             "gazebos"
-          ]
+          ],
+          "photo": {
+            "list": "gazebos",
+            "name": "Foișor Saletli"
+          }
         },
         {
           "title": "Mobilier de grădină",
@@ -72,7 +98,11 @@
           "drawing": "furniture",
           "count": [
             "furniture"
-          ]
+          ],
+          "photo": {
+            "list": "furniture",
+            "name": "Set Angela"
+          }
         },
         {
           "title": "Pergole, terase",
@@ -81,13 +111,21 @@
           "count": [
             "pergolas",
             "terraces"
-          ]
+          ],
+          "photo": {
+            "list": "pergolas",
+            "name": "Pergola Arc"
+          }
         },
         {
           "title": "Saune din lemn",
           "href": "/saune-din-lemn",
           "drawing": "sauna",
-          "text": "Căsuțe cu saună"
+          "text": "Căsuțe cu saună",
+          "photo": {
+            "list": "saunas",
+            "name": "Căsuța Sauna Lux"
+          }
         },
         {
           "title": "Ciubăr de baie din lemn",
@@ -95,13 +133,23 @@
           "drawing": "tub",
           "count": [
             "tubs"
-          ]
+          ],
+          "photo": {
+            "list": "tubs",
+            "name": "Model 1"
+          }
         },
         {
           "title": "Alte produse",
           "href": "/alte-produse",
           "drawing": "play",
-          "text": "Locuri de joacă, garduri, scări"
+          "text": "Locuri de joacă, garduri, scări",
+          "photo": {
+            "src": "https://www.tibsil.ro/photos/other-products/big/complex-de-joaca-din%20lemn-01.jpg",
+            "width": 1024,
+            "height": 642,
+            "alt": "Complex de joacă din lemn, într-o curte"
+          }
         }
       ],
       "source": "Numărul de modele este cel de pe [site-ul oficial](https://www.tibsil.ro/), la 22 decembrie 2026."
@@ -190,7 +238,6 @@
     {
       "blockType": "split",
       "title": "Firma",
-      "photo": "atelierul din Gheorgheni sau echipa la lucru",
       "body": [
         "Tibsil SRL a fost înființată în 1993, cu capital privat, și construiește case din lemn de la început.",
         "De la înființare a făcut peste 5000 de produse, pentru clienți din Italia, Franța, Germania, Olanda, Belgia, Irlanda, Spania, Ungaria și Bulgaria."
@@ -201,7 +248,12 @@
           "href": "/despre-noi"
         }
       ],
-      "source": "Sursa: [prezentarea firmei](https://www.tibsil.ro/index.php), citită la 22 decembrie 2026."
+      "source": "Sursa: [prezentarea firmei](https://www.tibsil.ro/index.php), citită la 22 decembrie 2026.",
+      "image": {
+        "list": "houses",
+        "name": "Casa Adrian",
+        "alt": "Casa Adrian, cu o dubă Tibsil lângă ea"
+      }
     },
     {
       "blockType": "ask",

@@ -203,6 +203,21 @@ const DRAWINGS: Record<string, React.ReactNode> = {
   ),
 }
 
+/** One drawing kept out of sight, for the many places on a page that may need it: see DrawingUse. */
+export const DrawingSprite: React.FC<{ name: string }> = ({ name }) => (
+  <svg aria-hidden="true" className="sprite">
+    <symbol id={`art-${name}`} viewBox="0 20 320 182">
+      <path d="M12 190h296v5h-296z" fill={C.tree} />
+      {DRAWINGS[name]}
+    </symbol>
+  </svg>
+)
+export const DrawingUse: React.FC<{ name: string }> = ({ name }) => (
+  <svg aria-hidden="true" className="drawing" viewBox="0 20 320 182">
+    <use height="182" href={`#art-${name}`} width="320" x="0" y="20" />
+  </svg>
+)
+
 export const Drawing: React.FC<{ name: string; className?: string }> = ({ name, className }) => {
   const art = DRAWINGS[name]
   if (!art) throw new Error(`src/drawings: no drawing "${name}"`)

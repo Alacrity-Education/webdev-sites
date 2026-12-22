@@ -1,11 +1,12 @@
 'use client'
 import React, { useEffect, useState } from 'react'
+import { Photo } from '@/components/Photo'
 import { BANDS, t } from '@/strings'
-import type { Lang } from '@/types'
+import type { Lang, ShownPhoto } from '@/types'
 
-type House = { name: string; area?: number; isNew?: boolean }
+type House = { name: string; area?: number; isNew?: boolean; photo?: ShownPhoto }
 
-/** All models, with a filter by floor area. Each square is the published area at one common scale. */
+/** All models, with a filter by floor area. Without its photo, a house shows a square: the published area at one common scale. */
 export const HouseGrid: React.FC<{ items: House[]; lang: Lang; filter?: boolean }> = ({ items, lang, filter }) => {
   const s = t(lang)
   const [band, setBand] = useState<number | null>(null)
@@ -28,6 +29,23 @@ export const HouseGrid: React.FC<{ items: House[]; lang: Lang; filter?: boolean 
   if (sorted) shown = [...shown].sort((a, b) => a.area! - b.area!)
   const without = items.filter((h) => !h.area)
 
+  const card = (h: House) => (
+    <li key={h.name}>
+      <Photo photo={h.photo}>
+        {h.area && (
+          <span aria-hidden="true" className="house-plan">
+            <span style={{ width: `calc(var(--unit) * ${Math.sqrt(h.area).toFixed(2)})` }} />
+          </span>
+        )}
+      </Photo>
+      {h.area && <span className="house-area">{h.area}&nbsp;m²</span>}
+      <span className="house-name">
+        {h.name}
+        {h.isNew && <em className="new">{s.isNew}</em>}
+      </span>
+    </li>
+  )
+
   return (
     <>
       {filter && (
@@ -49,23 +67,13 @@ export const HouseGrid: React.FC<{ items: House[]; lang: Lang; filter?: boolean 
         </div>
       )}
       <ul className="houses">
-        {shown.map((h) => (
-          <li data-wide={h.area! > 250 || undefined} key={h.name}>
-            <span aria-hidden="true" className="house-plan">
-              <span style={{ width: `calc(var(--unit) * ${Math.sqrt(h.area!).toFixed(2)})` }} />
-            </span>
-            <span className="house-area">{h.area}&nbsp;m²</span>
-            <span className="house-name">
-              {h.name}
-              {h.isNew && <em className="new">{s.isNew}</em>}
-            </span>
-          </li>
-        ))}
+        {shown.map(card)}
       </ul>
       {without.length > 0 && band === null && (
-        <p className="without">
-          <strong>{s.noArea}:</strong> {without.map((h) => h.name).join(', ')}.
-        </p>
+        <>
+          <h2 className="tiles-title">{s.noArea}</h2>
+          <ul className="houses">{without.map(card)}</ul>
+        </>
       )}
     </>
   )
