@@ -22,7 +22,11 @@ export const Search: React.FC = () => {
       .then((list: Entry[]) => setIndex(list.map((e) => ({ ...e, w: plain(`${e.t} ${e.k} ${e.c} ${e.w}`) }))))
       .catch(() => setFailed(true))
   }, [])
-  const words = plain(q).split(/\s+/).filter(Boolean)
+  // The last vowel goes, so "valva" also finds "valve" and "manometru" finds "manometre".
+  const words = plain(q)
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) => (w.length > 4 ? w.replace(/[aeiu]+$/, '') : w))
   const found = useMemo(() => {
     if (!words.length || !index) return []
     // Names first, then products that only mention the word.

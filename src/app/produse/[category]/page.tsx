@@ -97,19 +97,19 @@ export default async function CategoryPage(args: Args) {
                   <Md>{s.text}</Md>
                 </p>
               )}
-              {s.photos && (
-                <div className="section-photos">
-                  {s.photos.map((m) => (
-                    <Picture key={m.id} media={m} />
-                  ))}
-                </div>
-              )}
               {s.brands && (
                 <ul className="brands">
                   {s.brands.map((b) => (
                     <li key={b}>{b}</li>
                   ))}
                 </ul>
+              )}
+              {s.photos && (
+                <div className="section-photos">
+                  {s.photos.map((m) => (
+                    <Picture key={m.id} media={m} />
+                  ))}
+                </div>
               )}
               {s.products && (
                 <ul className="items">

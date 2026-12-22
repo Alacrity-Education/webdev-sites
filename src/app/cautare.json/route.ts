@@ -15,12 +15,13 @@ export async function GET() {
         .map((t) => ({ t: t[0]!.toUpperCase() + t.slice(1), k: 'Detalii la cerere', c: c.title, h: `${at}#s${s.n}`, w: s.title }))
       const products = (s.products ?? []).map((p) => ({
         t: p.name,
-        k: p.key ?? p.specs?.slice(0, 2).join('; ') ?? '',
+        k: p.key ?? p.specs?.slice(0, 2).join('. ') ?? '',
         c: c.title,
         h: `${at}#${productId(s, p)}`,
-        w: [p.code, p.en, s.title, ...(s.brands ?? [])].filter(Boolean).join(' '),
+        w: [p.code, p.en, s.title].filter(Boolean).join(' '),
       }))
-      return [...products, ...named]
+      const spares = s.brands ? [{ t: s.title, k: 'Piese de schimb pe mărci de înregistratoare', c: c.title, h: `${at}#s${s.n}`, w: s.brands.join(' ') }] : []
+      return [...products, ...spares, ...named]
     }),
   )
   // The same data sheet can stand in two sections: one entry is enough.

@@ -66,6 +66,7 @@ a[href^='tel:'] { white-space: nowrap; }
   .sm-top:hover, .sm-plain > a:hover, .sm-top[aria-expanded='true'] { background: var(--navy-2); }
   .sm-panel { border-top: 0 !important; border-radius: 0 0 .25rem .25rem !important; }
 }
+@media (max-width: 479.98px) { .brand .logo { width: 9.75rem; } }
 @media (max-width: 374.98px) {
   .header-row { gap: .375rem; }
   .brand .logo { width: 8.5rem; }
