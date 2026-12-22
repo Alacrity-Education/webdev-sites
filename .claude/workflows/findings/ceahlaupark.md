@@ -44,9 +44,11 @@ robots.txt closes only `/wp-admin/`.
 - Trail times and difficulty: the trail pages. The 2014 certificates differ for some trails; `/omologari` shows theirs.
 - Road numbers are given only where the contact page and the access map agree.
 - The two peaks named on the front page panorama were identified from the park's map and other photographs. The administration should confirm them.
+- News lists every notice of 2025 and 2026 in the official archive, including the three of June and July 2025 for the head ranger post.
 
 ## Useful for other sites
 
+- Look at map labels at 1024 and 1440 px as well as on a phone: a trail number covered a place name only on the wider maps, where the smaller names are shown.
 - `TrailMap.tsx` is a sketch traced by hand over the official map image, in the units of that image. A coloured grid drawn over enlarged crops made reading the coordinates quick. Names are HTML over the SVG.
 - The list and the map highlight each other with CSS `:has()`, without any script.
 - The logo was put together from the separate layers of the official slider; the breve on "Ă" was added.

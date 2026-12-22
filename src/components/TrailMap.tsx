@@ -19,8 +19,8 @@ const ROAD =
 const STREAMS =
   'M735 262C700 290 668 325 636 368L604 380 595 402C585 418 565 425 547 445 535 458 520 458 500 452M735 640C705 608 670 595 640 583L597 572 560 556 460 546M140 352C200 340 225 352 248 372L262 376 288 380 292 392 282 402 292 414 317 430 327 446M160 5 160 5M262 5 246 72 212 90 168 122 160 160 190 200 212 224 250 232'
 
-/** Side of the point the name stands on: left, right, below, right and up, above, below and to the left. */
-type Label = { x: number; y: number; ro: string; en?: string; alt?: number; at: 'l' | 'r' | 'c' | 'ru' | 'a' | 'cl'; kind: 'place' | 'peak' | 'hut' | 'spot'; minor?: boolean }
+/** Side of the point the name stands on: left, right, below, right and up, above, below and to the left, below and to the right. */
+type Label = { x: number; y: number; ro: string; en?: string; alt?: number; at: 'l' | 'r' | 'c' | 'ru' | 'a' | 'cl' | 'br'; kind: 'place' | 'peak' | 'hut' | 'spot'; minor?: boolean }
 const LABELS: Label[] = [
   { x: 225, y: 215, ro: 'Durău', alt: 850, at: 'l', kind: 'place' },
   { x: 655, y: 588, ro: 'Izvorul Muntelui', alt: 797, at: 'cl', kind: 'place' },
@@ -32,7 +32,7 @@ const LABELS: Label[] = [
   { x: 350, y: 583, ro: 'Ocolașul Mare', alt: 1907, at: 'c', kind: 'peak' },
   { x: 289, y: 380, ro: 'Cascada Duruitoarea', en: 'Duruitoarea waterfall', at: 'l', kind: 'spot' },
   { x: 477, y: 418, ro: 'Stânca Dochiei', en: 'Dochia’s Rock', at: 'r', kind: 'spot', minor: true },
-  { x: 452, y: 662, ro: 'Poiana Maicilor', at: 'r', kind: 'spot', minor: true },
+  { x: 452, y: 662, ro: 'Poiana Maicilor', at: 'br', kind: 'spot', minor: true },
   { x: 331, y: 299, ro: 'Poiana Viezuri', at: 'l', kind: 'spot', minor: true },
   { x: 238, y: 588, ro: 'La Scaune', at: 'l', kind: 'spot', minor: true },
   { x: 412, y: 298, ro: 'Cușma Dorobanțului', at: 'r', kind: 'spot', minor: true },
@@ -91,7 +91,7 @@ export const TrailMap: React.FC<{ trails: Trail[]; lang: Lang; active?: number }
       <figcaption>
         <span className="map-key"><i data-key="limit" /> {s.limit}</span>
         <span className="map-key"><i data-key="road" /> {s.road}</span>
-        {s.mapNote}
+        <span className="map-note">{s.mapNote}</span>
       </figcaption>
     </figure>
   )

@@ -195,10 +195,12 @@ tbody th { font-weight: 600; }
 .map-names [data-at='a'] { translate: calc(-50% - 0.4rem) calc(-100% - 0.45rem); text-align: center; }
 .map-names [data-at='cl'] { translate: -76% 0.6rem; text-align: right; }
 .map-names [data-at='ru'] { translate: 0.8rem -92%; }
+.map-names [data-at='br'] { translate: 0.9rem 0.85rem; }
 .map-names [data-at='l'] { translate: calc(-100% - 0.9rem) -50%; text-align: right; }
 .map-names [data-at='c'] { translate: -50% 0.7rem; text-align: center; }
 .map-names b { display: grid; place-items: center; width: 1.625rem; height: 1.625rem; border: 2px solid #fff; border-radius: 50%; color: #fff; font: 800 1rem/1 var(--f-head), sans-serif; translate: -50% -50%; }
 .map-names [data-badge='8'] { color: var(--ink); }
+.map-note { display: block; }
 .map-key { display: inline-block; margin-right: 1rem; }
 .map-key i { display: inline-block; width: 1.6rem; height: 0; margin-right: 0.35rem; border-top: 3px dashed #7f9a74; vertical-align: 0.28em; }
 .map-key [data-key='road'] { border-top: 4px solid #b0a899; }
