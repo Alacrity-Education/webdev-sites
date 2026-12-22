@@ -1,0 +1,95 @@
+{
+  "id": 1,
+  "slug": "lapidarium",
+  "name": "Lapidarium",
+  "place": "Galați",
+  "open": true,
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "summary": "Cea mai mare parte a expozițiilor: arheologia Dunării de Jos, satul tradițional și expoziții temporare.",
+  "address": "Str. Maior Iancu Fotea nr. 2 bis, Galați",
+  "map": "https://www.google.ro/maps/place/Lapidarium/@45.4374997,28.0530982,17z",
+  "phone": "0733 730 573",
+  "image": {
+    "$ref": "media/4"
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "heading": "Expoziții de văzut",
+      "items": [
+        {
+          "title": "Repere arheologice la Dunărea de Jos",
+          "href": "/expozitii/repere-arheologice-la-dunarea-de-jos",
+          "label": "Permanentă, parter",
+          "text": "De la fosilele Cuaternarului la mileniul al II-lea.",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "title": "Civilizația tradițională din sudul Moldovei",
+          "href": "/expozitii/civilizatia-traditionala-din-sudul-moldovei",
+          "label": "Permanentă, etajul al II-lea",
+          "text": "Pescuit, tâmplărie, țesut, icoane și casa țărănească.",
+          "image": {
+            "$ref": "media/12"
+          }
+        },
+        {
+          "title": "Expozițiile temporare",
+          "href": "/expozitii",
+          "label": "Se schimbă pe parcursul anului",
+          "text": "Modă feminină, ambient cotidian, situri arheologice recente.",
+          "image": {
+            "$ref": "media/15"
+          },
+          "whole": true
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Cum ajungeți",
+      "body": [
+        "Intrarea este vizavi de Biserica Greacă. Se poate ajunge și din strada Domnească, prin zona parcului „Mihai Eminescu”, apoi pe strada Maior Iancu Fotea.",
+        "**Autobuz 9, 11, 105:** stația Galeriile de Artă / Albatros.",
+        "**Troleibuz 102:** stația Galeriile de Artă / Parc Eminescu."
+      ]
+    },
+    {
+      "blockType": "timeline",
+      "heading": "Pe scurt",
+      "items": [
+        {
+          "date": "1996",
+          "text": "Se inaugurează secția Lapidarium, în strada Maior Iancu Fotea."
+        },
+        {
+          "date": "10 mai 2017",
+          "text": "Clădirea se deschide cu cele două expoziții permanente de astăzi."
+        },
+        {
+          "date": "26 februarie 2025",
+          "text": "Secția se redeschide după o perioadă de reamenajări. [Anunțul redeschiderii](/evenimente/redeschiderea-sectiei-lapidarium)."
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "heading": "Expoziții găzduite în trecut",
+      "items": [
+        {
+          "label": "Lista completă, din 2017 până azi",
+          "href": "https://migl.ro/cladiri/lapidarium/lapidarium_2.html",
+          "note": "pagina oficială a secției"
+        }
+      ]
+    }
+  ],
+  "source": "https://migl.ro/cladiri/lapidarium/lapidarium_2.html",
+  "meta": {
+    "title": "Lapidarium",
+    "description": "Secția Lapidarium a Muzeului de Istorie „Paul Păltănea” Galați: expoziții, program, adresă și transport."
+  }
+}

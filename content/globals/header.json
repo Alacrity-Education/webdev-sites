@@ -1,1008 +1,286 @@
 {
-  "id": 1,
-  "enableHighlightButton": false,
-  "enableHighlightBanner": false,
-  "highlightBanner": {
-    "bannerText": null
-  },
-  "highlightButton": {
-    "link": {
-      "type": "custom",
-      "newTab": null,
-      "reference": {
-        "relationTo": "pages",
-        "value": {
-          "$ref": "pages/1"
-        }
-      },
-      "url": "https://donate.alacrity.ro",
-      "label": "Donate",
-      "appearance": "primary"
-    }
-  },
-  "navItems": [
+  "items": [
     {
-      "id": "6acfa7829bddb5f15a3b047c",
-      "itemType": "link",
-      "label": null,
-      "appearance": "default",
-      "columns": [],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": "Home",
-        "appearance": "default"
-      }
-    },
-    {
-      "id": "6a948439d2dc770fe20c1a6a",
-      "itemType": "parent",
-      "label": "Learn More",
-      "appearance": "default",
-      "columns": [
+      "label": "Despre noi",
+      "children": [
         {
-          "id": "6a948450d2dc770fe20c1a6b",
-          "heading": "",
-          "links": [
+          "label": "Istoric",
+          "href": "/despre-noi/istoric"
+        },
+        {
+          "label": "Organizare și conducere",
+          "href": "/despre-noi/organizare"
+        },
+        {
+          "label": "Legislație",
+          "href": "/despre-noi/organizare#legislatie"
+        },
+        {
+          "label": "Educație",
+          "href": "/despre-noi/educatie"
+        },
+        {
+          "label": "Carieră",
+          "href": "/interes-public/anunturi#cariera"
+        },
+        {
+          "label": "Publicații",
+          "children": [
             {
-              "id": "6a948460d2dc770fe20c1a6c",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "About Us",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Learn about what Alacrity Education is and what it does",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/3"
-                  }
-                },
-                "url": null
-              }
+              "label": "Revista „Danubius”",
+              "href": "https://revistadanubius.ro/",
+              "external": true
             },
             {
-              "id": "6a948487d2dc770fe20c1a6d",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Meet the Team",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity is run almost entirely by students and recent graduates who volunteer their time. Here's who's behind the projects.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/5"
-                  }
-                },
-                "url": null
-              }
+              "label": "Editura muzeului",
+              "href": "https://editura.migl.ro/index.html",
+              "external": true
             }
           ]
         }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
+      ]
     },
     {
-      "id": "6a9484c1d2dc770fe20c1a71",
-      "itemType": "parent",
-      "label": "Projects",
-      "appearance": "default",
-      "columns": [
+      "label": "Interes public",
+      "children": [
         {
-          "id": "6a9484c1d2dc770fe20c1a72",
-          "heading": "",
-          "links": [
+          "label": "Informații publice",
+          "children": [
             {
-              "id": "6a9484c1d2dc770fe20c1a74",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity Education Center for Culture and Technology",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Click here to learn more about the first open access lab in Romania",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/19"
-                  }
-                },
-                "url": null
-              }
+              "label": "Solicitare și formulare",
+              "href": "/interes-public#solicitare"
+            },
+            {
+              "label": "Buget și bilanț",
+              "href": "/interes-public#buget"
+            },
+            {
+              "label": "Declarații de avere și interese",
+              "href": "/interes-public#declaratii"
+            },
+            {
+              "label": "Protecția datelor",
+              "href": "/interes-public#date-personale"
+            },
+            {
+              "label": "Rapoarte MIGL",
+              "href": "/interes-public#rapoarte"
+            },
+            {
+              "label": "Anunțuri",
+              "href": "/interes-public/anunturi"
             }
           ]
         },
         {
-          "id": "6a9484c1d2dc770fe20c1a75",
-          "heading": "",
-          "links": [
+          "label": "Achiziții și integritate",
+          "children": [
             {
-              "id": "6a9484c1d2dc770fe20c1a76",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity AirBox V2",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Open-source air quality measurement framework. ",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/13"
-                  }
-                },
-                "url": null
-              }
+              "label": "Achiziții publice",
+              "href": "/interes-public#achizitii"
             },
             {
-              "id": "6a9484c1d2dc770fe20c1a77",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "SPINSPINSPIN",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Compact no-compromise ESC build",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://wiki.alacrity.ro/en/Projects/spinspinspin"
-              }
+              "label": "Transparență decizională",
+              "href": "/interes-public#transparenta"
+            },
+            {
+              "label": "Integritate instituțională",
+              "href": "/interes-public#integritate"
+            },
+            {
+              "label": "Resurse pentru guvernare deschisă",
+              "href": "https://sgg.gov.ro/1/resurse-utile/",
+              "external": true
             }
           ]
         }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
+      ]
     },
     {
-      "id": "6accb6dd789753224d08b33b",
-      "itemType": "parent",
-      "label": "Events",
-      "appearance": "default",
-      "columns": [
+      "label": "Evenimente",
+      "children": [
         {
-          "id": "6accb6f3789753224d08b33c",
-          "heading": "Latest Events",
-          "links": [
+          "label": "Evenimente 2026 și 2025",
+          "href": "/evenimente"
+        },
+        {
+          "label": "Exponatul lunii",
+          "href": "/exponatul-lunii"
+        },
+        {
+          "label": "Saloane literare",
+          "href": "/evenimente#saloane-literare"
+        },
+        {
+          "label": "Anul Alexandru Ioan I Cuza",
+          "href": "/anul-alexandru-ioan-i-cuza"
+        },
+        {
+          "label": "Arhivă și agendă",
+          "href": "/evenimente#arhiva"
+        },
+        {
+          "label": "Proiecte",
+          "children": [
             {
-              "id": "6accb716789753224d08b33e",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h3",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "EcoCrafting",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Recycle ceramics into glazes",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "url": null
-              }
+              "label": "Casa „Costache Negri”",
+              "href": "/proiecte#costache-negri"
             },
             {
-              "id": "6accb6f8789753224d08b33d",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "AirBox Bootcamp ",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Our full fledged STEAM-intensive engineering bootcamp",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/14"
-                  }
-                },
-                "url": null
-              }
+              "label": "Proiecte AFCN",
+              "href": "/proiecte#afcn"
+            },
+            {
+              "label": "Patrimoniul multietnic din Galați",
+              "href": "/proiecte#patrimoniul-multietnic"
+            },
+            {
+              "label": "Campania „Donați trecutul pentru viitor”",
+              "href": "/proiecte#donati-trecutul"
             }
           ]
         }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
+      ]
     },
     {
-      "id": "6a9af127c6cc1fcf30ec49d0",
-      "itemType": "parent",
-      "label": "Contribute",
-      "appearance": "default",
-      "columns": [
+      "label": "Secții",
+      "children": [
         {
-          "id": "6a9af147c6cc1fcf30ec49d1",
-          "heading": "As an Individual",
-          "links": [
-            {
-              "id": "6a9af163c6cc1fcf30ec49d2",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Become a Partner",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Contact us and help with your skills from any domain or culture (be a Speaker, Mentor, etc.).",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?contact"
-              }
-            },
-            {
-              "id": "6accb806789753224d08b342",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Donate directly.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "One time or recurring donations though our donation partner.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=personal&where=ro&method=direct_donation"
-              }
-            },
-            {
-              "id": "6accb8c0789753224d08b344",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Redirect 3.5%",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "If you are from Romania, you can redirect 3.5% from taxes free of charge to support any NGO.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/23"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=personal&where=ro"
-              }
-            }
-          ]
+          "label": "Toate secțiile",
+          "href": "/sectii"
         },
         {
-          "id": "6a9af170c6cc1fcf30ec49d3",
-          "heading": "As a Company",
-          "links": [
-            {
-              "id": "6a9af170c6cc1fcf30ec49d4",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Support us with infrastructure",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Help us build the open education and research infrastructure",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=sponsorship_contract"
-              }
-            },
-            {
-              "id": "6accb8b5789753224d08b343",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Donate directly",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Through our partner on the donate.alacrity.ro website",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=bank_transfer"
-              }
-            },
-            {
-              "id": "6accb915789753224d08b345",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Redirect up to 20%",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "As a company in Romania you can redirect up to 20% of taxes on profit totally free of charge.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=form177"
-              }
-            }
-          ]
+          "label": "Lapidarium",
+          "href": "/sectii/lapidarium"
+        },
+        {
+          "label": "Casa Cuza Vodă",
+          "href": "/sectii/casa-cuza-voda"
+        },
+        {
+          "label": "Casa Colecțiilor",
+          "href": "/sectii/casa-colectiilor"
+        },
+        {
+          "label": "Casa Rurală Suhurlui",
+          "href": "/sectii/casa-rurala-ion-avram-dunareanu"
+        },
+        {
+          "label": "Casa Memorială „Costache Negri”",
+          "href": "/sectii/casa-memoriala-costache-negri"
+        },
+        {
+          "label": "Casa „Hortensia Papadat-Bengescu”",
+          "href": "/sectii/casa-hortensia-papadat-bengescu"
+        },
+        {
+          "label": "Strada Domnească nr. 25",
+          "href": "/sectii/strada-domneasca-25"
         }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": "Contribute",
-        "appearance": "default"
-      }
+      ]
     },
     {
-      "id": "6a9484d5d2dc770fe20c1a7f",
-      "itemType": "link",
-      "label": null,
-      "appearance": "default",
-      "columns": [],
-      "link": {
-        "type": "custom",
-        "newTab": true,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
+      "label": "Expoziții",
+      "children": [
+        {
+          "label": "Deschise acum",
+          "href": "/expozitii"
         },
-        "url": "https://blog.alacrity.ro",
-        "label": "Blog",
-        "appearance": "default"
-      }
+        {
+          "label": "Repere arheologice la Dunărea de Jos",
+          "href": "/expozitii/repere-arheologice-la-dunarea-de-jos"
+        },
+        {
+          "label": "Civilizația tradițională din sudul Moldovei",
+          "href": "/expozitii/civilizatia-traditionala-din-sudul-moldovei"
+        },
+        {
+          "label": "Un secol de eleganță",
+          "href": "/evenimente/un-secol-de-eleganta"
+        },
+        {
+          "label": "Expoziții temporare 2007–2019",
+          "href": "https://migl.ro/expo/expo_temp3_old.htm",
+          "external": true
+        }
+      ]
+    },
+    {
+      "label": "Colecții",
+      "children": [
+        {
+          "label": "Toate colecțiile",
+          "href": "/colectii"
+        },
+        {
+          "label": "Artă decorativă",
+          "href": "/colectii/arta-decorativa"
+        },
+        {
+          "label": "Arheologie",
+          "href": "/colectii/arheologie"
+        },
+        {
+          "label": "Arme și uniforme",
+          "href": "/colectii/arme-si-uniforme"
+        },
+        {
+          "label": "Carte veche",
+          "href": "/colectii/carte-veche"
+        },
+        {
+          "label": "Comisia Europeană a Dunării",
+          "href": "/colectii/comisia-europeana-a-dunarii"
+        },
+        {
+          "label": "C. Z. Buzdugan",
+          "href": "/colectii/cz-buzdugan"
+        },
+        {
+          "label": "Etnografie",
+          "href": "/colectii/etnografie"
+        },
+        {
+          "label": "Filatelie",
+          "href": "/colectii/filatelie"
+        },
+        {
+          "label": "Istorie contemporană",
+          "href": "/colectii/istorie-contemporana"
+        },
+        {
+          "label": "Istorie modernă",
+          "href": "/colectii/istorie-moderna"
+        },
+        {
+          "label": "Makșay",
+          "href": "/colectii/maksay"
+        },
+        {
+          "label": "Memoriale – artă decorativă",
+          "href": "/colectii/memoriale"
+        },
+        {
+          "label": "Medalistică",
+          "href": "/colectii/medalistica"
+        },
+        {
+          "label": "Numismatică",
+          "href": "/colectii/numismatica"
+        },
+        {
+          "label": "Știință și tehnică",
+          "href": "/colectii/stiinta-si-tehnica"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
     }
   ],
-  "updatedAt": "2026-11-07T12:56:29.508Z",
-  "createdAt": "2026-08-30T19:30:19.300Z",
-  "globalType": "header"
+  "cta": {
+    "label": "Program și bilete",
+    "href": "/program-si-bilete"
+  }
 }

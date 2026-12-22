@@ -1,107 +1,99 @@
 {
-  "id": 21,
+  "id": 32,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Sediul central este la Casa Cuza Vodă. Fiecare secție are și telefonul ei."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
+      "blockType": "pairs",
+      "heading": "Sediu",
+      "items": [
+        {
+          "label": "Adresă",
+          "value": "Str. Al. I. Cuza nr. 80, 800010 Galați"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0730 108 043](tel:+40730108043), [0771 692 559](tel:+40771692559)"
+        },
+        {
+          "label": "Fax",
+          "value": "0336 880 008"
+        },
+        {
+          "label": "E-mail",
+          "value": "[contact@migl.ro](mailto:contact@migl.ro)"
+        },
+        {
+          "label": "Muzeografi",
+          "value": "[muzeografi.migl@gmail.com](mailto:muzeografi.migl@gmail.com)"
+        },
+        {
+          "label": "Presă și relații publice",
+          "value": "[relatiipublice@migl.ro](mailto:relatiipublice@migl.ro)"
+        },
+        {
+          "label": "Program la sediu",
+          "value": "luni–joi 8:00–16:30, vineri 8:00–14:00"
+        }
+      ],
+      "link": {
+        "label": "Pagina de Facebook",
+        "href": "https://www.facebook.com/Casa-Cuza-Vod%C4%83-Gala%C8%9Bi-714555302665731/"
       }
+    },
+    {
+      "blockType": "pairs",
+      "heading": "Secții deschise",
+      "items": [
+        {
+          "label": "Lapidarium",
+          "value": "Str. Maior Iancu Fotea nr. 2 bis, Galați, [0733 730 573](tel:+40733730573)"
+        },
+        {
+          "label": "Muzeul „Casa Cuza Vodă”",
+          "value": "Str. Al. I. Cuza nr. 80, Galați, [0733 730 574](tel:+40733730574)"
+        },
+        {
+          "label": "Muzeul „Casa Colecțiilor”",
+          "value": "Str. Eroilor nr. 64, Galați, [0733 730 572](tel:+40733730572)"
+        },
+        {
+          "label": "Casa Rurală „Ion Avram Dunăreanu”",
+          "value": "Comuna Suhurlui, județul Galați, [0336 732 156](tel:+40336732156)"
+        }
+      ]
+    },
+    {
+      "blockType": "pairs",
+      "heading": "Secții închise",
+      "items": [
+        {
+          "label": "Casa Memorială „Costache Negri”",
+          "value": "Comuna Costache Negri, județul Galați, [0336 732 610](tel:+40336732610)"
+        },
+        {
+          "label": "Casa „Hortensia Papadat-Bengescu”",
+          "value": "Comuna Ivești, județul Galați, [0336 401 680](tel:+40336401680)"
+        },
+        {
+          "label": "Secția din strada Domnească nr. 25",
+          "value": "Str. Domnească nr. 25, Galați, [0733 730 573](tel:+40733730573)"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "cum se depune o petiție. Pagina oficială „Petiții” este în lucru."
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "title": "Contact",
+    "description": "Adresa, telefoanele și e-mailurile Muzeului de Istorie „Paul Păltănea” Galați și ale secțiilor sale."
+  }
 }
