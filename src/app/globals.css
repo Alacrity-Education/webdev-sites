@@ -93,7 +93,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .hero-rail .btn-line { background: none; color: #fff; }
 .hero-rail .btn-line:hover { background: var(--blue-deep); border-color: #fff; color: #fff; }
 .hero-rail :focus-visible { outline-color: #fff; }
-.rail { background: none; width: max(100%, 41rem); max-width: none; margin: 1.75rem 0 1.5rem; }
+.rail { background: none; width: 100%; margin: 1.75rem 0 1.5rem; }
 @media (min-width: 64rem) {
   .hero-rail { display: grid; align-items: center; min-height: min(33rem, 40vw); padding-block: 2.5rem; }
   .hero-rail > * { grid-area: 1 / 1; }
