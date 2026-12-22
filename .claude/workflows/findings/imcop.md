@@ -19,12 +19,13 @@ Source: https://imcop.ro/ (read 22 December 2026). Language: Romanian only. Foot
 ## Choices between sources
 
 - Minimum slope: 22° in the warranty certificate and the 2017 leaflet, 15° on the technical page. Both are shown; 22° is the main value.
-- Factory street number: 56 (Contact page, 2021 declarations). The certificate and the leaflet have 1.
+- Factory street number: 56 (Contact page, 2021 declarations). The certificate and the leaflet have 1; the contact page says so.
 - Accessory weights: product pages and 2021 declarations, not the 2017 leaflet.
 - Avantaj colours: the page announces eight and shows six; both are said.
 - Only in the 2017 leaflet, marked so: the Solzi profile, finishes, pallets, ridge clip, metal snow guard, the two general e-mail addresses.
 - One partner appears twice in the list for Mureș; it is shown once. 159 partners.
 - Diacritics were added to place and street names in the partner list; company names are as published. E-mail and fax of partners stay on the official list.
+- The warranty section also says who checks a claim and what IMCOP pays for, as in the certificate.
 
 ## Open placeholders
 

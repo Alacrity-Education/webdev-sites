@@ -77,9 +77,9 @@ export function Finder({ counties, reps, shapes }: { counties: County[]; reps: R
                     <a href={`mailto:${rep.email}`}>{rep.email}</a>
                   </>
                 ) : (
-                  <>
+                  <span className="none">
                     Județul nu are un reprezentant zonal. Sunați la sediul din Cluj-Napoca: <a href={tel('0264 414 041')}>0264 414 041</a>.
-                  </>
+                  </span>
                 )}
               </p>
               {c.dealers.length > 0 && (
