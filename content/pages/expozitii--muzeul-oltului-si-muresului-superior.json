@@ -1,0 +1,60 @@
+{
+  "id": 15,
+  "slug": "expozitii/muzeul-oltului-si-muresului-superior",
+  "title": "Muzeul Oltului și Mureșului Superior",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "hero": {
+    "title": "Muzeul Oltului și Mureșului Superior",
+    "kicker": {
+      "label": "Expoziții permanente",
+      "href": "/expozitii/permanente"
+    },
+    "lead": "Punctul muzeal din Miercurea-Ciuc, cu expoziția „Interior țărănesc din zona etnografică Harghita” și cu expoziții temporare.",
+    "image": {
+      "$ref": "media/4"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "location",
+      "heading": "Vizitați",
+      "anchor": "vizita",
+      "location": {
+        "$ref": "locations/4"
+      }
+    },
+    {
+      "blockType": "current",
+      "heading": "Expoziția temporară",
+      "events": [
+        {
+          "$ref": "events/1"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "heading": "Interior țărănesc din zona etnografică Harghita",
+      "items": [
+        {
+          "$ref": "media/21"
+        },
+        {
+          "$ref": "media/22"
+        },
+        {
+          "$ref": "media/23"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "textul de prezentare a expoziției „Interior țărănesc” și a clădirii din Miercurea-Ciuc."
+    }
+  ],
+  "meta": {
+    "title": "Muzeul Oltului și Mureșului Superior",
+    "description": "Muzeul din Miercurea-Ciuc: interior țărănesc din zona Harghita, expoziții temporare, program și adresă."
+  }
+}

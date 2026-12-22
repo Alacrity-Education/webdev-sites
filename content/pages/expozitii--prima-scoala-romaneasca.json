@@ -1,0 +1,115 @@
+{
+  "id": 13,
+  "slug": "expozitii/prima-scoala-romaneasca",
+  "title": "Prima Școală Românească",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "hero": {
+    "title": "Prima Școală Românească din Sfântu Gheorghe",
+    "kicker": {
+      "label": "Expoziții permanente",
+      "href": "/expozitii/permanente"
+    },
+    "lead": "O școală confesională ortodoxă atestată documentar în 1799, restaurată și deschisă ca muzeu.",
+    "image": {
+      "$ref": "media/2"
+    },
+    "links": [
+      {
+        "label": "Tur virtual",
+        "href": "https://primascoala.mncr.ro/"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "location",
+      "heading": "Vizitați",
+      "anchor": "vizita",
+      "location": {
+        "$ref": "locations/2"
+      }
+    },
+    {
+      "blockType": "cards",
+      "heading": "Patru încăperi",
+      "items": [
+        {
+          "title": "Sala de clasă",
+          "text": "Bănci, tăblițe de ceară, tăblițe negre, tocuri, călimări și socotitori. Aici se țin și azi activități pentru public.",
+          "image": {
+            "$ref": "media/9"
+          }
+        },
+        {
+          "title": "Vestibulul",
+          "text": "Locul în care sunt primiți vizitatorii.",
+          "image": {
+            "$ref": "media/10"
+          }
+        },
+        {
+          "title": "Biblioteca",
+          "text": "Manuale, cărți religioase, reviste, ziare și documente de arhivă despre învățământul românesc din Treiscaune.",
+          "image": {
+            "$ref": "media/13"
+          }
+        },
+        {
+          "title": "Locuința învățătorului",
+          "text": "Mobilier de epocă, port popular, țesături și biroul la care își pregătea lecțiile.",
+          "image": {
+            "$ref": "media/12"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "timeline",
+      "heading": "Povestea clădirii",
+      "items": [
+        {
+          "date": "1799",
+          "text": "Se fixează locul, se aduc materialele și începe construcția. Până la terminarea clădirii, cursurile se țin într-o locuință închiriată."
+        },
+        {
+          "date": "1870–1900",
+          "text": "Clădirea este refăcută, iar pe latura de vest se adaugă locuința preotului, care era de obicei și învățător."
+        },
+        {
+          "date": "1873",
+          "text": "Școala confesională se închide. Din 1874, elevii români ortodocși merg la școlile comunale de stat, în limba maghiară."
+        },
+        {
+          "date": "1900–1940",
+          "text": "Primăria folosește clădirea pentru birouri și locuințe. Șindrila este înlocuită cu țiglă."
+        },
+        {
+          "date": "1944–2006",
+          "text": "Clădirea este locuită și împărțită în camere cu intrări separate."
+        },
+        {
+          "date": "2006–2011",
+          "text": "Este restaurată după planurile inițiale și amenajată ca punct muzeal."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "„O școală bună”",
+      "body": [
+        "> „Școala Confesională ortodoxă din Sfântu Gheorghe a fost frecventată nu doar de ortodocși, ci și de reformați și romano-catolici, deci se presupune că a fost o școală bună.”",
+        "Berecz Gyula, istoria instituțiilor de învățământ din Treiscaune, 1893",
+        "Istoricul complet: [pagina de pe site-ul oficial](https://mncr.ro/expozitii+expozitii%20permanente+prima%20scoala%20romaneasca%20din%20sfintu%20gheorghe.html)."
+      ],
+      "image": {
+        "$ref": "media/15"
+      },
+      "caption": "Clădirea înainte de restaurare"
+    }
+  ],
+  "meta": {
+    "title": "Prima Școală Românească",
+    "description": "Școala confesională din 1799 din Sfântu Gheorghe: sala de clasă, biblioteca și locuința învățătorului. Vizite cu programare."
+  }
+}
