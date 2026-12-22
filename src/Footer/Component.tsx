@@ -17,7 +17,7 @@ export async function Footer() {
           {tipo('Strada Mihai Eminescu nr. 17')}<br />330030 Deva, județul Hunedoara<br />
           Telefon și fax: <a href="tel:+40254215720">0254 215 720</a><br />
           <a href="mailto:pcdeva@gmail.com">pcdeva@gmail.com</a><br />
-          Secretariat:<br />luni–joi 8:00–16:30<br />vineri 8:00–14:00
+          Secretariat:<br />luni–joi 8:00–16:30<br />vineri 8:00–14:00 (<Link href="/contact">de confirmat</Link>)
         </address>
         {grupuri.map((g) => (
           <nav key={g.label} aria-label={g.label}>

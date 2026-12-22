@@ -71,3 +71,7 @@ Photos are resized or cropped copies in `public/images/`; `source` in `content/m
 - `main` already has `SiteMenu`; storing its `MenuItem[]` shape directly in `header.json` avoids a mapper.
 - In zsh write `"${B}:src/..."`, not `"$B:src/..."`: the second fails and stops the rest of the command.
 - `src/site/Usi.tsx`: arched doors with one object per area. `src/site/Poza.tsx`: photo with `srcset` from `variants`.
+
+## Fixed after the independent check, 22 December 2026
+
+- Secretariat: `/contact` gives both official versions; the footer marks Friday "de confirmat".
