@@ -1,0 +1,81 @@
+{
+  "id": 7,
+  "slug": "galerie-foto",
+  "title": "Galerie foto",
+  "_status": "published",
+  "meta": {
+    "title": "Galerie foto",
+    "description": "Centrul de Îngrijiri Paliative „Sfânta Irina” în imagini: clădirea, intrarea, recepția, holul, un cabinet și biserica."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Galerie foto",
+      "lead": "Centrul de îngrijiri paliative Sfânta Irina în imagini.",
+      "parent": {
+        "label": "Despre noi",
+        "href": "/despre-noi"
+      }
+    },
+    {
+      "blockType": "gallery",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/12"
+          },
+          "caption": "Clădirea și ambulanța centrului"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Fațada, cu firma centrului"
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Intrarea"
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "Recepția și locul de așteptare"
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          },
+          "caption": "Recepția"
+        },
+        {
+          "image": {
+            "$ref": "media/8"
+          },
+          "caption": "Holul, cu lift"
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          },
+          "caption": "Cabinet"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Clădirea și biserica din curte"
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Ambulanța pentru transportul pacienților"
+        }
+      ],
+      "source": "Fotografii realizate de Irinel Cîrlănaru, publicate de fundație în 2014. [Galeria de pe site-ul oficial](http://www.sfantairina.ro/practice-areas/galerie-foto/)."
+    }
+  ]
+}

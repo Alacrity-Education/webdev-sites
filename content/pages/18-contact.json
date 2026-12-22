@@ -1,0 +1,99 @@
+{
+  "id": 18,
+  "slug": "contact",
+  "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "title": "Contact",
+    "description": "Adresa, telefoanele și adresele de e-mail ale Centrului de Îngrijiri Paliative „Sfânta Irina” din Voluntari, județul Ilfov."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Contact"
+    },
+    {
+      "blockType": "contact",
+      "heading": "Adresa",
+      "image": {
+        "$ref": "media/12"
+      }
+    },
+    {
+      "blockType": "rows",
+      "tint": true,
+      "heading": "Telefoane",
+      "items": [
+        {
+          "title": "Programări și internări",
+          "meta": "Între orele 08.00 și 20.00",
+          "body": [
+            "Asistent medical șef: [0758.835.985](tel:+40758835985)",
+            "Medic specialist: [0737.238.954](tel:+40737238954)",
+            "Biroul de internări, telefon și fax: [021.352.00.42](tel:+40213520042)"
+          ]
+        },
+        {
+          "title": "Secretariat",
+          "body": [
+            "[0758.259.948](tel:+40758259948)"
+          ],
+          "missing": "programul secretariatului."
+        },
+        {
+          "title": "Donații",
+          "body": [
+            "Manager: [0758.259.942](tel:+40758259942)",
+            "Secretariat: [0758.259.948](tel:+40758259948)"
+          ]
+        },
+        {
+          "title": "Voluntari",
+          "body": [
+            "Coordonatorul programului de voluntari: [0758.835.987](tel:+40758835987)"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "heading": "E-mail",
+      "items": [
+        {
+          "title": "Internări, reclamații, locuri de muncă",
+          "body": [
+            "[sfantairina@gmail.com](mailto:sfantairina@gmail.com)"
+          ]
+        },
+        {
+          "title": "Adresa generală și sponsorizări",
+          "body": [
+            "[sf.irina@paliativecare.ro](mailto:sf.irina@paliativecare.ro)"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "tint": true,
+      "heading": "Pentru public",
+      "items": [
+        {
+          "title": "Program de audiențe",
+          "text": "Când primește conducerea și cum se face cererea.",
+          "href": "/audiente"
+        },
+        {
+          "title": "Reclamații și sesizări",
+          "text": "Cum se depun și cum se înregistrează.",
+          "href": "/reclamatii"
+        },
+        {
+          "title": "Locuri de muncă",
+          "text": "Anunțurile publicate de fundație.",
+          "href": "/locuri-de-munca"
+        }
+      ]
+    }
+  ]
+}

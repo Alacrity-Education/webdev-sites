@@ -1,0 +1,109 @@
+{
+  "id": 15,
+  "slug": "doneaza",
+  "title": "Donează",
+  "_status": "published",
+  "meta": {
+    "title": "Donează",
+    "description": "Conturile bancare ale Fundației Sfânta Irina, donații în numerar, în produse și sponsorizări pentru Centrul de Îngrijiri Paliative din Voluntari."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Donează",
+      "lead": "Donațiile ajută la îngrijirea bolnavilor de cancer internați în centru."
+    },
+    {
+      "blockType": "accounts",
+      "id": "transfer",
+      "heading": "Transfer bancar",
+      "lead": "Pentru îngrijirea bolnavilor din Centrul „Sfânta Irina”.",
+      "items": [
+        {
+          "label": "Cont în lei",
+          "iban": "RO11 PIRB 4201 7007 5000 1000"
+        },
+        {
+          "label": "Cont în euro",
+          "iban": "RO74 PIRB 4201 7007 5000 2000"
+        },
+        {
+          "label": "Cont în dolari",
+          "iban": "RO40 PIRB 4201 7007 5000 3000"
+        }
+      ],
+      "notes": [
+        "First Bank, Sucursala Victoriei, bd. Magheru nr. 7, sector 1, București.",
+        "Cod SWIFT pentru donații din străinătate: **PIRBROBU**.",
+        "Beneficiar: Fundația Sfânta Irina, PJ 127/1998, CUI 10667150, str. Erou Mircea Marinescu nr. 3, Voluntari, județul Ilfov, cod poștal 077190."
+      ]
+    },
+    {
+      "blockType": "rows",
+      "tint": true,
+      "heading": "Alte feluri de a ajuta",
+      "items": [
+        {
+          "id": "numerar",
+          "title": "Numerar",
+          "body": [
+            "Aduceți suma la centru sau trimiteți-o prin poștă, la str. Erou Mircea Marinescu nr. 3, Voluntari, județul Ilfov, cod poștal 077190. Primiți o chitanță cu numele și suma."
+          ]
+        },
+        {
+          "id": "sponsorizari",
+          "title": "Sponsorizări și produse",
+          "body": [
+            "Puteți dona bani sau produse: medicamente, alimente, produse de curățenie. Fundația trimite un contract de sponsorizare, care intră în vigoare când este semnat de ambele părți."
+          ],
+          "links": [
+            {
+              "label": "20% din impozitul pe profit",
+              "href": "/doneaza/redirectioneaza#firme"
+            }
+          ]
+        },
+        {
+          "title": "3,5% din impozitul pe venit",
+          "body": [
+            "Se face printr-un formular depus la administrația financiară, fără cost pentru contribuabil."
+          ],
+          "links": [
+            {
+              "label": "Cum se redirecționează",
+              "href": "/doneaza/redirectioneaza"
+            }
+          ]
+        },
+        {
+          "title": "Întrebări despre donații",
+          "body": [
+            "Manager: [0758.259.942](tel:+40758259942). Secretariat: [0758.259.948](tel:+40758259948)."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "accounts",
+      "id": "clinica-nera",
+      "heading": "Pentru Clinica Nera",
+      "lead": "Conturi separate, numai pentru [proiectul Clinica Nera](/proiecte#clinica-nera).",
+      "items": [
+        {
+          "label": "Cont în lei",
+          "iban": "RO12 WBAN 2511 0001 A206 4936"
+        },
+        {
+          "label": "Cont în euro",
+          "iban": "RO06 WBAN 2511 0221 A206 4936"
+        }
+      ],
+      "notes": [
+        "Intesa Sanpaolo, Sucursala Victoriei, Calea Victoriei nr. 155, bl. D1, sector 1, București.",
+        "Cod SWIFT: **WBANRO22**.",
+        "Beneficiar: Fundația Sfânta Irina, PJ 127/1998, CUI 10667150, str. Erou Mircea Marinescu nr. 3, Voluntari, județul Ilfov, cod poștal 077190."
+      ],
+      "missing": "stadiul proiectului și confirmarea că aceste conturi mai sunt folosite."
+    }
+  ]
+}
