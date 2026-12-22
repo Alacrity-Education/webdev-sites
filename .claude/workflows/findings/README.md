@@ -14,6 +14,16 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 7. If no upcoming event is published, say so with the date you checked, and show past events with full dates.
 8. Check that the account can push, uses its GitHub noreply commit address and, if it publishes, is signed in to `cf`. The `cf` sign-in stopped working mid-run once.
 
+## Faults that independent checks found on finished sites
+
+- The home page said something that an inner page contradicted: an age range, a free course whose fee is unknown, a status that had ended. Read the home page last, against every inner page.
+- Figures without a source. Put the source and date beside every figure on the home page, or leave the figure out.
+- Official sources that contradict each other, settled in silence. Say on the page which source and date you used, or mark it as a gap.
+- English left in menus, link labels for screen readers and buttons of a Romanian site. Search the built pages for it.
+- Old hours or holiday hours under a plain "Program" heading. Put the validity in the heading.
+- Map links that open a street search although the address has a number. Say so in the label, or link to a confirmed point.
+- Copied titles with cedilla letters (ş, ţ). Write ș and ț.
+
 ## What must not end up in the repository
 
 Git history keeps what a later commit removes, so check before the first commit.
