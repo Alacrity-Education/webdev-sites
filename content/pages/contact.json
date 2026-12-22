@@ -1,107 +1,73 @@
 {
-  "id": 21,
+  "id": 8,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Sunați sau scrieți pentru un birou, o hală sau un apartament."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "contact"
+    },
+    {
+      "blockType": "details",
+      "tone": "pale",
+      "title": "Pe cine sunați",
+      "rows": [
+        {
+          "label": "Birouri, hale, fitness și apartamente pe Șos. Dudești-Pantelimon",
+          "text": "[021 255 36 45](tel:+40212553645), [0728 083 973](tel:+40728083973), [0742 394 248](tel:+40742394248)"
+        },
+        {
+          "label": "Apartamente pe Str. Pridvorului",
+          "text": "numai [0742 394 248](tel:+40742394248)"
+        },
+        {
+          "label": "Proiectul din Mogoșoaia",
+          "text": "[0733 133 582](tel:+40733133582), [0722 311 771](tel:+40722311771)"
+        }
+      ]
+    },
+    {
+      "blockType": "details",
+      "title": "Cum ajungeți",
+      "text": [
+        "Șos. Dudești-Pantelimon nr. 42 este lângă hypermarketul Cora Pantelimon, la 5 minute de autostrada București–Constanța și de șoseaua de centură."
+      ],
+      "rows": [
+        {
+          "label": "Metrou",
+          "text": "stațiile Republica și Pantelimon"
+        },
+        {
+          "label": "Tramvai",
+          "text": "liniile 14, 46, 55"
+        },
+        {
+          "label": "Autobuz",
+          "text": "liniile 146, 147, 246, 346, 401, 410, 429, 430, 459, 461"
+        },
+        {
+          "label": "Maxi-taxi",
+          "text": "701, 717"
+        }
+      ],
+      "note": "Liniile sunt cele publicate de firmă, fără dată. Verificați traseele înainte de drum.",
+      "actions": [
+        {
+          "label": "Vedeți locul pe hartă",
+          "href": "https://www.google.com/maps/search/?api=1&query=44.436956,26.189317"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "programul biroului, numărul de înregistrare la Registrul Comerțului și codul fiscal."
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "Telefon 021 255 36 45, mobil 0733 133 582, office@ramsbusinesspark.ro. RAMS Business Park, Șos. Dudești-Pantelimon nr. 42, sector 3, București."
+  }
 }

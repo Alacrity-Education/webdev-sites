@@ -1,0 +1,127 @@
+{
+  "id": 6,
+  "slug": "fitness",
+  "title": "RAMS Fitness",
+  "_status": "published",
+  "hero": {
+    "title": "RAMS Fitness",
+    "lead": "Fitness, aerobic, saună și masaj la parterul blocului RAMS Residential Dudești, Șos. Dudești-Pantelimon nr. 42.",
+    "image": {
+      "$ref": "media/7"
+    },
+    "actions": [
+      {
+        "label": "Sunați la 021 255 36 45",
+        "href": "tel:+40212553645"
+      },
+      {
+        "label": "Vedeți abonamentele",
+        "href": "#abonamente"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "jump",
+      "items": [
+        {
+          "label": "Prezentare generală",
+          "href": "#prezentare-generala"
+        },
+        {
+          "label": "Abonamente",
+          "href": "#abonamente"
+        },
+        {
+          "label": "Galerie foto",
+          "href": "#galerie-foto"
+        },
+        {
+          "label": "Contact",
+          "href": "#contact"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "prezentare-generala",
+      "title": "Prezentare generală",
+      "image": {
+        "$ref": "media/78"
+      },
+      "text": [
+        "Sala prezintă pe site-ul oficial programul de condiționare fizică RUSHFIT, creat de Georges „Rush” St-Pierre, campion de arte marțiale mixte, împreună cu antrenorul său, Erik Owings. Programul ține 8 săptămâni și are cinci direcții:"
+      ],
+      "list": [
+        "forță funcțională",
+        "anduranță",
+        "stabilitate musculară centrală (core stability)",
+        "flexibilitate",
+        "echilibru și agilitate"
+      ]
+    },
+    {
+      "blockType": "details",
+      "id": "abonamente",
+      "tone": "pale",
+      "title": "Abonamente",
+      "rows": [
+        {
+          "label": "Fitness",
+          "text": "100 RON"
+        },
+        {
+          "label": "Saună",
+          "text": "50 RON"
+        },
+        {
+          "label": "Aerobic",
+          "text": "12 RON / ședință"
+        },
+        {
+          "label": "Masaj",
+          "text": "50 RON / ședință"
+        }
+      ],
+      "note": "Tarifele apar fără dată pe [site-ul oficial](https://ramsbusinesspark.ro/rams_fitness.html), iar pentru fitness și saună nu este scrisă perioada. Sunați înainte: tarifele și orele se pot fi schimbat."
+    },
+    {
+      "blockType": "gallery",
+      "id": "galerie-foto",
+      "title": "Galerie foto",
+      "images": [
+        {
+          "$ref": "media/79"
+        },
+        {
+          "$ref": "media/80"
+        },
+        {
+          "$ref": "media/81"
+        },
+        {
+          "$ref": "media/82"
+        },
+        {
+          "$ref": "media/83"
+        },
+        {
+          "$ref": "media/84"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "programul sălii, orarul de aerobic, tarifele valabile acum și numele instructorilor."
+    },
+    {
+      "blockType": "ask",
+      "id": "contact",
+      "title": "Întrebați de sală",
+      "text": "Sunați înainte să veniți, ca să aflați programul și tarifele de acum."
+    }
+  ],
+  "meta": {
+    "description": "Sală de fitness cu saună, aerobic și masaj pe Șos. Dudești-Pantelimon nr. 42, sector 3, București. Tarife publicate și fotografii. Telefon 021 255 36 45."
+  }
+}
