@@ -1,107 +1,77 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Telefon 0745 284 809 și 0374 949 171. GTM Expres, Str. Rădăuțului nr. 876Ț2, Marginea, județul Suceava."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă de tocare sau de transport, cel mai simplu este să sunați.",
+    "actions": [
+      {
+        "label": "Sunați: 0745 284 809",
+        "href": "tel:+40745284809"
+      },
+      {
+        "label": "Fix: 0374 949 171",
+        "href": "tel:+40374949171"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "G.T.M. EXPRES S.R.L."
+        },
+        {
+          "label": "Telefon mobil",
+          "value": "[0745 284 809](tel:+40745284809)"
+        },
+        {
+          "label": "Telefon fix",
+          "value": "[0374 949 171](tel:+40374949171)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Rădăuțului nr. 876Ț2\n727345 Marginea, județul Suceava\n[Căutați strada pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+R%C4%83d%C4%83u%C8%9Bului%2C+Marginea%2C+Suceava)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[expresgtm@yahoo.com](mailto:expresgtm@yahoo.com)\nAdresa apare în filmul de prezentare din 2017. Întrebați la telefon dacă mai este folosită."
+        },
+        {
+          "label": "Mesaj scris",
+          "value": "[Formularul de contact de pe site-ul oficial](https://gtm-expres.ro/contact/)"
+        }
+      ],
+      "note": "Harta caută doar strada, nu și numărul. Filmul din 2017 scrie numărul „876T2”; aici este cel de pe pagina Contact a site-ului oficial."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "program de lucru",
+      "text": "Programul nu este publicat pe site-ul firmei. Sunați înainte de a veni la sediu."
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Ce este bine să spuneți la telefon",
+      "list": [
+        "**Pentru tocare:** unde este lemnul, ce fel de lemn este, cât de umed este și ce mărime de tocătură doriți.",
+        "**Dacă vreți și transportul tocăturii:** unde trebuie dusă.",
+        "**Pentru transport:** ce marfă aveți, de unde pleacă și unde ajunge."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți serviciile",
+          "href": "/servicii"
+        }
+      ]
+    }
+  ]
 }

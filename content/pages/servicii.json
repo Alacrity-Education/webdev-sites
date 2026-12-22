@@ -1,0 +1,173 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "title": "Servicii: tocare de lemn și transport",
+    "description": "Tocare de lemn cu două tocătoare Eschlböck Biber și transport rutier de mărfuri în țară și în străinătate, cu 15 camioane MAN și Mercedes-Benz."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "Tocare de lemn la locul dorit de client și transport rutier de mărfuri, în țară și în străinătate."
+  },
+  "layout": [
+    {
+      "blockType": "jump",
+      "label": "Pe această pagină",
+      "items": [
+        {
+          "label": "Tocare de lemn",
+          "href": "#tocare"
+        },
+        {
+          "label": "Transport",
+          "href": "#transport"
+        },
+        {
+          "label": "Parc auto",
+          "href": "#parc-auto"
+        },
+        {
+          "label": "Fotografii",
+          "href": "#fotografii"
+        },
+        {
+          "label": "Preț și ofertă",
+          "href": "#oferta"
+        }
+      ]
+    },
+    {
+      "blockType": "video",
+      "id": "tocare",
+      "title": "Servicii de tocare",
+      "text": [
+        "Avem două tocătoare de înaltă performanță, marca Eschlböck Biber. Toacă în medie 50 m³ pe oră și prelucrează lemn de orice dimensiuni, chiar și materiale greu de manipulat."
+      ],
+      "list": [
+        "**Mărimea tocăturii** se alege după necesitățile clientului.",
+        "**Ne deplasăm** în funcție de dorința clientului.",
+        "**Transportăm și tocătura**, dacă aveți nevoie."
+      ],
+      "src": "https://gtm-expres.ro/wp-content/uploads/2017/07/Procedeu-de-tocare-.mp4",
+      "poster": {
+        "$ref": "media/3"
+      },
+      "caption": "Eschlböck Biber 84 la lucru. Film de pe site-ul oficial, 1 minut și 5 secunde (7,4 MB)."
+    },
+    {
+      "blockType": "split",
+      "id": "transport",
+      "tone": "pale",
+      "title": "Servicii de transport",
+      "text": [
+        "Transportăm mărfuri pe cale rutieră, atât în țară, cât și în străinătate, în funcție de necesitatea clientului.",
+        "Majoritatea camioanelor au echipamente GPS, cu care urmărim în timp real camionul și marfa.",
+        "Autoutilitarele folosite la transportul internațional au asigurare CMR, care acoperă daune de până la 500.000 euro."
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "caption": "Cap tractor MAN cu semiremorcă GTM Expres."
+    },
+    {
+      "blockType": "facts",
+      "id": "parc-auto",
+      "title": "Parc auto",
+      "items": [
+        {
+          "label": "Camioane",
+          "value": "15, marca MAN și Mercedes-Benz"
+        },
+        {
+          "label": "Semiremorci",
+          "value": "cu prelată și containere, marca JUNG, DOLL sau KOGEL"
+        },
+        {
+          "label": "Urmărire GPS",
+          "value": "pe majoritatea camioanelor"
+        },
+        {
+          "label": "Asigurare CMR",
+          "value": "pentru transportul internațional, până la 500.000 euro"
+        },
+        {
+          "label": "Tocătoare",
+          "value": "2, marca Eschlböck Biber, în medie 50 m³ pe oră"
+        }
+      ],
+      "note": "Cifrele sunt cele de pe pagina [Servicii](https://gtm-expres.ro/servicii/) a site-ului oficial, citită la 22 decembrie 2026. Pagina nu are dată: cereți confirmarea lor la telefon."
+    },
+    {
+      "blockType": "album",
+      "id": "fotografii",
+      "tone": "pale",
+      "title": "Camioanele noastre la drum",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/7"
+          },
+          "caption": "Camion GTM Expres într-o curte de marfă"
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "O parte din parcul auto"
+        },
+        {
+          "image": {
+            "$ref": "media/8"
+          },
+          "caption": "Semiremorcă cu prelata deschisă"
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          },
+          "caption": "Marfă manevrată cu macaraua, pe șantier"
+        },
+        {
+          "image": {
+            "$ref": "media/10"
+          },
+          "caption": "Arbori încărcați cu excavatorul"
+        },
+        {
+          "image": {
+            "$ref": "media/11"
+          },
+          "caption": "Elemente metalice ridicate cu macaraua"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "oferta",
+      "title": "Preț și ofertă",
+      "text": [
+        "Prețul tocării depinde direct de trei lucruri:"
+      ],
+      "list": [
+        "mărimea tocăturii;",
+        "structura lemnului;",
+        "umiditatea lemnului."
+      ],
+      "after": [
+        "Site-ul firmei nu publică tarife, nici pentru tocare, nici pentru transport. Le aflați la telefon."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0745 284 809",
+          "href": "tel:+40745284809"
+        },
+        {
+          "label": "Toate datele de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}
