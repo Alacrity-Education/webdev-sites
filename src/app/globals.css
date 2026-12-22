@@ -126,6 +126,7 @@ main:focus, .results:focus { outline: none; }
 .tt th, .tt td { padding: 0.42rem 0.3rem; text-align: right; vertical-align: top; line-height: 1.3; }
 .tt td { font-weight: 700; font-size: 1.15rem; white-space: nowrap; width: 4.4rem; }
 .tt thead th { font-size: 1rem; font-weight: 600; color: var(--soft); vertical-align: bottom; border-bottom: 2px solid var(--deep); }
+.tt:not(.tt-short, .board) thead th { white-space: nowrap; }
 .tt th:first-child { text-align: left; }
 .tt tbody tr { border-bottom: 1px solid var(--line); }
 .tt tbody tr:hover { background: var(--tint); }
@@ -177,6 +178,8 @@ main:focus, .results:focus { outline: none; }
 .footer-toggle { display: none; }
 .disclaimer { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / 0.3); font-size: 1rem; }
 
+/* twelve trips: only the numbers fit */
+@media (min-width: 901px) and (max-width: 1000px) { .tt-all .cursa { display: none; } }
 @media (max-width: 1100px) {
   .board tbody { columns: 3; }
   .footer-top { grid-template-columns: minmax(0, 1fr); }

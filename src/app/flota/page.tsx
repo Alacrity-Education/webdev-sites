@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: 'Flota', description: 'Autocarele și
 export default function Page() {
   return (
     <>
-      <PageHead title="Flota" lead="Autocare și microbuze de la 7 la 53 de locuri, din galeria foto a companiei." />
+      <PageHead title="Flota" lead="Autocare și microbuze de la 7 la 53 de locuri, din galeria foto a companiei. La închiriere, oferta începe de la 8 locuri." />
       <div className="wrap section fleet">
         {fleet.map((g) => (
           <section key={g.id} id={g.id}>

@@ -38,13 +38,22 @@ export const plain = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').to
 const keys = (d: Direction) => [...d.stops.map(stopKey), d.to]
 export const towns = [...new Set(routes.flatMap((r) => r.directions.flatMap(keys)))].sort((a, b) => a.localeCompare(b, 'ro'))
 
+/** Other ways to write a town: the older spelling with î ("Rînzești"; "rinzesti" without diacritics)
+ *  and the name as the official timetable prints it ("RINZESTI", "STOIESESTI"). */
+const spellings = new Map(towns.map((t) => [t, new Set([plain(t), plain(t.replace(/â/g, 'î').replace(/Â/g, 'Î'))])]))
+routes.forEach((r) => r.directions.forEach((d) => d.stops.forEach((s) => {
+  const printed = plain(s.raw.split(/[-–,]/)[0]!)
+  if (printed !== 'autogara') spellings.get(stopKey(s))!.add(printed)
+})))
+const spelled = (t: string, test: (s: string) => boolean) => [...spellings.get(t)!].some(test)
+
 /** Towns meant by what was typed: the exact name, otherwise names (or later words) that start with it. */
 export const matchTowns = (typed: string): string[] => {
   const q = plain(typed)
   if (!q) return []
-  const exact = towns.filter((t) => plain(t) === q)
+  const exact = towns.filter((t) => spelled(t, (s) => s === q))
   if (exact.length) return exact
-  return towns.filter((t) => plain(t).startsWith(q) || plain(t.replace(/ \(.*/, '')).includes(` ${q}`))
+  return towns.filter((t) => spelled(t, (s) => s.startsWith(q)) || plain(t.replace(/ \(.*/, '')).includes(` ${q}`))
 }
 
 export type Trip = { dep: string; arr: string | null }
