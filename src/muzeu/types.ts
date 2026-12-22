@@ -1,3 +1,5 @@
+import type { MenuItem, MenuLink } from './SiteMenu'
+
 /** Content shapes of this site. Pages: content/pages, events: content/events, facts: content/globals/museum.json. */
 export type Img = {
   id: number
@@ -11,18 +13,23 @@ export type Meta = { title: string; description: string; image?: Img | null }
 export type LinkItem = { label: string; href: string; note?: string }
 
 export type Hero = {
-  type: 'home' | 'image' | 'plain' | 'room'
+  /** The front page fills the first screen with its photo; every other page has the plain header. */
+  type?: 'home'
   kicker?: string
   title: string
   lead?: string
-  /** Large date shown on the rooms of the permanent exhibition. */
+  /** Shown next to the kicker on the rooms of the permanent exhibition. */
   date?: string
   image?: Img
   caption?: string
   links?: LinkItem[]
 }
 
-export type Section = { heading?: string; anchor?: string; tone?: 'alb' | 'piatra' | 'negru' | 'rosu' | 'verde' }
+export type Section = {
+  heading?: string
+  anchor?: string
+  /** One flat brick-red section per page at most. */ tone?: 'rosu'
+}
 
 export type Block = Section &
   (
@@ -30,12 +37,30 @@ export type Block = Section &
     | { blockType: 'locations'; intro?: string }
     | { blockType: 'tariffs' }
     | { blockType: 'circuit'; intro?: string; current?: string; link?: LinkItem }
-    | { blockType: 'prose'; body: string[]; aside?: string[]; image?: Img; caption?: string; links?: LinkItem[]; portrait?: boolean }
-    | { blockType: 'facts'; intro?: string; items: { value: string; label: string }[]; image?: Img; link?: LinkItem }
-    | { blockType: 'events'; intro?: string; limit?: number; link?: LinkItem }
-    | { blockType: 'collections'; intro?: string; link?: LinkItem }
-    | { blockType: 'timeline'; intro?: string; items: { date: string; title?: string; text: string }[] }
-    | { blockType: 'gallery'; intro?: string; items: { image: Img; caption: string }[]; layout?: 'plans' }
+    | {
+        blockType: 'prose'
+        body: string[]
+        aside?: string[]
+        image?: Img
+        caption?: string
+        links?: LinkItem[]
+        portrait?: boolean
+      }
+    | {
+        blockType: 'facts'
+        intro?: string
+        items: { value: string; label: string }[]
+        image?: Img
+        link?: LinkItem
+      }
+    | { blockType: 'events'; intro?: string; limit?: number; kind?: string; link?: LinkItem }
+    | { blockType: 'collections'; intro?: string; current?: string; link?: LinkItem }
+    | {
+        blockType: 'timeline'
+        intro?: string
+        items: { date: string; title?: string; text: string }[]
+      }
+    | { blockType: 'gallery'; intro?: string; items: { image: Img; caption: string }[] }
     | { blockType: 'workshops'; intro?: string; items: Workshop[] }
     | { blockType: 'list'; intro?: string; items: string[]; ordered?: boolean }
     | { blockType: 'links'; intro?: string; items: LinkItem[] }
@@ -55,7 +80,15 @@ export type Workshop = {
   contact?: string
 }
 
-export type PageDoc = { id: number; slug: string; title: string; hero: Hero; layout: Block[]; meta: Meta; updatedAt: string }
+export type PageDoc = {
+  id: number
+  slug: string
+  title: string
+  hero: Hero
+  layout: Block[]
+  meta: Meta
+  updatedAt: string
+}
 
 export type EventDoc = {
   id: number
@@ -77,7 +110,14 @@ export type EventDoc = {
 }
 
 export type Room = { slug: string; date: string; title: string; text: string; image: Img }
-export type Collection = { slug: string; title: string; count: number; countLabel: string; text: string; image: Img }
+export type Collection = {
+  slug: string
+  title: string
+  count: number
+  countLabel: string
+  text: string
+  image: Img
+}
 export type Fee = { label: string; price: string }
 export type Location = {
   id: string
@@ -108,5 +148,4 @@ export type Museum = {
   rooms: Room[]
   collections: Collection[]
 }
-export type Nav = { items: (LinkItem & { children?: LinkItem[] })[] }
-export type FooterData = { columns: { title: string; links: LinkItem[] }[] }
+export type Nav = { items: MenuItem[]; cta: MenuLink }

@@ -3,42 +3,22 @@
   "slug": "cercetare",
   "title": "Cercetare și servicii arheologice",
   "hero": {
-    "type": "image",
     "title": "Cercetare",
     "lead": "Arheologii muzeului lucrează în castru și în oraș, iar colecțiile sunt deschise cercetătorilor, pe bază de cerere.",
     "image": {
       "$ref": "media/10"
     },
-    "caption": "Sala castrului din expoziția permanentă"
+    "caption": "Sala castrului din expoziția permanentă",
+    "links": [
+      {
+        "label": "Formulare pentru cercetători",
+        "href": "/anunturi#formulare"
+      }
+    ]
   },
   "layout": [
     {
-      "blockType": "links",
-      "anchor": "formulare",
-      "heading": "Formulare",
-      "intro": "Documentele se descarcă de pe site-ul oficial (format DOCX) și se trimit la [office@muzeulturda.com](mailto:office@muzeulturda.com).",
-      "items": [
-        {
-          "label": "Cerere pentru studiul pieselor sau furnizarea de fotografii",
-          "href": "https://muzeulturda.com/wp-content/uploads/2023/08/Cerere-studiu-piese-sau-furnizare-fotografii.docx"
-        },
-        {
-          "label": "Cerere pentru cercetări arheologice",
-          "href": "https://muzeulturda.com/wp-content/uploads/2023/08/Formular-cerere-cercetari-arheologice.docx"
-        },
-        {
-          "label": "Act de donație",
-          "href": "https://muzeulturda.com/wp-content/uploads/2023/08/Act-de-donatie.docx"
-        },
-        {
-          "label": "Solicitare de documente emise de alte instituții",
-          "href": "https://muzeulturda.com/wp-content/uploads/2023/08/FORMULAR-SOLICITARE-DOCUMENTE-EMISE-DE-ALTE-INSTITUTII.docx"
-        }
-      ]
-    },
-    {
       "blockType": "prose",
-      "tone": "piatra",
       "heading": "Construiți în Turda?",
       "body": [
         "Orașul roman se întinde sub cel de azi, la baza și pe pantele Dealului Cetății. Străzile din acest perimetru, împreună cu platoul castrului, sunt zone protejate arheologic.",
@@ -50,7 +30,8 @@
           "label": "Harta zonelor, pe site-ul oficial",
           "href": "https://muzeulturda.com/arheologie/"
         }
-      ]
+      ],
+      "anchor": "descarcare"
     },
     {
       "blockType": "table",
@@ -81,7 +62,6 @@
     },
     {
       "blockType": "timeline",
-      "tone": "piatra",
       "heading": "Colocviul Național de Arheologie",
       "intro": "Organizat împreună cu Universitatea „Babeș-Bolyai” din Cluj-Napoca, din 2013. Temele publicate pe site-ul muzeului:",
       "items": [
@@ -105,7 +85,8 @@
           "date": "2019",
           "text": "Scris, citit și știință de carte în Dacia (a VII-a ediție, 8–9 noiembrie). [Programul în PDF](https://muzeulturda.com/colocviu/)"
         }
-      ]
+      ],
+      "anchor": "colocviu"
     },
     {
       "blockType": "missing",
@@ -125,7 +106,6 @@
     },
     {
       "blockType": "links",
-      "tone": "piatra",
       "heading": "Mai departe",
       "items": [
         {

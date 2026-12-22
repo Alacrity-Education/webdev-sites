@@ -3,7 +3,6 @@
   "slug": "scoli",
   "title": "Ateliere pentru școli",
   "hero": {
-    "type": "plain",
     "title": "Ateliere pentru școli",
     "lead": "Unsprezece ateliere de pedagogie muzeală pentru anul școlar 2026–2027, ținute tot anul, nu doar în Săptămâna „Școala altfel”.",
     "links": [
@@ -16,14 +15,14 @@
   "layout": [
     {
       "blockType": "list",
-      "tone": "piatra",
       "ordered": true,
       "heading": "Cum programați o clasă",
       "items": [
         "Alegeți atelierul. Profesorii pot planifica pentru aceeași clasă un modul de patru ateliere, pe durata anului școlar.",
         "Sunați la [0264 311 826](tel:+40264311826) sau scrieți la [office@muzeulturda.com](mailto:office@muzeulturda.com) cu cel puțin două săptămâni înainte. Persoană de contact: muzeograf Steliana Potora, iar pentru „Micul păpușar”, muzeograf Fodor Attila.",
         "Veniți cu grupul. Cadrele didactice care însoțesc grupuri organizate intră gratuit în muzeu."
-      ]
+      ],
+      "anchor": "programare"
     },
     {
       "blockType": "workshops",
@@ -123,7 +122,6 @@
     },
     {
       "blockType": "prose",
-      "tone": "piatra",
       "heading": "Vizita cu clasa",
       "body": [
         "Biletul pentru elevi costă 4 lei la muzeu, 5 lei la castru și 3 lei la Secția Etnografică. Ghidajul de 50 de minute în muzeu costă 90 de lei.",
@@ -133,6 +131,39 @@
         {
           "label": "Toate tarifele",
           "href": "/vizita#tarife"
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "anchor": "alte-ateliere",
+      "heading": "Pentru adulți și alte ateliere",
+      "intro": "Site-ul oficial prezintă și ateliere care nu apar în oferta 2026–2027. Întrebați la [0264 311 826](tel:+40264311826) dacă se mai țin.",
+      "items": [
+        {
+          "label": "Ouă încondeiate",
+          "href": "https://muzeulturda.com/project/oua-incondeiate/",
+          "note": "adulți"
+        },
+        {
+          "label": "Încondeierea ouălor în tehnica tradițională",
+          "href": "https://muzeulturda.com/project/incondeierea-oualor-in-tehnica-traditionala/",
+          "note": "copii"
+        },
+        {
+          "label": "Atelier împâslit",
+          "href": "https://muzeulturda.com/project/atelier-impaslit/",
+          "note": "copii"
+        },
+        {
+          "label": "Atelier pictură",
+          "href": "https://muzeulturda.com/project/atelier-pictura/",
+          "note": "copii"
+        },
+        {
+          "label": "Pictură pe lemn",
+          "href": "https://muzeulturda.com/project/pictura-pe-lemn/",
+          "note": "copii"
         }
       ]
     }

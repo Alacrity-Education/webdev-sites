@@ -3,7 +3,6 @@
   "slug": "despre",
   "title": "Despre muzeu",
   "hero": {
-    "type": "image",
     "title": "Despre muzeu",
     "lead": "Înființat pe 22 noiembrie 1943, muzeul funcționează în subordinea Consiliului Local Turda, într-o clădire monument din secolele XV–XVI.",
     "image": {
@@ -28,7 +27,6 @@
     },
     {
       "blockType": "gallery",
-      "tone": "piatra",
       "heading": "Clădirea, de-⁠a lungul timpului",
       "items": [
         {
@@ -87,12 +85,12 @@
     },
     {
       "blockType": "prose",
-      "tone": "negru",
       "heading": "Misiunea",
       "body": [
         "Muzeul conservă, cercetează și promovează patrimoniul arheologic și istoric al zonei, din preistorie până în epoca modernă, ca să facă înțeleasă viața din trecut a Potaissei, a Turzii și a împrejurimilor.",
         "O face în conformitate cu Legea nr. 311/2003 a muzeelor și colecțiilor publice, din bugetul local și din venituri proprii."
-      ]
+      ],
+      "tone": "rosu"
     },
     {
       "blockType": "table",
@@ -139,11 +137,11 @@
           "Carmen Dragomir",
           "conservator"
         ]
-      ]
+      ],
+      "anchor": "echipa"
     },
     {
       "blockType": "links",
-      "tone": "piatra",
       "heading": "Mai departe",
       "items": [
         {
@@ -152,13 +150,15 @@
         },
         {
           "label": "Date de interes public",
-          "href": "https://muzeulturda.com/date-de-interes-public/",
-          "note": "pe site-ul oficial"
+          "href": "https://muzeulturda.com/date-de-interes-public/"
         },
         {
           "label": "Anunțuri și concursuri",
-          "href": "https://muzeulturda.com/anunturi/",
-          "note": "pe site-ul oficial"
+          "href": "/anunturi"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
         }
       ]
     }

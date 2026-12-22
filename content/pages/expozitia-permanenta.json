@@ -3,7 +3,6 @@
   "slug": "expozitia-permanenta",
   "title": "Expoziția permanentă",
   "hero": {
-    "type": "image",
     "title": "Expoziția permanentă",
     "lead": "Un circuit cronologic pe parterul, etajul și subsolul Palatului Princiar, refăcut între 2012 și 2017.",
     "image": {
@@ -18,7 +17,6 @@
     },
     {
       "blockType": "prose",
-      "tone": "piatra",
       "heading": "Cum este gândită expoziția",
       "body": [
         "Clădirea este monument istoric, iar compartimentarea ei a impus traseul. În urma restaurării și extinderii din 1997–2011, podul a fost mansardat pentru birouri, iar la parter a apărut un corp nou din metal și sticlă, ridicat peste fundația unei pivnițe. Din mai 2018 acolo se află magazinul de suveniruri.",
@@ -30,21 +28,15 @@
       "caption": "Bucătăria romană reconstituită"
     },
     {
-      "blockType": "prose",
+      "blockType": "events",
+      "anchor": "temporare",
       "heading": "Expozițiile temporare",
-      "body": [
-        "Una dintre sălile palatului este rezervată expozițiilor temporare de arheologie, istorie, artă plastică sau etnografie. Programul lor este pe pagina de evenimente."
-      ],
-      "links": [
-        {
-          "label": "Evenimente și expoziții temporare",
-          "href": "/evenimente"
-        },
-        {
-          "label": "Program și bilete",
-          "href": "/vizita"
-        }
-      ]
+      "intro": "Una dintre sălile palatului este rezervată expozițiilor temporare de arheologie, istorie, artă plastică sau etnografie. Programul lor este pe [pagina de evenimente](/evenimente).",
+      "kind": "Expoziție temporară",
+      "link": {
+        "label": "Toate expozițiile, pe site-ul oficial",
+        "href": "https://muzeulturda.com/expozitii/"
+      }
     }
   ],
   "meta": {

@@ -1,6 +1,6 @@
 # muzeulturda: findings
 
-Site: https://muzeulturda.webdev.alacrity.ro, branch `site/muzeulturda`. Source: https://muzeulturda.com, read on 22 December 2026. 33 HTML files: 22 pages, 9 events, 404.
+Site: https://muzeulturda.webdev.alacrity.ro, branch `site/muzeulturda`. Source: https://muzeulturda.com, read on 22 December 2026. 34 HTML files: 23 pages, 9 events, and the 404 page, which Next writes twice.
 
 ## Traps in the template, and the fix
 
@@ -9,7 +9,7 @@ Site: https://muzeulturda.webdev.alacrity.ro, branch `site/muzeulturda`. Source:
 - **`src/app/(frontend)/posts` always exports placeholder pages**, even with no posts. Delete the route if the site has its own events or news.
 - **`src/blocks`, `src/heros`, `src/Header`, `src/Footer` and `src/components` cannot simply be deleted**: `src/payload.config.ts` and the collections import them, and removing them adds type errors. They stay in the branch, unrendered.
 - **Type check baseline is 16 errors** (`npx tsc --noEmit | grep -c 'error TS'`), and still 16 here. The build skips type checks, so run it yourself.
-- **Font glyphs**: Marcellus has no ș or ț. Caudex and Archivo have both, with `subsets: ['latin', 'latin-ext']`. Check a display face before designing around it.
+- **Font glyphs**: Marcellus has no ș or ț. Archivo, the one typeface used now, has both with `subsets: ['latin', 'latin-ext']`. Check a face before designing around it.
 - **zsh does not split unquoted variables**, so `cmd $LIST` passes one argument. Use `xargs -a file cmd`.
 - **Lazy images are blank in full-page screenshots.** Set `loading = 'eager'` on all images and wait for `img.decode()` before capturing.
 
@@ -17,9 +17,9 @@ Site: https://muzeulturda.webdev.alacrity.ro, branch `site/muzeulturda`. Source:
 
 | To change | Edit |
 | --- | --- |
-| Hours, prices, addresses, phone, rooms, collection counts | `content/globals/museum.json`, the only copy used by the hero panel, tables and footer |
+| Hours, prices, addresses, phone, rooms, collection counts | `content/globals/museum.json`, the only copy used by the hours section, tables and footer |
 | Regular-hours logic behind "Deschis acum" | `src/muzeu/OpenNow.tsx` (hours are constants there too: change both). On Romanian public holidays it says to call, because the museum does not publish holiday hours; edit `FIXED` and `isHoliday` if it does |
-| Menu, footer columns | `content/globals/header.json`, `content/globals/footer.json` |
+| Menu and footer columns | `content/globals/header.json`, the only copy: the footer prints the same groups |
 | A page | `content/pages/<slug with / written as -->.json`; the address comes from the `slug` field |
 | An event | `content/events/<date>-<slug>.json`; without `body` it is only a line that links to `source` |
 | Date of the "no upcoming event" note | `content/pages/home.json`, `content/pages/evenimente.json` |
@@ -34,10 +34,12 @@ Any folder under `content/` works as a collection, and `src/data/index.ts` resol
 
 ```json
 {"id":1,"slug":"expozitia-permanenta/epoca-romana","title":"…","_status":"published","updatedAt":"2026-12-22T00:00:00.000Z",
- "hero":{"type":"home|image|plain|room","title":"…","lead":"…","date":"108 d.Hr.","image":{"$ref":"media/5"},"caption":"…","links":[{"label":"…","href":"/…"}]},
- "layout":[{"blockType":"prose","heading":"…","tone":"alb|piatra|negru|rosu|verde","anchor":"…","body":["text with **bold**, *italic*, [link](/x)"]}],
+ "hero":{"title":"…","lead":"…","date":"108 d.Hr.","image":{"$ref":"media/5"},"caption":"…","links":[{"label":"…","href":"/…"}]},
+ "layout":[{"blockType":"prose","heading":"…","tone":"rosu","anchor":"…","body":["text with **bold**, *italic*, [link](/x)"]}],
  "meta":{"title":"…","description":"…"}}
 ```
+
+`hero.type` is only set on the front page (`home`), and `tone` only on the one brick-red section a page may have.
 
 Text is plain strings with three inline marks, not Lexical JSON. It is far quicker to write and review.
 
@@ -49,15 +51,54 @@ Generating all pages from one Python script with small helpers was faster than e
 - `missing` block: a dashed box that starts with "De completat de muzeu:". Use it for every fact the source does not give.
 - `OpenNow.tsx`: open or closed now, in Romanian time, with the plain hours as static text.
 - `ui.tsx`: `Picture` (srcset with an 800 px copy), `Inline`, and `A`, which picks a plain or a Next link.
+- `SiteMenu.tsx` with `src/app/site-menu.css`: the shared dropdown menu. The closest matching link decides which group is marked as current, so `/evenimente/de-la-potaissa-la-turda` marks Arheologie and not Evenimente.
+- `ui.tsx` also has `Card`, the only card of the site, and `FortPlan`, the motif.
 - `Chrome.tsx`: header and footer with the mandatory unofficial-site line.
 - `src/app/(frontend)/[...slug]/page.tsx`: nested addresses from one flat folder.
 - The larger images have an 800 px copy (`-800.webp`) recorded as `sizes.small` in `content/media/`, and the page they came from as `source`. `scripts/add-image.mjs` is the shared version and writes neither: for a new image, make the copy and add both fields by hand. Do not change files in `scripts/` on a site branch: the publisher on ark-luchian refuses such a branch.
+
+## Menu
+
+The original has a top bar (Program, Bilete și tarife, Facebook) and eight groups. Here there are seven groups in the original order and one button. Data: `content/globals/header.json`.
+
+| Original | Here |
+| --- | --- |
+| Top bar: Program, Bilete și tarife | One button, "Program și bilete" → `/vizita`; the bar is gone |
+| Top bar: Facebook | Footer and `/contact` |
+| Despre noi, Descriere MIT (same address twice) | Despre noi > Descriere MIT → `/despre`, once |
+| Scurt istoric al Turzii | Despre noi > `/istoria-turzii` |
+| Evenimente | Plain link → `/evenimente` (no group in the original either) |
+| Expoziții: Permanente and Temporare inside the page | Expoziții, with the same two headings: `/expozitia-permanenta`, its five themes, and `/expozitia-permanenta#temporare` |
+| Colecții and its five children | Same labels and order, plus "Toate colecțiile" for the parent page |
+| Educație: tabs Copii and Adulți, offer PDF | Educație: `/scoli`, `/scoli#programare`, `/scoli#alte-ateliere`, PDF on the official site |
+| Arheologie: tabs Colocviu, Castru, Descărcări arheologice | Arheologie: `/castrul-roman`, `/cercetare`, `/cercetare#descarcare`, `/cercetare#colocviu` |
+| Proiecte > Proiecte culturale 2024 | Merged into Arheologie as a small heading: its only project is about urban archaeology, and eight groups do not fit at 1024 px → `/evenimente/de-la-potaissa-la-turda` |
+| Anunțuri | Anunțuri → new page `/anunturi`, with links to the official lists |
+| Anunțuri > Formulare online | `/anunturi#formulare`, all five Word files on the official site |
+| Footer: Date de interes public | Anunțuri, external link |
+| Footer: Arhiva audio | Expoziții, external link; also on `/vizita` |
+
+Added pages: Secția Etnografică is under Expoziții, Castrul roman and Cercetare under Arheologie, Echipa and Contact under Despre noi. Contact is also linked from the hours section on the front page.
+
+Not carried over: the older `/expozitii/permanente/...` pages linked from the original's front page, because `/expozitii/` has fuller pages on the permanent themes. "Industria ceramică", one of them, announces a temporary exhibition from 2014.
+
+At 1024 px the bar needs a smaller logo, 15 px labels and tighter padding: see the 1024–1239 px rule in `globals.css`.
+
+## Style
+
+- One typeface (Archivo), one brand colour (the logo's black plus brick red `#a3221b`), near-white background. Caudex, green, ochre and the grey section tone are gone.
+- The front page starts with one photo, a short title and two buttons. Hours, prices and address are a plain three-column section right under it.
+- One space between sections: `main` is a grid with `gap: var(--spatiu)`, so sections have no padding of their own except the brick-red one.
+- One card (`Card` in `ui.tsx`) for exhibitions, collections, events, workshops and places. On phones the picture moves to the left. Long lists where only some items have a picture use that form on wide screens too (`is-rows`): stacked cards without a picture leave a tall empty box next to the others.
+- One page header for every inner page: title and text at the left, picture at the right.
+- One motif, the plan of the Roman fort (`FortPlan`), in the section with the fort's figures and on the 404 page.
+- Removed: the black strip, the painted border, the band of collection percentages, the exhibition timeline rule, the overlapping card, alternating picture sides and the dark full-width room headers.
 
 ## Added by the check
 
 - **Read every sentence against the source, not only the numbers.** The number comparison missed claims such as a silver inlay, "one of the best-known history paintings in Transylvania", a reopening year for the Roman rooms, a date range for a statue and centuries for coin hoards. None was on the official pages read, and all were reworded or removed. Superlatives, materials, dates in captions and "the easiest way is..." advice are where invention slips in.
 - **An "open now" label must know about public holidays**, or it states something the institution never published. Test it with Playwright: `await page.clock.setFixedTime(new Date('2026-12-25T10:00Z'))` before `page.goto`.
-- **Contrast over a photograph is not caught by a computed-style check.** Hide the text (`color: transparent`), screenshot each line's rectangle and read the brightest pixel: `magick line.png -colorspace LinearGray -format '%[fx:maxima]' info:`. For white text it must stay under 0.183 (body) or 0.30 (large). The phone hero failed on one line; `.hero-home::before` now has its own overlay under 600 px.
+- **Contrast over a photograph is not caught by a computed-style check.** Hide the text (`color: transparent`), screenshot each line's rectangle and read the brightest pixel: `magick line.png -colorspace LinearGray -format '%[fx:maxima]' info:`. For white text it must stay under 0.183 (body) or 0.30 (large). The front page photo has its own overlay under 768 px (`.hero-photo::before`). Measured from 320 to 1920 px, the brightest value under the title is 0.265, at 320 px.
 - **A browser is available**: Playwright from `node_modules` with `executablePath: '/usr/bin/brave'`. No Playwright browser is installed.
 - **The scratch folder can be shared by agents working at the same time.** Make a subfolder named after the site before saving anything.
 - `keepRanges` in `src/muzeu/ui.tsx` also keeps "XIX-lea" on one line. Headings are plain strings: put U+2060 after a hyphen that must not break.
@@ -66,7 +107,7 @@ Generating all pages from one Python script with small helpers was faster than e
 ## Source-site notes
 
 - The official contact page still lists older museum prices (14, 7 and 3 lei). The tariffs page (16, 8 and 4 lei) is the one used.
-- The education page also shows felting, painting and wood-painting workshops without prices or details; only the eleven in the 2026–2027 brochure are listed here.
+- The education page also shows felting, painting and wood-painting workshops without prices or details; only the eleven in the 2026–2027 brochure are listed as workshops here; the others are external links under `/scoli#alte-ateliere`.
 - The official pages disagree on workshop fees: individual workshop pages show 11 and 17 lei, while the 2026–2027 brochure and the education page show 20 and 25 lei. The brochure values are used.
 - The book launch was on 10 November 2026; its post is dated 11 November.
 - Some titles on the source use mathematical bold Unicode letters. Normalise with `unicodedata.normalize('NFKC', text)` before searching or copying, or a search misses them.

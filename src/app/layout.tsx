@@ -1,19 +1,18 @@
 import type { Metadata, Viewport } from 'next'
-import { Archivo, Caudex } from 'next/font/google'
+import { Archivo } from 'next/font/google'
 import React from 'react'
 import { SiteFooter, SiteHeader } from '@/muzeu/Chrome'
 import { getSiteURL } from '@/utilities/getURL'
 import { SITE_TAGLINE, SITE_TITLE } from '@/utilities/siteMetadata'
 import './globals.css'
+import './site-menu.css'
 
-// latin-ext carries ă, ș and ț. Several display faces (Marcellus, for one) have
-// no ș or ț at all: check before changing these.
-const display = Caudex({ subsets: ['latin', 'latin-ext'], weight: ['400', '700'], variable: '--font-display', display: 'swap' })
-const text = Archivo({ subsets: ['latin', 'latin-ext'], axes: ['wdth'], variable: '--font-text', display: 'swap' })
+// latin-ext carries ă, ș and ț. Several faces have no ș or ț at all: check before changing this one.
+const text = Archivo({ subsets: ['latin', 'latin-ext'], variable: '--font-text', display: 'swap' })
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ro" className={`${display.variable} ${text.variable}`}>
+    <html lang="ro" className={text.variable}>
       <body>
         <a href="#continut" className="skip">
           Sari la conținut
@@ -26,7 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   )
 }
 
-export const viewport: Viewport = { themeColor: '#16130f', colorScheme: 'light' }
+export const viewport: Viewport = { themeColor: '#ffffff', colorScheme: 'light' }
 
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteURL()),

@@ -1,40 +1,95 @@
 {
   "items": [
     {
-      "label": "Vizită",
-      "href": "/vizita"
+      "label": "Despre noi",
+      "children": [
+        { "label": "Descriere MIT", "href": "/despre" },
+        { "label": "Scurt istoric al Turzii", "href": "/istoria-turzii" },
+        { "label": "Echipa", "href": "/despre#echipa" },
+        { "label": "Contact", "href": "/contact" }
+      ]
     },
+    { "label": "Evenimente", "href": "/evenimente" },
     {
-      "label": "Expoziția permanentă",
-      "href": "/expozitia-permanenta"
-    },
-    {
-      "label": "Evenimente",
-      "href": "/evenimente"
-    },
-    {
-      "label": "Castrul roman",
-      "href": "/castrul-roman"
+      "label": "Expoziții",
+      "children": [
+        {
+          "label": "Permanente",
+          "children": [
+            { "label": "Expoziția permanentă", "href": "/expozitia-permanenta" },
+            { "label": "Satul preistoric de la Săndulești", "href": "/expozitia-permanenta/satul-preistoric" },
+            { "label": "Epoca romană", "href": "/expozitia-permanenta/epoca-romana" },
+            { "label": "Epoca migrațiilor", "href": "/expozitia-permanenta/epoca-migratiilor" },
+            { "label": "Turda între medieval și modern", "href": "/expozitia-permanenta/turda-intre-medieval-si-modern" },
+            { "label": "Familia Rațiu", "href": "/expozitia-permanenta/familia-ratiu" },
+            { "label": "Secția Etnografică", "href": "/sectia-etnografica" }
+          ]
+        },
+        {
+          "label": "Temporare",
+          "children": [
+            { "label": "Expoziții temporare", "href": "/expozitia-permanenta#temporare" }
+          ]
+        },
+        {
+          "label": "De ascultat",
+          "children": [
+            { "label": "Arhiva audio", "href": "https://muzeulturda.com/arhiva-audio/", "external": true }
+          ]
+        }
+      ]
     },
     {
       "label": "Colecții",
-      "href": "/colectii"
+      "children": [
+        { "label": "Toate colecțiile", "href": "/colectii" },
+        { "label": "Preistorie", "href": "/colectii/preistorie" },
+        { "label": "Epoca romană", "href": "/colectii/epoca-romana" },
+        { "label": "Epoca medievală și modernă", "href": "/colectii/epoca-medievala-si-moderna" },
+        { "label": "Artă", "href": "/colectii/arta" },
+        { "label": "Etnografie", "href": "/colectii/etnografie" }
+      ]
     },
     {
-      "label": "Școli",
-      "href": "/scoli"
+      "label": "Educație",
+      "children": [
+        { "label": "Ateliere pentru școli", "href": "/scoli" },
+        { "label": "Cum programați o clasă", "href": "/scoli#programare" },
+        { "label": "Ateliere pentru adulți", "href": "/scoli#alte-ateliere" },
+        {
+          "label": "Oferta 2026–2027 (PDF)",
+          "href": "https://muzeulturda.com/wp-content/uploads/2026/09/Oferta-Educationala-2026-2027.pdf",
+          "external": true
+        }
+      ]
     },
     {
-      "label": "Cercetare",
-      "href": "/cercetare"
+      "label": "Arheologie",
+      "children": [
+        { "label": "Castrul roman", "href": "/castrul-roman" },
+        { "label": "Cercetare arheologică", "href": "/cercetare" },
+        { "label": "Descărcare arheologică", "href": "/cercetare#descarcare" },
+        { "label": "Colocviu", "href": "/cercetare#colocviu" },
+        {
+          "label": "Proiecte",
+          "children": [
+            { "label": "Proiecte culturale 2024", "href": "/evenimente/de-la-potaissa-la-turda" }
+          ]
+        }
+      ]
     },
     {
-      "label": "Despre muzeu",
-      "href": "/despre"
-    },
-    {
-      "label": "Contact",
-      "href": "/contact"
+      "label": "Anunțuri",
+      "children": [
+        { "label": "Anunțurile muzeului", "href": "/anunturi" },
+        { "label": "Formulare online", "href": "/anunturi#formulare" },
+        {
+          "label": "Date de interes public",
+          "href": "https://muzeulturda.com/date-de-interes-public/",
+          "external": true
+        }
+      ]
     }
-  ]
+  ],
+  "cta": { "label": "Program și bilete", "href": "/vizita" }
 }

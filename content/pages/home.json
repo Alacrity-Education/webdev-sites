@@ -4,18 +4,30 @@
   "title": "Acasă",
   "hero": {
     "type": "home",
-    "title": "Aproape șapte milenii de Turda, sub același acoperiș",
-    "lead": "De la satul preistoric de la Săndulești la Potaissa romană și la orașul sării: istoria Turzii, spusă în Palatul Princiar din secolele XV⁠–⁠XVI.",
+    "title": "Aproape șapte milenii de Turda",
     "image": {
       "$ref": "media/1"
     },
-    "caption": "Stelă funerară romană în lapidarul din pivnița palatului"
+    "caption": "Stelă funerară romană în lapidarul din pivnița palatului",
+    "links": [
+      {
+        "label": "Program și bilete",
+        "href": "/vizita"
+      },
+      {
+        "label": "Expoziția permanentă",
+        "href": "/expozitia-permanenta"
+      }
+    ]
   },
   "layout": [
     {
+      "blockType": "visit"
+    },
+    {
       "blockType": "circuit",
       "heading": "Expoziția permanentă",
-      "intro": "Vizita începe în preistorie și se încheie cu familia Rațiu. Cinci teme, în ordinea timpului, pe trei niveluri ale palatului.",
+      "intro": "De la satul preistoric de la Săndulești la Potaissa romană și la orașul sării: istoria Turzii, spusă în Palatul Princiar din secolele XV⁠–⁠XVI. Cinci teme, în ordinea timpului, pe trei niveluri ale palatului.",
       "link": {
         "label": "Tot despre expoziția permanentă",
         "href": "/expozitia-permanenta"
@@ -23,7 +35,6 @@
     },
     {
       "blockType": "facts",
-      "tone": "verde",
       "heading": "Castrul roman de la Potaissa",
       "intro": "La marginea orașului, pe Dealul Cetății, se văd ruinele celui mai mare castru de legiune din Dacia cu funcționare îndelungată. Se vizitează cu bilet separat sau cu biletul comun.",
       "image": {
@@ -50,13 +61,14 @@
       "link": {
         "label": "Descoperă castrul",
         "href": "/castrul-roman"
-      }
+      },
+      "tone": "rosu"
     },
     {
       "blockType": "events",
       "heading": "Evenimente și expoziții temporare",
       "intro": "Pe 22 decembrie 2026, pe site-ul muzeului nu era anunțat niciun eveniment viitor. Cele mai recente:",
-      "limit": 4,
+      "limit": 3,
       "link": {
         "label": "Toate evenimentele",
         "href": "/evenimente"
@@ -64,9 +76,8 @@
     },
     {
       "blockType": "collections",
-      "tone": "piatra",
       "heading": "Colecțiile",
-      "intro": "Aproximativ 40.000 de bunuri culturale. Banda arată cât din patrimoniu ține de fiecare colecție: peste 60% vine din epoca romană.",
+      "intro": "Aproximativ 40.000 de bunuri culturale. Peste 60% vin din epoca romană.",
       "link": {
         "label": "Vezi colecțiile",
         "href": "/colectii"
@@ -74,7 +85,6 @@
     },
     {
       "blockType": "prose",
-      "tone": "rosu",
       "heading": "Istoria, cu mâinile elevilor",
       "body": [
         "Unsprezece ateliere pentru anul școlar 2026–2027: săpături în lădițe cu nisip, jocuri romane și egiptene, heraldică, podoabe, păpuși de mână.",
