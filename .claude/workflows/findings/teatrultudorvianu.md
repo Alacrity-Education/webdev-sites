@@ -29,14 +29,15 @@ Built with plain React and one stylesheet, in the manner of `site/teatruldavila`
 
 ## Where official pages differ
 
-- "Vineri 13" on 9 December is in the events calendar and not on the monthly poster. Listed with that note.
+- "Vineri 13" on 9 December and "Oscar și Tanti Roz" on 17 December are cancelled in the events calendar. The monthly poster leaves out the first and shows the second as sold out. Both are marked "Anulat", with a note.
 - "Și fluturii sunt liberi": the show page says 5 November, the calendar 27 October. Both listed, with a note.
 - Contest calendar: the home page and the poster (deadline 24 November) are used, not the first article (10 November).
-- Reservations: 0760 262 906 (Bilete, Contact). 0753 116 156 is kept for the Escape Room only.
+- Reservations: 0760 262 906 (Bilete, Contact). 0753 116 156 is the Escape Room number; the official footer also gives it for reservations, said on the contact page.
 - Ana Sivu-Daponte: "Manager" on the team page, "Manager interimar" on the autumn 2026 posters. Said on the team page.
 
 ## For the next site
 
+- Wix event pages do not say in their text that an event is cancelled. Read `eventStatus` in the page's structured data for every date (`EventCancelled`).
 - Prices and hours of past events were only on posters. Small copies are quick to read: `/v1/fit/w_1000,h_1000,al_c,q_85/<file>`.
 - On Wix, `/v1/fit/w_720,h_3000,al_c,q_80/<file>` gives an exact width, good for `srcset`. PNG files stay heavy (over 1 MB at 900 px), so those got a webp copy in git.
 - `useNow() ?? <day the site was read>` makes the static page mark past dates correctly before JavaScript runs.

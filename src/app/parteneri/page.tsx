@@ -47,7 +47,7 @@ export default function Page() {
                 ['Cronica Giurgiuveană', 'https://cronicagiurgiuveana.ro/'],
                 ['AlyTV'],
                 ['Jurnal Giurgiuvean', 'https://jurnalgiurgiuvean.ro/'],
-                ['TV Giurgiu', 'https://tvgiurgiu.ro/'],
+                ['TV Giurgiu'],
                 ['Giurgiu Express', 'https://giurgiu-express.ro/'],
                 ['Kiss FM', 'https://www.kissfm.ro/'],
               ]}

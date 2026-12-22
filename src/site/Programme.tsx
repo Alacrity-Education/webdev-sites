@@ -23,9 +23,10 @@ export const monthId = (ym: string) => `${monthName(`${ym}-01`)}-${ym.slice(0, 4
 const Tags = ({ s, past }: { s: Session; past: boolean }) => (
   <p className="tags">
     {s.premiere && <span className="tag">Premieră</span>}
-    {s.soldOut && <span className="tag sold">Epuizat</span>}
+    {s.cancelled && <span className="tag sold">Anulat</span>}
+    {s.soldOut && !s.cancelled && <span className="tag sold">Epuizat</span>}
     {past && <span className="tag past">Dată trecută</span>}
-    {!past && !s.soldOut && (
+    {!past && !s.soldOut && !s.cancelled && (
       <a className="btn" href="/bilete">
         Bilete
       </a>
@@ -80,7 +81,7 @@ const Empty = () => (
 
 export function Upcoming({ items }: { items: Performance[] }) {
   const now = useToday()
-  const next = items.filter((i) => !isPast(i, now))
+  const next = items.filter((i) => !i.cancelled && !isPast(i, now))
   return next.length ? <Rows items={next} now={now} /> : <Empty />
 }
 
@@ -91,7 +92,7 @@ export function Month({ items }: { items: Performance[] }) {
 /** One line for the first screen. */
 export function NextLine({ items }: { items: Performance[] }) {
   const now = useToday()
-  const p = items.find((i) => !isPast(i, now))
+  const p = items.find((i) => !i.cancelled && !isPast(i, now))
   if (p)
     return (
       <p className="next">
@@ -109,7 +110,7 @@ export function NextLine({ items }: { items: Performance[] }) {
 export function ShowDates({ items }: { items: Session[] }) {
   const now = useToday()
   if (!items.length) return <p>Nicio dată în programul publicat.</p>
-  const none = items.every((i) => isPast(i, now))
+  const none = items.every((i) => i.cancelled || isPast(i, now))
   return (
     <>
       {none && (

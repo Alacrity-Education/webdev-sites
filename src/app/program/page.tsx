@@ -39,7 +39,7 @@ export default async function Page() {
       {MONTHS.map(([ym, label, id], n) => (
         <Section key={id} id={id} title={label} tint={n % 2 === 0}>
           {n === 0 && (
-            <p>„Epuizat” înseamnă că pe afișul lunii spectacolul este marcat „Sold out”.</p>
+            <p>„Epuizat” înseamnă că pe afișul lunii spectacolul este marcat „Sold out”. „Anulat” înseamnă că așa este marcat în calendarul de evenimente al teatrului.</p>
           )}
           <Month items={items.filter((i) => i.date.startsWith(ym))} />
         </Section>

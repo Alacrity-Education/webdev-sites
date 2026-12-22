@@ -19,6 +19,8 @@ export type Session = {
   until?: string
   hall?: string
   soldOut?: boolean
+  /** Marked as cancelled in the theatre's events calendar. */
+  cancelled?: boolean
   premiere?: boolean
   price?: string
   note?: string

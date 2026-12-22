@@ -11,7 +11,8 @@ export const metadata = pageMeta(
 
 /** Newest first, as published. */
 const JOBS: [string, string, [string, string][]][] = [
-  ['Contabil-șef', 'În desfășurare la data citirii', [
+  ['Contabil-șef', 'Fără rezultat final publicat la data citirii', [
+    ['Rezultatul interviului din 21 decembrie 2026', 'fee25624346a48f3aa337166018d4cdb'],
     ['Rezultatul probei scrise, 16 decembrie 2026', '149cc9055a664e128ac6dac8a8d227b5'],
     ['Selecția dosarelor, 9 decembrie 2026', '4ad6685f52464792bb388a790b8f0958'],
     ['Anunțul, 19 noiembrie 2026', 'd74a61fe3f0f44c0883004bd0048279e'],
@@ -19,7 +20,8 @@ const JOBS: [string, string, [string, string][]][] = [
     ['Concursul anterior: selecția dosarelor, 9 octombrie 2026', '306a21de60064113b7870fd8379bbbcc'],
     ['Concursul anterior: anunțul, 23 septembrie 2026', 'fa4c13376b1e4a688edee0decf78c430'],
   ]],
-  ['Economist', 'Fără rezultat final publicat la data citirii', [
+  ['Economist', 'Încheiat', [
+    ['Rezultatul final, 22 decembrie 2026', 'ffb72f71eb484050b26a745d3e2a38b1'],
     ['Rezultatul interviului, 16 decembrie 2026', '5703166a69b248c6a813bb09304d3ce5'],
     ['Rezultatul probei scrise, 11 decembrie 2026', '32de38c4a41c41f780ccf1237ac007ba'],
     ['Selecția dosarelor, 4 decembrie 2026', '90a4ab8174f2402aadc0e30a0b64239f'],

@@ -71,7 +71,7 @@ export default async function Page() {
             ['Mircea M. Ionescu', '2010–2016'],
             ['Florin Antoniu', 'aprilie–august 2021, manager interimar'],
             ['Oana-Maria Dragne', 'august 2021 – martie 2023'],
-            ['Ana Sivu-Daponte', 'din martie 2023'],
+            ['Ana Sivu-Daponte', 'din martie 2023, manager interimar'],
           ]}
         />
         <p className="more">

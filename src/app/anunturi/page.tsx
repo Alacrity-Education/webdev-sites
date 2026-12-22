@@ -62,7 +62,7 @@ export default async function Page() {
         </div>
       </Section>
       <Section title="Posturi vacante" id="posturi" tint>
-        <p>Ultimele rezultate publicate, din 16 decembrie 2026: contabil-{'\u2060'}șef (proba scrisă) și economist (interviul).</p>
+        <p>Ultimele rezultate publicate, din 22 decembrie 2026: contabil-{'\u2060'}șef (interviul) și economist (rezultatul final).</p>
         <p className="more">
           <a href="/posturi-vacante">Toate concursurile din 2026</a>
           <a href="/transparenta">Documente publice</a>
