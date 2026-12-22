@@ -125,7 +125,7 @@ export const NOTICES: { id: string; title: string; items: Doc[] }[] = [
     id: 'angajari',
     title: 'Angajări',
     items: [
-      ['Anunț de anulare a concursului', `${UP}/2026/10/Anunt-anulare-concurs.pdf`, 'octombrie 2026'],
+      ['Anularea concursului pentru supraveghetor sală', `${UP}/2026/10/Anunt-anulare-concurs.pdf`, 'octombrie 2026'],
       ['Suspendarea concursului pentru supraveghetor sală', `${UP}/2026/10/anunut-suspendare-concurs.pdf`, 'octombrie 2026'],
       ['Concurs administrator', `${UP}/2026/07/ANUNT-ADMINISTRATOR.pdf`, 'iulie 2026, încheiat'],
       ['Concurs consultant artistic', `${UP}/2026/06/Anunt-angajare-consilier-artistic.pdf`, 'iunie 2026, încheiat'],

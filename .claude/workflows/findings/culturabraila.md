@@ -31,7 +31,11 @@ New: the section „Festivaluri și concursuri”, made from the event notices a
 - Memorialul „Maria Albuleț”: date of the last edition
 - The two branches: opening hours and activities
 
-No upcoming event was published on 22 December 2026; the agenda says so with that date.
+- „It’s Christmas Time”, 22 December 2026: hour, performers, entry
+- „Revelion în aer liber”, 31 December 2026: artistic programme, entry
+
+On 22 December 2026 the official agenda listed no upcoming event. These two dates come from requests for quotes on the
+announcements page, and their pages say so. After 31 December the agenda shows „Niciun eveniment viitor” with the date checked.
 
 ## Differences between official pages, and what was used
 
@@ -45,6 +49,10 @@ No upcoming event was published on 22 December 2026; the agenda says so with tha
 - Reorganisation decision: HCLM 570/2024 in the document list, HCLM 530/2024 in the regulations. The document list is used.
 - Pages written before 2025 use the former name, Casa de Cultură a Municipiului Brăila. The current name is used.
 - The manager's name comes from the tariff annex signed in July 2025; the website has no staff page.
+
+- The November 2026 request for accommodation names two more events that the agenda does not list: the festival „Anii trec, tradițiile rămân” (guests on 28–30 November) and the winter fair (26 November 2026 – 10 January 2027). The place and organiser are not stated, so they are not shown.
+- „Vocile care unesc” (21 March 2026) is a second official notice about Armonifest; there is one page for both.
+- HCLM 726 (150 scanned pages) covers only port and boat tariffs: no course fees and no boarding place.
 
 ## Photos
 
@@ -71,6 +79,7 @@ The same way as centrulculturaldeva: no CMS layer or blocks, plain React, one st
 
 ## For the next site
 
+- Read the requests for quotes too: scanned PDFs there gave dates and places of events missing from the agenda.
 - A dark photo can be lightened evenly with `magick in.webp -level 0,46% out.jpg`.
 - `Pic` in `src/site/components/ui.tsx` takes both record shapes: `variants` from `add-photos.mjs` and `sizes.small` for linked photos.
 - For screenshots, answer the linked photos from local files with Playwright's `page.route`, so the official site gets no extra requests.

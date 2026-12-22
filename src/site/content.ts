@@ -22,7 +22,10 @@ export type EventDoc = {
   intro: string
   body: string[]
   poster?: Photo
+  /** What the institution still has to announce. */
+  todo?: string
   source: string
+  sourceLabel?: string
 }
 
 export const photo = async (id: number | string) =>

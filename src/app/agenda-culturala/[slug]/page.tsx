@@ -1,5 +1,5 @@
 import { Ended } from '@/site/components/Ended'
-import { Ext, PageHead, Pic } from '@/site/components/ui'
+import { Ext, PageHead, Pic, Todo } from '@/site/components/ui'
 import { events } from '@/site/content'
 import { DAYS, formatRange, weekday } from '@/site/lib/dates'
 import { pageMeta } from '@/site/meta'
@@ -45,8 +45,13 @@ export default async function EventPage({ params }: Props) {
           {e.body.map((p) => (
             <p key={p}>{p}</p>
           ))}
+          {e.todo && (
+            <p>
+              <Todo>{e.todo}</Todo>
+            </p>
+          )}
           <p>
-            <Ext href={e.source}>Anunțul oficial</Ext>
+            <Ext href={e.source}>{e.sourceLabel ?? 'Anunțul oficial'}</Ext>
           </p>
           <p className="more">
             <a href="/agenda-culturala">Toate evenimentele</a>

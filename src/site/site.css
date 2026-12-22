@@ -84,6 +84,7 @@ p { text-wrap: pretty; }
 .wrap > p + ul { margin-top: 1rem; }
 .sub { margin-top: 2.5rem; }
 .more { margin-top: 2rem; font-weight: 700; }
+.cards + .note { margin-top: 1.5rem; }
 .notice { padding: 1.1rem 1.35rem; background: var(--tint); border-radius: var(--r); max-width: 46rem; }
 .notice p + p { margin-top: 0.75rem; }
 .split { display: grid; gap: 2rem clamp(2rem, 5vw, 4.5rem); }

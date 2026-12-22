@@ -21,7 +21,7 @@ export default async function Agenda() {
       <section className="band">
         <div className="wrap">
           <h2>Urmează</h2>
-          <EventGroups checked={CHECKED} events={await events()} facebook={FACEBOOK} limit={15} />
+          <EventGroups checked={CHECKED} events={await events()} facebook={FACEBOOK} limit={99} />
         </div>
       </section>
       <section className="band tint" id="festivaluri">

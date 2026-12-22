@@ -61,23 +61,30 @@ export function EventGroups({
   const now = useNow() ?? { ymd: checked, minutes: 0 }
   const next = events.filter((e) => !over(e, now)).reverse()
   const past = events.filter((e) => over(e, now)).slice(0, limit)
+  const seen = (
+    <>
+      Am verificat site-ul oficial pe {formatDate(checked)}. Vezi și{' '}
+      <a href={facebook}>
+        pagina de Facebook<span aria-hidden="true">{'\u00a0'}↗</span>
+      </a>
+      .
+    </>
+  )
   return (
     <>
       {next.length ? (
-        <ul className="cards">
-          {next.map((e) => (
-            <EventCard e={e} key={e.slug} />
-          ))}
-        </ul>
+        <>
+          <ul className="cards">
+            {next.map((e) => (
+              <EventCard e={e} key={e.slug} />
+            ))}
+          </ul>
+          <p className="note">{seen}</p>
+        </>
       ) : (
         <div className="notice">
           <p>
-            <strong>Niciun eveniment viitor nu este anunțat încă.</strong> Am verificat site-ul oficial pe{' '}
-            {formatDate(checked)}. Vezi și{' '}
-            <a href={facebook}>
-              pagina de Facebook<span aria-hidden="true">{'\u00a0'}↗</span>
-            </a>
-            .
+            <strong>Niciun eveniment viitor nu este anunțat încă.</strong> {seen}
           </p>
         </div>
       )}
