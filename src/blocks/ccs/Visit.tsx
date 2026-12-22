@@ -127,8 +127,8 @@ export const Visit = async ({
             <h3>Program</h3>
             <Missing>Programul de lucru cu publicul nu este publicat pe site-ul oficial.</Missing>
             <Missing>
-              Numele directorului: paginile oficiale „Conducerea CCS” și „Program audiență” indică
-              persoane diferite.
+              Numele directorului: pagina „Conducerea CCS”, pagina „Program audiență” și anunțurile
+              din vara lui 2026 indică persoane diferite.
             </Missing>
           </section>
         </div>

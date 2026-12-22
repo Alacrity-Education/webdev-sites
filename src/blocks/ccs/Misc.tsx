@@ -240,7 +240,11 @@ export const Courses: React.FC<{
       <A href={aside.link.href} className="button button--big button--yellow">
         {aside.link.label}
       </A>
-      {aside.note && <p className="small">{aside.note}</p>}
+      {aside.note && (
+        <p className="small">
+          <Rich text={aside.note} />
+        </p>
+      )}
     </aside>
   </section>
 )

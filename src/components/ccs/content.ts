@@ -31,6 +31,8 @@ export type Club = {
   body: [string, string][]
   facts?: [string, string][]
   links: [string, string][]
+  /** Replaces the default "De completat" note about timetable and fees. */
+  placeholder?: string
   source: string
 }
 export type Hall = {

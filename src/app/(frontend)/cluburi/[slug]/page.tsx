@@ -84,7 +84,10 @@ export default async function ClubPage({ params }: Args) {
               ))}
             </ul>
           )}
-          <Missing>Orarul și tarifele nu sunt publicate pe pagina oficială a clubului.</Missing>
+          <Missing>
+            {club.placeholder ??
+              'Orarul și tarifele nu sunt publicate pe pagina oficială a clubului.'}
+          </Missing>
           <p className="small">
             <a href={club.source} rel="noopener">
               Pagina oficială a clubului

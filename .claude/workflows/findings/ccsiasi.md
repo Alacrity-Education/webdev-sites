@@ -21,6 +21,7 @@ What to change for what:
 | Add an event | `content/events/<id>-<slug>.json`; `start` and `end` are ISO dates |
 | Hall | `content/halls/<id>-<slug>.json`; `area` (m², number) sets the size of its square |
 | Navigation, footer, disclaimer | `content/globals/header.json`, `footer.json` |
+| "De completat" note on a club page | `placeholder` in the club's file; without it a default text about timetable and fees is shown |
 | "Checked on" date in the events notice | `CHECKED` in `src/blocks/ccs/Agenda.tsx` |
 | Audience hours, map labels | `src/blocks/ccs/Visit.tsx` |
 
@@ -68,12 +69,21 @@ Disagreements in the source, and what this site does:
 
 | Subject | Sources | Here |
 | --- | --- | --- |
-| Director | "Conducerea CCS" and "Program audiență" name different people | roles and hours only, marked "De completat" |
+| Director | "Conducerea CCS", "Program audiență" and the June and July 2026 notices name three different people | roles and hours only, marked "De completat" |
+| Ministry | the 2024 report and the 2026 letterhead name different ministries | both stated, with their dates |
+| Tazu Dance groups | the timetable and the sign-up form on tazudance.ro give different rooms and hours for the children's groups | days, fees and the adult group only, with a link to the timetable |
 | Sala Aurel Luca | 50 seats in the list, about 53 on its page | both stated |
 | Art East 2024 venue | Grădina Palas on the poster, Palatul Culturii in the text | both stated |
 | 0232 276 240 | phone on the site, fax on the letterhead | both stated |
 | Mărțișoare folclorice | "20 martie", no year | 2024, from the upload folder and the 2024 report |
 | Spelling of names | "Urscahi", "Ionid", "Atonesei", "Ion Petru Culianu" | Ursachi, Ioanid, Antonesei, Ioan Petru Culianu |
+
+## Found by the check
+
+- **Read `/noutati` in full before writing that something is missing.** The first version said the 2026 camp calendar was not published. It is on `https://www.ccsiasi.ro/noutati` with the seat allocation and the application form, all scans (`pdftoppm`, then read as images). The `/tabere-studentesti` page of the official site stops at 2022.
+- **Follow each club's own site before marking its timetable or fees as missing.** `https://tazudance.ro/#orar` and `#abonamente` have both. `theskydance.ro` announces a move to `https://theskyshow.ro/`; its old course pages still show pandemic-era prices, so they were not used.
+- **File names with combining accents.** The 2026 application form has `a` + U+0306 in its address. Copy the `href` from the page and keep `%CC%86`; typing `ă` (`%C4%83`) gives a 404.
+- **Overflow, contrast and image check in one go.** Open any page of the site in a browser, then load every page in same-origin iframes at 320, 375, 768 and 1440 px and read `scrollWidth`, `naturalWidth` and computed colours. Start it without awaiting it and poll `window`, because a preview evaluation stops after 15 s. The map label is reported as low contrast because the script does not see the SVG rectangle behind it.
 
 ## Image sources
 
@@ -102,10 +112,10 @@ Not used: Petran Music School photos (recognisable children), Petran guitarist p
 ## Open placeholders
 
 - Upcoming events, with dates.
-- Timetable, fees and enrolment periods of each club.
+- Timetable, fees and enrolment periods of each club, except Tazu Dance (timetable and fees are on its own site) and The Sky (course format only).
 - Hall rental fees and conditions; floor area of Sala Aurel Luca.
 - Opening hours for the public; name of the current director.
-- 2026 calendar for the student camps.
+- 2027 calendar for the student camps (the 2026 one is on the site).
 - Usable photos for Tazu Dance, Clubul de chitară Petran, Petran Music School, Junimea Studențească, and a larger one for Richard Oschanitzky.
 
 ## What the brief or AGENTS.md should have said
@@ -113,4 +123,5 @@ Not used: Petran Music School photos (recognisable children), Petran guitarist p
 - That the template's 404 page is not the one exported (see Traps).
 - Which files outside `content/` still carry Alacrity's name.
 - That `out/` can be checked with Firefox, and that lazy images can be blank in those shots.
+- To check the news page and the clubs' own sites before writing "not published".
 - What to do when the official site announces no current events: here, say so with the date it was checked and show past events with full dates.
