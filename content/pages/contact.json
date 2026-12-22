@@ -1,107 +1,90 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact HVAC Inter Trade: telefon 021 410 43 42, mobil 0752 158 751, office@hvacintertrade.ro, Str. I. Creangă nr. 6C, Sector 5, București."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, spuneți ce clădire aveți și ce instalație vă trebuie. Sunați înainte de a veni la sediu.",
+    "actions": [
+      {
+        "label": "Sunați: 021 410 43 42",
+        "href": "tel:+40214104342"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@hvacintertrade.ro"
+      },
+      {
+        "label": "Formularul de pe site-ul oficial",
+        "href": "https://hvacintertrade.ro/contact.php"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[021 410 43 42](tel:+40214104342)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0752 158 751](tel:+40752158751)"
+        },
+        {
+          "label": "Fax",
+          "value": "021 323 31 65"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@hvacintertrade.ro](mailto:office@hvacintertrade.ro)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. I. Creangă nr. 6C, Sector 5, București\n[Căutați strada pe hartă](https://www.openstreetmap.org/search?query=Strada%20Ion%20Creang%C4%83%2C%20Sector%205%2C%20Bucure%C8%99ti)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "title": "Date de facturare",
+      "items": [
+        {
+          "label": "Registrul comerțului",
+          "value": "J40/6316/2009"
+        },
+        {
+          "label": "CUI",
+          "value": "RO25610861"
+        },
+        {
+          "label": "Cont IBAN",
+          "value": "RO08 RZBR 0000 0600 1170 9798\nRaiffeisen Bank, Agenția 13 Septembrie\nCereți firmei confirmarea contului înainte de orice plată."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "cariere",
+      "title": "Cariere",
+      "text": [
+        "Site-ul oficial anunță: „Pentru moment nu există posturi disponibile.” Anunțul nu are dată; pentru situația de acum, sunați sau scrieți pe e-mail."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "program și persoană de contact",
+      "text": "Site-ul oficial nu publică programul de lucru, codul poștal, o persoană de contact sau un număr separat pentru urgențe."
+    },
+    {
+      "blockType": "source",
+      "text": "Surse: [Contact](https://hvacintertrade.ro/contact.php) și [Cariere](https://hvacintertrade.ro/cariere.html) de pe site-ul oficial, citite la 22 decembrie 2026."
+    }
+  ]
 }
