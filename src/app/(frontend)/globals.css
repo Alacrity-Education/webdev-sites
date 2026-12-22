@@ -1257,6 +1257,9 @@
 .courses aside .small {
   color: #d6e7ee;
 }
+.courses aside .small a {
+  color: inherit;
+}
 .courses aside :focus-visible {
   outline-color: var(--yellow);
 }

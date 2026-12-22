@@ -85,6 +85,9 @@ Disagreements in the source, and what this site does:
 - **File names with combining accents.** The 2026 application form has `a` + U+0306 in its address. Copy the `href` from the page and keep `%CC%86`; typing `ă` (`%C4%83`) gives a 404.
 - **Overflow, contrast and image check in one go.** Open any page of the site in a browser, then load every page in same-origin iframes at 320, 375, 768 and 1440 px and read `scrollWidth`, `naturalWidth` and computed colours. Start it without awaiting it and poll `window`, because a preview evaluation stops after 15 s. The map label is reported as low contrast because the script does not see the SVG rectangle behind it.
 
+- **Links in coloured boxes.** Links are petrol by default. A `[label](href)` inside a petrol box needs its own colour in `globals.css`, or it cannot be seen.
+- **`cf` login can expire on a publishing account.** `scripts/webdev ship` then pushes and builds but stops at `cf deploy`. Check `cf auth whoami`, and ask the other account as AGENTS.md describes. Do not use the temporary account that the error message offers.
+
 ## Image sources
 
 All from the institution's own site, files under `https://www.ccsiasi.ro/wp-content/uploads/`. Page, then images made from it:
