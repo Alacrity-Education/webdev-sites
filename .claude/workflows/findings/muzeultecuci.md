@@ -59,3 +59,9 @@ The original has ten items and no groups. The four year items became one group, 
 - Hours that change by season: `dates.ts` here has `seasons` instead of one week.
 - Changed copies in git: `public/images/fatada-alb.webp` (the museum's line drawing, in white), `public/images/social.webp`, `public/favicon.ico`, `public/apple-touch-icon.png`.
 - Most photos of school activities show children, so those activities are links without a picture. Some posts name pupils: read the text before reusing it.
+
+## Fixes after the independent check, 22 December 2026
+
+- Titles copied from the official site on `/presa` and `/activitate/2015-2020` had ş and ţ with a cedilla. They now have ș and ț; addresses are unchanged.
+- "Peste 58.000 de piese" links to the museum's article of 15 December 2026.
+- Teodor Cincu's death (4 or 5 June 1941) and the founding decision (3 or 4 August 1934): the page now names the source used and the one that differs.
