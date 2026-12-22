@@ -1,107 +1,62 @@
 {
-  "id": 21,
+  "id": 10,
+  "slug": "contact",
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "meta": {
+    "description": "Contact: scrieți Asociației Ordinul Cavalerilor de Mediaș pentru oferte de spectacole, parteneriate și alte informații."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
+      "blockType": "pageHead",
+      "title": "Contact",
+      "lead": "Pentru o ofertă detaliată sau pentru orice alte informații, vă rugăm să ne scrieți.",
+      "image": {
+        "$ref": "media/17"
       },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "caption": "Foto: Laura Pumnea",
+      "links": [
+        {
+          "label": "Scrie un e-mail",
+          "href": "mailto:ocm@ordinulcavalerilordemedias.ro"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "title": "Asociația Ordinul Cavalerilor de Mediaș",
+      "items": [
+        {
+          "label": "E-mail",
+          "value": "[ocm@ordinulcavalerilordemedias.ro](mailto:ocm@ordinulcavalerilordemedias.ro)"
+        },
+        {
+          "label": "E-mail, a doua adresă",
+          "value": "[cavaleriidemedias@yahoo.com](mailto:cavaleriidemedias@yahoo.com)"
+        },
+        {
+          "label": "Telefon",
+          "value": "{{De completat: un număr al asociației}}"
+        },
+        {
+          "label": "Persoane de contact",
+          "value": "[Pe pagina oficială de contact](https://www.ordinulcavalerilordemedias.ro/contact.htm)"
+        },
+        {
+          "label": "Sediu",
+          "value": "Str. Anton Pann nr. 29, 551050 Mediaș, jud. Sibiu"
+        },
+        {
+          "label": "Facebook",
+          "value": "[Ordinul](https://www.facebook.com/p/Ordinul-Cavalerilor-de-Medias-100068994236015/), [Straja](https://www.facebook.com/p/Straja-Cetatii-Medias-100081471500148/), [Reconstituirea Breslelor](https://www.facebook.com/reconstituireabreslelorlamedias)"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Înainte să ne scrieți",
+      "text": [
+        "Pentru o mai bună imagine asupra a ceea ce facem și a ce am realizat până acum, vă rugăm să vă uitați la [Straja Cetății Mediaș](/straja) și la [Evenimente](/evenimente). Vă mulțumim!"
+      ]
+    }
+  ]
 }

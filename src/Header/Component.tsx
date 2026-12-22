@@ -1,11 +1,26 @@
-import { HeaderClient } from './Component.client'
-import { getCachedGlobal } from '@/utilities/getGlobals'
+import Link from 'next/link'
 import React from 'react'
 
-import type { Header } from '@/payload-types'
+import { getNav } from '@/site/data'
+import { type MenuItem, SiteMenu } from './SiteMenu'
+import './site-menu.css'
 
 export async function Header() {
-  const headerData: Header = await getCachedGlobal('header', 1)()
-
-  return <HeaderClient data={headerData} />
+  const { items } = await getNav()
+  return (
+    <header className="site-header">
+      <div className="wrap header-row">
+        <Link className="brand" href="/">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img alt="" height={784} src="/logo.svg" width={444} />
+          <span>
+            Ordinul Cavalerilor
+            <br />
+            de Mediaș
+          </span>
+        </Link>
+        <SiteMenu items={items as MenuItem[]} />
+      </div>
+    </header>
+  )
 }

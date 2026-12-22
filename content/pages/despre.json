@@ -1,0 +1,186 @@
+{
+  "id": 2,
+  "slug": "despre",
+  "title": "Prezentare",
+  "meta": {
+    "title": "Despre asociație",
+    "description": "Cine este Asociația Ordinul Cavalerilor de Mediaș: proiecte, ateliere de reconstituire istorică, Școala Medievală, lupte HMB și planuri."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Prezentare",
+      "lead": "Ordinul Cavalerilor de Mediaș este un grup de persoane pasionate de istoria evului mediu din Transilvania, atrase de istoria orașului Mediaș. Este activ din 1999 și organizat ca ONG din 2002.",
+      "image": {
+        "$ref": "media/11"
+      },
+      "caption": "Foto: Laura Pumnea"
+    },
+    {
+      "blockType": "cards",
+      "title": "Proiectele Ordinului",
+      "id": "proiecte",
+      "items": [
+        {
+          "title": "Noaptea Cavalerilor",
+          "when": "patru ediții, 2008–2011",
+          "text": [
+            "Un „maraton” de spectacole cu caracter medieval, prezentate de Ordin și de alte organizații cu acest profil din țară: scenete, jocuri de castel, turniruri, prezentări de arme, cântece și dansuri medievale, jonglerii cu focul, expoziție de arme și costume, masă servită în stil medieval.",
+            "În cronică: [2008](/evenimente/2008), [2009](/evenimente/2009), [2010](/evenimente/2010), [2011](/evenimente/2011)."
+          ],
+          "image": {
+            "$ref": "media/12"
+          }
+        },
+        {
+          "title": "Reconstituirea Breslelor la Mediaș",
+          "when": "două ediții, 2025 și 2026",
+          "text": [
+            "O inițiativă interdisciplinară de revitalizare a patrimoniului imaterial în Transilvania, cu ateliere ale breslelor și cu concursul „Taina Lăzii de Breaslă”.",
+            "În cronică: [2025](/evenimente/2025), [2026](/evenimente/2026)."
+          ],
+          "image": {
+            "$ref": "media/41"
+          }
+        },
+        {
+          "title": "Vreau să devin cavaler și Curs de istorie locală",
+          "text": [
+            "Alte două proiecte realizate de Ordin.",
+            "{{De completat: ce au cuprins, când au avut loc și cui se adresează}}"
+          ],
+          "image": {
+            "$ref": "media/2"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Reconstrucție istorică",
+      "id": "reconstituire",
+      "text": [
+        "Activitatea de reconstrucție istorică a început în anul 2016 și cuprinde:"
+      ],
+      "list": [
+        "ateliere de dans, teatru și improvizație",
+        "ateliere de pielărie, armurărie și croitorie",
+        "heraldică și muzică",
+        "întreceri sportiv-medievale"
+      ],
+      "image": {
+        "$ref": "media/6"
+      }
+    },
+    {
+      "blockType": "split",
+      "title": "Proiectul Școala Medievală",
+      "id": "scoala",
+      "flip": true,
+      "text": [
+        "La acest proiect se lucrează în prezent. El cuprinde:"
+      ],
+      "list": [
+        "Școala Pajilor, adică ateliere pentru copii",
+        "[Straja Cetății Mediaș](/straja), reconstrucția milițiilor urbane care apărau cetatea în secolul al XV-lea",
+        "primirea de oaspeți și organizarea de serbări medievale"
+      ],
+      "image": {
+        "$ref": "media/7"
+      }
+    },
+    {
+      "blockType": "split",
+      "title": "Lupte HMB",
+      "id": "hmb",
+      "dark": true,
+      "text": [
+        "Participăm la scene de bătălie Historical Medieval Battles (HMB) împreună cu alte organizații din țară: Compania Ursului Brun, Compania Dragonului, Compania Grifonului de Aur, Asociația Terra Ultrasilvana și Asociația Ignis Vultus.",
+        "Căpitanul Strajei Cetății Mediaș, Nicola, a câștigat trofeul primului Turnir al Campionilor, organizat la Cluj în [2013](/evenimente/2013)."
+      ],
+      "image": {
+        "$ref": "media/8"
+      },
+      "caption": "Foto: Laura Pumnea"
+    },
+    {
+      "blockType": "films",
+      "title": "Documentare",
+      "id": "documentare",
+      "intro": "Ordinul a participat la realizarea unor documentare istorice.",
+      "items": [
+        {
+          "title": "Transilvania, Istorie, Legendă și Mister",
+          "text": "Serie documentară, listă de filme pe YouTube",
+          "href": "https://www.youtube.com/playlist?list=PLfLtxSfbf2i4fY3oEHPXailIESNuiyE50",
+          "image": {
+            "$ref": "media/53"
+          }
+        },
+        {
+          "title": "Fortificații Transilvănene",
+          "text": "Episodul despre Mediaș",
+          "href": "https://www.youtube.com/watch?v=m-x_3mEfI7o",
+          "image": {
+            "$ref": "media/48"
+          }
+        },
+        {
+          "title": "Dinastia Basarabilor",
+          "text": "Trailer",
+          "href": "https://www.youtube.com/watch?v=Sao3FeREI-Y",
+          "image": {
+            "$ref": "media/47"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Ce ne propunem",
+      "id": "planuri",
+      "text": [
+        "Suntem în căutare de parteneriate pentru dezvoltarea proiectelor, de la nivel local la unul național și internațional. Ne propunem:"
+      ],
+      "list": [
+        "să schimbăm structura și forma corturilor din tabără",
+        "să avem invitați speciali la Straja orașului Mediaș: trupe de muzică medievală și alte organizații cu activități similare",
+        "să participăm la festivaluri internaționale în Bulgaria, Turcia, Croația, Ungaria și în alte țări",
+        "să organizăm evenimente noi"
+      ],
+      "links": [
+        {
+          "label": "Propune un parteneriat",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "cum poate cineva să se alăture Ordinului, locul și programul întâlnirilor și al atelierelor."
+    },
+    {
+      "blockType": "facts",
+      "title": "Date de identificare",
+      "id": "date",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "Asociația „Ordinul Cavalerilor de Mediaș”"
+        },
+        {
+          "label": "Registrul Asociațiilor și Fundațiilor",
+          "value": "3832/A/2002"
+        },
+        {
+          "label": "Cod fiscal (C.U.I.)",
+          "value": "14728625"
+        },
+        {
+          "label": "Sediu",
+          "value": "Str. Anton Pann nr. 29, 551050 Mediaș, jud. Sibiu"
+        }
+      ]
+    }
+  ]
+}
