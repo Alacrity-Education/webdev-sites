@@ -1,107 +1,73 @@
 {
-  "id": 21,
+  "id": 8,
   "title": "Contact",
+  "slug": "contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "type": "none"
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
+      "blockType": "antet",
+      "titlu": "Contact",
+      "text": "Suntem în strada Muzeului nr. 2, în fosta clădire a muzeului."
+    },
+    {
+      "blockType": "fapte",
+      "foto": {
+        "$ref": "media/2"
       },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "randuri": [
+        {
+          "titlu": "Adresă",
+          "text": [
+            "Strada Muzeului nr. 2, 410161 Oradea, județul Bihor",
+            "[Vezi pe hartă](https://www.openstreetmap.org/?mlat=47.0678&mlon=21.9344#map=18/47.0678/21.9344)"
+          ]
+        },
+        {
+          "titlu": "Telefon",
+          "text": [
+            "[0259 464 558](tel:+40259464558)",
+            "[0259 411 548](tel:+40259411548)"
+          ]
+        },
+        {
+          "titlu": "E-mail",
+          "text": [
+            "[pcoradea@gmail.com](mailto:pcoradea@gmail.com)"
+          ]
+        },
+        {
+          "titlu": "Secretariat",
+          "text": [
+            "Luni, joi și vineri: 08:00–16:00",
+            "Marți și miercuri: 12:30–20:30"
+          ]
+        },
+        {
+          "titlu": "Director",
+          "text": [
+            "Prof. Paula Georgiana Pițigoi"
+          ],
+          "lipsa": "programul de audiențe"
+        },
+        {
+          "titlu": "Rețele sociale",
+          "text": [],
+          "lipsa": "adresa paginii de Facebook"
+        }
+      ]
+    },
+    {
+      "blockType": "cluburi",
+      "titlu": "Cluburile din județ"
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
+    "title": "Contact",
+    "description": "Adresa, telefonul, e-mailul și programul secretariatului Palatului Copiilor Oradea, plus contactele cluburilor din județ."
   },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  "createdAt": "2026-12-22T08:00:00.000Z",
+  "updatedAt": "2026-12-22T08:00:00.000Z"
 }

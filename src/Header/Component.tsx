@@ -1,11 +1,25 @@
-import { HeaderClient } from './Component.client'
-import { getCachedGlobal } from '@/utilities/getGlobals'
+import Link from 'next/link'
 import React from 'react'
 
-import type { Header } from '@/payload-types'
+import { SiteMenu } from '@/components/SiteMenu/SiteMenu'
+import { Coroana } from '@/site/Coroana'
+
+import { citesteMeniul } from './meniu'
 
 export async function Header() {
-  const headerData: Header = await getCachedGlobal('header', 1)()
-
-  return <HeaderClient data={headerData} />
+  return (
+    <header className="cap">
+      <div className="container">
+        <Link href="/" className="sigla" aria-label="Palatul Copiilor Oradea, prima pagină">
+          <Coroana />
+          <span>
+            Palatul Copiilor
+            <br />
+            Oradea
+          </span>
+        </Link>
+        <SiteMenu {...await citesteMeniul()} />
+      </div>
+    </header>
+  )
 }
