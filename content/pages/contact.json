@@ -1,107 +1,103 @@
 {
-  "id": 21,
+  "id": 6,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Pentru orice întrebare despre federație sau despre membri, sună sau scrie la biroul național din Iași."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "facts",
+      "title": "Birouri",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0740 513 864](tel:+40740513864)"
+        },
+        {
+          "label": "Email",
+          "value": "General: [office@fonss.ro](mailto:office@fonss.ro)\nComunicare și presă: [comunicare@fonss.ro](mailto:comunicare@fonss.ro)"
+        },
+        {
+          "label": "Biroul național Iași",
+          "value": "Str. Gându nr. 10A, 700013 Iași ([caută adresa pe hartă](https://www.openstreetmap.org/search?query=Strada%20G%C3%A2ndu%20Ia%C8%99i))"
+        },
+        {
+          "label": "Biroul București",
+          "value": "Str. Mr. Alexandru Câmpeanu nr. 58, sector 1 ([caută adresa pe hartă](https://www.openstreetmap.org/search?query=Strada%20Maior%20Alexandru%20C%C3%A2mpeanu%20Bucure%C8%99ti))"
+        },
+        {
+          "label": "Facebook",
+          "value": "[Pagina FONSS](https://www.facebook.com/FederatiaONGpentruServiciiSociale/)\n[Vocea ONG](https://www.facebook.com/VoceaONG)"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul birourilor",
+      "text": "Site-ul oficial nu publică orele de lucru."
+    },
+    {
+      "blockType": "people",
+      "title": "Echipa",
+      "tone": "pale",
+      "items": [
+        {
+          "name": "Vasile Petru Gafiuc",
+          "role": "Președinte",
+          "phone": "0752 323 881",
+          "email": "presedinte@fonss.ro"
+        },
+        {
+          "name": "Diana Chiriacescu",
+          "role": "Director național",
+          "phone": "0722 450 272",
+          "email": "diana.chiriacescu@fonss.ro"
+        },
+        {
+          "name": "Mihaela Munteanu",
+          "role": "Director de comunicare și advocacy",
+          "phone": "0740 513 864",
+          "email": "comunicare@fonss.ro"
+        },
+        {
+          "name": "Mihaela Olteanu",
+          "role": "Coordonator proiecte",
+          "phone": "0757 110 243",
+          "email": "mihaela.olteanu@fonss.ro"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Date de identificare",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "Federația Organizațiilor Neguvernamentale pentru Servicii Sociale – FONSS"
+        },
+        {
+          "label": "Sediu juridic",
+          "value": "Str. Bazinelor nr. 5, sat Uricani, com. Miroslava, jud. Iași"
+        },
+        {
+          "label": "Cod fiscal",
+          "value": "33599691"
+        },
+        {
+          "label": "Înregistrare",
+          "value": "Poziția 1/2014 în Registrul Federațiilor, Tribunalul Iași"
+        },
+        {
+          "label": "Date personale",
+          "value": "[Politica de confidențialitate FONSS](https://fonss.ro/politica-de-confidentialitate/)"
+        }
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "Telefon, email și adresele birourilor FONSS din Iași și București, echipa executivă și datele de identificare."
+  }
 }

@@ -1,0 +1,135 @@
+{
+  "id": 25,
+  "slug": "media",
+  "title": "Media",
+  "_status": "published",
+  "hero": {
+    "title": "Media",
+    "lead": "Fotografii, înregistrări audio și video din activitatea federației."
+  },
+  "layout": [
+    {
+      "blockType": "subnav",
+      "label": "Pe această pagină",
+      "items": [
+        {
+          "label": "Foto",
+          "href": "#foto"
+        },
+        {
+          "label": "Audio",
+          "href": "#audio"
+        },
+        {
+          "label": "Video",
+          "href": "#video"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "foto",
+      "title": "Foto",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Adunarea generală, 27 martie 2018"
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "Adunarea generală, 27 martie 2018"
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          },
+          "caption": "Adunarea generală, 21 noiembrie 2017"
+        },
+        {
+          "image": {
+            "$ref": "media/8"
+          },
+          "caption": "Formare în domenii de vârf, mai 2017"
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          },
+          "caption": "Adunarea generală, 17 martie 2017"
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Conferința internațională „Contractarea serviciilor sociale furnizate de ONG-uri în UE”, 16 martie 2017"
+        },
+        {
+          "image": {
+            "$ref": "media/10"
+          },
+          "caption": "Conferința internațională, 16 martie 2017"
+        },
+        {
+          "image": {
+            "$ref": "media/11"
+          },
+          "caption": "Planificare strategică, 22–24 septembrie 2016"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate albumele pe fonss.ro",
+          "href": "https://fonss.ro/foto/"
+        }
+      ]
+    },
+    {
+      "blockType": "files",
+      "id": "audio",
+      "title": "Audio",
+      "tone": "pale",
+      "items": [
+        {
+          "title": "Lansarea proiectului „Vocea ONG pentru comunitate”, Radio Iași, 16 aprilie 2014",
+          "href": "https://fonss.ro/wp-content/uploads/2014/07/16-aprilie-2014-VOCEA-ONG-.mp3",
+          "meta": "MP3, 1,5 MB"
+        },
+        {
+          "title": "Interviu la Radio Iași cu Angela Achiței, președinte FONSS la acea dată",
+          "href": "https://fonss.ro/wp-content/uploads/2014/07/interviu-Radio-Iasi.mp3",
+          "meta": "MP3, 9,9 MB"
+        },
+        {
+          "title": "Interviu cu Viorel Micescu, director executiv CENTRAS, la Forumul ONG din 16–17 octombrie 2014",
+          "href": "https://fonss.ro/wp-content/uploads/2014/07/Viorel-Micescu-director-Centras.mp3",
+          "meta": "MP3, 1,5 MB"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "video",
+      "title": "Video",
+      "text": [
+        "Filmele și spoturile federației sunt pe canalul de YouTube. Prezentarea FONSS din iulie 2026 este în [înregistrarea întâlnirii IDRiM Cafe](https://youtu.be/xTSBmIN_W5U)."
+      ],
+      "actions": [
+        {
+          "label": "Canalul de YouTube",
+          "href": "https://www.youtube.com/channel/UCPzurwkJEKTC0wXhqK6nj-Q/videos"
+        },
+        {
+          "label": "Spoturile campaniei „10 pentru cauze sociale”",
+          "href": "/campanii"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Galerie foto FONSS 2016–2018, interviuri radio și canalul video."
+  }
+}
