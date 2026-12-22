@@ -1,107 +1,47 @@
 {
-  "id": 21,
+  "id": 6,
+  "slug": "contact",
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "_status": "published",
+  "meta": {
+    "title": "Contact",
+    "description": "Telefon, mobil și e-mail pentru rezervări la Cabana Repaș.",
+    "image": {
+      "$ref": "media/3"
+    }
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "pageHero",
+      "title": "Contact",
+      "lead": "Pentru cazare și informații despre pârtie, sunați sau scrieți."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "contact",
+      "full": true
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "id": "rezervare",
+      "heading": "Cum rezervați",
+      "body": [
+        "Sunați sau trimiteți un e-mail cu aceste date:",
+        [
+          "numele și numărul de telefon",
+          "data sosirii și data plecării",
+          "numărul de camere și de persoane"
+        ],
+        "O cerere trimisă nu este o rezervare fermă. Cabana vă contactează pentru confirmare și finalizare.",
+        "Pe site-ul oficial există și un [formular de rezervare](http://schi-sovata.ro/cabana-pensiune-partie--schi-sovata-contact.html)."
+      ],
+      "links": [
+        {
+          "label": "Scrieți un e-mail",
+          "href": "mailto:vomtrans@yahoo.com?subject=Cerere%20de%20rezervare&body=Nume%3A%20%0D%0ATelefon%3A%20%0D%0AData%20sosirii%3A%20%0D%0AData%20plec%C4%83rii%3A%20%0D%0ANum%C4%83r%20de%20camere%3A%20%0D%0ANum%C4%83r%20de%20persoane%3A%20"
+        }
+      ],
+      "missing": "adresa poștală, orele la care se răspunde la telefon, modalitățile de plată și denumirea societății care administrează cabana."
+    }
+  ]
 }

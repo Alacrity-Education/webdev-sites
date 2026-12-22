@@ -1,0 +1,114 @@
+{
+  "id": 4,
+  "slug": "facilitati",
+  "title": "Facilități",
+  "_status": "published",
+  "meta": {
+    "title": "Facilități",
+    "description": "Cabana Repaș are 12 camere și un apartament pentru 28 de persoane, restaurant cu 60 de locuri și activități la munte.",
+    "image": {
+      "$ref": "media/3"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Facilități",
+      "lead": "Camere cu baie proprie, restaurant și activități în aer liber."
+    },
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "value": "12 camere",
+          "label": "și un apartament"
+        },
+        {
+          "value": "28 de persoane",
+          "label": "capacitatea de cazare"
+        },
+        {
+          "value": "60 de locuri",
+          "label": "în restaurant"
+        },
+        {
+          "value": "1252 m",
+          "label": "altitudine"
+        }
+      ],
+      "source": "Sursa: [pagina „Facilitati”](http://schi-sovata.ro/cabana-pensiune-schi-sovata-facilitati.html) de pe site-ul oficial, consultată la 22 decembrie 2026; altitudinea, din [„Despre noi”](http://schi-sovata.ro/cazare-sovata-cabana-sovata.html)."
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "id": "camere",
+      "heading": "Camere",
+      "image": {
+        "$ref": "media/15"
+      },
+      "body": [
+        "Camerele au paturi separate sau pat matrimonial.",
+        [
+          "baie proprie în fiecare cameră",
+          "apă caldă și rece permanent"
+        ]
+      ],
+      "missing": "tariful de cazare și anul pentru care este valabil, orele de sosire și de plecare. Întrebați la telefon sau pe e-mail.",
+      "links": [
+        {
+          "label": "Cum rezervați",
+          "href": "/contact#rezervare"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "flip": true,
+      "id": "restaurant",
+      "heading": "Restaurant",
+      "image": {
+        "$ref": "media/10"
+      },
+      "body": [
+        "Cabana are bucătărie proprie, o sală de restaurant cu 60 de locuri și personal de servire.",
+        "Se servesc mâncăruri din bucătăria tradițională românească, țuică ardelenească și vinuri de Târnave. Dacă doriți, vă puteți prepara singuri meniul."
+      ]
+    },
+    {
+      "blockType": "rows",
+      "tint": true,
+      "id": "activitati",
+      "heading": "Activități",
+      "items": [
+        {
+          "title": "Iarna",
+          "body": [
+            "Schi pe [pârtia Aluniș](/partie-de-schi). Cabana este în partea ei superioară."
+          ]
+        },
+        {
+          "title": "Pe munte",
+          "body": [
+            [
+              "excursii și drumeții",
+              "ture mountain-bike",
+              "vizitarea monumentelor naturii",
+              "camera-hunting (fotografierea animalelor sălbatice)"
+            ]
+          ]
+        },
+        {
+          "title": "La cabană și pe platou",
+          "body": [
+            [
+              "culegere de plante medicinale și de fructe de pădure",
+              "focuri de tabără în aer liber",
+              "program de stână"
+            ]
+          ]
+        }
+      ],
+      "missing": "dacă sauna din galeria foto este disponibilă oaspeților și în ce condiții."
+    }
+  ]
+}
