@@ -25,8 +25,8 @@ export default function Leadership() {
               <dd>Ionuț Dumitrescu</dd>
             </div>
             <div>
-              <dt>Contabil-șef</dt>
-              <dd>Emilia Bocin</dd>
+              <dt>Director economic</dt>
+              <dd>Steliana Emilia Bocin</dd>
             </div>
             <div>
               <dt>Șefi de serviciu</dt>

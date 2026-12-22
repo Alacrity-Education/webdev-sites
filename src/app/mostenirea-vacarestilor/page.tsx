@@ -1,6 +1,6 @@
 import { Ext, Fig, PageHead, Pic, Todo } from '@/site/components/ui'
 import { photo } from '@/site/content'
-import { ARMONIA_2022, OFFICIAL, PHONE } from '@/site/facts'
+import { ARMONIA_2022, PHONE } from '@/site/facts'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -123,7 +123,7 @@ export default async function Contest() {
         <aside className="prose">
           <Pic className="shot" photo={poster!} />
           <p>
-            <Ext href={`${OFFICIAL}/`}>Afișul pe site-⁠ul oficial</Ext>
+            <Ext href={poster!.url}>Afișul pe site-⁠ul oficial</Ext>
           </p>
           <Fig photo={jury!}>Membri ai juriului, noiembrie 2022. Foto: revista Armonia nr. 11</Fig>
         </aside>

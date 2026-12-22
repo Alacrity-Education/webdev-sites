@@ -1,12 +1,18 @@
 'use client'
 import React from 'react'
+import { CHECKED } from '../facts'
 import { useNow } from '../lib/useNow'
 import { over } from './Events'
 
-/** Shown once the event is over, worked out in the visitor's browser. */
-export function Ended({ end, time }: { end: string; time?: string }) {
-  const now = useNow()
-  if (!now || !over({ end, time }, now)) return null
+type When = { end: string; time?: string }
+
+/** Whether the event is over: in the visitor's browser by the time in Romania, before that by the
+ *  day the site was last checked, so that the built page never offers a past event. */
+const useOver = (e: When) => over(e, useNow() ?? { ymd: CHECKED, minutes: 0 })
+
+/** Shown once the event is over. */
+export function Ended(e: When) {
+  if (!useOver(e)) return null
   return (
     <div className="notice">
       <p>
@@ -14,4 +20,9 @@ export function Ended({ end, time }: { end: string; time?: string }) {
       </p>
     </div>
   )
+}
+
+/** One text until the event is over, another one afterwards. */
+export function ByDate({ before, after, ...e }: When & { before: string; after: string }) {
+  return <>{useOver(e) ? after : before}</>
 }

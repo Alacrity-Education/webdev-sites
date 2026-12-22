@@ -1,4 +1,4 @@
-import { Ended } from '@/site/components/Ended'
+import { ByDate, Ended } from '@/site/components/Ended'
 import { Ext, PageHead, Pic, Todo } from '@/site/components/ui'
 import { events } from '@/site/content'
 import { DAYS, formatRange, weekday } from '@/site/lib/dates'
@@ -43,6 +43,14 @@ export default async function EventPage({ params }: Props) {
               </>
             )}
             {e.people?.map(([k, v]) => [<dt key={k}>{k}</dt>, <dd key={v}>{v}</dd>])}
+            {e.tickets && (
+              <>
+                <dt>Bilete</dt>
+                <dd>
+                  <ByDate {...e.tickets} end={e.end} time={e.time} />
+                </dd>
+              </>
+            )}
           </dl>
           {e.body.map((p) => (
             <p key={p}>{p}</p>

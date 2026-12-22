@@ -18,7 +18,7 @@ School fees, payment dates, enrolment period, where to hand in the form, ages, t
 ## Decisions
 
 - Page texts come from the 2024 regulation (ROF), the 2025 minimal programme and the 2022 magazine; the source is named on the page.
-- The Belcanto rules give the entry deadline as 1 August 2026, and once as 1 August 2025. The site uses 2026.
+- The Belcanto rules give the entry deadline as 1 August 2026, and once as 1 August 2025. The site uses 2026 and names the other date.
 - The manager is Florian-Dan Georgescu in the 2025 and 2026 documents, „Florin Georgescu” in the 2022 magazine.
 - Accounts ending in „XXXX” are complete: Trezorerie accounts are written so, and they pass the mod 97 check.
 - The deputy director and the heads of service come from the 2026 declarations of interests: only name and position are used.

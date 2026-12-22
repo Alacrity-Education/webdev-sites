@@ -1,7 +1,7 @@
 import { Ended } from '@/site/components/Ended'
 import { Ext, Fig, PageHead, Pic, Todo } from '@/site/components/ui'
 import { photo } from '@/site/content'
-import { LIB, OFFICIAL } from '@/site/facts'
+import { LIB } from '@/site/facts'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -83,7 +83,7 @@ export default async function Belcanto() {
             <h2>Înscrierea la ediția din 2026</h2>
             <p className="notice">
               Înscrierile s-⁠au încheiat la 1 august 2026. Regulile de mai jos sunt cele din 2026 și
-              se pot schimba.
+              se pot schimba. Regulamentul scrie într-⁠un loc „1 august 2025”, o greșeală de an.
             </p>
             <ul className="plain" style={{ marginTop: '1rem' }}>
               <li>
@@ -134,7 +134,7 @@ export default async function Belcanto() {
         <aside className="prose">
           <Pic className="shot" photo={poster!} />
           <p>
-            <Ext href={`${OFFICIAL}/informatii-de-interes-public`}>Afișul pe site-⁠ul oficial</Ext>
+            <Ext href={poster!.url}>Afișul pe site-⁠ul oficial</Ext>
           </p>
           <Fig photo={gala!}>
             Gala din 4 septembrie 2022, lângă Turnul Chindiei. Foto: revista Armonia nr. 11

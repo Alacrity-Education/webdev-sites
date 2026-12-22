@@ -21,6 +21,8 @@ export type EventDoc = {
   time?: string
   place: string
   entry?: string | null
+  /** How to buy tickets, and what to say about them once the event is over. */
+  tickets?: { before: string; after: string }
   intro: string
   /** Rows of the fact list: who, or what happens each day. */
   people?: [string, string][]
