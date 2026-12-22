@@ -32,7 +32,7 @@ Added from the newest documents: Icoane – Silișcani, Ceramică, Teatru folclo
 - Dates of the next admission session; timetable; addresses of the sections in the county; the village where the ceramics section works.
 - Fee for: ansamblu coral, ansamblu instrumental, educație financiară, muzică instrumentală Dorohoi, icoane, ceramică, teatru folcloric. The decision on fees does not name them clearly.
 - Coordinator of the folk theatre section.
-- Presentations: Alina Călinescu, Ștefania Puiu, Veronica Bota, Ionuț Manta, Florin Vecliuc, Angela Hreniuc, Alexandru Vasiliu, Ioan Cașcaval, Zina Andronic, Raluca Andronache, Ionela Pînzariu, Lăcrămioara Todireanu.
+- Presentations: Alina Călinescu, Ștefania Puiu, Veronica Bota, Ionuț Manta, Florin Vecliuc, Angela Hreniuc, Ioan Cașcaval, Raluca Andronache, Ionela Pînzariu, Lăcrămioara Todireanu.
 - ROF, bilanțuri contabile, other standard forms, data-protection notice, documents for public consultation and adopted acts.
 - Postal code and social media accounts.
 
@@ -57,5 +57,6 @@ Added from the newest documents: Icoane – Silișcani, Ceramică, Teatru folclo
 
 - Cropping to hands and instruments gives good section photos when every original shows pupils.
 - `content/sections/*.json` feeds the tables, the section pages and the staff list, so a teacher is changed in one place.
-- `SiteMenu` with seven items and a button needs about 1200 px. The two breakpoints in `src/Header/site-menu.css` were moved there; the menu test passes, with the phone list at 1024.
+- `SiteMenu` with seven items and a button needs about 1240 px, and the smaller type up to 1376 px. The two breakpoints in `src/Header/site-menu.css` are at 1248 px. The menu test looks only at 1440, 1024 and 375 px, so it missed the "Admitere" button leaving the screen at 1200–1219 and 1313–1337 px: when a breakpoint moves, check the widths just above it.
+- A teacher without a page of their own may be presented on the section's page (Corni, Darabani). Read both before writing a placeholder.
 - `DocSections` in `src/site/blocks.tsx`: a public-interest page with a sticky list of parts and one row per document.

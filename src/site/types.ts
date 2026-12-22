@@ -43,6 +43,8 @@ export type SectionDoc = {
   gallery?: Img[]
   todo?: string
   source?: string
+  /** Set when `source` is not the section's own page. */
+  sourceLabel?: string
 }
 export type NewsDoc = {
   id: number

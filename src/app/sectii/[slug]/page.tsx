@@ -120,7 +120,7 @@ export default async function SectionPage({ params }: Args) {
       )}
       <p className="wrap back">
         <A href={list.href}>Toate secțiile {s.where === 'sediu' ? 'de la sediu' : 'externe'}</A>
-        {s.source && <A href={s.source}>Secția pe {noBreak('site-ul')} oficial</A>}
+        {s.source && <A href={s.source}>{noBreak(s.sourceLabel ?? 'Secția pe site-ul oficial')}</A>}
       </p>
     </>
   )
