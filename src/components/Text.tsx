@@ -39,7 +39,7 @@ export const Inline = ({ text, lang }: { text: string; lang: Lang }) => (
 )
 
 export const Paragraphs = ({ text, lang }: { text: string[]; lang: Lang }) =>
-  text.map((p) => <p key={p}><Inline lang={lang} text={p} /></p>)
+  text.map((p, i) => <p key={i}><Inline lang={lang} text={p} /></p>)
 
 export const Actions = ({ links, lang }: { links: Link[]; lang: Lang }) => (
   <p className="actions">

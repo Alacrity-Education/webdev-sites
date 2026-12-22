@@ -67,7 +67,7 @@ const Split = ({ lang, title, text, image, list }: Of<'split'>) => (
       <div>
         <h2>{title}</h2>
         <Paragraphs lang={lang} text={text} />
-        {list && <ul>{list.map((l) => <li key={l}><Inline lang={lang} text={l} /></li>)}</ul>}
+        {list && <ul>{list.map((l, i) => <li key={i}><Inline lang={lang} text={l} /></li>)}</ul>}
       </div>
       <Photo lang={lang} media={image} />
     </div>
@@ -171,7 +171,7 @@ const Prices = ({ lang, cobbles, kerbs, notes, ask }: Of<'prices'>) => (
       <PriceTable lang={lang} title={cobbles} pieces={products.cobbles} />
       <PriceTable kerb lang={lang} title={kerbs} pieces={products.kerbs} />
     </div>
-    <ul className="measure">{notes.map((n) => <li key={n}><Inline lang={lang} text={n} /></li>)}</ul>
+    <ul className="measure">{notes.map((n, i) => <li key={i}><Inline lang={lang} text={n} /></li>)}</ul>
     <p className="notice"><Inline lang={lang} text={ask} /></p>
     <Contacts lang={lang} />
   </Section>
@@ -202,7 +202,7 @@ const Details = ({ lang, image, missing }: Of<'details'>) => {
           </dl>
           <div className="placeholder">
             <strong>{t.missing}</strong>
-            <ul>{missing.map((l) => <li key={l}><Inline lang={lang} text={l} /></li>)}</ul>
+            <ul>{missing.map((l, i) => <li key={i}><Inline lang={lang} text={l} /></li>)}</ul>
           </div>
           <h2>{t.company}</h2>
           <dl>
