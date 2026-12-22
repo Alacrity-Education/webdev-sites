@@ -35,7 +35,7 @@ export default function About() {
           </p>
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img alt="Farul și aripa unei mașini argintii" height={186} src="/foto/far.webp" width={448} />
+        <img alt="Farul și aripa unei mașini argintii" height={185} src="/foto/far-masina.webp" width={336} />
       </section>
       <section className="tint">
         <div className="wrap block">

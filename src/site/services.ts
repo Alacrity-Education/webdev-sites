@@ -10,7 +10,7 @@ export const services: { id: string; title: string; short: string }[] = [
   {
     id: 'tinichigerie',
     title: 'Tinichigerie și vopsitorie',
-    short: 'Banc de redresat caroserii, sudură în puncte și cu argon, cabină de vopsit.',
+    short: 'Banc de redresat caroserii, sudură în puncte și cu argon, cabină de vopsitorie.',
   },
   { id: 'electrica', title: 'Electrică', short: 'Instalație electrică, electromotoare, alternatoare.' },
   { id: 'masuratori', title: 'Măsurători', short: 'Măsurarea caroseriei în 6 puncte simultan.' },

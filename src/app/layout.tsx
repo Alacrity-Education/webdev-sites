@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   description,
   robots: { index: false, follow: false },
   icons: { icon: '/favicon.svg' },
-  openGraph: { title, description, locale: 'ro_RO', type: 'website', images: [{ url: '/imaxim-og.png', width: 1200, height: 630 }] },
+  openGraph: { locale: 'ro_RO', type: 'website', images: [{ url: '/imaxim-og.png', width: 1200, height: 630 }] },
 }
 export const viewport: Viewport = { themeColor: '#444645' }
 

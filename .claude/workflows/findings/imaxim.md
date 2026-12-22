@@ -27,10 +27,11 @@ Source: http://www.imaxim.ro/, read on 22 December 2026. Romanian only. Model: a
 - The certificate of 2014 has another form of the address. The contact page's address is used.
 - Vehicle sales, parts and LPG are named only on that certificate, so they are not listed as services.
 - The first screen is a drawing. Its red pointers have the shape of the red "i" in the logo and refer to the body measuring system, which measures 6 points at once.
-- Two small pictures from the site are kept as WebP copies at their own size: the headlight and the blue panel. No caption says that they show the firm's work.
+- Two small pictures from the site are kept as WebP copies, not enlarged: the headlight (its empty left edge cropped off) and the blue panel. No caption says that they show the firm's work.
 
 ## For the next site
 
 - A small logo set in a common typeface can be redrawn: fit each letter's outline (fontTools) to the box measured on the enlarged logo. This is cleaner than tracing when the picture is noisy.
 - Archivo sets "ITP în" almost without a gap, because of the kerning after P. A little `word-spacing` fixes it.
 - In a table that stacks on phones, cells with `display: flex` separate the figure from its unit. Give the label `margin-right: auto` instead of `space-between`.
+- An `openGraph.title` in the root layout is shown for every page. Leave title and description out of `openGraph`, and Next uses each page's own.
