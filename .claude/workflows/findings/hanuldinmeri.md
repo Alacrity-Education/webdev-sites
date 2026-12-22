@@ -36,7 +36,9 @@ There is no logo file. The name in the header is set in Cabin, beside an apple d
 - Restaurant and rooms have equal weight: two equal columns on the home page (`pair` block), a section each on `/servicii`.
 - Capacities and facilities come from an undated page, so each block that shows them asks visitors to phone first.
 - Horses and sleighs appear only in photos. No text offers rides, so none is mentioned here; the captions only describe the picture.
-- The attractions are a list without photos.
+- The attractions are a list without photos. One original caption, "Hollywood Style - Pucioasa", is left out because the page does not say what the place is.
+- The rates box of the original Servicii and Rezervari pages is placeholder 1 here.
+- The contact page gives the general booking number and both e-mail addresses. The entry with the owner's name and personal number is not repeated.
 - The photos are converted to WebP in `public/images/`, 480 px wide as published. The first photo is the background of the official pages, put together from its three parts (760 × 400).
 - Brown `#605040` and beige are the colours of the official website. The first photo fades into exactly this brown, so do not change `--dark` alone.
 

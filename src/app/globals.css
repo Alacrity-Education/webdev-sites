@@ -12,7 +12,8 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: calc(var(--bar) + 1rem); -webkit-text-size-adjust: 100%; }
-body { margin: 0; font: 400 1.125rem/1.6 var(--font), system-ui, sans-serif; color: var(--ink); background: #fff; }
+body { display: flex; flex-direction: column; min-height: 100dvh; margin: 0; font: 400 1.125rem/1.6 var(--font), system-ui, sans-serif; color: var(--ink); background: #fff; }
+main { flex: 1 0 auto; } /* on a short page the footer stays at the bottom of the screen */
 h1, h2, h3, p, ul { margin: 0; padding: 0; }
 ul { list-style: none; }
 h1, h2, h3 { color: var(--brand); font-weight: 700; line-height: 1.15; text-wrap: balance; }
@@ -54,7 +55,7 @@ a:hover { text-decoration-thickness: 2px; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--brand); --sm-tint: var(--tint); --sm-line: var(--line); --sm-radius: 4px; font-size: 1.0625rem; }
 .site-header .sm a, .site-header .sm button { font-weight: 600; }
 .sm-cta a { white-space: nowrap; }
-@media (min-width: 1100px) { .header-phone { order: 2; } }
+@media (min-width: 1100px) { .header-phone { order: 2; border-bottom: 3px solid transparent; } }
 @media (max-width: 1099.98px) { .site-header .sm-burger { min-width: 6.25rem; height: 100%; justify-content: flex-end; } }
 @media (max-width: 30rem) {
   :root { --bar: 4.5rem; }
@@ -87,6 +88,7 @@ a:hover { text-decoration-thickness: 2px; }
 .page-head { padding-block: clamp(2.25rem, 1.5rem + 3vw, 4rem) clamp(1.5rem, 1rem + 1.5vw, 2.25rem); }
 .page-head .lead { margin-top: 1rem; }
 .page-head .buttons { margin-top: 1.75rem; }
+.page-head:last-child { padding-bottom: clamp(2.75rem, 2rem + 3vw, 5rem); }
 .section { padding-block: clamp(2.75rem, 2rem + 3vw, 5rem); }
 .page-head + .section:not(.tint), .section:not(.tint) + .section:not(.tint), .tint + .section.tint { padding-top: 0; }
 .tint { background: var(--tint); }
