@@ -268,9 +268,7 @@ async function Render(b: Block) {
       return (
         <>
           <Table head={f.dues.head} rows={f.dues.rows} />
-          <p className="check">
-            <strong>De confirmat cu filiala:</strong> <Inline text={f.dues.note} />
-          </p>
+          <Note text={f.dues.note} />
         </>
       )
     case 'fees':
