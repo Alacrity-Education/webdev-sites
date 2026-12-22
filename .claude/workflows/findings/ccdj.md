@@ -48,3 +48,6 @@ Eleven items became seven and a button: the two ensembles and the studio share o
 - Archive photos often have the full-size file at the thumbnail's address without `tn_`.
 - With seven menu items and long labels, the bar needs 1240 px. Both media queries in `site-menu.css` were raised to match.
 - `EventList.tsx` sorts events into upcoming and past in the visitor's browser, so new files in `content/events/` move by themselves.
+- Look at crowd and workshop photos at full size before linking them: two showed recognisable children and were taken out in the check. A crop of another festival photo replaced one.
+- Text drawn outside the shared `keep()` helper (event titles) broke „XIII-a” after the hyphen on phones.
+- An inset focus outline on phone menu rows needs side padding, or it covers the first letter.

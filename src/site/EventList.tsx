@@ -2,14 +2,14 @@
 import React from 'react'
 import { formatDate, formatRange } from './dates'
 import type { EventDoc } from './types'
-import { A, Inline } from './ui'
+import { A, Inline, keep } from './ui'
 import { useNow } from './useNow'
 
 const Row: React.FC<{ e: EventDoc }> = ({ e }) => (
   <li className="event">
     <time dateTime={e.start}>{formatRange(e.start, e.end)}</time>
     <div>
-      <h3>{e.href ? <A href={e.href}>{e.title}</A> : e.title}</h3>
+      <h3>{e.href ? <A href={e.href}>{keep(e.title)}</A> : keep(e.title)}</h3>
       {e.place && <p className="place">{e.place}</p>}
       <p>
         <Inline text={e.summary} />

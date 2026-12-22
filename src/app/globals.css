@@ -51,6 +51,14 @@ a[href^='tel:'] { white-space: nowrap; }
 }
 
 .site-header .sm :focus-visible { outline-color: var(--albastru); outline-offset: -4px; box-shadow: none; }
+@media (max-width: 1239.98px) {
+  .site-header :is(.sm-burger, .sm-top, .sm-plain > a, .sm-panel a) { padding-inline: 0.6rem; }
+  .site-header .sm-list { padding-inline: calc(var(--margine) - 0.6rem) !important; }
+  .site-header .sm-burger { margin-right: -0.6rem; }
+  .site-header .sm-group-title { padding-inline: 0.6rem; }
+  .site-header .sm-panel { padding-left: 0.6rem !important; }
+  .site-header .sm-cta { margin-inline: 0.6rem; }
+}
 
 /* Front page: a wide photo, then the title in a flat blue band */
 .hero-home figure { position: relative; }
@@ -158,6 +166,7 @@ tbody th { font-weight: 600; }
   :is(.cols-4, .cols-5, .cols-6) td::before { content: attr(data-label) ': '; color: var(--secundar); }
   .is-empty { display: none !important; }
 }
+@media (max-width: 374px) { :is(.cols-2, .cols-3) :is(th, td) { padding-right: 0.5rem; font-size: 0.9375rem; } }
 
 /* Pictures */
 .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem 1.25rem; }
