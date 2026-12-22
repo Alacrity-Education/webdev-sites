@@ -6,7 +6,7 @@ import React from 'react'
 import { Antet } from '@/blocks/blocuri'
 import { cercuri, domenii, locuri, ore, paginaOficiala, profesorii, tel, ZILE } from '@/site/date'
 import { Foto, fotoDupaId } from '@/site/Foto'
-import { A, T, tipo } from '@/site/Text'
+import { A, Lipsa, T, tipo } from '@/site/Text'
 import { generateMeta } from '@/utilities/generateMeta'
 
 type Args = { params: Promise<{ cerc: string }> }
@@ -69,6 +69,7 @@ export default async function PaginaCerc({ params }: Args) {
               ))}
             </ul>
           )}
+          {c.lipsa && <Lipsa>{c.lipsa}</Lipsa>}
           {(c.selectie || c.medical || c.nota) && (
             <>
               <h2>La înscriere</h2>

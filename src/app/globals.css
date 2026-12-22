@@ -198,6 +198,9 @@
     .noutati li { grid-template-columns: 12rem 1fr; }
     .documente section { grid-template-columns: 1fr 2fr; }
   }
+  @media (min-width: 64rem) and (max-width: 73rem) {
+    .domenii h3 { font-size: 1.125rem; }
+  }
   @media (min-width: 64rem) {
     .erou { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
     .erou-text { align-self: center; padding-inline: max(1.25rem, calc((100vw - 76rem) / 2)) 3rem; }
@@ -218,6 +221,9 @@
 /* Outside the layers, to win over site-menu.css. The first panel is one column per area. */
 .sm { --sm-ink: var(--cerneala); --sm-brand: var(--rosu); --sm-tint: var(--aur-pal); --sm-line: var(--linie); --sm-radius: var(--colt); --sm-button: var(--rosu); font-size: 1.125rem; }
 @media (min-width: 1024px) {
+  /* As tall as the bar, so a panel opens under it and does not cover the button beside. */
+  .sm .sm-top, .sm .sm-plain > a { min-height: 5rem; }
+  .sm .sm-top:focus-visible, .sm .sm-plain > a:focus-visible { outline-offset: -4px; }
   .sm .sm-item:first-child .sm-panel { display: grid; grid-template-columns: repeat(4, 13.5rem); columns: auto; max-width: calc(100vw - 2rem); }
   .sm .sm-item:first-child .sm-panel > li:first-child { grid-column: 1 / -1; font-weight: 700; }
   .sm .sm-panel { font-size: 1.0625rem; }

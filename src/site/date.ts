@@ -26,6 +26,8 @@ export type Cerc = {
   medical: boolean
   /** Id in content/media. */
   foto: number | null
+  /** What the official page does not say; shown as a placeholder. */
+  lipsa?: string
 }
 export type Loc = { id: string; nume: string; titlu: string; adresa: string; telefon: string | null }
 export type Stire = { id: string; data: string; titlu: string; text: string; sursa: string }
