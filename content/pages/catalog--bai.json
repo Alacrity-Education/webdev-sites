@@ -1,0 +1,111 @@
+{
+  "id": 11,
+  "slug": "catalog/bai",
+  "title": "Băi",
+  "_status": "published",
+  "meta": {
+    "description": "Mobilier de baie la comandă, din MDF vopsit în toate nuanțele RAL, de la Ligna Prod."
+  },
+  "hero": {
+    "title": "Băi",
+    "lead": "Mobilier gândit pentru umezeală și potrivit cu gresia, faianța și obiectele sanitare.",
+    "parent": {
+      "label": "Catalog",
+      "href": "/catalog"
+    },
+    "image": {
+      "$ref": "media/229"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "range",
+      "title": "Mobilier pentru baie",
+      "id": "galerie",
+      "intro": [
+        "Se lucrează în MDF vopsit, în toate nuanțele RAL. Modelul se stabilește împreună cu clientul.",
+        "La cerere, firma poate asigura și echipamentele sanitare."
+      ],
+      "album": "https://lignaprod.ro/album/bai/",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/229"
+          },
+          "caption": "Corp cu sertare și două lavoare"
+        },
+        {
+          "image": {
+            "$ref": "media/269"
+          },
+          "caption": "Corp de chiuvetă și corp pentru mașina de spălat"
+        },
+        {
+          "image": {
+            "$ref": "media/180"
+          },
+          "caption": "Corp de baie din stejar masiv"
+        },
+        {
+          "image": {
+            "$ref": "media/270"
+          },
+          "caption": "Corp de chiuvetă cu sertare, galben-verzui"
+        },
+        {
+          "image": {
+            "$ref": "media/271"
+          },
+          "caption": "Corp albastru cu sertar"
+        },
+        {
+          "image": {
+            "$ref": "media/272"
+          },
+          "caption": "Oglindă și corp albastru"
+        },
+        {
+          "image": {
+            "$ref": "media/273"
+          },
+          "caption": "Corp de chiuvetă lila, cu sertare"
+        },
+        {
+          "image": {
+            "$ref": "media/156"
+          },
+          "caption": "Corp turcoaz cu uși curbate"
+        },
+        {
+          "image": {
+            "$ref": "media/274"
+          },
+          "caption": "Dulap de baie din MDF vopsit, cu loc pentru mașina de spălat"
+        },
+        {
+          "image": {
+            "$ref": "media/196"
+          },
+          "caption": "Corpuri de baie din MDF furniruit, cu blat din sticlă"
+        }
+      ]
+    },
+    {
+      "blockType": "projects",
+      "title": "Proiecte cu băi",
+      "tone": "pale",
+      "room": "baie",
+      "limit": 3,
+      "actions": [
+        {
+          "label": "Toate proiectele",
+          "href": "/proiecte"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}

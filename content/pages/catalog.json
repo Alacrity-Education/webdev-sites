@@ -1,0 +1,137 @@
+{
+  "id": 4,
+  "slug": "catalog",
+  "title": "Catalog",
+  "_status": "published",
+  "meta": {
+    "description": "Mobilier la comandă de la Ligna Prod: bucătării, băi, camere de tineret, spații comerciale, biblioteci, dormitoare și birouri."
+  },
+  "hero": {
+    "title": "Catalog",
+    "lead": "Fiecare piesă se proiectează după spațiul și preferințele clientului. Fotografiile arată lucrări Ligna Prod."
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "items": [
+        {
+          "title": "Bucătării",
+          "href": "/catalog/bucatarii",
+          "text": "Din lemn masiv sau din PAL și MDF, cu mese și soluții tehnice.",
+          "image": {
+            "$ref": "media/23"
+          },
+          "links": [
+            {
+              "label": "Lemn masiv",
+              "href": "/catalog/bucatarii#lemn-masiv"
+            },
+            {
+              "label": "PAL și MDF",
+              "href": "/catalog/bucatarii#pal-si-mdf"
+            },
+            {
+              "label": "Mese",
+              "href": "/catalog/bucatarii#mese"
+            },
+            {
+              "label": "Soluții tehnice",
+              "href": "/catalog/bucatarii#solutii-tehnice"
+            }
+          ]
+        },
+        {
+          "title": "Băi",
+          "href": "/catalog/bai",
+          "text": "Din MDF vopsit, în toate nuanțele RAL.",
+          "image": {
+            "$ref": "media/229"
+          }
+        },
+        {
+          "title": "Camere tineret",
+          "href": "/catalog/camere-tineret",
+          "text": "Pentru odihnă, studiu și joacă.",
+          "image": {
+            "$ref": "media/230"
+          }
+        },
+        {
+          "title": "Spații comerciale",
+          "href": "/catalog/spatii-comerciale",
+          "text": "Magazine, showroomuri și alte spații cu destinații variate.",
+          "image": {
+            "$ref": "media/231"
+          }
+        },
+        {
+          "title": "Biblioteci",
+          "href": "/catalog/biblioteci",
+          "text": "Mobilier de living și biblioteci de birou.",
+          "image": {
+            "$ref": "media/232"
+          },
+          "links": [
+            {
+              "label": "Locuință",
+              "href": "/catalog/biblioteci#locuinta"
+            },
+            {
+              "label": "Director",
+              "href": "/catalog/biblioteci#director"
+            }
+          ]
+        },
+        {
+          "title": "Dormitoare",
+          "href": "/catalog/dormitoare",
+          "text": "Dressinguri, comode și paturi.",
+          "image": {
+            "$ref": "media/92"
+          },
+          "links": [
+            {
+              "label": "Dressinguri",
+              "href": "/catalog/dormitoare#dressing-uri"
+            },
+            {
+              "label": "Comode",
+              "href": "/catalog/dormitoare#comode"
+            },
+            {
+              "label": "Paturi",
+              "href": "/catalog/dormitoare#paturi"
+            }
+          ]
+        },
+        {
+          "title": "Birouri",
+          "href": "/catalog/birouri",
+          "text": "Pentru acasă, pentru director și pentru recepție.",
+          "image": {
+            "$ref": "media/233"
+          },
+          "links": [
+            {
+              "label": "Locuință",
+              "href": "/catalog/birouri#locuinta"
+            },
+            {
+              "label": "Directoriale",
+              "href": "/catalog/birouri#directoriale"
+            },
+            {
+              "label": "Recepție",
+              "href": "/catalog/birouri#receptie"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "prețuri",
+      "text": "Site-ul oficial nu publică prețuri. Costul se stabilește prin antecalculație, după proiectul 3D."
+    }
+  ]
+}

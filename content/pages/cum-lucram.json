@@ -1,0 +1,78 @@
+{
+  "id": 3,
+  "slug": "cum-lucram",
+  "title": "Cum se desfășoară un proiect",
+  "_status": "published",
+  "meta": {
+    "description": "Etapele unui proiect Ligna Prod: măsurători la client, analiza spațiului, alegerea modelului, proiectare 3D, preț și contract."
+  },
+  "hero": {
+    "title": "Cum se desfășoară un proiect",
+    "lead": "Un proiect începe cu măsurători la client și ajunge la contract după ce ai văzut mobilierul în 3D și ai discutat prețul.",
+    "image": {
+      "$ref": "media/106"
+    },
+    "caption": "Panou despărțitor din MDF, decupat CNC la comandă"
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "items": [
+        {
+          "title": "Măsurători",
+          "text": "Măsurătorile profesionale se fac la sediul clientului."
+        },
+        {
+          "title": "Analiza spațiului",
+          "text": "Se analizează configurația și dimensiunile."
+        },
+        {
+          "title": "Alegerea modelului",
+          "text": "Modelul optim se alege după preferințele clientului, în colaborare cu designeri profesioniști."
+        },
+        {
+          "title": "Proiectarea 3D",
+          "text": "Mobilierul se vede așa cum va arăta în realitate."
+        },
+        {
+          "title": "Preț și contract",
+          "text": "Proiectul 3D se analizează împreună cu clientul. Urmează antecalculația de preț, negocierea și încheierea contractului."
+        },
+        {
+          "title": "De completat: producție, livrare și montaj",
+          "text": "Site-ul oficial nu descrie etapele de după contract.",
+          "missing": true
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "termene, garanție și zona de lucru",
+      "text": "Site-ul oficial nu indică durata unui proiect, garanția sau localitățile în care lucrează firma."
+    },
+    {
+      "blockType": "prose",
+      "title": "Ce mai poate asigura firma",
+      "tone": "pale",
+      "list": [
+        "Electrocasnice încorporabile pentru bucătărie",
+        "Echipamente sanitare pentru baie",
+        "Feronerie și iluminare pentru dressing",
+        "Preluarea unui spațiu de la zero și predarea la cheie, împreună cu partenerii"
+      ],
+      "after": [
+        "Într-un proiect din 2017, bucătăria în stil spaniol, firma a proiectat și zidăria, apoi a montat electrocasnicele și blatul din granit."
+      ],
+      "actions": [
+        {
+          "label": "Vezi proiectul",
+          "href": "/proiecte/bucatarie-stil-spaniol-lemn-masiv-de-tei"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}
