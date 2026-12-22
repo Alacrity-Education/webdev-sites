@@ -62,7 +62,7 @@ figcaption { margin-top: .625rem; font-size: 1.0625rem; font-weight: 500; line-h
 .call:hover { background: var(--blue-deep); }
 .sm-burger { min-width: 5.75rem; }
 @media (min-width: 1120px) { .narrow { display: none; } }
-@media (max-width: 1119.98px) { .sm .sm-extra { display: none; } }
+@media (max-width: 1119.98px) { .sm .sm-extra { display: none; } .site-header .sm-list { padding-inline: var(--gutter) !important; } }
 @media (max-width: 29.98rem) { .header-row { gap: .5rem; } .brand .logo { width: 8.5rem; } }
 @media (max-width: 23.98rem) { .brand .logo { width: 7.25rem; } .narrow .call { display: none; } }
 

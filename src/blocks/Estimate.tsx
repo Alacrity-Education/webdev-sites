@@ -47,9 +47,10 @@ export const Estimate: React.FC<{ lang: Lang; title: string; text: string; note:
                   {of(pieces)} {pieces === 1 && lang === 'ro' ? 'bucată' : t.pieces}
                 </strong>
                 <span>
-                  {full > 0 && `${about}${of(full)} ${full === 1 && lang === 'ro' ? 'palet plin' : t.full}`}
-                  {full > 0 && rest > 0 && ` ${t.and} `}
-                  {rest > 0 && `${full > 0 ? '' : about}${of(rest)} ${rest === 1 && lang === 'ro' ? 'bucată' : t.left}`}
+                  {full === 0
+                    ? t.under
+                    : `${about}${of(full)} ${full === 1 && lang === 'ro' ? 'palet plin' : t.full}` +
+                      (rest > 0 ? ` ${t.and} ${of(rest)} ${rest === 1 && lang === 'ro' ? 'bucată' : t.left}` : '')}
                 </span>
                 <span className="estimate-basis">
                   {t.basis}: {item.about ? '~' : ''}

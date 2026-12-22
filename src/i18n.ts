@@ -10,7 +10,7 @@ export const T = {
     map: 'Cím keresése a Google Térképen', missing: 'Kiegészítendő', onPage: 'Termékcsoportok',
     ask: { title: 'Árajánlat: előbb telefonon', text: 'Az árat telefonos egyeztetés után, személyre szabott ajánlatban adja meg a cég.', label: 'Így kérhet ajánlatot', href: '/arajanlat' },
     calc: {
-      product: 'Termék', m2: 'Falfelület (m²)', m: 'Magasság (m)', bad: 'Írjon be egy nullánál nagyobb számot.',
+      product: 'Termék', m2: 'Falfelület (m²)', m: 'Magasság (m)', bad: 'Írjon be egy számot 0 és 100 000 között.', under: 'Egy raklapnál kevesebb',
       pieces: 'darab', about: 'kb. ', full: 'teljes raklap', and: 'és', left: 'darab', basis: 'Számolási alap', perM2: 'db/m²', perM: 'db/m', perPallet: 'db/raklap',
     },
     notice: 'Az Alacrity által készített arculati javaslat. Nem hivatalos oldal; a hivatalos oldal:',
@@ -23,7 +23,7 @@ export const T = {
     map: 'Căutați adresa pe Google Maps', missing: 'De completat', onPage: 'Grupe de produse',
     ask: { title: 'Oferta de preț: întâi la telefon', text: 'După consultarea telefonică, firma vă dă o ofertă de preț personalizată.', label: 'Cum cereți oferta', href: '/ro/oferta-de-pret' },
     calc: {
-      product: 'Produs', m2: 'Suprafața peretelui (m²)', m: 'Înălțimea (m)', bad: 'Scrieți un număr mai mare decât zero.',
+      product: 'Produs', m2: 'Suprafața peretelui (m²)', m: 'Înălțimea (m)', bad: 'Scrieți un număr între 0 și 100.000.', under: 'Mai puțin de un palet',
       pieces: 'bucăți', about: 'circa ', full: 'paleți plini', and: 'și', left: 'bucăți', basis: 'Bază de calcul', perM2: 'buc/m²', perM: 'buc/m', perPallet: 'buc/palet',
     },
     notice: 'Propunere de redesign realizată de Alacrity. Site neoficial; site-ul oficial:',
