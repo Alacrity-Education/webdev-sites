@@ -1,5 +1,5 @@
 import React from 'react'
-import { A } from '@/components/Md'
+import { A, Md } from '@/components/Md'
 import { Address, directions } from '@/components/Place'
 import { WeekHours } from '@/components/WeekHours'
 import { getLab } from '@/data/site'
@@ -7,7 +7,7 @@ import { tel } from '@/utilities/phone'
 import { Section, Source } from './Section'
 
 /** Phone, address, hours. The message form stays on the official website. */
-export const Contact: React.FC = async () => {
+export const Contact: React.FC<{ note?: string }> = async ({ note }) => {
   const { contact, address, hours, unknown, official, checked, legalName } = await getLab()
   return (
     <Section>
@@ -45,6 +45,11 @@ export const Contact: React.FC = async () => {
           <h2>Program</h2>
           <WeekHours hours={hours} unknown={unknown} />
           <p className="after">Pentru duminică și sărbători legale clinica nu publică un program: sunați înainte.</p>
+          {note && (
+            <p className="after">
+              <Md>{note}</Md>
+            </p>
+          )}
         </div>
       </div>
       <Source>
