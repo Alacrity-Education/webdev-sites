@@ -42,6 +42,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .brand { display: block; color: var(--green); }
 .logo { display: block; width: 236px; aspect-ratio: 1551 / 240; }
 .sm { --sm-ink: var(--ink); --sm-brand: var(--green); --sm-tint: var(--pale); --sm-line: var(--rule); --sm-radius: 4px; }
+.sm { flex: none; }
 .sm-burger { min-width: 6.4rem; }
 .call { display: none; }
 
@@ -123,8 +124,8 @@ a[href^='tel:'] { white-space: nowrap; }
 }
 @media (max-width: 639.98px) {
   :root { --bar: 68px; }
-  .brand { min-width: 0; }
-  .logo { width: min(190px, 40vw); }
+  .brand { flex: 0 1 190px; min-width: 0; }
+  .logo { width: 100%; }
   .header-row { gap: 0.6rem; }
   .lead { font-size: 1.125rem; }
   .row { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.5rem; }
