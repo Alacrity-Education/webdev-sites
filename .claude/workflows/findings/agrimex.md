@@ -19,7 +19,8 @@ No robots.txt rules, no terms page, no copyright notice, no notice of a move.
 - Code skeleton from `site/gtmexpres`; menu from `parts/`. Own blocks: `Services`, `Products`, `Counties`, `Notice`.
 - No drawn logo exists: name and slogan are set as text. The striped green banner became the drawn field and the strip above the footer.
 - Pictures are small (up to 320 x 400 px), so they are shown at that size or smaller, as converted copies. The first screen is a drawing.
-- The product list, the managers and the years of experience carry the date of the source page and a request to phone. Superlatives and price claims were left out.
+- The product list, the managers and the years of experience carry the date of the source page and a request to phone. The date is the server's "last modified" date; the pages show none, so the text says "modificate ultima dată".
+  Superlatives and current price claims were left out; the lower-priced range is told only as the firm's past, with the date.
 - The home page of the source speaks of Oltenia; its "Despre noi" page lists Argeș, Dolj, Olt, Teleorman and Vâlcea. The list is used, and the page says so.
 - Names are written without diacritics, as in the source.
 
