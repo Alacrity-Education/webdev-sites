@@ -16,6 +16,11 @@ export const Visit = async ({ heading, full }: { heading?: string; full?: boolea
           <div>
             <h3 className="label">Adresa</h3>
             <p>{c.address}</p>
+            {full && (
+              <p className="small note">
+                {nb('Numărul este cel de pe pagina oficială de contact; textul G.D.P.R. scrie nr. 2.')}
+              </p>
+            )}
             <p>
               <A href={c.map}>Vezi pe hartă</A>
             </p>
