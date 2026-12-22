@@ -1,0 +1,48 @@
+{
+  "id": 4,
+  "slug": "analize",
+  "title": "Analize de laborator",
+  "_status": "published",
+  "hero": {
+    "title": "Analize de laborator",
+    "lead": "Lista de analize contractate cu CAS Hunedoara, actualizată pe site-ul oficial la 4 iunie 2014. Pentru lista de azi, sunați la laborator."
+  },
+  "layout": [
+    {
+      "blockType": "tests"
+    },
+    {
+      "blockType": "facts",
+      "id": "bilet",
+      "tone": "pale",
+      "title": "Cu bilet de trimitere sau cu plată",
+      "items": [
+        {
+          "label": "Cu bilet de trimitere",
+          "text": "Laboratorul scrie că se află în relație contractuală cu Casa de Asigurări de Sănătate și că i se pot adresa cei care au bilet de trimitere"
+        },
+        {
+          "label": "Cu plată",
+          "text": "Serviciile sunt oferite și în regim privat"
+        }
+      ],
+      "source": "Sursa: [prezentarea oficială](https://medical-s.ro/), actualizată la 23 august 2021. Întrebați la telefon dacă contractul este valabil la data la care veniți."
+    },
+    {
+      "blockType": "text",
+      "id": "compartimente",
+      "title": "Celelalte compartimente",
+      "text": [
+        "Pe lângă biochimie și hematologie, laboratorul mai are în meniu bacteriologie, micologie, coagulare, biotoxicologie și markeri virali. Culturile, testele de coagulare și markerii virali din lista de mai sus sunt la grupele [Exudat faringian](/analize#exudat-faringian), [Hematologie](/analize#hematologie) și [Imunologie](/analize#imunologie)."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "analizele de biotoxicologie, pregătirea pentru recoltare, orele de recoltare și felul în care se ridică rezultatele. Întrebați la [{{contact.phone}}](tel:{{contact.tel}})."
+    }
+  ],
+  "meta": {
+    "title": "Analize de laborator",
+    "description": "Lista de analize medicale contractate cu CAS Hunedoara la laboratorul Medical S din Orăștie: biochimie, hematologie, imunologie, culturi. Căutare după nume."
+  }
+}

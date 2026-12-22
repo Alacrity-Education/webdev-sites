@@ -1,0 +1,72 @@
+{
+  "id": 5,
+  "slug": "consultatii",
+  "title": "Consultații",
+  "_status": "published",
+  "hero": {
+    "title": "Consultații",
+    "lead": "Patru specialități, cu programare la telefon.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "consultations",
+      "text": [
+        "Zilele și orele au fost publicate între 2011 și 2014. Confirmați-le când vă programați."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "tarife",
+      "tone": "pale",
+      "title": "Tarife consultații",
+      "text": [
+        "Tarife actualizate la 12 decembrie 2014. Întrebați la telefon cât costă azi."
+      ],
+      "items": [
+        {
+          "label": "Endocrinologie",
+          "text": "30 lei pe consultație și/sau 30 lei pe ecografie"
+        },
+        {
+          "label": "Neurologie",
+          "text": "50 lei pe consultație"
+        },
+        {
+          "label": "Psihiatrie",
+          "text": "50 lei pe consultație"
+        },
+        {
+          "label": "Interne, 100 lei",
+          "text": "Consultație, ecocardiografie Doppler și EKG"
+        },
+        {
+          "label": "Interne, 100 lei",
+          "text": "Consultație și ecografie Doppler de carotide"
+        },
+        {
+          "label": "Interne, 100 lei",
+          "text": "Consultație și ecografie Doppler arterială și venoasă"
+        },
+        {
+          "label": "Interne, 60 lei",
+          "text": "Consultație și ecografie abdominală"
+        }
+      ],
+      "source": "Sursa: paginile oficiale [Tarife](https://medical-s.ro/index.php?option=com_content&view=article&id=20&Itemid=22) și [Interne](https://medical-s.ro/index.php?option=com_content&view=article&id=25&Itemid=29), citite la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "tarifele în vigoare și programul actual al fiecărui medic."
+    }
+  ],
+  "meta": {
+    "title": "Consultații",
+    "description": "Consultații de endocrinologie, neurologie, psihiatrie și medicină internă la Medical S Orăștie: medici, zile, tarife publicate. Programări la {{contact.phone}}."
+  }
+}
