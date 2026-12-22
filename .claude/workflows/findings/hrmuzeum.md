@@ -40,6 +40,7 @@ hours above, menu below.
 - Mineral Water Museum: opened in 2009 (its own page) or 2008 (Romanian history page). 2009 is used.
 - Baczkamadarasi portrait: 1865 on the picture, 1864 in the painter's autobiography. Both are shown.
 - Berlin exhibition of 1927: Transylvanian (Hungarian page) or world (Romanian page) ethnographic exhibition. The Hungarian page is used.
+- Period of the Korunk collection: 1960s and 1970s (Hungarian fine art page) or 1950 to 1980 (Romanian and English gallery pages). Each language page names both.
 - E-mail: info@ everywhere, contact@ on the public-interest page. info@ is used.
 
 ## Texts and translations
@@ -56,6 +57,8 @@ hours above, menu below.
 
 ## For the next site
 
+- Take facts from the page as a visitor sees it, not from its source: strip HTML comments first.
+- Follow redirects to the end when checking links, and link to the final address (for example https://adatbank.ro for the Transindex document archive).
 - Three languages on the plain-CSS kit: `pagePaths()` and `getPairs()` in `src/data/index.ts` work for any number of languages listed in `LANGS`.
 - Seasonal hours with days the museum does not publish: `src/lib/dates.ts` answers "unknown" and never guesses.
 - The museum's photo addresses come in fixed sizes (`-500x500.jpg`, `-800x800.jpg`), so linked photos can still have a `srcset`.

@@ -19,7 +19,7 @@ const links = (lang: Lang) => [{ label: HOME[lang], href: pagePaths('home')[lang
 export default function NotFound() {
   return (
     <Document lang="hu">
-      <PageHead title={T.hu.notFound} lead={T.hu.notFoundText} />
+      <PageHead lang="hu" title={T.hu.notFound} lead={T.hu.notFoundText} />
       <div className="block">
         <div className="wrap">
           <Links lang="hu" links={links('hu')} />

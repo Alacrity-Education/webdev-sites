@@ -17,7 +17,7 @@ export const PageView = ({ lang, slug }: { lang: Lang; slug: string }) => {
   if (!page) notFound()
   return (
     <>
-      {page.head && <PageHead {...page.head} />}
+      {page.head && <PageHead {...page.head} lang={lang} />}
       <Blocks blocks={page.layout} lang={lang} />
     </>
   )
