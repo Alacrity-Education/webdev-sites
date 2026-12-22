@@ -1,107 +1,26 @@
 {
-  "id": 21,
-  "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
-  },
+  "id": 4, "slug": "contact", "title": "Contact", "_status": "published",
+  "hero": { "title": "Contact și programări", "lead": "Consultațiile se fac pe bază de programare, telefonic sau prin e-mail." },
   "layout": [
+    { "blockType": "contact" },
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "text", "id": "programare", "tone": "pale", "title": "Cum vă programați",
+      "text": [
+        "**Telefonic sau prin e-mail**, la unul dintre numerele de mai sus sau la [office@med-elite.ro](mailto:office@med-elite.ro).",
+        "**Online**, pe site-ul oficial: apăsați „Trimite programare” pe prima pagină și completați formularul. Un operator vă va contacta pentru a confirma telefonic programarea."
+      ],
+      "actions": [ { "label": "Programare online", "href": "https://www.med-elite.ro/" }, { "label": "Formular pentru întrebări", "href": "https://www.med-elite.ro/contact" } ],
+      "missing": "programul pe zile și prețul consultației. Întrebați telefonic."
+    },
+    {
+      "blockType": "facts", "title": "Date de facturare",
+      "items": [
+        { "label": "Registrul Comerțului", "text": "J32/524/2004" },
+        { "label": "Cod fiscal", "text": "16310989" },
+        { "label": "Sediul", "text": "Calea Dumbrăvii nr. 149/3, 550399 Sibiu" }
+      ],
+      "source": "Date de pe [pagina oficială de contact](https://www.med-elite.ro/contact), citită la 22 decembrie 2026."
     }
   ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  "meta": { "title": "Contact și programări", "description": "Med Elite Sibiu, Calea Dumbrăvii nr. 149/3. Programări: +40 723 382 344, +40 722 434 224, office@med-elite.ro." }
 }
