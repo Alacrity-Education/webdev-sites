@@ -40,10 +40,11 @@ Official website: https://bioanalizavs.ro/ (read 22 December 2026, Romanian only
 10. `scripts/webdev build`, then serve `out` and run the tools from the newest `origin/main`: `crawl.mjs` (the build does not check links), `contrast.mjs`, `menu-test.mjs`. Look at the front page, `/contact` and `/puncte-de-recoltare` at 1440 and 375 px.
 11. Search for what is left of Bioanaliza. Nothing may be printed, except a results service that is really yours too:
 
-        grep -rnilE 'bioanaliz|vaslui|republicii|311 ?864|smartlabs|LM 324|carjan|campanu|coropceanu|mihalcea|iordachi|buruiana|bezerghian|adochitei|46\.6311|27\.7287' content src public out
+        grep -rnilE 'bioanaliz|vaslui|republicii|(nr|bl)\. 321|ap\. 19|311 ?864|smartlabs|LM 324|carjan|campanu|coropceanu|mihalcea|iordachi|buruiana|bezerghian|adochitei|46\.6311|27\.7287' content src public out
         ls public public/images content/media     # every picture must be yours: grep cannot read them
 
-    Without physiotherapy also `grep -rniE 'fizio|kineto' out --include='*.html'`.
+    Without physiotherapy also `grep -rnilE 'fizio|kineto' out --include='*.html'`. Only `/drepturile-pacientilor` may appear: the law itself names it as a right.
+    The list was tried once with a made-up laboratory (no physiotherapy, three points, no equipment, staff, accreditation, questionnaires or rules).
 
 **Notes on the content files**
 
