@@ -55,3 +55,8 @@ Official website: https://comanaparc.wixsite.com/parc-comana (Romanian only). Re
 - Place names on the map are HTML placed in percentages over the SVG, so they keep their size on phones and when the view changes.
 - `thead { position: absolute }` made the page wider than a 320 px screen. `display: none` with labels in the cells does not.
 - `shot.mjs` can leave one gallery photo blank although it loads; a plain viewport screenshot shows it.
+
+## Fixes after the independent check, 22 December 2026
+
+- Visit fee on land: the PDF list of March 2025 says 10 lei a week, the official FAQ 10 lei a day. `/tarife`, `/intrebari-frecvente` and the home page name the list and give the other figure; `/plata-bilet` names the list.
+- The home page gave the office hours without the note that `/contact` had. It now has both versions.
