@@ -1,0 +1,120 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "layout": [
+    {
+      "blockType": "homeHero",
+      "title": "Casa de Cultură Rădăuți",
+      "lead": "Concerte, teatru, folclor și cursuri, pe strada Bogdan Vodă nr. 12.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "links": [
+        {
+          "label": "Evenimente",
+          "href": "/evenimente"
+        },
+        {
+          "label": "Cursuri",
+          "href": "/cursuri"
+        }
+      ]
+    },
+    {
+      "blockType": "homeAgenda"
+    },
+    {
+      "blockType": "cards",
+      "tint": true,
+      "heading": "Ale casei",
+      "items": [
+        {
+          "title": "Ansamblul „Florile Bucovinei”",
+          "meta": "Din 1980",
+          "text": "Dansuri și cântece din zona Rădăuților și din alte regiuni ale țării.",
+          "href": "/ansamblul-florile-bucovinei",
+          "image": {
+            "$ref": "media/9"
+          }
+        },
+        {
+          "title": "Corala „Sfântul Leontie”",
+          "meta": "Muzică religioasă ortodoxă",
+          "text": "Clerici și laici, cu un premiu I la Hajnówka, în Polonia, în 2012.",
+          "href": "/corala-sfantul-leontie",
+          "image": {
+            "$ref": "media/6"
+          }
+        },
+        {
+          "title": "Festivalul „Arcanul”",
+          "meta": "Ediția a XXXIII-a, iulie 2026",
+          "text": "Trei zile de paradă a portului popular și spectacole folclorice, în centrul orașului.",
+          "href": "/festivalul-arcanul",
+          "image": {
+            "$ref": "media/10"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tint": false,
+      "heading": "O casă cerută de învățători",
+      "paragraphs": [
+        "Ideea unei case de cultură la Rădăuți a pornit de la cadrele didactice, care au cerut în 1919 un prim spațiu. Construcția a început în 1937, s-a întrerupt din cauza războiului și s-a încheiat în 1956.",
+        "Inaugurată în 1958, Casa Municipală de Cultură este astăzi o instituție publică cu rol activ în educația permanentă și în viața culturală a orașului."
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "links": [
+        {
+          "label": "Istoric",
+          "href": "/istoric"
+        },
+        {
+          "label": "Sala de spectacole",
+          "href": "/sala-de-spectacole"
+        }
+      ]
+    },
+    {
+      "blockType": "linkList",
+      "tint": true,
+      "heading": "Alte locuri din rețeaua CulturaRădăuți",
+      "items": [
+        {
+          "label": "Muzeul Etnografic „Samuil și Eugenia Ioneț”",
+          "href": "https://muzeuletnografic.culturaradauti.ro/",
+          "note": "Artă populară bucovineană, muzeu înființat în 1934"
+        },
+        {
+          "label": "Galeria de Artă",
+          "href": "https://galeria.culturaradauti.ro/",
+          "note": "Expoziții și lansări de carte, în Piața Unirii"
+        },
+        {
+          "label": "Biblioteca Municipală „Tudor Flondor”",
+          "href": "https://biblioteca.culturaradauti.ro/",
+          "note": "Împrumut, sală de lectură, limbi străine, muzică și arte plastice"
+        },
+        {
+          "label": "Cinema 3D",
+          "href": "https://cinema3d.culturaradauti.ro/",
+          "note": "Proiecții la cerere, pentru grupuri de cel puțin 10 persoane"
+        }
+      ]
+    },
+    {
+      "blockType": "visit",
+      "heading": "Unde ne găsești"
+    }
+  ],
+  "meta": {
+    "title": null,
+    "description": "Casa Municipală de Cultură Rădăuți: concerte, teatru, festivaluri, ansambluri și cursuri. Str. Bogdan Vodă nr. 12."
+  },
+  "_status": "published"
+}

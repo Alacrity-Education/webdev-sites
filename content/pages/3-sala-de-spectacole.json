@@ -1,0 +1,73 @@
+{
+  "id": 3,
+  "slug": "sala-de-spectacole",
+  "title": "Sala de spectacole",
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Sala de spectacole",
+      "lead": "Aici se joacă teatru și se țin concerte, festivaluri și conferințe.",
+      "image": {
+        "$ref": "media/1"
+      }
+    },
+    {
+      "blockType": "hall",
+      "heading": "430 de locuri",
+      "seats": [
+        [
+          "325",
+          "la stal"
+        ],
+        [
+          "105",
+          "la balcon"
+        ]
+      ],
+      "paragraphs": [
+        "Stalul are rândurile A–R. La balcon sunt șapte rânduri, cu locuri numerotate de la 1 la 105."
+      ],
+      "image": {
+        "$ref": "media/3"
+      },
+      "links": [
+        {
+          "label": "Deschide schema mare",
+          "href": "https://culturaradauti.ro/wp-content/uploads/2017/01/Diagrama-Sala-spectacole-Casa-de-Cultura-Radauti-2017.png"
+        }
+      ],
+      "missing": "accesul pentru persoane cu dizabilități, dotarea tehnică și condițiile de închiriere a sălii."
+    },
+    {
+      "blockType": "gallery",
+      "tint": true,
+      "heading": "Privită de sus și de pe scenă",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "De la balcon"
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "De pe scenă"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Pentru organizatori",
+      "paragraphs": [
+        "Pentru un spectacol sau o conferință în această sală, scrie la [office@culturaradauti.ro](mailto:office@culturaradauti.ro?subject=Sala%20de%20spectacole) sau sună la [0230 561 735](tel:+40230561735)."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Sala de spectacole",
+    "description": "Sala Casei de Cultură Rădăuți: 430 de locuri, 325 la stal și 105 la balcon. Schema locurilor."
+  },
+  "_status": "published"
+}

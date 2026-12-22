@@ -4,6 +4,7 @@ import { SITE_NAME, SITE_OG_IMAGE, SITE_TAGLINE, SITE_TITLE } from './siteMetada
 
 const defaultOpenGraph: Metadata['openGraph'] = {
   type: 'website',
+  locale: 'ro_RO',
   description: `${SITE_TAGLINE}.`,
   images: [
     {
