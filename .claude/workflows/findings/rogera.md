@@ -48,3 +48,5 @@ sheep farm. Source: http://www.rogera.ro/ (read on 23 December 2026).
 - The arrow on external links comes from CSS with alternative text per `:lang()`, so shared components need no language prop.
 - `crawl.mjs` knows the unofficial-site notice only in Romanian, Hungarian and English: its one remark, on `/fr`, is expected.
 - A drawn first screen needs a second, narrower crop for phones: `peisaj-ingust.svg` is the same drawing with another `viewBox`.
+  Look at the widths between phone and tablet too: a fixed height cut the top off the square crop from 420 to 767 px, so it
+  is now used only below 480 px, where it is shown whole.

@@ -85,7 +85,10 @@ a[href^='tel:']:not(.btn, .sm a) { white-space: nowrap; }
 .hero-side { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem clamp(2rem, 4vw, 4rem); align-items: center; }
 @media (min-width: 52rem) { .hero-side { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); } }
 .hero-wide { background: var(--sky); padding-block: 2rem 0; overflow: hidden; }
-.landscape { width: 100%; height: min(100vw, 26rem); object-fit: cover; object-position: 78% 100%; }
+.hero-wide > .wrap { padding-bottom: 1.25rem; }
+/* Below 30rem the square drawing is shown whole; the wide one is never cropped at the top. */
+.landscape { width: 100%; height: 26rem; object-fit: cover; object-position: 78% 100%; }
+@media (max-width: 29.99rem) { .landscape { height: 100vw; } }
 @media (min-width: 60rem) {
   .hero-wide { display: grid; min-height: clamp(35rem, 40vw, 48rem); padding-top: 0; }
   .hero-wide > * { grid-area: 1 / 1; min-width: 0; }

@@ -27,7 +27,7 @@ export const Hero: React.FC<{ hero: HeroData }> = ({ hero }) => {
       </div>
       {wide && (
         <picture>
-          <source height={560} media="(max-width: 47.99rem)" srcSet="/peisaj-ingust.svg" width={560} />
+          <source height={560} media="(max-width: 29.99rem)" srcSet="/peisaj-ingust.svg" width={560} />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img alt="" className="landscape" height={640} src="/peisaj.svg" width={1600} />
         </picture>
