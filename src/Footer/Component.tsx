@@ -23,7 +23,7 @@ export async function Footer() {
               ))}
               {nb(`Pensiunea: ${contact.guesthouse}`)}
             </address>
-            <p>{contact.company.join(', ')}</p>
+            <p>{nb(contact.company.join(', '))}</p>
           </div>
           <div>
             <h2>Rezervări și informații</h2>

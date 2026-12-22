@@ -300,6 +300,10 @@ a:hover {
 .sm-cta a {
   white-space: nowrap;
 }
+.sm-cta a[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
 @media (min-width: 1280px) {
   .sm-list {
     gap: 0;

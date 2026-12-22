@@ -31,6 +31,8 @@ photos of the indoor pool and saunas; prices for event halls and wedding menus; 
 - Parking: the rules of April 2026 (free, subject to availability); the older page text gives a number of places.
 - Cancellation: 48 hours or 14 days in the rules, 7 days in the package leaflets. All three are shown, each with its source.
 - Free children: up to 6 years for rooms, "până la 7 ani" for the pools. Shown as published, each in its place.
+- Terrace: the home page gives daily hours for restaurant and terraces; the rules of April 2026 mention an operating period without dates. The terrace page says so and asks visitors to phone first.
+- Pool entry prices are published without saying how long a ticket is valid, so the table does not say "per day".
 - Restaurant phone: labelled "Restaurant" on all pages except the booking form.
 
 ## Useful for the next site
