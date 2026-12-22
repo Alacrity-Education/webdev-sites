@@ -1,0 +1,180 @@
+/* Meniul principal (Menu.tsx): bară cu panouri pe ecrane late, listă pliabilă pe telefon. */
+
+.menu {
+  /* Pe telefon lista trece sub rândul cu sigla. */
+  display: contents;
+}
+.menu button {
+  color: inherit;
+  background: none;
+  border: 0;
+}
+.menu .menu-toggle {
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  font-weight: 700;
+  border: 2px solid currentColor;
+  border-radius: var(--radius);
+}
+.menu-list {
+  display: none;
+  flex-basis: 100%;
+  max-height: calc(100dvh - var(--header));
+  overflow-y: auto;
+  margin-inline: -0.5rem;
+  padding: 0 0.5rem 1.5rem;
+}
+.menu-list[data-open='true'] {
+  display: block;
+}
+.menu-list > li {
+  border-top: 1px solid rgb(255 255 255 / 0.25);
+}
+.menu a {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.menu-list > li > a,
+.menu-list > li > button {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 3.25rem;
+  padding: 0;
+  font-size: 1.25rem;
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+}
+.menu [data-menu-trigger] svg {
+  width: 0.7rem;
+  margin-left: auto;
+  transition: rotate 0.15s;
+}
+.menu [data-menu-trigger][aria-expanded='true'] svg {
+  rotate: 180deg;
+}
+.menu a:hover,
+.menu a[aria-current],
+.menu [data-menu-trigger]:hover,
+.menu [data-menu-trigger][data-current] {
+  color: var(--sun);
+}
+.menu :focus-visible {
+  outline-offset: -2px;
+}
+.menu-panel {
+  padding: 0 0 1rem 1rem;
+}
+.menu-panel a {
+  padding-block: 0.5rem;
+  line-height: 1.25;
+}
+.menu-panel a:hover {
+  text-decoration: underline;
+}
+.menu-overview {
+  font-weight: 700;
+}
+.menu-title {
+  margin-top: 0.75rem;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  opacity: 0.75;
+}
+
+@media (min-width: 62rem) {
+  .menu {
+    display: block;
+  }
+  .menu .menu-toggle {
+    display: none;
+  }
+  .menu-list,
+  .menu-list[data-open='true'] {
+    display: flex;
+    gap: clamp(0.9rem, 1.9vw, 1.75rem);
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+  }
+  .menu-list > li {
+    position: relative;
+    border: 0;
+  }
+  /* Panoul cu mai multe coloane este cât pagina, nu cât butonul lui. */
+  .menu-list > li.is-wide {
+    position: static;
+  }
+  .menu-list > li > a,
+  .menu-list > li > button {
+    gap: 0.35rem;
+    min-height: var(--header);
+    font-size: 1.125rem;
+    border-block: 3px solid transparent;
+  }
+  .menu-list > li > a[aria-current],
+  .menu [data-menu-trigger][data-current] {
+    color: inherit;
+    border-bottom-color: var(--sun);
+  }
+  .menu-list > li > :focus-visible {
+    outline-offset: -3px;
+  }
+  .menu-panel {
+    position: absolute;
+    top: 100%;
+    left: -1.25rem;
+    width: max-content;
+    min-width: 14rem;
+    max-width: 20rem;
+    padding: 1rem 1.25rem 1.25rem;
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 0 0 var(--radius) var(--radius);
+    box-shadow: 0 12px 24px rgb(19 41 91 / 0.15);
+  }
+  .menu-panel a {
+    padding-block: 0.35rem;
+  }
+  .menu-panel a:hover,
+  .menu-panel a[aria-current] {
+    color: var(--blue);
+  }
+  .menu-panel :focus-visible {
+    outline-color: var(--blue);
+    outline-offset: 2px;
+  }
+  .menu-overview {
+    padding-bottom: 0.4rem;
+    margin-bottom: 0.4rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .menu-title {
+    margin: 0 0 0.25rem;
+    color: var(--navy);
+    opacity: 1;
+  }
+  .is-wide .menu-panel {
+    left: var(--pad);
+    right: var(--pad);
+    width: auto;
+    max-width: none;
+    padding: 1.25rem 1.75rem 1.5rem;
+  }
+  .is-wide .menu-columns {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    padding-top: 0.5rem;
+  }
+}
+@media (min-width: 62rem) and (max-height: 32rem) {
+  .menu-panel {
+    max-height: calc(100dvh - var(--header));
+    overflow-y: auto;
+  }
+}

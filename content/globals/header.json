@@ -1,29 +1,126 @@
 {
   "id": 1,
-  "navItems": [
+  "menu": [
     {
-      "label": "Muzee",
-      "href": "/muzee"
+      "label": "Secții muzeale",
+      "href": "/muzee",
+      "overview": "Toate secțiile muzeale",
+      "from": "locations",
+      "columns": [
+        {
+          "title": "Secțiile Muzeului Bistrița",
+          "links": [
+            {
+              "label": "Istorie și arheologie",
+              "href": "/muzee/muzeul-bistrita#istorie-arheologie"
+            },
+            {
+              "label": "Etnografie și artă populară",
+              "href": "/muzee/muzeul-bistrita#etnografie"
+            },
+            {
+              "label": "Artă contemporană",
+              "href": "/muzee/muzeul-bistrita#arta"
+            },
+            {
+              "label": "Științele naturii",
+              "href": "/muzee/muzeul-bistrita#stiintele-naturii"
+            }
+          ]
+        }
+      ]
     },
     {
-      "label": "Vizită",
-      "href": "/vizita"
+      "label": "Vizitare",
+      "href": "/vizita",
+      "overview": "Program de vizitare",
+      "links": [
+        {
+          "label": "Adrese și telefoane",
+          "href": "/vizita#adrese"
+        },
+        {
+          "label": "Bilete și reguli",
+          "href": "/vizita#bilete"
+        },
+        {
+          "label": "Tururi virtuale",
+          "href": "/vizita#tururi-virtuale"
+        },
+        {
+          "label": "Pentru școli",
+          "href": "/scoli"
+        }
+      ]
     },
     {
-      "label": "Agenda",
-      "href": "/agenda"
+      "label": "Noutăți",
+      "href": "/agenda",
+      "overview": "Agenda culturală",
+      "links": [
+        {
+          "label": "Arhiva de evenimente",
+          "href": "/agenda#arhiva"
+        },
+        {
+          "label": "Articole și video",
+          "href": "/agenda#articole"
+        },
+        {
+          "label": "Noul site oficial, cmbn.ro",
+          "href": "https://cmbn.ro/"
+        }
+      ]
     },
     {
-      "label": "Școli",
-      "href": "/scoli"
+      "label": "Istoric",
+      "href": "/istoric"
     },
     {
-      "label": "Cercetare",
-      "href": "/cercetare"
+      "label": "Publicații",
+      "href": "/publicatii",
+      "overview": "Toate publicațiile",
+      "links": [
+        {
+          "label": "Reviste",
+          "href": "/publicatii#reviste"
+        },
+        {
+          "label": "Albume și cataloage",
+          "href": "/publicatii#albume"
+        },
+        {
+          "label": "Laborator de restaurare",
+          "href": "/publicatii#laborator"
+        },
+        {
+          "label": "Colecții",
+          "href": "/publicatii#colectii"
+        }
+      ]
     },
     {
-      "label": "Despre",
-      "href": "/despre"
+      "label": "Informații publice",
+      "href": "/informatii-publice",
+      "overview": "Toate informațiile publice",
+      "links": [
+        {
+          "label": "Solicitarea de informații",
+          "href": "/informatii-publice#solicitari"
+        },
+        {
+          "label": "Achiziții și declarații",
+          "href": "/informatii-publice#achizitii"
+        },
+        {
+          "label": "Anunțuri și angajări",
+          "href": "/informatii-publice#anunturi"
+        },
+        {
+          "label": "Organizare și rapoarte",
+          "href": "/informatii-publice#organizare"
+        }
+      ]
     },
     {
       "label": "Contact",

@@ -7,7 +7,6 @@ export const Photo: React.FC<{
   className?: string
   caption?: boolean
   priority?: boolean
-  sizes?: string
 }> = ({ media, className, caption, priority }) => (
   <figure className={className}>
     <img
@@ -17,7 +16,6 @@ export const Photo: React.FC<{
       height={media.height ?? undefined}
       loading={priority ? 'eager' : 'lazy'}
       fetchPriority={priority ? 'high' : undefined}
-      decoding="async"
     />
     {caption && media.alt && <figcaption>{media.alt}</figcaption>}
   </figure>

@@ -5,14 +5,30 @@
   "_status": "published",
   "layout": [
     {
-      "blockType": "mapHero",
+      "blockType": "hero",
       "title": "Complexul Muzeal Bistrița-Năsăud",
-      "text": "Cincisprezece locuri în tot județul: case de scriitori, gospodării țărănești și săsești, o biserică romanică, un castel și o peșteră. Alegeți unul de pe hartă."
+      "text": "Muzee, case memoriale și monumente în tot județul.",
+      "link": {
+        "label": "Alege un muzeu",
+        "href": "/muzee"
+      },
+      "image": {
+        "$ref": "media/6"
+      }
+    },
+    {
+      "blockType": "network",
+      "title": "Cincisprezece locuri, un singur județ",
+      "text": "Case de scriitori, gospodării țărănești și săsești, o biserică romanică, un castel și o peșteră. Alegeți un loc de pe hartă sau din listă."
     },
     {
       "blockType": "seasons",
       "title": "Program de vizitare",
-      "text": "Închis lunea la Bistrița, Năsăud, Sângeorz-Băi și Posmuș. Muzeele de la sate sunt închise lunea și marțea."
+      "text": "Închis lunea la Bistrița, Năsăud, Sângeorz-Băi și Posmuș. Muzeele de la sate sunt închise lunea și marțea.",
+      "link": {
+        "label": "Adrese și telefoane",
+        "href": "/vizita#adrese"
+      }
     },
     {
       "blockType": "writers",
@@ -38,10 +54,6 @@
       ]
     },
     {
-      "blockType": "placesIndex",
-      "title": "Toate muzeele, pe zone"
-    },
-    {
       "blockType": "eventList",
       "mode": "latest",
       "title": "Agenda"
@@ -53,16 +65,22 @@
           "title": "Pentru școli",
           "text": "Ghidaje pe secții, ateliere și un drum literar pe urmele autorilor din manual.",
           "link": {
-            "label": "Pregătește o vizită cu clasa",
+            "label": "Pentru școli",
             "href": "/scoli"
+          },
+          "image": {
+            "$ref": "media/36"
           }
         },
         {
           "title": "Pentru cercetători",
           "text": "Reviste de istorie, arhive, laborator de restaurare și colecții de arheologie, etnografie și artă.",
           "link": {
-            "label": "Vezi ce puteți consulta",
-            "href": "/cercetare"
+            "label": "Publicații și cercetare",
+            "href": "/publicatii"
+          },
+          "image": {
+            "$ref": "media/65"
           }
         }
       ]
@@ -70,9 +88,6 @@
   ],
   "meta": {
     "title": "Muzee și case memoriale din județ",
-    "description": "Cele 15 locuri ale rețelei muzeale din județul Bistrița-Năsăud: unde sunt, când se vizitează și ce vedeți în fiecare, de la George Coșbuc și Liviu Rebreanu la Herina.",
-    "image": {
-      "$ref": "media/5"
-    }
+    "description": "Cele 15 locuri ale rețelei muzeale din județul Bistrița-Năsăud: unde sunt, când se vizitează și ce vedeți în fiecare, de la George Coșbuc și Liviu Rebreanu la Herina."
   }
 }

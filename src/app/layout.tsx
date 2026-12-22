@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import React from 'react'
-import { Alegreya_Sans, Grenze } from 'next/font/google'
+import { Alegreya_Sans } from 'next/font/google'
 
 import './globals.css'
 import { SiteFooter } from '@/site/SiteFooter'
@@ -9,22 +9,16 @@ import { getSiteURL } from '@/utilities/getURL'
 import { mergeOpenGraph } from '@/utilities/mergeOpenGraph'
 import { SITE_TAGLINE, SITE_TITLE } from '@/utilities/siteMetadata'
 
-const display = Grenze({
-  subsets: ['latin', 'latin-ext'],
-  weight: ['500', '600'],
-  variable: '--font-grenze',
-  display: 'swap',
-})
 const body = Alegreya_Sans({
   subsets: ['latin', 'latin-ext'],
-  weight: ['400', '500', '700'],
+  weight: ['400', '500', '700', '800'],
   variable: '--font-alegreya-sans',
   display: 'swap',
 })
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ro" className={`${display.variable} ${body.variable}`}>
+    <html lang="ro" className={body.variable}>
       <head>
         <link href="/favicon.svg" rel="icon" type="image/svg+xml" />
       </head>

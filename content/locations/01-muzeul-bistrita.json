@@ -3,15 +3,9 @@
   "order": 10,
   "slug": "muzeul-bistrita",
   "name": "Muzeul Bistrița",
-  "mapName": "Muzeul Bistrița",
+  "menuName": "Muzeul Bistrița",
+  "group": "Muzee",
   "place": "Bistrița",
-  "area": "Bistrița și împrejurimile",
-  "themes": [
-    "Istorie",
-    "Etnografie",
-    "Artă",
-    "Natură"
-  ],
   "map": {
     "x": 491.1,
     "y": 595.1,
@@ -22,7 +16,6 @@
   "mapsQuery": "Complexul Muzeal Bistrița-Năsăud, strada General Grigore Bălan 19, Bistrița",
   "phone": "0263 211 063",
   "tour": "http://www.360x.ro/muzeu-bn/bistrita/",
-  "missing": "descrierea secției de științele naturii.",
   "image": {
     "$ref": "media/58"
   },
@@ -41,7 +34,7 @@
     },
     {
       "title": "Științele naturii",
-      "text": "Roci și fosile, între altele. Textul de prezentare este de completat."
+      "text": "Roci și fosile, între altele."
     },
     {
       "title": "Curtea muzeului",
@@ -59,6 +52,10 @@
       ],
       "image": {
         "$ref": "media/59"
+      },
+      "link": {
+        "label": "Colecții și expoziții, pe site-ul anterior",
+        "href": "https://complexulmuzealbn.ro/ro/sectii/istorie-arheologie"
       }
     },
     {
@@ -70,6 +67,10 @@
       ],
       "image": {
         "$ref": "media/60"
+      },
+      "link": {
+        "label": "Colecții și expoziții, pe site-ul anterior",
+        "href": "https://complexulmuzealbn.ro/ro/sectii/etnografie-arta-populara"
       }
     },
     {
@@ -81,6 +82,25 @@
       ],
       "image": {
         "$ref": "media/61"
+      },
+      "link": {
+        "label": "Colecții și expoziții, pe site-ul anterior",
+        "href": "https://complexulmuzealbn.ro/ro/sectii/arta-contemporana"
+      }
+    },
+    {
+      "id": "stiintele-naturii",
+      "title": "Științele naturii",
+      "body": [
+        "Secția păstrează roci și fosile, între altele."
+      ],
+      "image": {
+        "$ref": "media/67"
+      },
+      "todo": "textul de prezentare al secției.",
+      "link": {
+        "label": "Clipul „Saltland”, pe site-ul anterior",
+        "href": "https://complexulmuzealbn.ro/ro/video/saltland"
       }
     }
   ],
@@ -99,9 +119,6 @@
     },
     {
       "$ref": "media/66"
-    },
-    {
-      "$ref": "media/67"
     }
   ],
   "source": "https://complexulmuzealbn.ro/ro/sectii/istorie-arheologie",

@@ -1,7 +1,7 @@
 {
   "id": 6,
-  "slug": "cercetare",
-  "title": "Pentru cercetători",
+  "slug": "publicatii",
+  "title": "Publicații și cercetare",
   "_status": "published",
   "intro": "Reviste, cataloage, laborator și colecții: ce are instituția și unde găsiți fiecare lucru.",
   "layout": [
@@ -21,7 +21,8 @@
           "text": "Revista de istorie și cultură a Muzeului Grăniceresc Năsăudean, cu studii despre trecutul județului. Seria actuală apare împreună cu Universitatea Babeș-Bolyai.",
           "href": "https://complexulmuzealbn.ro/ro/sectii/muzeul-graniceresc-nasaudean"
         }
-      ]
+      ],
+      "id": "reviste"
     },
     {
       "blockType": "publications",
@@ -48,7 +49,12 @@
           "text": "Ghidul bisericilor de lemn din Bistrița-Năsăud.",
           "href": "https://complexulmuzealbn.ro/ro/publicatii/circuitul-bisericilor-de-lemn-din-bistrita-nasaud"
         }
-      ]
+      ],
+      "id": "albume",
+      "link": {
+        "label": "Toate publicațiile, pe site-ul anterior",
+        "href": "https://complexulmuzealbn.ro/ro/publicatii"
+      }
     },
     {
       "blockType": "text",
@@ -60,7 +66,13 @@
       ],
       "image": {
         "$ref": "media/26"
-      }
+      },
+      "links": [
+        {
+          "label": "Pagina laboratorului, pe site-ul anterior",
+          "href": "https://complexulmuzealbn.ro/ro/laborator-restaurare-conservare-patrimoniu"
+        }
+      ]
     },
     {
       "blockType": "text",
@@ -86,11 +98,12 @@
       "todo": "condițiile de acces la depozite, arhivă și bibliotecă, plus datele de contact ale secțiilor.",
       "image": {
         "$ref": "media/59"
-      }
+      },
+      "id": "colectii"
     }
   ],
   "meta": {
-    "title": "Pentru cercetători",
+    "title": "Publicații și cercetare",
     "description": "Revista Bistriței, Arhiva Someșană, cataloage, laboratorul de restaurare și colecțiile Complexului Muzeal Bistrița-Năsăud."
   }
 }

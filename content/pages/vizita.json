@@ -12,42 +12,39 @@
     },
     {
       "blockType": "visitTable",
-      "title": "Unde, când și la ce telefon"
+      "title": "Unde, când și la ce telefon",
+      "id": "adrese"
     },
     {
       "blockType": "text",
-      "title": "Bilete",
+      "title": "Bilete și reguli",
       "body": [
-        "Tarifele la zi sunt pe site-ul oficial."
+        "Pentru tarifele la zi, vedeți site-ul oficial."
       ],
       "links": [
         {
-          "label": "Tarifele de pe cmbn.ro",
-          "href": "https://cmbn.ro/tarife/"
+          "label": "Site-ul oficial, cmbn.ro",
+          "href": "https://cmbn.ro/"
+        },
+        {
+          "label": "Reguli de vizitare (2020)",
+          "href": "https://complexulmuzealbn.ro/ro/publicatii/reguli-pentru-vizitare"
         }
       ],
-      "todo": "prețul biletelor, reducerile și zilele cu intrare liberă."
+      "todo": "prețul biletelor, reducerile și zilele cu intrare liberă.",
+      "id": "bilete"
     },
     {
-      "blockType": "text",
-      "title": "Vizită de acasă",
-      "body": [
-        "Douăsprezece dintre muzee au tur virtual la 360°, publicat de instituție în 2016. Linkul este pe pagina fiecărui muzeu, la „De acasă”."
-      ],
-      "links": [
-        {
-          "label": "Turul Muzeului Bistrița",
-          "href": "http://www.360x.ro/muzeu-bn/bistrita/"
-        }
-      ],
-      "image": {
-        "$ref": "media/12"
-      }
+      "blockType": "tours",
+      "id": "tururi-virtuale",
+      "title": "Tururi virtuale",
+      "text": "Douăsprezece dintre muzee se pot vedea de acasă, la 360°. Panoramele au fost publicate de instituție în 2016."
     },
     {
       "blockType": "text",
       "title": "Accesibilitate",
-      "todo": "accesul cu scaunul rulant sau căruciorul în fiecare muzeu, parcarea și toaletele."
+      "todo": "accesul cu scaunul rulant sau căruciorul în fiecare muzeu, parcarea și toaletele.",
+      "id": "accesibilitate"
     }
   ],
   "meta": {

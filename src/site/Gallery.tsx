@@ -23,7 +23,7 @@ export const Gallery: React.FC<{ images: Img[] }> = ({ images }) => {
                 dialog.current?.showModal()
               }}
             >
-              <img src={m.url ?? ''} alt="" width={m.width ?? undefined} height={m.height ?? undefined} loading="lazy" decoding="async" />
+              <img src={m.url ?? ''} alt="" width={m.width ?? undefined} height={m.height ?? undefined} loading="lazy" />
             </button>
           </li>
         ))}
@@ -45,13 +45,13 @@ export const Gallery: React.FC<{ images: Img[] }> = ({ images }) => {
           </figcaption>
         </figure>
         <div className="lightbox-bar">
-          <button type="button" onClick={() => move(-1)}>
+          <button type="button" className="btn btn-line" onClick={() => move(-1)}>
             Înapoi
           </button>
-          <button type="button" onClick={() => move(1)}>
+          <button type="button" className="btn btn-line" onClick={() => move(1)}>
             Înainte
           </button>
-          <button type="button" onClick={() => dialog.current?.close()}>
+          <button type="button" className="btn btn-line" onClick={() => dialog.current?.close()}>
             Închide
           </button>
         </div>

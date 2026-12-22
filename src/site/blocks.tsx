@@ -1,29 +1,21 @@
 import Link from 'next/link'
 import React from 'react'
 
-import { getEvents, getLocations } from './data'
+import { Card, placeCard } from './Card'
+import { getEvents, getLocations, groupsOf } from './data'
+import { Go } from './Go'
 import { Hours } from './Hours'
-import { LocationList } from './LocationList'
 import { NetworkMap } from './NetworkMap'
 import { Paragraphs } from './Paragraphs'
 import { Photo } from './Photo'
-import type { Block, LinkItem, SiteEvent } from './types'
+import { SourceNote } from './SourceNote'
+import { Todo } from './Todo'
+import type { Block, SiteEvent } from './types'
 
 /** Telefonul sediului central, folosit și la muzeele fără număr propriu publicat. */
 const CENTRAL = '0263 211 063'
 
 type Of<T extends Block['blockType']> = Extract<Block, { blockType: T }>
-
-export const Go: React.FC<LinkItem & { className?: string }> = ({ href, label, className }) =>
-  href.startsWith('/') ? (
-    <Link className={className} href={href}>
-      {label}
-    </Link>
-  ) : (
-    <a className={className} href={href}>
-      {label}
-    </a>
-  )
 
 const day = new Intl.DateTimeFormat('ro-RO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 const dayShort = new Intl.DateTimeFormat('ro-RO', { day: 'numeric', month: 'long', timeZone: 'UTC' })
@@ -36,85 +28,35 @@ const when = (e: SiteEvent) => {
     : `${dayShort.format(a)} – ${day.format(b)}`
 }
 
-const MapHero = async ({ title, text }: Of<'mapHero'>) => (
-  <section className="hero">
-    <div className="wrap hero-grid">
-      <div className="hero-text">
-        <h1>{title}</h1>
-        <p className="lead">{text}</p>
-        <p className="actions">
-          <Link className="btn btn-light" href="/muzee">
-            Alege un muzeu
-          </Link>
-          <Link className="btn btn-line-light" href="/vizita">
-            Program și telefoane
-          </Link>
-        </p>
-      </div>
-      <NetworkMap locations={await getLocations()} />
+const Hero = ({ title, text, link, image }: Of<'hero'>) => (
+  <section className="wrap hero">
+    <Photo media={image} priority />
+    <div className="hero-text">
+      <h1>{title}</h1>
+      <p>{text}</p>
+      <Go {...link} className="btn" />
     </div>
   </section>
 )
 
-const Seasons = ({ title, text }: Of<'seasons'>) => (
-  <section className="seasons">
-    <div className="wrap seasons-grid">
+const Network = async ({ title, text }: Of<'network'>) => {
+  const all = await getLocations()
+  return (
+    <section className="wrap block" id="harta">
       <h2>{title}</h2>
-      <Hours big />
-      {text && <p>{text}</p>}
-    </div>
-  </section>
-)
-
-const Writers = async ({ title, text, items }: Of<'writers'>) => {
-  const all = await getLocations()
-  return (
-    <section className="wrap block writers">
-      <div className="writers-head">
-        <h2>{title}</h2>
-        <p>{text}</p>
-      </div>
-      <ul>
-        {items.map((it) => {
-          const l = all.find((x) => x.slug === it.slug)
-          if (!l) throw new Error(`writers: nu există locația "${it.slug}"`)
-          return (
-            <li key={it.slug}>
-              <Link href={`/muzee/${l.slug}`}>
-                {l.image && <Photo media={l.image} />}
-                <h3>{l.name}</h3>
-                <span className="place">{l.place}</span>
-              </Link>
-              <p>{it.text}</p>
-            </li>
-          )
-        })}
-      </ul>
-    </section>
-  )
-}
-
-const PlacesIndex = async ({ title, text }: Of<'placesIndex'>) => {
-  const all = await getLocations()
-  const areas = [...new Set(all.map((l) => l.area))]
-  return (
-    <section className="places">
-      <div className="wrap">
-        <h2>{title}</h2>
-        {text && <p className="lead">{text}</p>}
-        <div className="places-cols">
-          {areas.map((a) => (
-            <div key={a}>
-              <h3>{a}</h3>
+      <p className="lead">{text}</p>
+      <div className="network">
+        <NetworkMap locations={all} />
+        <div className="network-list">
+          {groupsOf(all).map(([group, list]) => (
+            <div key={group}>
+              <h3>{group}</h3>
               <ul>
-                {all
-                  .filter((l) => l.area === a)
-                  .map((l) => (
-                    <li key={l.slug}>
-                      <Link href={`/muzee/${l.slug}`}>{l.name}</Link>
-                      <span>{l.place}</span>
-                    </li>
-                  ))}
+                {list.map((l) => (
+                  <li key={l.slug}>
+                    <Link href={`/muzee/${l.slug}`}>{l.menuName}</Link>
+                  </li>
+                ))}
               </ul>
             </div>
           ))}
@@ -123,6 +65,52 @@ const PlacesIndex = async ({ title, text }: Of<'placesIndex'>) => {
     </section>
   )
 }
+
+const Seasons = ({ title, text, link }: Of<'seasons'>) => (
+  <section className="tint">
+    <div className="wrap block seasons">
+      <h2>{title}</h2>
+      <Hours big />
+      <div>
+        {text && <p>{text}</p>}
+        <SourceNote />
+      </div>
+      {link && <Go {...link} className="btn btn-line" />}
+    </div>
+  </section>
+)
+
+const Writers = async ({ title, text, items }: Of<'writers'>) => {
+  const all = await getLocations()
+  return (
+    <section className="wrap block">
+      <h2>{title}</h2>
+      <p className="lead">{text}</p>
+      <ul className="cards cards-4">
+        {items.map((it) => {
+          const l = all.find((x) => x.slug === it.slug)
+          if (!l) throw new Error(`writers: nu există locația "${it.slug}"`)
+          return <Card key={it.slug} {...placeCard(l)} text={it.text} />
+        })}
+      </ul>
+    </section>
+  )
+}
+
+const LocationList = async () => (
+  <div className="wrap loclist">
+    {groupsOf(await getLocations()).map(([group, list]) => (
+      <section key={group}>
+        <h2>{group}</h2>
+        <ul className="cards">
+          {list.map((l) => (
+            <Card key={l.slug} {...placeCard(l)} text={l.lead} />
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+)
 
 const EventItem = ({ e }: { e: SiteEvent }) => (
   <li>
@@ -151,10 +139,8 @@ const EventList = async ({ mode, title }: Of<'eventList'>) => {
       {next.length > 0 ? (
         <ul className="ev">{next.map((e) => <EventItem key={e.id} e={e} />)}</ul>
       ) : (
-        <p className="todo">
-          <strong>Niciun eveniment viitor nu este preluat aici.</strong> Vechiul site nu mai publică
-          evenimente noi din iunie 2026. Agenda la zi este pe{' '}
-          <a href="https://cmbn.ro/events/">site-ul oficial, cmbn.ro</a>.
+        <p className="ev-next">
+          Pentru evenimentele viitoare, vedeți site-ul oficial, <Go href="https://cmbn.ro/" label="cmbn.ro" />
         </p>
       )}
       {mode === 'latest' ? (
@@ -176,7 +162,7 @@ const EventList = async ({ mode, title }: Of<'eventList'>) => {
   )
 }
 
-const Text = ({ title, id, body, items, image, links, todo }: Of<'text'>) => (
+const Text = ({ title, id, body, items, list, image, links, todo, source }: Of<'text'>) => (
   <section className={image ? 'wrap block text has-image' : 'wrap block text'} id={id}>
     <div className="text-col">
       {title && <h2>{title}</h2>}
@@ -191,11 +177,18 @@ const Text = ({ title, id, body, items, image, links, todo }: Of<'text'>) => (
           ))}
         </dl>
       )}
-      {todo && (
-        <p className="todo">
-          <strong>De completat de instituție:</strong> {todo}
-        </p>
+      {list && (
+        <ul className="links">
+          {list.map((l) => (
+            <li key={l.href}>
+              <Go href={l.href} label={l.label} />
+              {l.note && <span>{l.note}</span>}
+            </li>
+          ))}
+        </ul>
       )}
+      {source && <SourceNote what={source} />}
+      {todo && <Todo text={todo} />}
       {links && (
         <p className="actions">
           {links.map((l) => (
@@ -208,39 +201,52 @@ const Text = ({ title, id, body, items, image, links, todo }: Of<'text'>) => (
   </section>
 )
 
-const Timeline = ({ title, items }: Of<'timeline'>) => (
-  <section className="timeline">
-    <div className="wrap">
-      <h2>{title}</h2>
-      <ol>
-        {items.map((i) => (
-          <li key={i.year}>
-            <span className="tl-year">{i.year}</span>
-            <p>{i.text}</p>
-          </li>
-        ))}
-      </ol>
-    </div>
+const Timeline = ({ title, items, link }: Of<'timeline'>) => (
+  <section className="wrap block text">
+    <h2>{title}</h2>
+    <ol className="timeline">
+      {items.map((i) => (
+        <li key={i.year}>
+          <strong>{i.year}</strong>
+          <p>{i.text}</p>
+        </li>
+      ))}
+    </ol>
+    {link && <Go {...link} className="btn btn-line" />}
   </section>
 )
 
 const Audiences = ({ items }: Of<'audiences'>) => (
-  <section className="audiences">
-    <div className="wrap audiences-grid">
+  <section className="wrap block">
+    <ul className="cards cards-2">
       {items.map((i) => (
-        <div key={i.title}>
-          <h2>{i.title}</h2>
-          <p>{i.text}</p>
-          <Go {...i.link} className="more" />
-        </div>
+        <Card key={i.title} as="h2" href={i.link.href} title={i.title} text={i.text} image={i.image} />
       ))}
-    </div>
+    </ul>
   </section>
 )
 
-const VisitTable = async ({ title }: Of<'visitTable'>) => (
-  <section className="wrap block">
+const Tours = async ({ title, id, text }: Of<'tours'>) => (
+  <section className="wrap block text" id={id}>
     <h2>{title}</h2>
+    <p>{text}</p>
+    <ul className="links links-2">
+      {(await getLocations()).map(
+        (l) =>
+          l.tour && (
+            <li key={l.slug}>
+              <Go href={l.tour} label={l.menuName} />
+            </li>
+          ),
+      )}
+    </ul>
+  </section>
+)
+
+const VisitTable = async ({ title, id }: Of<'visitTable'>) => (
+  <section className="wrap block" id={id}>
+    <h2>{title}</h2>
+    <SourceNote what="Program, adrese și telefoane preluate" />
     <table className="visit-table">
       <thead>
         <tr>
@@ -271,23 +277,23 @@ const VisitTable = async ({ title }: Of<'visitTable'>) => (
   </section>
 )
 
-const Publications = ({ title, items }: Of<'publications'>) => (
-  <section className="wrap block">
+const Publications = ({ title, id, items, link }: Of<'publications'>) => (
+  <section className="wrap block text" id={id}>
     <h2>{title}</h2>
-    <ul className="pubs">
+    <dl className="see">
       {items.map((p) => (
-        <li key={p.title}>
-          {p.image && <Photo media={p.image} />}
-          <div>
-            <h3>
-              <a href={p.href}>{p.title}</a>
-            </h3>
-            {(p.by || p.year) && <p className="ev-place">{[p.by, p.year].filter(Boolean).join(', ')}</p>}
-            <p>{p.text}</p>
-          </div>
-        </li>
+        <div key={p.title}>
+          <dt>
+            <Go href={p.href} label={p.title} />
+          </dt>
+          <dd>
+            {(p.by || p.year) && <span className="place">{[p.by, p.year].filter(Boolean).join(', ')}. </span>}
+            {p.text}
+          </dd>
+        </div>
       ))}
-    </ul>
+    </dl>
+    {link && <Go {...link} className="btn btn-line" />}
   </section>
 )
 
@@ -295,6 +301,7 @@ const Contact = async () => {
   const direct = (await getLocations()).filter((l) => l.phone !== CENTRAL)
   return (
     <section className="wrap contact">
+      <SourceNote what="Date de contact preluate" />
       <div>
         <h2>Sediul central</h2>
         <address>
@@ -325,18 +332,17 @@ const Contact = async () => {
             <div>
               <dt>Facebook</dt>
               <dd>
-                <a href="https://www.facebook.com/complexmuzeal.bistritanasaud">complexmuzeal.bistritanasaud</a>
+                <Go href="https://www.facebook.com/complexmuzeal.bistritanasaud" label="complexmuzeal.bistritanasaud" />
               </dd>
             </div>
           </dl>
         </address>
         <p>
-          <a
+          <Go
             className="btn"
             href="https://www.google.com/maps/search/?api=1&query=Complexul+Muzeal+Bistri%C8%9Ba-N%C4%83s%C4%83ud+strada+General+Grigore+B%C4%83lan+19+Bistri%C8%9Ba"
-          >
-            Deschide în Google Maps
-          </a>
+            label="Google Maps"
+          />
         </p>
       </div>
       <div>
@@ -361,16 +367,16 @@ export const Blocks: React.FC<{ blocks: Block[] }> = ({ blocks }) => (
   <>
     {blocks.map((b, i) => {
       switch (b.blockType) {
-        case 'mapHero':
-          return <MapHero key={i} {...b} />
+        case 'hero':
+          return <Hero key={i} {...b} />
+        case 'network':
+          return <Network key={i} {...b} />
         case 'seasons':
           return <Seasons key={i} {...b} />
         case 'writers':
           return <Writers key={i} {...b} />
-        case 'placesIndex':
-          return <PlacesIndex key={i} {...b} />
         case 'locationList':
-          return <ListAll key={i} />
+          return <LocationList key={i} />
         case 'eventList':
           return <EventList key={i} {...b} />
         case 'text':
@@ -379,6 +385,8 @@ export const Blocks: React.FC<{ blocks: Block[] }> = ({ blocks }) => (
           return <Timeline key={i} {...b} />
         case 'audiences':
           return <Audiences key={i} {...b} />
+        case 'tours':
+          return <Tours key={i} {...b} />
         case 'visitTable':
           return <VisitTable key={i} {...b} />
         case 'publications':
@@ -391,5 +399,3 @@ export const Blocks: React.FC<{ blocks: Block[] }> = ({ blocks }) => (
     })}
   </>
 )
-
-const ListAll = async () => <LocationList locations={await getLocations()} />

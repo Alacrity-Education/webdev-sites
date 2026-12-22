@@ -1,17 +1,42 @@
 {
   "id": 4,
   "slug": "agenda",
-  "title": "Agenda",
+  "title": "Agenda culturală",
   "_status": "published",
   "intro": "Expoziții, festivaluri și nopți ale muzeelor. Fiecare eveniment are data la care a avut loc.",
   "layout": [
     {
       "blockType": "eventList",
       "mode": "all"
+    },
+    {
+      "blockType": "text",
+      "id": "articole",
+      "title": "Articole și video",
+      "body": [
+        "Rămân pe site-ul anterior al instituției."
+      ],
+      "list": [
+        {
+          "label": "Articole",
+          "href": "https://complexulmuzealbn.ro/articole",
+          "note": "Noaptea Cercetătorilor Europeni 2024 și expoziția de rochii victoriene din 2013."
+        },
+        {
+          "label": "Clipuri video",
+          "href": "https://complexulmuzealbn.ro/video",
+          "note": "Vernisaje și recitaluri."
+        },
+        {
+          "label": "Grădinița de lilieci din Lușca",
+          "href": "https://complexulmuzealbn.ro/ro/gradinita-de-lilieci-din-lusca",
+          "note": "Proiect educativ despre o colonie de lilieci urmărită prin camere video, pentru ore de biologie și ecologie."
+        }
+      ]
     }
   ],
   "meta": {
-    "title": "Agenda",
+    "title": "Agenda culturală",
     "description": "Evenimentele și expozițiile Complexului Muzeal Bistrița-Năsăud, cu datele lor, și arhiva din 2024 și 2025."
   }
 }

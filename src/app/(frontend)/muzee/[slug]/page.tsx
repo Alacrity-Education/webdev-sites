@@ -3,12 +3,15 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import React from 'react'
 
+import { Card, placeCard } from '@/site/Card'
 import { getLocation, getLocations } from '@/site/data'
 import { Gallery } from '@/site/Gallery'
+import { Go } from '@/site/Go'
 import { Hours } from '@/site/Hours'
-import { NetworkMap } from '@/site/NetworkMap'
 import { Paragraphs } from '@/site/Paragraphs'
 import { Photo } from '@/site/Photo'
+import { SourceNote } from '@/site/SourceNote'
+import { Todo } from '@/site/Todo'
 import type { Location } from '@/site/types'
 import { generateMeta } from '@/utilities/generateMeta'
 
@@ -47,39 +50,36 @@ export default async function LocationPage({ params }: Args) {
 
   return (
     <article>
-      <header className="loc-head">
-        <div className="wrap loc-head-grid">
-          <div className="loc-title">
-            <p className="crumb">
-              <Link href="/muzee">Toate muzeele</Link>
-            </p>
-            <h1>{loc.name}</h1>
-            <p className="loc-place">{loc.placeLong ?? loc.place}</p>
-          </div>
-          {loc.image ? (
-            <Photo media={loc.image} priority className="loc-photo" />
-          ) : (
-            <p className="loc-nophoto">
-              <strong>Fotografie de completat de instituție.</strong> {loc.imageMissing}
-            </p>
-          )}
+      <header className={loc.image ? 'wrap loc-head' : 'wrap loc-head no-image'}>
+        <div>
+          <p>
+            <Link href="/muzee">Toate secțiile muzeale</Link>
+          </p>
+          <h1>{loc.name}</h1>
+          <p className="place">{loc.placeLong ?? loc.place}</p>
+          <p className="lead">{loc.lead}</p>
         </div>
+        {loc.image ? (
+          <Photo media={loc.image} priority />
+        ) : (
+          <Todo text={`fotografia. ${loc.imageMissing ?? ''}`} />
+        )}
       </header>
 
       <div className="wrap loc-body">
         <aside className="visit" aria-label="Date de vizitare">
           <h2>Vizitare</h2>
+          <SourceNote what="Program, adresă și telefon preluate" />
           <dl>
             <div>
               <dt>Unde</dt>
               <dd>
                 {loc.address}
                 <br />
-                <a
+                <Go
                   href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(loc.mapsQuery)}`}
-                >
-                  Deschide în Google Maps
-                </a>
+                  label="Google Maps"
+                />
               </dd>
             </div>
             <div>
@@ -106,14 +106,14 @@ export default async function LocationPage({ params }: Args) {
             <div>
               <dt>Bilet</dt>
               <dd>
-                <a href="https://cmbn.ro/tarife/">Tarifele de pe site-ul oficial</a>
+                Pentru tarifele la zi, vedeți site-ul oficial.
               </dd>
             </div>
             {loc.tour && (
               <div>
                 <dt>De acasă</dt>
                 <dd>
-                  <a href={loc.tour}>Tur virtual 360°</a>
+                  <Go href={loc.tour} label="Tur virtual 360°" />
                 </dd>
               </div>
             )}
@@ -121,7 +121,7 @@ export default async function LocationPage({ params }: Args) {
               <div>
                 <dt>Site propriu</dt>
                 <dd>
-                  <a href={loc.website.url}>{loc.website.label}</a>
+                  <Go href={loc.website.url} label={loc.website.label} />
                 </dd>
               </div>
             )}
@@ -130,12 +130,6 @@ export default async function LocationPage({ params }: Args) {
         </aside>
 
         <div className="loc-text">
-          <p className="lead">{loc.lead}</p>
-          {loc.missing && (
-            <p className="todo">
-              <strong>De completat de instituție:</strong> {loc.missing}
-            </p>
-          )}
           {loc.see && loc.see.length > 0 && (
             <section>
               <h2>Ce vedeți</h2>
@@ -160,8 +154,15 @@ export default async function LocationPage({ params }: Args) {
                 </blockquote>
               )}
               {s.image && <Photo media={s.image} caption />}
+              {s.todo && <Todo text={s.todo} />}
+              {s.link && (
+                <p>
+                  <Go {...s.link} />
+                </p>
+              )}
             </section>
           ))}
+          {loc.missing && <Todo text={loc.missing} />}
         </div>
       </div>
 
@@ -172,24 +173,14 @@ export default async function LocationPage({ params }: Args) {
         </section>
       )}
 
-      <section className="near">
-        <div className="wrap near-grid">
-          <div>
-            <h2>Cele mai apropiate din rețea</h2>
-            <ul className="near-list">
-              {near.map((l) => (
-                <li key={l.slug}>
-                  <Link href={`/muzee/${l.slug}`}>{l.name}</Link>
-                  <span>{l.place}</span>
-                </li>
-              ))}
-            </ul>
-            <Link className="btn btn-light" href="/muzee">
-              Toate muzeele
-            </Link>
-          </div>
-          <NetworkMap locations={all} active={loc.slug} compact />
-        </div>
+      <section className="wrap block">
+        <h2>Cele mai apropiate muzee</h2>
+        <ul className="cards">
+          {near.map((l) => (
+            <Card key={l.slug} {...placeCard(l)} />
+          ))}
+        </ul>
+        <Go className="btn btn-line" href="/#harta" label="Vezi harta" />
       </section>
     </article>
   )
