@@ -37,6 +37,7 @@ The yellow button leads to `/apeluri`.
 - territory: five localities in the announcement of 30.05.2025 (used), four without Eforie in the presentation, map and 2017-2023 strategy
 - members: the convocations of 16.07.2025 list seven, without Comuna Agigea; the members page lists five, with it. Both are shown
 - address: str. Bujorului 11 everywhere; the 2025 meetings were called at a provisional seat, str. Nicolae Titulescu 1
+- the mobile number 0724 442 851 and the public hours are on `https://flagsud.ro/contact.php`
 - hours: 8-16 for the public, 12-20 and 16-20 for staff, on the same page
 - fax: 0241 738 178 (used) on the contact page and documents, 0241 738 172 on one page
 - session 3: the interim list names SC LMC Impex SRL, the final one "SC Impex Impex SRL", same SMIS code
