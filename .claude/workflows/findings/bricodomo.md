@@ -46,4 +46,4 @@ Source: https://www.bricodomo.ro/ (Romanian, read on 22 December 2026).
 - The map is drawn from OpenStreetMap data (`public/harta.svg`); the names are HTML labels, so they keep their size on phones. The pins use the coordinates published by the company.
 - Six items, a long group name and the phone button need the 1280 px breakpoint; at 1100 px they overflowed while `menu-test.mjs` passed.
 - `src/blocks/Table.tsx` turns each row into a small list on phones.
-- The Facebook link was not opened.
+- The Facebook and velux.ro links answered on 22 December 2026; what the Facebook page shows was not checked.
