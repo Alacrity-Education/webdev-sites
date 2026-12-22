@@ -51,3 +51,8 @@ corner: first-screen photos are drawn 25% taller than their frame so it is not c
 - Page slugs may contain `/` (`anunturi/gala`) with one `[...slug]` route; the parent then stays marked in the menu.
 - Atkinson Hyperlegible has a slashed zero, which looks wrong in large years.
 - Check the page title when you pick a port: another site answered on the first one tried.
+
+## Fixed after the independent check, 22 December 2026
+
+- `/contact` gives the street name from the statute too. The 36 years as director are attributed to the statute, with 1958–1988 from the press texts on `/ana-aslan`.
+- The press text that would date the foundation to 1988 was not found on the articles page. 1990 is attributed to the speech of 4 March 2015.
