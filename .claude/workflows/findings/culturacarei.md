@@ -105,4 +105,4 @@ All from the official site; none is hotlinked. Files in `public/images/`, record
 - Contrast of all text on 10 page types measured in the browser: nothing under 4.5:1.
 - Menu, language switch, filters and event expiry (clock set to 20 January 2027) exercised with Playwright.
 - A large photo above the fold can be missing from a screenshot although it loads: `decoding="async"` lets the page paint before it. `Pic` uses `sync` when `eager` is set.
-- First publish through the queue took about 10 minutes from message to live address.
+- The first publish through the queue was live within the 9 minutes that `waitlive.sh` allows.
