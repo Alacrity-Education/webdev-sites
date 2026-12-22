@@ -1,13 +1,10 @@
 {
   "id": 6,
   "slug": "programe",
-  "title": "Programe",
+  "title": "Proiecte culturale",
   "head": {
-    "title": "Cluburi, concursuri, proiecte",
-    "lead": "Pentru preșcolari, elevi, liceeni, adulți și seniori.",
-    "image": {
-      "$ref": "media/7"
-    }
+    "title": "Proiecte culturale",
+    "lead": "Cluburi, concursuri și proiecte pentru preșcolari, elevi, liceeni, adulți și seniori."
   },
   "layout": [
     {
@@ -80,6 +77,7 @@
       "intro": "Regulamentele noilor ediții se publică pe site-ul oficial.",
       "items": [
         {
+          "id": "copiii-nostri-talentati",
           "title": "Copiii noștri talentați",
           "meta": "Clasele III–VIII · ediția a XXV-a, premiată pe 4 decembrie 2026",
           "text": "Concurs județean de creație literară, cu secțiuni de poezie și proză scurtă.",
@@ -91,21 +89,25 @@
           ]
         },
         {
+          "id": "batalia-cartilor",
           "title": "Bătălia Cărților",
           "meta": "11–13 ani și 14–18 ani · finala județeană: 11 noiembrie 2026",
           "text": "Participanții citesc titlurile din listă, le punctează și își susțin cartea preferată în finală. Pentru înscriere este nevoie de contract de împrumut la bibliotecă."
         },
         {
+          "id": "in-lumea-povestilor",
           "title": "În lumea poveștilor",
           "meta": "Preșcolari · ultima ediție anunțată: a XVI-a, 22 mai 2025",
           "text": "Concurs județean pentru grădinițe, în parteneriat cu Inspectoratul Școlar Județean Teleorman."
         },
         {
+          "id": "prietenie-pe-o-sfoara",
           "title": "Prietenie… pe o… sfoară…",
           "meta": "Preșcolari și clasele I–IV · ultima ediție anunțată: a XIII-a, aprilie–iulie 2025",
           "text": "Proiect educațional internațional inițiat de Biblioteca Județeană „George Barițiu” Brașov. Copiii citesc aceeași carte, desenează și își expun lucrările pe sfoară."
         },
         {
+          "id": "olimpiada-de-benzi-desenate",
           "title": "Olimpiada de Benzi Desenate",
           "meta": "Clasele I–XII · ultima ediție anunțată: a V-a, 2024",
           "text": "Concurs național la care elevii din județ se înscriu prin bibliotecă."
@@ -138,7 +140,7 @@
     },
     {
       "blockType": "docs",
-      "title": "Proiecte încheiate",
+      "title": "Proiecte încheiate și arhivă",
       "intro": "Arhiva de pe site-ul oficial.",
       "items": [
         {
@@ -160,8 +162,27 @@
           "label": "Centrul „Niculae Moromete”",
           "href": "https://bjteleorman.ro/category/proiecte-2/proiecte-nationale/centrul-niculae-moromete-proiecte-nationale/",
           "date": "2021–2022"
+        },
+        {
+          "label": "Biblioteca de vară 2022",
+          "href": "https://bjteleorman.ro/category/biblioteca-de-vara-2022/",
+          "date": "2022"
+        },
+        {
+          "label": "ARTLECT",
+          "href": "https://bjteleorman.ro/category/proiecte-2/proiecte-judetene/artlect/",
+          "date": "2022"
+        },
+        {
+          "label": "Toate proiectele județene",
+          "href": "https://bjteleorman.ro/category/proiecte-2/proiecte-judetene/"
+        },
+        {
+          "label": "Toate proiectele naționale",
+          "href": "https://bjteleorman.ro/category/proiecte-2/proiecte-nationale/"
         }
-      ]
+      ],
+      "id": "arhiva"
     }
   ],
   "meta": {

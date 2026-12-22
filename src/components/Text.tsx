@@ -3,12 +3,13 @@ import React from 'react'
 
 import { checkHref } from '@/data'
 import type { BodyPart, LinkItem } from '@/lib/types'
+import { External } from './External'
 
 export const SmartLink = ({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) =>
   href.startsWith('/') ? (
     <Link href={checkHref(href)} className={className}>{children}</Link>
   ) : (
-    <a href={href} className={className}>{children}</a>
+    <a href={href} className={className}>{href.startsWith('http') ? <External>{children}</External> : children}</a>
   )
 
 /** Text with [label](href), **bold** and _italic_. */
@@ -35,22 +36,7 @@ export const Body = ({ parts }: { parts: BodyPart[] }) => (
   </>
 )
 
-export const Arrow = () => (
-  <svg className="arrow" viewBox="0 0 24 12" width="24" height="12" aria-hidden="true">
-    <path d="M0 6h22M17 1l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="2" />
-  </svg>
-)
-
-/** The arrow stays on the line of the last word when the label wraps. */
-export const More = ({ link }: { link: LinkItem }) => {
-  const cut = link.label.lastIndexOf(' ') + 1
-  return (
-    <SmartLink href={link.href} className="more">
-      {link.label.slice(0, cut)}
-      <span className="nowrap">{link.label.slice(cut)}<Arrow /></span>
-    </SmartLink>
-  )
-}
-
 export const Links = ({ links }: { links?: LinkItem[] }) =>
-  links?.length ? <p className="links">{links.map((l) => <More key={l.href + l.label} link={l} />)}</p> : null
+  links?.length ? (
+    <p className="links">{links.map((l) => <SmartLink key={l.href + l.label} href={l.href} className="button">{l.label}</SmartLink>)}</p>
+  ) : null

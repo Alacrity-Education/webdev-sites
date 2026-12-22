@@ -6,7 +6,7 @@
  * Relations are stored as {"$ref": "media/12"} and filled in up to `depth`
  * levels; past that they become the bare id. A broken one fails the build.
  */
-import type { Agenda, Media, Page, Post, Site } from '@/lib/types'
+import type { Agenda, Page, Post, Site } from '@/lib/types'
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -137,14 +137,6 @@ export const getPosts = (): Post[] => {
 export const getPost = (slug: string): Post | null =>
   getPosts().find((p) => p.slug === slug) ?? null
 
-/** One picture by its id, for places that no content file describes. */
-export const getMedia = (id: number): Media => {
-  const { docs } = query({ collection: 'media' })
-  const doc = docs.find((d) => d.id === id)
-  if (!doc) throw new Error(`content: media/${id} does not exist`)
-  return doc as unknown as Media
-}
-
 /** Throws when an internal link points at a page that does not exist, so the build fails. */
 export const checkHref = (href: string): string => {
   if (!href.startsWith('/')) return href
@@ -160,7 +152,12 @@ export const checkHref = (href: string): string => {
 const global = <T>(name: string) =>
   reader().resolve(readJSON(path.join(ROOT, 'globals', `${name}.json`)), 2) as T
 
-export const getSite = () => global<Site>('site')
+export const getSite = () => {
+  const site = global<Site>('site')
+  for (const item of site.nav)
+    for (const { href } of [...(item.columns ?? []).flatMap((c) => c.links), ...item.footer]) checkHref(href)
+  return site
+}
 export const getAgenda = () => {
   const { items } = global<Agenda>('agenda')
   for (const { href } of items) if (href) checkHref(href)

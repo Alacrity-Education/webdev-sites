@@ -9,7 +9,7 @@ The original `src/`, `content/` and `public/` were removed and rewritten. Here:
 
 | To change | Edit |
 | --- | --- |
-| Navigation, footer links, phones, address, weekly hours, holiday hours | `content/globals/site.json` |
+| Main menu with its dropdowns, footer columns, phones, address, weekly hours, holiday hours | `content/globals/site.json` |
 | Events (sorted into running, upcoming, past by today's date) | `content/globals/agenda.json` |
 | A page: `head`, `layout`, `meta` | `content/pages/<slug>.json` |
 | A news article | `content/posts/<slug>.json` |
@@ -52,13 +52,9 @@ There is no `header.json`, `footer.json`, `members/` or `categories/`.
 
 ## Found while checking the published site
 
-- **An empty ring in a page heading looks like a missing picture.** `PageHead`
-  without `image` drew a white circle on all articles, `/informatii-publice` and
-  the 404 page. Articles now use the building photo (`HEAD_IMAGE` in
-  `src/app/noutati/[slug]/page.tsx`, read with `getMedia(id)` from `src/data`).
-  Pass `image` to every `PageHead`.
-- **A last block with `tone: "ink"` melts into the footer**, which has the same
-  colour. Use `grey` for the last block of a page.
+- **Decorated page headings cost more than they gave.** The ring in `PageHead` looked
+  like a missing picture wherever a page had no image. The second pass removed it:
+  a heading is now a title and one sentence.
 - **An announcement is not a report.** Several source articles were published
   before the event, and the text said who "spoke" or what "was done". Compare
   "Publicat" with the event date; if only the announcement exists, write
@@ -67,7 +63,7 @@ There is no `header.json`, `footer.json`, `members/` or `categories/`.
 - **"Pe loc" was not in the regulation** (the card page said it is issued on the
   spot). Check short headlines against the source too, not only body text.
 - **An arrow in an `inline-flex` link drifts to the far edge when the label wraps**
-  at 375 px. `More` in `src/components/Text.tsx` keeps it with the last word.
+  at 375 px. `src/components/External.tsx` keeps its arrow with the last word.
 - The `news` block takes `skip: ["Program"]` to leave out kinds of article.
 - All 38 links to bjteleorman.ro answered 200. The catalogue (`/opac`,
   `/opac/search`) answers 403 to automated requests, so its result page still
@@ -99,7 +95,7 @@ Text in `body` is a list, not Lexical JSON: a string is a paragraph with
 `{ "list": ["..."] }` and `{ "quote": "..." }`.
 
 Marked gap: `{ "blockType": "placeholder", "text": "..." }`, drawn with a dashed border.
-Any block takes `tone` (`plain`, `grey`, `ink`) and `id` (for `#anchor` links).
+Any block takes `tone` (`plain`, `grey`) and `id` (for `#anchor` links).
 
 ## Traps in build, publish and images
 
@@ -113,11 +109,83 @@ Any block takes `tone` (`plain`, `grey`, `ink`) and `id` (for `#anchor` links).
 - Replacing the whole `src/` makes a very large diff, and the publisher stops to
   look at it. Say so in the first commit message.
 
+## Second pass: the menu
+
+The original has 8 top entries and up to 3 levels. Seven groups are kept, in the
+same order; "Acasă" is the logo. The third level became headings with links under
+them inside one panel. `↗` marks a link to the official site.
+
+| Group | Original item | Now |
+| --- | --- | --- |
+| Prezentare | Prezentare Generală | `/despre` |
+| | Organigramă, Stat de funcții | ↗ scanned documents |
+| | Program, Contact | `/contact#program`, `/contact` |
+| | Informații Diverse | heading, with `/informatii-publice` first |
+| | Programe Culturale, Sistemul Național Anticorupție, Alte Informații, Protecția Datelor | ↗ archives and legal text |
+| | Anunțuri de evenimente | merged into Evenimente, `/noutati`: it listed the same posts |
+| | *(new)* Secții și servicii, Permis de cititor | `/sectii`, `/permis` |
+| Regulamente | the list | `/regulamente` (new page) |
+| | the 8 documents | ↗ scans; two titles shortened |
+| Catalog Online | the catalogue | `/catalog`, which searches and links the official one |
+| Noutăți editoriale | the list, Împrumut pentru copii, Împrumut pentru tineri și adulți, Sala de lectură | ↗ archives |
+| | *(new)* Cărți noi în decembrie 2026 | the article |
+| Evenimente | the list | `/evenimente`, and ↗ for the archive |
+| | *(new)* Evenimente trecute, Anunțuri și noutăți | `/evenimente#arhiva`, `/noutati` |
+| Proiecte culturale | the list | `/programe` |
+| | Proiecte județene, Proiecte naționale | headings; their lists are linked at the end of `/programe` |
+| | În lumea poveștilor, Copiii noștri talentați, Bătălia cărților, Olimpiada de benzi desenate, Prietenie pe o sfoară | their cards on `/programe` |
+| | Biblioteca de vară 2022, ARTLECT, Cei trei „C”, Centenar Marin Preda, Bibliocenaclul, Centrul „Niculae Moromete” | ↗ finished projects |
+| | *(new)* Cluburi, Proiecte în desfășurare, Pentru școli | sections of `/programe` |
+| Biblioteca Online | Scriitori și cărți | `/teleormaneni` |
+| | the other nine | ↗ archives; "Ateliere dezvoltare personală" got its missing "de" |
+
+Nothing was dropped. The 12 links to other institutions in the original footer
+are not in the menu and were not carried over.
+
+**How to change it.** `nav` in `content/globals/site.json`: a group is
+`{ "label", "columns": [{ "title"?, "links": [...] }], "footer": [...] }`, or
+`{ "label", "href", "footer" }` for a plain link. `footer` lists what the group
+repeats in the footer. An internal address that does not exist fails the build;
+an `#anchor` is not checked, so open it. A card in a `rows` block takes `id`.
+When a new monthly book list is published, change its label and address there
+(twice: menu and footer).
+
+**What worked** (`src/components/Header.tsx`):
+
+- One list for both layouts: panels from 1000 px, an expandable list below. The
+  width is written in `WIDE` and in `globals.css`; change both.
+- Hover opens, and the first click on a group opened by hover keeps it open.
+  Without that, hover opens and the click closes it at once.
+- The group is a button only. Its own page is the first link in the panel, so it
+  is reachable by touch and keyboard without a second control.
+- Seven groups fit at 1000 px because two-word labels take two lines
+  (`width: min-content`), like the name beside them.
+- Groups from the fifth on open towards the left. A panel scrolls inside itself
+  when the window is lower than it.
+
+## Second pass: the style
+
+- White and pale grey, one brick red from the building, one typeface (Archivo),
+  one card, one button. Tokens are at the top of `globals.css`.
+- The first screen is the largest real photograph (1920 px, media/1) with a dark
+  shade under the text. The shade is measured from the text column, not in
+  percent: in percent the text ran out of it between 760 and 1000 px. On phones
+  the picture stands above the text.
+- The ribbed wall stays in the mark and on the edge of the footer only. Gone:
+  the round window over the hero, the curved slab, ringed pictures in page
+  headings, dark blocks, the second typeface, the entrance animation, the
+  heading-left layout and the 15-cell holiday calendar (now five periods).
+- The three card steps left the home page, because `/permis` has the same text;
+  the home page has a card with the essentials instead.
+- `loading="lazy"` with `decoding="async"` left a blank picture in full-page
+  screenshots, though a visitor saw it. Without `decoding` it does not happen.
+
 ## Reusable parts
 
 - `src/lib/dates.ts` with `src/components/OpenNow.tsx`, `WeekHours.tsx` and
-  `Holiday.tsx`: live opening status and a holiday calendar for any institution
+  `Holiday.tsx`: live opening status and a holiday schedule for any institution
   with a counter.
+- `src/components/Header.tsx`: grouped menu for mouse, touch and keyboard, fed by one JSON list.
 - `src/components/AgendaList.tsx`: agenda that sorts itself, with an empty state.
 - `src/components/CatalogForm.tsx`: search box that hands over to an outside catalogue.
 - `src/components/Text.tsx`: small inline markup, simpler to write than Lexical JSON.
@@ -135,7 +203,7 @@ All are the library's own published pictures. Numbers are the ids in `content/me
 
 | Id | Picture | Page |
 | --- | --- | --- |
-| 1, 2, 13 | Reading room (13 is a crop of 1) | https://bjteleorman.ro/prezentare/prezentare-generala/ |
+| 1, 2, 13 | Reading room (1 is the first screen; 13, a crop of 1, is no longer used) | https://bjteleorman.ro/prezentare/prezentare-generala/ |
 | 3 | Children's section | same page |
 | 4 | Adults' section | same page |
 | 5 | Entrance | same page |

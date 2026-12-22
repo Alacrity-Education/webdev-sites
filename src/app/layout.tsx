@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Archivo, Literata } from 'next/font/google'
+import { Archivo } from 'next/font/google'
 import React from 'react'
 
 import { Footer } from '@/components/Footer'
@@ -9,12 +9,11 @@ import { SITE_URL } from '@/lib/meta'
 import './globals.css'
 
 // latin-ext carries ă, ș and ț.
-const sans = Archivo({ subsets: ['latin', 'latin-ext'], axes: ['wdth'], variable: '--font-sans', display: 'swap' })
-const serif = Literata({ subsets: ['latin', 'latin-ext'], style: ['normal', 'italic'], variable: '--font-serif', display: 'swap' })
+const sans = Archivo({ subsets: ['latin', 'latin-ext'], variable: '--font-sans', display: 'swap' })
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="ro" className={`${sans.variable} ${serif.variable}`}>
+    <html lang="ro" className={sans.variable}>
       <head>
         <link href="/favicon.ico" rel="icon" sizes="32x32" />
         <link href="/favicon.svg" rel="icon" type="image/svg+xml" />

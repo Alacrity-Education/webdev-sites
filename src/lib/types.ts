@@ -10,6 +10,15 @@ export type Media = {
 
 export type LinkItem = { label: string; href: string }
 
+/** A main menu group. Without `columns` it is a plain link to `href`. */
+export type NavItem = {
+  label: string
+  href?: string
+  columns?: { title?: string; links: LinkItem[] }[]
+  /** The links this group repeats in the footer. */
+  footer: LinkItem[]
+}
+
 /** Paragraph (string, with [text](href), **bold** and _italic_), subheading or list. */
 export type BodyPart = string | { h: string } | { list: string[] } | { quote: string }
 
@@ -28,8 +37,7 @@ export type Site = {
   shortName: string
   official: string
   catalog: { home: string; search: string }
-  nav: LinkItem[]
-  footer: { title: string; links: LinkItem[] }[]
+  nav: NavItem[]
   contact: {
     street: string
     city: string
@@ -54,20 +62,19 @@ export type AgendaItem = {
 }
 export type Agenda = { items: AgendaItem[] }
 
-type Base<T extends string> = { blockType: T; id?: string; tone?: 'plain' | 'grey' | 'ink' }
+type Base<T extends string> = { blockType: T; id?: string; tone?: 'plain' | 'grey' }
 
 export type HeroBlock = Base<'hero'> & {
   title: string
   text: string
   image: Media
-  popular: { label: string; names: string[] }
 }
+/** Hours, card and address, right under the first screen. */
+export type QuickBlock = Base<'quick'> & { permit: { title: string; body: string[]; link: LinkItem } }
 export type HolidayBlock = Base<'holiday'>
 export type AgendaBlock = Base<'agenda'> & {
   title: string
   intro?: string
-  image?: Media
-  caption?: string
   /** `upcoming` shows only what is on or coming; `all` adds the archive. */
   show: 'upcoming' | 'all'
   more?: LinkItem
@@ -99,7 +106,7 @@ export type ProseBlock = Base<'prose'> & { title: string; body: BodyPart[]; link
 export type RowsBlock = Base<'rows'> & {
   title: string
   intro?: string
-  items: { title: string; meta?: string; text: string; links?: LinkItem[] }[]
+  items: { id?: string; title: string; meta?: string; text: string; links?: LinkItem[] }[]
 }
 export type TimelineBlock = Base<'timeline'> & {
   title: string
@@ -122,6 +129,7 @@ export type PlaceholderBlock = Base<'placeholder'> & { text: string }
 
 export type Block =
   | HeroBlock
+  | QuickBlock
   | HolidayBlock
   | AgendaBlock
   | StepsBlock
@@ -143,7 +151,7 @@ export type Page = {
   slug: string
   title: string
   /** Page heading; the home page has a hero block instead. */
-  head?: { title: string; lead: string; image?: Media }
+  head?: { title: string; lead: string }
   layout: Block[]
   meta: { title: string; description: string }
 }

@@ -4,10 +4,7 @@
   "title": "Catalog",
   "head": {
     "title": "Catalogul bibliotecii",
-    "lead": "Verifică de acasă dacă o carte există, apoi vino după ea sau rezerv-o.",
-    "image": {
-      "$ref": "media/9"
-    }
+    "lead": "Verifică de acasă dacă o carte există, apoi vino după ea sau rezerv-o."
   },
   "layout": [
     {
@@ -18,7 +15,7 @@
     {
       "blockType": "books",
       "title": "Cele mai împrumutate titluri",
-      "intro": "Din topul afișat în catalogul bibliotecii la 22 decembrie 2026.",
+      "intro": "Din topul afișat în catalogul bibliotecii la 22 decembrie 2026. Cei mai împrumutați autori: Agatha Christie, Kristin Hannah, Colleen Hoover, Camil Petrescu, Lucinda Riley.",
       "items": [
         {
           "title": "Ultima noapte de dragoste, întâia noapte de război",
@@ -121,7 +118,8 @@
           "title": "Lucrări de referință",
           "text": "Dicționare, enciclopedii și albume din diferite domenii, pentru consultare în sala de lectură."
         }
-      ]
+      ],
+      "id": "fonduri"
     }
   ],
   "meta": {

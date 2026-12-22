@@ -6,19 +6,23 @@
     {
       "blockType": "hero",
       "title": "Ce citești mai departe?",
-      "text": "Caută în catalogul online al Bibliotecii Județene „Marin Preda” Teleorman. Împrumutul la domiciliu este gratuit.",
+      "text": "Caută în catalogul online. Împrumutul la domiciliu este gratuit.",
       "image": {
-        "$ref": "media/13"
-      },
-      "popular": {
-        "label": "Cei mai împrumutați autori:",
-        "names": [
-          "Agatha Christie",
-          "Kristin Hannah",
-          "Colleen Hoover",
-          "Camil Petrescu",
-          "Lucinda Riley"
-        ]
+        "$ref": "media/1"
+      }
+    },
+    {
+      "blockType": "quick",
+      "permit": {
+        "title": "Permis de cititor",
+        "body": [
+          "Permisul este gratuit, valabil cinci ani și se face cu actul de identitate.",
+          "Pentru împrumutul la domiciliu trebuie să ai domiciliul stabil în județul Teleorman."
+        ],
+        "link": {
+          "label": "Cum obții permisul",
+          "href": "/permis"
+        }
       }
     },
     {
@@ -28,37 +32,9 @@
       "blockType": "agenda",
       "title": "Ce se întâmplă la bibliotecă",
       "show": "upcoming",
-      "image": {
-        "$ref": "media/9"
-      },
-      "caption": "Trei dintre noutățile lunii decembrie 2026, expuse în Sala de lectură „Ștefan Mitroi”.",
       "more": {
-        "label": "Toată agenda și evenimentele trecute",
+        "label": "Toate evenimentele",
         "href": "/evenimente"
-      }
-    },
-    {
-      "blockType": "steps",
-      "tone": "grey",
-      "title": "Permisul este gratuit și se face cu buletinul",
-      "intro": "Pentru împrumutul la domiciliu trebuie să ai domiciliul stabil în județul Teleorman.",
-      "steps": [
-        {
-          "title": "Vino cu un act de identitate",
-          "text": "Buletin, carte de identitate sau pașaport. Atât este necesar."
-        },
-        {
-          "title": "Completează contractul",
-          "text": "La înscriere se completează Contractul de utilizator și afli regulile de împrumut."
-        },
-        {
-          "title": "Primești permisul, gratuit",
-          "text": "Este valabil cinci ani și se vizează o dată pe an. Permisul este personal, nu se transmite altcuiva."
-        }
-      ],
-      "more": {
-        "label": "Reguli de împrumut și înscrierea copiilor",
-        "href": "/permis"
       }
     },
     {
@@ -89,7 +65,8 @@
           },
           "href": "/sectii#adulti"
         }
-      ]
+      ],
+      "tone": "grey"
     },
     {
       "blockType": "split",
@@ -116,7 +93,8 @@
       "more": {
         "label": "Toate noutățile",
         "href": "/noutati"
-      }
+      },
+      "tone": "grey"
     }
   ],
   "meta": {

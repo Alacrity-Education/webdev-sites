@@ -8,78 +8,426 @@
   },
   "nav": [
     {
-      "label": "Catalog",
-      "href": "/catalog"
-    },
-    {
-      "label": "Permis",
-      "href": "/permis"
-    },
-    {
-      "label": "Evenimente",
-      "href": "/evenimente"
-    },
-    {
-      "label": "Programe",
-      "href": "/programe"
-    },
-    {
-      "label": "Secții",
-      "href": "/sectii"
-    },
-    {
-      "label": "Despre",
-      "href": "/despre"
-    },
-    {
-      "label": "Contact",
-      "href": "/contact"
-    }
-  ],
-  "footer": [
-    {
-      "title": "Pentru cititori",
-      "links": [
+      "label": "Prezentare",
+      "columns": [
         {
-          "label": "Caută în catalog",
-          "href": "/catalog"
+          "title": "Biblioteca",
+          "links": [
+            {
+              "label": "Prezentare generală",
+              "href": "/despre"
+            },
+            {
+              "label": "Secții și servicii",
+              "href": "/sectii"
+            },
+            {
+              "label": "Organigramă",
+              "href": "https://bjteleorman.ro/prezentare/organigrama/"
+            },
+            {
+              "label": "Stat de funcții",
+              "href": "https://bjteleorman.ro/prezentare/stat-de-functii/"
+            }
+          ]
         },
         {
-          "label": "Obține permisul",
-          "href": "/permis"
+          "title": "Pentru vizitatori",
+          "links": [
+            {
+              "label": "Program",
+              "href": "/contact#program"
+            },
+            {
+              "label": "Contact",
+              "href": "/contact"
+            },
+            {
+              "label": "Permis de cititor",
+              "href": "/permis"
+            }
+          ]
+        },
+        {
+          "title": "Informații diverse",
+          "links": [
+            {
+              "label": "Toate informațiile publice",
+              "href": "/informatii-publice"
+            },
+            {
+              "label": "Programe culturale",
+              "href": "https://bjteleorman.ro/category/informatii-diverse/proiecte/"
+            },
+            {
+              "label": "Sistemul Național Anticorupție",
+              "href": "https://bjteleorman.ro/category/informatii-diverse/sistemul_narional_anticoruptie/"
+            },
+            {
+              "label": "Alte informații",
+              "href": "https://bjteleorman.ro/category/informatii-diverse/altele/"
+            },
+            {
+              "label": "Protecția datelor",
+              "href": "https://bjteleorman.ro/protectia-datelor-cu-caracter-personal/"
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "label": "Prezentare generală",
+          "href": "/despre"
         },
         {
           "label": "Secții și servicii",
           "href": "/sectii"
         },
         {
-          "label": "Evenimente",
+          "label": "Program",
+          "href": "/contact#program"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        },
+        {
+          "label": "Permis de cititor",
+          "href": "/permis"
+        },
+        {
+          "label": "Informații publice",
+          "href": "/informatii-publice"
+        }
+      ]
+    },
+    {
+      "label": "Regulamente",
+      "columns": [
+        {
+          "links": [
+            {
+              "label": "Toate regulamentele",
+              "href": "/regulamente"
+            },
+            {
+              "label": "Regulament de organizare și funcționare",
+              "href": "https://bjteleorman.ro/regulament-de-organizare-si-functionare/"
+            },
+            {
+              "label": "Regulament intern",
+              "href": "https://bjteleorman.ro/regulament-intern/"
+            },
+            {
+              "label": "Codul etic",
+              "href": "https://bjteleorman.ro/codul-etic/"
+            },
+            {
+              "label": "Regulamentul utilizatorilor",
+              "href": "https://bjteleorman.ro/regulamentul-utilizatorilor/"
+            },
+            {
+              "label": "Regulament GDPR",
+              "href": "https://bjteleorman.ro/regulament-gdpr/"
+            },
+            {
+              "label": "Prevenirea și combaterea hărțuirii la locul de muncă",
+              "href": "https://bjteleorman.ro/regulament-privind-prevenirea-si-combaterea-hartuirii-la-locul-de-munca/"
+            },
+            {
+              "label": "Protecția, securitatea și sănătatea muncii",
+              "href": "https://bjteleorman.ro/regulament-privind-protectia-securitatea-si-sanatatea-muncii/"
+            },
+            {
+              "label": "Norme PSI",
+              "href": "https://bjteleorman.ro/regulament-privind-normele-psi/"
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "label": "Toate regulamentele",
+          "href": "/regulamente"
+        },
+        {
+          "label": "Regulamentul utilizatorilor",
+          "href": "https://bjteleorman.ro/regulamentul-utilizatorilor/"
+        },
+        {
+          "label": "Codul etic",
+          "href": "https://bjteleorman.ro/codul-etic/"
+        },
+        {
+          "label": "Regulament GDPR",
+          "href": "https://bjteleorman.ro/regulament-gdpr/"
+        }
+      ]
+    },
+    {
+      "label": "Catalog Online",
+      "href": "/catalog",
+      "footer": [
+        {
+          "label": "Caută o carte",
+          "href": "/catalog"
+        },
+        {
+          "label": "Fonduri speciale",
+          "href": "/catalog#fonduri"
+        },
+        {
+          "label": "Catalogul oficial",
+          "href": "https://catalog.bjteleorman.ro/opac"
+        }
+      ]
+    },
+    {
+      "label": "Noutăți editoriale",
+      "columns": [
+        {
+          "links": [
+            {
+              "label": "Cărți noi în decembrie 2026",
+              "href": "/noutati/noutati-editoriale-decembrie-2026"
+            },
+            {
+              "label": "Toate noutățile editoriale",
+              "href": "https://bjteleorman.ro/category/noutati-editoriale/"
+            },
+            {
+              "label": "Împrumut pentru copii",
+              "href": "https://bjteleorman.ro/category/noutati-editoriale/imprumut-copii/"
+            },
+            {
+              "label": "Împrumut pentru tineri și adulți",
+              "href": "https://bjteleorman.ro/category/noutati-editoriale/imprumut-tineri-si-adulti/"
+            },
+            {
+              "label": "Sala de lectură",
+              "href": "https://bjteleorman.ro/category/noutati-editoriale/sala-de-lectura/"
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "label": "Cărți noi în decembrie 2026",
+          "href": "/noutati/noutati-editoriale-decembrie-2026"
+        },
+        {
+          "label": "Toate noutățile editoriale",
+          "href": "https://bjteleorman.ro/category/noutati-editoriale/"
+        }
+      ]
+    },
+    {
+      "label": "Evenimente",
+      "columns": [
+        {
+          "links": [
+            {
+              "label": "Agenda",
+              "href": "/evenimente"
+            },
+            {
+              "label": "Evenimente trecute",
+              "href": "/evenimente#arhiva"
+            },
+            {
+              "label": "Anunțuri și noutăți",
+              "href": "/noutati"
+            },
+            {
+              "label": "Arhiva de evenimente",
+              "href": "https://bjteleorman.ro/category/evenimente/"
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "label": "Agenda",
           "href": "/evenimente"
         },
         {
-          "label": "Noutăți",
+          "label": "Evenimente trecute",
+          "href": "/evenimente#arhiva"
+        },
+        {
+          "label": "Anunțuri și noutăți",
           "href": "/noutati"
         }
       ]
     },
     {
-      "title": "Instituția",
-      "links": [
+      "label": "Proiecte culturale",
+      "columns": [
         {
-          "label": "Despre bibliotecă",
-          "href": "/despre"
+          "title": "La bibliotecă",
+          "links": [
+            {
+              "label": "Toate proiectele",
+              "href": "/programe"
+            },
+            {
+              "label": "Cluburi și întâlniri",
+              "href": "/programe#cluburi"
+            },
+            {
+              "label": "Proiecte în desfășurare",
+              "href": "/programe#proiecte"
+            },
+            {
+              "label": "Pentru școli",
+              "href": "/programe#scoli"
+            }
+          ]
         },
         {
-          "label": "Scriitori din Teleorman",
+          "title": "Proiecte județene",
+          "links": [
+            {
+              "label": "În lumea poveștilor",
+              "href": "/programe#in-lumea-povestilor"
+            },
+            {
+              "label": "Copiii noștri talentați",
+              "href": "/programe#copiii-nostri-talentati"
+            },
+            {
+              "label": "Biblioteca de vară 2022",
+              "href": "https://bjteleorman.ro/category/biblioteca-de-vara-2022/"
+            },
+            {
+              "label": "ARTLECT",
+              "href": "https://bjteleorman.ro/category/proiecte-2/proiecte-judetene/artlect/"
+            }
+          ]
+        },
+        {
+          "title": "Proiecte naționale",
+          "links": [
+            {
+              "label": "Cei trei „C”: Creator, Carte, Cititor",
+              "href": "https://bjteleorman.ro/cei-trei-c-creator-carte-cititor-5/"
+            },
+            {
+              "label": "Centenar Marin Preda",
+              "href": "https://bjteleorman.ro/centenar-marin-preda/"
+            },
+            {
+              "label": "Bibliocenaclul „Marin Preda”",
+              "href": "https://bjteleorman.ro/category/proiecte-2/proiecte-nationale/bibliocenaclul-marin-preda/"
+            },
+            {
+              "label": "Centrul „Niculae Moromete”",
+              "href": "https://bjteleorman.ro/category/proiecte-2/proiecte-nationale/centrul-niculae-moromete-proiecte-nationale/"
+            },
+            {
+              "label": "Bătălia Cărților",
+              "href": "/programe#batalia-cartilor"
+            },
+            {
+              "label": "Olimpiada de Benzi Desenate",
+              "href": "/programe#olimpiada-de-benzi-desenate"
+            },
+            {
+              "label": "Prietenie… pe o… sfoară…",
+              "href": "/programe#prietenie-pe-o-sfoara"
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "label": "Toate proiectele",
+          "href": "/programe"
+        },
+        {
+          "label": "Cluburi și întâlniri",
+          "href": "/programe#cluburi"
+        },
+        {
+          "label": "Concursuri",
+          "href": "/programe#concursuri"
+        },
+        {
+          "label": "Pentru școli",
+          "href": "/programe#scoli"
+        }
+      ]
+    },
+    {
+      "label": "Biblioteca Online",
+      "columns": [
+        {
+          "title": "Autori și cărți",
+          "links": [
+            {
+              "label": "Personalități teleormănene",
+              "href": "https://bjteleorman.ro/bibliografii/bibliografii-online/"
+            },
+            {
+              "label": "Scriitori și cărți",
+              "href": "/teleormaneni"
+            },
+            {
+              "label": "Scriitorul lunii",
+              "href": "https://bjteleorman.ro/category/scriitorul-lunii/"
+            },
+            {
+              "label": "Personalitatea lunii în exponate",
+              "href": "https://bjteleorman.ro/category/biblioteca-online/personalitatea-lunii-in-exponate/"
+            },
+            {
+              "label": "Cărți jubiliare",
+              "href": "https://bjteleorman.ro/category/biblioteca-online/carti-jubiliare/"
+            }
+          ]
+        },
+        {
+          "title": "Activități și biblioteci",
+          "links": [
+            {
+              "label": "Întâlniri culturale",
+              "href": "https://bjteleorman.ro/intalniri-culturale/"
+            },
+            {
+              "label": "Expoziții tematice",
+              "href": "https://bjteleorman.ro/category/biblioteca-online/expozitii-tematice/"
+            },
+            {
+              "label": "Ateliere de dezvoltare personală",
+              "href": "https://bjteleorman.ro/category/biblioteca-online/ateliere-dezvoltare-personala/"
+            },
+            {
+              "label": "Prezențe culturale",
+              "href": "https://bjteleorman.ro/category/biblioteca-online/prezente-culturale/"
+            },
+            {
+              "label": "Biblioteci și bibliotecari",
+              "href": "https://bjteleorman.ro/biblioteci-si-bibliotecari/"
+            }
+          ]
+        }
+      ],
+      "footer": [
+        {
+          "label": "Scriitori și cărți",
           "href": "/teleormaneni"
         },
         {
-          "label": "Informații publice",
-          "href": "/informatii-publice"
+          "label": "Personalități teleormănene",
+          "href": "https://bjteleorman.ro/bibliografii/bibliografii-online/"
         },
         {
-          "label": "Contact și program",
-          "href": "/contact"
+          "label": "Cărți jubiliare",
+          "href": "https://bjteleorman.ro/category/biblioteca-online/carti-jubiliare/"
+        },
+        {
+          "label": "Biblioteci și bibliotecari",
+          "href": "https://bjteleorman.ro/biblioteci-si-bibliotecari/"
         }
       ]
     }

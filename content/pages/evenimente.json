@@ -4,20 +4,13 @@
   "title": "Evenimente",
   "head": {
     "title": "Evenimente",
-    "lead": "Expoziții de carte, lansări, cluburi și întâlniri pentru toate vârstele.",
-    "image": {
-      "$ref": "media/8"
-    }
+    "lead": "Expoziții de carte, lansări, cluburi și întâlniri pentru toate vârstele."
   },
   "layout": [
     {
       "blockType": "agenda",
       "title": "Agenda",
-      "show": "all",
-      "image": {
-        "$ref": "media/12"
-      },
-      "caption": "Afișul săptămânii „Sărbătoarea Crăciunului”, 14–18 decembrie 2026."
+      "show": "all"
     },
     {
       "blockType": "news",
@@ -25,7 +18,9 @@
       "title": "Pe larg",
       "intro": "Articole despre evenimentele recente.",
       "limit": 5,
-      "skip": ["Program"],
+      "skip": [
+        "Program"
+      ],
       "more": {
         "label": "Toate noutățile",
         "href": "/noutati"

@@ -24,7 +24,6 @@ export const Img = ({
       alt={media.alt}
       loading={priority ? 'eager' : 'lazy'}
       fetchPriority={priority ? 'high' : undefined}
-      decoding="async"
       className={className}
     />
   )
