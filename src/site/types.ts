@@ -7,6 +7,8 @@ export type Img = {
   width: number
   height: number
   focus?: string
+  /** Show the whole picture, such as a magazine cover, instead of filling the box. */
+  whole?: boolean
   variants?: { url: string; width: number; height: number }[]
 }
 export type LinkItem = { label: string; href: string; note?: string; external?: boolean }

@@ -370,6 +370,11 @@ main > nav + section {
   height: clamp(14rem, 56vw, 22rem);
   object-fit: cover;
 }
+.page-head > img.whole {
+  object-fit: contain;
+  padding: 1.5rem;
+  background: var(--tint);
+}
 .crumbs {
   margin-bottom: 0.75rem;
   font-size: 0.9375rem;

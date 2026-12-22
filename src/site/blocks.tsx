@@ -35,7 +35,7 @@ export const PageHead: React.FC<{ title: string; lead?: string; image?: Img }> =
       <h1>{noBreak(title)}</h1>
       {lead && <p className="lead">{noBreak(lead)}</p>}
     </div>
-    {image && <Photo eager img={image} sizes={HALF} />}
+    {image && <Photo className={image.whole ? 'whole' : undefined} eager img={image} sizes={HALF} />}
   </div>
 )
 

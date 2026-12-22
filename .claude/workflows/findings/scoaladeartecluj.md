@@ -12,6 +12,7 @@ https://www.scoaladearte.ro/ (`robots.txt` allows everything except `/wp-admin/`
 | Top strip: CASERIE ONLINE | Înscriere ▸ Taxe și plată, `/inscriere#taxe` and `#plata` (placeholder) |
 | Top strip: CONCURS – Posturi vacante | Informații publice ▸ `/informatii-publice#posturi` |
 | Top strip: PARTENERI | Școala de Arte ▸ `/parteneri` |
+| Top strip: OLD SITE | Not carried over: it is the previous version of the site, on another domain |
 | ȘCOALA DE ARTE | `/`, and `/despre` for the history |
 | ▸ Structură an educațional | `/an-educational` |
 | ▸ Examene – programări ▸ 7 items | `/examene`, one row each, linked to the official page. 6 are in the menu; Ani intermediari 2021–2022 is only on the page |
@@ -20,7 +21,7 @@ https://www.scoaladearte.ro/ (`robots.txt` allows everything except `/wp-admin/`
 | ÎNSCRIERE ȘI REÎNSCRIERE ▸ Regulament | `/inscriere` |
 | ▸ Contracte de studii, Listă documente utile | `/documente#contracte`, `/documente` |
 | ▸ Asistență artistică | `/asistenta-artistica` |
-| PROGRAMĂ CURSURI | `/cursuri`, and one page per course |
+| PROGRAMĂ CURSURI | `/cursuri`, and one page per course. Two syllabi outside the 2026–2027 offer (dans contemporan, instructor coregraf în dans modern) are linked under "Alte programe" |
 | EVENIMENTE | `/evenimente`; the archive is linked |
 | INFORMAȚII PUBLICE ▸ 11 items | `/informatii-publice`, one section each, documents linked |
 | CONTACT | `/contact` |
@@ -30,6 +31,7 @@ https://www.scoaladearte.ro/ (`robots.txt` allows everything except `/wp-admin/`
 - Next enrolment session and aptitude test date; enrolment for asistență artistică in semester II.
 - Course timetable, minimum ages, hours per week where the syllabus gives none.
 - Address of the online cashier, opening hours of the secretariat and cashier, public transport.
+- The school's WhatsApp number: the official site has a chat button with a mobile number, left out until the school confirms it is not a personal one.
 - Syllabus for caval and fluier, violă, and a two-year syllabus for inițiere fanfară.
 - Teacher for contrabas, violă, violoncel, jazz, inițiere corală, inițiere fanfară, dans clasic, dans modern, dans de societate and instructor coregraf.
 - What the aptitude test asks for at retorică and inițiere corală.
