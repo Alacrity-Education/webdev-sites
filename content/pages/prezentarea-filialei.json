@@ -1,0 +1,51 @@
+{
+  "id": 16,
+  "slug": "prezentarea-filialei",
+  "title": "Prezentarea filialei",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Prezentarea filialei",
+    "description": "Ce este OAMGMAMR și ce face {{shortName}}, cu sediul în {{city}}."
+  },
+  "hero": {
+    "title": "Prezentarea filialei",
+    "group": "Despre noi",
+    "lead": "OAMGMAMR este organizația profesională a asistenților medicali generaliști, moașelor și asistenților medicali: neguvernamentală, apolitică, de drept public."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "heading": "Ce face Ordinul",
+      "body": [
+        "Supraveghează exercitarea profesiei în sistemul public și în cel privat, cu respectarea codului de etică și a normelor profesionale, și reprezintă interesele profesionale ale membrilor în relația cu autoritățile și instituțiile din țară și din străinătate.",
+        "Funcționează în baza [OUG nr. 144/2008]({{law.oug144}}), aprobată prin Legea nr. 53/2014, a statutului și a regulamentului propriu."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Filiala Caraș-Severin",
+      "tint": true,
+      "body": [
+        "Filiala apără demnitatea și promovează drepturile și interesele membrilor săi. Apără onoarea profesională a asistenților medicali și urmărește respectarea obligațiilor pe care aceștia le au față de pacienți și de sănătatea publică.",
+        "Sediul este în {{contact.address}}."
+      ],
+      "links": [
+        {
+          "label": "Conducerea filialei",
+          "href": "/structura-filialei"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "body": [
+        "Sursa: [Prezentare filială]({{official}}prezentarefiliala.html)"
+      ]
+    }
+  ]
+}

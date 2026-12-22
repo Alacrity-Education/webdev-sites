@@ -1,0 +1,75 @@
+{
+  "id": 13,
+  "slug": "cursuri",
+  "title": "Cursuri E.M.C.",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Cursuri E.M.C.",
+    "description": "Cursuri E.M.C., platforma națională și verificarea creditelor pentru membrii {{shortName}}."
+  },
+  "hero": {
+    "title": "Cursuri E.M.C.",
+    "lead": "Pentru avizul pe {{aviz.year}} sunt necesare minimum 30 de credite, dacă ați profesat cel puțin 6 luni în 2026."
+  },
+  "layout": [
+    {
+      "blockType": "tasks",
+      "heading": "Cursuri online",
+      "items": [
+        {
+          "title": "Platforma de cursuri E.M.C.",
+          "text": "Platforma națională a Ordinului, cu cursuri online pentru membri.",
+          "href": "{{national.emc}}"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Verificarea creditelor",
+      "anchor": "credite",
+      "body": [
+        "Ca să aflați câte credite aveți înregistrate, întrebați filiala: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Adresa de unde membrii își pot verifica singuri creditele."
+    },
+    {
+      "blockType": "links",
+      "heading": "Ghiduri pentru platformă",
+      "items": [
+        {
+          "label": "Ghid de utilizare a platformei",
+          "href": "https://oamgmamr-cs.ro/anunturi/ghid_cursuri_online.pdf"
+        },
+        {
+          "label": "Instrucțiuni de conectare",
+          "href": "https://oamgmamr-cs.ro/anunturi/Instructiuni-de-conectare-platforma-online-EMC.pdf",
+          "note": "Publicate la 2 iunie 2020."
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Programul cursurilor cu prezență fizică. Ultimul program publicat pe site-ul filialei este din noiembrie 2019."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Specializările INMSS din 2027",
+      "tint": true,
+      "body": [
+        "Înscrierile au fost deschise între 29 iunie și 15 octombrie 2026 și **s-au încheiat**. Dosarul îl depunea angajatorul, pe [platforma INMSS]({{national.perfmed}}), iar taxa de 2500 lei se plătea până la 1 noiembrie 2026.",
+        "Sursa: [anunțul INMSS publicat de filială la 07.07.2026](https://oamgmamr-cs.ro/anunturi/anunt_07.07.2026-programe-de-specializare.pdf)."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Taxe pentru cursuri",
+      "body": [
+        "Cursurile organizate de Ordin cu formatori proprii costă cel mult 50 lei, cu certificarea inclusă ([Hotărârea nr. 34/2018]({{law.hg34cot}})). Anunțul din 2 iunie 2020 prezenta cursurile de pe platforma online ca gratuite pentru membri."
+      ]
+    }
+  ]
+}

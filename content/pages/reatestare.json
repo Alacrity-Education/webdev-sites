@@ -1,0 +1,44 @@
+{
+  "id": 11,
+  "slug": "reatestare",
+  "title": "Reatestare",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Reatestare",
+    "description": "Reatestarea competenței profesionale: cui i se aplică, stagiul, proba teoretică și taxa."
+  },
+  "hero": {
+    "title": "Reatestare",
+    "group": "Exercitarea profesiei",
+    "lead": "Pentru reluarea profesiei după o întrerupere mai mare de 5 ani."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "heading": "Cui i se aplică",
+      "body": [
+        "Celor care au întrerupt activitatea profesională pentru mai mult de 5 ani. Reatestarea se face la cerere, de către o comisie a filialei. Taxa este de {{sums.reattest}}.",
+        "Unele perioade contează ca activitate continuă, de exemplu profesia exercitată legal în străinătate, dacă este dovedită, sau concediul pentru creșterea copilului, însumat pe cel mult 5 ani."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Ce presupune",
+      "tint": true,
+      "intro": "Întâi un stagiu practic, apoi o probă teoretică, în cel mult 60 de zile de la finalizarea stagiului.",
+      "items": [
+        "Stagiu de 3 luni, câte 8 ore pe zi, pentru cei cu vechime în specialitate sub 3 ani sau care nu au profesat.",
+        "Stagiu de o lună, câte 6 ore pe zi, pentru cei cu vechime între 3 și 5 ani.",
+        "Stagiu de o lună, câte 4 ore pe zi, pentru cei cu vechime peste 5 ani.",
+        "Proba teoretică: test-grilă cu 40 de întrebări, numai după promovarea stagiului.",
+        "Punctajul minim de promovare este 7, la fiecare probă."
+      ],
+      "note": "Surse: [Hotărârea nr. 32/2009]({{law.hg32}}), modificată de [Hotărârea nr. 11/2013]({{law.hg11}}), și [Hotărârea nr. 31/2017]({{law.hg31}}) pentru taxă, în forma publicată de filială. Verificați la secretariat dacă au apărut modificări."
+    },
+    {
+      "blockType": "missing",
+      "body": "Când se întrunește comisia filialei și ce documente cere pentru dosar."
+    }
+  ]
+}

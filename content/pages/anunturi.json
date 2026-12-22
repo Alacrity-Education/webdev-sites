@@ -1,0 +1,41 @@
+{
+  "id": 15,
+  "slug": "anunturi",
+  "title": "Anunțuri",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Anunțuri",
+    "description": "Anunțurile {{shortName}}, cu data publicării."
+  },
+  "hero": {
+    "title": "Anunțuri",
+    "group": "Informații de interes",
+    "lead": "Întâi anunțurile care vă folosesc acum, apoi cele încheiate, de la cel mai nou."
+  },
+  "layout": [
+    {
+      "blockType": "notices",
+      "heading": "Valabile acum",
+      "state": "current"
+    },
+    {
+      "blockType": "notices",
+      "heading": "Încheiate",
+      "state": "past",
+      "tint": true
+    },
+    {
+      "blockType": "links",
+      "heading": "Arhiva",
+      "anchor": "arhiva",
+      "items": [
+        {
+          "label": "Toate anunțurile, din 2017 până astăzi",
+          "href": "https://oamgmamr-cs.ro/index.html",
+          "note": "Pe site-ul oficial."
+        }
+      ]
+    }
+  ]
+}

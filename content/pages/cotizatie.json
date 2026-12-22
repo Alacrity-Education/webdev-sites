@@ -1,0 +1,40 @@
+{
+  "id": 7,
+  "slug": "cotizatie",
+  "title": "Cotizație, taxe și cont",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Cotizație, taxe și cont",
+    "description": "Cotizația de membru, taxele și contul bancar al {{shortName}}."
+  },
+  "hero": {
+    "title": "Cotizație, taxe și cont",
+    "group": "Exercitarea profesiei",
+    "lead": "Cât se plătește, pentru ce și în ce cont."
+  },
+  "layout": [
+    {
+      "blockType": "accounts",
+      "heading": "Contul filialei",
+      "anchor": "cont"
+    },
+    {
+      "blockType": "dues",
+      "heading": "Cotizația de membru",
+      "anchor": "cotizatia",
+      "tint": true
+    },
+    {
+      "blockType": "prose",
+      "body": [
+        "Pe durata suspendării calității de membru, cotizația nu se datorează ([Hotărârea nr. 29/2017]({{law.hg29}}), art. 12). Dacă nu este plătită mai mult de 6 luni, calitatea de membru se poate suspenda."
+      ]
+    },
+    {
+      "blockType": "fees",
+      "heading": "Taxe",
+      "anchor": "taxe"
+    }
+  ]
+}

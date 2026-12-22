@@ -1,0 +1,46 @@
+{
+  "id": 9,
+  "slug": "parafa",
+  "title": "Parafa profesională",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Parafa profesională",
+    "description": "Adeverința pentru confecționarea parafei profesionale la {{shortName}}."
+  },
+  "hero": {
+    "title": "Parafa profesională",
+    "group": "Exercitarea profesiei",
+    "lead": "Parafa se confecționează pe baza unei adeverințe eliberate de filială.",
+    "links": [
+      {
+        "label": "Cererea pentru adeverință",
+        "href": "{{forms.parafa.href}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "heading": "Cum obțineți adeverința",
+      "body": [
+        "Depuneți cererea la secretariat, {{contact.address}}. Filiala verifică datele și eliberează adeverința cu textul parafei: numele, titlul profesional sau specialitatea, gradul principal, după caz, și codul de identificare de 6 cifre."
+      ]
+    },
+    {
+      "blockType": "check",
+      "body": "programul de depunere. Anunțul din 17.01.2024 dă luni–joi, între orele 10 și 14; pagina Contact are astăzi program cu publicul marți și joi, între orele 10 și 13."
+    },
+    {
+      "blockType": "list",
+      "heading": "Când cereți o adeverință nouă",
+      "tint": true,
+      "items": [
+        "Se modifică datele profesionale sau personale.",
+        "Parafa este pierdută sau furată. Atașați și anunțul publicat într-un ziar local.",
+        "Parafa este deteriorată."
+      ],
+      "note": "Sursa: anunțul din 17.01.2024 și [Hotărârea nr. 26/2023]({{law.hg26}}), art. 5."
+    }
+  ]
+}

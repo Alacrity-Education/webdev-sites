@@ -1,0 +1,98 @@
+{
+  "id": 10,
+  "slug": "recunoastere-calificari",
+  "title": "Documente pentru străinătate",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Documente pentru străinătate",
+    "description": "Recunoașterea calificării în UE, certificatul de status profesional și formularele pentru state din afara UE, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Documente pentru străinătate",
+    "group": "Exercitarea profesiei",
+    "lead": "Recunoașterea calificării în alt stat al Uniunii Europene, certificatul de status profesional și formularele pentru state din afara UE.",
+    "links": [
+      {
+        "label": "Recunoaștere în UE",
+        "href": "#ue"
+      },
+      {
+        "label": "Certificat de status",
+        "href": "#status"
+      },
+      {
+        "label": "State din afara UE",
+        "href": "#in-afara-ue"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "heading": "Recunoașterea în UE: unde depuneți",
+      "anchor": "ue",
+      "body": [
+        "Dosarul se depune la filiala la care sunteți membru. Dacă nu sunteți membru, la filiala din zona în care aveți domiciliul.",
+        "## La sediu",
+        "În fiecare marți, cu programare pe e-mail la [{{contact.email}}](mailto:{{contact.email}}).",
+        "## Electronic",
+        "Prin platforma [ROePAS]({{national.roepas}}): la secțiunea „Instituții” deschideți lista instituțiilor publice înrolate și căutați filiala. Documentele se eliberează și în format electronic.",
+        "## Ridicarea",
+        "Documentele sunt emise de organizația centrală a Ordinului și se ridică de la filială în termen de 30 de zile de la înregistrarea dosarului complet, personal sau prin împuternicit cu procură notarială."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Dosarul de recunoaștere",
+      "ordered": true,
+      "tint": true,
+      "items": [
+        "[Cererea]({{forms.recunoastere.href}}).",
+        "Actul de identitate: copie.",
+        "Documentele de schimbare a numelui, după caz: copie.",
+        "Diploma de bacalaureat, după caz, sau certificatul de absolvire a 12 clase: copie.",
+        "Documentele de studii prevăzute în [anexa III a Hotărârii nr. 7/2016](https://oamgmamr-cs.ro/exercitareprofesie/ANEXA-III-hotarare-7-17-03-2016.pdf): copie.",
+        "Foaia matricolă sau suplimentul la diplomă: copie.",
+        "Adeverința cu perioada școlarizării, după caz: original.",
+        "Cartea de muncă: copie. În sectorul privat, contractul de muncă și actele adiționale, conforme cu originalul.",
+        "Adeverința de vechime, după [modelul pentru angajator]({{forms.angajator.href}}), sau extrasul REVISAL semnat, parafat și înregistrat: original.",
+        "Documentul care arată că ați profesat cu aviz. Îl eliberează filiala la care depuneți cererea.",
+        "Dovada taxei de {{sums.recognition}}, în contul {{accounts.0.iban}}: copie."
+      ],
+      "note": "Sursa: [anunțul din 02.03.2026]({{official}}index.html). Vezi și [Directiva (UE) 2024/505](https://oamgmamr-cs.ro/exercitareprofesie/DIRECTIVA-UE-2024.505-A-PARLAMENTULUI-EUROPEAN-SI-A-CONSILIULUI.pdf), despre asistenții medicali generaliști formați în România."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Certificatul de status profesional curent",
+      "anchor": "status",
+      "body": [
+        "Taxa este de {{sums.status}}, pentru membri și nemembri ([Hotărârea nr. 31/2017]({{law.hg31}}), art. 8)."
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Cererea, actele și termenul pentru certificatul de status profesional. Pe site-ul oficial apare numai taxa."
+    },
+    {
+      "blockType": "list",
+      "heading": "Formulare pentru state din afara UE",
+      "anchor": "in-afara-ue",
+      "tint": true,
+      "intro": "Filiala completează formularul-chestionar cerut de statul respectiv. Taxa: {{sums.nonEu}}.",
+      "items": [
+        "Cererea, după modelul din anexa 1 a [Hotărârii nr. 34/2017]({{law.hg34}}).",
+        "Formularul statului respectiv, cu traducere autorizată în limba română.",
+        "Copia actului de identitate sau a pașaportului și, după caz, a actului de schimbare a numelui.",
+        "Copia titlului de calificare, cu foaia matricolă sau suplimentul la diplomă.",
+        "Adeverința unității de învățământ despre studii și examenul final.",
+        "Copia documentelor de formare postbază, după caz.",
+        "Dacă lucrați în România: documente originale despre unitate, funcție și concedii.",
+        "Certificat de sănătate fizică și psihică, emis de cel mult 3 luni.",
+        "Cazier judiciar, emis de cel mult 6 luni.",
+        "Acordul pentru prelucrarea datelor personale și dovada plății taxei."
+      ],
+      "note": "Formularul completat se eliberează în 30 de zile de la depunerea tuturor documentelor."
+    }
+  ]
+}

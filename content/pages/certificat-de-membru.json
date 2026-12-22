@@ -1,0 +1,85 @@
+{
+  "id": 3,
+  "slug": "certificat-de-membru",
+  "title": "Obținerea certificatului de membru",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Obținerea certificatului de membru",
+    "description": "Actele pentru înscrierea în Ordin și certificatul de membru la {{shortName}}, taxa, contul și transferul."
+  },
+  "hero": {
+    "title": "Obținerea certificatului de membru",
+    "group": "Exercitarea profesiei",
+    "lead": "Ce depuneți la filială ca să vă înscrieți în Ordin și să primiți certificatul de membru.",
+    "links": [
+      {
+        "label": "Cererea de înscriere",
+        "href": "{{forms.inscriere.href}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Actele necesare",
+      "ordered": true,
+      "items": [
+        "[Cererea de înscriere]({{forms.inscriere.href}}), cu declarația pe propria răspundere pe verso. Se completează la depunerea dosarului.",
+        "Diploma de absolvire a școlii postliceale sanitare, certificatul de calificare sau diploma de licență, ori adeverința de absolvire: copie și original.",
+        "Diploma de bacalaureat sau certificatul de absolvire a liceului: copie și original.",
+        "Cazier judiciar, pentru Ordinul Asistenților Medicali.",
+        "Adeverință de sănătate fizică de la medicul de familie, cu aviz psihologic: original.",
+        "Cartea de identitate: copie.",
+        "Documente privind schimbarea numelui, după caz.",
+        "Dovada taxei de înscriere, {{sums.join}}, în contul {{accounts.0.iban}}, CEC Bank Reșița, CUI {{cui}}."
+      ],
+      "note": "Sursa: [Obținere certificat de membru]({{official}}obtinerecertificatmembru.html)."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Înainte să profesați: avizul",
+      "tint": true,
+      "body": [
+        "Certificatul de membru dovedește înscrierea. Pentru a exercita profesia, el trebuie însoțit de avizul anual."
+      ],
+      "links": [
+        {
+          "label": "Avizul anual {{aviz.year}}",
+          "href": "/aviz-anual"
+        }
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Ce anunțați după înscriere",
+      "intro": "Aveți obligația de a anunța filiala când se schimbă:",
+      "items": [
+        "numele, prin căsătorie sau divorț;",
+        "domiciliul;",
+        "gradul profesional (grad principal);",
+        "locul de muncă;",
+        "studiile: o licență, o specialitate sau o competență nouă."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Transferul în altă filială",
+      "anchor": "transfer",
+      "tint": true,
+      "body": [
+        "Președintele filialei aprobă transferul membrilor de la o filială la alta ([Statutul]({{law.statut}}), art. 20)."
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Cererea și actele pentru transfer, pașii pentru cei care vin din altă filială și durata. Durata eliberării certificatului de membru."
+    },
+    {
+      "blockType": "prose",
+      "body": [
+        "Pentru lămuriri: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+      ]
+    }
+  ]
+}
