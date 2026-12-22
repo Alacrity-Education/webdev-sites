@@ -1,7 +1,7 @@
 # muzeugalatiadj
 
 Muzeul Istoriei, Culturii și Spiritualității Creștine de la Dunărea de Jos (muzeul eparhial din Galați).
-Sources: the museum's own website and brochure, and the news pages of its owner, Arhiepiscopia Dunării de Jos (`https://edj.ro`). Checked on 22 December 2026.
+Sources: the museum's own website and brochure, and the news pages of its owner, Arhiepiscopia Dunării de Jos (`https://edj.ro`). Checked on 22 December 2026. The museum's pages were read in the Internet Archive's copies, mostly from January to July 2026 (contact page: 10 February 2026; older exhibition pages: earlier copies); the news pages directly.
 
 ## Original menu and where each item went
 
@@ -37,8 +37,9 @@ Eight items plus a button do not fit one row at 1024 px, so Parteneri moved into
 - Confirmation of the ticket prices for 2026 and 2027.
 - Closing day of „Apostolat la Dunărea de Jos” (the poster says "ianuarie 2027"; the page counts it as open until 31 January).
 - Events in 2027; video recordings and press material.
-- PDF, cover and year of six catalogues.
-- Courses running now, their prices, ages and dates.
+- PDF, cover and year of six catalogues, and the PDF of the museum's brochure ("vezi broșura" on the original Despre page), which is not linked yet.
+- Current web addresses of three partners shown without a link: the Tecuci museum, Direcția pentru Cultură Galați and the Galați school inspectorate.
+- Courses running now, their ages and dates, and confirmation of the prices (the ones shown come from the contact page).
 - Services held in the chapel during the year.
 - Whether the restoration workshops take outside work, and the contact person.
 - Step-free access, parking, contact persons.
@@ -56,4 +57,6 @@ Eight items plus a button do not fit one row at 1024 px, so Parteneri moved into
 - WordPress photos exist in several sizes (`name-300x200.jpg`, `-768x512`, `-1024x682`). Listed as `variants` in the media record they give a real `srcset` without copying files. Portrait and square photos have other widths, so take the addresses from the article's HTML.
 - One catch-all route can serve both pages and dated entries. Two routes would clash when `/expozitii/permanenta` is a page and `/expozitii/<name>` an entry.
 - A small logo drawing made of rectangles and arches is quicker to redraw as shapes than to trace, and the same file then serves as logo, favicon and picture for cards without a photo.
+- Measure the header beyond 1440 px too: the page has a maximum width, so a menu that fits at 1440 px can stick out of the bar at 1920 px when a wider window also gets wider spacing.
+- `crawl.mjs` counts links to other websites but does not open them. Open the partner links by hand.
 - Alegreya Sans prints old-style figures by default; `font-variant-numeric: lining-nums` makes prices and hours easier to read.

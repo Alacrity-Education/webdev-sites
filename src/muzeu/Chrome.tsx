@@ -18,6 +18,11 @@ export async function SiteHeader() {
             <br />
             de la Dunărea de Jos
           </span>
+          <span className="short">
+            Muzeul eparhial
+            <br />
+            din Galați
+          </span>
         </Link>
         <SiteMenu items={nav.items} cta={nav.cta} />
       </div>

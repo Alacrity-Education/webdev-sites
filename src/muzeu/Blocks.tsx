@@ -238,8 +238,8 @@ const render = (b: Block) => {
           <Intro text={b.intro} />
           <ul className="links">
             {b.items.map((l) => (
-              <li key={l.href + l.label}>
-                <A href={l.href}>{keep(l.label)}</A>
+              <li key={l.label}>
+                {l.href ? <A href={l.href}>{keep(l.label)}</A> : <span>{keep(l.label)}</span>}
                 {l.note && <span className="note">{keep(l.note)}</span>}
               </li>
             ))}

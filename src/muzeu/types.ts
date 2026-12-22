@@ -40,7 +40,8 @@ export type Block = { heading?: string; anchor?: string; tint?: boolean } & (
   | { blockType: 'gallery'; intro?: string; items: Shot[] }
   | { blockType: 'timeline'; intro?: string; items: { date: string; text: string }[]; links?: LinkItem[] }
   | { blockType: 'list'; intro?: string; items: string[]; links?: LinkItem[] }
-  | { blockType: 'links'; intro?: string; items: LinkItem[] }
+  /** Without `href` only the name is printed. */
+  | { blockType: 'links'; intro?: string; items: (Omit<LinkItem, 'href'> & { href?: string })[] }
   | { blockType: 'archive'; intro?: string; groups: { title: string; items: { date: string; title: string; note?: string }[] }[] }
   | { blockType: 'missing'; body: string }
 )
