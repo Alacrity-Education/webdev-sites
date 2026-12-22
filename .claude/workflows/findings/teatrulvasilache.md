@@ -57,7 +57,7 @@ Plain React and one stylesheet; the template's blocks and CMS configuration are 
 
 ## Useful for the next site
 
-- Posters: 22 are changed copies (cropped partner strip and reservation mobile, resized, or converted from CMYK). 13 are linked.
+- Posters: 23 are changed copies (cropped partner strip and reservation mobile, resized, or converted from CMYK). 12 are linked.
 - CMYK posters need a real colour profile (`FOGRA39L_coated.icc` to `sRGB.icc`, both in texlive), not `-colorspace sRGB`.
 - Mixed poster shapes in one card size: `bg` in the media file shows the poster whole on its own edge colour.
 - A logo too small on the website may be large on a print poster: this one was cut out of a 3508 px poster.
