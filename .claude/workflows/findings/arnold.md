@@ -18,13 +18,14 @@ Left out: the article about the Beijing stadium and the supplier's letter on the
 
 ## Open placeholders
 
-- Address and opening hours of the showroom and the depot; office hours. The only published address is the registered office.
+- Address and opening hours of the showroom and the depot; office hours. The site gives one address (contact page and certificates) and does not say what is there, so it is labelled "Adresă", not "Sediu".
 - Current certificates (the published ones were valid until 16 September 2014), current number of employees, length of the warranty on works, who awarded the prizes.
 - Year, place and kind of each reference work; captions for the photos.
 - Current Caparol range and prices.
 
 ## Notes
 
+- `exterior/22.jpg` is the same file as `exterior/16.jpg`, so the gallery shows it once. The showroom page here has four photos.
 - "10 years" is the producer's warranty on materials, not the company's own.
 - The Craiova roof (over 1 million mp) was done "through ARCON ELINTECH". Both words stay.
 - Health claims about paints are left out or attributed to the product description.
