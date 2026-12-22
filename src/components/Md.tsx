@@ -15,9 +15,10 @@ export const joined = (s: string) =>
     .replace(/(\d) × (?=\d)/g, '$1\u00a0×\u00a0')
     .replace(/((?:[Nn]r\.|Str\.|kb\.)) (?=[\d\p{L}])/gu, '$1\u00a0')
 
-/** A link. Addresses on other sites get an arrow and a hidden note. */
+/** A link. Addresses on other sites get an arrow and a hidden note. A link to a #section loads the page anew:
+ *  Next's own links do not set :target, which marks the chosen row of a table. */
 export const A: React.FC<{ href: string; className?: string; lang?: Lang; children: React.ReactNode }> = ({ href, className, lang = 'hu', children }) =>
-  href.startsWith('/') ? (
+  href.startsWith('/') && !href.includes('#') ? (
     <Link className={className} href={href}>
       {children}
     </Link>

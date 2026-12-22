@@ -170,7 +170,9 @@ figcaption { margin-top: .625rem; font-size: 1.0625rem; font-weight: 500; line-h
   .product-photos:not(.n3) { grid-template-columns: minmax(0, 1fr); }
 }
 .drawings { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 1.5rem 1.75rem; }
-.measured-box { display: grid; grid-template-columns: 1.5rem var(--w); }
+.measured-box { display: grid; grid-template-columns: 1.5rem calc(var(--w) * var(--k, 1)); }
+@media (max-width: 63.98rem) { .measured-box { --k: .8; } }
+@media (max-width: 43.98rem) { .measured-box { --k: .66; } .drawings { gap: 1.25rem 1rem; } }
 .measured .dim { font-size: .9375rem; }
 .measured .dim-top { grid-column: 2; }
 .measured .dim-side { display: grid; place-items: center start; margin-right: .5rem;
