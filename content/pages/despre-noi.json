@@ -1,0 +1,52 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Laborator de analize medicale și cabinet de fizioterapie, în Vaslui."
+  },
+  "layout": [
+    {
+      "blockType": "photo",
+      "title": "Bioanaliza Vaslui",
+      "image": {
+        "$ref": "media/1"
+      },
+      "text": [
+        "Bioanaliza S.R.L. Vaslui a fost înființată în anul 2001. Scopul nostru este depistarea, prevenirea și menținerea stării de sănătate a locuitorilor municipiului Vaslui.",
+        "Calitatea serviciilor medicale oferite de noi este susținută de aparatura modernă și de o echipă de profesioniști.",
+        "Vă așteptăm în cadrul laboratorului nostru pentru a putea beneficia de facilitățile statutului de asigurat."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Pe scurt",
+      "items": [
+        {
+          "label": "Laborator",
+          "text": "[Analize medicale](/analize): hematologie, biochimie medicală, imunologie și bacteriologie"
+        },
+        {
+          "label": "Cabinet",
+          "text": "[Fizioterapie](/fizioterapie)"
+        },
+        {
+          "label": "Rezultate",
+          "text": "În aceeași zi sau după 48 de ore, în funcție de tipul analizei. Datele și rezultatele sunt transmise în sistem informatic centralizat."
+        },
+        {
+          "label": "Adresă",
+          "text": "{{points.0.address.0}}, {{city}}"
+        }
+      ],
+      "source": "Sursa: [pagina oficială „Despre noi”](https://bioanalizavs.ro/?menu=24), citită la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Despre noi",
+    "description": "Bioanaliza S.R.L. din Vaslui, înființată în 2001: laborator de analize medicale și cabinet de fizioterapie."
+  }
+}

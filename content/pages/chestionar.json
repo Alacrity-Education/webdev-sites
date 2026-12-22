@@ -1,0 +1,49 @@
+{
+  "id": 11,
+  "slug": "chestionar",
+  "title": "Chestionar de satisfacție",
+  "_status": "published",
+  "hero": {
+    "title": "Chestionar de satisfacție",
+    "lead": "Răspunsurile ajută laboratorul să își îmbunătățească serviciile. Completarea durează cam 5 minute și se face pe site-ul oficial."
+  },
+  "layout": [
+    {
+      "blockType": "questionnaires",
+      "only": [
+        "medici",
+        "pacienti"
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "evaluari",
+      "tone": "pale",
+      "title": "Evaluări",
+      "text": [
+        "Statistica răspunsurilor date de pacienți."
+      ],
+      "items": [
+        {
+          "label": "2016",
+          "text": "[Statistica pe 2016, PDF](https://bioanalizavs.ro/downloads/evaluare2016.pdf): 20 de chestionare în primul semestru, 17 în al doilea"
+        },
+        {
+          "label": "2017–2020",
+          "text": "[Evaluări pe ani și semestre](https://bioanalizavs.ro/?menu=33&smenu=18)"
+        }
+      ],
+      "source": "Sursa: [pagina oficială cu evaluări](https://bioanalizavs.ro/?menu=33&smenu=28), citită la {{checked}}."
+    },
+    {
+      "blockType": "text",
+      "text": [
+        "Ați fost la fizioterapie? Cabinetul are [chestionarul lui](/fizioterapie#chestionar)."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Chestionar de satisfacție",
+    "description": "Chestionarele de satisfacție pentru medici și pacienți ale laboratorului Bioanaliza Vaslui și evaluările publicate."
+  }
+}

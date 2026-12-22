@@ -1,0 +1,96 @@
+{
+  "id": 14,
+  "slug": "fizioterapie",
+  "title": "Cabinet de fizioterapie",
+  "_status": "published",
+  "hero": {
+    "title": "Cabinet de fizioterapie",
+    "lead": "Proceduri de recuperare, medicină fizică și balneologie, la aceeași adresă cu laboratorul."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "id": "servicii",
+      "title": "Servicii efectuate",
+      "items": [
+        "Kinetoterapie",
+        "Galvanizare",
+        "Ionizare",
+        "Curenți dinamici",
+        "Trabert",
+        "TENS",
+        "Curenți interferențiali",
+        "Unde scurte",
+        "Curenți de înaltă frecvență pulsatilă",
+        "Ultrasunet",
+        "Combinație de ultrasunet cu curenți de joasă frecvență",
+        "Magnetoterapie",
+        "Laserterapie",
+        "Solux",
+        "Ultraviolete",
+        "Curenți cu impulsuri rectangulare",
+        "Curenți cu impulsuri exponențiale",
+        "Contracția izometrică electrică",
+        "Stimulare electrică funcțională",
+        "Băi galvanice",
+        "Aplicații cu parafină",
+        "Masaj regional",
+        "Masaj segmentar",
+        "Masaj reflex",
+        "Aerosoli individuali",
+        "Kinetoterapie individuală"
+      ],
+      "source": "Lista de pe [pagina oficială](https://bioanalizavs.ro/index_fizio.php?menu=38), citită la {{checked}}."
+    },
+    {
+      "blockType": "staff",
+      "id": "personal",
+      "tone": "pale",
+      "title": "Personal",
+      "of": "fizioterapie"
+    },
+    {
+      "blockType": "equipment",
+      "id": "aparatura",
+      "title": "Aparatură",
+      "of": "fizioterapie"
+    },
+    {
+      "blockType": "questionnaires",
+      "id": "chestionar",
+      "tone": "pale",
+      "title": "Chestionar de satisfacție",
+      "only": [
+        "fizioterapie"
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "contact",
+      "title": "Contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "text": "[{{contact.phone}}](tel:{{contact.tel}})"
+        },
+        {
+          "label": "Adresă",
+          "text": "{{points.0.address.0}}, {{city}}"
+        },
+        {
+          "label": "Pacienți",
+          "text": "[Drepturile și obligațiile pacienților](/drepturile-pacientilor), [confidențialitatea datelor personale](/confidentialitate)"
+        }
+      ],
+      "source": "Date de pe [pagina oficială de contact a cabinetului](https://bioanalizavs.ro/index_fizio.php?menu=37), citită la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "programul cabinetului de fizioterapie. Pe site-ul oficial nu este publicat."
+    }
+  ],
+  "meta": {
+    "title": "Cabinet de fizioterapie",
+    "description": "Cabinetul de fizioterapie Bioanaliza Vaslui: proceduri, personal, aparatură și contact."
+  }
+}

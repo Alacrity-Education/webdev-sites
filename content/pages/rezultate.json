@@ -1,0 +1,49 @@
+{
+  "id": 10,
+  "slug": "rezultate",
+  "title": "Rezultate",
+  "_status": "published",
+  "hero": {
+    "title": "Rezultate",
+    "lead": "Rezultatele se văd în serviciul online al laboratorului. Medicii și pacienții intră prin aceeași pagină."
+  },
+  "layout": [
+    {
+      "blockType": "results",
+      "audiences": [
+        {
+          "title": "Pentru medici",
+          "needs": "Aveți nevoie de codul parafei și de parolă."
+        },
+        {
+          "title": "Pentru pacienți",
+          "needs": "Aveți nevoie de CNP și de codul de securitate."
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Ridicare de la laborator",
+      "items": [
+        {
+          "label": "Eliberare rezultate",
+          "text": "{{points.0.services.1.time}}. Zilele nu sunt publicate, sunați înainte."
+        },
+        {
+          "label": "Când sunt gata",
+          "text": "În aceeași zi sau după 48 de ore, în funcție de tipul analizei"
+        },
+        {
+          "label": "Telefon",
+          "text": "[{{contact.phone}}](tel:{{contact.tel}})"
+        }
+      ],
+      "source": "Sursa: paginile oficiale [Contact](https://bioanalizavs.ro/?menu=26) și [Despre noi](https://bioanalizavs.ro/?menu=24), citite la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Rezultate",
+    "description": "Rezultatele analizelor de la Bioanaliza Vaslui: legătura către serviciul online pentru medici și pacienți și programul de eliberare."
+  }
+}
