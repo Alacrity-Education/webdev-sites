@@ -23,7 +23,7 @@ The original menu has no dropdowns. "Transport" got one because the six routes h
 ## Routes
 
 - `content/routes.json` holds the stops of the official routes page in its order; `raw` is the printed name, `town` and `place` are the same name with diacritics.
-- Horezu – Timișoara prints every stop from Orșova to Belinț twice; it is shown once, with a note.
+- Horezu – Timișoara prints every stop from Orșova to Belinț twice; it is shown once.
 - The return of Craiova – Timișoara leaves out three stops; the page says so.
 - `content/stations.ts` holds the departure places, each with its source and date, and the destinations that the bus stations list without a stop list. The search answers for those too.
 
@@ -35,8 +35,8 @@ room prices, a direct phone for the restaurant and guest house, current menu pri
 ## Left out on purpose
 
 - Times of another operator's coaches through Horezu, from a notice of 2013. The news page only says that the notice exists.
-- Names of employees, the bank account, the 10 lei price of the daily menu, old ISO certificates.
-- Pictures that look like stock photographs (service, one restaurant interior).
+- Names of employees, the bank account, old ISO certificates.
+- Pictures that do not clearly show the company's own places (service, one restaurant interior).
 
 ## Photos
 
@@ -46,4 +46,5 @@ The other photos are linked and shown no larger than their files (225 to 270 px)
 ## For the next site
 
 - When a company publishes routes without times, the model still works: search by stop, show the departure place with its date, and put the phone number where the time would be.
-- Phone numbers inside HTML comments are not published any more. Text extraction shows them; check the source.
+- A source line must name every page its facts come from: the addresses on the contact page come from three pages.
+- A price from an undated page is shown with a request to phone first, or left out everywhere; not both on one site.

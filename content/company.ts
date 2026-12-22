@@ -10,6 +10,8 @@ export const MAIL = {
   partners: 'parteneri@obada-transmontana.ro',
   service: 'service@obada-transmontana.ro',
   events: 'events@obada-transmontana.ro',
+  obada: 'obadatrans@yahoo.com',
+  transmontana: 'transmontana_horezu@yahoo.com',
 }
 /** The marker on the map of the official contact page. */
 export const MAP = 'https://www.google.com/maps/search/?api=1&query=45.142094%2C24.000492'

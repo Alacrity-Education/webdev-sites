@@ -171,7 +171,7 @@ main:focus, .results:focus { outline: none; }
   .search label { grid-column: 1; }
   .swap { grid-column: 2; grid-row: 1 / 3; align-self: center; margin-top: 1.9rem; }
   .swap svg { rotate: 90deg; }
-  .btn-go { grid-column: 1; }
+  .btn-go { grid-column: 1 / -1; }
   .hero-photo + .wrap .search { margin-top: -1.5rem; }
   .line { columns: 2; }
   .line-short { columns: 1; }
@@ -198,7 +198,12 @@ main:focus, .results:focus { outline: none; }
   .facts div { grid-template-columns: 1fr; }
   .line { columns: 1; }
 }
-@media (max-width: 350px) { .brand img { width: 118px; } }
+@media (max-width: 350px) {
+  .brand img { width: 118px; }
+  .search { column-gap: 0.25rem; padding-inline: 0.9rem 0.5rem; }
+  .search input { font-size: 1.05rem; padding-inline: 0.7rem; }
+  .btn-go { margin-right: 0.4rem; }
+}
 .after, .places-note, .lists + .small, .news-note, .intro + .lists { margin-top: 1.5rem; }
 .places-note { max-width: 46rem; }
 .lists { margin-top: 1.5rem; }

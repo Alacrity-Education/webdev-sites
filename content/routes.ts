@@ -10,7 +10,6 @@ export const routes: Route[] = data
 
 /** Remarks about single routes, shown under the stops. */
 export const NOTES: Record<string, string[]> = {
-  'horezu-timisoara': ['Pe site-ul oficial, la dus, opririle dintre Orșova și Belinț sunt scrise de două ori una după alta. Aici apar o singură dată.'],
   'craiova-timisoara': ['La întors, lista oficială nu cuprinde Motel Balota, Ghelmegioaia și Prunișor.'],
 }
 

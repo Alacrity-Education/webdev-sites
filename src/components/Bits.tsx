@@ -54,10 +54,15 @@ export const PageHead = ({ title, lead, trail }: { title: string; lead?: ReactNo
   </div>
 )
 
-/** The page a fact comes from, with the date it carries. */
-export const Source = ({ url, dated = 'pagină nedatată' }: { url: string; dated?: string }) => (
-  <p className="small">Sursa: <a href={url}>{short(url)}</a>, {dated}, citită la {READ}.</p>
-)
+/** The page a fact comes from, with the date it carries. `also` holds further undated pages. */
+export const Source = ({ url, dated = 'pagină nedatată', also }: { url: string; dated?: string; also?: string[] }) =>
+  also ? (
+    <p className="small">
+      Surse: {[url, ...also].map((u) => <span key={u}><a href={u}>{short(u)}</a>, </span>)}pagini nedatate, citite la {READ}.
+    </p>
+  ) : (
+    <p className="small">Sursa: <a href={url}>{short(url)}</a>, {dated}, citită la {READ}.</p>
+  )
 
 export const Booking = () => (
   <>

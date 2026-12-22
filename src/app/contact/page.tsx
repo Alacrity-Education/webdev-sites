@@ -24,6 +24,7 @@ export default function Page() {
             <div><dt>ITP și service</dt><dd><Mail to={MAIL.service} /></dd></div>
             <div><dt>Evenimente</dt><dd><Mail to={MAIL.events} /></dd></div>
             <div><dt>Parteneri</dt><dd><Mail to={MAIL.partners} /></dd></div>
+            <div><dt>Alte adrese</dt><dd><Mail to={MAIL.obada} /><br /><Mail to={MAIL.transmontana} /></dd></div>
           </dl>
         </section>
       </div>
@@ -36,7 +37,7 @@ export default function Page() {
             <div><dt>Restaurant Mioritza</dt><dd>Horezu, str. Tudor Vladimirescu nr. 65</dd></div>
             <div><dt>Sediu social</dt><dd>SC OBADĂ TRANS SRL, Oteșani, județul Vâlcea</dd></div>
           </dl>
-          <Source url={official.contact} />
+          <Source url={official.contact} also={[official.service, official.restaurant]} />
         </div>
       </section>
     </>
