@@ -60,7 +60,7 @@ export const A: React.FC<{ href: string; className?: string; plain?: boolean; ch
 
 /** Keeps ranges and hyphenated words such as „într-o” on one line, with word joiners. */
 export const keep = (t: string) =>
-  t.replace(/([\dIVX])–(?=[\dIVX])/g, '$1\u2060–\u2060').replace(/(\p{L}{1,6})-(?=\p{L}{1,4}(?!\p{L}))/gu, '$1\u2060-\u2060')
+  t.replace(/(\d) (?=(lei|euro|ani|mp)\b)/g, '$1\u00a0').replace(/([\dIVX])–(?=[\dIVX])/g, '$1\u2060–\u2060').replace(/(\p{L}{1,6})-(?=\p{L}{1,4}(?!\p{L}))/gu, '$1\u2060-\u2060')
 
 /** Inline marks allowed in content strings: **bold**, *italic*, [text](address). */
 export const Inline: React.FC<{ text: string }> = ({ text }) => (
@@ -72,7 +72,7 @@ export const Inline: React.FC<{ text: string }> = ({ text }) => (
       if (link)
         return (
           <A key={i} href={link[2]!}>
-            {link[1]}
+            {keep(link[1]!)}
           </A>
         )
       return keep(part)

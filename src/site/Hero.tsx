@@ -38,7 +38,7 @@ export const PageHero: React.FC<{ hero: Hero }> = ({ hero }) =>
         <Actions links={hero.links} />
       </div>
       {hero.image && (
-        <figure>
+        <figure className={hero.image.height >= hero.image.width ? 'is-portrait' : undefined}>
           <Picture image={hero.image} eager sizes="(min-width: 960px) 36rem, 100vw" />
           {hero.caption && <figcaption>{keep(hero.caption)}</figcaption>}
         </figure>

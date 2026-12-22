@@ -208,7 +208,7 @@ const render = (b: Block) => {
                   <tr key={r[0]}>
                     <th scope="row">{keep(r[0]!)}</th>
                     {r.slice(1).map((c, i) => (
-                      <td key={i} data-label={b.head[i + 1]}>
+                      <td key={i} data-label={b.head[i + 1]} className={c === '–' ? 'is-empty' : undefined}>
                         <Inline text={c} />
                       </td>
                     ))}
