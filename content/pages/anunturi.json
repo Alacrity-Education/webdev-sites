@@ -1,0 +1,41 @@
+{
+  "id": 11,
+  "slug": "anunturi",
+  "title": "Anunțuri",
+  "meta": {
+    "description": "Anunțurile Administrației Parcului Natural Comana: acțiuni în parc și selecții de parteneri."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Anunțuri",
+      "links": [
+        {
+          "label": "Din parc",
+          "href": "#din-parc"
+        },
+        {
+          "label": "Selecție de parteneri",
+          "href": "#selectie"
+        }
+      ]
+    },
+    {
+      "blockType": "news",
+      "id": "din-parc",
+      "title": "Din parc",
+      "group": "parc"
+    },
+    {
+      "blockType": "news",
+      "id": "selectie",
+      "title": "Selecție de parteneri",
+      "group": "selectie",
+      "tone": "pale",
+      "intro": [
+        "Pentru proiectul „Reconstrucția ecologică a bălții Comana”, Programul Dezvoltare Durabilă 2021–2027."
+      ]
+    }
+  ],
+  "_status": "published"
+}

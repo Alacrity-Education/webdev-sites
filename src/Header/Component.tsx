@@ -1,11 +1,33 @@
-import { HeaderClient } from './Component.client'
-import { getCachedGlobal } from '@/utilities/getGlobals'
+import Link from 'next/link'
 import React from 'react'
 
-import type { Header } from '@/payload-types'
+import { getNav } from '@/site/data'
+import { type MenuItem, SiteMenu } from './SiteMenu'
+import './site-menu.css'
+
+/** Marks every link that leaves the site, so the content file does not have to. */
+const mark = <T extends { href?: string; children?: unknown[] }>(item: T): MenuItem =>
+  ({
+    ...item,
+    external: /^https?:/.test(item.href ?? ''),
+    children: item.children?.map((c) => mark(c as T)),
+  }) as unknown as MenuItem
 
 export async function Header() {
-  const headerData: Header = await getCachedGlobal('header', 1)()
-
-  return <HeaderClient data={headerData} />
+  const { items, cta } = await getNav()
+  return (
+    <header className="site-header">
+      <div className="wrap header-row">
+        <Link className="brand" href="/">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img alt="" height={278} src="/logo.png" width={320} />
+          <span>
+            Parcul Natural <br />
+            Comana
+          </span>
+        </Link>
+        <SiteMenu cta={cta} items={items.map(mark)} />
+      </div>
+    </header>
+  )
 }

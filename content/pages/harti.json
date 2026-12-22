@@ -1,0 +1,146 @@
+{
+  "id": 15,
+  "slug": "harti",
+  "title": "Hărțile parcului",
+  "meta": {
+    "description": "Harta zonelor de protecție din Parcul Natural Comana, legenda marcajelor și fișiere GPX și SHP."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Hărțile parcului",
+      "lead": "Zonele de protecție, hărțile oficiale, semnificația marcajelor și fișierele pentru descărcat.",
+      "links": [
+        {
+          "label": "Zonele parcului",
+          "href": "#zone"
+        },
+        {
+          "label": "Hărți oficiale",
+          "href": "#oficiale"
+        },
+        {
+          "label": "Marcaje",
+          "href": "#marcaje"
+        },
+        {
+          "label": "Fișiere GPX și SHP",
+          "href": "#fisiere"
+        }
+      ]
+    },
+    {
+      "blockType": "zoneMap",
+      "id": "zone",
+      "title": "Zonele parcului",
+      "note": "Desenată după fișierele SHP publicate de administrația parcului. Numele localităților sunt din harta turistică a parcului. Pentru trasee vedeți [Trasee marcate](/trasee)."
+    },
+    {
+      "blockType": "gallery",
+      "id": "oficiale",
+      "title": "Hărți oficiale",
+      "images": [
+        {
+          "media": {
+            "$ref": "media/19"
+          },
+          "caption": "Harta zonării interne"
+        },
+        {
+          "media": {
+            "$ref": "media/18"
+          },
+          "caption": "Harta localizării ariilor naturale protejate"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "id": "marcaje",
+      "title": "Ce înseamnă marcajele",
+      "columns": [
+        "Semnul",
+        "Ce arată"
+      ],
+      "rows": [
+        [
+          "Pătrat roșu pe fundal alb",
+          "Limita ariei naturale protejate"
+        ],
+        [
+          "Pătrat albastru pe fundal alb",
+          "Limita zonei de protecție integrală"
+        ],
+        [
+          "Pătrat galben pe fundal alb",
+          "Limita rezervației naturale"
+        ],
+        [
+          "Cruce sau punct pe fundal alb",
+          "Traseu turistic"
+        ]
+      ],
+      "note": [
+        "[Legenda oficială a marcajelor](https://static.wixstatic.com/media/e88a99_b924039830164f2a8ba398a4e4c64809~mv2_d_2501_3529_s_4_2.png/v1/fill/w_1250,h_1764,al_c,q_80/legenda.png), imagine."
+      ]
+    },
+    {
+      "blockType": "list",
+      "id": "fisiere",
+      "title": "Fișiere pentru descărcat",
+      "items": [
+        {
+          "title": "Trasee",
+          "links": [
+            {
+              "label": "Traseul turistic Ghimpele",
+              "href": "https://312b235a-9119-473d-ba14-a372d7e68adb.filesusr.com/ugd/e88a99_e961bcfce9274cda9adcd30591b53a94.gpx",
+              "note": "GPX"
+            }
+          ]
+        },
+        {
+          "title": "Limite",
+          "links": [
+            {
+              "label": "Limita parcului",
+              "href": "https://312b235a-9119-473d-ba14-a372d7e68adb.filesusr.com/archives/e88a99_b42a461e4c154d3fa979efb4568bcd86.rar",
+              "note": "SHP, arhivă RAR"
+            },
+            {
+              "label": "Limita SCI",
+              "href": "https://312b235a-9119-473d-ba14-a372d7e68adb.filesusr.com/archives/e88a99_1b733492d02e49b5b282155750bf4246.rar",
+              "note": "SHP, arhivă RAR"
+            },
+            {
+              "label": "Limita SPA",
+              "href": "https://312b235a-9119-473d-ba14-a372d7e68adb.filesusr.com/archives/e88a99_fa4d9dfd891b4da4b6ad89dfdec73a4a.rar",
+              "note": "SHP, arhivă RAR"
+            }
+          ]
+        },
+        {
+          "title": "Zonarea internă",
+          "links": [
+            {
+              "label": "Zona de protecție integrală",
+              "href": "https://312b235a-9119-473d-ba14-a372d7e68adb.filesusr.com/archives/e88a99_b7e6009f0603464bafa2ed0ee208eba9.rar",
+              "note": "SHP, arhivă RAR"
+            },
+            {
+              "label": "Zona de management durabil",
+              "href": "https://312b235a-9119-473d-ba14-a372d7e68adb.filesusr.com/archives/e88a99_5e013a6979cb4e67bb3ae79fd245be6c.rar",
+              "note": "SHP, arhivă RAR"
+            },
+            {
+              "label": "Zona de dezvoltare durabilă",
+              "href": "https://312b235a-9119-473d-ba14-a372d7e68adb.filesusr.com/archives/e88a99_110eea5b628d49b69cc411258610e40b.rar",
+              "note": "SHP, arhivă RAR"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "_status": "published"
+}

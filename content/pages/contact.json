@@ -1,107 +1,116 @@
 {
-  "id": 21,
+  "id": 19,
+  "slug": "contact",
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "meta": {
+    "description": "Adresa, telefonul, programul cu publicul și audiențele la Administrația Parcului Natural Comana."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "pageHead",
+      "title": "Contact",
+      "links": [
+        {
+          "label": "Date de contact",
+          "href": "#date"
+        },
+        {
+          "label": "Program",
+          "href": "#program"
+        },
+        {
+          "label": "Cum ajungeți",
+          "href": "#acces"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "date",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Instituția",
+          "value": "Regia Națională a Pădurilor – Romsilva, Administrația Parcului Natural Comana R.A."
+        },
+        {
+          "label": "Adresa",
+          "value": "La intersecția DJ 411 – DJ 412A, comuna Comana, județul Giurgiu, cod 087055"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0372 998 863](tel:+40372998863)"
+        },
+        {
+          "label": "Fax",
+          "value": "0372 899 062"
+        },
+        {
+          "label": "E-mail",
+          "value": "[comanaparc@gmail.com](mailto:comanaparc@gmail.com)"
+        },
+        {
+          "label": "CIF",
+          "value": "RO25667302, J52/340/2009"
+        }
+      ]
+    },
+    {
+      "blockType": "hours",
+      "id": "program",
+      "tone": "pale",
+      "title": "Program",
+      "rows": [
+        [
+          "Program cu publicul",
+          "Luni–joi 10:00–16:00, vineri 10:00–13:00. Sâmbătă și duminică închis."
+        ],
+        [
+          "Program de lucru",
+          "Luni–joi 8:00–16:30, vineri 8:00–14:00"
+        ],
+        [
+          "Audiențe la director",
+          "Miercuri și joi 12:00–14:00, numai cu programare confirmată. Solicitarea se face la [comanaparc@gmail.com](mailto:comanaparc@gmail.com)."
+        ],
+        [
+          "Vizitarea parcului",
+          "Oricând, inclusiv în weekend și de sărbătorile legale"
+        ]
+      ],
+      "note": "Pagina oficială de întrebări frecvente dă un program cu publicul mai scurt (luni–joi 10:00–15:00, vineri 10:00–12:00). {{De confirmat: programul valabil}}"
+    },
+    {
+      "blockType": "list",
+      "id": "acces",
+      "title": "Cum ajungeți",
+      "items": [
+        {
+          "title": "Cu mașina",
+          "text": [
+            "Comana este la mai puțin de 30 km de București și de Giurgiu. Din DN5 (E70): pe DJ603 de la Uzunu, pe DJ411 de la Călugăreni sau pe DJ412A din Adunații-Copăceni."
+          ]
+        },
+        {
+          "title": "Cu autobuzul",
+          "text": [
+            "Din București circulă autobuze și microbuze spre Comana și Vlad Țepeș. {{De completat: operatorii și orarul}}"
+          ]
+        },
+        {
+          "title": "Cu trenul",
+          "text": [
+            "Strategia de vizitare menționează linia Giurgiu Nord – București Progresu. {{De confirmat: dacă trenurile circulă acum până la Comana}}"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Harta parcului",
+          "href": "/harti"
+        }
+      ]
     }
   ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
   "_status": "published"
 }

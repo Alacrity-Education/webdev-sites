@@ -1,0 +1,170 @@
+{
+  "id": 2,
+  "slug": "despre",
+  "title": "Despre parc",
+  "meta": {
+    "description": "Istoria, ariile protejate și speciile din Parcul Natural Comana."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Despre parc",
+      "lead": "Arie naturală protejată de interes național, înființată prin Hotărârea Guvernului nr. 2151/2004, în sudul României. Nu este un parc de aventură."
+    },
+    {
+      "blockType": "split",
+      "title": "O deltă între București și Dunăre",
+      "text": [
+        "Parcul se află la distanță aproximativ egală între București și Giurgiu. Aici este Delta Neajlovului, de circa 1.200 ha, cu lacuri, canale și grinduri, și un fond forestier de circa 8.000 ha, rest al vechilor Codri ai Vlăsiei.",
+        "Decizia de constituire se bazează pe documentația elaborată încă din 1954 de Academia Română, pentru protejarea a două arii de importanță floristică: Rezervația Oloaga Grădinari și Rezervația Padina Tătarului."
+      ],
+      "image": {
+        "$ref": "media/14"
+      }
+    },
+    {
+      "blockType": "facts",
+      "title": "Recunoaștere internațională",
+      "tone": "pale",
+      "items": [
+        {
+          "label": "Zonă umedă Ramsar",
+          "value": "De interes internațional, conform Convenției de la Ramsar (Iran, 2 februarie 1971)."
+        },
+        {
+          "label": "Natura 2000",
+          "value": "Sit de protecție avifaunistică (SPA, ROSPA0022) și sit de importanță comunitară (SCI, ROSCI0043)."
+        },
+        {
+          "label": "Suprafață",
+          "value": "24.963 ha, conform planului de management."
+        },
+        {
+          "label": "Habitate",
+          "value": "15 tipuri de interes european, dintre care 7 specifice zonelor umede."
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "protejate",
+      "title": "Speciile din parc",
+      "big": true,
+      "items": [
+        {
+          "label": "specii de plante",
+          "value": "1153"
+        },
+        {
+          "label": "specii de păsări",
+          "value": "212"
+        },
+        {
+          "label": "specii de nevertebrate",
+          "value": "141"
+        },
+        {
+          "label": "specii de mamifere",
+          "value": "37"
+        },
+        {
+          "label": "specii de pești",
+          "value": "30"
+        },
+        {
+          "label": "specii de reptile",
+          "value": "10"
+        },
+        {
+          "label": "specii de amfibieni",
+          "value": "8"
+        }
+      ],
+      "note": "Cifrele sunt cele de pe prima pagină a site-ului oficial."
+    },
+    {
+      "blockType": "split",
+      "title": "Două rezervații și o baltă",
+      "portrait": true,
+      "flip": true,
+      "text": [
+        "**Rezervația Padina Tătarului** (circa 230 ha) ocrotește bujorul românesc de pădure (Paeonia peregrina ssp. romanica), floare națională conform Legii nr. 285/2022 și simbolul de pe sigla parcului.",
+        "**Rezervația Oloaga Grădinari** (circa 248 ha) ocrotește ghimpele (Ruscus aculeatus).",
+        "**Balta Comana** (circa 1.184 ha) este arie de interes avifaunistic. Toate trei sunt în zona de protecție integrală."
+      ],
+      "image": {
+        "$ref": "media/15"
+      },
+      "actions": [
+        {
+          "label": "Trasee marcate",
+          "href": "/trasee"
+        },
+        {
+          "label": "Harta zonelor",
+          "href": "/harti"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "title": "Toate ariile cu protecție integrală",
+      "columns": [
+        "Aria",
+        "Suprafața",
+        "Ce cuprinde"
+      ],
+      "rows": [
+        [
+          "Balta Comana",
+          "1.184,5 ha",
+          "zona umedă"
+        ],
+        [
+          "Rezervația Oloaga Grădinari",
+          "248 ha",
+          "pădure"
+        ],
+        [
+          "Rezervația Padina Tătarului",
+          "230 ha",
+          "pădure"
+        ],
+        [
+          "Fântânele",
+          "163,6 ha",
+          "pădure"
+        ],
+        [
+          "Valea Gurbanului",
+          "123,8 ha",
+          "pădure și valea pârâului"
+        ],
+        [
+          "Terenurile sărăturate Comana–Grădiștea",
+          "99,6 ha",
+          "sărături"
+        ],
+        [
+          "Măgura-Zboiu",
+          "92,5 ha",
+          "pădure și valea pârâului"
+        ],
+        [
+          "Valea Hoților",
+          "35,9 ha",
+          "pădure"
+        ],
+        [
+          "Puieni",
+          "7,7 ha",
+          "pădure"
+        ]
+      ],
+      "note": [
+        "Sursa: [strategia de vizitare](https://312b235a-9119-473d-ba14-a372d7e68adb.filesusr.com/ugd/e88a99_5236e1a32abd4b43ab09fcb8f5c6bd25.pdf)."
+      ]
+    }
+  ],
+  "_status": "published"
+}

@@ -1,0 +1,57 @@
+{
+  "id": 7,
+  "slug": "plata-bilet",
+  "title": "Plată bilet de vizitare",
+  "meta": {
+    "description": "Cum plătiți tariful de vizitare a Parcului Natural Comana: online sau prin transfer bancar."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Plată bilet de vizitare",
+      "lead": "10 lei de persoană pe săptămână pe uscat, 20 lei de persoană pe zi pe apă. Copiii sub 14 ani nu plătesc."
+    },
+    {
+      "blockType": "payment",
+      "online": {
+        "title": "Online",
+        "text": "Biletul se cumpără pe platforma easy2visit, folosită de administrația parcului.",
+        "action": {
+          "label": "Cumpără biletul",
+          "href": "https://easy2visit.com/ro/parcul-natural-comana-bilete-acces/"
+        }
+      },
+      "transfer": {
+        "title": "Transfer bancar",
+        "text": "Tariful se poate plăti și direct în contul administrației parcului.",
+        "iban": "RO53BRDE190SV06000221900",
+        "rows": [
+          [
+            "Beneficiar",
+            "RNP Romsilva, Administrația Parcului Natural Comana R.A."
+          ],
+          [
+            "Banca",
+            "BRD Giurgiu"
+          ],
+          [
+            "CIF",
+            "RO25667302"
+          ],
+          [
+            "Registrul Comerțului",
+            "J52/340/2009"
+          ]
+        ]
+      }
+    },
+    {
+      "blockType": "prose",
+      "title": "Alte tarife",
+      "text": [
+        "Pentru închirieri, însoțire și acces auto vedeți [toate tarifele](/tarife). Pentru vizite însoțite vedeți [tururi ghidate](/tururi-ghidate)."
+      ]
+    }
+  ],
+  "_status": "published"
+}
