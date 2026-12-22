@@ -1,0 +1,90 @@
+{
+  "id": 6,
+  "_status": "published",
+  "lang": "ro",
+  "key": "contact",
+  "slug": "contact",
+  "title": "Contact",
+  "meta": {
+    "description": "Egan Prod SRL, Str. Prefabricatelor nr. 99, 547235 Fântânele, județul Mureș. Telefon +40 265 580 036, e-mail office@eganprod.ro."
+  },
+  "hero": {
+    "title": "Contact și cereri de ofertă",
+    "lead": "Pentru produse sau pentru melci vii, sunați ori scrieți un e-mail.",
+    "actions": [
+      {
+        "label": "Scrieți o cerere de ofertă",
+        "href": "mailto:office@eganprod.ro?subject=Cerere%20de%20ofert%C4%83&body=Bun%C4%83%20ziua%2C%0A%0AProdus%20(carne%20%2F%20cochilii%20%2F%20spum%C4%83%20de%20melc)%3A%20%0ASpecie%20%C8%99i%20dimensiune%3A%20%0ACantitate%3A%20%0A%C8%9Aara%20%C8%99i%20localitatea%20de%20livrare%3A%20%0AFirma%3A%20%0ATelefon%3A%20%0A"
+      },
+      {
+        "label": "Sunați: +40 265 580 036",
+        "href": "tel:+40265580036"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Date de contact",
+      "rows": [
+        {
+          "label": "Firma",
+          "value": "SC EGAN PROD SRL"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Prefabricatelor nr. 99\n547235 Fântânele, jud. Mureș, România"
+        },
+        {
+          "label": "Telefon",
+          "value": "[+40 265 580 036](tel:+40265580036)"
+        },
+        {
+          "label": "Fax",
+          "value": "+40 265 580 036"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@eganprod.ro](mailto:office@eganprod.ro)"
+        },
+        {
+          "label": "Hartă",
+          "value": "[Punctul indicat de firmă pe hartă](https://www.google.com/maps/search/?api=1&query=46.422578%2C24.763184)"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Ce să scrieți în cerere",
+      "text": [
+        "Butonul deschide un mesaj gata pregătit în programul dumneavoastră de e-mail. Completați:"
+      ],
+      "list": [
+        "produsul: carne, cochilii sau spumă de melc",
+        "specia și dimensiunea, dacă le știți",
+        "cantitatea",
+        "țara și localitatea de livrare",
+        "firma și un număr de telefon"
+      ],
+      "image": {
+        "$ref": "media/18"
+      },
+      "actions": [
+        {
+          "label": "Scrieți o cerere de ofertă",
+          "href": "mailto:office@eganprod.ro?subject=Cerere%20de%20ofert%C4%83&body=Bun%C4%83%20ziua%2C%0A%0AProdus%20(carne%20%2F%20cochilii%20%2F%20spum%C4%83%20de%20melc)%3A%20%0ASpecie%20%C8%99i%20dimensiune%3A%20%0ACantitate%3A%20%0A%C8%9Aara%20%C8%99i%20localitatea%20de%20livrare%3A%20%0AFirma%3A%20%0ATelefon%3A%20%0A"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "title": "Informații care lipsesc",
+      "items": [
+        "program de lucru",
+        "persoana de contact pentru vânzări",
+        "locuri, sezon și prețuri pentru predarea melcilor vii"
+      ]
+    }
+  ]
+}

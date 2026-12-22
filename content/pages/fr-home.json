@@ -1,0 +1,189 @@
+{
+  "id": 13,
+  "_status": "published",
+  "lang": "fr",
+  "key": "home",
+  "slug": "fr",
+  "title": "Egan Prod",
+  "meta": {
+    "title": "Egan Prod : chair et coquilles d’escargots de Roumanie",
+    "description": "Egan Prod SRL achète des escargots vivants et produit de la chair d’escargot éviscérée, congelée, et des coquilles pour le marché européen. L’usine est à Fântânele, Mureș, Roumanie."
+  },
+  "hero": {
+    "title": "Chair et coquilles d’escargots de Fântânele, Roumanie",
+    "lead": "Egan Prod achète des escargots vivants et les transforme en produits destinés au marché européen.",
+    "image": {
+      "$ref": "media/10"
+    },
+    "actions": [
+      {
+        "label": "Demander une offre",
+        "href": "/fr/contact"
+      },
+      {
+        "label": "Voir les produits",
+        "href": "/fr/produits"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "title": "Ce que produit la société",
+      "items": [
+        {
+          "title": "Chair d’escargot éviscérée",
+          "text": "Cuite, triée, vérifiée puis congelée rapidement.",
+          "image": {
+            "$ref": "media/2"
+          },
+          "rows": [
+            {
+              "label": "Emballage",
+              "value": "Sacs sous vide de 5 kg"
+            },
+            {
+              "label": "Congélation",
+              "value": "Congélateur rapide à −22 °C, puis stockage à −18 °C"
+            }
+          ],
+          "action": {
+            "label": "Comment elle est obtenue",
+            "href": "/fr/produits#proces"
+          }
+        },
+        {
+          "title": "Coquilles d’escargots",
+          "text": "Pour la préparation des spécialités d’escargots.",
+          "image": {
+            "$ref": "media/8"
+          },
+          "rows": [
+            {
+              "label": "Emballage",
+              "value": "Cartons de 6 kg"
+            },
+            {
+              "label": "Préparation",
+              "value": "Lavées, séchées, triées par dimension et vérifiées"
+            }
+          ],
+          "action": {
+            "label": "Comment elles sont préparées",
+            "href": "/fr/produits#proces"
+          }
+        },
+        {
+          "title": "Bave d’escargot",
+          "text": "Composant principal de certaines préparations.",
+          "image": {
+            "$ref": "media/15"
+          },
+          "rows": [
+            {
+              "label": "Utilisation",
+              "value": "Industries pharmaceutique et cosmétologique"
+            },
+            {
+              "label": "Emballage",
+              "value": "Non publié ; demandez à la société"
+            }
+          ],
+          "action": {
+            "label": "Demander à la société",
+            "href": "/fr/contact"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "L’usine de Fântânele",
+      "text": [
+        "L’unité de transformation se trouve à Fântânele, dans le département de Mureș. Elle suit un système de management de la qualité basé sur la méthode HACCP et les exigences de l’Union européenne, en concordance avec les principes du Codex Alimentarius."
+      ],
+      "rows": [
+        {
+          "label": "Chair d’escargot",
+          "value": "plus de 300 tonnes, « ces dernières années »"
+        },
+        {
+          "label": "Coquilles",
+          "value": "100 tonnes, « ces dernières années »"
+        },
+        {
+          "label": "Expérience",
+          "value": "plus de 14 ans dans la transformation"
+        }
+      ],
+      "note": "Chiffres publiés par la société sur [eganprod.ro](https://www.eganprod.ro/despre-noi) sans date, lus le 22 décembre 2026. Pour la chair, nous suivons les pages roumaine et anglaise ; la page française indique « près de 300 tonnes ». Demandez les valeurs actuelles à la société.",
+      "image": {
+        "$ref": "media/7"
+      },
+      "caption": "Convoyeur dans la salle de l’usine",
+      "actions": [
+        {
+          "label": "La société",
+          "href": "/fr/societe"
+        },
+        {
+          "label": "Photos de l’usine",
+          "href": "/fr/galerie"
+        }
+      ]
+    },
+    {
+      "blockType": "species",
+      "short": true,
+      "title": "Trois espèces comestibles",
+      "items": [
+        {
+          "name": "Helix pomatia",
+          "common": "« escargot de Bourgogne »",
+          "image": {
+            "$ref": "media/19"
+          },
+          "min": 45,
+          "max": 55
+        },
+        {
+          "name": "Helix lucorum",
+          "common": "« escargot des bois »",
+          "image": {
+            "$ref": "media/20"
+          },
+          "min": 45,
+          "max": 60
+        },
+        {
+          "name": "Helix aspersa",
+          "common": "« petit gris »",
+          "image": {
+            "$ref": "media/21"
+          },
+          "min": 30,
+          "max": 45
+        }
+      ],
+      "action": {
+        "label": "Description des espèces",
+        "href": "/fr/escargots"
+      }
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "flip": true,
+      "title": "D’où viennent les escargots",
+      "text": [
+        "Les escargots sont collectés dans la nature ou dans des fermes hélicicoles spécialisées. Les zones de collecte sont sélectionnées avec soin, loin des zones polluées ou potentiellement à risque.",
+        "Vous vendez des escargots vivants ? Appelez le [+40 265 580 036](tel:+40265580036). Les prix, la saison et les lieux de dépôt ne sont pas publiés."
+      ],
+      "image": {
+        "$ref": "media/11"
+      },
+      "caption": "Abris en planches pour les escargots"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": 4,
+  "_status": "published",
+  "lang": "ro",
+  "key": "snails",
+  "slug": "melci",
+  "title": "Melci",
+  "meta": {
+    "description": "Helix pomatia (45–55 mm), Helix lucorum (45–60 mm) și Helix aspersa (30–45 mm): cele trei specii de melci comestibili prelucrate de Egan Prod."
+  },
+  "hero": {
+    "title": "Melcii prelucrați",
+    "lead": "Firma prelucrează trei tipuri de melci comestibili. Diametrele sunt ale cochiliei."
+  },
+  "layout": [
+    {
+      "blockType": "species",
+      "tone": "pale",
+      "title": "Speciile, una lângă alta",
+      "items": [
+        {
+          "name": "Helix pomatia",
+          "common": "„melcul de livadă”",
+          "image": {
+            "$ref": "media/19"
+          },
+          "min": 45,
+          "max": 55,
+          "text": "Cel mai important în industria de prelucrare, datorită părții comestibile mari. În România se găsește în număr mare în grădini, în păduri și în locuri cu umbră și umezeală.",
+          "rows": [
+            {
+              "label": "Cochilie",
+              "value": "Groasă și solidă, ovală sau sferică, cenușiu-brună, cu dungi mai închise, în general cinci"
+            },
+            {
+              "label": "Carne",
+              "value": "Alb-roz"
+            }
+          ]
+        },
+        {
+          "name": "Helix lucorum",
+          "common": "„melcul de pădure”",
+          "image": {
+            "$ref": "media/20"
+          },
+          "min": 45,
+          "max": 60,
+          "text": "Preferă locurile răcoroase, parțial împădurite. Este căutat mai ales pentru cochilia colorată și mult mai rezistentă decât la celelalte specii.",
+          "rows": [
+            {
+              "label": "Cochilie",
+              "value": "Foarte groasă și solidă, cu patru spire viu colorate, maro cu numeroase benzi negre"
+            },
+            {
+              "label": "Carne",
+              "value": "Mai închisă la culoare decât la Helix pomatia"
+            }
+          ]
+        },
+        {
+          "name": "Helix aspersa",
+          "common": "„melcul roman”",
+          "image": {
+            "$ref": "media/21"
+          },
+          "min": 30,
+          "max": 45,
+          "text": "Se adaptează foarte repede la climate și condiții diferite. Se găsește în munți împăduriți și în locuri umede.",
+          "rows": [
+            {
+              "label": "Cochilie",
+              "value": "La melcul adult, 30–45 mm în diametru"
+            },
+            {
+              "label": "Carne",
+              "value": "Verzuie spre închis; se deschide la culoare când melcul este în activitate"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

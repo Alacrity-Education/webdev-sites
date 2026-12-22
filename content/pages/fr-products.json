@@ -1,0 +1,175 @@
+{
+  "id": 15,
+  "_status": "published",
+  "lang": "fr",
+  "key": "products",
+  "slug": "fr/produits",
+  "title": "Produits",
+  "meta": {
+    "description": "Chair d’escargot éviscérée en sacs sous vide de 5 kg, congelée à −22 °C, coquilles en cartons de 6 kg et bave d’escargot. Préparation et demande d’offre."
+  },
+  "hero": {
+    "title": "Chair, coquilles et bave d’escargot",
+    "lead": "Le produit principal est la chair d’escargot. La société propose aussi les coquilles et la bave.",
+    "actions": [
+      {
+        "label": "Demander une offre",
+        "href": "/fr/contact"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "carne",
+      "tone": "pale",
+      "title": "Chair d’escargot éviscérée",
+      "text": [
+        "Selon la société, la chair d’escargot se caractérise par une haute teneur en protéines et un faible taux de lipides et de glucides."
+      ],
+      "rows": [
+        {
+          "label": "Emballage",
+          "value": "Sacs en plastique sous vide de 5 kg"
+        },
+        {
+          "label": "Tri",
+          "value": "Après cuisson : selon le poids d’après la page française, par dimension d’après les pages roumaine et anglaise"
+        },
+        {
+          "label": "Congélation",
+          "value": "Congélateur rapide à −22 °C ; minimum 8 heures selon les pages roumaine et anglaise"
+        },
+        {
+          "label": "Stockage",
+          "value": "À −18 °C"
+        }
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "caption": "Plateaux de sachets et machine sous vide"
+    },
+    {
+      "blockType": "split",
+      "id": "cochilii",
+      "flip": true,
+      "title": "Coquilles d’escargots",
+      "text": [
+        "Les coquilles sont utilisées pour la préparation des spécialités d’escargots. Celles qui ont un très petit trou sont réparées avec une colle spéciale alimentaire, résistant à la chaleur d’un four de cuisine."
+      ],
+      "rows": [
+        {
+          "label": "Emballage",
+          "value": "Cartons de 6 kg"
+        },
+        {
+          "label": "Tri",
+          "value": "Par dimension"
+        },
+        {
+          "label": "Vérification",
+          "value": "Visuelle ; les coquilles non conformes sont éliminées"
+        }
+      ],
+      "image": {
+        "$ref": "media/8"
+      },
+      "caption": "Coquilles en carton"
+    },
+    {
+      "blockType": "split",
+      "id": "spuma",
+      "tone": "pale",
+      "title": "Bave d’escargot",
+      "text": [
+        "La bave d’escargot est utilisée comme composant principal dans certaines préparations."
+      ],
+      "rows": [
+        {
+          "label": "Utilisation",
+          "value": "Industries pharmaceutique et cosmétologique"
+        },
+        {
+          "label": "Emballage",
+          "value": "Non publié ; demandez à la société"
+        }
+      ],
+      "image": {
+        "$ref": "media/15"
+      },
+      "caption": "Bave d’escargot"
+    },
+    {
+      "blockType": "process",
+      "id": "proces",
+      "title": "De l’escargot vivant au produit emballé",
+      "start": {
+        "title": "Préparation des escargots",
+        "steps": [
+          "**Repos et jeûne** de 7 jours minimum",
+          "**Blanchiment**",
+          "**Décoquillage** : la chair est retirée de la coquille"
+        ]
+      },
+      "branches": [
+        {
+          "title": "La chair",
+          "steps": [
+            "**Éviscération**",
+            "**Cuisson**",
+            "**Tri** et multiples vérifications",
+            "**Refroidissement**",
+            "**Emballage** en sacs plastique sous vide de 5 kg",
+            "**Congélation rapide** à −22 °C",
+            "**Stockage** à −18 °C"
+          ],
+          "result": "Résultat : sacs de 5 kg, congelés"
+        },
+        {
+          "title": "La coquille",
+          "steps": [
+            "**Lavage** dans une solution avec de la soude caustique",
+            "**Neutralisation** dans un bain d’hypochlorite",
+            "**Rinçage** en deux étapes, à l’eau claire",
+            "**Séchage**",
+            "**Tri** par dimension",
+            "**Vérification** visuelle : les coquilles non conformes sont éliminées"
+          ],
+          "result": "Résultat : cartons de 6 kg"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "melci",
+      "tone": "pale",
+      "flip": true,
+      "title": "D’où viennent les escargots",
+      "text": [
+        "Les escargots sont collectés dans la nature ou dans des fermes hélicicoles spécialisées. Les zones de collecte sont sélectionnées avec soin, loin des zones polluées ou potentiellement à risque.",
+        "Vous vendez des escargots vivants ? Appelez le [+40 265 580 036](tel:+40265580036). Les prix, la saison et les lieux de dépôt ne sont pas publiés."
+      ],
+      "image": {
+        "$ref": "media/12"
+      },
+      "caption": "Escargots sur des planches",
+      "actions": [
+        {
+          "label": "Description des espèces",
+          "href": "/fr/escargots"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "title": "Informations manquantes",
+      "items": [
+        "prix, quantité minimale et délais de livraison",
+        "calibres de la chair et des coquilles",
+        "durée de conservation et documents d’accompagnement",
+        "pays de livraison"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": 10,
+  "_status": "published",
+  "lang": "en",
+  "key": "snails",
+  "slug": "en/snails",
+  "title": "Snails",
+  "meta": {
+    "description": "Helix pomatia (45–55 mm), Helix lucorum (45–60 mm) and Helix aspersa (30–45 mm): the three edible snail species processed by Egan Prod."
+  },
+  "hero": {
+    "title": "The snails we process",
+    "lead": "The company processes three types of edible snails. Diameters are those of the shell."
+  },
+  "layout": [
+    {
+      "blockType": "species",
+      "tone": "pale",
+      "title": "The species side by side",
+      "items": [
+        {
+          "name": "Helix pomatia",
+          "common": "“garden snail”",
+          "image": {
+            "$ref": "media/19"
+          },
+          "min": 45,
+          "max": 55,
+          "text": "The most important in processing, because of its large edible part. In Romania it is found in great numbers in gardens, forests and shady, damp places.",
+          "rows": [
+            {
+              "label": "Shell",
+              "value": "Thick and solid, oval or globular, grey-brown, generally with five darker bands"
+            },
+            {
+              "label": "Meat",
+              "value": "White-pink"
+            }
+          ]
+        },
+        {
+          "name": "Helix lucorum",
+          "common": "“forest snail”",
+          "image": {
+            "$ref": "media/20"
+          },
+          "min": 45,
+          "max": 60,
+          "text": "Prefers cool, partly forested places. It is sought after mainly for its coloured shell, more resistant than that of the other species.",
+          "rows": [
+            {
+              "label": "Shell",
+              "value": "Very thick and solid, with four vividly coloured whorls, brown with numerous black bands"
+            },
+            {
+              "label": "Meat",
+              "value": "Darker than that of Helix pomatia"
+            }
+          ]
+        },
+        {
+          "name": "Helix aspersa",
+          "common": "“Roman snail”",
+          "image": {
+            "$ref": "media/21"
+          },
+          "min": 30,
+          "max": 45,
+          "text": "Adapts very quickly to different climates and conditions. It is found in forested mountains and damp places.",
+          "rows": [
+            {
+              "label": "Shell",
+              "value": "30–45 mm in diameter in an adult snail"
+            },
+            {
+              "label": "Meat",
+              "value": "Dark greenish; it lightens when the snail is active"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

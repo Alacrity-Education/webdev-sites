@@ -1,0 +1,189 @@
+{
+  "id": 7,
+  "_status": "published",
+  "lang": "en",
+  "key": "home",
+  "slug": "en",
+  "title": "Egan Prod",
+  "meta": {
+    "title": "Egan Prod: snail meat and shells from Romania",
+    "description": "Egan Prod SRL buys live snails and produces frozen eviscerated snail meat and snail shells for the European market. The factory is in Fântânele, Mureș county, Romania."
+  },
+  "hero": {
+    "title": "Snail meat and shells from Fântânele, Romania",
+    "lead": "Egan Prod buys live snails and processes them into products for the European market.",
+    "image": {
+      "$ref": "media/10"
+    },
+    "actions": [
+      {
+        "label": "Ask for an offer",
+        "href": "/en/contact"
+      },
+      {
+        "label": "See the products",
+        "href": "/en/products"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "title": "What the company makes",
+      "items": [
+        {
+          "title": "Eviscerated snail meat",
+          "text": "Boiled, sorted by size, checked and quick-frozen.",
+          "image": {
+            "$ref": "media/2"
+          },
+          "rows": [
+            {
+              "label": "Packing",
+              "value": "5 kg vacuum bags, in cardboard boxes"
+            },
+            {
+              "label": "Freezing",
+              "value": "At least 8 hours in the tunnel, at −22 °C"
+            }
+          ],
+          "action": {
+            "label": "How it is made",
+            "href": "/en/products#proces"
+          }
+        },
+        {
+          "title": "Snail shells",
+          "text": "For snail meat specialities such as filled snails.",
+          "image": {
+            "$ref": "media/8"
+          },
+          "rows": [
+            {
+              "label": "Packing",
+              "value": "6 kg cardboard boxes"
+            },
+            {
+              "label": "Preparation",
+              "value": "Washed, dried, sorted by size and checked"
+            }
+          ],
+          "action": {
+            "label": "How they are processed",
+            "href": "/en/products#proces"
+          }
+        },
+        {
+          "title": "Snail foam (bave)",
+          "text": "Rich in helicin.",
+          "image": {
+            "$ref": "media/15"
+          },
+          "rows": [
+            {
+              "label": "Used in",
+              "value": "The pharmaceutical and cosmetics industries"
+            },
+            {
+              "label": "Packing",
+              "value": "Not published; ask the company"
+            }
+          ],
+          "action": {
+            "label": "Ask the company",
+            "href": "/en/contact"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "The factory in Fântânele",
+      "text": [
+        "The factory is in Fântânele, Mureș county. It works under a quality management system based on European Union standards and HACCP methods, following the principles of the Codex Alimentarius."
+      ],
+      "rows": [
+        {
+          "label": "Snail meat",
+          "value": "more than 300 tonnes, “in the last years”"
+        },
+        {
+          "label": "Shells",
+          "value": "100 tonnes, “in the last years”"
+        },
+        {
+          "label": "Experience",
+          "value": "more than 14 years in processing"
+        }
+      ],
+      "note": "Figures published by the company on [eganprod.ro](https://www.eganprod.ro/about-us) without a date, read on 22 December 2026. On experience, the English page says 14 years, the Romanian and French pages more than 14. Ask the company for current values.",
+      "image": {
+        "$ref": "media/7"
+      },
+      "caption": "Conveyor belt in the factory hall",
+      "actions": [
+        {
+          "label": "About the company",
+          "href": "/en/about-us"
+        },
+        {
+          "label": "Photos of the factory",
+          "href": "/en/gallery"
+        }
+      ]
+    },
+    {
+      "blockType": "species",
+      "short": true,
+      "title": "Three edible species",
+      "items": [
+        {
+          "name": "Helix pomatia",
+          "common": "“garden snail”",
+          "image": {
+            "$ref": "media/19"
+          },
+          "min": 45,
+          "max": 55
+        },
+        {
+          "name": "Helix lucorum",
+          "common": "“forest snail”",
+          "image": {
+            "$ref": "media/20"
+          },
+          "min": 45,
+          "max": 60
+        },
+        {
+          "name": "Helix aspersa",
+          "common": "“Roman snail”",
+          "image": {
+            "$ref": "media/21"
+          },
+          "min": 30,
+          "max": 45
+        }
+      ],
+      "action": {
+        "label": "About the species",
+        "href": "/en/snails"
+      }
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "flip": true,
+      "title": "Where the snails come from",
+      "text": [
+        "Snails are collected from the wild and from snail farms. Collection zones are chosen carefully and constantly monitored. The company does not buy snails from polluted zones.",
+        "Do you sell live snails? Call [+40 265 580 036](tel:+40265580036). Prices, season and delivery points are not published."
+      ],
+      "image": {
+        "$ref": "media/11"
+      },
+      "caption": "Board shelters for snails"
+    }
+  ]
+}

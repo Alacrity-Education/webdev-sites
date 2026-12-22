@@ -1,0 +1,84 @@
+{
+  "id": 16,
+  "_status": "published",
+  "lang": "fr",
+  "key": "snails",
+  "slug": "fr/escargots",
+  "title": "Escargots",
+  "meta": {
+    "description": "Helix pomatia (45–55 mm), Helix lucorum (45–60 mm) et Helix aspersa (30–45 mm) : les trois espèces d’escargots comestibles transformées par Egan Prod."
+  },
+  "hero": {
+    "title": "Les escargots transformés",
+    "lead": "La société transforme trois types d’escargots comestibles. Les diamètres sont ceux de la coquille."
+  },
+  "layout": [
+    {
+      "blockType": "species",
+      "tone": "pale",
+      "title": "Les espèces côte à côte",
+      "items": [
+        {
+          "name": "Helix pomatia",
+          "common": "« escargot de Bourgogne »",
+          "image": {
+            "$ref": "media/19"
+          },
+          "min": 45,
+          "max": 55,
+          "text": "Appelé aussi « escargot des vergers ». C’est l’espèce la plus recherchée par l’industrie alimentaire pour ses qualités gustatives et sa taille. On le trouve en Roumanie en grand nombre dans les jardins et les forêts, en général dans les endroits ombragés et humides.",
+          "rows": [
+            {
+              "label": "Coquille",
+              "value": "Solide, ronde voire ovale, marron clair avec des stries"
+            },
+            {
+              "label": "Chair",
+              "value": "Claire, rosée"
+            }
+          ]
+        },
+        {
+          "name": "Helix lucorum",
+          "common": "« escargot des bois »",
+          "image": {
+            "$ref": "media/20"
+          },
+          "min": 45,
+          "max": 60,
+          "text": "Il préfère les zones partiellement boisées.",
+          "rows": [
+            {
+              "label": "Coquille",
+              "value": "Ronde comme celle de Helix pomatia, avec des stries plus prononcées et plus foncées, parfois noires"
+            },
+            {
+              "label": "Chair",
+              "value": "Plus foncée que celle de Helix pomatia"
+            }
+          ]
+        },
+        {
+          "name": "Helix aspersa",
+          "common": "« petit gris »",
+          "image": {
+            "$ref": "media/21"
+          },
+          "min": 30,
+          "max": 45,
+          "text": "Appelé aussi « escargot roman ». Cette espèce s’adapte très facilement aux différentes conditions climatiques. On la ramasse dans les montagnes boisées et les lieux humides.",
+          "rows": [
+            {
+              "label": "Coquille",
+              "value": "30 à 45 mm chez l’individu adulte"
+            },
+            {
+              "label": "Chair",
+              "value": "Tend vers un gris-vert clair"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

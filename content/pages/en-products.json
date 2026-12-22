@@ -1,0 +1,175 @@
+{
+  "id": 9,
+  "_status": "published",
+  "lang": "en",
+  "key": "products",
+  "slug": "en/products",
+  "title": "Products",
+  "meta": {
+    "description": "Eviscerated snail meat in 5 kg vacuum bags, frozen at −22 °C, shells in 6 kg boxes and snail foam. How they are processed and how to ask for an offer."
+  },
+  "hero": {
+    "title": "Snail meat, shells and snail foam",
+    "lead": "The main products are eviscerated meat and shells. The third is snail foam.",
+    "actions": [
+      {
+        "label": "Ask for an offer",
+        "href": "/en/contact"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "carne",
+      "tone": "pale",
+      "title": "Eviscerated snail meat",
+      "text": [
+        "According to the company, snail meat stands out for its high protein content and its low carbohydrate and fat content. It is used in very tasty recipes."
+      ],
+      "rows": [
+        {
+          "label": "Packing",
+          "value": "5 kg resistant plastic bags, vacuumed and heat-sealed, placed in cardboard boxes"
+        },
+        {
+          "label": "Sorting",
+          "value": "By size, with each size checked"
+        },
+        {
+          "label": "Freezing",
+          "value": "At least 8 hours in the quick-freezing tunnel, at −22 °C"
+        },
+        {
+          "label": "Storage",
+          "value": "In the freezer until delivery; at −18 °C, according to the French page"
+        }
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "caption": "Trays of bags and the vacuum-packing machine"
+    },
+    {
+      "blockType": "split",
+      "id": "cochilii",
+      "flip": true,
+      "title": "Snail shells",
+      "text": [
+        "Shells are used for snail meat specialities, for example filled snails. Those with small holes are repaired with a special glue."
+      ],
+      "rows": [
+        {
+          "label": "Packing",
+          "value": "6 kg cardboard boxes"
+        },
+        {
+          "label": "Sorting",
+          "value": "By size"
+        },
+        {
+          "label": "Checking",
+          "value": "Unsuitable shells are removed"
+        }
+      ],
+      "image": {
+        "$ref": "media/8"
+      },
+      "caption": "Shells in a cardboard box"
+    },
+    {
+      "blockType": "split",
+      "id": "spuma",
+      "tone": "pale",
+      "title": "Snail foam (bave)",
+      "text": [
+        "The company also obtains snail foam (bave), rich in helicin."
+      ],
+      "rows": [
+        {
+          "label": "Used in",
+          "value": "The pharmaceutical and cosmetics industries"
+        },
+        {
+          "label": "Packing",
+          "value": "Not published; ask the company"
+        }
+      ],
+      "image": {
+        "$ref": "media/15"
+      },
+      "caption": "Snail foam"
+    },
+    {
+      "blockType": "process",
+      "id": "proces",
+      "title": "From live snail to packed product",
+      "start": {
+        "title": "Preparing the snails",
+        "steps": [
+          "**Rest** of at least 7 days, for purging",
+          "**Scalding** (blanching)",
+          "**Separation** of the meat from the shell"
+        ]
+      },
+      "branches": [
+        {
+          "title": "Meat",
+          "steps": [
+            "**Evisceration**: the hepatopancreas is cut off",
+            "**Boiling**",
+            "**Calibration**: sorting by size",
+            "**Careful check** of each size",
+            "**Packing** in 5 kg bags, vacuumed and heat-sealed",
+            "**Quick freezing** in the tunnel, at least 8 hours at −22 °C",
+            "**Boxing** in cardboard and storage in the freezer"
+          ],
+          "result": "Result: 5 kg bags, frozen"
+        },
+        {
+          "title": "Shell",
+          "steps": [
+            "**Washing** in caustic soda solution",
+            "**Neutralising** with a hypochlorite solution",
+            "**Rinsing** in two steps, in clean water",
+            "**Drying**",
+            "**Sorting** by size",
+            "**Checking**: unsuitable shells are removed"
+          ],
+          "result": "Result: 6 kg cardboard boxes"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "melci",
+      "tone": "pale",
+      "flip": true,
+      "title": "Where the snails come from",
+      "text": [
+        "Snails are collected from the wild and from snail farms. Collection zones are chosen carefully and constantly monitored. The company does not buy snails from polluted zones.",
+        "Do you sell live snails? Call [+40 265 580 036](tel:+40265580036). Prices, season and delivery points are not published."
+      ],
+      "image": {
+        "$ref": "media/12"
+      },
+      "caption": "Snails on wooden boards",
+      "actions": [
+        {
+          "label": "About the species",
+          "href": "/en/snails"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "title": "Information still missing",
+      "items": [
+        "prices, minimum order and delivery times",
+        "size grades of the meat and of the shells",
+        "shelf life and accompanying documents",
+        "countries of delivery"
+      ]
+    }
+  ]
+}

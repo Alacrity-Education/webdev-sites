@@ -1,0 +1,90 @@
+{
+  "id": 18,
+  "_status": "published",
+  "lang": "fr",
+  "key": "contact",
+  "slug": "fr/contact",
+  "title": "Contact",
+  "meta": {
+    "description": "Egan Prod SRL, 99, rue Prefabricatelor, 547235 Fântânele, Mureș, Roumanie. Téléphone +40 265 580 036, e-mail office@eganprod.ro."
+  },
+  "hero": {
+    "title": "Contact et demandes d’offre",
+    "lead": "Pour les produits ou pour des escargots vivants, appelez ou écrivez un e-mail.",
+    "actions": [
+      {
+        "label": "Écrire une demande d’offre",
+        "href": "mailto:office@eganprod.ro?subject=Demande%20d%E2%80%99offre&body=Bonjour%2C%0A%0AProduit%20(chair%20%2F%20coquilles%20%2F%20bave%20d%E2%80%99escargot)%20%3A%20%0AEsp%C3%A8ce%20et%20taille%20%3A%20%0AQuantit%C3%A9%20%3A%20%0APays%20et%20lieu%20de%20livraison%20%3A%20%0ASoci%C3%A9t%C3%A9%20%3A%20%0AT%C3%A9l%C3%A9phone%20%3A%20%0A"
+      },
+      {
+        "label": "Appeler : +40 265 580 036",
+        "href": "tel:+40265580036"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Coordonnées",
+      "rows": [
+        {
+          "label": "Société",
+          "value": "SC EGAN PROD SRL"
+        },
+        {
+          "label": "Adresse",
+          "value": "99, rue Prefabricatelor\n547235 Fântânele, département de Mureș, Roumanie"
+        },
+        {
+          "label": "Téléphone",
+          "value": "[+40 265 580 036](tel:+40265580036)"
+        },
+        {
+          "label": "Fax",
+          "value": "+40 265 580 036"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@eganprod.ro](mailto:office@eganprod.ro)"
+        },
+        {
+          "label": "Carte",
+          "value": "[Le point indiqué par la société](https://www.google.com/maps/search/?api=1&query=46.422578%2C24.763184)"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Que mettre dans la demande",
+      "text": [
+        "Le bouton ouvre un message préparé dans votre logiciel de messagerie. Complétez :"
+      ],
+      "list": [
+        "le produit : chair, coquilles ou bave d’escargot",
+        "l’espèce et la taille, si vous les connaissez",
+        "la quantité",
+        "le pays et le lieu de livraison",
+        "votre société et un numéro de téléphone"
+      ],
+      "image": {
+        "$ref": "media/18"
+      },
+      "actions": [
+        {
+          "label": "Écrire une demande d’offre",
+          "href": "mailto:office@eganprod.ro?subject=Demande%20d%E2%80%99offre&body=Bonjour%2C%0A%0AProduit%20(chair%20%2F%20coquilles%20%2F%20bave%20d%E2%80%99escargot)%20%3A%20%0AEsp%C3%A8ce%20et%20taille%20%3A%20%0AQuantit%C3%A9%20%3A%20%0APays%20et%20lieu%20de%20livraison%20%3A%20%0ASoci%C3%A9t%C3%A9%20%3A%20%0AT%C3%A9l%C3%A9phone%20%3A%20%0A"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "title": "Informations manquantes",
+      "items": [
+        "horaires d’ouverture",
+        "personne à contacter pour les ventes",
+        "lieux, saison et prix pour la remise des escargots vivants"
+      ]
+    }
+  ]
+}

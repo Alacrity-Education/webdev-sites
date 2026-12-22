@@ -1,0 +1,189 @@
+{
+  "id": 1,
+  "_status": "published",
+  "lang": "ro",
+  "key": "home",
+  "slug": "",
+  "title": "Egan Prod",
+  "meta": {
+    "title": "Egan Prod: carne de melci și cochilii, Fântânele, Mureș",
+    "description": "Egan Prod SRL cumpără melci vii și produce carne de melci eviscerată, congelată, și cochilii pentru piața europeană. Fabrica este în Fântânele, județul Mureș."
+  },
+  "hero": {
+    "title": "Carne de melci și cochilii, din Fântânele, Mureș",
+    "lead": "Egan Prod cumpără melci vii și îi prelucrează în produse pentru piața europeană.",
+    "image": {
+      "$ref": "media/10"
+    },
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact"
+      },
+      {
+        "label": "Vedeți produsele",
+        "href": "/produse"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "title": "Ce produce firma",
+      "items": [
+        {
+          "title": "Carne eviscerată de melci",
+          "text": "Fiartă, sortată pe dimensiuni, verificată și congelată rapid.",
+          "image": {
+            "$ref": "media/2"
+          },
+          "rows": [
+            {
+              "label": "Ambalare",
+              "value": "Pungi vidate de 5 kg, în cutii de carton"
+            },
+            {
+              "label": "Congelare",
+              "value": "Minimum 8 ore în tunel, la −22 °C"
+            }
+          ],
+          "action": {
+            "label": "Cum se obține",
+            "href": "/produse#proces"
+          }
+        },
+        {
+          "title": "Cochilii de melci",
+          "text": "Pentru specialități din carne de melc, cum sunt melcii umpluți.",
+          "image": {
+            "$ref": "media/8"
+          },
+          "rows": [
+            {
+              "label": "Ambalare",
+              "value": "Cutii de carton de 6 kg"
+            },
+            {
+              "label": "Pregătire",
+              "value": "Spălate, uscate, sortate pe dimensiuni și verificate"
+            }
+          ],
+          "action": {
+            "label": "Cum se prelucrează",
+            "href": "/produse#proces"
+          }
+        },
+        {
+          "title": "Spumă de melc (bave)",
+          "text": "Bogată în helicină.",
+          "image": {
+            "$ref": "media/15"
+          },
+          "rows": [
+            {
+              "label": "Folosire",
+              "value": "Industria farmaceutică și industria cosmeticelor"
+            },
+            {
+              "label": "Ambalare",
+              "value": "Nepublicată; întrebați firma"
+            }
+          ],
+          "action": {
+            "label": "Întrebați firma",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Fabrica din Fântânele",
+      "text": [
+        "Fabrica se află în comuna Fântânele, județul Mureș. Lucrează după un sistem de management al calității bazat pe cerințele Uniunii Europene și pe metoda HACCP, în concordanță cu principiile Codex Alimentarius."
+      ],
+      "rows": [
+        {
+          "label": "Carne de melci",
+          "value": "peste 300 de tone, „în ultimii ani”"
+        },
+        {
+          "label": "Cochilii",
+          "value": "100 de tone, „în ultimii ani”"
+        },
+        {
+          "label": "Experiență",
+          "value": "peste 14 ani în prelucrare"
+        }
+      ],
+      "note": "Cifre publicate de firmă pe [eganprod.ro](https://www.eganprod.ro/despre-noi) fără dată, citite la 22 decembrie 2026. Cereți firmei valorile actuale.",
+      "image": {
+        "$ref": "media/7"
+      },
+      "caption": "Bandă transportoare în hala fabricii",
+      "actions": [
+        {
+          "label": "Despre firmă",
+          "href": "/despre-noi"
+        },
+        {
+          "label": "Fotografii din fabrică",
+          "href": "/galerie"
+        }
+      ]
+    },
+    {
+      "blockType": "species",
+      "short": true,
+      "title": "Trei specii comestibile",
+      "items": [
+        {
+          "name": "Helix pomatia",
+          "common": "„melcul de livadă”",
+          "image": {
+            "$ref": "media/19"
+          },
+          "min": 45,
+          "max": 55
+        },
+        {
+          "name": "Helix lucorum",
+          "common": "„melcul de pădure”",
+          "image": {
+            "$ref": "media/20"
+          },
+          "min": 45,
+          "max": 60
+        },
+        {
+          "name": "Helix aspersa",
+          "common": "„melcul roman”",
+          "image": {
+            "$ref": "media/21"
+          },
+          "min": 30,
+          "max": 45
+        }
+      ],
+      "action": {
+        "label": "Descrierea speciilor",
+        "href": "/melci"
+      }
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "flip": true,
+      "title": "De unde vin melcii",
+      "text": [
+        "Melcii sunt colectați din fauna sălbatică și din ferme de creștere. Zonele de colectare sunt alese cu grijă și monitorizate constant. Firma nu cumpără melci din zone poluate.",
+        "Vindeți melci vii? Sunați la [+40 265 580 036](tel:+40265580036). Prețurile, sezonul și locurile de predare nu sunt publicate."
+      ],
+      "image": {
+        "$ref": "media/11"
+      },
+      "caption": "Adăposturi din scânduri pentru melci"
+    }
+  ]
+}

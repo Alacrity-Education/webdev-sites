@@ -1,0 +1,96 @@
+import type { Lang } from '@/types'
+
+export const SITE_NAME = 'Egan Prod'
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
+/** The company's own site, linked from the footer of every page. */
+export const OFFICIAL_URL = 'https://www.eganprod.ro/'
+
+export const LANGS: Lang[] = ['ro', 'en', 'fr']
+export const LANG_NAME: Record<Lang, string> = { ro: 'Română', en: 'English', fr: 'Français' }
+export const LOCALE: Record<Lang, string> = { ro: 'ro_RO', en: 'en_GB', fr: 'fr_FR' }
+export const homeOf = (lang: Lang) => (lang === 'ro' ? '/' : `/${lang}`)
+export const tel = (phone: string) => `tel:${phone.replace(/ /g, '')}`
+
+export const T = {
+  ro: {
+    skip: 'Sari la conținut',
+    menu: { nav: 'Meniu principal', open: 'Meniu', close: 'Închide', external: 'pe alt site' },
+    home: 'prima pagină',
+    language: 'Limba',
+    call: 'Sunați',
+    external: 'pe alt site',
+    enlarge: 'Măriți fotografia',
+    large: 'Fotografie mărită',
+    of: 'din',
+    previous: 'Înapoi',
+    next: 'Înainte',
+    close: 'Închide',
+    diameter: 'Diametrul cochiliei',
+    missing: 'De completat',
+    phone: 'Telefon',
+    fax: 'Fax',
+    email: 'E-mail',
+    pages: 'Pagini',
+    address: ['Str. Prefabricatelor nr. 99', '547235 Fântânele, jud. Mureș', 'România'],
+    map: 'Vedeți pe hartă',
+    bandTitle: 'Cereți o ofertă',
+    bandText: 'Spuneți ce produs doriți, în ce cantitate și în ce țară se livrează.',
+    bandLink: 'Toate datele de contact',
+    contact: '/contact',
+    notice: 'Propunere de redesign realizată de Alacrity. Site neoficial; site-ul oficial:',
+  },
+  en: {
+    skip: 'Skip to content',
+    menu: { nav: 'Main menu', open: 'Menu', close: 'Close', external: 'another website' },
+    home: 'home page',
+    language: 'Language',
+    call: 'Call',
+    external: 'another website',
+    enlarge: 'Enlarge the photo',
+    large: 'Enlarged photo',
+    of: 'of',
+    previous: 'Previous',
+    next: 'Next',
+    close: 'Close',
+    diameter: 'Shell diameter',
+    missing: 'To be supplied',
+    phone: 'Telephone',
+    fax: 'Fax',
+    email: 'E-mail',
+    pages: 'Pages',
+    address: ['99 Prefabricatelor Street', '547235 Fântânele, Mureș county', 'Romania'],
+    map: 'See it on a map',
+    bandTitle: 'Ask for an offer',
+    bandText: 'Tell the company which product you need, how much of it, and the country of delivery.',
+    bandLink: 'All contact details',
+    contact: '/en/contact',
+    notice: 'Redesign proposal by Alacrity. Unofficial site; the official site is:',
+  },
+  fr: {
+    skip: 'Aller au contenu',
+    menu: { nav: 'Menu principal', open: 'Menu', close: 'Fermer', external: 'autre site' },
+    home: 'page d’accueil',
+    language: 'Langue',
+    call: 'Appeler',
+    external: 'autre site',
+    enlarge: 'Agrandir la photo',
+    large: 'Photo agrandie',
+    of: 'sur',
+    previous: 'Précédente',
+    next: 'Suivante',
+    close: 'Fermer',
+    diameter: 'Diamètre de la coquille',
+    missing: 'À compléter',
+    phone: 'Téléphone',
+    fax: 'Fax',
+    email: 'E-mail',
+    pages: 'Pages',
+    address: ['99, rue Prefabricatelor', '547235 Fântânele, département de Mureș', 'Roumanie'],
+    map: 'Voir sur la carte',
+    bandTitle: 'Demandez une offre',
+    bandText: 'Indiquez le produit souhaité, la quantité et le pays de livraison.',
+    bandLink: 'Toutes les coordonnées',
+    contact: '/fr/contact',
+    notice: 'Proposition de refonte réalisée par Alacrity. Site non officiel ; site officiel :',
+  },
+} as const

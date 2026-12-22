@@ -1,0 +1,175 @@
+{
+  "id": 3,
+  "_status": "published",
+  "lang": "ro",
+  "key": "products",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Carne de melci eviscerată în pungi vidate de 5 kg, congelată la −22 °C, cochilii în cutii de 6 kg și spumă de melc. Cum se prelucrează și cum cereți o ofertă."
+  },
+  "hero": {
+    "title": "Carne de melci, cochilii și spumă de melc",
+    "lead": "Produsele principale sunt carnea eviscerată și cochiliile. Al treilea produs este spuma de melc.",
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "carne",
+      "tone": "pale",
+      "title": "Carne eviscerată de melci",
+      "text": [
+        "Carnea de melc se remarcă, după cum scrie firma, prin conținut mare de proteine și conținut mic de glucide și lipide. Se folosește la prepararea unor rețete foarte gustoase."
+      ],
+      "rows": [
+        {
+          "label": "Ambalare",
+          "value": "Pungi din plastic rezistent de 5 kg, vidate și lipite termoelectric, puse în cutii de carton"
+        },
+        {
+          "label": "Sortare",
+          "value": "Pe dimensiuni, cu verificarea fiecărei dimensiuni"
+        },
+        {
+          "label": "Congelare",
+          "value": "Minimum 8 ore în tunelul de congelare rapidă, la −22 °C"
+        },
+        {
+          "label": "Depozitare",
+          "value": "În congelator, până la livrare; la −18 °C, potrivit paginii în franceză"
+        }
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "caption": "Tăvi cu pungi și mașina de vidat"
+    },
+    {
+      "blockType": "split",
+      "id": "cochilii",
+      "flip": true,
+      "title": "Cochilii de melci",
+      "text": [
+        "Cochiliile se folosesc la specialități din carne de melc, de exemplu la melci umpluți. Cele cu găuri mici sunt reparate cu un lipici special."
+      ],
+      "rows": [
+        {
+          "label": "Ambalare",
+          "value": "Cutii de carton de 6 kg"
+        },
+        {
+          "label": "Sortare",
+          "value": "Pe dimensiuni"
+        },
+        {
+          "label": "Verificare",
+          "value": "Cele necorespunzătoare sunt eliminate"
+        }
+      ],
+      "image": {
+        "$ref": "media/8"
+      },
+      "caption": "Cochilii în cutie de carton"
+    },
+    {
+      "blockType": "split",
+      "id": "spuma",
+      "tone": "pale",
+      "title": "Spumă de melc (bave)",
+      "text": [
+        "Firma obține de la melci și spumă de melc (bave), bogată în helicină."
+      ],
+      "rows": [
+        {
+          "label": "Folosire",
+          "value": "Industria farmaceutică și industria cosmeticelor"
+        },
+        {
+          "label": "Ambalare",
+          "value": "Nepublicată; întrebați firma"
+        }
+      ],
+      "image": {
+        "$ref": "media/15"
+      },
+      "caption": "Spumă de melc"
+    },
+    {
+      "blockType": "process",
+      "id": "proces",
+      "title": "De la melcul viu la produsul ambalat",
+      "start": {
+        "title": "Pregătirea melcilor",
+        "steps": [
+          "**Repaus** de minimum 7 zile, pentru purjare",
+          "**Opărire** (blanșare)",
+          "**Decochiliere**: carnea se separă de cochilie"
+        ]
+      },
+      "branches": [
+        {
+          "title": "Carnea",
+          "steps": [
+            "**Eviscerare**: se taie hepatopancreasul",
+            "**Fierbere**",
+            "**Calibrare**: sortare pe dimensiuni",
+            "**Verificare** atentă a fiecărei dimensiuni",
+            "**Ambalare** în pungi de 5 kg, vidate și lipite termoelectric",
+            "**Congelare rapidă** în tunel, minimum 8 ore la −22 °C",
+            "**Așezare în cutii** de carton și depozitare în congelator"
+          ],
+          "result": "Rezultat: pungi de 5 kg, congelate"
+        },
+        {
+          "title": "Cochilia",
+          "steps": [
+            "**Spălare** în soluție de sodă caustică",
+            "**Neutralizare** cu soluție de hipoclorit",
+            "**Clătire** în două etape, în apă curată",
+            "**Uscare**",
+            "**Sortare** pe dimensiuni",
+            "**Verificare**: cele necorespunzătoare se elimină"
+          ],
+          "result": "Rezultat: cutii de carton de 6 kg"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "melci",
+      "tone": "pale",
+      "flip": true,
+      "title": "De unde vin melcii",
+      "text": [
+        "Melcii sunt colectați din fauna sălbatică și din ferme de creștere. Zonele de colectare sunt alese cu grijă și monitorizate constant. Firma nu cumpără melci din zone poluate.",
+        "Vindeți melci vii? Sunați la [+40 265 580 036](tel:+40265580036). Prețurile, sezonul și locurile de predare nu sunt publicate."
+      ],
+      "image": {
+        "$ref": "media/12"
+      },
+      "caption": "Melci pe scânduri",
+      "actions": [
+        {
+          "label": "Descrierea speciilor",
+          "href": "/melci"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "title": "Informații care lipsesc",
+      "items": [
+        "prețuri, cantitate minimă și termene de livrare",
+        "clasele de mărime ale cărnii și ale cochiliilor",
+        "termen de valabilitate și documente însoțitoare",
+        "țările în care se livrează"
+      ]
+    }
+  ]
+}

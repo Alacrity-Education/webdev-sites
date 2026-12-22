@@ -1,0 +1,90 @@
+{
+  "id": 12,
+  "_status": "published",
+  "lang": "en",
+  "key": "contact",
+  "slug": "en/contact",
+  "title": "Contact",
+  "meta": {
+    "description": "Egan Prod SRL, 99 Prefabricatelor Street, 547235 Fântânele, Mureș county, Romania. Telephone +40 265 580 036, e-mail office@eganprod.ro."
+  },
+  "hero": {
+    "title": "Contact and requests for offers",
+    "lead": "For products or for live snails, call or send an e-mail.",
+    "actions": [
+      {
+        "label": "Write a request for an offer",
+        "href": "mailto:office@eganprod.ro?subject=Request%20for%20an%20offer&body=Hello%2C%0A%0AProduct%20(meat%20%2F%20shells%20%2F%20snail%20foam)%3A%20%0ASpecies%20and%20size%3A%20%0AQuantity%3A%20%0ACountry%20and%20place%20of%20delivery%3A%20%0ACompany%3A%20%0ATelephone%3A%20%0A"
+      },
+      {
+        "label": "Call: +40 265 580 036",
+        "href": "tel:+40265580036"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Contact details",
+      "rows": [
+        {
+          "label": "Company",
+          "value": "SC EGAN PROD SRL"
+        },
+        {
+          "label": "Address",
+          "value": "99 Prefabricatelor Street\n547235 Fântânele, Mureș county, Romania"
+        },
+        {
+          "label": "Telephone",
+          "value": "[+40 265 580 036](tel:+40265580036)"
+        },
+        {
+          "label": "Fax",
+          "value": "+40 265 580 036"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@eganprod.ro](mailto:office@eganprod.ro)"
+        },
+        {
+          "label": "Map",
+          "value": "[The point marked by the company](https://www.google.com/maps/search/?api=1&query=46.422578%2C24.763184)"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "What to put in your request",
+      "text": [
+        "The button opens a prepared message in your e-mail program. Fill in:"
+      ],
+      "list": [
+        "the product: meat, shells or snail foam",
+        "species and size, if you know them",
+        "the quantity",
+        "country and place of delivery",
+        "your company and a telephone number"
+      ],
+      "image": {
+        "$ref": "media/18"
+      },
+      "actions": [
+        {
+          "label": "Write a request for an offer",
+          "href": "mailto:office@eganprod.ro?subject=Request%20for%20an%20offer&body=Hello%2C%0A%0AProduct%20(meat%20%2F%20shells%20%2F%20snail%20foam)%3A%20%0ASpecies%20and%20size%3A%20%0AQuantity%3A%20%0ACountry%20and%20place%20of%20delivery%3A%20%0ACompany%3A%20%0ATelephone%3A%20%0A"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "title": "Information still missing",
+      "items": [
+        "working hours",
+        "contact person for sales",
+        "places, season and prices for handing over live snails"
+      ]
+    }
+  ]
+}
