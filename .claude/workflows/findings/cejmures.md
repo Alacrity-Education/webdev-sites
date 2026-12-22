@@ -32,7 +32,7 @@ The original has a flat bar of ten items and a second bar of three. They are gro
 - Locality names use today's spelling (â). The search also accepts î, no diacritics and hyphens.
 - Editions 2009–2017 on ccdsu.ro are linked at their `.php` address.
 - The list also gives www.huruba.ro for Hurubă Eugen. It answered 403, so only www.executare.eu is linked.
-- "Adrese utile" on the Utilitare page answers 404 and has no link here.
+- "Adrese utile" on the Utilitare page has no link here; ask the Chamber for the list.
 - Address of Vlas, "1 Dec 1918", is written in full.
 
 ## Open placeholders
