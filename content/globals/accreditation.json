@@ -1,0 +1,85 @@
+{
+  "source": "https://biologtest.ro/?menu=9&smenu=16",
+  "groups": [
+    {
+      "id": "renar",
+      "title": "Certificatul RENAR",
+      "facts": [
+        {
+          "label": "Certificat",
+          "text": "nr. LM 264, analize medicale"
+        },
+        {
+          "label": "Titular",
+          "text": "Biolog-Test SRL, Laborator de analize medicale"
+        },
+        {
+          "label": "Standard",
+          "text": "SR EN ISO 15189:2013"
+        },
+        {
+          "label": "Acreditare inițială",
+          "text": "8 septembrie 2009"
+        },
+        {
+          "label": "Reînnoire",
+          "text": "30 iunie 2021"
+        },
+        {
+          "label": "Actualizare",
+          "text": "21 septembrie 2022"
+        },
+        {
+          "label": "Data expirării",
+          "text": "29 iunie 2025"
+        }
+      ],
+      "documents": [
+        {
+          "label": "Certificatul de acreditare (PDF)",
+          "href": "https://biologtest.ro/downloads/LM264CBiologTest.pdf"
+        },
+        {
+          "label": "Anexa nr. 1 din 21 septembrie 2022, lista analizelor acreditate (PDF, 3 pagini)",
+          "href": "https://biologtest.ro/downloads/LM264ABiologTest.pdf"
+        }
+      ],
+      "image": {
+        "$ref": "media/10"
+      },
+      "missing": "certificatul în vigoare, dacă există unul mai nou. Pe certificat scrie că versiunea cea mai recentă este disponibilă pe site-ul RENAR, [www.renar.ro](https://www.renar.ro/)."
+    },
+    {
+      "id": "cjas",
+      "title": "Decizia de evaluare a Casei de Asigurări de Sănătate Vaslui",
+      "facts": [
+        {
+          "label": "Decizie",
+          "text": "nr. 192 din 14 decembrie 2022"
+        },
+        {
+          "label": "Furnizor",
+          "text": "Biolog-Test S.R.L., cod fiscal 17516414"
+        },
+        {
+          "label": "Obiect",
+          "text": "analize medicale de laborator"
+        },
+        {
+          "label": "Valabilă până la",
+          "text": "13 decembrie 2024"
+        }
+      ],
+      "documents": [
+        {
+          "label": "Decizia de evaluare (PDF)",
+          "href": "https://biologtest.ro/downloads/DecizieCJASVS.pdf"
+        }
+      ],
+      "image": {
+        "$ref": "media/11"
+      },
+      "missing": "decizia și contractul în vigoare cu casa de asigurări. Întrebați la telefon, [{{contact.phone}}](tel:{{contact.tel}})."
+    }
+  ]
+}

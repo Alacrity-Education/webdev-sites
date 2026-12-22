@@ -1,0 +1,53 @@
+{
+  "id": 9,
+  "slug": "rezultate",
+  "title": "Rezultate",
+  "_status": "published",
+  "hero": {
+    "title": "Rezultate",
+    "lead": "Rezultatele se văd pe site-ul oficial al laboratorului. Pacienții și medicii intră prin aceeași pagină."
+  },
+  "layout": [
+    {
+      "blockType": "results",
+      "audiences": [
+        {
+          "title": "Pentru pacienți",
+          "needs": "Aveți nevoie de CNP și de cod."
+        },
+        {
+          "title": "Pentru medici",
+          "needs": "Aveți nevoie de codul parafei și de parolă."
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Întrebări despre rezultate",
+      "items": [
+        {
+          "label": "Telefon",
+          "text": "[{{contact.phone}}](tel:{{contact.tel}})"
+        },
+        {
+          "label": "Mobil",
+          "text": "[{{contact.mobile}}](tel:0741362911)"
+        },
+        {
+          "label": "Program cu publicul",
+          "text": "Luni–vineri 7:00–16:00"
+        }
+      ],
+      "source": "Sursa: paginile oficiale [Rezultate](https://biologtest.ro/?menu=11) și [Contact](https://biologtest.ro/?menu=13), citite la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "când sunt gata rezultatele și între ce ore se ridică de la laborator."
+    }
+  ],
+  "meta": {
+    "title": "Rezultate",
+    "description": "Rezultatele analizelor de la Biolog Test Huși: legătura către pagina oficială pentru pacienți și medici."
+  }
+}
