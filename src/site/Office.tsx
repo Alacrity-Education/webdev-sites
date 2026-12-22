@@ -3,6 +3,7 @@ import React, { useState } from 'react'
 import { DAYS, addDays, dayOn, formatDate, formatRange, isHoliday, weekday } from './dates'
 import type { Hours, Now } from './dates'
 import { hour } from './describe'
+import { keep } from './ui'
 import { useNow } from './useNow'
 
 const range = (from: string, to: string) => formatRange(from, to).replace(/ /g, ' ').replace('– ', '– ')
@@ -35,10 +36,10 @@ export const Status: React.FC<{ hours: Hours }> = ({ hours }) => {
   const periods = hours.special.periods.filter((p) => p.text && (!now || now.ymd <= p.to))
   return (
     <div className="status">
-      <p className="now">{now ? status(now, hours) : ' '}</p>
+      <p className="now">{now ? keep(status(now, hours)) : ' '}</p>
       {periods.map((p) => (
         <p key={p.from} className="alert">
-          <strong>{range(p.from, p.to)}:</strong> {p.text}
+          <strong>{range(p.from, p.to)}:</strong> {keep(p.text ?? '')}
         </p>
       ))}
     </div>
