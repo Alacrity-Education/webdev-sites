@@ -18,7 +18,7 @@ people, accounts, dues, fees, the documents for the yearly licence, the last exa
 To start another branch: replace `filiala.json`, the photos (`content/media/`, captions in `content/pages/galerie-foto.json`)
 and `public/og.jpg`. Then read these pages against that branch's own website, because they summarise the Timiș version
 of a national rule or mention one of its notices: `certificat-de-membru`, `duplicat-certificat`, `certificat-de-status-profesional`,
-`recunoastere-calificari` (notice of 26.02.2026), `educatie-medicala-continua`, `grad-principal`, `transfer`, `legislatie`, `linkuri`,
+`recunoastere-calificari` (notice of 26.02.2026), `educatie-medicala-continua`, `grad-principal`, `transfer`, `reatestare`, `legislatie`, `linkuri`,
 and every `missing` block.
 
 ## Original menu and where each item went
@@ -47,7 +47,9 @@ and every `missing` block.
 | Galerie foto | `/galerie-foto` |
 | Calendar (date picker without events) | left out |
 
-New pages: `/aviz-anual` (from the notice of 13.10.2026) and `/transfer` (only a form exists).
+The menu keeps the label „Evenimente”; its page is titled „Evenimente și anunțuri”.
+
+New pages: `/aviz-anual` (first in the group Informații and the highlighted button; from the notice of 13.10.2026) and `/transfer` (only a form exists).
 
 ## Where official pages differ
 

@@ -52,7 +52,7 @@ export async function SiteFooter() {
             ))}
           <div>
             <h2>Filiala {f.county}</h2>
-            <Links items={[...(nav.items.filter((g) => !g.children) as MenuLink[]), nav.cta]} />
+            <Links items={nav.items.filter((g) => !g.children) as MenuLink[]} />
             <address>
               {keep(f.contact.address)}
               <br />
