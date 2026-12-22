@@ -48,6 +48,7 @@ Linked from the official site, in the reduced sizes it already offers (`srcset`,
 | --- | --- |
 | `1-fatada` | cropped to the upper facade, without the people in front |
 | `2-hora` | just over 1 MB, resized |
+| `public/og.jpg` | the actor's portrait, cropped for link previews |
 
 No picture for the ballet group and Children's Day: the photos and the poster show children. For the
 same reason most chess and ensemble photos are only linked as a page. The press cuttings are quoted
@@ -75,10 +76,13 @@ building of the Casa de Cultură, but not number 15 on strada General Teleman, s
 - Upcoming events.
 - Folk ensemble: rehearsals, enrolment, current leadership.
 - Chess club: days, ages, fee, coach, contests.
-- Ballet group: ages, days, fee, teacher, shows.
+- Ballet group: ages, days, fee, teacher, shows, a photo without recognisable children.
+- A photo of Cinema Dacia.
+- Names of partners and sponsors.
 
 ## For the next site
 
+- Browsers break "10:00–17:00" after the dash on phones. `nb()` in `ui.tsx` keeps hours, "nr. 2" and hyphenated words together.
 - Almost every fact was in a poster, a photo or a newspaper scan.
 - WordPress keeps reduced copies next to the originals (`-1024x683`, `-724x1024`). The height is rounded either way: try it before linking.
 - Check each linked file by number: two ensemble photos were mixed up here until a screenshot showed it.

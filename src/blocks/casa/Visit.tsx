@@ -1,7 +1,7 @@
 import React from 'react'
 
 import { getFooter, type LinkItem, type Place } from '@/components/casa/content'
-import { A, Button, Missing } from '@/components/casa/ui'
+import { A, Button, Missing, nb } from '@/components/casa/ui'
 
 const PlaceCard: React.FC<{ place: Place; link?: LinkItem }> = ({ place: p, link }) => (
   <div>
@@ -10,7 +10,7 @@ const PlaceCard: React.FC<{ place: Place; link?: LinkItem }> = ({ place: p, link
       <div>
         <dt>Adresa</dt>
         <dd>
-          {p.address}
+          {nb(p.address)}
           <br />
           <A href={p.map}>Pe hartă</A>
         </dd>
@@ -19,7 +19,7 @@ const PlaceCard: React.FC<{ place: Place; link?: LinkItem }> = ({ place: p, link
         <dt>Program</dt>
         <dd>
           {p.hours.map((h) => (
-            <span key={h}>{h}</span>
+            <span key={h}>{nb(h)}</span>
           ))}
         </dd>
       </div>

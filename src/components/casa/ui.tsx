@@ -4,11 +4,16 @@ import React from 'react'
 import type { EventDoc, Img, LinkItem } from './content'
 import { formatRange } from './dates'
 
-/** Keeps "într-o" and "Boeing-Boeing" on one line: browsers break after the hyphen. */
-export const nb = (s: string) => s.replace(/(\p{L})-(?=\p{L})/gu, '$1-\u2060')
+/** Keeps "într-o", "10:00–17:00" and "nr. 2" on one line: browsers break after the hyphen or dash. */
+export const nb = (s: string) =>
+  s
+    .replace(/(\p{L})-(?=\p{L})/gu, '$1-\u2060')
+    .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
+    .replace(/\bnr\. /g, 'nr.\u00a0')
 
 /** "2–15 septembrie 2024". */
-export const when = (e: Pick<EventDoc, 'start' | 'end'>) => formatRange(e.start, e.end)
+export const when = (e: Pick<EventDoc, 'start' | 'end'>) =>
+  nb(formatRange(e.start, e.end)).replace(/(\d) (?=\p{L})/gu, '$1\u00a0')
 
 export const Photo: React.FC<{
   image: Img

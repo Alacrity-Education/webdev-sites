@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import React from 'react'
 
 import { getEvents } from '@/components/casa/content'
+import { formatRange } from '@/components/casa/dates'
 import { EventPicture } from '@/components/casa/EventList'
 import { A, Button, nb, when } from '@/components/casa/ui'
 import { generateMeta } from '@/utilities/generateMeta'
@@ -76,7 +77,7 @@ export default async function EventPage(args: Args) {
 export async function generateMetadata(args: Args): Promise<Metadata> {
   const e = await find(args)
   return generateMeta({
-    doc: { meta: { title: e?.title, description: e && `${e.summary} ${when(e)}.` } } as never,
+    doc: { meta: { title: e?.title, description: e && `${e.summary} ${formatRange(e.start, e.end)}.` } } as never,
     path: `/evenimente/${e?.slug ?? ''}`,
   })
 }
