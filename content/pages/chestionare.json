@@ -1,0 +1,35 @@
+{
+  "id": 10,
+  "slug": "chestionare",
+  "title": "Chestionare",
+  "_status": "published",
+  "hero": {
+    "title": "Chestionare de satisfacție",
+    "lead": "Răspunsurile ajută laboratorul să își îmbunătățească serviciile. Completarea durează cam 5 minute și se face pe site-ul oficial."
+  },
+  "layout": [
+    {
+      "blockType": "questionnaires"
+    },
+    {
+      "blockType": "facts",
+      "id": "evaluari",
+      "tone": "pale",
+      "title": "Evaluări",
+      "text": [
+        "Evaluarea chestionarelor completate, pe ani și semestre."
+      ],
+      "items": [
+        {
+          "label": "2017–2021",
+          "text": "[Alegeți anul și semestrul](https://www.biodim.ro/?menu=5&smenu=7)"
+        }
+      ],
+      "source": "Sursa: [pagina oficială cu chestionare](https://www.biodim.ro/?menu=5), citită la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Chestionare",
+    "description": "Chestionarul de satisfacție pentru pacienții laboratorului Biodim Timișoara și evaluările publicate."
+  }
+}

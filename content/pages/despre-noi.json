@@ -1,0 +1,57 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Laboratorul de analize medicale Biodim din Timișoara."
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "title": "Ce ne propunem",
+      "text": [
+        "Laboratorul nostru are ca scop efectuarea analizelor medicale la cele mai înalte niveluri, de aceea suntem echipați cu ultima generație de aparatură de laborator."
+      ],
+      "actions": [
+        {
+          "label": "Aparatura",
+          "href": "/aparatura"
+        },
+        {
+          "label": "Colectivul",
+          "href": "/colectiv"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Pe scurt",
+      "items": [
+        {
+          "label": "Analize",
+          "text": "[Lista analizelor](/analize): hematologie, biochimie, imunologie, microbiologie și analize de urină"
+        },
+        {
+          "label": "Punct de lucru",
+          "text": "{{points.0.address.0}}, [{{points.0.phone}}](tel:0755121402)"
+        },
+        {
+          "label": "Punct de recoltare",
+          "text": "{{points.1.address.0}}, [{{points.1.phone}}](tel:0747259021)"
+        },
+        {
+          "label": "Acreditare",
+          "text": "Prezentarea laboratorului menționează acreditarea RENAR din anul 2007. Pe [certificatul publicat](/acreditari), acreditarea inițială este din 23 noiembrie 2009, iar valabilitatea merge până la 5 noiembrie 2021."
+        }
+      ],
+      "source": "Sursa: paginile oficiale [Despre noi](https://www.biodim.ro/?menu=1), [Acreditări](https://www.biodim.ro/?menu=1&smenu=1) și [Contact](https://www.biodim.ro/?menu=6), citite la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Despre noi",
+    "description": "Laboratorul de analize medicale Biodim din Timișoara: prezentare, puncte de lucru și de recoltare, acreditare."
+  }
+}

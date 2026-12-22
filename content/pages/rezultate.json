@@ -1,0 +1,49 @@
+{
+  "id": 9,
+  "slug": "rezultate",
+  "title": "Rezultate",
+  "_status": "published",
+  "hero": {
+    "title": "Rezultate",
+    "lead": "Rezultatele se văd online. Medicii și pacienții intră prin aceeași pagină a laboratorului."
+  },
+  "layout": [
+    {
+      "blockType": "results",
+      "audiences": [
+        {
+          "title": "Pentru pacienți",
+          "needs": "Aveți nevoie de CNP și de cod."
+        },
+        {
+          "title": "Pentru medici",
+          "needs": "Aveți nevoie de codul de parafă și de parolă."
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Aveți întrebări despre rezultate?",
+      "items": [
+        {
+          "label": "{{points.0.name}}",
+          "text": "[{{points.0.phone}}](tel:0755121402), luni–vineri 8:00–17:00"
+        },
+        {
+          "label": "{{points.1.name}}",
+          "text": "[{{points.1.phone}}](tel:0747259021), luni–vineri 8:00–17:00"
+        }
+      ],
+      "source": "Sursa: pagina oficială de [contact](https://www.biodim.ro/?menu=6), citită la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "în cât timp sunt gata rezultatele și cum se ridică pe hârtie."
+    }
+  ],
+  "meta": {
+    "title": "Rezultate",
+    "description": "Rezultatele analizelor de la Biodim Timișoara: legătura către pagina oficială pentru pacienți și medici, și telefoanele laboratorului."
+  }
+}
