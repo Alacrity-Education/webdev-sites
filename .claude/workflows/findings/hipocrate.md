@@ -36,7 +36,9 @@ Official site: https://www.scoalapostlicealahipocrate.com/ (Romanian only).
 - Enrolment year: 2026–2027 (July 2026), the newest notice.
 - Graduates: 3128, from the P.A.S. of October 2024, not the older "about 3000". The 85% employment rate and the claim about the county hospital's staff were left out, because they are undated.
 - "First school": the claim about Constanța is attributed to the school. The P.A.S. says first in Romania.
-- Bus lines: from the undated flyer, marked so.
+- Bus lines: from the poster in the notice "Important" of 9 July 2026. The same poster calls admission a "concurs de dosare", so `/inscriere` says that too.
+- Map point: the building named after the school in OpenStreetMap. A search for the street and number returns a block of flats with the same number, 85 m away: search for the name of the organisation as well.
+- Secretariat, Monday to Friday 11:00–14:00: from the competition notice of 20 January 2026 (scanned PDF, page 2), about that competition only.
 
 ## Left out on purpose
 
@@ -48,6 +50,6 @@ Official site: https://www.scoalapostlicealahipocrate.com/ (Romanian only).
 - Number of places, enrolment deadline, and the period for 2027–2028.
 - Number, value and dates of the other instalments; what the 2500 lei cover.
 - The file "Oferta educațională 2025–2026": named on the official site.
-- Days on which the secretariat is open; address of the Facebook page.
+- Hours of the secretariat for the public, by day; address of the Facebook page.
 - Events calendar.
 - The original logo file and a larger photograph of the building.

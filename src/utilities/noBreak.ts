@@ -15,9 +15,12 @@ export const noBreak = <T>(value: T): T => {
       .replace(/\b(site-)(?=ul)/gi, `$1${JOINER}`)
       .replace(/\b(într-)(?=o|un)/gi, `$1${JOINER}`)
       .replace(/(\d–)(?=\d)/g, `$1${JOINER}`)
+      .replace(/\b(IX–)(?=XII)/g, `$1${JOINER}`)
+      .replace(/(confirmă-)(?=le)/gi, `$1${JOINER}`)
       .replace(/\bnr\. (?=\d)/g, `nr.${NBSP}`)
       .replace(/(\d) de lei\b/g, `$1${NBSP}de${NBSP}lei`)
       .replace(/(\d) (?=(ani|săptămâni)\b)/g, `$1${NBSP}`)
+      .replace(/(\d) de (?=săptămâni)/g, `$1${NBSP}de${NBSP}`)
       .replace(/\b(0\d{3}) (\d{3}) (\d{3})\b/g, `$1${NBSP}$2${NBSP}$3`) as T
   if (Array.isArray(value)) return value.map(noBreak) as T
   if (value && typeof value === 'object')

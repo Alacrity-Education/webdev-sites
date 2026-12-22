@@ -562,6 +562,10 @@ blockquote {
   padding-left: 1.25rem;
   border-left: 4px solid var(--ring);
 }
+.prose-text > blockquote,
+.prose-text > blockquote + * {
+  margin-top: 1.75rem;
+}
 blockquote p {
   font-size: 1.25rem;
   font-weight: 500;
