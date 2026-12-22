@@ -1,0 +1,127 @@
+{
+  "id": 5,
+  "slug": "imprumut",
+  "title": "Împrumut și restituire",
+  "meta": {
+    "description": "Câte cărți puteți împrumuta de la Biblioteca „V.A. Urechia” Galați, pentru cât timp, cum prelungiți, rezervați și restituiți."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Împrumut și restituire",
+      "lead": "Puteți avea acasă cel mult 4 documente în același timp, adunate din toate locațiile.",
+      "toc": [
+        {
+          "label": "Termene",
+          "href": "#termene"
+        },
+        {
+          "label": "Prelungire",
+          "href": "#prelungire"
+        },
+        {
+          "label": "Rezervare",
+          "href": "#rezervare"
+        },
+        {
+          "label": "Restituire",
+          "href": "#restituire"
+        },
+        {
+          "label": "Împrumut interbibliotecar",
+          "href": "#interbibliotecar"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "id": "termene",
+      "title": "Cât timp puteți păstra documentele",
+      "columns": [
+        "Document",
+        "Termen"
+      ],
+      "groups": [
+        {
+          "rows": [
+            [
+              "Cărți",
+              "28 de zile"
+            ],
+            [
+              "Documente multimedia și periodice",
+              "7 zile"
+            ],
+            [
+              "Cărți audio Daisy, pentru persoane nevăzătoare",
+              "14 zile"
+            ]
+          ]
+        }
+      ],
+      "note": "Zile calendaristice."
+    },
+    {
+      "blockType": "columns",
+      "items": [
+        {
+          "title": "Întârziere",
+          "text": [
+            "0,06 lei pe zi pentru fiecare document. Biblioteca organizează trei campanii pe an în care restanțierii sunt scutiți de această plată: de Ziua Bibliotecarului, la „Noaptea în Bibliotecă” și de Zilele Bibliotecii ([tarifele 2026](/taxe-si-tarife))."
+          ]
+        },
+        {
+          "title": "Carte pierdută",
+          "text": [
+            "Se înlocuiește cu același titlu, același autor, aceeași ediție și același număr de pagini. Altfel se achită prețul ei, potrivit Legii nr. 334/2002."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "prelungire",
+      "title": "Prelungire",
+      "text": [
+        "Termenul se prelungește o singură dată, înainte de expirare, cu aceeași durată, dacă nimeni altcineva nu a cerut documentul."
+      ],
+      "list": [
+        "la filială, în persoană",
+        "prin telefon: Filiala nr. 1, [0336 102 037](tel:+40336102037); Filiala nr. 2, [0336 100 009](tel:+40336100009); sediul central, [0236 411 037](tel:+40236411037), interior 121",
+        "prin e-mail: [vaurechia@gmail.com](mailto:vaurechia@gmail.com)"
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "rezervare",
+      "title": "Rezervare",
+      "text": [
+        "Intrați în [contul online](/contul-online), apăsați „Rezervare” și scrieți titlul dorit. Puteți rezerva și prin e-mail la [vaurechia@gmail.com](mailto:vaurechia@gmail.com), prin telefon sau la [filiale](/contact)."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "restituire",
+      "title": "Restituire",
+      "text": [
+        "La oricare dintre cele două filiale, inclusiv pentru cărțile luate de la sediul central. Stația de autoîmprumut și cutia de returnare se află la sediul central, închis acum publicului."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "interbibliotecar",
+      "title": "Împrumut interbibliotecar",
+      "text": [
+        "Dacă un document se găsește doar la altă bibliotecă, Biblioteca îl poate cere în numele dumneavoastră. Trimiteți o solicitare scrisă la [vaurechia@gmail.com](mailto:vaurechia@gmail.com). Se respectă termenul și condițiile bibliotecii care deține documentul."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "internet",
+      "title": "Internet și Wi-Fi",
+      "text": [
+        "Accesul la internet este gratuit o oră, pe baza permisului, apoi 2,50 lei pe oră. Pentru datele de conectare la Wi-Fi, întrebați bibliotecarul."
+      ]
+    }
+  ]
+}

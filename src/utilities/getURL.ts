@@ -17,10 +17,8 @@ export const getServerSideURL = () => {
 }
 
 /**
- * The public website, e.g. https://alacrity.education — the one address
- * search engines should know. Canonical links, og:url, social images and the
- * sitemap all use it, whichever host actually served the page: the same pages
- * are reachable on the CMS host and on *.pages.dev, and both point here.
+ * The public address of this website. Canonical links, og:url, social images
+ * and the sitemap all use it, whichever host served the page.
  */
 export const getSiteURL = () => {
   return trimSlash(process.env.NEXT_PUBLIC_SITE_URL || getServerSideURL())
