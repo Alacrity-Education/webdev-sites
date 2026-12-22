@@ -6,8 +6,8 @@ export type Hero = {
   title: string
   lead?: string
   actions?: Action[]
-  /** "tubes": the drawing of test tubes, in the laboratory's colours. Front page only. */
-  drawing?: 'tubes'
+  /** Front page only: one of the drawings in src/components/Drawing.tsx, in the laboratory's colours. */
+  drawing?: 'tubes' | 'microscope' | 'drop'
 }
 export type Block = { blockType: string } & Record<string, unknown>
 export type Page = {
@@ -30,14 +30,18 @@ export type Point = {
   id: string
   name: string
   address: string[]
-  phone: string
+  /** Only when this point has its own number; otherwise the laboratory's. */
+  phone?: string
   /** Everything done at this point, in the order it should be read. */
   services: Service[]
   note?: string
-  /** The point the laboratory itself marks on its map. */
-  lat: number
-  lng: number
+  /** The point the laboratory itself marks on its map. Without it, directions go by address and there is no map. */
+  lat?: number
+  lng?: number
 }
+
+/** `id` lets an audience on the results page point at a service other than the first. */
+export type ResultsService = { id?: string; url: string; label: string }
 
 /** content/globals/lab.json: every fact that belongs to the laboratory as a whole. */
 export type Lab = {
@@ -45,11 +49,16 @@ export type Lab = {
   legalName: string
   kind: string
   city: string
-  official: { url: string; label: string; contact: string }
+  /** Departments beside the laboratory, for example ["fizioterapie"]. Content marked with one that is not here disappears. */
+  departments?: string[]
+  /** `form`: the contact page of the official website has a form. */
+  official: { url: string; label: string; contact: string; form?: boolean }
   /** When the official pages were last read. */
   checked: string
-  contact: { phone: string; tel: string; email: string }
-  results: { url: string; label: string }
+  /** `phone` as published. The dial form, {{contact.tel}}, is worked out from it in src/data/site.ts. */
+  contact: { phone: string; email?: string }
+  /** Services where results are read, the main one first. */
+  results?: ResultsService[]
   logo: { src: string; light: string; width: number; height: number }
   /** Colours, written as CSS variables on <html>. */
   theme: Record<string, string>
@@ -61,9 +70,8 @@ export type Test = { name: string; note?: string; price?: string }
 export type TestGroup = { id: string; name: string; tests: Test[] }
 export type Tests = {
   source: string
-  intro: string
   /** Shown in the search box; must find something. */
-  example: string
+  example?: string
   footnote?: string
   /** Date of the published price list; leave out when no prices are published. */
   pricesFrom?: string
@@ -85,13 +93,13 @@ export type Accreditation = {
 }
 
 /** content/globals/preparation.json: only rules the laboratory publishes. No rules: the page asks visitors to call. */
-export type Preparation = { source?: string; rules: { title: string; items: string[] }[]; missing: string }
+export type Preparation = { source?: string; rules?: { title: string; items: string[] }[]; missing?: string }
 
 /** content/globals/questionnaires.json */
 export type Questionnaire = {
   id: string
   title: string
   text: string
-  topics: string[]
+  topics?: string[]
   action: Action
 }

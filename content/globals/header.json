@@ -75,12 +75,13 @@
           "href": "/contact"
         },
         {
-          "label": "Punct de recoltare și program",
+          "label": "{{^mai-multe-puncte}}Punct{{/mai-multe-puncte}}{{#mai-multe-puncte}}Puncte{{/mai-multe-puncte}} de recoltare și program",
           "href": "/puncte-de-recoltare"
         }
       ]
     },
     {
+      "if": "fizioterapie",
       "label": "Cabinet fizioterapie",
       "children": [
         {

@@ -1,10 +1,14 @@
 import React from 'react'
 import type { MenuLink } from '@/Header/SiteMenu'
 import { A } from '@/components/Md'
+import { Address } from '@/blocks/Visit'
 import { getGlobal, getLab, getNav } from '@/data/site'
-import { tel } from '@/utilities/siteMetadata'
+import { tel } from '@/utilities/phone'
 
-type FooterData = { legal: MenuLink[]; notice: string }
+type FooterData = { legal?: MenuLink[]; notice: string }
+
+/** With more collection points than this, the footer shows the first ones and a link to all. */
+const MOST = 4
 
 /** Contact details, then the same groups as the menu. */
 export async function Footer() {
@@ -12,9 +16,9 @@ export async function Footer() {
   const single = nav.items.filter((i) => !i.children) as MenuLink[]
   const columns = [
     ...nav.items.filter((i) => i.children).map((i) => ({ title: i.label, links: i.children as MenuLink[] })),
-    { title: 'Alte pagini', links: [{ label: 'Prima pagină', href: '/' }, ...single, ...f.legal] },
+    { title: 'Alte pagini', links: [{ label: 'Prima pagină', href: '/' }, ...single, ...(f.legal ?? [])] },
   ]
-  const [main] = lab.points
+  const several = lab.points.length > 1
   return (
     <footer className="site-footer">
       <div className="wrap">
@@ -24,19 +28,32 @@ export async function Footer() {
             <img alt="" height={lab.logo.height} loading="lazy" src={lab.logo.light} width={lab.logo.width} />
             <p>
               {lab.legalName}
-              {main!.address.map((l) => (
-                <span className="line" key={l}>
-                  {l}
-                </span>
-              ))}
+              {!several && <Address point={lab.points[0]!} />}
             </p>
+            {several && (
+              <ul>
+                {lab.points.slice(0, MOST).map((p) => (
+                  <li key={p.id}>
+                    <strong>{p.name}</strong>
+                    <Address point={p} />
+                  </li>
+                ))}
+                {lab.points.length > MOST && (
+                  <li>
+                    <A href="/puncte-de-recoltare">Toate cele {lab.points.length} puncte de recoltare</A>
+                  </li>
+                )}
+              </ul>
+            )}
             <p>
               <a className="phone" href={tel(lab.contact.phone)}>
                 {lab.contact.phone}
               </a>
-              <a className="phone" href={`mailto:${lab.contact.email}`}>
-                {lab.contact.email}
-              </a>
+              {lab.contact.email && (
+                <a className="phone" href={`mailto:${lab.contact.email}`}>
+                  {lab.contact.email}
+                </a>
+              )}
             </p>
           </div>
           <div className="footer-groups">

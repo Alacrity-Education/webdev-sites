@@ -66,25 +66,31 @@ p { text-wrap: pretty; }
 @media (max-width: 47.99rem) { .header-phone-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 @media (max-width: 30rem) { :root { --header: 4.75rem; } .brand img { width: 7.75rem; } }
 
-/* First screen: text beside the drawn tubes, which stand on its lower edge */
+/* First screen: text beside the drawing, which stands on its lower edge */
 .hero { overflow: hidden; background: var(--pale); }
 .hero > .wrap { display: grid; gap: 2rem clamp(2rem, 5vw, 5rem); padding-top: clamp(2.25rem, 6vw, 5rem); }
 .hero .lead { max-width: 34rem; margin-top: 1.125rem; }
 .hero .actions { margin-top: 1.75rem; }
-.tubes { width: 100%; margin-bottom: -1px; height: auto; max-width: 26rem; margin-inline: auto; }
+.drawing { width: 100%; margin-bottom: -1px; height: auto; max-width: 26rem; margin-inline: auto; }
 @media (min-width: 56rem) {
   .hero > .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: end; min-height: min(38rem, calc(100svh - var(--header) - 7rem)); }
   .hero .hero-text { align-self: center; padding-bottom: clamp(2.25rem, 6vw, 5rem); }
-  .tubes { max-width: none; }
+  .drawing { max-width: none; }
 }
 
 /* Hours, phone and address right under the first screen */
 .visit { padding-block: 1.75rem; background: var(--deep); color: #fff; }
 .visit dl { display: grid; gap: 1.25rem 2rem; }
-.visit dt { color: #cfe0d7; }
+.visit dt { color: var(--line); }
 .visit a { color: #fff; }
 .visit dl a { text-decoration-color: rgb(255 255 255 / .5); }
 .visit p { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid rgb(255 255 255 / .28); }
+/* Several collection points: one column for each */
+.visit-points { display: grid; gap: 1.5rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.visit-points h2 { color: #fff; font-size: 1.25rem; }
+.visit-points li > * + * { margin-top: .375rem; }
+.visit-phone { margin-bottom: 1.25rem; }
+.visit .visit-phone { margin-top: 0; padding-top: 0; border-top: 0; }
 @media (min-width: 26rem) { .visit dl { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 47.99rem) { .visit dl > :last-child { grid-column: 1 / -1; } }
 @media (min-width: 64rem) { .visit dl { grid-template-columns: repeat(3, auto) minmax(0, 20rem); justify-content: space-between; } }
@@ -195,14 +201,18 @@ p { text-wrap: pretty; }
 
 .placeholder { max-width: 52rem; padding: .875rem 1.125rem; border: 2px dashed var(--muted); border-radius: var(--radius); }
 
+/* Contact page with several points */
+.contact-points { display: grid; gap: 1.5rem; margin-top: 2.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+
 /* Footer */
 .site-footer { padding-block: 3rem 2rem; background: var(--deep); color: #fff; font-size: 1.0625rem; }
 .footer-grid { display: grid; gap: 2.5rem 4rem; }
 .footer-lab img { width: 10rem; margin-bottom: 1.25rem; }
-.footer-lab p + p { margin-top: .75rem; }
+.footer-lab ul { display: grid; gap: .75rem; }
+.footer-lab ul + p, .footer-lab p + ul, .footer-lab p + p { margin-top: .75rem; }
 .footer-lab a { overflow-wrap: anywhere; }
 .footer-groups { display: grid; gap: 2rem; }
-.site-footer h2 { margin-bottom: .375rem; font-size: 1.0625rem; letter-spacing: 0; color: #cfe0d7; }
+.site-footer h2 { margin-bottom: .375rem; font-size: 1.0625rem; letter-spacing: 0; color: var(--line); }
 .site-footer li a { display: inline-block; padding-block: .3125rem; text-decoration-color: transparent; }
 .site-footer li a:hover { text-decoration-color: currentColor; }
 .footer-notice { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / .28); }

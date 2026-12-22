@@ -1,22 +1,15 @@
 'use client'
 import React from 'react'
-import { DAYS, type Hours, openStatus, todayInWeek, weekday } from '@/hours/dates'
+import { DAYS, type Hours, openStatus, todayInWeek, weekday, weekRows } from '@/hours/dates'
 import { useNow } from '@/hours/useNow'
 
 const NOTHING: number[] = []
-const clock = (t: string) => t.replace(/^0/, '')
 const capital = (s: string) => s[0]!.toUpperCase() + s.slice(1)
 
 /** The published week, equal days together, with today marked and "open now". For laboratories that publish the days. */
 export const WeekHours: React.FC<{ hours: Hours; unknown?: number[] }> = ({ hours, unknown = NOTHING }) => {
   const now = useNow()
-  const text = hours.week.map((d, i) => (unknown.includes(i) ? 'nepublicat' : d ? d.map(clock).join('–') : 'închis'))
-  const rows: { from: number; to: number; text: string }[] = []
-  text.forEach((t, i) => {
-    const last = rows.at(-1)
-    if (last?.text === t) last.to = i
-    else rows.push({ from: i, to: i, text: t })
-  })
+  const rows = weekRows(hours, unknown)
   const today = now && todayInWeek(now, hours)
   // Nothing published for some days: "closed" and "opens on ..." would be guesses, so only "open" is said.
   const status = now && openStatus(now, hours)

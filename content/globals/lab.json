@@ -3,21 +3,26 @@
   "legalName": "Bioanaliza S.R.L.",
   "kind": "Laborator de analize medicale",
   "city": "Vaslui",
+  "departments": [
+    "fizioterapie"
+  ],
   "official": {
     "url": "https://bioanalizavs.ro/",
     "label": "bioanalizavs.ro",
-    "contact": "https://bioanalizavs.ro/?menu=26"
+    "contact": "https://bioanalizavs.ro/?menu=26",
+    "form": true
   },
   "checked": "22 decembrie 2026",
   "contact": {
     "phone": "0235 311 864",
-    "tel": "+40235311864",
     "email": "bioanaliza.vaslui@gmail.com"
   },
-  "results": {
-    "url": "https://rezultate.smartlabs.ro/",
-    "label": "Deschideți rezultatele"
-  },
+  "results": [
+    {
+      "url": "https://rezultate.smartlabs.ro/",
+      "label": "Deschideți rezultatele"
+    }
+  ],
   "logo": {
     "src": "/logo.svg",
     "light": "/logo-alb.svg",
@@ -44,7 +49,6 @@
         "Str. Republicii nr. 321, sc. I, ap. 19",
         "Vaslui, județul Vaslui"
       ],
-      "phone": "0235 311 864",
       "services": [
         {
           "label": "Recoltare",

@@ -5,7 +5,7 @@
   "_status": "published",
   "hero": {
     "title": "Despre noi",
-    "lead": "Laborator de analize medicale și cabinet de fizioterapie, în Vaslui."
+    "lead": "Laborator de analize medicale{{#fizioterapie}} și cabinet de fizioterapie{{/fizioterapie}}, în Vaslui."
   },
   "layout": [
     {
@@ -30,6 +30,7 @@
           "text": "[Analize medicale](/analize): hematologie, biochimie medicală, imunologie și bacteriologie"
         },
         {
+          "if": "fizioterapie",
           "label": "Cabinet",
           "text": "[Fizioterapie](/fizioterapie)"
         },
@@ -47,6 +48,6 @@
   ],
   "meta": {
     "title": "Despre noi",
-    "description": "Bioanaliza S.R.L. din Vaslui, înființată în 2001: laborator de analize medicale și cabinet de fizioterapie."
+    "description": "Bioanaliza S.R.L. din Vaslui, înființată în 2001: laborator de analize medicale{{#fizioterapie}} și cabinet de fizioterapie{{/fizioterapie}}."
   }
 }

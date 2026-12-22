@@ -1,10 +1,10 @@
 {
   "id": 13,
   "slug": "puncte-de-recoltare",
-  "title": "Punct de recoltare și program",
+  "title": "{{^mai-multe-puncte}}Punct{{/mai-multe-puncte}}{{#mai-multe-puncte}}Puncte{{/mai-multe-puncte}} de recoltare și program",
   "_status": "published",
   "hero": {
-    "title": "Punct de recoltare și program",
+    "title": "{{^mai-multe-puncte}}Punct{{/mai-multe-puncte}}{{#mai-multe-puncte}}Puncte{{/mai-multe-puncte}} de recoltare și program",
     "lead": "Recoltarea și eliberarea rezultatelor se fac în același loc."
   },
   "layout": [
@@ -14,7 +14,7 @@
     }
   ],
   "meta": {
-    "title": "Punct de recoltare și program",
+    "title": "{{^mai-multe-puncte}}Punct{{/mai-multe-puncte}}{{#mai-multe-puncte}}Puncte{{/mai-multe-puncte}} de recoltare și program",
     "description": "Punctul de recoltare Bioanaliza din Vaslui: adresă, ore de recoltare și de eliberare a rezultatelor, traseu."
   }
 }

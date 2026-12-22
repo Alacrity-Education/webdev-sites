@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import React from 'react'
 import type { Action } from '@/types'
+import { tel } from '@/utilities/phone'
 
 /** Text from the content files: **bold** and [link](address). Nothing else. */
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
@@ -15,7 +16,7 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
       {children}
     </Link>
   ) : (
-    <a className={className} href={href}>
+    <a className={className} href={href.startsWith('tel:') ? tel(href) : href}>
       {children}
       {/^https?:/.test(href) && (
         <>

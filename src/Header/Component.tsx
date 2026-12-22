@@ -2,7 +2,7 @@ import Link from 'next/link'
 import React from 'react'
 
 import { getLab, getNav } from '@/data/site'
-import { tel } from '@/utilities/siteMetadata'
+import { tel } from '@/utilities/phone'
 import { type MenuItem, type MenuLink, SiteMenu } from './SiteMenu'
 import './site-menu.css'
 

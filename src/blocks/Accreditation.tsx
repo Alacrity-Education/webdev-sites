@@ -7,28 +7,28 @@ import { Section, type SectionProps, Source } from './Section'
 
 /** Certificate number, standard and dates, then every page of the document, whole. */
 export const AccreditationBlock: React.FC<SectionProps> = async (section) => {
-  const [{ facts, documents, source }, { checked }] = await Promise.all([getGlobal<Accreditation>('accreditation'), getLab()])
+  const [{ facts = [], documents = [], source }, { checked }] = await Promise.all([getGlobal<Accreditation>('accreditation'), getLab()])
   return (
     <Section {...section}>
-      <dl className="facts">
+      {facts.length > 0 && <dl className="facts">
         {facts.map((f) => (
           <div key={f.label}>
             <dt>{f.label}</dt>
             <dd>{f.text}</dd>
           </div>
         ))}
-      </dl>
-      <ul className="documents">
+      </dl>}
+      {documents.length > 0 && <ul className="documents">
         {documents.map((d) => (
           <li key={d.href}>
             <Picture media={d.image} />
             <A href={d.href}>{d.label}</A>
           </li>
         ))}
-      </ul>
-      <Source>
+      </ul>}
+      {source && <Source>
         Documente de pe <A href={source}>pagina oficială de acreditări</A>, citită la {checked}.
-      </Source>
+      </Source>}
     </Section>
   )
 }

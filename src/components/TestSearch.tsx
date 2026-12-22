@@ -1,11 +1,11 @@
 'use client'
 import React, { useEffect, useState } from 'react'
 import type { TestGroup } from '@/types'
-import { count, fold } from '@/utilities/text'
-import { tel } from '@/utilities/siteMetadata'
+import { alternatives, count, fold } from '@/utilities/text'
+import { tel } from '@/utilities/phone'
 
 /** The list of tests, filtered by text and group. The address keeps the search, so it can be shared. */
-export const TestSearch: React.FC<{ groups: TestGroup[]; example: string; phone: string }> = ({ groups, example, phone }) => {
+export const TestSearch: React.FC<{ groups: TestGroup[]; example?: string; phone: string }> = ({ groups, example, phone }) => {
   const [q, setQ] = useState('')
   const [group, setGroup] = useState('')
 
@@ -32,7 +32,7 @@ export const TestSearch: React.FC<{ groups: TestGroup[]; example: string; phone:
       ...g,
       tests: g.tests.filter((t) => {
         const text = fold(`${t.name} ${t.note ?? ''} ${g.name}`)
-        return words.every((w) => text.includes(w))
+        return words.every((w) => alternatives(w).some((a) => text.includes(a)))
       }),
     }))
     .filter((g) => g.tests.length)
@@ -43,7 +43,7 @@ export const TestSearch: React.FC<{ groups: TestGroup[]; example: string; phone:
       <form className="search" onSubmit={(e) => e.preventDefault()} role="search">
         <label htmlFor="t-q">Căutați o analiză</label>
         <div>
-          <input id="t-q" onChange={(e) => update(e.target.value, group)} placeholder={`de exemplu ${example}`} type="search" value={q} />
+          <input id="t-q" onChange={(e) => update(e.target.value, group)} placeholder={example && `de exemplu ${example}`} type="search" value={q} />
         </div>
         <fieldset>
           <legend className="sr">Grupa</legend>

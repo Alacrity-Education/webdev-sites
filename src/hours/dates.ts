@@ -15,6 +15,23 @@ const MONTHS = [
 ]
 /** Monday first, like Hours.week. */
 export const DAYS = ['luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă', 'duminică']
+/** The week with equal days together. `unknown`: days for which nothing is published. */
+export const weekRows = (hours: Hours, unknown: number[] = []) => {
+  const rows: { from: number; to: number; text: string; open: boolean }[] = []
+  hours.week.forEach((d, i) => {
+    const text = unknown.includes(i) ? 'nepublicat' : d ? d.map((t) => t.replace(/^0/, '')).join('–') : 'închis'
+    const last = rows.at(-1)
+    if (last?.text === text) last.to = i
+    else rows.push({ from: i, to: i, text, open: !!d && !unknown.includes(i) })
+  })
+  return rows
+}
+/** "luni–vineri 7:00–15:00, sâmbătă 8:00–12:00" */
+export const weekInShort = (hours: Hours, unknown?: number[]) =>
+  weekRows(hours, unknown)
+    .filter((r) => r.open)
+    .map((r) => `${DAYS[r.from]}${r.to > r.from ? `–${DAYS[r.to]}` : ''} ${r.text}`)
+    .join(', ')
 export const DAYS_SHORT = ['lu', 'ma', 'mi', 'jo', 'vi', 'sâ', 'du']
 
 // Dates are plain YYYY-MM-DD strings; noon UTC keeps the day the same everywhere.

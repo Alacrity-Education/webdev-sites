@@ -5,7 +5,7 @@
   "_status": "published",
   "hero": {
     "title": "Analize medicale în Vaslui",
-    "lead": "Laborator cu hematologie, biochimie, imunologie și bacteriologie, plus cabinet de fizioterapie.",
+    "lead": "Laborator cu hematologie, biochimie, imunologie și bacteriologie{{#fizioterapie}}, plus cabinet de fizioterapie{{/fizioterapie}}.",
     "drawing": "tubes",
     "actions": [
       {
@@ -58,6 +58,7 @@
       ]
     },
     {
+      "if": "fizioterapie",
       "blockType": "text",
       "tone": "pale",
       "title": "Cabinet de fizioterapie",
@@ -73,7 +74,7 @@
     }
   ],
   "meta": {
-    "title": "Bioanaliza Vaslui: analize medicale și fizioterapie",
-    "description": "Laborator de analize medicale și cabinet de fizioterapie în Vaslui, str. Republicii nr. 321. Program de recoltare, lista analizelor, rezultate online, telefon {{contact.phone}}."
+    "title": "Bioanaliza Vaslui: analize medicale{{#fizioterapie}} și fizioterapie{{/fizioterapie}}",
+    "description": "Laborator de analize medicale{{#fizioterapie}} și cabinet de fizioterapie{{/fizioterapie}} în Vaslui, str. Republicii nr. 321. Program de recoltare, lista analizelor, rezultate online, telefon {{contact.phone}}."
   }
 }

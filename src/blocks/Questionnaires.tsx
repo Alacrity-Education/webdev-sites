@@ -6,8 +6,8 @@ import { Section, type SectionProps } from './Section'
 
 /** What each questionnaire asks and a link to it. The answers are sent from the official website only. */
 export const Questionnaires: React.FC<SectionProps & { only?: string[] }> = async ({ only, ...section }) => {
-  const all = await getGlobal<{ items: Questionnaire[] }>('questionnaires')
-  const items = only ? only.map((id) => all.items.find((q) => q.id === id)!) : all.items
+  const all = await getGlobal<{ items?: Questionnaire[] }>('questionnaires')
+  const items = (all.items ?? []).filter((q) => !only || only.includes(q.id))
   const H = section.title ? 'h3' : 'h2'
   return (
     <Section {...section}>
@@ -16,11 +16,13 @@ export const Questionnaires: React.FC<SectionProps & { only?: string[] }> = asyn
           <li className="card" id={q.id} key={q.id}>
             <H>{q.title}</H>
             <p>{q.text}</p>
-            <ul className="dots">
-              {q.topics.map((t) => (
-                <li key={t}>{t}</li>
-              ))}
-            </ul>
+            {q.topics && (
+              <ul className="dots">
+                {q.topics.map((t) => (
+                  <li key={t}>{t}</li>
+                ))}
+              </ul>
+            )}
             <Buttons actions={[q.action]} />
           </li>
         ))}

@@ -149,6 +149,8 @@ export const data = {
     if (!doc) throw new Error(`content/${args.collection}: no document with id ${args.id}`)
     return r.resolve(doc, args.depth ?? 2)
   },
+  /** Files that a site may leave out, such as equipment.json. */
+  hasGlobal: (slug: string) => fs.existsSync(path.join(ROOT, 'globals', `${slug}.json`)),
   findGlobal: async (args: { slug: string; depth?: number }) =>
     reader().resolve(readJSON(path.join(ROOT, 'globals', `${args.slug}.json`)), args.depth ?? 2),
   count: async (args: FindArgs) => ({ totalDocs: query(args).docs.length }),

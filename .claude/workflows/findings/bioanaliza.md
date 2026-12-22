@@ -2,44 +2,60 @@
 
 Official website: https://bioanalizavs.ro/ (read 22 December 2026, Romanian only, no robots.txt, a general copyright line in the footer).
 
-## How to adapt it to another laboratory
+## How to make a sister site
 
-Copy `src/`, `postcss.config.js` and `content/` from this branch, then replace content. No component or CSS file names the laboratory.
+1. Start clean: `scripts/webdev new <name>`, go to the folder it prints, then
 
-**The same in every laboratory of this kind**
+       git fetch -q origin
+       git rm -rq src content public
+       git checkout origin/site/bioanaliza -- src content public postcss.config.js
 
-- Pages: about, accreditations, equipment, staff, patients' rights, personal data, list of tests, preparation, results, questionnaire, contact, collection points and hours.
-- Components in `src/blocks/`, the search (`src/components/TestSearch.tsx`), the hours logic (`src/hours/`, `src/components/WeekHours.tsx`), the map from coordinates (`MapFrame.tsx`), menu, group row under the title (`GroupNav.tsx`), footer.
-- The results rule: one link to the laboratory's public login page, the same for doctors and patients. No form here.
-- The list of insured persons' rights is legal text that laboratories often publish. Check that this one does, and compare it line by line.
-- The footer notice.
+   Without the first command the template's pages and Alacrity's content stay in the site. Read the laboratory's whole website before the next step.
+2. Fill in `content/globals/lab.json`: names, town, official address, date read, colours, logo size, results services, collection points.
+   - `contact.phone` is the only place for the main number; write it as published (`0…`, `40…`, `+40…`, `0040…`, mobile, `… int. 12`). One number in each field.
+     Texts use `{{contact.phone}}` and `[{{contact.phone}}](tel:{{contact.tel}})`; `contact.tel` is worked out, never written. A point gets `phone` only if it has its own.
+   - `official.form`: `true` only if the official contact page has a form. `contact.email` may be left out.
+   - All ten colours in `theme` are needed. White text stands on `brand` and `deep`; `line` is also the colour of headings on `deep`.
+3. Switches. `"departments": ["fizioterapie"]` keeps the physiotherapy page, menu group, questionnaire and texts. Without it (`[]`) all of them disappear;
+   then delete `content/pages/fizioterapie.json` and the `fizioterapie` entries of `equipment.json`, `staff.json`, `questionnaires.json`, so none of Bioanaliza's data stays in the public branch.
+   Another department works the same way: put its name in `departments`, and `"if": "<name>"` on its page, menu item, block, row or questionnaire.
+   In a text: `{{#name}}with it{{/name}}`, `{{^name}}without it{{/name}}`. `mai-multe-puncte` is on by itself when there are two or more points.
+4. Replace the other files in `content/globals/`. Delete a file the laboratory has no data for; never leave Bioanaliza's data in it.
 
-**To replace**
+   | File | If it is missing |
+   | --- | --- |
+   | `equipment.json`, `staff.json` | section, page, menu item and links disappear |
+   | `questionnaires.json` | the section disappears; delete the "Evaluări" block in `chestionar.json` too, then page and menu group go |
+   | `accreditation.json` | page and menu item disappear |
+   | `tests.json` | `/analize` shows "De completat" with the phone; the front page section disappears |
+   | `preparation.json` or its `rules` | `/pregatire` shows "De completat" with the phone |
+   | `results` in `lab.json` | `/rezultate` shows "De completat" with the phone |
+   | prices and `noPrices` in `tests.json` | "De completat: prețurile" under the list |
+5. Rewrite every file in `content/pages/`: texts, `meta`, source links. Delete pages the laboratory has no text for; menu items and buttons to them disappear by themselves, and links inside texts become plain words.
+   Look at sentences that are true only for Bioanaliza: "Laborator din 2001", "48 de ore", the notes in `home.json`, `contact.json`, `puncte-de-recoltare.json`, `rezultate.json`, the legal text in `drepturile-pacientilor.json`.
+6. Choose the drawing in `home.json`: `"drawing": "tubes"`, `"microscope"` or `"drop"`. Bioanaliza has the tubes; agree with the other sisters so that neighbours differ. Colours follow `theme`.
+7. Rewrite `header.json` (the laboratory's own menu, its order and labels) and `footer.json` (legal links).
+8. Replace every file in `public/` (`logo.svg`, `logo-alb.svg` for the dark footer, `favicon.svg`, `og.png`, `images/`) and in `content/media/`. Remove the `image` fields that point to photos you do not have.
+9. Typeface, if wanted: `src/app/layout.tsx`. The menu is a bar from 1400 px; change that in `site-menu.css` and `globals.css` if yours is shorter.
+10. `scripts/webdev build`, then serve `out` and run the tools from the newest `origin/main`: `crawl.mjs` (the build does not check links), `contrast.mjs`, `menu-test.mjs`. Look at the front page, `/contact` and `/puncte-de-recoltare` at 1440 and 375 px.
+11. Search for what is left of Bioanaliza. Nothing may be printed, except a results service that is really yours too:
 
-| What | Where |
-| --- | --- |
-| Name, address, phone, e-mail, official address, date read, results address, logo, colours, collection points with hours | `content/globals/lab.json` |
-| Tests, groups, search example, prices with their date | `content/globals/tests.json` |
-| Equipment and staff, by department | `equipment.json`, `staff.json` |
-| Certificate facts and pages | `accreditation.json`, `content/media/1x-document.json` |
-| Preparation rules | `preparation.json` |
-| Questionnaires | `questionnaires.json` |
-| Menu and legal links | `header.json`, `footer.json` |
-| Page texts and source links | `content/pages/`: every address on the official site is in these files |
-| Photos, logo, favicon, share image | `content/media/`, `public/` |
-| Extra departments (here physiotherapy) | `content/pages/fizioterapie.json`, or delete it with its menu group |
-| Typeface, if wanted | `src/app/layout.tsx` (Next.js needs its name in the code) |
+        grep -rnilE 'bioanaliz|vaslui|republicii|311 ?864|smartlabs|LM 324|carjan|campanu|coropceanu|mihalcea|iordachi|buruiana|bezerghian|adochitei|46\.6311|27\.7287' content src public out
+        ls public public/images content/media     # every picture must be yours: grep cannot read them
+
+    Without physiotherapy also `grep -rniE 'fizio|kineto' out --include='*.html'`.
 
 **Notes on the content files**
 
-- `{{contact.phone}}` in any text takes the value from `lab.json`; lists work too: `{{points.0.address.0}}`. An unknown name fails the build.
+- An unknown `{{name}}` stops the build. Lists work: `{{points.0.address.0}}`. `{{points.0.services.1.time}}` (in `rezultate.json`) needs a `time`: with week hours, write the sentence yourself.
 - Hours published without days: `"time": "7:30–9:30"`. With days: `"hours": {"week": [["07:00","15:00"], …7 entries, null = closed], "special": {"periods": []}, "holidays": "ask"}`, which adds the week table, the mark for today and "open now". `"unknown": [5, 6]` marks days the laboratory says nothing about, so they are never called closed.
-- Several collection points: add them to `points`. The first one is used on the front page, in the footer and on the contact page.
+- Several points: all are shown on the front page, on the contact page and in the footer (there the first four and a link). `lat` and `lng` may be left out: directions then go by address and there is no map button.
+- Several results services: `"results": [{"id": "a", "label": "…", "url": "…"}, {"id": "b", …}]`; in `rezultate.json` give an audience `"service": "b"`. Without `service` it gets the first. Always the public login page, never a form here.
 - Prices: `"price": "25 lei"` on a test and `"pricesFrom": "1 martie 2026"` in the file. Leave out `noPrices` then.
-- Preparation rules: `"rules": [{"title": "…", "items": ["…"]}]` and `"source"`. With no rules the page shows a placeholder and the phone number.
-- `"drawing": "tubes"` on the front page takes its colours from `lab.json`. A clinic without a laboratory needs another picture.
-- The logo was redrawn from the header picture. The staff photo and the equipment picture have their contrast restored, so they are copies (originals: `images/personal_backup.png` and `images/instruments_lab_backup.png` on the official site).
-- The menu is a bar from 1400 px: six items with long labels, the logo and the phone number do not fit below that. Change it in `site-menu.css` and `globals.css`.
+- Preparation rules: `"rules": [{"title": "…", "items": ["…"]}]` and `"source"`.
+- The search knows that "sânge" also means "sanguin", "hemo-", "seric" and "-emie" (`src/utilities/text.ts`).
+- The list of insured persons' rights is legal text that laboratories often publish. Check that this one does, and compare it line by line.
+- The staff photo and the equipment picture of Bioanaliza have their contrast restored, so they are copies (originals: `images/personal_backup.png` and `images/instruments_lab_backup.png` on the official site). The logo was redrawn from the header picture.
 
 ## Original menu and where each item went
 
