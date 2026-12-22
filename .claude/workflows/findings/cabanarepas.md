@@ -32,3 +32,4 @@ The names Cerepes, Sabas and Tekeres are written as in the source: their Romania
 - Labels over an SVG are HTML, so they stay readable on phones. `contrast.mjs` then compares white labels with the page background and reports them wrongly.
 - Barlow has no good glyphs for ′ and ″: write coordinates as decimals.
 - The wordmark was traced with `potrace` from the alpha channel, enlarged 12 times.
+- Labels over a small map cover its lines on phones: move them there and look at 320 px.

@@ -496,6 +496,13 @@ figcaption {
   left: 28%;
   top: 80%;
 }
+/* On a narrow map the label would cover the lift line and the pin. */
+@media (max-width: 639px) {
+  .map__label--lift {
+    left: 58%;
+    top: 15%;
+  }
+}
 
 /* First screens */
 .home-hero {
