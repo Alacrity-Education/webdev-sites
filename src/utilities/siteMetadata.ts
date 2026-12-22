@@ -1,34 +1,27 @@
-/**
- * Site-wide metadata defaults.
- *
- * Kept in one module because the same name previously appeared as a literal in
- * six places — the SEO plugin, the OG defaults, generateMeta and three page
- * titles — which is how they drifted out of sync in the first place.
- */
+/** Site-wide metadata and the school's contact details, as published on its own website. */
+export const SITE_NAME = 'Școala de șoferi HENIU Bistrița'
 
-export const SITE_NAME = 'Alacrity Education'
-
-export const SITE_TAGLINE = 'Chaotic curiosity, rigorous engineering'
+export const SITE_TAGLINE =
+  'Școală de șoferi în Autogara Bistrița: cursuri pentru categoriile B, C, CE și D, acte necesare și vizită medicală gratuită pentru cursanți.'
 
 /** Used where there is no document of its own to name. */
-export const SITE_TITLE = `${SITE_NAME} | ${SITE_TAGLINE}`
+export const SITE_TITLE = SITE_NAME
 
-/**
- * Social card image, relative to the site root. The navbar mark doubles as the
- * social image; it is square rather than the 1200x630 the platforms prefer, so
- * cards render it small rather than full-bleed.
- */
-export const SITE_OG_IMAGE = '/logo.png'
+/** Social card image, relative to the site root (1200x630). */
+export const SITE_OG_IMAGE = '/og.jpg'
 
-/**
- * Titles a page. A document gets `Its Title | Alacrity Education` rather than
- * the full tagline appended, which would run past what search results show.
- */
-export const titleFor = (docTitle?: string | null): string => {
-  if (!docTitle) return SITE_TITLE
-  // SEO titles written in the CMS often carry the brand already
-  // ("About Us | Alacrity Education"); appending it again doubles it.
-  return docTitle.toLowerCase().includes(SITE_NAME.toLowerCase())
-    ? docTitle
-    : `${docTitle} | ${SITE_NAME}`
+export const OFFICIAL_SITE = 'https://www.heniu.ro/'
+
+export const CONTACT = {
+  company: 'S.C. HENIU S.A.',
+  address: ['Str. Rodnei nr.\u00a01A', 'Autogara Bistrița'],
+  phone: '0263\u00a0234\u00a0243',
+  tel: 'tel:+40263234243',
+  email: 'contact@heniu.ro',
+  hours: 'Luni–vineri, 08:00–18:00',
+  /** A search for the address, not a confirmed point. */
+  map: 'https://www.openstreetmap.org/search?query=Strada%20Rodnei%201A%2C%20Bistri%C8%9Ba',
 }
+
+export const titleFor = (docTitle?: string | null): string =>
+  docTitle ? `${docTitle.replace(/\u2060/g, '')} | ${SITE_NAME}` : SITE_TITLE

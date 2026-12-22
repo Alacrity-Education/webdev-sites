@@ -1,0 +1,70 @@
+{
+  "id": 3,
+  "slug": "categorii",
+  "title": "Categorii și prețuri",
+  "meta": {
+    "description": "Categoriile B, C, CE și D la Școala de șoferi HENIU: vehiculele de școală, ce se plătește și unde."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Categorii și prețuri",
+      "lead": "Școala organizează cursuri pentru patru categorii: B, C, CE și D."
+    },
+    {
+      "blockType": "categories",
+      "title": "Categorii și vehicule",
+      "intro": "Date preluate de pe [site-ul oficial](https://www.heniu.ro/), consultat la 22 decembrie 2026.",
+      "note": "{{De confirmat de școală: vehiculele folosite acum la fiecare categorie}}"
+    },
+    {
+      "blockType": "table",
+      "id": "costuri",
+      "title": "Ce se plătește și unde",
+      "tint": true,
+      "intro": "Cereți sumele la școală înainte de înscriere.",
+      "columns": [
+        "Ce plătiți",
+        "Cât",
+        "Unde"
+      ],
+      "rows": [
+        [
+          "Cursul",
+          "{{De completat de școală: prețul pentru B, C, CE și D}}",
+          "{{De completat de școală}} Plata se poate face în rate."
+        ],
+        [
+          "Vizita medicală",
+          "Gratuit pentru cursanți",
+          "[Policlinica AutoMED](/vizita-medicala), în incinta școlii"
+        ],
+        [
+          "Taxa de examinare pentru categoria solicitată",
+          "{{De completat: suma}}",
+          "Biroul Taxe și Impozite"
+        ],
+        [
+          "Taxa pentru permisul de conducere",
+          "{{De completat: suma}}",
+          "CEC"
+        ]
+      ],
+      "note": "Locurile de plată sunt cele din lista de acte de pe [site-ul oficial](https://www.heniu.ro/), consultat la 22 decembrie 2026. Confirmați⁠-⁠le la școală înainte de a plăti."
+    },
+    {
+      "blockType": "prose",
+      "title": "Ce cuprinde cursul",
+      "text": [
+        "Pregătirea are o parte teoretică, în [sala proprie](/pregatire), și una practică, pe traseu.",
+        "{{De completat de școală, pentru fiecare categorie: orele de teorie și de conducere, ce este inclus în preț, numărul de rate, vârsta minimă și data următoarei serii}}"
+      ],
+      "links": [
+        {
+          "label": "Sunați: 0263 234 243",
+          "href": "tel:+40263234243"
+        }
+      ]
+    }
+  ]
+}
