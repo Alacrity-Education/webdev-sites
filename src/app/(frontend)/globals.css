@@ -242,6 +242,48 @@ small {
   --sm-radius: var(--radius);
 }
 
+@media (max-width: 23.99rem) {
+  .brand {
+    gap: 0.5rem;
+    font-size: 0.8125rem;
+  }
+  .brand img {
+    width: 2.75rem;
+  }
+  .brand strong {
+    font-size: 0.9375rem;
+  }
+  .site-header .wrap {
+    gap: 0.5rem;
+  }
+}
+/* Just above the phone menu, the seven items need a tighter bar. */
+@media (min-width: 64rem) and (max-width: 77.99rem) {
+  .site-header .wrap {
+    --gutter: 1.5rem;
+  }
+  .brand {
+    gap: 0.6rem;
+    font-size: 0.875rem;
+  }
+  .brand img {
+    width: 3rem;
+  }
+  .brand strong {
+    font-size: 1rem;
+  }
+  .site-header .sm {
+    font-size: 0.9375rem;
+  }
+  .site-header .sm-list {
+    gap: 0;
+  }
+  .site-header .sm-top,
+  .site-header .sm-plain > a {
+    padding-inline: 0.45rem;
+  }
+}
+
 /* ---------------------------------------------------- home opening */
 
 /* The photograph's own background is black, so the picture has no visible edge. */
@@ -255,6 +297,10 @@ small {
   width: 100%;
   aspect-ratio: 1083 / 760;
   object-fit: cover;
+  mask: linear-gradient(#000 78%, transparent);
+}
+.hero h1 span {
+  display: block;
 }
 .hero .wrap {
   position: relative;
@@ -295,12 +341,13 @@ small {
     max-width: none;
     height: 100%;
     aspect-ratio: 1083 / 833;
+    mask: linear-gradient(90deg, #000 82%, transparent);
   }
   .hero .wrap {
     padding-block: 3rem;
   }
   .hero h1 {
-    max-width: 9.5em;
+    max-width: 11em;
   }
   .hero .lead {
     max-width: 25rem;
@@ -309,6 +356,10 @@ small {
 @media (min-width: 48rem) and (max-width: 63.99rem) {
   .hero img {
     right: -11rem;
+    mask: none;
+  }
+  .hero .lead {
+    max-width: 20rem;
   }
 }
 

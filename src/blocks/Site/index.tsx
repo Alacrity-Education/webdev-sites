@@ -14,7 +14,12 @@ export const Hero: React.FC<{ title: string; lead: string; image: PhotoDoc; link
   <section className="hero">
     <Photo media={image} sizes="(min-width: 64rem) 62rem, 100vw" eager />
     <div className="wrap">
-      <h1>{title}</h1>
+      <h1>
+        {/* One sentence per line. */}
+        {title.split(/(?<=\.) /).map((s) => (
+          <span key={s}>{s} </span>
+        ))}
+      </h1>
       <p className="lead">{lead}</p>
       <Actions links={links} />
     </div>
