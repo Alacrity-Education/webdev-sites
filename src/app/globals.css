@@ -244,6 +244,9 @@ p {
   .site-header .sm-plain > a {
     font-size: 1.125rem;
   }
+  .site-header .sm-panel[data-long] {
+    columns: 1;
+  }
   .site-header .sm-cta {
     margin-left: 0.75rem;
   }
@@ -418,7 +421,7 @@ p {
 
 /* Pictures in rows of equal height: each grows in proportion to its own width, up to its own size */
 .wall {
-  --h: 15rem;
+  --h: min(15rem, 25vw - 60px);
   display: flex;
   flex-wrap: wrap;
   gap: 1.75rem 1.25rem;
@@ -426,12 +429,13 @@ p {
 .wall-large {
   --h: 21rem;
 }
+/* two or three in a row, also between phone and desktop */
 .wall-small {
-  --h: 12rem;
+  --h: min(12rem, 17vw - 50px);
 }
 /* four wide pictures, two in a row */
 .wall-home {
-  --h: 14rem;
+  --h: min(14rem, 16.5vw);
 }
 .lead-picture {
   padding-bottom: clamp(2rem, 4vw, 3rem);
@@ -470,15 +474,18 @@ p {
   color: var(--muted);
   font-size: 1.0625rem;
 }
-@media (max-width: 64rem) {
+@media (max-width: 63.99rem) {
   .wall {
     --h: 12rem;
   }
   .wall-large {
     --h: 15rem;
   }
+  .wall-small {
+    --h: min(12rem, 17vw);
+  }
   .wall-home {
-    --h: 9rem;
+    --h: min(14rem, 16.5vw);
   }
 }
 @media (max-width: 40rem) {
