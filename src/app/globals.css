@@ -318,6 +318,21 @@ figcaption {
   outline: 3px solid var(--red);
   outline-offset: 2px;
 }
+/* On phones a picture card is a row, so a long list stays short. */
+@media (max-width: 560px) {
+  .card:has(.card__picture) {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr);
+  }
+  .card__picture > * {
+    height: 100%;
+    min-height: 7rem;
+    aspect-ratio: auto;
+  }
+  .card__picture + .card__text {
+    padding: 0.8rem 1rem 1rem;
+  }
+}
 /* The figures from the logo, where there is no usable poster. */
 .tile {
   display: grid;
@@ -690,6 +705,9 @@ figcaption {
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
+.map-link {
+  margin-top: 0.25rem;
+}
 .map svg {
   width: 100%;
   height: auto;
@@ -716,7 +734,13 @@ figcaption {
 }
 @media (max-width: 560px) {
   .map svg {
-    height: 21rem;
+    aspect-ratio: 1;
+  }
+  .map .map__wide {
+    display: none;
+  }
+  .map__secretariat {
+    transform: translateX(-282px);
   }
 }
 

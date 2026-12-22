@@ -24,7 +24,7 @@ const Cards: React.FC<{ events: EventDoc[]; as: 'h3' | 'h4' }> = ({ events, as: 
     {events.map((e) => (
       <li key={e.slug} className="card">
         <div className="card__picture">
-          <EventPicture event={e} sizes="(max-width: 560px) 100vw, (max-width: 1000px) 50vw, 300px" />
+          <EventPicture event={e} sizes="(max-width: 560px) 112px, (max-width: 1000px) 50vw, 300px" />
         </div>
         <div className="card__text">
           <p className="card__meta">

@@ -28,7 +28,7 @@ Original order: Acasă, Despre noi, Echipa, Evenimente, Țara Făgărașului, Cu
 | --- | --- |
 | Add an event | `content/events/<id>-<slug>.json`: `start`, `end`, `time`, `place`, `price`, `image`, `programme`; it gets its own page and moves to the archive by itself |
 | "Checked on" date | the box in `src/components/cmc/EventList.tsx` |
-| Hall fees | both `content/pages/1-home.json` and `7-sali.json` |
+| Hall fees and their date | both `content/pages/1-home.json` and `7-sali.json` |
 | Course list and prices | `content/pages/6-cursuri.json` |
 | Team | `content/people/` |
 | Menu and footer columns | `content/globals/header.json` |
@@ -49,7 +49,7 @@ Linked from the official site: posters, hall photos and team portraits. Copies a
 
 No image for Acoustic Boyz and the charity evening: their posters show or name pupils. The course posters show children.
 
-`public/harta.svg` is drawn from OpenStreetMap data; its labels are in `Visit.tsx`.
+`public/harta.svg` is drawn from OpenStreetMap data; its labels are in `Visit.tsx`. OpenStreetMap has no number 1A on strada Azotului, so the link opens the street, not the door. On phones the map is a square crop and the "Secretariat" sign moves inside it.
 
 ## Where the official pages disagree
 
@@ -58,7 +58,7 @@ No image for Acoustic Boyz and the charity evening: their posters show or name p
 | Address | str. Mihai Viteazul 1 (seat, 2026 regulation) and str. Azotului 1A (secretariat, notice of 11.11.2026) | both, named |
 | Course price | 400 lei (2021) and 500 lei per school year (2024) | 500 lei, with the year |
 | Course list | the older pages list modern dance; 2024 does not, and adds double bass, accordion and seniors' dance | the 2024 list |
-| Hours | 8–16 (bulletin, 2025), 9–17 and 10–17 by phone (2024) | 8–16, the others with their context |
+| Hours | 8–16 (bulletin, 2025), 9–17 and 10–17 by phone (2024), 10–14 on weekdays for the job contest (2026) | 8–16, the others with their context |
 | Facebook | the header address and the one in the 2025 bulletin | the bulletin's |
 | Trei seri culturale 2024 | order of rock, jazz and folk acts in the text and on the poster | the poster |
 | Amurgul baroc | beside the cathedral (text), beside the citadel (poster) | both; they are neighbours |

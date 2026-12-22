@@ -4,12 +4,12 @@ import { getFooter } from '@/components/cmc/content'
 import { A, Button, Missing } from '@/components/cmc/ui'
 
 /** Names over public/harta.svg, in that file's 1200 x 687 space. */
-const LABELS: { text: string; x: number; y: number; rotate?: number; place?: boolean }[] = [
+const LABELS: { text: string; x: number; y: number; rotate?: number; place?: boolean; wide?: boolean }[] = [
   { text: 'Cetatea Făgărașului', x: 395, y: 232, place: true },
   { text: 'Catedrala', x: 309, y: 372, place: true },
   { text: 'Str. Mihai Viteazul', x: 430, y: 98 },
   { text: 'Bd. Unirii', x: 375, y: 482 },
-  { text: 'Str. Tăbăcari', x: 745, y: 545, rotate: 23 },
+  { text: 'Str. Tăbăcari', x: 745, y: 545, rotate: 23, wide: true },
   { text: 'Str. Azotului', x: 1029, y: 500, rotate: -86 },
 ]
 
@@ -29,7 +29,7 @@ const MapFigure = () => (
           y={l.y}
           textAnchor="middle"
           transform={l.rotate ? `rotate(${l.rotate} ${l.x} ${l.y})` : undefined}
-          className={l.place ? 'map__place' : undefined}
+          className={l.place ? 'map__place' : l.wide ? 'map__wide' : undefined}
         >
           {l.text}
         </text>
@@ -40,7 +40,8 @@ const MapFigure = () => (
           Casa de Cultură
         </text>
       </g>
-      <g className="map__here">
+      {/* On phones the square crop ends before strada Azotului: the sign moves inside it. */}
+      <g className="map__here map__secretariat">
         <path d="M842 566h170v44H842z" />
         <text x="927" y="595" textAnchor="middle">
           Secretariat →
@@ -79,20 +80,21 @@ export const Visit = async ({
             </p>
             <h3>Secretariat, acum</h3>
             <address>Str. Azotului nr. 1A (Incubatorul de afaceri), Făgăraș</address>
+            <p className="map-link">
+              <A href={`https://www.openstreetmap.org/search?query=${encodeURIComponent('Strada Azotului, Făgăraș')}`}>
+                Strada Azotului pe hartă
+              </A>
+            </p>
             <h3>Sediu, în reabilitare</h3>
             <address>Str. Mihai Viteazul nr. 1, 505200 Făgăraș, jud. Brașov</address>
-            <p className="buttons more">
-              <Button
-                link={{
-                  label: 'Traseu pe hartă',
-                  href: 'https://www.openstreetmap.org/directions?to=45.84363%2C24.97526#map=17/45.84363/24.97526',
-                }}
-                line
-              />
-              {variant === 'short' && (
-                <Button link={{ label: 'Contact și program', href: '/contact' }} line />
-              )}
+            <p className="map-link">
+              <A href="https://www.openstreetmap.org/way/361099033">Sediul pe hartă</A>
             </p>
+            {variant === 'short' && (
+              <p className="more">
+                <Button link={{ label: 'Contact și program', href: '/contact' }} line />
+              </p>
+            )}
           </div>
           <MapFigure />
         </div>
@@ -103,7 +105,7 @@ export const Visit = async ({
             <div>
               <h2>Program</h2>
               <p>8:00–16:00, potrivit buletinului informativ din mai 2025.</p>
-              <Missing text="zilele în care este deschis secretariatul. În anunțuri, informațiile la telefon se dau de luni până vineri." />
+              <Missing text="zilele în care este deschis secretariatul. Pentru concursul din noiembrie 2026, informațiile se dădeau de luni până vineri, între 10:00 și 14:00." />
             </div>
             <div id="audiente">
               <h2>Audiențe</h2>
