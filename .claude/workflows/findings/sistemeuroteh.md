@@ -26,6 +26,7 @@ The footer links to the official Products, Quality and Contact pages and to the 
 - Transformers appear only as part of the certificate scope, quoted on the Quality page.
 - Certificates: "Valabil până la" stands over the stamps, so a stamp over 04-2026 means valid until that month. The expiry date is 21.07.2027.
 - Only the Mărăcineni address from the contact page is shown.
+- The front page names the ISO standards together with the April 2026 limit of the published copies, as the Quality page does.
 
 ## Open placeholders
 

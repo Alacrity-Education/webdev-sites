@@ -157,7 +157,7 @@ blockquote { max-width: 48rem; padding-top: .5rem; color: var(--brand); font-siz
 .products .other :is(h2, a) { color: #fff; }
 .products-short > li:not(.other) { display: block; padding: 0; }
 .products-short > li:not(.other) a { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1.125rem; align-items: center; height: 100%; padding: .75rem 1rem; }
-.products-short a { color: var(--brand); font-size: 1.1875rem; font-weight: 700; line-height: 1.3; text-decoration-color: transparent; }
+.products-short a { color: var(--brand); font-size: 1.1875rem; font-weight: 700; line-height: 1.3; text-wrap: balance; text-decoration-color: transparent; }
 .products-short a:hover { background: var(--pale); text-decoration-color: currentColor; }
 .products-short .other { padding: 0; }
 .products-short .other a { display: flex; align-items: center; width: 100%; height: 100%; padding: 1.25rem; }
