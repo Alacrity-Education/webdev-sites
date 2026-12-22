@@ -39,4 +39,7 @@ Source: https://www.med-elite.ro/, read on 22 December 2026. Romanian only.
 - A site can allow its pages and refuse its picture folders in `robots.txt`. Then draw something instead of linking photos.
 - `src/components/Hand.tsx`: a hand made of thick round-ended strokes and one shape; easy to recolour or turn.
 - `"services": true` in `header.json` fills the dropdown from `content/services/`, so menu, lists and pages cannot disagree.
-- Groups of 16 + 12 links with three headings balance in two columns of `SiteMenu` at `max-width: 46rem`.
+- `joined()` in `src/components/Md.tsx` also keeps ranges and their unit on one line ("6-8 săptămâni"): browsers break after the hyphen.
+- `site-menu.css`: CSS `columns` with a `max-height` cannot be scrolled down. On a window lower than the panel, the links that do not fit
+  go outside it, sideways, and cannot be reached; `menu-test.mjs` passes because its window is tall. Here the long panel is a grid:
+  the group of 16 in two columns, the other three groups beside it. Test long panels at a height of 600 to 700 px too.
