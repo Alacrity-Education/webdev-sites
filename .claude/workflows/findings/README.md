@@ -6,6 +6,7 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 ## Before building
 
 1. Read `/robots.txt` of every source site in its own request, before opening any page. Follow "Reading existing websites" in `AGENTS.md`.
+   Small sites can stop answering after a few dozen requests: leave two seconds between requests, keep every page you read, and stop at the first timeouts.
 2. Look for a "we have a new website" notice and for a second official site. Two of the 11 organisations had moved; another kept its current news on a second domain.
 3. Write down the original menu as a tree, then design. Skipping this cost the whole batch a second pass.
 4. Look for copyright and terms notices too: in the footer, on a separate legal page, or as a picture. A notice that forbids reuse counts as a refusal (see `AGENTS.md`). The page can have another name ("Disclaimer", "Privacy-Copyright"), and branches or magazines on their own domain can have their own terms. Do this before the first helper starts, and look for a newer website of the same organisation.
@@ -76,6 +77,7 @@ Menu notes:
 - Panels must touch the bar. With a gap, the panel closes while the mouse moves down to it.
 - Menu buttons must be as tall as the bar, or an open panel covers the button beside it. `site-menu.css` does this if the header row has a `min-height` and no vertical padding.
 - The phone menu starts below 1280 px. With seven items or a long name try 1320 px; with up to four short items 1024 px is enough.
+- The example shown in a search box must give a result.
 - Measure the header at 320 px with the menu open, and at 1920 px.
 - A bare `a { color }` in the site's CSS beats the menu's colours. Use `:where(a:not(.sm a))`.
 - With three groups and more than 30 links, set three columns. In one site a column fell outside the panel while the test passed.
