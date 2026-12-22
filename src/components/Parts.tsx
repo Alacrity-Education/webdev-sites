@@ -30,7 +30,7 @@ export const Rich = ({ children }: { children: string }) => (
     {children.split(/(\*[^*]+\*|\[[^\]]+\]\([^)]+\))/).map((s, i) => {
       if (s.startsWith('*')) return <em key={i}>{s.slice(1, -1)}</em>
       const link = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(s)
-      return link ? <a key={i} href={link[2]}>{link[1]}</a> : s
+      return link ? <a key={i} href={link[2]!.replaceAll('\u2060', '')}>{link[1]}</a> : s
     })}
   </>
 )
