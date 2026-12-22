@@ -1,0 +1,69 @@
+{
+  "id": 5,
+  "slug": "ambulatoriu",
+  "title": "Ambulatoriu",
+  "_status": "published",
+  "hero": {
+    "title": "Ambulatoriu",
+    "lead": "Consultații de luni până vineri, 7:00–18:00, la clinica din str. I.G. Duca nr. 34.",
+    "actions": [
+      {
+        "label": "Programări",
+        "href": "/contact"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "specialties",
+      "id": "consultatii",
+      "except": [
+        "laborator",
+        "radiologie"
+      ],
+      "title": "Consultații",
+      "text": [
+        "Alegeți specialitatea ca să vedeți medicii."
+      ],
+      "href": "/medici"
+    },
+    {
+      "blockType": "list",
+      "id": "investigatii",
+      "tone": "pale",
+      "title": "Investigații",
+      "items": [
+        "EKG",
+        "Holter EKG și Holter HTA",
+        "Test de efort",
+        "Electroencefalogramă (EEG)",
+        "Spirometrie",
+        "Doppler arterial, venos și carotidian",
+        "Oscilometrie",
+        "DEXA la călcâi, test de osteoporoză",
+        "Endoscopie ORL",
+        "Ecografii: generale, mamare, cardiace"
+      ]
+    },
+    {
+      "blockType": "list",
+      "id": "tratamente",
+      "title": "Tratamente",
+      "items": [
+        "Crioterapie",
+        "Infiltrații intraarticulare",
+        "Electrocauterizări pentru veruci, papiloame, negi",
+        "Rejuvenare vaginală"
+      ],
+      "source": "Sursa: paginile oficiale [Ambulatoriu](https://www.cmvladutiu.ro/ambulatoriu) și [Acasă](https://www.cmvladutiu.ro/), citite la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "prețurile consultațiilor și ce servicii se fac cu bilet de trimitere. Le puteți afla la telefon, [{{contact.phone}}](tel:{{contact.tel}})."
+    }
+  ],
+  "meta": {
+    "title": "Ambulatoriu",
+    "description": "Ambulatoriul Centrului Medical Dr. Vlăduțiu din Mediaș: consultații de specialitate, EKG, EEG, Holter, Doppler, spirometrie, tratamente."
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "name": "Centrul Medical Dr. Vlăduțiu",
+  "legalName": "Vladutiu & Garabedian SRL",
+  "kind": "Centru medical",
+  "city": "Mediaș",
+  "official": {
+    "url": "https://www.cmvladutiu.ro/",
+    "label": "cmvladutiu.ro",
+    "contact": "https://www.cmvladutiu.ro/",
+    "form": true
+  },
+  "checked": "22 decembrie 2026",
+  "contact": {
+    "phone": "0269 843 720",
+    "phone2": "0369 421 272",
+    "email": "cm.vladutiu@yahoo.com"
+  },
+  "results": [
+    {
+      "url": "https://cloud.easymedical.ro/eVladutiuGarabedian/loginPatient.asp",
+      "label": "Rezultate analize"
+    }
+  ],
+  "logo": {
+    "src": "/logo.svg",
+    "light": "/logo-alb.svg",
+    "width": 630,
+    "height": 200
+  },
+  "theme": {
+    "brand": "#0062c4",
+    "deep": "#004a94",
+    "mid": "#0070db",
+    "ink": "#1c2a3a",
+    "muted": "#52637a",
+    "pale": "#eff6fd",
+    "line": "#cde1f5",
+    "accent": "#05e8ce"
+  },
+  "points": [
+    {
+      "id": "clinica",
+      "name": "Clinica",
+      "address": [
+        "Str. I.G. Duca nr. 34",
+        "Mediaș, județul Sibiu"
+      ],
+      "services": [
+        {
+          "label": "Laborator",
+          "hours": {
+            "week": [
+              [
+                "07:00",
+                "09:00"
+              ],
+              [
+                "07:00",
+                "09:00"
+              ],
+              [
+                "07:00",
+                "09:00"
+              ],
+              [
+                "07:00",
+                "09:00"
+              ],
+              [
+                "07:00",
+                "09:00"
+              ],
+              null,
+              null
+            ],
+            "special": {
+              "periods": []
+            },
+            "holidays": "ask"
+          },
+          "unknown": [
+            5,
+            6
+          ]
+        },
+        {
+          "label": "Consultații",
+          "hours": {
+            "week": [
+              [
+                "07:00",
+                "18:00"
+              ],
+              [
+                "07:00",
+                "18:00"
+              ],
+              [
+                "07:00",
+                "18:00"
+              ],
+              [
+                "07:00",
+                "18:00"
+              ],
+              [
+                "07:00",
+                "18:00"
+              ],
+              null,
+              null
+            ],
+            "special": {
+              "periods": []
+            },
+            "holidays": "ask"
+          },
+          "unknown": [
+            5,
+            6
+          ]
+        },
+        {
+          "label": "Radiologie",
+          "hours": {
+            "week": [
+              [
+                "08:00",
+                "17:00"
+              ],
+              [
+                "08:00",
+                "17:00"
+              ],
+              [
+                "08:00",
+                "17:00"
+              ],
+              [
+                "08:00",
+                "17:00"
+              ],
+              [
+                "08:00",
+                "17:00"
+              ],
+              null,
+              null
+            ],
+            "special": {
+              "periods": []
+            },
+            "holidays": "ask"
+          },
+          "unknown": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "punct-1",
+      "name": "Punct de recoltare 1",
+      "address": [
+        "Str. 1 Decembrie nr. 23",
+        "Mediaș"
+      ],
+      "services": [
+        {
+          "label": "Recoltare",
+          "time": "7:00–9:00"
+        }
+      ]
+    },
+    {
+      "id": "punct-2",
+      "name": "Punct de recoltare 2",
+      "address": [
+        "Str. Blajului nr. 19",
+        "Mediaș"
+      ],
+      "phone": "0728 874 298",
+      "services": [
+        {
+          "label": "Recoltare",
+          "time": "7:00–9:00"
+        }
+      ]
+    }
+  ]
+}

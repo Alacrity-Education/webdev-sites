@@ -1,0 +1,75 @@
+{
+  "id": 7,
+  "slug": "medicina-muncii",
+  "title": "Medicina muncii și fișe",
+  "_status": "published",
+  "hero": {
+    "title": "Medicina muncii și fișe",
+    "lead": "Examinări medicale și psihologice pentru angajați, șoferi și port armă.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:{{contact.email}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Ce examinări se fac",
+      "items": [
+        {
+          "label": "Medicina muncii",
+          "text": "Dr. Tivrea Eva"
+        },
+        {
+          "label": "Fișe auto",
+          "text": "Șoferi amatori și profesioniști"
+        },
+        {
+          "label": "Fișe port armă",
+          "text": "Examinare medicală pentru port armă"
+        },
+        {
+          "label": "Siguranța circulației",
+          "text": "Examinare medicală"
+        },
+        {
+          "label": "Psihologie",
+          "text": "Psihologia muncii, transporturilor și organizațională: Vladutiu Lucian"
+        }
+      ],
+      "source": "Sursa: paginile oficiale [Ambulatoriu](https://www.cmvladutiu.ro/ambulatoriu), [Despre noi](https://www.cmvladutiu.ro/despre-noi) și [Acasă](https://www.cmvladutiu.ro/), citite la {{checked}}."
+    },
+    {
+      "blockType": "text",
+      "id": "firme",
+      "tone": "pale",
+      "title": "Pentru firme",
+      "text": [
+        "Centrul lucrează în medicina muncii încă de la înființare, din 1992. Pentru o ofertă sau o programare a angajaților sunați la [{{contact.phone}}](tel:{{contact.tel}}) sau [{{contact.phone2}}](tel:{{contact.tel2}}), ori scrieți la [{{contact.email}}](mailto:{{contact.email}})."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "tone": "pale",
+      "text": "ce cuprinde un contract pentru firme, prețurile și actele necesare pentru fiecare fișă."
+    },
+    {
+      "blockType": "text",
+      "id": "transporturi",
+      "title": "Personal din transporturi",
+      "text": [
+        "Centrul a primit de la Ministerul Transporturilor certificatul de agreare nr. 798 din 11 februarie 2019, pentru examinări medicale ale personalului cu atribuții în siguranța transporturilor, valabil 5 ani, cu avizare anuală. O reînnoire nu este publicată: întrebați la telefon înainte de a veni."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Medicina muncii și fișe",
+    "description": "Medicina muncii pentru firme, fișe auto, port armă, siguranța circulației și psihologia muncii la Centrul Medical Dr. Vlăduțiu din Mediaș."
+  }
+}

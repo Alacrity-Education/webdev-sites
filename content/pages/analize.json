@@ -1,0 +1,91 @@
+{
+  "id": 4,
+  "slug": "analize",
+  "title": "Analize de laborator",
+  "_status": "published",
+  "hero": {
+    "title": "Analize de laborator",
+    "lead": "La clinica din str. I.G. Duca nr. 34 laboratorul este deschis de luni până vineri, 7:00–9:00. Se recoltează și la două puncte din Mediaș.",
+    "actions": [
+      {
+        "label": "Rezultate analize",
+        "href": "https://cloud.easymedical.ro/eVladutiuGarabedian/loginPatient.asp"
+      },
+      {
+        "label": "Unde se recoltează",
+        "href": "/contact#puncte"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "title": "Ce lucrează laboratorul",
+      "items": [
+        "Hematologie",
+        "Biochimie",
+        "Imunologie",
+        "Markeri tumorali",
+        "Bacteriologie",
+        "Teste Covid"
+      ],
+      "source": "Sursa: paginile oficiale [Servicii](https://www.cmvladutiu.ro/servicii) și [Acasă](https://www.cmvladutiu.ro/), citite la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "lista analizelor, prețurile, regulile de pregătire și termenul rezultatelor. Le puteți afla la telefon, [{{contact.phone}}](tel:{{contact.tel}})."
+    },
+    {
+      "blockType": "text",
+      "id": "rezultate",
+      "tone": "pale",
+      "title": "Rezultatele online",
+      "text": [
+        "Rezultatele se văd în contul de pacient, în serviciul online folosit de laborator. Dacă nu aveți datele de acces, întrebați la telefon, [{{contact.phone}}](tel:{{contact.tel}})."
+      ],
+      "actions": [
+        {
+          "label": "Rezultate analize",
+          "href": "https://cloud.easymedical.ro/eVladutiuGarabedian/loginPatient.asp"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "laborator",
+      "title": "Cine lucrează în laborator",
+      "items": [
+        {
+          "label": "Medic",
+          "text": "Dr. Todea Alexandru, medic specialist medicină de laborator"
+        },
+        {
+          "label": "Biolog",
+          "text": "Mohai Corina Ioana"
+        }
+      ],
+      "source": "Sursa: [pagina oficială „Despre noi”](https://www.cmvladutiu.ro/despre-noi), citită la {{checked}}."
+    },
+    {
+      "blockType": "facts",
+      "id": "pns",
+      "tone": "pale",
+      "title": "Analize decontate prin PNS",
+      "items": [
+        {
+          "label": "Ianuarie–decembrie 2025",
+          "text": "30.666 lei, sume alocate pentru efectuarea HbA1c"
+        },
+        {
+          "label": "Ianuarie–decembrie 2024",
+          "text": "30.514 lei, analize decontate"
+        }
+      ],
+      "source": "Sursa: [prima pagină a site-ului oficial](https://www.cmvladutiu.ro/), citită la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Analize de laborator",
+    "description": "Laboratorul Centrului Medical Dr. Vlăduțiu din Mediaș: hematologie, biochimie, imunologie, markeri tumorali, bacteriologie. Program și rezultate online."
+  }
+}

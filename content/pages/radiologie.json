@@ -1,0 +1,82 @@
+{
+  "id": 6,
+  "slug": "radiologie",
+  "title": "Radiologie și imagistică",
+  "_status": "published",
+  "hero": {
+    "title": "Radiologie și imagistică",
+    "lead": "De luni până vineri, 8:00–17:00, la clinica din str. I.G. Duca nr. 34.",
+    "actions": [
+      {
+        "label": "Programări",
+        "href": "/contact"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "id": "radiografii",
+      "title": "Radiologie",
+      "items": [
+        "Radiografii",
+        "Radiografie de membre",
+        "Radioscopie cardiopulmonară"
+      ]
+    },
+    {
+      "blockType": "list",
+      "id": "ecografii",
+      "tone": "pale",
+      "title": "Ecografii",
+      "items": [
+        "Ecografie generală",
+        "Ecografie de abdomen",
+        "Ecografie renală",
+        "Ecografie de pelvis",
+        "Ecografie mamară",
+        "Ecografie fetală, morfologie fetală",
+        "Ecografie endocrină",
+        "Ecografie de vase: artere",
+        "Ecografie de vase: vene"
+      ]
+    },
+    {
+      "blockType": "list",
+      "id": "ecocardiografii",
+      "title": "Ecocardiografii",
+      "items": [
+        "Ecocardiografie",
+        "Ecocardiografie M + 2D",
+        "Ecocardiografie + Doppler",
+        "Ecocardiografie + Doppler color"
+      ],
+      "source": "Sursa: paginile oficiale [Radiologie](https://www.cmvladutiu.ro/radiologie) și [Acasă](https://www.cmvladutiu.ro/), citite la {{checked}}. Pliantul de pe prima pagină menționează și ecografii 2D, 3D și 4D și elastografie."
+    },
+    {
+      "blockType": "facts",
+      "id": "medici",
+      "tone": "pale",
+      "title": "Medici",
+      "items": [
+        {
+          "label": "Radiologie",
+          "text": "Dr. Metea Eva, Dr. Udrea Daniel"
+        },
+        {
+          "label": "Ecografie mamară",
+          "text": "Dr. Rosu Claudia, Dr. Badiu Cristina"
+        }
+      ],
+      "source": "Sursa: [pagina oficială „Despre noi”](https://www.cmvladutiu.ro/despre-noi), citită la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "prețurile și pregătirea înainte de ecografie. Le puteți afla la telefon, [{{contact.phone}}](tel:{{contact.tel}})."
+    }
+  ],
+  "meta": {
+    "title": "Radiologie și imagistică",
+    "description": "Radiografii, ecografii și ecocardiografii la Centrul Medical Dr. Vlăduțiu din Mediaș, luni–vineri, 8:00–17:00. Programări la {{contact.phone}}."
+  }
+}

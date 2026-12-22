@@ -1,0 +1,31 @@
+{
+  "id": 3,
+  "slug": "medici",
+  "title": "Medicii noștri",
+  "_status": "published",
+  "hero": {
+    "title": "Medicii noștri",
+    "lead": "Medicii pe specialități, în ordine alfabetică. Pentru zilele de consultație și programări sunați la {{contact.phone}}."
+  },
+  "layout": [
+    {
+      "blockType": "doctors",
+      "of": "specialties"
+    },
+    {
+      "blockType": "doctors",
+      "of": "investigations",
+      "tone": "pale",
+      "title": "Doppler și ecografie mamară",
+      "source": true
+    },
+    {
+      "blockType": "placeholder",
+      "text": "zilele și orele de consultație ale fiecărui medic."
+    }
+  ],
+  "meta": {
+    "title": "Medicii noștri",
+    "description": "Medicii Centrului Medical Dr. Vlăduțiu din Mediaș, pe specialități: cardiologie, neurologie, ortopedie, ginecologie, ORL, dermatologie și altele."
+  }
+}
