@@ -139,3 +139,8 @@ Not compared: the biography of Panait Cerna with its brochure, the rest of the r
 - That the custom 404 needs `src/app/not-found.tsx`.
 - Which browser to use for screenshots (`/usr/bin/brave` through `playwright-core`).
 - That Tailwind and the Alacrity blocks are optional: replacing them was quicker than restyling them.
+
+## Fixes after the independent check, 22 December 2026
+
+- The poster of the Nocturna (2 October 2026) puts Centrul pentru copii și tineret on floor 2, the menu of the official site on floor 3. The note was only on `/sectii`; `floorNote` in `content/sections/` now shows it on the home page, `/sectii` and `/program`, and `/copii-si-scoli` has it in its table note.
+- The home page says where the 330.000 figure and the collection sizes come from.

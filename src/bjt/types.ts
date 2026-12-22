@@ -16,6 +16,8 @@ export type Section = {
   slug: string
   name: string
   floor: string
+  /** Shown beside the floor when official sources disagree about it. */
+  floorNote?: string
   short: string
   body: string[]
   hours?: Hours

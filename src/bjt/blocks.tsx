@@ -163,7 +163,10 @@ export async function Floors(p: { title: string; intro?: string }) {
                 .map((s) => (
                   <li key={s.slug}>
                     <A href={`/sectii#${s.slug}`}>{s.name}</A>
-                    <span>{s.short}</span>
+                    <span>
+                      {s.short}
+                      {s.floorNote && `. ${s.floorNote}`}
+                    </span>
                   </li>
                 ))}
             </ul>
@@ -396,6 +399,7 @@ export async function SectionList() {
           <div>
             <p className="floor-tag">{s.floor}</p>
             <h2>{s.name}</h2>
+            {s.floorNote && <p className="floor-note">{s.floorNote}</p>}
             <div className="prose">
               <Paras items={s.body} />
             </div>
@@ -441,10 +445,12 @@ export async function HoursTable(p: { title: string; intro?: string; note?: stri
     <Table
       columns={['Secție', 'Unde', 'Luni–joi', 'Vineri', 'Telefon']}
       intro={p.intro}
-      note={p.note}
+      note={[p.note, ...sections.map((s) => s.floorNote && `* ${s.name}: ${s.floorNote}`)]
+        .filter(Boolean)
+        .join(' ')}
       rows={sections.map((s) => [
         `[${s.name}](/sectii#${s.slug})`,
-        s.floor,
+        s.floorNote ? `${s.floor} *` : s.floor,
         s.hours!.luJo,
         s.hours!.vi,
         `[${s.phone}](${tel(s)})${s.ext ? `, int. ${s.ext}` : ''}`,
