@@ -284,6 +284,12 @@ main > * + .todo-wrap {
 .hero-text .actions {
   margin-top: 1.25rem;
 }
+/* A tall crop keeps the knight who faces us */
+@media (max-width: 40rem) {
+  .hero > img {
+    object-position: 84% 22%;
+  }
+}
 @media (min-width: 60rem) {
   .hero-text > .wrap {
     display: grid;
@@ -480,12 +486,16 @@ main > * + .todo-wrap {
     object-position: top;
   }
 }
+@media (min-width: 44rem) {
+  .cards:not(:has(.card-poster)) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 @media (min-width: 60rem) {
-  .cards {
+  .cards:not([data-count='2'], [data-count='4']) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-  .cards[data-count='2'],
-  .cards[data-count='4'] {
+  .cards:is([data-count='2'], [data-count='4']) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

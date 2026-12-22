@@ -28,8 +28,9 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
     </a>
   )
 
-/** No line break after the hyphen of „într-o”, „OCM-SCM” or „MedievArt-Fest”. */
-const keep = (t: string) => t.replace(/(\p{L})-(?=\p{L})/gu, '$1-\u2060')
+/** No line break inside „într-o”, „OCM-SCM” or „10–14”. */
+const keep = (t: string) =>
+  t.replace(/(\p{L})-(?=\p{L})/gu, '$1-\u2060').replace(/(\d)–(?=\d)/g, '$1–\u2060')
 
 /** Inline marks for text fields: [text](url), **bold**, {{De completat: …}}. */
 export const Rich: React.FC<{ text: string }> = ({ text }) => (
