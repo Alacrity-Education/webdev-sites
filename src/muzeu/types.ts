@@ -52,6 +52,7 @@ export type Workshop = {
   max: string
   text: string
   place?: string
+  contact?: string
 }
 
 export type PageDoc = { id: number; slug: string; title: string; hero: Hero; layout: Block[]; meta: Meta; updatedAt: string }

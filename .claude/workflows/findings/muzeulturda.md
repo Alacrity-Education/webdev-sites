@@ -18,7 +18,7 @@ Site: https://muzeulturda.webdev.alacrity.ro, branch `site/muzeulturda`. Source:
 | To change | Edit |
 | --- | --- |
 | Hours, prices, addresses, phone, rooms, collection counts | `content/globals/museum.json`, the only copy used by the hero panel, tables and footer |
-| Regular-hours logic behind "Deschis acum" | `src/muzeu/OpenNow.tsx` (hours are constants there too: change both) |
+| Regular-hours logic behind "Deschis acum" | `src/muzeu/OpenNow.tsx` (hours are constants there too: change both). On Romanian public holidays it says to call, because the museum does not publish holiday hours; edit `FIXED` and `isHoliday` if it does |
 | Menu, footer columns | `content/globals/header.json`, `content/globals/footer.json` |
 | A page | `content/pages/<slug with / written as -->.json`; the address comes from the `slug` field |
 | An event | `content/events/<date>-<slug>.json`; without `body` it is only a line that links to `source` |
@@ -53,8 +53,20 @@ Generating all pages from one Python script with small helpers was faster than e
 - `src/app/(frontend)/[...slug]/page.tsx`: nested addresses from one flat folder.
 - `scripts/add-image.mjs`: third argument stores the source page as `source`, and a `-800.webp` copy is written next to the image.
 
+## Added by the check
+
+- **Read every sentence against the source, not only the numbers.** The number comparison missed claims such as a silver inlay, "one of the best-known history paintings in Transylvania", a reopening year for the Roman rooms, a date range for a statue and centuries for coin hoards. None was on the official pages read, and all were reworded or removed. Superlatives, materials, dates in captions and "the easiest way is..." advice are where invention slips in.
+- **An "open now" label must know about public holidays**, or it states something the institution never published. Test it with Playwright: `await page.clock.setFixedTime(new Date('2026-12-25T10:00Z'))` before `page.goto`.
+- **Contrast over a photograph is not caught by a computed-style check.** Hide the text (`color: transparent`), screenshot each line's rectangle and read the brightest pixel: `magick line.png -colorspace LinearGray -format '%[fx:maxima]' info:`. For white text it must stay under 0.183 (body) or 0.30 (large). The phone hero failed on one line; `.hero-home::before` now has its own overlay under 600 px.
+- **A browser is available**: Playwright from `node_modules` with `executablePath: '/usr/bin/brave'`. No Playwright browser is installed.
+- **The scratch folder can be shared by agents working at the same time.** Make a subfolder named after the site before saving anything.
+- `keepRanges` in `src/muzeu/ui.tsx` also keeps "XIX-lea" on one line. Headings are plain strings: put U+2060 after a hyphen that must not break.
+- A workshop can carry its own `contact` next to `place` in `content/pages/scoli.json`.
+
 ## Source-site notes
 
+- The official contact page still lists older museum prices (14, 7 and 3 lei). The tariffs page (16, 8 and 4 lei) is the one used.
+- The education page also shows felting, painting and wood-painting workshops without prices or details; only the eleven in the 2026–2027 brochure are listed here.
 - The official pages disagree on workshop fees: individual workshop pages show 11 and 17 lei, while the 2026–2027 brochure and the education page show 20 and 25 lei. The brochure values are used.
 - The book launch was on 10 November 2026; its post is dated 11 November.
 - Some titles on the source use mathematical bold Unicode letters. Normalise with `unicodedata.normalize('NFKC', text)` before searching or copying, or a search misses them.

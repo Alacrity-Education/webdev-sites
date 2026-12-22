@@ -120,6 +120,7 @@ main a:not(.more) { text-decoration-color: var(--accent); }
 .hero-home::before, .hero-bg { position: absolute; inset: 0 0 7rem; width: 100%; height: calc(100% - 7rem); }
 .hero-bg { z-index: -2; object-fit: cover; object-position: 60% 35%; background: var(--negru); }
 .hero-home::before { content: ''; z-index: -1; background: linear-gradient(90deg, rgb(22 19 15 / 0.9), rgb(22 19 15 / 0.68) 45%, rgb(22 19 15 / 0.05) 78%), linear-gradient(0deg, rgb(22 19 15 / 0.5), transparent 45%); }
+@media (max-width: 599px) { .hero-home::before { background: linear-gradient(0deg, rgb(22 19 15 / 0.72), rgb(22 19 15 / 0.72)); } }
 .hero-home h1 { max-width: 19ch; font-size: clamp(2.5rem, 6vw, 5.25rem); }
 .lead { margin-top: 1.25rem; max-width: 38rem; font-size: clamp(1.125rem, 1.6vw, 1.3125rem); line-height: 1.5; }
 .hero-home .lead { max-width: 33rem; }

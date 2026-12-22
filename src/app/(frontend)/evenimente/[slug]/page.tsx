@@ -94,5 +94,5 @@ export default async function EventPage({ params }: Args) {
 export async function generateMetadata({ params }: Args): Promise<Metadata> {
   const e = await find(params)
   if (!e) return {}
-  return pageMeta({ title: e.title, description: `${e.kind}, ${e.when}. ${e.summary}` }, `/evenimente/${e.slug}`, e.image)
+  return pageMeta({ title: e.title, description: `${e.kind}, ${e.when[0]!.toLowerCase()}${e.when.slice(1)}. ${e.summary}` }, `/evenimente/${e.slug}`, e.image)
 }

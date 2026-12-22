@@ -2,7 +2,7 @@ import React from 'react'
 import { getEvents, getMuseum } from './content'
 import { VisitPanel } from './Hero'
 import type { Block, EventDoc, LinkItem } from './types'
-import { A, Actions, Inline, Paragraphs, Picture, isExternal } from './ui'
+import { A, Actions, Inline, Paragraphs, Picture, isExternal, keepRanges } from './ui'
 
 type Of<T extends Block['blockType']> = Extract<Block, { blockType: T }>
 
@@ -162,7 +162,7 @@ const Prose: React.FC<Of<'prose'>> = ({ heading, body, aside, image, caption, li
         {image && (
           <figure className={portrait ? 'is-portrait' : undefined}>
             <Picture image={image} sizes="(min-width: 960px) 40vw, 100vw" />
-            {caption && <figcaption>{caption}</figcaption>}
+            {caption && <figcaption>{keepRanges(caption)}</figcaption>}
           </figure>
         )}
         {aside && (
@@ -304,7 +304,7 @@ const Gallery: React.FC<Of<'gallery'>> = ({ intro, items, layout }) => (
         <li key={g.image.id}>
           <figure>
             <Picture image={g.image} sizes="(min-width: 960px) 33vw, 100vw" />
-            <figcaption>{g.caption}</figcaption>
+            <figcaption>{keepRanges(g.caption)}</figcaption>
           </figure>
         </li>
       ))}
@@ -343,6 +343,12 @@ const Workshops: React.FC<Of<'workshops'>> = ({ intro, items }) => (
               <div>
                 <dt>Loc</dt>
                 <dd>{w.place}</dd>
+              </div>
+            )}
+            {w.contact && (
+              <div>
+                <dt>Contact</dt>
+                <dd>{w.contact}</dd>
               </div>
             )}
           </dl>
