@@ -59,3 +59,8 @@ If linking is approved, the photo of the building, without people, is `https://s
 - With no usable photo, a flat drawing of the organisation's real building works well as the first screen. Let the sky be the page background, so the title sits in the same picture.
 - Text on a circle in an SVG used through `<img>` cannot use the page's font. Convert it to outlines with fontTools.
 - A long logo text and "Meniu" do not fit side by side at 320 px without a smaller logo. The menu test covers 375 px and up.
+
+## Fixes after the independent check, 22 December 2026
+
+- `/istoric` names the current Istoric page as the source of 1980 and asks the club to confirm the year. The older version of the website that gives 1975 could not be found again (the domain redirects to the current site, the Internet Archive was offline), so 1975 is not printed on the page.
+- The home page says that the 1953 figures come from the club's published history.
