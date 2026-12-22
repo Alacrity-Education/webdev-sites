@@ -31,6 +31,7 @@ Sources read on 22 December 2026: ucecom.ro (its `robots.txt` answers 404, so no
 - Schools: the yearbook lists 11 units: a college, nine technological high schools and an adult centre in Brăila. The presentation says a college and ten high schools. The yearbook is used.
 - Adults trained: 1,309 graduates in 2025/2026 (yearbook); the presentation says about 1,150 a year.
 - Gazette e-mail: the one on viatacm.ro, not the older one in the yearbook.
+- National Council substitutes: the list of May 2026 names 30, the Congress decision of 14 May 2026 sets 31. Both are on `/organe-de-conducere`. The same decision sets the size of the Comisia de cenzori (3 members, 1 substitute); the names are in its annex 5, which was not found.
 - Members: the PDF of 10 September 2026 (78). An older page lists 82.
 
 ## Open placeholders
@@ -48,5 +49,7 @@ Office hours; membership fee and application form; members of the Comisia de cen
 - File names may contain two spaces in a row. Take `href` from the raw HTML; a text extractor that squeezes spaces breaks the link.
 - `content/associations/` holds the members. `docs` blocks with `filter: true` get a search box that ignores diacritics.
 - A new content folder needs no registration: `data.find({ collection: '<folder>' })` reads it.
+- When titles and links are collected in two passes, compare each title with the file name behind it: a list that is one place off still passes the link check. The four messages on `/stiri` and the Constitution links were corrected this way.
+- A word joiner after every hyphen makes long compounds break inside a word in narrow cards. `nb()` glues only those up to 20 characters.
 - Port numbers around 4870 were taken by other sites: check the page title before trusting a test.
 - To trace a ring logo cleanly: enlarge, threshold, flood-fill the ring away, trace only the letters and draw the ring as a `<circle>`.

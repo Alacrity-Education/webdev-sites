@@ -6,7 +6,8 @@ import type { Img, LinkItem } from './content'
 /** Keeps "într-o", "031 030 14 00", "4 septembrie" and "nr. 29" on one line. */
 export const nb = (s: string) =>
   s
-    .replace(/([\p{L}\d])-(?=[\p{L}\d])/gu, '$1-⁠')
+    // Longer compounds may break after the hyphen: a glued one is cut inside a word in narrow cards.
+    .replace(/[\p{L}\d]+(?:-[\p{L}\d]+)+/gu, (m) => (m.length > 20 ? m : m.replace(/-/g, '-\u2060')))
     .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
     .replace(
       /(\d) (?=(?:de|lei|euro|chf|usd|ani|luni|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/giu,
