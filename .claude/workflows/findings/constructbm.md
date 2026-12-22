@@ -35,6 +35,7 @@ The notice about the EU project is one line on the front page, with a link to th
 - "Construzioni Edili", "Luciana" and "Folleli" are spelled as on the official site.
 - "Bloc de locuințe unifamiliale" with 7 floors and 34 apartments is copied as it is.
 - Certificates in force: none are shown; ask the company.
+- Crushing plant: ask whether it stands at the registered office, Putna 701.
 - The machines bought through the EU project are not listed for hire, because the official site does not say they are.
 
 ## For the next site
@@ -45,3 +46,4 @@ The notice about the EU project is one line on the front page, with a link to th
 - A logo of 307 px traced well with ImageMagick (one channel, 16 times larger, threshold 47%) and `potrace`.
 - A Romanian phone button ("Sunați la ...") is wider than the English one: measure the bar in both languages. `menu-test.mjs` passes when the button is inside the screen but past the margin.
 - Set `PHOTOS=off` once when photos are cropped by a box: the grey box and the alternative text should stay readable.
+- `site-menu.css` pads the phone list by a fixed 1.25rem. Use the page's own gutter there, so that the list lines up with the logo at every width.
