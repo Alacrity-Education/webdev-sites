@@ -27,7 +27,7 @@ New pages, written from notices, forms and decisions: `/aviz-anual`, `/cotizatie
 - Hours: the page header has 7–14:30, the contact page 7–15 with documents received until 14:30. The contact page is used.
 - Fees: Hotărârea 32/2016 is still cited on the recognition page; Hotărârea 31/2017, art. 9, repeals it (and 19/2015), with the same sum. Both are listed under older acts.
 - Insurance: the legislation page lists Hotărârea 5/2018; the notice of 26.02.2025 publishes Hotărârea 37/2024, which is used. It also has the sum for independent practice.
-- Dues: the notice of 30.09.2025 has minimums of 10 lei a month and 120 lei a year, Hotărârea 31/2017 has 1% of the minimum wage. Both are shown.
+- Dues and fees: Hotărârea 31/2017 was changed by 34/2018 (120 lei a year instead of 1% of the minimum wage; no fee for recognising EU titles in Romania) and by 21/2019 (no fee for the duplicate or for the courses for infirmiere). The Mureș site publishes only the 2017 text; the later two are linked from the Brașov branch. The notice of 30.09.2025 agrees with them, and adds a minimum of 10 lei a month for employees.
 - 24 December 2026: the reattestation page receives appeals from 7 to 12; there is no general notice for that day.
 
 ## Open placeholders
