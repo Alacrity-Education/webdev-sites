@@ -58,11 +58,11 @@ export const LocationList: React.FC<{ locations: Location[] }> = ({ locations })
                   <dl className="row-facts">
                     <div>
                       <dt>Program</dt>
-                      <dd>vara 10–18, iarna 9–17</dd>
+                      <dd>{l.noHours ? 'de confirmat' : 'vara 10–18, iarna 9–17'}</dd>
                     </div>
                     <div>
-                      <dt>Lunea</dt>
-                      <dd>{l.closedMonday ? 'închis' : 'de confirmat'}</dd>
+                      <dt>Închis</dt>
+                      <dd>{l.closed}</dd>
                     </div>
                     <div>
                       <dt>Telefon</dt>

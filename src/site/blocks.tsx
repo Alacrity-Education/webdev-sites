@@ -9,6 +9,9 @@ import { Paragraphs } from './Paragraphs'
 import { Photo } from './Photo'
 import type { Block, LinkItem, SiteEvent } from './types'
 
+/** Telefonul sediului central, folosit și la muzeele fără număr propriu publicat. */
+const CENTRAL = '0263 211 063'
+
 type Of<T extends Block['blockType']> = Extract<Block, { blockType: T }>
 
 export const Go: React.FC<LinkItem & { className?: string }> = ({ href, label, className }) =>
@@ -243,7 +246,7 @@ const VisitTable = async ({ title }: Of<'visitTable'>) => (
         <tr>
           <th scope="col">Muzeu</th>
           <th scope="col">Unde</th>
-          <th scope="col">Lunea</th>
+          <th scope="col">Închis</th>
           <th scope="col">Telefon</th>
         </tr>
       </thead>
@@ -254,10 +257,12 @@ const VisitTable = async ({ title }: Of<'visitTable'>) => (
               <Link href={`/muzee/${l.slug}`}>{l.name}</Link>
             </th>
             <td data-label="Unde">{l.address}</td>
-            <td data-label="Lunea">{l.closedMonday ? 'închis' : 'de confirmat'}</td>
+            <td data-label="Închis">{l.closed}</td>
             <td data-label="Telefon">
               <a href={`tel:+4${l.phone.replace(/\s/g, '')}`}>{l.phone}</a>
-              {l.phoneNote && <span className="note"> (sediul central)</span>}
+              {l.phone === CENTRAL && l.slug !== 'muzeul-bistrita' && (
+                <span className="note"> (sediul central)</span>
+              )}
             </td>
           </tr>
         ))}
@@ -287,7 +292,7 @@ const Publications = ({ title, items }: Of<'publications'>) => (
 )
 
 const Contact = async () => {
-  const direct = (await getLocations()).filter((l) => !l.phoneNote && l.slug !== 'muzeul-bistrita')
+  const direct = (await getLocations()).filter((l) => l.phone !== CENTRAL)
   return (
     <section className="wrap contact">
       <div>

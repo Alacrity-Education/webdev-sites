@@ -24,8 +24,11 @@ export type Location = {
   mapsQuery: string
   phone: string
   phoneNote?: string
-  mondayText: string
-  closedMonday?: boolean
+  /** Zilele în care e închis, ex. "luni și marți". */
+  closed: string
+  closedNote?: string
+  /** Orarul rețelei nu se aplică (peștera). */
+  noHours?: boolean
   hoursNote?: string
   tour?: string
   website?: { url: string; label: string }

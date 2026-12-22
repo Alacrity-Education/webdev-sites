@@ -85,13 +85,16 @@ export default async function LocationPage({ params }: Args) {
             <div>
               <dt>Program</dt>
               <dd>
-                <Hours />
+                {loc.noHours ? 'De confirmat la telefon.' : <Hours />}
                 {loc.hoursNote && <p className="note">{loc.hoursNote}</p>}
               </dd>
             </div>
             <div>
-              <dt>Lunea</dt>
-              <dd>{loc.mondayText}</dd>
+              <dt>Închis</dt>
+              <dd>
+                <span className="cap">{loc.closed}</span>
+                {loc.closedNote && <p className="note">{loc.closedNote}</p>}
+              </dd>
             </div>
             <div>
               <dt>Telefon</dt>
