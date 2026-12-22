@@ -29,24 +29,30 @@ export async function Footer() {
             </p>
             {several && (
               <ul>
-                {lab.points.map((p) => (
+                {lab.points.map((p, i) => (
                   <li key={p.id}>
                     <strong>{p.name}</strong>
                     <Address point={p} />
-                    {p.phone && (
-                      <a className="phone" href={tel(p.phone)}>
-                        {p.phone}
-                      </a>
+                    {/* The centre's own numbers belong to the first address. */}
+                    {(i ? [p.phone] : [p.phone ?? lab.contact.phone, lab.contact.phone2]).map(
+                      (n) =>
+                        n && (
+                          <a className="phone" href={tel(n)} key={n}>
+                            {n}
+                          </a>
+                        ),
                     )}
                   </li>
                 ))}
               </ul>
             )}
             <p>
-              <a className="phone" href={tel(lab.contact.phone)}>
-                {lab.contact.phone}
-              </a>
-              {lab.contact.phone2 && (
+              {!several && (
+                <a className="phone" href={tel(lab.contact.phone)}>
+                  {lab.contact.phone}
+                </a>
+              )}
+              {!several && lab.contact.phone2 && (
                 <a className="phone" href={tel(lab.contact.phone2)}>
                   {lab.contact.phone2}
                 </a>

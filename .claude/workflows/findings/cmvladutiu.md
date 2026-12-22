@@ -8,7 +8,7 @@ Sister of `bioanaliza`: the header, footer, menu, contact and collection points 
 | Original | Here |
 | --- | --- |
 | Acasa | `/` |
-| Despre noi | `/despre-noi` (history, certificates, partners, figures) and `/medici` |
+| Despre noi | `/despre-noi` (history, certificates, figures) and `/medici` |
 | Servicii: Analize | `/analize` |
 | Servicii: Ambulatoriu | `/ambulatoriu`; its "Examinari medicale" are `/medicina-muncii` |
 | Servicii: Radiologie | `/radiologie` |
@@ -23,9 +23,10 @@ The original has no dropdowns. The three service pages carry their own row of bu
 
 The photos and the logo are served by `static.wixstatic.com`, whose `robots.txt` answers 403. `AGENTS.md` leaves such cases to Alex, so no file from that host is linked or committed.
 
-- The front page has our own drawing of the centre's building (`src/components/Drawing.tsx`) instead of a photo.
-- The logo was redrawn by hand, with the name beside the symbol instead of around it.
-- If linking is approved, the photo of the building is on the official "Despre noi" page, file `c4b757_646417b4631248038e5da90c6d420f70~mv2.jpg`. The doctor on the official home page appears to be a library picture, not a member of the team.
+- Nothing seen or read in those pictures is on the site: no document details, no doctors' titles or procedures, no partner names, no leaflet text.
+- The front page has a neutral drawing (`src/components/Drawing.tsx`), the logo is the name in text, the site icon a plain cross.
+- The pictures were opened while the first version was made, and that version is still in the branch history.
+- If Alex approves, these can come back: the building, the logo, the doctors' cards, the documents, the partners.
 
 ## Open placeholders
 
@@ -33,14 +34,15 @@ The photos and the logo are served by `static.wixstatic.com`, whose `robots.txt`
 - Days of the collection points, and the phone of Gura Câmpului (left blank in the official list; the clinic's number is shown, marked as such).
 - Consultation days of each doctor; prices; which services need a referral.
 - Contract, prices and papers for occupational medicine.
-- Certificates in force today. The published ones are shown with their dates.
 
 ## Choices to check
 
 - Names of the collection points: the official page gives the names (Gura Câmpului, Vitrometan) and the addresses (1 Decembrie 23, Blajului 19) in separate lists. Its phone list has "P.R Gura Campului" and "P.R Str. Blajului" as different points, so Gura Câmpului is 1 Decembrie 23 and Vitrometan is Blajului 19. The contact page says this is how they were matched.
-- Names of doctors are written as in the official list, without added diacritics. Titles come from the presentation cards; only the first ten cards were read. The urologist is "Tataru" in the list and "Tătar" on the card, so no title is shown for him.
-- Phone: 0269 843 720, as on the pages. Some cards print 0268. The leaflet picture also has 0269 824 200, which is not used.
-- "Morfologie fetală?" has a question mark in the official list; it is left out here.
+- Names of doctors are written as in the official list, without added diacritics. No titles: the page text gives none, except "Biol." and the fields of the psychologist.
+- Phone: 0269 843 720, as on the pages. Appointments: no official text says how they are made; the site gives this number only.
+- E-mail: the pages show cm.vladutiu@yahoo.com, but the link behind it goes to another address. The one shown is used; ask the centre which is current.
+- Radiology: the official list has four pages (`?comp-kvlag545_page=2` to `4`, 37 entries). All are on `/radiologie`, in our own groups, except "Morfologie fetală?", which has a question mark. "Coloana vertebrală completă" is printed with "mai puțin coloana verticală", a slip whose meaning is unclear, so the exception is left out. "Protecție specială" is read as "proiecție".
+- No other list on the official site is paged (checked in the HTML of the home, "Despre noi", "Servicii" and "Ambulatoriu" pages).
 - The 2024 figures (28.000 tests, 75.000 patients) are only on `/despre-noi`, with their source. The official "33 de ani de experiență" is written as "din 1992".
 
 ## Where things are

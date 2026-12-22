@@ -5,8 +5,8 @@ export type Hero = {
   title: string
   lead?: string
   actions?: Action[]
-  /** Front page only: the drawing of the building in src/components/Drawing.tsx. */
-  drawing?: 'facade'
+  /** Front page only: the drawing in src/components/Drawing.tsx. */
+  drawing?: 'clipboard'
 }
 export type Block = { blockType: string } & Record<string, unknown>
 export type Page = {

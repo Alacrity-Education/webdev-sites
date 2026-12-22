@@ -5,7 +5,7 @@ import { getGlobal, getLab } from '@/data/site'
 import type { Doctors } from '@/types'
 import { Section, type SectionProps, Source } from './Section'
 
-/** Names and titles as the centre publishes them, by specialty. `of` names the list in doctors.json. */
+/** Names as the centre publishes them, by specialty. `of` names the list in doctors.json. */
 export const DoctorsBlock: React.FC<SectionProps & { of: 'specialties' | 'investigations'; source?: boolean }> = async ({ of, source, ...section }) => {
   const [d, { checked }] = await Promise.all([getGlobal<Doctors>('doctors'), getLab()])
   const Heading = section.title ? 'h3' : 'h2'
@@ -28,7 +28,7 @@ export const DoctorsBlock: React.FC<SectionProps & { of: 'specialties' | 'invest
       </ul>
       {source && d.source && (
         <Source>
-          Lista medicilor este cea de pe <A href={d.source}>pagina oficială „Despre noi”</A>, citită la {checked}. Titlurile și procedurile apar pe fișele de prezentare ale medicilor, unde există.
+          Lista medicilor este cea de pe <A href={d.source}>pagina oficială „Despre noi”</A>, citită la {checked}.
         </Source>
       )}
     </Section>

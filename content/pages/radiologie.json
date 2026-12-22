@@ -17,12 +17,51 @@
     {
       "blockType": "list",
       "id": "radiografii",
-      "title": "Radiologie",
+      "title": "Radiografii",
       "items": [
-        "Radiografii",
         "Radiografie de membre",
-        "Radioscopie cardiopulmonară"
+        "Torace și organele toracelui",
+        "Torace, ansamblu, inclusiv examen radioscopic, eventual cu bol opac",
+        "Torace osos sau părți ale lui, în mai multe planuri",
+        "Radioscopie cardiopulmonară",
+        "Craniu, radiografie standard în 2 planuri",
+        "Craniu, în proiecție specială",
+        "Organe ale gâtului sau ale planșeului bucal",
+        "Coloana cervicală, în cel puțin 3 planuri",
+        "Coloana vertebrală completă",
+        "Părți ale coloanei vertebrale, mai puțin coloana cervicală",
+        "Centura scapulară sau pelvină, fără substanță de contrast",
+        "Părți ale scheletului, în 2 planuri",
+        "Alte articulații, fără substanță de contrast, sau funcționale cu TV",
+        "Abdomen nativ, vizualizare generală în cel puțin 2 planuri"
       ]
+    },
+    {
+      "blockType": "list",
+      "id": "tub-digestiv",
+      "tone": "pale",
+      "title": "Examinări ale tubului digestiv",
+      "items": [
+        "Esofag, inclusiv radioscopie",
+        "Tract digestiv superior, inclusiv unghiul duodenojejunal, cu substanță de contrast nonionică",
+        "Tract digestiv până la regiunea ileocecală, cu substanță de contrast",
+        "Colon în dublu contrast sau intestin subțire pe sondă duodenală",
+        "Colon la copil, inclusiv dezinvaginare"
+      ]
+    },
+    {
+      "blockType": "list",
+      "id": "substanta-de-contrast",
+      "title": "Examinări urinare și ginecologice",
+      "items": [
+        "Tract urinar (urografie minutată), cu substanță de contrast nonionică",
+        "Pielografie",
+        "Cistografie de reflux, cu substanță de contrast nonionică",
+        "Uretră sau vezică urinară, examen retrograd cu substanță de contrast nonionică",
+        "Uretră și vezică urinară la copil, cu substanță de contrast nonionică",
+        "Uter și oviducte, cu substanță de contrast nonionică"
+      ],
+      "source": "Sursa: [lista oficială, pe patru pagini](https://www.cmvladutiu.ro/radiologie), citită la {{checked}}."
     },
     {
       "blockType": "list",
@@ -30,12 +69,12 @@
       "tone": "pale",
       "title": "Ecografii",
       "items": [
-        "Ecografie generală",
+        "Ecografie generală (abdomen și pelvis)",
         "Ecografie de abdomen",
         "Ecografie renală",
         "Ecografie de pelvis",
         "Ecografie mamară",
-        "Ecografie fetală, morfologie fetală",
+        "Ecografie fetală",
         "Ecografie endocrină",
         "Ecografie de vase: artere",
         "Ecografie de vase: vene"
@@ -51,7 +90,7 @@
         "Ecocardiografie + Doppler",
         "Ecocardiografie + Doppler color"
       ],
-      "source": "Sursa: paginile oficiale [Radiologie](https://www.cmvladutiu.ro/radiologie) și [Acasă](https://www.cmvladutiu.ro/), citite la {{checked}}. Pliantul de pe prima pagină menționează și ecografii 2D, 3D și 4D și elastografie."
+      "source": "Sursa: paginile oficiale [Radiologie](https://www.cmvladutiu.ro/radiologie) și [Acasă](https://www.cmvladutiu.ro/), citite la {{checked}}."
     },
     {
       "blockType": "facts",
@@ -72,11 +111,11 @@
     },
     {
       "blockType": "placeholder",
-      "text": "prețurile și pregătirea înainte de ecografie. Le puteți afla la telefon, [{{contact.phone}}](tel:{{contact.tel}})."
+      "text": "prețurile și pregătirea înainte de ecografie și de examinările cu substanță de contrast. Le puteți afla la telefon, [{{contact.phone}}](tel:{{contact.tel}})."
     }
   ],
   "meta": {
     "title": "Radiologie și imagistică",
-    "description": "Radiografii, ecografii și ecocardiografii la Centrul Medical Dr. Vlăduțiu din Mediaș, luni–vineri, 8:00–17:00. Programări la {{contact.phone}}."
+    "description": "Radiografii, examinări cu substanță de contrast, ecografii și ecocardiografii la Centrul Medical Dr. Vlăduțiu din Mediaș, luni–vineri, 8:00–17:00. Programări la {{contact.phone}}."
   }
 }

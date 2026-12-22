@@ -4,7 +4,7 @@ import { getLab } from '@/data/site'
 import { tel } from '@/utilities/phone'
 import { Section, Source } from './Section'
 
-/** Phones, e-mail and how to book. The form stays on the official website. */
+/** Phones, e-mail and the number for appointments. The form stays on the official website. */
 export const Contact: React.FC = async () => {
   const { contact, official, checked } = await getLab()
   return (
@@ -35,10 +35,12 @@ export const Contact: React.FC = async () => {
         </dl>
         <div className="stack">
           <h2>Programări</h2>
-          <p>Programările se fac la telefon sau prin e-{'\u2060'}mail. Spuneți specialitatea sau investigația de care aveți nevoie.</p>
+          <p>
+            Pentru programări sunați la <a href={tel(contact.phone)}>{contact.phone}</a>.
+          </p>
           {official.form && (
             <p>
-              Puteți trimite un mesaj și prin formularul de contact de pe <A href={official.contact}>site-ul oficial</A>, în josul primei pagini.
+              Puteți trimite un mesaj prin formularul de contact de pe <A href={official.contact}>site-ul oficial</A>, în josul primei pagini.
             </p>
           )}
           <p className="actions">

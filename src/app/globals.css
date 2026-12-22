@@ -191,7 +191,7 @@ p { text-wrap: pretty; }
 .footer-groups { display: grid; gap: 2rem; }
 .site-footer h2 { margin-bottom: .375rem; font-size: 1.0625rem; letter-spacing: 0; color: var(--line); }
 .site-footer li a { display: inline-block; padding-block: .3125rem; text-decoration-color: transparent; }
-.footer-lab li a { text-decoration-color: currentColor; }
+.footer-lab li a { display: table; text-decoration-color: currentColor; }
 .site-footer li a:hover { text-decoration-color: currentColor; }
 .footer-notice { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / .28); }
 @media (min-width: 34rem) { .footer-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

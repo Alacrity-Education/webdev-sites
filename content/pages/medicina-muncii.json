@@ -10,10 +10,6 @@
       {
         "label": "Sunați {{contact.phone}}",
         "href": "tel:{{contact.tel}}"
-      },
-      {
-        "label": "Scrieți un e-mail",
-        "href": "mailto:{{contact.email}}"
       }
     ]
   },
@@ -51,21 +47,13 @@
       "tone": "pale",
       "title": "Pentru firme",
       "text": [
-        "Centrul lucrează în medicina muncii încă de la înființare, din 1992. Pentru o ofertă sau o programare a angajaților sunați la [{{contact.phone}}](tel:{{contact.tel}}) sau [{{contact.phone2}}](tel:{{contact.tel2}}), ori scrieți la [{{contact.email}}](mailto:{{contact.email}})."
+        "Centrul lucrează în medicina muncii încă de la înființare, din 1992. Pentru programarea angajaților sunați la [{{contact.phone}}](tel:{{contact.tel}})."
       ]
     },
     {
       "blockType": "placeholder",
       "tone": "pale",
       "text": "ce cuprinde un contract pentru firme, prețurile și actele necesare pentru fiecare fișă."
-    },
-    {
-      "blockType": "text",
-      "id": "transporturi",
-      "title": "Personal din transporturi",
-      "text": [
-        "Centrul a primit de la Ministerul Transporturilor certificatul de agreare nr. 798 din 11 februarie 2019, pentru examinări medicale ale personalului cu atribuții în siguranța transporturilor, valabil 5 ani, cu avizare anuală. O reînnoire nu este publicată: întrebați la telefon înainte de a veni."
-      ]
     }
   ],
   "meta": {
