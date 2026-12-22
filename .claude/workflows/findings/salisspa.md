@@ -25,8 +25,10 @@ Pages outside the menu (events of 2019, newsletter) are left out.
 ## Choices between official pages
 
 - Rooms: 33 (home page, November 2026). The accommodation pages of September 2026 say 24. Both are on `/cazare`.
-- Spa access: paid for separately (accommodation pages, September 2026). The home page lists it among standard services.
+- Spa access: an extra on the accommodation pages (September 2026); the home page (November 2026) lists it among standard
+  services without saying it is free. Both are on `/spa` and `/cazare`, with a request to ask.
 - Children free up to 3 (2026 pages), not 12 (older pages).
+- Interconnected rooms: named on the home page, without a rate or capacity. `/camere` says so.
 - Conference room: 40-70 seats (home page) and 40 (its own page). Both are shown.
 - Restaurant: 100 seats; events up to 140 people. Both are shown.
 - Economy double "up to 5 people" is copied as published and marked "to be confirmed".

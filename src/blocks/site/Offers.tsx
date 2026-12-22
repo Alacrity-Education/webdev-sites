@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { Buttons, type Common, nb, type Piece, Pieces, Section } from '@/components/ui'
+import { Buttons, type Common, Missing, nb, type Piece, Pieces, Section } from '@/components/ui'
 
 import { Until } from './Until'
 
@@ -10,6 +10,8 @@ type Offer = {
   title: string
   body: Piece[]
   links?: { label: string; href: string }[]
+  /** What the hotel has not published about this offer. */
+  missing?: string
   /** Last day of the offer; later the text in `ended` takes the place of the details. */
   until?: string
   ended?: string
@@ -26,6 +28,7 @@ export const Offers: React.FC<Common & { items: Offer[] }> = ({ items, ...rest }
             <div className="prose">
               <Pieces items={o.body} lang={rest.lang} />
             </div>
+            <Missing text={o.missing} lang={rest.lang} />
             <Buttons links={o.links} lang={rest.lang} />
           </>
         )
