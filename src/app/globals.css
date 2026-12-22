@@ -27,6 +27,8 @@ ul, ol { list-style: none; }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; text-wrap: balance; }
 h1 { font-size: clamp(2.5rem, 6.2vw, 5rem); font-weight: 800; letter-spacing: -0.015em; }
+/* Long Hungarian words must break, not widen the page, on the narrowest phones */
+@media (max-width: 359px) { h1 { font-size: 2.15rem; } h1, h2, h3 { overflow-wrap: anywhere; hyphens: auto; } }
 h2 { font-size: clamp(1.9rem, 3.4vw, 2.85rem); letter-spacing: -0.01em; }
 h3 { font-size: 1.4rem; line-height: 1.2; }
 h2 + p { margin-top: 0.7rem; }
@@ -221,6 +223,7 @@ main:focus { outline: none; }
 .fest-list span { font-weight: 700; color: var(--leaf); }
 .fest-list a { font: 600 1.4rem/1.2 var(--display); color: var(--ink); text-decoration: none; }
 .fest-list a:hover { color: var(--crimson); text-decoration: underline; }
+@media (max-width: 359px) { .fest-list li { grid-template-columns: 1fr; gap: 0.2rem; } }
 .fest-full > li { display: grid; gap: 0.5rem 4rem; padding-block: 2.75rem; border-top: 1px solid var(--plaster-deep); scroll-margin-top: 1rem; }
 .fest-full > li:first-child { border-top: 0; padding-top: 0; }
 .fest-month { font: 800 clamp(2rem, 5vw, 4rem)/1 var(--display); color: var(--leaf); }
