@@ -91,6 +91,9 @@ export const Visit = async ({
                   {contact.secretariat}
                 </a>
                 <span>Program: 08:00–15:45</span>
+                {!short && (
+                  <span>{nb('Numărul și programul sunt din anunțul din 20 septembrie 2026.')}</span>
+                )}
               </dd>
             </div>
             {!short && (
@@ -98,6 +101,7 @@ export const Visit = async ({
                 <dt>Alt telefon</dt>
                 <dd>
                   <a href={tel(contact.phone)}>{contact.phone}</a>
+                  <span>Numărul din pagina oficială de contact</span>
                 </dd>
               </div>
             )}
