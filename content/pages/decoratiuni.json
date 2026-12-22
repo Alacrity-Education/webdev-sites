@@ -1,0 +1,102 @@
+{
+  "id": "decoratiuni",
+  "slug": {
+    "ro": "decoratiuni",
+    "en": "decorations"
+  },
+  "title": {
+    "ro": "Decorațiuni",
+    "en": "Decorations"
+  },
+  "description": {
+    "ro": "Nisip decorativ colorat, LUX și natural, pietre colorate, naturale și exotice, nisip pentru tablouri.",
+    "en": "Coloured, LUX and natural decorative sand, coloured, natural and exotic stones, sand for pictures."
+  },
+  "lead": {
+    "ro": "Nisip și pietre pentru vase, boluri de sticlă, lumânări, ghivece și aranjamente, în mediu uscat sau umed.",
+    "en": "Sand and stones for vases, glass bowls, candles, plant pots and arrangements, dry or wet."
+  },
+  "strata": [
+    "#c62b28",
+    "#f2c21b",
+    "#62b1dc",
+    "#6f4a9c"
+  ],
+  "layout": [
+    {
+      "blockType": "products",
+      "items": [
+        {
+          "$ref": "products/nisip-colorat"
+        },
+        {
+          "$ref": "products/nisip-lux"
+        },
+        {
+          "$ref": "products/nisip-natural"
+        },
+        {
+          "$ref": "products/pietre-colorate"
+        },
+        {
+          "$ref": "products/pietre-naturale"
+        },
+        {
+          "$ref": "products/pietre-exotice"
+        }
+      ]
+    },
+    {
+      "blockType": "items",
+      "tint": true,
+      "items": [
+        {
+          "id": "tablouri",
+          "title": {
+            "ro": "Tablouri din nisip colorat",
+            "en": "Coloured sand pictures"
+          },
+          "official": "https://www.evidecor.ro/tablouri-din-nisip.html",
+          "text": {
+            "ro": "Nisip colorat fin pentru picturi și tablouri din nisip, gândite mai ales pentru copii, în timpul liber sau în programele școlare.",
+            "en": "Fine coloured sand for sand paintings and pictures, meant above all for children, in their free time or in school programmes."
+          },
+          "product": {
+            "$ref": "products/nisip-colorat"
+          }
+        },
+        {
+          "id": "filme",
+          "title": {
+            "ro": "Filme cu decorațiuni",
+            "en": "Videos of decorations"
+          },
+          "official": "https://www.evidecor.ro/EVIDECOR-Decoratiuni/videoclipuri-decoratiuni-nisip-colorat-pietre-colorate.html",
+          "text": {
+            "ro": "Filmele cu decorațiuni din nisip și pietre colorate se află pe site-ul firmei.",
+            "en": "The videos of decorations with coloured sand and stones are on the company’s website."
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": {
+        "ro": "Despre gamă",
+        "en": "About the range"
+      },
+      "paras": {
+        "ro": [
+          "Paletarul cuprinde peste 50 de culori. În producția curentă se găsește un paletar standard: roșu, galben, albastru închis, albastru deschis, verde deschis, verde închis, portocaliu, mov, maro, negru și alb. Alte culori se produc pe bază de comandă fermă.",
+          "Pietrele exotice naturale sunt aduse de firmă prin import direct.",
+          "Produsele au fost testate în laboratoarele Institutului de Cercetare PROCEMA SA București, Sucursala Timișoara, potrivit firmei."
+        ],
+        "en": [
+          "The range has over 50 colours. A standard range is in current production: red, yellow, dark blue, light blue, light green, dark green, orange, purple, brown, black and white. Other colours are made on firm order.",
+          "The company imports the exotic natural stones directly.",
+          "According to the company, the products were tested in the laboratories of the PROCEMA SA Research Institute Bucharest, Timișoara branch."
+        ]
+      }
+    }
+  ]
+}

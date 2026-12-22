@@ -1,0 +1,65 @@
+{
+  "id": "sport",
+  "slug": {
+    "ro": "sport",
+    "en": "sport"
+  },
+  "title": {
+    "ro": "Sport",
+    "en": "Sport"
+  },
+  "description": {
+    "ro": "Nisip colorat din cuarț pentru gazon sintetic și produse pentru cluburi sportive.",
+    "en": "Coloured quartz sand for synthetic turf and products for sports clubs."
+  },
+  "lead": {
+    "ro": "Nisip colorat din cuarț pentru terenuri cu gazon sintetic.",
+    "en": "Coloured quartz sand for synthetic turf pitches."
+  },
+  "strata": [
+    "#8cc152",
+    "#4c9a3f",
+    "#1f7a4d"
+  ],
+  "layout": [
+    {
+      "blockType": "items",
+      "items": [
+        {
+          "id": "gazon-sintetic",
+          "title": {
+            "ro": "Nisip colorat pentru gazon sintetic",
+            "en": "Coloured sand for synthetic turf"
+          },
+          "official": "https://www.evidecor.ro/EVIDECOR-Sport/nisip-colorat-pentru-gazon-sintetic.html",
+          "text": {
+            "ro": "Nisip colorat din cuarț, folosit la execuția gazonului sintetic.",
+            "en": "Coloured quartz sand, used when laying synthetic turf."
+          },
+          "product": {
+            "$ref": "products/nisip-colorat"
+          }
+        },
+        {
+          "id": "cluburi",
+          "title": {
+            "ro": "Produse pentru cluburi sportive",
+            "en": "Products for sports clubs"
+          },
+          "official": "https://www.evidecor.ro/EVIDECOR-Sport/alte-produse-club-sportiv.html",
+          "text": {
+            "ro": "Lista produselor se află pe pagina oficială.",
+            "en": "The list of products is on the official page."
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "text": {
+        "ro": "granulația, culorile și cantitatea pe metru pătrat pentru gazon sintetic, precum și lista produselor pentru cluburi.",
+        "en": "the grain size, colours and quantity per square metre for synthetic turf, and the list of products for clubs."
+      }
+    }
+  ]
+}

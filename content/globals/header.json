@@ -1,1008 +1,430 @@
 {
-  "id": 1,
-  "enableHighlightButton": false,
-  "enableHighlightBanner": false,
-  "highlightBanner": {
-    "bannerText": null
-  },
-  "highlightButton": {
-    "link": {
-      "type": "custom",
-      "newTab": null,
-      "reference": {
-        "relationTo": "pages",
-        "value": {
-          "$ref": "pages/1"
-        }
-      },
-      "url": "https://donate.alacrity.ro",
-      "label": "Donate",
-      "appearance": "primary"
-    }
-  },
-  "navItems": [
+  "ro": [
     {
-      "id": "6acfa7829bddb5f15a3b047c",
-      "itemType": "link",
-      "label": null,
-      "appearance": "default",
-      "columns": [],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
+      "label": "Decorațiuni",
+      "children": [
+        {
+          "label": "Toate decorațiunile",
+          "href": "/decoratiuni"
         },
-        "url": null,
-        "label": "Home",
-        "appearance": "default"
-      }
+        {
+          "label": "Nisip decorativ colorat",
+          "href": "/decoratiuni/nisip-colorat"
+        },
+        {
+          "label": "Nisip decorativ LUX",
+          "href": "/decoratiuni/nisip-lux"
+        },
+        {
+          "label": "Nisip decorativ natural",
+          "href": "/decoratiuni/nisip-natural"
+        },
+        {
+          "label": "Pietre decorative colorate",
+          "href": "/decoratiuni/pietre-colorate"
+        },
+        {
+          "label": "Pietre decorative naturale",
+          "href": "/decoratiuni/pietre-naturale"
+        },
+        {
+          "label": "Pietre decorative naturale exotice",
+          "href": "/decoratiuni/pietre-exotice"
+        },
+        {
+          "label": "Tablouri din nisip colorat",
+          "href": "/decoratiuni#tablouri"
+        },
+        {
+          "label": "Tabelul produselor",
+          "href": "/produse"
+        }
+      ]
     },
     {
-      "id": "6a948439d2dc770fe20c1a6a",
-      "itemType": "parent",
-      "label": "Learn More",
-      "appearance": "default",
-      "columns": [
+      "label": "Acvaristică",
+      "children": [
         {
-          "id": "6a948450d2dc770fe20c1a6b",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a948460d2dc770fe20c1a6c",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "About Us",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Learn about what Alacrity Education is and what it does",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/3"
-                  }
-                },
-                "url": null
-              }
-            },
-            {
-              "id": "6a948487d2dc770fe20c1a6d",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Meet the Team",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity is run almost entirely by students and recent graduates who volunteer their time. Here's who's behind the projects.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/5"
-                  }
-                },
-                "url": null
-              }
-            }
-          ]
+          "label": "Acvaristică: toate",
+          "href": "/acvaristica"
+        },
+        {
+          "label": "Nisip și cuarț colorat",
+          "href": "/acvaristica#nisip-colorat"
+        },
+        {
+          "label": "Nisip natural",
+          "href": "/acvaristica#nisip-natural"
+        },
+        {
+          "label": "Pietre naturale",
+          "href": "/acvaristica#pietre-naturale"
+        },
+        {
+          "label": "Pietre exotice vulcanice",
+          "href": "/acvaristica#pietre-exotice"
+        },
+        {
+          "label": "Filme cu acvarii",
+          "href": "/acvaristica#filme"
         }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
+      ]
     },
     {
-      "id": "6a9484c1d2dc770fe20c1a71",
-      "itemType": "parent",
-      "label": "Projects",
-      "appearance": "default",
-      "columns": [
+      "label": "Sport",
+      "children": [
         {
-          "id": "6a9484c1d2dc770fe20c1a72",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a9484c1d2dc770fe20c1a74",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity Education Center for Culture and Technology",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Click here to learn more about the first open access lab in Romania",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/19"
-                  }
-                },
-                "url": null
-              }
-            }
-          ]
+          "label": "Sport: toate",
+          "href": "/sport"
         },
         {
-          "id": "6a9484c1d2dc770fe20c1a75",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a9484c1d2dc770fe20c1a76",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity AirBox V2",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Open-source air quality measurement framework. ",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/13"
-                  }
-                },
-                "url": null
-              }
-            },
-            {
-              "id": "6a9484c1d2dc770fe20c1a77",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "SPINSPINSPIN",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Compact no-compromise ESC build",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://wiki.alacrity.ro/en/Projects/spinspinspin"
-              }
-            }
-          ]
+          "label": "Nisip colorat pentru gazon sintetic",
+          "href": "/sport#gazon-sintetic"
+        },
+        {
+          "label": "Produse pentru cluburi sportive",
+          "href": "/sport#cluburi"
         }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
+      ]
     },
     {
-      "id": "6accb6dd789753224d08b33b",
-      "itemType": "parent",
-      "label": "Events",
-      "appearance": "default",
-      "columns": [
+      "label": "Peisagistică",
+      "children": [
         {
-          "id": "6accb6f3789753224d08b33c",
-          "heading": "Latest Events",
-          "links": [
-            {
-              "id": "6accb716789753224d08b33e",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h3",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "EcoCrafting",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Recycle ceramics into glazes",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "url": null
-              }
-            },
-            {
-              "id": "6accb6f8789753224d08b33d",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "AirBox Bootcamp ",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Our full fledged STEAM-intensive engineering bootcamp",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/14"
-                  }
-                },
-                "url": null
-              }
-            }
-          ]
-        }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
+          "label": "Peisagistică: toate",
+          "href": "/peisagistica"
         },
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
+        {
+          "label": "Pietre naturale",
+          "href": "/peisagistica#pietre-naturale"
+        },
+        {
+          "label": "Pietre colorate",
+          "href": "/peisagistica#pietre-colorate"
+        },
+        {
+          "label": "Pietre exotice vulcanice",
+          "href": "/peisagistica#pietre-exotice"
+        }
+      ]
     },
     {
-      "id": "6a9af127c6cc1fcf30ec49d0",
-      "itemType": "parent",
-      "label": "Contribute",
-      "appearance": "default",
-      "columns": [
+      "label": "Tencuieli și pardoseli",
+      "children": [
         {
-          "id": "6a9af147c6cc1fcf30ec49d1",
-          "heading": "As an Individual",
-          "links": [
-            {
-              "id": "6a9af163c6cc1fcf30ec49d2",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Become a Partner",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Contact us and help with your skills from any domain or culture (be a Speaker, Mentor, etc.).",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?contact"
-              }
-            },
-            {
-              "id": "6accb806789753224d08b342",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Donate directly.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "One time or recurring donations though our donation partner.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=personal&where=ro&method=direct_donation"
-              }
-            },
-            {
-              "id": "6accb8c0789753224d08b344",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Redirect 3.5%",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "If you are from Romania, you can redirect 3.5% from taxes free of charge to support any NGO.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/23"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=personal&where=ro"
-              }
-            }
-          ]
+          "label": "Tencuieli și pardoseli: toate",
+          "href": "/tencuieli-si-pardoseli"
         },
         {
-          "id": "6a9af170c6cc1fcf30ec49d3",
-          "heading": "As a Company",
-          "links": [
-            {
-              "id": "6a9af170c6cc1fcf30ec49d4",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Support us with infrastructure",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Help us build the open education and research infrastructure",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=sponsorship_contract"
-              }
-            },
-            {
-              "id": "6accb8b5789753224d08b343",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Donate directly",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Through our partner on the donate.alacrity.ro website",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=bank_transfer"
-              }
-            },
-            {
-              "id": "6accb915789753224d08b345",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Redirect up to 20%",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "As a company in Romania you can redirect up to 20% of taxes on profit totally free of charge.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=form177"
-              }
-            }
-          ]
+          "label": "Tencuială mozaicată de interior",
+          "href": "/tencuieli-si-pardoseli#tencuiala-interior"
+        },
+        {
+          "label": "Tencuială pentru soclu și fațadă",
+          "href": "/tencuieli-si-pardoseli#tencuiala-exterior"
+        },
+        {
+          "label": "Pardoseli epoxidice și poliuretanice",
+          "href": "/tencuieli-si-pardoseli#pardoseli-sintetice"
+        },
+        {
+          "label": "Pardoseli acrilice MMA",
+          "href": "/tencuieli-si-pardoseli#pardoseli-acrilice"
+        },
+        {
+          "label": "Cuarț pentru elicopterizare",
+          "href": "/tencuieli-si-pardoseli#elicopterizare"
+        },
+        {
+          "label": "Covoare din piatră",
+          "href": "/tencuieli-si-pardoseli#covoare-din-piatra"
         }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": "Contribute",
-        "appearance": "default"
-      }
+      ]
     },
     {
-      "id": "6a9484d5d2dc770fe20c1a7f",
-      "itemType": "link",
-      "label": null,
-      "appearance": "default",
-      "columns": [],
-      "link": {
-        "type": "custom",
-        "newTab": true,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
+      "label": "Alte produse",
+      "children": [
+        {
+          "label": "Alte produse: toate",
+          "href": "/alte-produse"
         },
-        "url": "https://blog.alacrity.ro",
-        "label": "Blog",
-        "appearance": "default"
-      }
+        {
+          "label": "Hidroquart",
+          "href": "/alte-produse#hidroquart"
+        },
+        {
+          "label": "Nisip de scrumieră",
+          "href": "/alte-produse#nisip-de-scrumiera"
+        },
+        {
+          "label": "Nisip cuarțos",
+          "href": "/alte-produse#nisip-cuartos"
+        },
+        {
+          "label": "Mozaic de marmură albă",
+          "href": "/alte-produse#mozaic"
+        },
+        {
+          "label": "Ambalaje",
+          "href": "/alte-produse#ambalaje"
+        }
+      ]
+    },
+    {
+      "label": "Firma",
+      "children": [
+        {
+          "label": "Despre noi",
+          "href": "/despre-noi"
+        },
+        {
+          "label": "Referințe",
+          "href": "/referinte"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        },
+        {
+          "label": "Parteneri",
+          "href": "https://www.evidecor.ro/meniu-produse/parteneri.html",
+          "external": true
+        },
+        {
+          "label": "Suport tehnic",
+          "href": "https://www.evidecor.ro/meniu-produse/suport-tehnic.html",
+          "external": true
+        },
+        {
+          "label": "Galerie de imagini",
+          "href": "https://www.evidecor.ro/galerie-imagini/",
+          "external": true
+        },
+        {
+          "label": "Galerie video",
+          "href": "https://www.evidecor.ro/galerie-video/",
+          "external": true
+        },
+        {
+          "label": "Politica cookie",
+          "href": "https://www.evidecor.ro/politica-cookie/",
+          "external": true
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-11-07T12:56:29.508Z",
-  "createdAt": "2026-08-30T19:30:19.300Z",
-  "globalType": "header"
+  "en": [
+    {
+      "label": "Decorations",
+      "children": [
+        {
+          "label": "All decorations",
+          "href": "/en/decorations"
+        },
+        {
+          "label": "Coloured decorative sand",
+          "href": "/en/decorations/coloured-sand"
+        },
+        {
+          "label": "LUX decorative sand",
+          "href": "/en/decorations/lux-sand"
+        },
+        {
+          "label": "Natural decorative sand",
+          "href": "/en/decorations/natural-sand"
+        },
+        {
+          "label": "Coloured decorative stones",
+          "href": "/en/decorations/coloured-stones"
+        },
+        {
+          "label": "Natural decorative stones",
+          "href": "/en/decorations/natural-stones"
+        },
+        {
+          "label": "Exotic natural decorative stones",
+          "href": "/en/decorations/exotic-stones"
+        },
+        {
+          "label": "Coloured sand pictures",
+          "href": "/en/decorations#tablouri"
+        },
+        {
+          "label": "Product table",
+          "href": "/en/products"
+        }
+      ]
+    },
+    {
+      "label": "Aquariums",
+      "children": [
+        {
+          "label": "All for aquariums",
+          "href": "/en/aquariums"
+        },
+        {
+          "label": "Coloured sand and quartz",
+          "href": "/en/aquariums#nisip-colorat"
+        },
+        {
+          "label": "Natural sand",
+          "href": "/en/aquariums#nisip-natural"
+        },
+        {
+          "label": "Natural stones",
+          "href": "/en/aquariums#pietre-naturale"
+        },
+        {
+          "label": "Exotic volcanic stones",
+          "href": "/en/aquariums#pietre-exotice"
+        },
+        {
+          "label": "Aquarium videos",
+          "href": "/en/aquariums#filme"
+        }
+      ]
+    },
+    {
+      "label": "Sport",
+      "children": [
+        {
+          "label": "All for sport",
+          "href": "/en/sport"
+        },
+        {
+          "label": "Coloured sand for synthetic turf",
+          "href": "/en/sport#gazon-sintetic"
+        },
+        {
+          "label": "Products for sports clubs",
+          "href": "/en/sport#cluburi"
+        }
+      ]
+    },
+    {
+      "label": "Landscaping",
+      "children": [
+        {
+          "label": "All for landscaping",
+          "href": "/en/landscaping"
+        },
+        {
+          "label": "Natural stones",
+          "href": "/en/landscaping#pietre-naturale"
+        },
+        {
+          "label": "Coloured stones",
+          "href": "/en/landscaping#pietre-colorate"
+        },
+        {
+          "label": "Exotic volcanic stones",
+          "href": "/en/landscaping#pietre-exotice"
+        }
+      ]
+    },
+    {
+      "label": "Plasters and floors",
+      "children": [
+        {
+          "label": "All plasters and floors",
+          "href": "/en/plasters-and-floors"
+        },
+        {
+          "label": "Interior mosaic plaster",
+          "href": "/en/plasters-and-floors#tencuiala-interior"
+        },
+        {
+          "label": "Plaster for plinths and façades",
+          "href": "/en/plasters-and-floors#tencuiala-exterior"
+        },
+        {
+          "label": "Epoxy and polyurethane floors",
+          "href": "/en/plasters-and-floors#pardoseli-sintetice"
+        },
+        {
+          "label": "Acrylic MMA floors",
+          "href": "/en/plasters-and-floors#pardoseli-acrilice"
+        },
+        {
+          "label": "Quartz for power-floated floors",
+          "href": "/en/plasters-and-floors#elicopterizare"
+        },
+        {
+          "label": "Stone carpets",
+          "href": "/en/plasters-and-floors#covoare-din-piatra"
+        }
+      ]
+    },
+    {
+      "label": "Other products",
+      "children": [
+        {
+          "label": "All other products",
+          "href": "/en/other-products"
+        },
+        {
+          "label": "Hidroquart",
+          "href": "/en/other-products#hidroquart"
+        },
+        {
+          "label": "Ashtray sand",
+          "href": "/en/other-products#nisip-de-scrumiera"
+        },
+        {
+          "label": "Silica sand",
+          "href": "/en/other-products#nisip-cuartos"
+        },
+        {
+          "label": "White marble chips",
+          "href": "/en/other-products#mozaic"
+        },
+        {
+          "label": "Packing",
+          "href": "/en/other-products#ambalaje"
+        }
+      ]
+    },
+    {
+      "label": "Company",
+      "children": [
+        {
+          "label": "About us",
+          "href": "/en/about-us"
+        },
+        {
+          "label": "References",
+          "href": "/en/references"
+        },
+        {
+          "label": "Contact",
+          "href": "/en/contact"
+        },
+        {
+          "label": "Partners",
+          "href": "https://www.evidecor.ro/meniu-produse/parteneri.html",
+          "external": true
+        },
+        {
+          "label": "Technical support",
+          "href": "https://www.evidecor.ro/meniu-produse/suport-tehnic.html",
+          "external": true
+        },
+        {
+          "label": "Picture gallery",
+          "href": "https://www.evidecor.ro/galerie-imagini/",
+          "external": true
+        },
+        {
+          "label": "Video gallery",
+          "href": "https://www.evidecor.ro/galerie-video/",
+          "external": true
+        },
+        {
+          "label": "Cookie policy",
+          "href": "https://www.evidecor.ro/politica-cookie/",
+          "external": true
+        }
+      ]
+    }
+  ]
 }

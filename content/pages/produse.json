@@ -1,0 +1,62 @@
+{
+  "id": "produse",
+  "slug": {
+    "ro": "produse",
+    "en": "products"
+  },
+  "title": {
+    "ro": "Toate produsele",
+    "en": "All products"
+  },
+  "description": {
+    "ro": "Produsele EVIDECOR® cu granulații, culori și ambalare, grupate după utilizare.",
+    "en": "EVIDECOR® products with grain sizes, colours and packing, grouped by use."
+  },
+  "lead": {
+    "ro": "Prețurile se dau prin cotație: scrieți produsul, culoarea, granulația și cantitatea.",
+    "en": "Prices are given by quotation: state the product, colour, grain size and quantity."
+  },
+  "strata": [
+    "#c62b28",
+    "#f2c21b",
+    "#62b1dc",
+    "#6f4a9c"
+  ],
+  "layout": [
+    {
+      "blockType": "productTable",
+      "title": {
+        "ro": "Decorațiuni: nisip și pietre",
+        "en": "Decorations: sand and stones"
+      }
+    },
+    {
+      "blockType": "pageList",
+      "tint": true,
+      "title": {
+        "ro": "Produse pe utilizări",
+        "en": "Products by use"
+      },
+      "items": [
+        {
+          "$ref": "pages/decoratiuni"
+        },
+        {
+          "$ref": "pages/acvaristica"
+        },
+        {
+          "$ref": "pages/sport"
+        },
+        {
+          "$ref": "pages/peisagistica"
+        },
+        {
+          "$ref": "pages/tencuieli-si-pardoseli"
+        },
+        {
+          "$ref": "pages/alte-produse"
+        }
+      ]
+    }
+  ]
+}
