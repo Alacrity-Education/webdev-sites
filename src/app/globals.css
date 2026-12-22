@@ -93,7 +93,7 @@ main > .tint:last-child { margin-bottom: calc(-1 * var(--space)); }
 .hero .btn-second:hover { background: #fff; color: var(--ink); }
 @media (min-width: 900px) { .hero h1 { max-width: 8em; } }
 @media (max-width: 899px) {
-  .hero img { height: auto; }
+  .hero img { height: auto; max-height: 28rem; object-position: 50% 70%; mask-image: linear-gradient(#000 65%, transparent); }
   .hero > * { grid-area: auto; }
   .hero-text { padding-block: 0 2.75rem; margin-top: -1.5rem; }
 }

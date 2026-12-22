@@ -52,7 +52,7 @@ Built from the structure of `site/filarmonicams`: own `src/` and plain CSS inste
 - The season the subscriptions cover and when they go on sale.
 - Box office hours on public holidays; office hours; parking and public transport.
 - Step-free access to the building and the hall.
-- Hire fee and capacity of the concert hall. The bank account on the official page is not complete, so none is shown.
+- Hire fee and capacity of the concert hall. No bank account is shown: payment follows the invoice.
 - Works of the New Year's Concert (only composers are published).
 - Next festivals and cultural projects; dates of the next educational concerts and how a class books.
 - A colour photograph of the hall and one of the building today.
