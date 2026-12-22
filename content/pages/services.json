@@ -1,0 +1,163 @@
+{
+  "id": "services",
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "lead": "Ce găsiți la pensiune, pe lângă cameră: restaurant, sală de conferințe, transport și ajutor la drum.",
+  "description": "Camere, facilități, servicii cu și fără plată, sală de conferințe și închirieri de microbuze la Pensiunea Siva din Horezu.",
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "cazare",
+      "title": "Cazare",
+      "image": {
+        "$ref": "media/mat-4"
+      },
+      "list": [
+        "4 camere cu pat matrimonial",
+        "6 camere duble cu paturi separate",
+        "2 suite"
+      ],
+      "body": [
+        "Fiecare cameră are baie proprie, uscător de păr, televizor cu cablu, balcon, încălzire centrală și internet wireless gratuit."
+      ],
+      "source": "Sursa: [Servicii](https://pensiuneasiva.ro/pensiunehorezuservicii.html) pe pensiuneasiva.ro, citită la {checked}.",
+      "actions": [
+        {
+          "label": "Tarife",
+          "href": "page:rates"
+        },
+        {
+          "label": "Rezervări",
+          "href": "page:booking"
+        }
+      ]
+    },
+    {
+      "blockType": "lists",
+      "id": "facilitati",
+      "tone": "tint",
+      "title": "Facilități și servicii",
+      "groups": [
+        {
+          "title": "În pensiune",
+          "items": [
+            "Recepție",
+            "Bar",
+            "Restaurant, cu două săli",
+            "Pizzerie, cu pizza la cuptor pe vatră",
+            "Sală de mese",
+            "Sală de conferințe",
+            "Spălătorie și călcătorie"
+          ]
+        },
+        {
+          "title": "Servicii fără plată",
+          "items": [
+            "Informații turistice",
+            "Păstrarea obiectelor de valoare",
+            "Păstrarea și transportul bagajelor",
+            "Comisioner, curier, concierge",
+            "Servicii de prim ajutor (medic)",
+            "Trezirea clienților",
+            "Primirea și transmiterea mesajelor",
+            "Rezervări de bilete la transport și spectacole",
+            "Rezervări în alte hoteluri și la restaurant",
+            "Ziare și reviste",
+            "Păstrarea obiectelor uitate",
+            "Facilități pentru persoane cu dizabilități",
+            "Spații pentru călcat haine, la cerere",
+            "Mașină de lustruit pantofi"
+          ]
+        },
+        {
+          "title": "Servicii cu plată",
+          "items": [
+            "Minibar în cameră",
+            "Spălătorie",
+            "Telefon și fax",
+            "Xerox",
+            "Transfer la aeroport",
+            "Organizare de excursii",
+            "Închiriere de microbuz sau autocar",
+            "Asigurări auto și de sănătate",
+            "Organizare de evenimente festive"
+          ]
+        }
+      ],
+      "source": "Sursa: [Servicii](https://pensiuneasiva.ro/pensiunehorezuservicii.html) pe pensiuneasiva.ro, citită la {checked}. Pagina nu are dată și nu dă prețuri: sunați înainte la 0733 032 941."
+    },
+    {
+      "blockType": "facts",
+      "id": "parcare",
+      "title": "Parcare și împrejurimi",
+      "items": [
+        {
+          "term": "Motociclete și biciclete",
+          "text": "Se parchează la pensiune."
+        },
+        {
+          "term": "Mașini",
+          "text": "Se lasă în parcarea orașului, în apropiere, cu plată."
+        },
+        {
+          "term": "În apropiere",
+          "text": "Farmacie, aprozar și parc cu loc de joacă pentru copii."
+        },
+        {
+          "term": "Bancomate",
+          "text": "BCR, Raiffeisen, BRD și BT."
+        }
+      ],
+      "source": "Sursa: [prima pagină](https://pensiuneasiva.ro/) și [Servicii](https://pensiuneasiva.ro/pensiunehorezuservicii.html), citite la {checked}."
+    },
+    {
+      "blockType": "split",
+      "id": "conferinte",
+      "tone": "tint",
+      "flip": true,
+      "title": "Evenimente și seminarii",
+      "image": {
+        "$ref": "media/conf-1"
+      },
+      "body": [
+        "Sala de conferințe are 20 de locuri și este potrivită pentru ședințe, workshopuri, traininguri și seminarii.",
+        "Pensiunea găzduiește și team⁠-⁠building⁠-⁠uri și mese festive."
+      ],
+      "source": "Sursa: [Sala de conferințe](https://pensiuneasiva.ro/pensiunehorezuconferinta.html) pe pensiuneasiva.ro, citită la {checked}.",
+      "actions": [
+        {
+          "label": "Cereți o ofertă la 0733 032 941",
+          "href": "tel:+40733032941"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "inchirieri",
+      "title": "Închirieri auto",
+      "image": {
+        "$ref": "media/microbuz"
+      },
+      "body": [
+        "Pensiunea vă poate pune la dispoziție microbuze și autocare de închiriat, prin firma Normandia, care face transport intern și internațional de persoane.",
+        "Capacități: 7, 16, 26, 28, 35, 50 și 60 de locuri. Între ele este și un Mercedes Vito cu 7+1 locuri."
+      ],
+      "source": "Sursa: [Închirieri auto](https://pensiuneasiva.ro/pensiunehorezuinchirieri.html) pe pensiuneasiva.ro, citită la {checked}. Pagina nu are dată: întrebați la telefon ce este disponibil.",
+      "actions": [
+        {
+          "label": "Sunați la 0733 032 941",
+          "href": "tel:+40733032941"
+        },
+        {
+          "label": "Normandia Transport",
+          "href": "https://normandiatransport.com/"
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "text": "prețurile serviciilor cu plată. Pagina Servicii dă 30 de locuri pentru sala de conferințe, iar pagina sălii și prima pagină dau 20. Tot ea trece parcarea și la serviciile fără plată, și la cele cu plată."
+    }
+  ]
+}

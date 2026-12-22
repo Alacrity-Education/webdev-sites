@@ -1,0 +1,181 @@
+{
+  "id": "restaurant",
+  "_status": "published",
+  "slug": "restaurant-pizzerie",
+  "title": "Restaurant & Pizzerie",
+  "lead": "Bucătărie românească, specialitățile casei și pizza la cuptor cu lemne.",
+  "description": "Restaurantul Pensiunii Siva din Horezu: bucătărie românească, pizza la cuptor cu lemne, două săli de 80 și 25 de locuri, terasă în aer liber.",
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Restaurantul Siva",
+      "image": {
+        "$ref": "media/rest-sala"
+      },
+      "body": [
+        "Aici mâncați preparate din bucătăria românească și specialitățile casei. Sălile se potrivesc și pentru o cină în doi, și pentru evenimente festive."
+      ],
+      "list": [
+        "Sala 1: 80 de locuri",
+        "Sala 2: 25 de locuri",
+        "Terasă în aer liber, amenajată în stil rustic"
+      ],
+      "source": "Sursa: [Restaurant & Pizzerie](https://pensiuneasiva.ro/pensiunehorezurestaurant.html) pe pensiuneasiva.ro, citită la {checked}."
+    },
+    {
+      "blockType": "split",
+      "tone": "tint",
+      "flip": true,
+      "id": "pizza",
+      "title": "Pizza pe vatră",
+      "image": {
+        "$ref": "media/pizza-1"
+      },
+      "body": [
+        "Pizza se coace la cuptor cu lemne.",
+        "În meniu: Siva, Quattro Carni, Pollo, Vegetală, Tonno e Cipolla, Capricciosa, Salame, Margherita și Picantă, fiecare în varianta mică sau mare. Mai sunt Calzone, Quattro Stagioni, Quattro Formaggi și două feluri de focaccia."
+      ]
+    },
+    {
+      "blockType": "lists",
+      "id": "meniu",
+      "title": "Din meniu",
+      "groups": [
+        {
+          "title": "Mic dejun",
+          "items": [
+            "Mic dejun Siva",
+            "Omletă",
+            "Omletă țărănească",
+            "Omletă cu ciuperci",
+            "Frigănele cu brânză și verdeață"
+          ]
+        },
+        {
+          "title": "Ciorbe",
+          "items": [
+            "De burtă de vită",
+            "De pui",
+            "De vită",
+            "De porc",
+            "De legume"
+          ]
+        },
+        {
+          "title": "Gustări",
+          "items": [
+            "Cașcaval pane",
+            "Bruschete cu roșii",
+            "Platou cu brânzeturi"
+          ]
+        },
+        {
+          "title": "Pui și vită",
+          "items": [
+            "Piept de pui la grătar",
+            "Șnițel din piept de pui",
+            "Pulpă de pui dezosată, la grill",
+            "Pui cu usturoi și mămăliguță",
+            "Pui cu smântână și ciuperci",
+            "Frigărui cu legume",
+            "Ficăței de pui",
+            "Tigaie picantă de vită cu legume"
+          ]
+        },
+        {
+          "title": "Porc, oaie și pește",
+          "items": [
+            "Ceafă la grătar",
+            "Șnițel din carne de porc",
+            "Mititei",
+            "Pastramă de oaie cu mămăligă și mujdei",
+            "Păstrăv la grătar",
+            "Păstrăv la grătar cu mămăliguță și mujdei"
+          ]
+        },
+        {
+          "title": "Tradiționale și platouri",
+          "items": [
+            "Tochitură românească",
+            "Balmoș cu ou și cârnați",
+            "Mămăliguță cu brânză, unt și smântână",
+            "Platou Siva",
+            "Platou țărănesc",
+            "Mixed grill"
+          ]
+        },
+        {
+          "title": "Paste",
+          "items": [
+            "Quattro formaggi",
+            "Bolognese",
+            "Carbonara"
+          ]
+        },
+        {
+          "title": "Garnituri și salate",
+          "items": [
+            "Cartofi prăjiți, simpli sau cu brânză rasă",
+            "Cartofi cu rozmarin",
+            "Piure de cartofi",
+            "Legume la grătar",
+            "Salate: de varză și țelină, asortată, de roșii cu brânză, de murături, de sfeclă roșie, italienească, cu ton"
+          ]
+        },
+        {
+          "title": "Desert",
+          "items": [
+            "Papanași cu dulceață și smântână",
+            "Clătite cu Finetti, simple sau cu nucă",
+            "Clătite cu dulceață",
+            "Clătite cu brânză dulce și stafide"
+          ]
+        }
+      ],
+      "source": "Sursa: lista cu valori nutriționale și aditivi alimentari publicată de restaurant, fișier din 20 decembrie 2026. Lista nu are prețuri.",
+      "actions": [
+        {
+          "label": "Ingrediente și valori nutriționale (PDF)",
+          "href": "https://pensiuneasiva.ro/pensiuneasiva_fisiere/valori_nutritionale.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "tint",
+      "title": "Terasa",
+      "image": {
+        "$ref": "media/ter-cuptor"
+      },
+      "body": [
+        "Terasa este în aer liber, amenajată în stil rustic, un loc liniștit pentru relaxare."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Bine de știut",
+      "items": [
+        {
+          "term": "Mâncare și băutură",
+          "text": "În restaurant nu se intră cu mâncare și băuturi proprii."
+        },
+        {
+          "term": "Bucătăria",
+          "text": "Accesul în bucătărie nu este permis. Ea deservește exclusiv restaurantul."
+        },
+        {
+          "term": "Ce rămâne în farfurie",
+          "text": "Restaurantul vă recomandă să luați mâncarea rămasă la pachet. Măsura face parte din [planul de diminuare a risipei alimentare (PDF)](https://pensiuneasiva.ro/pensiuneasiva_fisiere/risipa_alimentara.pdf)."
+        },
+        {
+          "term": "Comenzi și mese rezervate",
+          "text": "Sunați la [0733 032 941](tel:+40733032941)."
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "text": "programul restaurantului și prețurile din meniu. Pagina oficială dă și un total de 120 de locuri, dar cele două săli adună 105."
+    }
+  ]
+}

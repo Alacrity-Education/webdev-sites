@@ -1,0 +1,46 @@
+{
+  "id": "booking",
+  "_status": "published",
+  "slug": "rezervari",
+  "title": "Rezervări",
+  "lead": "Rezervarea se face direct la pensiune, la telefon sau prin e⁠-⁠mail.",
+  "description": "Cum rezervați o cameră la Pensiunea Siva din Horezu: la telefon 0733 032 941 sau prin e-mail.",
+  "layout": [
+    {
+      "blockType": "booking",
+      "phoneText": [
+        "Rezervările făcute la telefon se procesează zilnic, între orele 07:00 și 22:00."
+      ],
+      "emailText": [
+        "Scrieți perioada, tipul camerei și numărul de persoane."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Înainte de rezervare",
+      "items": [
+        {
+          "term": "Tarife",
+          "text": "Se schimbă pe perioade. [Vedeți tabelul](page:rates#tarife)."
+        },
+        {
+          "term": "Sosire și plecare",
+          "text": "Sosire de la 16:00, plecare până la 12:00."
+        },
+        {
+          "term": "Mic dejun",
+          "text": "Nu este inclus în tarif."
+        },
+        {
+          "term": "Grupuri și evenimente",
+          "text": "Pensiunea are o [sală de conferințe](page:services#conferinte) și un [restaurant](page:restaurant) cu două săli."
+        }
+      ],
+      "source": "Sursa: paginile [Rezervări](https://pensiuneasiva.ro/pensiunehorezurezervari.html) și [Tarife](https://pensiuneasiva.ro/cazareinhorezupensiune.html), citite la {checked}."
+    },
+    {
+      "blockType": "gap",
+      "text": "condițiile de anulare, avansul și modul de plată. Întrebați înainte de a rezerva."
+    }
+  ]
+}

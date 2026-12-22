@@ -1,0 +1,201 @@
+{
+  "id": "gallery",
+  "_status": "published",
+  "slug": "galerie-foto",
+  "title": "Galerie foto",
+  "lead": "Pensiunea, camerele, restaurantul și terasa.",
+  "description": "Fotografii de la Pensiunea Siva din Horezu: exterior, camere, interior, restaurant, terasă și pizzerie.",
+  "layout": [
+    {
+      "blockType": "gallery",
+      "id": "exterior",
+      "title": "Exterior",
+      "images": [
+        {
+          "$ref": "media/ext-firma"
+        },
+        {
+          "$ref": "media/ext-seara"
+        },
+        {
+          "$ref": "media/ext-gradina"
+        },
+        {
+          "$ref": "media/ext-colt"
+        },
+        {
+          "$ref": "media/ext-indicator"
+        },
+        {
+          "$ref": "media/orasul"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "matrimonial",
+      "tone": "tint",
+      "title": "Camere cu pat matrimonial",
+      "images": [
+        {
+          "$ref": "media/mat-1"
+        },
+        {
+          "$ref": "media/mat-2"
+        },
+        {
+          "$ref": "media/mat-3"
+        },
+        {
+          "$ref": "media/mat-4"
+        },
+        {
+          "$ref": "media/baie-maro-1"
+        },
+        {
+          "$ref": "media/baie-maro-2"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "separate",
+      "title": "Camere cu paturi separate",
+      "images": [
+        {
+          "$ref": "media/twin-1"
+        },
+        {
+          "$ref": "media/twin-2"
+        },
+        {
+          "$ref": "media/dublu-tv"
+        },
+        {
+          "$ref": "media/baie-albastra-1"
+        },
+        {
+          "$ref": "media/baie-albastra-2"
+        },
+        {
+          "$ref": "media/dus"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "apartament",
+      "tone": "tint",
+      "title": "Suită (apartament)",
+      "images": [
+        {
+          "$ref": "media/ap-1"
+        },
+        {
+          "$ref": "media/ap-2"
+        },
+        {
+          "$ref": "media/ap-3"
+        },
+        {
+          "$ref": "media/ap-4"
+        },
+        {
+          "$ref": "media/balcon"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "interior",
+      "title": "Interior",
+      "images": [
+        {
+          "$ref": "media/int-receptie"
+        },
+        {
+          "$ref": "media/int-hol"
+        },
+        {
+          "$ref": "media/int-banca"
+        },
+        {
+          "$ref": "media/int-intrare"
+        },
+        {
+          "$ref": "media/int-scara"
+        },
+        {
+          "$ref": "media/int-coridor"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "restaurant",
+      "tone": "tint",
+      "title": "Restaurant, terasă și pizzerie",
+      "images": [
+        {
+          "$ref": "media/rest-sala"
+        },
+        {
+          "$ref": "media/rest-masa"
+        },
+        {
+          "$ref": "media/rest-meniu"
+        },
+        {
+          "$ref": "media/rest-bar-1"
+        },
+        {
+          "$ref": "media/rest-bar-2"
+        },
+        {
+          "$ref": "media/farfurie-2"
+        },
+        {
+          "$ref": "media/ter-cuptor"
+        },
+        {
+          "$ref": "media/ter-oala"
+        },
+        {
+          "$ref": "media/ter-curte"
+        },
+        {
+          "$ref": "media/ter-leagan"
+        },
+        {
+          "$ref": "media/ter-masa"
+        },
+        {
+          "$ref": "media/pizza-1"
+        },
+        {
+          "$ref": "media/pizza-2"
+        },
+        {
+          "$ref": "media/pizza-3"
+        },
+        {
+          "$ref": "media/pizza-4"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "conferinte",
+      "title": "Sala de conferințe",
+      "images": [
+        {
+          "$ref": "media/conf-1"
+        },
+        {
+          "$ref": "media/conf-2"
+        }
+      ],
+      "text": "Restul fotografiilor sunt în [galeria de pe site⁠-⁠ul oficial](https://pensiuneasiva.ro/pensiunehorezufoto.html)."
+    }
+  ]
+}

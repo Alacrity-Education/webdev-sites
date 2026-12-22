@@ -1,0 +1,105 @@
+{
+  "id": "rates",
+  "_status": "published",
+  "slug": "tarife",
+  "title": "Tarife",
+  "lead": "Tarifele publicate de pensiune până la 31 martie 2027.",
+  "description": "Tarifele de cazare la Pensiunea Siva din Horezu pentru suită, cameră dublă și single, pe perioade, până la 31 martie 2027.",
+  "layout": [
+    {
+      "blockType": "rates",
+      "id": "tarife",
+      "tone": "tint",
+      "title": "Tarif pe cameră și noapte",
+      "actions": [
+        {
+          "label": "Rezervări",
+          "href": "page:booking"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "id": "camere",
+      "title": "Camerele",
+      "items": [
+        {
+          "title": "Suită",
+          "image": {
+            "$ref": "media/ap-3"
+          },
+          "text": "Pensiunea are 2 suite."
+        },
+        {
+          "title": "Dublă cu pat matrimonial",
+          "image": {
+            "$ref": "media/mat-1"
+          },
+          "text": "Pensiunea are 4 astfel de camere."
+        },
+        {
+          "title": "Dublă cu paturi separate",
+          "image": {
+            "$ref": "media/twin-1"
+          },
+          "text": "Pensiunea are 6 astfel de camere."
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "tint",
+      "id": "in-camera",
+      "title": "În fiecare cameră",
+      "image": {
+        "$ref": "media/balcon"
+      },
+      "list": [
+        "Televizor și televiziune prin cablu",
+        "Încălzire centrală",
+        "Baie și toaletă proprie",
+        "Articole de toaletă",
+        "Uscător de păr",
+        "Balcon",
+        "Internet wireless"
+      ],
+      "source": "Sursa: [Tarife](https://pensiuneasiva.ro/cazareinhorezupensiune.html) pe pensiuneasiva.ro, citită la {checked}."
+    },
+    {
+      "blockType": "facts",
+      "id": "conditii",
+      "title": "Condiții",
+      "items": [
+        {
+          "term": "Sosire",
+          "text": "De la ora 16:00."
+        },
+        {
+          "term": "Plecare",
+          "text": "Până la ora 12:00."
+        },
+        {
+          "term": "Ce include tariful",
+          "text": "Toate taxele. Micul dejun nu este inclus."
+        },
+        {
+          "term": "Fumatul",
+          "text": "Interzis în camere."
+        },
+        {
+          "term": "Schimbarea tarifelor",
+          "text": "Pensiunea își rezervă dreptul de a modifica tariful afișat în perioada sărbătorilor și a evenimentelor culturale, sportive, a târgurilor și altele."
+        },
+        {
+          "term": "Parcare",
+          "text": "La pensiune pentru motociclete și biciclete. Mașinile, în parcarea orașului, cu plată."
+        }
+      ],
+      "source": "Sursa: [Tarife](https://pensiuneasiva.ro/cazareinhorezupensiune.html) pe pensiuneasiva.ro, citită la {checked}."
+    },
+    {
+      "blockType": "gap",
+      "text": "prețul micului dejun, modul de plată, avansul, condițiile de anulare, regulile pentru copii și paturi suplimentare. Pagina de tarife are un preț pentru single, dar lista camerelor nu are un tip separat: întrebați la telefon ce cameră primiți."
+    }
+  ]
+}
