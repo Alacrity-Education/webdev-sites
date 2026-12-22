@@ -61,7 +61,7 @@ export function Footer({ lang }: { lang: Lang }) {
           </p>
           <p>
             <Link href={ROUTES.notice[lang]}>
-              {ro ? 'Despre această propunere și datele tale' : 'A javaslatról és az adataidról'}
+              {ro ? 'Despre această propunere și datele tale' : 'A javaslatról és az adatkezelésről'}
             </Link>
           </p>
         </div>

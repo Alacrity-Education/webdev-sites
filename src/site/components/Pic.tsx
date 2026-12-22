@@ -23,7 +23,7 @@ export function Pic({
     <img
       alt={alt ?? (lang === 'ro' ? photo.alt : photo.altHu)}
       className={className}
-      decoding="async"
+      decoding={eager ? 'sync' : 'async'}
       fetchPriority={eager ? 'high' : undefined}
       height={photo.height}
       loading={eager ? undefined : 'lazy'}

@@ -98,3 +98,11 @@ All from the official site; none is hotlinked. Files in `public/images/`, record
 
 - AGENTS.md describes only the block system. Say that a site may replace it with its own components, and what must stay: `scripts/`, `src/data`, `next.config.js`, `out/index.html`, `out/404.html`.
 - For a site in two languages, point to the root-layout pattern and the 404 fix above.
+
+## Checks that were run
+
+- `shot.mjs` over all 72 pages: no broken images, failed requests or sideways scrolling at 375 and 1440 px.
+- Contrast of all text on 10 page types measured in the browser: nothing under 4.5:1.
+- Menu, language switch, filters and event expiry (clock set to 20 January 2027) exercised with Playwright.
+- A large photo above the fold can be missing from a screenshot although it loads: `decoding="async"` lets the page paint before it. `Pic` uses `sync` when `eager` is set.
+- First publish through the queue took about 10 minutes from message to live address.
