@@ -1,0 +1,180 @@
+/* Colours from the company's logo: the blue of "eco" for headings, buttons and the first screen, the
+   green of "fresh" for small marks. Drawing: the clothes rail on the home page; nowhere else. */
+:root {
+  --ink: #1d2b36;
+  --blue: #0070af;
+  --blue-deep: #00436b;
+  --green: #009d46;
+  --pale: #edf5fa;
+  --line: #cfdfe9;
+  --muted: #506270;
+  --radius: .5rem;
+  --header: 4.5rem;
+  --gutter: clamp(1.125rem, 4vw, 3.5rem);
+  --space: clamp(2.5rem, 4.5vw, 4.25rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + .5rem); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 1.0625rem/1.6 var(--f-sans), Verdana, sans-serif; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+img { display: block; max-width: 100%; height: auto; background: var(--pale); }
+.logo { background: none; }
+h1, h2, h3 { font-weight: 600; line-height: 1.2; text-wrap: balance; color: var(--blue-deep); }
+h1 { font-size: clamp(2rem, 4vw, 3.375rem); line-height: 1.08; letter-spacing: -.015em; }
+h2 { font-size: clamp(1.5rem, 2.3vw, 2rem); letter-spacing: -.01em; }
+h3 { font-size: 1.1875rem; line-height: 1.35; }
+p { text-wrap: pretty; }
+:where(a:not(.sm a)) { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+:where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.site-footer :focus-visible { outline-color: #fff; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.wrap { width: min(100% - 2 * var(--gutter), 76rem); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 90; background: #fff; padding: .75rem 1rem; }
+.skip:focus { top: 1rem; }
+.lead { font-size: clamp(1.125rem, 1.5vw, 1.3125rem); line-height: 1.5; }
+.ext { font-size: .85em; }
+.muted { color: var(--muted); }
+a[href^='tel:']:not(.btn) { white-space: nowrap; }
+figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line-height: 1.45; }
+
+/* Buttons */
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .5rem 1.375rem; border: 2px solid var(--blue); border-radius: var(--radius); background: var(--blue); color: #fff; font: inherit; font-weight: 600; line-height: 1.25; text-decoration: none; cursor: pointer; }
+.btn:hover { background: var(--blue-deep); border-color: var(--blue-deep); color: #fff; }
+@media (max-width: 374.98px) { .btn { padding-inline: .875rem; } }
+.btn-line { background: #fff; color: var(--blue); }
+
+/* Header. On wide screens the menu has its own row, and only that row stays on top while scrolling. */
+.site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+.header-row { display: flex; align-items: center; gap: .5rem 1rem; min-height: var(--header); }
+.brand { flex: none; margin-right: auto; }
+.brand .logo { width: 7.75rem; }
+.site-header .sm { --sm-ink: var(--blue-deep); --sm-brand: var(--blue); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); }
+.sm-burger { min-width: 6.25rem; }
+.call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--blue); color: #fff; text-decoration: none; }
+.call:hover { background: var(--blue-deep); }
+@media (min-width: 1200px) {
+  :root { --header: 3.25rem; --logo-row: 6.25rem; }
+  .site-header { top: calc(-1 * var(--logo-row)); }
+  .header-row { flex-wrap: wrap; row-gap: 0; }
+  .brand { display: flex; align-items: center; height: var(--logo-row); }
+  .brand .logo { width: 10.25rem; }
+  .call { display: none; }
+  .site-header .sm { flex: 0 0 100%; min-height: var(--header); }
+  .site-header .sm-list { justify-content: space-between; gap: 0; }
+  .site-header .sm-plain > a { padding-inline: 0; }
+  /* The phone button stands in the row of the logo. */
+  .header-row { position: relative; }
+  .site-header .sm-cta { position: absolute; top: calc((var(--logo-row) - 3rem) / 2); right: 0; }
+}
+
+/* First screens */
+.hero { background: var(--pale); padding-block: clamp(2rem, 4vw, 3.5rem); }
+.hero .lead { margin-top: 1rem; }
+.hero .actions { margin-top: 1.75rem; }
+.hero-text { max-width: 46rem; min-width: 0; }
+.hero-photo { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem clamp(2rem, 4vw, 4rem); align-items: center; }
+.hero-photo .frame { max-width: 29.625rem; }
+@media (min-width: 48rem) { .hero-photo { grid-template-columns: minmax(0, 1fr) minmax(0, 29.625rem); } }
+.hero-rail { position: relative; overflow: hidden; background: var(--blue); color: #fff; padding-block: 2rem 0; }
+.hero-rail h1 { color: #fff; font-size: clamp(1.875rem, 3.4vw, 3rem); line-height: 1.12; }
+.hero-rail .btn { background: #fff; border-color: #fff; color: var(--blue-deep); }
+.hero-rail .btn:hover { background: var(--pale); border-color: var(--pale); }
+.hero-rail .btn-line { background: none; color: #fff; }
+.hero-rail .btn-line:hover { background: var(--blue-deep); border-color: #fff; color: #fff; }
+.hero-rail :focus-visible { outline-color: #fff; }
+.rail { background: none; width: max(100%, 41rem); max-width: none; margin: 1.75rem 0 1.5rem; }
+@media (min-width: 64rem) {
+  .hero-rail { display: grid; align-items: center; min-height: min(33rem, 40vw); padding-block: 2.5rem; }
+  .hero-rail > * { grid-area: 1 / 1; }
+  .hero-rail .hero-text { width: 38%; }
+  .rail { width: 56%; margin: 0; justify-self: end; }
+}
+
+/* Photos */
+.frame { display: block; overflow: hidden; aspect-ratio: 3 / 2; border-radius: var(--radius); background: #dbe9f2; }
+.frame img { width: 100%; height: 100%; object-fit: cover; background: none; }
+
+/* Sections */
+.band { padding-block: var(--space); }
+.band:not(.tone-pale) + .band:not(.tone-pale), .placeholder-wrap + .band:not(.tone-pale), .quote + .band:not(.tone-pale) { padding-top: 0; }
+.tone-pale { background: var(--pale); }
+.hero:not(.hero-rail) + .tone-pale { padding-top: 0; }
+.stack > * + * { margin-top: 1.5rem; }
+.section-head, .prose, .note { max-width: 45rem; min-width: 0; }
+.section-head > * + *, .prose > * + * { margin-top: .875rem; }
+.bullets > li { position: relative; padding-left: 1.5rem; }
+.bullets > li + li { margin-top: .5rem; }
+.bullets > li::before { content: ''; position: absolute; left: 0; top: .45em; width: .7rem; height: .55rem; border-radius: 50%; rotate: -35deg; background: var(--green); }
+
+/* Shops */
+.shops { display: grid; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
+.shops > li { display: flex; flex-direction: column; padding: 1.25rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); scroll-margin-top: 1rem; }
+.shops h3 + p { margin-block: .25rem 1rem; }
+.shops .btn { align-self: stretch; font-size: 1.125rem; white-space: nowrap; }
+.shops dl { margin-top: 1rem; }
+.shops dl > div { display: flex; justify-content: space-between; gap: .75rem; padding-block: .4375rem; border-bottom: 1px solid var(--line); }
+.shops dd { font-weight: 600; white-space: nowrap; }
+.small { margin-top: .75rem; font-size: 1rem; line-height: 1.45; }
+.route { margin-top: auto; padding-top: .75rem; }
+.route a { display: inline-block; padding-block: .375rem; color: var(--blue); font-weight: 500; }
+@media (min-width: 40rem) { .shops { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 80rem) {
+  .shops h3 { font-size: 1.125rem; }
+  .shops { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .shops h3 + p { min-height: 3.2em; }
+}
+
+/* Services */
+.services { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); }
+.services a { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem; align-items: start; text-decoration: none; }
+.services a > span { min-width: 0; }
+.services .text { display: block; margin-top: .25rem; font-size: 1rem; line-height: 1.5; }
+.services h3 { color: var(--blue); font-size: 1.125rem; }
+.services a:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
+@media (min-width: 40rem) { .services { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1.5rem; } }
+@media (min-width: 64rem) {
+  .services { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .services a { grid-template-columns: minmax(0, 1fr); gap: .875rem; }
+}
+.more { display: flex; flex-wrap: wrap; gap: .25rem 2rem; }
+.more a { display: inline-block; padding-block: .5rem; color: var(--blue); font-weight: 500; }
+
+/* Stages of the work */
+.steps { display: grid; gap: 1.5rem 2rem; grid-template-columns: minmax(0, 1fr); counter-reset: s; }
+.steps > li { counter-increment: s; border-top: 3px solid var(--blue); padding-top: .875rem; }
+.steps h3::before { content: counter(s) '. '; }
+.steps p { margin-top: .375rem; }
+@media (min-width: 40rem) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .steps { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* The company's own words */
+.quote { padding-bottom: var(--space); }
+.quote blockquote { margin: 0; max-width: 45rem; color: var(--blue-deep); font-size: clamp(1.1875rem, 1.8vw, 1.4375rem); font-weight: 500; line-height: 1.45; }
+
+/* Something the company still has to supply */
+.placeholder-wrap { padding-block: var(--space); }
+.placeholder-wrap + .placeholder-wrap { padding-top: 0; margin-top: calc(1.25rem - var(--space)); }
+.band:not(.tone-pale) + .placeholder-wrap { padding-top: 0; }
+.placeholder { max-width: 60rem; padding: 1rem 1.25rem; border: 2px dashed #9a6700; border-radius: var(--radius); }
+.placeholder strong { color: #7d5300; font-weight: 600; }
+
+/* Footer */
+.site-footer { background: var(--blue-deep); color: #fff; padding-block: 3rem 2rem; }
+.footer-grid { display: grid; gap: 2.25rem 3rem; }
+.site-footer .logo { width: 12rem; margin-bottom: 1.25rem; }
+.site-footer h2 { color: #fff; font-size: 1.1875rem; letter-spacing: 0; margin-bottom: .5rem; }
+.footer-contact { max-width: 28rem; }
+.footer-contact p + p { margin-top: .5rem; }
+.footer-shops { display: grid; gap: .875rem 2rem; }
+.site-footer :is(.footer-shops, nav) a { display: inline-block; padding-block: .25rem; line-height: 1.35; }
+.site-footer nav a { text-decoration-color: transparent; }
+.site-footer nav a:hover { text-decoration-color: currentColor; }
+.footer-notice { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / .3); font-size: 1rem; }
+@media (min-width: 40rem) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-contact { grid-column: 1 / -1; } }
+@media (min-width: 68rem) { .footer-grid { grid-template-columns: 1fr auto auto; gap: 2rem 5rem; } .footer-contact { grid-column: auto; } }
