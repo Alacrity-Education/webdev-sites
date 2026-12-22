@@ -34,6 +34,7 @@ Left out: blog list, page view counter, translate widget, motto, the librarian's
 - Hours: the contact page (updated 9 April 2024) is the newest and is used. Posts from 2012 to 2020 give other hours. The site shows the month and asks readers to confirm.
 - Phone: 0354 882 088 on the contact page; 0254 550 006 in posts from 2012 and 2013. The first is used.
 - Founding year: not stated. 2001 comes from "18 years" on 18 July 2019 and "15 years" in July 2016.
+- The Cimpa branch was open on Fridays in 2018, when the main library was closed that day. The main library is now open on Fridays, so the branch's present hours are not known; the site says so.
 - Joining conditions come from posts of November 2017 and February 2018 and are labelled so.
 - The "Despre noi" text is dated 2019 but was written around 2012, so its events are dated by the other posts.
 
@@ -50,6 +51,8 @@ Legal holidays and weekends are counted as closed in "Deschis acum"; the blog li
 
 ## For the next site
 
+- Romanian hyphens: `tie()` in `src/components/Text.tsx` keeps "s-au" and "într-o" on one line for all page text.
+- Check the footer between 700 and 1100 px: a long e-mail address broke before its last letter at 768 px.
 - The code started from `site/bibliotecajibou`. `WeekHours` now groups equal days by itself, so it works for any week.
 - `scoala-noastra.webp` and `umbre-din-trecut.webp` in `public/img` are cropped copies (one straightened) of scans of book covers. `"whole": true` in a media file keeps a cover uncropped in cards.
 - The logo was published at 375 px. Its house and book are straight lines and simple curves, so they were redrawn by hand from an enlargement and compared with it; the lettering is set in the site's typeface.

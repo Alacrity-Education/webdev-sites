@@ -12,15 +12,18 @@ export const SmartLink = ({ href, children, className }: { href: string; childre
     <a href={href} className={className}>{href.startsWith('http') ? <External>{children}</External> : children}</a>
   )
 
+/** "s-au", "într-o" and "Ctrl + B" stay on one line: a word joiner after the hyphen, hard spaces around the plus. */
+const tie = (s: string) => s.replace(/(\p{L}-)(?=\p{L})/gu, '$1\u2060').replace(/(Ctrl) \+ /g, '$1\u00a0+\u00a0')
+
 /** Text with [label](href), **bold** and _italic_. */
 export const Inline = ({ text }: { text: string }) => (
   <>
     {text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*|(?<![\w/])_[^_]+_(?!\w))/g).map((part, i) => {
       const link = /^\[([^\]]+)\]\(([^)]+)\)$/.exec(part)
-      if (link) return <SmartLink key={i} href={link[2]!}>{link[1]!.includes('_') ? <Inline text={link[1]!} /> : link[1]}</SmartLink>
-      if (/^\*\*.+\*\*$/.test(part)) return <strong key={i}>{part.slice(2, -2)}</strong>
-      if (/^_.+_$/.test(part)) return <em key={i}>{part.slice(1, -1)}</em>
-      return part
+      if (link) return <SmartLink key={i} href={link[2]!}>{link[1]!.includes('_') ? <Inline text={link[1]!} /> : tie(link[1]!)}</SmartLink>
+      if (/^\*\*.+\*\*$/.test(part)) return <strong key={i}>{tie(part.slice(2, -2))}</strong>
+      if (/^_.+_$/.test(part)) return <em key={i}>{tie(part.slice(1, -1))}</em>
+      return tie(part)
     })}
   </>
 )
