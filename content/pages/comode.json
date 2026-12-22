@@ -1,0 +1,55 @@
+{
+  "id": 8,
+  "slug": "comode",
+  "title": "Comode",
+  "_status": "published",
+  "hero": {
+    "title": "Comode",
+    "lead": "Site-ul oficial publică o singură fotografie la această categorie.",
+    "parent": {
+      "label": "Catalog",
+      "href": "/catalog"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "groups": [
+        {
+          "id": "comode",
+          "title": "Modele",
+          "images": [
+            {
+              "$ref": "media/19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "fotografii cu alte modele de comode."
+    },
+    {
+      "blockType": "related",
+      "title": "Vedeți și",
+      "items": [
+        {
+          "label": "Noptiere și dressinguri",
+          "href": "/mobila-dormitor#dulapuri"
+        },
+        {
+          "label": "Corpuri de living",
+          "href": "/mobila-living#corpuri"
+        }
+      ]
+    },
+    {
+      "blockType": "ask"
+    }
+  ],
+  "meta": {
+    "title": "Comode",
+    "description": "Comodă cu sertare din catalogul Giani Mobila, producător de mobilă la comandă din județul Neamț."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 3,
+  "slug": "catalog",
+  "title": "Catalog",
+  "_status": "published",
+  "hero": {
+    "title": "Catalog",
+    "lead": "Alegeți camera sau tipul de mobilă. În fiecare pagină, apăsați pe o fotografie ca să o vedeți mare."
+  },
+  "layout": [
+    {
+      "blockType": "rooms",
+      "items": [
+        {
+          "title": "Mobilă dormitor",
+          "text": "Paturi, dulapuri, dressinguri, noptiere",
+          "href": "/mobila-dormitor",
+          "image": {
+            "$ref": "media/22"
+          }
+        },
+        {
+          "title": "Mobilă bucătărie",
+          "text": "Bucătării, colțare și mese",
+          "href": "/mobila-bucatarie",
+          "image": {
+            "$ref": "media/24"
+          }
+        },
+        {
+          "title": "Mobilă living",
+          "text": "Corpuri de living, colțare, fotolii, mese",
+          "href": "/mobila-living",
+          "image": {
+            "$ref": "media/26"
+          }
+        },
+        {
+          "title": "Baruri",
+          "text": "Baruri de interior și suport de sticle",
+          "href": "/baruri",
+          "image": {
+            "$ref": "media/28"
+          }
+        },
+        {
+          "title": "Canapele",
+          "text": "Canapele, colțare și fotolii",
+          "href": "/canapele",
+          "image": {
+            "$ref": "media/30"
+          }
+        },
+        {
+          "title": "Comode",
+          "text": "Comodă cu sertare",
+          "href": "/comode",
+          "image": {
+            "$ref": "media/32"
+          }
+        }
+      ],
+      "tone": "plain"
+    },
+    {
+      "blockType": "ask"
+    }
+  ],
+  "meta": {
+    "title": "Catalog",
+    "description": "Catalogul Giani Mobila cu fotografii: mobilă pentru dormitor, bucătărie și living, baruri, comode și canapele."
+  }
+}

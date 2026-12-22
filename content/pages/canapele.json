@@ -1,0 +1,97 @@
+{
+  "id": 9,
+  "slug": "canapele",
+  "title": "Canapele",
+  "_status": "published",
+  "hero": {
+    "title": "Canapele",
+    "lead": "Canapele, colțare și fotolii.",
+    "parent": {
+      "label": "Catalog",
+      "href": "/catalog"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "groups": [
+        {
+          "id": "canapele",
+          "title": "Canapele",
+          "images": [
+            {
+              "$ref": "media/8"
+            },
+            {
+              "$ref": "media/13"
+            },
+            {
+              "$ref": "media/14"
+            },
+            {
+              "$ref": "media/15"
+            },
+            {
+              "$ref": "media/16"
+            },
+            {
+              "$ref": "media/17"
+            },
+            {
+              "$ref": "media/18"
+            }
+          ]
+        },
+        {
+          "id": "coltare",
+          "title": "Colțare",
+          "images": [
+            {
+              "$ref": "media/9"
+            },
+            {
+              "$ref": "media/10"
+            }
+          ]
+        },
+        {
+          "id": "fotolii",
+          "title": "Fotolii",
+          "images": [
+            {
+              "$ref": "media/11"
+            },
+            {
+              "$ref": "media/12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "related",
+      "title": "Vedeți și",
+      "items": [
+        {
+          "label": "Colțare pentru living",
+          "href": "/mobila-living#coltare"
+        },
+        {
+          "label": "Fotolii și seturi de hol",
+          "href": "/mobila-living#fotolii"
+        },
+        {
+          "label": "Colțare de bucătărie",
+          "href": "/mobila-bucatarie#colturi"
+        }
+      ]
+    },
+    {
+      "blockType": "ask"
+    }
+  ],
+  "meta": {
+    "title": "Canapele",
+    "description": "Fotografii cu canapele, colțare și fotolii din catalogul Giani Mobila."
+  }
+}
