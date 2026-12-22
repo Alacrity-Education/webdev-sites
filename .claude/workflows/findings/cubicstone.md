@@ -28,7 +28,7 @@ The menu is flat, so this one is too. Same order and labels in both languages.
 - Sizes and prices are in one file, `content/globals/products.json`. The home page, the sizes, the price tables and the drawings read it.
 - `src/components/Stone.tsx` draws each piece to scale from its published size. Kerbs: width × height × length (the site gives the first two as the cross-section). Cobbles: length × width × height.
 - Prices are the 2026 list, with the request to confirm by phone. The number of pieces beside each price is copied as published. The site gives no price per piece or per m², so there is none here.
-- The site has two recommendations in Romanian and one of them in Hungarian. The Hungarian page shows only that one.
+- The site has two recommendations, each in both languages. They take turns in the side column, so one reading of a page shows only one of them: read several pages before counting.
 - Photos have no captions on the official site, so only their alt texts describe what is seen.
 - Company phone and e-mail come from the contact page. The press release names other contacts, for the project only; they are not used.
 
