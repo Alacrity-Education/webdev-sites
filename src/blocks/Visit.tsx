@@ -1,5 +1,5 @@
 import React from 'react'
-import { A, Md } from '@/components/Md'
+import { A, joined, Md } from '@/components/Md'
 import { getLab } from '@/data/site'
 import { weekInShort } from '@/hours/dates'
 import type { Point, Service } from '@/types'
@@ -9,7 +9,7 @@ import { directions } from './Points'
 export const Address: React.FC<{ point: Point }> = ({ point }) =>
   point.address.map((l) => (
     <span className="line" key={l}>
-      {l}
+      {joined(l)}
     </span>
   ))
 

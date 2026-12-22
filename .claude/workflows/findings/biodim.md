@@ -39,5 +39,6 @@ Official website: https://www.biodim.ro/ (read 22 December 2026, Romanian only, 
 - Address: the contact page says Ciprian Porumbescu nr. 57-59 (used here), the annex nr. 57, the certificate str. Joseph Gabriel nr. 22 (shown only as the address on the certificate).
 - The staff list mentions a collection point at Clinica Sf. Maria. The contact page lists only str. Romulus nr. 62, so the two are not equated.
 - The official list of tests has 93 lines: 92 tests, plus a collection fee that is mentioned under the list. The five groups are ours, after the certificate's annex; the list says so. "Pylori" follows the annex, and the search also accepts "pilori".
+- In the official list, five tests (Acid uric seric, Ag HBs, Albumina, Amilazemie, Anti HCV) are followed by a bare number without currency, heading or date. The site does not present these numbers as prices.
 - Links under "Contacte utile" go to the institutions' current addresses.
 - Names of people are written as published, without added diacritics.

@@ -29,6 +29,7 @@ p { text-wrap: pretty; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 .wrap { width: min(100% - 2 * var(--gutter), 74rem); margin-inline: auto; }
+a[href^='tel:'] { white-space: nowrap; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip { position: absolute; left: 1rem; top: -5rem; z-index: 90; background: #fff; padding: .75rem 1rem; }
 .skip:focus { top: 1rem; }
@@ -121,7 +122,6 @@ p { text-wrap: pretty; }
 .cutout { width: auto; max-width: min(100%, 35rem); margin-inline: auto; mix-blend-mode: multiply; }
 .beside { display: grid; gap: 2rem 3rem; align-items: start; }
 .beside > * { min-width: 0; }
-@media (max-width: 55.99rem) { .beside .cutout { display: none; } }
 @media (min-width: 56rem) { .beside { grid-template-columns: minmax(0, 1fr) 19rem; } .beside .cutout { position: sticky; top: calc(var(--header) + 1rem); width: auto; max-height: calc(100svh - var(--header) - 2rem); } }
 
 .facts > div { display: grid; gap: .125rem 1.5rem; padding-block: .75rem; border-top: 1px solid var(--line); }

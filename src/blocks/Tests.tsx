@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import React from 'react'
-import { A } from '@/components/Md'
+import { A, Md } from '@/components/Md'
 import { TestSearch } from '@/components/TestSearch'
 import { getGlobal, getLab } from '@/data/site'
 import type { TestGroup, Tests } from '@/types'
@@ -27,7 +27,7 @@ export const TestsBlock: React.FC<SectionProps> = async (section) => {
       <TestSearch example={t.example} groups={groups} phone={contact.phone} />
       {t.footnote && <p className="after">{t.footnote}</p>}
       {t.pricesFrom || t.noPrices ? (
-        <p className="after">{t.pricesFrom ? `Prețuri publicate la ${t.pricesFrom}.` : t.noPrices}</p>
+        <p className="after">{t.pricesFrom ? `Prețuri publicate la ${t.pricesFrom}.` : <Md>{t.noPrices ?? ''}</Md>}</p>
       ) : (
         !groups.some((g) => g.tests.some((x) => x.price)) && (
           <div className="after">

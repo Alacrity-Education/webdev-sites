@@ -1,5 +1,5 @@
 import React from 'react'
-import { A, Md } from '@/components/Md'
+import { A, joined, Md } from '@/components/Md'
 import { MapFrame } from '@/components/MapFrame'
 import { WeekHours } from '@/components/WeekHours'
 import { getLab } from '@/data/site'
@@ -29,7 +29,7 @@ export const PointsBlock: React.FC<SectionProps & { missing?: string }> = async 
               <address>
                 {p.address.map((l) => (
                   <span className="line" key={l}>
-                    {l}
+                    {joined(l)}
                   </span>
                 ))}
               </address>
