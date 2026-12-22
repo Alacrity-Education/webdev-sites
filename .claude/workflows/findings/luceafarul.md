@@ -54,3 +54,4 @@ Source: https://luceafarul-theatre.ro, read on 22 December 2026. Romanian only.
 - Pages outside a menu group's addresses (`/spectacole/...`) need `section` on that group in `links.ts`, or the menu marks nothing as current.
 - A web address written out in an article is wider than a phone. Give running text `overflow-wrap: anywhere` and check articles too, not only the main pages.
 - Checked on 22 December 2026 against the official pages: programme, prices, ages, durations, casts, team and festival programme.
+- YouTube answers 200 for private videos too. Ask `https://www.youtube.com/oembed?format=json&url=<address>`: 401 or 403 means look closer. The 2015 festival trailer is private, so it is not in the video list.
