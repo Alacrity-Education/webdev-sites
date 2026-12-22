@@ -79,6 +79,6 @@ office shows "call first" instead of "open now", because no holiday hours are pu
 - Activity reports settle edition numbers and give yearly figures.
 - Festival leaflets (images) list author, director and theatre, which the page does not.
 - Pages of guest shows give author, director and company; the festival page lists only titles.
-- Fetch at most one page every 4 to 5 seconds: faster than that, some pages do not load.
+- Read the website at one page every 4 to 5 seconds.
 - `dates.ts` allows one interval a day. `Agency.tsx` handles two.
 - Posters and portraits over 250–300 KB are changed copies in `public/images/`; all others are linked.
