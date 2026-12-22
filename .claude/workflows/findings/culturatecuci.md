@@ -30,7 +30,7 @@ The original menu is flat, with seven items. Their labels (diacritics added) and
 
 `/activitati` is new. It gathers what issue 81 of the magazine says about summer 2026, plus the groups and the library.
 It is linked from the home page and the footer, not from the menu, which already has seven items.
-Two posts with preselection results are not linked, because they list children's names; the festivals archive link leads to them.
+Two posts with preselection results are not listed here; the festivals archive link leads to them.
 
 ## Official pages that differ
 
