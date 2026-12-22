@@ -1,5 +1,5 @@
 import React from 'react'
-import { Md } from '@/components/Md'
+import { joined, Md } from '@/components/Md'
 import { Section, type SectionProps, Source } from './Section'
 import { End, type Common } from './Simple'
 
@@ -11,8 +11,8 @@ const Rows: React.FC<{ items: Row[] }> = ({ items }) => (
     {items.map((r) => (
       <div key={r.name}>
         <dt>
-          {r.name}
-          {r.note && <span className="note">{r.note}</span>}
+          {joined(r.name)}
+          {r.note && <span className="note">{joined(r.note)}</span>}
         </dt>
         <dd>{r.price}</dd>
       </div>

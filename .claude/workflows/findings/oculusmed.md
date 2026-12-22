@@ -14,7 +14,7 @@ An eye clinic with one address, its own operating room and an optics shop. Appoi
 | Afectiuni (four articles) | `/afectiuni`, one section per article with a link to the full text |
 | Noutati (three items) | `/noutati` |
 | Contact | `/contact` |
-| Utile (side column only) | no page: its note on the YAG laser is in `/chirurgie#laser-yag` |
+| Utile (side column only) | no page: its note on the YAG laser is in `/chirurgie#laser-yag`, and its articles on preparing for cataract surgery, on how it goes and on a second strabismus operation are linked from `/chirurgie`. The rest repeats Afectiuni and Chirurgie or is not about the clinic |
 
 The original menu is flat, so this one is too, with the same order and labels.
 
@@ -31,12 +31,15 @@ The original menu is flat, so this one is too, with the same order and labels.
 - Consultation prices are valid from 1 June 2021, operation prices from 1 February 2026. Both dates are shown, with a request to phone first.
 - The price list has "Tecnis Eyhance" (3200 lei) and "Eyhence" (4200 lei). Both are shown, with a note.
 - In the official list, what the standard consultation includes ends with the single word "nerv". It is left out here.
+- Length of a cataract operation: 5-7 minutes in the article on the operation, 5-10 in the one on the disease. Both are shown.
+- An undated article under Utile gives other prices for the lens alone. Only the dated price list is used.
 - 1995 is the start of the clinic, 2003 the start of surgery and of the company, as on Despre noi.
 - `/chirurgie` says the clinic corrects refraction only by replacing the lens, as its article does. No corneal laser is promised anywhere.
 - Medical texts are summaries of the clinic's own articles. Nothing was added.
 
 ## For the next site
 
+- Seven short menu items and a phone number fit in one bar from 1160 px, so laptops at 1280 px see the whole menu.
 - `Eye.tsx` shows a way to do without photos: a drawing whose labels are HTML links placed in percentages over an SVG, so they stay readable on phones.
 - Atkinson Hyperlegible Next has ș, ț and clear digits (slashed zero). It suits readers with low vision.
 - `Prices.tsx` keeps name and note on the left and the amount on the right, also at 320 px, without a table.

@@ -6,8 +6,12 @@ import { tel } from '@/utilities/phone'
 /** Text from the content files: **bold** and [link](address). Nothing else. */
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
-/** Browsers break "într-o" and "Ioan-ul" after the hyphen; a word joiner keeps short pairs together. */
-export const joined = (s: string) => s.replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+const UNITS = 'ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie|lei|mm|ani?|zile|ședințe|minute'
+
+/** Browsers break "într-o" and "Ioan-ul" after the hyphen; a word joiner keeps short pairs together.
+    A number stays on one line with its month or unit. */
+export const joined = (s: string) =>
+  s.replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060').replace(new RegExp(`(\\d) (?=(?:${UNITS})(?!\\p{L}))`, 'gu'), '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>

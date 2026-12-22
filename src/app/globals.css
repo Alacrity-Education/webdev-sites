@@ -61,7 +61,7 @@ p { text-wrap: pretty; }
 .header-phone:hover { text-decoration: underline; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--brand); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); font-size: 1.0625rem; }
 .sm-burger { min-width: 6.25rem; }
-@media (min-width: 1320px) {
+@media (min-width: 1160px) {
   .header-phone { order: 2; border-bottom: 3px solid transparent; }
   .site-header .sm-top, .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); }
 }
