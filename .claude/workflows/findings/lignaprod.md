@@ -41,3 +41,4 @@ Redesign prototype for Ligna Prod SRL, custom furniture, Piatra Neamț. Source: 
 - 343 photos are linked; nine over 1 MB have smaller copies in `public/images/`.
 - Client names appear in some file names of cover photos: use the numbered photos and keep names out of the text.
 - Seven catalogue cards fit as four and three; with three columns one card is left alone.
+- `SiteMenu.tsx` here accepts `href` on a group inside a panel, so "Bucătării", "Biblioteci", "Dormitoare" and "Birouri" are links to their own pages, as in the original menu. The shared part draws such headings as plain text.

@@ -62,9 +62,9 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 }
 
 /* Rooms without sections are at the same level as the group titles */
-.site-header .sm-panel[data-long] .sm-group-title { font-size: 1em; }
+.site-header .sm-panel[data-long] .sm-group-title { font-size: 1em; padding: 0; }
 .site-header .sm-panel[data-long] > li > a { color: var(--sm-brand); font-weight: 700; }
-.site-header .sm-panel[data-long] .sm-group :is(ul a) { padding-left: 1.5rem; }
+.site-header .sm-panel[data-long] .sm-group > ul a { padding-left: 1.5rem; }
 
 /* First screens */
 .crumb { margin-bottom: .5rem; }

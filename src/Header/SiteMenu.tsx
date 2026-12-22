@@ -6,16 +6,18 @@ import { usePathname } from 'next/navigation'
  * Main navigation with dropdowns. One list in the DOM: a bar on wide screens,
  * an expandable list behind the menu button on small ones (see site-menu.css).
  * An item with `children` is a button that opens a group; it has no page itself.
- * A child with `children` is a small heading over its own links.
+ * A child with `children` is a small heading over its own links; with `href` the heading is a link too.
  */
 export type MenuLink = { label: string; href: string; external?: boolean }
-export type MenuGroup = { label: string; children: MenuLink[] }
+export type MenuGroup = { label: string; href?: string; children: MenuLink[] }
 export type MenuItem = { label: string; href?: string; external?: boolean; children?: (MenuLink | MenuGroup)[] }
 type Strings = { nav: string; open: string; close: string; external: string }
 
 const clean = (p: string) => p.replace(/[?#].*$/, '').replace(/\/$/, '') || '/'
 const links = (item: MenuItem): MenuLink[] =>
-  (item.children ?? []).flatMap((c) => ('children' in c ? c.children : [c]))
+  (item.children ?? []).flatMap((c) => 
+    'children' in c ? [...(c.href ? [{ label: c.label, href: c.href }] : []), ...c.children] : [c],
+  )
 
 export function SiteMenu({
   items,
@@ -183,7 +185,11 @@ export function SiteMenu({
                 {item.children.map((c) =>
                   'children' in c ? (
                     <li key={c.label} className="sm-group">
-                      <span className="sm-group-title">{c.label}</span>
+                      {c.href ? (
+                        <div className="sm-group-title">{link({ label: c.label, href: c.href })}</div>
+                      ) : (
+                        <span className="sm-group-title">{c.label}</span>
+                      )}
                       <ul>{c.children.map((l) => <li key={l.label + l.href}>{link(l)}</li>)}</ul>
                     </li>
                   ) : (

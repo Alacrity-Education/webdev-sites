@@ -42,7 +42,7 @@ export async function Footer() {
                 (c) =>
                   'children' in c && (
                     <div key={c.label}>
-                      <h3>{c.label}</h3>
+                      <h3>{c.href ? <A href={c.href}>{c.label}</A> : c.label}</h3>
                       <Links links={c.children} />
                     </div>
                   ),
