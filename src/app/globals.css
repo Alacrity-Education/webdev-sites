@@ -165,6 +165,7 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
 .facts dd { grid-column: -2 / -1; overflow-wrap: anywhere; }
 @media (min-width: 40rem) { .facts > div { grid-template-columns: 15rem minmax(0, 1fr); } }
 
+@media (max-width: 30rem) { .map text[font-size='14'] { font-size: 16.5px; } }
 .map svg { display: block; width: 100%; max-width: 40rem; height: auto; border: 1px solid var(--line); border-radius: var(--radius); font-family: var(--f-sans), Arial, sans-serif; }
 
 /* How to order */
@@ -177,7 +178,8 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
 .tone-pale + .placeholder-wrap { padding-top: var(--space); }
 .placeholder { max-width: 44rem; padding: 1rem 1.25rem; border: 2px dashed var(--muted); border-radius: var(--radius); }
 .source { padding-bottom: var(--space); color: var(--muted); font-size: 1rem; }
-.source + .offer { margin-top: 0; }
+.band:has(+ .source) { padding-bottom: 1.25rem; }
+.source + .band:not(.tone-pale):not(.offer) { padding-top: 0; }
 
 /* Footer */
 .site-footer { position: relative; padding-block: clamp(3rem, 5vw, 4rem) 2rem; background: var(--blue); color: #fff; }
