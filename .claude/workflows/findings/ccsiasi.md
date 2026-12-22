@@ -47,14 +47,14 @@ New collections need no registration: `src/data/index.ts` reads any folder under
 - **Alacrity leftovers outside `content/`**: `src/utilities/siteMetadata.ts`, `structuredData.ts`, `src/Footer/Component.tsx` (watermark), `src/Header/Component.client.tsx` (aria-label), `src/components/PageLoader` and `Logo` (raven), `public/_redirects`, `favicon.*`, `logo.png`, `website-template-OG.webp`. Verify with `grep -rli "raven\|airbox\|cms.alacrity" out`.
 - **Posts.** Delete `src/app/(frontend)/posts` when the site has no posts; otherwise a template page is published.
 - **Large SVG paths in React** are written twice in each page (HTML and page data). Moving the logo and drawings to `public/ccs.svg`, used through `<use href="/ccs.svg#id">`, cut the home page from 363 KB to 230 KB. CSS variables and `currentColor` still work through `<use>`.
-- **`scripts/add-image.mjs`** made one 1920 px file and no smaller copies. On this branch it also writes 480 and 960 px copies into `sizes`, used by `Photo`. Worth moving to `main`.
+- **`scripts/add-image.mjs`** made one 1920 px file and no smaller copies. For this site a changed version also wrote 480 and 960 px copies into `sizes`, used by `Photo`. The branch now carries `main`'s version again, because the publishing agent refuses branches that change `scripts/`. Before adding images here, take the changed one with `git show 3d6dc5f:scripts/add-image.mjs`; it belongs in `main`.
 - **Screenshots.** No Chromium here; Firefox works: `firefox --headless --no-remote --profile $(mktemp -d) --window-size=375,812 --screenshot out.png <url>`. The window size is the page viewport, so a large height gives a full page. Images with `loading="lazy"` may be blank in such shots; that is the screenshot, not the page.
 - **Local preview of `out/`** needs a server that maps `/cluburi` to `cluburi.html`; plain `python -m http.server` does not. Use port 0 and read the chosen port: common ports are taken on this shared machine.
 - **potrace on a small logo.** Take the largest copy the institution published (here a 1600 px poster, logo about 530 px wide), upscale 10 to 16 times, blur slightly, threshold, then trace. The logo file on the site is only 143 px wide.
 
 ## Reusable parts
 
-- `Photo` plus the changed `add-image.mjs`; `Missing`; `Shell` plus `global-not-found.tsx`.
+- `Photo` plus the `add-image.mjs` from commit `3d6dc5f`; `Missing`; `Shell` plus `global-not-found.tsx`.
 - `HallScale`: rooms drawn as squares at one scale, from their area.
 - `public/harta-ccs.svg` under labels in `Visit.tsx`: a static street map drawn from OpenStreetMap data (`https://api.openstreetmap.org/api/0.6/map?bbox=...`), no map library and no third-party requests. Keep the ODbL credit. The Overpass server returned 502; the main API worked.
 
