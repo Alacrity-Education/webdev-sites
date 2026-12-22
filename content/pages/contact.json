@@ -1,107 +1,55 @@
 {
-  "id": 21,
+  "id": 16,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
+    "title": "Contact",
+    "lead": "Bulevardul Regele Carol I, nr. 9, Timișoara.",
+    "image": {
+      "$ref": "media/27"
     },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "caption": "Fațada dinspre bulevardul Regele Carol I"
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "contact",
+      "heading": "Date de contact"
+    },
+    {
+      "blockType": "missing",
+      "body": "programul cu publicul al clădirii și al secretariatului."
+    },
+    {
+      "blockType": "links",
+      "tint": true,
+      "heading": "Mergi direct la",
+      "items": [
+        {
+          "label": "Înscrierea la un cerc artistic",
+          "href": "/cercuri-artistice#cum-te-alaturi"
+        },
+        {
+          "label": "Închirierea unui spațiu",
+          "href": "/inchirieri"
+        },
+        {
+          "label": "Tabere studențești",
+          "href": "/informare-publica#tabere-studentesti"
+        },
+        {
+          "label": "Cerere de informații publice, Legea 544/2001",
+          "href": "/informare-publica#legislatie"
+        },
+        {
+          "label": "Anunțuri de angajare",
+          "href": "/informare-publica#anunturi"
+        }
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "title": "Contact",
+    "description": "Adresa, telefonul, e-mailul și programul de audiențe al Casei de Cultură a Studenților Timișoara."
+  }
 }
