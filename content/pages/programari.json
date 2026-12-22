@@ -1,0 +1,42 @@
+{
+  "id": 17,
+  "slug": "programari",
+  "title": "Programări",
+  "_status": "published",
+  "hero": {
+    "title": "Programări",
+    "lead": "Programarea este necesară pentru consultații și pentru analize.",
+    "actions": [
+      {
+        "label": "Programare online",
+        "href": "https://ps.camen.ro/Programari.php"
+      },
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "phones",
+      "title": "Programare la telefon",
+      "text": [
+        "Pentru stomatologie, psihiatrie și medicină de familie sunați direct la numărul lor."
+      ]
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Dacă veniți cu trimitere",
+      "text": [
+        "Persoanele asigurate care au bilet de trimitere de la medicul de familie sau de la specialist beneficiază gratuit de serviciul solicitat, potrivit listei de servicii publicate de centru. Întrebați la programare dacă serviciul dorit este decontat acum.",
+        "Sursa: [Servicii medicale în ambulatoriu cu plată, PDF](https://www.camen.ro/sites/default/files/pages/2017/servicii-ambulatoriu-cu-plata.pdf), document din 2020."
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Programări",
+    "description": "Programări la Centrul Medical Camen Craiova: online sau la telefon {{contact.phone}}. Numere separate pentru stomatologie, psihiatrie și medicină de familie."
+  }
+}

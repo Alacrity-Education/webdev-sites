@@ -1,0 +1,103 @@
+{
+  "id": 16,
+  "slug": "analize",
+  "title": "Analize medicale de laborator",
+  "_status": "published",
+  "hero": {
+    "title": "Analize medicale de laborator",
+    "lead": "Laboratorul din centru, pe lângă consultații și imagistică."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Ce analize se fac",
+      "items": [
+        "Hematologie și coagulare",
+        "Biochimie și electroliți",
+        "Imunologie, hormoni, markeri tumorali și virali",
+        "Electroforeză",
+        "Microbiologie"
+      ],
+      "text": [
+        "Pentru analize deosebite, centrul colaborează cu alte laboratoare din țară. Analizele se fac cu programare."
+      ],
+      "actions": [
+        {
+          "label": "Lista analizelor pe site-ul oficial",
+          "href": "https://www.camen.ro/ro/servicii/analize-medicale-de-laborator"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "id": "rezultate",
+      "tone": "pale",
+      "title": "Rezultate online",
+      "text": [
+        "Rezultatele se deschid în serviciul centrului, cu datele primite de la laborator. Acest site nu cere și nu păstrează date de acces."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți rezultatele",
+          "href": "https://lam.camen.ro"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Decontare prin CAS",
+      "text": [
+        "Pentru analize compensate de Casa de Asigurări este nevoie de biletul de trimitere de la medicul de familie, cu ștampila și numărul contractului de asigurare.",
+        "Pagina oficială nu are dată. Întrebați la telefon ce acte sunt necesare acum: [{{contact.phone}}](tel:{{contact.tel}})."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Aparate",
+      "items": [
+        {
+          "label": "Hematologie",
+          "text": "Sysmex XN-550, Sysmex XS 1000i"
+        },
+        {
+          "label": "Coagulare",
+          "text": "Sysmex CA 1500, Coatron M2"
+        },
+        {
+          "label": "Biochimie",
+          "text": "Cobas Integra 400 Plus, Spotchem EZ, Humastar 80"
+        },
+        {
+          "label": "Imunologie",
+          "text": "Cobas e411, Elecsys 2010, Elisys 2, Minividas"
+        },
+        {
+          "label": "Electroforeză",
+          "text": "Minilite, Cormay"
+        },
+        {
+          "label": "Electroliți",
+          "text": "AVL-Roche"
+        },
+        {
+          "label": "Urină",
+          "text": "Aution Eleven AE-4020, Urisys 1100"
+        },
+        {
+          "label": "Microbiologie",
+          "text": "Vitek 2 Compact, pentru identificare și antibiogramă"
+        }
+      ],
+      "source": "Sursa: [pagina oficială „Analize medicale de laborator”](https://www.camen.ro/ro/servicii/analize-medicale-de-laborator), citită la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "missing": "programul de recoltare, prețurile și în cât timp e gata fiecare analiză. Întrebați la telefon, [{{contact.phone}}](tel:{{contact.tel}})."
+    }
+  ],
+  "meta": {
+    "title": "Analize medicale de laborator",
+    "description": "Laboratorul Centrului Medical Camen Craiova: domenii de analize, aparate, rezultate online, bilet de trimitere pentru decontare."
+  }
+}

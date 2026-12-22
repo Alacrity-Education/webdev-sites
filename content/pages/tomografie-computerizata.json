@@ -1,0 +1,51 @@
+{
+  "id": 10,
+  "slug": "tomografie-computerizata",
+  "title": "Tomografie computerizată (CT)",
+  "_status": "published",
+  "hero": {
+    "title": "Tomografie computerizată (CT)",
+    "lead": "Imagini detaliate ale organelor interne, oaselor și țesuturilor, obținute cu raze X și prelucrate de calculator.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Ce regiuni se investighează",
+      "items": [
+        "**Cranio-cerebral:** creierul și structurile craniene",
+        "**Cardiac și toracic:** cordul și structurile toracice, în funcție de protocoalele disponibile",
+        "**Pulmonar:** plămânii și căile respiratorii",
+        "**Abdominal și pelvin:** organele interne și structurile abdomino-pelvine",
+        "**Osteo-articular:** coloana vertebrală, articulațiile și oasele"
+      ],
+      "text": [
+        "Investigațiile se pot face cu sau fără substanță de contrast, în funcție de indicația medicală."
+      ]
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Aparatul",
+      "text": [
+        "Centrul anunță achiziția unui computer tomograf Philips CT-5300, „care va permite investigații imagistice de înaltă rezoluție, cu doze reduse de radiații, pentru un diagnostic rapid, precis și sigur”.",
+        "Pagina serviciului îl numește „Philips CT-5300 PRO”. Anunțul nu are dată.",
+        "Surse: [anunțul de pe prima pagină](https://www.camen.ro/ro) și [pagina oficială „Tomografie computerizată”](https://www.camen.ro/ro/servicii/tomografie-computerizata), citite la {{checked}}."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "Înainte de a veni",
+      "missing": "de când se fac investigațiile, programul CT, medicul care le interpretează, prețurile, actele necesare și dacă sunt decontate de CAS. Întrebați la telefon, [{{contact.phone}}](tel:{{contact.tel}})."
+    }
+  ],
+  "meta": {
+    "title": "Tomografie computerizată (CT)",
+    "description": "Investigații CT la Centrul Medical Camen Craiova, computer tomograf Philips CT-5300: cranio-cerebral, toracic, pulmonar, abdominal, osteo-articular. Telefon {{contact.phone}}."
+  }
+}

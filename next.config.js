@@ -80,6 +80,8 @@ const nextConfig = {
   outputFileTracingRoot: root,
   reactStrictMode: true,
   experimental: {
+    // Romanian and English have their own <html>, so the 404 page needs one too: src/app/global-not-found.tsx.
+    globalNotFound: true,
     // Hooks route navigations into React's <ViewTransition>, which is how pages
     // lift in. See src/components/PageTransition and the view-transition rules
     // in globals.css. Without browser support navigation simply isn't animated.

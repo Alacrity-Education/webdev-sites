@@ -1,0 +1,135 @@
+{
+  "id": 18,
+  "slug": "informatii-pacienti",
+  "title": "Informații pentru pacienți",
+  "_status": "published",
+  "hero": {
+    "title": "Informații pentru pacienți",
+    "lead": "Pentru spitalizarea de zi: ce aduceți, ce reguli sunt și ce primiți la plecare."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Condiții de internare",
+      "text": [
+        "Aveți nevoie de bilet de trimitere de la medicul de familie sau de la medicul specialist, de actul de identitate și de dovada că sunteți asigurat: cardul de sănătate sau, dacă nu a fost emis, adeverința."
+      ],
+      "items": [
+        {
+          "label": "Angajați",
+          "text": "Adeverință de la locul de muncă, din care să reiasă că asigurările de sănătate sunt achitate la zi"
+        },
+        {
+          "label": "Pensionari",
+          "text": "Cuponul de pensie din ultima lună, original sau copie"
+        },
+        {
+          "label": "Șomeri",
+          "text": "Adeverință de șomaj sau copie după carnetul de șomaj"
+        },
+        {
+          "label": "Persoane fără venit",
+          "text": "Chitanță de la casa de asigurări pentru plata asigurării medicale sau dovada de coasigurat"
+        },
+        {
+          "label": "Elevi sub 18 ani și studenți",
+          "text": "Buletinul de identitate (sub 14 ani, copie după certificatul de naștere) și dovada de coasigurat"
+        }
+      ],
+      "source": "Sursa: [pagina oficială „Condiții de internare”](https://www.camen.ro/ro/informatii-pacienti), citită la {{checked}}. Pagina nu are dată: întrebați la programare ce acte sunt cerute acum."
+    },
+    {
+      "blockType": "list",
+      "id": "reguli",
+      "tone": "pale",
+      "title": "Reguli de comportament în spital",
+      "items": [
+        "[Reguli pentru pacienți, PDF din 2017](https://www.camen.ro/sites/default/files/pages/2017/reguli-de-comportament-ale-pacientilor-in-spital.pdf)",
+        "[Reguli pentru aparținători, PDF din 2017](https://www.camen.ro/sites/default/files/pages/2017/reguli-de-comportament-ale-apartinatorilor-in-spital.pdf)"
+      ]
+    },
+    {
+      "blockType": "list",
+      "id": "liste",
+      "title": "Liste de servicii",
+      "text": [
+        "Documentele sunt din 2017 și 2020. Întrebați la programare dacă mai sunt valabile."
+      ],
+      "items": [
+        "[Servicii în ambulatoriu, cu plată (fără prețuri)](https://www.camen.ro/sites/default/files/pages/2017/servicii-ambulatoriu-cu-plata.pdf)",
+        "[Spitalizare de zi decontată de CAS: afecțiuni](https://www.camen.ro/sites/default/files/pages/2017/spitalizare-de-zi-servicii-decontate-CAS-lista-diagnosticelor_0.pdf)",
+        "[Spitalizare de zi decontată de CAS: cazuri cu procedură chirurgicală](https://www.camen.ro/sites/default/files/pages/2017/spitalizare-de-zi-servicii-decontate-CAS-lista-cazurilor-rezolvate-chirurgical_0.pdf)",
+        "[Spitalizare de zi decontată de CAS: tarif pe serviciu medical](https://www.camen.ro/sites/default/files/pages/2017/spitalizare-de-zi-servicii-decontate-CAS-lista-serviciilor-decontate-prin-tarif-pe-serviciu.pdf)"
+      ]
+    },
+    {
+      "blockType": "list",
+      "id": "externare",
+      "tone": "pale",
+      "title": "Informații privind externarea",
+      "text": [
+        "Data și ora externării le aflați de la medicul curant. La plecare primiți:"
+      ],
+      "items": [
+        "Bilet de ieșire din spital, pentru medicul de familie",
+        "Concediu medical, după caz, pentru angajator",
+        "Rețetă, după caz",
+        "Scrisoare medicală, după caz",
+        "Decont pacient"
+      ],
+      "source": "Sursa: [pagina oficială „Informații privind externarea”](https://www.camen.ro/ro/informatii-pacienti/informatii-privind-externarea), citită la {{checked}}."
+    },
+    {
+      "blockType": "facts",
+      "id": "conducere",
+      "title": "Conducerea spitalului",
+      "items": [
+        {
+          "label": "Dr. Narcisa Nicoli",
+          "text": "Manager coordonator al activității medicale. Audiențe: vineri 10:00–11:00"
+        },
+        {
+          "label": "Alisa Buzică",
+          "text": "Coordonator al activității financiar-contabile. Audiențe: vineri 9:00–10:00"
+        },
+        {
+          "label": "Daniela Pipoi",
+          "text": "Purtător de cuvânt"
+        }
+      ],
+      "source": "Sursa: [pagina oficială „Conducerea spitalului”](https://www.camen.ro/ro/informatii-pacienti/conducerea-spitalului), citită la {{checked}}. Pentru audiențe, sunați înainte: [{{contact.phone}}](tel:{{contact.tel}})."
+    },
+    {
+      "blockType": "text",
+      "id": "chestionar",
+      "tone": "pale",
+      "title": "Chestionar de satisfacție",
+      "text": [
+        "Sunt două chestionare, completate pe site-ul oficial: unul pentru cei care au fost internați, cu răspunsuri anonime, și unul pentru toate serviciile centrului."
+      ],
+      "actions": [
+        {
+          "label": "După internare",
+          "href": "https://www.camen.ro/ro/informatii-pacienti/chestionar-privind-satisfactia-pacientului"
+        },
+        {
+          "label": "Despre serviciile centrului",
+          "href": "https://www.camen.ro/ro/contact/chestionar-satisfactie"
+        }
+      ]
+    },
+    {
+      "blockType": "list",
+      "title": "Pe site-ul oficial",
+      "items": [
+        "[Legea drepturilor pacientului, nr. 46/2003, PDF](https://www.camen.ro/sites/default/files/pages/2017/legea-drepturilor-pacientului.pdf)",
+        "[Protecția datelor personale](https://www.camen.ro/ro/informatii-pacienti/protectia-datelor-personale)",
+        "[Educație sanitară și prevenție](https://www.camen.ro/ro/informatii-pacienti/educatie-sanitara-si-preventie)"
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Informații pentru pacienți",
+    "description": "Internare în spitalizare de zi la Centrul Medical Camen Craiova: acte necesare, reguli, liste de servicii, externare, conducere, chestionar."
+  }
+}
