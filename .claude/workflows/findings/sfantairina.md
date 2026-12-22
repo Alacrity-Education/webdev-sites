@@ -24,6 +24,7 @@ Romanian only, as the original. 21 pages, plain CSS, own blocks in `src/blocks/s
 | (home) Galerie foto, În presă, Video | Despre noi > `/galerie-foto`, `/in-presa` |
 | (home) audience and complaint rules | `/audiente`, `/reclamatii` |
 | (home) job notice, `/angajam/`, older notice | `/locuri-de-munca` |
+| (home) online donation platform | `/doneaza#online`, named without a link |
 | (not in the menu) admission | the highlighted button, `/internare`: joins Informații utile and Contact |
 
 Left out: the prayer, a campaign notice of another organisation, and an unsourced statistic, all on the home page.
@@ -46,9 +47,11 @@ Left out: the prayer, a campaign notice of another organisation, and an unsource
 - Secretariat hours and its e-mail for audience requests; one valid complaints address.
 - Present management and team, present funders and sponsors, history after 2011.
 - Form 230 for this year and its deadline; updated sponsorship contract and tax limits.
+- Whether the online donation platform is still used, and its address.
 - Present jobs, with dates; support group timetable.
 - Clinica Nera: present state and accounts. Where the book is sold. Whether workshops and charity events continue.
-- Authors and medical sources of the three questionnaires.
+- Medical sources and date of the three questionnaires; a banner on the official home page names prof. dr. Pavel Chirilă as author.
+- Name of the sponsor behind the sixth logo on Susținători (file name `logo-artri`).
 
 ## Notes
 
