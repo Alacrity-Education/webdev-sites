@@ -1,0 +1,47 @@
+{
+  "id": 5,
+  "slug": "cotizatie",
+  "title": "Cotizație, taxe și conturi",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Cotizație, taxe și conturi",
+    "description": "Conturile bancare ale {{shortName}} și sumele publicate de filială."
+  },
+  "hero": {
+    "title": "Cotizație, taxe și conturi",
+    "group": "Exercitarea profesiei",
+    "lead": "Conturile filialei și sumele care apar în documentele ei publice."
+  },
+  "layout": [
+    {
+      "blockType": "accounts",
+      "heading": "Conturi",
+      "anchor": "conturi",
+      "intro": "Aceleași conturi apar în anunțul pentru avizul 2027 și în cel pentru examenul de grad principal 2026."
+    },
+    {
+      "blockType": "missing",
+      "heading": "Cotizația lunară",
+      "body": "Cuantumul cotizației de membru pentru salariați, independenți, voluntari și pensionari. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+    },
+    {
+      "blockType": "list",
+      "items": [
+        "Dacă angajatorul reține lunar cotizația pe statul de plată, nu mai aduceți dovada plății la avizul anual.",
+        "Dacă lucrați independent, cotizația se regularizează după declarația anuală de venit."
+      ],
+      "note": "Sursa: [anunțul pentru avizul 2027](https://oamrsm.ro/eliberare-avize-exercitarea-profesiei-pentru-anul-2027/)."
+    },
+    {
+      "blockType": "fees",
+      "heading": "Sume publicate",
+      "anchor": "taxe",
+      "tint": true
+    },
+    {
+      "blockType": "missing",
+      "body": "Taxa de înscriere în Ordin și taxa de reatestare."
+    }
+  ]
+}

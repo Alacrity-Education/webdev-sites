@@ -1,0 +1,99 @@
+{
+  "id": 2,
+  "slug": "aviz-anual",
+  "title": "Aviz anual {{aviz.year}}",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Aviz anual {{aviz.year}}",
+    "description": "Documentele pentru avizul anual {{aviz.year}} la {{shortName}}: salariați, independenți și voluntari, asigurare de malpraxis și termen."
+  },
+  "hero": {
+    "title": "Aviz anual {{aviz.year}}",
+    "group": "Exercitarea profesiei",
+    "lead": "Eliberarea avizelor pentru {{aviz.year}} a început. Alegeți forma în care lucrați și pregătiți documentele din listă.",
+    "links": [
+      {
+        "label": "Salariat",
+        "href": "#salariat"
+      },
+      {
+        "label": "Independent",
+        "href": "#independent"
+      },
+      {
+        "label": "Voluntar",
+        "href": "#voluntar"
+      },
+      {
+        "label": "Situații speciale",
+        "href": "#situatii"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "avizFacts",
+      "heading": "Pe scurt"
+    },
+    {
+      "blockType": "missing",
+      "body": "Adresa la care se trimit documentele scanate. Anunțul pentru 2027 cere ca ele să fie în format PDF, dar nu dă o adresă de e-mail; anunțul pentru 2026 indica avizeoamrsm@gmail.com. Întrebați înainte să trimiteți: [{{contact.phone}}]({{contact.phoneHref}})."
+    },
+    {
+      "blockType": "missing",
+      "body": "Numărul minim de credite pentru avizul 2027. Anunțul nu îl precizează; ultimul anunț al filialei care îl numea, cel pentru avizul 2023, cerea 30 de credite EMC."
+    },
+    {
+      "blockType": "avizGroups",
+      "heading": "Documente, după forma în care lucrați"
+    },
+    {
+      "blockType": "table",
+      "heading": "Asigurarea de malpraxis: sume minime",
+      "anchor": "asigurare",
+      "tint": true,
+      "intro": "Valoarea minimă a riscului asigurat, în echivalent lei. Asigurarea trebuie să fie valabilă pentru anul calendaristic pentru care cereți avizul.",
+      "head": [
+        "Unde lucrați",
+        "Suma minimă asigurată"
+      ],
+      "rows": [
+        [
+          "Unități sanitare cu paturi, centre și unități de primiri urgențe, serviciul de ambulanță",
+          "10.000 euro"
+        ],
+        [
+          "Medicină primară, ambulatorii, cabinete medicale individuale, laboratoare",
+          "4.000 euro"
+        ],
+        [
+          "Farmacie, igienă și sănătate publică, institute și secții de medicină legală",
+          "2.000 euro"
+        ],
+        [
+          "Regim independent: PFI sau titular de cabinet de practică independentă",
+          "20.000 euro"
+        ]
+      ],
+      "note": "Primele trei rânduri se aplică salariaților și voluntarilor. Sursa: [anunțul din 19.10.2026](https://oamrsm.ro/eliberare-avize-exercitarea-profesiei-pentru-anul-2027/)."
+    },
+    {
+      "blockType": "list",
+      "heading": "Situații speciale",
+      "anchor": "situatii",
+      "items": [
+        "**Ați absolvit în 2022 sau 2023** și v-ați înscris în Ordin cu adeverința de la școală: aduceți diploma, copie și original, sau o copie legalizată.",
+        "**V-ați schimbat numele sau cartea de identitate:** aduceți, după caz, copia cărții de identitate, a certificatului de căsătorie sau a sentinței de divorț.",
+        "**Reveniți din concediul pentru îngrijirea copilului:** aduceți în plus copia cărții de identitate, copia certificatului de naștere al copilului și copia deciziei AJPIS, dacă nu le-ați depus înainte de reluarea activității. Pe durata concediului, până la 2 ani, cotizația este de 10 lei pe lună."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Mai multe avize pentru aceeași unitate",
+      "body": [
+        "Spitalele, clinicile, cabinetele și alte unități mari pot depune și ridica documentele printr-o singură persoană, cu o împuternicire scrisă de la angajator."
+      ]
+    }
+  ]
+}

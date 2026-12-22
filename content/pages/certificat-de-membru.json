@@ -1,0 +1,64 @@
+{
+  "id": 4,
+  "slug": "certificat-de-membru",
+  "title": "Certificatul de membru",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Certificatul de membru",
+    "description": "Actele pentru înscrierea în Ordin și certificatul de membru la {{shortName}}."
+  },
+  "hero": {
+    "title": "Certificatul de membru",
+    "group": "Exercitarea profesiei",
+    "lead": "Pentru înscrierea în Ordin depuneți la filială cererea, jurământul, declarația și actele de mai jos.",
+    "links": [
+      {
+        "label": "Cererea, jurământul și declarația",
+        "href": "{{forms.membru.href}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Actele din dosar",
+      "ordered": true,
+      "items": [
+        "Diploma de la postliceala sanitară, copie legalizată, împreună cu foaia matricolă.",
+        "Diploma de bacalaureat, copie, sau adeverința de terminare a liceului.",
+        "Certificatul de cazier judiciar, original.",
+        "Două adeverințe, originale: de sănătate fizică, de la medicul de familie, și psihiatrică, de la medicul psihiatru.",
+        "Asigurarea de malpraxis, pentru cei care urmează să se angajeze în momentul depunerii dosarului.",
+        "Cartea de identitate, copie.",
+        "Certificatul de căsătorie sau sentința de divorț, copie, dacă este cazul.",
+        "[Jurământul profesional](#juramant), semnat.",
+        "Declarația.",
+        "Adeverința de angajare sau copia contractului individual de muncă, pentru angajați.",
+        "Dosar plic."
+      ],
+      "note": "Lista este cea din [cererea-tip]({{forms.membru.href}}) publicată de filială. Prin cerere vă obligați să achitați taxa de înscriere și cotizația."
+    },
+    {
+      "blockType": "missing",
+      "body": "Taxa de înscriere și durata eliberării certificatului. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Jurământul profesional",
+      "anchor": "juramant",
+      "tint": true,
+      "body": [
+        "„În numele Vieții și al Onoarei, jur să îmi exercit profesia cu demnitate, să respect ființa umană și drepturile sale și să păstrez secretul profesional.",
+        "Jur că nu voi îngădui să se interpună între datoria mea și pacient considerații de naționalitate, rasă, religie, apartenență politică sau stare socială.",
+        "Voi păstra respectul deplin pentru viața umană chiar sub amenințare și nu voi utiliza cunoștințele mele medicale contrar legilor umanității.",
+        "Fac acest jurământ în mod solemn și liber!”"
+      ]
+    },
+    {
+      "blockType": "missing",
+      "heading": "Duplicat",
+      "body": "Procedura pentru un certificat pierdut sau deteriorat. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+    }
+  ]
+}

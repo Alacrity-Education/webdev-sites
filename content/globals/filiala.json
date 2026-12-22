@@ -1,0 +1,454 @@
+{
+  "name": "Ordinul Asistenților Medicali Generaliști, Moașelor și Asistenților Medicali din România, Filiala Satu Mare",
+  "shortName": "OAMGMAMR Filiala Satu Mare",
+  "county": "Satu Mare",
+  "city": "Satu Mare",
+  "official": "https://www.oamrsm.ro/",
+  "officialLabel": "oamrsm.ro",
+  "checked": "2026-12-22",
+  "checkedText": "22 decembrie 2026",
+  "contact": {
+    "address": "Str. B.P. Hasdeu nr. 15, 440017 Satu Mare",
+    "phone": "0361 881 661",
+    "phoneHref": "tel:+40361881661",
+    "email": "office@oamrsm.ro",
+    "map": "https://www.google.com/maps/search/?api=1&query=47.792209%2C22.866411",
+    "cui": "15412310",
+    "president": "Constantin Demian"
+  },
+  "hours": [
+    {
+      "label": "Program cu publicul",
+      "hours": {
+        "week": [
+          [
+            "10:00",
+            "15:30"
+          ],
+          [
+            "10:00",
+            "15:30"
+          ],
+          [
+            "10:00",
+            "15:30"
+          ],
+          [
+            "10:00",
+            "15:30"
+          ],
+          null,
+          null,
+          null
+        ],
+        "special": {
+          "periods": []
+        },
+        "holidays": "ask"
+      },
+      "source": "prima pagină a site-ului oficial"
+    },
+    {
+      "label": "Acte pentru avizul 2027",
+      "hours": {
+        "week": [
+          [
+            "09:00",
+            "15:00"
+          ],
+          [
+            "09:00",
+            "15:00"
+          ],
+          [
+            "09:00",
+            "15:00"
+          ],
+          [
+            "09:00",
+            "15:00"
+          ],
+          null,
+          null,
+          null
+        ],
+        "special": {
+          "periods": []
+        },
+        "holidays": "ask"
+      },
+      "source": "[anunțul din 19.10.2026](https://oamrsm.ro/eliberare-avize-exercitarea-profesiei-pentru-anul-2027/)"
+    },
+    {
+      "label": "Ridicarea certificatelor de grad principal",
+      "hours": {
+        "week": [
+          [
+            "10:00",
+            "16:00"
+          ],
+          [
+            "10:00",
+            "16:00"
+          ],
+          [
+            "10:00",
+            "16:00"
+          ],
+          [
+            "10:00",
+            "16:00"
+          ],
+          null,
+          null,
+          null
+        ],
+        "special": {
+          "periods": []
+        },
+        "holidays": "ask"
+      },
+      "source": "[anunțul din 26.10.2026](https://oamrsm.ro/eliberarea-certificatelor-de-grad-principal-sesiunea-2026-oamgmamr-filiala-satu-mare/)"
+    }
+  ],
+  "unconfirmed": {
+    "from": "2026-12-22",
+    "to": "2027-01-07",
+    "title": "Program de sărbători",
+    "text": "La {{checkedText}} filiala nu îl publicase. Sunați înainte de vizită: [{{contact.phone}}]({{contact.phoneHref}})."
+  },
+  "accounts": [
+    {
+      "bank": "BCR Satu Mare",
+      "iban": "RO03 RNCB 0221 0430 5118 0001",
+      "source": "Sursa: anunțurile din 19.10.2026 și 01.07.2026"
+    },
+    {
+      "bank": "Banca Transilvania Satu Mare",
+      "iban": "RO67 BTRL 0310 1205 G010 21XX",
+      "source": "Sursa: anunțurile din 19.10.2026 și 01.07.2026. Literele XX fac parte din cont."
+    }
+  ],
+  "fees": {
+    "rows": [
+      [
+        "Cotizația pe durata concediului pentru îngrijirea copilului până la 2 ani",
+        "10 lei pe lună",
+        "Anunțul pentru avizul 2027, 19.10.2026"
+      ],
+      [
+        "Examenul de grad principal, sesiunea 2026 (încheiată)",
+        "150 lei",
+        "Anunțul din 01.07.2026"
+      ],
+      [
+        "A treia examinare la proba teoretică de reatestare",
+        "50% din taxa inițială",
+        "Hotărârea nr. 44/2023, art. 4"
+      ],
+      [
+        "Carte din altă țară, pierdută după împrumut",
+        "300 lei pentru o carte",
+        "Regulamentul de împrumut al bibliotecii"
+      ]
+    ]
+  },
+  "aviz": {
+    "year": 2027,
+    "facts": [
+      [
+        "Unde depuneți",
+        "La sediu, {{contact.address}}, personal sau prin împuternicit."
+      ],
+      [
+        "Program pentru acte",
+        "Luni–joi, orele 9–15. Vinerea nu se depun și nu se eliberează documente."
+      ],
+      [
+        "Cererea",
+        "[Cererea-tip]({{forms.aviz.href}}) se completează cu majuscule, se datează și se semnează personal."
+      ],
+      [
+        "Când îl primiți",
+        "În 10 zile lucrătoare de la depunerea dosarului complet."
+      ],
+      [
+        "Termen",
+        "Anunțul nu dă o dată-limită. Dacă cereți avizul **după 31 decembrie 2026** sau nu îndepliniți toate condițiile la data cererii, avizul este valabil numai de la data solicitării și a îndeplinirii cerințelor."
+      ],
+      [
+        "Cotizația",
+        "Plătită la zi, în unul dintre [conturile filialei](/cotizatie#conturi), dacă nu v-o reține angajatorul pe statul de plată."
+      ],
+      [
+        "Sursa",
+        "[Anunțul filialei din 19.10.2026](https://oamrsm.ro/eliberare-avize-exercitarea-profesiei-pentru-anul-2027/)"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "salariat",
+        "title": "Salariat",
+        "text": "Cu contract individual de muncă.",
+        "items": [
+          "[Cererea-tip]({{forms.aviz.href}}).",
+          "Copia asigurării individuale de malpraxis, valabilă pentru 2027, la [suma minimă pentru locul de muncă](#asigurare).",
+          "**Unul** dintre documentele care arată că profesați legal: contractul individual de muncă (doar la angajare) sau actele adiționale, dacă au fost modificări; ori raportul per salariat din REVISAL, semnat, ștampilat și datat de angajator, valabil 30 de zile de la emitere, dacă nu vi se reține cotizația pe statul de plată; ori adeverința de la angajator, cu funcția, locul de muncă, modificările și data lor, plus salariul de bază.",
+          "Creditele: filiala verifică numărul minim în Registrul național unic. Aduceți diplome numai pentru cursurile neînregistrate acolo sau dacă apar neconcordanțe.",
+          "Dovada cotizației plătite la zi, dacă nu o reține lunar angajatorul.",
+          "Certificat de sănătate fizică și psihică, dacă profesați după vârsta de 65 de ani."
+        ]
+      },
+      {
+        "id": "independent",
+        "title": "Independent",
+        "text": "Persoană fizică independentă (PFI) sau titular de cabinet de practică independentă.",
+        "items": [
+          "[Cererea-tip]({{forms.aviz.href}}).",
+          "Copia asigurării individuale de malpraxis, valabilă pentru 2027, la suma minimă de 20.000 euro.",
+          "Contractul sau contractele de prestări servicii cu unități sanitare, instituții ori furnizori autorizați.",
+          "Certificatul de înregistrare a cabinetului, de la Direcția de Sănătate Publică: numai la primul aviz ca titular de cabinet.",
+          "Certificatul cu codul de înregistrare fiscală (CIF), de la ANAF: numai la primul aviz ca PFI.",
+          "Dovada numărului minim de credite, verificată în Registrul național unic. Depuneți diplome doar pentru cursurile neînregistrate acolo.",
+          "Dovada cotizației plătite la zi, cu regularizare după declarația anuală de venit."
+        ]
+      },
+      {
+        "id": "voluntar",
+        "title": "Voluntar",
+        "text": "Cu contract de voluntariat.",
+        "items": [
+          "[Cererea-tip]({{forms.aviz.href}}).",
+          "Copia asigurării individuale de malpraxis, valabilă pentru 2027, la [suma minimă pentru locul de muncă](#asigurare).",
+          "Copia contractului de voluntariat și fișa de atribuții a voluntarului.",
+          "Dovada cotizației plătite la zi."
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "intro": "Datele de mai jos sunt ale sesiunii trecute. Pot fi un reper, dar nu se aplică unei sesiuni noi.",
+    "rows": [
+      {
+        "when": "6–24 iulie 2026",
+        "title": "Înscrieri la sediul filialei",
+        "text": "Suma de participare: 150 lei, cu mențiunea „Suma de participare examen grad principal-2026” pe documentul de plată."
+      },
+      {
+        "when": "31 iulie 2026",
+        "title": "Rezultatul selecției dosarelor"
+      },
+      {
+        "when": "3 septembrie 2026",
+        "title": "Examenul, pentru toate specialitățile"
+      },
+      {
+        "when": "7 septembrie 2026",
+        "title": "Rezultatele, după contestațiile primite inițial",
+        "text": "Contestații s-au mai putut depune până pe 8 septembrie, ora 18."
+      },
+      {
+        "when": "Din 26 octombrie 2026",
+        "title": "Ridicarea certificatelor",
+        "text": "Luni–joi, orele 10–16, la sediul filialei."
+      }
+    ],
+    "links": [
+      {
+        "label": "Rezultatul selecției dosarelor",
+        "href": "https://oamrsm.ro/wp-content/uploads/2026/07/Rezultat-dosare-GP-2026.pdf"
+      },
+      {
+        "label": "Primele rezultate, septembrie 2026",
+        "href": "https://oamrsm.ro/wp-content/uploads/2026/09/Rezultate-GP-2026.pdf"
+      },
+      {
+        "label": "Notele finale, publicate la 7 septembrie 2026",
+        "href": "https://oamrsm.ro/wp-content/uploads/2026/09/Note-finale-GP-2026.pdf",
+        "note": "Liste anonimizate, cu numărul dosarului."
+      }
+    ]
+  },
+  "forms": {
+    "aviz": {
+      "label": "Cerere pentru avizul anual 2027",
+      "href": "https://oamrsm.ro/wp-content/uploads/2026/10/cerere-eliberare-aviz-anual-3-1-1.pdf",
+      "note": "Aceeași pentru salariați, independenți și voluntari. Două pagini."
+    },
+    "membru": {
+      "label": "Cerere membru nou, jurământ și declarație",
+      "href": "https://oamrsm.ro/wp-content/uploads/2023/10/CerereDeclaratieJuramant.pdf",
+      "note": "Pentru certificatul de membru. Trei pagini."
+    },
+    "parafa": {
+      "label": "Cerere pentru adeverința de parafă",
+      "href": "https://oamrsm.ro/wp-content/uploads/2023/11/Cerere-eliberare-adeverinta.pdf",
+      "note": "Pe baza adeverinței vă confecționați parafa profesională."
+    },
+    "reatestare": {
+      "label": "Anexele metodologiei de reatestare",
+      "href": "https://oamrsm.ro/wp-content/uploads/2026/03/Anexe.pdf",
+      "note": "Cererea de înscriere este anexa nr. 11, la pagina 20."
+    },
+    "grad": {
+      "label": "Cerere de înscriere la examenul de grad principal",
+      "href": "https://oamrsm.ro/wp-content/uploads/2025/07/ANEXA-5_Cerere-inscriere.docx",
+      "note": "Anexa nr. 5, publicată pentru sesiunea 2025. Pentru o sesiune nouă, verificați anunțul ei."
+    }
+  },
+  "links": {
+    "reatestare": "https://oamrsm.ro/wp-content/uploads/2026/03/Hotararea-44_2023-Metodologie-reatestare_forma-MOF-2.pdf",
+    "parafa": "https://oamrsm.ro/wp-content/uploads/2023/10/Doc1.pdf",
+    "emc": "https://emc.oamr.ro/login/index.php",
+    "gradAnunt": "https://oamrsm.ro/anunt-privind-organizarea-si-desfasurarea-examenului-de-grad-principal-pentru-asistenti-medicali-generalisti-moase-asistenti-medicali-surori-medicale-si-oficianti-medicali-sesiunea-2026/",
+    "gradCertificate": "https://oamrsm.ro/eliberarea-certificatelor-de-grad-principal-sesiunea-2026-oamgmamr-filiala-satu-mare/",
+    "gradTematica": "https://www.oamr.ro/tematica-si-bibliografia-examenului-de-grad-principal-pentru-asistenti-medicali-generalisti-moase-asistenti-medicali-surori-medicale-si-oficianti-medicali-sesiunea-2026/"
+  },
+  "notices": [
+    {
+      "date": "2026-10-26",
+      "title": "Certificatele de grad principal 2026 se ridică de la sediu",
+      "text": "Personal, cu cartea de identitate, luni–joi, orele 10–16. Aduceți în original certificatul de membru, avizul pe 2026 și, dacă îl aveți, avizul pe 2027.",
+      "links": [
+        {
+          "label": "Examenul de grad principal",
+          "href": "/grad-principal"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "validUntil": "2027-12-31",
+      "title": "A început eliberarea avizelor pentru 2027",
+      "text": "Actele se depun la sediu, luni–joi, orele 9–15. Avizul se eliberează în 10 zile lucrătoare de la dosarul complet.",
+      "links": [
+        {
+          "label": "Documentele, după forma de lucru",
+          "href": "/aviz-anual"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-14",
+      "title": "Chestionar despre nevoile de formare în tehnologiile STEP",
+      "text": "Chestionar anonim pentru asistenții medicali. La {{checkedText}} încă primea răspunsuri.",
+      "links": [
+        {
+          "label": "Chestionarul",
+          "href": "https://docs.google.com/forms/d/e/1FAIpQLSebyP4ciosWA5iioHVGSb4LY1YLXO66yNDfd0957o1LFdzqeQ/viewform"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-07",
+      "validUntil": "2026-09-08",
+      "title": "Rezultatele examenului de grad principal 2026",
+      "text": "Liste anonimizate, după soluționarea contestațiilor primite inițial.",
+      "links": [
+        {
+          "label": "Notele finale",
+          "href": "https://oamrsm.ro/wp-content/uploads/2026/09/Note-finale-GP-2026.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "validUntil": "2026-09-08",
+      "title": "Contestații la examenul de grad principal",
+      "text": "Rezultatele au fost anunțate pentru 7 septembrie, ora 12, iar contestațiile s-au putut depune până la 8 septembrie, ora 18."
+    },
+    {
+      "date": "2026-07-31",
+      "validUntil": "2026-09-03",
+      "title": "Selecția dosarelor pentru gradul principal",
+      "text": "Lista dosarelor admise și respinse.",
+      "links": [
+        {
+          "label": "Rezultatul selecției",
+          "href": "https://oamrsm.ro/wp-content/uploads/2026/07/Rezultat-dosare-GP-2026.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-03",
+      "validUntil": "2026-07-17",
+      "title": "Proiectul RESPIRO: selecția pentru seriile 5–8",
+      "text": "Satu Mare a fost în seria 8, cu patru participanți de județ și ateliere anunțate pentru 22–25 octombrie 2026, la Sinaia. Dosarele s-au primit până la 17 iulie.",
+      "links": [
+        {
+          "label": "Anunțul filialei",
+          "href": "https://oamrsm.ro/proiectul-respiro-well-being-pentru-asistenti-medicali-si-moase/"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-01",
+      "validUntil": "2026-07-24",
+      "title": "Înscrieri la examenul de grad principal 2026",
+      "text": "Între 6 și 24 iulie 2026, la sediul filialei.",
+      "links": [
+        {
+          "label": "Ce s-a cerut la înscriere",
+          "href": "/grad-principal#dosar"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-29",
+      "validUntil": "2026-11-01",
+      "title": "Înscrieri la specializările INMSS din 2027",
+      "text": "Înscrieri prin angajator între 29 iunie și 15 octombrie 2026, cu plata taxei de 2.500 lei până la 1 noiembrie 2026.",
+      "links": [
+        {
+          "label": "Ce prevedea anunțul",
+          "href": "/educatie-medicala-continua#specializari"
+        }
+      ]
+    },
+    {
+      "date": "2026-06-29",
+      "validUntil": "2026-09-03",
+      "title": "Tematica pentru gradul principal 2026",
+      "text": "Tematica și bibliografia pe specialități.",
+      "links": [
+        {
+          "label": "Documentele",
+          "href": "/grad-principal#tematica"
+        }
+      ]
+    },
+    {
+      "date": "2026-04-06",
+      "validUntil": "2028-12-25",
+      "title": "Proiectul INTENSIV+ pentru secțiile ATI",
+      "text": "Ordinul național este partener în proiectul pentru îngrijirea pacientului critic, în derulare între 25 martie 2026 și 25 decembrie 2028.",
+      "links": [
+        {
+          "label": "Comunicatul Ordinului",
+          "href": "https://oamrsm.ro/wp-content/uploads/2026/04/Comunicat-lansare-proiect-INTENSIV-OAMGMAMR-1.pdf"
+        },
+        {
+          "label": "Comunicatul proiectului",
+          "href": "https://oamrsm.ro/wp-content/uploads/2026/04/Comunicat-lansare-proiect-INTENSIV-Dezvoltarea-capacitatii-ATI-pentru-ingrijirea-pacientului-critic-V2-1.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-27",
+      "title": "Documentele pentru recunoașterea calificării în UE, și în format electronic",
+      "text": "Din 2 martie 2026, cererile se pot face prin platforma PCUe. Filiala primește în continuare și cereri pe hârtie.",
+      "links": [
+        {
+          "label": "Recunoașterea calificărilor",
+          "href": "/recunoastere-calificari"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-18",
+      "validUntil": "2026-05-12",
+      "title": "Tema Zilei Internaționale a Asistentului Medical 2026",
+      "text": "Consiliul Internațional al Asistenților Medicali a ales tema „Asistenți medicali împuterniciți salvează vieți”."
+    }
+  ]
+}

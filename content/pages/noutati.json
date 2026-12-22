@@ -1,0 +1,41 @@
+{
+  "id": 12,
+  "slug": "noutati",
+  "title": "Noutăți și evenimente",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Noutăți și evenimente",
+    "description": "Noutățile {{shortName}}: cele valabile și cele încheiate din 2026."
+  },
+  "hero": {
+    "title": "Noutăți și evenimente",
+    "group": "Utile",
+    "lead": "Întâi anunțurile care vă folosesc acum, apoi cele încheiate."
+  },
+  "layout": [
+    {
+      "blockType": "notices",
+      "heading": "Valabile acum",
+      "state": "current"
+    },
+    {
+      "blockType": "missing",
+      "heading": "Evenimente și simpozioane",
+      "anchor": "evenimente",
+      "body": "Evenimentele viitoare. La {{checkedText}} nu era anunțat niciunul."
+    },
+    {
+      "blockType": "notices",
+      "heading": "Încheiate, 2026",
+      "state": "past",
+      "tint": true,
+      "links": [
+        {
+          "label": "Anunțurile mai vechi, pe site-ul oficial",
+          "href": "https://oamrsm.ro/"
+        }
+      ]
+    }
+  ]
+}

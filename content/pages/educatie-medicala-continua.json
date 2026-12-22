@@ -1,0 +1,89 @@
+{
+  "id": 11,
+  "slug": "educatie-medicala-continua",
+  "title": "Educație medicală continuă",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Educație medicală continuă",
+    "description": "Cursuri EMC, evidența creditelor și specializări pentru membrii {{shortName}}."
+  },
+  "hero": {
+    "title": "Educație medicală continuă",
+    "lead": "O necesitate și o obligație etică pentru fiecare asistent medical și moașă. Creditele se verifică la avizul anual.",
+    "links": [
+      {
+        "label": "Platforma cursuri EMC",
+        "href": "{{links.emc}}"
+      },
+      {
+        "label": "Evidența creditelor",
+        "href": "#credite"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "heading": "Cursuri EMC",
+      "anchor": "cursuri",
+      "body": [
+        "Cursurile online ale Ordinului sunt pe [platforma națională EMC]({{links.emc}}), cu autentificare.",
+        "Consiliul Național a hotărât în noiembrie 2019 ca, de la 1 ianuarie 2020, participarea la cursurile EMC organizate de Ordin să fie gratuită. Excepție fac cursurile pentru cei cu credite restante. Sursa: [anunțul din 28.11.2019](https://oamrsm.ro/cursurile-emc-pentru-asistentii-medicali-vor-fi-gratuite/)."
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Cursurile din 2027 organizate de filială. La {{checkedText}} nu era publicat un calendar."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Evidența creditelor",
+      "anchor": "credite",
+      "tint": true,
+      "body": [
+        "Pentru avizul anual, filiala verifică numărul minim de credite în Registrul național unic. Depuneți diplome numai pentru cursurile care nu au fost înregistrate acolo.",
+        "Dacă observați o neconcordanță în datele sau creditele dumneavoastră, anunțați filiala: [{{contact.phone}}]({{contact.phoneHref}})."
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Adresa la care membrii își pot vedea singuri creditele și numărul minim cerut pentru 2027."
+    },
+    {
+      "blockType": "list",
+      "heading": "Forme de educație continuă",
+      "intro": "Universitățile de profil organizează cursuri postuniversitare, masterat, doctorat, atestate și specializări. Ordinul, singur sau cu instituții acreditate, organizează:",
+      "items": [
+        "cursuri de educație permanentă;",
+        "ateliere de formare;",
+        "stagii practice;",
+        "manifestări științifice: congrese, simpozioane, conferințe."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Specializări prin INMSS",
+      "anchor": "specializari",
+      "tint": true,
+      "body": [
+        "Institutul Național de Management al Serviciilor de Sănătate organizează programe de reconversie profesională și de dezvoltare a abilităților. **Înscrierile pentru 2027 s-au încheiat la 15 octombrie 2026**; taxa a fost de 2.500 lei, cu plata până la 1 noiembrie 2026.",
+        "Cererea a depus-o angajatorul, pe [platforma perfmed.ro](https://www.perfmed.ro/). Reconversia a cuprins fizioterapie, nutriție și dietetică, igienă și sănătate publică, radiologie și imagistică, laborator.",
+        "Lista completă și actele cerute: [anunțul din 29.06.2026](https://oamrsm.ro/reconversie-asistenti-anunt-inscriere-programe-specializari-care-se-vor-organiza-in-2027/)."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Norme de acreditare a furnizorilor",
+      "anchor": "acreditare",
+      "intro": "Pentru instituțiile și formatorii care vor să ofere cursuri EMC:",
+      "items": [
+        "Dosarul se depune la Comisia Națională de Educație Medicală Continuă.",
+        "Cererile se soluționează în cel mult 60 de zile de la depunere.",
+        "Furnizorii se reacreditează în fiecare an, până la 31 octombrie, pentru anul următor.",
+        "Filiala trebuie informată cu cel puțin 15 zile înainte de începerea unui curs."
+      ],
+      "note": "Rezumat. Textul complet: [Norme de acreditare, pe site-ul oficial](https://oamrsm.ro/educatia-medicala-continua/norme-de-acreditare-a-furnizorilor-de-educatie-medicala-continua/), pagină din 2013. Verificați forma în vigoare."
+    }
+  ]
+}

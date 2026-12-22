@@ -1,0 +1,72 @@
+{
+  "id": 18,
+  "slug": "structura-organizatorica",
+  "title": "Structura organizatorică",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Structura organizatorică",
+    "description": "Biroul și consilierii {{shortName}}."
+  },
+  "hero": {
+    "title": "Structura organizatorică",
+    "group": "Prezentare",
+    "lead": "Structura filialei este stabilită după Statut și Regulamentul de organizare și funcționare."
+  },
+  "layout": [
+    {
+      "blockType": "people",
+      "heading": "Biroul",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "name": "Constantin Demian",
+          "role": "Președinte"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "name": "Tarba Raluca",
+          "role": "Vicepreședinte"
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "name": "Nemet Ramona",
+          "role": "Vicepreședinte"
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "name": "Mădăras Crina",
+          "role": "Secretar"
+        }
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Consilieri",
+      "tint": true,
+      "columns": true,
+      "items": [
+        "Cimpeanu Otilia",
+        "Cireap Somcutean Emilia",
+        "Miculaiciuc Florentina",
+        "Finta Maria",
+        "Marchis Florica",
+        "Murguly Rodica",
+        "Simonca Adriana"
+      ],
+      "note": "Numele păstrează scrierea de pe site-ul oficial. Surse: [Structura organizatorică](https://oamrsm.ro/sample-page/structura-organizatorica/) și [Contact](https://oamrsm.ro/contact/), pagini actualizate în iulie 2022."
+    },
+    {
+      "blockType": "missing",
+      "body": "Durata mandatului actual. Filiala a anunțat în decembrie 2021 afișarea rezultatelor alegerilor, fără să publice perioada mandatului."
+    }
+  ]
+}

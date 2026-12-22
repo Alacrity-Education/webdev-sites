@@ -1,0 +1,44 @@
+{
+  "id": 7,
+  "slug": "parafa",
+  "title": "Parafa profesională",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Parafa profesională",
+    "description": "Adeverința pentru parafa profesională a asistenților medicali, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Parafa profesională",
+    "group": "Exercitarea profesiei",
+    "lead": "Parafa se confecționează pe baza unei adeverințe eliberate de filială.",
+    "links": [
+      {
+        "label": "Cererea pentru adeverință",
+        "href": "{{forms.parafa.href}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Ce cuprinde parafa",
+      "items": [
+        "Numele și prenumele.",
+        "Titlul profesional sau, după caz, specialitatea.",
+        "Gradul profesional.",
+        "Codul de identificare: un cod unic din 6 cifre, din Registrul național unic, același pe toată cariera."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Când cereți o adeverință nouă",
+      "tint": true,
+      "items": [
+        "Când se modifică datele profesionale sau personale.",
+        "Când parafa este pierdută, furată sau deteriorată."
+      ],
+      "note": "Pentru pierdere sau furt atașați anunțul publicat într-un ziar local. Sursa: [Hotărârea Consiliului național din 12 octombrie 2023]({{links.parafa}}), Monitorul Oficial nr. 972/2023."
+    }
+  ]
+}
