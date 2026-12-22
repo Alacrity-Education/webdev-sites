@@ -49,3 +49,5 @@ Left out: login, sign-up, newsletter, search, the undated home page figures and 
 - To look at pages without asking the source server for its photos each time, answer those addresses from local copies with Playwright's `page.route`.
 - Check the `<title>` before trusting a screenshot: on a shared machine the port may already serve another site.
 - `menu-test.mjs` waits for every photo to load; run it on a page without linked photos.
+- Linked photos have a neutral background (`main img`), so a photo that has not loaded keeps a visible place.
+- To run the menu and contrast tests without loading linked photos, start the browser with `--host-resolver-rules="MAP <site> 127.0.0.1:9"`.

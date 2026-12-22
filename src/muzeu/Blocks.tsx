@@ -28,6 +28,7 @@ async function Visit() {
         <dd>
           <strong>{keep(`${m.tickets[0]!.price} adulți`)}</strong>
           <span>{keep(`${m.tickets[1]!.price} pensionari; ${m.tickets[2]!.price} elevi și studenți`)}</span>
+          <span>Lista publicată la 10 ianuarie 2024</span>
           <A href="/program-si-tarife#tarife">Toate tarifele și gratuitățile</A>
         </dd>
       </div>
@@ -94,7 +95,8 @@ async function Hours() {
           <OpenNow hours={m.hours} />
         </p>
         <p>
-          <strong>Casa de bilete:</strong> {keep('9:00–16:20. Ultima intrare este la 16:20.')}
+          <strong>Casa de bilete, program anunțat pentru 2025:</strong>{' '}
+          {keep('9:00–16:20, cu ultima intrare la 16:20.')}
         </p>
         <p className="source">
           Programul de vizitare este afișat pe site-ul oficial, verificat la {m.checked}. Orarul casei de bilete vine
@@ -113,14 +115,17 @@ async function Hours() {
 async function Tickets() {
   const m = await getMuseum()
   return (
-    <dl className="tickets">
-      {m.tickets.map((t) => (
-        <div key={t.label}>
-          <dt>{t.label}</dt>
-          <dd>{keep(t.price)}</dd>
-        </div>
-      ))}
-    </dl>
+    <>
+      <dl className="tickets">
+        {m.tickets.map((t) => (
+          <div key={t.label}>
+            <dt>{t.label}</dt>
+            <dd>{keep(t.price)}</dd>
+          </div>
+        ))}
+      </dl>
+      <p className="source">Prețuri din lista publicată la 10 ianuarie 2024, cea mai nouă de pe site-ul oficial.</p>
+    </>
   )
 }
 

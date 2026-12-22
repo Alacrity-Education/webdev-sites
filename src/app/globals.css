@@ -14,6 +14,8 @@ body { margin: 0; background: #fff; color: var(--ink); font: 400 1.125rem/1.6 va
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 img { display: block; max-width: 100%; height: auto; }
+/* A linked photo that is still loading, or missing, keeps a visible place. */
+main img { background: #e6e3de; }
 h1, h2, h3 { font-family: var(--font-title), 'Arial Narrow', sans-serif; font-weight: 800; line-height: 1.08; color: var(--red); text-wrap: balance; }
 h1 { font-size: clamp(2.5rem, 1.7rem + 3vw, 4.25rem); }
 h2, .block-heading { font-size: clamp(1.9rem, 1.5rem + 1.5vw, 2.75rem); }
@@ -35,6 +37,10 @@ address { font-style: normal; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--red); --sm-tint: var(--tint); --sm-line: var(--line); --sm-radius: 0; font-size: 1.0625rem; }
 .site-header .sm-cta { white-space: nowrap; margin-left: 0.4rem; }
 .site-header .sm-group-title { font-size: 1rem; }
+@media (max-width: 1199.98px) {
+  .site-header .sm-cta { margin-left: 0; }
+  .site-header .sm-list { padding-inline: clamp(1.25rem, 4vw, 2.5rem) !important; }
+}
 
 /* The façade's fins */
 .fins { display: block; background: repeating-linear-gradient(90deg, currentColor 0 0.6rem, transparent 0.6rem 1.8rem); }
