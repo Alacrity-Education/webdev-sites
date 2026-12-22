@@ -1,0 +1,135 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "layout": [
+    {
+      "blockType": "homeHero",
+      "title": "Casa Municipală de Cultură Făgăraș",
+      "lead": "„Un centru care trăiește în prezent și, inspirat de trecut, construiește viitorul.”",
+      "image": {
+        "$ref": "media/1"
+      },
+      "caption": "Sala mare, într-o fotografie din 2015, înaintea reabilitării",
+      "links": [
+        {
+          "label": "Evenimente",
+          "href": "/evenimente"
+        },
+        {
+          "label": "Cursuri",
+          "href": "/cursuri"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "title": "Secretariat",
+          "text": "Str. Azotului nr. 1A, Făgăraș, la Incubatorul de afaceri. Adresa apare în anunțul instituției din 11 noiembrie 2026.",
+          "link": {
+            "label": "Contact și hartă",
+            "href": "/contact"
+          }
+        },
+        {
+          "title": "Program",
+          "text": "8:00–16:00. Audiențe la manager: miercuri, 12:30–13:30, cu programare la [0268 211 929](tel:+40268211929).",
+          "link": {
+            "label": "Audiențe",
+            "href": "/contact#audiente"
+          }
+        },
+        {
+          "title": "Clădirea este în reabilitare",
+          "text": "În 2023 și 2024, instituția a anunțat că sediul din str. Mihai Viteazul 1 este în reabilitare și că activitățile se țin în alte locuri din oraș.",
+          "missing": "stadiul lucrărilor și data redeschiderii."
+        }
+      ]
+    },
+    {
+      "blockType": "agenda",
+      "heading": "Evenimente",
+      "limit": 4,
+      "tint": true,
+      "link": {
+        "label": "Toate evenimentele",
+        "href": "/evenimente"
+      }
+    },
+    {
+      "blockType": "prose",
+      "heading": "Cursuri de muzică, teatru și dans",
+      "paragraphs": [
+        "Vioară, pian, canto, clarinet, chitară, contrabas, acordeon, teatru și balet: aceasta a fost oferta anului școlar 2024–2025, la 500 de lei pe an pentru fiecare curs.",
+        "Dansul popular și dansul pentru seniori au fost gratuite."
+      ],
+      "image": {
+        "$ref": "media/22"
+      },
+      "caption": "Sala de dans, fotografie din 2015",
+      "link": {
+        "label": "Vezi cursurile",
+        "href": "/cursuri"
+      }
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "flip": true,
+      "heading": "Tradiția Țării Făgărașului",
+      "paragraphs": [
+        "Festivalul Portului Popular „Făgăraș, foaie de ceapă!”, șezătorile și concursul „Mândră-i Țara Oltului” țin aproape costumul, jocul și obiceiurile din satele zonei.",
+        "Ansamblul „Ceata Făgărașului” și grupul „Zestrea Făgărașului” duc mai departe folclorul zonei."
+      ],
+      "image": {
+        "$ref": "media/32"
+      },
+      "poster": true,
+      "link": {
+        "label": "Țara Făgărașului",
+        "href": "/tara-fagarasului"
+      }
+    },
+    {
+      "blockType": "rows",
+      "heading": "Închirieri săli",
+      "lead": "Casa de Cultură are patru săli pentru evenimente, cursuri și repetiții.",
+      "items": [
+        [
+          "Sala mare",
+          "600 lei/oră"
+        ],
+        [
+          "Sala mică (club)",
+          "50 lei/oră"
+        ],
+        [
+          "Sala pentru cursuri de dans",
+          "150 lei/lună"
+        ],
+        [
+          "Sala pentru cursuri de pregătire profesională și altele",
+          "10 lei/oră"
+        ]
+      ],
+      "missing": "dacă sălile pot fi închiriate pe durata reabilitării.",
+      "link": {
+        "label": "Vezi sălile",
+        "href": "/sali"
+      }
+    },
+    {
+      "blockType": "visit",
+      "variant": "short",
+      "tint": true,
+      "heading": "Unde ne găsești"
+    }
+  ],
+  "meta": {
+    "title": null,
+    "description": "Casa Municipală de Cultură Făgăraș: evenimente, cursuri de muzică, teatru și dans, ansambluri folclorice și închirieri de săli."
+  },
+  "_status": "published"
+}
