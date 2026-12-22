@@ -83,3 +83,8 @@ Opening on 25–26 December and 1–2 January, and on 26–27 October; end dates
 - In the header, give `.sm-top` the full height of the bar at 1024 px and up. Otherwise the panel opens inside the bar.
 - Resized pictures with `srcset` can stay blank in full-page screenshots even after `decode()`. Scroll to them and capture the viewport.
 - `crawl.mjs` asks for three linked photos at once. For a site limited to one request per second, run a copy that waits between them.
+
+## Fixes after the independent check, 22 December 2026
+
+- The card (`Card` in `src/site/ui.tsx`) sent an empty `alt` although every media file has a description. It now uses that description. The picture is outside the link, so link names did not change. Only the coat of arms keeps `alt=""`.
+- `/despre-noi/organizare` says that the July 2026 announcement writes "Dragoș-Cristian" and most other pages "Cristian-Dragoș".

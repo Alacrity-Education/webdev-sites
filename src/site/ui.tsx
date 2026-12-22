@@ -105,7 +105,7 @@ export const Actions: React.FC<{ links?: LinkItem[] }> = ({ links }) =>
 export const Card: React.FC<CardItem & { children?: React.ReactNode }> = ({ title, href, label, text, image, whole, children }) => (
   <li className="card">
     <div className={`frame${whole ? ' is-whole' : ''}`}>
-      {image && <Picture image={image} alt="" sizes="(min-width: 1000px) 25rem, (min-width: 600px) 50vw, 100vw" />}
+      {image && <Picture image={image} sizes="(min-width: 1000px) 25rem, (min-width: 600px) 50vw, 100vw" />}
     </div>
     <h3>{href ? <A href={href}>{tidy(title)}</A> : tidy(title)}</h3>
     {label && <p className="label">{tidy(label)}</p>}
