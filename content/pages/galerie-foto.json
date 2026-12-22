@@ -1,0 +1,44 @@
+{
+  "id": 10,
+  "slug": "galerie-foto",
+  "title": "Galerie foto",
+  "_status": "published",
+  "hero": {
+    "title": "Galerie foto",
+    "lead": "Imagini de la centrul de zi. Sunt decupate astfel încât copiii să nu poată fi recunoscuți."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "images": [
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Galeria de pe site-ul oficial",
+          "href": "https://fundatiafamilia.ro/"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Fotografii de la centrul de zi al Fundației Familia din Galați."
+  }
+}
