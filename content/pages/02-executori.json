@@ -1,0 +1,29 @@
+{
+  "id": 2,
+  "slug": "executori",
+  "title": "Executori judecătorești",
+  "meta": {
+    "title": "Executori judecătorești",
+    "description": "Executorii judecătorești în funcție în județele Mureș și Harghita, cu adresă, telefon și e-mail. Caută după localitate, judecătorie sau nume."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Executori judecătorești"
+    },
+    {
+      "blockType": "executors",
+      "note": "Lista celor în funcție, preluată de pe [pagina oficială „Executori”](https://www.cameramures.com/members.php) la 22 decembrie 2026. Lista se poate schimba: verifică pagina oficială."
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "heading": "Nu îl găsești pe executorul tău?",
+      "body": [
+        "Funcția lui poate să fi încetat. Vezi [cine a preluat dosarele](/dosare-preluate).",
+        "Pentru o localitate care nu apare, întreabă [secretariatul Camerei](/contact)."
+      ],
+      "missing": "programul de lucru al birourilor."
+    }
+  ]
+}

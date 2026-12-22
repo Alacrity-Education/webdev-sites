@@ -1,0 +1,109 @@
+{
+  "id": 12,
+  "slug": "utilitare",
+  "title": "Utilitare",
+  "meta": {
+    "title": "Utilitare",
+    "description": "Legături utile și ghidul pentru cartea electronică de identitate."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Utilitare",
+      "parent": {
+        "label": "Informații utile",
+        "href": "/atributii"
+      }
+    },
+    {
+      "blockType": "laws",
+      "heading": "Legături utile",
+      "items": [
+        {
+          "title": "Cursuri valutare",
+          "meta": "Banca Națională a României",
+          "href": "https://www.bnr.ro/"
+        },
+        {
+          "title": "Coduri poștale",
+          "meta": "Poșta Română",
+          "href": "https://www.posta-romana.ro/cauta-cod-postal.html"
+        },
+        {
+          "title": "Actualizări de sume",
+          "meta": "Institutul Național de Statistică",
+          "href": "https://statistici.insse.ro/ipc/"
+        },
+        {
+          "title": "e-Monitor",
+          "meta": "Monitorul Oficial",
+          "href": "https://www.monitoruloficial.ro/"
+        },
+        {
+          "title": "Uniunea Națională a Executorilor Judecătorești",
+          "meta": "UNEJ",
+          "href": "https://www.executori.ro/"
+        },
+        {
+          "title": "Portalul instanțelor de judecată",
+          "href": "https://portal.just.ro/"
+        },
+        {
+          "title": "Știri juridice",
+          "meta": "Juridice.ro",
+          "href": "https://www.juridice.ro/"
+        },
+        {
+          "title": "Librărie juridică",
+          "meta": "Ujmag.ro",
+          "href": "https://www.ujmag.ro/"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "id": "idplug",
+      "tint": true,
+      "heading": "IDPlug Manager, pentru cartea electronică de identitate",
+      "lead": "Pașii pentru Windows, din ghidul Camerei.",
+      "items": [
+        {
+          "title": "1. Cititorul de card",
+          "body": [
+            "Model folosit: AXAGON USB Smart Card / ID Card FlatReader (CRE-SM3N).",
+            "Conectează cititorul la un port USB liber. Windows instalează automat driverele."
+          ]
+        },
+        {
+          "title": "2. Aplicația",
+          "body": [
+            "IDPlug Manager este aplicația oficială a Ministerului Afacerilor Interne pentru cartea electronică de identitate."
+          ],
+          "links": [
+            {
+              "label": "Descarcă pentru Windows",
+              "href": "https://hub.mai.gov.ro/cei/info/descarca-middleware?versiune=450win"
+            },
+            {
+              "label": "Pagina aplicației",
+              "href": "https://hub.mai.gov.ro/aplicatie-cei"
+            }
+          ]
+        },
+        {
+          "title": "3. Ghidurile oficiale",
+          "links": [
+            {
+              "label": "Ghid de utilizare",
+              "href": "https://hub.mai.gov.ro/cei/info/descarca-ghid-utilizare?versiune=450win"
+            },
+            {
+              "label": "Ghid de semnare electronică",
+              "href": "https://hub.mai.gov.ro/cei/info/descarca-ghid-semnare?versiune=10"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
