@@ -17,6 +17,7 @@ Source: https://verdinvest.ro/, read on 22 December 2026. Romanian only.
 | - Tăiere în beton, Tăiere beton cu fir diamantat | `/lucrari/taiere-beton`, section `#fir-diamantat` |
 | - tiles without a page: terasament, transport utilaje, bobinaj electric | terasament with the haulage section; the other two named with "call" |
 | Vânzări, with four products | `/vanzari`, one section each |
+| Older sale pages (2012–2019) outside that list: pumps, generators, core bits, trailer, tipper | named on `/vanzari` with their date and a link to the official page; no prices copied |
 | contact | `/contact`; the form is linked, not copied |
 | Portofoliu (home page) | photos on the demolition page, two YouTube films linked from the works pages |
 | Footer: Catalog, Cookies, Politica de confidențialitate, Lucrări construcții Mureș | footer links to the official pages; the last one describes another firm, Verdi Industrial Construct, and says so |
