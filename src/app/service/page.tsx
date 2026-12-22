@@ -39,6 +39,7 @@ export default function Service() {
         </Tel>
         <ul className="jump">
           <li><a href="#autocamioane">Autocamioane</a></li>
+          <li><a href="#marci">Mărci de camioane</a></li>
           <li><a href="#remorci">Remorci și semiremorci</a></li>
           <li><a href="#autoturisme">Autoturisme</a></li>
           <li><a href="#asigurare">Reparații pe asigurare</a></li>
@@ -115,9 +116,9 @@ export default function Service() {
       <section className="wrap split block" id="asigurare">
         <div>
           <h2>Reparații pe asigurare</h2>
-          <p>Atelierul colaborează cu societățile de asigurare din România, ca vehiculul să stea cât mai puțin în reparație.</p>
+          <p>Firma arată că lucrează cu toate societățile de asigurare din România, ca vehiculul să stea cât mai puțin în reparație.</p>
           <p>Discuția dintre asigurător și furnizorul de piese o poartă atelierul, nu clientul.</p>
-          <p>Întrebați la telefon dacă lucrează cu asigurătorul dvs.</p>
+          <p>Înainte să veniți, confirmați la telefon pentru asigurătorul dvs.</p>
         </div>
         <Photo name="reparatie-cabina" sizes="(min-width: 900px) 500px, 100vw" />
       </section>
@@ -126,8 +127,8 @@ export default function Service() {
         <div className="wrap block">
           <h2>Echipa și garanția</h2>
           <p>
-            Firma se prezintă ca service autorizat de autocamioane și autoturisme. Echipa are 25 de specialiști în centrări, redresări de cabine și șasiuri și vopsitorie. Fiecare reparație este
-            însoțită de un certificat de garanție.
+            Firma se prezintă ca service autorizat de autocamioane și autoturisme. Echipa are 25 de specialiști în
+            centrări, redresări de cabine și șasiuri și vopsitorie. Fiecare reparație este însoțită de un certificat de garanție.
           </p>
           <p className="source">
             Sursa: prima pagină a <a href="https://www.automobileviena.ro/">site-ului oficial</a>, citită la 22 decembrie 2026.

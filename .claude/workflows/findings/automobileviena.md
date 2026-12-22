@@ -27,7 +27,7 @@ Source: https://www.automobileviena.ro/, read on 22 December 2026. Romanian only
 ## Choices
 
 - Towing number: the one on the website's contact and towing pages. A photo of the building shows another; captions say which to use.
-- Photos are resized WebP copies of the gallery photos (originals 0.5 to 1.9 MB), since drivers open the site on mobile data. The office photo with staff is left out.
+- Photos are resized WebP copies of the gallery photos (originals 0.5 to 1.9 MB), since drivers open the site on mobile data. Two of the 15 are left out: the office photo with staff and a close-up of a socket panel.
 - The part lists are copied as published in May 2012 (120 and 79 rows), checked by counting codes against the PDFs. Rows without a code say so.
 - The insurers' names from 2012 are left out.
 
