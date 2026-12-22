@@ -1,7 +1,7 @@
 import React from 'react'
 
 import { getEvents, getSections } from './data'
-import { formatRange } from './dates'
+import { dayNumber, formatRange, monthName } from './dates'
 import { weekLines } from './hours'
 import { EventStatus, Notices, Today } from './live'
 import type { EventDoc, Img, LinkItem, Section } from './types'
@@ -101,7 +101,14 @@ export async function TodayHours(p: { title: string; note: string }) {
 
 const EventCard: React.FC<{ e: EventDoc; level?: 'h2' | 'h3' }> = ({ e, level: H = 'h3' }) => (
   <li className="card">
-    {e.image && <Photo className="poster-thumb" img={{ ...e.image, alt: '' }} />}
+    {e.image ? (
+      <Photo className="poster-thumb" img={{ ...e.image, alt: '' }} />
+    ) : (
+      <p aria-hidden="true" className="poster-thumb date-thumb">
+        <strong>{dayNumber(e.start)}</strong>
+        {monthName(e.start)}
+      </p>
+    )}
     <div>
       <p className="event-when">
         {formatRange(e.start, e.end)} <EventStatus end={e.end} start={e.start} />
@@ -386,7 +393,8 @@ export function Issues(p: {
   prefix: string
   /** Few links per group: set the groups side by side. */
   compact?: boolean
-  groups: { title?: string; prefix?: string; links: LinkItem[] }[]
+  /** An issue without `href` is one whose file the library still has to supply. */
+  groups: { title?: string; prefix?: string; links: { label: string; href?: string }[] }[]
 }) {
   return (
     <section className="wrap" id={p.id}>
@@ -397,11 +405,18 @@ export function Issues(p: {
             {g.title && <h3>{g.title}</h3>}
             <ul>
               {g.links.map((l) => (
-                <li key={l.href}>
-                  <a href={l.href} rel="noopener">
-                    <span className="sr-only">{g.prefix ?? p.prefix} </span>
-                    {l.label}
-                  </a>
+                <li key={l.label}>
+                  {l.href ? (
+                    <a href={l.href} rel="noopener">
+                      <span className="sr-only">{g.prefix ?? p.prefix} </span>
+                      {l.label}
+                    </a>
+                  ) : (
+                    <mark className="placeholder">
+                      {l.label}
+                      <span className="sr-only">: fișier de completat</span>
+                    </mark>
+                  )}
                 </li>
               ))}
             </ul>

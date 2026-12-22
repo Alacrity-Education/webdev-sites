@@ -452,6 +452,19 @@ main > * + .todo-wrap {
   padding: 1rem;
   background: var(--tint);
 }
+/* An event without a poster shows its date in the same frame. */
+.date-thumb {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand);
+  font-size: 1.25rem;
+}
+.date-thumb strong {
+  font-size: 5rem;
+  line-height: 1;
+}
 @media (min-width: 40rem) and (max-width: 59.99rem) {
   .card:has(.poster-thumb) {
     display: grid;
@@ -571,6 +584,7 @@ main > * + .todo-wrap {
 .issues ul {
   display: flex;
   flex-wrap: wrap;
+  align-items: baseline;
   gap: 0 1.1rem;
 }
 .issues li a {

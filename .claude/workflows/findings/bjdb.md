@@ -19,10 +19,10 @@ New menu, same order and names: Despre noi, Publicații editate, Biblioteca digi
 | Biblioteci dâmbovițene | `/biblioteci-dambovitene`: names of places only; contacts stay on the official page |
 | Calendar, Curier, Bibliografia Dâmboviței, Bibliografii tematice | four sections of `/publicatii`, every PDF linked |
 | Cărți: three bibliophile lists; Periodice românești vechi | `/carte-bibliofila`, 77 titles, each linked to its catalogue record |
-| Periodice dâmbovițene | `/periodice-dambovitene`, 145 PDFs grouped by title |
+| Periodice dâmbovițene | `/periodice-dambovitene`, 144 PDFs grouped by title |
 | Miscellanea, Maximafilie, Ex-libris, Manuscrise | official pages; described on `/biblioteca-digitala` |
 | Cartofilie (two entries) | `/biblioteca-digitala#cartofilie` |
-| Carte românească sec. XVII–XVIII, Memorie locală, two Periodice românești sec. XX | `/biblioteca-digitala#in-pregatire`, with a placeholder |
+| Carte românească sec. XVII–XVIII, Memorie locală, two Periodice românești sec. XX | `/biblioteca-digitala#fara-documente`, with a placeholder |
 | Presa scrisă; Presa online | `/presa#scrisa`; `/presa#online`, one link per year |
 | Resurse pt. bibliotecari; Link-uri utile | `/resurse-bibliotecari`; `/linkuri-utile`, both under "Resurse utile" |
 | Contact | `/contact` |
@@ -39,17 +39,21 @@ Added from the user regulation and the 2026 tariffs, which are scanned PDFs: `/p
 - Loans: article 6 (students without residence: one title) and article 30 a (outside the county: one title) of the user regulation.
 - "Vacanță la bibliotecă": the 2026 edition ran from 29 June to 31 July.
 
+- "Cu permisul de utilizator" on `/servicii`: the official page lists these services as given with the card; only the ones the user regulation (article 11 A) calls free are described as free.
+- Photos of the rooms carry no captions on the official site. Use one for a section only when it can be recognised; Depozit legal and Carte Tehnico-Științifică have none.
+
 ## Open placeholders
 
 - Hours on public holidays without their own notice; hours of the reading room, multimedia and special collections after 3 January 2027, to be confirmed.
 - Where and when library cards are issued at the main building.
 - New books and subscriptions for 2026.
 - Salary list for September 2024.
-- Documents of the four collections "În pregătire".
+- Documents of the four collections listed at `/biblioteca-digitala#fara-documente`.
 - Press list for 2025 and 2026.
 - Captions and years of the three old photos on `/istoric`.
 - Institutional contacts of the libraries in the county.
 - Who can join the learning platform, and how.
+- PDF files for "Curier" 1998 no. 2, 2005 no. 1 and 2, 2009 no. 1, 2014 no. 2, and for "Graiul Dâmboviței" 1938 no. 3–4.
 - Map of the main building, step-free access, parking.
 
 ## What to edit for what
@@ -65,6 +69,8 @@ Burgundy `#8a1a2c` from the sign, the roof and the printed crest; Alegreya Sans;
 
 ## For the next site
 
+- `crawl.mjs` counts external links but does not open them. Request every linked PDF once (`curl -I`, one per second) before publishing.
+- An entry of `issues` without `href` is drawn as a dashed placeholder.
 - `serve.mjs` on a port already in use fails quietly in the background, and the checks then run on somebody else's site. Compare the page title first.
 - `SiteMenu` tells groups from links by the presence of the `children` key, so a mapped item must not carry `children: undefined`. `Header/Component.tsx` drops it.
 - A panel made only of groups looks better as a grid with one column per group than with CSS columns.
