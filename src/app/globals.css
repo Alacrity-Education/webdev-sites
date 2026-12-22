@@ -150,7 +150,8 @@ main p { max-width: 62ch; }
 .find input { width: 100%; max-width: 30rem; font: inherit; color: inherit; background: #fff; border: 2px solid var(--black); border-radius: 3px; padding: 0.55rem 0.8rem; }
 .find input::placeholder { color: #6b645f; opacity: 1; }
 .portfolio section { margin-top: 2.5rem; }
-.portfolio section + .small, .portfolio section[hidden] ~ .small { margin-top: 2rem; }
+.portfolio .missing { margin-top: 2rem; }
+.portfolio .missing + .small { margin-top: 1.25rem; }
 .works { margin-top: 1rem; }
 .works li { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); gap: 0.1rem 0.75rem; border-top: 1px solid var(--line); padding-block: 0.8rem; line-height: 1.4; }
 .works b { display: block; font-weight: 600; }

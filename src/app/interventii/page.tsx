@@ -27,7 +27,7 @@ export default function CallOuts() {
         </div>
         <div>
           <h2>Lucrări</h2>
-          <p>„Asigurăm termene minime în finalizarea lucrării”, scrie firma pe pagina de intervenții, unde enumeră:</p>
+          <p>„Asigurăm termene minime în finalizarea lucrărilor”, scrie firma pe pagina de intervenții, unde enumeră:</p>
           <ul className="list">
             <li>proiectare și execuție de instalații de utilizare gaze</li>
             <li>instalații cu centrale și cazane termice până în 300 kW</li>

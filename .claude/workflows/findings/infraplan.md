@@ -36,7 +36,7 @@ Left out: the staff e-mail link, the visitor counter, the web designer's link, t
 - opening hours of the office
 - area, response time and price of call-outs
 - prices
-- photos of the firm's own works (the first screen is a drawing made for this site)
+- photos of the firm's own works and the years of the works, marked at the end of `/portofoliu` (the first screen is a drawing made for this site)
 
 ## For the next site
 
