@@ -22,7 +22,10 @@ Romanian only.
 | Informații de interes public | `/informatii-publice`: newest documents, then the official archive page |
 | Contact | `/contact` |
 
-Circles in the old menu that are not in the 2026–2027 offer have no page. The offer PDF decides.
+Circles in the old menu that are not in the 2026–2027 offer have no page. The offer PDF decides. `/cercuri` names the two at
+Craiova (Fizică aplicată – robotică, Machete) and links to the official page of the second one and to the 2024–2025 descriptions.
+Not carried over: Harta parteneriatelor, Elevi, Perfecționare, Navomodele, and the clubs'
+former circles (Judo, Radioclub, Karting and others).
 
 ## Open placeholders (marked "De completat" on the pages)
 
@@ -31,13 +34,14 @@ Circles in the old menu that are not in the 2026–2027 offer have no page. The 
 - addresses and phone numbers of the six clubs
 - a photograph of the building
 - timetables: Karting and Etnografie (Craiova), Matematică (Segarcea), Informatică (Poiana Mare), both circles at Băilești, Jocuri logice, Electrotehnică and Etnografie (Filiași)
-- minimum age or description for a few club circles
+- descriptions: English (Segarcea), European studies (Filiași), folk music (Băilești); minimum age: folk music (Băilești), logic games (Filiași)
 - current organisation chart
 - holiday programme, 2027 calendar of the contest "Basmele Reginei Maria"
 
 ## Where official pages differ, and what is used
 
-- Minimum ages: the 2026–2027 timetable, over the 2024–2025 descriptions.
+- Minimum ages: the youngest group in the 2026–2027 timetable, when it differs from the 2024–2025 description; the page shows both.
+- Secretariat hours and enrolment periods are known only for 2024–2025, and are shown with that year next to the placeholder.
 - E-mail: the address on the contact page.
 - Third school module: printed with the year 2026 in the regulation, read as January 2027.
 - Izmir mobility 2024: 10–14 June, from the project text.

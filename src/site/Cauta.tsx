@@ -1,7 +1,8 @@
 'use client'
 import React, { useEffect, useState } from 'react'
 
-import { NIVEL, ZILE, minute, type Rand } from './date'
+import { NIVEL, ZILE, minute, potrivit, type Rand } from './date'
+import { FaraOrar } from './Orare'
 import { tipo } from './Text'
 
 /** 20 de grupe, 101 grupe, 120 de grupe. */
@@ -38,10 +39,12 @@ export function CautaCerc({ randuri, locuri, children }: { randuri: Rand[]; locu
     (r) =>
       r.loc === loc &&
       (zi === '' || r.zi === Number(zi)) &&
-      (varsta === '' || (r.min !== null ? r.min <= ani && ani <= r.max! : (r.deLa ?? 0) <= ani)),
+      (varsta === '' || potrivit(r, ani)),
   )
   const cercuri = [...new Map(gasite.map((r) => [r.cerc, r])).values()]
   const locNume = locuri.find((l) => l.slug === loc)!.nume
+
+  const areOrar = randuri.some((r) => r.loc === loc)
 
   return (
     <>
@@ -66,12 +69,14 @@ export function CautaCerc({ randuri, locuri, children }: { randuri: Rand[]; locu
         {activ && <button type="button" className="buton buton-2" onClick={() => schimba('craiova', '', '')}>Arată toate cercurile</button>}
       </form>
       <p className="cauta-stare" role="status">
-        {activ &&
+        {activ && areOrar &&
           (cercuri.length
             ? `${cercuri.length === 1 ? 'Un cerc' : `${cuDe(cercuri.length)} cercuri`} cu ${gasite.length === 1 ? 'o grupă potrivită' : `${cuDe(gasite.length)} grupe potrivite`}, ${locNume}`
             : `Nicio grupă potrivită în orarul de la ${locNume}. Încearcă altă zi sau altă vârstă.`)}
       </p>
-      {activ ? (
+      {activ && !areOrar ? (
+        <FaraOrar slug={loc} nume={locNume} />
+      ) : activ ? (
         <ul className="rezultate">
           {cercuri.map((c) => (
             <li key={c.cerc}>

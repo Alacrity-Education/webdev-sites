@@ -24,11 +24,12 @@ export default async function PaginaCerc({ params }: Args) {
   if (!c) notFound()
   const domeniu = domenii.find((d) => d.id === c.domeniu)!
   const orare = orarPentru('craiova', c.slug)
+  const performanta = orare.some((o) => o.grupe.some((g) => g.nivel === 'p'))
   const laCluburi = cluburi.filter((k) => k.cercuri.some((x) => x.slug === c.slug))
   const vecine = cercuri.filter((x) => x.domeniu === c.domeniu && x.slug !== c.slug)
   return (
     <>
-      <Antet titlu={c.nume} inapoi={{ label: domeniu.nume, url: `/cercuri#${domeniu.id}` }} />
+      <Antet titlu={c.nume} inapoi={{ label: domeniu.scurt, url: `/cercuri#${domeniu.id}` }} />
       <section className="sectiune">
         <div className="container cerc">
           <div className="proza">
@@ -37,7 +38,7 @@ export default async function PaginaCerc({ params }: Args) {
           <dl className="fapte">
             <div><dt>Vârsta minimă</dt><dd>{c.varsta} ani{c.notaVarsta && <small>{tipo(c.notaVarsta)}</small>}</dd></div>
             <div><dt>Cât costă</dt><dd>Cercurile sunt gratuite</dd></div>
-            <div><dt>Cât durează</dt><dd>Două ore pe săptămână, cu pauzele incluse</dd></div>
+            <div><dt>Cât durează</dt><dd>Două ore pe săptămână, cu pauzele incluse{performanta && <small>Grupele de performanță pot avea patru ore, în două zile.</small>}</dd></div>
             <div><dt>La înscriere</dt><dd>{tipo(c.domeniu === MISCARE ? 'Cererea, certificatul de naștere și adeverința de la medicul de familie (pentru cercurile de mișcare)' : 'Cererea și certificatul de naștere')}</dd></div>
           </dl>
           <Actiuni actiuni={[{ label: 'Cum înscriu copilul', url: '/inscriere' }]} />

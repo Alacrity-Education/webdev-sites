@@ -24,7 +24,7 @@ export type Cerc = {
   faraOrar?: boolean
   text: string[]
 }
-export type CercClub = { slug: string; nume: string; varsta: number | null; text: string }
+export type CercClub = { slug: string; nume: string; varsta: number | null; notaVarsta?: string; text: string }
 export type Club = { slug: string; nume: string; formular: string; spatii: string; cercuri: CercClub[] }
 
 export const domenii = cercuriJson.domenii
@@ -42,6 +42,9 @@ export const profesor = (nume: string) => (nume.includes(' / ') ? `prof. ${nume.
 
 /** Every group with the circle and place it belongs to: what the finder and the timetable search. */
 export type Rand = Grupa & { loc: string; locNume: string; cerc: string; nume: string; prof: string; url: string; deLa: number | null }
+/** Whether a group suits an age. "preșcolar" or "primar" is a school level, so the circle's own minimum age counts too. */
+export const potrivit = (r: Rand, ani: number) =>
+  r.min === null ? (r.deLa ?? 0) <= ani : (/\d/.test(r.varsta) ? r.min : Math.max(r.min, r.deLa ?? 0)) <= ani && ani <= r.max!
 export const randuri: Rand[] = orar.flatMap((o) => {
   const club = cluburi.find((c) => c.slug === o.loc)
   const c = club ? club.cercuri.find((x) => x.slug === o.cerc) : cercuri.find((x) => x.slug === o.cerc)

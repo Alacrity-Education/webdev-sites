@@ -1,7 +1,7 @@
 import React from 'react'
 
 import { NIVEL, ZILE, ZILE_SCURT, minute, profesor, type Orar } from './date'
-import { tipo } from './Text'
+import { Lipsa, tipo } from './Text'
 
 /** The days on which a circle meets, as six small letters. */
 export const Zile = ({ orare }: { orare: Orar[] }) => {
@@ -14,6 +14,13 @@ export const Zile = ({ orare }: { orare: Orar[] }) => {
     </span>
   )
 }
+
+/** A club whose timetable is not published. */
+export const FaraOrar = ({ slug, nume }: { slug: string; nume: string }) => (
+  <Lipsa>
+    orarul de la {nume}. Între timp, vezi <a href={`/cluburi/${slug}`}>ce cercuri are clubul</a>.
+  </Lipsa>
+)
 
 /** One teacher's groups, day by day. */
 export const OrarProfesor = ({ o }: { o: Orar }) => (

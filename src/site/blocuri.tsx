@@ -196,7 +196,7 @@ export const Cluburi = ({ titlu, text }: { titlu?: string; text?: string }) => (
           {cluburi.map((c) => (
             <li key={c.slug}>
               <Link href={`/cluburi/${c.slug}`}>{c.nume}</Link>
-              <span>{tipo(c.cercuri.map((x) => x.nume).join(' · '))}</span>
+              <span>{tipo(c.cercuri.map((x) => x.nume).join('\u00a0· '))}</span>
             </li>
           ))}
         </ul>
@@ -220,7 +220,7 @@ export const Cauta = () => (
       <CautaCerc randuri={randuri} locuri={locuri}>
         {domenii.map((d) => (
           <section key={d.id} id={d.id} className="domeniu">
-            <h2>{tipo(d.nume)}</h2>
+            <h2>{tipo(d.scurt)}</h2>
             <ul>{cercuri.filter((c) => c.domeniu === d.id).map((c) => <RandCerc key={c.slug} c={c} />)}</ul>
           </section>
         ))}
@@ -331,7 +331,7 @@ export const Contact = () => (
           <div><dt>Director</dt><dd>prof. Eugenia Pascu<br />{tipo('Audiențe: marți 10:00–12:00 și joi 14:00–16:00')}</dd></div>
           <div><dt>Rețele</dt><dd><Leg url="https://www.facebook.com/palatulcopiilor.craiova">Facebook</Leg><br /><Leg url="https://www.youtube.com/channel/UCyjofkuwxQJTLZKBmxbuNUg">YouTube</Leg></dd></div>
         </dl>
-        <Lipsa>programul secretariatului.</Lipsa>
+        <Lipsa>programul secretariatului. În calendarul de înscriere 2024–2025, programul era 9:00–16:00.</Lipsa>
       </div>
       <div>
         <h2>Cluburile Copiilor</h2>

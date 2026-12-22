@@ -43,7 +43,9 @@ export default async function PaginaClub({ params }: Args) {
               <div className="proza">
                 <h2>{tipo(c.nume)}</h2>
                 {c.varsta && <p><strong>De la {c.varsta} ani</strong></p>}
-                {c.text ? <p>{tipo(c.text)}</p> : <Lipsa>descrierea cercului și vârsta minimă.</Lipsa>}
+                {c.notaVarsta && <p>{tipo(c.notaVarsta)}</p>}
+                {c.text ? <p>{tipo(c.text)}</p> : <Lipsa>{c.varsta ? 'descrierea cercului.' : 'descrierea cercului și vârsta minimă.'}</Lipsa>}
+                {c.text && !c.varsta && <Lipsa>vârsta minimă.</Lipsa>}
               </div>
               {orare.length ? (
                 orare.map((o) => <OrarProfesor key={o.prof} o={o} />)
