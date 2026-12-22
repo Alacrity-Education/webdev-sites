@@ -1,0 +1,55 @@
+{
+  "id": 15,
+  "slug": "arhiva",
+  "title": "Arhivă",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Arhivă",
+    "description": "Anunțurile {{shortName}}: cele valabile, cele încheiate din 2026, locuri de muncă și arhiva completă."
+  },
+  "hero": {
+    "title": "Arhivă",
+    "lead": "Întâi anunțurile care vă folosesc acum, apoi cele încheiate.",
+    "links": [
+      {
+        "label": "Încheiate",
+        "href": "#incheiate"
+      },
+      {
+        "label": "Locuri de muncă",
+        "href": "#locuri-de-munca"
+      },
+      {
+        "label": "Arhiva completă",
+        "href": "{{pages.archive}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "notices",
+      "heading": "Valabile acum",
+      "state": "current"
+    },
+    {
+      "blockType": "notices",
+      "heading": "Încheiate",
+      "anchor": "incheiate",
+      "tint": true,
+      "state": "past"
+    },
+    {
+      "blockType": "jobs",
+      "heading": "Locuri de muncă",
+      "anchor": "locuri-de-munca"
+    },
+    {
+      "blockType": "prose",
+      "heading": "Arhiva completă",
+      "body": [
+        "Lista de mai sus este o selecție. Toate anunțurile, din 2014 până azi, sunt pe [site-ul oficial]({{pages.archive}})."
+      ]
+    }
+  ]
+}

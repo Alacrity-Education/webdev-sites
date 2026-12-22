@@ -1,0 +1,35 @@
+{
+  "id": 4,
+  "slug": "duplicat-certificat",
+  "title": "Duplicat la certificatul de membru",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Duplicat la certificatul de membru",
+    "description": "Dosarul pentru duplicatul certificatului de membru, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Duplicat la certificatul de membru",
+    "group": "Calitatea de membru",
+    "lead": "Pentru un certificat pierdut, furat, distrus sau deteriorat, depuneți un dosar la filială."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Dosarul",
+      "items": [
+        "[Cererea pentru duplicat]({{forms.duplicat.href}}).",
+        "Declarație scrisă, cu elementele de identificare a actului și împrejurările în care a fost pierdut, distrus sau deteriorat.",
+        "Copia actului pierdut, dacă există.",
+        "Copia actului de identitate.",
+        "Dovada publicării pierderii în Monitorul Oficial, partea a III-a, sau într-un cotidian de largă circulație.",
+        "Dovada plății taxei de {{fees.rows.1.1}}, în contul {{accounts.0.iban}}."
+      ],
+      "note": "Surse: [Hotărârea nr. 32 din 06.12.2017]({{law.hcn32}}) și, pentru taxă, [Hotărârea nr. 31/2017]({{law.hcn31}}). Aceeași cerere se folosește și pentru duplicatul diplomelor de participare la cursuri EMC."
+    },
+    {
+      "blockType": "missing",
+      "body": "Termenul de eliberare a duplicatului și taxa pentru duplicatul unei diplome de curs."
+    }
+  ]
+}

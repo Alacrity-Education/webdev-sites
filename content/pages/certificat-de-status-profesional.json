@@ -1,0 +1,50 @@
+{
+  "id": 9,
+  "slug": "certificat-de-status-profesional",
+  "title": "Certificat de status profesional",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Certificat de status profesional",
+    "description": "Dosarul pentru certificatul de status profesional curent, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Certificat de status profesional",
+    "group": "Certificate și examene",
+    "lead": "Certificatul poate fi cerut de un angajator sau pentru exercitarea profesiei în afara României. Taxa este de {{fees.rows.2.1}}."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Documente",
+      "ordered": true,
+      "items": [
+        "[Cererea-tip]({{forms.status.href}}).",
+        "Cartea de identitate sau pașaportul: copie și original.",
+        "Documentele de studii care atestă formarea în profesie: copie și original.",
+        "Foaia matricolă sau suplimentul la diplomă: copie și original.",
+        "Adeverința cu perioada școlarizării: original.",
+        "Certificat de cazier judiciar: original.",
+        "Dovada plății taxei, în contul {{accounts.0.iban}}."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "După caz",
+      "items": [
+        "Actul din care rezultă dubla cetățenie: copie.",
+        "Certificatul de căsătorie sau actul de schimbare a numelui: copie.",
+        "Titlul obținut în străinătate și documentul de recunoaștere a calificării: copie.",
+        "Specializarea postbază: copie și original, plus adeverința cu perioada ei, în original.",
+        "Certificatul sau adeverința de grad principal: copie și original.",
+        "Adeverința sau certificatul programului de revalorizare a calificării: copie și original.",
+        "Dacă lucrați sau faceți voluntariat: documente cu denumirea unității, data și funcția, și concediile la data cererii."
+      ],
+      "note": "Originalele se prezintă pentru confruntare. Cererea se poate face și prin împuternicit cu împuternicire notarială. Surse: [cererea-tip]({{forms.status.href}}) și, pentru taxă, [Hotărârea nr. 31/2017]({{law.hcn31}})."
+    },
+    {
+      "blockType": "missing",
+      "body": "Durata eliberării și valabilitatea certificatului."
+    }
+  ]
+}

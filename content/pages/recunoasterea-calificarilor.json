@@ -1,0 +1,95 @@
+{
+  "id": 10,
+  "slug": "recunoasterea-calificarilor",
+  "title": "Recunoașterea calificărilor",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Recunoașterea calificărilor",
+    "description": "Documentele pentru recunoașterea în alte state UE a calificărilor obținute în România, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Recunoașterea calificărilor",
+    "group": "Certificate și examene",
+    "lead": "Pentru cei care vor să profeseze în alt stat al Uniunii Europene cu o calificare obținută în România."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Ce depuneți",
+      "ordered": true,
+      "items": [
+        "[Cererea-tip]({{forms.recunoastere.href}}).",
+        "[Adeverința de la angajator]({{forms.angajator.href}}), când se cere experiență profesională.",
+        "Documentele din lista calificării dumneavoastră, de mai jos.",
+        "Dovada plății taxei de {{fees.rows.3.1}}, în contul {{accounts.0.iban}}."
+      ]
+    },
+    {
+      "blockType": "links",
+      "heading": "Lista documentelor, după calificare",
+      "items": [
+        {
+          "label": "Asistent medical generalist, fără experiență cerută",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2025/08/Titluri-de-calificare-de-Asistent-Medical-Generalist-AMG-pentru-care-NU-se-cere-experienta-profesionala_2025.pdf",
+          "note": "Lista din 2025."
+        },
+        {
+          "label": "Asistent medical generalist, cu experiență cerută",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2025/08/Titluri-de-calificare-de-Asistent-Medical-Generalist-pentru-care-SE-CERE-experienta-profesionala_2025.pdf",
+          "note": "Lista din 2025."
+        },
+        {
+          "label": "Moașă, fără experiență cerută",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2025/08/Titlul-de-calificare-Moasa-pentru-care-NU-se-cere-experienta-profesionala_2025.pdf",
+          "note": "Lista din 2025."
+        },
+        {
+          "label": "Asistent medical de obstetrică-ginecologie, cu experiență cerută",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2025/08/Titlul-de-calificare-de-Asistent-medical-de-Obstetrica-Ginecologie-OG-pentru-care-SE-CERE-experienta-profesionala_2025.pdf",
+          "note": "Lista din 2025."
+        },
+        {
+          "label": "Alte titluri de asistent medical",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2025/08/Alte-titluri-de-calificare-de-asistent-medical_2025.pdf",
+          "note": "Lista din 2025."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Unde și în cât timp",
+      "body": [
+        "Cererea se depune la filiala unde sunteți membru. Dacă nu sunteți membru, la filiala de domiciliu.",
+        "Documentele se întocmesc la nivel național. Se ridică de la filiala unde ați depus cererea, **în termen de 30 de zile de la înregistrarea dosarului complet**, personal sau prin împuternicit cu procură notarială."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "În format electronic",
+      "anchor": "electronic",
+      "tint": true,
+      "body": [
+        "Din 2 martie 2026, documentele se eliberează și electronic, prin [platforma ROePAS]({{national.electronic}}). La secțiunea „Instituții”, în „Lista instituțiilor publice înrolate”, scrieți denumirea filialei la care sunteți membru sau, dacă nu sunteți membru, a filialei de domiciliu.",
+        "Filiala Mureș primește în continuare și cereri pe hârtie."
+      ]
+    },
+    {
+      "blockType": "links",
+      "heading": "Documente gata de ridicat",
+      "items": [
+        {
+          "label": "Lista numerelor de dosar cu documente întocmite",
+          "href": "{{pages.recognised}}",
+          "note": "Ținută la zi pe site-ul oficial."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "body": [
+        "Sursa: [pagina filialei]({{pages.recognition}})."
+      ]
+    }
+  ]
+}

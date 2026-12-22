@@ -1,0 +1,58 @@
+{
+  "id": 13,
+  "slug": "grad-principal",
+  "title": "Examenul de grad principal",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Examenul de grad principal",
+    "description": "Examenul de grad principal la {{shortName}}: sesiunea 2026, dosarul și sesiunea următoare."
+  },
+  "hero": {
+    "title": "Examenul de grad principal",
+    "group": "Certificate și examene",
+    "lead": "Sesiunea 2026 s-a încheiat. Pentru 2027 nu este publicat încă niciun anunț."
+  },
+  "layout": [
+    {
+      "blockType": "missing",
+      "body": "Calendarul, suma de participare și tematica sesiunii 2027. La {{checkedText}} nu era publicat niciun anunț."
+    },
+    {
+      "blockType": "exam",
+      "heading": "{{exam.heading}}",
+      "anchor": "sesiunea-2026"
+    },
+    {
+      "blockType": "list",
+      "heading": "Ce s-a cerut la înscriere în 2026",
+      "anchor": "dosar",
+      "tint": true,
+      "intro": "Pe coperta dosarului: numele și prenumele cu inițiala tatălui, numele purtat anterior, specialitatea și telefonul.",
+      "items": [
+        "Cererea de înscriere, cu datele de contact.",
+        "Copia actului de identitate, valabil până la data examenului.",
+        "Copia diplomei sau a certificatului de absolvire; originalul se prezintă la înscriere.",
+        "Copia atestatului de echivalare, după caz.",
+        "Pentru studii în străinătate: copia diplomei, traducerea legalizată și documentul de recunoaștere a calificării.",
+        "Adeverința angajatorului, din care să reiasă minimum 5 ani de experiență profesională la data examenului.",
+        "Copia actelor de schimbare a numelui, după caz.",
+        "Dovada plății sumei de participare.",
+        "Pentru voluntari: contractul și certificatul de voluntariat, cu raportul de activitate.",
+        "Pentru cei care au profesat în alt stat: documentele care arată perioadele de exercitare și traducerea lor autorizată."
+      ],
+      "note": "Rezumat al anunțului din 01.07.2026, dat în baza Ordinului ministrului sănătății nr. 1137/2018. Anunțul complet, din [arhiva filialei]({{pages.archive}}), are și condițiile pentru specializările complementare."
+    },
+    {
+      "blockType": "links",
+      "heading": "Tematica",
+      "items": [
+        {
+          "label": "Tematica și bibliografia sesiunii 2026",
+          "href": "{{national.topics}}",
+          "note": "Pe site-ul Ordinului național."
+        }
+      ]
+    }
+  ]
+}

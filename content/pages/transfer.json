@@ -1,0 +1,44 @@
+{
+  "id": 7,
+  "slug": "transfer",
+  "title": "Transfer",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Transfer",
+    "description": "Cererea de transfer între filialele Ordinului, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Transfer",
+    "group": "Calitatea de membru",
+    "lead": "Transferul dintr-o filială în alta se cere în scris, președintelui filialei."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Ce completați în cerere",
+      "items": [
+        "Datele personale, datele de contact și actul de identitate.",
+        "Seria și numărul certificatului de membru.",
+        "Filiala din care plecați și filiala în care vreți să ajungeți.",
+        "Motivele transferului."
+      ],
+      "links": [
+        {
+          "label": "Cererea de transfer",
+          "href": "{{forms.transfer.href}}"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Actele care însoțesc cererea, eventuala taxă, durata și pașii pentru cei care vin din altă filială. Este publicată numai cererea-tip."
+    },
+    {
+      "blockType": "prose",
+      "body": [
+        "Până la publicarea lor, întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+      ]
+    }
+  ]
+}

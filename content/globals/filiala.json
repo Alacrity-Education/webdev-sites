@@ -1,0 +1,754 @@
+{
+  "name": "Ordinul Asistenților Medicali Generaliști, Moașelor și Asistenților Medicali din România, Filiala Mureș",
+  "shortName": "OAMGMAMR Filiala Mureș",
+  "county": "Mureș",
+  "city": "Târgu Mureș",
+  "official": "https://oammr-mures.ro/",
+  "officialLabel": "oammr-mures.ro",
+  "checked": "2026-12-22",
+  "checkedText": "22 decembrie 2026",
+  "contact": {
+    "address": "Târgu Mureș, str. Fragilor nr. 7, județul Mureș, 540126",
+    "phone": "0265 218 395",
+    "phoneHref": "tel:+40265218395",
+    "mobile": "0731 316 724",
+    "mobileHref": "tel:+40731316724",
+    "email": "secretariat@oammr-mures.ro",
+    "emailReattest": "reatestare@oammr-mures.ro",
+    "cif": "15452918",
+    "map": "https://www.google.com/maps/search/?api=1&query=Strada%20Fragilor%207%2C%20T%C3%A2rgu%20Mure%C8%99",
+    "president": "Király Tünde Matild"
+  },
+  "hours": {
+    "week": [
+      [
+        "07:00",
+        "15:00"
+      ],
+      [
+        "07:00",
+        "15:00"
+      ],
+      [
+        "07:00",
+        "15:00"
+      ],
+      [
+        "07:00",
+        "15:00"
+      ],
+      null,
+      null,
+      null
+    ],
+    "special": {
+      "periods": [
+        {
+          "from": "2026-12-21",
+          "to": "2026-12-23",
+          "hours": null,
+          "text": "Fără program cu publicul."
+        },
+        {
+          "from": "2026-12-24",
+          "to": "2027-01-07",
+          "hours": null,
+          "ask": true,
+          "text": "Programul de sărbători nu este anunțat. Sunați înainte de vizită."
+        }
+      ]
+    },
+    "holidays": "closed"
+  },
+  "documentHours": {
+    "week": [
+      [
+        "07:00",
+        "14:30"
+      ],
+      [
+        "07:00",
+        "14:30"
+      ],
+      [
+        "07:00",
+        "14:30"
+      ],
+      [
+        "07:00",
+        "14:30"
+      ],
+      null,
+      null,
+      null
+    ],
+    "special": {
+      "periods": [
+        {
+          "from": "2026-12-21",
+          "to": "2026-12-23",
+          "hours": null,
+          "text": "Fără program cu publicul."
+        },
+        {
+          "from": "2026-12-24",
+          "to": "2027-01-07",
+          "hours": null,
+          "ask": true,
+          "text": "Programul de sărbători nu este anunțat. Sunați înainte de vizită."
+        }
+      ]
+    },
+    "holidays": "closed"
+  },
+  "accounts": [
+    {
+      "use": "Cotizație și taxe",
+      "iban": "RO04 BRDE 270S V901 0652 2700",
+      "details": "Beneficiar: OAMGMAMR Filiala Mureș, CIF {{contact.cif}}. Cont deschis la BRD Târgu Mureș. La sediu puteți plăti și cu cardul.",
+      "source": "Sursa: pagina Contact și comunicatul filialei din 30.09.2025"
+    }
+  ],
+  "fees": {
+    "rows": [
+      [
+        "Înscriere sau reînscriere în Ordin",
+        "100 lei"
+      ],
+      [
+        "Duplicat al certificatului de membru",
+        "100 lei"
+      ],
+      [
+        "Certificat de status profesional curent",
+        "100 lei"
+      ],
+      [
+        "Certificat de conformitate, pentru recunoașterea calificării",
+        "100 lei"
+      ],
+      [
+        "Reatestarea competenței profesionale",
+        "100 lei"
+      ],
+      [
+        "Recunoașterea calificărilor obținute în UE, SEE sau Elveția",
+        "100 lei"
+      ],
+      [
+        "Formulare-chestionar pentru state din afara UE",
+        "100 lei, plus expedierea"
+      ],
+      [
+        "Cursuri ale Ordinului cu formatori proprii",
+        "cel mult 50 lei, din care 15 lei certificarea"
+      ],
+      [
+        "Cursuri de pregătire a infirmierelor",
+        "până la 1000 lei"
+      ],
+      [
+        "Examenul de grad principal, sesiunea 2026",
+        "150 lei"
+      ]
+    ],
+    "note": "Sursa: [Hotărârea nr. 31/2017]({{law.hcn31}}), art. 8. Pentru examenul de grad principal: anunțul filialei din 01.07.2026. Cursurile de pe platforma națională EMC sunt gratuite."
+  },
+  "dues": {
+    "head": [
+      "Situația",
+      "Comunicatul filialei, 30.09.2025",
+      "Hotărârea nr. 31/2017"
+    ],
+    "rows": [
+      [
+        "Salariat",
+        "1% din salariul de bază, lunar, dar nu mai puțin de 10 lei pe lună",
+        "1% din salariul de bază, dar nu mai puțin de 1% din salariul minim brut"
+      ],
+      [
+        "Exercitare independentă",
+        "1% din venitul net. Se plătesc 10 lei pe lună, apoi se face regularizarea după declarația de venituri",
+        "1% din venitul net. Lunar se plătește 1% din salariul minim brut, apoi se face regularizarea"
+      ],
+      [
+        "Membru care nu profesează",
+        "120 lei pe an",
+        "1% din salariul minim brut, lunar"
+      ],
+      [
+        "Voluntar",
+        "120 lei pe an",
+        "Nu este menționat separat"
+      ],
+      [
+        "Contract suspendat pentru creșterea copilului sau concediu pentru copil bolnav, fără suspendarea calității de membru",
+        "120 lei pe an",
+        "1% din salariul minim brut, lunar"
+      ],
+      [
+        "Pensionar care nu profesează și rămâne membru",
+        "120 lei pe an",
+        "1% din salariul minim brut, lunar"
+      ]
+    ],
+    "note": "comunicatul filialei și hotărârea la care el trimite dau sume minime diferite. Comunicatul este mai nou. Surse: comunicatul „Calcularea cotizației” din 30.09.2025, în [arhiva filialei]({{pages.archive}}), și [Hotărârea nr. 31/2017]({{law.hcn31}})."
+  },
+  "aviz": {
+    "year": 2027,
+    "facts": [
+      [
+        "Termen",
+        "Dosarele s-au primit între 1 octombrie și **17 decembrie 2026**. Termenul a trecut."
+      ],
+      [
+        "Condiții",
+        "Asigurare de răspundere civilă pentru 2027, cotizația plătită la zi și 30 de credite pentru 2026."
+      ],
+      [
+        "Cum se depune",
+        "La sediu, {{contact.address}}, de luni până joi, între orele 7 și 14:30. Documentele pot fi depuse sau ridicate și de un împuternicit. Dosarele incomplete nu se primesc."
+      ],
+      [
+        "Cererea",
+        "[Cererea pentru aviz 2027]({{forms.aviz.href}}), completată și semnată personal."
+      ],
+      [
+        "Surse",
+        "[Anunțul din 15.09.2026]({{pages.aviz}}), [anunțul din 09.12.2026]({{pages.avizReminder}}) și [Hotărârea nr. 5/2020]({{law.hcn5}})"
+      ]
+    ],
+    "groups": [
+      {
+        "id": "pentru-toti",
+        "title": "Pentru toți",
+        "text": "Documentele trecute în cerere fără condiții.",
+        "items": [
+          "Certificatul de membru, în original.",
+          "Copia poliței de asigurare de răspundere civilă, încheiată individual, valabilă 01.01.2027–31.12.2027, la [suma minimă pentru locul de muncă](#asigurare).",
+          "Extras REGES semnat, ștampilat și datat de angajator, emis în luna curentă.",
+          "Copia cărții de identitate. Pentru cărțile noi: copie față-verso și adeverința de domiciliu.",
+          "Copiile certificatelor de curs, pentru 30 de credite EPC din 2026."
+        ],
+        "note": "dacă extrasul REGES se cere și celor care nu sunt salariați. Cererea nu menționează o excepție."
+      },
+      {
+        "id": "dupa-caz",
+        "title": "După caz",
+        "text": "Numai dacă vi se potrivește situația.",
+        "items": [
+          "**Vi s-a schimbat locul de muncă:** contractul de muncă; contractul de voluntariat cu fișa voluntarului; contractul de prestări servicii cu fișa de atribuții; decizia de încetare sau actul adițional de prelungire; adeverința angajatorului, dacă profesați în baza unui act administrativ.",
+          "**Lucrați independent:** copia certificatului de înregistrare fiscală (CIF).",
+          "**Aveți cabinet de practică independentă:** copia certificatului de înregistrare a cabinetului.",
+          "**Sunteți pensionar:** certificat medical tip A5.",
+          "**Plătiți singur cotizația:** dovada plății. Nu este nevoie de ea când angajatorul o oprește pe stat și o virează.",
+          "**Aveți modificări nedeclarate:** actul de schimbare a numelui, noua specializare în copie legalizată și altele asemenea.",
+          "**Profesați în mai multe locuri:** treceți în cerere toate locurile și atașați documentele lor."
+        ]
+      }
+    ]
+  },
+  "exam": {
+    "heading": "Sesiunea 2026, încheiată",
+    "intro": "Datele sunt ale sesiunii trecute. Pot fi un reper, dar nu se aplică unei sesiuni noi.",
+    "rows": [
+      {
+        "when": "6–24 iulie 2026",
+        "title": "Înscrieri la sediul filialei",
+        "text": "Suma de participare: {{fees.rows.9.1}}."
+      },
+      {
+        "when": "6 august 2026",
+        "title": "Lista finală a candidaților admiși și respinși"
+      },
+      {
+        "when": "3 septembrie 2026",
+        "title": "Examenul, pentru toate specialitățile",
+        "text": "Universitatea „Dimitrie Cantemir” din Târgu Mureș, str. Bodoni Sándor nr. 3–5, sălile A 11, A 12 și A 13. Intrarea în sală: 8:30–8:45."
+      },
+      {
+        "when": "7 septembrie 2026",
+        "title": "Rezultatele după contestațiile inițiale",
+        "text": "Au urmat contestații până la 8 septembrie."
+      },
+      {
+        "when": "14 octombrie 2026",
+        "title": "Ultima zi pentru cererile de restituire a taxei",
+        "text": "Pentru candidații cu dosarul respins."
+      },
+      {
+        "when": "30 octombrie – 11 decembrie 2026",
+        "title": "Ridicarea certificatelor de la filială",
+        "text": "Vinerea, între orele 7 și 13. Anunțul spune că certificatele neridicate se returnează la Secretariatul general și se ridică de la sediul din București."
+      }
+    ],
+    "links": [
+      {
+        "label": "Cererea de înscriere, sesiunea 2026",
+        "href": "https://oammr-mures.ro/wp-content/uploads/2026/07/ANEXA-5_Cerere-inscriere.docx"
+      },
+      {
+        "label": "Modelul de adeverință de vechime",
+        "href": "https://oammr-mures.ro/wp-content/uploads/2026/07/Model-Adev.-vechime.pdf"
+      },
+      {
+        "label": "Rezultatele din 07.09.2026",
+        "href": "https://oammr-mures.ro/wp-content/uploads/2026/09/Rezultate-07.09.2026-ora-12_GRAD-PRINCIPAL-SESIUNEA-2026.pdf"
+      },
+      {
+        "label": "Grila de corectură revizuită, asistent medical generalist",
+        "href": "https://oammr-mures.ro/wp-content/uploads/2026/09/Grila-de-corectura-specialitatea-AMG_2026.09.07.pdf"
+      },
+      {
+        "label": "Testele-grilă și grilele de corectură, toate specialitățile",
+        "href": "{{national.tests}}"
+      }
+    ]
+  },
+  "leadership": {
+    "election": "Așa cum apare pe pagina filialei la {{checkedText}}.",
+    "rolesTitle": "Biroul Executiv",
+    "roles": [
+      [
+        "Președinte",
+        "Király Tünde Matild"
+      ],
+      [
+        "Vicepreședinte",
+        "Bathori Ioana Emilia"
+      ],
+      [
+        "Vicepreședinte",
+        "Iakob Claudia Cornelia"
+      ],
+      [
+        "Secretar",
+        "Opriș Angela Mirela"
+      ]
+    ],
+    "council": [
+      "Barbu Silviu",
+      "Bathori Ioana-Emilia",
+      "Keresztes Erzsebet",
+      "Cîmpean Mariana",
+      "Chelemen Cristina",
+      "Cridon Gheorghe",
+      "Fărcaș Ileana",
+      "Iakob Claudia Cornelia",
+      "Ilovan Adriana Luminița",
+      "Keresszegi-Petras Tunde",
+      "Király Tünde Matild",
+      "Magos Imre",
+      "Maior Ildiko Gabriela",
+      "Opriș Angela Mirela"
+    ],
+    "source": "Sursa: [Despre Noi]({{pages.about}}). Numele păstrează scrierea de pe pagina oficială."
+  },
+  "forms": {
+    "aviz": {
+      "label": "Cerere pentru avizul anual 2027",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2026/10/Cerere-eliberare-Aviz-anual-2027_Filiala-Mures.pdf",
+      "note": "Dosarele s-au primit până la 17 decembrie 2026."
+    },
+    "lista": {
+      "label": "Lista documentelor pentru certificatul de membru",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2025/06/Documente-necesare-pentru-eliberarea-Certificatului-de-membru.pdf"
+    },
+    "inscriere": {
+      "label": "Cerere de înscriere, pentru certificatul de membru",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2018/10/Cerere-eliberare-Certificat-de-Membru.pdf"
+    },
+    "declaratie": {
+      "label": "Declarație pe propria răspundere și jurământul profesional",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2015/06/Decalaratie+juramant.pdf",
+      "note": "Pentru certificatul de membru."
+    },
+    "duplicat": {
+      "label": "Cerere pentru duplicat",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/Cerere-eliberare-duplicat-2024.pdf",
+      "note": "Pentru certificatul de membru sau diplomele de participare la cursuri EMC."
+    },
+    "status": {
+      "label": "Cerere pentru certificatul de status profesional curent",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/Cerere-eliberare-certificat-Status-profesional-curent-2024.pdf"
+    },
+    "suspendare": {
+      "label": "Cerere de suspendare a calității de membru",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/Cerere-de-suspendare-a-calitatii-de-membru-2024.pdf"
+    },
+    "reluare": {
+      "label": "Cerere de încetare a suspendării calității de membru",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/Cerere_incetare_suspendare_calitate_membru-2024.pdf"
+    },
+    "renuntare": {
+      "label": "Cerere de renunțare la calitatea de membru",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/Cerere-retragere-2024.pdf"
+    },
+    "transfer": {
+      "label": "Cerere de transfer",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2014/07/Cerere-transfer.pdf"
+    },
+    "reatestare": {
+      "label": "Cerere de reatestare profesională",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2026/02/Cerere-reatestare-profesionala-februarie-2026.pdf",
+      "note": "Varianta din februarie 2026."
+    },
+    "concurs": {
+      "label": "Cerere pentru adeverința de participare la concurs",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2026/10/Cerere-de-eliberare-adeverinta-concurs-cu-CI_2026.pdf"
+    },
+    "parafa": {
+      "label": "Cerere pentru adeverința necesară parafei profesionale",
+      "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/Cerere-parafa_2024.pdf"
+    },
+    "recunoastere": {
+      "label": "Cerere-tip pentru recunoașterea calificării",
+      "href": "https://www.oamr.ro/wp-content/uploads/2015/12/Cerere-tip.doc",
+      "note": "De pe site-ul Ordinului național."
+    },
+    "angajator": {
+      "label": "Model de adeverință de la angajator",
+      "href": "https://www.oamr.ro/wp-content/uploads/2015/12/Model-adeverinta-angajator.doc",
+      "note": "Pentru recunoașterea calificării. De pe site-ul Ordinului național."
+    }
+  },
+  "pages": {
+    "archive": "https://oammr-mures.ro/arhiva/",
+    "about": "https://oammr-mures.ro/depre-noi/",
+    "aviz": "https://oammr-mures.ro/avizarea-asistentilor-medicali-pentru-anul-2027/",
+    "avizReminder": "https://oammr-mures.ro/4954-2/",
+    "recognition": "https://oammr-mures.ro/recunoasterea-calificarilor-obtinute-in-romania/",
+    "recognised": "https://oammr-mures.ro/lista-documentelor-de-recunoastere-certificatelor-intocmite/",
+    "emc": "https://oammr-mures.ro/educatie-medicala-continua/",
+    "reattest": "https://oammr-mures.ro/reatestare-profesionala/",
+    "forms": "https://oammr-mures.ro/formulare-tip/",
+    "legislation": "https://oammr-mures.ro/legislatie/",
+    "closure": "https://oammr-mures.ro/program-special-perioada-21-23-decembrie-2026/"
+  },
+  "notices": [
+    {
+      "date": "2026-12-18",
+      "title": "Rezultatele examenului de reatestare din 18 decembrie",
+      "text": "Eventualele contestații se depun în scris la sediu, joi, 24 decembrie 2026, între orele 7 și 12.",
+      "validUntil": "2026-12-24",
+      "links": [
+        {
+          "label": "Tabelul cu rezultate",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/12/TABEL-rezultate-18.12.-2026-ORA-8.pdf"
+        },
+        {
+          "label": "Reatestare profesională",
+          "href": "/reatestare-profesionala"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Fără program cu publicul, 21–23 decembrie 2026",
+      "text": "De luni, 21 decembrie, până miercuri, 23 decembrie 2026, filiala nu are program cu publicul.",
+      "validUntil": "2026-12-23",
+      "links": [
+        {
+          "label": "Program și contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Ultima zi pentru dosarele de aviz 2027: 17 decembrie",
+      "text": "Reamintirea termenului până la care s-au primit dosarele pentru avizul anual 2027.",
+      "validUntil": "2026-12-17",
+      "links": [
+        {
+          "label": "Avizul anual 2027",
+          "href": "/aviz-anual"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Fără program pe 30 noiembrie și 1 decembrie 2026",
+      "text": "Zile libere legale.",
+      "validUntil": "2026-12-01"
+    },
+    {
+      "date": "2026-10-23",
+      "title": "Certificatele de grad principal, sesiunea 2026",
+      "text": "S-au eliberat din 30 octombrie până la 11 decembrie 2026, vinerea, între orele 7 și 13, personal, cu cartea de identitate.",
+      "validUntil": "2026-12-11",
+      "links": [
+        {
+          "label": "Examenul de grad principal",
+          "href": "/grad-principal"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "title": "Restituirea taxei pentru examenul de grad principal",
+      "text": "Candidații cu dosarul respins au putut cere restituirea până la 14 octombrie 2026.",
+      "validUntil": "2026-10-14",
+      "links": [
+        {
+          "label": "Examenul de grad principal",
+          "href": "/grad-principal"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-15",
+      "title": "Avizarea pentru anul 2027",
+      "text": "Dosarele s-au depus între 1 octombrie și 17 decembrie 2026, de luni până joi, între orele 7 și 14:30.",
+      "validUntil": "2026-12-17",
+      "links": [
+        {
+          "label": "Documentele cerute",
+          "href": "/aviz-anual"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "title": "Corectarea testelor la gradul principal",
+      "text": "Rezultatele au fost afișate pe 7 septembrie, iar contestațiile s-au putut depune până la 8 septembrie 2026.",
+      "validUntil": "2026-09-08",
+      "links": [
+        {
+          "label": "Examenul de grad principal",
+          "href": "/grad-principal"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "title": "Rezultatele examenului de grad principal",
+      "text": "Prima listă, afișată în ziua examenului.",
+      "validUntil": "2026-09-04",
+      "links": [
+        {
+          "label": "Lista anonimizată",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/09/Lista-anonimizata_Examen-Grad-principal_2026_Filiala-Mures.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "title": "Cursuri FORSAN la Brașov",
+      "text": "Două sesiuni anunțate: 6–8 și 20–22 noiembrie 2026, deschise și membrilor Filialei Mureș.",
+      "validUntil": "2026-11-22",
+      "links": [
+        {
+          "label": "Condițiile de participare",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/08/Forsan.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "title": "Fără program cu publicul pe 3 septembrie 2026",
+      "text": "Ziua examenului de grad principal.",
+      "validUntil": "2026-09-03"
+    },
+    {
+      "date": "2026-08-28",
+      "title": "Locul examenului de grad principal",
+      "text": "3 septembrie 2026, Universitatea „Dimitrie Cantemir” din Târgu Mureș, str. Bodoni Sándor nr. 3–5.",
+      "validUntil": "2026-09-03",
+      "links": [
+        {
+          "label": "Examenul de grad principal",
+          "href": "/grad-principal"
+        }
+      ]
+    },
+    {
+      "date": "2026-08-06",
+      "title": "Lista finală a candidaților la gradul principal",
+      "text": "Candidații admiși și respinși, după contestații.",
+      "validUntil": "2026-09-03",
+      "links": [
+        {
+          "label": "Lista finală",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/08/LISTA-FINALA-CANDIDATI-GRAD-PRINCIPAL-2026.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-13",
+      "title": "Ziua porților deschise, 23 iulie 2026",
+      "text": "„Experiența care inspiră – demonstrații practice în specialități medicale”, eveniment anunțat la sediul filialei.",
+      "validUntil": "2026-07-23"
+    },
+    {
+      "date": "2026-07-07",
+      "title": "Specializări INMSS din 2027",
+      "text": "Înscrieri între 29 iunie și 15 octombrie 2026, numai pe platforma INMSS, cu plata taxei până la 1 noiembrie 2026.",
+      "validUntil": "2026-11-01",
+      "links": [
+        {
+          "label": "Anunțul",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/07/Anunt-PERFMED.pdf"
+        },
+        {
+          "label": "Platforma INMSS",
+          "href": "{{national.distance}}"
+        }
+      ]
+    },
+    {
+      "date": "2026-07-01",
+      "title": "Înscrieri la examenul de grad principal 2026",
+      "text": "Între 6 și 24 iulie 2026, la sediul filialei.",
+      "validUntil": "2026-07-24",
+      "links": [
+        {
+          "label": "Ce s-a cerut la înscriere",
+          "href": "/grad-principal#dosar"
+        }
+      ]
+    },
+    {
+      "date": "2026-05-21",
+      "title": "Program până la ora 12 pe 21 mai 2026",
+      "text": "Joi, 21 mai 2026, programul cu publicul a fost scurtat.",
+      "validUntil": "2026-05-21"
+    },
+    {
+      "date": "2026-05-04",
+      "title": "Fără program cu publicul pe 7 mai 2026",
+      "text": "Ziua pregătirilor pentru Gala Asistenților Medicali, ediția a IV-a.",
+      "validUntil": "2026-05-07"
+    },
+    {
+      "date": "2026-04-24",
+      "title": "Proiectul RESPIRO: ateliere regionale",
+      "text": "Dosarele candidaților din Filiala Mureș s-au primit între 4 și 15 mai 2026.",
+      "validUntil": "2026-05-15",
+      "links": [
+        {
+          "label": "Metodologia de selecție",
+          "href": "https://www.oamr.ro/wp-content/uploads/2026/04/Metodologia-selectie_PROIECT-RESPIRO.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-31",
+      "title": "Credite pentru cursul „Gestionarea stresului la locul de muncă. Managementul timpului”",
+      "text": "10 credite EMC pentru cei care au participat pe 19–20 sau 26–27 martie 2026 și au primit diplomă.",
+      "validUntil": "2026-12-17",
+      "links": [
+        {
+          "label": "Adresa de creditare",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/03/Adresa-99_31.03.2026_Mures.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-03-17",
+      "title": "Chestionarul național PERFORM",
+      "text": "Sondaj despre specializarea asistenților medicali, deschis până la 15 aprilie 2026.",
+      "validUntil": "2026-04-15"
+    },
+    {
+      "date": "2026-03-02",
+      "title": "Recunoașterea calificărilor, și în format electronic",
+      "text": "Din 2 martie 2026, documentele pentru recunoașterea calificării în alte state UE se eliberează și prin platforma ROePAS. Filiala primește în continuare și cereri pe hârtie.",
+      "links": [
+        {
+          "label": "Recunoașterea calificărilor",
+          "href": "/recunoasterea-calificarilor"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-25",
+      "title": "Punct de vedere despre concursul anulat la Spitalul Clinic Județean de Urgență Târgu Mureș",
+      "text": "Poziția Consiliului Județean al filialei despre concursul pentru 16 posturi de asistent medical generalist.",
+      "validUntil": "2026-02-25",
+      "links": [
+        {
+          "label": "Documentul",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/02/Punct-de-vedere-oficial_concurs.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2026-02-03",
+      "title": "Gala Asistenților Medicali și Moașelor, ediția a IV-a",
+      "text": "Propuneri și nominalizări între 1 februarie și 31 martie 2026.",
+      "validUntil": "2026-03-31",
+      "links": [
+        {
+          "label": "Metodologia",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/02/Metodologie-Gala-2026.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2025-09-30",
+      "title": "Creditele și cotizația pentru aviz",
+      "text": "Sunt necesare 30 de credite pe an, cel puțin jumătate din cursuri. Comunicatul explică și calculul cotizației.",
+      "links": [
+        {
+          "label": "Credite",
+          "href": "/educatie-profesionala-continua"
+        },
+        {
+          "label": "Cotizație",
+          "href": "/cotizatie"
+        }
+      ]
+    },
+    {
+      "date": "2025-02-26",
+      "title": "Sumele minime pentru asigurarea de malpraxis",
+      "text": "Hotărârea nr. 37/2024, publicată în Monitorul Oficial nr. 155 din 21 februarie 2025.",
+      "links": [
+        {
+          "label": "Sumele, după locul de muncă",
+          "href": "/aviz-anual#asigurare"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-25",
+      "title": "Fizioterapeuții și dieteticienii",
+      "text": "Autorizația de liberă practică se eliberează de Colegiul Fizioterapeuților și de cel al Dieteticienilor. Certificatul de membru și avizul se predau la filială, în original.",
+      "links": [
+        {
+          "label": "Notificarea",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2024/10/Notificare-dieteticieni_fizioterapeuti_1240-2024.pdf"
+        }
+      ]
+    },
+    {
+      "date": "2024-10-24",
+      "title": "Când este obligatorie parafa profesională",
+      "text": "Obligatorie la exercitarea independentă; salariații pot aplica parafa sau pot numai semna.",
+      "links": [
+        {
+          "label": "Adeverința pentru parafă",
+          "href": "/adeverinte#parafa"
+        }
+      ]
+    }
+  ],
+  "jobs": {
+    "intro": "Anunțuri ale altor instituții, publicate de filială în 2026. Verificați în document dacă mai sunt valabile.",
+    "rows": [
+      {
+        "when": "4 august 2026",
+        "title": "Penitenciarul Târgu Mureș: contracte de prestări servicii pentru 2 asistenți medicali generaliști",
+        "text": "Pentru perioada 20 august – 31 decembrie 2026, la solicitarea Penitenciarului Spital Dej.",
+        "href": "https://oammr-mures.ro/wp-content/uploads/2026/08/Anunt-2-asistenti-medicali-generalisti-si-caiet-de-sarcini-TG-MURES.pdf"
+      },
+      {
+        "when": "21 ianuarie 2026",
+        "title": "Primăria Comunei Adămuș: concurs pentru asistent medical comunitar",
+        "href": "https://oammr-mures.ro/wp-content/uploads/2026/01/Anunt-concurs-functii-contractuale_Adamus.pdf"
+      }
+    ],
+    "source": "Sursa: [arhiva filialei]({{pages.archive}})."
+  }
+}

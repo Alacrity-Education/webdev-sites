@@ -1,0 +1,54 @@
+{
+  "id": 11,
+  "slug": "adeverinte",
+  "title": "Adeverințe: concurs și parafă",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Adeverințe: concurs și parafă",
+    "description": "Adeverința de participare la concurs și adeverința pentru parafa profesională, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Adeverințe: concurs și parafă",
+    "group": "Certificate și examene",
+    "lead": "Se cer la filială, cu cererea-tip."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "heading": "Pentru concurs",
+      "anchor": "concurs",
+      "body": [
+        "La un concurs sau examen pentru ocuparea unui post, calitatea de membru se dovedește cu certificatul de membru și cu adeverința pentru participare la concurs ([Hotărârea nr. 4/2021]({{law.hcn4}})).",
+        "Atașați copia cărții de identitate. Pentru cărțile electronice: copie față-verso și adeverința de domiciliu."
+      ],
+      "links": [
+        {
+          "label": "Cererea pentru concurs",
+          "href": "{{forms.concurs.href}}"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Pentru parafa profesională",
+      "anchor": "parafa",
+      "tint": true,
+      "body": [
+        "Cererea se depune la sediu, personal sau prin [împuternicire](https://oammr-mures.ro/wp-content/uploads/2023/11/Imputernicire-adeverinta-parafa.pdf).",
+        "Cei care profesează independent sunt obligați să semneze și să parafeze documentele activităților executate în acest regim. Salariații din unități sanitare pot aplica parafa sau pot numai semna.",
+        "Sursa: [adresa nr. 1217/2024](https://oammr-mures.ro/wp-content/uploads/2024/10/Anunt-parafa-profesionala_nr.-1217-2024.pdf), publicată de filială pe 24.10.2024."
+      ],
+      "links": [
+        {
+          "label": "Cererea pentru parafă",
+          "href": "{{forms.parafa.href}}"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "În cât timp se eliberează adeverințele."
+    }
+  ]
+}

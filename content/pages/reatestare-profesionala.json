@@ -1,0 +1,234 @@
+{
+  "id": 14,
+  "slug": "reatestare-profesionala",
+  "title": "Reatestare profesională",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Reatestare profesională",
+    "description": "Reatestarea competenței profesionale la {{shortName}}: cui i se aplică, dosarul, stagiul, tematica și rezultatele."
+  },
+  "hero": {
+    "title": "Reatestare profesională",
+    "lead": "Pentru cei care nu pot dovedi cel puțin un an de experiență profesională în ultimii 5 ani.",
+    "links": [
+      {
+        "label": "Dosarul",
+        "href": "#dosar"
+      },
+      {
+        "label": "Stagiul și testul",
+        "href": "#stagiul"
+      },
+      {
+        "label": "Rezultate",
+        "href": "#rezultate"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "heading": "Cui i se aplică",
+      "body": [
+        "Reatestarea este necesară înainte de certificatul de membru sau de avizul anual, dacă nu dovediți cel puțin un an de experiență profesională în ultimii 5 ani.",
+        "Nu este necesară în primii 4 ani de la obținerea titlului de calificare în România sau de la recunoașterea titlului obținut în străinătate.",
+        "Sursa: [Hotărârea nr. 30/2025]({{law.hcn30}})."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Dosarul",
+      "anchor": "dosar",
+      "ordered": true,
+      "items": [
+        "[Cererea de reatestare]({{forms.reatestare.href}}).",
+        "Dosar plic.",
+        "Copia certificatului de membru.",
+        "Copia diplomei de studii.",
+        "Copia cărții de identitate.",
+        "Copia certificatului de căsătorie sau a sentinței de divorț, dacă este cazul.",
+        "Copia cărții de muncă, dacă este cazul, și REGES.",
+        "Adeverință de la medicul de familie și, unde este cazul, evaluare de la medicul specialist.",
+        "Aviz psihologic.",
+        "Cazier judiciar, în original.",
+        "Dovada plății taxei de {{fees.rows.4.1}}, în contul {{accounts.0.iban}}."
+      ],
+      "note": "Sunt luate în lucru numai dosarele complete. Comisia de reatestare: [{{contact.emailReattest}}](mailto:{{contact.emailReattest}})."
+    },
+    {
+      "blockType": "list",
+      "heading": "Stagiul și testul",
+      "anchor": "stagiul",
+      "tint": true,
+      "items": [
+        "504 ore de practică, pentru o vechime în specialitate sub 3 ani.",
+        "160 de ore de practică, pentru o vechime peste 3 ani.",
+        "Cel mult 8 ore pe zi; stagiul poate dura până la 6 luni.",
+        "Test-grilă cu 40 de întrebări, din tematica specialității.",
+        "Punctajul minim este 7, atât la stagiu, cât și la test."
+      ],
+      "note": "Sursa: [Hotărârea nr. 44/2023]({{law.hcn44}}), art. 4. Metodologia a fost modificată ulterior, inclusiv prin [Hotărârea nr. 30/2025]({{law.hcn30}}); confirmați cu comisia pașii pentru dosarul dumneavoastră."
+    },
+    {
+      "blockType": "links",
+      "heading": "Documente pentru stagiu",
+      "items": [
+        {
+          "label": "Condica de prezență",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2020/06/Condica-de-prezenta.pdf"
+        },
+        {
+          "label": "Pontajul stagiului practic",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2018/03/Pontaj-2024.pdf"
+        },
+        {
+          "label": "Fișa de validare a stagiului",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2024/01/Fisa-validare-stagiu-practic-pentru-reatestare.pdf"
+        },
+        {
+          "label": "Fișa de stagiu: asistent medical generalist",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2024/01/Fisa-stagiu-specialitatea-AMG.pdf"
+        }
+      ],
+      "more": {
+        "label": "Fișele de stagiu pentru celelalte specialități",
+        "items": [
+          {
+            "label": "Farmacie",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/01/Fisa-stagiu-specialitatea-farmacie.pdf"
+          },
+          {
+            "label": "Laborator",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/01/Fisa-stagiu-specialitatea-laborator.pdf"
+          },
+          {
+            "label": "Radiologie",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/01/Fisa-stagiu-specialitatea-radiologie.pdf"
+          },
+          {
+            "label": "Balneofiziokinetoterapie",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/01/Fisa-stagiu-specialitatea-balneofiziokinetoterapie.pdf"
+          },
+          {
+            "label": "Obstetrică-ginecologie, moașe",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/01/Fisa-stagiu-specialitatea-obstetrica-ginecologie.pdf"
+          },
+          {
+            "label": "Igienă și sănătate publică",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/01/Fisa-stagiu-specialitatea-Igiena-si-sanatate-publica-.pdf"
+          },
+          {
+            "label": "Nutriție și dietetică",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/01/Fisa-stagiu-specialitatea-nutritie-dietetica.pdf"
+          },
+          {
+            "label": "Medico-social",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/01/Fisa-stagiu-specialitatea-medico-social.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "blockType": "links",
+      "heading": "Tematica și bibliografia",
+      "items": [
+        {
+          "label": "Asistent medical generalist",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/1.tematica-si-bibliografie-REATESTARE-Asistenta-medicala-generala.pdf"
+        },
+        {
+          "label": "Tratat de îngrijiri medicale, volumul I",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2022/05/Vol.-I-Tratat-de-ingrijiri-medicale.pdf"
+        },
+        {
+          "label": "Tratat de îngrijiri medicale, volumul II",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2022/05/Vol.-II.-Tratat-de-ingrijiri-medicale.pdf"
+        },
+        {
+          "label": "Tratat de îngrijiri medicale, volumul III",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2022/05/Vol.III-Tratat-de-ingrijiri-medicale-1.pdf"
+        }
+      ],
+      "more": {
+        "label": "Tematica pentru celelalte specialități",
+        "items": [
+          {
+            "label": "Obstetrică-ginecologie, moașe",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/2.tematica-si-bibliografie-REATESTARE-MOASA.pdf"
+          },
+          {
+            "label": "Radiologie",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/3.tematica-si-bibliografie-REATESTARE-RADIOLOGIE.pdf"
+          },
+          {
+            "label": "Laborator",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/4.tematica-si-bibliografie-REATESTARE-LABORATOR.pdf"
+          },
+          {
+            "label": "Farmacie",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/5.tematica-si-bibliografie-REATESTARE-FARMACIE.pdf"
+          },
+          {
+            "label": "Igienă și sănătate publică",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/6.tematica-si-bibliografie-REATESTARE-IGIENA-si-SANATATE-PUBLICA.pdf"
+          },
+          {
+            "label": "Balneofizioterapie",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/7.tematica-si-bibliografie-REATESTARE-BALNEOFIZIOTERAPIE.pdf"
+          },
+          {
+            "label": "Nutriție și dietetică",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/8.tematica-si-bibliografie-REATESTARE-NUTRITIE-si-DIETETICA.pdf"
+          },
+          {
+            "label": "Asistență socială",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/9.tematica-si-bibliografie-REATESTARE-ASISTENTA-SOCIALA.pdf"
+          },
+          {
+            "label": "Stomatologie",
+            "href": "https://oammr-mures.ro/wp-content/uploads/2024/02/10.tematica-si-bibliografie-REATESTARE-STOMATOLOGIE.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "blockType": "rows",
+      "heading": "Rezultate",
+      "anchor": "rezultate",
+      "items": [
+        {
+          "when": "18 decembrie 2026",
+          "title": "Rezultatele examenului",
+          "text": "Contestațiile se depun în scris la sediu, joi, 24 decembrie 2026, între orele 7 și 12.",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/12/TABEL-rezultate-18.12.-2026-ORA-8.pdf"
+        },
+        {
+          "when": "4 decembrie 2026",
+          "title": "Rezultatele examenului",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/12/TABEL-rezultate-04.12.-2026-ORA-8.pdf"
+        },
+        {
+          "when": "20 noiembrie 2026",
+          "title": "Rezultatele examenului",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/11/TABEL-rezultate-20.11-2026-ORA-8.pdf"
+        },
+        {
+          "when": "6 noiembrie 2026",
+          "title": "Rezultatele examenului",
+          "href": "https://oammr-mures.ro/wp-content/uploads/2026/11/TABEL-rezultate-06.11-2026-ORA-8.pdf"
+        }
+      ],
+      "links": [
+        {
+          "label": "Toate rezultatele și testele din anii trecuți",
+          "href": "{{pages.reattest}}"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Data următorului examen de reatestare din 2027 și cum sunt programați candidații."
+    }
+  ]
+}

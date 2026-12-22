@@ -1,0 +1,38 @@
+{
+  "id": 16,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Despre noi",
+    "description": "Rolul Ordinului, Biroul Executiv și Consiliul Județean al {{shortName}}."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "{{name}}"
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "heading": "Ordinul și filiala",
+      "body": [
+        "Ordinul este o organizație profesională și de reglementare. Elaborează norme și reguli de practicare a profesiilor de asistent medical generalist, moașă și asistent medical, pentru ca pacienții să primească servicii de calitate, în condiții de siguranță.",
+        "Filiala Mureș are sediul pe strada Fragilor nr. 7, în Târgu Mureș."
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "caption": "Sediul filialei"
+    },
+    {
+      "blockType": "council",
+      "heading": "Conducerea",
+      "tint": true
+    },
+    {
+      "blockType": "missing",
+      "body": "Mandatul actual al consiliului. Pagina oficială dă numai numele și funcțiile."
+    }
+  ]
+}

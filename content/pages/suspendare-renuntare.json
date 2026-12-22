@@ -1,0 +1,104 @@
+{
+  "id": 6,
+  "slug": "suspendare-renuntare",
+  "title": "Suspendare, reluare, renunțare",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Suspendare, reluare, renunțare",
+    "description": "Suspendarea, reluarea și renunțarea la calitatea de membru, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Suspendare, reluare, renunțare",
+    "group": "Calitatea de membru",
+    "lead": "La cerere, la filiala unde sunteți înregistrat. Cererea de suspendare și cea de renunțare se depun personal sau prin împuternicit.",
+    "links": [
+      {
+        "label": "Suspendare",
+        "href": "#suspendare"
+      },
+      {
+        "label": "Reluarea activității",
+        "href": "#reluare"
+      },
+      {
+        "label": "Renunțare",
+        "href": "#renuntare"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Când puteți cere suspendarea",
+      "anchor": "suspendare",
+      "intro": "Suspendarea se poate cere pe cel mult 5 ani, pentru:",
+      "items": [
+        "concediu de maternitate;",
+        "concediu pentru creșterea copilului de până la 2 ani, sau 3 ani pentru copilul cu handicap;",
+        "incapacitate temporară de muncă mai lungă de 6 luni;",
+        "concediu paternal;",
+        "șomaj, pe durata lui;",
+        "rezidență temporară în altă țară, mai lungă de 6 luni;",
+        "alte motive obiective care fac imposibilă exercitarea profesiei pe o perioadă determinată."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Ce depuneți pentru suspendare",
+      "items": [
+        "[Cererea de suspendare]({{forms.suspendare.href}}). Declarația din cerere se completează numai dacă nu profesați la data depunerii.",
+        "Certificatul de membru, în original.",
+        "Avizul pentru anul în curs, în original, dacă îl aveți.",
+        "Copii conforme cu originalul ale documentelor care justifică cererea.",
+        "Cotizația trebuie să fie plătită până la data cererii."
+      ],
+      "note": "Președintele filialei decide în 5 zile de la înregistrare. Pe durata suspendării nu aveți dreptul să profesați, nu datorați cotizație și nu trebuie să acumulați credite."
+    },
+    {
+      "blockType": "list",
+      "heading": "Reluarea activității",
+      "anchor": "reluare",
+      "tint": true,
+      "intro": "Cererea se depune cu cel puțin 5 zile înainte de reluarea activității.",
+      "items": [
+        "[Cererea de încetare a suspendării]({{forms.reluare.href}}).",
+        "Certificat de cazier judiciar, în original.",
+        "Certificat de sănătate fizică și psihică, în original.",
+        "Cartea de identitate.",
+        "Dovada reluării activității, după caz.",
+        "Asigurarea de răspundere civilă, după caz."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Renunțarea la calitatea de membru",
+      "anchor": "renuntare",
+      "items": [
+        "[Cererea de renunțare]({{forms.renuntare.href}}).",
+        "Certificatul de membru, în original.",
+        "Avizul pentru anul în curs, în original, dacă îl aveți.",
+        "Dovada cotizației plătite la zi.",
+        "Copia deciziei de pensionare, dacă renunțați prin pensionare."
+      ],
+      "note": "După renunțare nu mai aveți dreptul să profesați."
+    },
+    {
+      "blockType": "list",
+      "heading": "Reînscrierea",
+      "items": [
+        "Certificat de cazier judiciar și certificat de sănătate fizică și psihică, în original.",
+        "Copii ale documentelor personale și profesionale actualizate.",
+        "Taxa de reînscriere, {{fees.rows.0.1}}."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Suspendarea fără cerere",
+      "body": [
+        "Calitatea de membru se suspendă și când creditele minime pentru anul precedent nu sunt realizate în termen de 6 luni, sau când cotizația nu este plătită mai mult de 6 luni. Suspendarea încetează la data realizării creditelor, respectiv a plății restanței.",
+        "Sursa: [Hotărârea nr. 29/2017]({{law.hcn29}}) și cererile-tip ale filialei."
+      ]
+    }
+  ]
+}

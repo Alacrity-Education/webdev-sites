@@ -1,0 +1,69 @@
+{
+  "id": 3,
+  "slug": "certificat-de-membru",
+  "title": "Certificat de membru",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Certificat de membru",
+    "description": "Documentele pentru înscrierea în Ordin și certificatul de membru la {{shortName}}."
+  },
+  "hero": {
+    "title": "Certificat de membru",
+    "group": "Calitatea de membru",
+    "lead": "Ce depuneți la filială ca să vă înscrieți în Ordin."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Formulare de completat",
+      "items": [
+        "[Cererea de înscriere]({{forms.inscriere.href}}).",
+        "[Declarația pe propria răspundere și jurământul profesional]({{forms.declaratie.href}}), pe aceeași foaie."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Acte pentru toți",
+      "items": [
+        "Dosar plic.",
+        "Documentele de studii care atestă formarea în profesie: copie legalizată.",
+        "Certificat de cazier judiciar: original.",
+        "Adeverință de la medicul de familie: original.",
+        "Aviz psihologic: original.",
+        "Carte de identitate: copie."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Acte după caz",
+      "items": [
+        "Alte competențe și specializări în profesie: copie.",
+        "Adeverința de grad principal: copie.",
+        "Certificat de căsătorie: copie.",
+        "**Angajați și voluntari:** asigurarea de răspundere civilă, copie, la [suma minimă pentru locul de muncă](/aviz-anual#asigurare).",
+        "**Angajați:** extras Revisal, semnat și ștampilat, emis în luna curentă."
+      ],
+      "note": "Lista filialei numește extrasul Revisal; cererea pentru avizul 2027 folosește denumirea nouă, REGES. Sursa: [lista documentelor, iunie 2025]({{forms.lista.href}})."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Cât plătiți",
+      "tint": true,
+      "body": [
+        "Taxa de înscriere este de **{{fees.rows.0.1}}**, la care se adaugă cotizația: 1% din salariul de bază pe lună pentru angajații cărora nu li se reține pe stat, sau 10 lei pe lună pentru cei care nu sunt angajați.",
+        "Plătiți cu cardul la sediu sau în contul {{accounts.0.iban}}, deschis la BRD Târgu Mureș."
+      ],
+      "links": [
+        {
+          "label": "Cotizație, taxe și cont",
+          "href": "/cotizatie"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "În cât timp se eliberează certificatul."
+    }
+  ]
+}
