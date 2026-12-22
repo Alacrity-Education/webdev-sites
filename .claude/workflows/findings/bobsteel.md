@@ -27,11 +27,11 @@ New page: `/certificate`, for the certificate pictures that stand on the origina
 ## Notes
 
 - `robots.txt` closes `/images/` to all robots. The logo, slides and four certificate pictures are there, so they were not opened, linked or named. The ABS certificate is outside that folder and is linked.
-- The ABS certificate prints its own validity, 13 February 2017 to 12 February 2020. Every page that mentions it gives the year or both dates.
+- The ABS certificate prints its own validity, 13 February 2017 to 12 February 2020. Every page that mentions it says that this period has ended: the first version said so only on the certificate page.
 - "Ship repair" is not on the company's list of services, so the site does not claim it. The only mention of ships is the ABS service name, "ESP Hull Gauging Firm".
 - Ultrasound is published for thickness measurement and RX for welds. Do not merge them into "ultrasonic weld inspection".
 - Staff names are left out; the roles are kept as published ("Operator PC" is the company's wording).
-- The postcode comes from the ABS certificate. The map link is a search for the published address.
+- The street address is the one written on the contact page; the ABS certificate has the same one and gives the postcode. The map link is a search for the published address.
 - Without photos: `HullDrawing` fills the first screen and `ServiceDrawing` has one small section drawing per service. The home page says they are illustrations. The hull and water run past the `viewBox` with `overflow: visible`, so one drawing fits every width.
 - Overpass sits high in its line: buttons and menu need about 0.2rem more padding above than below.
 - Code started from the `buildeco` branch. Two blocks are new: `Services` and `Certificate`.
