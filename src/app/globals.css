@@ -30,7 +30,7 @@ main:focus { outline: none; }
 .tint { background: var(--tint); }
 .sr, .skip:not(:focus) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip:focus { position: fixed; z-index: 100; top: 0.5rem; left: 0.5rem; padding: 0.75rem 1rem; background: var(--navy); color: #fff; }
-.lead { font-size: 1.2rem; line-height: 1.5; color: var(--soft); max-width: 46rem; }
+.lead { font-size: 1.2rem; line-height: 1.5; color: var(--soft); max-width: 46rem; text-wrap: pretty; }
 .star { width: 0.8em; height: 0.8em; vertical-align: -0.02em; color: var(--yellow); }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0.5rem 1.25rem; border: 2px solid var(--red); border-radius: 6px; background: var(--red); color: #fff; font-weight: 600; text-decoration: none; }
@@ -76,6 +76,7 @@ h2 + .cards, h2 + .table-wrap { margin-top: 1.5rem; }
 
 /* Cards */
 .cards { display: grid; gap: 2rem 1.75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); }
+@media (min-width: 900px) { .cards.three { grid-template-columns: repeat(3, 1fr); } }
 .card { position: relative; }
 .card-photo { overflow: hidden; border-radius: 6px; }
 .card-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 35%; }
@@ -94,7 +95,6 @@ h2 + .cards, h2 + .table-wrap { margin-top: 1.5rem; }
 .chips button, .chips a { display: inline-flex; align-items: center; min-height: 44px; padding: 0.3rem 1.1rem; border: 1px solid var(--navy); border-radius: 6px; background: #fff; color: var(--navy); font: inherit; font-weight: 500; text-decoration: none; cursor: pointer; }
 .chips button:hover, .chips a:hover { background: var(--tint); }
 .chips [aria-pressed='true'], .chips [aria-current] { background: var(--navy) !important; color: #fff; }
-.chips button::first-letter, .chips a::first-letter { text-transform: uppercase; }
 .count { margin-left: auto; color: var(--soft); }
 .month { margin-block: 2.5rem 0.75rem; }
 .month::first-letter { text-transform: uppercase; }
@@ -163,8 +163,8 @@ summary { cursor: pointer; color: var(--navy); font-weight: 600; min-height: 44p
 .plain li { padding-block: 0.3rem; }
 h2 + .plain { margin-top: 0.75rem; }
 .people-section h2 { margin-bottom: 1.5rem; }
-.people { display: grid; gap: 1.75rem 1.25rem; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); }
-.people img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; margin-bottom: 0.6rem; border-radius: 6px; }
+.people { display: grid; gap: 1.75rem 1.25rem; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); }
+.people img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; margin-bottom: 0.6rem; border-radius: 6px; }
 .people strong, .people span { display: block; line-height: 1.35; }
 .people strong { color: var(--navy); font-weight: 600; }
 .people span { color: var(--soft); }

@@ -76,7 +76,7 @@ export default async function Page(props: Props) {
       <section className="tint">
         <div className="wrap section">
           <h2>Alte spectacole</h2>
-          <div className="cards">{after.map((x) => <ShowCard key={x.slug} card={toCard(x)} />)}</div>
+          <div className="cards three">{after.map((x) => <ShowCard key={x.slug} card={toCard(x)} />)}</div>
         </div>
       </section>
     </>

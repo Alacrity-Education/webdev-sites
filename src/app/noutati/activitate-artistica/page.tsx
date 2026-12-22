@@ -10,7 +10,7 @@ export default async function Page() {
     <>
       <PageHead title="Activitate artistică" lead="Premiere, turnee, festivaluri și proiecte." up={{ href: '/noutati', label: 'Noutăți' }} />
       <div className="wrap section">
-        <div className="cards">{(await getNews()).map((n) => <NewsCard key={n.id} news={n} level={2} />)}</div>
+        <div className="cards three">{(await getNews()).map((n) => <NewsCard key={n.id} news={n} level={2} />)}</div>
         <p className="after"><Ext href={`${OFFICIAL}/category/noutati-teatrul-luceafarul/activitate-artistica/`}>Articolele mai vechi, pe site-ul oficial</Ext></p>
       </div>
     </>

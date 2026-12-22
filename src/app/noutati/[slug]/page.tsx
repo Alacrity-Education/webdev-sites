@@ -33,7 +33,7 @@ export default async function Page(props: Props) {
       <section className="tint">
         <div className="wrap section">
           <h2>Alte noutăți</h2>
-          <div className="cards">{others.map((x) => <NewsCard key={x.id} news={x} />)}</div>
+          <div className="cards three">{others.map((x) => <NewsCard key={x.id} news={x} />)}</div>
         </div>
       </section>
     </>

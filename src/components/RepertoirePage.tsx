@@ -11,7 +11,7 @@ const TABS: { label: string; path: string }[] = [
 ]
 export const RepertoireTabs = ({ path }: { path: string }) => (
   <nav className="chips" aria-label="Repertoriu">
-    {TABS.map((t) => <a key={t.path} href={t.path} aria-current={t.path === path ? 'page' : undefined}>{t.label}</a>)}
+    {TABS.map((t) => <a key={t.path} href={t.path} aria-current={t.path === path ? 'page' : undefined}>{t.label[0]!.toUpperCase() + t.label.slice(1)}</a>)}
   </nav>
 )
 

@@ -57,7 +57,7 @@ export function Programme({ rows, built, checked }: { rows: Row[]; built: Now; c
     <>
       <div className="chips" role="group" aria-label="Alegeți sala">
         {HALLS.map((h) => (
-          <button key={h} type="button" aria-pressed={hall === h} onClick={() => setHall(h)}>{h}</button>
+          <button key={h} type="button" aria-pressed={hall === h} onClick={() => setHall(h)}>{h[0]!.toUpperCase() + h.slice(1)}</button>
         ))}
         <p className="count" aria-live="polite">
           {ahead.length === 1 ? 'o reprezentație viitoare' : `${ahead.length} reprezentații viitoare`}

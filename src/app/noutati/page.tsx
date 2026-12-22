@@ -12,7 +12,7 @@ export default async function Page() {
       <PageHead title="Noutăți" />
       <section className="wrap section">
         <div className="section-head"><h2>Activitate artistică</h2><a href="/noutati/activitate-artistica">Toate articolele</a></div>
-        <div className="cards">{news.slice(0, 6).map((n) => <NewsCard key={n.id} news={n} />)}</div>
+        <div className="cards three">{news.slice(0, 6).map((n) => <NewsCard key={n.id} news={n} />)}</div>
       </section>
       <section className="tint">
         <div className="wrap section">

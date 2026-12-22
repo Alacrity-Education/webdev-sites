@@ -29,10 +29,15 @@ export type FestivalDay = { day: string; items: { time: string; place: string; l
 
 const global = async <T,>(slug: string) => (await data.findGlobal({ slug })) as T
 
+/** Keeps "într-o" and "Cluj-Napoca" on one line, without touching addresses inside tags. */
+const glue = (html: string) =>
+  html.split(/(<[^>]+>)/).map((t) => (t.startsWith('<') ? t : t.replace(/(\p{L})-(?=\p{L})/gu, '$1-\u2060'))).join('')
+const glued = <T extends { body: string[] }>(docs: T[]) => docs.map((d) => ({ ...d, body: d.body.map(glue) }))
+
 export const getShows = async () =>
-  (await data.find({ collection: 'shows', limit: 0, sort: 'id' })).docs as unknown as Show[]
+  glued((await data.find({ collection: 'shows', limit: 0, sort: 'id' })).docs as unknown as Show[])
 export const getNews = async () =>
-  (await data.find({ collection: 'news', limit: 0, sort: '-date' })).docs as unknown as News[]
+  glued((await data.find({ collection: 'news', limit: 0, sort: '-date' })).docs as unknown as News[])
 export const getProgramme = () => global<{ checked: string; source: string; events: Performance[] }>('program')
 export const getFestival = () => global<{ editions: Edition[]; programme: FestivalDay[] }>('festival')
 export const getTeam = () => global<{ name: string; role: string; photo: string }[]>('team')

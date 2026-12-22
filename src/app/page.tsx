@@ -57,7 +57,7 @@ export default async function Home() {
             <h2>Repertoriu</h2>
             <a href="/repertoriu">Toate cele {shows.length} de spectacole</a>
           </div>
-          <div className="cards">
+          <div className="cards three">
             {DOORS.map(([c, slug, text]) => (
               <article key={c} className="card">
                 <div className="card-photo"><Photo photo={shows.find((s) => s.slug === slug)!.photo} alt="" /></div>
@@ -76,7 +76,7 @@ export default async function Home() {
           <h2>Noutăți</h2>
           <a href="/noutati">Toate noutățile</a>
         </div>
-        <div className="cards">{latest.map((n) => <NewsCard key={n.id} news={n} />)}</div>
+        <div className="cards three">{latest.map((n) => <NewsCard key={n.id} news={n} />)}</div>
       </section>
 
       <section className="festival">

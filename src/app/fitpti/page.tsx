@@ -40,7 +40,7 @@ export default async function Page() {
                     <td>{e.dates}</td>
                     <td>
                       {e.dates.endsWith('2026')
-                        ? <a href="/fitpti/2026">Ediția<span className="sr"> 2026</span></a>
+                        ? <a href="/fitpti/2026">Programul<span className="sr"> ediției 2026</span></a>
                         : e.url ? <Ext href={e.url}>Site oficial<span className="sr"> {e.dates.slice(-4)}</span></Ext> : null}
                     </td>
                   </tr>

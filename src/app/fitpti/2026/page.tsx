@@ -42,7 +42,7 @@ export default async function Page() {
       <section className="tint">
         <div className="wrap section">
           <h2>Despre ediția 2026</h2>
-          <div className="cards">{about.map((n) => <NewsCard key={n.id} news={n} />)}</div>
+          <div className="cards three">{about.map((n) => <NewsCard key={n.id} news={n} />)}</div>
         </div>
       </section>
     </>
