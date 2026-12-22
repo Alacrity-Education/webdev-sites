@@ -76,5 +76,7 @@ export type Museum = {
   email: string
   hours: Hours
   fees: { label: string; price: string }[]
+  hoursSource: string
+  feesSource: string
 }
 export type Nav = { items: MenuItem[]; cta: MenuLink }

@@ -25,6 +25,7 @@ export const EventCard: React.FC<{ e: EventDoc; href: string; sizes?: string }> 
 async function Visit({ status }: { status?: boolean }) {
   const m = await getMuseum()
   return (
+    <>
     <div className="visit">
       <div>
         <h3>Program</h3>
@@ -59,11 +60,15 @@ async function Visit({ status }: { status?: boolean }) {
         </p>
       </div>
     </div>
+      <p className="note visit-source">
+        {status ? <Inline text={m.hoursSource} /> : 'Program anunțat în noiembrie 2026, tarife din februarie 2026.'}
+      </p>
+    </>
   )
 }
 
 async function Fees({ missing }: Of<'fees'>) {
-  const { fees } = await getMuseum()
+  const { fees, feesSource } = await getMuseum()
   return (
     <>
       <dl className="fees">
@@ -74,6 +79,9 @@ async function Fees({ missing }: Of<'fees'>) {
           </div>
         ))}
       </dl>
+      <p className="note fees-source">
+        <Inline text={feesSource} />
+      </p>
       {missing && <Missing body={missing} />}
     </>
   )

@@ -119,6 +119,8 @@ figcaption { padding-top: 0.5rem; font-size: 1.0625rem; line-height: 1.4; color:
 
 /* Hours, tickets, address */
 .visit { display: grid; gap: 2rem clamp(2rem, 5vw, 4.5rem); }
+.fees-source { margin-block: 1rem 1.5rem; }
+.visit-source { max-width: 46rem; margin-top: 1.5rem; }
 .visit h3 { margin-bottom: 0.4rem; }
 .visit .big { margin-bottom: 0.5rem; font-size: 1.5rem; font-weight: 700; line-height: 1.25; }
 .visit p + p:not(.big) { margin-top: 0.5rem; }
