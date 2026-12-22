@@ -1,0 +1,159 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Asociația Heidenröslein, Baia Mare",
+    "description": "Asociația Heidenröslein din Baia Mare: proiecte sociale, educaționale, culturale și de mediu în Maramureș."
+  },
+  "layout": [
+    {
+      "blockType": "homeHero",
+      "title": "Pentru oameni, natură și tradiții în Maramureș",
+      "lead": "Asociația Heidenröslein din Baia Mare are activitate socială din 1990 și personalitate juridică din 2001.",
+      "links": [
+        {
+          "label": "Despre asociație",
+          "href": "/despre-noi"
+        },
+        {
+          "label": "Proiectul Natura 2000",
+          "href": "/proiect"
+        }
+      ],
+      "image": {
+        "$ref": "media/1"
+      },
+      "caption": "Lunca Tisei. Fotografie din albumul proiectului Natura 2000"
+    },
+    {
+      "blockType": "homeCards",
+      "heading": "Domenii de activitate",
+      "items": [
+        {
+          "title": "Cultural",
+          "text": "Obiceiuri de iarnă și de Paște, Centenarul Marii Uniri, evenimente românești la Bruxelles.",
+          "href": "/cultural"
+        },
+        {
+          "title": "Educațional",
+          "text": "Cluburi verzi, concursuri de mediu, educație pentru sănătate și pentru toleranță.",
+          "href": "/educational"
+        },
+        {
+          "title": "Mediu",
+          "text": "Plantări, campanii de conștientizare și studii în ariile protejate de pe Tisa și din Oaș.",
+          "href": "/mediu"
+        },
+        {
+          "title": "Social",
+          "text": "Proiecte finanțate de GAW Stuttgart și prevenirea abandonului școlar și familial.",
+          "href": "/social"
+        }
+      ]
+    },
+    {
+      "blockType": "nameBand",
+      "heading": "Trandafir sălbatic, adică măceș",
+      "quote": "Fiecare copil este un trandafir sălbatic și de noi depinde dacă va deveni «regal» sau buruiană.",
+      "source": "Așa își explică asociația numele, în [raportul de activitate](/raport-activitate)."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Conferința de încheiere a proiectului Natura 2000",
+      "body": [
+        "Pe **12 decembrie 2025** a avut loc conferința de încheiere a proiectului „Managementul participativ al siturilor Natura 2000 Pricop-Huta-Certeze, Tisa Superioară și al ariei naturale protejate Pădurea Ronișoara”.",
+        "Înregistrarea este pe [YouTube, la TV Sighetul Marmației](https://www.youtube.com/watch?v=UiFGKNFzM3Y).",
+        "Pe site-ul oficial nu este anunțat niciun eveniment viitor (verificat la 22 decembrie 2026)."
+      ],
+      "image": {
+        "$ref": "media/14"
+      },
+      "caption": "Conferința de încheiere, 12 decembrie 2025",
+      "links": [
+        {
+          "label": "Despre proiect",
+          "href": "/proiect"
+        }
+      ]
+    },
+    {
+      "blockType": "areas",
+      "tint": true,
+      "heading": "Patru arii protejate, două planuri de management",
+      "lead": "Proiectul vizează lunca Tisei Superioare, Pădurea Ronișoara și situl Pricop-Huta-Certeze.",
+      "caption": "Ariile protejate din proiect",
+      "items": [
+        {
+          "name": "Tisa Superioară, sit de importanță comunitară",
+          "code": "ROSCI0251",
+          "size": "6.283 ha"
+        },
+        {
+          "name": "Pricop-Huta-Certeze, sit de importanță comunitară",
+          "code": "ROSCI0358",
+          "size": "3.168 ha"
+        },
+        {
+          "name": "Tisa Superioară, arie de protecție a păsărilor",
+          "code": "ROSPA0143",
+          "size": "2.862 ha"
+        },
+        {
+          "name": "Pădurea Ronișoara, rezervație naturală",
+          "code": "RO04",
+          "size": "62 ha"
+        }
+      ],
+      "source": "Suprafețe din documentul [Context](https://www.heidenroslein.ro/wp-content/uploads/2020/03/Context.pdf) al proiectului, publicat în martie 2020. Cele două situri Tisa Superioară se suprapun.",
+      "links": [
+        {
+          "label": "Ariile protejate",
+          "href": "/proiect/arii-protejate"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "heading": "Din albumele proiectului",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Pescăraș albastru (Alcedo atthis)"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Berze pe baloți de fân"
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          },
+          "caption": "Brândușe (Crocus heuffelianus)"
+        },
+        {
+          "image": {
+            "$ref": "media/10"
+          },
+          "caption": "Dealul Pricopului"
+        }
+      ],
+      "links": [
+        {
+          "label": "Galerie foto",
+          "href": "/proiect/galerie-foto"
+        }
+      ]
+    },
+    {
+      "blockType": "funding",
+      "image": {
+        "$ref": "media/19"
+      }
+    }
+  ]
+}

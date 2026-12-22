@@ -1,0 +1,156 @@
+import Link from 'next/link'
+import React from 'react'
+
+import type { Img, LinkItem } from './content'
+
+/** Keeps "într-o", "14.118.896 lei", "4 septembrie", "3,5%" and "nr. 29" on one line. "Huta-Certeze" may break. */
+export const nb = (s: string) =>
+  s
+    .replace(/(\p{L}+)-(?=(\p{L}+))/gu, (m, a: string, b: string) => (a.length < 4 || b.length < 4 ? `${m}\u2060` : m))
+    .replace(/(\d)-(?=\d)/g, '$1-\u2060')
+    .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
+    .replace(
+      /(\d) (?=(?:de|lei|euro|ha|ani|luni|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/giu,
+      '$1 ',
+    )
+    .replace(/0262 224 166/g, '0262\u00a0224\u00a0166')
+    .replace(/Natura 2000/g, 'Natura\u00a02000')
+    .replace(/(nr|bl|ap|et|sc)\. (?=[\p{L}\d])/gu, '$1. ')
+
+export const Photo: React.FC<{ image: Img; eager?: boolean; className?: string }> = ({
+  image,
+  eager,
+  className,
+}) => (
+  // eslint-disable-next-line @next/next/no-img-element
+  <img
+    src={image.url}
+    width={image.width}
+    height={image.height}
+    alt={image.alt}
+    loading={eager ? 'eager' : 'lazy'}
+    fetchPriority={eager ? 'high' : undefined}
+    decoding="async"
+    className={className}
+    style={image.focus ? { objectPosition: image.focus } : undefined}
+  />
+)
+
+/** Internal links go through next/link; links to other sites carry an arrow. */
+export const A: React.FC<
+  { href: string; children: React.ReactNode } & React.AnchorHTMLAttributes<HTMLAnchorElement>
+> = ({ href, children, ...rest }) =>
+  href.startsWith('/') || href.startsWith('#') ? (
+    <Link href={href} {...rest}>
+      {children}
+    </Link>
+  ) : (
+    <a href={href} rel={href.startsWith('http') ? 'noopener' : undefined} {...rest}>
+      {children}
+      {href.startsWith('http') && (
+        <>
+          <span aria-hidden="true">&nbsp;↗</span>
+          <span className="sr-only"> (pe alt site)</span>
+        </>
+      )}
+    </a>
+  )
+
+/** Text from JSON; the only markup understood is [label](href) and **bold**. */
+export const Rich: React.FC<{ text: string }> = ({ text }) => (
+  <>
+    {text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g).map((part, i) => {
+      const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+      if (link)
+        return (
+          <A key={i} href={link[2]!}>
+            {nb(link[1]!)}
+          </A>
+        )
+      if (part.startsWith('**')) return <strong key={i}>{nb(part.slice(2, -2))}</strong>
+      return nb(part)
+    })}
+  </>
+)
+
+/** A string is a paragraph, an array of strings is a list, { h } is a small heading. */
+export type Piece = string | string[] | { h: string } | { quote: string }
+export const Pieces: React.FC<{ items?: Piece[] }> = ({ items }) =>
+  items?.map((p, i) =>
+    typeof p === 'string' ? (
+      <p key={i}>
+        <Rich text={p} />
+      </p>
+    ) : Array.isArray(p) ? (
+      <List key={i} items={p} />
+    ) : 'h' in p ? (
+      <h3 key={i}>{nb(p.h)}</h3>
+    ) : (
+      <blockquote key={i}>
+        <Rich text={p.quote} />
+      </blockquote>
+    ),
+  )
+
+export const List: React.FC<{ items: string[] }> = ({ items }) => (
+  <ul className={items.length > 12 ? 'list list--long' : 'list'}>
+    {items.map((t) => (
+      <li key={t}>
+        <Rich text={t} />
+      </li>
+    ))}
+  </ul>
+)
+
+/** Something the official site does not give. Visible on purpose. */
+export const Missing: React.FC<{ text?: string }> = ({ text }) =>
+  text ? (
+    <p className="missing">
+      <strong>De completat:</strong> <Rich text={text} />
+    </p>
+  ) : null
+
+export const Buttons: React.FC<{ links?: LinkItem[]; line?: boolean }> = ({ links, line }) =>
+  links?.length ? (
+    <p className="buttons">
+      {links.map((l, i) => (
+        <A key={l.href} href={l.href} className={line || i > 0 ? 'button button--line' : 'button'}>
+          {l.label}
+        </A>
+      ))}
+    </p>
+  ) : null
+
+export type Common = {
+  id?: string
+  tint?: boolean
+  heading?: string
+  lead?: string
+  links?: LinkItem[]
+  missing?: string
+}
+
+/** A page section: one padding value, one heading style. `tint` gives the light band. */
+export const Section: React.FC<Common & { children?: React.ReactNode }> = ({
+  id,
+  tint,
+  heading,
+  lead,
+  links,
+  missing,
+  children,
+}) => (
+  <section id={id} className={tint ? 'section section--tint' : 'section'}>
+    <div className="wrap">
+      {heading && <h2 className="heading">{nb(heading)}</h2>}
+      {lead && (
+        <p className="lead">
+          <Rich text={lead} />
+        </p>
+      )}
+      {children}
+      <Missing text={missing} />
+      <Buttons links={links} line />
+    </div>
+  </section>
+)

@@ -1,0 +1,192 @@
+{
+  "id": 8,
+  "slug": "proiect/galerie-foto",
+  "title": "Galerie foto",
+  "meta": {
+    "title": "Galerie foto",
+    "description": "Fotografii din Tisa Superioară, Pădurea Ronișoara și Pricop-Huta-Certeze, făcute în proiectul Natura 2000."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Galerie foto",
+      "lead": "Păsări, plante și peisaje din ariile protejate. Albumele complete sunt pe site-ul oficial.",
+      "parent": {
+        "label": "Proiect Natura 2000",
+        "href": "/proiect"
+      }
+    },
+    {
+      "blockType": "gallery",
+      "id": "tisa-superioara",
+      "heading": "Tisa Superioară și Pădurea Ronișoara",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Lunca Tisei"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Berze pe baloți de fân"
+        },
+        {
+          "image": {
+            "$ref": "media/22"
+          },
+          "caption": "Berze la Crăciunești"
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Familie de lebede (Cygnus olor) la Teplița"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Șorecar comun (Buteo buteo)"
+        },
+        {
+          "image": {
+            "$ref": "media/21"
+          },
+          "caption": "Porumbei gulerați (Columba palumbus)"
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          },
+          "caption": "Brândușe (Crocus heuffelianus)"
+        }
+      ],
+      "links": [
+        {
+          "label": "Albumul complet",
+          "href": "https://www.heidenroslein.ro/smis2014118881/galerie-foto/album-foto-situl-tisa-superioara-padurea-ronisoara"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "pricop-huta-certeze",
+      "tint": true,
+      "heading": "Pricop-Huta-Certeze",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/10"
+          },
+          "caption": "Microdepresiune cu mlaștină, dealul Pricopului"
+        },
+        {
+          "image": {
+            "$ref": "media/12"
+          },
+          "caption": "Arbust cu fructe roșii"
+        }
+      ],
+      "links": [
+        {
+          "label": "Albumul complet",
+          "href": "https://www.heidenroslein.ro/smis2014118881/galerie-foto/album-foto-site-pricop-huta-certeze"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "animale",
+      "heading": "Regnul Animalia",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Pescăraș albastru (Alcedo atthis)"
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "Stârc pitic (Ixobrychus minutus)"
+        },
+        {
+          "image": {
+            "$ref": "media/20"
+          },
+          "caption": "Pițigoi albastru (Cyanistes caeruleus)"
+        },
+        {
+          "image": {
+            "$ref": "media/11"
+          },
+          "caption": "Melc (Drobacia banatica)"
+        }
+      ],
+      "links": [
+        {
+          "label": "Albumul complet",
+          "href": "https://www.heidenroslein.ro/smis2014118881/galerie-foto/regnul-animalia-clasa-mammalia"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "plante",
+      "tint": true,
+      "heading": "Regnul Plantae",
+      "lead": "Imagini preluate și prelucrate de experta Monica Liliana Marian.",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/8"
+          },
+          "caption": "Ghiocei bogați (Leucojum vernum)"
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          },
+          "caption": "Viorele (Scilla bifolia)"
+        },
+        {
+          "image": {
+            "$ref": "media/13"
+          },
+          "caption": "Pădure la Huta"
+        }
+      ],
+      "links": [
+        {
+          "label": "Albumul complet",
+          "href": "https://www.heidenroslein.ro/smis2014118881/galerie-foto/regnul-plantae"
+        }
+      ]
+    },
+    {
+      "blockType": "lists",
+      "heading": "Alte albume",
+      "items": [
+        {
+          "title": "Pe site-ul oficial",
+          "list": [
+            "[Ciuperci (Clasa Fungii)](https://www.heidenroslein.ro/smis2014118881/galerie-foto/clasa-fungii)",
+            "[Conferința de lansare a proiectului](https://www.heidenroslein.ro/smis2014118881/galerie-foto/conferinta-de-lansare-a-proiectului)",
+            "[Campanii de informare](https://www.heidenroslein.ro/smis2014118881/galerie-foto/campanii-de-informare)",
+            "[Peisaje, albumele lunare și impactul negativ asupra mediului](https://www.heidenroslein.ro/smis2014118881/galerie-foto)"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "funding",
+      "image": {
+        "$ref": "media/19"
+      }
+    }
+  ]
+}
