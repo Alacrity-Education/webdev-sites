@@ -1,107 +1,83 @@
 {
-  "id": 21,
+  "id": 20,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru aderare, export, presă sau orice altă întrebare, scrie sau sună la sediul federației.",
+    "actions": [
+      {
+        "label": "Trimite un e-mail",
+        "href": "mailto:office@romalimenta.ro"
+      },
+      {
+        "label": "Sună: 021 312 44 42",
+        "href": "tel:+40213124442"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon și fax",
+          "value": "[021 312 44 42](tel:+40213124442)"
+        },
+        {
+          "label": "Telefon mobil",
+          "value": "[0720 071 280](tel:+40720071280)\nNumăr din antetul comunicatului din 19 noiembrie 2025"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@romalimenta.ro](mailto:office@romalimenta.ro)"
+        },
+        {
+          "label": "Sediu",
+          "value": "Str. Av. Petre Crețu nr. 49, et. 1, ap. 2, Sector 1, București, 012051\n[Vezi pe hartă](https://www.openstreetmap.org/?mlat=44.46786&mlon=26.06950#map=18/44.46786/26.06950)"
+        },
+        {
+          "label": "Cod fiscal",
+          "value": "7289225"
+        }
+      ]
+    },
+    {
+      "blockType": "points",
+      "tone": "pale",
+      "title": "Pentru ce ne cauți?",
+      "items": [
+        {
+          "title": "Vreau să devin membru",
+          "text": "Condiții, formulare și documente.",
+          "href": "/aderare"
+        },
+        {
+          "title": "Vreau să export",
+          "text": "Târguri, misiuni economice și cum ceri detalii.",
+          "href": "/promovare-export"
+        },
+        {
+          "title": "Caut o poziție sau un ghid",
+          "text": "Poziții publicate, ghiduri și materiale.",
+          "href": "/teme-majore-de-interes"
+        },
+        {
+          "title": "Sunt jurnalist",
+          "text": "Comunicatele federației și conducerea actuală.",
+          "href": "/media/comunicate-de-presa"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Pe romalimenta.ro nu este publicat un program al sediului."
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "Contact Romalimenta: telefon 021 312 44 42, office@romalimenta.ro, Str. Av. Petre Crețu nr. 49, București."
+  }
 }

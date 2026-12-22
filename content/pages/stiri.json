@@ -1,0 +1,33 @@
+{
+  "id": 5,
+  "slug": "stiri",
+  "title": "Știri și noutăți",
+  "_status": "published",
+  "hero": {
+    "title": "Știri și noutăți",
+    "parent": {
+      "label": "Despre noi",
+      "href": "/despre-noi"
+    },
+    "lead": "Știrile publicate de federație, cele mai noi primele."
+  },
+  "layout": [
+    {
+      "blockType": "news",
+      "tag": "stiri",
+      "actions": [
+        {
+          "label": "Comunicate de presă",
+          "href": "/media/comunicate-de-presa"
+        },
+        {
+          "label": "Arhivă",
+          "href": "/media/arhiva"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Știri și noutăți de la federația Romalimenta."
+  }
+}
