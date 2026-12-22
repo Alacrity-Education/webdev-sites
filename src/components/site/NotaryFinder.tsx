@@ -54,7 +54,9 @@ export const NotaryFinder: React.FC<{ towns: Listed[]; leaves: Leave[] }> = ({ t
     .map((t) => ({ ...t, offices: t.offices.filter(match(t.name)), secondary: t.secondary.filter(match(t.name)) }))
     .filter((t) => t.offices.length || t.secondary.length)
   const count = shown.reduce((n, t) => n + t.offices.length + t.secondary.length, 0)
-  const leaveOf = (name: string) => leaves.find((l) => l.name === name)
+  // The leave page writes a name without the hyphens the list of offices uses.
+  const bare = (n: string) => n.replace(/-/g, ' ')
+  const leaveOf = (name: string) => leaves.find((l) => bare(l.name) === bare(name))
   return (
     <div className="finder">
       <label className="finder__search">
