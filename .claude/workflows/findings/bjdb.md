@@ -79,3 +79,7 @@ Burgundy `#8a1a2c` from the sign, the roof and the printed crest; Alegreya Sans;
 ## Images
 
 Linked from www.bjdb.ro: `gfx/slider/`, `gfx/scurt_istoric_*`, `gfx/7.2.jpg`, `gfx/9.2.jpg`, event posters. Changed copies in `public/`: `logo.webp`, `og.jpg`. Photos with recognisable people were left out.
+
+## Fixed after the independent check, 22 December 2026
+
+- Home card: two titles only with residence in the county, one for the others (user regulation of 31 January 2024, articles 6 and 30 a).
