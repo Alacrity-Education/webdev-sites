@@ -5,7 +5,17 @@ import type { Court } from './content'
 import { findPlaces } from './search'
 import { nb, Phones } from './ui'
 
-export type CourtRow = Court & { executors: { name: string; slug: string }[] }
+type Named = { name: string; slug: string }
+/** `executors` carry no mention in the Chamber's list; `suspended` are listed as suspended there. */
+export type CourtRow = Court & { executors: Named[]; suspended: Named[] }
+
+const ExecutorLinks: React.FC<{ items: Named[] }> = ({ items }) =>
+  items.map((e, i) => (
+    <React.Fragment key={e.slug}>
+      {i > 0 && ', '}
+      <a href={`/executori#${e.slug}`}>{e.name}</a>
+    </React.Fragment>
+  ))
 
 /** The localities of each court. Typing a locality leaves only its court and marks the name. */
 export const CourtList: React.FC<{ courts: CourtRow[] }> = ({ courts }) => {
@@ -66,13 +76,13 @@ export const CourtList: React.FC<{ courts: CourtRow[] }> = ({ courts }) => {
                   ? 'niciunul'
                   : c.executors.length > 4
                     ? <a href={`/executori?judecatorie=${c.slug}`}>vezi cei {c.executors.length} executori</a>
-                    : c.executors.map((e, i) => (
-                        <React.Fragment key={e.slug}>
-                          {i > 0 && ', '}
-                          <a href={`/executori#${e.slug}`}>{e.name}</a>
-                        </React.Fragment>
-                      ))}
+                    : <ExecutorLinks items={c.executors} />}
               </p>
+              {c.suspended.length > 0 && (
+                <p>
+                  <strong>Cu activitatea suspendată:</strong> <ExecutorLinks items={c.suspended} />
+                </p>
+              )}
             </div>
           </article>
         ))}

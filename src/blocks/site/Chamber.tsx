@@ -57,11 +57,14 @@ export const Executors: React.FC<{ note: string; warning: string; county?: Count
 }
 
 export const Courts: React.FC<{ note: string; warning: string }> = async ({ note, warning }) => {
-  const executors = (await getExecutors()).filter((e) => !e.status)
+  const all = await getExecutors()
   const courts = await getCourts()
+  const at = (court: string, status: (s?: string) => boolean) =>
+    all.filter((e) => status(e.status) && e.courts.includes(court)).map(({ name, slug }) => ({ name, slug }))
   const rows = courts.map((c) => ({
     ...c,
-    executors: executors.filter((e) => e.courts.includes(c.slug)).map(({ name, slug }) => ({ name, slug })),
+    executors: at(c.slug, (s) => !s),
+    suspended: at(c.slug, (s) => s === 'Suspendat'),
   }))
   return (
     <Section>

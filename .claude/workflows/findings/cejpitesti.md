@@ -14,7 +14,7 @@ Sources read on 22 December 2026: all pages of cejpitesti.ro (`robots.txt` answe
 | Examen | `/examen` |
 | Contact | `/contact` |
 
-Licitații leads to www.unejr.ro, the Union's register of sales. Complaints are at `/contact#reclamatii`, decisions at `/examen#hotarari`: placeholders, because the Chamber publishes nothing on them.
+Licitații leads to www.unejr.ro, the Union's register of sales: the official target, registruexecutari.ro, showed only "SITE IN CONSTRUCTIE" on 22 December 2026. Complaints are at `/contact#reclamatii`, decisions at `/examen#hotarari`: placeholders, because the Chamber publishes nothing on them.
 
 ## Choices between sources
 
@@ -28,7 +28,7 @@ Licitații leads to www.unejr.ro, the Union's register of sales. Complaints are 
 
 ## Open placeholders
 
-Office hours; complaint procedure; decisions; current exam notices and the 2015 document; current leadership and mandates; date of the bailiff list.
+The 2015 exam document is linked on the official page, but its address answers 404. Office hours; complaint procedure; decisions; current exam notices and the 2015 document; current leadership and mandates; date of the bailiff list.
 
 ## Not checked
 
