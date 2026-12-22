@@ -1,11 +1,32 @@
-import { HeaderClient } from './Component.client'
-import { getCachedGlobal } from '@/utilities/getGlobals'
+import Link from 'next/link'
 import React from 'react'
 
-import type { Header } from '@/payload-types'
+import { PhoneIcon } from '@/components/Phone'
+import { getFirm, getNav } from '@/data/site'
+import { tel } from '@/utilities/phone'
+import { type MenuItem, SiteMenu } from './SiteMenu'
+import './site-menu.css'
+
+export type Nav = { items: MenuItem[] }
 
 export async function Header() {
-  const headerData: Header = await getCachedGlobal('header', 1)()
-
-  return <HeaderClient data={headerData} />
+  const [{ items }, { contact, name }] = await Promise.all([getNav(), getFirm()])
+  return (
+    <header className="site-header">
+      <div className="wrap header-row">
+        <Link className="brand" href="/">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img alt={`${name}, prima pagină`} height={60} src="/logo.svg" width={252} />
+        </Link>
+        <a className="header-phone" href={tel(contact.phone)}>
+          <PhoneIcon />
+          <span className="header-phone-text">
+            <span className="sr">Sunați la </span>
+            {contact.phone}
+          </span>
+        </a>
+        <SiteMenu items={items} />
+      </div>
+    </header>
+  )
 }

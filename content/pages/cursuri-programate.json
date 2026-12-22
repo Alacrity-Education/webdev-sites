@@ -1,0 +1,68 @@
+{
+  "id": 3,
+  "slug": "cursuri-programate",
+  "title": "Cursuri programate",
+  "_status": "published",
+  "hero": {
+    "title": "Cursuri programate să înceapă",
+    "lead": "La {{checked}} nu era publicată nicio dată de începere. Sunați pentru următoarea grupă."
+  },
+  "layout": [
+    {
+      "blockType": "placeholder",
+      "title": "Următoarele grupe",
+      "text": [
+        "Întrebați la [{{contact.phone}}](tel:{{contact.tel}}) sau [{{contact.phone2}}](tel:{{contact.tel2}}), ori scrieți la [{{contact.email}}](mailto:{{contact.email}}). Spuneți ce curs vă interesează din [lista de cursuri](/cursuri)."
+      ],
+      "missing": "cursul, orașul, data de începere, durata și prețul fiecărei grupe."
+    },
+    {
+      "blockType": "dated",
+      "title": "Grupe anunțate în trecut",
+      "text": [
+        "Înscrierile de mai jos sunt închise."
+      ],
+      "items": [
+        {
+          "when": "15 ianuarie 2025",
+          "title": "Workshop de eficiență energetică",
+          "text": "Termenul de înscriere. 20 de ore în 4 zile, localitatea Mara. Proiectul [ProfesioNex](/evenimente#profesionex-2024-12-12)."
+        },
+        {
+          "when": "5 decembrie 2024",
+          "title": "Operator introducere, validare și prelucrare date",
+          "text": "Termenul de înscriere. 60 de ore. Proiectul [ProfesioNex](/evenimente#profesionex-2024-11-07)."
+        },
+        {
+          "when": "15 noiembrie 2024",
+          "title": "Formator",
+          "text": "Termenul de înscriere. Proiectul [ProfesioNex](/evenimente#profesionex-2024-10-25)."
+        },
+        {
+          "when": "28 mai 2021",
+          "title": "Grupa a IV-a, proiectul POCU",
+          "text": "Data de începere. [Anunțul din 2 iunie 2021](/evenimente#pocu-2021-06-02)."
+        },
+        {
+          "when": "1 februarie 2021",
+          "title": "Seria a III-a, proiectul POCU",
+          "text": "Data de începere anunțată. [Anunțul din 18 ianuarie 2021](/evenimente#pocu-2021-01-18)."
+        },
+        {
+          "when": "26 octombrie 2020",
+          "title": "Seria a II-a, proiectul POCU",
+          "text": "Data de începere anunțată. [Anunțul din 26 octombrie 2020](/evenimente#pocu-2020-10-26)."
+        },
+        {
+          "when": "1 octombrie 2020",
+          "title": "Prima serie, proiectul POCU",
+          "text": "Data de începere anunțată. [Anunțul din 1 octombrie 2020](/evenimente#pocu-2020-10-01)."
+        }
+      ],
+      "source": "După [pagina oficială de evenimente](https://hexalina.ro/evenimente.html) și [pagina oficială a proiectului POCU](https://hexalina.ro/proiecte-pocu.html), citite la {{checked}}."
+    }
+  ],
+  "meta": {
+    "description": "Când începe următoarea grupă de curs la Hexalina, Baia Mare: ce este publicat, telefoanele la care întrebați și grupele anunțate în trecut."
+  }
+}
