@@ -25,7 +25,7 @@ const Section: React.FC<SectionProps> = ({ id, title, intro, tone, actions, lang
 )
 
 /** The whole massif in one panorama, with its two peaks named on the photo (positions in %). */
-export const HomeHero: React.FC<L & { title: string; text: string; image: Img; actions: LinkItem[]; peaks: { x: number; y: number; name: string; alt: string }[] }> = ({ lang, title, text, image, actions, peaks }) => (
+export const HomeHero: React.FC<L & { title: string; text: string; image: Img; actions: LinkItem[]; source: string; peaks: { x: number; y: number; name: string; alt: string }[] }> = ({ lang, title, text, image, actions, source, peaks }) => (
   <section className="hero">
     <div className="wrap hero-text">
       <h1>{title}</h1>
@@ -44,6 +44,7 @@ export const HomeHero: React.FC<L & { title: string; text: string; image: Img; a
         ))}
       </div>
     </div>
+    <p className="wrap pano-source"><Rich lang={lang} text={source} /></p>
   </section>
 )
 
