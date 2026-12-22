@@ -54,11 +54,18 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header); }
-.brand { flex: none; }
+.brand { flex: none; margin-right: auto; }
 .brand .logo { width: clamp(10.5rem, 16vw, 14rem); }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--green); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); }
 .sm-cta a { white-space: nowrap; }
 .sm-burger { min-width: 6.25rem; }
+.call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius); background: var(--green); color: #fff; }
+.call:hover { background: var(--green-deep); }
+@media (min-width: 1024px) { .call { display: none; } }
+@media (max-width: 374.98px) {
+  .header-row { gap: .5rem; }
+  .brand .logo { width: calc(100vw - 2 * var(--gutter) - 10rem); }
+}
 
 /* First screens */
 .hero-home h1 { font-size: clamp(2rem, 4vw, 3rem); }
