@@ -1,0 +1,93 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "description": "Istoria firmei Nelson Prod din Timișoara, clienții ei și cele 16 județe în care se găsesc înghețata și lipia Nelson."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "NELSON PROD SRL este o firmă din Timișoara cu capital privat românesc, înființată în 1991. Produce și vinde lipie libaneză și înghețată și vinde înghețată soft."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Cum a început",
+      "text": [
+        "Totul a început la Timișoara, cu 10 angajați pricepuți și pasionați de „celebrul desert italian”. În primii ani de activitate, toate procesele se făceau manual.",
+        "Firma a investit apoi în linia de producție și în specialiști care supraveghează modul de pregătire a înghețatei și a lipiilor. Firma descrie acum un proces automat de producție și o logistică modernă."
+      ],
+      "image": {
+        "$ref": "media/12"
+      },
+      "caption": "Înghețată Nelson la cornet: cacao, vanilie și căpșuni"
+    },
+    {
+      "blockType": "prose",
+      "title": "Obiective",
+      "tone": "pale",
+      "text": [
+        "De la înființare, firma își propune să asigure produse de calitate și să își diversifice oferta după cerințele pieței."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Clienți",
+      "id": "clienti",
+      "text": [
+        "Producția se adresează firmelor de comerț și de alimentație publică:"
+      ],
+      "list": [
+        "magazine mici de cartier și hipermarketuri",
+        "restaurante, inclusiv de tip fast-food",
+        "firme de catering",
+        "organizatori de evenimente",
+        "persoane fizice"
+      ],
+      "after": [
+        "Înghețata ajunge și direct la cumpărători, prin magazinele partenere. Transportul și livrarea se fac la nivel național, la termenele stabilite și în cantitățile comandate."
+      ],
+      "actions": [
+        {
+          "label": "Contact pentru comenzi",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "counties",
+      "title": "Unde se găsesc produsele",
+      "id": "judete",
+      "tone": "pale",
+      "intro": [
+        "Firma enumeră 16 județe. Despre lipii spune că le distribuie și la nivel internațional, fără să numească țările."
+      ],
+      "names": [
+        "Alba",
+        "Arad",
+        "Buzău",
+        "Caraș-Severin",
+        "Călărași",
+        "Cluj",
+        "Constanța",
+        "Covasna",
+        "Dolj",
+        "Gorj",
+        "Harghita",
+        "Iași",
+        "Mureș",
+        "Teleorman",
+        "Timiș",
+        "Vâlcea"
+      ],
+      "note": "Listă publicată pe nelsonprod.ro, fără dată. Pentru un magazin din zona dumneavoastră, întrebați la telefon."
+    },
+    {
+      "blockType": "prose",
+      "text": [
+        "Textele de pe această pagină urmează pagina [Despre noi](https://nelsonprod.ro/despre-noi-inghetata-lipie-nelson/) de pe site-ul oficial, care nu are dată."
+      ]
+    }
+  ]
+}
