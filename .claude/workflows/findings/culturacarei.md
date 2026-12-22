@@ -60,7 +60,9 @@ Kept from the template: `src/data/index.ts` (the JSON reader; only its Payload t
 
 - The official list page (`/evenimente.html`) has 30 events, and the full text is only in each event's page. Some addresses contain ș, „ or |, so percent-encode them. Pages contain cut UTF-8 characters: decode with `errors='replace'`.
 - Many notices already contain a Hungarian version after the Romanian one: use it before translating.
-- Posters carry facts missing from the text (director, author).
+- Posters carry facts missing from the text (director, author, price).
+- The cast of "Tren de plăcere" is only on its poster and may include minors, so the page names the director only.
+- The club poster (`/images/banner1.jpg`) lists seven clubs as free. The guitar club is known only from event notices, so its price is not confirmed; the page says so. The poster also has the instructors' own phone numbers: do not copy them.
 
 Differences found and what was used:
 
@@ -105,4 +107,7 @@ All from the official site; none is hotlinked. Files in `public/images/`, record
 - Contrast of all text on 10 page types measured in the browser: nothing under 4.5:1.
 - Menu, language switch, filters and event expiry (clock set to 20 January 2027) exercised with Playwright.
 - A large photo above the fold can be missing from a screenshot although it loads: `decoding="async"` lets the page paint before it. `Pic` uses `sync` when `eager` is set.
+- Second check (22 December 2026): all event facts compared again with the notices and posters; 73 live pages for contrast, footer notice, noindex and alt text; keyboard focus on 30 stops.
+- A notice says what was planned. Write "was announced" or "ticket holders were asked to", not that it happened, unless a later notice confirms it.
+- `menu-btn` closes in an effect after navigation: wait about a second before reading `aria-expanded` in a test.
 - The first publish through the queue was live within the 9 minutes that `waitlive.sh` allows.

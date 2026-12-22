@@ -81,7 +81,7 @@ export async function SubscriptionsPage({ lang }: { lang: Lang }) {
         <h2>{ro ? 'Abonamente din stagiunea trecută' : 'A tavalyi évad bérletei'}</h2>
         <p className="intro">
           {ro
-            ? 'În 2025–2026 au existat și abonamente în limba maghiară. Ofertele pentru stagiunea nouă nu sunt încă publicate.'
+            ? 'În 2025–2026 au existat și abonamente în limba maghiară. Ofertele în maghiară pentru stagiunea nouă nu sunt încă publicate.'
             : 'A 2025–2026-os évadban magyar nyelvű bérletek is voltak. Az új évad magyar nyelvű ajánlatait még nem tették közzé.'}
         </p>
         <ul className="rows">

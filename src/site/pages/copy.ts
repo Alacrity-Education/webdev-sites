@@ -81,7 +81,7 @@ export const CLUBS: { name: Two; group?: string; lead?: string; tone: string; se
   },
   {
     name: { ro: 'Teatru în limba maghiară', hu: 'Magyar nyelvű színjátszás' },
-    lead: 'Szolomájer Tímea',
+    lead: 'Szolomájer Timea',
     tone: 'blue',
     seen: { ro: 'Secția maghiară a cercului de teatru.', hu: 'A színjátszó kör magyar tagozata.' },
   },

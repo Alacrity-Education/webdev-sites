@@ -41,8 +41,8 @@ export async function ContactPage({ lang }: { lang: Lang }) {
           <p className="small">{HOURS_NOTE[lang]}</p>
           <p>
             {ro
-              ? 'La unele spectacole se vând bilete și la intrare, de obicei cu 30 de minute înainte. Detaliul apare la fiecare eveniment.'
-              : 'Egyes előadásokra a helyszínen is árulnak jegyet, általában 30 perccel a kezdés előtt. Ezt az egyes események leírása jelzi.'}
+              ? 'La unele spectacole se vând bilete și la intrare, de obicei cu 30 de minute înainte. Verifică anunțul spectacolului sau sună la birou.'
+              : 'Egyes előadásokra a helyszínen is árulnak jegyet, általában 30 perccel a kezdés előtt. Nézze meg az előadás közleményét, vagy telefonáljon az irodába.'}
           </p>
         </div>
         <div>

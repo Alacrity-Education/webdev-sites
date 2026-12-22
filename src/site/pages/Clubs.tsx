@@ -26,8 +26,8 @@ export async function ClubsPage({ lang }: { lang: Lang }) {
         <h1>{ro ? 'Cercurile centrului' : 'A központ szakkörei'}</h1>
         <p className="intro">
           {ro
-            ? 'Opt cercuri de muzică, dans și teatru, în română și în maghiară. Toate sunt gratuite, iar înscrierile se fac la sediul Centrului Cultural Carei.'
-            : 'Nyolc zenei, tánc- és színjátszó kör, románul és magyarul. Mindegyik ingyenes, jelentkezni a Nagykárolyi Művelődési Központ székhelyén lehet.'}
+            ? 'Opt cercuri de muzică, dans și teatru, în română și în maghiară. Afișul centrului anunță cercuri gratuite, cu înscriere la sediu.'
+            : 'Nyolc zenei, tánc- és színjátszó kör, románul és magyarul. A központ plakátja szerint a foglalkozások ingyenesek, jelentkezni a székhelyen lehet.'}
         </p>
       </div>
       <ul className="wrap clubs">
@@ -59,8 +59,8 @@ export async function ClubsPage({ lang }: { lang: Lang }) {
           <p className="todo">
             <strong>{ro ? 'De completat:' : 'Kiegészítendő:'}</strong>{' '}
             {ro
-              ? 'orarul și grupele pentru 2026–2027. Lista cercurilor vine dintr-un afiș nedatat de pe site-ul oficial, completată cu anunțurile din 2025 și 2026.'
-              : 'a 2026–2027-es órarend és a csoportok. A szakkörök listája a hivatalos oldal dátum nélküli plakátjáról származik, a 2025-ös és 2026-os közleményekkel kiegészítve.'}
+              ? 'orarul și grupele pentru 2026–2027. Lista cercurilor vine dintr-un afiș nedatat de pe site-ul oficial, completată cu anunțurile din 2025 și 2026. Cercul de chitară apare doar în anunțuri, deci întreabă dacă și el este gratuit.'
+              : 'a 2026–2027-es órarend és a csoportok. A szakkörök listája a hivatalos oldal dátum nélküli plakátjáról származik, a 2025-ös és 2026-os közleményekkel kiegészítve. A gitárkör csak a közleményekben szerepel, ezért érdemes megkérdezni, hogy az is ingyenes-e.'}
           </p>
           <p>
             {ro ? 'Vara, copiii între 7 și 15 ani pot încerca câte un atelier pe săptămână la ' : 'Nyáron a 7–15 évesek hetente egy-egy műhelyt próbálhatnak ki az '}
