@@ -24,9 +24,9 @@ export function NextConcert({ rows, lang, builtAt }: { rows: Row[]; lang: Lang; 
         </span>
       </p>
       <h2 className="next-title"><a href={r.href}>{r.title}</a></h2>
-      <p className="next-hall">{r.hall}</p>
+      <p className="next-hall">{r.hall}{r.priceLei && ` · ${r.priceLei} ${s.lei}`}</p>
       <p className="actions">
-        <a className="btn btn-gold" href={EVENTBOOK} rel="noopener">{s.ticketsOnline}<span className="sr"> {s.opensEventbook}</span></a>
+        <a className="btn btn-gold" href={EVENTBOOK} rel="noopener">{r.onSale ? s.ticketsOnline : s.ticketsCheck}<span className="sr"> {s.opensEventbook}</span></a>
         <a className="btn btn-line" href={r.href}>{s.details}</a>
       </p>
     </div>

@@ -38,6 +38,7 @@ Concert shape that works:
 - `"status": "cancelled"` strikes the row, removes the ticket button and shows a notice. An empty `program` shows the marked placeholder.
 - `"Composer: work"` is split at the first colon; the list row then shows only the composers. A line without a colon is shown whole.
 - `poster`, `programPdf`, `priceLei`, `onSale` are optional. Without `onSale` the button says availability is on Eventbook instead of promising tickets.
+- `onSale` and `priceLei` also drive the home hero (`NextConcert.tsx`) and the concert page header. Only 23 December 2026 was on sale on Eventbook on 22 December; set both fields when the January concerts appear there.
 
 ## Reusable parts
 
@@ -79,7 +80,23 @@ Spelling corrected from the source, for the owner to confirm: Moses Hogan; "Sus 
 
 ## Checks done
 
-All 96 pages: no broken internal links or anchors, one `h1`, title, description and correct `lang`. No sideways scroll at 375, 768, 1024 and 1440 px. Text contrast computed at 375 and 1440 px against solid backgrounds: no failures. Keyboard focus visible, mobile menu closes with Escape. Outgoing links all answered on 22 December 2026.
+All 94 pages: no broken internal links or anchors, one `h1`, title, description and correct `lang`. No sideways scroll at 375, 768, 1024 and 1440 px. Text contrast computed at 375 and 1440 px against solid backgrounds: no failures. Keyboard focus visible, mobile menu closes with Escape. Outgoing links all answered on 22 December 2026.
+
+## Second pass (check agent, 22 December 2026)
+
+Compared with the source: all 33 concerts (October to January), the price table, the audience rules, contacts, rosters, history and the Hungarian programme for December and January. Fixed:
+
+- The home hero always said "Bilete pe Eventbook", so from 24 December it would have promised tickets that were not on sale.
+- "94 de concerte" in 2025 is "94 de evenimente artistice" in the activity report (page 39 and the conclusions).
+- The 5 October concert continued in the Great Hall. Only the poster says so: read the poster strip too, not just the programme page.
+- Refunds for card and online payments follow the ticket operator's rules (art. 2, par. 4b); the page only covered cash.
+- Hungarian possessives ("híres keringői, polkái és indulói"), the 2024 and 2026 history entries missing in Hungarian, one-name "soliști" in the discography, crowded price headers at 375 px.
+
+How to check faster:
+
+- `preview_evaluate` stops after 15 s. For an audit of all pages start an async function that writes to `window.__R`, return at once, and poll it. One same-origin iframe, set to 375 and then 1440 px wide, covers all 94 pages and the 404 without reloading the tab.
+- To look at several pages in one screenshot, replace the body with same-origin iframes side by side (five at 375 px, or two at 1440 px scaled to 0.66) in a 1920 x 3600 viewport, and set lazy images to eager inside each.
+- Several agents share the preview browser and the scratchpad: open a tab with `reuseExistingTab: false`, pass its `tabId` on every call, and keep files in a folder named after the site.
 
 ## Open placeholders
 

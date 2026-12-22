@@ -84,7 +84,7 @@ export const pagesOf = (lang: Lang) => {
     const name = c ? `${c[lang].title}, ${longDate(lang, c.date)}${c.type === "educativ" ? `, ${atTime(lang, c.time)}` : ""}` : s.nav[r.page]
     const title = r.page === 'home' ? `${s.site}: ${lang === 'ro' ? 'concerte și bilete' : 'hangversenyek és jegyek'}` : `${name} | ${s.site}`
     const description = c
-      ? `${c[lang].title}: ${weekday(lang, c.date)}, ${longDate(lang, c.date)}, ${atTime(lang, c.time)}, ${hallOf(c, lang)}.${c.status ? ` ${s.cancelled}.` : ''}`
+      ? `${c[lang].title}: ${weekday(lang, c.date)}, ${longDate(lang, c.date)}, ${atTime(lang, c.time)}, ${hallOf(c, lang).replace(/^A (?=Kult)/, 'a ')}.${c.status ? ` ${s.cancelled}.` : ''}`
       : DESC[lang][r.page]
     return {
       title,

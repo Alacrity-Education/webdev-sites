@@ -33,7 +33,7 @@ export function Concert({ c, lang }: { c: C; lang: Lang }) {
             <p className="lead">{hallOf(c, lang)}{x.note ? ` · ${x.note}` : ''}</p>
             {!cancelled && (
               <IfPast iso={isoOf(c)} builtAt={BUILT_AT} past={null} ahead={
-                <p className="head-buy"><a className="btn btn-gold" href={EVENTBOOK} rel="noopener">{c.onSale ? s.ticketsOnline : ro ? 'Disponibilitate pe Eventbook' : 'Elérhetőség az Eventbookon'}<span className="sr"> {s.opensEventbook}</span></a></p>} />
+                <p className="head-buy"><a className="btn btn-gold" href={EVENTBOOK} rel="noopener">{c.onSale ? s.ticketsOnline : s.ticketsCheck}<span className="sr"> {s.opensEventbook}</span></a>{c.priceLei && <strong className="head-price">{c.priceLei} {s.lei}</strong>}</p>} />
             )}
             {festival && <p><a href={`${href('festivals', lang)}#silvestri`}>{festival}</a></p>}
           </div>
@@ -71,7 +71,7 @@ export function Concert({ c, lang }: { c: C; lang: Lang }) {
               <div className="buy">
                 <h2>{ro ? 'Bilete' : 'Jegyek'}</h2>
                 {c.priceLei && <p><strong className="price">{c.priceLei} {s.lei}</strong> {ro ? 'preț întreg, după loc' : 'teljes ár, helytől függően'}</p>}
-                <p><a className="btn btn-red" href={EVENTBOOK} rel="noopener">{c.onSale ? s.ticketsOnline : ro ? 'Disponibilitate pe Eventbook' : 'Elérhetőség az Eventbookon'}<span className="sr"> {s.opensEventbook}</span></a></p>
+                <p><a className="btn btn-red" href={EVENTBOOK} rel="noopener">{c.onSale ? s.ticketsOnline : s.ticketsCheck}<span className="sr"> {s.opensEventbook}</span></a></p>
                 <p>{ro ? 'Biletele cu reducere se cumpără doar la casă, până la ora 13:00 în ziua concertului.' : 'Kedvezményes jegy csak a jegyirodában váltható, a hangverseny napján 13 óráig.'} <a href={href('tickets', lang)}>{ro ? 'Prețuri și program' : 'Árak és nyitvatartás'}</a></p>
               </div>} />
           )}

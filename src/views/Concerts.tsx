@@ -13,7 +13,7 @@ export function Concerts({ lang }: { lang: Lang }) {
   return (
     <>
       <PageHead lang={lang} title={ro ? 'Concerte' : 'Hangversenyek'}
-        lead={ro ? 'Decembrie 2026 și ianuarie 2027, la Palatul Culturii. Programul lunii februarie nu este încă anunțat.' : '2026 decembere és 2027 januárja a Kultúrpalotában. A februári műsort még nem hirdették meg.'} />
+        lead={ro ? 'Decembrie 2026 și ianuarie 2027, la Palatul Culturii. Programul lunii februarie nu era anunțat la 22 decembrie 2026.' : '2026 decembere és 2027 januárja a Kultúrpalotában. A februári műsort 2026. december 22-ig még nem hirdették meg.'} />
       <div className="wrap block programme-page">
         <aside className="cals" aria-label={ro ? 'Calendar' : 'Naptár'}>
           <MonthGrid month="2026-12" rows={all} lang={lang} />
@@ -23,7 +23,7 @@ export function Concerts({ lang }: { lang: Lang }) {
           <Programme rows={all} lang={lang} builtAt={BUILT_AT} mode="upcoming" filters headingLevel={2} />
           <p className="aside-note">
             {ro ? `Program preluat la ${longDate(lang, PROGRAMME_AS_OF)}. Pot apărea modificări; varianta la zi este pe ` : `A műsor állapota: ${longDate(lang, PROGRAMME_AS_OF)}. A változtatás jogát fenntartják; a friss műsor: `}
-            <Ext to={`${OFFICIAL}/main/getConcerts`} lang={lang}>{ro ? 'site-ul oficial' : 'hivatalos oldal'}</Ext>.
+            <Ext className="keep" to={`${OFFICIAL}/main/getConcerts`} lang={lang}>{ro ? 'site-ul oficial' : 'hivatalos oldal'}</Ext>.
           </p>
         </div>
       </div>

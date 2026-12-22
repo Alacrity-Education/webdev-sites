@@ -97,7 +97,7 @@ export function Gallery({ lang }: { lang: Lang }) {
             <h2>{ro ? 'Discografie' : 'Diszkográfia'}</h2>
             <ul className="discs">
               {gallery.discs.map(([y, w, c, so, no]) => (
-                <li key={`${y}${w}`}><span>{y}</span><div><strong lang="en">{w}</strong><p>{ro ? 'Dirijor' : 'Vezényel'}: {c}{so ? `; ${ro ? 'soliști' : 'szólisták'}: ${so}` : ''}{no ? ` (${no})` : ''}</p></div></li>
+                <li key={`${y}${w}`}><span>{y}</span><div><strong lang="en">{w}</strong><p>{ro ? 'Dirijor' : 'Vezényel'}: {c}{so ? `; ${String(so).includes(',') ? (ro ? 'soliști' : 'szólisták') : ro ? 'cu' : 'közreműködik:'}${String(so).includes(',') ? ':' : ''} ${so}` : ''}{no ? ` (${no})` : ''}</p></div></li>
               ))}
             </ul>
             <p className="aside-note"><Ext to={gallery.audioPage} lang={lang}>{ro ? 'Fragmente audio pe site-ul oficial' : 'Hangminták a hivatalos oldalon'}</Ext></p>
@@ -166,7 +166,7 @@ export function PublicInfo({ lang }: { lang: Lang }) {
         ))}
         <section>
           <h2>{ro ? 'Contact pentru solicitări' : 'Kérelmek'}</h2>
-          <p>{ro ? 'Margit Szallós-Farkas, secretar artistic, primește solicitările făcute în baza Legii nr. 544/2001: ' : 'Az 544/2001-es törvény szerinti kérelmeket Szallós-Farkas Margit művészeti titkár fogadja: '}<a href="tel:+40265262548">0265 262 548</a>, <a href="mailto:office@filarmonicams.ro">office@filarmonicams.ro</a>.</p>
+          <p>{ro ? 'Szallós-Farkas Margit, secretar artistic, primește solicitările făcute în baza Legii nr. 544/2001: ' : 'Az 544/2001-es törvény szerinti kérelmeket Szallós-Farkas Margit művészeti titkár fogadja: '}<a href="tel:+40265262548">0265 262 548</a>, <a href="mailto:office@filarmonicams.ro">office@filarmonicams.ro</a>.</p>
           <p><Ext to={OFFICIAL} lang={lang}>www.filarmonicams.ro</Ext></p>
         </section>
       </div>

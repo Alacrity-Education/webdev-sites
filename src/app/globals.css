@@ -300,7 +300,7 @@ main:focus { outline: none; }
 .prices td.num { font-weight: 700; }
 @media (max-width: 699px) {
   .prices, .prices caption, .prices thead, .prices tbody { display: block; }
-  .prices tr { display: grid; grid-template-columns: minmax(0, 1fr) 3.4rem 4.4rem 5rem; column-gap: 0.4rem; align-items: end; }
+  .prices tr { display: grid; grid-template-columns: minmax(0, 1fr) 3rem 4rem 5rem; column-gap: 0.7rem; align-items: end; }
   .prices thead tr { border-bottom: 3px solid var(--ink); padding-bottom: 0.4rem; }
   .prices thead th { border: 0; padding: 0; font-size: 0.85rem; line-height: 1.2; white-space: normal; }
   .prices thead th:first-child { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
@@ -308,7 +308,8 @@ main:focus { outline: none; }
   .prices tbody th { grid-column: 1 / -1; width: auto; padding: 0 0 0.25rem; }
   .prices tbody td { padding: 0.2rem 0; line-height: 1.35; }
 }
-.head-buy { margin-top: 1.4rem; }
+.head-buy { margin-top: 1.4rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; }
+.head-price { font: 700 1.35rem var(--display); font-variant-numeric: lining-nums; }
 .getting { display: grid; gap: 2rem; }
 .getting h3 { margin-top: 1.75rem; }
 .getting p { margin-top: 0.7rem; max-width: 38rem; }

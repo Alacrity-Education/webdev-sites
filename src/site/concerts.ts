@@ -52,6 +52,8 @@ export type Row = {
   works: string
   note?: string
   cancelled: boolean
+  onSale: boolean
+  priceLei?: string
   href: string
 }
 export type Group = 'simfonic' | 'cameral' | 'coral' | 'educativ'
@@ -127,6 +129,8 @@ export const toRow = (c: Concert, lang: Lang): Row => {
     works,
     note: x.note,
     cancelled: c.status === 'cancelled',
+    onSale: !!c.onSale,
+    priceLei: c.priceLei,
     href: href('concerts', lang, c.id),
   }
 }
