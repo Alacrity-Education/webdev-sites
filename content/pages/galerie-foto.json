@@ -1,0 +1,71 @@
+{
+  "id": 6,
+  "slug": "galerie-foto",
+  "title": "Galerie foto",
+  "_status": "published",
+  "hero": {
+    "lead": "Casa și bucătăria centrului. Nu arătăm fotografii în care pot fi recunoscute persoanele îngrijite.",
+    "title": "Galerie foto"
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "title": "O masă caldă",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "La aragaz, în bucătăria centrului",
+          "focus": "20% 20%"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Tăvi cu mâncare, în bucătărie"
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Aparatul de închis caserole"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Cămara"
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "La chiuveta din bucătărie"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "Hospice „Alinare Mică”",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Casa și curtea. O zonă a balconului este estompată, pentru intimitate."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "fotografii",
+      "items": [
+        "Camerele, sala de mese și grădina, fără persoane sau cu acordul scris al celor fotografiați"
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Fotografii cu casa și bucătăria Centrului de Îngrijire „Alinare Mică” din Iași."
+  }
+}
