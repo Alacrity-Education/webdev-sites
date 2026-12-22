@@ -88,7 +88,7 @@ main > .block.tone-grey:last-child, main > .block.tone-ink:last-child { margin-b
 .wall :is(h1, h2, a, strong) { color: var(--white); }
 .hero { position: relative; overflow: hidden; }
 .hero .wall { position: relative; padding-block: clamp(2.5rem, 5vw, 4.5rem) calc(10rem + 2vw); }
-.hero-text { width: min(100%, 39rem); }
+.hero-text { width: min(48vw, 39rem); }
 .hero h1 { font-size: clamp(2.75rem, 6vw, 5.4rem); line-height: 0.96; }
 .lead { font-size: clamp(1.125rem, 1.5vw, 1.3125rem); line-height: 1.5; }
 .hero .lead { margin-top: 1.4rem; max-width: 32rem; }

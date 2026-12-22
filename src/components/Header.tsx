@@ -47,7 +47,7 @@ export const Header = ({ nav }: { nav: LinkItem[] }) => {
         >
           {open ? 'Închide' : 'Meniu'}
         </button>
-        <nav id="meniu" aria-label="Meniul principal" data-open={open}>
+        <nav id="meniu" aria-label="Meniul principal" data-open={open} onClick={() => setOpen(false)}>
           <ul>
             {nav.map((l) => (
               <li key={l.href}>
