@@ -1,107 +1,82 @@
 {
-  "id": 21,
+  "id": 6,
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
-  },
+  "slug": "contact",
+  "_status": "published",
+  "updatedAt": "2026-12-22T12:00:00.000Z",
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
+      "blockType": "pageHead",
+      "title": "Contactați-ne",
+      "lead": "Cel mai simplu este să suni la secretariat. Școala este în spatele complexului Carrefour de la TIC-TAC, lângă Liceul „George Călinescu”."
+    },
+    {
+      "blockType": "contact",
+      "rows": [
+        {
+          "label": "Telefon și fax",
+          "value": "0241 518 467",
+          "href": "tel:+40241518467"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Cișmelei nr. 16, Constanța"
+        },
+        {
+          "label": "Secretariat și casierie",
+          "value": "8:00–16:00 / 10:00–18:00",
+          "note": "din regulamentul intern 2025–2026, cu 30 de minute pauză de masă; sună înainte să vii"
+        },
+        {
+          "label": "Autobuze",
+          "value": "liniile 42, 43 și 305",
+          "note": "dintr-un pliant al școlii, fără dată; verifică traseele"
+        },
+        {
+          "label": "E-mail",
+          "value": "drmedrogo@yahoo.com",
+          "href": "mailto:drmedrogo@yahoo.com"
+        },
+        {
+          "label": "Facebook",
+          "value": "Scoala Postliceala Hipocrate Constanta",
+          "note": "numele paginii, cum îl scrie școala"
+        }
+      ],
+      "image": {
+        "$ref": "media/1"
       },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "caption": "Intrarea în școală",
+      "links": [
+        {
+          "label": "Sună la 0241 518 467",
+          "href": "tel:+40241518467"
+        },
+        {
+          "label": "Deschide harta",
+          "href": "https://www.google.com/maps/search/?api=1&query=44.2083598,28.6226263"
+        }
+      ],
+      "todo": "zilele în care secretariatul lucrează cu publicul și adresa paginii de Facebook."
+    },
+    {
+      "blockType": "closing",
+      "title": "Vrei să te înscrii?",
+      "text": "Vezi ce acte intră în dosar și cât costă, apoi sună ca să afli dacă mai sunt locuri.",
+      "links": [
+        {
+          "label": "Acte și taxe",
+          "href": "/inscriere"
+        },
+        {
+          "label": "Calificările",
+          "href": "/calificari"
+        }
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "title": "Contact",
+    "description": "Telefon, adresă, program și hartă: Școala Postliceală Hipocrate, Str. Cișmelei nr. 16, Constanța, 0241 518 467."
+  }
 }
