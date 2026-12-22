@@ -4,6 +4,7 @@ import { SmartLink, type Action } from '@/blocks/Site/shared'
 import { data } from '@/data'
 import { getMenu } from '@/Header/getMenu'
 import type { MenuLink } from '@/Header/SiteMenu'
+import { noBreak } from '@/utilities/noBreak'
 import { OFFICIAL_SITE } from '@/utilities/siteMetadata'
 
 type FooterData = { address: string; contact: Action[]; links: Action[] }
@@ -29,7 +30,7 @@ export async function Footer() {
           <span className="mark" aria-hidden="true" />
           <address>
             <strong>Liceul de Arte „Hariclea Darclée” Brăila</strong>
-            {footer.address}
+            {noBreak(footer.address)}
           </address>
           <Links links={footer.contact} />
         </div>
