@@ -6,40 +6,97 @@
   "updatedAt": "2026-12-22T00:00:00.000Z",
   "meta": {
     "title": "Festivalul „Marin Preda”",
-    "description": "Festivalul Național de Literatură „Marin Preda”, pentru prozatori fără volum publicat: ediția a XV-a, Alexandria și Siliștea Gumești, 2016."
+    "description": "Festivalul Național de Literatură „Marin Preda”, pentru prozatori fără volum publicat: edițiile din 2016, 2018, 2020 și 2023, la Alexandria."
   },
   "hero": {
     "title": "Festivalul Național de Literatură „Marin Preda”",
-    "lead": "Festivalul caută și promovează prozatori de talent care nu au debutat în volum. Pagina oficială numără 15 ediții, între 1982 și 2016.",
+    "lead": "Festivalul caută și promovează prozatori de talent care nu au debutat în volum. Există din 1982; ultima ediție găsită pe site-ul oficial este a XVIII-a, din octombrie 2023.",
     "image": {
       "$ref": "media/13"
     }
   },
   "layout": [
     {
-      "blockType": "prose",
-      "heading": "Ediția a XV-a, 2016",
-      "body": [
-        "Manifestările finale au avut loc pe 22 și 23 septembrie 2016, la Alexandria și la Siliștea Gumești.",
-        "Concurenții au trimis una până la trei proze scurte, de cel mult 20 de pagini. Prozele premiate intrau într-un volum lansat la festival și apăreau în revistele partenere: „Luceafărul de dimineață”, „Argeș”, „Bucureștiul literar și artistic”, „Litere”, „Pro Saeculum” și „Caligraf”."
+      "blockType": "table",
+      "heading": "Ultimele ediții",
+      "head": [
+        "Ediția",
+        "Când",
+        "Premiul „Marin Preda”"
       ],
-      "links": [
+      "rows": [
+        [
+          "a XVIII-a",
+          "11 octombrie 2023, Alexandria",
+          "nepublicat în scris"
+        ],
+        [
+          "a XVII-a",
+          "octombrie 2020",
+          "Dan Bundă, București"
+        ],
+        [
+          "a XVI-a",
+          "10 octombrie 2018, Alexandria și Siliștea-Gumești",
+          "Sorin Iagăru-Dina, Pitești"
+        ],
+        [
+          "a XV-a",
+          "13 octombrie 2016, Alexandria",
+          "Călin G. Rădulescu, București"
+        ]
+      ],
+      "note": "Pagina „Prezentare generală” de pe site-ul oficial numără 15 ediții, până în 2016. Edițiile următoare apar în anunțurile și relatările Centrului."
+    },
+    {
+      "blockType": "links",
+      "heading": "Relatări și premii",
+      "items": [
         {
-          "label": "Regulamentul din 2016",
-          "href": "https://www.culturateleorman.ro/marin-preda/"
+          "label": "Decernarea premiilor, ediția a XVIII-a",
+          "href": "https://www.culturateleorman.ro/decernarea-premiilor-celei-de-a-xviii-a-editie-a-festivalului-national-de-literatura-marin-preda/",
+          "note": "2023, film"
+        },
+        {
+          "label": "Premiile ediției a XVII-a",
+          "href": "https://www.culturateleorman.ro/premiile-festivalul-national-de-literatura-marin-preda/",
+          "note": "2020"
+        },
+        {
+          "label": "Ediția a XVI-a",
+          "href": "https://www.culturateleorman.ro/festivalul-national-de-literatura-marin-preda-editia-xvi-3/",
+          "note": "2018"
+        },
+        {
+          "label": "Premiile ediției a XV-a",
+          "href": "https://www.culturateleorman.ro/premiile-pentru-proza-scurta-acordate-la-cea-de-xv-editie-festivalului-national-de-literatura-marin-preda/",
+          "note": "2016"
         }
       ]
     },
     {
       "blockType": "prose",
-      "heading": "Laureați",
+      "heading": "Cum se participa",
+      "body": [
+        "La edițiile din 2016–2020, concurenții trimiteau pe hârtie una până la trei proze scurte, semnate cu un motto. Prozele premiate intrau într-un volum lansat la festival și apăreau în revistele partenere, printre care „Luceafărul de dimineață”, „Argeș”, „Litere” și „Caligraf”."
+      ],
+      "links": [
+        {
+          "label": "Regulamentul din 2020",
+          "href": "https://www.culturateleorman.ro/wp-content/uploads/2020/05/Festival-literatura-Marin-Preda-XVII.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Laureați mai vechi",
       "body": [
         "Ștefan Vida Marinescu, Dorina Bădescu, Gheorghe Filip și Vasile Delceanu."
       ]
     },
     {
       "blockType": "missing",
-      "body": "dacă festivalul continuă și când are loc ediția următoare. Raportul de activitate pe 2024 îl numără printre reperele Centrului."
+      "body": "dacă festivalul continuă după 2023, când are loc ediția următoare și laureații din 2023."
     }
   ]
 }

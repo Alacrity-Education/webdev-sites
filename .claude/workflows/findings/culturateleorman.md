@@ -27,11 +27,12 @@ Official site: https://www.culturateleorman.ro/ (Romanian only). Facts checked o
 ## Open placeholders
 
 - Public opening hours of the centre and of the school's office
-- School: enrolment period, fees, timetable, teachers; whether Trupa Arhaic and „Scenik” still perform
+- School: enrolment period, fees, timetable, teachers (last admission notice 2022-2023, last published fees 2018); whether Trupa Arhaic and „Scenik” still perform
 - The 2027 calendar; dates of the next festival editions; 2026 winners of Pe Deal la Teleormănel and Teleorman Pop Fest
 - Ensemble: shows, leaders of the groups, how to invite it, how to join the juniors
 - Costume collection: origin, age, number, how to see it; research from 2025 and 2026
-- Declarations of assets and interests; 2026 budget; 2025 activity report; public-information officer
+- „Marin Preda”: whether it goes on after the 18th edition (2023), and the 2023 winners
+- Declarations of assets and interests of the current management; 2026 budget; 2025 activity report; public-information officer
 - The founding year of the centre
 - Caligraf: where to get it in print, subscriptions, address for authors
 
@@ -42,11 +43,16 @@ Official site: https://www.culturateleorman.ro/ (Romanian only). Facts checked o
 - Pop Fest: „Alexandria Pop Fest” from 2016, „Teleorman Pop Fest” now.
 - „Zaharia Stancu”: „1983-2004, 11 editions” on the home page, XII in 2024 and XIII in 2026. XIII is used.
 - „Iată, vin colindătorii” 2026: the notice title says 10, 11 and 24 December, the signed invitation 11, 12 and 24 December.
-  The invitation is used and the page says so. The edition is VIII in 2024, XI in 2025, X in 2026, so no number is shown.
+  The invitation is used and the page says so. The edition is VI in 2022, VII in 2023, VIII in 2024, XI in 2025, X in 2026. X fits the sequence and is used.
+- „Marin Preda”: the general page counts 15 editions up to 2016, but notices cover the 16th (2018), 17th (2020) and 18th (2023).
+  The rules set the 2016 finals for 22-23 September; the report says 13 October, which is used.
+- School: the general page has no dates. Course lengths and the age limit come from the 2022-2023 admission notice.
 - „Zilele” and shows known only from procurement notices are listed as announced; `/evenimente` says where the dates come from.
 
 ## Notes for the next site
 
+- Search the post archive for each topic (`/wp-json/wp/v2/posts?search=...&orderby=date`): the pages in the menu stop at 2016,
+  while newer admission notices and festival reports are only posts. A rule book gives planned dates; look for the report of what took place.
 - The motif is the twisted rope on the carved post in the logo: `public/sfoara*.svg`, used as a CSS mask so it takes the text colour.
 - The logo is traced with `potrace` from the published 1024 px picture, without the text.
 - Photos are linked, except three changed copies: two resized (about 1 MB each) and the magazine cover, rendered from the PDF.

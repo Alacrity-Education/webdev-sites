@@ -9,6 +9,7 @@ export const Picture: React.FC<{ image: Img; eager?: boolean; alt?: string }> = 
     width={image.width}
     height={image.height}
     alt={alt ?? image.alt}
+    className={image.height > image.width ? 'is-portrait' : undefined}
     loading={eager ? 'eager' : 'lazy'}
     fetchPriority={eager ? 'high' : undefined}
     decoding="async"
@@ -47,9 +48,9 @@ export const A: React.FC<{ href: string; className?: string; plain?: boolean; ch
   )
 }
 
-/** Keeps ranges and hyphenated words such as „într-o” on one line, with word joiners. */
+/** Keeps phone numbers, ranges and hyphenated words such as „într-o” on one line, with word joiners. */
 export const keep = (t: string) =>
-  t.replace(/(\d) (?=(lei|ani|MB|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)\b)/g, '$1\u00a0').replace(/ – /g, '\u00a0– ').replace(/([\dIVX])–(?=[\dIVX])/g, '$1\u2060–\u2060').replace(/(\p{L}{1,6})-(?=\p{L}{1,4}(?!\p{L}))/gu, '$1\u2060-\u2060')
+  t.replace(/\b(\d{4}) (\d{3}) (\d{3})\b/g, '$1\u00a0$2\u00a0$3').replace(/\ba (?=[IVX\d]+-a\b)/g, 'a\u00a0').replace(/(\d) (?=(lei|ani|MB|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)\b)/g, '$1\u00a0').replace(/ – /g, '\u00a0– ').replace(/([\dIVX])–(?=[\dIVX])/g, '$1\u2060–\u2060').replace(/(\p{L}{1,6})-(?=\p{L}{1,4}(?!\p{L}))/gu, '$1\u2060-\u2060')
 
 /** Inline marks allowed in content strings: **bold**, *italic*, [text](address). */
 export const Inline: React.FC<{ text: string }> = ({ text }) => (
