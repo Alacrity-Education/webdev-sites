@@ -1,0 +1,99 @@
+{
+  "id": 31,
+  "lang": "hu",
+  "slug": "elonyok",
+  "other": "/avantaje",
+  "title": "Előnyök",
+  "_status": "published",
+  "hero": {
+    "title": "Előnyök",
+    "lead": "Mit mond a cég a faházairól a téglaházhoz képest."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Idő",
+          "text": "Félkész állapotig átlagosan 3-4 hét, az előre gyártott elemeknek köszönhetően."
+        },
+        {
+          "label": "Évszak",
+          "text": "Télen is lehet építkezni."
+        },
+        {
+          "label": "Ár",
+          "text": "A szerződésben rögzített összeg fix, a kivitelezési idő rövid."
+        },
+        {
+          "label": "Munkaterület",
+          "text": "Kevés helyszíni munka, nagyon kevés törmelék, könnyebben szállítható anyagok."
+        },
+        {
+          "label": "Fűtés",
+          "text": "A cég 20-40% megtakarítást jelez: évente kb. 34-90 kWh/m², szemben a téglaház kb. 120-210 kWh/m² értékével."
+        },
+        {
+          "label": "Hely",
+          "text": "Karcsúbb falak, ezért nagyobb hasznos terület."
+        },
+        {
+          "label": "Átalakítás",
+          "text": "A ház könnyen, kis költséggel átalakítható és bővíthető."
+        },
+        {
+          "label": "Áthelyezés",
+          "text": "A gerendaházak szétszerelhetők, és máshol újra összerakhatók."
+        }
+      ],
+      "source": "Az állítások és a számok a cégtől származnak, dátum nélkül. Forrás: [az Előnyök oldal](https://www.tibsil.ro/hu/elonyok.php), 2026. december 22-i állapot."
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "id": "de-ce",
+      "title": "Miért pont faházat?",
+      "drawing": "house-xl",
+      "body": [
+        "A fal- és tetőelemek üzemben készülnek, időjárástól függetlenül. Egy kisebb ház fa részei néhány nap, egy nagyobbé néhány hét alatt összeállnak.",
+        "A fa kevéssé vezeti a hőt (λ = 0,12 W/mK), a szerkezetbe pedig vastag szigetelőrétegek is beférnek.",
+        "A vezetékek elrejthetők a falakban vagy az alap betonjában. A belső burkolatot Ön választja ki: lambéria, csempe, gipszkarton.",
+        "A cég az előkészítés, a tervezés és az egész építkezés alatt tanácsot ad."
+      ],
+      "actions": [
+        {
+          "label": "Mind a 11 érv",
+          "href": "https://www.tibsil.ro/hu/miert-pont-fahazat.php"
+        }
+      ]
+    },
+    {
+      "blockType": "related",
+      "title": "Tovább",
+      "items": [
+        {
+          "label": "Fal-összetétel",
+          "href": "/hu/fal-osszetetel"
+        },
+        {
+          "label": "Így rendelhet",
+          "href": "/hu/igy-rendelhet"
+        },
+        {
+          "label": "Faházak",
+          "href": "/hu/fahazak"
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Kérjen árajánlatot",
+      "text": "Minden háznak külön terve és ára van. Írja meg a cégnek, melyik modell tetszik, mekkora legyen, és hol kell felállítani.",
+      "subject": "Ajánlatkérés",
+      "mail": "Jó napot kívánok!\n\nModell vagy termék: \nMéretek: \nA felállítás helye: \nTelefon: \n\n"
+    }
+  ],
+  "meta": {
+    "description": "A faházak előnyei a Tibsil szerint: kivitelezési idő, fix szerződéses ár, fűtés, átalakítás."
+  }
+}

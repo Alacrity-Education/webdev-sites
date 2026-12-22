@@ -1,0 +1,61 @@
+{
+  "id": 26,
+  "lang": "hu",
+  "slug": "pergolak-teraszok",
+  "other": "/pergole-terase",
+  "title": "Pergolák, teraszok",
+  "_status": "published",
+  "hero": {
+    "title": "Pergolák, teraszok",
+    "parent": {
+      "label": "Termékek",
+      "href": "/hu#produse"
+    },
+    "lead": "14 pergola és 27 terasz a cég munkáiból."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Pergolák",
+      "drawing": "pergola",
+      "body": [
+        "A modellek fényképei [a cég oldalán](https://www.tibsil.ro/hu/pergolak-teraszok.php) láthatók. Itt rajzok állnak a helyükön, amíg a cég kiválasztja a képeket."
+      ]
+    },
+    {
+      "blockType": "models",
+      "list": "pergolas",
+      "id": "pergole"
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Teraszok",
+      "drawing": "terrace",
+      "body": [
+        "A lista három legújabb darabja a Flávia, a Klaudiu és az István."
+      ]
+    },
+    {
+      "blockType": "models",
+      "tone": "pale",
+      "list": "terraces",
+      "id": "terase",
+      "source": "Forrás: [a cég oldala](https://www.tibsil.ro/hu/pergolak-teraszok.php), 2026. december 22-i állapot."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "a pergolák és teraszok méretei. A cég honlapja csak a neveket és a fényképeket közli."
+    },
+    {
+      "blockType": "ask",
+      "title": "Kérjen árajánlatot",
+      "text": "Minden háznak külön terve és ára van. Írja meg a cégnek, melyik modell tetszik, mekkora legyen, és hol kell felállítani.",
+      "subject": "Ajánlatkérés: pergola vagy terasz",
+      "mail": "Jó napot kívánok!\n\nModell vagy termék: pergola vagy terasz\nMéretek: \nA felállítás helye: \nTelefon: \n\n"
+    }
+  ],
+  "meta": {
+    "description": "14 pergola és 27 terasz fából a Tibsiltől."
+  }
+}

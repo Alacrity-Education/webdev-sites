@@ -1,0 +1,44 @@
+{
+  "id": 30,
+  "lang": "hu",
+  "slug": "promociok",
+  "other": "/promotii",
+  "title": "Promóciók",
+  "_status": "published",
+  "hero": {
+    "title": "Promóciók",
+    "lead": "A cég által közzétett árak, ahogyan honlapján 2026. december 22-én szerepeltek."
+  },
+  "layout": [
+    {
+      "blockType": "placeholder",
+      "text": "a promóció időtartama, és hogy az árak tartalmazzák-e az áfát. A cég honlapja ezt nem közli; rendelés előtt kérdezzen rá."
+    },
+    {
+      "blockType": "prices",
+      "kind": "house",
+      "id": "case",
+      "title": "Házak",
+      "note": "A feltüntetett árak kizárólag tájékoztató jellegűek, nem teljes körűek és bizonyos elemeket nem tartalmaznak, ezért nem minősülnek konkrét árajánlatnak. Személyre szabott árajánlatot e-mailben kérhet.",
+      "source": "Forrás: [a cég oldala](https://www.tibsil.ro/hu/promociok.php), 2026. december 22-i állapot."
+    },
+    {
+      "blockType": "prices",
+      "tone": "pale",
+      "kind": "other",
+      "id": "altele",
+      "title": "Fürdődézsa és autóbeálló",
+      "note": "A feltüntetett árak kizárólag tájékoztató jellegűek, nem teljes körűek és bizonyos elemeket nem tartalmaznak, ezért nem minősülnek konkrét árajánlatnak. Személyre szabott árajánlatot e-mailben kérhet."
+    },
+    {
+      "blockType": "ask",
+      "title": "Kérjen árajánlatot",
+      "text": "Minden háznak külön terve és ára van. Írja meg a cégnek, melyik modell tetszik, mekkora legyen, és hol kell felállítani.",
+      "subject": "Ajánlatkérés: promóciós termék",
+      "mail": "Jó napot kívánok!\n\nModell vagy termék: promóciós termék\nMéretek: \nA felállítás helye: \nTelefon: \n\n"
+    }
+  ],
+  "meta": {
+    "description": "A Tibsil által közzétett promóciós árak tíz faházra, a fürdődézsára és a Tudor autóbeállóra, a tartalmuk listájával."
+  }
+}

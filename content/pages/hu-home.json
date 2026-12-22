@@ -1,0 +1,220 @@
+{
+  "id": 18,
+  "lang": "hu",
+  "slug": "home",
+  "other": "/",
+  "title": "Faházak Gyergyószentmiklósról, 1993 óta",
+  "_status": "published",
+  "hero": {
+    "title": "Faházak Gyergyószentmiklósról, 1993 óta",
+    "art": true,
+    "lead": "A Tibsil lakóházakat, hétvégi házakat, kerti házakat, garázsokat, filagóriákat, pergolákat és kerti bútorokat készít fenyőfából.",
+    "actions": [
+      {
+        "label": "Nézze meg a házakat",
+        "href": "/hu/fahazak"
+      },
+      {
+        "label": "Így rendelhet",
+        "href": "/hu/igy-rendelhet"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "id": "produse",
+      "title": "Termékeink",
+      "items": [
+        {
+          "title": "Faházak",
+          "href": "/hu/fahazak",
+          "drawing": "house-m",
+          "count": [
+            "houses"
+          ]
+        },
+        {
+          "title": "Kerti házak",
+          "href": "/hu/kerti-hazak",
+          "drawing": "garden",
+          "count": [
+            "garden"
+          ]
+        },
+        {
+          "title": "Garázsok",
+          "href": "/hu/garazsok",
+          "drawing": "garage",
+          "count": [
+            "garages",
+            "carports"
+          ]
+        },
+        {
+          "title": "Tetőtéri beépítések",
+          "href": "/hu/egyeb-termekek#mansarde",
+          "drawing": "attic",
+          "text": "Tetőterek kialakítása"
+        },
+        {
+          "title": "Pavilonok, filagóriák",
+          "href": "/hu/pavilonok-filagoriak",
+          "drawing": "gazebo",
+          "count": [
+            "pavilions",
+            "gazebos"
+          ]
+        },
+        {
+          "title": "Kerti bútorok",
+          "href": "/hu/kerti-butorok",
+          "drawing": "furniture",
+          "count": [
+            "furniture"
+          ]
+        },
+        {
+          "title": "Pergolák, teraszok",
+          "href": "/hu/pergolak-teraszok",
+          "drawing": "pergola",
+          "count": [
+            "pergolas",
+            "terraces"
+          ]
+        },
+        {
+          "title": "Szaunák",
+          "href": "/hu/szaunak",
+          "drawing": "sauna",
+          "count": [
+            "saunas"
+          ]
+        },
+        {
+          "title": "Fürdődézsa",
+          "href": "/hu/furdodezsa",
+          "drawing": "tub",
+          "count": [
+            "tubs"
+          ]
+        },
+        {
+          "title": "Egyéb termékek",
+          "href": "/hu/egyeb-termekek",
+          "drawing": "play",
+          "text": "Játszóterek, kapuk, lépcsők"
+        }
+      ],
+      "source": "A modellek száma a [cég honlapja](https://www.tibsil.ro/hu/) szerint, 2026. december 22-én."
+    },
+    {
+      "blockType": "cards",
+      "tone": "pale",
+      "title": "Mekkora házat keres?",
+      "text": "Válasszon alapterület szerint. A rajzok a nagyságot mutatják, nem egy adott modellt.",
+      "items": [
+        {
+          "title": "40 m²-ig",
+          "href": "/hu/fahazak#pana-la-40",
+          "drawing": "house-s",
+          "band": 0
+        },
+        {
+          "title": "41–60 m²",
+          "href": "/hu/fahazak#41-60",
+          "drawing": "house-m",
+          "band": 1
+        },
+        {
+          "title": "61–100 m²",
+          "href": "/hu/fahazak#61-100",
+          "drawing": "house-l",
+          "band": 2
+        },
+        {
+          "title": "100 m² felett",
+          "href": "/hu/fahazak#peste-100",
+          "drawing": "house-xl",
+          "band": 3
+        }
+      ]
+    },
+    {
+      "blockType": "prices",
+      "title": "Promóciós ajánlatok",
+      "text": "Három ház közzétett árral, romániai szállítással és összeszereléssel.",
+      "only": [
+        "Casa Praid",
+        "Casa Valentin",
+        "Casa Ella"
+      ],
+      "note": "A feltüntetett árak kizárólag tájékoztató jellegűek, nem teljes körűek és bizonyos elemeket nem tartalmaznak, ezért nem minősülnek konkrét árajánlatnak. Személyre szabott árajánlatot e-mailben kérhet.",
+      "actions": [
+        {
+          "label": "Minden ár",
+          "href": "/hu/promociok"
+        }
+      ],
+      "source": "Forrás: [a Promóciók oldal](https://www.tibsil.ro/hu/promociok.php), 2026. december 22-i állapot."
+    },
+    {
+      "blockType": "steps",
+      "tone": "pale",
+      "title": "Az ötlettől a kész házig",
+      "items": [
+        {
+          "title": "A ház kiválasztása"
+        },
+        {
+          "title": "3D-s vázlatterv"
+        },
+        {
+          "title": "Egyedi árajánlat"
+        },
+        {
+          "title": "Szerződéskötés"
+        },
+        {
+          "title": "Legyártás"
+        },
+        {
+          "title": "Szállítás és összeszerelés"
+        }
+      ],
+      "actions": [
+        {
+          "label": "A lépések részletesen",
+          "href": "/hu/igy-rendelhet"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "A cégről",
+      "photo": "a gyergyószentmiklósi műhely vagy a csapat munka közben",
+      "body": [
+        "A Tibsil Kft. 1993-ban alakult, teljes magántőkével, és kezdettől fogva faszerkezetű épületeket készít.",
+        "Alapítása óta több mint 5000 terméket készített Magyarországra, Olaszországba, Franciaországba, Németországba, Spanyolországba, Belgiumba, Hollandiába, Írországba és Bulgáriába."
+      ],
+      "actions": [
+        {
+          "label": "Rólunk",
+          "href": "/hu/rolunk"
+        }
+      ],
+      "source": "Forrás: [a cég bemutatkozása](https://www.tibsil.ro/hu/index.php), 2026. december 22-i állapot."
+    },
+    {
+      "blockType": "ask",
+      "title": "Kérjen árajánlatot",
+      "text": "Minden háznak külön terve és ára van. Írja meg a cégnek, melyik modell tetszik, mekkora legyen, és hol kell felállítani.",
+      "subject": "Ajánlatkérés",
+      "mail": "Jó napot kívánok!\n\nModell vagy termék: \nMéretek: \nA felállítás helye: \nTelefon: \n\n"
+    }
+  ],
+  "meta": {
+    "title": "Tibsil | Faházak Gyergyószentmiklósról",
+    "description": "A gyergyószentmiklósi Tibsil Kft. 1993 óta készít faházakat, kerti házakat, garázsokat, filagóriákat, pergolákat és kerti bútorokat. Modellek, méretek, árak, elérhetőségek."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": 23,
+  "lang": "hu",
+  "slug": "garazsok",
+  "other": "/garaje-din-lemn",
+  "title": "Garázsok",
+  "_status": "published",
+  "hero": {
+    "title": "Garázsok",
+    "parent": {
+      "label": "Termékek",
+      "href": "/hu#produse"
+    },
+    "lead": "Zárt garázsok és autóbeállók fából."
+  },
+  "layout": [
+    {
+      "blockType": "models",
+      "list": "garages",
+      "id": "garaje",
+      "title": "Garázsok",
+      "text": "A vázlatok minden közzétett méret alaprajzi körvonalát mutatják, az egész listában azonos méretarányban. A méretek a cég honlapjáról valók, milliméterben.",
+      "source": "Forrás: [a cég oldala](https://www.tibsil.ro/hu/garazsok.php), 2026. december 22-i állapot."
+    },
+    {
+      "blockType": "models",
+      "tone": "pale",
+      "list": "carports",
+      "id": "carporturi",
+      "title": "Autóbeállók",
+      "source": "A Tudor autóbeállónak [közzétett promóciós ára](/hu/promociok#altele) is van."
+    },
+    {
+      "blockType": "split",
+      "title": "Így néznek ki",
+      "drawing": "carport",
+      "body": [
+        "A modellek fényképei [a cég oldalán](https://www.tibsil.ro/hu/garazsok.php) láthatók. Itt rajzok állnak a helyükön, amíg a cég kiválasztja a képeket."
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Kérjen árajánlatot",
+      "text": "Minden háznak külön terve és ára van. Írja meg a cégnek, melyik modell tetszik, mekkora legyen, és hol kell felállítani.",
+      "subject": "Ajánlatkérés: garázs vagy autóbeálló",
+      "mail": "Jó napot kívánok!\n\nModell vagy termék: garázs vagy autóbeálló\nMéretek: \nA felállítás helye: \nTelefon: \n\n"
+    }
+  ],
+  "meta": {
+    "description": "Tibsil fagarázsok és autóbeállók: 24 modell a közzétett méretekkel."
+  }
+}

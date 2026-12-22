@@ -1,0 +1,47 @@
+{
+  "id": 27,
+  "lang": "hu",
+  "slug": "szaunak",
+  "other": "/saune-din-lemn",
+  "title": "Szaunák",
+  "_status": "published",
+  "hero": {
+    "title": "Szaunák",
+    "parent": {
+      "label": "Termékek",
+      "href": "/hu#produse"
+    },
+    "lead": "Kerti szaunaházak a közzétett méretekkel."
+  },
+  "layout": [
+    {
+      "blockType": "models",
+      "list": "saunas",
+      "title": "Szaunaházak",
+      "source": "Forrás: [a kerti házak oldala](https://www.tibsil.ro/hu/kerti-hazak.php), 2026. december 22-i állapot."
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "További szaunák",
+      "drawing": "sauna",
+      "body": [
+        "A cég [Szaunák](https://www.tibsil.ro/hu/szaunak.php) oldalán 12 fénykép látható, nevek és méretek nélkül."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "a képeken látható szaunák méretei, felszereltsége és ára."
+    },
+    {
+      "blockType": "ask",
+      "title": "Kérjen árajánlatot",
+      "text": "Minden háznak külön terve és ára van. Írja meg a cégnek, melyik modell tetszik, mekkora legyen, és hol kell felállítani.",
+      "subject": "Ajánlatkérés: szauna",
+      "mail": "Jó napot kívánok!\n\nModell vagy termék: szauna\nMéretek: \nA felállítás helye: \nTelefon: \n\n"
+    }
+  ],
+  "meta": {
+    "description": "Tibsil szaunaházak: Emil, Krisztina és Lux, a közzétett méretekkel."
+  }
+}

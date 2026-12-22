@@ -1,0 +1,65 @@
+{
+  "id": 12,
+  "lang": "ro",
+  "slug": "alte-produse",
+  "other": "/hu/egyeb-termekek",
+  "title": "Alte produse",
+  "_status": "published",
+  "hero": {
+    "title": "Alte produse",
+    "parent": {
+      "label": "Produse",
+      "href": "/#produse"
+    },
+    "lead": "Mansarde, locuri de joacă, garduri, scări și construcții mai rare, până la biserici din lemn."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "mansarde",
+      "title": "Mansarde",
+      "drawing": "attic",
+      "body": [
+        "Firma face acoperișuri, șarpante și mansarde. Cea mai nouă lucrare arătată pe [pagina oficială](https://www.tibsil.ro/mansarde.php) este Mansarda Ialomița."
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Lucrări arătate de firmă",
+      "drawing": "play",
+      "body": [
+        "Fotografiile lor sunt pe [pagina oficială](https://www.tibsil.ro/alte-produse.php)."
+      ]
+    },
+    {
+      "blockType": "list",
+      "tone": "pale",
+      "items": [
+        "Complex de joacă (nou)",
+        "Grajd Eden",
+        "Gard din lemn, două modele",
+        "Scară din lemn Adrian",
+        "Scară din lemn Gal",
+        "Biserica din Deva",
+        "Biserica din Popești-Leordeni",
+        "Ștrand, două lucrări"
+      ],
+      "source": "Sursa: [pagina oficială](https://www.tibsil.ro/alte-produse.php), citită la 22 decembrie 2026."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "dimensiuni și date despre mansarde și despre lucrările de mai sus; pe site-ul oficial au doar nume și fotografii."
+    },
+    {
+      "blockType": "ask",
+      "title": "Cereți o ofertă",
+      "text": "Fiecare casă are planul și prețul ei. Spuneți firmei ce model vă place, ce dimensiuni vreți și unde se montează.",
+      "subject": "Cerere de ofertă",
+      "mail": "Bună ziua,\n\nModelul sau produsul: \nDimensiuni: \nLocalitatea unde se montează: \nTelefon: \n\n"
+    }
+  ],
+  "meta": {
+    "description": "Mansarde, complexe de joacă, garduri, scări și biserici din lemn construite de Tibsil."
+  }
+}
