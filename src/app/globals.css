@@ -61,6 +61,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .sm-burger { min-width: 6.25rem; }
 
 /* First screens */
+.hero-home h1 { font-size: clamp(2rem, 4vw, 3rem); }
 .hero .lead { margin-top: 1.125rem; }
 .hero .actions { margin-top: 1.75rem; }
 .hero-plain { padding-top: clamp(2rem, 4vw, 3.5rem); }
