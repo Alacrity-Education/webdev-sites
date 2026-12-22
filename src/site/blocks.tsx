@@ -268,6 +268,7 @@ const PriceTable = async () => (
               <th scope="row">
                 {l.short}
                 {l.prices && <span className="note">{l.prices.title}</span>}
+                {l.prices?.note && <span className="note">{l.prices.note}</span>}
               </th>
               {l.prices ? (
                 COLUMNS.map(([k, label]) => (

@@ -70,3 +70,10 @@ The header text has no date, so nobody can tell which version is newer. The othe
 - `site-menu.css` can load after the site's CSS. Set the `--sm-*` colours on `.site-header .sm`, not on `.sm`.
 - Six groups and a button fit at 1024 px only with a tighter header (last block of `globals.css`).
 - Before starting a preview server, check that the port is free: with a taken port, the crawl silently tested another site.
+
+## Fixes after the independent check, 22 December 2026
+
+- "La 22 decembrie 2026, muzeele nu aveau anunțat…" is now "Niciun eveniment viitor anunțat la ultima verificare…, 22 decembrie 2026". The date is not computed in the browser on purpose: it says when a person last checked.
+- `prices.note` in `content/locations/` explains why Galeria has 2025 prices (page title 2025, menu 2026). Shown on `/program-si-tarife` and on the museum's page.
+- The upper storey of the Irimescu museum: both years (around 1890 and 1909) are on the same official front page. The step now says so.
+- The footer named one of four official sites. It names the three that may be read and points to `/contact` for Muzeul Apelor.

@@ -31,8 +31,11 @@ export const SiteFooter = () => (
       <p className="unofficial">
         <Mark />
         <span>
-          Propunere de redesign realizată de Alacrity. Site neoficial; site-ul oficial:{' '}
-          <a href="https://ionirimescu.wordpress.com">https://ionirimescu.wordpress.com</a>
+          Propunere de redesign realizată de Alacrity. Site neoficial; site-urile oficiale:{' '}
+          <a href="https://ionirimescu.wordpress.com">Muzeul Ion Irimescu</a>,{' '}
+          <a href="https://mihailsadoveanu.wordpress.com">Casa Sadoveanu</a>,{' '}
+          <a href="https://galeriaoamenilordeseama.wordpress.com">Galeria Oamenilor de Seamă</a>. Pentru Muzeul
+          Apelor vedeți <Link href="/contact">pagina de contact</Link>.
         </span>
       </p>
     </div>

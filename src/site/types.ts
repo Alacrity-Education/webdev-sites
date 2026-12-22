@@ -19,6 +19,7 @@ export type Step = { year: string; text: string }
 
 export type Prices = {
   title: string
+  note?: string
   adult: string
   pupil: string
   senior: string

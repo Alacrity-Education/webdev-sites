@@ -88,6 +88,7 @@ export default async function MuseumPage({ params }: Args) {
                 ) : (
                   <Todo text={l.pricesTodo ?? 'tarifele'} />
                 )}
+                {l.prices?.note && <p className="note">{l.prices.note}</p>}
                 <Go href="/program-si-tarife#tarife" label="Toate tarifele și gratuitățile" />
               </dd>
             </div>
