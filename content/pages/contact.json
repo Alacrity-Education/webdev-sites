@@ -1,107 +1,61 @@
 {
-  "id": 21,
+  "id": 11,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Contact TF Lavanda: str. Principală nr. 253E, Căpușu Mare, județul Cluj, telefon 0264 350 290, mobil 0745 642 869, office@tflavanda.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Producție și birouri în Căpușu Mare, județul Cluj.",
+    "actions": [
+      {
+        "label": "Sunați: 0264 350 290",
+        "href": "tel:+40264350290"
+      },
+      {
+        "label": "Cere ofertă",
+        "href": "/cerere-oferta"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon și fax",
+          "value": "[0264 350 290](tel:+40264350290)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0745 642 869](tel:+40745642869)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@tflavanda.ro](mailto:office@tflavanda.ro)"
+        },
+        {
+          "label": "Punct de lucru: producție și birouri",
+          "value": "Str. Principală nr. 253E, Căpușu Mare, jud. Cluj\n[Satul Căpușu Mare pe hartă](https://www.openstreetmap.org/search?query=C%C4%83pu%C8%99u%20Mare%2C%20Cluj)"
+        },
+        {
+          "label": "Date de firmă",
+          "value": "SC TF LAVANDA SRL, RO17985470, J12/3425/2005, capital social 200 RON"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "source",
+      "text": "Numărul 253E este cel din pagina de contact și din pliantul firmei. În coloana cu date de contact a site-ului oficial apare nr. 252A. Sunați înainte de a veni."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Firma nu publică un orar pe site. Stabiliți ora vizitei la telefon."
+    }
+  ]
 }
