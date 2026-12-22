@@ -62,7 +62,8 @@ export default async function Home() {
       <section className="wrap band">
         <h2>Biserici de lemn clujene</h2>
         <p>
-          Județul Cluj are 77 de biserici de lemn vechi pe Lista Monumentelor Istorice. Cercetătorii Centrului le
+          Județul Cluj are 77 de biserici de lemn vechi pe Lista Monumentelor Istorice, potrivit{' '}
+          <a href="/cercetare/biserici-de-lemn">pliantului Centrului</a>. Cercetătorii Centrului le
           descriu, una câte una: istoric, arhitectură, pictură și stare de conservare.
         </p>
         <ul className="churches four">

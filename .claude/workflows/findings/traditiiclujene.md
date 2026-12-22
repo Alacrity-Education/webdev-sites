@@ -39,6 +39,7 @@ No upcoming event was published on 22 December 2026; the site says so and shows 
 ## Differences between official pages, and what was used
 
 - Name: older pages and documents carry the name used until 2025. The new name is used; the old one is mentioned once on `/despre-noi`.
+- „etajul VI, aripa de vest”: the job notices give the seat this way („etaj 6, aripa de Vest”). „77 de biserici”: the text of the leaflet page.
 - Phone: the contact page gives the mobile number, the 2026 organisation rules also give the landline 0264 597 781. Both are on `/contact`.
 - The Feleacu notice names another music director for that evening. Elsewhere in 2026 the conductor is Tudor Căucean.
 - Târgușor church: the article gives three possible dates, so the card says „datare disputată”.
