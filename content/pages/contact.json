@@ -1,107 +1,64 @@
 {
-  "id": 21,
+  "id": 8,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Sediul fundației este în București, sector 1."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Adresă",
+          "value": "Strada Căldărușani nr. 9, sector 1, București\n[Vezi pe hartă](https://www.openstreetmap.org/search?query=Strada%20C%C4%83ld%C4%83ru%C8%99ani%209%2C%20Bucure%C8%99ti)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[fundatiaanaaslan@yahoo.com](mailto:fundatiaanaaslan@yahoo.com)"
+        },
+        {
+          "label": "Fax",
+          "value": "+40 214 109 034"
+        },
+        {
+          "label": "Facebook",
+          "value": "[Fundația Ana Aslan](https://www.facebook.com/Fundatia.Ana.Aslan1990)"
+        },
+        {
+          "label": "CUI",
+          "value": "3739564"
+        },
+        {
+          "label": "IBAN",
+          "value": "RO76 RNCB 0086 0046 6753 0001, BCR, sucursala Grivița"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "telefon și program",
+      "text": "Un număr de telefon fix al fundației și programul de lucru cu publicul."
+    },
+    {
+      "blockType": "prose",
+      "id": "redirectionare",
+      "title": "Redirecționează 3,5% din impozitul pe venit",
+      "tone": "pale",
+      "text": [
+        "Poți direcționa către fundație 3,5% din impozitul pe venit, completând formularul online."
+      ],
+      "actions": [
+        {
+          "label": "Completează formularul",
+          "href": "https://formular230.ro/fundatia-ana-aslan"
+        }
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "Contact Fundația „Ana Aslan”: Strada Căldărușani nr. 9, sector 1, București, e-mail, fax, CUI, IBAN și redirecționarea a 3,5% din impozit."
+  }
 }

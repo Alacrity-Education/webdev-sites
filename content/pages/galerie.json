@@ -1,0 +1,154 @@
+{
+  "id": 6,
+  "slug": "galerie",
+  "title": "Galerie",
+  "_status": "published",
+  "hero": {
+    "title": "Galerie",
+    "lead": "Fotografii de la congrese, gale și simpozioane și imagini din colecția personală a fundației."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "id": "colectie",
+      "title": "Colecția personală a fundației",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/7"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate cele 173 de fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/colectie.html"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "id": "albume",
+      "tone": "pale",
+      "title": "Albume",
+      "intro": [
+        "Albumele se deschid pe site-ul oficial."
+      ],
+      "items": [
+        {
+          "title": "Congresul din 2024",
+          "meta": "270 de fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/congres16.html",
+          "image": {
+            "$ref": "media/19"
+          }
+        },
+        {
+          "title": "Gala Ana Aslan 2024",
+          "meta": "96 de fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/gala2024.html",
+          "image": {
+            "$ref": "media/14"
+          }
+        },
+        {
+          "title": "Congresul din 2023",
+          "meta": "166 de fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/202311.html",
+          "image": {
+            "$ref": "media/20"
+          }
+        },
+        {
+          "title": "Simpozion la Casa monument istoric Ana Aslan",
+          "meta": "17 iunie 2023, 28 de fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/202306.html",
+          "image": {
+            "$ref": "media/21"
+          }
+        },
+        {
+          "title": "Masa rotundă „Primăvara la Brăila”",
+          "meta": "25 februarie 2023, 55 de fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/202302.html",
+          "image": {
+            "$ref": "media/22"
+          }
+        },
+        {
+          "title": "Congresul din 2019",
+          "meta": "150 de fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/congres11.html",
+          "image": {
+            "$ref": "media/23"
+          }
+        },
+        {
+          "title": "Congresul din 2018",
+          "meta": "50 de fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/congres10.html",
+          "image": {
+            "$ref": "media/24"
+          }
+        },
+        {
+          "title": "Congresul din 2017",
+          "meta": "56 de fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/congres9.html",
+          "image": {
+            "$ref": "media/25"
+          }
+        },
+        {
+          "title": "Evenimente din 2017",
+          "meta": "42 de fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/2017.html",
+          "image": {
+            "$ref": "media/26"
+          },
+          "focus": "50% 72%"
+        },
+        {
+          "title": "Întâlniri de lucru ale fundației",
+          "meta": "2 fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/fundatie.html",
+          "image": {
+            "$ref": "media/27"
+          }
+        },
+        {
+          "title": "Lansarea cărții „In Memoriam”",
+          "meta": "50 de fotografii",
+          "href": "https://fundatiaanaaslan.ro/galerie/141203.html",
+          "image": {
+            "$ref": "media/28"
+          }
+        },
+        {
+          "title": "Obiecte dăruite Muzeului Brăila",
+          "meta": "Donația fundației",
+          "href": "https://fundatiaanaaslan.ro/galerie/muzeubraila.html",
+          "image": {
+            "$ref": "media/11"
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Galeria foto a Fundației „Ana Aslan”: colecția personală, congresele din 2017 până în 2024, Gala Ana Aslan și simpozioane."
+  }
+}
