@@ -11,7 +11,7 @@
   "hero": {
     "title": "Certificat de status profesional",
     "group": "Certificate",
-    "lead": "Dosarul pentru certificatul de status profesional curent. Taxa este de 100 lei."
+    "lead": "Dosarul pentru certificatul de status profesional curent. Taxa este de {{fees.rows.2.1}}."
   },
   "layout": [
     {
@@ -31,7 +31,7 @@
         "Cartea de muncă, în copie legalizată sau „conform cu originalul”; contractul individual de muncă și actele adiționale, în copie legalizată sau „conform cu originalul”; extrasul ReviSal semnat, parafat și înregistrat de unitatea care îl eliberează.",
         "Cazierul judiciar: original.",
         "Copia simplă a certificatului de membru, dacă sunteți deja membru.",
-        "Dovada plății taxei de 100 lei, în contul {{accounts.0.iban}}, deschis la BRD."
+        "Dovada plății taxei de {{fees.rows.2.1}}, în contul {{accounts.0.iban}}, deschis la BRD."
       ],
       "note": "Documentele se aduc în original, pentru confruntare. Dacă nu se poate, se aduce copie legalizată de notar. Sursa: [pagina filialei]({{pages.status}})."
     },
