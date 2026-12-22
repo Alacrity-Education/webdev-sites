@@ -62,6 +62,7 @@ main p { max-width: 62ch; }
 .head > p { font-size: 1.1875rem; }
 .block { padding-block: clamp(2.25rem, 5vw, 4rem); }
 .head + .block { padding-top: 1rem; }
+.head:last-child { padding-bottom: clamp(3rem, 8vw, 6rem); }
 .tint { background: var(--tint); }
 .two, .three, .split, .groups { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; align-items: start; }
 .two > *, .three > *, .split > *, .groups > * { min-width: 0; }

@@ -62,7 +62,7 @@ export default function Home() {
         <div className="wrap block two">
           <div>
             <h2>Pentru transportatori</h2>
-            <p>De la noi luați și:</p>
+            <p>Găsiți la noi și:</p>
             <ul className="list">
               <li>diagrame și role termosensibile pentru tahograf</li>
               <li>echipament ADR</li>

@@ -22,7 +22,7 @@ export default function Itp() {
           <h2>La cât timp se face ITP</h2>
           <p className="notice">
             Intervalele sunt cele de pe <Out href={pages.itp}>pagina ITP a firmei</Out>, care nu are dată (citită la 22 decembrie 2026).
-            Regulile se pot schimba: confirmați la <Tel /> înainte să vă bazați pe ele.
+            Regulile pot fi altele acum: confirmați la <Tel /> înainte să vă bazați pe ele.
           </p>
           {intervals.map((g) => (
             <table key={g.title}>
