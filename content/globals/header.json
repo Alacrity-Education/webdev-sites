@@ -1,1008 +1,254 @@
 {
-  "id": 1,
-  "enableHighlightButton": false,
-  "enableHighlightBanner": false,
-  "highlightBanner": {
-    "bannerText": null
-  },
-  "highlightButton": {
-    "link": {
-      "type": "custom",
-      "newTab": null,
-      "reference": {
-        "relationTo": "pages",
-        "value": {
-          "$ref": "pages/1"
-        }
-      },
-      "url": "https://donate.alacrity.ro",
-      "label": "Donate",
-      "appearance": "primary"
-    }
-  },
-  "navItems": [
+  "items": [
     {
-      "id": "6acfa7829bddb5f15a3b047c",
-      "itemType": "link",
-      "label": null,
-      "appearance": "default",
-      "columns": [],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
+      "label": "Avizări – Acreditări",
+      "children": [
+        {
+          "label": "Prezentare și comisii",
+          "href": "/avizari-acreditari"
         },
-        "url": null,
-        "label": "Home",
-        "appearance": "default"
-      }
+        {
+          "label": "Certificatul de membru CMR",
+          "href": "/avizari-acreditari/certificatul-de-membru"
+        },
+        {
+          "label": "CM cu personalitate juridică",
+          "href": "/avizari-acreditari/cabinete-cu-personalitate-juridica"
+        },
+        {
+          "label": "CM fără personalitate juridică",
+          "href": "/avizari-acreditari/cabinete-fara-personalitate-juridica"
+        },
+        {
+          "label": "Cotizația de membru CMR",
+          "href": "/avizari-acreditari/cotizatia"
+        },
+        {
+          "label": "Exercitarea profesiei de medic",
+          "href": "/avizari-acreditari/exercitarea-profesiei"
+        },
+        {
+          "label": "Înființarea cabinetelor medicale",
+          "href": "/avizari-acreditari/infiintarea-cabinetelor"
+        },
+        {
+          "label": "Înscrierea în CMR-CT",
+          "href": "/avizari-acreditari/inscrierea"
+        },
+        {
+          "label": "Reavizarea certificatului de membru",
+          "href": "/avizari-acreditari/avizul-anual"
+        },
+        {
+          "label": "Transfer CMR alt județ",
+          "href": "/avizari-acreditari/transfer"
+        },
+        {
+          "label": "Formulare utile",
+          "href": "/avizari-acreditari/formulare"
+        }
+      ]
     },
     {
-      "id": "6a948439d2dc770fe20c1a6a",
-      "itemType": "parent",
-      "label": "Learn More",
-      "appearance": "default",
-      "columns": [
+      "label": "Despre CMR-CT",
+      "children": [
         {
-          "id": "6a948450d2dc770fe20c1a6b",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a948460d2dc770fe20c1a6c",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "About Us",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Learn about what Alacrity Education is and what it does",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/3"
-                  }
-                },
-                "url": null
-              }
-            },
-            {
-              "id": "6a948487d2dc770fe20c1a6d",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Meet the Team",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity is run almost entirely by students and recent graduates who volunteer their time. Here's who's behind the projects.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/5"
-                  }
-                },
-                "url": null
-              }
-            }
-          ]
+          "label": "Cine suntem",
+          "href": "/despre"
+        },
+        {
+          "label": "Activități ale CMR-CT",
+          "href": "/despre#activitati"
+        },
+        {
+          "label": "Codul deontologic al CMR",
+          "href": "/despre/statut-cod-regulamente#cod"
+        },
+        {
+          "label": "Despre CMR",
+          "href": "/despre#cmr"
+        },
+        {
+          "label": "Istoric",
+          "href": "/despre#istoric"
+        },
+        {
+          "label": "Regulamente CMR-CT",
+          "href": "/despre/statut-cod-regulamente#regulamente"
+        },
+        {
+          "label": "Statutul CMR",
+          "href": "/despre/statut-cod-regulamente"
+        },
+        {
+          "label": "Sediul CMR-CT",
+          "href": "/contact#sediu"
         }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
+      ]
     },
     {
-      "id": "6a9484c1d2dc770fe20c1a71",
-      "itemType": "parent",
-      "label": "Projects",
-      "appearance": "default",
-      "columns": [
+      "label": "EMC",
+      "children": [
         {
-          "id": "6a9484c1d2dc770fe20c1a72",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a9484c1d2dc770fe20c1a74",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity Education Center for Culture and Technology",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Click here to learn more about the first open access lab in Romania",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/19"
-                  }
-                },
-                "url": null
-              }
-            }
-          ]
+          "label": "Reguli și credite",
+          "href": "/emc"
         },
         {
-          "id": "6a9484c1d2dc770fe20c1a75",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a9484c1d2dc770fe20c1a76",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity AirBox V2",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Open-source air quality measurement framework. ",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/13"
-                  }
-                },
-                "url": null
-              }
-            },
-            {
-              "id": "6a9484c1d2dc770fe20c1a77",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "SPINSPINSPIN",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Compact no-compromise ESC build",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://wiki.alacrity.ro/en/Projects/spinspinspin"
-              }
-            }
-          ]
+          "label": "Cursuri și manifestări",
+          "href": "/emc/cursuri"
+        },
+        {
+          "label": "Decizia CMR nr. 12 din 29.06.2018",
+          "href": "/emc#decizia"
+        },
+        {
+          "label": "Furnizori și publicații EMC",
+          "href": "/emc#furnizori"
         }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
+      ]
     },
     {
-      "id": "6accb6dd789753224d08b33b",
-      "itemType": "parent",
-      "label": "Events",
-      "appearance": "default",
-      "columns": [
+      "label": "Legislație",
+      "children": [
         {
-          "id": "6accb6f3789753224d08b33c",
-          "heading": "Latest Events",
-          "links": [
-            {
-              "id": "6accb716789753224d08b33e",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h3",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "EcoCrafting",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Recycle ceramics into glazes",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "url": null
-              }
-            },
-            {
-              "id": "6accb6f8789753224d08b33d",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "AirBox Bootcamp ",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Our full fledged STEAM-intensive engineering bootcamp",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/14"
-                  }
-                },
-                "url": null
-              }
-            }
-          ]
-        }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
+          "label": "Acte actuale",
+          "href": "/legislatie"
         },
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
+        {
+          "label": "Adrese",
+          "href": "https://www.cmr-ct.ro/legislatie/adrese",
+          "external": true
+        },
+        {
+          "label": "Coduri",
+          "href": "https://www.cmr-ct.ro/legislatie/coduri",
+          "external": true
+        },
+        {
+          "label": "Decizii",
+          "href": "https://www.cmr-ct.ro/legislatie/decizii-2008",
+          "external": true
+        },
+        {
+          "label": "Ghiduri clinice",
+          "href": "https://www.cmr-ct.ro/legislatie/ghiduri-clinice",
+          "external": true
+        },
+        {
+          "label": "Hotărâri",
+          "href": "https://www.cmr-ct.ro/legislatie/hotarari",
+          "external": true
+        },
+        {
+          "label": "Legi",
+          "href": "https://www.cmr-ct.ro/legislatie/legi",
+          "external": true
+        },
+        {
+          "label": "Norme",
+          "href": "https://www.cmr-ct.ro/legislatie/norme",
+          "external": true
+        },
+        {
+          "label": "Ordine",
+          "href": "https://www.cmr-ct.ro/legislatie/ordine",
+          "external": true
+        },
+        {
+          "label": "Ordonanțe",
+          "href": "https://www.cmr-ct.ro/legislatie/ordonante",
+          "external": true
+        },
+        {
+          "label": "Ordonanțe de urgență",
+          "href": "https://www.cmr-ct.ro/legislatie/ordonante-de-urgenta",
+          "external": true
+        },
+        {
+          "label": "Regulamente",
+          "href": "https://www.cmr-ct.ro/legislatie/regulamente",
+          "external": true
+        },
+        {
+          "label": "Statut",
+          "href": "https://www.cmr-ct.ro/legislatie/statut",
+          "external": true
+        }
+      ]
     },
     {
-      "id": "6a9af127c6cc1fcf30ec49d0",
-      "itemType": "parent",
-      "label": "Contribute",
-      "appearance": "default",
-      "columns": [
+      "label": "Organigramă",
+      "children": [
         {
-          "id": "6a9af147c6cc1fcf30ec49d1",
-          "heading": "As an Individual",
-          "links": [
-            {
-              "id": "6a9af163c6cc1fcf30ec49d2",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Become a Partner",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Contact us and help with your skills from any domain or culture (be a Speaker, Mentor, etc.).",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?contact"
-              }
-            },
-            {
-              "id": "6accb806789753224d08b342",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Donate directly.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "One time or recurring donations though our donation partner.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=personal&where=ro&method=direct_donation"
-              }
-            },
-            {
-              "id": "6accb8c0789753224d08b344",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Redirect 3.5%",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "If you are from Romania, you can redirect 3.5% from taxes free of charge to support any NGO.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/23"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=personal&where=ro"
-              }
-            }
-          ]
+          "label": "Biroul Executiv al CMR-CT",
+          "href": "/organigrama"
         },
         {
-          "id": "6a9af170c6cc1fcf30ec49d3",
-          "heading": "As a Company",
-          "links": [
-            {
-              "id": "6a9af170c6cc1fcf30ec49d4",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Support us with infrastructure",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Help us build the open education and research infrastructure",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=sponsorship_contract"
-              }
-            },
-            {
-              "id": "6accb8b5789753224d08b343",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Donate directly",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Through our partner on the donate.alacrity.ro website",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=bank_transfer"
-              }
-            },
-            {
-              "id": "6accb915789753224d08b345",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Redirect up to 20%",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "As a company in Romania you can redirect up to 20% of taxes on profit totally free of charge.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=form177"
-              }
-            }
-          ]
+          "label": "Membrii în Consiliul CMR-CT",
+          "href": "/organigrama#consiliu"
+        },
+        {
+          "label": "Membrii în AG a CMR",
+          "href": "/organigrama#adunarea-generala"
+        },
+        {
+          "label": "Comisia de Disciplină",
+          "href": "/organigrama#disciplina"
+        },
+        {
+          "label": "Comisia de cenzori",
+          "href": "/organigrama#cenzori"
+        },
+        {
+          "label": "Comisia de imagine și relații",
+          "href": "/organigrama#imagine"
+        },
+        {
+          "label": "Comisii de specialitate",
+          "href": "/organigrama/comisii-de-specialitate"
+        },
+        {
+          "label": "Departamente",
+          "href": "/organigrama/departamente"
         }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": "Contribute",
-        "appearance": "default"
-      }
+      ]
     },
     {
-      "id": "6a9484d5d2dc770fe20c1a7f",
-      "itemType": "link",
-      "label": null,
-      "appearance": "default",
-      "columns": [],
-      "link": {
-        "type": "custom",
-        "newTab": true,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
+      "label": "Noutăți",
+      "children": [
+        {
+          "label": "Anunțuri valabile",
+          "href": "/noutati"
         },
-        "url": "https://blog.alacrity.ro",
-        "label": "Blog",
-        "appearance": "default"
-      }
+        {
+          "label": "Știri",
+          "href": "/noutati#stiri"
+        },
+        {
+          "label": "Manifestări medicale",
+          "href": "/emc/cursuri#viitoare"
+        },
+        {
+          "label": "Concursuri și posturi",
+          "href": "/noutati/concursuri"
+        },
+        {
+          "label": "Adunări generale și alegeri",
+          "href": "/noutati/adunari-si-alegeri"
+        },
+        {
+          "label": "Toate postările din 2009 încoace",
+          "href": "/noutati/arhiva"
+        }
+      ]
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
     }
   ],
-  "updatedAt": "2026-11-07T12:56:29.508Z",
-  "createdAt": "2026-08-30T19:30:19.300Z",
-  "globalType": "header"
+  "cta": {
+    "label": "Pentru pacienți",
+    "href": "/pacienti"
+  }
 }

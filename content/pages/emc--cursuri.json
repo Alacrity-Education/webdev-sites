@@ -1,0 +1,39 @@
+{
+  "id": 16,
+  "slug": "emc/cursuri",
+  "title": "Cursuri și manifestări medicale",
+  "_status": "published",
+  "hero": {
+    "title": "Cursuri și manifestări medicale",
+    "lead": "Webinare, conferințe și campanii anunțate de colegiu. Când o manifestare s-a încheiat, trece singură la cele trecute.",
+    "parent": {
+      "label": "EMC",
+      "href": "/emc"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "events",
+      "title": "Urmează sau în desfășurare",
+      "id": "viitoare",
+      "show": "next",
+      "note": "Verificat la 22 decembrie 2026. Majoritatea manifestărilor au alți organizatori; înscrierea și taxele țin de ei."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "cursurile proprii din 2027",
+      "text": "Colegiul nu a anunțat cursuri proprii pentru 2027. Pentru întrebări despre cursurile colegiului: [cursuri@app.cmr-ct.ro](mailto:cursuri@app.cmr-ct.ro)."
+    },
+    {
+      "blockType": "events",
+      "title": "Au avut loc sau au fost anunțate",
+      "id": "trecute",
+      "show": "past",
+      "tone": "pale",
+      "note": "Creditele apar numai unde le menționează anunțul."
+    }
+  ],
+  "meta": {
+    "description": "Calendarul cursurilor, webinarelor și conferințelor anunțate de Colegiul Medicilor Constanța, cu date, loc și credite EMC."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": 21,
+  "slug": "noutati",
+  "title": "Noutăți",
+  "_status": "published",
+  "hero": {
+    "title": "Anunțuri și știri",
+    "lead": "Întâi ce rămâne valabil, apoi știrile. Cursurile au [calendarul lor](/emc/cursuri)."
+  },
+  "layout": [
+    {
+      "blockType": "news",
+      "title": "Anunțuri valabile",
+      "id": "anunturi",
+      "tag": "anunturi"
+    },
+    {
+      "blockType": "news",
+      "title": "Știri",
+      "id": "stiri",
+      "tag": "stiri",
+      "tone": "pale"
+    },
+    {
+      "blockType": "links",
+      "title": "Alte noutăți",
+      "items": [
+        {
+          "label": "Cursuri și manifestări medicale",
+          "href": "/emc/cursuri"
+        },
+        {
+          "label": "Concursuri și posturi",
+          "href": "/noutati/concursuri"
+        },
+        {
+          "label": "Adunări generale și alegeri",
+          "href": "/noutati/adunari-si-alegeri"
+        },
+        {
+          "label": "Toate postările din 2009 încoace",
+          "href": "/noutati/arhiva"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Anunțurile valabile și știrile Colegiului Medicilor Constanța: obligații noi, documente, campanii, chestionare."
+  }
+}

@@ -1,107 +1,124 @@
 {
-  "id": 21,
+  "id": 27,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Secretariatul și casieria au program diferit.",
+    "actions": [
+      {
+        "label": "Formulare utile",
+        "href": "/avizari-acreditari/formulare"
+      },
+      {
+        "label": "Conturi pentru cotizație",
+        "href": "/avizari-acreditari/cotizatia#conturi"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "facts",
+      "title": "Sediul CMR-CT",
+      "id": "sediu",
+      "items": [
+        {
+          "label": "Adresa",
+          "value": "Str. Doinei nr. 2, et. 1, ap. 1-2, 900742 Constanța\n[Caută adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+Doinei+2+Constanta)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0241 510 098](tel:+40241510098)"
+        },
+        {
+          "label": "E-mail secretariat",
+          "value": "[secretariat@app.cmr-ct.ro](mailto:secretariat@app.cmr-ct.ro)"
+        },
+        {
+          "label": "E-mail cursuri",
+          "value": "[cursuri@app.cmr-ct.ro](mailto:cursuri@app.cmr-ct.ro)"
+        }
+      ]
+    },
+    {
+      "blockType": "office",
+      "title": "Program obișnuit",
+      "id": "program",
+      "tone": "pale"
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de sărbători 2026–2027",
+      "text": "La 22 decembrie 2026, colegiul nu anunțase programul dintre Crăciun și Anul Nou. Ultima pauză anunțată a fost 25.12.2025 – 04.01.2026. Sunați înainte de a veni."
+    },
+    {
+      "blockType": "links",
+      "title": "Instituții",
+      "id": "institutii",
+      "items": [
+        {
+          "label": "Casa Națională de Asigurări de Sănătate",
+          "href": "https://www.cnas.ro/"
+        },
+        {
+          "label": "Ministerul Sănătății",
+          "href": "https://www.ms.ro/"
+        },
+        {
+          "label": "Colegiul Medicilor din România",
+          "href": "https://www.cmr.ro/"
+        },
+        {
+          "label": "Colegiul Medicilor București",
+          "href": "https://www.cmb.ro/"
+        },
+        {
+          "label": "Casa de Asigurări de Sănătate a Municipiului București",
+          "href": "https://www.casmb.ro/"
+        },
+        {
+          "label": "Centrul Național de Perfecționare Postuniversitară",
+          "href": "https://www.perfmed.ro/"
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "title": "Universități de medicină",
+      "items": [
+        {
+          "label": "Universitatea „Ovidius” Constanța",
+          "href": "https://www.univ-ovidius.ro/"
+        },
+        {
+          "label": "U.M.F. „Carol Davila” București",
+          "href": "https://www.umfcd.ro/"
+        },
+        {
+          "label": "U.M.F. „Grigore T. Popa” Iași",
+          "href": "https://www.umfiasi.ro/"
+        },
+        {
+          "label": "U.M.F. „Iuliu Hațieganu” Cluj-Napoca",
+          "href": "https://www.umfcluj.ro/"
+        },
+        {
+          "label": "U.M.F. „Victor Babeș” Timișoara",
+          "href": "https://www.umft.ro/"
+        },
+        {
+          "label": "U.M.F. Craiova",
+          "href": "https://www.umfcv.ro/"
+        },
+        {
+          "label": "U.M.F.S.T. „George Emil Palade” Târgu Mureș",
+          "href": "https://www.umfst.ro/"
+        }
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "Adresa, telefonul, e-mailul și programul secretariatului și al casieriei Colegiului Medicilor Constanța."
+  }
 }
