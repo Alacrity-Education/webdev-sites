@@ -29,7 +29,7 @@ Flat, nine items, in Romanian, English and German. The remake keeps the order, t
 - All dishes and drinks are in `content/globals/menu.json`. Sizes, prices and allergen numbers were compared by script with the seven category pages and with `/meniu/`: 110 rows, no difference.
 - Date of the prices: the sitemap gives 20 July 2026 for the menu pages. The pages say this and the date they were read.
 - Spelling only: diacritics, Penne Arrabbiata, Prosciutto, chorizo, nutella, Cappy, Café Latte, Weihenstephan. English ingredients follow the official English text, completed from the Romanian where it is shorter. German ingredients are translated from Romanian, and the pages say so.
-- Cider: `/meniu/` lists pear and blueberry, the drinks page also apple and blackberry. The row says both.
+- Cider: `/meniu/` lists pear and blueberry, the drinks page also apple and blackberry. The row names the first two and asks to phone for the others.
 - The delivery zones carry the date they were read and the advice to confirm by phone, like the prices.
 - The nutrition sheet (PDF) is dated 31 March 2023. It is linked with that date; prices and allergens come only from the menu pages.
 - The home page of the official site lists Pizza Drăguș without bacon; the menu pages list it with bacon, and that is used here.
