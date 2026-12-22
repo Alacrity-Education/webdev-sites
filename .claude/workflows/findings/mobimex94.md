@@ -24,9 +24,9 @@ Redesign prototype for MOBIMEX 94 SRL, furniture maker, București. Source: http
 
 - The home page gives no number of years and no certificates.
 - Client and hotel lists, machine data and the chair warranty are undated, and each says so beside the source.
-- "Muzeul Gazului" stands at Mediaș in one official list and at Bazna in the other. Both are kept as written.
+- "Muzeul Gazului" stands at Mediaș in one official list and at Bazna in the other. Both are kept as written, and each page says so.
 - Photos are converted copies, 630 px wide (809 px for the first screen), so no layout shows them much larger.
-- Left out: photos with a person in them, and three living-room pictures that look like catalogue images.
+- Left out: photos with a person in them, a few living-room pictures, and one conference photo that repeats another.
 - Suppliers link only to addresses that still open on that brand's own site. The others are plain names.
 
 ## For the next site
