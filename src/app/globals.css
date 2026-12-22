@@ -987,3 +987,13 @@ address {
 @view-transition {
   navigation: none;
 }
+
+@media (max-width: 359.98px) {
+  .brand {
+    gap: 0.5rem;
+    font-size: 1.05rem;
+  }
+  .brand img {
+    width: 52px;
+  }
+}
