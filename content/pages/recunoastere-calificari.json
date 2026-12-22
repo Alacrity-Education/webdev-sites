@@ -58,16 +58,26 @@
         "Cartea de muncă: copie. În sectorul privat, contractul de muncă și actele adiționale, conforme cu originalul.",
         "Adeverința de vechime, după [modelul pentru angajator]({{forms.angajator.href}}), sau extrasul REVISAL semnat, parafat și înregistrat: original.",
         "Documentul care arată că ați profesat cu aviz. Îl eliberează filiala la care depuneți cererea.",
-        "Dovada taxei de {{sums.recognition}}, în contul {{accounts.0.iban}}: copie."
+        "Dovada taxei de {{norme.sums.conformity}}, în contul {{accounts.0.iban}}: copie."
       ],
       "note": "Sursa: [anunțul din 02.03.2026]({{official}}index.html). Vezi și [Directiva (UE) 2024/505](https://oamgmamr-cs.ro/exercitareprofesie/DIRECTIVA-UE-2024.505-A-PARLAMENTULUI-EUROPEAN-SI-A-CONSILIULUI.pdf), despre asistenții medicali generaliști formați în România."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Cât costă și cui plătiți",
+      "anchor": "taxe",
+      "body": [
+        "{{norme.text.abroad}}",
+        "{{norme.text.romania}}",
+        "{{norme.text.card}}"
+      ]
     },
     {
       "blockType": "prose",
       "heading": "Certificatul de status profesional curent",
       "anchor": "status",
       "body": [
-        "Taxa este de {{sums.status}}, pentru membri și nemembri ([Hotărârea nr. 31/2017]({{law.hg31}}), art. 8)."
+        "Taxa este de {{norme.sums.status}}, pentru membri și nemembri ([Hotărârea nr. 31/2017]({{law.hg31}}), art. 8)."
       ]
     },
     {
@@ -79,7 +89,7 @@
       "heading": "Formulare pentru state din afara UE",
       "anchor": "in-afara-ue",
       "tint": true,
-      "intro": "Filiala completează formularul-chestionar cerut de statul respectiv. Taxa: {{sums.nonEu}}.",
+      "intro": "Filiala completează formularul-chestionar cerut de statul respectiv. Taxa: {{norme.sums.nonEu}}.",
       "items": [
         "Cererea, după modelul din anexa 1 a [Hotărârii nr. 34/2017]({{law.hg34}}).",
         "Formularul statului respectiv, cu traducere autorizată în limba română.",

@@ -24,10 +24,24 @@ New pages from the notices and decisions the branch publishes: `/cotizatie`, `/f
 ## Where official pages differ
 
 - Suspension: the branch page (undated) and Hotărârea 29/2017 differ on when it takes effect, unemployment and sick leave. The decision is used; the differences are listed on the page.
-- Insurance: the branch page has a shorter list than Hotărârea 20/2023. The decision is used.
+- Insurance: the branch page has a shorter list than Hotărârea 20/2023. Hotărârea 37/2024 is used.
 - Dues: Hotărârea 34/2018 replaced the sums of Hotărârea 31/2017 and matches the branch page. Hotărârea 21/2019 removed the fees for the duplicate and for the courses for infirmiere; this branch does not publish it, so it is linked from the Brașov branch.
-- Hotărârea 34/2018 removed the fee of art. 8 f), for titles obtained in other EU states and recognised in Romania. The 100 lei of the notice of 02.03.2026 is for Romanian titles used abroad, so both stand.
 - Stamp certificate: the 2024 notice gives Monday to Thursday 10–14, the contact page Tuesday and Thursday 10–13. Both are quoted.
+
+## National sums: `content/globals/norme.json`
+
+Dues, fees, the exam fee and the insured sums set by the Order. The file is identical on all branch sites (compare with `md5sum`); change it
+everywhere or nowhere. Pages use `{{norme.sums.join}}`, `{{norme.text.courses}}` and the block `national` (`table`: `dues`, `fees`, `insurance`;
+`branch`: a sentence on what this branch itself prints). Read on 22.12.2026, with no later change in the list of decisions on oamr.ro:
+
+- 31/2017, changed by 34/2018 (dues; removes art. 8 f), 21/2019 (no fee for duplicates and for the courses for infirmiere), 25/2020 (new art. 8^1).
+- Recognition has two directions. A title from another EU/EEA/Swiss state used in Romania: 100 lei to the national Order (25/2020, which
+  repeals 40/2018). A Romanian title used abroad: certificate of conformity, 100 lei to the branch (31/2017, art. 8 e).
+- European professional card: 200 lei to the national Order (25/2020), only after the Order asks for payment.
+- Courses: free since 2020, at most 50 lei in the exceptions of 30/2019. Exam 2026: 150 lei to the branch, national notice of 30.06.2026.
+- Insurance: 37/2024 replaces 20/2023. Laboratories of units with beds are in the 10 000 euro group; independent laboratories are not named.
+- The branch still publishes 20/2023, with laboratories at 4000 euro. Said on `/aviz-anual`.
+- The 100 lei of the notice of 02.03.2026 are for Romanian titles used abroad.
 
 ## Open placeholders
 
@@ -39,7 +53,6 @@ New pages from the notices and decisions the branch publishes: `/cotizatie`, `/f
 
 ## For the next site
 
-- `sums` in `filiala.json` names each fee, so pages do not depend on the order of the fee table.
 - `holiday` in `filiala.json` covers days for which the branch announced nothing: no „deschis acum” is shown then.
 - Seven menu items and a long branch name need 1360 px before the bar fits.
 - For the small logo, redrawing the cross and road as one path gave a cleaner result than tracing 120 px.

@@ -20,10 +20,12 @@
       "anchor": "cont"
     },
     {
-      "blockType": "dues",
+      "blockType": "national",
+      "table": "dues",
       "heading": "Cotizația de membru",
       "anchor": "cotizatia",
-      "tint": true
+      "tint": true,
+      "branch": "[Pagina filialei]({{official}}obtinereaviz.html) dă aceleași sume. Dacă angajatorul vă oprește cotizația pe statul de plată, o virează el."
     },
     {
       "blockType": "prose",
@@ -32,9 +34,11 @@
       ]
     },
     {
-      "blockType": "fees",
+      "blockType": "national",
+      "table": "fees",
       "heading": "Taxe",
-      "anchor": "taxe"
+      "anchor": "taxe",
+      "branch": "Pe site-ul filialei, [Hotărârea nr. 31/2017]({{law.hg31}}) apare în forma inițială, cu 100 lei pentru duplicat și până la 1000 lei pentru cursurile de infirmiere. Hotărâri mai noi au eliminat aceste taxe. Înainte de o plată, întrebați filiala."
     }
   ]
 }
