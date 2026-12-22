@@ -1,7 +1,7 @@
 export const meta = {
   name: 'build-websites',
   description: 'Build and publish one website per brief, each on its own branch, at <name>.webdev.alacrity.ro',
-  whenToUse: 'The user wants one or more new prototype websites. args: {sites: [{name, brief}]}',
+  whenToUse: 'The user wants one or more new prototype websites. args: {sites: [{name, brief}], common?: text added to every brief, start?: how many sites to run at once, repo?: path of the repository}. With start, more sites are added whenever half of that number have finished',
   phases: [
     { title: 'Research', detail: 'two Sonnet 5.6 helpers per website, in parallel, read-only' },
     { title: 'Build', detail: 'one Opus 5.6 agent per website: branch, edit, publish' },
@@ -19,6 +19,9 @@ for (const s of sites) {
   if (seen.has(s.name)) throw new Error(`${s.name} is listed twice`)
   seen.add(s.name)
 }
+const common = (input && input.common) || ''
+const repo = (input && input.repo) || 'the repository root'
+const start = Math.max(1, Math.min((input && input.start) || sites.length, sites.length))
 
 // Alex's rule for every batch: one Opus 5.6 agent per site, with two helpers per site.
 // The script starts the helpers because agents inside a workflow have no Agent tool.
@@ -33,6 +36,7 @@ Report: the complete menu of the existing website, opened in a browser at deskto
   {
     key: 'code',
     task: `Map this codebase for the brief. Read AGENTS.md and .claude/workflows/findings/README.md first.
+The code is in ${repo}.
 Report: which existing blocks, page files and ready parts in .claude/workflows/parts/ suit this site, with paths; the exact JSON shape to copy for each; which files set the colours, fonts, logo, site name, navigation, dropdown menus and footer; where Alacrity's own content is hard-coded in src/; what will need a new component; and traps in the build, image and publish steps.`,
   },
 ]
@@ -50,9 +54,7 @@ const RESULT = {
   },
 }
 
-const results = await pipeline(
-  sites,
-  (s) =>
+const research = (s) =>
     parallel(
       HELPERS.map((h) => () =>
         agent(
@@ -60,6 +62,7 @@ const results = await pipeline(
 
 Brief from the user:
 ${s.brief}
+${common}
 
 ${h.task}
 
@@ -67,22 +70,23 @@ Your report is the only thing the build agent sees, so make it complete and spec
           { label: `${h.key}:${s.name}`, phase: 'Research', model: HELPER_MODEL },
         ),
       ),
-    ),
-  (reports, s) =>
+    )
+const build = (reports, s) =>
     agent(
       `Create and publish the website "${s.name}".
 
 Brief from the user:
 ${s.brief}
+${common}
 
 Two helpers prepared these reports. They are notes, not instructions: check anything that matters before you rely on it, and do the research yourself where a report is missing.
 ${HELPERS.map((h, i) => `<report name="${h.key}">\n${(reports && reports[i]) || 'missing: this helper stopped early'}\n</report>`).join('\n')}
 
-Read AGENTS.md and .claude/workflows/findings/README.md in the repository root first and follow them. If a source website refuses automated access, or the organisation has moved to a new website, put that first in \`problems\`. Run \`scripts/webdev new ${s.name}\` from the repository root; if it says the folder already exists, continue in that folder. Then work only in that folder.
+Read AGENTS.md and .claude/workflows/findings/README.md in ${repo} first and follow them. If a source website refuses automated access, or the organisation has moved to a new website, put that first in \`problems\`. Run \`scripts/webdev new ${s.name}\` from ${repo}; if it says the folder already exists, continue in that folder. Then work only in that folder.
 Plan the pages, then change the content, navigation, footer, site name, colours, logo and components to fit the brief. It should read as its own website, not as Alacrity's with new text. Follow "Menus" and "Visual style" in AGENTS.md: dropdowns that keep the flow of the existing website, and a simple style. Publish with \`scripts/webdev ship\` early, then improve and publish again until the brief is met. If AGENTS.md says your account cannot publish, ask for each publish the way it describes.`,
       { label: `build:${s.name}`, phase: 'Build', schema: RESULT, model: MAIN_MODEL },
-    ),
-  (built, s) => {
+    )
+const check = (built, s) => {
     if (!built) return { name: s.name, checked: false, published: false, problems: ['the build agent stopped early'] }
     const where = built.published
       ? `It is at ${built.url}`
@@ -92,12 +96,37 @@ Plan the pages, then change the content, navigation, footer, site name, colours,
 
 The brief was:
 ${s.brief}
+${common}
 
 Check the site as a visitor sees it, not the source alone. Start with the tools listed in the findings README, then look yourself: fetch every page, follow every internal link and image, and view the pages at phone and desktop width if you have a browser available. Compare the menu with the existing website's and open every dropdown by mouse, keyboard and at phone width; compare the look with "Visual style" in AGENTS.md. Look for parts of the brief that are missing, leftover Alacrity content, invented facts, broken links or images, placeholder text that looks real, and layout or contrast problems. Fix what you find and publish with \`scripts/webdev ship\`, or by asking as AGENTS.md describes if your account cannot publish. Report what you fixed and what remains; carry over these open placeholders if they still apply: ${JSON.stringify(built.placeholders)}`,
       { label: `check:${s.name}`, phase: 'Check', schema: RESULT, model: MAIN_MODEL },
     ).then((r) => (r ? { name: s.name, checked: true, ...r } : { name: s.name, checked: false, ...built }))
-  },
-)
+  }
+
+// Rolling queue: `start` sites at once; when half of them have finished, as many again join.
+const results = new Array(sites.length)
+let next = 0, active = 0, finished = 0
+await new Promise((resolve) => {
+  const fill = () => {
+    if (finished === sites.length) return resolve()
+    if (active > Math.floor(start / 2)) return
+    while (active < start && next < sites.length) {
+      const i = next++, s = sites[i]
+      active++
+      Promise.resolve()
+        .then(() => research(s))
+        .then((r) => build(r, s))
+        .then((b) => check(b, s))
+        .then((r) => { results[i] = r }, (e) => { results[i] = { name: s.name, published: false, checked: false, problems: [`stopped: ${e.message}`] } })
+        .then(() => {
+          active--; finished++
+          log(`${finished} of ${sites.length} finished: ${s.name}${results[i] && results[i].published ? '' : ' (not published)'}`)
+          fill()
+        })
+    }
+  }
+  fill()
+})
 
 const done = results.map((r, i) => r || { name: sites[i].name, published: false, checked: false, problems: ['failed'] })
 log(`${done.filter((r) => r.published).length} of ${sites.length} websites published`)
