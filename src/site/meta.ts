@@ -2,7 +2,9 @@ import type { Metadata } from 'next'
 import { SITE_NAME } from './facts'
 
 export const pageMeta = (path: string, title: string | null, description: string): Metadata => {
-  const full = title ? `${title} | Tradiții Clujene` : SITE_NAME
+  // Word joiners are for line breaks on the page; titles and descriptions do not need them.
+  description = description.replaceAll('\u2060', '')
+  const full = title ? `${title.replaceAll('\u2060', '')} | Tradiții Clujene` : SITE_NAME
   return {
     title: full,
     description,

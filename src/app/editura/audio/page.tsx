@@ -8,7 +8,7 @@ export default async function Shelf() {
   const items = (await publications()).audio
   return (
     <>
-      <PageHead lead="Ceterași, colinde și interpreți din județul Cluj. Albumele se deschid pe site-ul oficial." title="Biblioteca audio" />
+      <PageHead lead="Ceterași, colinde și interpreți din județul Cluj. Albumele se deschid pe site-⁠ul oficial." title="Biblioteca audio" />
       <div className="wrap band">
         <ul className="covers">
           {items.map((x) => (

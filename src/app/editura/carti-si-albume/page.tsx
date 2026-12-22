@@ -8,7 +8,7 @@ export default async function Shelf() {
   const items = (await publications()).carti
   return (
     <>
-      <PageHead lead="Etnografie, folclor, biserici de lemn, meșteșuguri și fotografie. Titlurile se deschid pe site-ul oficial." title="Cărți și albume" />
+      <PageHead lead="Etnografie, folclor, biserici de lemn, meșteșuguri și fotografie. Titlurile se deschid pe site-⁠ul oficial." title="Cărți și albume" />
       <div className="wrap band">
         <ul className="covers">
           {items.map((x) => (

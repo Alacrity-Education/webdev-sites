@@ -21,14 +21,16 @@ Source: https://traditiiclujene.ro/ , read on 22 December 2026. robots.txt allow
 | Despre noi ▾ Politica de Confidențialitate | Link to the official page |
 | Despre noi ▾ ARHIVA (2010–2020) | Not included; the owner has to confirm its address |
 | Footer: internal rules, organisation rules, code of ethics, E-consultare, open government centre | `/informatii-publice` |
-| Home slide „Căutăm voluntari” | „Ia parte” on the home page, link to the official page |
+| Home slide „Căutăm voluntari” | „Ia parte” on the home page, with the e-mail address and a placeholder |
+| orchestra: Componență, Istoric | Sections of `/orchestra` |
 
 Nine items became seven and one button: Anunțuri was listed twice, Radio is the button.
 
 ## Open placeholders (yellow „De completat” on the pages)
 
-- Opening hours for the public
-- Current members of the orchestra
+- Opening hours for the public (office hours, 8 to 16, come from the 2026 internal rules)
+- Orchestra members: the official list is shown; to confirm after the November 2026 competition
+- What volunteers do and how they sign up
 - Up-to-date staff list, after the 2026 job competitions (only the manager, chief accountant and conductor are named)
 - F-DE 2026: results and exhibition date
 
@@ -68,6 +70,9 @@ The template's CMS layer and blocks were deleted; plain React and one stylesheet
 
 ## For the next site
 
+- Put word joiners only in visible text. One inside a Google Maps address made the link fail. `joined` in `src/site/content.ts` skips the address fields; `pageMeta` removes them from titles.
+- Open every page you link to and read its text: a page can load normally and hold only a title.
+- Check buttons inside the original pages too. The orchestra page has its own two-part menu.
 - `font:` resets `font-variant-numeric`. Set `lining-nums` after it, or fonts such as Alegreya Sans show old-style figures in dates and phone numbers.
 - WordPress keeps smaller sizes beside each upload (`-768x…`, `-1024x…`). Compute the height, check the address with a HEAD request, and link that size: no copies needed.
 - A photo with a plain sky can hold the title on wide screens. On phones, continue the sky colour above the photo and fade the photo's top with `mask-image`.

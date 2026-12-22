@@ -35,7 +35,7 @@ export default async function Churches() {
             <ChurchCard c={c} key={c.sat} level={2} />
           ))}
         </ul>
-        <p className="note end">Fotografii: Nicu Cherciu, pe site-ul oficial. Fiecare titlu duce la articolul complet.</p>
+        <p className="note end">Fotografii: Nicu Cherciu, pe site-⁠ul oficial. Fiecare titlu duce la articolul complet.</p>
       </div>
     </>
   )

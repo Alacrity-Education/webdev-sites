@@ -2,7 +2,7 @@ import { Ext, PageHead, Todo } from '@/site/components/ui'
 import { ADDRESS, EMAIL, FACEBOOK, INSTAGRAM, LANDLINE, MAP, MOBILE } from '@/site/facts'
 import { pageMeta } from '@/site/meta'
 
-export const metadata = pageMeta('/contact', 'Contact', `${ADDRESS}. Telefon ${MOBILE.label}, e-mail ${EMAIL}.`)
+export const metadata = pageMeta('/contact', 'Contact', `${ADDRESS}. Telefon ${MOBILE.label}, e-⁠mail ${EMAIL}.`)
 
 export default function Contact() {
   return (
@@ -35,6 +35,8 @@ export default function Contact() {
             </dd>
             <dt>Program</dt>
             <dd>
+              Birourile lucrează între orele 8 și 16, potrivit regulamentului intern din 2026.
+              <br />
               <Todo>programul cu publicul</Todo>
             </dd>
           </dl>
@@ -54,7 +56,7 @@ export default function Contact() {
               <span className="note">Anunțuri și rezultate, pe posturi.</span>
             </li>
             <li>
-              <a href="/f-de">Concursul de fotografie F-DE</a>
+              <a href="/f-de">Concursul de fotografie F-⁠DE</a>
               <span className="note">Regulament și talon de participare.</span>
             </li>
             <li>

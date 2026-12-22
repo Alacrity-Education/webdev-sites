@@ -74,7 +74,7 @@ export function EventGroups({
         </ul>
       ) : (
         <p className="notice">
-          <strong>Niciun eveniment viitor nu este anunțat.</strong> Am verificat site-ul oficial pe{' '}
+          <strong>Niciun eveniment viitor nu este anunțat.</strong> Am verificat site-⁠ul oficial pe{' '}
           {formatDate(checked)}. Noutățile apar și pe{' '}
           <a href={facebook}>
             Facebook<span aria-hidden="true">{'\u00a0'}↗</span>
@@ -94,5 +94,5 @@ export function EventGroups({
 
 export function Ended({ e }: { e: Pick<EventDoc, 'start' | 'end' | 'time'> }) {
   const now = useNow()
-  return now && over(e, now) ? <p className="notice">Acest eveniment s-a încheiat.</p> : null
+  return now && over(e, now) ? <p className="notice">Acest eveniment s-⁠a încheiat.</p> : null
 }

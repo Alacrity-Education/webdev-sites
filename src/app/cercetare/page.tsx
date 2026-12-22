@@ -25,7 +25,7 @@ export default async function Research() {
           </p>
           <p>
             Din dialoguri cu localnicii, mărturii, fotografii și filmări se adună o arhivă despre viața la sat și despre
-            felul în care s-a schimbat.
+            felul în care s-⁠a schimbat.
           </p>
         </div>
         <figure>

@@ -16,7 +16,7 @@ export default function News() {
       <div className="wrap band">
         <p className="notice">
           Verificat pe {formatDate(CHECKED)}. Cinci concursuri au rezultatul final publicat; pentru examenul de promovare nu
-          am găsit încă unul. Pentru noutăți, vezi <Ext href={`${OFFICIAL}/despre-noi/anunturi/`}>anunțurile de pe site-ul oficial</Ext>.
+          am găsit încă unul. Pentru noutăți, vezi <Ext href={`${OFFICIAL}/despre-noi/anunturi/`}>anunțurile de pe site-⁠ul oficial</Ext>.
         </p>
         <div className="jobs">
           {JOBS.map((j) => (

@@ -11,7 +11,7 @@ export const LANDLINE = { label: '0264 597 781', href: 'tel:+40264597781' }
 export const EMAIL = 'traditii@traditiiclujene.ro'
 export const FACEBOOK = 'https://www.facebook.com/traditii'
 export const INSTAGRAM = 'https://www.instagram.com/traditii_clujene/'
-export const MAP = 'https://www.google.com/maps/search/?api=1&query=Calea+Doroban%C8%9Bilor+104%2C+Cluj-⁠Napoca'
+export const MAP = 'https://www.google.com/maps/search/?api=1&query=Calea+Doroban%C8%9Bilor+104%2C+Cluj-Napoca'
 
 const ext = (label: string, path: string): MenuLink => ({ label, href: `${OFFICIAL}${path}`, external: true })
 
@@ -46,11 +46,11 @@ export const MENU: MenuItem[] = [
   },
   { label: 'Orchestra', href: '/orchestra' },
   {
-    label: 'F-DE',
+    label: 'F-⁠DE',
     children: [
-      { label: 'Info F-DE', href: '/f-de' },
-      { label: 'Albume F-DE', href: '/f-de#albume' },
-      { label: 'Premiile F-DE', href: '/f-de#premii' },
+      { label: 'Info F-⁠DE', href: '/f-de' },
+      { label: 'Albume F-⁠DE', href: '/f-de#albume' },
+      { label: 'Premiile F-⁠DE', href: '/f-de#premii' },
     ],
   },
   {
@@ -164,14 +164,14 @@ export const JOBS: { post: string; steps: Doc[] }[] = [
 export const EXHIBITIONS: Doc[] = [
   doc('Satul văzut prin ochii elevilor', '/satul-vazut-prin-ochii-elevilor/', 'Artă plastică, decembrie 2024'),
   doc('Armenopolis în prag de sărbătoare', '/armenopolis-%c8%8bn-prag-de-sarbatoare/', 'Expoziție și colinde, decembrie 2024'),
-  doc('F-DE 21', '/vernisaj-fde-21/', 'Fotografie etnografică, octombrie 2024'),
+  doc('F-⁠DE 21', '/vernisaj-fde-21/', 'Fotografie etnografică, octombrie 2024'),
   doc('Vechi instalații și ateliere țărănești', '/expo-vechi-instalatii-si-ateliere-taranesti/', 'Iulie 2024'),
-  doc('Etno Story', '/etono-story/', 'Fotografii din concursul F-DE, mai 2024'),
+  doc('Etno Story', '/etono-story/', 'Fotografii din concursul F-⁠DE, mai 2024'),
   doc('Icoana în pragul Învierii', '/icoana-in-pragul-invierii/', 'Icoane pe sticlă, aprilie 2024'),
   doc('El eterno pueblo rumano', '/traditii-clujene-in-diaspora-el-eterno-pueblo-rumano/', 'Fotografie etnografică în Spania, martie 2024'),
   doc('Port popular și interculturalitate', '/port-popular-si-interculturalitate/', 'Fotografie etnografică, ianuarie 2024'),
   doc('Studii și icoane închinate Praznicului Nașterii Domnului', '/studii-si-icoane-inchinate-praznicului-nasterii-domnului/', 'Decembrie 2023'),
-  doc('F-DE la 20 de ani', '/expo-fde-la-20-de-ani/', 'Muzeul de Artă Cluj-⁠Napoca, noiembrie 2023'),
+  doc('F-⁠DE la 20 de ani', '/expo-fde-la-20-de-ani/', 'Muzeul de Artă Cluj-⁠Napoca, noiembrie 2023'),
   doc('Bucovina magică', '/bucovina-magica/', 'Iulie 2023'),
   doc('Răstigniri', '/7704-2/', 'Pictură de Marcel Ghe. Muntean, aprilie 2023'),
   doc('Satul clujean în 10 obiceiuri', '/satul-clujean-in-10-obiceiuri-galerie-foto/', 'Expoziție în aer liber, septembrie 2022'),

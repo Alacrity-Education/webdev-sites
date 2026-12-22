@@ -31,7 +31,7 @@ export default async function Exhibitions() {
             ))}
           </ul>
           <p>
-            În fiecare toamnă, fotografiile concursului <a href="/f-de">F-DE</a> au expoziția lor.
+            În fiecare toamnă, fotografiile concursului <a href="/f-de">F-⁠DE</a> au expoziția lor.
           </p>
         </aside>
       </div>

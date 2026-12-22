@@ -11,7 +11,7 @@ export const metadata = pageMeta(
 export default function PublicInfo() {
   return (
     <>
-      <PageHead lead="Regulamente, bugete, achiziții și declarații. Documentele se deschid pe site-ul oficial." title="Informații publice" />
+      <PageHead lead="Regulamente, bugete, achiziții și declarații. Documentele se deschid pe site-⁠ul oficial." title="Informații publice" />
       <div className="wrap band groups">
         <section id="regulamente">
           <h2>Legislație și regulamente</h2>
@@ -43,7 +43,7 @@ export default function PublicInfo() {
         <section id="declaratii">
           <h2>Declarații de avere și interese</h2>
           <div>
-            <p>Declarațiile sunt publicate pe site-ul oficial, câte o pagină pentru fiecare persoană.</p>
+            <p>Declarațiile sunt publicate pe site-⁠ul oficial, câte o pagină pentru fiecare persoană.</p>
             <p className="more">
               <Ext href={`${OFFICIAL}/despre-noi/declaratii-de-avere-si-interese/`}>Vezi declarațiile</Ext>
             </p>

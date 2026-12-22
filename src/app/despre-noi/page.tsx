@@ -28,7 +28,7 @@ export default function About() {
             educație și divertisment.
           </p>
           <p>
-            Până în 2025, instituția s-a numit Centrul Județean pentru Conservarea și Promovarea Culturii Tradiționale
+            Până în 2025, instituția s-⁠a numit Centrul Județean pentru Conservarea și Promovarea Culturii Tradiționale
             Cluj. Numele vechi apare încă pe cărți, albume și documente.
           </p>
           <h2>Misiunea</h2>
@@ -57,7 +57,7 @@ export default function About() {
             <Todo>lista actualizată a personalului, după concursurile din 2026</Todo>
           </p>
           <p>
-            <Ext href={`${OFFICIAL}/despre-noi/personal/`}>Echipa, așa cum apare pe site-ul oficial</Ext>
+            <Ext href={`${OFFICIAL}/despre-noi/personal/`}>Echipa, așa cum apare pe site-⁠ul oficial</Ext>
           </p>
         </div>
         <aside>

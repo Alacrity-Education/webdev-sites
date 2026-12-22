@@ -1,7 +1,7 @@
 import { EventGroups } from '@/site/components/Events'
-import { ChurchCard, Cover, Ext, Pic, Stitch } from '@/site/components/ui'
+import { ChurchCard, Cover, Pic, Stitch, Todo } from '@/site/components/ui'
 import { churches, events, photos, publications } from '@/site/content'
-import { ADDRESS, CHECKED, EMAIL, FACEBOOK, MOBILE, OFFICIAL } from '@/site/facts'
+import { ADDRESS, CHECKED, EMAIL, FACEBOOK, MOBILE } from '@/site/facts'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -81,7 +81,7 @@ export default async function Home() {
           <div>
             <h2>Orchestra „Cununa Transilvană”</h2>
             <p>
-              Orchestra profesionistă a Centrului s-a născut în 1957, la Filarmonica de Stat din Cluj. Astăzi
+              Orchestra profesionistă a Centrului s-⁠a născut în 1957, la Filarmonica de Stat din Cluj. Astăzi
               acompaniază spectacolele din județ, sub bagheta dirijorului Tudor Căucean.
             </p>
             <p className="actions">
@@ -101,9 +101,9 @@ export default async function Home() {
         <ul className="ways">
           <li>
             <h3>
-              <a href="/f-de">Concursul de fotografie F-DE</a>
+              <a href="/f-de">Concursul de fotografie F-⁠DE</a>
             </h3>
-            <p>Concurs național de fotografie-document etnografic, ajuns în 2026 la ediția a XXIII-a.</p>
+            <p>Concurs național de fotografie-document etnografic, ajuns în 2026 la ediția a XXIII-⁠a.</p>
           </li>
           <li>
             <h3>
@@ -113,9 +113,12 @@ export default async function Home() {
           </li>
           <li>
             <h3>
-              <Ext href={`${OFFICIAL}/cautam-voluntari/`}>Căutăm voluntari</Ext>
+              <a href={`mailto:${EMAIL}`}>Căutăm voluntari</a>
             </h3>
-            <p>Anunțul complet este pe site-ul oficial.</p>
+            <p>Centrul caută voluntari. Scrie la adresa de e-⁠mail a instituției.</p>
+            <p>
+              <Todo>ce fac voluntarii și cum se înscriu</Todo>
+            </p>
           </li>
         </ul>
       </section>

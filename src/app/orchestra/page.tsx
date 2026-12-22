@@ -1,7 +1,8 @@
 import { EventCard } from '@/site/components/Events'
 import { Ext, PageHead, Pic, Todo } from '@/site/components/ui'
 import { events, photos } from '@/site/content'
-import { OFFICIAL } from '@/site/facts'
+import { CHECKED, OFFICIAL } from '@/site/facts'
+import { formatDate } from '@/site/lib/dates'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -9,6 +10,20 @@ export const metadata = pageMeta(
   'Orchestra „Cununa Transilvană”',
   'Orchestra profesionistă a Centrului „Tradiții Clujene”: istoric din 1957 până astăzi, dirijor, discografie și spectacole.',
 )
+
+/** As listed on the orchestra's official page. */
+const MEMBERS = [
+  ['Tudor Căucean', 'dirijor, vioară'],
+  ['Ioan Baciu', 'contrabas'],
+  ['Claudiu-Constantin Cotîrlă', 'vioară'],
+  ['Laurențiu-Dorin Țiple', 'braci'],
+  ['Veronica-Claudia Costantin', 'vioară'],
+  ['Sebastian-Ciprian Istrate', 'vioară'],
+  ['Sergiu Ghimpu', 'acordeon'],
+  ['Andrei Cătălin Oșan', 'taragot, clarinet, fluier, caval, saxofon'],
+  ['Pusztai Aladar', 'chitară, țambal'],
+  ['Mariana Morcan', 'solistă vocală'],
+]
 
 export default async function Orchestra() {
   const [pics, all] = [await photos(), await events()]
@@ -26,9 +41,24 @@ export default async function Orchestra() {
           </p>
           <p>Păstrează și valorifică folclorul muzical clujean și îndrumă interpreții la început de drum.</p>
           <p>
-            <Todo>componența actuală a orchestrei</Todo>
+            <a href="#componenta">Componența orchestrei</a>
           </p>
         </div>
+      </section>
+      <section className="wrap band no-top" id="componenta">
+        <h2>Componență</h2>
+        <dl className="steps names">
+          {MEMBERS.map(([name, role]) => (
+            <div key={name}>
+              <dt>{name}</dt>
+              <dd>{role}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="note">Lista de pe pagina oficială a orchestrei, citită pe {formatDate(CHECKED)}.</p>
+        <p>
+          <Todo>confirmarea listei, după concursul din noiembrie 2026 pentru postul de taragotist</Todo>
+        </p>
       </section>
       <section className="tint band">
         <div className="wrap">

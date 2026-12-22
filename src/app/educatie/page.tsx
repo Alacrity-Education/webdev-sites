@@ -19,7 +19,7 @@ export default async function Education() {
       <section className="wrap band">
         <h2>În 2026</h2>
         <p>
-          În 2026, programul s-a concentrat asupra proiectelor pentru persoanele cu dizabilități. În Postul Paștelui,
+          În 2026, programul s-⁠a concentrat asupra proiectelor pentru persoanele cu dizabilități. În Postul Paștelui,
           Centrul ține ateliere de decorare a ouălor pentru copiii și tinerii din județ.
         </p>
         <ul className="cards">

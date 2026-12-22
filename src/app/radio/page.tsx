@@ -14,7 +14,7 @@ export default async function Radio() {
         <RadioPlayer />
         <p>
           Playerul vine de la radio.co, un serviciu extern, și se încarcă doar după ce apeși butonul. Poți asculta și pe{' '}
-          <Ext href={`${OFFICIAL}/radio/`}>site-ul oficial</Ext>.
+          <Ext href={`${OFFICIAL}/radio/`}>site-⁠ul oficial</Ext>.
         </p>
       </PageHead>
       <section className="wrap band">
