@@ -1,107 +1,72 @@
 {
-  "id": 21,
+  "id": 10,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Verdinvest S.R.L., str. Somnului nr. 11, Târgu Mureș. E-mail office@verdinvest.ro, telefon 0744 192 979 și 0729 106 706."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru închirieri, lucrări și vânzări, sunați sau trimiteți un e-mail.",
+    "actions": [
+      {
+        "label": "Sunați: 0744 192 979",
+        "href": "tel:+40744192979"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@verdinvest.ro?subject=Cerere%20de%20ofert%C4%83"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "E-mail",
+          "value": "[office@verdinvest.ro](mailto:office@verdinvest.ro)"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0744 192 979](tel:+40744192979)\n[0729 106 706](tel:+40729106706)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0265 267 717](tel:+40265267717)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Somnului nr. 11, 540173 Târgu Mureș, județul Mureș\n[Strada Somnului pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+Somnului%2C+T%C3%A2rgu+Mure%C8%99) (harta arată strada, nu și numărul 11)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact de pe site-ul firmei](https://verdinvest.ro/contact/)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Ce să spuneți când cereți o ofertă",
+      "list": [
+        "**Pentru închiriere:** utilajul, perioada, locul unde îl folosiți și dacă aveți nevoie de transport sau de operator",
+        "**Pentru o lucrare:** ce trebuie făcut, adresa și, dacă aveți, proiectul sau fotografii",
+        "**Pentru cumpărare:** produsul, diametrul și numărul de bucăți"
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul și datele firmei",
+      "text": "Site-ul firmei nu publică programul de lucru, codul fiscal și numărul de la registrul comerțului. Sunați înainte de a merge la sediu."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "alte date de contact",
+      "text": "Pe site apar și telefonul 0365 809 809 și adresa verdi.2000@yahoo.com. Firma trebuie să confirme dacă le mai folosește."
+    }
+  ]
 }
