@@ -34,6 +34,7 @@ const SPECIALTIES: Record<string, string> = {
   ginecologie: 'Obstetrics and gynecology',
   pediatrie: 'Pediatrics',
   psihiatrie: 'Psychiatry',
+  psihologie: 'Psychological counselling',
   urologie: 'Urology',
   fizioterapie: 'Physiotherapy',
   dentara: 'Stomatology',
