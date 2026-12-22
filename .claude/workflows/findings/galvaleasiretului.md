@@ -39,7 +39,7 @@ The intervention pages link to the official "Ghid" and "Anexe" pages, not to the
 | Members | 58 (strategy, July 2025) | 61 on the members page |
 | VSS 3, maximum per project | 30.000 euro (call notice, December 2026) | 60.000 euro in the strategy and in the guide |
 | Hours | 9–15, public 9–13 (July 2026) | 8–16 |
-| E-mail | the address in the 2026 documents | a second address in the footer |
+| E-mail | office@ on the organisation's own domain (official footer) | the official footer also prints a gmail.ro address; the VSS 7 guide and invitation of December 2026 use the same name at gmail.com and call it the only channel for project sheets. `/fse` and `/interventii/vss-7` refer to the address in the guide |
 | Address | Centrul Cultural Mihai Eminescu, Vorona | Str. Principală nr. 380, in the VSS 7 guide |
 | Projects 2014–2020 | 42 (table) | 43 in the text; the stated total value is not the sum of the rows, so no total is shown |
 | President | not named; Voicu Murariu appears as legal representative (July 2026) | another person signs as president of the board in spring 2026 |

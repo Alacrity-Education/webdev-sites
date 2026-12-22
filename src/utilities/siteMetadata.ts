@@ -3,7 +3,7 @@
 export const SITE_NAME = 'GAL Valea Siretului de Sus'
 
 export const SITE_TAGLINE =
-  'Grupul de Acțiune Locală Valea Siretului de Sus finanțează proiecte în orașul Liteni și în 13 comune din județul Botoșani'
+  'Grupul de Acțiune Locală Valea Siretului de Sus finanțează proiecte în orașul Liteni, județul Suceava, și în 13 comune din județul Botoșani'
 
 /** Used where there is no document of its own to name. */
 export const SITE_TITLE = 'GAL Valea Siretului de Sus: fonduri europene pentru 14 localități'
