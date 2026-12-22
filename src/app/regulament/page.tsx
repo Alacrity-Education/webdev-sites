@@ -30,7 +30,7 @@ export default function Page() {
         <List
           items={[
             'Intrarea se face cu bilet sau invitație. Biletul este obligatoriu pentru fiecare persoană, indiferent de vârstă.',
-            'După începerea spectacolului accesul nu este permis. La spectacolele cu pauză se poate intra în pauză.',
+            'După începerea spectacolului accesul nu este permis, iar biletul își pierde valabilitatea. La spectacolele cu pauză se poate intra în pauză.',
             'Biletul își pierde valabilitatea după ce spectatorul părăsește locația.',
             'Unele producții au restricții de vârstă, menționate pe afiș sau pe site. Organizatorii pot refuza accesul celor vizați.',
             'Verifică biletul când îl cumperi: reclamațiile ulterioare nu sunt luate în considerare.',

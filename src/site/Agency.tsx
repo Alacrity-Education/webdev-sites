@@ -19,6 +19,10 @@ const minutes = (t: string) => Number(t.slice(0, 2)) * 60 + Number(t.slice(3))
 export function AgencyStatus() {
   const now = useNow()
   if (!now) return null
+  // Between Christmas and Epiphany the usual hours may not apply, and none are published.
+  const md = now.ymd.slice(5)
+  if (md >= '12-24' || md <= '01-07')
+    return <p>Programul agenției între Crăciun și Bobotează nu este publicat. Sună înainte de a veni.</p>
   if (isHoliday(now.ymd))
     return (
       <p>

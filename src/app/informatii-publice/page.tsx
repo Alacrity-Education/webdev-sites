@@ -70,6 +70,7 @@ export default function Page() {
             ['Raport de activitate pe anul 2022 (PDF)', '2025/02/Raport-de-activitate-PRESEDINTE-TAD-pe-anul-2022.pdf'],
             ['Rezultatul evaluării managerului, martie 2026 (PDF)', '2026/03/20260316095216224.pdf'],
             ['Rezultatul evaluării managerului, martie 2024 (PDF)', '2024/04/rezultat_evaluare_management_teatru_2024.pdf'],
+            ['Toate rapoartele', `${OFFICIAL}/rapoarte-de-activitate/`],
           ]}
         />
         <Todo>documentele pentru „Transparența decizională” și „Programe și strategii”.</Todo>

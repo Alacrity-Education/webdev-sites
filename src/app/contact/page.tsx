@@ -69,6 +69,9 @@ export default function Page() {
             <p>
               <a href="/informatii-publice#solicitare">Cum faci o solicitare</a>
             </p>
+            <p className="soft">
+              E-mailul de pe pagina despre solicitări. Pagina de contact a teatrului indică pr.teatruldavila@gmail.com.
+            </p>
           </div>
           <div>
             <h3>Consilier de avertizare</h3>

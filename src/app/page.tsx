@@ -2,7 +2,7 @@ import React from 'react'
 import { AgencyHours, AgencyStatus } from '@/site/Agency'
 import { getPhoto, getProgramme } from '@/site/content'
 import { pageMeta } from '@/site/meta'
-import { TICKETS } from '@/site/nav'
+import { READ, TICKETS } from '@/site/nav'
 import { Ext, Section } from '@/site/parts'
 import { Pic } from '@/site/Pic'
 import { NextUp, Soon } from '@/site/Programme'
@@ -51,12 +51,14 @@ export default async function Home() {
           <div>
             <AgencyStatus />
             <AgencyHours />
+            <p className="note">Program citit pe site-{'\u2060'}ul oficial la {READ}.</p>
           </div>
           <div>
             <p>
               Agenția este la teatru, pe strada Victoriei nr.&nbsp;9. Online, biletele se cumpără de pe mystage.ro.
             </p>
-            <p>Copiii au nevoie de bilet, indiferent de vârstă. După începerea spectacolului nu se mai intră în sală.</p>
+            <p>Copiii au nevoie de bilet, indiferent de vârstă. După începerea spectacolului se mai intră în sală doar în
+              pauză, dacă spectacolul are pauză.</p>
             <p className="buttons">
               <Ext className="btn" href={TICKETS}>
                 Bilete online

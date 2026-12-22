@@ -13,8 +13,8 @@ export const EMAIL = 'secretariat@teatruldavila.ro'
 /** Both names are printed on the theatre's posters. */
 export const FACEBOOK = 'https://www.facebook.com/tadpitesti'
 export const INSTAGRAM = 'https://www.instagram.com/TeatrulAlexandruDavilaPitesti'
-/** The point the official contact page centres its map on. */
-export const MAP = 'https://www.openstreetmap.org/?mlat=44.8591&mlon=24.8679#map=18/44.8591/24.8679'
+/** The theatre's building, with this address, in OpenStreetMap. */
+export const MAP = 'https://www.openstreetmap.org/way/75785818'
 
 /** Order and labels of the theatre's own menu. "Program" is its front page. */
 export const NAV: MenuItem[] = [
