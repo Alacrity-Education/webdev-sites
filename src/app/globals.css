@@ -175,7 +175,7 @@ p, .list li { max-width: 68ch; }
   .facts, .programme { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 768px) {
-  .hero { grid-template-columns: 1fr 1fr; min-height: min(560px, 70vh); }
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: min(560px, 70vh); }
   .hero img { order: 0; max-height: 620px; }
   .hero-text { align-self: center; padding: 3rem 2.5rem 3rem max(1.25rem, calc((100vw - 1180px) / 2)); }
   .split { grid-template-columns: 1fr 1fr; gap: 3.5rem; }
