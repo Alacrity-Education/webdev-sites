@@ -1,5 +1,7 @@
 /* Main navigation (SiteMenu.tsx). Set the --sm-* colours for the site.
-   The header around it needs `position: relative` (or sticky) and a solid background. */
+   The header around it needs `position: relative` (or sticky) and a solid background.
+   The row with the logo and this menu needs `display: flex` and a `min-height`, but no padding above
+   or below: the menu buttons then fill the bar and panels open under it, not over the button beside them. */
 .sm {
   --sm-ink: #1b1b1b;
   --sm-brand: #005a87; /* open, hover and current */
@@ -71,16 +73,26 @@
 }
 
 @media (min-width: 1024px) {
+  .sm {
+    display: flex;
+    align-self: stretch;
+  }
   .sm-burger {
     display: none;
   }
   .sm-list {
     display: flex;
-    align-items: center;
+    flex: 1;
+    align-items: stretch;
     gap: clamp(0.1rem, 0.6vw, 0.6rem);
   }
   .sm-item {
     position: relative;
+    display: flex;
+  }
+  .sm-cta,
+  .sm-extra {
+    align-self: center;
   }
   .sm-top,
   .sm-plain > a {
@@ -92,6 +104,10 @@
     font-weight: 600;
     white-space: nowrap;
     border-bottom: 3px solid transparent;
+  }
+  .sm-top:focus-visible,
+  .sm-plain > a:focus-visible {
+    outline-offset: -3px;
   }
   .sm-item:hover > .sm-top,
   .sm-plain > a:hover,
