@@ -1,5 +1,6 @@
 import React from 'react'
 import type { Photo } from '@/types'
+import { joined } from './Md'
 
 /** A photograph with the shape of the H in the logo: two opposite corners are cut round (see .leaf). */
 export const Picture: React.FC<{ photo: Photo; sizes: string; caption?: string; eager?: boolean; className?: string }> = ({ photo, sizes, caption, eager, className = '' }) => (
@@ -18,6 +19,6 @@ export const Picture: React.FC<{ photo: Photo; sizes: string; caption?: string; 
       style={{ objectPosition: photo.focus }}
       width={photo.width}
     />
-    {caption && <figcaption>{caption}</figcaption>}
+    {caption && <figcaption>{joined(caption)}</figcaption>}
   </figure>
 )
