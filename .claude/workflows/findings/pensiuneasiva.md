@@ -45,6 +45,7 @@ The original menu is flat, so this one is flat too, in the same order. Only Reze
 - Three stars appear only in the logo and on the street sign. No text here mentions a category.
 - Coaches: the home page names the departure towns without times, so visitors are asked to check with Normandia.
 - `microbuz-vito.jpg` is cropped from the picture on the car hire page, without the persons in it.
+- Events: "team-building" and festive meals stand only in the picture of the home page tile ("poate gazdui"), so the home page is named as a source too.
 - The gallery leaves out near duplicates, the oven photo with the maker's address and the small food pictures.
 
 ## For the next site
@@ -53,3 +54,4 @@ The original menu is flat, so this one is flat too, in the same order. Only Reze
 - A photo with a white sky can stand directly on a white page: a CSS mask fades its left edge under the text, so a file of 890 px fills the first screen without being stretched.
 - The logo's letters are transparent holes in the PNG. Put it on white before tracing it.
 - `split` limits photos to 1.1 times their own width.
+- Phone numbers, "nr. 6A" and distances in `content/pages/` are written with a no-break space (U+00A0). A search with a plain space does not find them.
