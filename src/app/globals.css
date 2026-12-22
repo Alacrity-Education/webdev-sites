@@ -199,3 +199,6 @@ figcaption { margin-top: 0.6rem; font-size: 0.9375rem; color: var(--muted); }
 }
 
 @media print { .sm, .shelf { display: none; } }
+
+/* Posts without photos, listed under the cards. */
+.cards + p { margin-top: 1.5rem; }
