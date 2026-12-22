@@ -49,6 +49,9 @@ const MapFigure = () => (
       </g>
     </svg>
     <figcaption>
+      <span className="map__note">
+        Strada Azotului, unde este secretariatul, este mai la est, în afara acestei hărți.
+      </span>
       Date hartă ©{' '}
       <A href="https://www.openstreetmap.org/copyright">contribuitorii OpenStreetMap</A>
     </figcaption>
@@ -82,7 +85,7 @@ export const Visit = async ({
             <address>Str. Azotului nr. 1A (Incubatorul de afaceri), Făgăraș</address>
             <p className="map-link">
               <A href={`https://www.openstreetmap.org/search?query=${encodeURIComponent('Strada Azotului, Făgăraș')}`}>
-                Strada Azotului pe hartă
+                Strada Azotului pe hartă, fără numărul 1A
               </A>
             </p>
             <h3>Sediu, în reabilitare</h3>

@@ -732,7 +732,14 @@ figcaption {
   fill: var(--white);
   stroke: none;
 }
+/* Only phones crop strada Azotului out of the map. */
+.map__note {
+  display: none;
+}
 @media (max-width: 560px) {
+  .map__note {
+    display: block;
+  }
   .map svg {
     aspect-ratio: 1;
   }
