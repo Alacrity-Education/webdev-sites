@@ -1,0 +1,194 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "title": "Servicii: GPL, gaz natural, Autogas",
+    "description": "Instalații de GPL și gaz natural, distribuție de GPL cu autocisterne proprii, Autogas, montaj și service pentru aparate pe gaz, verificarea supapelor de siguranță."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "Pentru casă, pentru firmă și pentru autovehicule. Spuneți-ne la telefon ce vă trebuie și unde.",
+    "actions": [
+      {
+        "label": "Sunați: 0256 496 393",
+        "href": "tel:+40256496393"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:gas@sistemgas.ro?subject=Cerere%20de%20ofert%C4%83&body=Nume%20%C8%99i%20prenume%3A%20%0D%0ACompanie%3A%20%0D%0ATelefon%3A%20%0D%0A%0D%0AMesaj%3A%20%0D%0A"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "id": "instalatii",
+      "title": "Instalații de GPL și gaz natural",
+      "intro": [
+        "Pentru consumatori casnici și industriali, serviciul este complet: proiectare, execuție, avizare și autorizare."
+      ],
+      "items": [
+        {
+          "label": "GPL",
+          "value": "Alternativă la gazul natural, pentru încălzire sau flux tehnologic\nCu sau fără vaporizare forțată\nRezervoare de la 1.000 la 50.000 de litri"
+        },
+        {
+          "label": "Gaz natural",
+          "value": "Consultanță, proiectare și execuție pentru instalații de utilizare"
+        }
+      ]
+    },
+    {
+      "blockType": "installationTypes",
+      "tone": "pale",
+      "id": "tipuri",
+      "title": "Tipuri de instalații de GPL",
+      "intro": [
+        "Numărul și mărimea rezervoarelor se aleg după puterea totală instalată. La locuințe contează și cât GPL se consumă în același timp."
+      ],
+      "items": [
+        {
+          "drawing": "one",
+          "name": "Uz casnic",
+          "power": "30–100 kW",
+          "text": [
+            "Una sau două centrale pentru încălzire și apă caldă, una sau două mașini de gătit. Fără vaporizatoare.",
+            "Cea mai simplă instalație are rezervor echipat, conducte, regulatoare de presiune, robineți, flanșă electroizolantă și legături flexibile."
+          ]
+        },
+        {
+          "drawing": "battery",
+          "name": "Uz public",
+          "power": "100–500 kW",
+          "text": [
+            "Unități comerciale și de servire, unități medicale, brutării, patiserii, prelucrarea laptelui.",
+            "În general 2–4 rezervoare mici, supraterane, cu sau fără vaporizatoare."
+          ]
+        },
+        {
+          "drawing": "large",
+          "name": "Uz industrial",
+          "power": "peste 500 kW",
+          "text": [
+            "Cazane, aeroterme, uscătoare de cereale, utilaje termice complexe, arzătoare pentru industria alimentară.",
+            "Baterii de rezervoare de 5.000 de litri sau rezervoare de 25.000, 50.000 ori 100.000 de litri."
+          ]
+        }
+      ],
+      "note": "Prezentare generală, după [articolul tehnic de pe site-ul oficial](http://sistemgas.ro/articole.html#solutia). Oferta firmei cuprinde rezervoare de la 1.000 la 50.000 de litri."
+    },
+    {
+      "blockType": "facts",
+      "id": "distributie",
+      "title": "Vânzare, distribuție și transport GPL",
+      "intro": [
+        "Livrăm GPL și Autogas clienților noștri în orice anotimp."
+      ],
+      "items": [
+        {
+          "label": "Depozit",
+          "value": "Depozit de GPL în Timișoara"
+        },
+        {
+          "label": "Transport",
+          "value": "Autocisterne GPL proprii"
+        },
+        {
+          "label": "Personal",
+          "value": "Autorizat ADR, pentru transportul mărfurilor periculoase"
+        },
+        {
+          "label": "Cum comandați",
+          "value": "Telefon: [0256 496 393](tel:+40256496393)\nPrețul, cantitatea și zona de livrare se confirmă la telefon."
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "id": "autogas",
+      "title": "GPL auto (Autogas)",
+      "intro": [
+        "Producem Autogas, un produs omologat RAR OCP. Îl distribuim prin puncte independente de alimentare, cu rezervor de stocare și pompă."
+      ],
+      "items": [
+        {
+          "label": "Standard",
+          "value": "EN 589 (informare publică, martie 2026)"
+        },
+        {
+          "label": "În depozit",
+          "value": "O pompă de GPL auto, pe Str. Sulina nr. 10\nSunați înainte pentru programul de alimentare."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Cum funcționează o mașină pe GPL",
+          "href": "/autogas"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "aparate",
+      "title": "Montaj și service pentru aparate pe gaz",
+      "intro": [
+        "Instalare, punere în funcțiune, service și reparare pentru aparate consumatoare de combustibili gazoși."
+      ],
+      "items": [
+        {
+          "label": "Cazane de apă caldă",
+          "value": "Murale sau de pardoseală"
+        },
+        {
+          "label": "Arzătoare",
+          "value": "P = 300 kW"
+        }
+      ],
+      "note": "Puterea este scrisă așa cum o publică firma. Pentru alte puteri, întrebați la telefon."
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "id": "supape",
+      "title": "Verificarea supapelor de siguranță",
+      "intro": [
+        "Verificăm supapele la deschidere-închidere, pe stand autorizat conform prescripțiilor tehnice ISCIR."
+      ],
+      "items": [
+        {
+          "label": "Diametru maxim",
+          "value": "Dn 65 mm"
+        },
+        {
+          "label": "Presiune maximă",
+          "value": "25 bar"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Cereți o ofertă",
+      "intro": [
+        "Spuneți ce vreți să alimentați, unde este locul și dacă aveți deja un rezervor."
+      ],
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0256 496 393](tel:+40256496393)\nMobil: [0745 256 151](tel:+40745256151)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[gas@sistemgas.ro](mailto:gas@sistemgas.ro?subject=Cerere%20de%20ofert%C4%83&body=Nume%20%C8%99i%20prenume%3A%20%0D%0ACompanie%3A%20%0D%0ATelefon%3A%20%0D%0A%0D%0AMesaj%3A%20%0D%0A)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Sulina nr. 10, Timișoara, 300516"
+        }
+      ],
+      "note": "Vedeți și [autorizațiile publicate de firmă](/despre-noi#autorizatii)."
+    }
+  ]
+}

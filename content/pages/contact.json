@@ -1,107 +1,64 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Contact SistemGas: Str. Sulina nr. 10, Timișoara, 300516. Telefon 0256 496 393, mobil 0745 256 151, e-mail gas@sistemgas.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru comenzi, oferte și service, sunați sau scrieți. E-mailul se deschide cu rubricile de completat.",
+    "actions": [
+      {
+        "label": "Sunați: 0256 496 393",
+        "href": "tel:+40256496393"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:gas@sistemgas.ro?subject=Cerere%20de%20ofert%C4%83&body=Nume%20%C8%99i%20prenume%3A%20%0D%0ACompanie%3A%20%0D%0ATelefon%3A%20%0D%0A%0D%0AMesaj%3A%20%0D%0A"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Telefoane, e-mail și adresă",
+      "items": [
+        {
+          "label": "Telefon fix",
+          "value": "[0256 496 393](tel:+40256496393), telefon și fax\n[0256 499 597](tel:+40256499597)\n[0256 499 729](tel:+40256499729)\n[0356 437 703](tel:+40356437703), telefon și fax\n[0356 437 704](tel:+40356437704)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0745 256 151](tel:+40745256151)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[gas@sistemgas.ro](mailto:gas@sistemgas.ro)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Sulina nr. 10, Timișoara, 300516, județul Timiș\n[Vedeți locul pe hartă](https://www.openstreetmap.org/?mlat=45.7246&mlon=21.1954#map=16/45.7246/21.1954)"
+        }
+      ],
+      "note": "Punctul de pe hartă este calculat din coordonatele depozitului, publicate de firmă în martie 2026."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul cu publicul",
+      "text": "Zilele și orele pentru birou, pentru livrări și pentru pompa de GPL auto. Până atunci, sunați înainte să veniți."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "comanda de GPL",
+      "text": "Zona de livrare, cantitatea minimă, termenul și prețul. Până atunci, se confirmă la telefon."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "datele firmei",
+      "text": "Codul de înregistrare fiscală și numărul din Registrul Comerțului."
+    }
+  ]
 }

@@ -1,0 +1,112 @@
+{
+  "id": 6,
+  "_status": "published",
+  "slug": "autogas",
+  "title": "GPL auto (Autogas)",
+  "meta": {
+    "title": "GPL auto (Autogas)",
+    "description": "Ce este Autogasul, cum funcționează instalația de GPL a unei mașini și cum se compară costul pe kilometru. După articolele firmei SistemGas."
+  },
+  "hero": {
+    "title": "GPL auto (Autogas)",
+    "lead": "Autogasul este GPL folosit drept carburant: un amestec de propan și butan, potrivit după anotimp și temperatura din regiune."
+  },
+  "layout": [
+    {
+      "blockType": "photoText",
+      "title": "Cum funcționează pe mașină",
+      "text": [
+        "Motorul pe benzină nu se modifică. Se adaugă doar aparatura pentru gaz.",
+        "GPL-ul lichid pleacă din rezervor prin conducta de înaltă presiune și ajunge la reductorul-vaporizator. Acolo trece în stare gazoasă, cu căldura apei de răcire a motorului. O electrovalvă închide gazul când motorul este oprit sau merge pe benzină.",
+        "Rezervorul se umple cel mult 80%, ca să rămână loc dacă temperatura crește. Rezervoarele sunt probate hidraulic la 45 bar."
+      ],
+      "media": {
+        "$ref": "media/1"
+      },
+      "caption": "Rezervoare de Autogas. Imagine de pe site-ul firmei."
+    },
+    {
+      "blockType": "lists",
+      "tone": "pale",
+      "title": "Avantaje și dezavantaje",
+      "lists": [
+        {
+          "title": "Avantaje",
+          "items": [
+            "ardere completă și emisii poluante reduse",
+            "eventualele scăpări nu poluează solul sau apa",
+            "mai puțin zgomot",
+            "transport mai ieftin, cât timp gazul costă mai puțin decât carburanții lichizi",
+            "depuneri mai mici în motor și uzură mai mică a cilindrului, pistonului și segmenților"
+          ]
+        },
+        {
+          "title": "Dezavantaje",
+          "items": [
+            "pornire mai dificilă la rece",
+            "puterea motorului scade cu peste 15%",
+            "motorul lucrează mai cald, iar supapele și scaunele lor se uzează mai repede"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "formula",
+      "title": "Costul pe kilometru",
+      "intro": [
+        "Formula simplificată din articolul firmei, pentru compararea carburanților:"
+      ],
+      "items": [
+        {
+          "label": "C",
+          "value": "costul pe kilometru"
+        },
+        {
+          "label": "P",
+          "value": "prețul total al mașinii, cu instalația de gaz"
+        },
+        {
+          "label": "A",
+          "value": "anii de utilizare"
+        },
+        {
+          "label": "K",
+          "value": "kilometrii parcurși pe an"
+        },
+        {
+          "label": "T",
+          "value": "taxa de circulație pe an"
+        },
+        {
+          "label": "Ce",
+          "value": "coeficientul de echivalență față de benzină\nbenzină 1,00; propan comercial 1,27–1,38; butan comercial 1,11–1,22"
+        },
+        {
+          "label": "L",
+          "value": "costul unui litru de carburant"
+        },
+        {
+          "label": "Cb",
+          "value": "consumul mașinii pe benzină, în km/l"
+        }
+      ],
+      "note": "Nu sunt incluse asigurarea, întreținerea și reparațiile."
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Autogas de la SistemGas",
+      "items": [
+        {
+          "label": "Alimentare",
+          "value": "O pompă de GPL auto se află în depozitul de pe Str. Sulina nr. 10, Timișoara.\nSunați înainte pentru program: [0256 496 393](tel:+40256496393)"
+        },
+        {
+          "label": "Montaj pe mașină",
+          "value": "Site-ul firmei nu precizează dacă montează instalații de GPL pe mașini. Întrebați la telefon."
+        }
+      ],
+      "note": "Textele sunt prescurtate după [articolele de pe site-ul oficial](http://sistemgas.ro/articole.html#instalatii), care nu au dată. Acolo găsiți și articolul [„Efectele poluării și reducerea lor”](http://sistemgas.ro/articole.html#efectele)."
+    }
+  ]
+}
