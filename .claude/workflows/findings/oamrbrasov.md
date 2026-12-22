@@ -8,7 +8,7 @@ cookies only; the footer has a plain copyright line. Romanian only. Sister of `o
 | Original | Here |
 | --- | --- |
 | Acasă, box „Important!” | `/`: tasks, valid notices, hours |
-| Anunțuri | `/anunturi`: June–December 2026; older ones by one link |
+| Anunțuri | `/anunturi`: a selection of June–December 2026, plus the notice of 27.02.2026 that still applies; the rest by one link |
 | Cursuri; Conferințe; Cursuri pentru pregătirea infirmierelor | `/cursuri`, `#conferinte`, `#infirmiere` |
 | Examen de grad principal | `/grad-principal` |
 | Ce înseamnă să fii membru?; Autorizarea exercitării profesiei | same names |
@@ -32,7 +32,10 @@ New pages, for questions members have: `/cotizatie`, `/transfer`, `/formulare`, 
 - Address and e-mail: the national list of branches has an older address; Contact and the 2027 notice are used.
 - Insurance: the 2027 notice, with 20 000 euro for independent work, instead of the general page.
 - Volunteers: the notice asks for insurance during the contract, the national procedure for the calendar year. Both shown.
-- Dues: 10 lei in notices, 1% of the minimum wage in Hotărârea 31/2017. Both shown.
+- Dues and fees: Hotărârea 31/2017 was changed by 34/2018 (120 lei a year or 10 lei a month instead of 1% of the minimum wage) and by
+  21/2019 (no fee for the duplicate or for the courses for infirmiere). The notices agree with the changed text, which is used.
+- Courses: the branch's own Hotărârea 7/2019 (free for the minimum of 30 credits) and Hotărârea 30/2019 (at most 50 lei).
+- Recognition in the EU: the published methodology lacks the changes of 32/2022 (no notarised copies) and 3/2024. Suspension: 4/2024.
 - Suspension: the 2017 procedure is used; the general page has another start date and term. Said on the page.
 - REGES in the notice, REVISAL on the form. Said on the page.
 - Reattestation: Hotărârea 44/2023 as amended in 2024 and 2025.
@@ -42,7 +45,7 @@ New pages, for questions members have: `/cotizatie`, `/transfer`, `/formulare`, 
 
 ## Open placeholders
 
-E-mails sent on free days; duration of the membership certificate and when originals are shown; request form, account and duration for
+E-mails sent on free days; duration of the membership certificate and when originals are shown; request form and duration for
 the duplicate; request form and account for the status certificate; fee and account for recognition; transfer file; accounts for the
 other fees; reattestation committee and places; exam 2027; courses 2027; term of the council; date of the building and number of members.
 
@@ -52,4 +55,7 @@ other fees; reattestation committee and places; exam 2027; courses 2027; term of
   (`hours.special.periods`, each with an optional `note`). The model assumes the same hours every open day.
 - New blocks: `facts` and `check`. Removed: `jobs`, `archive`, `avizHours`, `closure`.
 - Many acts are page pictures: `hotarare-nr-<nr><date>1.png`. Look at them; later acts change earlier ones.
-- The forms for suspension and the duplicate fee are inside the acts (annexes of the procedure, art. 8 letter i), not on the menu pages.
+- The forms for suspension are inside the acts (annexes of the procedure), not on the menu pages.
+- Read the notices back to the start of the year: a rule announced in February (documents for recognition in the EU, online through PCUe) still
+  applies and is not in the national methodology.
+- These acts are national: check the same amendments on every sister site, including the model.
