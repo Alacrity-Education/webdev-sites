@@ -23,12 +23,12 @@ Official website: https://centrulmedicaldorna.ro/ (read 22 December 2026, Romani
 - The accreditation certificate in force. The published one expired on 12 February 2022.
 - Which tests are covered by the health insurance house now, and the papers needed. The linked national norms are a draft of May 2023.
 - When results are ready, and where a patient gets the code.
-- Current addresses of the Suceava county insurance house and of the insured-status check.
 - Prices are not published; the page says so.
 - The consumer protection link (anpc.gov.ro) did not answer from the build machine; open it by hand before a presentation.
 
 ## Choices to check
 
+- The links to the county insurance house and the insured-status check follow the pattern of the sister sites and were not opened.
 - Names of tests have diacritics added. "HDS COLESTEROL" is written HDL, "FRONTIU" frotiu, "IMUNOLGIE" Imunologie. "Bilirubină totală directă" is one row, as published.
 - The hours for taking samples are published without days. The front page says Monday to Friday because the laboratory is closed on Saturday and Sunday.
 - The e-mail address is published only on the privacy and cookies pages.
