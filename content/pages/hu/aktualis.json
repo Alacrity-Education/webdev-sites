@@ -1,0 +1,65 @@
+{
+  "id": "news",
+  "key": "news",
+  "slug": "aktualis",
+  "head": {
+    "title": "Aktuális",
+    "lead": "Eseményajánló, hírek és felhívások."
+  },
+  "layout": [
+    {
+      "blockType": "events",
+      "id": "evenimente",
+      "title": "Eseményajánló",
+      "none": "2026. december 22-én más esemény nem szerepelt a könyvtár meghirdetett programjai között. Lásd a [hivatalos eseménynaptárt](https://konyvtar.hargitamegye.ro/hu/es/index).",
+      "body": [
+        {
+          "h": "Havonta: ifjúsági olvasókör"
+        },
+        "A Lázadó Muglik ifjúsági olvasókör 2026 októberétől havonta egyszer találkozik a könyvtárban. Jelentkezés: [0755 341 312](tel:+40755341312). [A felhívás](https://konyvtar.hargitamegye.ro/hu/nd/1489/konyvrajongo-fiatalok-figyelem)"
+      ],
+      "more": {
+        "label": "Hivatalos eseménynaptár",
+        "href": "https://konyvtar.hargitamegye.ro/hu/es/index"
+      }
+    },
+    {
+      "blockType": "news",
+      "id": "stiri",
+      "tone": "tint",
+      "title": "Hírek, felhívások",
+      "more": {
+        "label": "Minden hír a hivatalos honlapon",
+        "href": "https://konyvtar.hargitamegye.ro/hu/n/index"
+      }
+    },
+    {
+      "blockType": "docs",
+      "title": "További oldalak",
+      "items": [
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/kajonijanosmegyeikonyvtar"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/kajonijanosmegyeikonyvtar/"
+        },
+        {
+          "label": "YouTube",
+          "href": "https://www.youtube.com/channel/UC4dy5YwE2IoHSQnSTWM7DXw"
+        },
+        {
+          "label": "A könyvtár blogja",
+          "href": "https://kjmkhr.blogspot.com/",
+          "note": "a legutóbbi bejegyzések 2025 februárjából valók"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Aktuális",
+    "description": "A csíkszeredai Kájoni János Megyei Könyvtár eseményei és hírei."
+  },
+  "_status": "published"
+}

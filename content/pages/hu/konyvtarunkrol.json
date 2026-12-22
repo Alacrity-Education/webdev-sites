@@ -1,0 +1,91 @@
+{
+  "id": "about",
+  "key": "about",
+  "slug": "konyvtarunkrol",
+  "head": {
+    "title": "Könyvtárunkról",
+    "lead": "Hargita megye közkönyvtára; fenntartója Hargita Megye Tanácsa."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "prezentare",
+      "title": "Bemutatkozás",
+      "image": {
+        "$ref": "media/2"
+      },
+      "caption": "A Stadion utcai székhely",
+      "body": [
+        "A Kájoni János Megyei Könyvtár Hargita megye legnagyobb állománnyal rendelkező közművelődési könyvtára. Gyűjteménye mintegy 190 000 dokumentum: könyvek, periodikák, audiovizuális és elektronikus dokumentumok. Módszertani központként segíti a megye közkönyvtárait.",
+        "Jogelődje, a Csík Rajon Könyvtára 1948 és 1950 között jött létre. A könyvtár 2007 decemberében vette fel Kájoni János nevét. 2012 decemberében nyílt meg az új, Stadion utcai épület, ahol minden részleg egy helyen található."
+      ],
+      "links": [
+        {
+          "label": "Könyvtártörténet",
+          "href": "/hu/konyvtartortenet"
+        },
+        {
+          "label": "Bemutató film (2021)",
+          "href": "https://www.youtube.com/watch?v=_BHLXnqvJU8"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "statistica",
+      "tone": "tint",
+      "title": "Könyvtári statisztika, 2025",
+      "items": [
+        {
+          "value": "4472",
+          "label": "aktív felhasználó"
+        },
+        {
+          "value": "közel 104 000",
+          "label": "kölcsönzött dokumentum"
+        },
+        {
+          "value": "mintegy 57 000",
+          "label": "olvasói látogatás"
+        },
+        {
+          "value": "591",
+          "label": "esemény, rendezvény"
+        },
+        {
+          "value": "11 766",
+          "label": "résztvevő az eseményeken"
+        }
+      ],
+      "source": "Forrás: [statisztikai adatok 2025](https://konyvtar.hargitamegye.ro/hu/ks/16/statisztikai-adatok-2025). A 2011 és 2024 közötti évek a [Könyvtári statisztika](https://konyvtar.hargitamegye.ro/hu/h/120/konyvtari-statisztika) oldalon találhatók."
+    },
+    {
+      "blockType": "docs",
+      "title": "A hivatalos honlapon",
+      "items": [
+        {
+          "label": "Rólunk a médiában",
+          "href": "https://konyvtar.hargitamegye.ro/hu/h/122/rolunk-a-mediaban"
+        },
+        {
+          "label": "Fotógaléria",
+          "href": "https://konyvtar.hargitamegye.ro/hu/f/index"
+        },
+        {
+          "label": "Videótár",
+          "href": "https://konyvtar.hargitamegye.ro/hu/h/168/videotar"
+        },
+        {
+          "label": "Álláshirdetések",
+          "href": "https://konyvtar.hargitamegye.ro/hu/h/196/allashirdetesek",
+          "note": "a legutóbbi hirdetés: 2026. augusztus 31."
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Könyvtárunkról",
+    "description": "A csíkszeredai Kájoni János Megyei Könyvtár bemutatása és statisztikája."
+  },
+  "_status": "published"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "services",
+  "key": "services",
+  "slug": "servicii",
+  "head": {
+    "title": "Servicii",
+    "lead": "Ce este gratuit, pentru cine, și cât costă restul."
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "id": "gratuite",
+      "title": "Servicii gratuite",
+      "items": [
+        {
+          "title": "Pentru oricine, fără înregistrare",
+          "body": [
+            {
+              "list": [
+                "Informații la bibliotecă, prin telefon sau e-mail",
+                "Vizitarea bibliotecii",
+                "[Biblioteca electronică](/biblioteca-electronica)"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Pentru grupuri, cu programare",
+          "body": [
+            {
+              "list": [
+                "Turul bibliotecii",
+                "Activități pentru preșcolari și elevi",
+                "Ore de clasă la bibliotecă, cu documente și echipamente IT"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Pentru utilizatori înregistrați",
+          "body": [
+            "Înregistrarea este gratuită.",
+            {
+              "list": [
+                "Consultarea publicațiilor și a cataloagelor",
+                "Acces la internet"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Pentru posesorii de permis",
+          "body": [
+            {
+              "list": [
+                "Împrumut la domiciliu",
+                "Aducerea cărților acasă, pentru vârstnici și persoane cu deficiențe locomotorii",
+                "Cărți audio și echipamente pentru persoane cu deficiențe de vedere",
+                "Documente în format electronic"
+              ]
+            }
+          ],
+          "link": {
+            "label": "Cum obțin permisul",
+            "href": "/inscriere"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "id": "taxa",
+      "tone": "tint",
+      "title": "Servicii cu taxă",
+      "intro": "Tarifele din [Hotărârea Consiliului Județean nr. 420/2022](https://biblioteca.judetulharghita.ro/uploaded/tiny/files/hot_420_-_tarifebiblioteca_publicare.pdf_), pentru anul 2023. Biblioteca nu a publicat o listă mai nouă.",
+      "items": [
+        {
+          "key": "Permis de bibliotecă",
+          "text": "20 lei pe an; 10 lei pentru minori, elevi, studenți, șomeri și pensionari"
+        },
+        {
+          "key": "Fotocopiere",
+          "text": "alb-negru 0,50–2,50 lei, color 1,00–5,50 lei, după mărime și imagini"
+        },
+        {
+          "key": "Imprimare",
+          "text": "alb-negru 1,00–1,50 lei, color 1,50–2,00 lei"
+        },
+        {
+          "key": "Scanare",
+          "text": "0,70 lei pagina A4, 1,00 leu pagina A3"
+        },
+        {
+          "key": "Legătorie",
+          "text": "legare 25 lei pe volum; alte lucrări 25 lei pe oră; recondiționare 20 lei; spirală de plastic 8 lei. [Pagina legătoriei](https://biblioteca.judetulharghita.ro/ro/h/147/legatorie-carte) arată alte prețuri, mai mici și nedatate."
+        },
+        {
+          "key": "Bibliografie la cerere",
+          "text": "1 leu pagina, în format PDF"
+        },
+        {
+          "key": "Articole din presa locală",
+          "text": "5 lei articolul din baza de date a periodicelor locale"
+        },
+        {
+          "key": "Sală cu proiector",
+          "text": "sala mare 150 lei pe oră sau 360 lei pe zi; sala mică 30 lei pe oră sau 180 lei pe zi"
+        },
+        {
+          "key": "Cursuri",
+          "text": "150 lei pe modul, de persoană"
+        },
+        {
+          "key": "Întârziere",
+          "text": "0,50 lei pe zi pentru fiecare publicație, cel mult jumătate din valoarea de inventar actualizată"
+        },
+        {
+          "key": "Pierdere sau distrugere",
+          "text": "dublul valorii de inventar actualizate"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "tarifele în vigoare în 2026."
+    }
+  ],
+  "meta": {
+    "title": "Servicii",
+    "description": "Serviciile gratuite și cu taxă ale Bibliotecii Județene „Kájoni János”."
+  },
+  "_status": "published"
+}

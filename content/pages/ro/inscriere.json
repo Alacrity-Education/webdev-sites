@@ -1,0 +1,131 @@
+{
+  "id": "join",
+  "key": "join",
+  "slug": "inscriere",
+  "head": {
+    "title": "Înscriere și împrumut",
+    "lead": "Regulamentul de utilizare a serviciilor, pe scurt."
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "title": "Înregistrare sau înscriere?",
+      "items": [
+        {
+          "title": "Înregistrare, gratuit",
+          "body": [
+            "Pentru orice persoană. Puteți citi în bibliotecă, consulta cataloagele și folosi internetul."
+          ]
+        },
+        {
+          "title": "Înscriere, cu permis anual",
+          "body": [
+            "Dă acces la toate serviciile, inclusiv la împrumutul la domiciliu. 20 lei pe an; 10 lei pentru minori, elevi, studenți, șomeri și pensionari (tarife 2023)."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "acte",
+      "title": "De ce aveți nevoie la înscriere",
+      "body": [
+        {
+          "list": [
+            "Actul de identitate; pentru minori, actul unui părinte",
+            "Un angajament semnat; pentru minori, angajamentul părintelui",
+            "O fotografie pentru permis",
+            "Taxa pentru permis"
+          ]
+        },
+        "Formularele le primiți la bibliotecă. Înscrierea se face la parter, în sala de periodice."
+      ]
+    },
+    {
+      "blockType": "rows",
+      "id": "imprumut",
+      "tone": "tint",
+      "title": "Împrumut la domiciliu",
+      "items": [
+        {
+          "key": "Cine poate",
+          "text": "Persoanele cu permis și cu domiciliul stabil sau flotant în județul Harghita. Ceilalți pot citi în sală și folosi serviciile din bibliotecă."
+        },
+        {
+          "key": "Câte",
+          "text": "Cel mult 5 documente deodată"
+        },
+        {
+          "key": "Cât timp",
+          "text": "3 săptămâni, cu o prelungire de încă 3 săptămâni, cu acordul bibliotecarilor. Prelungirea se cere și prin telefon: [0266 371 988](tel:+40266371988)."
+        },
+        {
+          "key": "Rezervare",
+          "text": "Gratuită"
+        },
+        {
+          "key": "Întârziere",
+          "text": "0,50 lei pe zi pentru fiecare publicație. Până la plată nu puteți împrumuta, dar puteți citi în bibliotecă."
+        },
+        {
+          "key": "Carte pierdută sau distrusă",
+          "text": "Aduceți un exemplar identic sau achitați valoarea prevăzută de Legea bibliotecilor."
+        },
+        {
+          "key": "La bibliotecă",
+          "text": "Bagajele rămân lângă intrare. Se mănâncă și se bea numai în cafeneaua de la parter. Fumatul este interzis."
+        }
+      ],
+      "links": [
+        {
+          "label": "Regulamentul complet",
+          "href": "https://biblioteca.judetulharghita.ro/ro/h/118/regulament-de-utilizare-a-serviciilor"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "autoservire",
+      "title": "Împrumut cu autoservire",
+      "image": {
+        "$ref": "media/8"
+      },
+      "body": [
+        "La secția pentru adulți, de la etaj, puteți împrumuta și restitui singuri cărțile, la o stație cu tehnologie RFID. Biblioteca are filme scurte care arată pașii:",
+        {
+          "list": [
+            "[Împrumut, cu subtitrare](https://www.youtube.com/watch?v=lI7WFD6xV6Q) sau [fără subtitrare](https://www.youtube.com/watch?v=PbBJQUjJHxE)",
+            "[Restituire, cu subtitrare](https://www.youtube.com/watch?v=LtuqIhObG2I) sau [fără subtitrare](https://www.youtube.com/watch?v=S3sc8fplmPk)"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "calculatoare",
+      "tone": "tint",
+      "title": "Utilizarea calculatoarelor",
+      "body": [
+        "Calculatoarele sunt pentru informare, învățare și redactarea de documente. Persoanele înscrise le folosesc gratuit; grupurile se programează.",
+        {
+          "list": [
+            "Când toate sunt ocupate, timpul poate fi limitat la o oră.",
+            "Nu se folosesc pentru jocuri, convorbiri online, filme sau muzică.",
+            "Salvați documentele pe un suport propriu: la sfârșitul sesiunii se șterg automat."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Regulamentul calculatoarelor",
+          "href": "https://biblioteca.judetulharghita.ro/ro/h/154/regulament-de-utilizare-a-calculatoarelor"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Înscriere și împrumut",
+    "description": "Acte necesare, costul permisului și regulile de împrumut la Biblioteca Județeană „Kájoni János”."
+  },
+  "_status": "published"
+}

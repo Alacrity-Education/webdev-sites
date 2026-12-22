@@ -1,0 +1,156 @@
+{
+  "id": "elib",
+  "key": "elib",
+  "slug": "elektronikus-konyvtar",
+  "head": {
+    "title": "Elektronikus könyvtár",
+    "lead": "Katalógus, digitalizált könyvek, helyismereti bibliográfia és online adatbázisok."
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "id": "catalog",
+      "title": "Online katalógus",
+      "body": [
+        "Kereshet cím, szerző vagy téma szerint. A katalógusban más Hargita megyei és környékbeli könyvtárak állománya is szerepel.",
+        "Kiadó, sorozat, ISBN vagy ETO szerint a [részletes keresőben](https://konyvtar.hargitamegye.ro/hu/h/129/online-katalogus) kereshet."
+      ]
+    },
+    {
+      "blockType": "docs",
+      "id": "digitizate",
+      "tone": "tint",
+      "title": "Digitalizált dokumentumok és e-könyvek",
+      "intro": "A könyvtár 2009 óta digitalizál székelyföldi és erdélyi vonatkozású kiadványokat. Ezek ingyenesen olvashatók az Országos Széchényi Könyvtár gyűjteményeiben. E-könyv-kölcsönzésről a hivatalos honlap nem tesz említést.",
+      "items": [
+        {
+          "label": "A könyvtár digitalizált könyvei a MEK-ben",
+          "href": "https://mek.oszk.hu/html/vgi/kereses/kereses_p.phtml?partner=PARTNER0074",
+          "note": "Magyar Elektronikus Könyvtár"
+        },
+        {
+          "label": "Folyóiratok az EPA archívumában",
+          "href": "https://epa.oszk.hu/",
+          "note": "Elektronikus Periodika Archívum"
+        },
+        {
+          "label": "Hargita és Hargita Népe archívum, 1968–2022",
+          "href": "https://hargitanepe.konyvtar.hargitamegye.ro//archivum/index.php",
+          "note": "a könyvtár digitalizálásában"
+        },
+        {
+          "label": "A digitalizálásról",
+          "href": "https://konyvtar.hargitamegye.ro/hu/h/130/digitalizalt-dokumentumok"
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "id": "locale",
+      "title": "Helyismereti adatbázisok és bibliográfiák",
+      "intro": "A megyei sajtóbibliográfia a könyvtár [olvasótermében](/hu/reszlegek#lectura) használható. Online elérhető:",
+      "items": [
+        {
+          "label": "Hargita megyei helyismereti adatbázis",
+          "href": "https://helyismeret.konyvtar.hargitamegye.ro/",
+          "note": "települések, műemlékek, hagyományok"
+        },
+        {
+          "label": "Hargita megyei személyiségek adatbázisa",
+          "href": "https://szemelyisegek.konyvtar.hargitamegye.ro/",
+          "note": "életrajzok és bibliográfiák"
+        },
+        {
+          "label": "Virtuális séták Hargita megye településein",
+          "href": "https://kjmk-museum.qulto.ro/online-collection/-/results/init"
+        },
+        {
+          "label": "Bibliográfia: a madéfalvi veszedelem 250. évfordulója",
+          "href": "https://konyvtar.hargitamegye.ro/uploaded/tiny/files/madefalvi.pdf",
+          "note": "PDF, 2014"
+        },
+        {
+          "label": "Csíksomlyó bibliográfia",
+          "href": "https://konyvtar.hargitamegye.ro/uploaded/tiny/files/csiksomlyobibl.pdf",
+          "note": "PDF, 1990"
+        },
+        {
+          "label": "Helyismereti évfordulók naptára",
+          "href": "https://konyvtar.hargitamegye.ro/hu/h/144/helyismereti-evfordulok-naptara",
+          "note": "2024-ig"
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "id": "expozitii",
+      "tone": "tint",
+      "title": "Virtuális kiállítás",
+      "intro": "A könyvtár három kiállítása PDF formátumban.",
+      "items": [
+        {
+          "label": "Márton Áron, Erdély nevelő püspöke",
+          "href": "https://konyvtar.hargitamegye.ro/uploaded/files/Marton-Aron-virtualis-kiallitas.pdf",
+          "note": "2016-os kiállítás"
+        },
+        {
+          "label": "Kájoni János, az erdélyi kultúra követe",
+          "href": "https://konyvtar.hargitamegye.ro/uploaded/files/Kajoni-virtualis.pdf",
+          "note": "2012"
+        },
+        {
+          "label": "Barangolás Székelyföldön Orbán Balázs nyomában",
+          "href": "https://konyvtar.hargitamegye.ro/uploaded/files/Barangolas-Szekelyfoldon.pdf",
+          "note": "2010"
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "id": "baze",
+      "title": "Online adatbázisok",
+      "intro": "A könyvtár által ajánlott, szabadon használható gyűjtemények.",
+      "items": [
+        {
+          "label": "Europeana",
+          "href": "https://www.europeana.eu/",
+          "note": "európai levéltárak, könyvtárak és múzeumok"
+        },
+        {
+          "label": "Digitéka",
+          "href": "https://digiteka.ro/",
+          "note": "erdélyi magyar lapok és folyóiratok"
+        },
+        {
+          "label": "Magyar Elektronikus Könyvtár (MEK)",
+          "href": "https://mek.oszk.hu/",
+          "note": "szépirodalom, ismeretterjesztő és tudományos művek"
+        },
+        {
+          "label": "Digitális Irodalmi Akadémia",
+          "href": "https://dia.hu/",
+          "note": "kortárs magyar szerzők életművei"
+        },
+        {
+          "label": "Digitális Képarchívum",
+          "href": "https://keptar.oszk.hu/",
+          "note": "képek az OSZK gyűjteményéből"
+        },
+        {
+          "label": "Magyar Nemzeti Digitális Archívum",
+          "href": "https://mandadb.hu/",
+          "note": "múzeumok, könyvtárak, levéltárak anyaga"
+        },
+        {
+          "label": "A könyvtár teljes listája",
+          "href": "https://konyvtar.hargitamegye.ro/hu/h/188/online-adatbazisok"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Elektronikus könyvtár",
+    "description": "Online katalógus, digitalizált könyvek, Hargita megyei helyismereti bibliográfia és adatbázisok."
+  },
+  "_status": "published"
+}

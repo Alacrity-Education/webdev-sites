@@ -1,0 +1,137 @@
+{
+  "id": "home",
+  "key": "home",
+  "slug": "home",
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Kájoni János Megyei Könyvtár",
+      "text": "Hargita megye legnagyobb állományú közművelődési könyvtára, Csíkszeredában.",
+      "image": {
+        "$ref": "media/1"
+      }
+    },
+    {
+      "blockType": "hours",
+      "id": "program",
+      "title": "Mikor van nyitva",
+      "holidayTitle": "Ünnepi nyitvatartás, 2026. december 24–31.",
+      "holidayNote": "A [könyvtár 2026. december 18-i közleménye](https://konyvtar.hargitamegye.ro/hu/nd/1511/unnepi-nyitvatartas-a-kajoni-janos-megyei-konyvtarban) alapján. Szombaton és vasárnap a könyvtár zárva tart. A közlemény nem tér ki január 1-jére, amely munkaszüneti nap.",
+      "weekTitle": "Rendes nyitvatartás 2026. szeptember 7-től",
+      "weekNote": "A könyvtár [2026. szeptember 3-i közleménye](https://biblioteca.judetulharghita.ro/ro/nd/1481/in-septembrie-se-schimba-programul-pentru-public-al-bibliotecii.) szerint (románul), szeptember 7-től érvényes. A hivatalos honlap kezdőlapján ettől eltérő, dátum nélküli nyitvatartás áll: csütörtökön 8:00–13:00, pénteken zárva. Csütörtöki vagy pénteki látogatás előtt érdeklődjön telefonon: [0266 371 988](tel:+40266371988).",
+      "links": [
+        {
+          "label": "Részlegenkénti nyitvatartás",
+          "href": "/hu/nyitvatartas#sectii"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "title": "Olvasóknak",
+      "items": [
+        {
+          "title": "Hogyan iratkozom be",
+          "body": [
+            "Személyi igazolvánnyal, igazolványképpel és aláírt vállalással. Az olvasójegy évi 20 lej; kiskorúaknak, egyetemistáknak, nyugdíjasoknak és munkanélkülieknek 10 lej (2023-as díjszabás)."
+          ],
+          "link": {
+            "label": "Beiratkozás és kölcsönzés",
+            "href": "/hu/beiratkozas"
+          }
+        },
+        {
+          "title": "Digitalizált könyvek és folyóiratok",
+          "body": [
+            "A könyvtár gyűjteményeiből digitalizált, ingyenesen olvasható könyvek, a Hargita Népe archívuma és más digitális könyvtárak."
+          ],
+          "link": {
+            "label": "Elektronikus könyvtár",
+            "href": "/hu/elektronikus-konyvtar#digitizate"
+          }
+        },
+        {
+          "title": "Helyismeret és bibliográfia",
+          "body": [
+            "Hargita megye települései és neves személyiségei két adatbázisban, valamint a helyi sajtó bibliográfiája."
+          ],
+          "link": {
+            "label": "Helyismereti adatbázisok",
+            "href": "/hu/elektronikus-konyvtar#locale"
+          }
+        },
+        {
+          "title": "Közérdekű információk",
+          "body": [
+            "Működési szabályzat, szerkezeti felépítés, közbeszerzések, beszámolók és a munkakörök listája."
+          ],
+          "link": {
+            "label": "Közérdekű információk",
+            "href": "/hu/kozerdeku-informaciok"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "events",
+      "id": "evenimente",
+      "title": "Következő események",
+      "none": "2026. december 22-én más esemény nem szerepelt a könyvtár meghirdetett programjai között. Lásd a [hivatalos eseménynaptárt](https://konyvtar.hargitamegye.ro/hu/es/index)."
+    },
+    {
+      "blockType": "news",
+      "title": "Friss hírek",
+      "limit": 3,
+      "more": {
+        "label": "Minden hír",
+        "href": "/hu/aktualis"
+      }
+    },
+    {
+      "blockType": "split",
+      "tone": "tint",
+      "title": "Részlegeink",
+      "image": {
+        "$ref": "media/6"
+      },
+      "body": [
+        "A földszinten található a folyóiratolvasó, a gyermekkönyvtár és a helyismereti gyűjtemény. Az emeleten van a felnőtt kölcsönző és az olvasóterem, az alagsorban a könyvkötészeti műhely."
+      ],
+      "links": [
+        {
+          "label": "A részlegek",
+          "href": "/hu/reszlegek"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "A 2025-ös év számokban",
+      "items": [
+        {
+          "value": "4472",
+          "label": "aktív felhasználó"
+        },
+        {
+          "value": "közel 104 000",
+          "label": "kölcsönzött dokumentum"
+        },
+        {
+          "value": "mintegy 57 000",
+          "label": "olvasói látogatás"
+        },
+        {
+          "value": "591",
+          "label": "esemény, rendezvény"
+        }
+      ],
+      "source": "Forrás: a könyvtár [2025-ös statisztikai adatai](https://konyvtar.hargitamegye.ro/hu/ks/16/statisztikai-adatok-2025)."
+    }
+  ],
+  "meta": {
+    "title": "Kájoni János Megyei Könyvtár, Csíkszereda",
+    "description": "Nyitvatartás, beiratkozás, online katalógus, digitalizált könyvek és események a csíkszeredai Kájoni János Megyei Könyvtárban."
+  },
+  "_status": "published"
+}

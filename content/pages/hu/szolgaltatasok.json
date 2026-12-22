@@ -1,0 +1,133 @@
+{
+  "id": "services",
+  "key": "services",
+  "slug": "szolgaltatasok",
+  "head": {
+    "title": "Szolgáltatásaink",
+    "lead": "Mi ingyenes és kinek, és mennyibe kerül a többi."
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "id": "gratuite",
+      "title": "Ingyenes szolgáltatások",
+      "items": [
+        {
+          "title": "Bárkinek, regisztráció nélkül",
+          "body": [
+            {
+              "list": [
+                "Tájékoztatás a könyvtárban, telefonon vagy e-mailben",
+                "A könyvtár látogatása",
+                "[Elektronikus könyvtár](/hu/elektronikus-konyvtar)"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Csoportoknak, előzetes egyeztetéssel",
+          "body": [
+            {
+              "list": [
+                "Könyvtárbemutató",
+                "Foglalkozások óvodásoknak és iskolásoknak",
+                "Rendhagyó könyvtári órák, teremmel, dokumentumokkal és kivetítővel"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Regisztrált használóknak",
+          "body": [
+            "A regisztráció ingyenes.",
+            {
+              "list": [
+                "A dokumentumok és katalógusok helyben használata",
+                "Internethasználat"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Érvényes olvasójeggyel",
+          "body": [
+            {
+              "list": [
+                "Kölcsönzés",
+                "A kölcsönzött dokumentumok házhoz szállítása idős vagy mozgáskorlátozott olvasóknak",
+                "Hangoskönyvek nem látóknak és gyengénlátóknak, szükség esetén lejátszóval",
+                "Elektronikus dokumentumküldés"
+              ]
+            }
+          ],
+          "link": {
+            "label": "Hogyan kapok olvasójegyet",
+            "href": "/hu/beiratkozas"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "id": "taxa",
+      "tone": "tint",
+      "title": "Térítéses szolgáltatások",
+      "intro": "A [megyei tanács 420/2022-es határozatával](https://konyvtar.hargitamegye.ro/uploaded/tiny/files/hot_420_-_tarifebiblioteca_publicare.pdf_) elfogadott, 2023-ra szóló díjszabás. Újabb listát a könyvtár nem tett közzé.",
+      "items": [
+        {
+          "key": "Olvasójegy",
+          "text": "évi 20 lej; kiskorúaknak, egyetemistáknak, munkanélkülieknek és nyugdíjasoknak 10 lej"
+        },
+        {
+          "key": "Fénymásolás",
+          "text": "fekete-fehér 0,50–2,50 lej, színes 1,00–5,50 lej, mérettől és képektől függően"
+        },
+        {
+          "key": "Nyomtatás",
+          "text": "fekete-fehér 1,00–1,50 lej, színes 1,50–2,00 lej"
+        },
+        {
+          "key": "Szkennelés",
+          "text": "0,70 lej A4-es, 1,00 lej A3-as oldalanként"
+        },
+        {
+          "key": "Könyvkötészet",
+          "text": "kötés 25 lej kötetenként; egyéb munkák 25 lej óránként; javítás 20 lej; műanyag spirál 8 lej. A [könyvkötészet oldala](https://konyvtar.hargitamegye.ro/hu/h/147/konyvkoteszet) ettől eltérő, alacsonyabb, dátum nélküli árakat tüntet fel."
+        },
+        {
+          "key": "Bibliográfia kérésre",
+          "text": "1 lej oldalanként, PDF formátumban"
+        },
+        {
+          "key": "Cikkek a helyi sajtóból",
+          "text": "5 lej cikkenként a helyi periodikák adatbázisából"
+        },
+        {
+          "key": "Terem kivetítővel",
+          "text": "nagyterem óránként 150 lej, naponta 360 lej; kisterem óránként 30 lej, naponta 180 lej"
+        },
+        {
+          "key": "Szakmai képzések",
+          "text": "150 lej modulonként és személyenként"
+        },
+        {
+          "key": "Késedelmi díj",
+          "text": "naponta 0,50 lej kiadványonként, legfeljebb az aktualizált érték fele"
+        },
+        {
+          "key": "Elvesztés, rongálás",
+          "text": "az aktualizált érték kétszerese"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "a 2026-ban érvényes díjszabás."
+    }
+  ],
+  "meta": {
+    "title": "Szolgáltatásaink",
+    "description": "A Kájoni János Megyei Könyvtár ingyenes és térítéses szolgáltatásai."
+  },
+  "_status": "published"
+}

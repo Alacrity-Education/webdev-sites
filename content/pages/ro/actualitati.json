@@ -1,0 +1,65 @@
+{
+  "id": "news",
+  "key": "news",
+  "slug": "actualitati",
+  "head": {
+    "title": "Actualități",
+    "lead": "Evenimente recomandate, știri și anunțuri."
+  },
+  "layout": [
+    {
+      "blockType": "events",
+      "id": "evenimente",
+      "title": "Evenimente recomandate",
+      "none": "La 22 decembrie 2026, biblioteca nu anunțase alt eveniment. Vedeți [calendarul oficial](https://konyvtar.hargitamegye.ro/hu/es/index), în maghiară.",
+      "body": [
+        {
+          "h": "Lunar: cerc de lectură pentru tineri"
+        },
+        "Tinerii cărora le place să citească se întâlnesc o dată pe lună, din octombrie 2026, la cercul Lázadó Muglik. Anunțul este în maghiară. Înscrieri: [0755 341 312](tel:+40755341312)."
+      ],
+      "more": {
+        "label": "Calendarul oficial",
+        "href": "https://biblioteca.judetulharghita.ro/ro/es/index"
+      }
+    },
+    {
+      "blockType": "news",
+      "id": "stiri",
+      "tone": "tint",
+      "title": "Știri, anunțuri",
+      "more": {
+        "label": "Toate știrile pe site-ul oficial",
+        "href": "https://biblioteca.judetulharghita.ro/ro/n/index"
+      }
+    },
+    {
+      "blockType": "docs",
+      "title": "Mai multe pe paginile bibliotecii",
+      "items": [
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/kajonijanosmegyeikonyvtar"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/kajonijanosmegyeikonyvtar/"
+        },
+        {
+          "label": "YouTube",
+          "href": "https://www.youtube.com/channel/UC4dy5YwE2IoHSQnSTWM7DXw"
+        },
+        {
+          "label": "Blogul bibliotecii",
+          "href": "https://kjmkhr.blogspot.com/",
+          "note": "în maghiară; ultimele articole sunt din februarie 2025"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Actualități",
+    "description": "Evenimentele și știrile Bibliotecii Județene „Kájoni János” din Miercurea Ciuc."
+  },
+  "_status": "published"
+}

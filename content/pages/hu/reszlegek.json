@@ -1,0 +1,126 @@
+{
+  "id": "sections",
+  "key": "sections",
+  "slug": "reszlegek",
+  "head": {
+    "title": "Részlegeink",
+    "lead": "Öt olvasói részleg és egy könyvkötészeti műhely három szinten."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "periodice",
+      "title": "Folyóiratolvasó",
+      "image": {
+        "$ref": "media/3"
+      },
+      "body": [
+        "**Hétfő–péntek 8:00–18:00.** A földszinten, a főbejárat mellett. Itt történik a regisztráció és a beiratkozás, itt kaphat tájékoztatást.",
+        "Több mint 60 magyar és román nyelvű napi- és hetilap, folyóirat és magazin közül válogathat. Számítógép és internet is rendelkezésre áll, olvasás közben kávét vagy teát ihat."
+      ],
+      "flip": false,
+      "tone": "plain"
+    },
+    {
+      "blockType": "split",
+      "id": "copii",
+      "title": "Gyermekkönyvtár",
+      "image": {
+        "$ref": "media/6"
+      },
+      "body": [
+        "**Hétfő–péntek 8:00–18:00.** A földszinten, a folyóiratolvasó mellett. Közel 20 000 kötet szabadpolcon: képes- és meséskönyvek, házi olvasmányok, ifjúsági regények, ismeretterjesztő és idegen nyelvű könyvek, valamint nevelésről szóló könyvek szülőknek.",
+        "A legkisebbeket játéksarok várja. A tanév során óvodás és iskolás csoportoknak foglalkozásokat tartanak; ezekre előzetesen kell jelentkezni a könyvtárban vagy telefonon: [0736 634 648](tel:+40736634648)."
+      ],
+      "flip": true,
+      "tone": "tint"
+    },
+    {
+      "blockType": "split",
+      "id": "cunoastere-locala",
+      "title": "Helyismereti és különgyűjtemények",
+      "image": {
+        "$ref": "media/4"
+      },
+      "body": [
+        "**Hétfő–péntek 8:00–18:00.** A földszinten. Mintegy 23 500 dokumentum; ebből körülbelül 15 500 a Csíksomlyói Ferences Rendház és a Csíkszeredai Római Katolikus Főgimnázium könyvtárából származik.",
+        "Itt találhatók a Székelyföldről, Hargita megyéről és Csíkszeredáról szóló munkák, a helyi nyomdák kiadványai, helyi szerzők művei, valamint a 17–18. századi régi könyvek. A dokumentumok csak helyben használhatók."
+      ],
+      "flip": false,
+      "tone": "plain",
+      "links": [
+        {
+          "label": "Helyismereti adatbázisok",
+          "href": "/hu/elektronikus-konyvtar#locale"
+        },
+        {
+          "label": "Könyvtártörténet",
+          "href": "/hu/konyvtartortenet"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "adulti",
+      "title": "Felnőtt részleg",
+      "image": {
+        "$ref": "media/5"
+      },
+      "body": [
+        "**Hétfő–péntek 8:00–18:00.** Az első emeleten. A teljes gyűjtemény mintegy 40 százaléka szabadpolcon van; a ritkábban használt kötetek az alagsori raktárban kaptak helyet.",
+        "Szépirodalom, szakirodalom, zenei CD-k, DVD-k és hangoskönyvek kölcsönözhetők. A legtöbb olvasói számítógép is itt található."
+      ],
+      "flip": true,
+      "tone": "tint",
+      "links": [
+        {
+          "label": "Kölcsönzési feltételek",
+          "href": "/hu/beiratkozas#imprumut"
+        },
+        {
+          "label": "Önkiszolgáló kölcsönzés",
+          "href": "/hu/beiratkozas#autoservire"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "lectura",
+      "title": "Olvasóterem",
+      "image": {
+        "$ref": "media/1"
+      },
+      "body": [
+        "**Hétfő–péntek 8:00–18:00.** Az első emeleten. Lexikonok, szótárak, szakkönyvek, monográfiák, bibliográfiák, képzőművészeti albumok és idegen nyelvű kiadványok.",
+        "Az olvasótermet regisztrált használók vehetik igénybe, a könyvek csak helyben olvashatók. Itt kereshető a megyei napilapok (Hargita Népe, Informația Harghitei, Csíki Hírlap) helyi cikkeinek bibliográfiája is. A bibliográfusok kérésre, díj ellenében témabibliográfiát állítanak össze."
+      ],
+      "flip": false,
+      "tone": "plain"
+    },
+    {
+      "blockType": "split",
+      "id": "legatorie",
+      "title": "Könyvkötészet",
+      "image": {
+        "$ref": "media/7"
+      },
+      "body": [
+        "**Hétfő–péntek 8:00–16:00.** Az alagsorban. A műhely beköti a megye könyvtárainak napilapjait és folyóiratait, és megjavítja a megrongálódott köteteket.",
+        "A közönségtől is vállal munkát: könyvkötést, javítást és műanyag spirálozást."
+      ],
+      "flip": true,
+      "tone": "tint",
+      "links": [
+        {
+          "label": "Díjak",
+          "href": "/hu/szolgaltatasok#taxa"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Részlegeink",
+    "description": "A könyvtár részlegei: folyóiratolvasó, gyermekkönyvtár, helyismeret, felnőtt részleg, olvasóterem, könyvkötészet."
+  },
+  "_status": "published"
+}

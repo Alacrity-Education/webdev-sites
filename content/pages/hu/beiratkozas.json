@@ -1,0 +1,131 @@
+{
+  "id": "join",
+  "key": "join",
+  "slug": "beiratkozas",
+  "head": {
+    "title": "Beiratkozás és kölcsönzés",
+    "lead": "A könyvtárhasználati szabályzat röviden."
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "title": "Regisztráció vagy beiratkozás?",
+      "items": [
+        {
+          "title": "Regisztráció, ingyen",
+          "body": [
+            "Bárkinek. Helyben olvashat, használhatja a katalógusokat és az internetet."
+          ]
+        },
+        {
+          "title": "Beiratkozás, éves olvasójeggyel",
+          "body": [
+            "Minden szolgáltatást igénybe vehet, a kölcsönzést is. Évi 20 lej; kiskorúaknak, egyetemistáknak, nyugdíjasoknak és munkanélkülieknek 10 lej (2023-as díjszabás)."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "acte",
+      "title": "Mi kell a beiratkozáshoz",
+      "body": [
+        {
+          "list": [
+            "Személyazonossági igazolvány; kiskorúaknál az egyik szülőé",
+            "Aláírt vállalás; kiskorúaknál a szülő jótállási nyilatkozata",
+            "Igazolványkép",
+            "Az olvasójegy díja"
+          ]
+        },
+        "A nyomtatványokat a könyvtárban kapja meg. Beiratkozni a földszinti folyóiratolvasóban lehet."
+      ]
+    },
+    {
+      "blockType": "rows",
+      "id": "imprumut",
+      "tone": "tint",
+      "title": "Kölcsönzés",
+      "items": [
+        {
+          "key": "Ki kölcsönözhet",
+          "text": "Olvasójeggyel rendelkező, Hargita megyében állandó vagy ideiglenes lakhellyel bíró személy. Mások a helyben használható szolgáltatásokat vehetik igénybe."
+        },
+        {
+          "key": "Mennyit",
+          "text": "Egyszerre legfeljebb 5 dokumentumot"
+        },
+        {
+          "key": "Mennyi időre",
+          "text": "3 hétre, amely egyszer újabb 3 héttel hosszabbítható, ha a könyvre nincs előjegyzés. A hosszabbítás a határidő lejárta előtt telefonon is kérhető: [0266 371 988](tel:+40266371988)."
+        },
+        {
+          "key": "Előjegyzés",
+          "text": "Ingyenes"
+        },
+        {
+          "key": "Késés",
+          "text": "Naponta 0,50 lej kiadványonként. A tartozás rendezéséig nem kölcsönözhet, de helyben olvashat."
+        },
+        {
+          "key": "Elveszett, megrongált könyv",
+          "text": "Hozhat egy ugyanolyan kiadványt, vagy kifizeti a könyvtári törvényben előírt értéket."
+        },
+        {
+          "key": "A könyvtárban",
+          "text": "A csomagokat a bejáratnál lévő ingyenes megőrzőben kell hagyni. Enni és inni csak a földszinti teázóban szabad. Dohányozni tilos."
+        }
+      ],
+      "links": [
+        {
+          "label": "A teljes szabályzat",
+          "href": "https://konyvtar.hargitamegye.ro/hu/h/118/konyvtarhasznalati-szabalyzat"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "autoservire",
+      "title": "Önkiszolgáló kölcsönzés",
+      "image": {
+        "$ref": "media/8"
+      },
+      "body": [
+        "Az emeleti felnőtt részlegen RFID-technológiás állomáson önállóan is kölcsönözhet, és vissza is viheti a könyveket. A könyvtár rövid filmeken mutatja be a lépéseket:",
+        {
+          "list": [
+            "[Kölcsönzés, feliratos](https://www.youtube.com/watch?v=UDI0YkuIcyY) vagy [hangos](https://www.youtube.com/watch?v=vQM3TEF1V08)",
+            "[Visszavétel, feliratos](https://www.youtube.com/watch?v=ZO71OMp4Uo8) vagy [hangos](https://www.youtube.com/watch?v=b_Lycyc0cSU)"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "calculatoare",
+      "tone": "tint",
+      "title": "Számítógép-használat",
+      "body": [
+        "A számítógépek tájékozódásra, tanulásra és dokumentumszerkesztésre szolgálnak. A könyvtár tagjai ingyenesen használhatják őket; csoportoknak előzetes egyeztetés szükséges.",
+        {
+          "list": [
+            "Ha minden gép foglalt, a használati idő 1 órára korlátozható.",
+            "Játékra, online beszélgetésre, filmnézésre és zenehallgatásra nem használhatók.",
+            "Dokumentumait saját adathordozóra mentse: a gép kikapcsolásakor minden törlődik."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Számítógép-használati szabályzat",
+          "href": "https://konyvtar.hargitamegye.ro/hu/h/154/szamitogep-hasznalati-szabalyzat"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Beiratkozás és kölcsönzés",
+    "description": "Szükséges iratok, az olvasójegy ára és a kölcsönzés szabályai a Kájoni János Megyei Könyvtárban."
+  },
+  "_status": "published"
+}

@@ -1,0 +1,137 @@
+{
+  "id": "home",
+  "key": "home",
+  "slug": "home",
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Biblioteca Județeană „Kájoni János”",
+      "text": "Cea mai mare bibliotecă publică din județul Harghita, la Miercurea Ciuc.",
+      "image": {
+        "$ref": "media/1"
+      }
+    },
+    {
+      "blockType": "hours",
+      "id": "program",
+      "title": "Când este deschis",
+      "holidayTitle": "Program de sărbători, 24–31 decembrie 2026",
+      "holidayNote": "După [anunțul bibliotecii din 18 decembrie 2026](https://biblioteca.judetulharghita.ro/ro/nd/1511/program-de-sarbatori.). Sâmbăta și duminica biblioteca este închisă. Anunțul nu spune nimic despre 1 ianuarie, sărbătoare legală.",
+      "weekTitle": "Program obișnuit, din 7 septembrie 2026",
+      "weekNote": "Anunțat de bibliotecă [pe 3 septembrie 2026](https://biblioteca.judetulharghita.ro/ro/nd/1481/in-septembrie-se-schimba-programul-pentru-public-al-bibliotecii.), valabil din 7 septembrie. Pe prima pagină a site-ului oficial apare alt program, fără dată: joi 8.00–13.00 și vineri închis. Pentru joi și vineri, sunați înainte: [0266 371 988](tel:+40266371988).",
+      "links": [
+        {
+          "label": "Programul fiecărei secții",
+          "href": "/program#sectii"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "title": "Pentru cititori",
+      "items": [
+        {
+          "title": "Cum mă înscriu",
+          "body": [
+            "Cu actul de identitate, o fotografie și un angajament semnat. Permisul costă 20 de lei pe an, iar pentru minori, elevi, studenți, șomeri și pensionari 10 lei (tarife 2023)."
+          ],
+          "link": {
+            "label": "Înscriere și împrumut",
+            "href": "/inscriere"
+          }
+        },
+        {
+          "title": "Cărți digitizate și reviste online",
+          "body": [
+            "Cărți din colecțiile bibliotecii, digitizate și puse gratuit pe internet, arhiva ziarului Hargita Népe și alte biblioteci digitale."
+          ],
+          "link": {
+            "label": "Biblioteca electronică",
+            "href": "/biblioteca-electronica#digitizate"
+          }
+        },
+        {
+          "title": "Bibliografie locală",
+          "body": [
+            "Localitățile și personalitățile județului Harghita, în două baze de date în limba maghiară, plus bibliografia presei locale."
+          ],
+          "link": {
+            "label": "Baze de date locale",
+            "href": "/biblioteca-electronica#locale"
+          }
+        },
+        {
+          "title": "Documente publice",
+          "body": [
+            "Regulamentul de organizare, organigrama, achizițiile, rapoartele de activitate și lista funcțiilor."
+          ],
+          "link": {
+            "label": "Informații de interes public",
+            "href": "/informatii-publice"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "events",
+      "id": "evenimente",
+      "title": "Urmează la bibliotecă",
+      "none": "La 22 decembrie 2026, biblioteca nu anunțase alt eveniment. Vedeți [calendarul oficial](https://konyvtar.hargitamegye.ro/hu/es/index), în maghiară."
+    },
+    {
+      "blockType": "news",
+      "title": "Ce a fost de curând",
+      "limit": 3,
+      "more": {
+        "label": "Toate noutățile",
+        "href": "/actualitati"
+      }
+    },
+    {
+      "blockType": "split",
+      "tone": "tint",
+      "title": "Secțiile bibliotecii",
+      "image": {
+        "$ref": "media/6"
+      },
+      "body": [
+        "La parter sunt sala de periodice, secția pentru copii și colecțiile de cunoaștere locală. La etaj se împrumută cărțile pentru adulți și se află sala de lectură. Atelierul de legătorie este la subsol."
+      ],
+      "links": [
+        {
+          "label": "Vezi secțiile",
+          "href": "/sectii"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Anul 2025 în cifre",
+      "items": [
+        {
+          "value": "4.472",
+          "label": "utilizatori activi"
+        },
+        {
+          "value": "cca. 104.000",
+          "label": "documente împrumutate"
+        },
+        {
+          "value": "cca. 57.000",
+          "label": "vizite"
+        },
+        {
+          "value": "591",
+          "label": "evenimente"
+        }
+      ],
+      "source": "Sursa: [statistica bibliotecii pe 2025](https://konyvtar.hargitamegye.ro/hu/ks/16/statisztikai-adatok-2025), publicată în maghiară."
+    }
+  ],
+  "meta": {
+    "title": "Biblioteca Județeană „Kájoni János” Harghita",
+    "description": "Program, înscriere, catalog online, cărți digitizate și evenimente la Biblioteca Județeană „Kájoni János” din Miercurea Ciuc."
+  },
+  "_status": "published"
+}
