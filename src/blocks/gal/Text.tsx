@@ -1,7 +1,7 @@
 import React from 'react'
 
 import type { Img, LinkItem } from '@/components/gal/content'
-import { Buttons, DocList, Missing, Part, Photo, Rich } from '@/components/gal/ui'
+import { Buttons, DocList, Missing, Part, Photo, Rich, tie } from '@/components/gal/ui'
 
 type Common = { heading?: string; id?: string }
 
@@ -199,6 +199,6 @@ export const People: React.FC<Common & { items: { name: string; role: string; te
 export const Picture: React.FC<{ image: Img; caption: string }> = ({ image, caption }) => (
   <figure className="picture">
     <Photo image={image} sizes="(max-width: 900px) 100vw, 800px" />
-    <figcaption>{caption}</figcaption>
+    <figcaption>{tie(caption)}</figcaption>
   </figure>
 )

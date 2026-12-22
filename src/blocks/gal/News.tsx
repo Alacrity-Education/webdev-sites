@@ -2,14 +2,14 @@ import React from 'react'
 
 import { getNews, type News } from '@/components/gal/content'
 import { formatDate } from '@/components/gal/dates'
-import { A, DocList, Part, Photo, Rich } from '@/components/gal/ui'
+import { A, DocList, Part, Photo, Rich, tie } from '@/components/gal/ui'
 
 export const NewsItem: React.FC<{ item: News; short?: boolean }> = ({ item: n, short }) => (
   <li className={n.image && !short ? 'news__item news__item--photo' : 'news__item'}>
     <time dateTime={n.date}>{formatDate(n.date)}</time>
     <div>
       <h3>
-        <A href={n.href}>{n.title}</A>
+        <A href={n.href}>{tie(n.title)}</A>
       </h3>
       <p>
         <Rich text={n.text} />

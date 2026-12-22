@@ -88,7 +88,7 @@ p, li, dd { text-wrap: pretty; }
 .map__labels { pointer-events: none; font-weight: 600; font-size: 25px; fill: var(--ink); text-anchor: middle; paint-order: stroke; stroke: var(--leaf); stroke-width: 5; stroke-linejoin: round; }
 .map__star { fill: var(--yellow); stroke: var(--ink); stroke-width: 1.4; stroke-linejoin: round; pointer-events: none; }
 .map figcaption { margin-top: 0.75rem; }
-.map__key { color: var(--yellow); -webkit-text-stroke: 1px var(--ink); }
+.map svg.map__key { display: inline-block; width: 1.1em; height: 1.1em; margin: 0; vertical-align: -0.15em; }
 @media (max-width: 600px) { .map__labels { font-size: 35px; } }
 
 /* The three questions */
@@ -180,7 +180,15 @@ p, li, dd { text-wrap: pretty; }
 .rows--big dd { font-size: 1.1875rem; }
 @media (min-width: 640px) { .rows > div { grid-template-columns: 13rem 1fr; } }
 
-.table { overflow-x: auto; }
+/* A shadow at the edge shows that a wide table goes on; the white layers move with it and hide the shadow at the end. */
+.table {
+  overflow-x: auto;
+  background:
+    linear-gradient(to right, #fff 40%, transparent) left / 2.5rem 100% no-repeat local,
+    linear-gradient(to left, #fff 40%, transparent) right / 2.5rem 100% no-repeat local,
+    linear-gradient(to right, rgb(28 42 30 / 0.22), transparent) left / 0.9rem 100% no-repeat scroll,
+    linear-gradient(to left, rgb(28 42 30 / 0.22), transparent) right / 0.9rem 100% no-repeat scroll;
+}
 table { width: 100%; border-collapse: collapse; }
 th, td { padding: 0.65rem 1rem 0.65rem 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
 th:last-child, td:last-child { padding-right: 0; }

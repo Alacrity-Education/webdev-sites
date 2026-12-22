@@ -36,8 +36,12 @@ export const A: React.FC<
   )
 }
 
-/** Browsers break "într-o" after the hyphen; a word joiner keeps it together. */
-const tie = (s: string) => s.replace(/(\p{L})-(\p{L})/gu, '$1-⁠$2')
+const DAY_MONTH =
+  /(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)\b)/g
+
+/** Browsers break "într-o" after the hyphen and "11 octombrie" at the space; both stay together. */
+export const tie = (s: string) =>
+  s.replace(/(\p{L})-(\p{L})/gu, '$1-\u2060$2').replace(DAY_MONTH, '$1\u00a0')
 
 /** Paragraph text from JSON; the only markup understood is [label](href). */
 export const Rich: React.FC<{ text: string }> = ({ text }) => (
@@ -112,7 +116,7 @@ export const Part: React.FC<{ heading?: string; id?: string; children: React.Rea
   children,
 }) => (
   <section id={id} className="part">
-    {heading && <h2>{heading}</h2>}
+    {heading && <h2>{tie(heading)}</h2>}
     {children}
   </section>
 )

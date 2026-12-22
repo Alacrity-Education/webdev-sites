@@ -50,9 +50,9 @@ export const TerritoryMap: React.FC<{ className?: string }> = ({ className = '' 
       <path className="map__star" d={STAR} transform={`translate(${SEAT.x} ${SEAT.y}) scale(1.5)`} aria-hidden="true" />
     </svg>
     <figcaption>
-      <span className="map__key" aria-hidden="true">
-        ★
-      </span>{' '}
+      <svg className="map__key" viewBox="-14 -14 28 28" aria-hidden="true">
+        <path className="map__star" d={STAR} />
+      </svg>{' '}
       Sediul GAL, la Lespezi. Hartă: ©{' '}
       <a href="https://www.openstreetmap.org/copyright" rel="noopener">
         contribuitorii OpenStreetMap

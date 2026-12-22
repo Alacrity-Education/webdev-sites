@@ -20,6 +20,7 @@ and `pns.galsiretmoldova.ro` (2023–2027, the current one). robots.txt allows r
 | Main site 2014–2020: strategie, apeluri, rapoarte, proiecte, informări, QR4ALL | `/arhiva`, links to the official pages |
 | Punți peste 7 sate, gal.afir.ro | external links in Arhivă and Sesiuni |
 | Contact | the yellow button |
+| Main site items without entries on 22.12.2026: Media, Galerie, Prezentare proiect cooperare, Programul de achiziții (under Proiecte), SM 19.3 QR4ALL | no page of their own; QR4ALL points to the project's activity posts |
 
 ## Open placeholders ("De completat")
 
@@ -38,6 +39,9 @@ and `pns.galsiretmoldova.ro` (2023–2027, the current one). robots.txt allows r
 
 ## For the next site
 
+- `tie()` in `src/components/gal/ui.tsx` keeps "co-organizare" and "11 octombrie" on one line. Use it for headings and captions too, not only for paragraphs.
+- Wide tables show a shadow at the edge on phones (`.table` in `globals.css`), so visitors see that more columns follow.
+- In the published financing plan the FEADR part (1.360.358 euro) contains both management sums, including the one worked out from FSE+. Add up every table before publishing it.
 - Content shapes are typed in `src/components/gal/content.ts`. Calls, interventions and news are separate folders
   in `content/`; "Deschis/Închis" is worked out in the browser from the call's dates, so it does not go stale.
 - After changing calls or reports, update `CHECKED` in `src/blocks/gal/Calls.tsx`.

@@ -3,7 +3,7 @@ import React from 'react'
 import { CallState, OpenCalls } from '@/components/gal/Calls.client'
 import { euro, getCalls, getInterventions, type Call } from '@/components/gal/content'
 import { formatDate, formatRange } from '@/components/gal/dates'
-import { A, DocList, Missing, Part, Rich } from '@/components/gal/ui'
+import { A, DocList, Missing, Part, Rich, tie } from '@/components/gal/ui'
 
 export const callId = (c: Call) => `apel-${c.number.replaceAll('/', '-')}`
 
@@ -107,7 +107,7 @@ export const Calendar: React.FC<{
               return (
                 <tr key={r.intervention}>
                   <th scope="row">
-                    <A href={`/interventii/${i.slug}`}>{`${i.code} ${i.name}`}</A>
+                    <A href={`/interventii/${i.slug}`}>{tie(`${i.code} ${i.name}`)}</A>
                   </th>
                   <td>{r.quarter}</td>
                   <td className="num">{euro(r.session)}</td>
