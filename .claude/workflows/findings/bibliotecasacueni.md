@@ -34,7 +34,7 @@ New pages made from facts scattered in posts: Despre bibliotecă, Pentru cititor
 ## Open placeholders
 
 - Street address, map, phone, Facebook page, holiday hours, step-free access.
-- Confirmation of the hours.
+- Confirmation of the hours and of the e-mail address (last seen on a poster of 2021).
 - Joining: documents, minimum age, fee, number of books, loan period, extension.
 - How to book a class visit and the group size.
 - Upcoming activities.
@@ -43,6 +43,9 @@ New pages made from facts scattered in posts: Despre bibliotecă, Pentru cititor
 
 ## For the next site
 
+- With a second language under `/hu`, `parts/SiteMenu.tsx` marks the home page as current on every Hungarian page. A home page must match exactly: see `isHome` in `src/components/SiteMenu.tsx`.
+- The phone menu's focus ring cut into the words. Give the buttons side padding and the same negative margin (`globals.css`).
+- `keepDates()` in `src/lib/i18n.ts` keeps "8 septembrie" and "május 29" on one line.
 - Two languages on the plain-CSS kit: `src/components/Document.tsx` (one root layout per language), `src/components/views.tsx` (the routes of both languages are four lines each), `src/lib/i18n.ts` (fixed words), `getPairs()` in `src/data/index.ts` (language switch, checked at build time).
 - Blogger photos have two address forms: `/s0/name.jpg` and `...=s0`. Both accept a width and WebP: `/w700-rw/` and `=w700-rw`. See `src/components/Img.tsx`.
 - Drawings on exhibition walls carry children's names. At full size they can be read, so check photos of displays at full size, not as thumbnails. Loan records and labels under frames too.

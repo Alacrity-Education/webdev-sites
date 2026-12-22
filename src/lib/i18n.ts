@@ -10,6 +10,10 @@ const MONTHS = {
   hu: ['január', 'február', 'március', 'április', 'május', 'június', 'július', 'augusztus', 'szeptember', 'október', 'november', 'december'],
 }
 
+/** "8 septembrie" and "május 29" stay on one line. */
+const DAY = new RegExp(`(\\d) (?=${MONTHS.ro.join('|')})|(${MONTHS.hu.join('|')}) (?=\\d)`, 'g')
+export const keepDates = (s: string) => s.replace(DAY, '$1$2\u00a0')
+
 /** "27 octombrie 2026", and in Hungarian "2026. október 27.". */
 export const formatDate = (ymd: string, lang: Lang) => {
   const [y, m, d] = ymd.split('-').map(Number) as [number, number, number]
@@ -41,7 +45,7 @@ export const T = {
     untitled: 'Fără titlu',
     disclaimer: 'Propunere de redesign realizată de Alacrity. Site neoficial; site-ul oficial:',
     notFound: 'Pagina nu a fost găsită',
-    notFoundText: 'Adresa nu există sau a fost mutată. Încearcă una dintre paginile de mai jos.',
+    notFoundText: 'Adresa nu există sau a fost mutată. Încercați una dintre paginile de mai jos.',
   },
   hu: {
     name: 'Székelyhídi Városi Könyvtár',
@@ -59,7 +63,7 @@ export const T = {
     poster: 'Az eredeti plakát',
     posts: (n: number) => `${n} bejegyzés`,
     untitled: 'Cím nélkül',
-    disclaimer: 'Az Alacrity által készített arculati javaslat. Nem hivatalos webhely; a hivatalos webhely:',
+    disclaimer: 'Az Alacrity által készített weboldal-újratervezési javaslat. Nem hivatalos webhely; a hivatalos webhely:',
     notFound: 'Az oldal nem található',
     notFoundText: 'Ez a cím nem létezik, vagy az oldal elköltözött. Próbáld meg az alábbi oldalak egyikét.',
   },

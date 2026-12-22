@@ -1,7 +1,7 @@
 import React from 'react'
 
 import { checkHref } from '@/data'
-import type { Lang } from '@/lib/i18n'
+import { keepDates, type Lang } from '@/lib/i18n'
 import type { BodyPart, LinkItem } from '@/lib/types'
 import { External } from './External'
 
@@ -15,7 +15,7 @@ export const SmartLink = ({ lang, href, children, className }: LinkProps) => (
 )
 
 /** Browsers break "Alege-ți" and "2022-ben" after the hyphen; a word joiner keeps them whole, and "8–16" too. */
-export const joined = (s: string) => s.replace(/([\p{L}\d])-(?=\p{L})/gu, '$1\u2060-\u2060').replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
+export const joined = (s: string) => keepDates(s).replace(/([\p{L}\d])-(?=\p{L})/gu, '$1\u2060-\u2060').replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
 
 /** Text with [label](href), **bold** and _italic_. */
 export const Inline = ({ text, lang }: { text: string; lang: Lang }) => (
