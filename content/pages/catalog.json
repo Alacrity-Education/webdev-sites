@@ -1,0 +1,83 @@
+{
+  "id": 2,
+  "slug": "catalog",
+  "title": "Catalog online",
+  "meta": {
+    "description": "Cum căutați o carte în catalogul Bibliotecii Județene Tulcea, cum o rezervați, cum prelungiți împrumutul și cum propuneți un titlu nou."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Catalog online",
+      "lead": "Căutați de acasă în colecțiile bibliotecii, apoi rezervați sau veniți direct la raft. Consultarea catalogului este gratuită.",
+      "links": [
+        {
+          "label": "Deschide catalogul",
+          "href": "https://tinread.tulcealibrary.ro/opac"
+        }
+      ],
+      "image": {
+        "$ref": "media/10"
+      }
+    },
+    {
+      "blockType": "steps",
+      "title": "De la căutare la carte",
+      "items": [
+        {
+          "title": "Căutați titlul",
+          "text": "Catalogul TinREAD este online din 2011. Se deschide pe site-ul lui separat."
+        },
+        {
+          "title": "Rezervați",
+          "text": "Dacă volumul este împrumutat, cereți o rezervare prin telefon sau e-mail. Se păstrează 5 zile."
+        },
+        {
+          "title": "Prelungiți",
+          "text": "Sunați sau scrieți secției înainte să expire cele 21 de zile."
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "title": "Unde sunați pentru rezervări și prelungiri",
+      "columns": [
+        "Secția",
+        "Telefon",
+        "E-mail"
+      ],
+      "rows": [
+        [
+          "Împrumut adulți",
+          "[0240 518 893](tel:+40240518893)",
+          "[imprumutadulti@tulcealibrary.ro](mailto:imprumutadulti@tulcealibrary.ro)"
+        ],
+        [
+          "Împrumut copii",
+          "[0240 513 833](tel:+40240513833), int. 16",
+          "[imprumutcopii@tulcealibrary.ro](mailto:imprumutcopii@tulcealibrary.ro)"
+        ],
+        [
+          "Limbi străine",
+          "[0240 513 833](tel:+40240513833), int. 18",
+          "[limbistraine@tulcealibrary.ro](mailto:limbistraine@tulcealibrary.ro)"
+        ]
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "propuneri",
+      "title": "Nu avem cartea?",
+      "text": [
+        "Propuneți cumpărarea ei. Verificați întâi în catalog că lipsește. Se primesc propuneri pentru titluri apărute în România în ultimii 5 ani.",
+        "Dacă aveți nevoie de o carte aflată la altă bibliotecă din țară, cereți un [împrumut interbibliotecar](/permis#interbibliotecar)."
+      ],
+      "links": [
+        {
+          "label": "Formularul oficial de propuneri",
+          "href": "https://tulcealibrary.ro/propuneri-de-achizitii/"
+        }
+      ]
+    }
+  ]
+}

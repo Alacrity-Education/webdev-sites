@@ -1,0 +1,189 @@
+{
+  "id": 6,
+  "slug": "colectii",
+  "title": "Colecții",
+  "meta": {
+    "description": "Colecțiile Bibliotecii Județene Tulcea: carte veche, limbi străine, muzică, cărți cu autograf, fondul „Traian Popescu”, donații și depozit legal."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Colecții",
+      "image": {
+        "$ref": "media/11"
+      },
+      "lead": "Peste 330.000 de unități: cărți, periodice, discuri, filme, manuscrise, cărți poștale și documente din arhive personale.",
+      "links": [
+        {
+          "label": "Caută în catalog",
+          "href": "https://tinread.tulcealibrary.ro/opac"
+        }
+      ]
+    },
+    {
+      "blockType": "shelves",
+      "title": "Cât ține fiecare raft",
+      "intro": "Lungimea rafturilor este proporțională cu numărul de documente din fiecare secție.",
+      "items": [
+        {
+          "label": "Împrumut adulți",
+          "value": 120000,
+          "text": "peste 120.000 de volume",
+          "href": "/sectii#imprumut-adulti"
+        },
+        {
+          "label": "Sala de lectură „Valentin Serbu”",
+          "value": 80000,
+          "text": "peste 80.000 de documente",
+          "href": "/sectii#lectura-adulti"
+        },
+        {
+          "label": "Limbi străine",
+          "value": 22000,
+          "text": "22.000 de cărți",
+          "href": "/sectii#limbi-straine"
+        },
+        {
+          "label": "Împrumut copii",
+          "value": 18500,
+          "text": "18.500 de cărți",
+          "href": "/sectii#imprumut-copii"
+        },
+        {
+          "label": "Lectură pentru copii",
+          "value": 10000,
+          "text": "peste 10.000 de volume",
+          "href": "/sectii#centrul-copii-tineret"
+        },
+        {
+          "label": "Mediateca",
+          "value": 5500,
+          "text": "peste 5.500 de documente",
+          "href": "/sectii#mediateca"
+        }
+      ],
+      "note": "Cifrele sunt cele de pe paginile secțiilor. Site-ul oficial nu precizează anul la care se referă."
+    },
+    {
+      "blockType": "table",
+      "title": "Piese de căutat",
+      "columns": [
+        "Titlul",
+        "Anul",
+        "Unde"
+      ],
+      "rows": [
+        [
+          "L’Histoire du vieux et du nouveau Testament",
+          "1764",
+          "Limbi străine"
+        ],
+        [
+          "Dictionnaire des arts, de peinture, 5 volume",
+          "1792",
+          "Limbi străine"
+        ],
+        [
+          "Monitorul Oficial, numere din secolul al XIX-lea",
+          "din 1863",
+          "Sala de lectură"
+        ],
+        [
+          "Grand Dictionnaire Universel, volumele 1–13",
+          "1865",
+          "Limbi străine"
+        ],
+        [
+          "Dicționarul geografic al României",
+          "1898–1902",
+          "Sala de lectură"
+        ],
+        [
+          "Enciclopedia Română, 3 volume, Sibiu",
+          "1898–1904",
+          "Sala de lectură"
+        ],
+        [
+          "Convorbiri literare, colecție incompletă",
+          "1908–1943",
+          "Sala de lectură"
+        ],
+        [
+          "Colecția de cărți liliput, 133 de volume",
+          "diverși ani",
+          "Sala de lectură"
+        ]
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Mediateca",
+      "image": {
+        "$ref": "media/12"
+      },
+      "text": [
+        "Fonoteca și videoteca păstrează înregistrări cu scriitori, actori și muzicieni români. Partiturile și cărțile despre muzică au acces liber la raft.",
+        "Tot aici funcționează Serviciul pentru nevăzători, cu documente audio și în braille."
+      ],
+      "links": [
+        {
+          "label": "Program și contact",
+          "href": "/sectii#mediateca"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "traian-popescu",
+      "title": "Fondul „Traian Popescu”",
+      "text": [
+        "Fondul a fost donat în 2002. Cuprinde cărți cu dedicații și autograf, revista „Carpații” (1954–1962 și 1972–1990), corespondență, fotografii, timbre și vignete poștale.",
+        "Traian Popescu a trăit în exil la Madrid, unde a înființat, împreună cu Aron Cotruș, revista „Carpații”. Prezentarea bibliotecii consemnează și legăturile lui cu Mișcarea Legionară, precum și funcția avută în administrația Statului Național-Legionar (1940–1941). Fondul este o sursă pentru istoria exilului și trebuie citit în acest context."
+      ],
+      "links": [
+        {
+          "label": "Prezentarea fondului",
+          "href": "https://tulcealibrary.ro/colectii/prezentare-fond/"
+        },
+        {
+          "label": "Indicele revistei „Carpații”",
+          "href": "https://tulcealibrary.ro/colectii/indice-de-materii-al-revistei-carpatii-pe-anii-1954-1962/"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "donatii",
+      "title": "Donați cărți",
+      "text": [
+        "Trimiteți întâi lista cărților, printr-o scrisoare, ca biblioteca să aleagă titlurile de care are nevoie. Primiți răspuns în cel mult 5 zile lucrătoare."
+      ],
+      "list": [
+        "e-mail: [achizitii@tulcealibrary.ro](mailto:achizitii@tulcealibrary.ro) sau [bjt@tulcealibrary.ro](mailto:bjt@tulcealibrary.ro)",
+        "poștă: str. Isaccei nr. 16A, 820165 Tulcea",
+        "personal: secretariat, etajul 2, între 9:00 și 15:00"
+      ],
+      "links": [
+        {
+          "label": "Condițiile de pe site-ul oficial",
+          "href": "https://tulcealibrary.ro/donatii/"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "depozit-legal",
+      "title": "Depozit legal local",
+      "text": [
+        "Editorii și autorii cu sediul sau domiciliul în județ trimit bibliotecii un exemplar din publicațiile lor, în cel mult 30 de zile de la apariție, potrivit Legii nr. 111/1995. Trimiterea este obligatorie și gratuită.",
+        "Publicațiile se predau însoțite de borderou în două exemplare, la secretariat (etajul 2) sau la Compartimentul Metodic (parter), de luni până vineri, între 8:00 și 16:00. Informații: 0240 513 833, interior 25, [depozitlegal@tulcealibrary.ro](mailto:depozitlegal@tulcealibrary.ro)."
+      ],
+      "links": [
+        {
+          "label": "Borderoul și textul legii",
+          "href": "https://tulcealibrary.ro/depozit-legal-local/"
+        }
+      ]
+    }
+  ]
+}

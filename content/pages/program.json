@@ -1,0 +1,46 @@
+{
+  "id": 3,
+  "slug": "program",
+  "title": "Program",
+  "meta": {
+    "title": "Program de funcționare",
+    "description": "Programul cu publicul al fiecărei secții a Bibliotecii Județene Tulcea: luni–joi și vineri, telefoane și etaje."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Program",
+      "lead": "Luni–joi de la 8:00 sau 9:00 până la 17:00, vineri între 8:00 și 16:00. Ora de deschidere diferă după secție."
+    },
+    {
+      "blockType": "hoursTable",
+      "title": "Programul secțiilor",
+      "note": "La sălile de lectură, documentele se restituie cu 15 minute înainte de închidere. Periodicele se pot cere la sala de lectură pentru adulți după ora 10:00."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "dacă există program sâmbăta și duminica și care este programul de sărbători. Pe site-ul oficial apar numai orele de luni până vineri."
+    },
+    {
+      "blockType": "table",
+      "title": "Alte puncte de contact",
+      "columns": [
+        "Serviciu",
+        "Unde",
+        "Program"
+      ],
+      "rows": [
+        [
+          "[Primirea donațiilor de carte](/colectii#donatii)",
+          "Secretariat, etajul 2",
+          "9:00–15:00"
+        ],
+        [
+          "[Depozit legal: predarea publicațiilor](/colectii#depozit-legal)",
+          "Secretariat, etajul 2, sau Compartimentul Metodic, parter",
+          "Luni–vineri, 8:00–16:00"
+        ]
+      ]
+    }
+  ]
+}

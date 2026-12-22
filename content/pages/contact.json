@@ -1,107 +1,97 @@
 {
-  "id": 21,
+  "id": 13,
+  "slug": "contact",
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "meta": {
+    "description": "Adresa, telefoanele și e-mailurile Bibliotecii Județene „Panait Cerna” Tulcea, str. Isaccei nr. 16A, și cum ajungeți."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
+      "blockType": "pageHead",
+      "title": "Contact",
+      "lead": "Strada Isaccei nr. 16A, 820165 Tulcea. Telefon și fax: [0240 513 833](tel:+40240513833).",
+      "image": {
+        "$ref": "media/5"
       },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "links": [
+        {
+          "label": "Vedeți pe hartă",
+          "href": "https://www.openstreetmap.org/search?query=Strada%20Isaccei%2016A%2C%20Tulcea"
+        },
+        {
+          "label": "Program",
+          "href": "/program"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "table",
+      "title": "Cui scrieți",
+      "columns": [
+        "Pentru",
+        "E-mail",
+        "Telefon"
+      ],
+      "rows": [
+        [
+          "Întrebări generale",
+          "[bjt@tulcealibrary.ro](mailto:bjt@tulcealibrary.ro)",
+          "[0240 513 833](tel:+40240513833)"
+        ],
+        [
+          "Secretariat, etajul 2",
+          "[secretariat@tulcealibrary.ro](mailto:secretariat@tulcealibrary.ro)",
+          "[0240 513 833](tel:+40240513833)"
+        ],
+        [
+          "Împrumut pentru adulți",
+          "[imprumutadulti@tulcealibrary.ro](mailto:imprumutadulti@tulcealibrary.ro)",
+          "[0240 518 893](tel:+40240518893)"
+        ],
+        [
+          "Înscrieri și împrumut pentru copii",
+          "[imprumutcopii@tulcealibrary.ro](mailto:imprumutcopii@tulcealibrary.ro)",
+          "0240 513 833, int. 16"
+        ],
+        [
+          "Achiziții și donații de carte",
+          "[achizitii@tulcealibrary.ro](mailto:achizitii@tulcealibrary.ro)",
+          "0240 513 833"
+        ],
+        [
+          "Presă",
+          "[marketing@tulcealibrary.ro](mailto:marketing@tulcealibrary.ro)",
+          "0240 513 833"
+        ],
+        [
+          "Conducere",
+          "[manager@tulcealibrary.ro](mailto:manager@tulcealibrary.ro)",
+          "0240 513 833"
+        ],
+        [
+          "Date personale",
+          "[gdpr@tulcealibrary.ro](mailto:gdpr@tulcealibrary.ro)",
+          "0240 513 833"
+        ]
+      ],
+      "note": "Telefoanele secțiilor sunt la [Program](/program) și la [Secții](/sectii)."
+    },
+    {
+      "blockType": "prose",
+      "title": "Întrebați bibliotecarul",
+      "text": [
+        "Căutați o carte, o sursă sau o informație? Folosiți formularul de pe site-ul oficial sau scrieți la [bjt@tulcealibrary.ro](mailto:bjt@tulcealibrary.ro)."
+      ],
+      "links": [
+        {
+          "label": "Formularul oficial",
+          "href": "https://tulcealibrary.ro/intreaba-bibliotecarul/"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "indicații de transport public, parcare și acces pentru persoane cu mobilitate redusă."
+    }
+  ]
 }
