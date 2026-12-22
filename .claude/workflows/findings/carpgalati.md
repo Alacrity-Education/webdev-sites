@@ -30,7 +30,7 @@ Source: http://carpgalati.ro/, all 22 pages read on 22 December 2026. `robots.tx
 - Medical cabinets: only for members in the regulation, prices for others in the list. Marked.
 - Book club, 14.02.2025: 10:00 on the poster, 10:30 in the programme. Both are given.
 
-- The page „Diverse” also links to a page on ies.org.ro that answers 404 (22.12.2026). It was left out.
+- The link to ies.org.ro on the page „Diverse” was left out.
 - The timetable posters carry no date. January 2025 comes from the name of the scanned file.
 
 ## Open placeholders
