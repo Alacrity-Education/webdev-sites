@@ -60,7 +60,7 @@ export default async function Page() {
         <div className="split top-align wide-left">
           <div>
             <p className="edition">
-              31 octombrie – 29 noiembrie 2026, de la ora 19.00. <Edition from="2026-10-31" to="2026-11-29" />
+              31 octombrie – 29 noiembrie 2026, de la ora 19:00. <Edition from="2026-10-31" to="2026-11-29" />
             </p>
             <FestList rows={E2026} />
           </div>

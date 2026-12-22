@@ -39,9 +39,15 @@ export type Show = {
 export type Performance = Session &
   Pick<Show, 'slug' | 'title' | 'by' | 'kind' | 'age' | 'duration' | 'ticket' | 'photo'>
 
+/** Keeps "nu-i" and "să-și" on one line: browsers break after the hyphen. */
+const keep = (s: string) => s.replace(/(\p{L})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+export const plain = (s: string) => s.replaceAll('\u2060', '')
+
 export const getShows = async (): Promise<Show[]> => {
   const { docs } = await data.find({ collection: 'shows', limit: 0, sort: 'slug' })
-  return (docs as unknown as Show[]).sort((a, b) => a.title.localeCompare(b.title, 'ro'))
+  return (docs as unknown as Show[])
+    .map((s) => ({ ...s, title: keep(s.title), by: s.by && keep(s.by), text: s.text.map(keep) }))
+    .sort((a, b) => plain(a.title).localeCompare(plain(b.title), 'ro'))
 }
 /** Every performance on sale, in order. */
 export const getProgramme = async (): Promise<Performance[]> =>

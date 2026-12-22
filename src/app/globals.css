@@ -109,14 +109,15 @@ figcaption { color: var(--soft); font-size: 0.95rem; margin-top: 0.6rem; }
 
 .month h2 { margin: 2.5rem 0 0.75rem; }
 .rows { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
-.rows li { display: grid; grid-template-columns: 5.6rem 1fr; gap: 0.6rem 1rem; padding: 1.25rem 0; border-top: 1px solid var(--line); align-items: start; }
+.rows li { display: grid; grid-template-columns: 5.6rem 1fr auto; gap: 0.6rem 1rem; padding: 1.25rem 0; border-top: 1px solid var(--line); align-items: start; }
 .rows p { margin: 0; }
 .day { display: flex; flex-direction: column; line-height: 1.3; }
 .day strong { font-size: 2.6rem; font-weight: 750; font-stretch: 80%; line-height: 1; color: var(--brand); }
 .day br { display: block; }
 .section .rows h3 { margin: 0 0 0.2rem; font-size: 1.4rem; }
-.price { grid-column: 2; font-weight: 650; }
-.rows .btn { grid-column: 2; justify-self: start; }
+.what { grid-column: 2 / -1; }
+.price { grid-column: 2; font-weight: 650; align-self: center; }
+.rows .btn { min-width: 6.6rem; }
 
 .dates { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--line); }
 .dates li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; padding: 1rem 0; border-top: 1px solid var(--line); }
@@ -201,11 +202,11 @@ figcaption { color: var(--soft); font-size: 0.95rem; margin-top: 0.6rem; }
   .soon { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cards, .people { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.5rem; }
   .credits > div { grid-template-columns: minmax(9rem, 15rem) 1fr; }
-  .fest li { grid-template-columns: 13.5rem 1fr; }
+  .fest li { grid-template-columns: 15.75rem 1fr; }
   .numbers { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .foot nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .rows li { grid-template-columns: 9.5rem 1fr auto auto; gap: 1.5rem; align-items: center; }
-  .rows .price, .rows .btn { grid-column: auto; }
+  .what, .rows .price { grid-column: auto; }
   .day { flex-direction: row; align-items: center; gap: 0.75rem; }
   .day strong { min-width: 3rem; }
 }
@@ -217,7 +218,7 @@ figcaption { color: var(--soft); font-size: 0.95rem; margin-top: 0.6rem; }
   .three { grid-template-columns: repeat(3, 1fr); gap: 2.5rem; }
   .show { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 3.5rem; }
   .show-poster { position: sticky; top: calc(var(--top) + 24px); align-self: start; }
-  .show-poster img { max-height: calc(100vh - var(--top) - 48px); width: auto; }
+  .show-poster img { max-height: calc(100vh - var(--top) - 48px); width: auto; max-width: min(100%, 440px); }
   .portal img, .portal-wide img { border-radius: 140px 140px 0 0 / 110px 110px 0 0; }
 }
 @media (min-width: 1024px) {
@@ -237,4 +238,7 @@ figcaption { color: var(--soft); font-size: 0.95rem; margin-top: 0.6rem; }
 @media (max-width: 400px) {
   .logo { font-size: 1.05rem; gap: 0.5rem; }
   .logo img { width: 44px; }
+}
+@media (max-width: 350px) {
+  .logo small { display: none; }
 }

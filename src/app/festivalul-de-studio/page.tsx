@@ -40,7 +40,7 @@ export default async function Page() {
         <div className="split top-align wide-left">
           <div>
             <p className="edition">
-              14–24 mai 2026, de la ora 19.00. Biletele au costat 50 de lei. <Edition from="2026-05-14" to="2026-05-24" />
+              14–24 mai 2026, de la ora 19:00. Biletele au costat 50 de lei. <Edition from="2026-05-14" to="2026-05-24" />
             </p>
             <FestList rows={ROWS} />
           </div>

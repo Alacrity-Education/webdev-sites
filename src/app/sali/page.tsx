@@ -45,7 +45,7 @@ export default async function Page() {
         </p>
       </Section>
       <Section id="sala-studio" title="Sala Studio „Liviu Ciulei”" tint>
-        <div className="split">
+        <div className="split top-align">
           <div>
             <p>
               Inaugurată la 13 mai 1975 ca Studioul 125, sala este gândită pentru spectacole experimentale, ca un laborator

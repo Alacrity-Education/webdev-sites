@@ -1,5 +1,5 @@
 import React from 'react'
-import { getProgramme, getShows } from '@/site/content'
+import { getProgramme, getShows, plain } from '@/site/content'
 import { ageLabel, KIND } from '@/site/labels'
 import { pageMeta } from '@/site/meta'
 import { Ext, Todo } from '@/site/parts'
@@ -18,8 +18,8 @@ export const generateMetadata = async (props: Props) => {
   const s = await find(props)
   return pageMeta(
     `/repertoriu/${s.slug}`,
-    s.title,
-    `„${s.title}”${s.by ? `, ${s.by}` : ''}: date, bilete, distribuție și prezentare. Teatrul „Alexandru Davila” Pitești.`,
+    plain(s.title),
+    `„${plain(s.title)}”${s.by ? `, ${plain(s.by)}` : ''}: date, bilete, distribuție și prezentare. Teatrul „Alexandru Davila” Pitești.`,
   )
 }
 

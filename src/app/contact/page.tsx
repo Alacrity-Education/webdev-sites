@@ -33,7 +33,7 @@ export default function Page() {
               <br />
               E-mail: <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
             </p>
-            <p>Personalul administrativ lucrează în zilele lucrătoare, între orele 8 și 16.</p>
+            <p>Personalul administrativ lucrează în zilele lucrătoare, între orele 8:00 și 16:00.</p>
             <p className="buttons">
               <a className="btn" href={`mailto:${EMAIL}`}>
                 Scrie un e-mail
