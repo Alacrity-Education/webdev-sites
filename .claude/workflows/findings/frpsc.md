@@ -36,6 +36,9 @@ Calendars for 2023 to 2027; results for 2022 and 2024 to 2026; current members; 
 - Names: "Ciușdic Ioan" (May 2023) is used rather than "Ciusdic Ion"; "Monica Aurelia Matias" (January 2023) rather than "Monia".
 - Arrears deadline: the announcement of January 2026 says "12 ianuarie 2016"; quoted and marked.
 - The affiliation page links a form for founding members; the form for associate members, from December 2016, is linked instead.
+- Affiliation file: the form of December 2016 and art. 2 of the regulation changed on 16 March 2026 ask for different documents, and the statute and the regulation name different bodies for provisional approval. `/afiliere` shows both.
+- Championship for predators from the shore, 10–12 September 2021: postponed to October by the announcement of 9 September 2021. The new date was not published.
+- Landline and fax come from the contact page changed in September 2015; the letterhead of March 2025 has only the mobile number.
 
 ## For the next site
 

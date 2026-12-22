@@ -689,6 +689,7 @@ figcaption {
   font-weight: 600;
 }
 .table td {
+  overflow-wrap: anywhere;
   padding: 0.65rem 0.9rem;
   border-bottom: 1px solid var(--line);
   vertical-align: top;
