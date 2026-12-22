@@ -23,10 +23,11 @@ const fill = <T>(value: T, facts: unknown): T => {
   return value
 }
 
-/** The branch's own facts plus `law` and `national`: addresses shared by all branches. */
+/** The branch's own facts plus `law` and `national` (addresses) and `norme` (national sums, the same file on every branch site). */
 const getFacts = cache(async () => ({
   ...((await source.findGlobal({ slug: 'filiala' })) as Branch),
   ...((await source.findGlobal({ slug: 'national' })) as object),
+  ...((await source.findGlobal({ slug: 'norme' })) as Pick<Branch, 'norme'>),
 }))
 export const getBranch = cache(async () => {
   const f = await getFacts()

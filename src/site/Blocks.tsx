@@ -192,6 +192,17 @@ async function Render(b: Block) {
           ))}
         </ul>
       )
+    case 'national': {
+      const n = f.norme[b.table]
+      return (
+        <>
+          <Intro text={n.intro} />
+          <Intro text={b.branch} />
+          <Table head={n.head} rows={n.rows} />
+          <Note text={n.note} />
+        </>
+      )
+    }
     case 'missing':
       return (
         <p className="todo">
@@ -287,20 +298,6 @@ async function Render(b: Block) {
             </section>
           ))}
         </div>
-      )
-    case 'dues':
-      return (
-        <>
-          <Table head={f.dues.head} rows={f.dues.rows} />
-          <Note text={f.dues.note} />
-        </>
-      )
-    case 'fees':
-      return (
-        <>
-          <Table head={['Pentru ce', 'Suma']} rows={f.fees.rows} />
-          <Note text={f.fees.note} />
-        </>
       )
     case 'accounts':
       return (

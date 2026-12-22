@@ -1,0 +1,159 @@
+{
+  "norme": {
+    "about": "National sums of the Order (OAMGMAMR), read on 22.12.2026. This file is the same on every branch site: change it everywhere or nowhere. A branch's own sums stay in filiala.json and on its pages.",
+    "src": {
+      "hg31": "https://oammrbv.ro/legislatie/hotarirea-nr-31-din-06122017",
+      "hg34": "https://oammrbv.ro/legislatie/hotarare-nr-3406122018",
+      "hg21": "https://oammrbv.ro/legislatie/hotarare-nr-2121112019",
+      "hg28": "https://oammrbv.ro/legislatie/hotarare-nr-2821112019",
+      "hg30": "https://oammrbv.ro/legislatie/hotarare-nr-3021112019",
+      "hg25": "https://www.oamr.ro/hotararea-nr-25-2020-din-25-noiembrie-2020-pentru-completarea-hotaraii-nr-31-2017-privind-stabilirea-cuantumului-cotizatiei-de-membru-respectiv-cotizatiei-de-membru-asociat-al-oamgmamr-si-a-unor-ta/",
+      "hg32": "https://oammrbv.ro/legislatie/hotarare-nr-3206122022",
+      "hg37": "https://oammrbv.ro/legislatie/hotararea-nr-3709122024",
+      "exam": "https://www.oamr.ro/anunt-privind-organizarea-si-desfasurarea-examenului-de-grad-principal-pentru-asistenti-medicali-generalisti-moase-asistenti-medicali-surori-medicale-si-oficianti-medicali-sesiunea-2026/",
+      "card": "https://www.oamr.ro/cardul-profesional-european-acces-si-taxe/"
+    },
+    "sums": {
+      "join": "100 lei",
+      "status": "100 lei",
+      "conformity": "100 lei",
+      "nonEu": "100 lei, plus expedierea",
+      "reattest": "100 lei",
+      "recognition": "100 lei",
+      "card": "200 lei",
+      "exam": "150 lei",
+      "course": "cel mult 50 lei",
+      "yearly": "120 lei pe an"
+    },
+    "dues": {
+      "head": [
+        "Situația",
+        "Cât plătiți"
+      ],
+      "rows": [
+        [
+          "Salariat care exercită profesia",
+          "1% din salariul de bază al funcției de bază, lunar, indiferent de norma de lucru"
+        ],
+        [
+          "Exercitare independentă",
+          "1% din venitul net. Se plătesc 10 lei pe lună, apoi se face regularizarea după declarația anuală de venit"
+        ],
+        [
+          "Membru care nu exercită profesia sau o exercită ca voluntar",
+          "{{norme.sums.yearly}} (10 lei pe lună)"
+        ],
+        [
+          "Contract suspendat pentru creșterea copilului sau îngrijirea copilului bolnav, fără suspendarea calității de membru",
+          "{{norme.sums.yearly}} (10 lei pe lună)"
+        ],
+        [
+          "Pensionar care nu profesează și rămâne membru",
+          "{{norme.sums.yearly}} (10 lei pe lună)"
+        ]
+      ],
+      "note": "Cotizația restantă se poate încasa pentru cel mult 12 luni. Surse: [Hotărârea nr. 31/2017]({{norme.src.hg31}}), modificată de la 1 ianuarie 2019 prin [nr. 34/2018]({{norme.src.hg34}}), și [Hotărârea nr. 28/2019]({{norme.src.hg28}})."
+    },
+    "fees": {
+      "head": [
+        "Pentru ce",
+        "Suma",
+        "Cui se plătește"
+      ],
+      "rows": [
+        [
+          "Înscriere sau reînscriere în Ordin",
+          "{{norme.sums.join}}",
+          "Filialei"
+        ],
+        [
+          "Certificat de status profesional curent",
+          "{{norme.sums.status}}",
+          "Filialei"
+        ],
+        [
+          "Certificat de conformitate, pentru folosirea în alte state UE a unei calificări obținute în România",
+          "{{norme.sums.conformity}}",
+          "Filialei"
+        ],
+        [
+          "Formulare-chestionar pentru state din afara UE",
+          "{{norme.sums.nonEu}}",
+          "Filialei"
+        ],
+        [
+          "Reatestarea competenței profesionale",
+          "{{norme.sums.reattest}}",
+          "Filialei"
+        ],
+        [
+          "Examenul de grad principal, sesiunea 2026",
+          "{{norme.sums.exam}}",
+          "Filialei"
+        ],
+        [
+          "Recunoașterea în România a unei calificări obținute în alt stat UE, SEE sau în Elveția",
+          "{{norme.sums.recognition}}",
+          "Ordinului național"
+        ],
+        [
+          "Cardul profesional european",
+          "{{norme.sums.card}}",
+          "Ordinului național"
+        ],
+        [
+          "Cursurile Ordinului de educație continuă",
+          "fără taxă; în câteva excepții, {{norme.sums.course}}",
+          "Filialei"
+        ],
+        [
+          "Duplicat al certificatului de membru",
+          "fără taxă, din 1 ianuarie 2020",
+          "–"
+        ],
+        [
+          "Cursuri de pregătire a infirmierelor",
+          "taxa de până la 1000 lei a fost eliminată din 1 ianuarie 2020",
+          "–"
+        ]
+      ],
+      "note": "Surse: [Hotărârea nr. 31/2017]({{norme.src.hg31}}), art. 8, modificată prin [nr. 34/2018]({{norme.src.hg34}}), [nr. 21/2019]({{norme.src.hg21}}) și [nr. 25/2020]({{norme.src.hg25}}); pentru cursuri, [Hotărârea nr. 30/2019]({{norme.src.hg30}}); pentru examen, [anunțul național din 30.06.2026]({{norme.src.exam}})."
+    },
+    "insurance": {
+      "intro": "Sume minime naționale, în echivalent lei. Asigurarea se încheie numai cu societăți autorizate de Autoritatea de Supraveghere Financiară.",
+      "head": [
+        "Unde lucrați",
+        "Suma minimă asigurată"
+      ],
+      "rows": [
+        [
+          "Unități sanitare cu paturi, inclusiv laboratoarele și ambulatoriile lor, primirea urgențelor, urgență și transport sanitar, centre de transfuzii",
+          "10 000 euro"
+        ],
+        [
+          "Medicină primară, cabinete școlare, ambulatorii de specialitate independente, cabinete medicale individuale, unități mobile, asistență medico-socială",
+          "4000 euro"
+        ],
+        [
+          "Farmacii cu circuit închis sau deschis",
+          "2000 euro"
+        ],
+        [
+          "Igienă și sănătate publică, direcții și institute de sănătate publică, medicină legală",
+          "2000 euro"
+        ],
+        [
+          "Exercitare independentă: persoană fizică independentă sau titular de cabinet",
+          "20 000 euro"
+        ]
+      ],
+      "note": "Primele patru rânduri se aplică salariaților și voluntarilor. Sursa: [Hotărârea nr. 37 din 09.12.2024]({{norme.src.hg37}})."
+    },
+    "text": {
+      "abroad": "**Ați obținut calificarea în România și vreți să lucrați în alt stat UE, SEE sau în Elveția:** certificatul de conformitate costă {{norme.sums.conformity}}, plătiți filialei ([Hotărârea nr. 31/2017]({{norme.src.hg31}}), art. 8).",
+      "romania": "**Ați obținut calificarea într-unul dintre aceste state și vreți să lucrați în România:** recunoașterea costă {{norme.sums.recognition}}, plătiți Ordinului național, în contul afișat pe [oamr.ro](https://www.oamr.ro/) ([Hotărârea nr. 25/2020]({{norme.src.hg25}})).",
+      "card": "**Cardul profesional european** costă {{norme.sums.card}}, plătiți tot Ordinului național. Plătiți numai după ce primiți [solicitarea de plată]({{norme.src.card}}).",
+      "courses": "Din 1 ianuarie 2020, cursurile organizate de Ordin sunt fără taxă de participare. Pot costa {{norme.sums.course}} cursurile pentru cei care nu și-au făcut creditele până la 31 decembrie și participă până la 31 martie, și cursurile în sală cerute de membri ([Hotărârea nr. 30/2019]({{norme.src.hg30}}))."
+    }
+  }
+}

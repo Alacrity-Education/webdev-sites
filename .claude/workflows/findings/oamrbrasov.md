@@ -43,10 +43,24 @@ New pages, for questions members have: `/cotizatie`, `/transfer`, `/formulare`, 
   Tuesday 5 January is 11–15 there, unlike other Tuesdays; kept.
 - Three mobile numbers appear only in the 2020 notice, not on Contact; left out.
 
+## National sums: `content/globals/norme.json`
+
+Dues, fees, the exam fee and the insured sums set by the Order. The file is identical on all branch sites (compare with `md5sum`); change it
+everywhere or nowhere. Pages use `{{norme.sums.join}}`, `{{norme.text.courses}}` and the block `national` (`table`: `dues`, `fees`, `insurance`;
+`branch`: a sentence on what this branch itself prints). Read on 22.12.2026, with no later change in the list of decisions on oamr.ro:
+
+- 31/2017, changed by 34/2018 (dues; removes art. 8 f), 21/2019 (no fee for duplicates and for the courses for infirmiere), 25/2020 (new art. 8^1).
+- Recognition has two directions. A title from another EU/EEA/Swiss state used in Romania: 100 lei to the national Order (25/2020, which
+  repeals 40/2018). A Romanian title used abroad: certificate of conformity, 100 lei to the branch (31/2017, art. 8 e).
+- European professional card: 200 lei to the national Order (25/2020), only after the Order asks for payment.
+- Courses: free since 2020, at most 50 lei in the exceptions of 30/2019. Exam 2026: 150 lei to the branch, national notice of 30.06.2026.
+- Insurance: 37/2024 replaces 20/2023. Laboratories of units with beds are in the 10 000 euro group; independent laboratories are not named.
+- This branch prints 10 lei a month for child-care leave (the same as 120 lei a year) and 10 lei for the month of joining.
+
 ## Open placeholders
 
 E-mails sent on free days; duration of the membership certificate and when originals are shown; request form and duration for
-the duplicate; request form and account for the status certificate; fee and account for recognition; transfer file; accounts for the
+the duplicate; request form and account for the status certificate; account for the certificate of conformity; transfer file; accounts for the
 other fees; reattestation committee and places; exam 2027; courses 2027; term of the council; date of the building and number of members.
 
 ## For the next site
