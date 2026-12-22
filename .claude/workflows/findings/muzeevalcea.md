@@ -68,3 +68,9 @@ Site: https://muzeevalcea.webdev.alacrity.ro, branch `site/muzeevalcea`. Officia
 ## Images
 
 All photos are linked from muzee-valcea.ro/galerie, none is copied. `public/emblema.svg` is the museum's emblem, redrawn from the letterhead of its 2026 fee decision; the favicon is made from it. Not used: photos with guests at openings, the folk costume album (people posing) and the Ziua Iei poster (children).
+
+## Fixes after the independent check, 22 December 2026
+
+- Govora museum: its page now gives the three published names and where each comes from (site menu, 2024 regulation, 2026 fees).
+- Village museum: 12.000 objects on the Romanian page, 42.000 on the English one (`?f=muzee&m=3&lb=en`). Both are named.
+- Anton Pann house: the English page (`?f=muzee&m=6&lb=en`) adds Thursday as a closing day in summer. Noted on the museum's page (`hoursNote`) and on `/program-tarife`.

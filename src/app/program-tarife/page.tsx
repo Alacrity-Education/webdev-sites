@@ -19,6 +19,7 @@ export default async function Visit() {
             <div><dt>Luni</dt><dd>închis</dd></div>
           </dl>
           <p>Orele sunt aceleași la toate muzeele. Pagina <a href="/muzee/muzeul-viei-si-vinului">Muzeului Viei și Vinului</a> din Drăgășani precizează și lunile: vara înseamnă aprilie–octombrie, iar iarna, noiembrie–martie. Pentru acest muzeu nu este indicată o zi de închidere.</p>
+          <p>La <a href="/muzee/casa-memoriala-anton-pann">Casa Memorială „Anton Pann”</a>, pagina oficială în română dă numai lunea ca zi de închidere, iar <Ext href="https://muzee-valcea.ro/index.php?f=muzee&m=6&lb=en">versiunea în engleză</Ext> adaugă joia, vara. Până la confirmare, sunați înainte de o vizită într-o joi de vară.</p>
           <Missing><p>Datele la care încep programul de vară și cel de iarnă la celelalte șapte muzee și programul de sărbători. Până atunci, sunați la <a href={tel(PHONE)}>{PHONE}</a> înainte de vizită.</p></Missing>
         </section>
 
