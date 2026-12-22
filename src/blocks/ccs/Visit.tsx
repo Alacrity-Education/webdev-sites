@@ -8,7 +8,7 @@ const LABELS: { text: string; x: number; y: number; rotate?: number; strong?: bo
   { text: 'Bd. Carol I', x: 293, y: 118, rotate: 60 },
   { text: 'Str. Păcurari', x: 250, y: 368, rotate: 11 },
   { text: 'Str. Vasile Conta', x: 566, y: 372, rotate: 23 },
-  { text: 'Str. Lascăr Catargiu', x: 668, y: 262, rotate: 71 },
+  { text: 'Str. Lascăr Catargiu', x: 630, y: 152, rotate: 71 },
   { text: 'Stația Piața Mihai Eminescu', x: 470, y: 562, strong: true },
 ]
 
