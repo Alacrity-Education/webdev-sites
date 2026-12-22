@@ -1,0 +1,90 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "proiecte",
+  "title": "Proiecte",
+  "meta": {
+    "description": "Tipurile de proiecte la care lucrează Romtehnic Construct, Negrești-Oaș: clădiri, amenajări exterioare și baze sportive."
+  },
+  "hero": {
+    "title": "Proiecte",
+    "lead": "Tipurile de proiecte pe care le preia Romtehnic Construct. Pentru lucrări apropiate de ce aveți în plan, întrebați la sediu."
+  },
+  "layout": [
+    {
+      "blockType": "placeholder",
+      "title": "lucrările executate",
+      "text": "Denumirea, localitatea, anul și fotografiile fiecărei lucrări, de la firmă. Prima pagină a site-ului oficial amintește un complex cu sedii de birouri și galerii comerciale, fără denumire, loc sau an."
+    },
+    {
+      "blockType": "lists",
+      "tone": "pale",
+      "lists": [
+        {
+          "title": "Clădiri",
+          "items": [
+            "Clădiri de locuințe",
+            "Clădiri de birouri",
+            "Spații comerciale",
+            "Spații industriale",
+            "Hale de producție",
+            "Depozite"
+          ]
+        },
+        {
+          "title": "Exterior și sport",
+          "items": [
+            "Curți și grădini",
+            "Spații verzi și spații de recreere",
+            "Terenuri de sport multifuncționale",
+            "Terenuri cu gazon artificial sau natural și iluminat nocturn"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "areas",
+      "title": "Fotografii",
+      "whole": true,
+      "intro": [
+        "Fotografiile sunt de pe pagina Servicii a site-ului oficial, unde nu au trecute locul și anul."
+      ],
+      "items": [
+        {
+          "title": "Clădiri de locuințe",
+          "text": "Structuri, instalații, izolații, finisaje și tâmplărie.",
+          "href": "/servicii#locuinte",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "title": "Amenajări exterioare",
+          "text": "Gazon, drenaj, udare și elemente de decor din piatră.",
+          "href": "/servicii#amenajari-exterioare",
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "title": "Baze sportive",
+          "text": "Gazon artificial sau natural, poliuretan sau tartan.",
+          "href": "/servicii#baze-sportive",
+          "image": {
+            "$ref": "media/3"
+          },
+          "focus": "50% 0%"
+        }
+      ]
+    },
+    {
+      "blockType": "source",
+      "text": "Surse: paginile [Acasă](https://romtehnicconstruct.ro/index.html) și [Servicii](https://romtehnicconstruct.ro/servicii.html) de pe site-ul oficial, citite la 22 decembrie 2026. Textele nu au dată; confirmați detaliile prin telefon."
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": "Sunați la sediu, scrieți un e-mail sau folosiți formularul de pe site-ul oficial. Programul de lucru nu este publicat, așa că sunați înainte de a veni."
+    }
+  ]
+}
