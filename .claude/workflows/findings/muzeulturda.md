@@ -51,7 +51,7 @@ Generating all pages from one Python script with small helpers was faster than e
 - `ui.tsx`: `Picture` (srcset with an 800 px copy), `Inline`, and `A`, which picks a plain or a Next link.
 - `Chrome.tsx`: header and footer with the mandatory unofficial-site line.
 - `src/app/(frontend)/[...slug]/page.tsx`: nested addresses from one flat folder.
-- `scripts/add-image.mjs`: third argument stores the source page as `source`, and a `-800.webp` copy is written next to the image.
+- The larger images have an 800 px copy (`-800.webp`) recorded as `sizes.small` in `content/media/`, and the page they came from as `source`. `scripts/add-image.mjs` is the shared version and writes neither: for a new image, make the copy and add both fields by hand. Do not change files in `scripts/` on a site branch: the publisher on ark-luchian refuses such a branch.
 
 ## Added by the check
 

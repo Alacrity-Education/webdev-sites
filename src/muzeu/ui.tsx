@@ -2,7 +2,7 @@ import Link from 'next/link'
 import React from 'react'
 import type { Img, LinkItem } from './types'
 
-/** Image with the 800 px copy written by scripts/add-image.mjs. */
+/** Image with an 800 px copy, when its record in content/media has sizes.small. */
 export const Picture: React.FC<{ image: Img; sizes?: string; className?: string; eager?: boolean; alt?: string }> = ({
   image,
   sizes = '100vw',
