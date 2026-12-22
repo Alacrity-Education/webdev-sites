@@ -9,7 +9,9 @@ const plain = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCa
 /** The REL codes by category. Typing filters them by code or word; without a filter the categories are folded. */
 export const RelList: React.FC<{ categories: Category[] }> = ({ categories }) => {
   const [text, setText] = useState('')
-  const q = plain(text.trim())
+  // Without the ending, "inflație" also finds "Inflația".
+  const typed = plain(text.trim())
+  const q = typed.length > 4 ? typed.replace(/(?:ul|[aeiu])$/, '') : typed
   const shown = q
     ? categories
         .map((c) =>
