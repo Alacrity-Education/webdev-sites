@@ -27,6 +27,9 @@ export const generateMetadata = async (args: Args): Promise<Metadata> => {
   return c ? pageMetadata({ slug: `produse/${c.slug}`, title: c.title, meta: { description: `${c.title}: ${c.lead}` } }) : {}
 }
 
+/** The sheet number, with the other numbers the company gives for the same product. */
+const sheet = (p: Product) => (p.also ? `${p.code} (și ${p.also.join(', ')})` : p.code)
+
 const Item: React.FC<{ p: Product; id: string; section: Section }> = ({ p, id, section }) => (
   <li className="item" id={id}>
     <div>
@@ -42,7 +45,7 @@ const Item: React.FC<{ p: Product; id: string; section: Section }> = ({ p, id, s
       )}
       {p.details ? (
         <details>
-          <summary>Fișa {p.code}, text în engleză</summary>
+          <summary>Fișa {sheet(p)}, text în engleză</summary>
           <div lang="en">
             <p>
               <strong>{p.en}</strong>
@@ -53,7 +56,7 @@ const Item: React.FC<{ p: Product; id: string; section: Section }> = ({ p, id, s
           </div>
         </details>
       ) : (
-        p.code && <p className="muted small">Fișa {p.code}</p>
+        p.code && <p className="muted small">Fișa {sheet(p)}</p>
       )}
     </div>
     <RequestButton item={p.code ? `${p.name} (fișa ${p.code})` : p.name} />

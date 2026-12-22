@@ -18,7 +18,7 @@ export async function GET() {
         k: p.key ?? p.specs?.slice(0, 2).join('. ') ?? '',
         c: c.title,
         h: `${at}#${productId(s, p)}`,
-        w: [p.code, p.en, s.title].filter(Boolean).join(' '),
+        w: [p.code, ...(p.also ?? []), p.en, s.title].filter(Boolean).join(' '),
       }))
       const spares = s.brands ? [{ t: s.title, k: 'Piese de schimb pe mărci de înregistratoare', c: c.title, h: `${at}#s${s.n}`, w: s.brands.join(' ') }] : []
       return [...products, ...spares, ...named]

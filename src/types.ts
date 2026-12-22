@@ -27,8 +27,8 @@ export type Page = {
   meta: { title?: string; description: string }
 }
 
-/** One line of the catalogue. `code` is the number of the maker's data sheet. */
-export type Product = { name: string; code?: string; key?: string; specs?: string[]; en?: string; details?: string[] }
+/** One line of the catalogue. `code` is the number of the maker's data sheet, `also` its other published numbers. */
+export type Product = { name: string; code?: string; also?: string[]; key?: string; specs?: string[]; en?: string; details?: string[] }
 export type Section = {
   n: number
   title: string

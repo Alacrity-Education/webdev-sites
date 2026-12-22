@@ -29,10 +29,11 @@ export const Search: React.FC = () => {
     .map((w) => (w.length > 4 ? w.replace(/[aeiu]+$/, '') : w))
   const found = useMemo(() => {
     if (!words.length || !index) return []
-    // Names first, then products that only mention the word.
+    // Names that begin with the word first, then other names, then products that only mention it.
     const hit = index.filter((e) => words.every((w) => e.w.includes(w)))
     const inName = (e: Entry) => words.every((w) => plain(e.t).includes(w))
-    return [...hit.filter(inName), ...hit.filter((e) => !inName(e))]
+    const rank = (e: Entry) => (!inName(e) ? 2 : plain(e.t).startsWith(words[0]!) ? 0 : 1)
+    return hit.map((e) => ({ e, r: rank(e) })).sort((a, b) => a.r - b.r).map(({ e }) => e)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q, index])
   const status = !words.length

@@ -29,7 +29,7 @@ The numbered list at the top of each category page is kept, in the same order, b
 
 ## Content choices
 
-- Product names are translated; the maker's sheet number is kept, and the English text stays in a fold under each product (`lang="en"`).
+- Product names are translated; the maker's sheet numbers are kept (a second number of the same product is in `also`, and the search finds it), and the English text stays in a fold under each product (`lang="en"`).
 - "Manometre din inox" repeated three sheets of the first section. The two stainless entries of the first section stand there instead.
 - Headings without any text are kept as "În ofertă, fără descriere publicată". No empty pages.
 - Main phone numbers are those of the contact page. The two in the page header are shown on `/contact` as to be confirmed.
@@ -43,6 +43,7 @@ The numbered list at the top of each category page is kept, in the same order, b
 
 ## For the next site
 
+- Compare the catalogue with the original by script: every sheet number and every figure of a translated line must be in the original text.
 - Catalogue as data: `content/catalog/*.json`, one file per category, one template `src/app/produse/[category]/page.tsx`.
 - `src/app/cautare.json/route.ts` with `dynamic = 'force-static'` gives a search file in a static export; the page stays small.
 - An offer list without a server: picked products are kept in the browser and open as an e-mail (`src/components/request.ts`).
