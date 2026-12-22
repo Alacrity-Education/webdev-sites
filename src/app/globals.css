@@ -775,7 +775,12 @@ main > * + .todo-wrap {
   color: var(--ink);
 }
 .placeholder {
+  display: inline-block;
   padding: 0.05rem 0.4rem;
+}
+.placeholder.tag {
+  border-width: 1px;
+  font-size: 0.875rem;
 }
 .todo {
   max-width: 52rem;

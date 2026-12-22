@@ -71,7 +71,10 @@ export const Today: React.FC<{ rows: Row[] }> = ({ rows }) => {
             : { text: weekLines(r.hours.week).map((l) => `${l.days} ${l.hours}`).join('; ') }
           return (
             <li key={r.slug}>
-              <a href={`/contact#${r.slug}`}>{r.name}</a>
+              <span>
+                <a href={`/contact#${r.slug}`}>{r.name}</a>{' '}
+                {r.hours.note && <mark className="placeholder tag">de confirmat</mark>}
+              </span>
               <span className={now ? 'today-hours' : ''}>
                 <strong>{t.text}</strong>
                 {t.note && <span className={t.open ? 'open' : ''}>{t.note}</span>}

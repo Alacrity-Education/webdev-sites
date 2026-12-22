@@ -13,7 +13,7 @@ Original: Acasă; Despre noi (Documente proprii); Servicii; Evenimente; Noutăț
 | Despre noi | dropdown: `/despre-noi`, `/colectii` (split from the same page), `/despre-noi#conducere` |
 | Documente proprii | `/documente-proprii`, in the same dropdown; every document is a link to the official file |
 | Servicii | dropdown: `/servicii`, `/conditii-de-inscriere`, `/colectii#banatica`, `/servicii#intrebari`, eBibliophil catalogue |
-| Evenimente | `/evenimente`, 11 past events with their own pages; programmes and galleries link to the official archives |
+| Evenimente | `/evenimente`, 11 past events with their own pages; the full list, programmes and galleries link to the official archives. The 2025 „Dis-moi dix mots” edition has only a results list, so it is a link, not an event page |
 | Noutăți | `/noutati`, every announcement since October 2024, linked to the official site |
 | Contact | `/contact`, the only highlighted button |
 
@@ -34,7 +34,7 @@ The contact form is replaced by a mail link, since nothing can be sent from thes
 
 - Upcoming events.
 - Hours at Christmas, New Year and on other public holidays. The front page says "program neanunțat" on legal holidays.
-- Address, phone and hours of Filiala „Lunca Bârzavei”.
+- Address, phone and hours of Filiala „Lunca Bârzavei”. A `note` in the section's `hours` also puts "de confirmat" next to it on the front page.
 - Current size of the collections (the published figures are from January 2012 and are dated as such).
 - Current address of the digital collection „Banatul de Munte la Centenarul Marii Uniri”.
 - Printing and tariffs; public service rules; loan rules for audio-video.
