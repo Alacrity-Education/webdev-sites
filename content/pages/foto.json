@@ -1,0 +1,140 @@
+{
+  "id": 9,
+  "slug": "foto",
+  "title": "Foto",
+  "intro": "Muzeele din Fălticeni în imagini. Apăsați pe o fotografie ca să o măriți.",
+  "layout": [
+    {
+      "blockType": "tiles",
+      "id": "irimescu",
+      "title": "Muzeul Ion Irimescu",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/9"
+        }
+      ]
+    },
+    {
+      "blockType": "tiles",
+      "id": "locuinta",
+      "title": "Locuința lui Ion Irimescu",
+      "images": [
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/12"
+        }
+      ]
+    },
+    {
+      "blockType": "tiles",
+      "id": "sadoveanu",
+      "title": "Casa Sadoveanu după renovare",
+      "images": [
+        {
+          "$ref": "media/45"
+        },
+        {
+          "$ref": "media/46"
+        },
+        {
+          "$ref": "media/47"
+        },
+        {
+          "$ref": "media/48"
+        },
+        {
+          "$ref": "media/49"
+        },
+        {
+          "$ref": "media/50"
+        }
+      ]
+    },
+    {
+      "blockType": "tiles",
+      "id": "sadoveanu-arhiva",
+      "title": "Casa Sadoveanu înainte de renovare",
+      "text": "Imagini de arhivă ale expoziției, așa cum arăta înainte de lucrările din 2021 – 2022. Foto: Alex Săvescu.",
+      "images": [
+        {
+          "$ref": "media/51"
+        },
+        {
+          "$ref": "media/52"
+        },
+        {
+          "$ref": "media/53"
+        },
+        {
+          "$ref": "media/54"
+        },
+        {
+          "$ref": "media/55"
+        },
+        {
+          "$ref": "media/56"
+        }
+      ]
+    },
+    {
+      "blockType": "tiles",
+      "id": "galeria",
+      "title": "Galeria Oamenilor de Seamă",
+      "images": [
+        {
+          "$ref": "media/58"
+        },
+        {
+          "$ref": "media/59"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Mai multe fotografii",
+      "links": [
+        {
+          "label": "Galeria Muzeului Ion Irimescu",
+          "href": "https://ionirimescu.wordpress.com/category/galerie/"
+        },
+        {
+          "label": "Galeria Casei Sadoveanu",
+          "href": "https://mihailsadoveanu.wordpress.com/galerie-media/"
+        },
+        {
+          "label": "Galeria foto și video a oamenilor de seamă",
+          "href": "https://galeriaoamenilordeseama.wordpress.com/category/galerie-foto-video/"
+        }
+      ],
+      "todo": "fotografii de la Muzeul Apelor."
+    }
+  ],
+  "meta": {
+    "title": "Foto",
+    "description": "Fotografii de la Muzeul Ion Irimescu, din locuința sculptorului, de la Casa Sadoveanu și Galeria Oamenilor de Seamă din Fălticeni.",
+    "image": {
+      "$ref": "media/1"
+    }
+  },
+  "_status": "published"
+}
