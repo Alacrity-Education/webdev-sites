@@ -15,7 +15,7 @@ The original is a blog: one column of posts and a sidebar, whose headings are us
 
 | On the blog | Here |
 | --- | --- |
-| Posts, newest first | Activități: 13 posts retold, linked to the originals |
+| Posts, newest first | Activități: 13 posts retold, linked to the originals; the one without photos is a line under the cards |
 | Header text, "Despre noi" | Despre noi > Despre bibliotecă. The author's own books are not carried over |
 | "Arhivă blog" | Activități > Arhivă blog: every year with its number of posts, linked to the blog |
 | "Alte surse de informație on-line" | Despre noi > Alte surse de informație on-line |
@@ -31,10 +31,12 @@ Sidebar entries not carried over: Casa de cultură Jibou, Curiozități sălăje
 - Hours: older posts give 8–18 (2016) and split hours (2014). The 2025 regulations give Monday to Friday 8–16, used here.
 - Address: an older text places the library in the Casa de Cultură. The 2025 letterhead gives Str. Firizei 4, building C1, Centrul Cultural și Educațional, used here.
 - The figures 48,430 volumes and 25,000 loans a year appear in a 2009 post, but that text was printed in a book from 2005, so they are dated 2005.
+- The blog describes itself as an archive of the library's activities for 1996-2024. Its posts from 2025 and 2026 are the author's own (books, a local anniversary), so "Activități" ends in April 2024.
+- Lost books: article 95 of the public services regulations mentions only the value, article 109 adds 1 to 5 times that price. The more specific article 109 is used.
 
 ## Open placeholders
 
-- The library's own phone and e-mail (the town hall's registry is shown, labelled as such).
+- The library's own phone, e-mail and Facebook page (the town hall's registry is shown, labelled as such). A 2020 post mentions contact through Facebook, without an address.
 - Upcoming activities.
 - Current number of volumes, online catalogue.
 - Current team.

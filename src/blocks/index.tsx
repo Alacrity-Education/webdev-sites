@@ -147,6 +147,12 @@ const News = (b: T.NewsBlock) => (
         </li>
       ))}
     </ul>
+    {/* The full list also names the posts that have no photo to show. */}
+    {!b.limit && getPosts().filter((p) => !p.images[0]).map((p) => (
+      <p key={p.slug}>
+        Fără fotografii: <SmartLink href={`/activitati/${p.slug}`}>{p.title}</SmartLink>, {formatDate(p.publishedAt)}
+      </p>
+    ))}
     {b.more && <Links links={[b.more]} />}
   </Section>
 )
@@ -180,7 +186,7 @@ const Contact = (b: T.ContactBlock) => {
           </li>
           <li className="missing" id="telefon">
             <h2>Telefon și e-mail</h2>
-            <p><strong>De completat de bibliotecă:</strong> numărul de telefon și adresa de e-mail ale bibliotecii. Regulamentul le pomenește, dar nu le publică.</p>
+            <p><strong>De completat de bibliotecă:</strong> numărul de telefon, adresa de e-mail și pagina de Facebook ale bibliotecii.</p>
           </li>
         </ul>
       </div>
