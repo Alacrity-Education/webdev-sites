@@ -129,7 +129,7 @@ p { text-wrap: pretty; }
 .service :is(h2, h3) { font-size: 1.375rem; color: var(--brand); letter-spacing: 0; }
 .part > :is(h3, h4) { margin-bottom: .25rem; font-size: 1.125rem; color: var(--ink); }
 .part + .part { margin-top: 1.25rem; }
-@media (min-width: 56rem) { .service { grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); } }
+@media (min-width: 64rem) { .service { grid-template-columns: clamp(15rem, 24vw, 20rem) minmax(0, 1fr); } }
 @media (min-width: 36rem) { .service-items > .dots:has(> :nth-child(4)) { columns: 2; column-gap: 2rem; } .dots li { break-inside: avoid; } }
 @media (min-width: 48rem) { .service-items:has(.part) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2rem; } .part + .part { margin-top: 0; } }
 

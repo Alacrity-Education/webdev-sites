@@ -1,7 +1,7 @@
 # canivet
 
 Clinica Veterinară Canivet, Str. Cireșului 35, sector 2, București. Source: https://canivet.ro/ (read on 22 December 2026).
-Five pages in Romanian, built on the lean structure of `site/oculusmed` with plain CSS.
+Five pages in Romanian, with a lean structure and plain CSS.
 
 ## Original menu and where each item went
 
@@ -37,4 +37,5 @@ grooming prices and duration, current stock and brands, holiday hours, a photo o
 - `https://api.openstreetmap.org/api/0.6/map?bbox=...` answers curl's default name and is enough for a street map of about 800 m (`public/harta-strazi.svg`). Labels are SVG text in `StreetMap.tsx`, larger on phones, where the minor ones are hidden.
 - `<use href="/file.svg#id">` keeps large paths out of the HTML.
 - In a multi-column list use padding on the items: margins make the columns start at different heights.
+- Three columns of long medical words ("otorinolaringologie") beside a heading column need about 1024 px; below that the heading goes above them. Test 900 px too: the usual test widths missed a 3 px overflow.
 - For a share image made from a page, open it with JavaScript off, or React puts the page back.
