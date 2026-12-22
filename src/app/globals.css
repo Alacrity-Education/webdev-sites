@@ -108,6 +108,8 @@ a[href^='tel:'] { white-space: nowrap; }
 @media (min-width: 44rem) { .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 43.98rem) { .tile img { max-width: 15rem; } }
 
+/* The groups have no top padding; leave air under the sticky header when a menu link jumps to one. */
+.products { scroll-margin-top: 1.5rem; }
 .products-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem clamp(2rem, 5vw, 4.5rem); align-items: start; }
 .products-grid > * { min-width: 0; }
 .products-grid > div > * + * { margin-top: .875rem; }
@@ -152,7 +154,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .site-footer { padding-block: 0 2rem; background: var(--deep); color: #fff; }
 .site-footer::before { content: ''; display: block; height: 28px; margin-bottom: clamp(2.5rem, 5vw, 3.5rem); background: radial-gradient(circle at 50% 50%, var(--orange-deep) 3.5px, transparent 4px) 50% 50% / 24px 28px repeat-x; }
 .offer + .site-footer, main:has(> .offer:last-child) + .site-footer { border-top: 1px solid rgb(255 255 255 / .2); }
-.footer-grid { display: grid; gap: 2rem 3rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.footer-grid { display: grid; gap: 2rem clamp(1.25rem, 6vw, 3rem); grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .footer-grid address { grid-column: 1 / -1; }
 .site-footer .logo { color: var(--cream); }
 .site-footer .logo small { color: #c5d0c5; }

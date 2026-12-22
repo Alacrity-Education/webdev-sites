@@ -32,6 +32,7 @@ Source: https://smprodesk.ro/ (Romanian only), read on 22 December 2026. The foo
 
 ## For the next site
 
-- When the photo folder is closed, one family of drawings can carry the site: a large one on the first screen, one per product group. Say on the page that they are drawings, and link to the real photos.
+- When the photo folder is closed, one family of drawings can carry the site: a large one on the first screen, one per product group. Say on every page with product drawings that they are drawings, and link to the real photos.
+- A section without top padding needs `scroll-margin-top`, or a menu link leaves its heading flush under the sticky header.
 - A church goods site: avoid drawing saints or faces. A cross in a frame is enough.
 - Commissioner has a flare axis (`axes: ['FLAR']`) and all Romanian letters: headings and text from one family.
