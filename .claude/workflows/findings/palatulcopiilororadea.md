@@ -29,7 +29,7 @@ New menu: Cercuri (dropdown: all circles, then the four areas), Istoric, Orar, D
 | Director | contact page: Marcu Marius-Constantin; documents of October 2026: Paula Georgiana Pițigoi | Pițigoi |
 | Phone | site and internal rules: 0259 464 558; form and letterhead: 0259 411 548, with 464 558 as fax | both, 464 558 first |
 | Number of circles | home page: 23; development project: 47 with the clubs; offer 2026-2027: 23 + 21 | 23 + 21 |
-| Ages | development project: 5-18; rules 2026-2027: 5-19 | 5-19 |
+| Ages | development project: 5-18; rules 2026-2027: 5-19; dance in Salonta: 4-18 | 5-19 as the usual range, with the Salonta exception beside it |
 | Teachers | circle pages and timetable differ for Cenaclu literar, Electrotehnică, Judo and Sport (Aleșd) | timetable no. 694 of 21 October 2026 |
 | Dans popular, prof. Negrău | poster: some groups start at 18:30; timetable: 18:00 | timetable |
 | Marghita | offer: Grafică; timetable: Pictură | Grafică, with a note |

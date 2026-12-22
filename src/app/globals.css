@@ -64,6 +64,7 @@
   .erou { display: grid; background: var(--aur); }
   .erou-text { padding: clamp(2rem, 5vw, 4.5rem) 1.25rem; }
   .erou .intro { margin-top: 1.25rem; }
+  .erou .intro a { color: inherit; }
   .erou img { width: 100%; height: clamp(16rem, 60vw, 26rem); object-fit: cover; object-position: 50% 45%; }
   .domenii { display: grid; gap: 2rem 2.5rem; }
   .domenii h3 { padding-bottom: 0.6rem; border-bottom: 4px solid var(--aur); }

@@ -37,7 +37,9 @@ export const Erou: React.FC<{ titlu: string; text: string; actiuni: Actiune[]; f
   <section className="erou">
     <div className="erou-text">
       <h1>{tipo(p.titlu)}</h1>
-      <p className="intro">{tipo(p.text)}</p>
+      <p className="intro">
+        <T>{p.text}</T>
+      </p>
       <Actiuni actiuni={p.actiuni} />
     </div>
     <Foto foto={p.foto} prima />
