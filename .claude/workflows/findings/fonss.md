@@ -23,7 +23,7 @@ Built from own components and plain CSS, JSON content.
 
 ## Placeholders
 
-Membership fee and conditions, office hours, annual reports after 2019, catalogue records of the other organisations,
+Amounts of the membership and joining fees, office hours, annual reports after 2019, catalogue records of the other organisations,
 period of the Industria Binelui project.
 
 ## Facts and choices
@@ -33,9 +33,11 @@ period of the Industria Binelui project.
 - The county filter is derived from the published addresses: 15 counties and Bucharest. The federation reports services in 26.
 - News items are short summaries that link to the full text on the official site. News, press and procurement notices share `content/news/`, told apart by `tags`.
 - The catalogue filters use the official categories. Add a record as a file in `content/services/`.
+- Joining conditions and the fee deadline come from the 2021 procedures manual (PDF, sections I.3 and I.4) and the scanned statute (art. 10-13).
 
 ## For the next site
 
+- Read the PDFs of statutes and manuals before marking a rule as missing: the joining procedure was only there.
 - `src/components/MemberSearch.tsx` is a reusable filter: ignores diacritics, keeps the search in the address, all entries in the prerendered HTML.
 - `global-not-found.tsx` can render the Romanian root layout, so header and footer are not written twice.
 - Six menu items plus a button do not fit at 1024 px: the bar starts at 1180 px here (both media queries in `site-menu.css`).
