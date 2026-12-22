@@ -30,8 +30,8 @@ export const A = ({ href, children, className }: { href: string; children: React
 /** Text with [links](/address). */
 export const Rich = ({ text }: { text: string }) => (
   <>
-    {text.split(/(\[[^\]]+\]\([^\s]+\))/).map((part, i) => {
-      const m = part.match(/^\[([^\]]+)\]\(([^\s]+)\)$/)
+    {text.split(/(\[[^\]]+\]\([^\s)]+\))/).map((part, i) => {
+      const m = part.match(/^\[([^\]]+)\]\(([^\s)]+)\)$/)
       return m ? (
         <A key={i} href={m[2]!}>
           {tie(m[1]!)}

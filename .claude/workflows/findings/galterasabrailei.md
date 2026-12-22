@@ -15,7 +15,7 @@ It has no robots.txt. Checked 22.12.2026.
 | LEADER: Ghiduri de finanțare, Informații generale (no pages) | `/ghiduri-de-finantare` gathers the guides; general information is on `/sdl-2023-2027` |
 | Finanțări active / inactive | one page per intervention, with all its calls; the status is worked out from the dates |
 | Anunțuri and Noutăți | one group: `/anunturi`, `/noutati` |
-| Rapoarte: Evaluare, Selecție, Contestații (no page) | `/rapoarte`; appeals are a section of `/rapoarte-evaluare-contestatii` |
+| Rapoarte: Evaluare, Selecție, Contestații (no page) | `/rapoarte`; Contestații opens the appeals section of `/rapoarte-evaluare-contestatii` |
 | Contact | `/contact` |
 | Depune proiect (gal.afir.ro) | the highlighted button |
 
@@ -45,3 +45,5 @@ It has no robots.txt. Checked 22.12.2026.
 - The map is traced from the GAL's own map: mask by colour, one label per locality, `potrace`. No outside map data was needed.
 - The CMS code is removed; `src/payload-types.ts` is a small stub for `src/data/index.ts`, and `tsc` reports no errors.
 - The scratchpad folder is shared by all agents of a batch: work in a folder with the site's name.
+- `crawl.mjs` only counts external links. Request each one too (HEAD, one per second): a closing bracket had ended up inside one address, from `([title](address))` in the text.
+- Follow the redirects of links to other institutions. `pndr.ro` no longer leads to the programme's website, so the footer has only its logo, without a link.

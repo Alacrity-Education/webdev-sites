@@ -43,6 +43,7 @@ b, strong { font-weight: 600; }
 .header .sm { --sm-ink: var(--ink); --sm-brand: var(--green); --sm-tint: var(--tint); --sm-line: var(--line); --sm-radius: var(--radius); font-size: 1rem; }
 @media (min-width: 1024px) {
   .sm-top, .sm-plain > a { padding-inline: 0.5rem !important; min-height: var(--header) !important; }
+  .header .sm-top:focus-visible, .header .sm-plain > a:focus-visible { outline-offset: -5px; }
   .sm-cta { margin-left: 0.4rem; white-space: nowrap; }
 }
 @media (min-width: 1024px) and (max-width: 1239.98px) {

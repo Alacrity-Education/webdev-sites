@@ -88,9 +88,6 @@ export const Shell = async ({ children }: { children: React.ReactNode }) => {
               <li>
                 <A href="http://www.madr.ro/axa-leader.html">MADR, LEADER</A>
               </li>
-              <li>
-                <A href="http://www.pndr.ro/">PNDR</A>
-              </li>
             </ul>
           </nav>
         </div>
