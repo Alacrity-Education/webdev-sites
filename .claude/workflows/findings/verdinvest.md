@@ -20,7 +20,8 @@ Source: https://verdinvest.ro/, read on 22 December 2026. Romanian only.
 | Older sale pages (2012–2019) outside that list: pumps, generators, core bits, trailer, tipper | named on `/vanzari` with their date and a link to the official page; no prices copied |
 | contact | `/contact`; the form is linked, not copied |
 | Portofoliu (home page) | photos on the demolition page, two YouTube films linked from the works pages |
-| Footer: Catalog, Cookies, Politica de confidențialitate, Lucrări construcții Mureș | footer links to the official pages; the last one describes another firm, Verdi Industrial Construct, and says so |
+| Footer: Catalog | left out: the official page holds only a Flash viewer that no browser opens |
+| Footer: Cookies, Politica de confidențialitate, Lucrări construcții Mureș | footer links to the official pages; the last one describes another firm, Verdi Industrial Construct, and says so |
 
 ## To be supplied by the firm
 
@@ -38,6 +39,7 @@ Source: https://verdinvest.ro/, read on 22 December 2026. Romanian only.
 - Hire photos come from the item pages and may show a similar model, so the page asks visitors to check the model.
 - Formwork width is left out until the firm confirms it; "abrasive segments" have a page but are not in the hire list.
 - One photo is a resized copy (the two JCB machines, 1632 and 800 px webp). All others are linked.
+- The drilling diagram of the firm (`subtrav.jpg`) carries another company's © mark. `public/images/subtraversare.svg` is our own drawing in its place.
 - The logo was traced from the 384 px version on the published colour sheet.
 
 ## For the next site

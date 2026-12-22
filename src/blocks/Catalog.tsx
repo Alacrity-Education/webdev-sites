@@ -4,7 +4,7 @@ import { Picture } from '@/components/Picture'
 import type { Action, Media } from '@/types'
 import { Section, type SectionProps } from './Section'
 
-type Item = { title: string; href: string; text: string; image: Media; focus?: string; diagram?: boolean }
+type Item = { title: string; href: string; text: string; image: Media; focus?: string }
 
 /** Kinds of equipment or works, each with its photo; the card leads to its page. */
 export const Catalog: React.FC<SectionProps & { items: Item[]; cols?: 3 | 4; after?: string[]; actions?: Action[] }> = ({
@@ -19,7 +19,7 @@ export const Catalog: React.FC<SectionProps & { items: Item[]; cols?: 3 | 4; aft
       {items.map((i) => (
         <li key={i.href}>
           <A className="card" href={i.href}>
-            <Picture className={i.diagram ? 'diagram' : undefined} focus={i.focus} media={i.image} />
+            <Picture focus={i.focus} media={i.image} />
             {section.title ? <h3>{i.title}</h3> : <h2 className="as-h3">{i.title}</h2>}
             <p>{joined(i.text)}</p>
           </A>
