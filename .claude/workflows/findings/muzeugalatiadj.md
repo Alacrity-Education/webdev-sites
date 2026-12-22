@@ -27,7 +27,7 @@ Eight items plus a button do not fit one row at 1024 px, so Parteneri moved into
 
 - Hours, prices, address, phone: `content/globals/museum.json`. The two short price lines on the front page are in `Visit` in `src/muzeu/Blocks.tsx`.
 - Menu and footer: `content/globals/header.json`.
-- A new exhibition or event: one file in `content/events/`. `type` is `expozitie` or `eveniment`; `start` and `end` are ISO dates; `when` replaces the printed dates if the museum gives them less exactly. "Open now" and "earlier" are worked out in the browser.
+- A new exhibition or event: one file in `content/events/`. `type` is `expozitie` or `eveniment`; `start` and `end` are ISO dates; `when` replaces the printed dates if the museum gives them less exactly. "În desfășurare" and "Expoziții anterioare" are worked out in the browser.
 - Pages: `content/pages/`; `a--b.json` is `/a/b`.
 - Legal holidays: `openStatus` in `src/muzeu/dates.ts` never promises that the museum is open; it asks visitors to call. Add real holiday hours under `hours.special.periods`.
 

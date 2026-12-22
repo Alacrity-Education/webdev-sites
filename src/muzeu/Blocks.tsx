@@ -62,17 +62,20 @@ async function Visit({ status }: { status?: boolean }) {
   )
 }
 
-async function Fees() {
+async function Fees({ missing }: Of<'fees'>) {
   const { fees } = await getMuseum()
   return (
-    <dl className="fees">
-      {fees.map((f) => (
-        <div key={f.label}>
-          <dt>{keep(f.label)}</dt>
-          <dd>{f.price}</dd>
-        </div>
-      ))}
-    </dl>
+    <>
+      <dl className="fees">
+        {fees.map((f) => (
+          <div key={f.label}>
+            <dt>{keep(f.label)}</dt>
+            <dd>{f.price}</dd>
+          </div>
+        ))}
+      </dl>
+      {missing && <Missing body={missing} />}
+    </>
   )
 }
 
@@ -150,7 +153,7 @@ const render = (b: Block) => {
         </div>
       )
     case 'fees':
-      return <Fees />
+      return <Fees {...b} />
     case 'current':
     case 'past':
       return <Exhibitions show={b.blockType} intro={b.intro} limit={'limit' in b ? b.limit : undefined} links={b.links} />
@@ -195,7 +198,7 @@ const render = (b: Block) => {
       return (
         <>
           <Intro text={b.intro} />
-          <Shots items={b.items} className="gallery" sizes="(min-width: 760px) 40rem, 100vw" />
+          <Shots items={b.items} className="gallery" sizes="(min-width: 1000px) 25rem, (min-width: 640px) 50vw, 100vw" />
         </>
       )
     case 'timeline':

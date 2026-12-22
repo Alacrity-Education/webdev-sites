@@ -54,5 +54,5 @@ export const State: React.FC<{ start: string; end: string; exhibition: boolean }
   if (!today) return null
   if (end < today) return <p className="state">{exhibition ? 'Expoziție încheiată' : 'Eveniment încheiat'}</p>
   if (start > today) return <p className="state is-on">În curând</p>
-  return <p className="state is-on">{exhibition ? 'Se poate vizita acum' : 'Are loc acum'}</p>
+  return <p className="state is-on">În desfășurare</p>
 }

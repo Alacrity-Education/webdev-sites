@@ -30,7 +30,7 @@ export type Block = { heading?: string; anchor?: string; tint?: boolean } & (
   /** `status`: open or closed now; the front page already says it beside the name. */
   | { blockType: 'visit'; status?: boolean }
   | { blockType: 'pair'; items: Block[] }
-  | { blockType: 'fees' }
+  | { blockType: 'fees'; missing?: string }
   | { blockType: 'current'; intro?: string; links?: LinkItem[] }
   | { blockType: 'past'; intro?: string; limit?: number; links?: LinkItem[] }
   | { blockType: 'events'; intro?: string; limit?: number; links?: LinkItem[] }
