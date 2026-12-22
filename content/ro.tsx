@@ -31,10 +31,10 @@ export const ro: Record<PageId, PageDef> = {
     body: (
       <>
         <section className="wrap section">
-          <h2>De ce ne ocupăm după ce sunați</h2>
+          <h2>Ce facem noi după ce sunați</h2>
           <p className="intro">Totul, de la actele necesare până la înmormântare. Dumneavoastră puteți rămâne lângă familie.</p>
           <ul className="rows">
-            <Row to="acte" title="Actele">Obținem noi actele, inclusiv prin medic constatator, sau vă îndrumăm dacă vreți să mergeți singuri.</Row>
+            <Row to="acte" title="Actele">Ne ocupăm de acte, inclusiv de medicul constatator, sau vă îndrumăm dacă vreți să mergeți singuri.</Row>
             <Row to="transport" title="Transportul">De la spital sau de acasă, la cimitir, la capelă ori la casa funerară. Și în străinătate.</Row>
             <Row to="sali" title="Priveghiul">Săli de priveghi și capele în Timișoara, cu capac frigorific și aer condiționat în săli.</Row>
             <Row to="alte" title="Înmormântarea">Îmbălsămare, cosmetică, înhumare, colivă și organizarea parastaselor.</Row>
@@ -210,7 +210,7 @@ export const ro: Record<PageId, PageDef> = {
             <li>înhumări, deshumări, cavouri</li>
             <li>îngrijirea mormintelor</li>
           </ul>
-          <p>Pe pagina din 2012, firma scrie că a preluat cimitirul în concesiune. Pentru situația de azi, întrebați la telefon.</p>
+          <p>Firma noastră are cimitirul în concesiune (pagina din februarie 2012).</p>
           <h2>Adresa</h2>
           <Address at="stuparilor" />
         </Beside>
@@ -384,15 +384,13 @@ export const ro: Record<PageId, PageDef> = {
     desc: 'Capac frigorific pentru sicriu, de închiriat de la DenisAlex, Timișoara, pentru perioada priveghiului.',
     lead: 'Se așază peste sicriu pe durata priveghiului și păstrează temperatura scăzută.',
     body: (
-      <div className="wrap section">
-        <Beside photo="eroilorEtaj2">
-          <ul>
-            <li>este transparent, așa că persoana decedată poate fi văzută în orice moment</li>
-            <li>este util mai ales pe timp călduros sau când priveghiul durează mai mult</li>
-            <li>este ușor și de mici dimensiuni, potrivit și pentru locuri cu acces dificil</li>
-          </ul>
-          <p>Capacul se închiriază: sunați pentru detalii. La <L to="casaSagului">casa funerară Calea Șagului</L> este pus la dispoziția celor care închiriază o sală.</p>
-        </Beside>
+      <div className="wrap section prose">
+        <ul>
+          <li>este transparent, așa că persoana decedată poate fi văzută în orice moment</li>
+          <li>este util mai ales pe timp călduros sau când priveghiul durează mai mult</li>
+          <li>este ușor și de mici dimensiuni, potrivit și pentru locuri cu acces dificil</li>
+        </ul>
+        <p>Capacul se închiriază: sunați pentru detalii. La <L to="casaSagului">casa funerară Calea Șagului</L> este pus la dispoziția celor care închiriază o sală.</p>
       </div>
     ),
   },

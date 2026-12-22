@@ -25,6 +25,8 @@ Addresses are the same as on the official site, in both languages (`content/rout
 - Office hours; which office answers each landline.
 - Tax number, registered office; standard and validity of the certificate.
 - Amount of the burial aid.
+- Whether the company still holds the concession of Cimitirul Stuparilor: its page dates from 24 February 2012.
+- A photo of the refrigerated lid: the official page has only a Flash gallery, so the page has none.
 
 ## Sources
 

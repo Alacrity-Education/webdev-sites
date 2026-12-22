@@ -210,7 +210,7 @@ export const en: Record<PageId, PageDef> = {
             <li>burials, exhumations, vaults</li>
             <li>grave care</li>
           </ul>
-          <p>On its page from 2012 the company says it holds the concession of this cemetery. Please ask by phone about the situation today.</p>
+          <p>Our company holds the concession of this cemetery (page from February 2012).</p>
           <h2>Address</h2>
           <Address at="stuparilor" />
         </Beside>
@@ -384,15 +384,13 @@ export const en: Record<PageId, PageDef> = {
     desc: 'Refrigerated coffin lid for rent from DenisAlex, Timișoara, for the time of the wake.',
     lead: 'It is placed over the coffin during the wake and keeps the temperature low.',
     body: (
-      <div className="wrap section">
-        <Beside photo="eroilorEtaj2">
-          <ul>
-            <li>it is transparent, so the deceased can be seen at any time</li>
-            <li>it is useful above all in hot weather or when the wake lasts longer</li>
-            <li>it is light and small, so it also suits places that are hard to reach</li>
-          </ul>
-          <p>The lid is for rent: please call for details. At the <L to="casaSagului">Calea Șagului funeral home</L> it is provided to those who rent a room.</p>
-        </Beside>
+      <div className="wrap section prose">
+        <ul>
+          <li>it is transparent, so the deceased can be seen at any time</li>
+          <li>it is useful above all in hot weather or when the wake lasts longer</li>
+          <li>it is light and small, so it also suits places that are hard to reach</li>
+        </ul>
+        <p>The lid is for rent: please call for details. At the <L to="casaSagului">Calea Șagului funeral home</L> it is provided to those who rent a room.</p>
       </div>
     ),
   },

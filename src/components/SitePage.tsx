@@ -33,7 +33,9 @@ export function pageMetadata(lang: Lang, slug?: string[]): Metadata {
   return {
     title: `${p.title} | DenisAlex`, description: p.desc,
     alternates: { canonical: path(id, lang), languages: { ro: path(id, 'ro'), en: path(id, 'en') } },
-    openGraph: { title: p.title, description: p.desc, url: path(id, lang), siteName: 'DenisAlex', locale: lang === 'ro' ? 'ro_RO' : 'en_GB', type: 'website' },
+    openGraph: { title: p.title, description: p.desc, url: path(id, lang), siteName: 'DenisAlex', locale: lang === 'ro' ? 'ro_RO' : 'en_GB', type: 'website',
+      images: [{ url: `/brand/share-${lang}.png`, width: 1200, height: 630, alt: `DenisAlex, ${PAGES[lang].home.title}: ${PHONES.funeral.join(', ')}` }] },
+    twitter: { card: 'summary_large_image' },
   }
 }
 
