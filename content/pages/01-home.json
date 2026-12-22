@@ -1,0 +1,169 @@
+{
+  "id": 1,
+  "title": "Acasă",
+  "slug": "home",
+  "_status": "published",
+  "meta": {
+    "title": "Federația Română de Pescuit Sportiv (FRPS)",
+    "description": "Federația Română de Pescuit Sportiv, Alba Iulia: calendar competițional, rezultate, legitimații, afiliere, arbitri și regulamente.",
+    "image": null
+  },
+  "layout": [
+    {
+      "blockType": "homeHero",
+      "title": "Federația Română de Pescuit Sportiv",
+      "lead": "Organizează campionatele naționale, legitimează sportivii și formează arbitrii. Sediul este la Alba Iulia.",
+      "links": [
+        {
+          "label": "Legitimații și vize 2026",
+          "href": "/legitimatii"
+        },
+        {
+          "label": "Calendar competițional",
+          "href": "/calendar-competitional"
+        }
+      ],
+      "image": {
+        "$ref": "media/1"
+      }
+    },
+    {
+      "blockType": "tasks",
+      "heading": "Ce vă interesează?",
+      "items": [
+        {
+          "title": "Vreau să mă legitimez",
+          "text": "Legitimația și autorizația se cer prin clubul sportiv. Acte, taxe și termene.",
+          "href": "/legitimatii"
+        },
+        {
+          "title": "Caut un club",
+          "text": "Cluburi cu secții de pescuit sportiv, pe județe, după lista publicată în 2021.",
+          "href": "/baza-nationala-de-date"
+        },
+        {
+          "title": "Afiliez un club",
+          "text": "Cererea, actele de anexat, taxa de aderare și cotizația anuală.",
+          "href": "/afiliere"
+        },
+        {
+          "title": "Vreau să devin arbitru",
+          "text": "Condițiile și dosarul de la ultima sesiune anunțată, cea din 2015.",
+          "href": "/cursuri-arbitraj"
+        },
+        {
+          "title": "Caut un regulament",
+          "text": "Statutul, regulamentele pe probe și regulamentele comisiilor.",
+          "href": "/statute-si-regulamente"
+        },
+        {
+          "title": "Organizez un concurs",
+          "text": "Ce cere federația de la organizatori și de la deținătorii de bălți.",
+          "href": "/organizatori"
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "tint": true,
+      "heading": "Anunțuri recente",
+      "dates": true,
+      "items": [
+        {
+          "title": "Începe vizarea legitimațiilor pentru 2026",
+          "meta": "5 ianuarie 2026",
+          "text": "Cluburile afiliate pot cere ștampilele de vizare și legitimații noi. Viza se dă după plata cotizației și a taxelor. [Condiții și cont](/legitimatii)",
+          "href": "https://frpsc.ro/in-atentia-cluburilor-sportive-afiliate-la-frps/"
+        },
+        {
+          "title": "Fiecare club trebuie să aibă un instructor angajat",
+          "meta": "5 ianuarie 2026",
+          "text": "Obligația vine din modificarea Legii nr. 69/2000 și privește toate cluburile, afiliate sau nu. [Detalii](/anunturi-cluburi#instructor)",
+          "href": "https://frpsc.ro/revenire/"
+        },
+        {
+          "title": "Cluburile afiliate își actualizează dosarul",
+          "meta": "15 decembrie 2025",
+          "text": "Evidența cluburilor trece în registrul federației și în registrul special al Agenției Naționale pentru Sport. [Detalii](/anunturi-cluburi#dosar)",
+          "href": "https://frpsc.ro/in-atentia-cluburilor-sportive-afiliate-9/"
+        },
+        {
+          "title": "Cursuri de instructori de pescuit sportiv",
+          "meta": "16 octombrie 2025",
+          "text": "Federația poate recomanda furnizori autorizați de formare profesională.",
+          "href": "https://frpsc.ro/cursuri-de-instructori-de-pescuit-sportiv/"
+        }
+      ],
+      "links": [
+        {
+          "label": "Toate știrile",
+          "href": "/stiri-si-evenimente"
+        }
+      ]
+    },
+    {
+      "blockType": "lastCompetitions",
+      "heading": "Calendar competițional",
+      "year": "2022",
+      "image": {
+        "$ref": "media/2"
+      },
+      "lead": "Cel mai recent calendar publicat este cel din 2022, anunțat la 5 iunie 2022.",
+      "caption": "Campionatul Național la staționar și feeder, Lacul Ostroveni, octombrie 2019.",
+      "missing": "Calendarele pentru 2023, 2024, 2025, 2026 și 2027 nu sunt publicate pe frpsc.ro (verificat la 22 decembrie 2026).",
+      "links": [
+        {
+          "label": "Calendarul pe ani",
+          "href": "/calendar-competitional"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "tint": true,
+      "heading": "Ultimele rezultate publicate",
+      "caption": "Campionatul Național la crap 2023, clasament pe cluburi",
+      "columns": [
+        "Loc",
+        "Club",
+        "Puncte",
+        "Pești"
+      ],
+      "numeric": [
+        2,
+        3
+      ],
+      "rows": [
+        [
+          "1",
+          "C.S. A.I. Brătescu-Voinești",
+          "4",
+          "272"
+        ],
+        [
+          "2",
+          "C.S. Cetate Alba Iulia",
+          "7",
+          "213"
+        ],
+        [
+          "3",
+          "A.C.P.S. Bîrzava",
+          "8",
+          "176"
+        ]
+      ],
+      "note": "Sursa: [anunțul din 13 noiembrie 2023](https://frpsc.ro/rezultate-campionatul-national-de-pescuit-sportiv-la-crap-2023/).",
+      "links": [
+        {
+          "label": "Rezultate și campioni",
+          "href": "/rezultate"
+        }
+      ]
+    },
+    {
+      "blockType": "contact",
+      "heading": "Contact"
+    }
+  ]
+}
