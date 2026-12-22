@@ -56,7 +56,7 @@ Added by us: `/inscriere`, from the front page and the users' regulation (PDF, F
 
 - The components come from the `bjdb` site (same kind of organisation) and live in `src/bjg/`. Content is plain JSON: `sections` (hours and phones, shown in five places), `pages`, `globals`.
 - The catalogue is TINREAD: `/opac/search?q=…` takes a plain GET, so a search box on the front page works without a server.
-- Browsers warn when a form goes from https to http. `CatalogSearch.tsx` opens the address as a link instead.
+- `CatalogSearch.tsx` opens the search address as a plain link and falls back to a form without JavaScript.
 - Wraparound book covers (back, spine, front) crop well to the front with `object-position: 74% 50%`; without flaps, 96%.
 - A shape from the logo works as a CSS mask (`public/b.svg`) on the main photo.
 - A one-column CSS grid with a long heading needs `minmax(0, 1fr)`: at 320 px the front page was 34 px too wide without it.

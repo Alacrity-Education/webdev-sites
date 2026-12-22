@@ -266,7 +266,7 @@ main > section + section:not(:has(h2)) {
   }
 }
 /* No room for the name beside the menu; the logo is enough. */
-@media (min-width: 1024px) and (max-width: 1199px) {
+@media (min-width: 1024px) and (max-width: 1199px), (max-width: 21.5rem) {
   .brand span {
     display: none;
   }
@@ -951,11 +951,11 @@ table.data {
     padding-inline: 1rem;
   }
   .brand {
-    gap: 0.6rem;
-    font-size: 0.875rem;
+    gap: 0.5rem;
+    font-size: 0.8125rem;
   }
   .brand img {
-    height: 2.25rem;
+    height: 2rem;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
