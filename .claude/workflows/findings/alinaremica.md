@@ -32,8 +32,8 @@ New page: `/primire` (who is admitted and how), put together from the hospice pa
 
 ## Differences between official pages
 
-- Beneficiaries: 19 on the hospice page (undated), a monthly average of 20 in the 2019 report. The dated figure is used and both are named on `/hospice`.
-- Who is admitted: the home page says terminal phases, the hospice page adds recovery phases. Said on `/primire`.
+- Beneficiaries: 19 on the hospice page (undated), a monthly average of 20 in the 2019 report. The dated figure is shown.
+- Who is admitted: the home page says terminal phases, the hospice page adds recovery phases. `/primire` lists both and advises to telephone.
 - 2% campaign: 2012 income on one page, 2014 income on another. Both have ended.
 
 ## For the next site
