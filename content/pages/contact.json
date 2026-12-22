@@ -1,107 +1,72 @@
 {
-  "id": 21,
+  "id": 26,
+  "slug": "contact",
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
-  },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "pageHead",
+      "title": "Contact",
+      "lead": "Pentru înscrieri și ture scrie direct [filialei tale](/filiale)."
+    },
+    {
+      "blockType": "facts",
+      "title": "Clubul Alpin Român",
+      "items": [
+        {
+          "label": "E-mail",
+          "value": "[contact@clubulalpinroman.ro](mailto:contact@clubulalpinroman.ro)"
+        },
+        {
+          "label": "Sediu",
+          "value": "Bd. Regina Elisabeta nr. 35, etaj 1, ap. 7, sector 5, București. [Caută adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Bulevardul%20Regina%20Elisabeta%2035%2C%20Bucure%C8%99ti)"
+        },
+        {
+          "label": "Program la sediu",
+          "value": "{{De completat: zilele și orele în care găsești pe cineva}}"
+        },
+        {
+          "label": "Telefon",
+          "value": "Clubul nu are un număr central publicat. Numerele filialelor sunt la [Filiale și sucursale](/filiale)."
+        },
+        {
+          "label": "Cod fiscal",
+          "value": "7596220"
+        },
+        {
+          "label": "Facebook",
+          "value": "[Clubul Alpin Român](https://www.facebook.com/clubulalpinroman/)"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "tint": true,
+      "title": "Cui scrii",
+      "head": [
+        "Subiect",
+        "Contact"
+      ],
+      "rows": [
+        [
+          "Înscriere și cotizație",
+          "[contact@clubulalpinroman.ro](mailto:contact@clubulalpinroman.ro) sau filiala ta"
+        ],
+        [
+          "Asigurare de călătorie",
+          "[daniel.lacusteanu@myinsurance.ro](mailto:daniel.lacusteanu@myinsurance.ro), [0729 222 411](tel:+40729222411)"
+        ],
+        [
+          "Cazare la Căminul Alpin",
+          "Președintele [filialei sau sucursalei](/filiale) tale"
+        ],
+        [
+          "Urgență pe munte",
+          "Sună la [112](tel:112)"
+        ]
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "Adresa, e-mailul și datele Clubului Alpin Român din București."
+  }
 }

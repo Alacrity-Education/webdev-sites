@@ -1,0 +1,141 @@
+{
+  "id": 8,
+  "slug": "cursuri",
+  "title": "Cursuri și ateliere",
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Cursuri și ateliere",
+      "lead": "Cursurile sunt organizate acum de filiale. Membrii au prioritate și taxe mai mici.",
+      "image": {
+        "$ref": "media/11"
+      },
+      "toc": [
+        {
+          "label": "Ce urmează",
+          "href": "#urmeaza"
+        },
+        {
+          "label": "Teme",
+          "href": "#teme"
+        },
+        {
+          "label": "Cursul de avalanșe",
+          "href": "#avalanse"
+        }
+      ]
+    },
+    {
+      "blockType": "activities",
+      "id": "urmeaza",
+      "title": "Ce urmează la filiale",
+      "intro": "Anunțuri de pe paginile filialelor, verificate la 22 decembrie 2026. Locurile, taxele și înscrierea sunt în anunțul fiecărei activități.",
+      "checked": "22 decembrie 2026",
+      "items": [
+        {
+          "title": "Inițiere în escaladă",
+          "start": "2027-01-13",
+          "branch": "Filiala Cluj",
+          "note": "Centrala de Escaladă",
+          "href": "https://carcluj.ro/activitati"
+        },
+        {
+          "title": "Inițiere în escaladă",
+          "start": "2027-01-20",
+          "branch": "Filiala Cluj",
+          "note": "Sala Gravity",
+          "href": "https://carcluj.ro/activitati"
+        },
+        {
+          "title": "Atelier de tehnică de schi all mountain",
+          "start": "2027-01-23",
+          "end": "2027-01-24",
+          "branch": "Filiala Cluj",
+          "href": "https://carcluj.ro/activitati"
+        },
+        {
+          "title": "Inițiere în escaladă",
+          "start": "2027-02-10",
+          "branch": "Filiala Cluj",
+          "note": "Centrala de Escaladă",
+          "href": "https://carcluj.ro/activitati"
+        },
+        {
+          "title": "Memorialul Cuxi, Retezat",
+          "start": "2027-02-11",
+          "end": "2027-02-14",
+          "branch": "Filiala Cluj",
+          "href": "https://carcluj.ro/activitati"
+        },
+        {
+          "title": "International Scottish Winter Climbing Meet, Aviemore",
+          "start": "2027-02-27",
+          "end": "2027-03-06",
+          "branch": "Filiala București",
+          "note": "Filiala caută participanți",
+          "href": "https://www.carbucuresti.ro/international-scottish-winter-climbing-meet-2027-aviemore-scotia/"
+        }
+      ],
+      "links": [
+        {
+          "label": "Calendarul Filialei Cluj",
+          "href": "https://carcluj.ro/activitati"
+        },
+        {
+          "label": "Atelierele Filialei București",
+          "href": "https://www.carbucuresti.ro/tag/educar/"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "id": "teme",
+      "tint": true,
+      "title": "Ce se învață la cursurile de alpinism",
+      "intro": "Temele cursurilor naționale din 2017, ultima serie publicată pe [pagina clubului](https://clubulalpinroman.ro/proiecte/cursuri/). Pentru ediții noi întreabă filiala ta.",
+      "items": [
+        {
+          "title": "Inițiere în alpinism I",
+          "text": "Echipament, siguranță, noduri, rapel cu asigurare, tehnică de cățărare pe stâncă, asigurarea capului de coardă.",
+          "href": "https://clubulalpinroman.ro/2017/06/08/initiere-alpinism-1/"
+        },
+        {
+          "title": "Inițiere în alpinism II, multipitch",
+          "text": "Trasee de mai multe lungimi: regrupări, retragere, manevre de coardă, comunicare în perete, protecții fixe și mobile.",
+          "href": "https://clubulalpinroman.ro/2017/06/08/initiere-alpinism-2/"
+        },
+        {
+          "title": "Escaladă sportivă",
+          "text": "Trecerea de la sală la stâncă: manșă, cap de coardă, asigurarea buclelor, asigurare statică și dinamică.",
+          "href": "https://clubulalpinroman.ro/2017/06/08/escalada/"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "avalanse",
+      "title": "Cursul de avalanșe „Maria Dana Moțoiu”",
+      "body": [
+        "Curs despre zăpadă, avalanșe și salvare, cu teorie la Căminul Alpin și practică pe teren. Poartă numele celei care a inițiat programul nivologic din România. Ultima ediție publicată, a zecea, a fost anunțată pentru 6–8 martie 2020, împreună cu Facultatea de Geografie a Universității din București, ANM și Salvamont Bușteni.",
+        "Se învață:",
+        [
+          "tipurile de avalanșe și cauzele lor",
+          "cum se transformă zăpada și cum arată un strat instabil",
+          "alegerea traseului și semnele de risc",
+          "folosirea buletinului nivologic",
+          "căutarea cu DVA, sonda și lopata, și conduita în caz de accident"
+        ],
+        "{{De completat: data următoarei ediții}}"
+      ],
+      "links": [
+        {
+          "label": "Programa completă, ediția 2020",
+          "href": "https://clubulalpinroman.ro/2020/02/19/curs-de-formare-in-domeniul-avalanselor-maria-dana-motoiu-6-8-martie-2020/"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Ateliere anunțate de filialele Clubului Alpin Român, cursul de avalanșe și temele cursurilor de alpinism."
+  }
+}
