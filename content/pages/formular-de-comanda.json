@@ -1,0 +1,84 @@
+{
+  "id": 4,
+  "slug": "formular-de-comanda",
+  "title": "Formular de comandă",
+  "_status": "published",
+  "hero": {
+    "title": "Formular de comandă",
+    "lead": "Descărcați fișa de măsurători, completați-o și trimiteți-o prin e-mail. Formularul există în română și în germană."
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "items": [
+        {
+          "title": "Alegeți modelul",
+          "text": "Fiecare model are un cod: [F0001–F0015 pentru femei](/damen), [B0001–B0021 pentru bărbați](/herren). Codul se trece în fișă la rubrica „Model”."
+        },
+        {
+          "title": "Completați fișa",
+          "text": "Formularul de comandă în română are două pagini, în fișiere separate.",
+          "files": [
+            {
+              "label": "Fișa de măsurători, pagina 1",
+              "detail": "PDF, 1 MB, în română",
+              "href": "https://ortodac.ro/formular_comanda_ro_1.pdf"
+            },
+            {
+              "label": "Fișa de măsurători, pagina 2",
+              "detail": "PDF, 28 KB, în română",
+              "href": "https://ortodac.ro/formular_comanda_ro_2.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Trimiteți-o prin e-mail",
+          "text": "Formularul completat se trimite la [contact@ortodac.ro](mailto:contact@ortodac.ro). Pentru întrebări sunați la [0731 307 078](tel:+40731307078)."
+        }
+      ]
+    },
+    {
+      "blockType": "measure",
+      "id": "fisa",
+      "tone": "pale",
+      "title": "Ce cere fișa",
+      "paragraphs": [
+        "Pagina 1 are și tabelele pentru cele șase măsuri de la fiecare picior, ca în desen."
+      ],
+      "items": [
+        "**Datele dumneavoastră:** nume, adresă, telefon, diagnostic, data măsurării.",
+        "**Modelul:** cod, pagina din catalog, material, culoare și felul pantofilor (de lucru, de stradă, de casă, sport).",
+        "**Interiorul:** calapod, plantar, căptușeală.",
+        "**Închiderea:** arici, ringli sau agățători.",
+        "**Pagina 2:** branț, bombeu, ștaif, talpă, toc, observații, dată și semnătură."
+      ]
+    },
+    {
+      "blockType": "note",
+      "text": "Din fișa de măsurători: „Modelul ales de către client din catalog se modifică în funcție de anatomia piciorului.”"
+    },
+    {
+      "blockType": "note",
+      "todo": true,
+      "text": "explicații în cuvinte pentru cele șase măsuri. Fișa are doar desenul; pentru lămuriri sunați la [0731 307 078](tel:+40731307078)."
+    },
+    {
+      "blockType": "german",
+      "tone": "pale",
+      "file": {
+        "label": "Bestellformular herunterladen",
+        "detail": "PDF, 146 KB, 2 Seiten",
+        "href": "https://ortodac.ro/formular_comanda_de.pdf"
+      },
+      "text": "Senden Sie uns bitte das ausgefüllte Bestellformular an die folgende E-Mail-Adresse zu: [contact@ortodac.ro](mailto:contact@ortodac.ro)"
+    },
+    {
+      "blockType": "ask",
+      "title": "Întrebări înainte de comandă?",
+      "text": "Sunați sau scrieți dacă nu știți ce se trece într-o rubrică din fișă."
+    }
+  ],
+  "meta": {
+    "description": "Formularul de comandă Ortodac (fișa de măsurători) în PDF, în română și germană, și adresa la care se trimite completat."
+  }
+}
