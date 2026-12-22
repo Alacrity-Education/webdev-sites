@@ -24,7 +24,7 @@ One site for four museums, in Romanian only, like the originals.
 | | Contact > Informații publice | Contact > Contact, Informații publice (documents stay on the official site) |
 | Casa Sadoveanu | Muzeul, Prezentare | Muzee > Casa Memorială |
 | | Biografie | Personalități > Biografia lui Mihail Sadoveanu |
-| | Galerie media > Fotografie, Video | Foto și video > Foto; link to the original |
+| | Galerie media > Fotografie, Video | Foto și video > Foto; Foto și video > Video, link to the original |
 | | Contact, Tarife | Contact; Program și tarife |
 | | Info | Evenimente > Știri |
 | Galeria | Muzeul | Muzee > Galeria |
@@ -44,6 +44,7 @@ Not carried over: a 2016 school contest page (it is not in the original menu).
 | Hours, Irimescu | Tue to Fri 8 to 16, Sat and Sun 9 to 17 (site header) | Mon to Fri 8 to 16 (contact page) |
 | Phone, Irimescu | 0230 541 370 (header) | 0230 238 040 (contact page) |
 | Hours, Galeria | Tue to Sun 8 to 16 (header) | Tue to Sun 9 to 17 (contact page) |
+| Hours, Casa Sadoveanu | Tue to Sun 8 to 16 (site header and contact page) | Tue to Sun 9 to 17 (foot of the front page) |
 | Prices, Galeria | labelled 2025, as on the page | the menu says 2026 |
 | Galeria house, year built | placeholder | 1850, or before 1880 |
 | Upper storey, Irimescu museum | around 1890 (building history) | 1909 (interview) |
@@ -54,13 +55,14 @@ The header text has no date, so nobody can tell which version is newer. The othe
 
 - Muzeul Apelor: hours, prices, phone, exhibits, photos.
 - Casa Sadoveanu: a landline (only a mobile number is published, so the site links to the official contact page), the exhibition after the 2023 reopening, photos of the furnished rooms.
-- Irimescu and Galeria: confirmed hours. Galeria: photos of the rooms, year of the house.
+- Irimescu, Casa Sadoveanu and Galeria: confirmed hours. Galeria: photos of the rooms, year of the house.
 - Year, material and size of each sculpture. Free entry rules outside Irimescu. Hours on public holidays, access for disabled visitors, guided tours.
 - 2027 programme. Activity reports after 2020 and public documents of the other three museums.
 - Honorary citizens: six pupils and students are left out on purpose; the page says so and links to the full list.
 
 ## For the next site
 
+- Page footers and sidebars on WordPress sites can carry another set of hours. Read the whole page, not only the header and the contact page.
 - WordPress.com resizes linked photos: add `?w=800` to the address. `src/site/Photo.tsx` builds a `srcset` from it, so even a 3.5 MB original needs no copy in git.
 - A WordPress sitemap lists the photos of every post (`image:loc`). The best pictures here (the main hall, the building after repairs, the artist's rooms) were in old posts, not on the menu pages.
 - `lastmod` in the sitemap dates pages that carry no date.

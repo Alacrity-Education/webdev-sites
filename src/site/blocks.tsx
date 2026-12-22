@@ -196,7 +196,7 @@ const Videos = ({ items, link }: Of<'videos'>) => (
                   <Go
                     href={`https://www.youtube.com/watch?v=${id}`}
                     label={v.ids.length > 1 ? `Partea ${i + 1}` : 'Vezi pe YouTube'}
-                    aria-label={v.ids.length > 1 ? `${v.title}, partea ${i + 1}, pe YouTube` : undefined}
+                    aria-label={`${v.ids.length > 1 ? `Partea ${i + 1}, pe YouTube` : 'Vezi pe YouTube'}: ${v.title}`}
                   />
                 </li>
               ))}
