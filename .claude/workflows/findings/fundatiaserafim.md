@@ -37,6 +37,8 @@ The post „Jurnalul de bord al excursiei” is covered by the entry about the s
 - The adapted minibus: the Dutch report for 2023 says 2023, the one for 2024 says 2024. Shown as an open question on `/proiecte/donatii`.
 - The president is Iosif Dim on the Romanian site, Jozef Dim in the Dutch report. The Romanian form is used.
 - Some posts of 2012 and 2013 carry an earlier date than the event they describe. The day of the event is shown.
+- Legal advice: announced in a post of August 2010, but the projects page gives February 2011 - September 2013. The page's period is used.
+- Kindergarten in Ecuador: a post of 2012 says November 2011 - January 2012; the project page gives exact dates (started November 2010, opened 7 December 2011) and is used.
 - Posts of 2011 mention 2% of income tax and another bank account. The current page (3.5%, Banca Transilvania) is used.
 
 ## Placeholders
@@ -47,6 +49,9 @@ The post „Jurnalul de bord al excursiei” is covered by the entry about the s
 - Public opening hours. Current state of the kindergartens in Kenya and Ecuador.
 - Dates of the activities in Săveni, and photos there without recognisable children.
 - Original vector file of the emblem.
+
+- The recovery club's address and hours (Strada Siretului 2, Friday 17:00-18:30) are shown as published on the official page, with the open question whether they still apply. The worker's mobile number and private e-mail are left out.
+- Both phone numbers of the official Contact page are on `/contact`; everywhere else only the first.
 
 ## For the next site
 

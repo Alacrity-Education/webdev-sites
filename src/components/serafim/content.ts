@@ -47,6 +47,8 @@ export type FooterDoc = {
     address: string[]
     phone: string
     phoneHref: string
+    phone2: string
+    phone2Href: string
     email: string
     socialEmail: string
     president: string

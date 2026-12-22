@@ -46,6 +46,11 @@ export const Contact = async ({
           <p className="contact__phone">
             <a href={contact.phoneHref}>{contact.phone}</a>
           </p>
+          {!short && (
+            <p className="contact__line">
+              Al doilea număr: <a href={contact.phone2Href}>{contact.phone2}</a>
+            </p>
+          )}
           <p className="contact__line">
             <a href={`mailto:${contact.email}`}>{contact.email}</a>
           </p>
