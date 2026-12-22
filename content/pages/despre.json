@@ -1,0 +1,118 @@
+{
+  "id": 2,
+  "slug": "despre",
+  "title": "Despre școală",
+  "_status": "published",
+  "meta": {
+    "title": "Despre școală",
+    "description": "Istoria Școlii Populare de Arte „Tudor Jarda” din Cluj-Napoca, înființată în 1954, și clădirea fostei Fabrici de Zahăr."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Despre școală",
+      "lead": "O instituție de educație culturală aflată în subordinea Consiliului Județean Cluj, deschisă copiilor, tinerilor și adulților.",
+      "image": {
+        "$ref": "media/6"
+      }
+    },
+    {
+      "blockType": "prose",
+      "title": "Ce facem",
+      "paragraphs": [
+        "Școala oferă educație culturală la un înalt standard de calitate, pentru dezvoltarea intelectuală, socială, culturală și profesională a copiilor, tinerilor și adulților.",
+        "Pregătim viitorii și actualii artiști din comunitatea clujeană și nu numai, la patru compartimente: muzică, artă dramatică, coregrafie și arte vizuale. În anul școlar 2024–2025, școala avea 943 de cursanți."
+      ],
+      "links": [
+        {
+          "label": "Toate cursurile",
+          "href": "/cursuri"
+        },
+        {
+          "label": "Echipa",
+          "href": "/echipa"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Repere",
+      "items": [
+        {
+          "term": "1954",
+          "text": "Școala se înființează la 7 septembrie, prin Hotărârea Consiliului de Miniștri nr. 1720. Primul sediu este pe strada Moților, la numărul 6."
+        },
+        {
+          "term": "1955",
+          "text": "La 1 ianuarie încep cursurile. În primii ani se predau pictura, grafica și sculptura, apoi se adaugă teatrul și muzica."
+        },
+        {
+          "term": "1959",
+          "text": "Școala începe să organizeze cursuri și în alte localități: Alba, Bistrița, Gherla, Turda, Cojocna, Mociu."
+        },
+        {
+          "term": "2005",
+          "text": "Prin hotărâre a Consiliului Județean Cluj, școala primește numele compozitorului Tudor Jarda."
+        },
+        {
+          "term": "2007",
+          "text": "Școala se mută în clădirea fostei Fabrici de Zahăr, pe strada Fabricii de Zahăr nr. 51."
+        }
+      ]
+    },
+    {
+      "blockType": "beforeAfter",
+      "title": "Clădirea",
+      "lead": "Fondată în 1838, clădirea a fost restaurată pe etape și transformată într-un spațiu pentru educație artistică.",
+      "before": {
+        "$ref": "media/7"
+      },
+      "after": {
+        "$ref": "media/8"
+      }
+    },
+    {
+      "blockType": "gallery",
+      "title": "Spațiile școlii",
+      "images": [
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/13"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Tudor Jarda (1922–2007)",
+      "image": {
+        "$ref": "media/14"
+      },
+      "flip": true,
+      "portrait": true,
+      "paragraphs": [
+        "Compozitor născut la Cluj, profesor de armonie la Conservatorul din oraș din 1949 și director al Operei Române între 1975 și 1981.",
+        "A scris operele „Neamul Șoimăreștilor” și „Pădurea Vulturilor”, patru simfonii, muzică de cameră și aproape 50 de lieduri pe versuri de Lucian Blaga, Mihai Eminescu, Octavian Goga și alții."
+      ],
+      "links": [
+        {
+          "label": "Revista ARTE nr. 20, ediție aniversară",
+          "href": "https://www.scoaladearte.ro/revista-arte-nr-20/"
+        }
+      ]
+    }
+  ]
+}
