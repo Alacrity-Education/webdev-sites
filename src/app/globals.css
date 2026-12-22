@@ -154,6 +154,12 @@ figcaption { padding-top: 0.5rem; font-size: 1.0625rem; line-height: 1.4; color:
 .pairs > div { display: flex; justify-content: space-between; align-items: baseline; gap: 1.25rem; padding-block: 0.5rem; border-bottom: 1px solid var(--linie); }
 .pairs dt { min-width: 0; }
 .pairs dd { font-weight: 700; text-align: right; }
+@media (max-width: 599px) {
+  .block-pairs .pairs > div { display: block; }
+  .block-pairs .pairs dt { color: var(--gri); }
+  .block-pairs .pairs dd { text-align: left; }
+}
+.event-facts dd::first-letter { text-transform: uppercase; }
 .seasons dd { white-space: nowrap; }
 .seasons [data-now] dt { font-weight: 700; }
 .tag { display: inline-block; margin-left: 0.5rem; padding: 0 0.5rem; background: var(--aur); font-weight: 700; font-size: 1rem; line-height: 1.5; color: var(--negru); }
@@ -181,6 +187,8 @@ dd .tag { margin: 0; }
 .link-list li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 1.5rem; padding-block: 0.65rem; border-bottom: 1px solid var(--linie); }
 .link-list li:first-child { border-top: 1px solid var(--linie); }
 .link-list a { font-weight: 700; }
+.link-list.is-years { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; }
+.link-list.is-years li, .link-list.is-years li:first-child { border: 0; padding-block: 0.3rem; }
 .link-list li > span { font-size: 1.0625rem; color: var(--gri); }
 .block-missing:not(:has(header)) { margin-top: calc(var(--spatiu) * -0.55); }
 .todo { padding: 0.9rem 1.1rem; border: 2px dashed #9aa8a0; }

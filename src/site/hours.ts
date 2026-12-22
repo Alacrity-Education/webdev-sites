@@ -41,5 +41,5 @@ export const openStatus = (now: Now): { open: boolean | null; text: string } => 
       return { open: false, text: `Închis acum. Se deschide ${day}, la ${short(h[0])}` }
     }
   }
-  return { open: false, text: 'Închis acum. Urmează o sărbătoare legală: confirmați programul la telefon' }
+  return { open: false, text: 'Închis acum. Pentru zilele următoare, confirmați programul la telefon' }
 }

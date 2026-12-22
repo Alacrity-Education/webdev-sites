@@ -221,7 +221,7 @@ const render = (b: Block) => {
       )
     case 'links':
       return (
-        <ul className="link-list">
+        <ul className={`link-list${b.items.every((l) => l.label.length < 10 && !l.note) ? ' is-years' : ''}`}>
           {b.items.map((l) => (
             <li key={l.href + l.label}>
               <A href={l.href}>{tidy(l.label)}</A>
