@@ -98,6 +98,7 @@ export const ROLES: Record<string, Tr> = {
   graphics: { ro: 'Grafica', en: 'Graphics', hu: 'Grafika' },
   stage: { ro: 'Regia tehnică', en: 'Stage manager', hu: 'Ügyelő' },
   coproduction: { ro: 'Coproducție', en: 'Co-production', hu: 'Koprodukció' },
+  showBy: { ro: 'Un spectacol de', en: 'A show by', hu: 'Az előadás alkotója' },
 }
 export const GENRES: Record<string, Tr> = {
   musical: { ro: 'Musical', en: 'Musical', hu: 'Musical' },

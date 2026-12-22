@@ -724,17 +724,17 @@ export function Press({ lang }: P) {
 export function Tickets({ lang }: P) {
   const x = {
     ro: {
-      book: 'Rezervări la telefon', who: 'Ioana Clinciu, rezervări bilete și organizare spectacole', desk: 'Info desk', online: 'Online', onlineText: 'Programul din noiembrie 2026 anunță: „Bilete disponibile pe ENTERTIX.RO”.', vr: 'Spectacole VR 360, de văzut acasă',
+      book: 'Rezervări la telefon', who: 'Ioana Clinciu, rezervări bilete și organizare spectacole', desk: 'Info desk', online: 'Online', onlineText: 'Programul din noiembrie 2026 anunță: „Bilete disponibile pe ENTERTIX.RO”.', vr: 'Spectacole VR 360, cu cască VR',
       now: 'Înainte de drum', price: 'Prețuri în anul 2023', src: 'Din raportul de activitate 2023. Prețurile de azi pot fi altele; întrebați la rezervare.', todo: 'prețurile actuale, programul casei de bilete și reducerile.',
       rows: [['Spectacole de dramă, elevi și studenți', '10, 15 sau 20 lei'], ['Spectacole de dramă, adulți', '30 lei; pensionari 20 lei'], ['Premiere', '40 lei'], ['Spectacole pentru copii, copii', '10 sau 15 lei'], ['Spectacole pentru copii, adulți', '20 sau 30 lei'], ['Teatru VR', '70 lei un spectacol; 100 lei pachetul promo']], none: 'Vezi programul lunar',
     },
     en: {
-      book: 'Booking by phone', who: 'Ioana Clinciu, ticket booking and organising performances', desk: 'Info desk', online: 'Online', onlineText: 'The November 2026 programme says: “Bilete disponibile pe ENTERTIX.RO” (tickets available on ENTERTIX.RO).', vr: 'VR 360 shows, to watch at home',
+      book: 'Booking by phone', who: 'Ioana Clinciu, ticket booking and organising performances', desk: 'Info desk', online: 'Online', onlineText: 'The November 2026 programme says: “Bilete disponibile pe ENTERTIX.RO” (tickets available on ENTERTIX.RO).', vr: 'VR 360 shows, watched with a VR headset',
       now: 'Before you go', price: 'Prices in 2023', src: 'From the 2023 activity report. Today’s prices may differ; ask when booking.', todo: 'current prices, box office hours and discounts.',
       rows: [['Drama, pupils and students', '10, 15 or 20 lei'], ['Drama, adults', '30 lei; pensioners 20 lei'], ['Premieres', '40 lei'], ['Children’s shows, children', '10 or 15 lei'], ['Children’s shows, adults', '20 or 30 lei'], ['VR theatre', '70 lei per show; 100 lei for the promo pack']], none: 'See the monthly programme',
     },
     hu: {
-      book: 'Telefonos foglalás', who: 'Ioana Clinciu, jegyfoglalás és előadások szervezése', desk: 'Info desk', online: 'Online', onlineText: 'A 2026. novemberi program szerint: „Bilete disponibile pe ENTERTIX.RO” (jegyek az ENTERTIX.RO oldalon).', vr: 'Otthon nézhető VR 360 előadások',
+      book: 'Telefonos foglalás', who: 'Ioana Clinciu, jegyfoglalás és előadások szervezése', desk: 'Info desk', online: 'Online', onlineText: 'A 2026. novemberi program szerint: „Bilete disponibile pe ENTERTIX.RO” (jegyek az ENTERTIX.RO oldalon).', vr: 'VR 360 előadások, VR-szemüveggel',
       now: 'Indulás előtt', price: 'Árak 2023-ban', src: 'A 2023-as tevékenységi jelentésből. A mai árak eltérhetnek; érdeklődjön foglaláskor.', todo: 'a jelenlegi árak, a jegypénztár nyitvatartása és a kedvezmények.',
       rows: [['Drámai előadások, diákok', '10, 15 vagy 20 lej'], ['Drámai előadások, felnőttek', '30 lej; nyugdíjasok 20 lej'], ['Bemutatók', '40 lej'], ['Gyerekelőadások, gyerekek', '10 vagy 15 lej'], ['Gyerekelőadások, felnőttek', '20 vagy 30 lej'], ['VR-színház', 'előadásonként 70 lej; promóciós csomag 100 lej']], none: 'A havi program megtekintése',
     },

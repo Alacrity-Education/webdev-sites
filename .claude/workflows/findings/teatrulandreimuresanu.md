@@ -1,6 +1,6 @@
 # teatrulandreimuresanu
 
-Official website: https://www.tam.ro/ (Romanian, English, Hungarian). Read on 22 December 2026. Its `robots.txt` allows everyone, with no crawl delay for us.
+Official website: https://www.tam.ro/ (Romanian, English, Hungarian). Read on 22 December 2026. Its `robots.txt` allows everyone, with no crawl delay for us. The footer says "© Teatrul „Andrei Mureșanu” 2024. Toate drepturile rezervate"; the items "GDPR" and "Termeni și condiții" open no text.
 
 ## Original menu and where each item went
 
@@ -39,6 +39,9 @@ English is under `/en`, Hungarian under `/hu`, with the same pages. `src/site/i1
 - Spelling of names was made uniform (Tennessee Williams, Tiago Rodrigues, Ella Hickson, Bakó Zsigmond and others).
 - English archive pages show the Romanian description, marked as such. Titles in English for two shows come from the press page.
 - A few words of the English and Hungarian show descriptions were corrected against the Romanian text (De treci codrii, Sakura Sandwich, Blasted).
+
+- Mein Kampf is a co-production with Teatrul Masca according to the November 2026 programme; the show page does not say it.
+- English is served to clients that send no `Accept-Language`: request the Romanian pages with `Accept-Language: ro`.
 
 ## Open placeholders
 
