@@ -35,7 +35,7 @@ export const Contact: React.FC = async () => {
         </dl>
         <div className="stack">
           <h2>Programări</h2>
-          <p>Programările se fac la telefon sau prin e-mail. Spuneți specialitatea sau investigația de care aveți nevoie.</p>
+          <p>Programările se fac la telefon sau prin e-{'\u2060'}mail. Spuneți specialitatea sau investigația de care aveți nevoie.</p>
           {official.form && (
             <p>
               Puteți trimite un mesaj și prin formularul de contact de pe <A href={official.contact}>site-ul oficial</A>, în josul primei pagini.

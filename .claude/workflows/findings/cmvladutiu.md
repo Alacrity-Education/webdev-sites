@@ -30,13 +30,14 @@ The photos and the logo are served by `static.wixstatic.com`, whose `robots.txt`
 ## Open placeholders
 
 - List of tests, prices, preparation rules, time until results.
-- Days of the collection points, and which of the two addresses is "Gura Câmpului" and which "Vitrometan". Both have the same hours, so the site shows the addresses.
+- Days of the collection points, and the phone of Gura Câmpului (left blank in the official list; the clinic's number is shown, marked as such).
 - Consultation days of each doctor; prices; which services need a referral.
 - Contract, prices and papers for occupational medicine.
 - Certificates in force today. The published ones are shown with their dates.
 
 ## Choices to check
 
+- Names of the collection points: the official page gives the names (Gura Câmpului, Vitrometan) and the addresses (1 Decembrie 23, Blajului 19) in separate lists. Its phone list has "P.R Gura Campului" and "P.R Str. Blajului" as different points, so Gura Câmpului is 1 Decembrie 23 and Vitrometan is Blajului 19. The contact page says this is how they were matched.
 - Names of doctors are written as in the official list, without added diacritics. Titles come from the presentation cards; only the first ten cards were read. The urologist is "Tataru" in the list and "Tătar" on the card, so no title is shown for him.
 - Phone: 0269 843 720, as on the pages. Some cards print 0268. The leaflet picture also has 0269 824 200, which is not used.
 - "Morfologie fetală?" has a question mark in the official list; it is left out here.

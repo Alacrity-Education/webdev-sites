@@ -29,7 +29,7 @@ p { text-wrap: pretty; }
 .site-footer :focus-visible { outline-color: #fff; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-.wrap { width: min(100% - 2 * var(--gutter), 74rem); margin-inline: auto; }
+.wrap { width: min(100% - 2 * var(--gutter), 80rem); margin-inline: auto; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip { position: absolute; left: 1rem; top: -5rem; z-index: 90; background: #fff; padding: .75rem 1rem; }
 .skip:focus { top: 1rem; }
@@ -52,7 +52,6 @@ p { text-wrap: pretty; }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
-.site-header > .wrap { max-width: none; width: min(100% - 2 * var(--gutter), 80rem); }
 .header-row { display: flex; align-items: center; gap: clamp(.5rem, 1.5vw, 1.5rem); min-height: var(--header); }
 .brand { flex: none; margin-right: auto; }
 .brand img { width: 11rem; }
@@ -110,7 +109,7 @@ p { text-wrap: pretty; }
 .facts > div:last-child { border-bottom: 1px solid var(--line); }
 .facts dt { font-weight: 700; color: var(--brand); }
 .facts dd { overflow-wrap: anywhere; }
-@media (min-width: 36rem) { .facts > div { grid-template-columns: 13rem minmax(0, 1fr); align-items: baseline; } .split .facts > div { grid-template-columns: 11rem minmax(0, 1fr); } }
+@media (min-width: 36rem) { .facts > div { grid-template-columns: 13rem minmax(0, 1fr); align-items: baseline; } .split .facts > div { grid-template-columns: 7rem minmax(0, 1fr); } }
 
 .rows { border-top: 1px solid var(--line); }
 .rows li { display: flex; justify-content: space-between; gap: 1rem; break-inside: avoid; padding-block: .5625rem; border-bottom: 1px solid var(--line); }
@@ -141,7 +140,7 @@ p { text-wrap: pretty; }
 .placeholder { max-width: 52rem; padding: .875rem 1.125rem; border: 2px dashed var(--muted); border-radius: var(--radius); }
 
 /* Departments: three flat blues, side by side */
-.services-band { background: var(--brand); color: #fff; }
+.services-band { container-type: inline-size; background: var(--brand); color: #fff; }
 .services-band h2 { color: #fff; }
 .services-band > ul { display: grid; }
 .services-band > ul > li { display: flex; flex-direction: column; align-items: flex-start; gap: .875rem; padding: clamp(2rem, 4vw, 3.25rem) var(--gutter); }
@@ -153,7 +152,13 @@ p { text-wrap: pretty; }
 .services-band .btn { margin-top: auto; }
 .services-band li ul { margin-bottom: .75rem; }
 .services-band :focus-visible { outline-color: #fff; }
-@media (min-width: 56rem) { .services-band > ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* The first column starts at the page's left edge and the last one ends at its right edge */
+@media (min-width: 56rem) {
+  .services-band > ul { --edge: max(var(--gutter), (100cqw - 80rem) / 2); --third: calc((100cqw - 2 * var(--edge)) / 3); grid-template-columns: calc(var(--edge) + var(--third)) var(--third) minmax(0, 1fr); }
+  .services-band > ul > li { padding-inline: 2rem; }
+  .services-band > ul > li:first-child { padding-left: var(--edge); }
+  .services-band > ul > li:last-child { padding-right: var(--edge); }
+}
 
 /* Hours, phone and address on the front page */
 .visit { padding-block: var(--space); }
@@ -186,6 +191,7 @@ p { text-wrap: pretty; }
 .footer-groups { display: grid; gap: 2rem; }
 .site-footer h2 { margin-bottom: .375rem; font-size: 1.0625rem; letter-spacing: 0; color: var(--line); }
 .site-footer li a { display: inline-block; padding-block: .3125rem; text-decoration-color: transparent; }
+.footer-lab li a { text-decoration-color: currentColor; }
 .site-footer li a:hover { text-decoration-color: currentColor; }
 .footer-notice { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / .28); }
 @media (min-width: 34rem) { .footer-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

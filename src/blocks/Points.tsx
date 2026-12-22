@@ -34,7 +34,7 @@ export const PointsBlock: React.FC<SectionProps & { missing?: string }> = async 
               </address>
               <p className="actions">
                 <a className="btn" href={tel(p.phone ?? contact.phone)}>
-                  Sunați {p.phone ?? contact.phone}
+                  {p.phone || p.services.length > 1 ? 'Sunați' : 'Sunați la clinică:'} {(p.phone ?? contact.phone).replaceAll(' ', '\u00a0')}
                 </a>
                 <A className="btn btn-line" href={directions(p)}>
                   Traseu
