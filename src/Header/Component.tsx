@@ -1,11 +1,16 @@
-import { HeaderClient } from './Component.client'
-import { getCachedGlobal } from '@/utilities/getGlobals'
 import React from 'react'
 
-import type { Header } from '@/payload-types'
+import { resolveLinkHref } from '@/components/Link'
+import type { Header as HeaderType } from '@/payload-types'
+import { getCachedGlobal } from '@/utilities/getGlobals'
 
+import { HeaderClient } from './Component.client'
+
+/** Links come from content/globals/header.json; `highlightButton` is the pill at the end. */
 export async function Header() {
-  const headerData: Header = await getCachedGlobal('header', 1)()
-
-  return <HeaderClient data={headerData} />
+  const header = (await getCachedGlobal('header', 1)()) as HeaderType
+  const linkuri = [...(header.navItems ?? []).map((i) => i.link), header.highlightButton?.link]
+    .filter((l) => !!l)
+    .map((l) => ({ href: resolveLinkHref(l) ?? '/', label: l.label ?? '' }))
+  return <HeaderClient linkuri={linkuri} />
 }

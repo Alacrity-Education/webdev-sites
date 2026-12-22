@@ -1,107 +1,88 @@
 {
-  "id": 21,
+  "id": 7,
   "title": "Contact",
+  "slug": "contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "type": "none"
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "antet",
+      "titlu": "Contact",
+      "text": "Str. Oituz nr. 24, Bacău, în centrul orașului. Telefon și fax: [0234 515 020](tel:+40234515020).",
+      "desen": "dialog",
+      "culoare": "galben",
+      "actiuni": [
+        {
+          "label": "Sună la secretariat",
+          "url": "tel:+40234515020"
+        },
+        {
+          "label": "Scrie un e-mail",
+          "url": "mailto:director@palatulcopiilorbacau.ro"
+        }
+      ]
+    },
+    {
+      "blockType": "fapte",
+      "titlu": "Date de contact",
+      "fapte": [
+        {
+          "nume": "Adresă",
+          "valoare": [
+            "Str. Oituz nr. 24, 600266 Bacău",
+            "[Deschide harta](https://www.google.com/maps/search/?api=1&query=Palatul%20Copiilor%20Bac%C4%83u%2C%20Str.%20Oituz%2024)"
+          ]
+        },
+        {
+          "nume": "Telefon și fax",
+          "valoare": [
+            "[0234 515 020](tel:+40234515020)"
+          ]
+        },
+        {
+          "nume": "E-mail",
+          "valoare": [
+            "[director@palatulcopiilorbacau.ro](mailto:director@palatulcopiilorbacau.ro)",
+            "[pcbacaubc@gmail.com](mailto:pcbacaubc@gmail.com)"
+          ]
+        },
+        {
+          "nume": "Program secretariat",
+          "valoare": [
+            "Luni–joi: 08:00–16:30",
+            "Vineri: 08:00–14:00",
+            "Sâmbătă și duminică: închis"
+          ],
+          "lipsa": "programul de vineri (site-ul oficial scrie „luni–vineri 08:00–16:30” și, separat, „vineri 08:00–14:00”)"
+        },
+        {
+          "nume": "Audiențe la director",
+          "valoare": [
+            "Marți și joi, 12:00–13:30. Program aprobat la 30 septembrie 2025; sună înainte să vii."
+          ]
+        },
+        {
+          "nume": "Facebook",
+          "valoare": [
+            "Palatul Copiilor Bacău"
+          ],
+          "lipsa": "adresa paginii de Facebook"
+        }
+      ]
+    },
+    {
+      "blockType": "case",
+      "titlu": "Unde ne găsești",
+      "text": "Sediul din Bacău și cele cinci cluburi din județ.",
+      "doarAdrese": true
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
+    "title": "Contact",
+    "description": "Adresa, telefonul, e-mailul și programul secretariatului Palatului Copiilor Bacău, plus cele cinci cluburi din județ."
   },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  "createdAt": "2026-12-22T08:00:00.000Z",
+  "updatedAt": "2026-12-22T08:00:00.000Z"
 }
