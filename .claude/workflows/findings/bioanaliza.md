@@ -72,3 +72,4 @@ Copy `src/`, `postcss.config.js` and `content/` from this branch, then replace c
 - Turbi Quick 972 appears twice in the official equipment list and once here.
 - The asterisk on the two blood group tests has no explanation on the official page; it is kept with a note.
 - Names of people are written as published, without added diacritics.
+- The rights page is an extract: the opening paragraph is shortened, and the last section lists what is only on the official page.

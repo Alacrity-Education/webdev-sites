@@ -1,5 +1,5 @@
 import React from 'react'
-import { A } from '@/components/Md'
+import { A, joined } from '@/components/Md'
 import { MapFrame } from '@/components/MapFrame'
 import { getLab } from '@/data/site'
 import { tel } from '@/utilities/siteMetadata'
@@ -46,7 +46,7 @@ export const Contact: React.FC<{ emailSource?: string; more: { label: string; hr
         <div className="stack">
           <h2>Cum ajungeți sau ne scrieți</h2>
           <p>
-            Formularul de contact este pe <A href={official.contact}>site-ul oficial</A>.
+            Formularul de contact este pe <A href={official.contact}>{joined('site-ul oficial')}</A>.
           </p>
           <p className="actions">
             <A className="btn btn-line" href={directions(p)}>
