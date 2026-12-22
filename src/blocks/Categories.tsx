@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import React from 'react'
 import { Cutout } from '@/components/Cutout'
+import { Md } from '@/components/Md'
 import { getCatalog } from '@/data/site'
 import { count } from '@/utilities/siteMetadata'
 import { type Head, Section } from './Section'
@@ -8,7 +9,7 @@ import { type Head, Section } from './Section'
 type Item = { catalog: string; model: string; label: string; href: string }
 
 /** One card per kind of product, with a model of that kind. */
-export async function Categories({ items, ...head }: Head & { items: Item[] }) {
+export async function Categories({ items, source, ...head }: Head & { items: Item[]; source?: string }) {
   const cards = await Promise.all(items.map(async (i) => ({ ...i, data: await getCatalog(i.catalog) })))
   return (
     <Section {...head}>
@@ -27,6 +28,11 @@ export async function Categories({ items, ...head }: Head & { items: Item[] }) {
           )
         })}
       </ul>
+      {source && (
+        <p className="source">
+          <Md>{source}</Md>
+        </p>
+      )}
     </Section>
   )
 }

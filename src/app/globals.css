@@ -163,7 +163,7 @@ p { text-wrap: pretty; }
 .model-data span { white-space: nowrap; }
 .model-data b { margin-right: .125rem; color: var(--blue); font-weight: 700; }
 .model-note { color: var(--muted); font-size: .9375rem; line-height: 1.4; }
-.models + .source { margin-top: 2rem; max-width: 44rem; }
+.models + .source, .categories + .source { margin-top: 2rem; max-width: 44rem; }
 @media (min-width: 48rem) { .models { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; } .models li { padding: 1rem; } }
 @media (min-width: 68rem) { .models { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
@@ -198,6 +198,7 @@ p { text-wrap: pretty; }
 .viewer-bar > a { padding-block: .5rem; font-weight: 600; }
 .viewer-buttons { display: flex; flex-wrap: wrap; gap: .5rem; }
 .viewer button { min-height: 2.75rem; padding: .25rem .875rem; font-size: 1.0625rem; }
+@media (max-width: 23rem) { .viewer button { padding-inline: .5rem; } }
 
 .services > div { display: grid; gap: .5rem 3rem; padding-block: 1.5rem; border-top: 1px solid var(--line); }
 .services > div:last-child { border-bottom: 1px solid var(--line); }
