@@ -1,0 +1,60 @@
+{
+  "id": 5,
+  "slug": "oficii",
+  "title": "Oficii",
+  "_status": "published",
+  "hero": {
+    "title": "Oficii",
+    "lead": "Avocații desemnați să acorde asistență juridică din oficiu, pe luni și pe instituții."
+  },
+  "layout": [
+    {
+      "blockType": "duty",
+      "title": "Liste pe luni"
+    },
+    {
+      "blockType": "prose",
+      "text": [
+        "Fiecare listă este un document PDF de pe site-ul oficial. În noiembrie 2026, lista pentru poliție acoperea și Parchetul de pe lângă Judecătoria Satu Mare. Lista pentru octombrie–decembrie 2026 apare în lunile anterioare cu mențiunea „Carei”."
+      ],
+      "actions": [
+        {
+          "label": "Lunile anterioare, pe site-ul oficial",
+          "href": "{{duty.archive}}"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Curatori speciali",
+      "id": "curatori",
+      "tone": "pale",
+      "text": [
+        "Site-ul oficial menționează „Lista avocați curator special Satu Mare” și „Registrul național de asistență judiciară”.",
+        "Informații la secretariat, telefon [{{contact.phone}}]({{contact.phoneHref}})."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "curatori și registru",
+      "text": "Lista avocaților curatori speciali și adresa Registrului național de asistență judiciară. Site-ul oficial le numește, fără document sau legătură.",
+      "tone": "pale"
+    },
+    {
+      "blockType": "prose",
+      "title": "Asistență judiciară",
+      "id": "asistenta-judiciara",
+      "text": [
+        "Listele de mai sus arată ce avocați sunt de serviciu. Informații la secretariat, telefon [{{contact.phone}}]({{contact.phoneHref}})."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "cum se cere asistența judiciară",
+      "text": "Condițiile, actele necesare și persoana de contact din barou."
+    }
+  ],
+  "meta": {
+    "description": "Listele avocaților din oficiu din Satu Mare, Carei și Negrești-Oaș, pe luni, curatori speciali și asistență judiciară."
+  }
+}

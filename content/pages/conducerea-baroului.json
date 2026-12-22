@@ -1,0 +1,46 @@
+{
+  "id": 3,
+  "slug": "conducerea-baroului",
+  "title": "Conducerea Baroului",
+  "_status": "published",
+  "hero": {
+    "title": "Conducerea Baroului",
+    "lead": "Consiliul {{nameOf}} și consiliul de administrație al filialei Casei de Asigurări a Avocaților."
+  },
+  "layout": [
+    {
+      "blockType": "board",
+      "of": "council",
+      "id": "consiliul"
+    },
+    {
+      "blockType": "board",
+      "of": "insurance",
+      "id": "casa-de-asigurari",
+      "tone": "pale",
+      "intro": [
+        "Consiliul de administrație al filialei."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "text": [
+        "Componența este cea publicată pe site-ul oficial, consultat la {{checked}}. Pagina nu precizează data alegerii sau durata mandatelor."
+      ],
+      "actions": [
+        {
+          "label": "Pagina oficială",
+          "href": "https://www.baroulsm.ro/conducerea-baroului"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "Casa de asigurări",
+      "text": "Adresa, telefonul, programul, contribuțiile și formularele filialei. Informații la secretariat, telefon [{{contact.phone}}]({{contact.phoneHref}})."
+    }
+  ],
+  "meta": {
+    "description": "Decanul, prodecanul și consilierii Baroului Satu Mare și conducerea filialei Casei de Asigurări a Avocaților."
+  }
+}
