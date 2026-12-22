@@ -25,7 +25,7 @@ Documents are links to the files on the official site.
 - Agenda for 2026 and 2027; no future event is published.
 - GORJFEST 2026: selected works, jury, winners, photos. Rules of the other festivals.
 - „Vatra”, „Bucătăria tradițională românească”, „Arta culinară încotro?”: descriptions and latest editions. Recent photos of all projects.
-- Publications: list of titles, covers, recent issues, prices. Virtual library.
+- Publications: list of titles, covers, recent issues, prices, current address of the electronic magazine „Proverbum” (named in the 2025 regulations). Virtual library.
 - Certificates of authenticity and archive: how to apply.
 - Visiting hours of the „Florin Isuf” hall, audience hours, official social media pages.
 - Years of Ion Cepoi as manager and the start date of the present manager.
@@ -42,7 +42,7 @@ Documents are links to the files on the official site.
 
 ## Useful for the next site
 
-- `/agenda-culturala` is typed from a 23-page scanned decision (`content/globals/agenda.json`, 94 events where the centre is organiser or partner). `AgendaList` in `src/site/Live.tsx` groups them by month and filters without regard to case or diacritics.
+- `/agenda-culturala` is typed from a 23-page scanned decision (`content/globals/agenda.json`, 94 dated events where the centre is organiser or partner; the two without a usable date are named under the list). A second reading of the scan with `tesseract` at 200 dpi confirmed the dates. `AgendaList` in `src/site/Live.tsx` groups them by month and filters without regard to case or diacritics.
 - Letterheads in public PDFs give the real brand colour, postcode and fiscal code when the website has none.
 - A poster can be used when it is cropped above the contact box; read the whole picture for mobile numbers first.
 - A black-and-white logo traced from the 3000 px file gave the header logo, the page-header drawing (its left half) and the icon.
