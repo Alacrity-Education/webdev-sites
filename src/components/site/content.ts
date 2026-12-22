@@ -1,0 +1,64 @@
+import type { MenuItem, MenuLink } from '@/components/SiteMenu/SiteMenu'
+import { data } from '@/data'
+
+/** Shapes of this site's own files in content/. See .claude/workflows/findings/culturapascani.md. */
+export type Img = {
+  id: number
+  alt: string
+  url: string
+  width: number
+  height: number
+  focus?: string
+  /** The same picture at other widths, here or on the official website. */
+  variants?: { url: string; width: number; height: number }[]
+}
+export type LinkItem = { label: string; href: string; note?: string }
+export type EventDoc = {
+  id: number
+  slug: string
+  title: string
+  kind: string
+  start: string
+  end: string
+  time?: string
+  place?: string
+  price?: string
+  image: Img | null
+  summary: string
+  body: string[]
+  missing?: string
+  source: string
+}
+export type Contact = {
+  address: string
+  map: string
+  phone: string
+  phoneHref: string
+  email: string
+  email2: string
+  facebook: string
+}
+
+/** Newest first. */
+export const getEvents = async (): Promise<EventDoc[]> => {
+  const res = await data.find({
+    collection: 'events' as 'pages',
+    pagination: false,
+    limit: 0,
+    depth: 2,
+    sort: '-start',
+  })
+  return res.docs as unknown as EventDoc[]
+}
+
+const getGlobal = async <T>(slug: string) =>
+  (await data.findGlobal({ slug: slug as 'header' })) as unknown as T
+
+/** header.json feeds the menu and the footer columns. */
+export const getHeader = () => getGlobal<{ items: MenuItem[]; cta: MenuLink }>('header')
+export const getFooter = () =>
+  getGlobal<{
+    contact: Contact
+    partners: LinkItem[]
+    disclaimer: { text: string; label: string; href: string }
+  }>('footer')

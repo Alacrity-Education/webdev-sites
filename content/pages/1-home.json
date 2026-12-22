@@ -1,0 +1,89 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "_status": "published",
+  "meta": {
+    "description": "Casa Municipală de Cultură „Mihail Sadoveanu” din Pașcani: evenimente, trupa de teatru Prometeu, Ansamblul Rapsozii Siretului, Fanfara Trubadurii și informații de contact."
+  },
+  "layout": [
+    {
+      "blockType": "homeHero",
+      "title": "Casa de Cultură\n„Mihail Sadoveanu”\nPașcani",
+      "lead": "Cultură, educație, tradiție. Teatru, concerte, expoziții și dansuri populare, în aceeași clădire din 1960.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "links": [
+        {
+          "label": "Vezi evenimentele",
+          "href": "/evenimente"
+        },
+        {
+          "label": "Unde ne găsești",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "nextEvent"
+    },
+    {
+      "blockType": "groups",
+      "heading": "Teatru și ansambluri",
+      "lead": "Trei formații ale Casei de Cultură, în care învață și urcă pe scenă copii și tineri din Pașcani și din împrejurimi.",
+      "items": [
+        {
+          "title": "Trupa de teatru „Prometeu”",
+          "meta": "Teatru, din 2014",
+          "text": "Elevi de liceu și o trupă de juniori, îndrumați de regizoarea Aliona Gîtlan.",
+          "href": "/trupa-de-teatru-prometeu",
+          "image": {
+            "$ref": "media/8"
+          }
+        },
+        {
+          "title": "Ansamblul „Rapsozii Siretului”",
+          "meta": "Dansuri populare, din 2016",
+          "text": "Dansuri, cântece și port popular din Moldova, cu coregraful Alexandru Gâmbuță.",
+          "href": "/ansamblul-rapsozii-siretului",
+          "image": {
+            "$ref": "media/50"
+          }
+        },
+        {
+          "title": "Fanfara „Trubadurii”",
+          "meta": "Muzică de fanfară, din 2014",
+          "text": "Marșuri și muzică de promenadă, sub conducerea prof. Mihăiță Atomei.",
+          "href": "/fanfara-trubadurii",
+          "image": {
+            "$ref": "media/51"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "heading": "Povestea noastră",
+      "paragraphs": [
+        "Clădirea Casei de Cultură a fost inaugurată în 1960. Din 1961 poartă numele lui Mihail Sadoveanu, scriitorul născut la Pașcani, și tot atunci a avut loc prima ediție a Zilelor Mihail Sadoveanu.",
+        "Sala de Spectacole are 309 locuri. Galeria de artă „Arcadia” găzduiește expoziții, simpozioane și concursuri."
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "caption": "Sala de Spectacole",
+      "links": [
+        {
+          "label": "Istorie și săli",
+          "href": "/povestea-noastra"
+        }
+      ]
+    },
+    {
+      "blockType": "visit",
+      "heading": "Contact și bilete"
+    }
+  ]
+}
