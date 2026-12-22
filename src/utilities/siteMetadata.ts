@@ -5,7 +5,7 @@ import type { Page } from '@/types'
 export const SITE_NAME = lab.name
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
 
-/** "0235 311 864" → "tel:+40235311864" */
+/** "0200 000 000" → "tel:+40200000000" */
 export const tel = (phone: string) => `tel:+4${phone.replace(/\D/g, '')}`
 
 export const pageMetadata = (page: Page): Metadata => {
