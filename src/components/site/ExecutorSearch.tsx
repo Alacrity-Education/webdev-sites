@@ -3,7 +3,8 @@ import React, { useEffect, useMemo, useState } from 'react'
 
 import type { Court, Executor, Labelled } from './content'
 import { findPlaces, fold, spellings } from './search'
-import { Mail, nb, Photo } from './ui'
+import { Portrait } from './Portrait'
+import { Mail, nb } from './ui'
 
 const tel = (n: string) => `tel:+4${n.replace(/ /g, '')}`
 const isFax = (p: Labelled) => p.label.startsWith('Fax')
@@ -113,7 +114,7 @@ export const ExecutorSearch: React.FC<{ executors: Executor[]; courts: Court[]; 
       <ul className="cards executors">
         {found.map((e) => (
           <li key={e.id} className="card executor" id={e.slug}>
-            <Photo image={e.photo} sizes="96px" />
+            <Portrait name={e.name} image={e.photo} sizes="96px" />
             <div>
               <h2>{nb(e.name)}</h2>
               <p className="executor__court">Judecătoria {bySlug.get(e.court)!.name}</p>

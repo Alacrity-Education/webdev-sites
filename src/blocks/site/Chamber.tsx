@@ -1,6 +1,7 @@
 import React from 'react'
 
 import { getBoard, getCourts, getExecutors, getFooter, type Img, tel } from '@/components/site/content'
+import { Portrait } from '@/components/site/Portrait'
 import { CourtList } from '@/components/site/CourtList'
 import { CourtMap } from '@/components/site/CourtMap'
 import { ExecutorSearch } from '@/components/site/ExecutorSearch'
@@ -74,16 +75,7 @@ export const Board: React.FC<Common & { group: string }> = async ({ group, ...re
       <ul className="people">
         {people.map((p) => (
           <li key={p.name}>
-            {p.photo ? (
-              <Photo image={p.photo} sizes="80px" />
-            ) : (
-              <span className="people__blank" aria-hidden="true">
-                {p.name
-                  .split(' ')
-                  .slice(0, 2)
-                  .map((w) => w[0])}
-              </span>
-            )}
+            <Portrait name={p.name} image={p.photo} sizes="80px" />
             <div>
               <h3>{nb(p.name)}</h3>
               <p className="people__role">{p.role}</p>

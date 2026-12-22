@@ -723,6 +723,14 @@ mark {
   object-fit: cover;
   border-radius: 4px;
 }
+.portrait {
+  display: block;
+  line-height: 0;
+}
+.executor .people__blank {
+  width: 6rem;
+  height: 7.5rem;
+}
 .executor h2 {
   font-size: 1.25rem;
 }
