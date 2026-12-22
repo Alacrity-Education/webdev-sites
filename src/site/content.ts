@@ -23,7 +23,11 @@ const fill = <T>(value: T, facts: unknown): T => {
   return value
 }
 
-const getFacts = cache(async () => (await source.findGlobal({ slug: 'filiala' })) as Branch)
+/** The branch's own facts plus `norme`: national sums, the same file on every branch site. */
+const getFacts = cache(async () => ({
+  ...((await source.findGlobal({ slug: 'filiala' })) as Branch),
+  ...((await source.findGlobal({ slug: 'norme' })) as Pick<Branch, 'norme'>),
+}))
 export const getBranch = cache(async () => {
   const f = await getFacts()
   return fill(f, f)

@@ -6,12 +6,12 @@
   "updatedAt": "2026-12-22T00:00:00.000Z",
   "meta": {
     "title": "Cotizație, taxe și conturi",
-    "description": "Conturile bancare ale {{shortName}} și sumele publicate de filială."
+    "description": "Conturile bancare ale {{shortName}}, cotizația de membru și taxele."
   },
   "hero": {
     "title": "Cotizație, taxe și conturi",
     "group": "Exercitarea profesiei",
-    "lead": "Conturile filialei și sumele care apar în documentele ei publice."
+    "lead": "Conturile filialei, cotizația și taxele."
   },
   "layout": [
     {
@@ -21,9 +21,12 @@
       "intro": "Aceleași conturi apar în anunțul pentru avizul 2027 și în cel pentru examenul de grad principal 2026."
     },
     {
-      "blockType": "missing",
-      "heading": "Cotizația lunară",
-      "body": "Cuantumul cotizației de membru pentru salariați, independenți, voluntari și pensionari. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+      "blockType": "national",
+      "table": "dues",
+      "heading": "Cotizația de membru",
+      "anchor": "cotizatia",
+      "tint": true,
+      "branch": "Filiala publică o singură sumă, în [anunțul pentru avizul 2027](https://oamrsm.ro/eliberare-avize-exercitarea-profesiei-pentru-anul-2027/): 10 lei pe lună în concediul pentru îngrijirea copilului până la 2 ani. Este aceeași cu cea națională."
     },
     {
       "blockType": "list",
@@ -34,14 +37,17 @@
       "note": "Sursa: [anunțul pentru avizul 2027](https://oamrsm.ro/eliberare-avize-exercitarea-profesiei-pentru-anul-2027/)."
     },
     {
-      "blockType": "fees",
-      "heading": "Sume publicate",
+      "blockType": "national",
+      "table": "fees",
+      "heading": "Taxe",
       "anchor": "taxe",
-      "tint": true
+      "tint": true,
+      "branch": "Filiala publică numai suma pentru examen, aceeași cu cea națională. Pentru celelalte taxe, confirmați contul la secretariat înainte de plată."
     },
     {
-      "blockType": "missing",
-      "body": "Taxa de înscriere în Ordin și taxa de reatestare."
+      "blockType": "fees",
+      "heading": "Alte sume publicate de filială",
+      "anchor": "alte-sume"
     }
   ]
 }

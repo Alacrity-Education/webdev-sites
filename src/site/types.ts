@@ -24,6 +24,8 @@ export type Block = { heading?: string; anchor?: string; tint?: boolean } & (
   | { blockType: 'rows'; intro?: string; items: Row[]; links?: LinkItem[] }
   | { blockType: 'links'; intro?: string; items: LinkItem[]; columns?: boolean; more?: { label: string; items: LinkItem[] } }
   | { blockType: 'table'; intro?: string; head: string[]; rows: string[][]; note?: string }
+  /** A table from norme.json; `branch` says in a sentence what this branch itself publishes. */
+  | { blockType: 'national'; table: 'dues' | 'fees' | 'insurance'; branch?: string }
   | { blockType: 'missing'; body: string }
   | { blockType: 'office' }
   | { blockType: 'avizFacts' }
@@ -60,6 +62,8 @@ export type Notice = {
 
 /** content/globals/filiala.json: everything that belongs to this branch and not to the national order. */
 export type Branch = {
+  /** content/globals/norme.json: national sums, identical on every branch site. */
+  norme: Record<'dues' | 'fees' | 'insurance', { intro?: string; head: string[]; rows: string[][]; note: string }>
   name: string
   shortName: string
   county: string

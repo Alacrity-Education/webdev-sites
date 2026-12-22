@@ -40,8 +40,14 @@
       "note": "Lista este cea din [cererea-tip]({{forms.membru.href}}) publicată de filială. Prin cerere vă obligați să achitați taxa de înscriere și cotizația."
     },
     {
+      "blockType": "prose",
+      "body": [
+        "Taxa de înscriere este de {{norme.sums.join}} și se plătește filialei. [Cotizație, taxe și conturi](/cotizatie)"
+      ]
+    },
+    {
       "blockType": "missing",
-      "body": "Taxa de înscriere și durata eliberării certificatului. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+      "body": "Durata eliberării certificatului. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
     },
     {
       "blockType": "prose",
