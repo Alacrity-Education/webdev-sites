@@ -9,9 +9,21 @@ export const metadata = pageMeta(
 )
 
 const SERVICES = [
-  ['/casa-de-cultura', 'Casa de Cultură', 'Serviciul cultură, informare, artistic. Aici activează și Ansamblul Folcloric „Mara”.'],
-  ['/scoala-de-arta', 'Școala de Artă „Gheorghe Chivu”', 'Serviciul de formare și perfecționare în domeniul culturii și artei.'],
-  ['/biblioteca-municipala', 'Biblioteca Municipală „Laurențiu Ulici”', 'Serviciul de difuzare a cărții prin împrumut, informare și documentare.'],
+  [
+    '/casa-de-cultura',
+    'Casa de Cultură',
+    'Serviciul cultură, informare, artistic. Aici activează și Ansamblul Folcloric „Mara”.',
+  ],
+  [
+    '/scoala-de-arta',
+    'Școala de Artă „Gheorghe Chivu”',
+    'Serviciul de formare și perfecționare în domeniul culturii și artei.',
+  ],
+  [
+    '/biblioteca-municipala',
+    'Biblioteca Municipală „Laurențiu Ulici”',
+    'Serviciul de difuzare a cărții prin împrumut, informare și documentare.',
+  ],
 ] as const
 
 export default async function About() {
@@ -27,18 +39,18 @@ export default async function About() {
           <div className="prose">
             <h2>Cine suntem</h2>
             <p>
-              Centrul Cultural are personalitate juridică, este finanțat din venituri proprii și din bugetul local și
-              funcționează sub autoritatea Consiliului Local Sighetu Marmației.
+              Centrul Cultural are personalitate juridică, este finanțat din venituri proprii și din
+              bugetul local și funcționează sub autoritatea Consiliului Local Sighetu Marmației.
             </p>
             <p>
-              Organizează evenimente care promovează cultura și arta locală, națională și universală. Lucrează pentru
-              păstrarea tradițiilor din Maramureșul voievodal și pentru creația de azi în muzică, dans, teatru, artă
-              plastică și literatură.
+              Organizează evenimente care promovează cultura și arta locală, națională și
+              universală. Lucrează pentru păstrarea tradițiilor din Maramureșul voievodal și pentru
+              creația de azi în muzică, dans, teatru, artă plastică și literatură.
             </p>
             <p>
-              Orașul este multietnic, iar Centrul Cultural este deschis tuturor comunităților: concerte, spectacole,
-              teatru, simpozioane și expoziții, pentru public de la preșcolari la pensionari și pentru cetățenii maghiari,
-              ucraineni și evrei.
+              Orașul este multietnic, iar Centrul Cultural este deschis tuturor comunităților:
+              concerte, spectacole, teatru, simpozioane și expoziții, pentru public de la preșcolari
+              la pensionari și pentru cetățenii maghiari, ucraineni și evrei.
             </p>
           </div>
           <Pic className="shot" photo={singers} />

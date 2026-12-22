@@ -36,4 +36,5 @@ export const photo = async (id: number) =>
   (await data.findByID({ collection: 'media', id })) as unknown as Photo
 /** Newest first. */
 export const events = async () =>
-  (await data.find({ collection: 'events', limit: 0, sort: '-start' })).docs as unknown as EventDoc[]
+  (await data.find({ collection: 'events', limit: 0, sort: '-start' }))
+    .docs as unknown as EventDoc[]

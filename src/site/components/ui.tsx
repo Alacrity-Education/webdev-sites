@@ -2,7 +2,15 @@ import React from 'react'
 import type { Photo } from '../content'
 
 /** A link to another website, marked as such. */
-export const Ext = ({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) => (
+export const Ext = ({
+  href,
+  children,
+  className,
+}: {
+  href: string
+  children: React.ReactNode
+  className?: string
+}) => (
   <a className={className} href={href}>
     {children}
     <span aria-hidden="true">{'\u00a0'}↗</span>
@@ -61,7 +69,15 @@ export const Wheel = ({ className }: { className?: string }) => (
   </svg>
 )
 
-export const PageHead = ({ title, lead, children }: { title: string; lead?: string; children?: React.ReactNode }) => (
+export const PageHead = ({
+  title,
+  lead,
+  children,
+}: {
+  title: string
+  lead?: string
+  children?: React.ReactNode
+}) => (
   <div className="page-head">
     <div className="wrap">
       <h1>{title}</h1>

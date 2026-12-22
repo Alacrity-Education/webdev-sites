@@ -41,16 +41,28 @@ export const FESTIVALS: Festival[] = [
       'Satele își deschid porțile gospodăriilor și le arată vizitatorilor obiceiuri, straie și mâncăruri de sărbătoare.',
     ],
     program: [
-      ['2026-04-13', '13:00', 'Moment religios oficiat de Protopopiatul Ortodox Sighet, apoi gospodăriile satelor și spectacol, la Muzeul Satului'],
+      [
+        '2026-04-13',
+        '13:00',
+        'Moment religios oficiat de Protopopiatul Ortodox Sighet, apoi gospodăriile satelor și spectacol, la Muzeul Satului',
+      ],
       ['2026-04-13', '17:00', 'Regal folcloric cu Ansamblul „Mara” și invitați, în Parcul Central'],
     ],
     lists: [
       {
         title: 'Invitați la regalul folcloric 2026',
-        items: ['Denisa Bledea', 'Frații Vlad', 'Cristina Ardelean Bența', 'Ileana Matus', 'Oana Font', 'Cristian Pomohaci', 'Deți Iuga'],
+        items: [
+          'Denisa Bledea',
+          'Frații Vlad',
+          'Cristina Ardelean Bența',
+          'Ileana Matus',
+          'Oana Font',
+          'Cristian Pomohaci',
+          'Deți Iuga',
+        ],
       },
     ],
-    photos: [13, 24],
+    photos: [13],
     poster: null,
     links: [
       ['Anunțul ediției 2026', 'pasti-maramures-festivalul-satelor-maramuresene-2026'],
@@ -96,7 +108,15 @@ export const FESTIVALS: Festival[] = [
       },
       {
         title: 'Soliști',
-        items: ['Valeria Arnăutu', 'Cristina Ciovaga', 'Marcel Părău', 'Ileana Matus', 'Ionela Bran', 'Elena Șiman', 'Mariana Suciu Neidoni'],
+        items: [
+          'Valeria Arnăutu',
+          'Cristina Ciovaga',
+          'Marcel Părău',
+          'Ileana Matus',
+          'Ionela Bran',
+          'Elena Șiman',
+          'Mariana Suciu Neidoni',
+        ],
       },
     ],
     photos: [16, 23],
@@ -123,14 +143,25 @@ export const FESTIVALS: Festival[] = [
       'Prezentatorul ediției 2026 a fost Adrian Păduraru.',
     ],
     program: [
-      ['2026-08-15', '18:30', 'Concursul de muzică folk. Recitaluri: Tatiana și Marius Ojog, Florin Săsărman, Cristi Dumitrașcu și Planul B, Narcisa Suciu cu Ciprian Mateian și Mihai Neniță'],
-      ['2026-08-16', '18:30', 'Premierea concursului. Recitaluri: Grupul Folk Clasic, Cătălin Stepa și Aurelian Epuraș, Emeric Imre cu Marius Roje și Mickael Vanca, Ducu Bertzi și Constantin Neculae'],
+      [
+        '2026-08-15',
+        '18:30',
+        'Concursul de muzică folk. Recitaluri: Tatiana și Marius Ojog, Florin Săsărman, Cristi Dumitrașcu și Planul B, Narcisa Suciu cu Ciprian Mateian și Mihai Neniță',
+      ],
+      [
+        '2026-08-16',
+        '18:30',
+        'Premierea concursului. Recitaluri: Grupul Folk Clasic, Cătălin Stepa și Aurelian Epuraș, Emeric Imre cu Marius Roje și Mickael Vanca, Ducu Bertzi și Constantin Neculae',
+      ],
     ],
     lists: [],
     photos: [17],
     poster: 39,
     links: [
-      ['Înscrieri: regulamentul și fișa ediției 2026', 'inscrieri-la-festivalul-concurs-national-de-muzica-folk-floare-de-colt-2026'],
+      [
+        'Înscrieri: regulamentul și fișa ediției 2026',
+        'inscrieri-la-festivalul-concurs-national-de-muzica-folk-floare-de-colt-2026',
+      ],
       ['Fotografii din prima zi, 2026', 'festivalul-concurs-national-de-folk-floare-de-colt-2026'],
       ['Fotografii din a doua zi, 2026', 'floare-de-colt-2026-ziua-ii-'],
     ],
@@ -154,9 +185,17 @@ export const FESTIVALS: Festival[] = [
     program: [
       ['2026-05-14', '15:30', 'Parada asociațiilor medievale pe străzile Sighetului'],
       ['2026-05-16', '10:00', 'Trezirea satului medieval, apoi ateliere de la ora 11.00'],
-      ['2026-05-16', '17:00', 'Concerte: Maramorus Barbarorum și Jessa Beck, Lupus Dacus, Mpyre, Frații Jdieri, Damian Drăghici & Brothers, Smiley'],
+      [
+        '2026-05-16',
+        '17:00',
+        'Concerte: Maramorus Barbarorum și Jessa Beck, Lupus Dacus, Mpyre, Frații Jdieri, Damian Drăghici & Brothers, Smiley',
+      ],
       ['2026-05-17', '10:00', 'Trezirea satului medieval, apoi ateliere de la ora 11.00'],
-      ['2026-05-17', '17:00', 'Concerte: Lupus Dacus, CD Retro, Cuibul, Găvrilă & Click, Cedry2k, Dirty Shirt, Zdob și Zdub'],
+      [
+        '2026-05-17',
+        '17:00',
+        'Concerte: Lupus Dacus, CD Retro, Cuibul, Găvrilă & Click, Cedry2k, Dirty Shirt, Zdob și Zdub',
+      ],
     ],
     lists: [
       {
@@ -196,22 +235,56 @@ export const FESTIVALS: Festival[] = [
       'În 2026, la deschidere au vorbit, între alții, Ana Blandiana, Gheorghe Mihai Bârlea, Ioan Dorel Todea și George Vulturescu.',
     ],
     program: [
-      ['2026-09-24', '12:30', 'Dezbatere „Sighet 700 – Un topos în geografia literară românească”, la Primărie'],
-      ['2026-09-24', '17:00', 'Festivitatea de premiere și recitalul premiaților, la Centrul Cultural'],
+      [
+        '2026-09-24',
+        '12:30',
+        'Dezbatere „Sighet 700 – Un topos în geografia literară românească”, la Primărie',
+      ],
+      [
+        '2026-09-24',
+        '17:00',
+        'Festivitatea de premiere și recitalul premiaților, la Centrul Cultural',
+      ],
       ['2026-09-24', '20:30', 'Recital de poezie'],
-      ['2026-09-25', '10:00', 'Vizită la expoziția „Obsesii” a sculptorului Ioan Pop Vereta, la Centrul Cultural-Pastoral „Sfântul Iosif Mărturisitorul”'],
-      ['2026-09-25', '12:00', 'Inaugurarea Centrului multifuncțional al Memorialului Sighet, cu Ana Blandiana'],
-      ['2026-09-25', '17:00', '„Mărturii din închisori”, teatru-document al Secției de Teatru a Centrului Cultural'],
-      ['2026-09-25', '20:30', 'Recitalul poeților invitați, în Spațiul de reculegere și rugăciune al Memorialului'],
-      ['2026-09-26', '11:00', 'Dezbatere, recital și prezentări de volume la Muzeul Satului, str. Muzeului nr. 1'],
+      [
+        '2026-09-25',
+        '10:00',
+        'Vizită la expoziția „Obsesii” a sculptorului Ioan Pop Vereta, la Centrul Cultural-Pastoral „Sfântul Iosif Mărturisitorul”',
+      ],
+      [
+        '2026-09-25',
+        '12:00',
+        'Inaugurarea Centrului multifuncțional al Memorialului Sighet, cu Ana Blandiana',
+      ],
+      [
+        '2026-09-25',
+        '17:00',
+        '„Mărturii din închisori”, teatru-document al Secției de Teatru a Centrului Cultural',
+      ],
+      [
+        '2026-09-25',
+        '20:30',
+        'Recitalul poeților invitați, în Spațiul de reculegere și rugăciune al Memorialului',
+      ],
+      [
+        '2026-09-26',
+        '11:00',
+        'Dezbatere, recital și prezentări de volume la Muzeul Satului, str. Muzeului nr. 1',
+      ],
       ['2026-09-26', '14:30', 'Plecarea spre Desești, la Serile de Poezie „Nichita Stănescu”'],
     ],
     lists: [],
-    photos: [18, 25],
+    photos: [18, 19],
     poster: 43,
     links: [
-      ['Programul complet al ediției 2026', 'festivalul-international-de-poezie-de-la-sighetu-marmatiei-editia-53-2426-septembrie-2026'],
-      ['Premiile ediției 2026', 'premiile-festivalului-international-de-poezie-de-la-sighetu-marmatiei-editia-53-2026'],
+      [
+        'Programul complet al ediției 2026',
+        'festivalul-international-de-poezie-de-la-sighetu-marmatiei-editia-53-2426-septembrie-2026',
+      ],
+      [
+        'Premiile ediției 2026',
+        'premiile-festivalului-international-de-poezie-de-la-sighetu-marmatiei-editia-53-2026',
+      ],
     ],
     todo: 'data ediției 2027 și regulamentul premiilor',
   },
@@ -227,7 +300,7 @@ export const FESTIVALS: Festival[] = [
     lead: 'Luna decembrie la Sighet: iluminatul festiv, colinde în parc și sosirea lui Moș Crăciun.',
     about: [
       'În 2026, seara de deschidere a adus aprinderea luminilor, colinde și un concert al lui Cristian Porcari.',
-      'Au colindat copiii de la Grădinița nr. 8 și de la Clubul Copiilor, Corul „Melody” al Colegiului Național „Regele Ferdinand”, Simona Pașca Ursitoare și elevii Școlii de Artă „Gheorghe Chivu”.',
+      'Au colindat copiii de la Grădinița nr. 8 și de la Clubul Copiilor, Corul „Melody” al Colegiului Național „Regele Ferdinand”, Simona Pașca Ursitoare și elevii Școlii de Artă „Gheorghe Chivu”.',
       'Calendarul Centrului Cultural dă pentru „Poveste de Crăciun” perioada 5–31 decembrie, cu organizarea Casei de Cultură.',
     ],
     program: [],
@@ -235,7 +308,10 @@ export const FESTIVALS: Festival[] = [
     photos: [20],
     poster: null,
     links: [
-      ['Seara de deschidere, 2026', 'poveste-de-craciun-la-sighet-o-seara-care-luminile-au-aprins-magia-suflete'],
+      [
+        'Seara de deschidere, 2026',
+        'poveste-de-craciun-la-sighet-o-seara-care-luminile-au-aprins-magia-suflete',
+      ],
       ['Spectacolul „Poveste de Crăciun”, 2025', 'sighet-spectacol-poveste-de-craciun'],
     ],
     todo: 'programul pe zile, între 5 și 31 decembrie',
@@ -258,7 +334,11 @@ export const FESTIVALS: Festival[] = [
     ],
     program: [
       ['2026-12-27', '12:00', 'Alaiul tradițional, parada formațiilor în centrul orașului'],
-      ['2026-12-27', '15:00', 'Spectacol și obiceiuri de iarnă, programul formațiilor participante'],
+      [
+        '2026-12-27',
+        '15:00',
+        'Spectacol și obiceiuri de iarnă, programul formațiilor participante',
+      ],
       ['2026-12-27', '19:00', 'Nicolae Botgros și orchestra „Lăutarii” din Chișinău'],
     ],
     lists: [
@@ -275,10 +355,19 @@ export const FESTIVALS: Festival[] = [
     photos: [1, 11],
     poster: 30,
     links: [
-      ['Anunțul ediției 2026', 'festivalul-de-datini-si-obiceiuri-de-iarna-marmatia-editia-58-2026'],
-      ['Fotografii de la alaiul din 2025', 'festivalul-de-datini-si-obiceiuri-marmatia-sighetu-marmatiei-editia-57-2025'],
+      [
+        'Anunțul ediției 2026',
+        'festivalul-de-datini-si-obiceiuri-de-iarna-marmatia-editia-58-2026',
+      ],
+      [
+        'Fotografii de la alaiul din 2025',
+        'festivalul-de-datini-si-obiceiuri-marmatia-sighetu-marmatiei-editia-57-2025',
+      ],
       ['Fotografii de pe scenă, 2025', 'festivalul-de-datini-si-obiceiuri-de-iarna-marmatia-2025'],
-      ['Formațiile participante în 2025', 'centrul-cultural-sighetu-marmatiei-adreseaza-sincere-multumiri-tuturor-formatiilor-participante-la-festivalul-de-datini-si-obiceiuri-de-iarna-marmatia-editia-57-desfasurat-la-sighetu-marmatiei'],
+      [
+        'Formațiile participante în 2025',
+        'centrul-cultural-sighetu-marmatiei-adreseaza-sincere-multumiri-tuturor-formatiilor-participante-la-festivalul-de-datini-si-obiceiuri-de-iarna-marmatia-editia-57-desfasurat-la-sighetu-marmatiei',
+      ],
     ],
     todo: 'lista formațiilor din 2026 și programul sesiunii de comunicări',
   },

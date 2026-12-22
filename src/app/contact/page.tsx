@@ -9,15 +9,41 @@ export const metadata = pageMeta(
 )
 
 const Mail = ({ to, subject }: { to: string; subject?: string }) => (
-  <a className="break" href={`mailto:${to}${subject ? `?subject=${encodeURIComponent(subject)}` : ''}`}>
+  <a
+    className="break"
+    href={`mailto:${to}${subject ? `?subject=${encodeURIComponent(subject)}` : ''}`}
+  >
     {to}
   </a>
 )
 
 const PLACES = [
-  { href: '/casa-de-cultura', name: 'Casa de Cultură Municipală', head: 'Mihai Chiș', address: `${ADDRESS}`, q: 'Piața Libertății 24A', mail: EMAIL, subject: 'Pentru Casa de Cultură' },
-  { href: '/scoala-de-arta', name: 'Școala de Artă „Gheorghe Chivu”', head: 'prof. Ioan Dunca', address: 'Str. Traian nr. 1-3, etajul 1', q: 'Strada Traian 1-3', mail: EMAIL, subject: 'Pentru Școala de Artă' },
-  { href: '/biblioteca-municipala', name: 'Biblioteca Municipală „Laurențiu Ulici”', head: 'Diana Iancu', address: 'Str. Bogdan Vodă nr. 118', q: 'Strada Bogdan Vodă 118', mail: LIBRARY_EMAIL },
+  {
+    href: '/casa-de-cultura',
+    name: 'Casa de Cultură Municipală',
+    head: 'Mihai Chiș',
+    address: `${ADDRESS}`,
+    q: 'Piața Libertății 24A',
+    mail: EMAIL,
+    subject: 'Pentru Casa de Cultură',
+  },
+  {
+    href: '/scoala-de-arta',
+    name: 'Școala de Artă „Gheorghe Chivu”',
+    head: 'prof. Ioan Dunca',
+    address: 'Str. Traian nr. 1-3, etajul 1',
+    q: 'Strada Traian 1-3',
+    mail: EMAIL,
+    subject: 'Pentru Școala de Artă',
+  },
+  {
+    href: '/biblioteca-municipala',
+    name: 'Biblioteca Municipală „Laurențiu Ulici”',
+    head: 'Diana Iancu',
+    address: 'Str. Bogdan Vodă nr. 118',
+    q: 'Strada Bogdan Vodă 118',
+    mail: LIBRARY_EMAIL,
+  },
 ]
 
 export default function Contact() {

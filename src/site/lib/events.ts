@@ -3,11 +3,43 @@ import type { Now } from './dates'
 
 export type Card = Pick<
   EventDoc,
-  'slug' | 'title' | 'festival' | 'start' | 'end' | 'time' | 'last' | 'place' | 'intro' | 'program' | 'pic'
+  | 'slug'
+  | 'title'
+  | 'festival'
+  | 'start'
+  | 'end'
+  | 'time'
+  | 'last'
+  | 'place'
+  | 'intro'
+  | 'program'
+  | 'pic'
 >
 /** Only what the cards need, so that whole articles are not sent to the browser. */
-export const toCard = ({ slug, title, festival, start, end, time, last, place, intro, program, pic }: EventDoc): Card => ({
-  slug, title, festival, start, end, time, last, place, intro, program, pic,
+export const toCard = ({
+  slug,
+  title,
+  festival,
+  start,
+  end,
+  time,
+  last,
+  place,
+  intro,
+  program,
+  pic,
+}: EventDoc): Card => ({
+  slug,
+  title,
+  festival,
+  start,
+  end,
+  time,
+  last,
+  place,
+  intro,
+  program,
+  pic,
 })
 
 /** Over once its last day has passed, or three hours after its last item starts that day. */

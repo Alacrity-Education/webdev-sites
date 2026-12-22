@@ -10,7 +10,12 @@ import { usePathname } from 'next/navigation'
  */
 export type MenuLink = { label: string; href: string; external?: boolean }
 export type MenuGroup = { label: string; children: MenuLink[] }
-export type MenuItem = { label: string; href?: string; external?: boolean; children?: (MenuLink | MenuGroup)[] }
+export type MenuItem = {
+  label: string
+  href?: string
+  external?: boolean
+  children?: (MenuLink | MenuGroup)[]
+}
 type Strings = { nav: string; open: string; close: string; external: string }
 
 const clean = (p: string) => p.replace(/[?#].*$/, '').replace(/\/$/, '') || '/'
@@ -88,7 +93,9 @@ export function SiteMenu({
   const link = (l: MenuLink) => (
     <a
       href={l.href}
-      aria-current={!l.external && clean(l.href) === path && !l.href.includes('#') ? 'page' : undefined}
+      aria-current={
+        !l.external && clean(l.href) === path && !l.href.includes('#') ? 'page' : undefined
+      }
       onClick={() => {
         close()
         setSheet(false)
@@ -97,7 +104,10 @@ export function SiteMenu({
       {l.label}
       {l.external && (
         <>
-          <span aria-hidden="true" className="sm-ext"> ↗</span>
+          <span aria-hidden="true" className="sm-ext">
+            {' '}
+            ↗
+          </span>
           <span className="sm-hidden"> ({strings.external})</span>
         </>
       )}
@@ -111,7 +121,8 @@ export function SiteMenu({
   }
   const all = (item: MenuItem) => [...links(item), ...(item.href ? [item as MenuLink] : [])]
   const whole = items.some((i) => all(i).some((l) => at(l) && !l.href.includes('#')))
-  const inside = (item: MenuItem) => all(item).some((l) => at(l) && !(whole && l.href.includes('#')))
+  const inside = (item: MenuItem) =>
+    all(item).some((l) => at(l) && !(whole && l.href.includes('#')))
 
   return (
     <nav
@@ -168,7 +179,13 @@ export function SiteMenu({
                 }}
               >
                 {item.label}
-                <svg aria-hidden="true" className="sm-chevron" viewBox="0 0 12 8" width="12" height="8">
+                <svg
+                  aria-hidden="true"
+                  className="sm-chevron"
+                  viewBox="0 0 12 8"
+                  width="12"
+                  height="8"
+                >
                   <path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2" />
                 </svg>
               </button>
@@ -183,7 +200,11 @@ export function SiteMenu({
                   'children' in c ? (
                     <li key={c.label} className="sm-group">
                       <span className="sm-group-title">{c.label}</span>
-                      <ul>{c.children.map((l) => <li key={l.label + l.href}>{link(l)}</li>)}</ul>
+                      <ul>
+                        {c.children.map((l) => (
+                          <li key={l.label + l.href}>{link(l)}</li>
+                        ))}
+                      </ul>
                     </li>
                   ) : (
                     <li key={c.label + c.href}>{link(c)}</li>
@@ -192,7 +213,11 @@ export function SiteMenu({
               </ul>
             </li>
           ) : (
-            <li key={item.label} className="sm-item sm-plain" data-current={inside(item) || undefined}>
+            <li
+              key={item.label}
+              className="sm-item sm-plain"
+              data-current={inside(item) || undefined}
+            >
               {link(item as MenuLink)}
             </li>
           ),

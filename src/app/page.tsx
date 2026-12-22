@@ -10,25 +10,44 @@ import { pageMeta } from '@/site/meta'
 export const metadata = pageMeta(
   '/',
   null,
-  'Festivaluri, spectacole, cursuri de artă și bibliotecă la Centrul Cultural Sighetu Marmației, Piața Libertății nr. 24A.',
+  'Festivaluri, spectacole, cursuri de artă și bibliotecă la Centrul Cultural Sighetu Marmației, Piața Libertății nr. 24A.',
 )
 
 export default async function Home() {
-  const [street, dancers, hall, icons, medieval] = await Promise.all([1, 3, 10, 9, 14].map(photo))
+  const [street, dancers, hall, icons, medieval] = await Promise.all([1, 2, 10, 9, 14].map(photo))
   const cards = (await events()).map(toCard)
   const latest = DOCS.flatMap((g) => g.items)
     .sort((a, b) => (a.date < b.date ? 1 : -1))
     .slice(0, 4)
   const departments = [
-    { href: '/ansamblu-mara', name: 'Ansamblul Folcloric „Mara”', what: 'Dansuri și cântece din Maramureș, din 1968.', pic: dancers },
-    { href: '/biblioteca-municipala', name: 'Biblioteca Municipală „Laurențiu Ulici”', what: 'Împrumut de carte, informare și documentare.' },
-    { href: '/casa-de-cultura', name: 'Casa de Cultură Municipală', what: 'Spectacole, concursuri și Secția de Teatru.', pic: hall },
-    { href: '/scoala-de-arta', name: 'Școala de Artă „Gheorghe Chivu”', what: 'Muzică, dans, pictură, icoane și artă populară.', pic: icons },
+    {
+      href: '/ansamblu-mara',
+      name: 'Ansamblul Folcloric „Mara”',
+      what: 'Dansuri și cântece din Maramureș, din 1968.',
+      pic: dancers,
+    },
+    {
+      href: '/biblioteca-municipala',
+      name: 'Biblioteca Municipală „Laurențiu Ulici”',
+      what: 'Împrumut de carte, informare și documentare.',
+    },
+    {
+      href: '/casa-de-cultura',
+      name: 'Casa de Cultură Municipală',
+      what: 'Spectacole, concursuri și Secția de Teatru.',
+      pic: hall,
+    },
+    {
+      href: '/scoala-de-arta',
+      name: 'Școala de Artă „Gheorghe Chivu”',
+      what: 'Muzică, dans, pictură, icoane și artă populară.',
+      pic: icons,
+    },
   ]
   return (
     <>
       <section className="hero">
-        <Pic className="hero-pic" eager photo={street!} sizes="(min-width: 900px) 100vw, 190vw" />
+        <Pic className="hero-pic" eager photo={street!} sizes="(min-width: 900px) 95vw, 165vw" />
         <div className="wrap">
           <div className="hero-text">
             <h1>Centrul Cultural Sighetu Marmației</h1>
@@ -76,7 +95,11 @@ export default async function Home() {
             </ul>
           </div>
           <figure>
-            <Pic className="shot tall-shot" photo={medieval!} sizes="(min-width: 900px) 700px, 92vw" />
+            <Pic
+              className="shot tall-shot"
+              photo={medieval!}
+              sizes="(min-width: 900px) 700px, 92vw"
+            />
             <figcaption>Parada medievală „Eternul Maramureș”, mai 2026.</figcaption>
           </figure>
         </div>
@@ -112,8 +135,8 @@ export default async function Home() {
           <div>
             <h2>Școala de Artă, 2026–2027</h2>
             <p>
-              Taxa anuală este între 650 și 1000 de lei, după disciplină. Se plătește integral sau în două rate; a doua
-              rată are termen <strong>28 februarie 2027</strong>.
+              Taxa anuală este între 650 și 1000 de lei, după disciplină. Se plătește integral sau
+              în două rate; a doua rată are termen <strong>28 februarie 2027</strong>.
             </p>
             <p className="actions">
               <a className="btn" href="/scoala-de-arta#taxe">
@@ -142,29 +165,48 @@ export default async function Home() {
       </section>
 
       <section className="band">
-        <div className="wrap">
-          <h2>Contact</h2>
-          <Facts
-            big
-            rows={[
-              [
-                'Adresă',
-                <>
-                  {ADDRESS}, Sighetu Marmației
-                  <br />
-                  <Ext href={map('Piața Libertății 24A')}>Vezi pe hartă</Ext>
-                </>,
-              ],
-              ['Telefon', <a href={PHONE.href}>{PHONE.label}</a>],
-              [
-                'E-mail',
-                <a className="break" href={`mailto:${EMAIL}`}>
-                  {EMAIL}
-                </a>,
-              ],
-              ['Program', <Todo>programul general cu publicul</Todo>],
-            ]}
-          />
+        <div className="wrap split top">
+          <div>
+            <h2>Contact</h2>
+            <Facts
+              big
+              rows={[
+                [
+                  'Adresă',
+                  <>
+                    {ADDRESS}, Sighetu Marmației
+                    <br />
+                    <Ext href={map('Piața Libertății 24A')}>Vezi pe hartă</Ext>
+                  </>,
+                ],
+                ['Telefon', <a href={PHONE.href}>{PHONE.label}</a>],
+                [
+                  'E-mail',
+                  <a className="break" href={`mailto:${EMAIL}`}>
+                    {EMAIL}
+                  </a>,
+                ],
+                ['Program', <Todo>programul general cu publicul</Todo>],
+              ]}
+            />
+          </div>
+          <div>
+            <h2>Unde ne găsești</h2>
+            <ul className="rows places">
+              <li>
+                <b>Casa de Cultură și Ansamblul „Mara”</b>
+                {ADDRESS}
+              </li>
+              <li>
+                <b>Școala de Artă „Gheorghe Chivu”</b>
+                Str. Traian nr. 1-3, etajul 1
+              </li>
+              <li>
+                <b>Biblioteca Municipală „Laurențiu Ulici”</b>
+                Str. Bogdan Vodă nr. 118
+              </li>
+            </ul>
+          </div>
         </div>
       </section>
     </>

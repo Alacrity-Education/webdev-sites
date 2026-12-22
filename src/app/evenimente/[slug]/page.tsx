@@ -16,7 +16,11 @@ export const dynamicParams = false
 export const generateStaticParams = async () => (await own()).map(({ slug }) => ({ slug }))
 export const generateMetadata = async ({ params }: Props) => {
   const e = await get(params)
-  return pageMeta(`/evenimente/${e.slug}`, e.title, `${formatRange(e.start, e.end)}, ${e.place}. ${e.intro}`)
+  return pageMeta(
+    `/evenimente/${e.slug}`,
+    e.title,
+    `${formatRange(e.start, e.end)}, ${e.place}. ${e.intro}`,
+  )
 }
 
 export default async function EventPage({ params }: Props) {
@@ -35,7 +39,10 @@ export default async function EventPage({ params }: Props) {
           </Ended>
           <Facts
             rows={[
-              ['Când', `${single ? `${DAYS[weekday(e.start)]}, ` : ''}${formatRange(e.start, e.end)}${at}`],
+              [
+                'Când',
+                `${single ? `${DAYS[weekday(e.start)]}, ` : ''}${formatRange(e.start, e.end)}${at}`,
+              ],
               ['Unde', e.place],
               ...(e.entry ? ([['Intrare', e.entry]] as [string, string][]) : []),
             ]}

@@ -11,10 +11,15 @@ export const metadata = pageMeta(
 )
 
 export default async function Festivals() {
-  const items = await Promise.all(FESTIVALS.map(async (f) => ({ f, pic: await photo(f.photos[0]!) })))
+  const items = await Promise.all(
+    FESTIVALS.map(async (f) => ({ f, pic: await photo(f.photos[0]!) })),
+  )
   return (
     <>
-      <PageHead lead="Șapte festivaluri într-⁠un an, de la Paști până după Crăciun." title="Festivaluri" />
+      <PageHead
+        lead="Șapte festivaluri într-⁠un an, de la Paști până după Crăciun."
+        title="Festivaluri"
+      />
       <section className="band">
         <div className="wrap">
           <ul className="cards three">
@@ -22,7 +27,11 @@ export default async function Festivals() {
               <li className="card" key={f.slug}>
                 <a href={`/festivaluri/${f.slug}`}>
                   <span className="card-pic">
-                    <Pic alt="" photo={pic} sizes="(min-width: 900px) 380px, (min-width: 600px) 45vw, 40vw" />
+                    <Pic
+                      alt=""
+                      photo={pic}
+                      sizes="(min-width: 900px) 380px, (min-width: 600px) 45vw, 40vw"
+                    />
                   </span>
                   <span className="card-text">
                     <span className="when">{formatRange(f.start, f.end)}</span>

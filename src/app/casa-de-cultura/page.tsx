@@ -51,11 +51,13 @@ export default async function House() {
           <div className="prose">
             <h2>Secția de Teatru</h2>
             <p>
-              Primește elevi pasionați de teatru, scenă și interpretare. Nu este nevoie de experiență: ajung curiozitatea,
-              seriozitatea și dorința de a participa. Înscrierile au fost anunțate pe 2 octombrie 2026.
+              Primește elevi pasionați de teatru, scenă și interpretare. Nu este nevoie de
+              experiență: ajung curiozitatea, seriozitatea și dorința de a participa. Înscrierile au
+              fost anunțate pe 2 octombrie 2026.
             </p>
             <p>
-              Cel mai recent spectacol, <a href="/evenimente/marturii-din-inchisori">„Mărturii din închisori”</a>, s-⁠a jucat
+              Cel mai recent spectacol,{' '}
+              <a href="/evenimente/marturii-din-inchisori">„Mărturii din închisori”</a>, s-⁠a jucat
               la Memorialul Sighet.
             </p>
             <p>
@@ -66,7 +68,9 @@ export default async function House() {
             <h2>Festivaluri și concursuri</h2>
             <ul className="rows">
               <li>
-                <a href="/festivaluri/marmatia">Festivalul de Datini și Obiceiuri de Iarnă „Marmația”</a>
+                <a href="/festivaluri/marmatia">
+                  Festivalul de Datini și Obiceiuri de Iarnă „Marmația”
+                </a>
               </li>
               <li>
                 <a href="/festivaluri/pasti-in-maramures">Paști în Maramureș</a>
@@ -75,7 +79,9 @@ export default async function House() {
                 <a href="/festivaluri/poveste-de-craciun">Poveste de Crăciun</a>
               </li>
               <li>
-                <a href="/evenimente/concursul-viorel-costin-2026">Concursul Internațional „Viorel Costin”</a>
+                <a href="/evenimente/concursul-viorel-costin-2026">
+                  Concursul Internațional „Viorel Costin”
+                </a>
               </li>
               <li>
                 <a href="/ansamblu-mara">Ansamblul Folcloric „Mara”</a>
@@ -88,27 +94,29 @@ export default async function House() {
         <div className="wrap prose">
           <h2>Istoric</h2>
           <p>
-            Casa de Cultură a fost înființată în toamna anului 1954, când Palatul Culturii a devenit sediul ei. La parter
-            erau atunci o tipografie și redacția revistei „Viața Liberă”.
+            Casa de Cultură a fost înființată în toamna anului 1954, când Palatul Culturii a devenit
+            sediul ei. La parter erau atunci o tipografie și redacția revistei „Viața Liberă”.
           </p>
           <p>
-            Din anii ’60–’70 aici au activat o orchestră simfonică, un cor mixt, teatrul popular „Liviu Rebreanu”, un teatru
-            de păpuși, Ansamblul Folcloric „Mara”, cenaclurile literare „George Coșbuc” și „Alexandru Ivasiuc” și
-            „Universitatea populară”, cu zeci de cursuri. Formațiile au câștigat premii la concursuri naționale și
-            internaționale.
+            Din anii ’60–’70 aici au activat o orchestră simfonică, un cor mixt, teatrul popular
+            „Liviu Rebreanu”, un teatru de păpuși, Ansamblul Folcloric „Mara”, cenaclurile literare
+            „George Coșbuc” și „Alexandru Ivasiuc” și „Universitatea populară”, cu zeci de cursuri.
+            Formațiile au câștigat premii la concursuri naționale și internaționale.
           </p>
           <p>
-            Sediul a fost reorganizat de mai multe ori și a primit o nouă sală de spectacole, „Studio – Viorel Costin”.
+            Sediul a fost reorganizat de mai multe ori și a primit o nouă sală de spectacole,
+            „Studio – Viorel Costin”.
           </p>
           <p>
-            Dintre manifestările de dinainte de 1989, două au continuat fără întrerupere: Festivalul de poezie și Festivalul
-            de datini și obiceiuri de iarnă. În 2013 Casa de Cultură a devenit parte a Centrului Cultural, care s-⁠a mutat din
-            Palatul Culturii în 2017.
+            Dintre manifestările de dinainte de 1989, două au continuat fără întrerupere: Festivalul
+            de poezie și Festivalul de datini și obiceiuri de iarnă. În 2013 Casa de Cultură a
+            devenit parte a Centrului Cultural, care s-⁠a mutat din Palatul Culturii în 2017.
           </p>
           <h3>Directori</h3>
           <p>
-            Alexandru Ruja, Ioan Berciu, Vasile Batin, Teodor Ciplea, Gheorghe Petrovai, Ioan Dunca, Ioan Dorel Todea, Ioan
-            Ardeleanu Pruncu, Spiridon Pralea, Felicia Ardelean, Octavian Postolache și Vasile Muste.
+            Alexandru Ruja, Ioan Berciu, Vasile Batin, Teodor Ciplea, Gheorghe Petrovai, Ioan Dunca,
+            Ioan Dorel Todea, Ioan Ardeleanu Pruncu, Spiridon Pralea, Felicia Ardelean, Octavian
+            Postolache și Vasile Muste.
           </p>
         </div>
       </section>

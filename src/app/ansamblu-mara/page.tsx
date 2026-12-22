@@ -27,7 +27,7 @@ const TOURS = [
 ] as const
 
 export default async function Mara() {
-  const [stage, orchestra, dijon, disc] = await Promise.all([2, 4, 5, 6].map(photo))
+  const [stage, orchestra, dijon, disc] = await Promise.all([3, 4, 5, 6].map(photo))
   return (
     <>
       <PageHead
@@ -50,9 +50,9 @@ export default async function Mara() {
           </ul>
           <div className="prose">
             <p>
-              Repertoriul cuprinde suite de dansuri din Maramureș, Oaș, Lăpuș, Codru, Moldova, Someș, Bihor și Făgăraș.
-              Dansurile din zonele vecine au ajutat ansamblul să reprezinte România în turnee și concursuri
-              internaționale.
+              Repertoriul cuprinde suite de dansuri din Maramureș, Oaș, Lăpuș, Codru, Moldova,
+              Someș, Bihor și Făgăraș. Dansurile din zonele vecine au ajutat ansamblul să reprezinte
+              România în turnee și concursuri internaționale.
             </p>
           </div>
         </div>
@@ -87,9 +87,10 @@ export default async function Mara() {
           <div className="prose">
             <h2>Artiști care au cântat și au dansat în „Mara”</h2>
             <p>
-              Gheorghe Covaci Cioată, Ion și Ștefan Petreuș, Viorel Costin, Titiana Mihali, Anuța și Nicolae Tudorovici,
-              Gheorghe Turda, Ion și Gheorghe Florea, Anuța Iusco, Anuța Tite, Ileana Matus, Frații Bența, Mihai Chiș,
-              Nițuca Iusco, Nuțu Leordean, Voichița Nemeș, Maria și Petru Orza și mulți alții.
+              Gheorghe Covaci Cioată, Ion și Ștefan Petreuș, Viorel Costin, Titiana Mihali, Anuța și
+              Nicolae Tudorovici, Gheorghe Turda, Ion și Gheorghe Florea, Anuța Iusco, Anuța Tite,
+              Ileana Matus, Frații Bența, Mihai Chiș, Nițuca Iusco, Nuțu Leordean, Voichița Nemeș,
+              Maria și Petru Orza și mulți alții.
             </p>
           </div>
           <Pic className="shot" photo={orchestra!} />
@@ -100,8 +101,8 @@ export default async function Mara() {
           <div className="prose">
             <h2>Vrei să intri în ansamblu?</h2>
             <p>
-              Ansamblul caută dansatori, soliști vocali, instrumentiști și voci pentru grupul vocal. La preselecția din 16
-              octombrie 2026 au fost invitați elevi între 13 și 18 ani.
+              Ansamblul caută dansatori, soliști vocali, instrumentiști și voci pentru grupul vocal.
+              La preselecția din 16 octombrie 2026 au fost invitați elevi între 13 și 18 ani.
             </p>
             <p>
               <Todo>data următoarei preselecții</Todo>

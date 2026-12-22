@@ -11,7 +11,11 @@ export const EventCard = ({ e, level = 3 }: { e: Card; level?: 2 | 3 }) => {
     <li className="card">
       <a href={eventHref(e)}>
         <span className="card-pic tall">
-          <Pic alt="" photo={e.pic} sizes="(min-width: 1024px) 290px, (min-width: 600px) 45vw, 40vw" />
+          <Pic
+            alt=""
+            photo={e.pic}
+            sizes="(min-width: 1024px) 290px, (min-width: 600px) 45vw, 40vw"
+          />
         </span>
         <span className="card-text">
           <span className="when">
@@ -37,8 +41,8 @@ const useSplit = (events: Card[], checked: string) => {
 
 const NoNext = ({ checked }: { checked: string }) => (
   <p>
-    <strong>Niciun eveniment viitor nu este anunțat încă.</strong> Ultima verificare a anunțurilor oficiale:{' '}
-    {formatDate(checked)}.
+    <strong>Niciun eveniment viitor nu este anunțat încă.</strong> Ultima verificare a anunțurilor
+    oficiale: {formatDate(checked)}.
   </p>
 )
 
@@ -82,6 +86,32 @@ export function NextEvent({ events, checked }: { events: Card[]; checked: string
   )
 }
 
+/** An announced event, with its poster and hours. */
+const Announced = ({ e }: { e: Card }) => (
+  <li className="announced">
+    <Pic alt="" className="poster" eager photo={e.pic} sizes="(min-width: 700px) 290px, 92vw" />
+    <div>
+      <p className="when">
+        {DAYS[weekday(e.start)]}, {formatRange(e.start, e.end)}
+      </p>
+      <h3>
+        <a href={eventHref(e)}>{e.title}</a>
+      </h3>
+      <p>{e.intro}</p>
+      {e.program && (
+        <dl className="steps years">
+          {e.program.map(([d, h, what]) => (
+            <div key={d + h}>
+              <dt>{hour(h)}</dt>
+              <dd>{what}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+    </div>
+  </li>
+)
+
 /** Splits events into announced and past in the visitor's browser, on Romanian time. */
 export function EventGroups({ events, checked }: { events: Card[]; checked: string }) {
   const { next, past } = useSplit(events, checked)
@@ -89,9 +119,9 @@ export function EventGroups({ events, checked }: { events: Card[]; checked: stri
     <>
       <h2>Urmează</h2>
       {next.length ? (
-        <ul className="cards">
+        <ul className="plain">
           {next.map((e) => (
-            <EventCard e={e} key={e.slug} />
+            <Announced e={e} key={e.slug} />
           ))}
         </ul>
       ) : (
@@ -109,7 +139,15 @@ export function EventGroups({ events, checked }: { events: Card[]; checked: stri
   )
 }
 
-export function RecentEvents({ events, checked, limit }: { events: Card[]; checked: string; limit: number }) {
+export function RecentEvents({
+  events,
+  checked,
+  limit,
+}: {
+  events: Card[]
+  checked: string
+  limit: number
+}) {
   const { past } = useSplit(events, checked)
   return (
     <ul className="cards four">

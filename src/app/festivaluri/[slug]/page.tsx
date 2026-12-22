@@ -17,7 +17,11 @@ export const dynamicParams = false
 export const generateStaticParams = () => FESTIVALS.map(({ slug }) => ({ slug }))
 export const generateMetadata = async ({ params }: Props) => {
   const f = await get(params)
-  return pageMeta(`/festivaluri/${f.slug}`, f.name, `${formatRange(f.start, f.end)}, ${f.place}. ${f.lead}`)
+  return pageMeta(
+    `/festivaluri/${f.slug}`,
+    f.name,
+    `${formatRange(f.start, f.end)}, ${f.place}. ${f.lead}`,
+  )
 }
 
 export default async function FestivalPage({ params }: Props) {
@@ -38,9 +42,14 @@ export default async function FestivalPage({ params }: Props) {
           </Ended>
           <Facts
             rows={[
-              ['Când', `${f.start === f.end ? `${DAYS[weekday(f.start)]}, ` : ''}${formatRange(f.start, f.end)}`],
+              [
+                'Când',
+                `${f.start === f.end ? `${DAYS[weekday(f.start)]}, ` : ''}${formatRange(f.start, f.end)}`,
+              ],
               ['Unde', f.place],
-              ...(f.edition ? ([['Ediția', f.edition.replace('ediția ', '')]] as [string, string][]) : []),
+              ...(f.edition
+                ? ([['Ediția', f.edition.replace('ediția ', '')]] as [string, string][])
+                : []),
             ]}
           />
           {f.program.length > 0 && (
@@ -67,7 +76,9 @@ export default async function FestivalPage({ params }: Props) {
           <p>
             <Todo>{f.todo}</Todo>
           </p>
-          {first && <Pic className="shot" eager photo={first} sizes="(min-width: 900px) 720px, 92vw" />}
+          {first && (
+            <Pic className="shot" eager photo={first} sizes="(min-width: 900px) 720px, 92vw" />
+          )}
           <h2>Despre festival</h2>
           {f.about.map((p) => (
             <p key={p}>{p}</p>
@@ -87,7 +98,9 @@ export default async function FestivalPage({ params }: Props) {
           ))}
         </div>
         <aside>
-          {poster && <Pic className="poster" photo={poster} sizes="(min-width: 900px) 380px, 92vw" />}
+          {poster && (
+            <Pic className="poster" photo={poster} sizes="(min-width: 900px) 380px, 92vw" />
+          )}
           <h2>Pe site-ul oficial</h2>
           <ul className="rows">
             {f.links.map(([label, slug]) => (

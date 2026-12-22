@@ -15,7 +15,7 @@ export default function Calendar() {
   return (
     <>
       <PageHead
-        lead="Programul principalelor activități cultural-artistice, aprobat de Consiliul Local prin Hotărârea nr. 38 din 31 martie 2026."
+        lead="Programul principalelor activități cultural-artistice, aprobat de Consiliul Local prin Hotărârea nr. 38 din 31 martie 2026."
         title="Calendarul de evenimente 2026"
       >
         <p>
@@ -25,8 +25,9 @@ export default function Calendar() {
       <section className="band">
         <div className="wrap">
           <p className="notice">
-            Festivalul de Poezie, „Viorel Costin”, aniversarea Ansamblului „Mara” și festivalul național de colinde apar cu
-            datele din anunțurile lor, publicate după calendar. <Todo>calendarul pe 2027</Todo>
+            Festivalul de Poezie, „Viorel Costin”, aniversarea Ansamblului „Mara” și festivalul
+            național de colinde apar cu datele din anunțurile lor, publicate după calendar.{' '}
+            <Todo>calendarul pe 2027</Todo>
           </p>
           <div className="agenda">
             {months.map((m) => (

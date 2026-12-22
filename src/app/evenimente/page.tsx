@@ -23,7 +23,9 @@ export default async function EventsPage() {
         <div className="wrap">
           <EventGroups checked={CHECKED} events={(await events()).map(toCard)} />
           <p className="more">
-            <Ext href={`${OFFICIAL}/evenimente`}>Toate articolele și fotografiile, pe site-ul oficial</Ext>
+            <Ext href={`${OFFICIAL}/evenimente`}>
+              Toate articolele și fotografiile, pe site-ul oficial
+            </Ext>
           </p>
         </div>
       </section>

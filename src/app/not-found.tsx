@@ -1,7 +1,11 @@
 import { PageHead } from '@/site/components/ui'
 import { pageMeta } from '@/site/meta'
 
-export const metadata = pageMeta('/404', 'Pagina nu există', 'Adresa căutată nu există pe acest site.')
+export const metadata = pageMeta(
+  '/404',
+  'Pagina nu există',
+  'Adresa căutată nu există pe acest site.',
+)
 
 export default function NotFound() {
   return (

@@ -7,7 +7,7 @@ import { pageMeta } from '@/site/meta'
 export const metadata = pageMeta(
   '/biblioteca-municipala',
   'Biblioteca Municipală „Laurențiu Ulici”',
-  'Biblioteca Municipală „Laurențiu Ulici” din Sighetu Marmației, str. Bogdan Vodă nr. 118: împrumut de carte, contact și activități.',
+  'Biblioteca Municipală „Laurențiu Ulici” din Sighetu Marmației, str. Bogdan Vodă nr. 118: împrumut de carte, contact și activități.',
 )
 
 export default function Library() {
@@ -25,7 +25,7 @@ export default function Library() {
               [
                 'Adresă',
                 <>
-                  Str. Bogdan Vodă nr. 118, Sighetu Marmației
+                  Str. Bogdan Vodă nr. 118, Sighetu Marmației
                   <br />
                   <Ext href={map('Strada Bogdan Vodă 118')}>Vezi pe hartă</Ext>
                 </>,
@@ -64,8 +64,9 @@ export default function Library() {
           <div className="prose">
             <h2>Pentru copii</h2>
             <p>
-              Biblioteca are o secție de împrumut de carte pentru copii. Aici se țin Zilele lecturii și ale cărții pentru
-              copii, în aprilie, și poveștile de 1 iunie. În decembrie, bibliotecarii așteaptă grupurile de colindători.
+              Biblioteca are o secție de împrumut de carte pentru copii. Aici se țin Zilele lecturii
+              și ale cărții pentru copii, în aprilie, și poveștile de 1 iunie. În decembrie,
+              bibliotecarii așteaptă grupurile de colindători.
             </p>
             <h2>Istoric</h2>
             <p>

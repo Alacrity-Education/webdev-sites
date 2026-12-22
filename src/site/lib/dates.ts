@@ -1,11 +1,24 @@
 /** ["08:00", "16:30"], or null when closed. */
 export type DayHours = [string, string] | null
 /** `week` starts on Monday. `special.periods` override it, for example at Christmas. */
-export type Hours = { week: DayHours[]; special: { periods: { from: string; to: string; hours: DayHours }[] } }
+export type Hours = {
+  week: DayHours[]
+  special: { periods: { from: string; to: string; hours: DayHours }[] }
+}
 
 const MONTHS = [
-  'ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie',
-  'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie',
+  'ianuarie',
+  'februarie',
+  'martie',
+  'aprilie',
+  'mai',
+  'iunie',
+  'iulie',
+  'august',
+  'septembrie',
+  'octombrie',
+  'noiembrie',
+  'decembrie',
 ]
 /** Monday first, like Hours.week. */
 export const DAYS = ['luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă', 'duminică']
@@ -37,8 +50,12 @@ export const nowInRomania = (date = new Date()): Now => {
   const p = Object.fromEntries(
     new Intl.DateTimeFormat('en-GB', {
       timeZone: 'Europe/Bucharest',
-      year: 'numeric', month: '2-digit', day: '2-digit',
-      hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      hourCycle: 'h23',
     })
       .formatToParts(date)
       .map((x) => [x.type, x.value]),
@@ -53,7 +70,10 @@ export const hoursOn = (ymd: string, hours: Hours): DayHours => {
   return special ? special.hours : (hours.week[weekday(ymd)] ?? null)
 }
 
-export const openStatus = (now: Now, hours: Hours): { open: boolean; label: string; detail: string } => {
+export const openStatus = (
+  now: Now,
+  hours: Hours,
+): { open: boolean; label: string; detail: string } => {
   const today = hoursOn(now.ymd, hours)
   if (today && now.minutes >= minutes(today[0]) && now.minutes < minutes(today[1]))
     return { open: true, label: 'Deschis acum', detail: `până la ${today[1]}` }
