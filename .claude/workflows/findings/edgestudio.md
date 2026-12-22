@@ -10,7 +10,7 @@ Source: https://www.edge-studio.ro/ (read 22 December 2026). No robots.txt (404)
     - locuinte, industrial, conversii – revitalizari, rezidential, public, birouri: `/proiecte/arhitectura/<category>`
   - design interior: `/proiecte/design-interior`
   - urbanism (no projects published): `/proiecte/urbanism`, with the planning services listed on the official home page and a placeholder for projects
-  - concursuri: `/proiecte/concursuri`
+  - concursuri: `/proiecte/concursuri`. The studio's list there shows only the Ploiești pavilion; the page of the Chișinău monument is in its own project archive (`?post_type=contests`) and opens normally
   - consultanta: `/proiecte/consultanta`
 - ECHIPA: `/echipa`
 - CONTACT: `/contact`, the highlighted button
@@ -40,6 +40,7 @@ Every project page links to its page on the official site. There, some addresses
 
 ## For the next site
 
+- A group inside a dropdown needs its own indent in the phone list (`.sm-group > ul`), or the items after it look like part of it.
 - Pictures with white margins need no cropped copy: `crop` in the media file names the part to show and `src/components/Picture.tsx` scales the linked file with CSS, also to a fixed ratio.
 - `Photos.tsx` with `.photos` in `globals.css` sets pictures of any shape in rows of equal height, uncut (`flex: var(--r) 1 calc(var(--r) * var(--h))`).
 - `src/data` sorts ids as text. Use ids of equal length (101, 102, …).

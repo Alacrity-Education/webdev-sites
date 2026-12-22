@@ -51,7 +51,7 @@ export const Md: React.FC<{ children: string }> = ({ children }) => {
 export const Paragraphs: React.FC<{ text?: string[] }> = ({ text }) => (
   <>
     {text?.map((p, i) => (
-      <p key={i}>
+      <p className={p.startsWith('**De completat:**') ? 'todo todo-line' : undefined} key={i}>
         <Md>{p}</Md>
       </p>
     ))}

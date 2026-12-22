@@ -45,7 +45,7 @@ export async function ProjectPage({ project: p }: { project: Project }) {
       <PageHead title={p.title} parents={[{ label: 'Proiecte', href: '/proiecte' }, { label: kind.label, href: kind.href }]} />
       <section className="wrap project">
         <div className="project-text">
-          {p.text.length > 0 ? <Paragraphs text={p.text} /> : <p>Studioul publică pentru acest proiect doar datele tehnice și desenele de mai jos.</p>}
+          {p.text.length > 0 ? <Paragraphs text={p.text} /> : <p>Studioul publică pentru acest proiect doar datele tehnice și imaginile de mai jos.</p>}
           {p.note && <p className="source">{joined(p.note)}</p>}
           {p.images.length === 1 && <Photos images={p.images} />}
         </div>
