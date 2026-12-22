@@ -1,0 +1,35 @@
+{
+  "id": 5,
+  "slug": "teatru-de-papusi",
+  "title": "Teatru de păpuși",
+  "meta": {
+    "description": "Atelierul de păpuși al Ansamblului Artistic „Ciprian Porumbescu” din Suceava: actrițele, păpușile și fotografii."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Teatru de păpuși",
+      "lead": "Cinci artiste și personajele lor: lupul și purcelușii, fetița cu scufie roșie, ursul, caprele, cocoșul.",
+      "image": {
+        "$ref": "media/7"
+      }
+    },
+    {
+      "blockType": "people",
+      "id": "actori",
+      "title": "Actori",
+      "group": "papusari",
+      "era": "azi"
+    },
+    {
+      "blockType": "placeholder",
+      "text": "titlurile spectacolelor, vârsta recomandată, programul reprezentațiilor și rezervările. De confirmat și componența actuală; numele sunt cele publicate în 2020."
+    },
+    {
+      "blockType": "galleries",
+      "slugs": [
+        "papusi"
+      ]
+    }
+  ]
+}

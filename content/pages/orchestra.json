@@ -1,0 +1,87 @@
+{
+  "id": 3,
+  "slug": "orchestra",
+  "title": "Orchestră",
+  "meta": {
+    "description": "Orchestra Ansamblului Artistic „Ciprian Porumbescu”: dirijori, soliști vocali și soliști instrumentiști, de azi și de ieri."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Orchestră",
+      "lead": "Dirijorii, soliștii vocali și soliștii instrumentiști ai ansamblului. Soliștii vocali de azi au fiecare pagina lor.",
+      "image": {
+        "$ref": "media/3"
+      },
+      "jump": [
+        {
+          "label": "Dirijori",
+          "href": "#dirijori"
+        },
+        {
+          "label": "Soliști vocali",
+          "href": "#solisti-vocali"
+        },
+        {
+          "label": "Soliști instrumentiști",
+          "href": "#solisti-instrumentisti"
+        },
+        {
+          "label": "Ansamblul de ieri",
+          "href": "#ansamblul-de-ieri"
+        }
+      ]
+    },
+    {
+      "blockType": "people",
+      "id": "dirijori",
+      "title": "Dirijori",
+      "group": "dirijori",
+      "era": "azi"
+    },
+    {
+      "blockType": "people",
+      "id": "solisti-vocali",
+      "title": "Soliști vocali",
+      "group": "vocali",
+      "era": "azi"
+    },
+    {
+      "blockType": "people",
+      "id": "solisti-instrumentisti",
+      "title": "Soliști instrumentiști",
+      "group": "instrumentisti",
+      "era": "azi"
+    },
+    {
+      "blockType": "placeholder",
+      "text": "de confirmat componența actuală. Numele și fotografiile sunt cele publicate pe site-⁠ul oficial în 2020."
+    },
+    {
+      "blockType": "people",
+      "id": "ansamblul-de-ieri",
+      "title": "Ansamblul de ieri: dirijori",
+      "intro": "Artiști care au făcut istoria ansamblului.",
+      "group": "dirijori",
+      "era": "ieri"
+    },
+    {
+      "blockType": "people",
+      "id": "solisti-vocali-ieri",
+      "title": "Ansamblul de ieri: soliști vocali",
+      "group": "vocali",
+      "era": "ieri"
+    },
+    {
+      "blockType": "people",
+      "id": "solisti-instrumentisti-ieri",
+      "title": "Ansamblul de ieri: soliști instrumentiști",
+      "group": "instrumentisti",
+      "era": "ieri"
+    },
+    {
+      "blockType": "placeholder",
+      "text": "fotografii pentru Gertrude Macovei, Aurel Tudose, Traian Straton, Gheorghe Nuțu și Nicolae Pășnicuțu."
+    }
+  ]
+}

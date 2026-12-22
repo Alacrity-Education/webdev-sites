@@ -1,0 +1,62 @@
+{
+  "id": 8,
+  "slug": "foto",
+  "title": "Foto",
+  "meta": {
+    "description": "Fotografii cu Ansamblul Artistic „Ciprian Porumbescu”: spectacole, ședințe foto, fotografii și afișe vechi."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Foto",
+      "lead": "O selecție din fotografiile publicate de ansamblu: spectacole, ședințe foto și arhivă.",
+      "jump": [
+        {
+          "label": "Spectacole",
+          "href": "#spectacole"
+        },
+        {
+          "label": "Ședințe foto",
+          "href": "#sedinte-foto"
+        },
+        {
+          "label": "Ansamblul printre amintiri",
+          "href": "#printre-amintiri"
+        }
+      ]
+    },
+    {
+      "blockType": "galleries",
+      "id": "spectacole",
+      "title": "Spectacole",
+      "slugs": [
+        "dor-de-viata",
+        "urare-2019",
+        "varietati-2018",
+        "crai-nou",
+        "generatii-2017",
+        "cernauti-2017",
+        "aniversar-55"
+      ]
+    },
+    {
+      "blockType": "galleries",
+      "id": "sedinte-foto",
+      "title": "Ședințe foto",
+      "slugs": [
+        "iarna",
+        "vama-2016",
+        "sadova"
+      ]
+    },
+    {
+      "blockType": "galleries",
+      "id": "printre-amintiri",
+      "title": "Ansamblul printre amintiri",
+      "slugs": [
+        "arhiva",
+        "afise"
+      ]
+    }
+  ]
+}
