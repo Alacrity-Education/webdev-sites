@@ -1,0 +1,52 @@
+{
+  "id": 1,
+  "order": 1,
+  "slug": "biroul-de-inscriere",
+  "name": "Biroul de Înscriere",
+  "place": {
+    "$ref": "places/1"
+  },
+  "where": "parterul clădirii noi",
+  "image": {
+    "$ref": "media/4"
+  },
+  "summary": "Aici se face permisul și se deschide contul online. De la parterul clădirii noi se ajunge în toate celelalte secții.",
+  "body": [
+    "Biroul de Înscriere eliberează permisul de intrare, un card cu tehnologie RFID, după semnarea contractului de împrumut. Permisul este valabil 5 ani și se vizează în fiecare an.",
+    "Condițiile și prețul sunt pe pagina [Obține permis](/obtine-permis)."
+  ],
+  "free": [
+    "Îndrumare și asistență de specialitate",
+    "Prelungirea termenului documentelor împrumutate",
+    "Vizarea anuală a permisului",
+    "Înscrieri la activitățile organizate de bibliotecă",
+    "Acces la internet pentru public"
+  ],
+  "paid": [
+    "Eliberarea permisului sau a unui duplicat",
+    "Laminarea documentelor",
+    "Culegere de text",
+    "Copiere, listare pe diferite formate, scanare",
+    "Inscripționare CD/DVD, pe discul adus de solicitant"
+  ],
+  "features": [
+    {
+      "title": "Contul online",
+      "text": [
+        "Dați bibliotecarului o adresă de e-mail la înscriere și primiți un cont în catalogul online. Cu el puteți:"
+      ],
+      "list": [
+        "să verificați cărțile pe care le aveți împrumutate",
+        "să rezervați cărți și să prelungiți termenul",
+        "să primiți notificări despre întârzieri și alte înștiințări",
+        "să scrieți recenzii și recomandări"
+      ]
+    },
+    {
+      "title": "Stația de auto-împrumut „Panait”",
+      "text": [
+        "La stația de auto-împrumut verificați dacă o carte este disponibilă, o încărcați singur în cont sau o returnați, fără ajutorul unui bibliotecar. Sunt două: una la Împrumut pentru adulți și una la parterul clădirii noi."
+      ]
+    }
+  ]
+}

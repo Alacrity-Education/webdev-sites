@@ -1,0 +1,102 @@
+{
+  "id": 2,
+  "slug": "catalogul-online",
+  "title": "Catalogul online",
+  "meta": {
+    "description": "Căutați în toate colecțiile bibliotecii și folosiți contul online pentru prelungiri și rezervări."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Catalogul online",
+      "lead": "Toate colecțiile disponibile pentru public, într-un singur loc. Aflați de acasă dacă o carte este la raft sau împrumutată și din ce secție o puteți lua.",
+      "links": [
+        {
+          "label": "Deschide catalogul",
+          "href": "https://toread.bjbraila.ro/opac"
+        },
+        {
+          "label": "Formular de împrumut",
+          "href": "https://docs.google.com/forms/d/1wGXMTSiORvO6QLbiwCri-EZc9iZYoqDlYk9lbB9LH9w/viewform"
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "title": "Căutare și cont",
+      "id": "cont",
+      "items": [
+        {
+          "title": "Pentru căutare nu vă trebuie cont",
+          "text": [
+            "Căutați o carte, o revistă sau un document electronic direct în [catalog](https://toread.bjbraila.ro/opac). Nu este nevoie să vă logați și nici să veniți la sediu."
+          ]
+        },
+        {
+          "title": "Cu un cont online puteți",
+          "list": [
+            "să verificați cărțile împrumutate",
+            "să prelungiți termenul de restituire",
+            "să rezervați cărți",
+            "să primiți notificări despre întârzieri",
+            "să scrieți recenzii"
+          ]
+        },
+        {
+          "title": "Cum obțineți contul",
+          "text": [
+            "Declarați o adresă de e-mail validă la înscrierea la bibliotecă. Numele de utilizator este trecut în contract, iar bibliotecarul vă explică prima logare.",
+            "Schimbați parola după ce intrați prima dată în cont. Butonul „Intră în cont” este în dreapta sus în pagina catalogului."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "title": "Ce se împrumută cel mai mult",
+      "columns": [
+        "Domeniu",
+        "Din împrumuturi"
+      ],
+      "prices": true,
+      "groups": [
+        {
+          "rows": [
+            [
+              "Literatură",
+              "61%"
+            ],
+            [
+              "Artă",
+              "10%"
+            ],
+            [
+              "Generalități",
+              "6%"
+            ],
+            [
+              "Științe sociale",
+              "6%"
+            ],
+            [
+              "Filosofie",
+              "4%"
+            ],
+            [
+              "Științe aplicate",
+              "4%"
+            ],
+            [
+              "Altele",
+              "9%"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "perioada la care se referă procentele de mai sus."
+    }
+  ]
+}
