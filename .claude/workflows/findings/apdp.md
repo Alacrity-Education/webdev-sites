@@ -41,7 +41,7 @@ The English pages follow the English menu of the original. Awards, training, cer
 
 ## Placeholders
 
-- Enrolment form, statute, admission conditions, membership fee.
+- Enrolment form, statute, admission conditions. (The fee is published: 120 lei individuals, 60 lei students, decision of 4 April 2025; 2,000 lei per collective unit, budget for 2026.)
 - Text of the 2026 congress resolution and number of participants.
 - Programme for 2027 and date of the next General Assembly.
 - Regulation of the awards.
@@ -51,6 +51,7 @@ The English pages follow the English menu of the original. Awards, training, cer
 
 ## For the next site
 
+- Before calling a fact missing, read every page and annex of the scanned decisions. `pdftoppm -r 200 -gray` and `tesseract` are enough to search them; the membership fee was found this way.
 - Awards, the programme and the election results were only in scanned PDFs: read as pictures.
 - Two languages with one shared `Shell.tsx`, route groups `(ro)` and `(en)`, and `global-not-found.tsx`. Each page file has `other`, the address of its pair; the language switch reads all pairs.
 - Interface words inside shared blocks come from the small client component `T` (reads the address), so server blocks need no language argument.
