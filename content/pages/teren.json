@@ -1,0 +1,130 @@
+{
+  "id": 4,
+  "slug": "teren",
+  "title": "Teren",
+  "_status": "published",
+  "meta": {
+    "title": "Teren",
+    "description": "Terenul Transilvania Golf Club din Sânpaul: TGC Front Nine cu 9 cupe, Academy Course cu 6 cupe, Driving Range și zonă de antrenament."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Terenul",
+      "lead": "15 cupe între dealurile de la Sânpaul: 9 pe TGC Front Nine și 6 pe Sandra’s Academy Course."
+    },
+    {
+      "blockType": "holes",
+      "heading": "Cupele",
+      "groups": [
+        {
+          "title": "TGC Front Nine",
+          "count": 9,
+          "status": "9 cupe, finalizate în toamna anului 2012"
+        },
+        {
+          "title": "Sandra’s Academy Course",
+          "count": 6,
+          "status": "6 cupe, finalizate în iulie 2012"
+        },
+        {
+          "title": "TGC Back Nine",
+          "count": 9,
+          "status": "9 cupe planificate, cu lucrări care încep când numărul jucătorilor o justifică",
+          "planned": true
+        }
+      ],
+      "missing": "par, lungimea fiecărei cupe și scorecard-ul"
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "plain": true,
+      "heading": "Planul terenului",
+      "image": {
+        "$ref": "media/16"
+      },
+      "caption": "Planul publicat de club. Arată și zone planificate, cum este TGC Back Nine.",
+      "body": [
+        "Clubhouse-ul este în centru. TGC Front Nine se întinde spre sud, iar Sandra’s Academy Course și Driving Range sunt spre est.",
+        "Partea de nord este rezervată pentru TGC Back Nine. Pagina „Teren” a clubului o numește în construcție, iar pagina „Club” spune că lucrările sunt planificate. Aici am folosit a doua formulare.",
+        "În ianuarie 2011, clubul a luat în concesiune 90 ha pentru terenul de golf."
+      ]
+    },
+    {
+      "blockType": "rows",
+      "heading": "Antrenament și servicii",
+      "items": [
+        {
+          "title": "Driving Range",
+          "body": [
+            "Pentru încălzire înainte de joc și pentru antrenament. Mingile de antrenament se oferă la cerere."
+          ]
+        },
+        {
+          "title": "Practice Area",
+          "body": [
+            "Zonă pentru jocul scurt, cu putting green și bunker cu nisip."
+          ]
+        },
+        {
+          "title": "Clubhouse",
+          "body": [
+            "Cu magazin de golf și zonă de petreceri (Party Area)."
+          ]
+        },
+        {
+          "title": "Cazare",
+          "body": [
+            "Clubul oferă pachete de cazare pe teren, la cerere, prin telefon."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Facilități și tarife",
+          "href": "/facilitati"
+        },
+        {
+          "label": "Cum ajungeți",
+          "href": "/contact#harta"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "tint": true,
+      "heading": "Fotografii de pe teren",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        }
+      ],
+      "links": [
+        {
+          "label": "Toată galeria",
+          "href": "/galerie"
+        }
+      ]
+    },
+    {
+      "blockType": "source",
+      "text": "Sursa: [transilvaniagolf.ro/teren.php](https://transilvaniagolf.ro/teren.php), [transilvaniagolf.ro/club.php](https://transilvaniagolf.ro/club.php), [transilvaniagolf.ro/facilitati.php](https://transilvaniagolf.ro/facilitati.php), [transilvaniagolf.ro/evenimente.php](https://transilvaniagolf.ro/evenimente.php). Citit la 22 decembrie 2026."
+    }
+  ]
+}

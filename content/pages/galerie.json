@@ -1,0 +1,79 @@
+{
+  "id": 9,
+  "slug": "galerie",
+  "title": "Galerie",
+  "_status": "published",
+  "meta": {
+    "title": "Galerie",
+    "description": "Fotografii de la Transilvania Golf Club: terenul, clubhouse-ul, magazinul și împrejurimile din Sânpaul."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Galerie",
+      "lead": "Terenul, clubhouse-ul și împrejurimile, în fotografiile publicate de club."
+    },
+    {
+      "blockType": "gallery",
+      "heading": "Terenul",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/3"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "tint": true,
+      "heading": "Clubhouse și împrejurimi",
+      "images": [
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/15"
+        },
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/14"
+        }
+      ]
+    },
+    {
+      "blockType": "source",
+      "text": "Sursa: [transilvaniagolf.ro/index.php](https://transilvaniagolf.ro/index.php). Citit la 22 decembrie 2026."
+    }
+  ]
+}
