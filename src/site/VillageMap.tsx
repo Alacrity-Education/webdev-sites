@@ -16,7 +16,7 @@ export async function VillageMap({ places }: { places?: boolean }) {
         <svg
           viewBox={`0 0 ${m.width} ${m.height}`}
           role="img"
-          aria-label={`Harta României cu ${m.places.length} de localități din ${counties.length - 1} județe și din București, în care a jucat Cultură’n Șură`}
+          aria-label={`Harta României cu ${m.places.length} localități din ${counties.length - 1} județe și din București, în care a jucat Cultură’n Șură`}
         >
           <image href="/harta-judete.svg" width={m.width} height={m.height} />
           {m.places.map((p) => (
