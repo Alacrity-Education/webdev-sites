@@ -39,3 +39,4 @@ Official website: https://medsim-center.ro/ (read 22 December 2026, Romanian onl
 - `content/globals/specialties.json` with the blocks `specialties` (timetable with a filter by day) and `offer` (front page: practices and tests side by side).
 - `contact.mobile` in `lab.json`: more phone numbers; in texts `{{contact.mobile.0}}`, `{{contact.mobileTel.0}}`.
 - The site has its own button colour (`action`, `action-deep` in `theme`).
+- The check of 22 December 2026 kept phone numbers, hour ranges and dates on one line (`joined` in `Md.tsx`, `a[href^="tel:"]`); other sisters can copy it.

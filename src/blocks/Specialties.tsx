@@ -30,7 +30,7 @@ export const Offer: React.FC = async () => {
       <div className="offer">
         <div className="offer-side">
           <h2>Cabinete medicale</h2>
-          <p>Medici de specialitate, cu zile fixe de consultație.</p>
+          <p>Medici de specialitate și zilele de consultație publicate.</p>
           <ul className="offer-list">
             {(s.items ?? []).map((x) => (
               <li key={x.name}>

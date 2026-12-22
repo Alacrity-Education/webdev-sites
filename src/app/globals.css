@@ -35,7 +35,7 @@ p { text-wrap: pretty; }
 .lead { font-size: clamp(1.1875rem, 1.6vw, 1.375rem); line-height: 1.5; }
 .ext { font-size: .85em; }
 .line { display: block; }
-.nowrap { white-space: nowrap; }
+.nowrap, a[href^="tel:"] { white-space: nowrap; }
 .phone { display: table; padding-block: .1875rem; }
 .source { margin-top: 1.5rem; color: var(--muted); font-size: 1rem; }
 .source a { color: inherit; }
