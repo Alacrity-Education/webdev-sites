@@ -18,7 +18,8 @@ Source: https://traditiiclujene.ro/ , read on 22 December 2026. robots.txt allow
 | F-DE ▾ Info, Albume, Premiile | F-DE ▾ `/f-de`, `/f-de#albume`, `/f-de#premii` |
 | Despre noi ▾ Despre noi, Contact, Personal | Despre noi ▾ `/despre-noi`, `/contact`, `/despre-noi#personal` |
 | Despre noi ▾ Declarații, Legislație, Situații financiare, Achiziții | Despre noi ▾ sections of `/informatii-publice` |
-| Despre noi ▾ Politica de Confidențialitate, ARHIVA | Links to the official pages |
+| Despre noi ▾ Politica de Confidențialitate | Link to the official page |
+| Despre noi ▾ ARHIVA (2010–2020) | Not included; the owner has to confirm its address |
 | Footer: internal rules, organisation rules, code of ethics, E-consultare, open government centre | `/informatii-publice` |
 | Home slide „Căutăm voluntari” | „Ia parte” on the home page, link to the official page |
 
@@ -45,7 +46,7 @@ No upcoming event was published on 22 December 2026; the site says so and shows 
 ## Images
 
 - All photos, covers and posters are linked. The only copies are the emblem (`public/emblema.webp`) and the favicon.
-- Left out because a child or a young person can be recognised: covers of Brâul 3, 6, 9, 10, 11, 15, 16, of Cultura tradițională vol. II, Tineri folcloriști vol. 2 and one film. A plain red cover with the title stands in.
+- Left out because a child or a young person can be recognised: covers of Brâul 3, 6, 9, 10, 11, 15, 16, of Cultura tradițională vol. II, Tineri folcloriști vol. 2 and one film. A plain cover with the title stands in.
 - Three more covers (Cultura tradițională vol. I, Obiceiuri de iarnă, Aurel Ciceoan) also have the plain cover: small faces in a crowd, or a picture larger than a card needs.
 - Posters that show a child or list young performers by name are replaced by a card with the date. Young performers are not named in the texts either.
 - Church photos: Nicu Cherciu, credited on the pages.

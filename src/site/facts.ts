@@ -65,7 +65,6 @@ export const MENU: MenuItem[] = [
       { label: 'Situații financiare', href: '/informatii-publice#situatii-financiare' },
       { label: 'Achiziții publice', href: '/informatii-publice#achizitii' },
       ext('Politica de confidențialitate', '/despre-noi/privacy-policy/'),
-      ext('Arhiva 2010–2020', '/2010-2020/'),
     ],
   },
 ]
