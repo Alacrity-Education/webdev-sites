@@ -51,6 +51,8 @@ The original has a main bar with seven groups, a top bar and a left box that rep
 
 ## Where official pages differ
 
+The pages name the source and date used for hours, prices and the Băile Figa exhibition.
+
 | Subject | Used here | Also published |
 | --- | --- | --- |
 | Hours, Sfântu Gheorghe | 2026 schedule: Tue–Fri 10–17, Sat 10–14 | Informații utile: Mon–Fri 10–16, weekend by appointment |

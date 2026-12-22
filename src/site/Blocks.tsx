@@ -130,7 +130,7 @@ async function Fees() {
           ))}
         </dl>
         <p className="note">
-          În vigoare de la 1 martie 2026. <A href={fees.source}>Tabelul publicat de muzeu</A>
+          În vigoare de la 1 martie 2026. <A href={fees.source}>Tabelul publicat de muzeu</A> Înlocuiește tarifele de 6, 3 și 1,50 lei, rămase pe pagina „Informații utile”.
         </p>
       </div>
       <div>
