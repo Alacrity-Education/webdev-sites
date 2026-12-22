@@ -11,6 +11,7 @@
   --green-deep: #074a21;
   --line: #ded8d2;
   --radius: 4px;
+  --bar: 5.25rem;
   --gap: clamp(3.25rem, 6.5vw, 5.5rem);
   --head: var(--f-head), 'Arial Narrow', sans-serif;
 }
@@ -196,7 +197,7 @@ main > * + .todo-wrap {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  min-height: 5.25rem;
+  min-height: var(--bar);
 }
 .brand {
   display: flex;
@@ -235,8 +236,8 @@ main > * + .todo-wrap {
   }
 }
 @media (max-width: 24rem) {
-  .header-row {
-    min-height: 4.5rem;
+  :root {
+    --bar: 4.5rem;
   }
   .brand {
     gap: 0.5rem;
@@ -281,7 +282,7 @@ main > * + .todo-wrap {
 }
 .hero h1 {
   color: var(--white);
-  font-size: clamp(1.75rem, 10vw, 3.75rem);
+  font-size: clamp(1.625rem, 9.2vw, 3.75rem);
 }
 .hero .lead {
   margin-top: 0.5rem;
@@ -488,7 +489,7 @@ img.cover,
 /* Stays in view while the list scrolls under it. */
 .player-bar[data-on] {
   position: sticky;
-  top: 5.25rem;
+  top: var(--bar);
   z-index: 1;
   padding-top: 0.6rem;
   background: var(--white);
@@ -955,6 +956,7 @@ img.cover,
   text-align: center;
 }
 .lightbox figcaption span {
+  display: block;
   color: #d9c9c5;
 }
 .lightbox-buttons {

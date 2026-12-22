@@ -249,12 +249,13 @@ export function Timeline(p: {
 
 export function Quotes(p: {
   title: string
+  intro?: string
   id?: string
   items: { text: string; name: string; role: string }[]
 }) {
   return (
     <section className="wrap" id={p.id}>
-      <Head title={p.title} />
+      <Head intro={p.intro} title={p.title} />
       <div className="quotes">
         {p.items.map((q) => (
           <figure key={q.name}>

@@ -49,3 +49,5 @@ Parent institution, with the current announcements: https://centrulculturalbucov
 - `tools/crawl.mjs` asks for three linked photos at a time. To keep to one request per second, use a copy that asks for one at a time.
 - For screenshots, answer photo requests from local copies (Playwright `route`), so tests do not load the source site.
 - Put the word joiner (U+2060) only in visible text: inside a `[text](url)` address it breaks the link, and only `crawl.mjs` shows it.
+- Read the crowd and the first row on stage at full size before using a photo: in small thumbnails, children in an audience or a guest group are easy to miss. One stage photo is kept as a cropped copy in `public/images/` for this reason, with the photographer named in the caption because the crop removes his mark.
+- A sticky bar under the header needs the header's height as a variable (`--bar`), because the header is lower on phones.
