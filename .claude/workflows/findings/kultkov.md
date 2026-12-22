@@ -57,5 +57,5 @@ English: Current, About us (About the institute, Fields) and Publications are ke
 - Before saying that an item exists in one language only, read the news lists of every language: the same event can have another title and date there. Two items were found this way (Perkő 2025 and the workshop of 2025).
 - `LangSwitch.tsx` shows a missing version lighter and says so. The `others` block lists news of the other languages with a language label.
 - `EventList.tsx` writes "ended" only for events with a later report; for the others it says that the date has passed.
-- The member lists of ensembles hold private phone numbers: only names and towns are shown, with a link to the official page.
+- Ensembles are listed with name and town only.
 - The emblem was traced from the vector PDF on the Logó page: `pdftoppm` at a high resolution, crop, `potrace`.
