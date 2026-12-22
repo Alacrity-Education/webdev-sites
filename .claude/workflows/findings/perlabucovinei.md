@@ -1,7 +1,7 @@
 # perlabucovinei
 
 Redesign proposal for Pensiunea Perla Bucovinei, Voroneț, Gura Humorului, https://perlabucovinei.ro/. Romanian. Ten pages.
-Sister of `hotelmaxim`: same code, own menu, colours, font (Cabin) and first screen (photo on the left, red panel on the right).
+Sister of `hotelmaxim`: same code, own menu, colours, font (Cabin) and first screen (cream, title across the top, photo 39 at its own size, text in a narrow column).
 
 ## What was read, 22 December 2026
 
@@ -19,11 +19,11 @@ Read: home, Locatie, Servicii, Tarife, Galerie, Obiective, Contact, Rezervari, C
 | GALERIE | `/galerie`: `#exterior`, `#interior`, `#restaurant`, `#camere`, `#filme`; link to the full gallery |
 | OBIECTIVE | `/obiective`: `#voronet`, `#humor` |
 | CONTACT | `/contact`; the message form is a link to the official page |
-| Rezervari (side button) | `/rezervari`, the one highlighted button; leads to the pension's own booking page, phones and e-mail |
+| Rezervari (side button) | `/rezervari`, the one highlighted button; leads to the pension's own booking page and phones, the two ways its rates page names |
 | Offertă Specială (side button), three offer links | `/oferte`, one section per offer; cards on the home page and on `/tarife` |
 | Carte de Oaspeti (side button) | `/carte-de-oaspeti` (footer): four dated messages without names |
 | PROIECT POR, Prezentare proiect POR | footer, links to the documents |
-| Abonare Newsletter (side button), Facebook box | left out: the addresses could not be checked |
+| Abonare Newsletter (side button), Facebook box | footer, external links with the addresses from the official pages; neither was opened |
 
 The original menu has no groups, so this one is flat too.
 
@@ -36,12 +36,14 @@ Not published either, and said in the text: the date of the rate table, rates fo
 
 ## Choices to know
 
-- Capacity: the home page says 10 rooms, the rates page 12 double rooms and one apartment (30 places). The rates page is used; `/tarife` says so.
+- Capacity: the home page says 10 rooms, the rates page 12 double rooms and one apartment (30 places). The rates page is used. Ask the firm.
 - Apartment: the Christmas offer lists a double bed in the living room, the New Year one does not. `/tarife` says so.
 - Voroneț monastery is 300 m away according to the autumn 2026 offer; the location page says "in the immediate vicinity".
 - Distances: the text of the location page gives one range for the painted monasteries, its table gives one figure for each. The table is used.
 - Prices and hours from the undated rates page carry a request to phone first on every page that repeats them.
 - The indoor pool at Ariniș has two different sizes in the sources, so its size is left out.
+- E-mail: on the official pages the address stands only in a script. It is on `/contact` and in the footer, not offered for booking. Ask the firm whether they read it.
+- Dish photos 54 to 56 are 868 x 327 banners that cut the plates, so they are not shown. Ask for the full photos.
 - Four stars: stated by the pension on its pages, in its logo and in its offers.
 - The logo is traced from the published file. Its small third line is left out because it cannot be read at this size.
 - `og.jpg` uses photo 39, which carries no photographer's credit. Photos with a credit are never cropped at that edge in a file of ours.

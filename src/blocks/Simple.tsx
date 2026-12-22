@@ -54,10 +54,9 @@ export const Split = async ({
   )
 }
 
-/** `wide` keeps the shape of panoramic photos. */
-export const Gallery = ({ images, wide, lang, ...section }: Props & { images: Media[]; wide?: boolean }) => (
+export const Gallery = ({ images, lang, ...section }: Props & { images: Media[] }) => (
   <Section lang={lang} {...section}>
-    <Photos images={images} lang={lang} wide={wide} />
+    <Photos images={images} lang={lang} />
   </Section>
 )
 
@@ -229,14 +228,13 @@ export const Quotes = ({
   </Section>
 )
 
-/** The ways to book that the organisation has today: its own form, phone, e-mail. Never a form of ours. */
+/** The ways to book that the organisation has today: its own booking page and phone. Never a form of ours. */
 export const Booking = async ({
   form,
   phoneText,
-  emailText,
   lang,
   ...section
-}: Props & { form: { title: string; body: string[]; action: Action }; phoneText: string; emailText: string }) => {
+}: Props & { form: { title: string; body: string[]; action: Action }; phoneText: string }) => {
   const site = await getSite(lang)
   const t = UI[lang]
   return (
@@ -253,15 +251,6 @@ export const Booking = async ({
           <h2>{t.phones}</h2>
           <p>{phoneText}</p>
           <Phones phones={site.phones} />
-        </div>
-        <div>
-          <h2>{t.email}</h2>
-          <p>{emailText}</p>
-          <p>
-            <a className="mail" href={`mailto:${site.email}`}>
-              {site.email}
-            </a>
-          </p>
         </div>
       </div>
     </Section>

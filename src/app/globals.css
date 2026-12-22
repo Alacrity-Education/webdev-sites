@@ -1,7 +1,7 @@
-/* Red and cream come from the pension's logo; the dark red is the bar of its website. */
+/* Red and cream come from the pension's logo, the burgundy is the main colour of its website. */
 :root {
-  --dark: #590606; /* footer */
-  --brand: #98140b; /* first screen, headings, links, buttons */
+  --deep: #4a1717; /* headings, first screen, footer */
+  --brand: #98140b; /* links and buttons */
   --brand-dark: #6f0d06;
   --ink: #2f2320;
   --soft: #675853;
@@ -16,7 +16,7 @@ html { scroll-padding-top: calc(var(--bar) + 1rem); -webkit-text-size-adjust: 10
 body { margin: 0; font: 400 1.125rem/1.6 var(--font), system-ui, sans-serif; color: var(--ink); background: #fff; }
 h1, h2, p, ul, dl, dd, blockquote { margin: 0; padding: 0; }
 ul { list-style: none; }
-h1, h2 { color: var(--brand); font-weight: 700; line-height: 1.15; text-wrap: balance; }
+h1, h2 { color: var(--deep); font-weight: 700; line-height: 1.15; text-wrap: balance; }
 h1 { font-size: clamp(2.1rem, 1.5rem + 2.4vw, 3.25rem); letter-spacing: -0.015em; }
 h2 { font-size: clamp(1.6rem, 1.35rem + 1vw, 2.125rem); letter-spacing: -0.005em; }
 p { text-wrap: pretty; }
@@ -64,29 +64,14 @@ a:hover { text-decoration-thickness: 2px; }
 .picture { display: block; overflow: hidden; aspect-ratio: 3 / 2; background: var(--line); }
 .picture img { width: 100%; height: 100%; object-fit: cover; }
 
-/* First screen */
-.hero { display: grid; grid-template-columns: minmax(0, 1fr); background: var(--brand); color: #fff; }
-.hero h1 { color: #fff; }
-.hero-text { padding: 2.25rem 1.25rem 2.75rem; }
-.hero-text > * + * { margin-top: 1.25rem; }
-.hero .buttons { margin-top: 2rem; }
-.hero .button:not(.button-line) { border-color: #fff; background: #fff; color: var(--brand); }
-.hero .button-line { border-color: #fff; background: transparent; color: #fff; }
-.hero .button:hover { border-color: var(--tint); background: var(--tint); color: var(--brand-dark); }
-.hero :focus-visible { outline-color: #fff; }
-.hero-photo { order: -1; }
-@media (min-width: 56rem) {
-  .hero { grid-template-columns: minmax(0, 58%) minmax(0, 1fr); }
-  .hero-text { align-self: center; padding: 3rem max(1.25rem, (100vw - 90rem) / 2) 3rem clamp(2rem, 4vw, 4rem); }
-  .hero-photo { aspect-ratio: auto; height: 100%; min-height: min(38.6vw, 38rem); }
-}
-/* Less text height here, so that the photo keeps its shape */
-@media (min-width: 56rem) and (max-width: 73.74rem) {
-  .hero-text { padding: 1.5rem 1.25rem 1.5rem 2rem; }
-  .hero-text > * + * { margin-top: 0.85rem; }
-  .hero .buttons { margin-top: 1.25rem; }
-  .hero h1 { font-size: 2.25rem; }
-  .hero .lead { font-size: 1.125rem; }
+/* First screen: the photo is 800 px wide and is never enlarged */
+.hero { padding-block: clamp(1.75rem, 1.25rem + 2vw, 3rem) clamp(2.5rem, 2rem + 2vw, 3.5rem); background: var(--cream); color: var(--deep); }
+.hero .wrap { display: grid; grid-template-columns: minmax(0, 50rem); gap: 1.5rem clamp(1.75rem, 4vw, 3rem); }
+.hero-text > * + * { margin-top: 1.5rem; }
+@media (min-width: 52rem) {
+  .hero .wrap { grid-template-columns: minmax(0, 50rem) minmax(15rem, 1fr); }
+  .hero h1 { grid-column: 1 / -1; }
+  .hero-text { align-self: end; }
 }
 
 /* Sections */
@@ -141,7 +126,7 @@ h2 + .intro { margin-top: 0.75rem; }
 }
 
 /* Dated offers */
-h3 { margin: 0; color: var(--brand); font-size: 1.375rem; font-weight: 700; line-height: 1.25; }
+h3 { margin: 0; color: var(--deep); font-size: 1.375rem; font-weight: 700; line-height: 1.25; }
 .offers { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
 .intro + .offers { margin-top: 1.5rem; }
 .offers li { display: flex; flex-direction: column; gap: 0.6rem; padding: 1.5rem; border: 1px solid var(--line); border-radius: 4px; background: #fff; }
@@ -183,8 +168,6 @@ h3 { margin: 0; color: var(--brand); font-size: 1.375rem; font-weight: 700; line
 
 .photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(0.5rem, 1.5vw, 1.25rem); }
 .photos a { display: block; }
-.photos-wide { grid-template-columns: minmax(0, 1fr); }
-.photos-wide .picture { aspect-ratio: 868 / 327; }
 @media (min-width: 52rem) { .photos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .viewer { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: clamp(0.5rem, 2vw, 2rem); border: 0; background: none; color: var(--ink); }
 .viewer[open] { display: grid; place-items: safe center; overflow: auto; }
@@ -215,15 +198,14 @@ h3 { margin: 0; color: var(--brand); font-size: 1.375rem; font-weight: 700; line
 .booking > div > * + * { margin-top: 0.85rem; }
 .booking-main { padding: 1.5rem; background: var(--tint); }
 .booking .buttons { margin-top: 1.4rem; }
-@media (min-width: 40rem) { .booking { grid-template-columns: repeat(2, minmax(0, 1fr)); } .booking-main { grid-column: 1 / -1; padding: 2rem; } }
-@media (min-width: 64rem) { .booking { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr); } .booking-main { grid-column: auto; } .booking > div:not(.booking-main) { padding-top: 2rem; } }
+@media (min-width: 40rem) { .booking { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } .booking-main { padding: 2rem; } .booking > div:not(.booking-main) { padding-top: 2rem; } }
 
 .gap-band { padding-bottom: clamp(2.75rem, 2rem + 3vw, 5rem); }
 .section:has(+ .gap-band) { padding-bottom: 2rem; }
 .gap { max-width: 48rem; padding: 1rem 1.25rem; border: 2px dashed #a06a00; background: #fffaf0; }
 
 /* Footer */
-.site-footer { padding-block: 3rem 2rem; background: var(--dark); color: #fff; font-size: 1.0625rem; }
+.site-footer { padding-block: 3rem 2rem; background: var(--deep); color: #fff; font-size: 1.0625rem; }
 .site-footer :is(a, h2) { color: #fff; }
 .site-footer :focus-visible { outline-color: #fff; }
 .site-footer h2 { margin-bottom: 0.35rem; font-size: 1.0625rem; letter-spacing: 0; }

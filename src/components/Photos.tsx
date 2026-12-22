@@ -5,7 +5,7 @@ import type { Lang, Media } from '@/types'
 import { Picture } from './ui'
 
 /** A grid of photos. Each opens in a dialog with previous and next; without JavaScript it is a plain link. */
-export const Photos: React.FC<{ images: Media[]; lang: Lang; wide?: boolean }> = ({ images, lang, wide }) => {
+export const Photos: React.FC<{ images: Media[]; lang: Lang }> = ({ images, lang }) => {
   const [at, setAt] = useState<number | null>(null)
   const dialog = useRef<HTMLDialogElement>(null)
   const open = at !== null
@@ -18,7 +18,7 @@ export const Photos: React.FC<{ images: Media[]; lang: Lang; wide?: boolean }> =
 
   return (
     <>
-      <ul className={wide ? 'photos photos-wide' : 'photos'}>
+      <ul className="photos">
         {images.map((p, i) => (
           <li key={p.id}>
             <a
