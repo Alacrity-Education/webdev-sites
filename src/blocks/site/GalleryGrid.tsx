@@ -24,11 +24,7 @@ export const GalleryGrid: React.FC<{ images: Img[]; name: string }> = ({ images,
             >
               <Photo
                 image={image}
-                sizes={
-                  i === 0
-                    ? '(min-width: 1240px) 1200px, 100vw'
-                    : '(min-width: 1240px) 600px, (min-width: 640px) 50vw, 100vw'
-                }
+                sizes="(min-width: 1240px) 600px, (min-width: 640px) 50vw, 100vw"
               />
               <span className="sr-only"> (mărește fotografia)</span>
             </button>

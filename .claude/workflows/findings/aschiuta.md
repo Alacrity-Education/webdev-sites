@@ -35,7 +35,8 @@ Home repeats the same hours as Program. Every page names its source and date; ho
 ## Pictures
 
 - Every gallery photo shows children. Only the top of one is used: a stage decoration with a paper sun and a rainbow, with nobody in it.
-  The three crops were checked at full size before the first commit.
+  The crop was checked at full size before the first commit. The gallery shows this one picture and asks for more;
+  with two or more pictures it becomes a grid that opens them larger.
 - The logo carries the name in white under the circle. Only the circle is used; the name is set as text.
 - The sun on the pages is the outline of that paper sun (`public/soare.svg`).
 

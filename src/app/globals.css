@@ -296,6 +296,59 @@ a:hover {
   }
 }
 
+/* Call button: the number from 480 px, only the receiver on narrower phones. */
+.site-header__call {
+  display: flex;
+  flex: none;
+  align-items: center;
+  align-self: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  margin-left: auto;
+  border-radius: var(--radius);
+  background: var(--blue);
+  color: var(--white);
+  font-weight: 600;
+  text-decoration: none;
+}
+@media (min-width: 480px) {
+  .site-header__call {
+    padding-inline: 1rem;
+  }
+}
+@media (max-width: 479.98px) {
+  .site-header__bar {
+    gap: 0.5rem;
+  }
+  .site-header__call span {
+    display: none;
+  }
+}
+@media (max-width: 359.98px) {
+  .site-header .sm-burger {
+    min-width: 4rem;
+  }
+  .site-header .sm-bars {
+    display: none;
+  }
+}
+@media (max-width: 379.98px) {
+  .site-header__logo {
+    gap: 0.5rem;
+    font-size: 1rem;
+  }
+  .site-header__logo img {
+    width: 2.75rem;
+  }
+}
+@media (min-width: 1280px) {
+  .site-header__call {
+    display: none;
+  }
+}
+
 /* Text beside a picture */
 .split {
   display: grid;
@@ -411,13 +464,6 @@ figcaption {
   aspect-ratio: 3 / 2;
   object-fit: cover;
   border-radius: var(--radius);
-}
-/* The whole decoration first, across the row; its two details under it. */
-.gallery li:first-child {
-  grid-column: 1 / -1;
-}
-.gallery li:first-child img {
-  aspect-ratio: 1858 / 560;
 }
 @media (min-width: 640px) {
   .gallery {
