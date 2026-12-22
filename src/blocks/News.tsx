@@ -6,7 +6,7 @@ import { formatDate } from '@/utilities/dates'
 import { Section, type SectionProps } from './Section'
 
 /**
- * Items from content/news that carry `tag`, newest first.
+ * Items from `news` in bar.json that carry `tag`, newest first.
  */
 export async function News({
   tag,

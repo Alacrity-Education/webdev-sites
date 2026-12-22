@@ -15,7 +15,7 @@
     {
       "blockType": "prose",
       "text": [
-        "Fiecare listă este un document PDF de pe site-ul oficial. În noiembrie 2026, lista pentru poliție acoperea și Parchetul de pe lângă Judecătoria Satu Mare. Lista pentru octombrie–decembrie 2026 apare în lunile anterioare cu mențiunea „Carei”."
+        "Fiecare listă este un document PDF de pe site-ul oficial. {{duty.note}}"
       ],
       "actions": [
         {
@@ -30,7 +30,7 @@
       "id": "curatori",
       "tone": "pale",
       "text": [
-        "Site-ul oficial menționează „Lista avocați curator special Satu Mare” și „Registrul național de asistență judiciară”.",
+        "{{curatorsNote}}",
         "Informații la secretariat, telefon [{{contact.phone}}]({{contact.phoneHref}})."
       ]
     },
@@ -55,6 +55,6 @@
     }
   ],
   "meta": {
-    "description": "Listele avocaților din oficiu din Satu Mare, Carei și Negrești-Oaș, pe luni, curatori speciali și asistență judiciară."
+    "description": "Listele avocaților din oficiu din {{duty.area}}, pe luni, curatori speciali și asistență judiciară."
   }
 }

@@ -27,7 +27,7 @@
             {
               "label": "Tabloul avocaților",
               "href": "/tabloul-avocatilor",
-              "text": "Avocați, stagiari și cabinete asociate, la 9 noiembrie 2026."
+              "text": "Avocați, stagiari și cabinete asociate, la {{register.dateText}}."
             },
             {
               "label": "Avocați de serviciu din oficiu",
@@ -42,7 +42,7 @@
             {
               "label": "Plângeri împotriva avocaților",
               "href": "/documente-utile#decizii",
-              "text": "Decizia din 10 iulie 2025 privind taxa de soluționare."
+              "text": "Decizia din {{documents.latestDecision}} privind taxa de soluționare."
             }
           ]
         },
@@ -57,7 +57,7 @@
             {
               "label": "Taxe și conturi",
               "href": "/documente-utile#taxe",
-              "text": "Conturile publicate în 2020; sumele se confirmă la secretariat."
+              "text": "Conturile publicate în {{documents.accountsYear}}; sumele se confirmă la secretariat."
             },
             {
               "label": "Formulare",
@@ -67,7 +67,7 @@
             {
               "label": "Casa de asigurări",
               "href": "/conducerea-baroului#casa-de-asigurari",
-              "text": "Consiliul de administrație al filialei Satu Mare."
+              "text": "Consiliul de administrație al filialei {{city}}."
             }
           ]
         }
@@ -95,6 +95,6 @@
     }
   ],
   "meta": {
-    "description": "Baroul Satu Mare: tabloul avocaților, avocați din oficiu, anunțuri, examene, documente și contact."
+    "description": "{{name}}: tabloul avocaților, avocați din oficiu, anunțuri, examene, documente și contact."
   }
 }

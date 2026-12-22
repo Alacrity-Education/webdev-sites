@@ -7,6 +7,12 @@ export const getBar = () => raw<Bar>('bar')
 
 /** Puts the bar's facts into the content: "{{contact.phone}}" becomes the value from bar.json. */
 const fill = (value: unknown, bar: Bar): unknown => {
+  // "{{documents.forms}}" alone in a string stands for that whole list.
+  const list = typeof value === 'string' && value.match(/^\{\{([\w.]+)\}\}$/)
+  if (list) {
+    const found = list[1].split('.').reduce<unknown>((o, k) => (o as Record<string, unknown> | undefined)?.[k], bar)
+    if (Array.isArray(found)) return fill(found, bar)
+  }
   if (typeof value === 'string')
     return value.replace(/\{\{([\w.]+)\}\}/g, (_, key: string) => {
       const found = key.split('.').reduce<unknown>((o, k) => (o as Record<string, unknown> | undefined)?.[k], bar)
@@ -26,4 +32,4 @@ export const getPage = async (slug: string) => (await getPages()).find((p) => p.
 export const getGlobal = async <T>(slug: string) => fill(await raw(slug), await getBar()) as T
 /** Newest first; items of the same day by `order`. */
 export const getNews = async (tag: string) =>
-  (await all<News>('news')).filter((n) => n.tags.includes(tag)).sort((a, b) => b.date.localeCompare(a.date) || a.order - b.order)
+  (fill((await getBar()).news, await getBar()) as News[]).filter((n) => n.tags.includes(tag)).sort((a, b) => b.date.localeCompare(a.date) || a.order - b.order)

@@ -40,6 +40,10 @@ export type Bar = {
   }
   council: Board
   insurance: Board
-  register: { date: string; docs: Doc[] }
-  duty: { archive: string; months: { month: string; lists: Doc[] }[] }
+  city: string
+  register: { date: string; dateText: string; docs: Doc[]; old: Doc[] }
+  documents: { decisions: Doc[]; accounts: Doc[]; forms: Doc[]; archive: Doc[]; latestDecision: string; accountsYear: string }
+  curatorsNote: string
+  news: News[]
+  duty: { archive: string; area: string; note: string; months: { month: string; lists: Doc[] }[] }
 }

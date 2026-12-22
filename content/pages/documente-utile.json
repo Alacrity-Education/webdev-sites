@@ -15,32 +15,15 @@
       "intro": [
         "Taxa pentru soluționarea plângerilor formulate împotriva avocaților."
       ],
-      "items": [
-        {
-          "title": "Decizia nr. 37 din 10 iulie 2025 privind taxa care se achită pentru soluționarea plângerilor formulate împotriva avocaților",
-          "href": "https://www.baroulsm.ro/images/documente/2025/principal/Decizia%20nr.37%20din%20%2010.07.2025%20-%20privind%20taxa%20care%20se%20achit%20pentru%20soluionarea%20plngerilor%20formulate%20mpotriva%20avocailor.pdf",
-          "meta": "PDF, 2025"
-        },
-        {
-          "title": "Decizia privind instituirea taxei pentru soluționarea plângerilor formulate împotriva avocaților din {{name}}",
-          "href": "https://www.baroulsm.ro/images/documente/2020/03/decizia16.pdf",
-          "meta": "PDF, 2020"
-        }
-      ]
+      "items": "{{documents.decisions}}"
     },
     {
       "blockType": "files",
       "title": "Taxe și conturi",
       "id": "taxe",
       "tone": "pale",
-      "items": [
-        {
-          "title": "Date plăți: conturi bancare",
-          "href": "https://www.baroulsm.ro/images/documente/2020/03/Conturi.pdf",
-          "meta": "PDF, 2020"
-        }
-      ],
-      "note": "Documentul este din 2020. Înainte de o plată, confirmați contul și suma la secretariat, telefon {{contact.phone}}."
+      "items": "{{documents.accounts}}",
+      "note": "Documentul este din {{documents.accountsYear}}. Înainte de o plată, confirmați contul și suma la secretariat, telefon {{contact.phone}}."
     },
     {
       "blockType": "placeholder",
@@ -52,28 +35,7 @@
       "blockType": "files",
       "title": "Formulare",
       "id": "formulare",
-      "items": [
-        {
-          "title": "Declarație venituri avocat 2020",
-          "href": "https://www.baroulsm.ro/images/documente/2020/03/venituri%202020.pdf",
-          "meta": "PDF, 2020"
-        },
-        {
-          "title": "Model de contract de asistență juridică",
-          "href": "https://www.baroulsm.ro/images/stories/documente/feb2012/Contract_de_Asistenta_juridica_-_MODEL.doc",
-          "meta": "DOC, 2012"
-        },
-        {
-          "title": "Model de împuternicire avocațială",
-          "href": "https://www.baroulsm.ro/images/stories/documente/feb2012/mputernicire_Avocatiala_-_MODEL.doc",
-          "meta": "DOC, 2012"
-        },
-        {
-          "title": "Model de cerere de primire în profesie cu scutire de examen",
-          "href": "https://www.baroulsm.ro/images/stories/cereregrad.jpg",
-          "meta": "imagine"
-        }
-      ],
+      "items": "{{documents.forms}}",
       "note": "Modelele sunt cele găsite pe site-ul oficial și pot fi depășite. Versiunile valabile se cer la secretariat."
     },
     {
@@ -96,31 +58,10 @@
     {
       "blockType": "files",
       "title": "Arhivă",
-      "items": [
-        {
-          "title": "Hotărârea Consiliului UNBR nr. 272/2017 privind onorariile minimale",
-          "href": "https://www.baroulsm.ro/images/documente/2017/09/Hotarare%20Consiliu%20272-2017_onorarii_minimale_comunicata.pdf",
-          "meta": "PDF, 2017"
-        },
-        {
-          "title": "Programe de master, Facultatea de Drept a Universității din București",
-          "href": "https://www.baroulsm.ro/images/documente/2014/07-2014/Afis_mastere_2014-2015.jpg",
-          "meta": "imagine, 2014–2015"
-        },
-        {
-          "title": "International Arbitration LLM Program",
-          "href": "https://www.baroulsm.ro/images/documente/2014/07-2014/ArbitrInternat2014-2015.jpg",
-          "meta": "imagine, 2014–2015"
-        },
-        {
-          "title": "Master francez",
-          "href": "https://www.baroulsm.ro/images/documente/2014/07-2014/Afis_master_francez.pdf",
-          "meta": "PDF, 2014"
-        }
-      ]
+      "items": "{{documents.archive}}"
     }
   ],
   "meta": {
-    "description": "Documentele Baroului Satu Mare: decizii, taxe, conturi, formulare și acte UNBR."
+    "description": "Documentele {{nameOf}}: decizii, taxe, conturi, formulare și acte UNBR."
   }
 }

@@ -5,7 +5,7 @@
   "_status": "published",
   "hero": {
     "title": "Tabloul avocaților",
-    "lead": "Listele publicate de {{name}}, cu data de 9 noiembrie 2026."
+    "lead": "Listele publicate de {{name}}, cu data de {{register.dateText}}."
   },
   "layout": [
     {
@@ -29,16 +29,10 @@
     {
       "blockType": "files",
       "title": "Versiune veche",
-      "items": [
-        {
-          "title": "Tabloul avocaților Satu Mare 2016",
-          "href": "https://www.baroulsm.ro/images/documente/TABLOUL%20AVOCATILOR%20SATU%20MARE%202016%201.xls.pdf",
-          "meta": "PDF, înlocuit de listele de mai sus"
-        }
-      ]
+      "items": "{{register.old}}"
     }
   ],
   "meta": {
-    "description": "Tabloul avocaților din Baroul Satu Mare: avocați, avocați stagiari și cabinete asociate, la 9 noiembrie 2026."
+    "description": "Tabloul avocaților din {{name}}: avocați, avocați stagiari și cabinete asociate, la {{register.dateText}}."
   }
 }

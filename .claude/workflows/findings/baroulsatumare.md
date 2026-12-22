@@ -5,14 +5,16 @@ Redesign prototype for Baroul Satu Mare. Official site: https://www.baroulsm.ro/
 ## Sister site for another bar
 
 All facts that belong to this bar are in `content/globals/bar.json`: name, official address, contact, hours,
-council, insurance house, lawyers' lists with their date, duty rosters by month, date of the last check.
+council, insurance house, lawyers' lists with their date, duty rosters by month, announcements (`news`), decisions,
+accounts, forms and archive (`documents`), date of the last check.
 Pages, menu and footer hold no copies: they use tokens such as `{{name}}` or `{{contact.phone}}`, filled in by
 `src/data/site.ts` (an unknown token stops the build), or blocks that read the file (`contact`, `board`,
 `register`, `duty`).
 
-For another bar: replace `bar.json`, the announcements in `content/news/`, the document links and dates in
-`content/pages/` (home names the lawyers' list date and one decision), and the two brand colours at the top of
-`globals.css`. The drawing (lawyer's robe) is not specific to one bar.
+A token alone in a string, such as `"items": "{{documents.forms}}"`, stands for the whole list.
+
+For another bar: replace `bar.json` and the two brand colours at the top of `globals.css`, then read the page texts
+(congresses, links to the old site's pages, placeholders) against that bar's own website. The drawing (lawyer's robe) is not specific to one bar.
 
 To add a month of duty rosters, add an entry to `duty.months`. The page puts the current month first by itself
 and says so when the current month is missing.
