@@ -38,3 +38,5 @@ February 2022, file of the 2015 recall guide, current projects (Safe2EatEU), per
 - A trade association's figures are often only in the scanned court ruling on representativeness.
 - `Figures.tsx` requires a `source`, so no number can be added without one.
 - Clean logo tracing: enlarge 12 times, make one mask per colour, run `potrace` on each, and stack the paths in one SVG. A white version for a dark footer then only needs other fills.
+- Name the author of every guide offered for download: the 1169/2011 guide carries the federation's name in its file name, but its cover names FoodDrinkEurope and EuroCommerce.
+- `joined()` in `src/components/Md.tsx` also keeps "22 decembrie", "Sector 1" and "nr. 49" on one line.
