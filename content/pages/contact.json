@@ -1,107 +1,98 @@
 {
-  "id": 21,
-  "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+ "id": 16,
+ "slug": "contact",
+ "title": "Contact",
+ "_status": "published",
+ "hero": {
+  "type": "none"
+ },
+ "layout": [
+  {
+   "blockType": "antet",
+   "titlu": "Contact",
+   "text": "B-dul 21 Decembrie 1989 nr. 108, 400124 Cluj-Napoca"
   },
-  "layout": [
+  {
+   "blockType": "fapte",
+   "titlu": "Date de contact",
+   "randuri": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+     "eticheta": "Telefon",
+     "valoare": "[0364 883 063](tel:+40364883063)"
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
+    {
+     "eticheta": "Sesizări",
+     "valoare": "[0770 247 631](tel:+40770247631)"
+    },
+    {
+     "eticheta": "E-mail",
+     "valoare": "[office@ecometropolitancluj.ro](mailto:office@ecometropolitancluj.ro)"
+    },
+    {
+     "eticheta": "Fax",
+     "valoare": "0364 883 059"
+    },
+    {
+     "eticheta": "Formular online",
+     "valoare": "[Formularul de contact](https://www.ecometropolitancluj.ro/contact)"
+    },
+    {
+     "eticheta": "Hartă",
+     "valoare": "[Caută adresa pe OpenStreetMap](https://www.openstreetmap.org/search?query=Bulevardul%2021%20Decembrie%201989%20108%2C%20Cluj-Napoca)"
+    }
+   ],
+   "sursa": "[Buletinul informativ al asociației](https://www.ecometropolitancluj.ro/DepartmentFileHandler/0/0/buletin-informativ-adi-eco-metropolitan-cluj-3564.pdf) (2026) și [pagina Contact](https://www.ecometropolitancluj.ro/contact); faxul din antetul hotărârilor din noiembrie 2026."
   },
-  "background": {
-    "image": null,
-    "opacity": 10
+  {
+   "blockType": "program",
+   "titlu": "Program de lucru",
+   "fond": true,
+   "sursa": "[Buletinul informativ al asociației](https://www.ecometropolitancluj.ro/DepartmentFileHandler/0/0/buletin-informativ-adi-eco-metropolitan-cluj-3564.pdf) (2026)."
   },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  {
+   "blockType": "fapte",
+   "titlu": "Date fiscale",
+   "randuri": [
+    {
+     "eticheta": "Denumire",
+     "valoare": "Asociația de Dezvoltare Intercomunitară Eco-Metropolitan Cluj"
+    },
+    {
+     "eticheta": "Cod fiscal",
+     "valoare": "25964150"
+    },
+    {
+     "eticheta": "Cont bancar",
+     "valoare": "RO18 BRDE 130S V212 1742 1300, BRD, după pagina Contact.",
+     "lipsa": "contul valabil. Hotărârile din noiembrie 2026 au în antet alt cont BRD, RO74 BRDE 130S V500 1463 1300. Întreabă asociația înainte să plătești."
+    }
+   ]
+  },
+  {
+   "blockType": "servicii",
+   "titlu": "Poate cauți",
+   "fond": true,
+   "carduri": [
+    {
+     "titlu": "Sesizări",
+     "text": "Deșeuri neridicate, pubele, puncte de colectare.",
+     "url": "/sesizari"
+    },
+    {
+     "titlu": "Audiențe",
+     "text": "Programare și următoarele date.",
+     "url": "/audiente"
+    },
+    {
+     "titlu": "Informații publice",
+     "text": "Cereri în baza Legii nr. 544/2001.",
+     "url": "/informatii-publice"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "title": "Contact",
+  "description": "Adresa, telefonul, e-mailul și programul ADI Eco-Metropolitan Cluj, B-dul 21 Decembrie 1989 nr. 108, Cluj-Napoca."
+ }
 }
