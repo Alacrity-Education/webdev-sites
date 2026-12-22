@@ -51,3 +51,7 @@ Eleven items became seven and a button: the two ensembles and the studio share o
 - Look at crowd and workshop photos at full size before linking them: two showed recognisable children and were taken out in the check. A crop of another festival photo replaced one.
 - Text drawn outside the shared `keep()` helper (event titles) broke „XIII-a” after the hyphen on phones.
 - An inset focus outline on phone menu rows needs side padding, or it covers the first letter.
+
+## Fixed after the independent check, 22 December 2026
+
+- Brass band: the page links the postcard for the year 2002. The official page says "100 years since the birth" of Ivanovici, which does not fit any year of this centre.
