@@ -129,7 +129,7 @@ footer a { color: #fff; text-decoration-color: #8fb0bf; }
 .cols img { width: 210px; }
 .cols img + p { margin-top: 0.75rem; }
 .cols h2 { color: #fff; font-size: 1.1875rem; letter-spacing: 0; margin-bottom: 0.5rem; }
-.cols li a { display: inline-block; padding-block: 0.2rem; }
+.cols li a, .note a, .contact dd > a, .facts p > a { display: inline-block; padding-block: 0.2rem; }
 .note { border-top: 1px solid #3d6a80; padding-block: 1.25rem; font-size: 1rem; }
 main > .head:last-child { padding-bottom: clamp(3rem, 8vw, 7rem); }
 
@@ -142,6 +142,7 @@ main > .head:last-child { padding-bottom: clamp(3rem, 8vw, 7rem); }
   .cards, .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cards h3 { min-height: 2.3em; align-content: end; }
   .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cols > :first-child { grid-column: 1 / -1; }
 }
 @media (min-width: 860px) {
   .hero .wrap { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); }
@@ -154,6 +155,7 @@ main > .head:last-child { padding-bottom: clamp(3rem, 8vw, 7rem); }
   .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 3rem; }
   .facts > .source { grid-column: 2 / -1; }
   .cols { grid-template-columns: 1.1fr 1.2fr 1fr; gap: 3rem; }
+  .cols > :first-child { grid-column: auto; }
 }
 @media (min-width: 1024px) { .cards.four { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 1240px) {

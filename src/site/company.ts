@@ -9,8 +9,8 @@ export const company = {
   street: 'Str. Crinului nr. 15',
   town: '605200 Comănești, județul Bacău',
   area: 'Zona industrială Comănești',
-  /** The area shown by the map on https://www.mirfo.ro/contact.html; it has no marker. */
-  map: 'https://www.google.com/maps?ie=UTF8&ll=46.413955,26.463404&spn=0.020031,0.045447&t=h&z=15',
+  /** The centre and zoom of the map on https://www.mirfo.ro/contact.html; it has no marker. */
+  map: 'https://www.google.com/maps/@46.413955,26.463404,15z',
   contacts: [
     { role: 'Service Manager', name: 'Laurențiu Zaharia' },
     { role: 'General Manager', name: 'Zoltan Olti-Pasca' },

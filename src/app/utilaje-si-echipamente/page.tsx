@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 const machines: { photo: PhotoId; title: string }[] = [
   { photo: 'e3', title: 'Concasoare' },
-  { photo: '0', title: 'Ciururi vibrante și echipamente de sortare, fixe și mobile' },
+  { photo: '0', title: 'Ciururi vibrante și echipamente de sortare fixe și mobile' },
   { photo: '7', title: 'Spălătoare de nisip și pietriș' },
   { photo: '4', title: 'Alimentatoare' },
   { photo: '3', title: 'Benzi transportoare' },
