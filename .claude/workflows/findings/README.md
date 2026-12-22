@@ -11,7 +11,7 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 4. Look for copyright and terms notices too: in the footer, on a separate legal page, or as a picture. A notice that forbids reuse counts as a refusal (see `AGENTS.md`).
 5. Test one photo early, from the host that really serves it: it can refuse although the site opens. Read that host's `robots.txt` first.
 6. A menu item is not proof of a page. Many load normally and are empty: fetch each one before linking to it. Take addresses from the links, not from the titles.
-7. Facts are often only in posters or scanned PDFs (dates, opening hours, fees, rules). Look at them (`pdftoppm -r 80 -png file.pdf out`) before calling a fact missing, then try activity reports and the reports of the parent body (town hall, county council).
+7. Facts are often only in posters or scanned PDFs (dates, opening hours, fees, rules). Look at them (`pdftoppm -r 80 -png file.pdf out`) before calling a fact missing, then try activity reports, the reports of the parent body (town hall, county council), requests for quotes and job notices: these often give event dates, addresses and new managers. On WordPress, `/wp-json/wp/v2/posts?search=...` and `/wp-json/tribe/events/v1/events` often hold newer facts than the menu pages, if robots.txt allows them.
 8. Official pages contradict each other on prices, hours and founding years. Use the most recent or most specific page, and report the difference.
 9. An announcement proves a plan, not that the event took place. Write "announced for", unless a report or photos confirm it.
 10. If no upcoming event is published, say so with the date you checked, and show past events with full dates.
@@ -89,7 +89,11 @@ Menu notes:
 - Photos are linked by default (see "Images and people" in `AGENTS.md`). Check the file size first: originals are often camera files of several MB, and those need a smaller copy.
 - Smaller photos often exist already; use them in `srcset` instead of a copy in git. WordPress: `name-768x<height>.jpg` (request it first, not every size exists). WordPress.com: `?w=960`. Blogger: `/w640/` instead of `/s320/`.
 - Keep phone numbers, hours and "nr. 1" on one line (`white-space: nowrap` or U+00A0). Look at long e-mail addresses between 700 and 1100 px.
-- Grid columns that hold photos need `minmax(0, 1fr)`. A plain `1fr` overflowed when the photos did not load.
+- Grid columns that hold photos need `minmax(0, 1fr)`. A plain `1fr` overflowed when the photos did not load. In a single column the children need `min-width: 0` too: the alt text of a missing photo widened the page on 3 of 20 sites. Look at every page once with photos blocked, not only the home page.
+- Wix photos: `/v1/fill/w_1600,h_1067,al_c,q_80/` in the address gives a smaller copy. For a better logo or photo, try `pdfimages` on the organisation's PDFs.
+- Check the digits of a font first. Alegreya Sans has only old-style figures, so a zero looks like an "o" in an IBAN. Write IBANs in groups of four and check them (mod 97).
+- Never put a word joiner inside a link address: it breaks the link.
+- Give the phone menu button a fixed width: "Închide" is wider than "Meniu" and made the name beside it wrap.
 - Linked photos break when the organisation changes its website. Run `crawl.mjs` again shortly before a presentation.
 - `scripts/add-image.mjs` makes one 1920 px file. Add smaller copies with `srcset`, or use `add-photos.mjs`.
 - `sizes="100vw"` is wrong for a wide photo cropped into a tall box: the browser picks a file that is too small.
