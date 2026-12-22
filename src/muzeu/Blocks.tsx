@@ -125,7 +125,7 @@ async function UnitTable({ contact }: { contact?: boolean }) {
               <A href={`/sectii/${u.slug}`}>{u.name}</A>
               <span>{u.town}</span>
             </th>
-            <td>
+            <td className={contact && !u.emails.length ? 'is-empty' : undefined}>
               {contact
                 ? u.emails.length
                   ? u.emails.map((e) => (
