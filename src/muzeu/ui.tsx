@@ -38,6 +38,9 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
     </Link>
   )
 
+/** Keeps 09:00–17:00 and XV–XVI on one line: a word joiner on both sides of the dash. */
+const keepRanges = (t: string) => t.replace(/([\dIVX])–(?=[\dIVX])/g, '$1\u2060–\u2060')
+
 /** Inline marks allowed in content strings: **bold**, *italic*, [text](address). */
 export const Inline: React.FC<{ text: string }> = ({ text }) => (
   <>
@@ -51,7 +54,7 @@ export const Inline: React.FC<{ text: string }> = ({ text }) => (
             {link[1]}
           </A>
         )
-      return part
+      return keepRanges(part)
     })}
   </>
 )

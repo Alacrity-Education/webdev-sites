@@ -206,7 +206,7 @@ main a:not(.more) { text-decoration-color: var(--accent); }
 @media (min-width: 960px) {
   .prose-grid:not(.is-single) { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 5vw, 5rem); align-items: start; }
   .prose-side { margin: 0; }
-  .block:nth-of-type(even) .prose-grid:not(.is-single) .prose-side { order: -1; }
+  .block:nth-of-type(even) .prose-grid:not(.is-single) .prose-side:has(figure) { order: -1; }
 }
 
 .places { display: grid; gap: 2.5rem; }
@@ -258,8 +258,9 @@ td { font-weight: 600; }
 .circuit:not(.is-compact) img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; margin-block: 0.75rem 0.9rem; }
 @media (min-width: 960px) {
   .circuit { display: grid; grid-template-columns: repeat(5, 1fr); }
-  .circuit:not(.is-compact) li { border-left: 0; border-top: 2px solid var(--accent); padding: 1.5rem 1.25rem 0 0; }
-  .circuit:not(.is-compact) li:last-child { padding-right: 0; }
+  .circuit:not(.is-compact) img { width: calc(100% - 1.25rem); }
+  .circuit:not(.is-compact) li { border-left: 0; border-top: 2px solid var(--accent); padding: 1.5rem 0 0; }
+  .circuit:not(.is-compact) :is(.circuit-title, .circuit-text) { padding-right: 1.25rem; }
   .circuit:not(.is-compact) li::before { left: 0; top: -8px; }
   .circuit:not(.is-compact) img { aspect-ratio: 4 / 5; }
 }
@@ -294,7 +295,7 @@ td { font-weight: 600; }
 .year + .year { margin-top: 3.5rem; }
 .year h2 { margin-bottom: 1rem; }
 @media (min-width: 820px) {
-  .events li, .events li:not(:has(img)) { grid-template-columns: 14rem 1fr 11rem; gap: 2.5rem; }
+  .events li, .events li:not(:has(img)) { grid-template-columns: 16rem 1fr 11rem; gap: 2.5rem; }
   .event-when { grid-column: auto; padding-top: 0.2rem; }
   .events li > div { max-width: 42rem; }
 }
