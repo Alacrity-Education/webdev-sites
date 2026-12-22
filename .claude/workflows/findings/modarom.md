@@ -31,6 +31,7 @@ The original has two rows without dropdowns, four tiles on the home page and a f
 - Refurbishing work accepted; separate hours of the workshops.
 - Offices to let: free areas, price, availability, contact person. Conference room: seats, equipment, rate, larger photos.
 - News after December 2019, coming events, holiday hours, the address of the Facebook page.
+- Films of the 2012 and 2013 fashion shows.
 
 ## Choices
 
@@ -41,6 +42,7 @@ The original has two rows without dropdowns, four tiles on the home page and a f
 - Certificates from 2003 to 2008 stand only in the history, with a note that none is shown as in force.
 - People are named only as the company names them: the designer, the coordinator of the jewelry workshop, one graduate whose collection was made there.
 - No caption calls a dress a wedding dress, because the album does not.
+- Elitte Maison (textiles made to order) appears only in newsletters, so it is one dated sentence on the clothing page.
 - Stones and metals in photos are described by colour only.
 - Changed copies in `public/images/`: a white gown turned upright, the shop window and the conference room cropped from the December 2019 newsletter. All other photos are linked.
 - `public/logo.svg` is traced from the company's logo. The mark in front of list items is its open ring.
