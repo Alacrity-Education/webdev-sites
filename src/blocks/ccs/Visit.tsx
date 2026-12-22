@@ -38,11 +38,11 @@ const MapFigure = () => (
         </text>
       ))}
       <g className="map__here">
-        <rect x="440" y="172" width="212" height="70" />
-        <text x="456" y="201">
+        <rect x="404" y="172" width="212" height="70" />
+        <text x="420" y="201">
           Casa de Cultură
         </text>
-        <text x="456" y="227">
+        <text x="420" y="227">
           a Studenților
         </text>
       </g>
