@@ -1,5 +1,5 @@
 import React from 'react'
-import { A } from '@/components/Md'
+import { A, joined } from '@/components/Md'
 import { Phones } from '@/components/Phone'
 import { Address } from '@/components/Place'
 import { WeekHours } from '@/components/WeekHours'
@@ -44,7 +44,7 @@ export const Contact: React.FC = async () => {
         </div>
       </div>
       <Source>
-        Date de pe <A href={official.url}>site-ul oficial</A>, citit la {checked}.
+        Date de pe <A href={official.url}>site-ul oficial</A>, citit la {joined(checked)}.
       </Source>
     </Section>
   )

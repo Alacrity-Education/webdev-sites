@@ -39,4 +39,6 @@ The original menu is flat, so this one is too, in the same order.
 
 - The first screen has no photo but a drawing made for this site (`public/caine-si-pisica.svg`): a dog and a cat hold the board with the opening hours, as in the official header. The edge of the board is at 232 of 270 units; the negative margin in `.board-text` follows from it.
 - The logo was traced from the teal pixels of the header picture (enlarge 16 times, blur, threshold, `potrace`); the cross and the line are plain rectangles.
+- An underline under the current menu item pushes the label up; `border-block` instead of `border-bottom` in `site-menu.css` keeps it level with the phone button.
+- `joined()` in `src/components/Md.tsx` also keeps full dates on one line.
 - Five short menu items and a phone button fit in one bar from 960 px.

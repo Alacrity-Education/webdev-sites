@@ -45,7 +45,7 @@ export const HomeHero: React.FC<{ hero: HeroData }> = async ({ hero }) => {
             <WeekHours hours={hours} />
             <div className="board-place">
               <Address lines={address} />
-              <A href={map}>Vezi harta</A>
+              <A href={map}>Caută pe hartă</A>
             </div>
           </div>
         </div>
