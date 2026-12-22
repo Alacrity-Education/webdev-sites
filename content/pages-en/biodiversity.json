@@ -1,0 +1,154 @@
+{
+ "id": 4,
+ "slug": "biodiversity",
+ "title": "Biodiversity",
+ "meta": {
+  "description": "Plants, animals and fungi of the Ceahlău massif, with the list of 69 rare protected plants."
+ },
+ "layout": [
+  {
+   "blockType": "pageHead",
+   "title": "Biodiversity",
+   "lead": "Ceahlău has 1144 recorded species of flowering plants, conifers and ferns, 45 species of mammals and more than 750 species of fungi.",
+   "links": [
+    {
+     "label": "Flora",
+     "href": "#flora"
+    },
+    {
+     "label": "Rare plants",
+     "href": "#rare-plants"
+    },
+    {
+     "label": "Fauna",
+     "href": "#fauna"
+    },
+    {
+     "label": "Fungi",
+     "href": "#fungi"
+    }
+   ]
+  },
+  {
+   "blockType": "split",
+   "id": "flora",
+   "title": "Flora",
+   "text": [
+    "The 1144 species, 62 subspecies and 18 hybrids make up more than a third of Romania’s vascular flora. There are also 169 species of mosses and 26 of liverworts.",
+    "Five plants are natural monuments: edelweiss, lady’s slipper, great yellow gentian, yew and larch, which locals call the “mountain lily”.",
+    "23 of the plants here are endemic to Romania: they grow nowhere else. Mountain avens and alpine butterwort have been on the mountain since the ice ages."
+   ],
+   "image": {
+    "$ref": "media/18"
+   }
+  },
+  {
+   "blockType": "gallery",
+   "images": [
+    {
+     "$ref": "media/19"
+    },
+    {
+     "$ref": "media/55"
+    },
+    {
+     "$ref": "media/50"
+    }
+   ]
+  },
+  {
+   "blockType": "plants",
+   "tone": "pale",
+   "id": "rare-plants",
+   "title": "List of rare plants",
+   "intro": [
+    "69 species protected in Ceahlău National Park. Vulnerable means that the species may become endangered if the threats continue; endangered, that it may disappear."
+   ]
+  },
+  {
+   "blockType": "split",
+   "id": "fauna",
+   "title": "Fauna",
+   "text": [
+    "The chamois rules the heights: you may see it on the grassy ledges of the plateau. Deer, roe deer, wild boar, bears, wolves and lynx live in the forests.",
+    "Rare birds include the capercaillie, wallcreeper, three-toed woodpecker and alpine accentor. The peregrine falcon, Ural owl and boreal owl hunt here.",
+    "The Carpathian newt and the yellow-bellied toad are protected across Europe. Three species of snake live here, among them the common adder."
+   ],
+   "image": {
+    "$ref": "media/24"
+   },
+   "flip": true
+  },
+  {
+   "blockType": "gallery",
+   "images": [
+    {
+     "$ref": "media/25"
+    },
+    {
+     "$ref": "media/26"
+    },
+    {
+     "$ref": "media/27"
+    },
+    {
+     "$ref": "media/28"
+    },
+    {
+     "$ref": "media/29"
+    },
+    {
+     "$ref": "media/31"
+    },
+    {
+     "$ref": "media/39"
+    },
+    {
+     "$ref": "media/40"
+    },
+    {
+     "$ref": "media/42"
+    }
+   ],
+   "actions": [
+    {
+     "label": "Full species list on the official website",
+     "href": "https://www.ceahlaupark.ro/en/fauna-en/"
+    }
+   ]
+  },
+  {
+   "blockType": "split",
+   "tone": "pale",
+   "id": "fungi",
+   "title": "Fungi",
+   "text": [
+    "239 species of Ascomycota and 512 of Basidiomycota have been recorded.",
+    "Mushrooms, forest fruit and medicinal plants may be gathered only with the administration’s written consent, and only in the sustainable conservation zone."
+   ],
+   "image": {
+    "$ref": "media/46"
+   },
+   "actions": [
+    {
+     "label": "Collection permit",
+     "href": "/en/fees#permits"
+    }
+   ]
+  },
+  {
+   "blockType": "gallery",
+   "images": [
+    {
+     "$ref": "media/47"
+    },
+    {
+     "$ref": "media/48"
+    },
+    {
+     "$ref": "media/49"
+    }
+   ]
+  }
+ ]
+}

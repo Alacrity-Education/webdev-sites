@@ -1,0 +1,154 @@
+{
+ "id": 4,
+ "slug": "biodiversitate",
+ "title": "Biodiversitate",
+ "meta": {
+  "description": "Plantele, animalele și ciupercile din Masivul Ceahlău, cu lista celor 69 de plante rare ocrotite."
+ },
+ "layout": [
+  {
+   "blockType": "pageHead",
+   "title": "Biodiversitate",
+   "lead": "Pe Ceahlău au fost numărate 1144 de specii de plante cu flori, conifere și ferigi, 45 de specii de mamifere și peste 750 de specii de ciuperci.",
+   "links": [
+    {
+     "label": "Flora",
+     "href": "#flora"
+    },
+    {
+     "label": "Plante rare",
+     "href": "#plante-rare"
+    },
+    {
+     "label": "Fauna",
+     "href": "#fauna"
+    },
+    {
+     "label": "Fungi",
+     "href": "#fungi"
+    }
+   ]
+  },
+  {
+   "blockType": "split",
+   "id": "flora",
+   "title": "Flora",
+   "text": [
+    "Cele 1144 de specii, 62 de subspecii și 18 hibrizi înseamnă peste o treime din flora vasculară a României. Se adaugă 169 de specii de mușchi și 26 de hepatice.",
+    "Cinci plante sunt monumente ale naturii: floarea de colț, papucul doamnei, ghințura galbenă, tisa și laricele, numit și zadă sau „crin de munte”.",
+    "23 de plante de aici sunt endemice în România, adică nu cresc nicăieri în altă parte. Argințica și foaia grasă au rămas pe munte de pe vremea ghețarilor."
+   ],
+   "image": {
+    "$ref": "media/18"
+   }
+  },
+  {
+   "blockType": "gallery",
+   "images": [
+    {
+     "$ref": "media/19"
+    },
+    {
+     "$ref": "media/55"
+    },
+    {
+     "$ref": "media/50"
+    }
+   ]
+  },
+  {
+   "blockType": "plants",
+   "tone": "pale",
+   "id": "plante-rare",
+   "title": "Lista plantelor rare",
+   "intro": [
+    "69 de specii ocrotite în Parcul Național Ceahlău. Vulnerabilă înseamnă că specia poate ajunge în pericol dacă amenințările continuă; periclitată, că poate dispărea."
+   ]
+  },
+  {
+   "blockType": "split",
+   "id": "fauna",
+   "title": "Fauna",
+   "text": [
+    "Capra neagră este „stăpâna înălțimilor”: o puteți vedea pe brânele înierbate de pe platou. În păduri trăiesc cerbi, căprioare, mistreți, urși, lupi și râși.",
+    "Printre păsările rare se numără cocoșul de munte, fluturașul de stâncă, ciocănitoarea cu trei degete și brumărița de munte. Vânează aici șoimul călător, huhurezul mare și minunița.",
+    "Tritonul carpatic și buhaiul de baltă cu burta galbenă sunt specii protejate la nivel european. Trăiesc aici și trei specii de șerpi, printre care vipera comună."
+   ],
+   "image": {
+    "$ref": "media/24"
+   },
+   "flip": true
+  },
+  {
+   "blockType": "gallery",
+   "images": [
+    {
+     "$ref": "media/25"
+    },
+    {
+     "$ref": "media/26"
+    },
+    {
+     "$ref": "media/27"
+    },
+    {
+     "$ref": "media/28"
+    },
+    {
+     "$ref": "media/29"
+    },
+    {
+     "$ref": "media/31"
+    },
+    {
+     "$ref": "media/39"
+    },
+    {
+     "$ref": "media/40"
+    },
+    {
+     "$ref": "media/42"
+    }
+   ],
+   "actions": [
+    {
+     "label": "Lista completă a speciilor, pe site-ul oficial",
+     "href": "https://www.ceahlaupark.ro/fauna/"
+    }
+   ]
+  },
+  {
+   "blockType": "split",
+   "tone": "pale",
+   "id": "fungi",
+   "title": "Fungi",
+   "text": [
+    "Au fost inventariate 239 de specii de Ascomycota și 512 de Basidiomycota.",
+    "Ciupercile, fructele de pădure și plantele medicinale se pot culege numai cu acordul scris al administrației și numai din zona de conservare durabilă."
+   ],
+   "image": {
+    "$ref": "media/46"
+   },
+   "actions": [
+    {
+     "label": "Avizul de colectare",
+     "href": "/tarife#avize"
+    }
+   ]
+  },
+  {
+   "blockType": "gallery",
+   "images": [
+    {
+     "$ref": "media/47"
+    },
+    {
+     "$ref": "media/48"
+    },
+    {
+     "$ref": "media/49"
+    }
+   ]
+  }
+ ]
+}

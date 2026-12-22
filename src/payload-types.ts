@@ -1775,7 +1775,7 @@ export interface PagesSelect<T extends boolean = true> {
         mediaBlock?: T | MediaBlockSelect<T>;
         archive?: T | ArchiveBlockSelect<T>;
         formBlock?: T | FormBlockSelect<T>;
-        carouselLogoBlock?: T | LogoCarouselSelect<T>;
+        carouselLogoBlock?: T | LogoCarouselSelect;
         galleryBlock?: T | GalleryBlockSelect<T>;
         cardBlock?: T | CardBlockSelect<T>;
         timeline?: T | TimelineSelect<T>;
@@ -2544,7 +2544,7 @@ export interface PagesTSelect<T extends boolean = true> {
         mediaBlock?: T | MediaBlockSelect<T>;
         archive?: T | ArchiveBlockSelect<T>;
         formBlock?: T | FormBlockSelect<T>;
-        carouselLogoBlock?: T | LogoCarouselSelect<T>;
+        carouselLogoBlock?: T | LogoCarouselSelect;
         galleryBlock?: T | GalleryBlockSelect<T>;
         cardBlock?: T | CardBlockSelect<T>;
         timeline?: T | TimelineSelect<T>;

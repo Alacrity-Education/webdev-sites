@@ -1,107 +1,106 @@
 {
-  "id": 21,
-  "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
-  },
-  "layout": [
+ "id": 22,
+ "slug": "contact",
+ "title": "Contact",
+ "meta": {
+  "description": "Adresa, telefonul și e-mailul administrației Parcului Național Ceahlău și drumurile spre Durău și Izvorul Muntelui."
+ },
+ "layout": [
+  {
+   "blockType": "pageHead",
+   "title": "Contact",
+   "lead": "Sunați sau scrieți înainte de drum, mai ales iarna.",
+   "links": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+     "label": "Date de contact",
+     "href": "#date"
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
+    {
+     "label": "Cum ajungeți",
+     "href": "#acces"
+    }
+   ]
   },
-  "background": {
-    "image": null,
-    "opacity": 10
+  {
+   "blockType": "facts",
+   "id": "date",
+   "items": [
+    {
+     "label": "Telefon",
+     "value": "[+40 233 256 600](tel:+40233256600)"
+    },
+    {
+     "label": "E-mail",
+     "value": "[pnc@ceahlaupark.ro](mailto:pnc@ceahlaupark.ro)"
+    },
+    {
+     "label": "Adresă",
+     "value": "Stațiunea Durău, strada Afinului nr. 9, comuna Ceahlău, județul Neamț"
+    },
+    {
+     "label": "Program cu publicul",
+     "value": "{{De completat: programul biroului}}"
+    },
+    {
+     "label": "Centrul de vizitare",
+     "value": "Izvorul Muntelui, DJ 155F. Marți–duminică 9–17. [Detalii](/centrul-de-vizitare)"
+    },
+    {
+     "label": "Urgențe pe munte",
+     "value": "[112](tel:112) sau Salvamont [0725 826 668](tel:+40725826668)"
+    },
+    {
+     "label": "Facebook",
+     "value": "[ceahlaupark](https://www.facebook.com/ceahlaupark)"
+    }
+   ],
+   "note": "Adresa este cea din anunțul din 24 septembrie 2026. Raportul pe 2025 dă altă adresă din Durău: strada Principală nr. 295, cod poștal 617130."
   },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  {
+   "blockType": "list",
+   "tone": "pale",
+   "id": "acces",
+   "title": "Cum ajungeți",
+   "items": [
+    {
+     "title": "Cu mașina",
+     "points": [
+      "Dinspre Toplița: Borsec – Tulgheș, pe DN 15",
+      "Dinspre Vatra Dornei: Broșteni – Poiana Largului, pe DN 17B",
+      "Dinspre Târgu Neamț: Poiana Largului, pe DN 15B",
+      "Dinspre Gheorgheni: Lacu Roșu – Bicaz",
+      "Dinspre Roman: Piatra-Neamț – Bicaz"
+     ]
+    },
+    {
+     "title": "Cu trenul și autobuzul",
+     "text": [
+      "Cu trenul se ajunge la Bicaz sau pe la Gheorgheni – Toplița. Autobuzele de pe șoselele din jur merg spre comuna Ceahlău și Durău.",
+      "{{De completat: orarul autobuzelor spre Durău}}"
+     ]
+    },
+    {
+     "title": "Intrările în parc",
+     "points": [
+      "Durău: traseele 4 și 5",
+      "Izvorul Muntelui, la 8 km de DN 15: traseele 1, 2 și 3",
+      "Bicazu Ardelean – Bistra, pe drum forestier: traseul 7"
+     ]
+    }
+   ],
+   "actions": [
+    {
+     "label": "Harta căilor de acces",
+     "href": "/harti#acces"
+    }
+   ]
+  },
+  {
+   "blockType": "prose",
+   "title": "Drumul dintre Izvorul Muntelui și Durău",
+   "text": [
+    "DJ 155F leagă Izvorul Muntelui de Durău prin parc. Pagina de contact a administrației îl dă ca închis circulației publice, iar pagina traseului 1 ca practicabil tot anul. {{De confirmat: dacă se poate trece cu mașina de la Izvorul Muntelui la Durău}}"
+   ]
+  }
+ ]
 }

@@ -1,0 +1,143 @@
+{
+ "id": 1,
+ "slug": "home",
+ "title": "Home",
+ "meta": {
+  "title": "Ceahlău National Park: trails, fees, visitor centre",
+  "description": "Ceahlău National Park, Romania: eight marked trails, fees and payment by SMS, the Visitor Centre at Izvorul Muntelui, legends and protected nature."
+ },
+ "layout": [
+  {
+   "blockType": "homeHero",
+   "title": "Ceahlău National Park",
+   "text": "Eight marked trails climb to the plateau between Toaca and Ocolașul Mare, on the mountain with more legends than any other in Romania.",
+   "image": {
+    "$ref": "media/1"
+   },
+   "actions": [
+    {
+     "label": "Choose a trail",
+     "href": "/en/trails"
+    },
+    {
+     "label": "What access costs",
+     "href": "/en/fees"
+    }
+   ],
+   "peaks": [
+    {
+     "x": 37.9,
+     "y": 36,
+     "name": "Ocolașul Mare",
+     "alt": "1907 m"
+    },
+    {
+     "x": 75.9,
+     "y": 37.5,
+     "name": "Toaca",
+     "alt": "1904 m"
+    }
+   ]
+  },
+  {
+   "blockType": "trails",
+   "id": "trails",
+   "title": "Ways up",
+   "intro": [
+    "Seven trails reach Dochia hut, on the plateau. The eighth links two of them. Follow the sign painted on trees and rocks."
+   ]
+  },
+  {
+   "blockType": "plan",
+   "tone": "pale",
+   "title": "Before you leave",
+   "items": [
+    {
+     "title": "Access to the park",
+     "big": "10 lei",
+     "unit": "adults, per week",
+     "text": [
+      "5 lei for children, students and pensioners. Pay at the information and fee points, or by SMS to **7494** from a Romanian mobile network."
+     ],
+     "link": {
+      "label": "Fees and SMS codes",
+      "href": "/en/fees"
+     }
+    },
+    {
+     "title": "Visitor Centre",
+     "big": "9–17",
+     "unit": "Tuesday–Sunday",
+     "open": true,
+     "text": [
+      "At Izvorul Muntelui, on county road DJ 155F, just after the information and fee point."
+     ],
+     "link": {
+      "label": "What you will find there",
+      "href": "/en/visitor-centre"
+     }
+    },
+    {
+     "title": "In an emergency",
+     "big": "112",
+     "unit": "or mountain rescue",
+     "text": [
+      "Mountain rescue (Salvamont): [0725 826 668](tel:+40725826668).",
+      "Fires are forbidden, dogs stay on a leash, and tents go only in the arranged place."
+     ],
+     "link": {
+      "label": "All conduct rules",
+      "href": "/en/conduct-rules"
+     }
+    }
+   ]
+  },
+  {
+   "blockType": "legendTeaser",
+   "title": "The mountain of legends",
+   "intro": [
+    "The rocks of Ceahlău have names and stories: Dochia, Panaghia, Miron’s Haystacks. You will find twelve of them here, and you can listen to four in English."
+   ],
+   "image": {
+    "$ref": "media/9"
+   },
+   "legend": "claile-lui-miron"
+  },
+  {
+   "blockType": "split",
+   "tone": "pale",
+   "title": "A mountain protected since 1955",
+   "text": [
+    "Ceahlău is home to 1144 species of flowering plants, conifers and ferns, from edelweiss to the larches of Polița cu Crini, some of them centuries old. Chamois live on the cliffs; bears, wolves and lynx in the forests.",
+    "In 2025, 69,877 people entered the park with a ticket."
+   ],
+   "image": {
+    "$ref": "media/5"
+   },
+   "actions": [
+    {
+     "label": "Plants and animals",
+     "href": "/en/biodiversity"
+    },
+    {
+     "label": "Protected areas",
+     "href": "/en/protected-areas"
+    }
+   ]
+  },
+  {
+   "blockType": "news",
+   "title": "News and notices",
+   "limit": 4,
+   "intro": [
+    "No upcoming event has been announced (checked on 22 December 2026). Open Doors Day and the Day of the Park are held every year on 6 August."
+   ],
+   "actions": [
+    {
+     "label": "All news",
+     "href": "/en/news"
+    }
+   ]
+  }
+ ]
+}

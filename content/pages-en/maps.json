@@ -1,0 +1,73 @@
+{
+ "id": 12,
+ "slug": "maps",
+ "title": "Maps",
+ "meta": {
+  "description": "Map of the hiking trails, map of the access roads and the limits of the protected areas in the Ceahlău massif."
+ },
+ "layout": [
+  {
+   "blockType": "pageHead",
+   "title": "Maps",
+   "lead": "Maps published by the park administration, in Romanian. Select a map to see it large.",
+   "links": [
+    {
+     "label": "Trails",
+     "href": "#trails"
+    },
+    {
+     "label": "Access roads",
+     "href": "#access"
+    },
+    {
+     "label": "Limits",
+     "href": "#limits"
+    }
+   ]
+  },
+  {
+   "blockType": "mapImage",
+   "id": "trails",
+   "title": "Trail map",
+   "image": {
+    "$ref": "media/90"
+   },
+   "caption": "The official trail map. Altitudes differ slightly from those in the trail descriptions.",
+   "actions": [
+    {
+     "label": "Trail descriptions",
+     "href": "/en/trails"
+    }
+   ]
+  },
+  {
+   "blockType": "mapImage",
+   "tone": "pale",
+   "id": "access",
+   "title": "Access roads",
+   "image": {
+    "$ref": "media/91"
+   },
+   "actions": [
+    {
+     "label": "Getting there",
+     "href": "/en/contact#access"
+    }
+   ]
+  },
+  {
+   "blockType": "mapImage",
+   "id": "limits",
+   "title": "Limits of the protected areas",
+   "image": {
+    "$ref": "media/92"
+   },
+   "actions": [
+    {
+     "label": "The limits on a satellite image",
+     "href": "https://www.ceahlaupark.ro/wp-content/uploads/2015/12/Limite_toate.jpg"
+    }
+   ]
+  }
+ ]
+}

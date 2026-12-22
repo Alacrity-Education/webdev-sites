@@ -1,0 +1,73 @@
+{
+ "id": 12,
+ "slug": "harti",
+ "title": "Hărți",
+ "meta": {
+  "description": "Harta traseelor turistice, harta căilor de acces și limitele ariilor protejate din Masivul Ceahlău."
+ },
+ "layout": [
+  {
+   "blockType": "pageHead",
+   "title": "Hărți",
+   "lead": "Hărțile publicate de administrația parcului. Apăsați pe o hartă ca să o vedeți mare.",
+   "links": [
+    {
+     "label": "Trasee",
+     "href": "#trasee"
+    },
+    {
+     "label": "Căi de acces",
+     "href": "#acces"
+    },
+    {
+     "label": "Limite",
+     "href": "#limite"
+    }
+   ]
+  },
+  {
+   "blockType": "mapImage",
+   "id": "trasee",
+   "title": "Harta traseelor",
+   "image": {
+    "$ref": "media/90"
+   },
+   "caption": "Harta oficială a traseelor. Altitudinile diferă puțin de cele din descrierile traseelor.",
+   "actions": [
+    {
+     "label": "Descrierea traseelor",
+     "href": "/trasee-turistice"
+    }
+   ]
+  },
+  {
+   "blockType": "mapImage",
+   "tone": "pale",
+   "id": "acces",
+   "title": "Căi de acces",
+   "image": {
+    "$ref": "media/91"
+   },
+   "actions": [
+    {
+     "label": "Cum ajungeți",
+     "href": "/contact#acces"
+    }
+   ]
+  },
+  {
+   "blockType": "mapImage",
+   "id": "limite",
+   "title": "Limitele ariilor protejate",
+   "image": {
+    "$ref": "media/92"
+   },
+   "actions": [
+    {
+     "label": "Harta limitelor pe imagine din satelit",
+     "href": "https://www.ceahlaupark.ro/wp-content/uploads/2015/12/Limite_toate.jpg"
+    }
+   ]
+  }
+ ]
+}
