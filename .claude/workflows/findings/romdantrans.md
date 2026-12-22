@@ -47,3 +47,4 @@ Files of 300 to 1000 KB were made smaller (`public/images/`); lighter ones are l
 - Two villages can share a name on one route (Popeni). Give each its own search key.
 - When only one direction is published, the search should say so instead of "no direct service".
 - In zsh, write `"${B}:path"` for `git show`; `$B:t` is read as a modifier.
+- Equipment lists can be pictures (`foto/dotari.jpg` on the fleet page): look at them before using the general text of the home page.

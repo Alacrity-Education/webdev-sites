@@ -22,7 +22,7 @@ export default function Page() {
       <section className="band">
         <div className="wrap section prose">
           <h2>Dotări</h2>
-          <p>Aer condiționat, instalație de încălzire suplimentară, radio CD, stație cu microfon și spațiu de bagaje.</p>
+          <p>Wi-Fi gratuit, microfon, frigider, aer condiționat și încălzire auxiliară. Compania mai amintește radio CD și spațiu de bagaje.</p>
           <p className="buttons"><a className="btn" href="/inchirieri-autocare">Închiriază o mașină</a></p>
           <p className="small">Fotografiile sunt din 2016, 2017 și 2023. Sursa: <a href="https://romdantrans.ro/foto.php">romdantrans.ro/foto.php</a>.</p>
         </div>

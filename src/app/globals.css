@@ -211,7 +211,7 @@ main:focus, .results:focus { outline: none; }
   .tt td { font-size: 1.05rem; letter-spacing: -0.03em; width: 3.05rem; }
   .tt[data-cols='4'] .cursa, .tt[data-cols='3'] .cursa { display: none; }
   .tt[data-cols='4'] tbody th { font-size: 1rem; }
-  .facts div { grid-template-columns: 6rem minmax(0, 1fr); }
+  .facts div { grid-template-columns: 1fr; }
 }
 @media (max-width: 350px) {
   .brand img { width: 112px; }
