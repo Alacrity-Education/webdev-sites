@@ -38,12 +38,14 @@ Booking is by phone or e-mail, as today. There is no form and no highlighted boo
 - Local taxes are in lei, as on the Romanian list. The official English page gives them in euro (1 and 1.4 EUR).
 - The fax number is only on the official English contact page; the contact page here says so.
 - Photos `12.jpg` and `30.jpg` are not used: a board in them shows older prices.
+- Stars, room numbers and the 38 places come from the presentation page, last changed in February 2018. The source line says so.
 - The date a page was changed comes from `/wp-json/wp/v2/pages`.
 
 ## For the next site
 
 - Rooms shown in cards with photo, beds and prices let a visitor choose on the first page; one file feeds the cards, the room pages, the price list and the gallery (`src/blocks/Rooms.tsx`).
 - Upright photos take two rows in the photo grid (`.photos .tall`), so nothing important is cut.
+  Give them `width: 100%; aspect-ratio: 2 / 3`: without the ratio, two upright photos side by side shrink to thin strips, and without the width they grow wider than their column.
 - WordPress lists all sizes of a photo in `/wp-json/wp/v2/media` (`media_details.sizes`). Use them for `srcset`.
 - Most room photos exist only at 553 px. Keep them at about that width.
 - Check the header at 320 px with a script too: a page can be a few pixels too wide while the menu test passes.
