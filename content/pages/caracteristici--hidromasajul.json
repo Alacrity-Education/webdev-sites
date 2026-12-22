@@ -1,0 +1,70 @@
+{
+  "id": 16,
+  "_status": "published",
+  "slug": "caracteristici/hidromasajul",
+  "title": "Hidromasajul",
+  "meta": {
+    "description": "Hidromasaj, aeromasaj și cromoterapie la căzile Pacific: ce fel de jeturi există și unde sunt așezate."
+  },
+  "hero": {
+    "title": "Hidromasajul",
+    "lead": "Jeturile de apă stau pe pereții căzii, cele de aer pe fund. Le puteți avea separat sau împreună."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Tipuri de masaj",
+      "items": [
+        {
+          "label": "Hidromasaj",
+          "value": "Jeturi de apă și minijeturi laterale. Se poate amesteca și aer în jetul de apă."
+        },
+        {
+          "label": "Aeromasaj",
+          "value": "8–12 jeturi de aer pe fundul căzii, opțional cu aer încălzit."
+        },
+        {
+          "label": "Pulsant",
+          "value": "Presiunea crește, apoi scade, în cicluri."
+        },
+        {
+          "label": "Localizat",
+          "value": "Multe injectoare mici, așezate uniform pe suprafața căzii, care produc microbule."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Comparați sistemele",
+          "href": "/caracteristici/sisteme-hidromasaj"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "cromoterapia",
+      "title": "Cromoterapia",
+      "tone": "pale",
+      "text": [
+        "Cromoterapia înseamnă lumină colorată în apă. La căzile din acril se poate alege:"
+      ],
+      "list": [
+        "lampă subacvatică",
+        "turbojeturi cu lumină, pe pereții căzii",
+        "aerojeturi cu lumină, pe fundul căzii, cu comandă digitală proprie"
+      ],
+      "image": {
+        "$ref": "media/150"
+      },
+      "fit": "contain",
+      "caption": "Turbojet cu cromoterapie"
+    },
+    {
+      "blockType": "ask",
+      "title": "Alegeți jeturile împreună cu un consultant",
+      "text": [
+        "Spuneți modelul căzii și zonele pe care doriți masajul."
+      ],
+      "subject": "Sistem de hidromasaj"
+    }
+  ]
+}

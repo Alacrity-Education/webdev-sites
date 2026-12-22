@@ -1,107 +1,118 @@
 {
-  "id": 21,
+  "id": 20,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Pacific: telefon 0722 202 178, e-mail și adresele din București, Bacău, Iași, Cluj și Timișoara."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Cererea de ofertă se face la telefon sau pe e-mail. Sunați și înainte de a merge la un magazin.",
+    "actions": [
+      {
+        "label": "Sunați: 0722 202 178",
+        "href": "tel:+40722202178"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office.pacificstore@gmail.com?subject=Cerere%20de%20ofert%C4%83"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0722 202 178](tel:+40722202178)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office.pacificstore@gmail.com](mailto:office.pacificstore@gmail.com)"
+        },
+        {
+          "label": "Program",
+          "value": "7–21 (publicat în 2016, fără zilele săptămânii; sunați înainte)"
+        },
+        {
+          "label": "Căzi Acrylic Stone",
+          "value": "[0722 711 978](tel:+40722711978)\n[0722 891 416](tel:+40722891416)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "places",
+      "title": "Adrese și zone deservite",
+      "tone": "pale",
+      "note": "Sursa: [pagina oficială de contact](https://pacificstore.ro/html/contact.html), actualizată la 19 iunie 2016."
+    },
+    {
+      "blockType": "facts",
+      "id": "de-confirmat",
+      "title": "Adrese de confirmat",
+      "intro": [
+        "Pagina oficială „Despre noi” are altă listă de magazine decât pagina de contact. Înainte de drum, sunați la [0722 202 178](tel:+40722202178)."
+      ],
+      "items": [
+        {
+          "label": "București",
+          "value": "Contact: Bulevardul Timișoara 104 A\nDespre noi: Hrisovului nr. 2A"
+        },
+        {
+          "label": "Iași",
+          "value": "Aceeași adresă, cu alt telefon: [0729 709 052](tel:+40729709052)"
+        },
+        {
+          "label": "Cluj și Timișoara",
+          "value": "Apar numai pe pagina de contact"
+        },
+        {
+          "label": "Piatra Neamț",
+          "value": "Apare numai la „Despre noi”: prin Dolinex S.R.L., str. Leonida Dimitrie nr. 111, [0723 322 831](tel:+40723322831)"
+        },
+        {
+          "label": "Depozit central Bacău",
+          "value": "[0722 202 178](tel:+40722202178)"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "title": "Showroomul din Bacău",
+      "tone": "pale",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/15"
+          },
+          "caption": "Intrarea în showroom"
+        },
+        {
+          "image": {
+            "$ref": "media/16"
+          },
+          "caption": "Cadă și blat cu lavoare"
+        },
+        {
+          "image": {
+            "$ref": "media/17"
+          },
+          "caption": "Cadă placată cu mozaic"
+        },
+        {
+          "image": {
+            "$ref": "media/18"
+          },
+          "caption": "Lavoar dublu din material compozit"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "zilele de program și datele firmei",
+      "text": "Zilele de lucru ale fiecărui magazin, denumirea completă, codul fiscal și sediul social nu sunt pe site-ul oficial."
+    }
+  ]
 }
