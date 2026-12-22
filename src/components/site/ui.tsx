@@ -116,7 +116,7 @@ export const Buttons: React.FC<{ links?: LinkItem[]; line?: boolean }> = ({ link
     <p className="buttons">
       {links.map((l, i) => (
         <A key={l.href} href={l.href} className={line || i > 0 ? 'button button--line' : 'button'}>
-          {l.label}
+          {nb(l.label)}
         </A>
       ))}
     </p>
