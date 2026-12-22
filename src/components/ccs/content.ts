@@ -1,5 +1,5 @@
 import { data } from '@/data'
-import type { GlyphName } from './glyphPaths'
+import type { GlyphName } from './glyphs'
 
 /** Shapes of this site's own collections in content/. See .claude/workflows/findings/ccsiasi.md. */
 

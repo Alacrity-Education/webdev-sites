@@ -21,11 +21,13 @@ export const HallScale = async ({
       {lead && <p className="lead">{lead}</p>}
       <ul className="hall-scale">
         {sorted.map((h) => (
-          <li key={h.slug}>
+          <li
+            key={h.slug}
+            style={{ '--side': Math.sqrt(h.area ?? 64).toFixed(2) } as React.CSSProperties}
+          >
             <A href={`/sali#${h.slug}`}>
               <span
                 className={`hall-scale__square${h.area ? '' : ' hall-scale__square--unknown'}`}
-                style={{ '--side': Math.sqrt(h.area ?? 64).toFixed(2) } as React.CSSProperties}
                 aria-hidden="true"
               />
               <span className="hall-scale__label">
@@ -55,9 +57,7 @@ export const HallList = async () => {
           <div className="hall__text">
             <h2 id={`${h.slug}-titlu`}>{h.name}</h2>
             <p className="hall__kind">{h.kind}</p>
-            <p className="hall__size">
-              {[h.areaText, h.seats].filter(Boolean).join(', ')}
-            </p>
+            <p className="hall__size">{[h.areaText, h.seats].filter(Boolean).join(', ')}</p>
             <p>{h.text}</p>
             {h.note && <p className="small">{h.note}</p>}
             <p className="small">

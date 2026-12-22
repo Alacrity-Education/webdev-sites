@@ -6,15 +6,20 @@ import { A, Missing } from '@/components/ccs/ui'
 /** Street names over public/harta-ccs.svg, in that file's 1000 x 718 space. */
 const LABELS: { text: string; x: number; y: number; rotate?: number; strong?: boolean }[] = [
   { text: 'Bd. Carol I', x: 293, y: 118, rotate: 60 },
-  { text: 'Str. Păcurari', x: 62, y: 270, rotate: 18 },
-  { text: 'Str. Vasile Conta', x: 662, y: 404, rotate: 21 },
-  { text: 'Str. Lascăr Catargiu', x: 612, y: 100, rotate: 70 },
+  { text: 'Str. Păcurari', x: 250, y: 368, rotate: 11 },
+  { text: 'Str. Vasile Conta', x: 566, y: 372, rotate: 23 },
+  { text: 'Str. Lascăr Catargiu', x: 668, y: 262, rotate: 71 },
   { text: 'Stația Piața Mihai Eminescu', x: 470, y: 562, strong: true },
 ]
 
 const MapFigure = () => (
   <figure className="map">
-    <svg viewBox="130 60 740 560" role="img" aria-labelledby="harta-titlu">
+    <svg
+      viewBox="130 60 740 560"
+      preserveAspectRatio="xMidYMid slice"
+      role="img"
+      aria-labelledby="harta-titlu"
+    >
       <title id="harta-titlu">
         Harta zonei: Casa de Cultură a Studenților este pe strada Vasile Conta, la nord-est de Piața
         Mihai Eminescu și la est de Bulevardul Carol I.
@@ -33,11 +38,11 @@ const MapFigure = () => (
         </text>
       ))}
       <g className="map__here">
-        <rect x="610" y="262" width="214" height="62" />
-        <text x="626" y="288">
+        <rect x="440" y="172" width="212" height="70" />
+        <text x="456" y="201">
           Casa de Cultură
         </text>
-        <text x="626" y="311">
+        <text x="456" y="227">
           a Studenților
         </text>
       </g>
@@ -51,7 +56,13 @@ const MapFigure = () => (
   </figure>
 )
 
-export const Visit = async ({ variant, heading }: { variant: 'short' | 'full'; heading: string }) => {
+export const Visit = async ({
+  variant,
+  heading,
+}: {
+  variant: 'short' | 'full'
+  heading: string
+}) => {
   const { contact } = await getGlobal<FooterData>('footer')
   return (
     <section className="section wrap visit">
@@ -69,7 +80,9 @@ export const Visit = async ({ variant, heading }: { variant: 'short' | 'full'; h
             <a href={`mailto:${contact.email}`}>{contact.email}</a>
           </p>
         </address>
-        <p>Stația de tramvai și autobuz Piața Mihai Eminescu este la câteva minute de mers pe jos.</p>
+        <p>
+          Stația de tramvai și autobuz Piața Mihai Eminescu este la câteva minute de mers pe jos.
+        </p>
         <p className="more">
           <a
             href="https://www.openstreetmap.org/directions?to=47.1702%2C27.5771#map=17/47.1702/27.5771"

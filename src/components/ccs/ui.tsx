@@ -2,19 +2,19 @@ import Link from 'next/link'
 import React from 'react'
 
 import type { Club, Img } from './content'
-import { GLYPHS, type GlyphName } from './glyphPaths'
+import { GLYPHS, type GlyphName } from './glyphs'
 
 /** A drawing from the CCS logo. Decorative: always sits next to a text label. */
-export const Glyph: React.FC<{ name: GlyphName; className?: string }> = ({ name, className }) => {
-  const g = GLYPHS[name]
-  return (
-    <svg className={className} viewBox={`0 0 ${g.w} ${g.h}`} aria-hidden="true" focusable="false">
-      <g transform={`translate(0 ${g.h}) scale(.1 -.1)`}>
-        <path d={g.d} fill="currentColor" fillRule="evenodd" />
-      </g>
-    </svg>
-  )
-}
+export const Glyph: React.FC<{ name: GlyphName; className?: string }> = ({ name, className }) => (
+  <svg
+    className={className}
+    viewBox={`0 0 ${GLYPHS[name].join(' ')}`}
+    aria-hidden="true"
+    focusable="false"
+  >
+    <use href={`/ccs.svg#${name}`} />
+  </svg>
+)
 
 /** Image with the smaller copies made by scripts/add-image.mjs in its srcset. */
 export const Photo: React.FC<{

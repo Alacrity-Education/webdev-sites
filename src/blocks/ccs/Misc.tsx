@@ -2,7 +2,7 @@ import Link from 'next/link'
 import React from 'react'
 
 import type { Club, Img, LinkItem } from '@/components/ccs/content'
-import type { GlyphName } from '@/components/ccs/glyphPaths'
+import type { GlyphName } from '@/components/ccs/glyphs'
 import { A, Glyph, Missing, Photo, Rich } from '@/components/ccs/ui'
 
 export const PhotoStory: React.FC<{

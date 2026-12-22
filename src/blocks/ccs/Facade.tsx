@@ -36,7 +36,13 @@ export const Facade: React.FC<Props> = ({ sign, lead, links, windows }) => (
             <li key={w.club.slug}>
               <Link href={`/cluburi/${w.club.slug}`}>
                 <span className="facade__tall">
-                  <Photo image={w.image} focus={w.focus} alt="" eager sizes="(max-width: 700px) 60vw, 700px" />
+                  <Photo
+                    image={w.image}
+                    focus={w.focus}
+                    alt=""
+                    eager
+                    sizes="(max-width: 700px) 60vw, 700px"
+                  />
                 </span>
                 <span className="facade__low">
                   <Glyph name={w.club.glyph} />
@@ -53,7 +59,10 @@ export const Facade: React.FC<Props> = ({ sign, lead, links, windows }) => (
       <ul className="facade__links">
         {links.map((l, i) => (
           <li key={l.href}>
-            <Link href={l.href} className={i === 0 ? 'button button--big' : 'button button--big button--line'}>
+            <Link
+              href={l.href}
+              className={i === 0 ? 'button button--big' : 'button button--big button--line'}
+            >
               {l.label}
             </Link>
           </li>

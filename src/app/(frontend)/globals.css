@@ -288,7 +288,7 @@
   justify-content: center;
   column-gap: 0.32em;
   color: var(--yellow);
-  font-size: clamp(1.55rem, 4.05vw, 3.7rem);
+  font-size: clamp(1.55rem, 3.6vw, 3.25rem);
   font-weight: 800;
   font-stretch: 125%;
   letter-spacing: 0;
@@ -299,7 +299,7 @@
 .facade__cornice {
   width: min(100% - 1rem, 82rem);
   height: clamp(0.7rem, 1.4vw, 1.2rem);
-  margin: clamp(0.4rem, 0.9vw, 0.8rem) auto 0;
+  margin: clamp(0.75rem, 1.4vw, 1.25rem) auto 0;
   background: var(--white);
   border-bottom: 0.3rem solid var(--petrol);
   box-sizing: content-box;
@@ -389,7 +389,8 @@
   .facade__sign {
     flex-direction: column;
     align-items: center;
-    font-size: clamp(1.45rem, 7.6vw, 3rem);
+    font-size: clamp(1.2rem, 6.9vw, 3rem);
+    row-gap: 0.12em;
   }
   .facade__wall {
     width: calc(100% - 1.5rem);
@@ -524,13 +525,16 @@
   width: 100%;
   height: auto;
 }
+.event__poster {
+  container-type: inline-size;
+}
 .event__year {
   display: grid;
   place-items: center;
   aspect-ratio: 16 / 9;
   background: var(--petrol);
   color: var(--yellow);
-  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-size: 21cqi;
   font-weight: 800;
   font-stretch: 125%;
   font-variant-numeric: tabular-nums;
@@ -643,6 +647,8 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.25em 0.9em;
+  /* The bar before the first name of each line falls outside and is hidden. */
+  overflow: hidden;
   margin-top: 1.5rem;
   font-size: clamp(1.15rem, 2.4vw, 1.85rem);
   font-weight: 650;
@@ -651,10 +657,10 @@
 .name-cloud li {
   position: relative;
 }
-.name-cloud li:not(:last-child)::after {
+.name-cloud li::before {
   content: '';
   position: absolute;
-  right: -0.52em;
+  left: -0.52em;
   top: 0.22em;
   bottom: 0.16em;
   width: 0.16em;
@@ -663,16 +669,16 @@
 
 /* ── Halls ───────────────────────────────────────────────── */
 .hall-scale {
-  --unit: 0.62vw;
+  --unit: 0.48vw;
   display: flex;
-  flex-wrap: wrap;
+  justify-content: space-between;
   align-items: flex-end;
-  gap: 2rem 1.1rem;
+  gap: 2rem 0.875rem;
   margin-top: 3rem;
 }
 @media (min-width: 1400px) {
   .hall-scale {
-    --unit: 0.56rem;
+    --unit: 0.42rem;
   }
 }
 .hall-scale a {
@@ -681,7 +687,7 @@
   text-decoration: none;
 }
 .hall-scale li {
-  min-width: 6.75rem;
+  width: max(var(--side) * var(--unit), 6.5rem);
 }
 .hall-scale__square {
   display: block;
@@ -703,7 +709,7 @@
 .hall-scale__label {
   display: block;
   margin-top: 0.75rem;
-  min-height: 5.6rem;
+  min-height: 7rem;
   font-size: 0.9375rem;
   line-height: 1.35;
 }
@@ -713,10 +719,13 @@
 .hall-scale__label strong {
   font-size: 1rem;
 }
-@media (max-width: 900px) {
+@media (max-width: 1279px) {
   .hall-scale {
     --unit: 0.3rem;
     display: block;
+  }
+  .hall-scale li {
+    width: auto;
   }
   .hall-scale a {
     display: grid;
@@ -777,14 +786,11 @@
     grid-template-columns: 1fr;
   }
   .hall__photos {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 3fr 2fr;
+    gap: 0.5rem;
   }
   .hall__photos img {
-    height: 11rem;
-  }
-  .hall__photos img:first-child {
-    grid-column: 1 / -1;
-    height: auto;
+    height: clamp(11rem, 45vw, 22rem);
   }
 }
 
@@ -1020,6 +1026,9 @@
   gap: 0.75rem;
   padding-bottom: var(--section);
 }
+.gallery + .section:not(.band-mist) {
+  padding-top: 0;
+}
 .gallery--2 {
   grid-template-columns: 1fr 1fr;
 }
@@ -1156,9 +1165,11 @@
   margin-bottom: 0.6rem;
 }
 .people li {
+  break-inside: avoid;
+  padding-bottom: 0.45rem;
   font-size: 1.35rem;
   font-weight: 700;
-  line-height: 1.35;
+  line-height: 1.15;
 }
 .people__groups > :first-child ul {
   columns: 2;
@@ -1357,6 +1368,18 @@
   stroke: none;
   font-size: 20px;
   font-weight: 750;
+}
+@media (max-width: 700px) {
+  .map svg {
+    height: 23rem;
+  }
+  .map text {
+    font-size: 21px;
+    stroke-width: 5px;
+  }
+  .map .map__here text {
+    font-size: 24px;
+  }
 }
 .map figcaption {
   font-size: 0.875rem;

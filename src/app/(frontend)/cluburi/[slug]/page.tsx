@@ -37,7 +37,8 @@ export default async function ClubPage({ params }: Args) {
         title={club.name}
         kicker={
           <>
-            <Link href="/cluburi">Cluburi</Link> / <Link href={`/cluburi#${group.id}`}>{group.name}</Link>
+            <Link href="/cluburi">Cluburi</Link> /{' '}
+            <Link href={`/cluburi#${group.id}`}>{group.name}</Link>
           </>
         }
         lead={club.kind + (club.since ? `, din ${club.since}` : '')}
