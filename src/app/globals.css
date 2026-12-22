@@ -535,6 +535,14 @@ main > * + .todo-wrap {
   }
 }
 
+.gallery.gallery-small {
+  grid-template-columns: repeat(3, minmax(0, 13rem));
+  gap: 1rem;
+}
+.gallery-small img {
+  aspect-ratio: 1;
+}
+
 /* Films: the title pictures are small, so they stay small */
 .films {
   display: grid;

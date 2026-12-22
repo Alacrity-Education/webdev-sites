@@ -10,7 +10,7 @@ export async function Footer() {
   const columns = [
     ...items.flatMap((i) => (i.children ? [{ label: i.label, links: i.children }] : [])),
     {
-      label: 'Ordinul și Straja',
+      label: 'Pagini',
       links: items.flatMap((i) => (i.href ? [{ label: i.label, href: i.href }] : [])),
     },
     { label: 'În afara site-ului', links: social },

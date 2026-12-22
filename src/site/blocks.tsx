@@ -188,11 +188,12 @@ export function Cards(p: {
   )
 }
 
-export function Gallery(p: { title?: string; intro?: string; images: Picture[] }) {
+/** `small` is for pictures published only as thumbnails: they stay near their own size. */
+export function Gallery(p: { title?: string; intro?: string; images: Picture[]; small?: boolean }) {
   return (
     <section className="wrap">
       <Head intro={p.intro} title={p.title} />
-      <div className="gallery" data-count={p.images.length}>
+      <div className={`gallery${p.small ? ' gallery-small' : ''}`} data-count={p.images.length}>
         {p.images.map((i) => (
           <Figure {...i} key={i.image.id} sizes="(min-width: 60rem) 33vw, 100vw" />
         ))}

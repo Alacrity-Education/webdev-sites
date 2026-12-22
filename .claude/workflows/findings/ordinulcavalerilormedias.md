@@ -35,6 +35,9 @@ The two 2018 brochures are not linked, because their last page has personal mobi
 - International plans: the home page list was used (Bulgaria, Turkey, Croatia, Hungary), not the brochure's.
 - 2007: a Christmas show is dated 19 Brumărel (October) in the chronicle. Kept as written.
 - Suceava festival: numbered VII in 2013, VIII in 2014, XIX in 2015 and XX in 2016. Kept as written.
+- Media partners 2025: the October poster also shows Monitorul de Mediaș, so both are listed.
+- The 2025 rows come from the regulation and the poster; no page says what actually took place.
+- `18-straja-cetatii`: the official page does not name the street, so the caption gives only the year.
 - The legend page is declared fictional by the association. The note is at the top of the page.
 
 ## For the next site
@@ -43,4 +46,5 @@ The two 2018 brochures are not linked, because their last page has personal mobi
 - Group photographs of re-enactors often include children at the edges. `18-straja-cetatii` is cropped for that reason.
 - Chronicles: `content/years/<year>.json` with `{when, place, text}` rows. Old Romanian month names get today's month in brackets, in `Entries`.
 - The logo was redrawn as SVG by hand over an enlarged copy; `potrace` was too rough at 120 px.
+- Pictures published only at 160 px look blurred in a normal gallery: use `"small": true` on the block.
 - A ready port can belong to another site: check the page title.
