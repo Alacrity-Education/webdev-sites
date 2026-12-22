@@ -1,0 +1,106 @@
+{
+  "id": "gallery",
+  "_status": "published",
+  "slug": {
+    "ro": "galerie",
+    "en": "gallery"
+  },
+  "title": {
+    "ro": "Galerie",
+    "en": "Gallery"
+  },
+  "description": {
+    "ro": "Fotografii de la Curtea Brașoveană: curtea, terasa, sălile și fiecare tip de cameră.",
+    "en": "Photos of Curtea Brașoveană: the courtyard, the terrace, the shared rooms and every room type."
+  },
+  "lead": {
+    "ro": "Atingeți o fotografie ca să o vedeți mare.",
+    "en": "Select a photo to see it large."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "id": "curte",
+      "title": {
+        "ro": "Curtea și terasa",
+        "en": "The courtyard and the terrace"
+      },
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/7"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "casa",
+      "tone": "tint",
+      "title": {
+        "ro": "Intrarea și sălile",
+        "en": "The entrance and the shared rooms"
+      },
+      "images": [
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/12"
+        }
+      ]
+    },
+    {
+      "blockType": "roomGallery",
+      "id": "double",
+      "room": "double"
+    },
+    {
+      "blockType": "roomGallery",
+      "id": "triple",
+      "room": "triple",
+      "tone": "tint"
+    },
+    {
+      "blockType": "roomGallery",
+      "id": "quadruple",
+      "room": "quadruple"
+    },
+    {
+      "blockType": "roomGallery",
+      "id": "junior",
+      "room": "junior",
+      "tone": "tint"
+    },
+    {
+      "blockType": "roomGallery",
+      "id": "suite",
+      "room": "suite"
+    }
+  ]
+}

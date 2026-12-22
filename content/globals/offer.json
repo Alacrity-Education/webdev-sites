@@ -1,0 +1,417 @@
+{
+  "unit": {
+    "ro": "EUR/zi",
+    "en": "EUR/day"
+  },
+  "included": {
+    "ro": "TVA-ul și micul dejun sunt incluse.",
+    "en": "VAT and breakfast are included."
+  },
+  "excluded": {
+    "ro": "Taxele locale (5 lei/persoană/zi) și taxa de oraș (7 lei/persoană/zi) nu sunt incluse.",
+    "en": "Local taxes (5 lei/person/day) and the city tax (7 lei/person/day) are not included."
+  },
+  "source": {
+    "ro": "Sursa: [Tarife](https://curteabrasoveana.ro/tarife) pe curteabrasoveana.ro, pagină modificată la 21 martie 2026, citită la {checked}.",
+    "en": "Source: [Tarife](https://curteabrasoveana.ro/tarife) (price list, in Romanian) on curteabrasoveana.ro, changed on 21 March 2026, read on {checked}."
+  },
+  "confirm": {
+    "ro": "Pagina nu spune până când sunt valabile tarifele: confirmați prețul la telefon.",
+    "en": "The page does not say how long the prices are valid: please confirm by phone."
+  },
+  "hall": {
+    "name": {
+      "ro": "Sală de conferințe",
+      "en": "Conference room"
+    },
+    "prices": [
+      {
+        "who": {
+          "ro": "15 persoane",
+          "en": "15 persons"
+        },
+        "price": 100
+      }
+    ]
+  },
+  "rooms": [
+    {
+      "id": "double",
+      "name": {
+        "ro": "Cameră dublă",
+        "en": "Double room"
+      },
+      "href": "page:double",
+      "beds": {
+        "ro": "1 pat de 1,6 m × 2 m",
+        "en": "1 queen-size bed, 1.6 m × 2 m"
+      },
+      "count": {
+        "ro": "Pensiunea are 7 camere duble.",
+        "en": "The guest house has 7 double rooms."
+      },
+      "prices": [
+        {
+          "who": {
+            "ro": "1 persoană",
+            "en": "1 person"
+          },
+          "price": 90
+        },
+        {
+          "who": {
+            "ro": "2 persoane",
+            "en": "2 persons"
+          },
+          "price": 100
+        }
+      ],
+      "photos": [
+        {
+          "$ref": "media/14"
+        },
+        {
+          "$ref": "media/15"
+        },
+        {
+          "$ref": "media/16"
+        },
+        {
+          "$ref": "media/17"
+        },
+        {
+          "$ref": "media/18"
+        },
+        {
+          "$ref": "media/19"
+        },
+        {
+          "$ref": "media/20"
+        },
+        {
+          "$ref": "media/21"
+        },
+        {
+          "$ref": "media/22"
+        }
+      ]
+    },
+    {
+      "id": "triple",
+      "name": {
+        "ro": "Cameră triplă",
+        "en": "Triple room"
+      },
+      "href": "page:triple",
+      "beds": {
+        "ro": "3 paturi single de 1 m × 2 m",
+        "en": "3 single beds, 1 m × 2 m"
+      },
+      "count": {
+        "ro": "Pensiunea are 4 camere triple.",
+        "en": "The guest house has 4 triple rooms."
+      },
+      "prices": [
+        {
+          "who": {
+            "ro": "2 persoane",
+            "en": "2 persons"
+          },
+          "price": 100
+        },
+        {
+          "who": {
+            "ro": "3 persoane",
+            "en": "3 persons"
+          },
+          "price": 110
+        }
+      ],
+      "photos": [
+        {
+          "$ref": "media/23"
+        },
+        {
+          "$ref": "media/24"
+        },
+        {
+          "$ref": "media/25"
+        },
+        {
+          "$ref": "media/26"
+        },
+        {
+          "$ref": "media/27"
+        },
+        {
+          "$ref": "media/28"
+        },
+        {
+          "$ref": "media/29"
+        },
+        {
+          "$ref": "media/30"
+        },
+        {
+          "$ref": "media/31"
+        },
+        {
+          "$ref": "media/32"
+        },
+        {
+          "$ref": "media/33"
+        }
+      ],
+      "note": {
+        "ro": "[Pagina oficială a camerei](https://curteabrasoveana.ro/372-2), modificată în mai 2025, dă și un tarif de 100 EUR/zi pentru o persoană. Lista din martie 2026 nu îl mai are; întrebați la telefon.",
+        "en": "The [official Romanian page of this room](https://curteabrasoveana.ro/372-2), changed in May 2025, also gives 100 EUR/day for one person. The list from March 2026 does not; please ask by phone."
+      }
+    },
+    {
+      "id": "quadruple",
+      "name": {
+        "ro": "Cameră cvadruplă",
+        "en": "Quadruple room"
+      },
+      "href": "page:quadruple",
+      "beds": {
+        "ro": "4 paturi single de 1 m × 2 m",
+        "en": "4 single beds, 1 m × 2 m"
+      },
+      "count": {
+        "ro": "Pensiunea are o singură cameră cvadruplă.",
+        "en": "The guest house has one quadruple room."
+      },
+      "prices": [
+        {
+          "who": {
+            "ro": "2 persoane",
+            "en": "2 persons"
+          },
+          "price": 120
+        },
+        {
+          "who": {
+            "ro": "3 persoane",
+            "en": "3 persons"
+          },
+          "price": 130
+        },
+        {
+          "who": {
+            "ro": "4 persoane",
+            "en": "4 persons"
+          },
+          "price": 140
+        }
+      ],
+      "photos": [
+        {
+          "$ref": "media/34"
+        },
+        {
+          "$ref": "media/35"
+        },
+        {
+          "$ref": "media/36"
+        },
+        {
+          "$ref": "media/37"
+        },
+        {
+          "$ref": "media/38"
+        },
+        {
+          "$ref": "media/39"
+        },
+        {
+          "$ref": "media/40"
+        },
+        {
+          "$ref": "media/41"
+        },
+        {
+          "$ref": "media/42"
+        },
+        {
+          "$ref": "media/43"
+        }
+      ]
+    },
+    {
+      "id": "junior",
+      "name": {
+        "ro": "Junior suite",
+        "en": "Junior Suite"
+      },
+      "href": "page:junior",
+      "beds": {
+        "ro": "2 paturi matrimoniale de 1,6 m × 2 m",
+        "en": "2 queen-size beds, 1.6 m × 2 m"
+      },
+      "count": {
+        "ro": "Pensiunea are un singur junior suite.",
+        "en": "The guest house has one junior suite."
+      },
+      "prices": [
+        {
+          "who": {
+            "ro": "2 persoane",
+            "en": "2 persons"
+          },
+          "price": 120
+        },
+        {
+          "who": {
+            "ro": "3 persoane",
+            "en": "3 persons"
+          },
+          "price": 130
+        },
+        {
+          "who": {
+            "ro": "4 persoane",
+            "en": "4 persons"
+          },
+          "price": 140
+        }
+      ],
+      "photos": [
+        {
+          "$ref": "media/44"
+        },
+        {
+          "$ref": "media/45"
+        },
+        {
+          "$ref": "media/46"
+        },
+        {
+          "$ref": "media/47"
+        },
+        {
+          "$ref": "media/48"
+        },
+        {
+          "$ref": "media/49"
+        },
+        {
+          "$ref": "media/50"
+        },
+        {
+          "$ref": "media/51"
+        }
+      ]
+    },
+    {
+      "id": "suite",
+      "name": {
+        "ro": "Apartament",
+        "en": "Suite"
+      },
+      "href": "page:suite",
+      "beds": {
+        "ro": "1 pat matrimonial de 1,8 m × 2 m și 2 paturi single de 0,9 m × 2 m",
+        "en": "1 king-size bed, 1.8 m × 2 m, and 2 single beds, 0.9 m × 2 m"
+      },
+      "count": {
+        "ro": "Pensiunea are un singur apartament.",
+        "en": "The guest house has one suite."
+      },
+      "prices": [
+        {
+          "who": {
+            "ro": "2 persoane",
+            "en": "2 persons"
+          },
+          "price": 140
+        },
+        {
+          "who": {
+            "ro": "3 persoane",
+            "en": "3 persons"
+          },
+          "price": 150
+        },
+        {
+          "who": {
+            "ro": "4 persoane",
+            "en": "4 persons"
+          },
+          "price": 160
+        }
+      ],
+      "photos": [
+        {
+          "$ref": "media/52"
+        },
+        {
+          "$ref": "media/53"
+        },
+        {
+          "$ref": "media/54"
+        },
+        {
+          "$ref": "media/55"
+        },
+        {
+          "$ref": "media/56"
+        },
+        {
+          "$ref": "media/57"
+        },
+        {
+          "$ref": "media/58"
+        },
+        {
+          "$ref": "media/59"
+        },
+        {
+          "$ref": "media/60"
+        },
+        {
+          "$ref": "media/61"
+        },
+        {
+          "$ref": "media/62"
+        }
+      ],
+      "note": {
+        "ro": "[Pagina oficială a apartamentului](https://curteabrasoveana.ro/apartament-2), din mai 2025, dă paturile single de 1 m lățime. Aici e valoarea din lista de tarife, mai nouă.",
+        "en": "The [official page of the suite](https://en.curteabrasoveana.ro/suite) gives the single beds as 1 m wide. The figure here comes from the Romanian price list of March 2026."
+      }
+    }
+  ],
+  "facilities": {
+    "ro": [
+      "Mic dejun",
+      "Televizor, cablu",
+      "Frigider, minibar",
+      "Acces la internet în cameră",
+      "Toate camerele cu baie",
+      "Aer condiționat în toate camerele",
+      "Seif propriu în fiecare cameră",
+      "Uscător de păr în baie",
+      "Prize de bărbierit 110/220 V în baie",
+      "Spălătorie",
+      "Saună",
+      "Fitness",
+      "Frizerie"
+    ],
+    "en": [
+      "Breakfast",
+      "TV, cable",
+      "Refrigerator, small bar",
+      "Free Wi-Fi in your room",
+      "All rooms with private bathroom",
+      "Air conditioning in all rooms",
+      "Safe in every room",
+      "Hair dryer in the bathroom",
+      "Shaver socket (110/220 V) in the bathroom",
+      "Laundry services",
+      "Sauna",
+      "Fitness",
+      "Barbershop"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "double",
+  "_status": "published",
+  "slug": {
+    "ro": "camera-dubla",
+    "en": "double-room"
+  },
+  "title": {
+    "ro": "Cameră dublă",
+    "en": "Double room"
+  },
+  "description": {
+    "ro": "Cameră dublă la Curtea Brașoveană, Brașov: 1 pat de 1,6 m × 2 m. Fotografii și tarife.",
+    "en": "Double room at Curtea Brașoveană, Brașov: 1 queen-size bed, 1.6 m × 2 m. Photos and prices."
+  },
+  "layout": [
+    {
+      "blockType": "room",
+      "room": "double",
+      "galleryTitle": {
+        "ro": "Fotografii din camerele duble",
+        "en": "Photos of the double rooms"
+      }
+    },
+    {
+      "blockType": "rooms",
+      "except": "double"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "about",
+  "_status": "published",
+  "slug": {
+    "ro": "prezentare",
+    "en": "presentation"
+  },
+  "title": {
+    "ro": "Prezentare",
+    "en": "Presentation"
+  },
+  "description": {
+    "ro": "Curtea Brașoveană, pensiune de patru stele din Șcheii Brașovului: camere, sală de conferințe, saună.",
+    "en": "Curtea Brașoveană, a four-star guest house in Șcheii Brașovului: rooms, conference room, sauna."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": {
+        "ro": "Brașovul și Șcheii",
+        "en": "Brașov and its Șchei district"
+      },
+      "image": {
+        "$ref": "media/11"
+      },
+      "body": {
+        "ro": [
+          "Brașovul este un vechi oraș medieval, iar construcțiile lui vorbesc despre evoluția orașului de-a lungul timpului. Cunoscut și sub numele de Kronstadt sau Corona, a fost un important centru comercial pentru meșteșugarii, bijutierii și negustorii din Transilvania.",
+          "Șcheii Brașovului sunt zona cea mai veche a orașului, un loc plin de liniște, cu case a căror arhitectură veche atrage zi de zi turiștii. Oamenii de aici sunt simpli, binevoitori și cu tradiții adânc înrădăcinate."
+        ],
+        "en": [
+          "Brașov is an old medieval city whose buildings tell the story of how it grew. Also known as Kronstadt or Corona, it was home to some of the best craftsmen, jewellers and traders in Transylvania.",
+          "Șcheii Brașovului is the oldest part of the city. People here are simple and friendly, and careful with their old customs."
+        ]
+      }
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "tone": "tint",
+      "title": {
+        "ro": "Curtea Brașoveană",
+        "en": "Curtea Brașoveană"
+      },
+      "image": {
+        "$ref": "media/4"
+      },
+      "body": {
+        "ro": [
+          "Pensiunea reprezintă dorința unor oameni cu o vastă experiență în turism de a integra modernul în tradiția acestor locuri. Vă oferă liniștea și confortul de care aveți nevoie în zilele petrecute la Brașov.",
+          "Este clasificată de Ministerul Turismului ca pensiune de patru stele (****). Are 7 camere duble, 4 camere triple, o cameră cvadruplă, un junior suite și un apartament, cu o capacitate totală de 38 de locuri, sală de conferințe, saună și acces la internet."
+        ],
+        "en": [
+          "The house was made by people with long experience in tourism who wanted to combine modern comfort with the traditions of the place. It offers you calm, comfortable days in Brașov.",
+          "The Ministry of Tourism classified it as a four-star (****) guest house. It has 7 double rooms, 4 triple rooms, one quadruple room, a junior suite and a suite, for 38 guests in all, with a conference room, a sauna and free Wi-Fi."
+        ]
+      },
+      "source": {
+        "ro": "Sursa: [Prezentare](https://curteabrasoveana.ro/about-us) pe curteabrasoveana.ro, citită la {checked}.",
+        "en": "Source: [Presentation](https://en.curteabrasoveana.ro/presentation) on curteabrasoveana.ro, read on {checked}."
+      },
+      "actions": [
+        {
+          "label": {
+            "ro": "Vedeți camerele",
+            "en": "See the rooms"
+          },
+          "href": "page:rooms"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "conferinte",
+      "title": {
+        "ro": "Sala de conferințe",
+        "en": "The conference room"
+      },
+      "image": {
+        "$ref": "media/12"
+      },
+      "body": {
+        "ro": [
+          "Sala este pentru 15 persoane și costă 100 EUR/zi. Confirmați prețul și data la telefon."
+        ],
+        "en": [
+          "The room is for 15 persons and costs 100 EUR/day. Please confirm the price and the date by phone."
+        ]
+      },
+      "source": {
+        "ro": "Sursa: [Tarife](https://curteabrasoveana.ro/tarife) pe curteabrasoveana.ro, pagină modificată la 21 martie 2026.",
+        "en": "Source: [Tarife](https://curteabrasoveana.ro/tarife) (in Romanian) on curteabrasoveana.ro, changed on 21 March 2026."
+      },
+      "actions": [
+        {
+          "label": {
+            "ro": "Sunați la 0268 472 336",
+            "en": "Call 0268 472 336"
+          },
+          "href": "tel:+40268472336"
+        }
+      ]
+    }
+  ]
+}

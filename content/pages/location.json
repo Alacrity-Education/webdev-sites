@@ -1,0 +1,83 @@
+{
+  "id": "location",
+  "_status": "published",
+  "slug": {
+    "ro": "localizare",
+    "en": "location"
+  },
+  "title": {
+    "ro": "Localizare",
+    "en": "Location"
+  },
+  "description": {
+    "ro": "Strada Băilor nr. 16, Brașov, în Șcheii Brașovului, lângă biserica Sf. Nicolae. Harta pensiunii.",
+    "en": "Strada Băilor 16, Brașov, in Șcheii Brașovului, next to St. Nicholas Church. The guest house’s map."
+  },
+  "lead": {
+    "ro": "În Șcheii Brașovului, lângă biserica Sf. Nicolae.",
+    "en": "In Șcheii Brașovului, next to St. Nicholas Church."
+  },
+  "layout": [
+    {
+      "blockType": "location",
+      "image": {
+        "$ref": "media/13"
+      },
+      "body": {
+        "ro": [
+          "Pe harta pensiunii, strada Băilor este lângă Piața Unirii. Dinspre Piața Sfatului și Biserica Neagră, harta arată străzile Gh. Barițiu și C. Brâncoveanu, iar în paralel Poarta Schei și Prundului."
+        ],
+        "en": [
+          "On the guest house’s own map, Strada Băilor is near Piața Unirii. From Piața Sfatului and the Black Church (Biserica Neagră), the map shows the streets Gh. Barițiu and C. Brâncoveanu and, parallel to them, Poarta Schei and Prundului."
+        ]
+      },
+      "source": {
+        "ro": "Sursa: [harta](https://curteabrasoveana.ro/localizare) de pe curteabrasoveana.ro, fără dată. Verificați pe o hartă actuală sensurile unice.",
+        "en": "Source: the [map](https://en.curteabrasoveana.ro/location) on curteabrasoveana.ro, undated. Please check one-way streets on a current map."
+      }
+    },
+    {
+      "blockType": "gap",
+      "text": {
+        "ro": "parcarea și distanțele până la gară și la centru. Nu apar pe site-ul oficial; întrebați la telefon înainte să veniți cu mașina.",
+        "en": "parking, and distances to the railway station and the centre. The official website does not give them; please phone before you come by car."
+      }
+    },
+    {
+      "blockType": "split",
+      "tone": "tint",
+      "flip": true,
+      "title": {
+        "ro": "Intrarea din stradă",
+        "en": "The street entrance"
+      },
+      "image": {
+        "$ref": "media/10"
+      },
+      "body": {
+        "ro": [
+          "Casa cu fațadă galbenă și portocalie are deasupra porții firma „Curtea Brasoveana, Pensiune”. Prin gang se ajunge în curte."
+        ],
+        "en": [
+          "The yellow and orange house has the sign “Curtea Brasoveana, Pensiune” above the gate. The passage leads into the courtyard."
+        ]
+      },
+      "actions": [
+        {
+          "label": {
+            "ro": "Sunați la 0268 472 336",
+            "en": "Call 0268 472 336"
+          },
+          "href": "tel:+40268472336"
+        },
+        {
+          "label": {
+            "ro": "Contact",
+            "en": "Contact"
+          },
+          "href": "page:contact"
+        }
+      ]
+    }
+  ]
+}

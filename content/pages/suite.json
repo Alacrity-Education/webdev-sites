@@ -1,0 +1,30 @@
+{
+  "id": "suite",
+  "_status": "published",
+  "slug": {
+    "ro": "apartament",
+    "en": "suite"
+  },
+  "title": {
+    "ro": "Apartament",
+    "en": "Suite"
+  },
+  "description": {
+    "ro": "Apartament la Curtea Brașoveană, Brașov: 1 pat matrimonial de 1,8 m × 2 m și 2 paturi single de 0,9 m × 2 m. Fotografii și tarife.",
+    "en": "Suite at Curtea Brașoveană, Brașov: 1 king-size bed, 1.8 m × 2 m, and 2 single beds, 0.9 m × 2 m. Photos and prices."
+  },
+  "layout": [
+    {
+      "blockType": "room",
+      "room": "suite",
+      "galleryTitle": {
+        "ro": "Fotografii din apartament",
+        "en": "Photos of the suite"
+      }
+    },
+    {
+      "blockType": "rooms",
+      "except": "suite"
+    }
+  ]
+}

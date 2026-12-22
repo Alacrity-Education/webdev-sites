@@ -1,0 +1,30 @@
+{
+  "id": "triple",
+  "_status": "published",
+  "slug": {
+    "ro": "camera-tripla",
+    "en": "triple-room"
+  },
+  "title": {
+    "ro": "Cameră triplă",
+    "en": "Triple room"
+  },
+  "description": {
+    "ro": "Cameră triplă la Curtea Brașoveană, Brașov: 3 paturi single de 1 m × 2 m. Fotografii și tarife.",
+    "en": "Triple room at Curtea Brașoveană, Brașov: 3 single beds, 1 m × 2 m. Photos and prices."
+  },
+  "layout": [
+    {
+      "blockType": "room",
+      "room": "triple",
+      "galleryTitle": {
+        "ro": "Fotografii din camerele triple",
+        "en": "Photos of the triple rooms"
+      }
+    },
+    {
+      "blockType": "rooms",
+      "except": "triple"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "rooms",
+  "_status": "published",
+  "slug": {
+    "ro": "camere",
+    "en": "rooms"
+  },
+  "title": {
+    "ro": "Camere",
+    "en": "Rooms"
+  },
+  "description": {
+    "ro": "Camerele pensiunii Curtea Brașoveană: duble, triple, cvadruplă, junior suite și apartament, cu paturi, tarife și facilități.",
+    "en": "Rooms at Curtea Brașoveană: double, triple and quadruple rooms, a junior suite and a suite, with beds, prices and facilities."
+  },
+  "lead": {
+    "ro": "Toate camerele au baie, aer condiționat și seif propriu.",
+    "en": "All rooms have a private bathroom, air conditioning and a safe."
+  },
+  "layout": [
+    {
+      "blockType": "rooms",
+      "title": {
+        "ro": "Tipuri de cameră",
+        "en": "Room types"
+      }
+    },
+    {
+      "blockType": "facilities",
+      "id": "facilitati",
+      "tone": "tint",
+      "title": {
+        "ro": "Facilități",
+        "en": "Facilities"
+      },
+      "text": {
+        "ro": "Sursa: [Camere](https://curteabrasoveana.ro/camere) pe curteabrasoveana.ro, citită la {checked}.",
+        "en": "Source: [Rooms](https://en.curteabrasoveana.ro/rooms) on curteabrasoveana.ro, read on {checked}."
+      }
+    },
+    {
+      "blockType": "gap",
+      "tone": "tint",
+      "text": {
+        "ro": "programul și condițiile pentru saună, fitness și frizerie. Nu apar pe site-ul oficial; întrebați la recepție.",
+        "en": "opening hours and terms for the sauna, fitness room and barbershop. The official website does not give them; please ask at reception."
+      }
+    }
+  ]
+}

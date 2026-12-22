@@ -1,107 +1,47 @@
 {
-  "id": 21,
-  "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "id": "contact",
+  "_status": "published",
+  "slug": {
+    "ro": "contact",
+    "en": "contact"
+  },
+  "title": {
+    "ro": "Contact",
+    "en": "Contact"
+  },
+  "description": {
+    "ro": "Curtea Brașoveană, str. Băilor nr. 16, Brașov. Telefon 0268 472 336, mobil 0735 472 336, office@curteabrasoveana.ro.",
+    "en": "Curtea Brașoveană, Str. Băilor 16, Brașov, Romania. Phone 0268 472 336, mobile 0735 472 336, office@curteabrasoveana.ro."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
+      "blockType": "contact",
+      "image": {
+        "$ref": "media/6"
       },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
+      "booking": {
+        "title": {
+          "ro": "Cum rezervați",
+          "en": "How to book"
+        },
+        "body": {
+          "ro": [
+            "Sunați sau scrieți la pensiune. Spuneți data sosirii, data plecării, câte persoane sunteți și ce cameră doriți.",
+            "Nu trimiteți numărul cardului prin e-⁠mail: pensiunea anunță în [informarea GDPR](https://curteabrasoveana.ro/gdpr) că cere datele cardului numai la telefon, când faceți o rezervare."
+          ],
+          "en": [
+            "Phone or write to the guest house. Give your arrival and departure dates, the number of guests and the room you would like.",
+            "Do not send card numbers by e-⁠mail: in its [GDPR notice](https://curteabrasoveana.ro/gdpr) (in Romanian), the guest house says it asks for card details only by phone, when you make a booking."
+          ]
+        }
+      }
+    },
+    {
+      "blockType": "gap",
+      "text": {
+        "ro": "programul recepției, orele de sosire și de plecare, modul de plată. Nu apar pe site-ul oficial.",
+        "en": "reception hours, check-in and check-out times, payment methods. The official website does not give them."
       }
     }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  ]
 }
