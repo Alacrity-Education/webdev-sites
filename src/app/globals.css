@@ -192,7 +192,7 @@ b, strong { font-weight: 600; }
 .facts > div { padding: 0.45rem 0; }
 .facts dt { font-size: 0.9375rem; color: var(--soft); line-height: 1.35; }
 .facts dd { font-weight: 600; line-height: 1.4; }
-.facts--box { display: grid; gap: 0.5rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); padding: 1rem 1.35rem; border: 1px solid var(--line); border-radius: var(--radius); }
+.facts--box { display: grid; gap: 0.5rem 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); padding: 1rem 1.35rem; border: 1px solid var(--line); border-radius: var(--radius); }
 .session { padding-top: 1.5rem; border-top: 2px solid var(--green); }
 .session + .session { margin-top: 2.5rem; }
 .session > * + * { margin-top: 1rem; }

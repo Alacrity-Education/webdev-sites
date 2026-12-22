@@ -26,6 +26,7 @@ const bullets = (items: string[]) => items.map((t) => `- ${t}`)
 
 export default async function Page(args: Args) {
   const i = await load(args)
+  const last = i.sessions[0]?.perProject
   return (
     <InnerPage path={`/finantari/${i.slug}`} title={i.title} lead={i.short}>
       <dl className="facts facts--box">
@@ -37,7 +38,15 @@ export default async function Page(args: Args) {
         </div>
         <div>
           <dt>Sprijin maxim din strategie</dt>
-          <dd>{euro(i.max)}</dd>
+          <dd>
+            {euro(i.max)}
+            {last && last !== i.max && (
+              <>
+                <br />
+                {euro(last)} la ultimul apel
+              </>
+            )}
+          </dd>
         </div>
         <div>
           <dt>Rata sprijinului</dt>

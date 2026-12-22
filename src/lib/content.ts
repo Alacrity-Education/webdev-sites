@@ -48,7 +48,7 @@ export type Block =
   | { type: 'table'; heading?: string; id?: string; head: string[]; rows: string[][]; note?: string; numeric?: number[] }
   | { type: 'note'; text: string }
   | { type: 'missing'; text: string }
-  | { type: 'source'; text: string; href: string }
+  | { type: 'source'; text: string }
   | { type: 'link'; label: string; href: string }
   | { type: 'view'; view: string }
 

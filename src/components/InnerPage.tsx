@@ -3,7 +3,7 @@ import React from 'react'
 import { getHeader, type Block } from '@/lib/content'
 
 import type { MenuLink } from './SiteMenu'
-import { A, DocList, Missing, Prose, Section, Table, tie } from './ui'
+import { A, DocList, Missing, Prose, Rich, Section, Table, tie } from './ui'
 import { VIEWS } from './views'
 
 const clean = (h: string) => h.replace(/#.*/, '')
@@ -62,7 +62,7 @@ export const Blocks = ({ blocks }: { blocks: Block[] }) => (
       if (b.type === 'source')
         return (
           <p key={i} className="source">
-            <A href={b.href}>{tie(b.text)}</A>
+            <Rich text={b.text} />
           </p>
         )
       if (b.type === 'link')

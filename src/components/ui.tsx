@@ -10,6 +10,7 @@ export const tie = (s: string) =>
   s
     .replace(/(\d) (ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)/g, '$1 $2')
     .replace(/(\d) (euro|de ani|km²|ha|puncte|zile)/g, '$1 $2')
+    .replace(/([Tt]rimestrul I+V?) (\d{4})/g, '$1\u00a0$2')
     .replace(/(\p{L})-(\p{L})/gu, '$1⁠-⁠$2')
 
 export const A = ({ href, children, className }: { href: string; children: React.ReactNode; className?: string }) => (

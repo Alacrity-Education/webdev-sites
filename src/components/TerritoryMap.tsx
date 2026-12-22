@@ -8,7 +8,7 @@ import { COUNTY, RIVER, SHAPES } from './map-shapes'
 const AT: Record<string, [number, number]> = {
   cazasu: [599, 226],
   gemenele: [417, 212],
-  'movila-miresii': [398, 268],
+  'movila-miresii': [398, 275],
   'tudor-vladimirescu': [515, 252],
   traian: [470, 330],
   ianca: [308, 352],
@@ -16,9 +16,9 @@ const AT: Record<string, [number, number]> = {
 }
 
 /** The nine member localities. Each one links to its description. */
-export const TerritoryMap = ({ communes, whole = false }: { communes: Commune[]; whole?: boolean }) => (
+export const TerritoryMap = ({ communes }: { communes: Commune[] }) => (
   <figure className="map">
-    <svg viewBox={whole ? '0 50 840 680' : '190 62 540 410'} role="group" aria-label="Harta localităților din GAL Terasa Brăilei">
+    <svg viewBox="190 62 540 410" role="group" aria-label="Harta localităților din GAL Terasa Brăilei">
       <path className="map__county" d={COUNTY} />
       <path className="map__river" d={RIVER} />
       {communes.map((c, i) => {
@@ -41,7 +41,7 @@ export const TerritoryMap = ({ communes, whole = false }: { communes: Commune[];
           </a>
         )
       })}
-      <text className="map__city" x={655} y={whole ? 232 : 232} aria-hidden="true">
+      <text className="map__city" x={664} y={232} aria-hidden="true">
         Brăila
       </text>
       <text className="map__water" x={712} y={118} aria-hidden="true" transform="rotate(90 712 118)">
