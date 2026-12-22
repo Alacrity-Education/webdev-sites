@@ -7,7 +7,7 @@ export type Hero = {
   lead?: string
   actions?: Action[]
   /** Front page only: one of the drawings in src/components/Drawing.tsx, in the laboratory's colours. */
-  drawing?: 'microscope'
+  drawing?: 'beaker'
 }
 export type Block = { blockType: string } & Record<string, unknown>
 export type Page = {

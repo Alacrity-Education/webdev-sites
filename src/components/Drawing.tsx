@@ -1,31 +1,27 @@
 import React from 'react'
 
-/** A microscope on a table, with a slide on its stage, looking to the right. */
-const Microscope: React.FC = () => (
+/** A laboratory beaker with a young plant, after the leaf and glass of the logo, on a table. */
+const Beaker: React.FC = () => (
   <>
-    <g transform="matrix(-1 0 0 1 660 0)">
-    <circle cx="330" cy="300" fill="var(--glass)" r="236" />
-    <path d="M372 196c92 22 142 92 142 172 0 62-30 114-78 146h-70c60-28 98-80 98-144 0-60-38-110-100-130z" fill="var(--brand)" />
-    <g transform="rotate(-24 300 200)">
-      <rect fill="var(--deep)" height="40" rx="8" width="64" x="268" y="40" />
-      <rect fill="var(--liquid)" height="196" rx="14" width="88" x="256" y="76" />
-      <rect fill="var(--surface)" height="196" rx="10" width="20" x="272" y="76" />
-      <rect fill="var(--brand)" height="26" rx="8" width="112" x="244" y="170" />
-      <path d="M270 272h60l-10 46h-40z" fill="var(--deep)" />
-    </g>
-    <circle cx="444" cy="296" fill="var(--accent)" r="24" />
-    <circle cx="444" cy="296" fill="var(--brand)" r="9" />
-    <rect fill="var(--deep)" height="22" rx="6" width="250" x="206" y="392" />
-    <rect fill="var(--liquid)" height="10" rx="3" width="124" x="266" y="382" />
-    <ellipse cx="328" cy="381" fill="var(--accent)" rx="18" ry="6" />
-    <path d="M296 414h64l-14 42h-36z" fill="var(--surface)" />
-    <rect fill="var(--brand)" height="44" rx="14" width="320" x="190" y="508" />
-    </g>
+    <circle cx="330" cy="290" fill="var(--glass)" r="236" />
+    <path d="M196 236h268v274a40 40 0 0 1-40 40H236a40 40 0 0 1-40-40z" fill="#fff" />
+    <path d="M196 372h268v138a40 40 0 0 1-40 40H236a40 40 0 0 1-40-40z" fill="var(--surface)" />
+    <path d="M330 520C330 420 326 330 330 196" fill="none" stroke="var(--brand)" strokeLinecap="round" strokeWidth="12" />
+    <path d="M330 214c-12-74 22-126 88-154 18 72-12 128-88 154z" fill="var(--liquid)" />
+    <path d="M330 300c-10-64-58-100-128-100 6 66 54 104 128 100z" fill="var(--brand)" />
+    <path d="M330 356c10-52 46-82 104-86-2 56-42 88-104 86z" fill="var(--liquid)" />
+    <ellipse cx="330" cy="372" fill="var(--liquid)" fillOpacity=".45" rx="134" ry="13" />
+    <path d="M176 236h308" stroke="var(--deep)" strokeLinecap="round" strokeWidth="18" />
+    <path d="M196 240v270a40 40 0 0 0 40 40h188a40 40 0 0 0 40-40V240" fill="none" stroke="var(--deep)" strokeWidth="10" />
+    <path d="M424 330h36M438 370h22M424 410h36M438 450h22M424 490h36" stroke="var(--deep)" strokeWidth="6" />
+    <circle cx="262" cy="448" fill="#fff" r="10" />
+    <circle cx="288" cy="490" fill="#fff" r="7" />
+    <circle cx="386" cy="462" fill="var(--accent)" r="9" />
     <rect fill="var(--deep)" height="30" width="6660" x="-3000" y="550" />
   </>
 )
 
-const DRAWINGS = { microscope: Microscope }
+const DRAWINGS = { beaker: Beaker }
 
 /** The drawing named in home.json, in the colours from lab.json: --brand, --deep, --liquid, --surface, --glass, --accent. */
 export const Drawing: React.FC<{ name: keyof typeof DRAWINGS }> = ({ name }) => {

@@ -36,7 +36,7 @@ Official website: https://biologtest.ro/ (read 22 December 2026, Romanian only, 
 
 ## Different from the model
 
-- Microscope mirrored, on a table that runs across the screen; light green strip with phones, hours, "open now" and address.
+- A beaker with a plant (`beaker`), after the leaf and glass of the logo, on a table that runs across the screen; light green strip with phones, hours, "open now" and address.
 - `contact.mobile`; `points[0].map` is the map embedded on the official contact page and `place` is the same place in Google Maps (`cid` is the second half of the `0x…:0x…` pair in the embed address, in decimal).
 - `accreditation.json` has `groups`, one for each document. No separate page for collection points: the hours are on `/contact`.
 - A Markdown link with a space in its address is printed as text, so a second phone number needs its `tel:` form without spaces.
