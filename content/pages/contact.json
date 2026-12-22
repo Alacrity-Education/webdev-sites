@@ -1,107 +1,73 @@
 {
-  "id": 21,
-  "title": "Contact",
+  "id": 4,
+  "slug": "contact",
+  "title": "Contact și program",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "type": "none"
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "antet",
+      "titlu": "Contact și program",
+      "text": "Sediul este pe strada Mihai Eminescu, la nr. 17, lângă Centrul Cultural „Drăgan Muntean”."
+    },
+    {
+      "blockType": "fapte",
+      "randuri": [
+        {
+          "eticheta": "Adresă",
+          "valoare": "Strada Mihai Eminescu nr. 17, 330030 Deva, județul Hunedoara. [Vezi pe hartă](https://www.google.com/maps/search/?api=1&query=Palatul+Copiilor+Deva+Strada+Mihai+Eminescu+17)"
+        },
+        {
+          "eticheta": "Telefon și fax",
+          "valoare": "[0254 215 720](tel:+40254215720)"
+        },
+        {
+          "eticheta": "E-mail",
+          "valoare": "[pcdeva@gmail.com](mailto:pcdeva@gmail.com)"
+        },
+        {
+          "eticheta": "Secretariat",
+          "valoare": "Luni–joi 8:00–16:30, vineri 8:00–14:00"
+        },
+        {
+          "eticheta": "Audiențe la director",
+          "valoare": "Luni 12:00–14:00, miercuri 14:00–16:00"
+        },
+        {
+          "eticheta": "Orarul cercurilor",
+          "lipsa": "orarul pentru 2026–2027, anunțat ca „în lucru”"
+        }
+      ],
+      "poza": 2
+    },
+    {
+      "blockType": "adrese",
+      "titlu": "Adresele din cele cinci orașe",
+      "lipsa": "câte un număr de telefon pentru structurile din Brad, Hațeg, Hunedoara și Orăștie. Până atunci, sunați la sediul din Deva."
+    },
+    {
+      "blockType": "documente",
+      "titlu": "Linkuri utile",
+      "linkuri": [
+        {
+          "label": "Inspectoratul Școlar Județean Hunedoara",
+          "url": "http://isj.hd.edu.ro/"
+        },
+        {
+          "label": "Casa Corpului Didactic Hunedoara",
+          "url": "http://ccdhunedoara.ro"
+        },
+        {
+          "label": "Universitatea de Vest din Timișoara",
+          "url": "https://www.uvt.ro/ro/"
+        }
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "title": "Contact și program",
+    "description": "Adresa, telefonul, e-mailul și programul secretariatului Palatului Copiilor Deva, cu adresele structurilor din Brad, Hațeg, Hunedoara și Orăștie."
+  }
 }
