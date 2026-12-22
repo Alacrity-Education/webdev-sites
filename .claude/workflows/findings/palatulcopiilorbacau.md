@@ -57,7 +57,7 @@
 
 ## Sources
 
-- All text comes from public pages and PDFs on https://www.palatulcopiilorbacau.ro, read on 21 and 22 December 2026. Main ones: the enrolment page 2026-2027 and its form; the institutional development project 2025-2029 (history, buildings, pupil numbers); the pages of each circle; the project pages.
+- All text comes from public pages and PDFs on https://www.palatulcopiilorbacau.ro, read on 22 December 2026. Main ones: the enrolment page 2026-2027 and its form; the institutional development project 2025-2029 (history, buildings, pupil numbers); the pages of each circle; the project pages.
 - No photograph is used. All pictures are SVG drawn for this site. The five-figure logo is a redrawing, not the original file. `public/og.png` was rendered from the same drawings.
 - Fonts: League Spartan and Andika, from Google Fonts through `next/font`.
 - The Google Maps links are searches built from the addresses. They were not opened.
