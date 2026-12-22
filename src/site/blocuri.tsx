@@ -187,7 +187,12 @@ export const Tarife2027 = (p: Baza) => (
       cap={['Contract', 'Urban, reciclabile', 'Urban, rezidual și biodegradabil', 'Rural, reciclabile', 'Rural, rezidual și biodegradabil']}
       randuri={loturi.map((l) => [
         <A key="a" href={l.h2027.url}>{tipo(`Lotul ${l.nr}, hotărârea nr. ${l.h2027.nr}`)}</A>,
-        ...l.t2027.map((x) => `${x} lei/tonă`),
+        ...l.t2027.map((x, i) => (
+          <span key={i}>
+            {x} lei/tonă
+            {l.p2027 && <span className="pe-persoana">{tipo(`${l.p2027[i]} lei pe persoană, pe lună`)}</span>}
+          </span>
+        )),
       ])}
     />
   </Sectiune>

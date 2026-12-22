@@ -13,6 +13,8 @@ export type Lot = {
   h2027: { nr: number; url: string }
   /** urban recyclable, urban residual, rural recyclable, rural residual; lei per tonne */
   t2027: string[]
+  /** the same four, lei per person per month; decision 7 (lot 1) gives none */
+  p2027?: string[]
 }
 export type Hotarare = { nr: number; data: string; tema: 'tarife' | 'buget' | 'contracte' | 'organizare'; titlu: string; url: string }
 

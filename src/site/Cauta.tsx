@@ -96,6 +96,7 @@ const Rezultat: React.FC<{ loc: Loc }> = ({ loc: { nume, urban, lot, zona } }) =
         {tipo('Pe persoană, pe lună, fără TVA. ')}
         <A href={lot.hotarare.url}>{tipo(`Hotărârea nr. ${lot.hotarare.nr} din 19 februarie 2026`)}</A>.{' '}
         {tipo('Dacă localitatea plătește prin taxă, suma o stabilește consiliul local. ')}
+        {tipo('Tarifele operatorului se ajustează de la 1 ianuarie 2027. ')}
         <A href="/tarife">Detalii despre tarife</A>
       </p>
       {cluj && <p>Dispecerat Supercom: <a href="tel:0264954">0264 954</a></p>}

@@ -22,7 +22,7 @@ New page `/informatii-publice`, from the bulletin.
 
 ## Where the facts are
 
-- `content/loturi.json`: contract areas, towns, tariffs. Operator and contracts from decisions 7, 8, 9 of 27.11.2026; towns by zone from the feasibility study of 25.02.2019; tariffs from decisions 4, 5, 6 of 19.02.2026. The study's table for zone 4 does not list Gherla itself; the association's zone map does.
+- `content/loturi.json`: contract areas, towns, tariffs. Operator and contracts from decisions 7, 8, 9 of 27.11.2026; towns by zone from the feasibility study of 25.02.2019; tariffs from decisions 4, 5, 6 of 19.02.2026. Decisions 8 and 9 of 27.11.2026 also give the collection part per person for 2027; decision 7 does not. The study's table for zone 4 does not list Gherla itself; the association's zone map does.
 - `content/hotarari.json`: number, date and shortened title, each read from the decision itself.
 - Dates of announcements come from the linked PDF when the page has none.
 
