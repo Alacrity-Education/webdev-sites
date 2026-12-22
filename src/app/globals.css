@@ -181,6 +181,8 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .sample { display: block; width: 79px; height: 56px; flex: none; background-repeat: no-repeat; box-shadow: inset 0 0 0 1px rgb(42 50 60 / .16); }
 .swatches { display: grid; gap: .875rem 1.25rem; margin-top: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); }
 .swatches li { display: flex; align-items: center; gap: .875rem; line-height: 1.3; font-size: 1rem; }
+/* On phones three samples in a row, each above its name: one under the other made the page very long. */
+@media (max-width: 33.99rem) { .swatches { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem .75rem; } .swatches li { display: block; font-size: .9375rem; overflow-wrap: break-word; } .swatches .sample { width: 100%; max-width: 79px; margin-bottom: .375rem; } }
 .set > p { margin-top: .5rem; max-width: 45rem; }
 .stack > .set + .set { margin-top: 3rem; }
 /* Twelve samples: 12, 6, 4 or 3 in a row. Eight: 8 or 4. */
