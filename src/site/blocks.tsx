@@ -63,7 +63,7 @@ export const Departments: React.FC<{
       <ul className="depts">
         {items.map((d) => (
           <li key={d.id}>
-            <Photo img={d.image} sizes="(min-width: 64rem) 25vw, (min-width: 40rem) 50vw, 100vw" />
+            <Photo img={d.image} sizes="(min-width: 48rem) 34vw, (min-width: 40rem) 50vw, 100vw" />
             <h3>
               <A href={`/cursuri#${d.id}`}>{d.name}</A>
             </h3>
@@ -327,9 +327,9 @@ const Rows: React.FC<{ rows: [string, string][] }> = ({ rows }) => (
         <dd>
           {k === 'IBAN' ? (
             v.split(' ').map((g, i) => (
-              <span className="nowrap" key={i}>
-                {g}{' '}
-              </span>
+              <React.Fragment key={i}>
+                <span className="nowrap">{g}</span>{' '}
+              </React.Fragment>
             ))
           ) : (
             <Rich text={v} />

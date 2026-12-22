@@ -21,7 +21,10 @@ export const YearNow: React.FC<{ year: string; periods: Period[] }> = ({ year, p
   const at = now && today(periods, now.ymd)
   let main = `Anul educațional ${year}`
   let rest = `A început pe ${formatDate(periods[0]!.from)}.`
-  if (at?.period.kind === 'curs') {
+  if (at && now.ymd < at.period.from) {
+    main = at.period.name
+    rest = `Încep ${DAYS[weekday(at.period.from)]}, ${formatDate(at.period.from)}.`
+  } else if (at?.period.kind === 'curs') {
     main = 'Cursurile sunt în desfășurare'
     rest = `Perioada aceasta de cursuri se încheie pe ${formatDate(at.period.to)}.`
   } else if (at) {
@@ -43,7 +46,7 @@ export const YearNow: React.FC<{ year: string; periods: Period[] }> = ({ year, p
 
 export const YearTable: React.FC<{ periods: Period[] }> = ({ periods }) => {
   const now = useNow()
-  const current = now ? today(periods, now.ymd)?.period : undefined
+  const current = now ? periods.find((p) => p.from <= now.ymd && now.ymd <= p.to) : undefined
   return (
     <table className="data">
       <thead>

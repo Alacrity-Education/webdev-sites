@@ -309,6 +309,15 @@ main > nav + section {
   }
 }
 
+@media (max-width: 22rem) {
+  .brand svg {
+    width: 2.75rem;
+  }
+  .brand {
+    font-size: 0.6875rem;
+  }
+}
+
 /* Teal bands: the front page's title and every page head */
 .band {
   background: var(--teal);
@@ -444,11 +453,6 @@ main > nav + section {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-@media (min-width: 64rem) {
-  .depts {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-}
 /* Music has more than half of the courses: it gets the full width, in columns. */
 @media (min-width: 40rem) {
   .depts > li:first-child {
@@ -474,7 +478,7 @@ main > nav + section {
     break-inside: avoid;
   }
 }
-@media (min-width: 64rem) {
+@media (min-width: 48rem) {
   .depts {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -665,7 +669,9 @@ main > nav + section {
   color: var(--soft);
 }
 .details dd {
+  min-width: 0;
   font-weight: 600;
+  overflow-wrap: break-word;
 }
 .prose + .details {
   max-width: 44rem;
