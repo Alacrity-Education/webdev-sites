@@ -32,7 +32,8 @@ export default async function Page() {
             <h2>About the Centre</h2>
             <p>
               ACDB founded the Centre in 2007 on the site of the former zoo in Petrești, a few kilometres from Focșani.
-              It was the first authorised centre in Romania and, according to ACDB, is the largest by area.
+              It was the first authorised centre in Romania and, according to ACDB, is the largest by area. The year is the one on the
+              Centre’s official page; <Ext href="https://www.acdb.ro/about-us">ACDB’s page about itself</Ext> gives 2004.
             </p>
             <p>
               Vets, biologists and volunteers work here. The Centre can take in any species of Romanian wildlife, from

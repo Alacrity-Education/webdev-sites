@@ -37,7 +37,8 @@ export default async function Page() {
             <p>
               ACDB a înființat Centrul în 2007, cu sprijinul Consiliului Județean Vrancea, pe locul fostei grădini
               zoologice de la Crângul Petrești, la câțiva kilometri de Focșani. Este primul centru autorizat din România
-              și, potrivit ACDB, cel mai mare ca suprafață.
+              și, potrivit ACDB, cel mai mare ca suprafață. Anul este cel din pagina oficială a Centrului;{' '}
+              <Ext href="https://www.acdb.ro/about-us">pagina în engleză despre ACDB</Ext> indică 2004.
             </p>
             <p>
               Medici veterinari, biologi și voluntari lucrează aici zi de zi. Centrul poate primi orice specie din fauna
