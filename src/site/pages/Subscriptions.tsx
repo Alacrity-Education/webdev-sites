@@ -1,13 +1,11 @@
 import Link from 'next/link'
 import React from 'react'
-import { Pic } from '../components/Pic'
-import { getPhoto } from '../content'
 import { BOOKING, eventPath, PHONE, ROUTES, type Lang } from '../i18n'
-import { HOURS, HOURS_NOTE, PRICES, SHOWS } from './copy'
+import { HOURS, HOURS_NOTE, PRICES } from './copy'
+import { Shows } from './parts'
 
-export async function SubscriptionsPage({ lang }: { lang: Lang }) {
+export function SubscriptionsPage({ lang }: { lang: Lang }) {
   const ro = lang === 'ro'
-  const poster = await getPhoto(16)
   return (
     <>
       <div className="wrap page-head">
@@ -18,7 +16,7 @@ export async function SubscriptionsPage({ lang }: { lang: Lang }) {
             : 'A szatmárnémeti Északi Színház „Mihai Raicu” Társulatának három román nyelvű előadása, mindhárom a Nagykárolyi Városi Színházban.'}
         </p>
       </div>
-      <div className="wrap subs">
+      <div className="wrap split split-top sec-end">
         <section>
           <h2>{ro ? 'Cât costă trei spectacole' : 'Három előadás ára'}</h2>
           <table className="prices">
@@ -39,29 +37,13 @@ export async function SubscriptionsPage({ lang }: { lang: Lang }) {
               ))}
             </tbody>
           </table>
-          <h2>{ro ? 'Spectacolele' : 'Az előadások'}</h2>
-          <ol className="shows">
-            {SHOWS.map((s) => (
-              <li key={s.title}>
-                <span className="show-title" lang={s.title === 'Clean Hands' ? 'en' : 'ro'}>
-                  {s.title}
-                </span>
-                <span>
-                  {s.by[lang]}, {ro ? 'regia' : 'rendező:'} {s.dir}
-                </span>
-              </li>
-            ))}
-          </ol>
-          <p className="todo">
-            <strong>{ro ? 'De completat:' : 'Kiegészítendő:'}</strong>{' '}
-            {ro ? 'datele celor trei spectacole, încă nepublicate.' : 'a három előadás időpontja, amelyet még nem tettek közzé.'}
-          </p>
         </section>
-        <aside className="subs-side">
-          <Pic lang={lang} photo={poster} />
+        <aside className="panel">
           <h2>{ro ? 'De unde le cumperi' : 'Hol kaphatók'}</h2>
           <p>
-            {ro ? 'De la biroul Centrului Cultural Carei, strada Iuliu Maniu nr. 12–14, la etaj.' : 'A Nagykárolyi Művelődési Központ irodájában, Iuliu Maniu utca 12–14., az emeleten.'}
+            {ro
+              ? 'De la biroul Centrului Cultural Carei, strada Iuliu Maniu nr. 12–14, la etaj.'
+              : 'A Nagykárolyi Művelődési Központ irodájában, Iuliu Maniu utca 12–14., az emeleten.'}
           </p>
           <p>
             <strong>{HOURS[lang]}</strong>
@@ -72,12 +54,26 @@ export async function SubscriptionsPage({ lang }: { lang: Lang }) {
             <a href={PHONE.href}>{PHONE.label}</a>
           </p>
           <p>
-            {ro ? 'Grupurile de elevi se programează din timp, la ' : 'A diákcsoportoknak előre be kell jelentkezniük: '}
+            {ro
+              ? 'Grupurile de elevi se programează din timp, la '
+              : 'A diákcsoportoknak előre be kell jelentkezniük: '}
             <a href={BOOKING.href}>{BOOKING.label}</a>.
           </p>
         </aside>
       </div>
-      <section className="wrap past-subs">
+      <section className="sec tint">
+        <div className="wrap">
+          <h2>{ro ? 'Spectacolele' : 'Az előadások'}</h2>
+          <Shows lang={lang} />
+          <p className="todo">
+            <strong>{ro ? 'De completat:' : 'Kiegészítendő:'}</strong>{' '}
+            {ro
+              ? 'datele celor trei spectacole, încă nepublicate.'
+              : 'a három előadás időpontja, amelyet még nem tettek közzé.'}
+          </p>
+        </div>
+      </section>
+      <section className="sec wrap">
         <h2>{ro ? 'Abonamente din stagiunea trecută' : 'A tavalyi évad bérletei'}</h2>
         <p className="intro">
           {ro
@@ -86,24 +82,38 @@ export async function SubscriptionsPage({ lang }: { lang: Lang }) {
         </p>
         <ul className="rows">
           <li>
-            <strong>{ro ? 'Harag György, Satu Mare' : 'Harag György Társulat, Szatmárnémeti'}</strong>
+            <strong>
+              {ro ? 'Harag György, Satu Mare' : 'Harag György Társulat, Szatmárnémeti'}
+            </strong>
             <span>
-              {ro ? 'Abonamentele Bródy, Nádai și Jászi Alice; 150 de lei pentru trei spectacole (Bródy). ' : 'Bródy-, Nádai- és Jászi Alice-bérlet; 150 lej három előadásra (Bródy). '}
-              <Link href={eventPath('sufleurul-sopro')[lang]}>{ro ? 'Primul spectacol' : 'Az első előadás'}</Link>
+              {ro
+                ? 'Abonamentele Bródy, Nádai și Jászi Alice; 150 de lei pentru trei spectacole (Bródy). '
+                : 'Bródy-, Nádai- és Jászi Alice-bérlet; 150 lej három előadásra (Bródy). '}
+              <Link href={eventPath('sufleurul-sopro')[lang]}>
+                {ro ? 'Primul spectacol' : 'Az első előadás'}
+              </Link>
             </span>
           </li>
           <li>
             <strong>{ro ? 'Szigligeti, Oradea' : 'Szigligeti Színház, Nagyvárad'}</strong>
             <span>
-              {ro ? 'Abonament pentru adulți, 120 de lei pentru trei spectacole. ' : 'Felnőttbérlet, 120 lej három előadásra. '}
-              <Link href={eventPath('regina-frumusetii-din-leenane')[lang]}>{ro ? 'Primul spectacol' : 'Az első előadás'}</Link>
+              {ro
+                ? 'Abonament pentru adulți, 120 de lei pentru trei spectacole. '
+                : 'Felnőttbérlet, 120 lej három előadásra. '}
+              <Link href={eventPath('regina-frumusetii-din-leenane')[lang]}>
+                {ro ? 'Primul spectacol' : 'Az első előadás'}
+              </Link>
             </span>
           </li>
           <li>
             <strong>{ro ? 'Brighella, Satu Mare' : 'Brighella Társulat, Szatmárnémeti'}</strong>
             <span>
-              {ro ? 'Teatru de păpuși pentru preșcolari și clasele primare, 65 de lei pentru trei spectacole. ' : 'Bábelőadások óvodásoknak és kisiskolásoknak, 65 lej három előadásra. '}
-              <Link href={eventPath('cokmok-spiridusul-bosumflat-din-dulap')[lang]}>{ro ? 'Primul spectacol' : 'Az első előadás'}</Link>
+              {ro
+                ? 'Teatru de păpuși pentru preșcolari și clasele primare, 65 de lei pentru trei spectacole. '
+                : 'Bábelőadások óvodásoknak és kisiskolásoknak, 65 lej három előadásra. '}
+              <Link href={eventPath('cokmok-spiridusul-bosumflat-din-dulap')[lang]}>
+                {ro ? 'Primul spectacol' : 'Az első előadás'}
+              </Link>
             </span>
           </li>
         </ul>

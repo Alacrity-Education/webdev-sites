@@ -19,15 +19,6 @@ export const eventPath = (slug: string): Two => ({
   hu: `/hu/musor/${slug}`,
 })
 
-export const NAV: { key: RouteKey; label: Two }[] = [
-  { key: 'program', label: { ro: 'Program', hu: 'Műsor' } },
-  { key: 'subscriptions', label: { ro: 'Abonamente', hu: 'Bérletek' } },
-  { key: 'clubs', label: { ro: 'Cercuri', hu: 'Szakkörök' } },
-  { key: 'theatre', label: { ro: 'Teatrul', hu: 'Színház' } },
-  { key: 'about', label: { ro: 'Despre noi', hu: 'Rólunk' } },
-  { key: 'contact', label: { ro: 'Contact', hu: 'Kapcsolat' } },
-]
-
 export const SITE_NAME: Two = { ro: 'Centrul Cultural Carei', hu: 'Nagykárolyi Művelődési Központ' }
 export const OFFICIAL = 'https://www.culturacarei.ro/'
 export const MAP =
@@ -63,8 +54,34 @@ export const LANGS: Record<Lang, Two> = {
 }
 
 const MONTHS = {
-  ro: ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie'],
-  hu: ['január', 'február', 'március', 'április', 'május', 'június', 'július', 'augusztus', 'szeptember', 'október', 'november', 'december'],
+  ro: [
+    'ianuarie',
+    'februarie',
+    'martie',
+    'aprilie',
+    'mai',
+    'iunie',
+    'iulie',
+    'august',
+    'septembrie',
+    'octombrie',
+    'noiembrie',
+    'decembrie',
+  ],
+  hu: [
+    'január',
+    'február',
+    'március',
+    'április',
+    'május',
+    'június',
+    'július',
+    'augusztus',
+    'szeptember',
+    'október',
+    'november',
+    'december',
+  ],
 }
 const DAYS = {
   ro: ['duminică', 'luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă'],
@@ -85,9 +102,12 @@ export const fmtDay = (at: string, lang: Lang) => {
   const { y, m, d } = parts(at)
   return lang === 'ro' ? `${d} ${MONTHS.ro[m - 1]} ${y}` : `${y}. ${MONTHS.hu[m - 1]} ${d}.`
 }
-export const fmtMonth = (ym: string, lang: Lang) => {
-  const [y, m] = ym.split('-').map(Number) as [number, number]
-  return lang === 'ro' ? `${MONTHS.ro[m - 1]} ${y}` : `${y}. ${MONTHS.hu[m - 1]}`
+/** Large day and small month, for the date block of a card. */
+export const dateParts = (at: string, lang: Lang) => {
+  const { y, m, d } = parts(at)
+  return lang === 'ro'
+    ? { day: String(d), month: `${MONTHS.ro[m - 1]} ${y}` }
+    : { day: `${d}.`, month: `${y}. ${MONTHS.hu[m - 1]}` }
 }
 export const fmtTime = (at: string) => at.slice(11, 16).replace(':', '.')
 export const fmtHour = (at: string, lang: Lang) =>

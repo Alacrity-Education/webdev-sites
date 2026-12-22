@@ -5,7 +5,7 @@ import { ProgramPage } from '@/site/pages/Program'
 export const metadata = pageMeta(
   'hu',
   ROUTES.program,
-  'Műsor',
+  'Események',
   'A Nagykárolyi Művelődési Központ közelgő és korábbi eseményei: időpontok, helyszínek és árak, típus és nyelv szerint szűrve.',
 )
 

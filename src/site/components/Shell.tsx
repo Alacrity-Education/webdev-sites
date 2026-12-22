@@ -1,17 +1,22 @@
-import { Alegreya_Sans, Yeseva_One } from 'next/font/google'
+import { Alegreya_Sans } from 'next/font/google'
 import React from 'react'
 import type { Lang } from '../i18n'
 import { Footer } from './Footer'
 import { Header } from './Header'
 import '../site.css'
 
-const display = Yeseva_One({ weight: '400', subsets: ['latin', 'latin-ext'], variable: '--display', display: 'swap' })
-const text = Alegreya_Sans({ weight: ['400', '700'], style: ['normal'], subsets: ['latin', 'latin-ext'], variable: '--text', display: 'swap' })
+const text = Alegreya_Sans({
+  weight: ['400', '700', '800'],
+  style: ['normal'],
+  subsets: ['latin', 'latin-ext'],
+  variable: '--text',
+  display: 'swap',
+})
 
 /** The whole document. Each language has its own root layout, so <html lang> is right. */
 export function Shell({ lang, children }: { lang: Lang; children: React.ReactNode }) {
   return (
-    <html lang={lang} className={`${display.variable} ${text.variable}`}>
+    <html lang={lang} className={text.variable}>
       <head>
         <link href="/favicon.svg" rel="icon" type="image/svg+xml" />
         <link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png" />

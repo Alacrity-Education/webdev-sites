@@ -28,9 +28,10 @@ export const PRICES: { who: Two; price: number }[] = [
   { who: { ro: 'Liceeni', hu: 'Középiskolások' }, price: 90 },
   { who: { ro: 'Elevi de gimnaziu', hu: 'Felső tagozatos diákok' }, price: 75 },
 ]
-/** Colours are the petals of the logo; `tone` picks one. */
-export const CLUBS: { name: Two; group?: string; lead?: string; tone: string; seen: Two }[] = [
+/** `id` is the anchor used by the menu; `tone` is one petal of the logo. */
+export const CLUBS: { id: Two; name: Two; group?: string; lead?: string; tone: string; seen: Two }[] = [
   {
+    id: { ro: 'muzica-usoara', hu: 'konnyuzene' },
     name: { ro: 'Muzică ușoară', hu: 'Könnyűzene' },
     group: 'Castelanii',
     lead: 'Szűcs József',
@@ -41,6 +42,7 @@ export const CLUBS: { name: Two; group?: string; lead?: string; tone: string; se
     },
   },
   {
+    id: { ro: 'dans-modern', hu: 'modern-tanc' },
     name: { ro: 'Dans modern', hu: 'Modern tánc' },
     group: 'Magic Dance',
     lead: 'Raluca Păvăluc',
@@ -51,6 +53,7 @@ export const CLUBS: { name: Two; group?: string; lead?: string; tone: string; se
     },
   },
   {
+    id: { ro: 'dans-popular-romanesc', hu: 'roman-neptanc' },
     name: { ro: 'Muzică și dans popular românesc', hu: 'Román népzene és néptánc' },
     group: 'Ceatăra',
     lead: 'Adrian Pașca',
@@ -61,6 +64,7 @@ export const CLUBS: { name: Two; group?: string; lead?: string; tone: string; se
     },
   },
   {
+    id: { ro: 'chitara', hu: 'gitar' },
     name: { ro: 'Chitară', hu: 'Gitár' },
     lead: 'Bogáti-Bokor Ákos',
     tone: 'yellow',
@@ -70,6 +74,7 @@ export const CLUBS: { name: Two; group?: string; lead?: string; tone: string; se
     },
   },
   {
+    id: { ro: 'teatru-in-romana', hu: 'roman-szinjatszas' },
     name: { ro: 'Teatru în limba română', hu: 'Román nyelvű színjátszás' },
     group: 'M.E.E.M.',
     lead: 'Adrian Ștefănuți',
@@ -80,12 +85,14 @@ export const CLUBS: { name: Two; group?: string; lead?: string; tone: string; se
     },
   },
   {
+    id: { ro: 'teatru-in-maghiara', hu: 'magyar-szinjatszas' },
     name: { ro: 'Teatru în limba maghiară', hu: 'Magyar nyelvű színjátszás' },
     lead: 'Szolomájer Timea',
     tone: 'blue',
     seen: { ro: 'Secția maghiară a cercului de teatru.', hu: 'A színjátszó kör magyar tagozata.' },
   },
   {
+    id: { ro: 'dans-popular-german', hu: 'nemet-neptanc' },
     name: { ro: 'Dans popular german', hu: 'Német néptánc' },
     lead: 'Szűcs Endre',
     tone: 'green',
@@ -95,6 +102,7 @@ export const CLUBS: { name: Two; group?: string; lead?: string; tone: string; se
     },
   },
   {
+    id: { ro: 'dans-popular-maghiar', hu: 'magyar-neptanc' },
     name: { ro: 'Dans popular maghiar', hu: 'Magyar néptánc' },
     tone: 'red',
     seen: {

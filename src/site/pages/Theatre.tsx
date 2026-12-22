@@ -1,4 +1,5 @@
 import React from 'react'
+import { Hero } from '../components/Hero'
 import { Pic } from '../components/Pic'
 import { getPhoto } from '../content'
 import { type Lang, type Two } from '../i18n'
@@ -27,7 +28,10 @@ const STEPS: { when: Two; text: Two }[] = [
   },
   {
     when: { ro: 'după 1945', hu: '1945 után' },
-    text: { ro: 'Primește numele de Teatru Popular.', hu: 'A Népszínház (Teatrul Popular) nevet kapja.' },
+    text: {
+      ro: 'Primește numele de Teatru Popular.',
+      hu: 'A Népszínház (Teatrul Popular) nevet kapja.',
+    },
   },
   {
     when: { ro: '1953', hu: '1953' },
@@ -61,18 +65,15 @@ const STEPS: { when: Two; text: Two }[] = [
 
 export async function TheatrePage({ lang }: { lang: Lang }) {
   const ro = lang === 'ro'
-  const [facade, stage, hall, boxes, view, balcony, curtain] = await Promise.all([1, 2, 3, 4, 5, 6, 7].map(getPhoto))
+  const [facade, stage, hall, boxes, view, balcony, curtain] = await Promise.all(
+    [1, 2, 3, 4, 5, 6, 7].map(getPhoto),
+  )
   return (
     <>
-      <section className="theatre-top">
-        <Pic className="theatre-img" eager lang={lang} photo={stage!} />
-        <div className="theatre-title">
-          <h1>{ro ? 'Teatrul Municipal' : 'A Városi Színház'}</h1>
-        </div>
-      </section>
-      <section className="wrap split split-top theatre-intro">
+      <Hero lang={lang} photo={hall!} title={ro ? 'Teatrul Municipal' : 'A Városi Színház'} />
+      <section className="sec wrap split split-top">
         <div>
-          <p className="big">
+          <p className="intro">
             {ro
               ? 'Ridicată în 1907, în stil secession, sala din Carei a fost gândită de Kopecsek György, arhitectul de al cărui nume se leagă și clădirea Filarmonicii din Oradea și teatre din Ungaria.'
               : 'Az 1907-ben, szecessziós stílusban emelt nagykárolyi színházat Kopecsek György tervezte, akinek nevéhez a nagyváradi filharmónia épülete és több magyarországi színház is fűződik.'}
@@ -92,14 +93,28 @@ export async function TheatrePage({ lang }: { lang: Lang }) {
               : 'az újranyitás éve, a felújítás adatai, a mai férőhelyek száma és az akadálymentes megközelítés feltételei.'}
           </p>
         </div>
-        <Pic className="facade" lang={lang} photo={facade!} sizes="(min-width:900px) 560px, 100vw" />
+        <Pic
+          className="photo tall"
+          lang={lang}
+          photo={facade!}
+          sizes="(min-width:900px) 560px, 100vw"
+        />
       </section>
-      <section aria-label={ro ? 'Fotografii din teatru' : 'Fényképek a színházról'} className="wrap mosaic">
-        <Pic className="m-a" lang={lang} photo={hall!} sizes="(min-width:900px) 800px, 100vw" />
-        <Pic className="m-b" lang={lang} photo={view!} sizes="(min-width:900px) 400px, 50vw" />
-        <Pic className="m-c" lang={lang} photo={curtain!} sizes="(min-width:900px) 400px, 50vw" />
-        <Pic className="m-d" lang={lang} photo={boxes!} sizes="(min-width:900px) 600px, 100vw" />
-        <Pic className="m-e" lang={lang} photo={balcony!} sizes="(min-width:900px) 600px, 100vw" />
+      <section className="sec tint">
+        <div className="wrap">
+          <h2>{ro ? 'Fotografii din teatru' : 'Fényképek a színházból'}</h2>
+          <div className="photos">
+            {[stage, boxes, balcony, view, curtain].map((p) => (
+              <Pic
+                className="photo"
+                key={p!.id}
+                lang={lang}
+                photo={p!}
+                sizes="(min-width:861px) 600px, 100vw"
+              />
+            ))}
+          </div>
+        </div>
       </section>
     </>
   )

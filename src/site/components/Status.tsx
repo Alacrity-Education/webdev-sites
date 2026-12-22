@@ -26,7 +26,8 @@ export function Status({
   const over = useNow(built) > ends
   const ro = lang === 'ro'
   if (status === 'anulat') return <span className="tag tag-off">{ro ? 'Anulat' : 'Elmaradt'}</span>
-  if (status === 'amanat') return <span className="tag tag-off">{ro ? 'Amânat' : 'Elhalasztva'}</span>
+  if (status === 'amanat')
+    return <span className="tag tag-off">{ro ? 'Amânat' : 'Elhalasztva'}</span>
   return over ? (
     <span className="tag">{ro ? 'Încheiat' : 'Lezajlott'}</span>
   ) : (
@@ -47,4 +48,20 @@ export function Until({
   after?: React.ReactNode
 }) {
   return <>{useNow(built) > until ? after : children}</>
+}
+
+/** Red while the event is ahead, pale once it is over or called off. */
+export function DateBlock({
+  ends,
+  built,
+  off,
+  children,
+}: {
+  ends: number
+  built: number
+  off?: boolean
+  children: React.ReactNode
+}) {
+  const over = useNow(built) > ends
+  return <p className={over || off ? 'date' : 'date date-on'}>{children}</p>
 }

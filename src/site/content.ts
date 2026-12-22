@@ -35,7 +35,6 @@ export type CultureEvent = {
   body: { ro: string[]; hu: string[] }
   tickets?: Two
   credits?: [Two, string][]
-  poster: Photo | null
   published: string
 }
 
@@ -53,4 +52,18 @@ export const getPhoto = async (id: number) =>
 export const endsAt = (e: Pick<CultureEvent, 'sessions'>): number => {
   const last = e.sessions[e.sessions.length - 1]!
   return last.end ? Date.parse(last.end) : Date.parse(last.at) + 3 * 3600_000
+}
+
+/**
+ * The centre's own photographs of a venue. Several per venue, so neighbouring
+ * events do not look the same. Venues without a photograph get the date block.
+ */
+const VENUE_PHOTOS: Record<string, number[]> = {
+  teatru: [2, 3, 6, 4],
+  deak: [9, 8, 10],
+  centru: [9, 8, 10],
+}
+export const venuePhoto = async (e: Pick<CultureEvent, 'id' | 'venue'>): Promise<Photo | null> => {
+  const ids = VENUE_PHOTOS[e.venue]
+  return ids ? getPhoto(ids[e.id % ids.length]!) : null
 }

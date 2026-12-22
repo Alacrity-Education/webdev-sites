@@ -3,6 +3,7 @@ import React from 'react'
 import { Pic } from '../components/Pic'
 import { getPhoto } from '../content'
 import { EMAIL, eventPath, PHONE, type Lang } from '../i18n'
+import { ANCHORS } from '../nav'
 import { CLUBS } from './copy'
 
 const PLAYS: [string, string, string][] = [
@@ -19,7 +20,7 @@ const PLAYS: [string, string, string][] = [
 
 export async function ClubsPage({ lang }: { lang: Lang }) {
   const ro = lang === 'ro'
-  const [still, yard] = await Promise.all([getPhoto(13), getPhoto(8)])
+  const yard = await getPhoto(8)
   return (
     <>
       <div className="wrap page-head">
@@ -30,22 +31,24 @@ export async function ClubsPage({ lang }: { lang: Lang }) {
             : 'Nyolc zenei, tánc- és színjátszó kör, románul és magyarul. A központ plakátja szerint a foglalkozások ingyenesek, jelentkezni a székhelyen lehet.'}
         </p>
       </div>
-      <ul className="wrap clubs">
+      <ul className="wrap cards cards-clubs">
         {CLUBS.map((c) => (
-          <li className={`club tone-${c.tone}`} key={c.name.ro}>
-            <h2>{c.name[lang]}</h2>
-            {c.lead && (
-              <p className="club-lead">
-                {c.group && <strong>{c.group}, </strong>}
-                {ro ? 'coordonator ' : 'vezető: '}
-                {c.lead}
-              </p>
-            )}
-            <p>{c.seen[lang]}</p>
+          <li className="card" id={c.id[lang]} key={c.id.ro}>
+            <div className="card-text">
+              <h2 className={`h3 petal tone-${c.tone}`}>{c.name[lang]}</h2>
+              {c.lead && (
+                <p>
+                  {c.group && <strong>{c.group}, </strong>}
+                  {ro ? 'coordonator ' : 'vezető: '}
+                  {c.lead}
+                </p>
+              )}
+              <p>{c.seen[lang]}</p>
+            </div>
           </li>
         ))}
       </ul>
-      <section className="wrap split">
+      <section className="sec wrap split" id={ANCHORS.enrol[lang]}>
         <div>
           <h2>{ro ? 'Cum te înscrii' : 'Jelentkezés'}</h2>
           <p>
@@ -63,14 +66,18 @@ export async function ClubsPage({ lang }: { lang: Lang }) {
               : 'a 2026–2027-es órarend és a csoportok. A szakkörök listája a hivatalos oldal dátum nélküli plakátjáról származik, a 2025-ös és 2026-os közleményekkel kiegészítve. A gitárkör csak a közleményekben szerepel, ezért érdemes megkérdezni, hogy az is ingyenes-e.'}
           </p>
           <p>
-            {ro ? 'Vara, copiii între 7 și 15 ani pot încerca câte un atelier pe săptămână la ' : 'Nyáron a 7–15 évesek hetente egy-egy műhelyt próbálhatnak ki az '}
+            {ro
+              ? 'Vara, copiii între 7 și 15 ani pot încerca câte un atelier pe săptămână la '
+              : 'Nyáron a 7–15 évesek hetente egy-egy műhelyt próbálhatnak ki az '}
             <Link href={eventPath('active-holiday-2026')[lang]}>Active Holiday</Link>
-            {ro ? '. În 2026 au fost șase ateliere, inclusiv de desen, cu Fastus József.' : ' programban. 2026-ban hat műhely volt, köztük rajz Fastus Józseffel.'}
+            {ro
+              ? '. În 2026 au fost șase ateliere, inclusiv de desen, cu Fastus József.'
+              : ' programban. 2026-ban hat műhely volt, köztük rajz Fastus Józseffel.'}
           </p>
         </div>
-        <Pic className="shot" lang={lang} photo={still} />
+        <Pic className="photo" lang={lang} photo={yard} />
       </section>
-      <section className="band">
+      <section className="sec tint">
         <div className="wrap split split-top">
           <div>
             <h2>{ro ? 'Trupa M.E.E.M.' : 'A M.E.E.M. társulat'}</h2>
@@ -92,7 +99,7 @@ export async function ClubsPage({ lang }: { lang: Lang }) {
           </div>
           <div>
             <h3>{ro ? 'Spectacole 2012–2015' : 'Előadások 2012–2015'}</h3>
-            <ul className="plays">
+            <ul className="rows">
               {PLAYS.map(([t, a, b]) => (
                 <li key={t}>
                   <span lang="ro">{t}</span>
@@ -102,9 +109,6 @@ export async function ClubsPage({ lang }: { lang: Lang }) {
             </ul>
           </div>
         </div>
-      </section>
-      <section className="wrap end-img">
-        <Pic lang={lang} photo={yard} />
       </section>
     </>
   )

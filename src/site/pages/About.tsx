@@ -3,24 +3,27 @@ import React from 'react'
 import { Pic } from '../components/Pic'
 import { getPhoto } from '../content'
 import { eventPath, ROUTES, type Lang } from '../i18n'
+import { ANCHORS } from '../nav'
 
 export async function AboutPage({ lang }: { lang: Lang }) {
   const ro = lang === 'ro'
-  const [yard, castle, trio] = await Promise.all([10, 11, 12].map(getPhoto))
+  const [yard, castle, trio, still] = await Promise.all([10, 11, 12, 13].map(getPhoto))
   return (
     <>
       <div className="wrap page-head">
-        <h1>{ro ? 'Casa de Cultură și teatrul, împreună' : 'A művelődési ház és a színház együtt'}</h1>
+        <h1>
+          {ro ? 'Casa de Cultură și teatrul, împreună' : 'A művelődési ház és a színház együtt'}
+        </h1>
         <p className="intro">
           {ro
             ? 'Centrul Cultural al Municipiului Carei reunește Casa de Cultură și Teatrul Municipal, pe strada Iuliu Maniu.'
             : 'A Nagykárolyi Művelődési Központ a művelődési házat és a Városi Színházat fogja össze a Iuliu Maniu utcában.'}
         </p>
       </div>
-      <div className="wrap end-img">
-        <Pic eager lang={lang} photo={yard!} />
+      <div className="wrap">
+        <Pic className="photo wide" eager lang={lang} photo={yard!} />
       </div>
-      <section className="wrap prose">
+      <section className="sec wrap prose">
         <h2>{ro ? 'Patruzeci de ani la castel' : 'Negyven év a kastélyban'}</h2>
         <p>
           {ro
@@ -46,30 +49,46 @@ export async function AboutPage({ lang }: { lang: Lang }) {
             : ' koncert négy generációt hozott össze egy színpadon. A hivatalos oldal szerint az intézményt több mint 300 fiatal látogatja.'}
         </p>
         <p>
-          <Link className="btn btn-dark" href={ROUTES.clubs[lang]}>
+          <Link className="btn" href={ROUTES.clubs[lang]}>
             {ro ? 'Cercurile de azi' : 'A mai szakkörök'}
           </Link>
         </p>
       </section>
-      <section className="wrap pair">
-        <figure>
-          <Pic lang={lang} photo={castle!} />
-          <figcaption>
+      <section className="sec tint" id={ANCHORS.photos[lang]}>
+        <div className="wrap">
+          <h2>{ro ? 'Fotografii din 2016' : 'Fényképek 2016-ból'}</h2>
+          <p className="intro">
             {ro
-              ? 'Concert de muzică veche cu Ansamblul Flauto Dolce, la Castelul din Carei. Fotografie publicată în martie 2016.'
-              : 'A Flauto Dolce együttes régizenei koncertje a nagykárolyi kastélyban. A fénykép 2016 márciusában jelent meg.'}
-          </figcaption>
-        </figure>
-        <figure>
-          <Pic lang={lang} photo={trio!} />
-          <figcaption>
-            {ro
-              ? 'Concert Sárik Péter Trio. Fotografie publicată în martie 2016.'
-              : 'A Sárik Péter Trió koncertje. A fénykép 2016 márciusában jelent meg.'}
-          </figcaption>
-        </figure>
+              ? 'Cele trei fotografii din galeria site-ului oficial, publicate în martie 2016.'
+              : 'A hivatalos oldal galériájának három fényképe, amelyek 2016 márciusában jelentek meg.'}
+          </p>
+          <div className="photos">
+            <figure>
+              <Pic className="photo" lang={lang} photo={castle!} />
+              <figcaption>
+                {ro
+                  ? 'Concert de muzică veche cu Ansamblul Flauto Dolce, la Castelul din Carei.'
+                  : 'A Flauto Dolce együttes régizenei koncertje a nagykárolyi kastélyban.'}
+              </figcaption>
+            </figure>
+            <figure>
+              <Pic className="photo" lang={lang} photo={trio!} />
+              <figcaption>
+                {ro ? 'Concert Sárik Péter Trio.' : 'A Sárik Péter Trió koncertje.'}
+              </figcaption>
+            </figure>
+            <figure>
+              <Pic className="photo" lang={lang} photo={still!} />
+              <figcaption>
+                {ro
+                  ? 'Covată de lemn cu grâu, trandafir și ștergar brodat.'
+                  : 'Fateknő búzakalászokkal, rózsával és hímzett kendővel.'}
+              </figcaption>
+            </figure>
+          </div>
+        </div>
       </section>
-      <section className="wrap prose">
+      <section className="sec wrap prose">
         <h2>{ro ? 'Pentru cine lucrăm' : 'Kinek szól a munkánk'}</h2>
         <p>
           {ro
@@ -77,11 +96,15 @@ export async function AboutPage({ lang }: { lang: Lang }) {
             : 'A központ a törzsközönséghez és a jövő közönségéhez egyaránt szól, figyelembe véve az életkort, a városi vagy falusi környezetet és a nemzetiségi hovatartozást. A műsor románul és magyarul zajlik. Külön figyelmet kapnak a kulturális turizmus révén érkező látogatók.'}
         </p>
         <p>
-          <Link href={ROUTES.theatre[lang]}>{ro ? 'Citește și povestea teatrului' : 'Olvassa el a színház történetét is'}</Link>
+          <Link href={ROUTES.theatre[lang]}>
+            {ro ? 'Citește și povestea teatrului' : 'Olvassa el a színház történetét is'}
+          </Link>
         </p>
         <p className="todo">
           <strong>{ro ? 'De completat:' : 'Kiegészítendő:'}</strong>{' '}
-          {ro ? 'conducerea și echipa instituției, documentele de interes public.' : 'az intézmény vezetősége és csapata, a közérdekű dokumentumok.'}
+          {ro
+            ? 'conducerea și echipa instituției, documentele de interes public.'
+            : 'az intézmény vezetősége és csapata, a közérdekű dokumentumok.'}
         </p>
       </section>
     </>

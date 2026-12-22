@@ -12,7 +12,7 @@ export default function NotFound() {
       <h1>Pagina nu există</h1>
       <p className="intro">Poate s-a mutat sau adresa e scrisă greșit. Programul e la un clic distanță.</p>
       <p className="actions">
-        <Link className="btn btn-dark" href={ROUTES.program.ro}>
+        <Link className="btn" href={ROUTES.program.ro}>
           Vezi programul
         </Link>
         <Link className="more" href="/">

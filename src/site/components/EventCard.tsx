@@ -1,38 +1,49 @@
 import Link from 'next/link'
 import React from 'react'
 import { endsAt, type CultureEvent } from '../content'
-import { eventPath, fmtDay, KINDS, LANGS, type Lang } from '../i18n'
-import { Mark } from './Mark'
-import { Pic } from './Pic'
-import { Status } from './Status'
+import { dateParts, eventPath, KINDS, LANGS, type Lang } from '../i18n'
+import { DateBlock, Status } from './Status'
 
-/** Poster, or a plate in the colour of the event's kind when no poster can be shown. */
-export function Poster({ e, lang, eager }: { e: CultureEvent; lang: Lang; eager?: boolean }) {
-  if (e.poster) return <Pic alt="" className="poster-img" eager={eager} lang={lang} photo={e.poster} />
+/** The date as the picture of an event: partner theatres' posters are not ours to show. */
+export function EventDate({ e, lang, built }: { e: CultureEvent; lang: Lang; built: number }) {
+  const { day, month } = dateParts(e.sessions[0]!.at, lang)
   return (
-    <span aria-hidden="true" className={`plate k-${e.kind}`}>
-      <span className="plate-title">{e.title[lang]}</span>
-      <Mark className="plate-mark" size={56} />
-    </span>
+    <DateBlock built={built} ends={endsAt(e)} off={Boolean(e.status)}>
+      {e.span ? (
+        <span className="date-span">{e.span[lang]}</span>
+      ) : lang === 'ro' ? (
+        <>
+          <span className="date-day">{day}</span> <span>{month}</span>
+        </>
+      ) : (
+        <>
+          <span>{month}</span> <span className="date-day">{day}</span>
+        </>
+      )}
+    </DateBlock>
   )
 }
 
 export function EventCard({ e, lang, built }: { e: CultureEvent; lang: Lang; built: number }) {
   return (
-    <article className="card">
-      <Link className="card-link" href={eventPath(e.slug)[lang]}>
-        <span className="card-poster">
-          <Poster e={e} lang={lang} />
-        </span>
-        <span className="card-date">
-          {e.span ? e.span[lang] : fmtDay(e.sessions[0]!.at, lang)}{' '}
-          <Status built={built} ends={endsAt(e)} lang={lang} status={e.status} />
-        </span>
-        <h3 className="card-title">{e.title[lang]}</h3>
-      </Link>
-      <p className="card-meta">
-        {KINDS[e.kind][lang]}, {e.lang.map((l) => LANGS[l][lang]).join(lang === 'ro' ? ' și ' : ' és ')}
-      </p>
+    <article className="card card-event">
+      <EventDate built={built} e={e} lang={lang} />
+      <div className="card-text">
+        <h3>
+          <Link className="card-link" href={eventPath(e.slug)[lang]}>
+            {e.title[lang]}
+          </Link>
+        </h3>
+        <p className="small">
+          {KINDS[e.kind][lang]},{' '}
+          {e.lang.map((l) => LANGS[l][lang]).join(lang === 'ro' ? ' și ' : ' és ')}
+        </p>
+        {e.status && (
+          <p>
+            <Status built={built} ends={endsAt(e)} lang={lang} status={e.status} />
+          </p>
+        )}
+      </div>
     </article>
   )
 }

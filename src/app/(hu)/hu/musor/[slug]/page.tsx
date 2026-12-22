@@ -18,7 +18,6 @@ export async function generateMetadata({ params }: Args) {
     eventPath(slug),
     e.title.hu,
     `${fmtDate(e.sessions[0]!.at, 'hu')}, ${VENUES[e.venue]!.hu}. ${e.lead.hu}`,
-    e.poster?.url,
   )
 }
 

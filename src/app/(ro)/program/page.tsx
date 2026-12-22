@@ -5,7 +5,7 @@ import { ProgramPage } from '@/site/pages/Program'
 export const metadata = pageMeta(
   'ro',
   ROUTES.program,
-  'Program',
+  'Evenimente',
   'Ce urmează și ce s-a jucat la Centrul Cultural Carei: date, ore, săli și prețuri, cu filtre după gen și limbă.',
 )
 
