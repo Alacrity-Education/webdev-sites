@@ -64,7 +64,7 @@ export default async function English() {
         <div className="wrap">
           <div className="hero-text">
             <h1>{title}</h1>
-            <p className="lead">Centrul Medical Camen: CT, ultrasound, dental X-ray, endoscopy and medical specialists.</p>
+            <p className="lead">Centrul Medical Camen: CT, ultrasound, dental X-{'\u2060'}ray, endoscopy and medical specialists.</p>
             <p className="actions">
               <a className="btn" href={tel(lab.contact.phone)}>
                 Call {lab.contact.phone}
@@ -81,8 +81,8 @@ export default async function English() {
         <div className="wrap split">
           <div className="stack">
             <h2>Computed tomography (CT)</h2>
-            <p>The centre announces a new Philips CT-5300 scanner.</p>
-            <p>They may be performed with or without contrast agents, depending on medical indications. The start date and prices are not published: please call first.</p>
+            <p>The centre announces a new Philips CT-{'\u2060'}5300 scanner.</p>
+            <p>Examinations may be performed with or without contrast agents, depending on medical indications. The start date and prices are not published: please call first.</p>
             <p>
               <Ext href={`${OFFICIAL}/services/computed-tomography`}>Official page</Ext>
             </p>
@@ -99,7 +99,7 @@ export default async function English() {
       <section className="band pale" id="imaging">
         <div className="wrap">
           <div className="section-head stack">
-            <h2>Ultrasound, X-ray and endoscopy</h2>
+            <h2>Ultrasound, X-{'\u2060'}ray and endoscopy</h2>
           </div>
           <dl className="facts">
             <div>
@@ -112,7 +112,7 @@ export default async function English() {
             <div>
               <dt>Dental radiology</dt>
               <dd>
-                Panoramic X-ray, maxillary sinus, temporomandibular joint, CBCT. <Ext href={`${OFFICIAL}/services/dental-radiology`}>Official page</Ext>
+                Panoramic X-{'\u2060'}ray, maxillary sinus, temporomandibular joint, CBCT. <Ext href={`${OFFICIAL}/services/dental-radiology`}>Official page</Ext>
               </dd>
             </div>
             <div>
@@ -148,7 +148,7 @@ export default async function English() {
           <dl className="facts">
             <div>
               <dt>Opening hours</dt>
-              <dd>Monday to Friday 8:00–20:00, by appointment. Weekend and holiday hours are not published: please call.</dd>
+              <dd>Monday to Friday 8:00–20:00, by appointment. Weekend and holiday hours are not published: please call first.</dd>
             </div>
             <div>
               <dt>Telephone</dt>

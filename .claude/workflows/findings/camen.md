@@ -45,6 +45,10 @@ If photos are allowed, the best ones are the ultrasound rooms, the dental X-ray 
 - The English part lists five more specialities than the Romanian one, and older hours. The Romanian pages are used in both languages.
 - Dr. Ioviță is on the list of doctors but on no service page; "Consiliere psihologică" is our heading for her.
 
+- The official "Despre noi" page compares the centre with others in the region. Those superlatives are left out; the dates (1985, 1995, 1998) are kept.
+- The opening hours and the scanner announcement have no date, so the home page and `/contact` ask visitors to call first.
+- The official contact page also names CMI Dr. Camen Dragoș and SC Analize Laborator SRL at the same address; `/contact` repeats them.
+
 ## What differs from the model in the code
 
 - `doctors.json` and `services.json` replace the staff, practices and tests files. A service names its doctors by `id`; hours are written once.

@@ -72,7 +72,9 @@ export const Contact: React.FC<{ hoursNote: string }> = async ({ hoursNote }) =>
             <p>
               Pentru mesaje scrise, folosiți <A href={lab.official.form}>formularul de pe site-ul{'\u00a0'}oficial</A>.
             </p>
-            <p>Societatea: {lab.legalName}.</p>
+            <p>
+              Societatea: {lab.legalName}. La aceeași adresă, pagina oficială trece și {lab.alsoListed.join(' și ')}.
+            </p>
           </div>
         </div>
       </Section>

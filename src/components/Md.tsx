@@ -10,6 +10,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/(\p{Lu}-)(?=\d)/gu, '$1\u2060')
     .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
     .replace(/\bnr\. (?=\d)/g, 'nr.\u00a0')
     .replace(/(\d) (?=lei\b|\d{3}\b)/g, '$1\u00a0')
@@ -70,7 +71,7 @@ export const Buttons: React.FC<{ actions?: Action[] }> = ({ actions }) =>
     <p className="actions">
       {actions.map((a, i) => (
         <A className={i ? 'btn btn-line' : 'btn'} href={a.href} key={a.href}>
-          {a.label}
+          {joined(a.label)}
         </A>
       ))}
     </p>

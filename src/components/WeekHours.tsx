@@ -18,7 +18,8 @@ export const WeekHours: React.FC<{ hours: Hours; unknown?: number[] }> = ({ hour
     <>
       {sure && (
         <p className="open-now" data-open={status.open || undefined}>
-          <strong>{status.label}</strong>
+          {status.open && 'După programul publicat: '}
+          <strong>{status.open ? status.label.toLowerCase() : status.label}</strong>
           {status.detail && `, ${status.detail}`}
         </p>
       )}

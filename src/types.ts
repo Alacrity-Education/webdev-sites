@@ -22,6 +22,8 @@ export type Page = {
 export type Lab = {
   name: string
   legalName: string
+  /** The other two practices the official contact page names at the same address. */
+  alsoListed: string[]
   kind: string
   city: string
   /** Pages of the official website. */
