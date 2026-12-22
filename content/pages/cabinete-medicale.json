@@ -1,0 +1,58 @@
+{
+  "id": 11,
+  "slug": "cabinete-medicale",
+  "title": "Cabinete medicale",
+  "_status": "published",
+  "hero": {
+    "title": "Medicină de familie",
+    "lead": "Cabinetul de medicină de familie Tahimed, în Arad.",
+    "actions": [
+      {
+        "label": "Sunați {{practice.phone}}",
+        "href": "tel:{{practice.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Medic",
+          "text": "dr. Jurca Daniela, medic specialist"
+        },
+        {
+          "label": "Asistent",
+          "text": "Deaconu Rodica, asistent principal"
+        },
+        {
+          "label": "Telefon",
+          "text": "[{{practice.phone}}](tel:{{practice.tel}})"
+        }
+      ]
+    },
+    {
+      "blockType": "list",
+      "tone": "pale",
+      "title": "Ce oferă cabinetul",
+      "items": [
+        "Consultația primară",
+        "Bilete de trimitere către specialiști",
+        "Bilete de trimitere pentru investigații de laborator sau imagistică",
+        "Tratamente",
+        "Electrocardiogramă",
+        "Curs de puericultură pentru tatăl nou-născutului, conform Legii nr. 210/1999",
+        "Certificat prenupțial"
+      ],
+      "source": "Datele cabinetului sunt de pe [pagina oficială](https://tahimed.ro/cabinete.php), citită la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "programul cabinetului și confirmarea adresei. Sunați înainte de a veni."
+    }
+  ],
+  "meta": {
+    "title": "Cabinete medicale",
+    "description": "Cabinetul de medicină de familie Tahimed din Arad: medic, servicii și telefon."
+  }
+}

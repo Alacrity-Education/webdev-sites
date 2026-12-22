@@ -1,0 +1,38 @@
+{
+  "id": 7,
+  "slug": "analize",
+  "title": "Analize",
+  "_status": "published",
+  "hero": {
+    "title": "Analize",
+    "lead": "Lista analizelor publicată de laborator. Căutați după nume sau alegeți o grupă."
+  },
+  "layout": [
+    {
+      "blockType": "tests"
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "id": "decontate",
+      "title": "Analize decontate",
+      "text": [
+        "Pe baza biletului de trimitere, analizele decontate de casa de asigurări sunt fără cost. Laboratorul publică lista lor și condițiile de decontare într-un document din 2018, „Anexa 17”. Tarifele din el sunt sumele decontate de casa de asigurări, nu prețuri pentru pacienți."
+      ],
+      "actions": [
+        {
+          "label": "Lista din 2018, PDF",
+          "href": "https://tahimed.ro/userfiles/norme.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "lista analizelor decontate acum și actele cu care veniți. Întrebați la [{{contact.phone}}](tel:{{contact.tel}}) înainte de recoltare."
+    }
+  ],
+  "meta": {
+    "title": "Analize",
+    "description": "Lista analizelor medicale de la Tahimed Arad: hematologie, biochimie, imunologie, boli infecțioase, markeri tumorali, hormoni și bacteriologie. Căutare după nume."
+  }
+}

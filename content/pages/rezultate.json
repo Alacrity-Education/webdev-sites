@@ -1,0 +1,55 @@
+{
+  "id": 8,
+  "slug": "rezultate",
+  "title": "Rezultate",
+  "_status": "published",
+  "hero": {
+    "title": "Rezultate",
+    "lead": "Rezultatele se văd în serviciul online folosit de laborator. Pacienții și medicii au pagini de intrare diferite."
+  },
+  "layout": [
+    {
+      "blockType": "results",
+      "audiences": [
+        {
+          "title": "Pentru pacienți",
+          "needs": "Aveți nevoie de CNP și de cod.",
+          "service": "pacienti"
+        },
+        {
+          "title": "Pentru medici",
+          "needs": "Aveți nevoie de codul de parafă și de parolă.",
+          "service": "medici"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Ridicare de la laborator",
+      "items": [
+        {
+          "label": "Eliberare rezultate",
+          "text": "luni–vineri, 14:00–18:00"
+        },
+        {
+          "label": "Adresă",
+          "text": "{{points.0.address.0}}, {{city}}"
+        },
+        {
+          "label": "Telefon",
+          "text": "[{{contact.phone}}](tel:{{contact.tel}})"
+        }
+      ],
+      "source": "Sursa: paginile oficiale [Rezultate](https://tahimed.ro/index.php?menu=4) și [Contact](https://tahimed.ro/index.php?menu=6), citite la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "în cât timp sunt gata rezultatele și de unde primește pacientul codul."
+    }
+  ],
+  "meta": {
+    "title": "Rezultate",
+    "description": "Rezultatele analizelor de la Tahimed Arad: intrarea pentru pacienți, intrarea pentru medici și programul de eliberare."
+  }
+}
