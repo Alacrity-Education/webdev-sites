@@ -1,107 +1,63 @@
 {
-  "id": 21,
-  "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "id": 10,
+  "slug": "contact",
+  "title": "Orar și contact",
+  "head": {
+    "title": "Orar și contact",
+    "lead": "Înainte de o vizită în preajma sărbătorilor, sună sau verifică pagina de Facebook."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "contact"
+    },
+    {
+      "blockType": "docs",
+      "tone": "tint",
+      "title": "Ne găsești și online",
+      "items": [
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/biblioPetrila",
+          "note": "aici apar noutățile"
+        },
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/bibliopetrila/",
+          "note": "bibliopetrila"
+        },
+        {
+          "label": "Twitter",
+          "href": "https://twitter.com/BiblioPetrila",
+          "note": "BiblioPetrila"
+        },
+        {
+          "label": "Telegram",
+          "href": "https://t.me/joinchat/ZS4lnaPScYMyODdk",
+          "note": "Canalul Biblioteca"
+        },
+        {
+          "label": "Blog",
+          "href": "https://bibliotecapetrila.blogspot.com/",
+          "note": "arhiva activităților"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "cimpa",
+      "title": "Filiala Cimpa",
+      "body": [
+        "În clădirea Școlii Gimnaziale nr. 3 din Cimpa, care ține de Colegiul Tehnic „Constantin Brâncuși” Petrila."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "orarul filialei Cimpa, orarul de sărbători și din vacanțe, intrarea și accesul fără trepte."
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
+    "title": "Orar și contact",
+    "description": "Orarul bibliotecii din Petrila, adresa, telefonul, adresele de e-mail și paginile online."
   },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
   "_status": "published"
 }

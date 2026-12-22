@@ -1,0 +1,109 @@
+{
+  "id": 8,
+  "slug": "servicii",
+  "title": "Servicii",
+  "head": {
+    "title": "Servicii",
+    "lead": "Cărți de împrumut, calculatoare cu internet și cineva care te ajută cu ele."
+  },
+  "layout": [
+    {
+      "blockType": "rows",
+      "id": "inscriere",
+      "title": "Cum te înscrii",
+      "intro": "Condiții publicate de bibliotecă în 2017 și 2018. Pentru siguranță, întreabă la [0354 882 088](tel:+40354882088).",
+      "items": [
+        {
+          "key": "De la 14 ani",
+          "text": "Vii la bibliotecă, în timpul orarului, cu cartea de identitate."
+        },
+        {
+          "key": "Sub 14 ani",
+          "text": "Vii cu mama, cu tata sau cu tutorele, care are cartea de identitate la el."
+        },
+        {
+          "key": "Ce primești",
+          "text": "Permisul de acces la bibliotecă. Ține-l la tine de fiecare dată când vii."
+        }
+      ],
+      "links": [
+        {
+          "label": "Orar și contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "imprumut",
+      "tone": "tint",
+      "title": "Împrumut de carte",
+      "image": {
+        "$ref": "media/6"
+      },
+      "caption": "Cărți dăruite bibliotecii în 2019",
+      "body": [
+        "Găsești literatură pentru copii și adulți, cărți dăruite de oamenii din oraș și titluri despre Petrila și Valea Jiului.",
+        "Două dintre ele: revista [„Școala noastră”](/gheorghe-ittu) a învățătorului Gheorghe Ittu și [„Umbre din trecut”](/activitati/umbre-din-trecut), de Mihai Bujor Bogdan."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "câte cărți poți împrumuta odată, pentru cât timp, cum prelungești, dacă există un catalog online și dacă se percep taxe."
+    },
+    {
+      "blockType": "cards",
+      "id": "calculatoare",
+      "title": "Calculatoare și internet",
+      "items": [
+        {
+          "title": "Acces gratuit",
+          "body": [
+            "Din 2010, biblioteca pune la dispoziție gratuit calculatoare conectate la internet. A pornit cu 8 calculatoare, un scanner și o imprimantă, primite prin programul Biblionet."
+          ]
+        },
+        {
+          "title": "Ajutor pentru începători",
+          "body": [
+            "Bibliotecara te ajută gratuit să înveți să folosești calculatorul și internetul. S-au ținut și cursuri de inițiere, în 2013 și, pentru 45–100 de ani, în 2017.",
+            "[Deschide (Mini)Cursul IT](/curs-it)"
+          ]
+        },
+        {
+          "title": "Unelte pentru ateliere",
+          "body": [
+            "Din proiecte și concursuri, biblioteca are o [imprimantă 3D](/activitati/imprimanta-3d), o tabletă grafică și [kituri Raspberry Pi](/activitati/premiul-raspberry-pi). Întreabă la bibliotecă despre folosirea lor."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "câte calculatoare sunt disponibile acum, dacă poți printa sau scana și cum te înscrii la un curs."
+    },
+    {
+      "blockType": "docs",
+      "id": "online",
+      "tone": "tint",
+      "title": "Citește online",
+      "intro": "Site-uri recomandate pe blogul bibliotecii.",
+      "items": [
+        {
+          "label": "Povești pentru copii",
+          "href": "https://www.povesti-pentru-copii.com/",
+          "note": "povești, în română"
+        },
+        {
+          "label": "Scribd",
+          "href": "https://www.scribd.com/",
+          "note": "cărți și documente, serviciu cu abonament"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Servicii",
+    "description": "Cum te înscrii la biblioteca din Petrila, împrumut de carte, calculatoare și internet gratuit, ajutor pentru începători."
+  },
+  "_status": "published"
+}
