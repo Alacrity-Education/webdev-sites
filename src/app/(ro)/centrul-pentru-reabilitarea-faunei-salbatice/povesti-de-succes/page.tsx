@@ -28,7 +28,7 @@ export default async function Page() {
       <div className="band">
         <div className="wrap article flip">
           <aside>
-            <Pic className="shot" photo={await photo(41)} />
+            <Pic className="shot" photo={await photo(55)} />
             <h2 className="h3">Păsări, căprioare, cerbi</h2>
             <p>
               Sunt pacienții noștri obișnuiți. Păsările sunt adesea pui căzuți din cuib, electrocutate pe linii de curent

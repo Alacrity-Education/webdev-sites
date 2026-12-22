@@ -27,13 +27,15 @@ export default async function Page() {
                       'Period',
                       p.en.period ? (
                         <>
-                          {p.en.period} <Status end={p.end} lang="en" start={p.start} />
+                          {p.en.period} <Status end={p.end} lang="en" start={p.start} /> {!p.start && <Todo lang="en">start date</Todo>}
                         </>
                       ) : (
                         <Todo lang="en">project period</Todo>
                       ),
                     ],
-                    ...(p.en.funder ? ([['Funding', p.en.funder]] as [string, React.ReactNode][]) : []),
+                    ...(p.en.funder || !p.funder
+                      ? ([['Funding', p.en.funder ?? <Todo lang="en">the funder</Todo>]] as [string, React.ReactNode][])
+                      : []),
                   ]}
                 />
                 <p>

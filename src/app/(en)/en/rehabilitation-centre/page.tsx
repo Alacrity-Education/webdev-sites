@@ -99,7 +99,7 @@ export default async function Page() {
               [
                 'Centre phone',
                 <React.Fragment key="3">
-                  <Todo lang="en">an emergency number for the Centre</Todo>
+                  <Todo lang="en">an emergency number for the Centre. In 2017 ACDB announced the free line 0800 800 778; to be confirmed whether it still works</Todo>
                   <br />
                   The contact person is on the{' '}
                   <Ext href={CENTRE_OFFICIAL} lang="en">

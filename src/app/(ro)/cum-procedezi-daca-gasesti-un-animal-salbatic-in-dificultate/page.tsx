@@ -25,7 +25,7 @@ export default function Page() {
           persoana de contact este pe <Ext href={CENTRE_OFFICIAL}>pagina oficială a Centrului</Ext>.
         </p>
         <p>
-          <Todo>un număr de urgență al Centrului</Todo>
+          <Todo>un număr de urgență al Centrului. În 2017, ACDB anunța linia gratuită 0800 800 778; de confirmat dacă mai funcționează</Todo>
         </p>
       </PageHead>
       <section className="band">

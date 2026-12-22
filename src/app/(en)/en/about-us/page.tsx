@@ -94,10 +94,10 @@ export default async function Page() {
               <li key={p.name}>
                 {p.href ? (
                   <Ext href={p.href} lang="en">
-                    {p.name}
+                    {p.nameEn ?? p.name}
                   </Ext>
                 ) : (
-                  p.name
+                  (p.nameEn ?? p.name)
                 )}
               </li>
             ))}

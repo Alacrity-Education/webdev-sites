@@ -29,7 +29,7 @@ export default function Page() {
           .
         </p>
         <p>
-          <Todo lang="en">an emergency number for the Centre</Todo>
+          <Todo lang="en">an emergency number for the Centre. In 2017 ACDB announced the free line 0800 800 778; to be confirmed whether it still works</Todo>
         </p>
       </PageHead>
       <section className="band">

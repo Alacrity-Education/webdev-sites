@@ -28,10 +28,11 @@ Romanian pages, which are the newer ones.
 ## Placeholders
 
 - An emergency phone number for the Centre (the official page names individuals, so it is linked instead).
+  ACDB announced a free line, 0800 800 778, in 2017 with Wildlife Help. The placeholder names it, without a link to dial, until ACDB confirms it.
 - Opening hours of the office and of the Centre, and whether the Centre can be visited.
 - Annual reports for 2024 and 2025.
 - The current link to the Teaming group for monthly donations.
-- Period and, for some, funder of the projects that do not publish them.
+- Period of eight projects, start date of Wildlife Help, and funder of two (Biodiversitatea și agricultura, LIFE ROsalia).
 
 ## Official pages that disagree
 
@@ -43,10 +44,12 @@ Romanian pages, which are the newer ones.
 
 ## For the next site
 
+- A gap on a project page may be filled in the news: the dates and funder of Focus Natura and the end of Wildlife Help were
+  only in the 2017 closing articles. Search the whole news archive before leaving a placeholder.
 - `SiteMenu` now draws a three-column panel when an item has groups (`data-wide`, `data-big`), and on phones a group is a
   button that opens its own list. With 22 projects, a flat phone list was too long.
 - `ProjectList`, `OnlyCurrent` and `Status` move a project to "Încheiat" by themselves, from today's date in Romania.
 - `crawl.mjs` looks for "Site neoficial" and reports the English pages, which say "Unofficial website".
 - Two root layouts, `(ro)` and `(en)/en`, with `global-not-found.tsx`.
 - Small photos (670 px and similar) are linked. Those over 300 KB that also serve as cards have resized copies.
-- The firs on the first screen repeat the steps of the slope in the logo (`public/brazi.svg`).
+- The firs on the first screen repeat the steps of the slope in the logo (`public/brazi-2.svg`).

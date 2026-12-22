@@ -25,7 +25,7 @@ export default async function Page(props: Props) {
       'Perioada',
       p.period ? (
         <>
-          {p.period} <Status end={p.end} lang="ro" start={p.start} />
+          {p.period} <Status end={p.end} lang="ro" start={p.start} /> {!p.start && <Todo>data începerii</Todo>}
         </>
       ) : (
         <Todo>perioada proiectului</Todo>

@@ -82,7 +82,7 @@ export default async function Page() {
                 [
                   'Telefonul Centrului',
                   <React.Fragment key="3">
-                    <Todo>un număr de urgență al Centrului</Todo>
+                    <Todo>un număr de urgență al Centrului. În 2017, ACDB anunța linia gratuită 0800 800 778; de confirmat dacă mai funcționează</Todo>
                     <br />
                     Persoana de contact este pe <Ext href={CENTRE_OFFICIAL}>pagina oficială a Centrului</Ext>.
                   </React.Fragment>,

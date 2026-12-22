@@ -27,7 +27,8 @@
 @media (min-width: 1024px) {
   .sm-burger { display: none; }
   .sm-list { display: flex; align-items: center; gap: clamp(0.1rem, 0.6vw, 0.6rem); }
-  .sm-item { position: relative; }
+  /* as tall as the bar, so a panel opens under it and not over the button */
+  .sm-item { position: relative; padding-block: 1rem; margin-block: -1rem; }
   .sm-top, .sm-plain > a { display: flex; align-items: center; gap: 0.4rem; min-height: 44px; padding: 0 0.6rem; font-weight: 600; white-space: nowrap; border-bottom: 3px solid transparent; }
   .sm-item:hover > .sm-top, .sm-plain > a:hover, .sm-top[aria-expanded='true'] { color: var(--sm-brand); }
   .sm-item[data-current] > .sm-top, .sm-item[data-current] > a { color: var(--sm-brand); border-bottom-color: currentColor; }
@@ -37,6 +38,7 @@
   .sm-panel[data-wide] > li:not(.sm-group) { font-weight: 700; }
   .sm-panel[data-wide] > li:first-child { grid-column: 1 / -1; }
   .sm-panel[data-wide] > .sm-group + li { margin-top: 0.5rem; padding-top: 0.4rem; border-top: 1px solid var(--sm-line); }
+  .sm-panel[data-wide] > .sm-group[data-big] + li { margin-top: 0; padding-top: 0; border-top: 0; }
   .sm-group[data-big] { grid-column: span 2; grid-row: span 6; }
   .sm-group[data-big] > ul { columns: 2; column-gap: 0.25rem; }
   .sm-panel[data-wide] a { padding: 0.4rem 0.75rem; }

@@ -54,7 +54,7 @@ export type Area = {
 }
 export type NewsCat = 'noutati' | 'centru' | 'anunturi' | 'recomandari' | 'rapoarte'
 export type News = { date: string; cat: NewsCat; title: string; text: string; path: string; photo?: Photo }
-export type Partner = { name: string; href?: string }
+export type Partner = { name: string; nameEn?: string; href?: string }
 export type Member = { name: string; role: string; roleEn: string }
 
 const all = async <T>(collection: string, sort = 'order') =>
