@@ -40,7 +40,7 @@ Collection days and the operator's local phone per town; sorting guides outside 
 
 ## For the next site
 
-- The file handler answers `Image/jpeg` with a capital letter. `crawl.mjs` compares case and reports each such photo as bad; browsers show them.
+- `crawl.mjs` compares content types with case, so it reports `Image/jpeg` as bad although browsers show the photo.
 - PDFs often hold a much larger logo than the website: `pdfimages -png` gave a wordmark of 1301 px, traced with `potrace`. Simple shapes in a small emblem are cleaner redrawn than traced.
 - ASP.NET lists with a pager: a normal form post with the page's own hidden fields opens the other list pages.
 - A waste association's decisions hold the tariffs per person; the studies hold the list of towns per contract.
