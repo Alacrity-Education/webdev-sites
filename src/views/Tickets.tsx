@@ -50,19 +50,19 @@ export function Tickets({ lang }: { lang: Lang }) {
         <h2>{ro ? 'Prețuri, stagiunea 2026–2027' : 'Jegyárak, 2026–2027-es évad'}</h2>
         <p className="measure">{ro ? 'Prețurile sunt în lei. Categoria fiecărui concert o stabilește Filarmonica; prețul exact apare la casă și pe Eventbook.' : 'Az árak lejben értendők. Az egyes hangversenyek kategóriáját a Filharmónia állapítja meg; a pontos ár a jegyirodában és az Eventbookon látható.'}</p>
         {prices.groups.map((g) => (
-          <div key={g.hall.ro} className="table-scroll" tabIndex={0} role="region" aria-label={g.hall[lang]}>
-            <table className="prices">
+          <div key={g.hall.ro} className="table-wrap">
+            <table className="prices" role="table">
               <caption>{g.hall[lang]}</caption>
-              <thead><tr><th scope="col">{ro ? 'Concert' : 'Hangverseny'}</th><th scope="col">{ro ? 'Locuri' : 'Helyek'}</th>{cols.map((c) => <th key={c} scope="col" className="num">{c}</th>)}</tr></thead>
+              <thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">{ro ? 'Concert' : 'Hangverseny'}</th><th role="columnheader" scope="col">{ro ? 'Locuri' : 'Helyek'}</th>{cols.map((c) => <th key={c} role="columnheader" scope="col" className="num">{c}</th>)}</tr></thead>
               {(g.rows as PriceRow[]).map((r) => {
                 const lines = (['a', 'b', 'one'] as const).filter((k) => r[k])
                 return (
-                  <tbody key={r.ro}>
+                  <tbody key={r.ro} role="rowgroup">
                     {lines.map((k, i) => (
-                      <tr key={k}>
-                        {i === 0 && <th scope="rowgroup" rowSpan={lines.length}>{r[lang]}</th>}
-                        <td>{seat[k]}</td>
-                        {r[k]!.map((v, j) => <td key={j} className="num">{n(v)}</td>)}
+                      <tr key={k} role="row">
+                        {i === 0 && <th role="rowheader" scope="rowgroup" rowSpan={lines.length}>{r[lang]}</th>}
+                        <td role="cell">{seat[k]}</td>
+                        {r[k]!.map((v, j) => <td key={j} role="cell" className="num">{n(v)}</td>)}
                       </tr>
                     ))}
                   </tbody>

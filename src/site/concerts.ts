@@ -35,7 +35,11 @@ export type Row = {
   id: string
   iso: string
   month: string
+  /** "decembrie 2026" / "2026. december" */
   monthLabel: string
+  /** "5 ianuarie" / "január 5." */
+  dayMonth: string
+  monthName: string
   day: string
   weekday: string
   dateLabel: string
@@ -80,6 +84,7 @@ const fmt = (lang: Lang, date: string, o: Intl.DateTimeFormatOptions) =>
 export const longDate = (lang: Lang, date: string) =>
   fmt(lang, date, { day: 'numeric', month: 'long', year: 'numeric' })
 export const weekday = (lang: Lang, date: string) => fmt(lang, date, { weekday: 'long' })
+export const monthYear = (lang: Lang, date: string) => lang === 'ro' ? `${monthName(lang, date)} ${date.slice(0, 4)}` : `${date.slice(0, 4)}. ${monthName(lang, date)}`
 export const monthName = (lang: Lang, date: string) => fmt(lang, date, { month: 'long' })
 
 export const hallOf = (c: Concert, lang: Lang) =>
@@ -107,7 +112,9 @@ export const toRow = (c: Concert, lang: Lang): Row => {
     id: c.id,
     iso: isoOf(c),
     month: c.date.slice(0, 7),
-    monthLabel: `${monthName(lang, c.date)} ${c.date.slice(0, 4)}`,
+    monthLabel: monthYear(lang, c.date),
+    dayMonth: fmt(lang, c.date, { day: 'numeric', month: 'long' }),
+    monthName: monthName(lang, c.date),
     day: String(Number(c.date.slice(8))),
     weekday: weekday(lang, c.date),
     dateLabel: longDate(lang, c.date),

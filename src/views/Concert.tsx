@@ -1,6 +1,6 @@
 import { IfPast } from '@/components/IfPast'
 import { Ext, Placeholder } from '@/components/Parts'
-import { BUILT_AT, concerts, GROUP, hallOf, isoOf, longDate, monthName, weekday, type Concert as C } from '@/site/concerts'
+import { BUILT_AT, concerts, GROUP, hallOf, isoOf, longDate, monthYear, weekday, type Concert as C } from '@/site/concerts'
 import { EVENTBOOK, href, SEAT_PLAN, type Lang } from '@/site/routes'
 import { atTime, t } from '@/site/strings'
 
@@ -24,13 +24,17 @@ export function Concert({ c, lang }: { c: C; lang: Lang }) {
         <div className="wrap concert-head-grid">
           <p className="concert-date">
             <span className="concert-day">{Number(c.date.slice(8))}</span>
-            <span>{monthName(lang, c.date)} {c.date.slice(0, 4)}</span>
+            <span>{monthYear(lang, c.date)}</span>
             <span>{weekday(lang, c.date)}, {atTime(lang, c.time)}</span>
           </p>
           <div>
             <p className="trail"><a href={href('concerts', lang)}>{s.nav.concerts}</a> · {s.types[c.type]}</p>
             <h1>{x.title}</h1>
             <p className="lead">{hallOf(c, lang)}{x.note ? ` · ${x.note}` : ''}</p>
+            {!cancelled && (
+              <IfPast iso={isoOf(c)} builtAt={BUILT_AT} past={null} ahead={
+                <p className="head-buy"><a className="btn btn-gold" href={EVENTBOOK} rel="noopener">{c.onSale ? s.ticketsOnline : ro ? 'Disponibilitate pe Eventbook' : 'Elérhetőség az Eventbookon'}<span className="sr"> {s.opensEventbook}</span></a></p>} />
+            )}
             {festival && <p><a href={`${href('festivals', lang)}#silvestri`}>{festival}</a></p>}
           </div>
         </div>
@@ -80,7 +84,7 @@ export function Concert({ c, lang }: { c: C; lang: Lang }) {
       <nav className="wrap near" aria-label={ro ? 'Alte concerte' : 'További hangversenyek'}>
         {near.map((n, k) => n ? (
           <a key={n.id} href={href('concerts', lang, n.id)} className={k ? 'near-next' : ''}>
-            <span>{longDate(lang, n.date)}</span><strong>{n[lang].title}</strong>
+            <span>{longDate(lang, n.date)}{n.status === 'cancelled' ? ` · ${s.cancelled}` : ''}</span><strong>{n[lang].title}</strong>
           </a>
         ) : <span key={k} />)}
       </nav>

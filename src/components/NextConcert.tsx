@@ -11,7 +11,7 @@ export function NextConcert({ rows, lang, builtAt }: { rows: Row[]; lang: Lang; 
   const now = useNow(builtAt)
   const r = rows.find((x) => !x.cancelled && !isPast(x.iso, now))
   if (!r) return <p className="next-none">{s.noneUpcoming}</p>
-  const [month] = r.monthLabel.split(' ')
+  const month = r.monthName
   return (
     <div className="next">
       <p className="next-label">{s.next}</p>

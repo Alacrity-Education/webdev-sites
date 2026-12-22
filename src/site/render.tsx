@@ -81,7 +81,7 @@ export const pagesOf = (lang: Lang) => {
     if (!r) return {}
     const c = r.id && concerts.find((k) => k.id === r.id)
     const s = t(lang)
-    const name = c ? `${c[lang].title}, ${longDate(lang, c.date)}` : s.nav[r.page]
+    const name = c ? `${c[lang].title}, ${longDate(lang, c.date)}${c.type === "educativ" ? `, ${atTime(lang, c.time)}` : ""}` : s.nav[r.page]
     const title = r.page === 'home' ? `${s.site}: ${lang === 'ro' ? 'concerte și bilete' : 'hangversenyek és jegyek'}` : `${name} | ${s.site}`
     const description = c
       ? `${c[lang].title}: ${weekday(lang, c.date)}, ${longDate(lang, c.date)}, ${atTime(lang, c.time)}, ${hallOf(c, lang)}.${c.status ? ` ${s.cancelled}.` : ''}`

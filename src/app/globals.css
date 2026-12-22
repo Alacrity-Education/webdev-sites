@@ -29,6 +29,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 700; line-height: 1.08; t
 h1 { font-size: clamp(2.5rem, 6.2vw, 5rem); font-weight: 800; letter-spacing: -0.015em; }
 h2 { font-size: clamp(1.9rem, 3.4vw, 2.85rem); letter-spacing: -0.01em; }
 h3 { font-size: 1.4rem; line-height: 1.2; }
+h2 + p { margin-top: 0.7rem; }
 p { text-wrap: pretty; }
 a { color: var(--crimson); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
 a:hover { text-decoration-thickness: 2px; }
@@ -245,7 +246,7 @@ main:focus { outline: none; }
 
 /* Concert page */
 .concert-head { background: var(--kind); color: #fff; }
-.concert-head a { color: #fff; }
+.concert-head a:not(.btn) { color: #fff; }
 .concert-head-grid { padding-block: clamp(2rem, 5vw, 4rem); display: grid; gap: 1.5rem 4rem; }
 .concert-date span { display: block; font: 600 1.35rem/1.35 var(--display); }
 .concert-date .concert-day { font: 800 clamp(7rem, 14vw, 12.5rem)/0.8 var(--display); letter-spacing: -0.045em; margin-bottom: 1rem; font-variant-numeric: lining-nums; }
@@ -288,8 +289,8 @@ main:focus { outline: none; }
 .hours th { text-align: left; font-weight: 500; }
 .hours td { text-align: right; font: 700 1.5rem var(--display); white-space: nowrap; font-variant-numeric: lining-nums; }
 .hours th, .hours td { border-bottom: 1px solid var(--plaster-deep); padding-block: 0.35rem; }
-.table-scroll { overflow-x: auto; margin-top: 2.25rem; position: relative; }
-.prices { width: 100%; min-width: 40rem; border-collapse: collapse; }
+.table-wrap { margin-top: 2.25rem; }
+.prices { width: 100%; border-collapse: collapse; }
 .prices caption { font: 600 1.6rem var(--display); text-align: left; padding-bottom: 0.6rem; }
 .prices th, .prices td { padding: 0.6rem 1rem 0.6rem 0; text-align: left; vertical-align: top; }
 .prices thead th { border-bottom: 3px solid var(--ink); font-weight: 700; }
@@ -297,6 +298,17 @@ main:focus { outline: none; }
 .prices tbody th { font: 600 1.2rem/1.25 var(--display); width: 36%; }
 .prices .num { text-align: right; font-variant-numeric: tabular-nums lining-nums; white-space: nowrap; }
 .prices td.num { font-weight: 700; }
+@media (max-width: 699px) {
+  .prices, .prices caption, .prices thead, .prices tbody { display: block; }
+  .prices tr { display: grid; grid-template-columns: minmax(0, 1fr) 3.4rem 4.4rem 5rem; column-gap: 0.4rem; align-items: end; }
+  .prices thead tr { border-bottom: 3px solid var(--ink); padding-bottom: 0.4rem; }
+  .prices thead th { border: 0; padding: 0; font-size: 0.85rem; line-height: 1.2; white-space: normal; }
+  .prices thead th:first-child { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .prices tbody { padding: 0.8rem 0 0.6rem; }
+  .prices tbody th { grid-column: 1 / -1; width: auto; padding: 0 0 0.25rem; }
+  .prices tbody td { padding: 0.2rem 0; line-height: 1.35; }
+}
+.head-buy { margin-top: 1.4rem; }
 .getting { display: grid; gap: 2rem; }
 .getting h3 { margin-top: 1.75rem; }
 .getting p { margin-top: 0.7rem; max-width: 38rem; }
@@ -317,6 +329,11 @@ main:focus { outline: none; }
 .golden ~ .measure + .measure { margin-top: 1.25rem; }
 .partners { display: flex; flex-wrap: wrap; gap: 0.6rem 2.25rem; margin-top: 1.25rem; font: 600 1.25rem var(--display); }
 .small-photo { margin-top: 2rem; }
+.keep { white-space: nowrap; }
+.ensemble { display: grid; gap: 3rem; }
+.ensemble h2 { font-size: 1.7rem; margin-bottom: 1rem; }
+@media (min-width: 900px) { .ensemble { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 5rem; } }
+.roster h3::first-letter { text-transform: uppercase; }
 .roster-band { background: var(--plaster); margin-top: var(--block); }
 .roster-band .block { padding-bottom: var(--block); }
 .roster { columns: 17rem; column-gap: 3rem; margin-top: 2rem; }

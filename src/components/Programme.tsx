@@ -21,7 +21,7 @@ export function ConcertRow({ r, lang }: { r: Row; lang: Lang }) {
       </p>
       <div className="row-main">
         <h3><a href={r.href}>{r.title}</a></h3>
-        {r.works && <p className="row-works">{r.works}</p>}
+        {r.works && <p className="row-works">{r.works.replace(/(\p{Lu}\p{Ll}?\.) (?=\p{Lu})/gu, "$1\u00a0")}</p>}
         {r.people && <p className="row-people">{r.people}</p>}
       </div>
       <p className="row-meta">

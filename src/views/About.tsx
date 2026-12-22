@@ -51,7 +51,7 @@ export function About({ lang }: { lang: Lang }) {
         </div>
         <div>
           <p className="measure">{ro ? 'Au semnat în Cartea de aur a Filarmonicii, printre alții:' : 'A Filharmónia Aranykönyvében többek között az ő soraik olvashatók:'}</p>
-          <p className="golden">{about.golden.join(' · ')}</p>
+          <p className="golden">{about.golden.map((n, i) => <span key={n}><span className="keep">{n}{i < about.golden.length - 1 && ' ·'}</span> </span>)}</p>
           {x.chamber && <><h3>{ro ? 'Formații camerale' : ''}</h3><p className="measure">{x.chamber}</p></>}
           {x.year && <p className="measure">{x.year} <Ext to={`${OFFICIAL}/main/getPage/20`} lang={lang}>Rapoarte de activitate</Ext></p>}
         </div>
@@ -76,15 +76,23 @@ export function Ensemble({ lang, page }: { lang: Lang; page: keyof typeof SLUG }
   const roster = rosters[SLUG[page]] as { ro: string; hu: string; names: string[][] }[]
   const role: Record<string, string> = ro ? { cm: 'concertmaestru', sp: 'șef de partidă' } : { cm: 'hangversenymester', sp: 'szólamvezető' }
   const playing = concerts.filter((c) => c.status !== 'cancelled' && c.ro.performers.some((p) => p.names.some((n) => PLAYS[page].test(n)))).map((c) => c.id)
-  const list = rows(lang).filter((r) => playing.includes(r.id)).slice(-4)
+  const list = rows(lang).filter((r) => playing.includes(r.id) && r.month === '2027-01')
   return (
     <>
       <PageHead lang={lang} image={e.image as ImageName} title={e[lang].name} lead={e[lang].short} trail="about" />
       <Family lang={lang} current={page} />
-      <section className="wrap block prose">
-        {e[lang].text.map((p) => <p key={p}>{p}</p>)}
-        {'image2' in e && <Photo name={e.image2 as ImageName} lang={lang} sizes="450px" className="small-photo" />}
-      </section>
+      <div className="wrap block ensemble">
+        <section className="prose">
+          {e[lang].text.map((p) => <p key={p}>{p}</p>)}
+        </section>
+        <section>
+          <h2>{ro ? 'Pe scenă în ianuarie 2027' : 'Színpadon 2027 januárjában'}</h2>
+          <ul className="fest-list">
+            {list.map((r) => <li key={r.id}><span>{r.dayMonth}</span><a href={r.href}>{r.title}</a></li>)}
+          </ul>
+          {'image2' in e && <Photo name={e.image2 as ImageName} lang={lang} sizes="450px" className="small-photo" />}
+        </section>
+      </div>
       <section className="roster-band">
         <div className="wrap block">
           <h2>{ro ? 'Componența, stagiunea 2026–2027' : 'Névsor, 2026–2027-es évad'}</h2>
@@ -97,12 +105,6 @@ export function Ensemble({ lang, page }: { lang: Lang; page: keyof typeof SLUG }
             ))}
           </div>
         </div>
-      </section>
-      <section className="wrap block block-last split">
-        <div className="split-head"><h2>{ro ? 'Pe scenă în ianuarie 2027' : 'Színpadon 2027 januárjában'}</h2></div>
-        <ul className="fest-list">
-          {list.filter((r) => r.month === '2027-01').map((r) => <li key={r.id}><span>{r.day} {r.monthLabel.split(' ')[0]}</span><a href={r.href}>{r.title}</a></li>)}
-        </ul>
       </section>
     </>
   )

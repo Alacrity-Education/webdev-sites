@@ -43,7 +43,7 @@ export function Education({ lang }: { lang: Lang }) {
   const list = rows(lang).filter((r) => r.group === 'educativ')
   return (
     <>
-      <PageHead lang={lang} image="concert-violoncel" title={ro ? 'Concerte educative' : 'Nevelőhangversenyek'} lead={x.lead} />
+      <PageHead lang={lang} image="concert-violoncel" title={ro ? 'Concerte educative' : 'Nevelő\u00adhangversenyek'} lead={x.lead} />
       <section className="wrap block split">
         <div className="split-head"><h2>{ro ? 'Pentru școli' : 'Iskoláknak'}</h2></div>
         <div className="prose">

@@ -27,7 +27,7 @@ export function MonthGrid({ month, rows, lang }: { month: string; rows: Row[]; l
                 <td key={i}>
                   {r ? (
                     <a href={r.href} data-group={r.group} data-cancelled={r.cancelled || undefined}>
-                      {d}<span className="sr"> {r.monthLabel}: {r.title}</span>
+                      {d}<span className="sr"> {r.monthName}: {r.title}</span>
                     </a>
                   ) : d || ''}
                 </td>
