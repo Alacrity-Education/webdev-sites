@@ -22,6 +22,9 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 - English left in menus, link labels for screen readers and buttons of a Romanian site. Search the built pages for it.
 - Old hours or holiday hours under a plain "Program" heading. Put the validity in the heading.
 - Map links that open a street search although the address has a number. Say so in the label, or link to a confirmed point.
+- A wrong phone number or date on a secondary page: branches, departments, festivals. Check these against the official page as carefully as the home page.
+- Tables with four or more columns hide figures on a phone. Stack the rows there.
+- Links to other sites that now lead somewhere else. Request every external link and look where it ends.
 - Copied titles with cedilla letters (ş, ţ). Write ș and ț.
 
 ## What must not end up in the repository
