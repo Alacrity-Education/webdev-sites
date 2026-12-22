@@ -11,7 +11,6 @@ import { FaPhone, FaEnvelope } from 'react-icons/fa6'
 
 import { fields } from './fields'
 import { getPayloadAPIURL } from '@/utilities/getURL'
-import FormMap from './Map'
 import { hasRichTextContent } from '@/utilities/richText'
 
 export type FormBlockType = {
@@ -183,9 +182,6 @@ export const FormBlock: React.FC<{ id?: string } & FormBlockType> = (props) => {
 
         {/* Map + contact info */}
         <div className="flex flex-col overflow-hidden rounded-xl shadow-sm border border-base-200">
-          <div className="flex-grow min-h-[300px] relative">
-            <FormMap latitude={mapLatitude ?? undefined} longitude={mapLongitude ?? undefined} />
-          </div>
 
           {enableContactInfo && contactTitle && (
             <div className="bg-gradient-to-br from-primary to-primary/70 text-primary-content p-4">

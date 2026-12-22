@@ -1,78 +1,46 @@
-import React, { Fragment } from 'react'
+import React from 'react'
 
-import type { Page } from '@/payload-types'
+import { noBreak } from '@/utilities/noBreak'
 
-import { ArchiveBlock } from '@/blocks/ArchiveBlock/Component'
-import { CallToActionBlock } from '@/blocks/CallToAction/Component'
-import { ContentBlock } from '@/blocks/Content/Component'
-import { FormBlock } from '@/blocks/Form/Component'
-import { MediaBlock } from '@/blocks/MediaBlock/Component'
-import { CarouselLogoBlock } from '@/blocks/CarouselLogoBlock/Component'
-import { GalleryBlock } from '@/blocks/GalleryBlock/Component'
-import { CardBlock } from './CardBlock/Component'
-import { Timeline } from '@/blocks/Timeline/Component'
-import { StatsBlock } from '@/blocks/StatsBlock/Component'
-import { PersonCardBlock } from '@/blocks/PersonCardBlock/Component'
-import ContactMap from '@/blocks/Form/Map'
-import { MapBlockComponent } from '@/blocks/Map/Component'
-import { ContactBlockComponent } from '@/blocks/Contact/Component'
+import { ClassGrid, ClassIndex } from './School/ClassIndex'
+import { Closing, Contact } from './School/Contact'
+import { Calendar, EnrolStatus, Fees, Papers, Steps } from './School/Enrol'
+import { Hero } from './School/Hero'
+import { NewsList, NewsTeaser } from './School/News'
+import { PageHead } from './School/PageHead'
+import { NameGroups, Prose } from './School/Prose'
+import { Rooms } from './School/Rooms'
+import { Teachers } from './School/Teachers'
+import { Tests, TestTeaser } from './School/Tests'
 
+/** `blockType` in content/pages/*.json → component. The fields are the component's props. */
 const blockComponents = {
-  archive: ArchiveBlock,
-  content: ContentBlock,
-  cta: CallToActionBlock,
-  formBlock: FormBlock,
-  mediaBlock: MediaBlock,
-  carouselLogoBlock: CarouselLogoBlock,
-  galleryBlock: GalleryBlock,
-  cardBlock: CardBlock,
-  timeline: Timeline,
-  statsBlock: StatsBlock,
-  personCardBlock: PersonCardBlock,
-  mapBlock: MapBlockComponent,
-  contactBlock: ContactBlockComponent,
-}
+  calendar: Calendar,
+  classGrid: ClassGrid,
+  classIndex: ClassIndex,
+  closing: Closing,
+  contact: Contact,
+  enrolStatus: EnrolStatus,
+  fees: Fees,
+  hero: Hero,
+  nameGroups: NameGroups,
+  newsList: NewsList,
+  newsTeaser: NewsTeaser,
+  pageHead: PageHead,
+  papers: Papers,
+  prose: Prose,
+  rooms: Rooms,
+  steps: Steps,
+  teachers: Teachers,
+  testTeaser: TestTeaser,
+  tests: Tests,
+} as unknown as Record<string, React.ComponentType<Record<string, unknown>>>
 
-export const RenderBlocks: React.FC<{
-  blocks: Page['layout'][0][]
-}> = (props) => {
-  const { blocks } = props
+export type SchoolBlock = { blockType: string } & Record<string, unknown>
 
-  const hasBlocks = blocks && Array.isArray(blocks) && blocks.length > 0
-
-  if (hasBlocks) {
-    return (
-      <Fragment>
-        {blocks.map((block, index) => {
-          const { blockType } = block
-
-          if (blockType && blockType in blockComponents) {
-            const Block = blockComponents[blockType]
-
-            if (Block) {
-              // Special handling for FormBlock to include map component
-              if (blockType === 'formBlock') {
-                return (
-                  <div className="my-16" key={index}>
-                    {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                    <FormBlock {...block} disableInnerContainer mapComponent={ContactMap} />
-                  </div>
-                )
-              }
-
-              return (
-                <div className="my-16" key={index}>
-                  {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                  <Block {...block} disableInnerContainer />
-                </div>
-              )
-            }
-          }
-          return null
-        })}
-      </Fragment>
-    )
-  }
-
-  return null
-}
+export const RenderBlocks: React.FC<{ blocks: SchoolBlock[] }> = ({ blocks }) =>
+  blocks.map(({ blockType, ...props }, index) => {
+    const Block = blockComponents[blockType]
+    if (!Block) throw new Error(`content/pages: unknown blockType "${blockType}"`)
+    return <Block key={index} {...noBreak(props)} />
+  })
