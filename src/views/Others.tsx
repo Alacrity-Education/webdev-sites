@@ -92,7 +92,7 @@ export function Info({ lang }: { lang: Lang }) {
       <section className="tint">
         <div className="wrap">
           <h2>{ro ? 'Rezervare spații' : 'Venue hire'}</h2>
-          <p>{ro ? 'Sala de concerte se rezervă pentru evenimente culturale, iar foyerul, pentru ședințe foto.' : 'The concert hall can be booked for cultural events, and the foyer for photo sessions.'}</p>
+          <p>{ro ? 'Sala de concerte se rezervă pentru evenimente, iar foyerul, pentru ședințe foto.' : 'The concert hall can be booked for events, and the foyer for photo sessions.'}</p>
           <p className="actions"><a className="btn" href={href('hire', lang)}>{ro ? 'Cum rezervați' : 'How to book'}</a></p>
         </div>
       </section>
@@ -129,8 +129,8 @@ export function Hire({ lang }: { lang: Lang }) {
             <li>{ro ? 'Plătiți factura prin virament cu cel puțin 2 zile lucrătoare înainte.' : 'Pay the invoice by bank transfer at least 2 working days before.'}</li>
           </ol>
           <ul className="plain after">
-            <li><Ext to={`${U}Cerere-foyer-pentru-ședințe-foto-persoane-fizice.pdf`} lang={lang}>{ro ? 'Cerere pentru persoane fizice (PDF)' : 'Request for individuals (PDF, in Romanian)'}</Ext></li>
-            <li><Ext to={`${U}Cerere-foyer-pentru-ședințe-foto-persoane-juridice.pdf`} lang={lang}>{ro ? 'Cerere pentru persoane juridice (PDF)' : 'Request for organisations (PDF, in Romanian)'}</Ext></li>
+            <li><Ext to={`${U}Cerere-foyer-pentru-s%CC%A6edint%CC%A6e-foto-persoane-fizice.pdf`} lang={lang}>{ro ? 'Cerere pentru persoane fizice (PDF)' : 'Request for individuals (PDF, in Romanian)'}</Ext></li>
+            <li><Ext to={`${U}Cerere-foyer-pentru-s%CC%A6edint%CC%A6e-foto-persoane-juridice.pdf`} lang={lang}>{ro ? 'Cerere pentru persoane juridice (PDF)' : 'Request for organisations (PDF, in Romanian)'}</Ext></li>
           </ul>
         </section>
       </div>
