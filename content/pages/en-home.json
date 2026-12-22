@@ -1,0 +1,103 @@
+{
+  "id": 2,
+  "slug": "en",
+  "lang": "en",
+  "other": "home",
+  "title": "Home",
+  "_status": "published",
+  "hero": {
+    "title": "Clothes and jewelry made to order in Brașov",
+    "lead": "Wedding dresses, business and special-occasion wear, gold and silver jewelry. Order on the ground floor of the Modarom building, 17 Eroilor Boulevard.",
+    "image": {
+      "$ref": "media/1"
+    },
+    "actions": [
+      {
+        "label": "Clothing",
+        "href": "/en/clothing"
+      },
+      {
+        "label": "Jewelry",
+        "href": "/en/jewelry"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "services",
+      "items": [
+        {
+          "title": "Clothing",
+          "text": "Outfits made to measure, with a fitting, and the company’s own Elittisima collections.",
+          "href": "/en/clothing",
+          "image": {
+            "$ref": "media/62"
+          }
+        },
+        {
+          "title": "Jewelry",
+          "text": "Gold and silver pieces for women and men, made by hand in the company’s own workshop.",
+          "href": "/en/jewelry",
+          "image": {
+            "$ref": "media/41"
+          }
+        },
+        {
+          "title": "Business Center",
+          "text": "Office space and a conference room to let in the Modarom building.",
+          "href": "/en/business-center",
+          "image": {
+            "$ref": "media/56"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "The Fashion Center",
+      "text": [
+        "On the ground floor of the building you can see, order and buy Elittisima outfits and ElitteBijou jewelry.",
+        "Individual clothing orders are made to measure, with a fitting."
+      ],
+      "image": {
+        "$ref": "media/63"
+      },
+      "note": "The shop window, in the company newsletter of December 2019",
+      "actions": [
+        {
+          "label": "About the Fashion Center",
+          "href": "/en/fashion-center"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "shape": "tall",
+      "title": "Tailoring and jewelry since 1991",
+      "text": [
+        "The company was founded in 1991 with two main activities: made-to-measure clothing and jewelry. The Fashion Center opened in 2009.",
+        "The years are those in the [history published by the company](https://www.modarom.ro/despre.php?id=3) (in Romanian)."
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "actions": [
+        {
+          "label": "History and portfolio",
+          "href": "/en/history"
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Order an outfit or a piece of jewelry",
+      "text": "Call, write or come to the Fashion Center, on the ground floor of the Modarom building."
+    }
+  ],
+  "meta": {
+    "title": "Modarom Brașov: clothes and jewelry made to order",
+    "description": "Modarom Brașov: clothes made to order, gold and silver jewelry, office space to let. 17 Eroilor Blvd., phone +40 268 472 094."
+  }
+}
