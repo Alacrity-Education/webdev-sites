@@ -274,8 +274,32 @@ a:hover {
   font-size: 1.0625rem;
 }
 .sm-burger {
-  min-width: 6.25rem;
+  min-width: 6rem;
   justify-content: flex-end;
+}
+.logo {
+  white-space: nowrap;
+}
+@media (max-width: 369px) {
+  .site-header__bar {
+    gap: 0.4rem;
+  }
+  .site-header .logo {
+    gap: 0.5rem;
+    font-size: 0.9375rem;
+  }
+  .site-header .logo svg {
+    width: 2.1rem;
+  }
+}
+@media (min-width: 1280px) and (max-width: 1379px) {
+  .site-header .sm-top,
+  .site-header .sm-plain > a {
+    padding-inline: 0.4rem;
+  }
+  .site-header .sm-cta a {
+    padding-inline: 0.85rem;
+  }
 }
 .sm-cta a {
   white-space: nowrap;
