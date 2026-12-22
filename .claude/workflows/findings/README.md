@@ -19,8 +19,7 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 Git history keeps what a later commit removes, so check before the first commit.
 
 - Images that we did not make or modify (see "Images and people" in `AGENTS.md`).
-- Names of pupils or students. Posters and result lists carry them, so read the picture, not only the caption.
-- Recognisable children, personal mobile numbers and personal e-mail addresses. Contact pages and club posters often list staff mobiles.
+- Personal details that the organisation's own public website does not publish.
 
 ## Template traps
 

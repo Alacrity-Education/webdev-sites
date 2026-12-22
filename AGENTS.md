@@ -47,8 +47,8 @@ deleted after the presentation, so the coordinating agent moves what applies to 
 - If a photo needs a change, commit the changed copy. Cropping, resizing and converting count as changes. Typical reasons: the file is too heavy, it needs smaller sizes, or its address is only `http://`, which browsers block on our pages.
 - Commit only images that we made or modified, and only on the site's branch, never on `main`.
 - If the website refuses to have its photos shown elsewhere, treat that as a refusal (see above).
-- Staff names and staff photos that the organisation publishes may be shown.
-- Leave out recognisable children, pupils' and students' names, and personal phone numbers and e-mail addresses.
+- Everything the organisation publishes on its own public website may be shown on ours: names, photos, contact details, documents. This covers its own website only, not press articles, social media or other people's sites.
+- If the coordinating agent asks for something to be removed, remove it from the pages, the pictures and the branch history.
 
 ## Menus
 
