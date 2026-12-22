@@ -230,3 +230,8 @@ Also open: the mark is a proposal, because no vector logo was found on the
 source site; no dates are published for the „Școala de Bani” meetings; the
 source gives „miercuri, 17 decembrie 2026” for the Comana event, but that day is
 a Thursday, so the weekday was left out.
+
+## Fixes after the independent check, 22 December 2026
+
+- The manager is "Valentina Pașa" on every official page found; the middle name had no source and is gone.
+- The county council decision behind the name "Ștefan Mitroi" is in the library's report of 31 August 2026 ("prin hotărâre a Consiliului Județean Teleorman"). `/sectii` now links it.
