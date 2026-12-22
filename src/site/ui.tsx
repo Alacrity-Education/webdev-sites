@@ -1,0 +1,116 @@
+import Link from 'next/link'
+import React from 'react'
+import type { Img, LinkItem } from './types'
+
+/** Image with a smaller copy, when its record in content/media has sizes.small. */
+export const Picture: React.FC<{ image: Img; sizes?: string; eager?: boolean; alt?: string }> = ({
+  image,
+  sizes = '100vw',
+  eager,
+  alt,
+}) => {
+  const small = image.sizes?.small
+  return (
+    // eslint-disable-next-line @next/next/no-img-element
+    <img
+      src={image.url}
+      srcSet={small ? `${small.url} ${small.width}w, ${image.url} ${image.width}w` : undefined}
+      sizes={small ? sizes : undefined}
+      width={image.width}
+      height={image.height}
+      alt={alt ?? image.alt}
+      loading={eager ? 'eager' : 'lazy'}
+      fetchPriority={eager ? 'high' : undefined}
+      decoding="async"
+    />
+  )
+}
+
+const file = (href: string) => href.match(/\.(pdf|docx?|jpe?g|png)$/i)?.[1]?.toUpperCase()
+
+export const A: React.FC<{ href: string; className?: string; plain?: boolean; children: React.ReactNode }> = ({
+  href,
+  className,
+  plain,
+  children,
+}) => {
+  if (!/^(https?:|tel:|mailto:|#)/.test(href))
+    return (
+      <Link href={href} className={className}>
+        {children}
+      </Link>
+    )
+  const kind = file(href)
+  return (
+    <a href={href} className={className}>
+      {children}
+      {/^https?:/.test(href) &&
+        !plain &&
+        (kind ? (
+          <span className="file">{`\u00a0(${kind.replace(/JPE?G|PNG/, 'imagine')})`}</span>
+        ) : (
+          <>
+            <span aria-hidden="true">{'\u00a0'}↗</span>
+            <span className="sr-only"> (pe alt site)</span>
+          </>
+        ))}
+    </a>
+  )
+}
+
+/** Keeps ranges and hyphenated words such as „într-o” on one line, with word joiners. */
+export const keep = (t: string) =>
+  t.replace(/([\dIVX])–(?=[\dIVX])/g, '$1\u2060–\u2060').replace(/(\p{L}{1,6})-(?=\p{L}{1,4}(?!\p{L}))/gu, '$1\u2060-\u2060')
+
+/** Inline marks allowed in content strings: **bold**, *italic*, [text](address). */
+export const Inline: React.FC<{ text: string }> = ({ text }) => (
+  <>
+    {text.split(/(\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\([^)\s]+\))/g).map((part, i) => {
+      if (part.startsWith('**')) return <strong key={i}>{keep(part.slice(2, -2))}</strong>
+      if (part.startsWith('*') && part.length > 2) return <em key={i}>{keep(part.slice(1, -1))}</em>
+      const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/)
+      if (link)
+        return (
+          <A key={i} href={link[2]!}>
+            {link[1]}
+          </A>
+        )
+      return keep(part)
+    })}
+  </>
+)
+
+/** A paragraph, or a small heading when the string starts with "## ". */
+export const Paragraphs: React.FC<{ body: string[] }> = ({ body }) => (
+  <>
+    {body.map((p, i) =>
+      p.startsWith('## ') ? (
+        <h3 key={i}>{keep(p.slice(3))}</h3>
+      ) : (
+        <p key={i}>
+          <Inline text={p} />
+        </p>
+      ),
+    )}
+  </>
+)
+
+export const Actions: React.FC<{ links?: LinkItem[] }> = ({ links }) =>
+  links?.length ? (
+    <ul className="actions">
+      {links.map((l) => (
+        <li key={l.href + l.label}>
+          <A href={l.href} className="button">
+            {l.label}
+          </A>
+        </li>
+      ))}
+    </ul>
+  ) : null
+
+/** The one motif: the three bands of the Danube in the centre's logo. */
+export const Waves = () => (
+  <svg className="waves" viewBox="0 0 96 34" width="96" height="34" fill="none" stroke="currentColor" strokeWidth="5" aria-hidden="true">
+    <path d="M2 8c16-8 30-6 46 0s30 8 46 0M2 18c16-8 30-6 46 0s30 8 46 0M2 28c16-8 30-6 46 0s30 8 46 0" />
+  </svg>
+)

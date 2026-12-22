@@ -1,107 +1,137 @@
 {
-  "id": 21,
+  "id": 26,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
+    "title": "Contact",
+    "lead": "Ne găsiți în centrul Galațiului, pe Strada Domnească.",
+    "image": {
+      "$ref": "media/1"
     },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "caption": "Casa Gheorghiade, Strada Domnească nr. 61",
+    "links": [
+      {
+        "label": "0236 418 400",
+        "href": "tel:+40236418400"
+      },
+      {
+        "label": "Caută pe hartă",
+        "href": "https://www.openstreetmap.org/search?query=Strada%20Domneasc%C4%83%2061%2C%20Gala%C8%9Bi"
+      }
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
+      "blockType": "contact",
+      "heading": "Date de contact"
+    },
+    {
+      "blockType": "missing",
+      "body": "programul de lucru cu publicul. Pentru înscrierile din 2025, secretariatul a lucrat de luni până vineri, între 10:00 și 18:00."
+    },
+    {
+      "blockType": "links",
+      "heading": "Pentru ce ne scrieți?",
+      "tint": true,
+      "items": [
+        {
+          "label": "Înscriere la Școala de Arte",
+          "href": "/scoala-de-arte#inscrieri"
+        },
+        {
+          "label": "Invitarea ansamblului sau a fanfarei",
+          "href": "/informatii-publice/tarife"
+        },
+        {
+          "label": "Vizitarea Muzeului Satului",
+          "href": "/cercetare/muzeul-satului#vizitare"
+        },
+        {
+          "label": "Redacția revistei „Dunărea de Jos”",
+          "href": "/editura/revista"
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "heading": "Parteneri și instituții",
+      "items": [
+        {
+          "label": "Consiliul Județean Galați",
+          "href": "http://www.cjgalati.ro"
+        },
+        {
+          "label": "Instituția Prefectului Galați",
+          "href": "http://www.prefecturagalati.ro/"
+        },
+        {
+          "label": "Primăria Municipiului Galați",
+          "href": "http://www.primariagalati.ro/"
+        },
+        {
+          "label": "Biblioteca Județeană „V. A. Urechia”",
+          "href": "http://www.bvau.ro"
+        }
+      ],
+      "more": {
+        "label": "Mai mulți parteneri",
+        "items": [
+          {
+            "label": "Complexul Muzeal de Științele Naturii",
+            "href": "http://www.cmsngl.ro"
+          },
+          {
+            "label": "Muzeul de Artă Vizuală",
+            "href": "http://www.mavgl.ro/"
+          },
+          {
+            "label": "Muzeul de Istorie Galați",
+            "href": "http://migl.ro"
+          },
+          {
+            "label": "Universitatea „Dunărea de Jos”",
+            "href": "http://www.ugal.ro"
+          },
+          {
+            "label": "Universitatea Danubius",
+            "href": "http://univ-danubius.ro"
+          },
+          {
+            "label": "Teatrul „Nae Leonard”",
+            "href": "http://naeleonard.ro/"
+          },
+          {
+            "label": "Teatrul Dramatic „Fani Tardini”",
+            "href": "http://fanitardini.ro"
+          },
+          {
+            "label": "Direcția Județeană pentru Cultură Galați",
+            "href": "http://www.galati.djc.ro"
+          },
+          {
+            "label": "Ministerul Culturii",
+            "href": "http://www.cultura.ro"
+          },
+          {
+            "label": "European Cultural Foundation",
+            "href": "http://www.eurocult.org"
+          },
+          {
+            "label": "Viața liberă",
+            "href": "https://www.viata-libera.ro/"
+          },
+          {
+            "label": "Monitorul de Galați",
+            "href": "http://www.monitoruldegalati.ro"
+          }
+        ]
       }
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "title": "Contact",
+    "description": "Contact Centrul Cultural „Dunărea de Jos” Galați: Strada Domnească nr. 61, telefon 0236 418 400, office@ccdj.ro."
+  }
 }
