@@ -145,12 +145,12 @@ export const Docs: React.FC<
   Common & { intro?: string; groups: { title?: string; items: LinkItem[] }[]; missing?: string }
 > = ({ intro, groups, missing, ...part }) => (
   <Part {...part}>
+    {missing && <Missing>{missing}</Missing>}
     {intro && (
       <p>
         <Rich text={intro} />
       </p>
     )}
-    {missing && <Missing>{missing}</Missing>}
     {groups.map((g, i) => (
       <div key={g.title ?? i} className="docs-group">
         {g.title && <h3>{g.title}</h3>}
