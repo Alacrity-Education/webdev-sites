@@ -23,7 +23,7 @@ New menu: Proiecte, Despre noi, Organizare, Cămin și refugiu, Asigurare, Bulet
 | Contact; Link-uri utile | `/contact`; `/linkuri-utile` (under Contact) |
 | Cum devin membru? | the button, `/cum-devin-membru` |
 | ASIGURARE | `/asigurare` |
-| Caminul Alpin | `/caminul-alpin`, a page of our own |
+| Caminul Alpin | `/caminul-alpin`, a page of our own; the original item points to caminulalpin.ro, which did not open on 22 December 2026 |
 | Buletin Nivologic 2024-2025 | `/buletin-nivologic` |
 | Home page: news and categories | `/noutati`, `/ghiduri`, and `/arhiva` with all 302 articles linked by year |
 

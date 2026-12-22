@@ -228,14 +228,14 @@ export const Table: React.FC<{
 export const Facts: React.FC<{
   id?: string
   title: string
-  items: { label: string; value: string }[]
+  items: { id?: string; label: string; value: string }[]
   note?: string
   tint?: boolean
 }> = ({ id, title, items, note, tint }) => (
   <Section id={id} tint={tint} title={title}>
     <dl className="facts">
       {items.map((f) => (
-        <div key={f.label}>
+        <div id={f.id} key={f.label}>
           <dt>{f.label}</dt>
           <dd>
             <Rich text={f.value} />
