@@ -12,12 +12,15 @@ export const Estimate: React.FC<{ lang: Lang; title: string; text: string; note:
   const [pick, setPick] = useState(start)
   const [typed, setTyped] = useState(String(amount))
   const item = items[pick]!
-  const n = Number(typed.trim().replace(',', '.'))
-  const ok = typed.trim() !== '' && Number.isFinite(n) && n > 0 && n <= 100000
+  // "1.000" and "1 000" are a thousand in both languages; a comma, or any other point, marks decimals.
+  const plain = typed.replace(/\s/g, '')
+  const digits = (/^[1-9]\d{0,2}(\.\d{3})+(,\d+)?$/.test(plain) ? plain.replace(/\./g, '') : plain).replace(',', '.')
+  const n = /^(\d+\.?\d*|\.\d+)$/.test(digits) ? Number(digits) : NaN
+  const ok = n > 0 && n <= 100000
   const pieces = ok ? Math.ceil(n * item.per - 1e-9) : 0
   const full = Math.floor(pieces / item.pallet)
   const rest = pieces % item.pallet
-  const num = (v: number) => String(v).replace(/\B(?=(\d{3})+$)/g, ' ')
+  const num = (v: number) => String(v).replace(/\B(?=(\d{3})+$)/g, lang === 'ro' ? '.' : '\u00a0')
   // Romanian puts "de" after the number, except when it ends in 01 to 19.
   const of = (v: number) => (lang === 'ro' && (v % 100 === 0 || v % 100 >= 20) ? `${num(v)} de` : num(v))
   const about = item.about ? t.about : ''

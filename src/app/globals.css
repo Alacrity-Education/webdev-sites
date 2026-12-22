@@ -98,6 +98,7 @@ figcaption { margin-top: .625rem; font-size: 1.0625rem; font-weight: 500; line-h
 .size-name { display: block; margin-top: .625rem; text-align: center; font-weight: 600; font-size: 1.0625rem; white-space: nowrap; }
 .sizes + .note { margin-top: 1.25rem; }
 @media (min-width: 48rem) { .sizes .dim { font-size: 1.1875rem; } }
+@media (min-width: 48rem) and (max-width: 63.98rem) { .size-name { font-size: .9375rem; } }
 @media (max-width: 47.98rem) { .size-name, .cm { display: none; } }
 
 /* Photos. The published files have a white rim with round corners; the frame crops it. */
