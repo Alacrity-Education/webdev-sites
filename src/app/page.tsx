@@ -118,7 +118,7 @@ export default async function Home() {
             <h3>
               <a href="/halloween">Halloween: Casa Groazei</a>
             </h3>
-            <p>În seara de 31 octombrie, teatrul devine casă bântuită. În 2026, programată între 17:30 și 20:00, cu bilet de 50 de lei.</p>
+            <p>În seara de 31 octombrie, teatrul devine casă bântuită. În 2026 a fost anunțată între 17:30 și 20:00, cu bilet de 50 de lei.</p>
           </li>
           <li className="card">
             <Pic photo={santa!} sizes="(min-width: 640px) 380px, 90vw" alt="" />

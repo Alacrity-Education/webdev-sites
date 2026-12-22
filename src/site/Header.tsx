@@ -11,7 +11,9 @@ export const Header = () => (
         <span>
           Teatrul
           <br />
-          Tudor Vianu <small>Giurgiu</small>
+          Tudor Vianu
+          <br />
+          <small>Giurgiu</small>
           <span className="sr">, prima pagină</span>
         </span>
       </a>
