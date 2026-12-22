@@ -60,17 +60,24 @@ const Drawing: React.FC<{ peaks: Peak[]; labels: string[]; width: number; height
         .map((p) => {
           const x = Math.min(Math.max(p.x, 25), width - 25)
           const words = wrap ? p.name.split(' ') : [p.name]
+          // On the narrow drawing the outermost names stand above their taller neighbour, with a line down to the summit
+          const i = s.indexOf(p)
+          const beside = wrap ? (i === 0 ? s[1] : i === s.length - 1 ? s[i - 1] : undefined) : undefined
+          const base = beside ? Math.min(p.y, beside.y - 2) : p.y
           return (
-            <text key={p.name} textAnchor="middle" className="ridge-name">
-              {words.map((w, i) => (
-                <tspan key={w} x={x} y={p.y - 32 - (words.length - 1 - i) * 20}>
-                  {w}
+            <g key={p.name}>
+              {base < p.y && <path d={`M${p.x} ${base - 6}V${p.y - 3}`} className="ridge-lead" />}
+              <text textAnchor="middle" className="ridge-name">
+                {words.map((w, n) => (
+                  <tspan key={w} x={x} y={base - 32 - (words.length - 1 - n) * 20}>
+                    {w}
+                  </tspan>
+                ))}
+                <tspan x={x} y={base - 12} className="ridge-alt">
+                  {fmt(p.alt)} m
                 </tspan>
-              ))}
-              <tspan x={x} y={p.y - 12} className="ridge-alt">
-                {fmt(p.alt)} m
-              </tspan>
-            </text>
+              </text>
+            </g>
           )
         })}
     </svg>

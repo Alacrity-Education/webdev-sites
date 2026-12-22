@@ -78,7 +78,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* Header */
 .site-header { background: var(--paper); position: relative; z-index: 5; }
 .site-header-row { display: flex; align-items: center; justify-content: space-between; min-height: 4.75rem; gap: 1.5rem; }
-.logo-plate { align-self: flex-start; background: var(--cream); padding: .625rem .875rem .5rem; margin-bottom: -1.75rem; }
+.logo-plate { align-self: flex-start; background: var(--cream); padding: .625rem .875rem .5rem; margin-bottom: -1.75rem; position: relative; z-index: 1; }
 .logo-plate img { width: 8.25rem; }
 .nav ul { display: flex; align-items: center; gap: clamp(1rem, 2vw, 1.875rem); }
 .nav a { font-weight: 600; text-decoration: none; padding-block: .625rem; }
@@ -139,6 +139,7 @@ a:hover { text-decoration-thickness: 2px; }
 .ridge-shade-2 { fill: var(--slate-2); }
 .ridge-name { font: 700 23px var(--display); fill: #fff; }
 .ridge-alt { font: 500 15px var(--text); fill: #fff; }
+.ridge-lead { stroke: #fff; stroke-width: 1.5; }
 .ridge-wide { display: none; }
 @media (min-width: 62rem) {
   .ridge-text { grid-template-columns: 1fr 1.35fr; }
@@ -219,9 +220,9 @@ figcaption { margin-top: .5rem; }
 .documents a { font-weight: 700; }
 .documents span { color: var(--muted); }
 
-.gallery { columns: 1; column-gap: 1.25rem; }
+.gallery { columns: 2; column-gap: .875rem; }
 .gallery figure { break-inside: avoid; margin-bottom: 1.5rem; }
-@media (min-width: 40rem) { .gallery { columns: 2; } }
+@media (min-width: 40rem) { .gallery { column-gap: 1.25rem; } }
 @media (min-width: 62rem) { .gallery { columns: 3; } }
 
 .placeholder { border: 2px dashed var(--rust); padding: 1rem 1.25rem; margin-block: 0 clamp(2.75rem, 5.5vw, 5rem); max-width: 60rem; }
@@ -324,7 +325,7 @@ figcaption { margin-top: .5rem; }
 .article-body .facts { margin-top: 1.75rem; }
 .article-body .note { margin-top: 1.5rem; }
 .lost { padding-block: clamp(4rem, 8vw, 7rem); max-width: 48rem; }
-.lost-code { font: 800 clamp(6rem, 18vw, 12rem)/.8 var(--display); color: var(--slate); margin-bottom: 1.5rem; }
+.lost-code { font: 800 clamp(6rem, 18vw, 12rem)/.8 var(--display); color: var(--slate-2); margin-bottom: 1.5rem; }
 .lost .lead { margin-block: 1rem 2rem; }
 .lost .plates { max-width: 26rem; }
 .lost .plate { --board: var(--mint-pale); }
