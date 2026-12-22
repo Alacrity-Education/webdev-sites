@@ -1,0 +1,62 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Centru medical privat din Mangalia, cu cabinete de specialitate și laborator de analize."
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "title": "Centrul Medical Medsim Center",
+      "text": [
+        "Centrul oferă servicii medicale private în Mangalia, cu o ofertă de investigații și intervenții care acoperă cele mai solicitate specialități medicale.",
+        "Punem preț pe un ambient plăcut, pe dotare, pe o echipă de profesioniști serioși, pe respectul și grija față de pacient și pe confidențialitate."
+      ],
+      "actions": [
+        {
+          "label": "Medici și program",
+          "href": "/specialitati"
+        },
+        {
+          "label": "Lista analizelor",
+          "href": "/analize"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Pe scurt",
+      "items": [
+        {
+          "label": "Laborator",
+          "text": "[Analize medicale](/analize), în incinta centrului medical"
+        },
+        {
+          "label": "Cabinete",
+          "text": "[Specialități medicale](/specialitati) și [medicina muncii](/cabinete-medicale#medicina-muncii)"
+        },
+        {
+          "label": "Acreditare",
+          "text": "Certificat RENAR nr. LM 052, cu data expirării 26 februarie 2020. Vedeți [documentele publicate](/acreditari)"
+        },
+        {
+          "label": "Casa de asigurări",
+          "text": "Site-ul oficial menționează contracte ale laboratorului cu CJAS Constanța și cu Casa OPSNAJ, fără dată. Întrebați la telefon ce este valabil acum"
+        },
+        {
+          "label": "Firma",
+          "text": "{{legalName}}, {{points.0.address.0}}, {{city}}"
+        }
+      ],
+      "source": "Sursa: [pagina oficială „Despre noi”](https://medsim-center.ro/?menu=24), citită la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Despre noi",
+    "description": "Medsim Center din Mangalia: centru medical privat cu cabinete de specialitate, medicina muncii și laborator de analize medicale."
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "source": "https://medsim-center.ro/?menu=29",
+  "example": "vitamina D",
+  "noPrices": "Prețurile nu sunt publicate pe site. Le puteți afla la telefon, {{contact.phone}}.",
+  "footnote": "Grupele urmează ordinea din lista oficială; unele au fost unite sau redenumite, iar scrierea a fost corectată. Mențiunile de lângă analize sunt cele publicate de laborator.",
+  "groups": [
+    {
+      "id": "hematologie",
+      "name": "Hematologie și coagulare",
+      "tests": [
+        {
+          "name": "Hemoleucogramă completă"
+        },
+        {
+          "name": "Numărătoare reticulocite"
+        },
+        {
+          "name": "Examen citologic al frotiului sanguin"
+        },
+        {
+          "name": "VSH"
+        },
+        {
+          "name": "Timp Quick, activitate de protrombină"
+        },
+        {
+          "name": "Timp de coagulare"
+        },
+        {
+          "name": "Timp de sângerare"
+        },
+        {
+          "name": "Timp Howell"
+        },
+        {
+          "name": "INR (International Normalised Ratio)"
+        },
+        {
+          "name": "APTT"
+        },
+        {
+          "name": "Determinare grup sanguin ABO",
+          "note": "la gravide"
+        },
+        {
+          "name": "Determinare grup sanguin Rh",
+          "note": "la gravide"
+        }
+      ]
+    },
+    {
+      "id": "biochimie",
+      "name": "Biochimie",
+      "tests": [
+        {
+          "name": "Uree serică"
+        },
+        {
+          "name": "Acid uric seric"
+        },
+        {
+          "name": "Creatinină serică"
+        },
+        {
+          "name": "Calciu ionic seric"
+        },
+        {
+          "name": "Calciu seric total"
+        },
+        {
+          "name": "Calciu urinar"
+        },
+        {
+          "name": "Magneziemie"
+        },
+        {
+          "name": "Magneziu urinar"
+        },
+        {
+          "name": "Sideremie"
+        },
+        {
+          "name": "Litiu"
+        },
+        {
+          "name": "Glucoză"
+        },
+        {
+          "name": "Natriemie"
+        },
+        {
+          "name": "Potasemie"
+        },
+        {
+          "name": "Fosfor seric"
+        },
+        {
+          "name": "Zinc seric"
+        },
+        {
+          "name": "Colesterol seric total"
+        },
+        {
+          "name": "Trigliceride serice"
+        },
+        {
+          "name": "HDL colesterol",
+          "note": "numai la HTA"
+        },
+        {
+          "name": "LDL",
+          "note": "numai în HTA"
+        },
+        {
+          "name": "Lipide totale"
+        },
+        {
+          "name": "Proteine totale serice"
+        },
+        {
+          "name": "TGO"
+        },
+        {
+          "name": "TGP"
+        },
+        {
+          "name": "Fosfatază alcalină"
+        },
+        {
+          "name": "Fibrinogenemie"
+        },
+        {
+          "name": "Gama GT"
+        },
+        {
+          "name": "LDH"
+        },
+        {
+          "name": "Bilirubină totală"
+        },
+        {
+          "name": "Bilirubină directă"
+        },
+        {
+          "name": "Bilirubină indirectă"
+        },
+        {
+          "name": "Electroforeza proteinelor serice"
+        },
+        {
+          "name": "VDRL"
+        },
+        {
+          "name": "TPHA"
+        },
+        {
+          "name": "RPR"
+        },
+        {
+          "name": "Hemoglobină glicozilată"
+        },
+        {
+          "name": "Test de toleranță la glucoză per os",
+          "note": "hiperglicemie provocată"
+        },
+        {
+          "name": "Alfa amilază"
+        },
+        {
+          "name": "Amilazurie"
+        }
+      ]
+    },
+    {
+      "id": "imunologie",
+      "name": "Imunologie",
+      "tests": [
+        {
+          "name": "ASLO"
+        },
+        {
+          "name": "ASLO semicantitativ"
+        },
+        {
+          "name": "Factor reumatoid"
+        },
+        {
+          "name": "Factor reumatoid semicantitativ"
+        },
+        {
+          "name": "Proteina C reactivă"
+        },
+        {
+          "name": "Proteina C reactivă semicantitativ"
+        },
+        {
+          "name": "Depistare Helicobacter pylori"
+        },
+        {
+          "name": "IgA seric"
+        },
+        {
+          "name": "IgE seric"
+        },
+        {
+          "name": "IgM seric"
+        },
+        {
+          "name": "IgG seric"
+        },
+        {
+          "name": "Complement seric C3"
+        },
+        {
+          "name": "Complement seric C4"
+        },
+        {
+          "name": "Depistare Chlamydia IgG"
+        },
+        {
+          "name": "Depistare Chlamydia IgM"
+        },
+        {
+          "name": "Testare HIV",
+          "note": "la gravidă"
+        },
+        {
+          "name": "Toxocara canis, anticorpi IgG"
+        },
+        {
+          "name": "Toxoplasma IgG"
+        },
+        {
+          "name": "Toxoplasma IgM"
+        },
+        {
+          "name": "Ag HBs"
+        },
+        {
+          "name": "Ac HCV"
+        }
+      ]
+    },
+    {
+      "id": "microbiologie",
+      "name": "Exudate, secreții și alte culturi",
+      "tests": [
+        {
+          "name": "Exudat faringian: cultură"
+        },
+        {
+          "name": "Exudat faringian: antibiogramă"
+        },
+        {
+          "name": "Exudat faringian: cultură fungi"
+        },
+        {
+          "name": "Exudat faringian: antifungigramă"
+        },
+        {
+          "name": "Exudat nazal: cultură"
+        },
+        {
+          "name": "Exudat nazal: antibiogramă"
+        },
+        {
+          "name": "Spută: cultură"
+        },
+        {
+          "name": "Spută: antibiogramă"
+        },
+        {
+          "name": "Secreții vaginale: examen microscopic colorat",
+          "note": "examen bacteriologic al secreției vaginale, uretrale"
+        },
+        {
+          "name": "Secreții vaginale: cultură"
+        },
+        {
+          "name": "Secreții vaginale: colorație directă"
+        },
+        {
+          "name": "Secreții uretrale, conjunctivale și puroi: cultură"
+        },
+        {
+          "name": "Secreții uretrale, conjunctivale și puroi: examen microscopic colorat",
+          "note": "examen bacteriologic al secreției uretrale"
+        },
+        {
+          "name": "Secreții uretrale, conjunctivale și puroi: antibiogramă"
+        },
+        {
+          "name": "Lichid de puncție: cultură"
+        },
+        {
+          "name": "Lichid de puncție: antibiogramă"
+        }
+      ]
+    },
+    {
+      "id": "urina",
+      "name": "Analize de urină",
+      "tests": [
+        {
+          "name": "Examen complet de urină"
+        },
+        {
+          "name": "Urocultură"
+        },
+        {
+          "name": "Antibiogramă"
+        },
+        {
+          "name": "Dozare glucoză urinară"
+        },
+        {
+          "name": "Dozare proteine urinare"
+        },
+        {
+          "name": "Proba Addis"
+        },
+        {
+          "name": "Acid vanilmandelic",
+          "note": "urina din 24 de ore"
+        },
+        {
+          "name": "Metanefrine urinare",
+          "note": "urina din 24 de ore"
+        },
+        {
+          "name": "Raport creatinină/albumină urinară",
+          "note": "urina de dimineață"
+        },
+        {
+          "name": "Calciu urinar"
+        }
+      ]
+    },
+    {
+      "id": "materii-fecale",
+      "name": "Materii fecale",
+      "tests": [
+        {
+          "name": "Examen coproparazitologic",
+          "note": "3 probe"
+        },
+        {
+          "name": "Examen coprobacteriologic (coprocultură)"
+        },
+        {
+          "name": "Antibiogramă"
+        },
+        {
+          "name": "Hemoragii oculte"
+        },
+        {
+          "name": "Antigen Giardia din fecale"
+        },
+        {
+          "name": "Ag H. pylori din materii fecale"
+        }
+      ]
+    },
+    {
+      "id": "markeri-tumorali",
+      "name": "Markeri tumorali",
+      "tests": [
+        {
+          "name": "AFP (alfa-fetoproteina)"
+        },
+        {
+          "name": "CEA (antigen carcinoembrionar)"
+        },
+        {
+          "name": "PTH"
+        },
+        {
+          "name": "CA 19-9",
+          "note": "cancer de tub digestiv"
+        },
+        {
+          "name": "CA 15-3",
+          "note": "cancer de sân"
+        },
+        {
+          "name": "CA 125",
+          "note": "cancer ovarian"
+        },
+        {
+          "name": "CA 242",
+          "note": "cancer gastric"
+        },
+        {
+          "name": "PSA (antigen specific prostatic), PSA free"
+        },
+        {
+          "name": "Calcitonină",
+          "note": "cancer medular tiroidian"
+        },
+        {
+          "name": "NSE",
+          "note": "cancer de plămân"
+        },
+        {
+          "name": "SCC",
+          "note": "cancer de col uterin"
+        },
+        {
+          "name": "S 100",
+          "note": "cancer de piele, melanom; din ser"
+        }
+      ]
+    },
+    {
+      "id": "markeri-endocrini",
+      "name": "Markeri endocrini",
+      "tests": [
+        {
+          "name": "Cortisol"
+        },
+        {
+          "name": "Estradiol"
+        },
+        {
+          "name": "Estriol"
+        },
+        {
+          "name": "FSH",
+          "note": "cu stimulare foliculară"
+        },
+        {
+          "name": "LH"
+        },
+        {
+          "name": "Progesteron"
+        },
+        {
+          "name": "Prolactină"
+        },
+        {
+          "name": "T3"
+        },
+        {
+          "name": "T4"
+        },
+        {
+          "name": "FT3"
+        },
+        {
+          "name": "FT4"
+        },
+        {
+          "name": "TSH"
+        },
+        {
+          "name": "Testosteron, testosteron free"
+        },
+        {
+          "name": "TSH receptor Ac, TrAb"
+        },
+        {
+          "name": "Beta hCG",
+          "note": "diagnostic sarcină, cancer testicular"
+        },
+        {
+          "name": "DHEA-S"
+        },
+        {
+          "name": "ATPO"
+        },
+        {
+          "name": "TG (tiroglobulină)"
+        },
+        {
+          "name": "ATG (antitiroglobulină)"
+        },
+        {
+          "name": "17-hidroxiprogesteron"
+        }
+      ]
+    },
+    {
+      "id": "markeri-virali",
+      "name": "Markeri virali",
+      "tests": [
+        {
+          "name": "Anti HAV",
+          "note": "hepatita A"
+        },
+        {
+          "name": "Anti HAV (IgM, IgG) totali"
+        },
+        {
+          "name": "Anti HBc"
+        },
+        {
+          "name": "Ag HBe"
+        },
+        {
+          "name": "Anti HBe"
+        },
+        {
+          "name": "HBV, încărcătură virală, cantitativ",
+          "note": "hepatita B; în lista oficială: „4 hemograme”"
+        },
+        {
+          "name": "HCV, încărcătură virală, cantitativ",
+          "note": "hepatita C; în lista oficială: „4 hemograme”"
+        }
+      ]
+    },
+    {
+      "id": "screening-gravida",
+      "name": "Screening gravidă",
+      "tests": [
+        {
+          "name": "Ac. anti Chlamydia trachomatis IgG"
+        },
+        {
+          "name": "Ac. anti Chlamydia trachomatis IgA"
+        },
+        {
+          "name": "Ac. anti Herpes simplex virus 1+2 IgM"
+        },
+        {
+          "name": "Ac. anti Herpes simplex virus 1+2 IgG"
+        },
+        {
+          "name": "Ac. anti Rubella IgM"
+        },
+        {
+          "name": "Ac. anti Rubella IgG"
+        },
+        {
+          "name": "Ac. anti Toxoplasma gondii IgG"
+        },
+        {
+          "name": "Ac. anti Toxoplasma gondii IgM"
+        },
+        {
+          "name": "Ac. anti Cytomegalovirus IgG"
+        },
+        {
+          "name": "Ac. anti Cytomegalovirus IgM"
+        },
+        {
+          "name": "Listeria"
+        },
+        {
+          "name": "Profil trombofilie"
+        },
+        {
+          "name": "Acid folic"
+        }
+      ]
+    },
+    {
+      "id": "diverse",
+      "name": "Diverse",
+      "tests": [
+        {
+          "name": "Spermogramă"
+        },
+        {
+          "name": "Test antidrog",
+          "note": "din urină"
+        },
+        {
+          "name": "Anticorpi antinucleari ANA"
+        },
+        {
+          "name": "CCP Ac, anticorpi anti-peptid ciclic citrulinat"
+        },
+        {
+          "name": "Trichinella spiralis, Ac IgG"
+        },
+        {
+          "name": "Anti-Rh (D) la gravide, depistare",
+          "note": "pentru dozare se merge mai departe la Centrul de transfuzii"
+        },
+        {
+          "name": "Mercur"
+        },
+        {
+          "name": "Feritină"
+        },
+        {
+          "name": "IgE specific venin de albine"
+        },
+        {
+          "name": "PCR înalt sensibilă"
+        },
+        {
+          "name": "NT-proBNP"
+        },
+        {
+          "name": "Plumb"
+        },
+        {
+          "name": "Troponina I"
+        },
+        {
+          "name": "Test de intoleranță la alimente: adulți"
+        },
+        {
+          "name": "Test de intoleranță la alimente: copii"
+        },
+        {
+          "name": "Dozare radicali liberi"
+        },
+        {
+          "name": "Analiza minerală tisulară",
+          "note": "analiza minerală a firului de păr"
+        }
+      ]
+    },
+    {
+      "id": "vitamine",
+      "name": "Vitamine și alte analize",
+      "tests": [
+        {
+          "name": "Vitamina B12"
+        },
+        {
+          "name": "Vitamina B1"
+        },
+        {
+          "name": "Vitamina B2"
+        },
+        {
+          "name": "Vitamina B6"
+        },
+        {
+          "name": "Vitamina A"
+        },
+        {
+          "name": "1,25-dihidroxi vitamina D3"
+        },
+        {
+          "name": "25-hidroxi vitamina D"
+        },
+        {
+          "name": "Fibromax"
+        },
+        {
+          "name": "Microproteinurie/24 h"
+        },
+        {
+          "name": "Creatinfosfokinază"
+        },
+        {
+          "name": "HLA B27"
+        },
+        {
+          "name": "Scor Roma"
+        },
+        {
+          "name": "Homocisteină"
+        },
+        {
+          "name": "Lipază"
+        },
+        {
+          "name": "Colinesterază"
+        },
+        {
+          "name": "Anticorpi anticardiolipinici IgG"
+        },
+        {
+          "name": "Anticorpi anticardiolipinici IgM"
+        },
+        {
+          "name": "Ac. Taenia solium"
+        },
+        {
+          "name": "Ac. Epstein-Barr"
+        },
+        {
+          "name": "Clostridium difficile, toxina A/B"
+        },
+        {
+          "name": "Puncție venoasă"
+        }
+      ]
+    }
+  ]
+}

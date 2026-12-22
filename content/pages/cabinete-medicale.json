@@ -1,0 +1,61 @@
+{
+  "id": 11,
+  "slug": "cabinete-medicale",
+  "title": "Cabinete medicale",
+  "_status": "published",
+  "hero": {
+    "title": "Cabinete medicale",
+    "lead": "Consultații de specialitate și medicina muncii, la aceeași adresă cu laboratorul.",
+    "actions": [
+      {
+        "label": "Specialități și program",
+        "href": "/specialitati"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "id": "medicina-muncii",
+      "title": "Medicina muncii",
+      "text": [
+        "Serviciul de medicina muncii funcționează în conformitate cu HG 1169/2011 privind supravegherea sănătății lucrătorilor și asigură:"
+      ],
+      "items": [
+        "controlul medical la angajarea în muncă",
+        "controlul medical de adaptare",
+        "controlul medical periodic",
+        "controlul medical la reluarea în muncă"
+      ],
+      "source": "Sursa: [pagina oficială a cabinetelor](https://medsim-center.ro/cabinete.php), citită la {{checked}}."
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Consultații de medicina muncii",
+      "items": [
+        {
+          "label": "Medic",
+          "text": "Dr. Voinescu Septimiu"
+        },
+        {
+          "label": "Program",
+          "text": "Miercuri 16:00–18:00"
+        },
+        {
+          "label": "Telefon",
+          "text": "[{{contact.phone}}](tel:{{contact.tel}}), [{{contact.mobile.0}}](tel:{{contact.mobileTel.0}}), [{{contact.mobile.1}}](tel:{{contact.mobileTel.1}})"
+        },
+        {
+          "label": "Pacienți",
+          "text": "[Drepturile și obligațiile pacienților](/drepturile-pacientilor), [linkuri utile](/linkuri-utile)"
+        }
+      ],
+      "source": "Sursa: [pagina oficială „Specialități”](https://medsim-center.ro/cabinete.php?menu=36), citită la {{checked}}. Sunați înainte de a veni."
+    }
+  ],
+  "meta": {
+    "title": "Cabinete medicale",
+    "description": "Cabinetele medicale Medsim Center din Mangalia: consultații de specialitate și servicii de medicina muncii."
+  }
+}

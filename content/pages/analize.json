@@ -1,0 +1,35 @@
+{
+  "id": 7,
+  "slug": "analize",
+  "title": "Analize medicale",
+  "_status": "published",
+  "hero": {
+    "title": "Analize medicale",
+    "lead": "Analizele medicale efectuate prin laboratorul Medsim Center, după nume sau pe grupe."
+  },
+  "layout": [
+    {
+      "blockType": "tests"
+    },
+    {
+      "blockType": "text",
+      "id": "decontare",
+      "tone": "pale",
+      "title": "Analize decontate",
+      "text": [
+        "Lista analizelor decontate de casa de asigurări de sănătate și condițiile de decontare sunt într-un document publicat de laborator. Documentul arată lista națională și tarifele decontate de stat, nu prețurile Medsim Center.",
+        "Site-ul oficial menționează contracte ale laboratorului cu CJAS Constanța și cu Casa OPSNAJ, fără dată. Întrebați la [{{contact.phone}}](tel:{{contact.tel}}) ce este valabil acum și cu ce acte veniți."
+      ],
+      "actions": [
+        {
+          "label": "Lista decontată (PDF, 2,8 MB)",
+          "href": "https://medsim-center.ro/download/norme.pdf"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Analize medicale",
+    "description": "Lista analizelor medicale de la Medsim Center Mangalia: hematologie, biochimie, imunologie, culturi, markeri, vitamine. Căutare după nume."
+  }
+}

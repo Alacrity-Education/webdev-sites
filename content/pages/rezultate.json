@@ -1,0 +1,49 @@
+{
+  "id": 8,
+  "slug": "rezultate",
+  "title": "Rezultate",
+  "_status": "published",
+  "hero": {
+    "title": "Rezultate",
+    "lead": "Rezultatele se văd online, din pagina laboratorului. Acolo sunt două formulare: unul pentru medici, unul pentru pacienți."
+  },
+  "layout": [
+    {
+      "blockType": "results",
+      "audiences": [
+        {
+          "title": "Pentru pacienți",
+          "needs": "Aveți nevoie de CNP și de cod."
+        },
+        {
+          "title": "Pentru medici",
+          "needs": "Aveți nevoie de codul parafei și de parolă."
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Nu reușiți să le deschideți?",
+      "items": [
+        {
+          "label": "Telefon",
+          "text": "[{{contact.phone}}](tel:{{contact.tel}})"
+        },
+        {
+          "label": "Program",
+          "text": "Luni–vineri 7:30–19:30, sâmbătă 8:00–12:00"
+        },
+        {
+          "label": "Adresă",
+          "text": "{{points.0.address.0}}, {{city}}"
+        }
+      ],
+      "source": "Sursa: [pagina oficială de contact](https://medsim-center.ro/?menu=26), citită la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Rezultate",
+    "description": "Rezultatele analizelor de la Medsim Center Mangalia: legătura către pagina oficială pentru pacienți și medici."
+  }
+}
