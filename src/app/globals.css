@@ -1,0 +1,241 @@
+/* Palatul Copiilor Craiova. The emblem's own colours: pale and deep green, one violet accent. */
+:root {
+  --verde: #14532d;
+  --verde-pal: #d3eecb;
+  --pal: #f3f9f0;
+  --violet: #51308a;
+  --cerneala: #1b2a20;
+  --stins: #4a5c50;
+  --linie: #c9d8c6;
+  --raza: 6px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--cerneala); font: 400 1.1875rem/1.5 var(--font), 'Segoe UI', sans-serif; font-variant-numeric: lining-nums; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+img, svg { max-width: 100%; height: auto; display: block; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; }
+ul, ol { padding: 0; }
+h1, h2, h3 { color: var(--verde); line-height: 1.1; text-wrap: balance; }
+h1 { font-weight: 900; font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.25rem); letter-spacing: -0.01em; }
+h2 { font-weight: 800; font-size: clamp(1.75rem, 1.4rem + 1.3vw, 2.375rem); }
+h3 { font-weight: 800; font-size: 1.375rem; }
+:where(a:not(.sm a)) { color: var(--violet); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+:where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
+:where(a, button, select):focus-visible { outline: 3px solid var(--violet); outline-offset: 2px; border-radius: 3px; }
+.container { width: min(100% - 2.5rem, 76rem); margin-inline: auto; }
+.ascuns { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.sari { position: absolute; left: 1rem; top: -5rem; z-index: 100; background: #fff; padding: 0.75rem 1rem; }
+.sari:focus { top: 0.5rem; }
+.ext { font-size: 0.85em; }
+
+/* Header */
+.bara { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--linie); }
+.bara > .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.75rem; }
+.sigla { display: flex; align-items: center; gap: 0.6rem; color: var(--verde); text-decoration: none; font-weight: 800; font-size: 1.25rem; line-height: 1.05; }
+.sigla img { width: 4.1rem; }
+.sigla > span > span { display: block; }
+.bara .sm { --sm-ink: var(--cerneala); --sm-brand: var(--verde); --sm-tint: var(--pal); --sm-line: var(--linie); --sm-button: var(--violet); --sm-radius: var(--raza); font-size: 1.125rem; }
+@media (min-width: 1200px) {
+  .bara .sm-panel:has(.sm-group) { columns: 3; column-gap: 0.75rem; max-width: 52rem; }
+  .bara .sm-panel:has(.sm-group) a { padding-block: 0.34rem; }
+  .bara .sm-top, .bara .sm-plain > a { min-height: 4.75rem; padding-top: 3px; }
+  .bara .sm-panel a { font-size: 1.0625rem; }
+}
+
+/* Buttons */
+.actiuni { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.buton { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.5rem 1.25rem; border: 2px solid var(--violet); border-radius: var(--raza); background: var(--violet); color: #fff; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+.buton:hover { background: #3f2370; border-color: #3f2370; }
+.buton-2 { background: transparent; color: var(--violet); }
+.buton-2:hover { background: var(--violet); border-color: var(--violet); color: #fff; }
+.buton-deschis { background: #fff; border-color: #fff; color: var(--verde); }
+.buton-deschis:hover { background: var(--verde-pal); border-color: var(--verde-pal); }
+
+/* First screen: the emblem stands on the green band */
+.erou { background: var(--verde-pal); overflow: clip; }
+.erou-sus { display: grid; }
+.erou-text { padding-block: 2.5rem 1.5rem; }
+.erou-text p { margin-top: 1.25rem; font-size: 1.375rem; line-height: 1.4; max-width: 27em; }
+.erou-sus img { width: min(100%, 34rem); margin-inline: auto; }
+.erou-jos { background: var(--verde); color: #fff; padding-block: 1.5rem; }
+.erou-jos strong { font-size: 1.5rem; font-weight: 800; line-height: 1.15; }
+@media (min-width: 900px) {
+  .erou-sus { grid-template-columns: 5fr 6fr; align-items: end; gap: 2rem; }
+  .erou-text { align-self: center; padding-block: 2rem; }
+  .erou-sus img { width: auto; max-height: min(34rem, 62vh); margin: 1.5rem 0 0 auto; }
+}
+
+/* Finder */
+.cauta { display: grid; gap: 1rem; }
+.cauta label, .orar-alege label { display: grid; gap: 0.25rem; font-weight: 700; }
+select { width: 100%; min-height: 48px; padding: 0.4rem 2.5rem 0.4rem 0.8rem; border: 2px solid var(--verde); border-radius: var(--raza); color: var(--cerneala); font: inherit; font-weight: 500; appearance: none; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2314532d' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 0.9rem center / 0.8rem; }
+.erou-jos :where(select, button):focus-visible { outline-color: #fff; }
+@media (min-width: 700px) { .cauta { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; } .erou-jos strong, .cauta > button { grid-column: 1 / -1; justify-self: start; } }
+@media (min-width: 1100px) { .cauta { grid-template-columns: repeat(3, minmax(0, 13rem)) auto; } .erou-jos .cauta { grid-template-columns: 1fr repeat(3, 12rem) auto; } .erou-jos strong, .cauta > button { grid-column: auto; } }
+.cauta-stare { min-height: 1.5em; margin-top: 1.25rem; font-weight: 700; color: var(--verde); }
+.rezultate { list-style: none; border-top: 1px solid var(--linie); margin-top: 0.5rem; }
+.rezultate > li { padding-block: 1.1rem; border-bottom: 1px solid var(--linie); display: grid; gap: 0.5rem 2rem; }
+.rezultate h2 { font-size: 1.375rem; }
+.rezultate ul { list-style: none; display: grid; gap: 0.35rem; }
+.rezultate li li { display: grid; column-gap: 1rem; }
+@media (min-width: 900px) { .rezultate > li { grid-template-columns: 19rem 1fr; } .rezultate li li { grid-template-columns: 11.5rem 1fr 1fr; } }
+
+/* Sections */
+.sectiune { padding-block: clamp(2.75rem, 5vw, 4.5rem); }
+.pal { background: var(--pal); }
+.antet + .pal { background: #fff; }
+.intro { margin-top: 0.75rem; max-width: 40em; }
+.doua { display: grid; gap: 1.25rem 3.5rem; }
+@media (min-width: 900px) { .doua { grid-template-columns: 19rem 1fr; } }
+.proza { max-width: 42em; }
+.proza > * + * { margin-top: 1rem; }
+.proza ul:not(.legaturi) { padding-left: 1.2rem; display: grid; gap: 0.45rem; }
+.proza ul:not(.legaturi) li::marker { color: var(--verde); }
+.proza > .actiuni { margin-top: 1.5rem; }
+.legaturi { list-style: none; display: grid; gap: 0.6rem; justify-items: start; }
+.pasi .legaturi, .documente p + .legaturi { margin-top: 0.75rem; }
+.lipsa { margin-top: 1rem; padding: 0.7rem 1rem; border: 2px dashed var(--violet); border-radius: var(--raza); background: #fff; max-width: 42em; }
+
+.antet { background: var(--verde-pal); padding-block: clamp(2rem, 4vw, 3.25rem); }
+.antet h1 { font-size: clamp(2.25rem, 1.6rem + 2.4vw, 3.5rem); }
+.antet p:not(.inapoi) { margin-top: 0.9rem; max-width: 38em; font-size: 1.25rem; line-height: 1.45; }
+.inapoi { margin-bottom: 0.6rem; font-weight: 700; }
+.inapoi::before { content: '← '; color: var(--violet); }
+
+/* Domains on the home page */
+.domenii { margin-top: 1.75rem; border-top: 1px solid var(--linie); }
+.domenii > div { display: grid; gap: 0.4rem 2rem; padding-block: 1.1rem; border-bottom: 1px solid var(--linie); }
+.domenii dt { font-weight: 800; font-size: 1.375rem; line-height: 1.2; }
+.domenii dt a { color: var(--verde); }
+.domenii ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+@media (min-width: 900px) { .domenii > div { grid-template-columns: 19rem 1fr; } .domenii dt { padding-top: 0.05rem; } }
+
+/* News */
+.stiri { list-style: none; }
+.stiri > li { display: grid; gap: 0.2rem 1.5rem; padding-block: 1.1rem; border-top: 1px solid var(--linie); }
+.stiri > li:first-child { border-top: 0; padding-top: 0; }
+.stiri time { color: var(--stins); font-weight: 700; }
+.stiri h3 { font-size: 1.3125rem; }
+.stiri p { margin-top: 0.3rem; max-width: 38em; }
+@media (min-width: 700px) { .stiri > li { grid-template-columns: 11rem 1fr; } }
+.an { margin-top: 0.9rem; max-width: 26em; }
+
+/* Children's works: every row has one height */
+.lucrari { margin-top: 1.75rem; display: grid; gap: 0.75rem; }
+.lucrari > div { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.lucrari figure { flex: var(--r) 1 calc(var(--r) * 9rem); }
+.lucrari img { width: 100%; aspect-ratio: var(--r); object-fit: cover; border-radius: var(--raza); }
+@media (min-width: 700px) { .lucrari { gap: 1rem; } .lucrari > div { flex-wrap: nowrap; gap: 1rem; } .lucrari figure { flex-basis: 0; } }
+
+/* Clubs and map */
+.cluburi { display: grid; gap: 2rem 3.5rem; }
+.cluburi ul { list-style: none; margin-top: 1.25rem; border-top: 1px solid var(--linie); }
+.cluburi li { padding-block: 0.85rem; border-bottom: 1px solid var(--linie); }
+.cluburi li a { font-weight: 800; font-size: 1.375rem; }
+.cluburi li span { display: block; color: var(--stins); }
+@media (min-width: 900px) { .cluburi { grid-template-columns: 7fr 5fr; align-items: center; } }
+.harta path { fill: var(--verde-pal); }
+.harta circle { fill: var(--verde); }
+.harta text { font-size: 23px; font-weight: 700; fill: var(--cerneala); }
+.harta [data-palat] circle { fill: var(--violet); }
+.harta [data-palat] text { font-size: 30px; font-weight: 900; }
+.harta figcaption { font-size: 0.9375rem; color: var(--stins); }
+@media (max-width: 500px) { .harta text { font-size: 30px; } .harta [data-palat] text { font-size: 36px; } }
+
+/* List of circles */
+.domeniu { margin-top: 2.25rem; scroll-margin-top: 1rem; }
+.domeniu ul { list-style: none; margin-top: 0.75rem; border-top: 1px solid var(--linie); }
+.domeniu li { display: grid; grid-template-columns: 1fr auto; gap: 0.1rem 1.5rem; align-items: baseline; padding-block: 0.7rem; border-bottom: 1px solid var(--linie); }
+.domeniu li a { font-weight: 700; grid-column: 1 / -1; }
+.domeniu li > span { color: var(--stins); }
+@media (min-width: 700px) { .domeniu li { grid-template-columns: 1fr 8rem 11.5rem; } .domeniu li a { grid-column: auto; } }
+.zile { display: inline-flex; gap: 0.15rem; }
+.zile > span[aria-hidden] { width: 1.75rem; text-align: center; font-size: 0.9375rem; line-height: 1.6; border-radius: 4px; color: #5f7064; }
+.zile > span[data-da] { background: var(--verde); color: #fff; font-weight: 700; }
+
+/* One circle */
+.cerc { display: grid; gap: 2rem 3.5rem; }
+.cerc .actiuni { margin-top: 0; }
+@media (min-width: 900px) { .cerc { grid-template-columns: 1fr 24rem; } .cerc .proza { font-size: 1.3125rem; } .cerc { grid-template-rows: auto 1fr; row-gap: 1.5rem; } .cerc .fapte { grid-area: 1 / 2 / span 2; } .cerc .actiuni { grid-column: 1; } }
+.fapte > div { padding-block: 0.75rem; border-top: 1px solid var(--linie); }
+.fapte > div:last-child { border-bottom: 1px solid var(--linie); }
+.fapte dt { font-weight: 700; color: var(--stins); font-size: 1rem; }
+.fapte small { display: block; font-size: 1rem; color: var(--stins); }
+.orare { display: grid; gap: 2.5rem; margin-top: 1.75rem; }
+.orar-zi { display: grid; gap: 0.25rem 2rem; padding-block: 0.8rem; border-top: 1px solid var(--linie); }
+.orar h3 { margin-bottom: 0.75rem; }
+.orar h4 { font-size: 1.1875rem; font-weight: 800; color: var(--verde); }
+.orar ul { list-style: none; display: grid; gap: 0.5rem; }
+.orar li { display: grid; grid-template-columns: 7.5rem 1fr; column-gap: 1rem; }
+.orar li > span { grid-column: 2; }
+@media (max-width: 799.98px) {
+  .orar li { display: block; position: relative; padding-left: 7.75rem; }
+  .orar li > strong { position: absolute; left: 0; }
+  .orar li > span + span::before { content: ', '; }
+  .orar-lista li > span:nth-of-type(2) small { display: inline; }
+  .orar-lista li > span:nth-of-type(2) small::before { content: ', '; }
+}
+@media (min-width: 800px) { .orar-zi { grid-template-columns: 7rem 1fr; } .orar li { grid-template-columns: 7.5rem 11rem 7.5rem 1fr; } .orar li > span { grid-column: auto; } }
+.cerc-club { display: grid; gap: 1.5rem; }
+.vecine { display: grid; gap: 2.5rem 3.5rem; }
+.vecine h2 { font-size: 1.5rem; margin-bottom: 1rem; }
+@media (min-width: 700px) { .vecine { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); } .vecine > div:last-child .legaturi { grid-template-columns: 1fr 1fr; } }
+
+/* Timetable by day */
+.orar-alege { display: grid; gap: 1.25rem 2rem; }
+.zile-butoane { display: flex; flex-wrap: wrap; gap: 0.5rem; align-self: end; }
+.zile-butoane button { min-height: 48px; padding: 0.3rem 1rem; border: 2px solid var(--verde); border-radius: var(--raza); background: #fff; color: var(--verde); font: inherit; font-weight: 700; cursor: pointer; }
+.zile-butoane button:hover { background: var(--verde-pal); }
+.zile-butoane [aria-pressed='true'], .zile-butoane [aria-pressed='true']:hover { background: var(--verde); color: #fff; }
+@media (min-width: 800px) { .orar-alege { grid-template-columns: 14rem 1fr; } }
+.orar-titlu { margin-top: 2rem; }
+.orar-titlu::first-letter { text-transform: uppercase; }
+.orar-lista { list-style: none; margin-top: 1rem; border-top: 1px solid var(--linie); }
+.orar-lista li { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.1rem 1rem; padding-block: 0.75rem; border-bottom: 1px solid var(--linie); }
+.orar-lista li > span { grid-column: 2; }
+.orar-lista a { font-weight: 700; }
+.orar-lista small { display: block; font-size: 1rem; color: var(--stins); }
+@media (min-width: 800px) { .orar-lista li { grid-template-columns: 7.5rem 1.4fr 9rem 1fr; } .orar-lista li > span { grid-column: auto; } }
+
+/* Enrolment, documents, teachers, contact */
+.pasi { list-style: none; counter-reset: pas; display: grid; gap: 1.75rem; }
+.pasi > li { counter-increment: pas; position: relative; padding-left: 3.5rem; }
+.pasi > li::before { content: counter(pas); position: absolute; left: 0; top: -0.25rem; width: 2.4rem; font-size: 2.5rem; font-weight: 900; line-height: 1; color: var(--violet); }
+.pasi p { margin-top: 0.3rem; max-width: 38em; }
+.formulare { list-style: none; border-top: 1px solid var(--linie); }
+.formulare li { border-bottom: 1px solid var(--linie); }
+.formulare a { display: block; padding-block: 0.8rem; font-weight: 700; font-size: 1.25rem; }
+.doua > div > h2 + p { margin-top: 0.75rem; }
+.documente { display: grid; gap: 2.75rem; }
+.documente .doua + .doua { border-top: 1px solid var(--linie); padding-top: 2.75rem; }
+.documente h2 { font-size: 1.625rem; }
+.cadre { margin-top: 1.75rem; display: grid; gap: 2rem 3.5rem; }
+.cadre h3 { margin-bottom: 0.6rem; }
+.cadre ul { list-style: none; display: grid; gap: 0.4rem 3.5rem; }
+.cadre strong { display: block; }
+@media (min-width: 800px) { .cadre li { display: grid; grid-template-columns: 15.5rem 1fr; } .cadre { grid-template-columns: repeat(2, 1fr); } .cadre > div:first-child { grid-column: 1 / -1; } .cadre > div:first-child ul { grid-template-columns: 1fr 1fr; } }
+.contact { display: grid; gap: 3rem 3.5rem; }
+.contact h2 { margin-bottom: 1rem; }
+.contact .legaturi, .contact p + p, .contact .lipsa + p { margin-top: 1rem; }
+@media (min-width: 900px) { .contact { grid-template-columns: 1fr 1fr; } }
+
+/* Footer */
+.cetate { width: 26rem; max-width: 80%; margin: 1.5rem 0 -1px auto; }
+.cetate-turn { fill: var(--verde); }
+.cetate-gol { fill: var(--verde-pal); }
+.cetate-flamura { fill: none; stroke: var(--violet); stroke-width: 2.5; stroke-linejoin: round; }
+.subsol { background: var(--verde); color: #fff; padding-block: 3rem 1.5rem; }
+.subsol a { color: #fff; }
+.subsol a:focus-visible { outline-color: #fff; }
+.subsol-coloane { display: grid; gap: 2rem 1.75rem; }
+.subsol address { font-style: normal; }
+.subsol address strong { display: block; line-height: 1.2; margin-bottom: 0.3rem; font-size: 1.25rem; }
+.subsol h2 { font-size: 1.1875rem; color: #fff; margin-bottom: 0.6rem; }
+.subsol nav ul { list-style: none; display: grid; gap: 0.4rem; font-size: 1.0625rem; line-height: 1.3; }
+.subsol nav a { text-decoration: none; }
+.subsol nav a:hover { text-decoration: underline; }
+@media (min-width: 560px) { .subsol-coloane { grid-template-columns: 1fr 1fr; } .subsol address { grid-column: 1 / -1; } }
+@media (min-width: 1000px) { .subsol-coloane { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1200px) { .subsol-coloane { grid-template-columns: 1.5fr repeat(6, 1fr); } .subsol address { grid-column: auto; } }
+.neoficial { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / 0.35); font-size: 1.0625rem; }
