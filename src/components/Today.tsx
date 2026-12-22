@@ -13,7 +13,7 @@ const listed = (ymd: string, p: P) => p.special.periods.some((s) => s.from <= ym
 const next = (now: Now, p: P) => {
   for (let i = 1; i <= 14; i++) {
     const ymd = addDays(now.ymd, i)
-    if (!known(ymd, p)) return ''
+    if (!known(ymd, p)) return 'Programul care urmează nu este încă publicat aici.'
     const h = hoursOn(ymd, p)
     if (h) return `Se deschide ${i === 1 ? 'mâine' : `${DAYS[weekday(ymd)]}, ${dayNumber(ymd)} ${monthName(ymd)}`}, la ${h[0]}.`
   }

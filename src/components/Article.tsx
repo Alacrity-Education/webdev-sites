@@ -58,7 +58,7 @@ function Part({ s }: { s: Section }) {
           {s.caption && <figcaption>{s.caption}</figcaption>}
         </figure>
       )}
-      {s.portraits && <Gallery images={s.portraits} />}
+      {s.portraits && <Gallery images={s.portraits} captions />}
     </section>
   )
 }

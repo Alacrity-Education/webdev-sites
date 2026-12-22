@@ -122,6 +122,7 @@ a[href^='tel:'] { white-space: nowrap; }
 
 .article { padding-block: clamp(2.5rem, 5vw, 4rem); }
 .article article { display: grid; gap: clamp(2.75rem, 5vw, 4rem); min-width: 0; }
+.article article > * { min-width: 0; }
 .prose { max-width: 64ch; min-width: 0; }
 .prose > h2 { margin-bottom: 1rem; }
 .prose > h3 { margin-bottom: 0.75rem; }
@@ -221,7 +222,9 @@ tr[data-closed] td { color: var(--red); }
 .gallery button { display: block; width: 100%; padding: 0; border: 0; background: var(--tint); cursor: zoom-in; }
 .gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; }
 .gallery button:hover img { opacity: 0.88; }
-article .gallery { grid-template-columns: repeat(auto-fill, minmax(140px, 190px)); }
+article .gallery { gap: 1.25rem; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 860px; }
+@media (min-width: 640px) { article .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+article .gallery .note { margin-top: 0.5rem; line-height: 1.35; }
 article .gallery img { aspect-ratio: 4 / 5; }
 .lightbox { width: min(100vw - 2rem, 62rem); max-width: none; max-height: calc(100dvh - 2rem); padding: 1rem; border: 0; }
 .lightbox::backdrop { background: rgb(12 12 12 / 0.88); }

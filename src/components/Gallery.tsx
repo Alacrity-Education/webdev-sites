@@ -5,7 +5,7 @@ import { useRef, useState } from 'react'
 import type { Img } from '@/site/data'
 
 /** Miniaturi care se deschid într-un <dialog>; merg săgețile și Escape. */
-export function Gallery({ images }: { images: Img[] }) {
+export function Gallery({ images, captions }: { images: Img[]; captions?: boolean }) {
   const dialog = useRef<HTMLDialogElement>(null)
   const [i, setI] = useState<number | null>(null)
   const move = (d: number) => setI((n) => ((n ?? 0) + d + images.length) % images.length)
@@ -26,6 +26,7 @@ export function Gallery({ images }: { images: Img[] }) {
             >
               <img src={m.url} alt="" width={m.width} height={m.height} loading="lazy" style={{ objectPosition: m.focus }} />
             </button>
+            {captions && <p className="note" aria-hidden="true">{m.alt}</p>}
           </li>
         ))}
       </ul>

@@ -29,7 +29,7 @@ Adresele paginilor sunt cele de pe site-ul oficial. Nu au fost preluate: căutar
 
 ## De completat de muzeu
 
-- Programul și tarifele de după 31 martie 2027.
+- Tarifele pentru 2027 (cele publicate sunt pentru 2026) și programul de după 31 martie 2027.
 - Ora ultimei intrări, durata vizitei, plata la casă, parcarea, transportul public, accesul cu scaun rulant sau cărucior.
 - Evenimente viitoare.
 - Filmele pentru legenda corbului și legenda fântânii: nu sunt publice pe YouTube, deci nu apar.

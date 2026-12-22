@@ -26,7 +26,7 @@ export default async function Home() {
             <dd><a href="/info-vizitatori">Tot programul</a></dd>
           </div>
           <div>
-            <dt>Bilet întreg</dt>
+            <dt>Bilet întreg, {program.year}</dt>
             <dd><span className="fact-big">{program.adult}&nbsp;lei</span></dd>
             <dd><a href="/info-vizitatori#tarife">Reduceri și grupuri</a></dd>
           </div>
