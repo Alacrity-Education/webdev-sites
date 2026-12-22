@@ -1,4 +1,4 @@
-# sanatatebucovina (sister of bioanaliza)
+# sanatatebucovina (from the shared laboratory model)
 
 Official website: https://centrulmedicaldorna.ro/ (read 22 December 2026, Romanian only, no robots.txt, a general copyright line in the footer).
 
@@ -25,6 +25,7 @@ Official website: https://centrulmedicaldorna.ro/ (read 22 December 2026, Romani
 - When results are ready, and where a patient gets the code.
 - Current addresses of the Suceava county insurance house and of the insured-status check.
 - Prices are not published; the page says so.
+- The consumer protection link (anpc.gov.ro) did not answer from the build machine; open it by hand before a presentation.
 
 ## Choices to check
 
@@ -40,3 +41,5 @@ Official website: https://centrulmedicaldorna.ro/ (read 22 December 2026, Romani
 - cnas.ro refuses Claude's agents in its robots.txt: link to it, do not read it. Read robots.txt of the "useful links" too before testing them.
 - `lab.json` here also has `contact.mobile` and `contact.fax`; `Contact.tsx` shows the week table on the contact page, so there is no separate page for the collection point.
 - Ridges that run across the whole first screen: draw them far outside the `viewBox`, with `overflow: visible` on the drawing and `overflow: hidden` on `.hero`.
+- `openStatus` in `dates.ts` printed "07:30" while the page writes "7:30": compare the "open now" line with the published hours, in the browser.
+- With five menu items the header fits the width of the content, so the logo stands in line with the text.
