@@ -9,7 +9,7 @@ Source: https://surub-expres.ro/ (read on 23 December 2026). Very small site in 
 | ACASA | Acasă `/`: partners, the three product groups of the banner, about, contact |
 | PREZENTARE | Prezentare `/prezentare` |
 | SERVICII, PROIECTE | One menu item to a section, `/prezentare#servicii-si-proiecte`: the company has not published their content yet |
-| CONTACT (with a message form) | Contact `/contact`; the form is replaced by a message with the same fields that opens in the visitor's e-mail program |
+| CONTACT (with a message form) | Contact `/contact`; the form is replaced by a message with the same fields (the sender's address comes from the e-mail program) that opens in the visitor's e-mail program |
 | "CERTIFICARI" on the home page | Section "Certificare" on `/prezentare`, with both dates |
 | "MAGAZIN ONLINE" box | Placeholder on `/produse`: the address is to be confirmed |
 
@@ -37,5 +37,5 @@ The original menu has no groups, so there are no dropdowns.
 
 - Slanted lettering made of even strokes: draw it upright as stroked paths and slant it with `matrix(1 0 -.25 1 0 0)`. Quicker and cleaner than tracing a 188 px logo.
 - A photo on a grey gradient: divide it by one empty column of the same picture (`magick a.jpg column.png -compose Divide_Src -composite`), then use `mix-blend-mode: multiply`. It then sits on any light background.
-- A strip of logos in one file: a box with `overflow: hidden` and the picture placed in per cent shows one logo, scales on phones and needs no copy.
+- A strip of logos in one file: a box with `overflow: hidden` and the picture placed in per cent shows one logo, scales on phones and needs no copy. If the strip does not load, `BrandLogo.tsx` shows the names in plain type; test with `PHOTOS=off`.
 - The bottom margin of the last child leaves the coloured band around it: use padding on the band.

@@ -77,7 +77,7 @@ img { max-width: 100%; }
 .brands li > strong + span { color: var(--muted); line-height: 1.4; }
 .brand-logo { position: relative; max-width: 216px; aspect-ratio: 216 / 50; overflow: hidden; }
 .brand-logo img { position: absolute; top: 0; max-width: none; height: auto; }
-.brand-word { display: flex; align-items: center; justify-content: center; height: 100%; font-size: 1.5rem; font-weight: 700; background: var(--pale); }
+.brand-word { display: flex; align-items: center; justify-content: center; height: 100%; font-size: clamp(1.05rem, 0.8rem + 0.6vw, 1.35rem); line-height: 1.1; text-align: center; font-weight: 700; background: var(--pale); }
 .brands + .placeholder { margin-top: 2rem; }
 
 /* Product groups: the photos are cut at their left edge, so they start at the edge of the card */
@@ -124,6 +124,7 @@ address span { display: block; }
 .fields :is(label, input, textarea) { display: block; width: 100%; }
 .fields :is(input, textarea) { min-height: 50px; margin-top: 0.35rem; padding: 0.6rem 0.8rem; font: inherit; color: inherit; background: #fff; border: 1px solid #6d828a; border-radius: 3px; }
 .fields textarea { resize: vertical; }
+.fields #mesaj-ajutor { display: block; margin-top: 0.5rem; }
 
 /* Footer */
 .site-footer { background: #fff; border-top: 6px solid var(--red); }
