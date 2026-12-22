@@ -67,10 +67,12 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .call:hover { background: var(--red-deep); }
 @media (min-width: 1280px) {
   .call { display: none; }
-  /* Two loose links and two groups: metal doors in two columns, interior doors in the third. */
+  /* All products first, metal doors in two columns, interior doors in the third, accessories last. */
   .sm .sm-panel[data-long] { columns: auto; display: grid; grid-template-columns: 2fr 1fr; gap: 0 1rem; width: 46rem; max-width: calc(100vw - 2rem); padding: 1rem !important; }
   .sm .sm-panel[data-long] > .sm-group:nth-child(2) > ul { columns: 2; column-gap: .5rem; }
-  .sm .sm-panel[data-long] > li:not(.sm-group) { grid-row: 2; font-weight: 600; border-top: 1px solid var(--line); margin-top: .5rem; padding-top: .5rem; }
+  .sm .sm-panel[data-long] > li:not(.sm-group) { grid-column: 1 / -1; font-weight: 600; }
+  .sm .sm-panel[data-long] > li:first-child { border-bottom: 1px solid var(--line); padding-bottom: .5rem; }
+  .sm .sm-panel[data-long] > li:last-child { border-top: 1px solid var(--line); margin-top: .5rem; padding-top: .5rem; }
   .sm .sm-panel[data-long] a { padding-block: .4375rem; }
 }
 
@@ -92,7 +94,8 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .legend ol { counter-reset: part; display: grid; gap: .5rem 1.5rem; margin-top: 1rem; line-height: 1.3; }
 .legend li { counter-increment: part; display: grid; grid-template-columns: 1.75rem minmax(0, 1fr); gap: .625rem; align-items: start; }
 .legend li::before { content: counter(part); display: grid; place-items: center; width: 1.75rem; height: 1.75rem; margin-top: -.1875rem; border: 1.5px solid var(--ink); border-radius: 50%; background: #fff; font-size: .9375rem; font-weight: 700; }
-@media (min-width: 36rem) { .hero-home .legend ol, .parts .legend ol { grid-auto-flow: column; grid-template-rows: repeat(7, auto); grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.legend .note { margin-top: 1rem; color: inherit; }
+@media (min-width: 36rem) { .hero-home .legend ol, .parts .legend ol { display: block; columns: 2; column-gap: 1.5rem; } :is(.hero-home, .parts) .legend li { break-inside: avoid; padding-block: .1875rem .3125rem; } }
 @media (min-width: 60rem) {
   .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 28rem); grid-template-rows: auto 1fr; gap: 2.5rem clamp(2rem, 5vw, 5rem); align-items: start; }
   .hero-grid .cutaway { grid-area: 1 / 2 / 3 / 3; }
@@ -213,7 +216,14 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .figures-side { display: grid; gap: 1.75rem; min-width: 0; }
 .figures-side img { width: 100%; padding: .75rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
 .figures-side a { display: block; cursor: zoom-in; }
-@media (min-width: 60rem) { .figures { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+@media (min-width: 60rem) {
+  .figures { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  /* Two drawings: the tall one on the right, the other under the text. */
+  .figures:has(figure + figure) { grid-template-rows: auto 1fr; }
+  .figures:has(figure + figure) .figures-side { display: contents; }
+  .figures:has(figure + figure) figure:first-child { grid-area: 1 / 2 / 3 / 3; }
+  .figures:has(figure + figure) figure img { width: 100%; }
+}
 
 /* Contact */
 .contact { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(1.5rem, 4vw, 4rem); }

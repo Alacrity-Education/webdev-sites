@@ -36,6 +36,7 @@ Source: https://selectdoorscastilio.ro/, read on 23 December 2026. Romanian only
 - `DoorDrawing.tsx` draws a door for each range and shows only what the range's name says: locks, leaves, glass, published measure.
 - The home page of the original says both "founded in 2007" and "20 years of experience", with no date: only the year is used. "Leader" claims are left out.
 - Core of the interior doors: "solid wood structure" on Despre noi, wood frame with paper honeycomb in the 2011 approval. Both are given on the page.
+- `montaj-detaliu-3.webp` is cut again from the scan, with the whole drawing in the frame and the stamp left out.
 - Locks: 5 points on Despre noi, three groups of points on the fitting sketch. Both are given.
 - Address: Bd. Voluntari as on Contact; the legal pages say Șos. Voluntari.
 - Widths under the doors in the 2011 approval are not legible enough and are left out.
@@ -46,3 +47,6 @@ Source: https://selectdoorscastilio.ro/, read on 23 December 2026. Romanian only
 - When photos are off limits, a small parametric drawing per range is more useful than an empty box.
 - A county picker should list the counties without a distributor too, and send them to the firm's sales phone.
 - A helper called from both a server and a client component must not live in the `'use client'` file.
+- Compare every cropped drawing with the scan it comes from: a crop had lost the bottom line and one label's leader line.
+- A numbered legend in two columns: use CSS `columns`, not a grid with fixed rows, or one long line opens a gap in the other column.
+- Two drawings beside a short text leave the text column empty. Give the wrapper `display: contents` and put the second drawing under the text.

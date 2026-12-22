@@ -1,4 +1,5 @@
 import React from 'react'
+import { Md } from './Md'
 
 /** The metal door cut open, from the drawing the company publishes with its fitting instructions
  *  (data/_editor/schita 1(2).jpg). The door is cut out of the scan; lines and numbers are redrawn here in the same places. */
@@ -45,7 +46,7 @@ export const Cutaway: React.FC<{ priority?: boolean }> = ({ priority }) => (
   </div>
 )
 
-export const CutawayLegend: React.FC = () => (
+export const CutawayLegend: React.FC<{ source?: string }> = ({ source }) => (
   <div className="legend">
     <h2>Ușa metalică, strat cu strat</h2>
     <ol>
@@ -53,5 +54,10 @@ export const CutawayLegend: React.FC = () => (
         <li key={i}>{text}</li>
       ))}
     </ol>
+    {source && (
+      <p className="note">
+        <Md>{source}</Md>
+      </p>
+    )}
   </div>
 )

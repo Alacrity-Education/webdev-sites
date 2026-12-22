@@ -6,10 +6,11 @@ import type { Action } from '@/types'
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" after the hyphen; a word joiner keeps short pairs together.
- *  "nr. 106" and numbers with their unit stay on one line. */
+ *  "nr. 106", numbers with their unit and "001-02/1030-2011" stay on one line. */
 export const joined = (s: string) =>
   s
-    .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/(\p{L}{1,4})-(?=\p{L}{1,4}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/(\d)([-/])(?=\d)/g, '$1$2\u2060')
     .replace(/(\d) (?=(?:mm|cm|m|yale|yală|puncte|chei|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/((?:nr\.|jud\.|Bd\.|Șos\.|[Ee]conomice|(?<!\p{L})AT)) (?=[\d\p{L}])/gu, '$1\u00a0')
 

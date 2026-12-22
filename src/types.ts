@@ -6,6 +6,8 @@ export type Hero = {
   /** Link to the page above this one. */
   back?: Action
   actions?: Action[]
+  /** Where the drawing on the front page comes from. */
+  source?: string
 }
 type Phone = { label: string; href: string }
 export type Contact = {

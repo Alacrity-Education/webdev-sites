@@ -27,7 +27,7 @@ export const Hero: React.FC<{ hero: HeroData; home?: boolean }> = ({ hero, home 
       <div className="wrap hero-grid">
         {text}
         <Cutaway priority />
-        <CutawayLegend />
+        <CutawayLegend source={hero.source} />
       </div>
     </section>
   )
