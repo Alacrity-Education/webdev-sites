@@ -1,107 +1,73 @@
 {
-  "id": 21,
+  "id": 4,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact și cerere de ofertă",
+    "description": "Contact Bob Steel Construct: Str. Transporturilor nr. 12, Mangalia, județul Constanța. Secretariat 0341 565 292, bobsteelconstruct@yahoo.com."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru ofertă, sunați sau scrieți un e-mail. Mesajul se deschide cu rubrici de completat: serviciul, locul lucrării, perioada.",
+    "actions": [
+      {
+        "label": "Sunați: 0341 565 292",
+        "href": "tel:+40341565292"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:bobsteelconstruct@yahoo.com?subject=Cerere%20de%20ofert%C4%83&body=Bun%C4%83%20ziua%2C%0D%0A%0D%0ADoresc%20o%20ofert%C4%83%20pentru%3A%0D%0A-%20Serviciul%3A%20%0D%0A-%20Ce%20trebuie%20verificat%20sau%20lucrat%3A%0D%0A-%20Locul%20lucr%C4%83rii%3A%0D%0A-%20Perioada%20dorit%C4%83%3A%0D%0A%0D%0ANume%20%C8%99i%20telefon%3A%0D%0A"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Telefoane și e-mail",
+      "items": [
+        {
+          "label": "Secretariat",
+          "value": "Telefon: [0341 565 292](tel:+40341565292)\nFax: 0341 565 294"
+        },
+        {
+          "label": "E-mail general",
+          "value": "[bobsteelconstruct@yahoo.com](mailto:bobsteelconstruct@yahoo.com)"
+        },
+        {
+          "label": "Operator PC",
+          "value": "Telefon: [0769 016 850](tel:+40769016850)\n[ndt@bobsteelconstruct.ro](mailto:ndt@bobsteelconstruct.ro)"
+        },
+        {
+          "label": "Contabilitate",
+          "value": "Telefon mobil: [0769 016 846](tel:+40769016846)\nTelefon fix: [0341 565 291](tel:+40341565291)\n[contabilitate@bobsteelconstruct.ro](mailto:contabilitate@bobsteelconstruct.ro)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Adresa",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "SC BOB STEEL CONSTRUCT SRL"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Transporturilor nr. 12, 905500 Mangalia, județul Constanța\n[Căutați adresa pe Google Maps](https://www.google.com/maps/search/?api=1&query=Strada%20Transporturilor%2012%2C%20905500%20Mangalia%2C%20Constan%C8%9Ba)"
+        },
+        {
+          "label": "Program",
+          "value": "Nu este publicat. Sunați înainte de a veni."
+        }
+      ],
+      "note": "Date citite pe [pagina de contact a firmei](https://bobsteelconstruct.ro/contact.php) la 22 decembrie 2026. Codul poștal este cel de pe certificatul ABS din 2017."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul și persoana pentru oferte",
+      "text": "Programul de lucru și cine răspunde la cererile de ofertă pentru fiecare serviciu."
+    }
+  ]
 }
