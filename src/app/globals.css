@@ -192,7 +192,7 @@
     .subsol-coloane { grid-template-columns: 1.1fr 1.6fr 0.8fr; }
     .subsol-coloane nav:has(.doua) { grid-column: auto; grid-row: auto; }
     /* The title stands in the sky to the left of the gable. */
-    .erou { --scara: clamp(64rem, 100vw, 96rem); height: calc(var(--scara) * 0.36 + 16rem); padding-top: clamp(2.5rem, 4vw, 4rem); }
+    .erou { --scara: clamp(64rem, 100vw, max(96rem, 59vw)); height: calc(var(--scara) * 0.36 + 16rem); padding-top: clamp(2.5rem, 4vw, 4rem); }
     .erou > .container { position: relative; z-index: 1; }
     .erou h1 { max-width: 9.5em; font-size: clamp(2.75rem, 4.4vw, 4.25rem); }
     .erou .intro { max-width: 29rem; }

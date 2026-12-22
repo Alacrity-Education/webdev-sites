@@ -32,13 +32,14 @@ Activity: the club's own SmartLab page describes a project that ran from Decembe
 ## Choices
 
 - Address: nr. 5 is the current one. Nr. 7 is the historical building and appears only in the timeline.
+- 1980 as the year of the second name comes from the current Istoric page; an older version of the club's website gives 1975. The current page is followed.
 - The official text about circles also names volei, which is not in the menu. The menu is followed.
 - Each circle without a description carries one line from the club's own history, when there is one.
 - The European Youth Portal lists the club with a hosting quality label valid until 31 December 2027. It is not on the club's own pages, so it is not on the site.
 
 ## Photos: a decision is needed
 
-`https://static.wixstatic.com/robots.txt` (the host of the photos) and the same address on `filesusr.com` (the PDFs) answer 403. The rule in `AGENTS.md` leaves such cases to Alex, so nothing was fetched or linked from those hosts. The first screen uses a drawing of the courtyard instead.
+`https://static.wixstatic.com/robots.txt` (the host of the photos) and the same address on `filesusr.com` (the PDFs) answer 403. The rule in `AGENTS.md` leaves such cases to Alex, so no file was downloaded or linked from those hosts. The poster, the badge and the courtyard were seen only as part of the official pages opened in a browser. The first screen uses a drawing of the courtyard instead.
 
 If linking is approved, the photo of the building, without people, is `https://static.wixstatic.com/media/a45b1f_208914dba74d40f98601f05a3a4b5aa6~mv2.jpg` (2048×1536, file size not checked).
 
@@ -51,7 +52,7 @@ If linking is approved, the photo of the building, without people, is `https://s
 | Menu and footer | `content/globals/header.json`, `footer.json` |
 | Colours, type | `src/app/globals.css` (plain CSS) |
 
-`public/sigla.svg` is the club's badge redrawn as vectors. `public/curte.svg` is the courtyard; it is 3200 wide, so wide screens show more of it instead of a larger picture.
+`public/sigla.svg` is the club's badge redrawn as vectors. `public/curtea.svg` is the courtyard; it is 3200 wide, so wide screens show more of it instead of a larger picture.
 
 ## For the next site
 

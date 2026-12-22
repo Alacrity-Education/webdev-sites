@@ -49,7 +49,7 @@ export const Erou: React.FC<{ titlu: string; text: string; actiuni: Actiune[] }>
     </div>
     <div className="erou-curte">
       <img
-        src="/curte.svg"
+        src="/curtea.svg"
         width="3200"
         height="700"
         fetchPriority="high"
