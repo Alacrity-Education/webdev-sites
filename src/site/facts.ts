@@ -111,9 +111,9 @@ export const USEFUL = [
   ['Direcția Județeană de Sport și Tineret Hunedoara', 'https://djsthunedoara.ro/'],
   ['Centrul de Cultură și Artă al Județului Hunedoara', 'http://ccajhd.ro/'],
   ['Teatrul de Artă Deva', 'http://teatruldeartadeva.ro/'],
-  ['Biblioteca Județeană „Ovid Densușianu” Hunedoara-Deva', 'https://www.bibliotecadeva.ro/bj.htm'],
+  ['Biblioteca Județeană „Ovid Densușianu” Hunedoara-Deva', 'https://www.bibliotecadeva.ro/'],
   ['Muzeul Civilizației Dacice și Romane Deva', 'http://www.mcdr.ro/'],
-  ['Palatul Copiilor Deva', 'https://www.palatulcopiilordeva.ro/'],
+  ['Palatul Copiilor Deva', 'http://www.palatulcopiilordeva.ro/'],
   ['Radio România Cultural', 'http://www.radioromaniacultural.ro/'],
   ['E-Consultare', 'https://e-consultare.gov.ro'],
 ] as const

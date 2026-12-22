@@ -91,14 +91,14 @@ export default function Rates() {
             <figure>
               <SeatPlan hall="mare" />
               <figcaption>
-                <strong>Sala mare de spectacole, 550 de locuri</strong>
+                <strong>Sala mare de spectacole, 550 de locuri</strong>
                 <Ext href={DOCS.planMare}>Planul cu numerele locurilor</Ext>
               </figcaption>
             </figure>
             <figure>
               <SeatPlan hall="mica" />
               <figcaption>
-                <strong>Sala mică, Amfiteatrul „Liviu Oros”, 115 locuri</strong>
+                <strong>Sala mică, Amfiteatrul „Liviu Oros”, 115 locuri</strong>
                 <Ext href={DOCS.planMica}>Planul cu numerele locurilor</Ext>
               </figcaption>
             </figure>

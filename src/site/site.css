@@ -51,6 +51,10 @@ p { text-wrap: pretty; }
 .head-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--head-h); }
 .brand { display: flex; align-items: center; gap: 0.75rem; color: var(--ink); font-weight: 700; line-height: 1.2; text-decoration: none; font-size: 1.0625rem; }
 .brand img { height: 58px; width: auto; }
+/* same width for "Meniu" and "Închide", so the name does not wrap when the menu opens */
+.sm-burger { flex: none; min-width: 6.6rem; }
+@media (max-width: 479px) { .brand { font-size: 1rem; gap: 0.6rem; } .head-row { gap: 0.5rem; } }
+@media (max-width: 374px) { .brand { font-size: 0.9375rem; } .brand img { height: 50px; } }
 .sm { --sm-brand: var(--blue); --sm-ink: var(--ink); --sm-tint: var(--tint); --sm-line: var(--line); font-size: 1.0625rem; }
 @media (min-width: 1024px) and (max-width: 1199px) { .sm, .brand { font-size: 1rem; } .sm .sm-top, .sm .sm-plain > a { padding-inline: 0.45rem; } .brand span { white-space: nowrap; } }
 
@@ -193,7 +197,8 @@ aside h2:first-child { margin-top: 0; }
 .seats .loge { fill: var(--red); }
 .seats .stage { fill: var(--gold); }
 .seats text { font-size: 0.62px; text-anchor: end; fill: var(--soft); }
-.seats .stage-text { text-anchor: middle; fill: var(--night); font-weight: 600; font-size: 0.75px; }
+.seats .stage-text { text-anchor: middle; fill: var(--night); font-weight: 600; font-size: 1.25px; }
+.seats-small .stage-text { font-size: 0.75px; }
 @media (max-width: 599px) { .seats g text { display: none; } }
 .halls { display: grid; gap: 2.5rem 4rem; }
 @media (min-width: 900px) { .halls { grid-template-columns: 1.9fr 1fr; align-items: end; } }

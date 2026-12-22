@@ -10,7 +10,7 @@ export function Ended({ end, time }: { end: string; time?: string }) {
   return (
     <div className="notice">
       <p>
-        <strong>Evenimentul s-a încheiat.</strong>
+        <strong>Evenimentul s-⁠a încheiat.</strong>
       </p>
     </div>
   )

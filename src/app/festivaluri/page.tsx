@@ -48,7 +48,7 @@ export default function Festivals() {
               </li>
             ))}
           </ul>
-          <p>Înscrierile pentru edițiile din 2026 s-au încheiat.</p>
+          <p>Înscrierile pentru edițiile din 2026 s-⁠au încheiat.</p>
         </div>
       </section>
       <section className="band tint">

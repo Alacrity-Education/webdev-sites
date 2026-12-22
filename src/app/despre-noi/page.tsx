@@ -80,7 +80,7 @@ export default async function About() {
       </section>
       <section className="band">
         <div className="wrap">
-          <h2>Ce poți vedea într-un an</h2>
+          <h2>Ce poți vedea într-⁠un an</h2>
           <div className="cols">
             <div>
               <h3>Turnee naționale</h3>

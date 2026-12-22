@@ -26,6 +26,7 @@ export function SeatPlan({ hall }: { hall: 'mare' | 'mica' }) {
   const rows = hall === 'mare' ? LARGE : SMALL
   const w = hall === 'mare' ? W : 12
   const h = rows[rows.length - 1]!.y + 1
+  const stage = hall === 'mare' ? 1.6 : 1.1
   const pad = hall === 'mare' ? 1.6 : 1
   return (
     <svg
@@ -36,7 +37,7 @@ export function SeatPlan({ hall }: { hall: 'mare' | 'mica' }) {
       }
       className={hall === 'mare' ? 'seats' : 'seats seats-small'}
       role="img"
-      viewBox={`${-pad} -0.3 ${w + 2 * pad} ${h + 2.6}`}
+      viewBox={`${-pad} -0.3 ${w + 2 * pad} ${h + stage + 1.5}`}
     >
       {rows.map((r) => (
         <g key={r.y}>
@@ -60,8 +61,8 @@ export function SeatPlan({ hall }: { hall: 'mare' | 'mica' }) {
           )}
         </g>
       ))}
-      <rect className="stage" height={1.1} rx={0.15} width={w * 0.62} x={w * 0.19} y={h + 0.9} />
-      <text className="stage-text" x={w / 2} y={h + 1.68}>
+      <rect className="stage" height={stage} rx={0.15} width={w * 0.62} x={w * 0.19} y={h + 0.9} />
+      <text className="stage-text" x={w / 2} y={h + 0.9 + stage * 0.71}>
         Scena
       </text>
     </svg>

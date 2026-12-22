@@ -31,7 +31,7 @@ export default async function FestivalPage({ params }: Props) {
         <div className="prose">
           <div className="notice">
             <p>
-              <strong>Înscrierile pentru ediția 2026 s-au încheiat.</strong> <Todo>datele ediției 2027</Todo>
+              <strong>Înscrierile pentru ediția 2026 s-⁠au încheiat.</strong> <Todo>datele ediției 2027</Todo>
             </p>
           </div>
           <h2>Cine poate participa</h2>

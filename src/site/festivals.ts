@@ -135,7 +135,7 @@ export const FESTIVALS: Festival[] = [
     poster: '23',
     who: 'Epigramiști din țară și din străinătate; caricaturiști debutanți sau consacrați din România',
     about: [
-      'Festivalul are două concursuri: Concursul Internațional de Epigrame „Epigramissima” și Concursul Național de Grafică Umoristică. Lucrările câștigătoare la caricatură intră într-un calendar cu o selecție din expoziție.',
+      'Festivalul are două concursuri: Concursul Internațional de Epigrame „Epigramissima” și Concursul Național de Grafică Umoristică. Lucrările câștigătoare la caricatură intră într-⁠un calendar cu o selecție din expoziție.',
       'În 2026 programul a mai cuprins atelierul „Ucenicul cartoonist”, portrete desenate în Piața Unirii și în Parcul Municipal „Cetate”, lansări de carte în Amfiteatrul „Liviu Oros” și vernisajul Salonului de Caricatură, în Holul Mare.',
     ],
     steps: [

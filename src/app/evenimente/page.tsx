@@ -26,7 +26,7 @@ export default async function EventsPage() {
           <h2>Bilete</h2>
           <p>
             Fiecare anunț spune cum se intră. În toamna anului 2026, la unele evenimente intrarea a fost liberă sau pe
-            bază de invitație, iar la altele biletele s-au vândut online, prin TicketStore, iabilet.ro, ProTicket.ro sau
+            bază de invitație, iar la altele biletele s-⁠au vândut online, prin TicketStore, iabilet.ro, ProTicket.ro sau
             Eventbook.
           </p>
           <p>
