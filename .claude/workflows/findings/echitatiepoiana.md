@@ -29,7 +29,8 @@ the footer has only a copyright line.
 
 - Price, length and capacity of carriage and sleigh rides.
 - Accommodation rates (the centre gives them by phone).
-- Rooms and capacity of Vila Bursucul, Vila Vulpea and Vila Căprioara.
+- Rooms and capacity of Vila Bursucul, Vila Vulpea and Vila Căprioara: their own pages have only photos. The general Cazare page
+  describes 4 ground-floor and 4 upper-floor apartments without names; that is quoted on `/cazare`.
 - Restaurant menu and prices. Hours, price and registration for the Christmas programme.
 - The year the riding centre was founded. Directions by bus. The date from which the price list applies.
 
@@ -39,6 +40,7 @@ the footer has only a copyright line.
 - Pets: accepted for 75 lei a night on Pensiune (used), not allowed on most cabin pages (mentioned).
 - Restaurant: general hours on Contact, but open by events and reservations on Pensiune (used).
 - Horses: 7 horses and 2 ponies "at present" (used), about 30 "family members" in the same text (mentioned).
+- The poster says "Detalii și rezervări în privat" and gives no phone; the site sends visitors to the reception for details only.
 - The poster gives no year; 2026 comes from the date of the image file.
 
 ## For the next site

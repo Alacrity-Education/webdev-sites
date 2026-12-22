@@ -36,7 +36,7 @@ export const ChristmasProgramme: React.FC<{
         <p className="lead">
           {ended
             ? `Programul a fost anunțat pentru ${nbsp(formatRange(start, end))}. Pentru evenimentele următoare, sunați la recepție: `
-            : `${invitation} Detalii și rezervări la recepție: `}
+            : `${invitation} Pentru detalii, sunați la recepție: `}
           <a href={phone.href}>{phone.label}</a>.
         </p>
         <ul className="programme">
