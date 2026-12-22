@@ -616,6 +616,17 @@ figcaption {
     width: 2.75rem;
   }
 }
+@media (max-width: 340px) {
+  .site-header__bar {
+    gap: 0.5rem;
+  }
+  .site-header .logo {
+    font-size: 0.75rem;
+  }
+  .site-header .logo img {
+    width: 2.25rem;
+  }
+}
 
 /* ── Openings ────────────────────────────────────────────── */
 .home-hero {

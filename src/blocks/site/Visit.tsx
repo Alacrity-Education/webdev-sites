@@ -1,7 +1,7 @@
 import React from 'react'
 
 import { getFooter } from '@/components/site/content'
-import { A, Button, Missing } from '@/components/site/ui'
+import { A, Button, Missing, nb } from '@/components/site/ui'
 
 const mail = (email: string, subject: string) => `mailto:${email}?subject=${encodeURIComponent(subject)}`
 
@@ -63,7 +63,9 @@ export const Visit = async ({ heading, full }: { heading?: string; full?: boolea
               <Button link={{ label: 'Festivaluri', href: mail(c.email, 'Festivaluri') }} line />
               <Button link={{ label: 'Alt subiect', href: mail(c.email, 'Întrebare') }} line />
             </p>
-            <p className="small note">Butoanele deschid programul tău de e-mail, cu subiectul deja completat.</p>
+            <p className="small note">
+              {nb('Butoanele deschid programul tău de e-mail, cu subiectul deja completat.')}
+            </p>
           </>
         )}
       </div>
