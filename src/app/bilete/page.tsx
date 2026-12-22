@@ -43,7 +43,10 @@ export default function Page() {
             <h2>Casa de bilete</h2>
             <BoxOffice built={buildTime()} />
             <Hours />
-            <p><Missing>programul casei de bilete între 23 decembrie și 4 ianuarie</Missing></p>
+            <p className="hours-note">
+              De confirmat duminica: 9–18:30 este pe pagina oficială Bilete (9 octombrie 2026), iar pagina Contact (28 octombrie 2025) dă 10–13 și 16–19. Programul dintre 23 decembrie
+              și 4 ianuarie nu este publicat.
+            </p>
           </section>
           <section>
             <h2>Grupuri de elevi</h2>

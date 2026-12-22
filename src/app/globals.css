@@ -177,6 +177,7 @@ tbody th { color: var(--navy); font-weight: 600; }
 .hours { width: auto; min-width: min(100%, 22rem); }
 .hours th::first-letter { text-transform: uppercase; }
 .hours [data-closed] td { color: var(--soft); }
+.hours-note { max-width: 34rem; color: var(--soft); }
 .prices td { font-weight: 600; white-space: nowrap; }
 .steps { counter-reset: s; margin-top: 1.5rem; }
 .steps li { position: relative; padding: 0.35rem 0 0.35rem 2.2rem; counter-increment: s; }
