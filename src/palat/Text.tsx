@@ -5,6 +5,13 @@ import React from 'react'
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, ...rest }) =>
   href.startsWith('/') ? <Link href={href} {...rest} /> : <a href={href} {...rest} />
 
+/** Romanian line breaking: no line starts with a dash, and "site-ul", "1 iulie" stay whole. */
+export const tipo = (s: string) =>
+  s
+    .replace(/ – /g, '\u00a0– ')
+    .replace(/(\p{L})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/(\d) (?=(ian|feb|mar|apr|mai|iun|iul|aug|sep|oct|noi|dec)\p{L}*)/gu, '$1\u00a0')
+
 /** One line of content text. Understands **bold** and [label](url), nothing else. */
 export const T: React.FC<{ children: string }> = ({ children }) => (
   <>
@@ -16,7 +23,7 @@ export const T: React.FC<{ children: string }> = ({ children }) => (
           {link[1]}
         </A>
       ) : (
-        part
+        tipo(part)
       )
     })}
   </>

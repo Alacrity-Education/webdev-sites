@@ -5,7 +5,7 @@ import { asezare, raportMare, raportMic } from '@/palat/asezare'
 import { Cautator } from '@/palat/Cautator'
 import { cercuri, culoareDomeniu, dataRo, domenii, locuri, noutati } from '@/palat/date'
 import { Disc } from '@/palat/Disc'
-import { A, Lipsa, T } from '@/palat/Text'
+import { A, Lipsa, T, tipo } from '@/palat/Text'
 
 /**
  * The blocks of this site. Each takes its text from content/pages/<slug>.json;
@@ -42,7 +42,7 @@ const Paragrafe: React.FC<{ text?: string[] }> = ({ text }) => (
 export const Erou: React.FC<{ titlu: string; text: string; actiuni: Actiune[] }> = (p) => (
   <section className="erou">
     <div className="erou-text">
-      <h1>{p.titlu}</h1>
+      <h1>{tipo(p.titlu)}</h1>
       <p className="intro">
         <T>{p.text}</T>
       </p>
@@ -87,7 +87,7 @@ export const Antet: React.FC<{
   <header className="antet">
     <div className="container">
       <div>
-        <h1>{p.titlu}</h1>
+        <h1>{tipo(p.titlu)}</h1>
         {p.text && (
           <p className="intro">
             <T>{p.text}</T>
@@ -266,8 +266,8 @@ export const Stiri: React.FC<{ titlu?: string; text?: string; limita?: number; a
             <Disc desen={s.desen} culoare={culoareDomeniu(s.domeniu)} />
             <span>
               <time dateTime={s.data}>{dataRo(s.data)}</time>
-              <span className="stire-titlu">{s.titlu}</span>
-              <span>{s.rezumat}</span>
+              <span className="stire-titlu">{tipo(s.titlu)}</span>
+              <span>{tipo(s.rezumat)}</span>
             </span>
           </Link>
         </li>
@@ -391,11 +391,11 @@ export const Proiecte: React.FC<{
       {p.proiecte.map((x) => (
         <li key={x.nume}>
           <p className="proiect-cand">
-            <strong>{x.perioada}</strong>
+            <strong>{tipo(x.perioada)}</strong>
             {x.program && <span>{x.program}</span>}
           </p>
           <div>
-            <h3>{x.nume}</h3>
+            <h3>{tipo(x.nume)}</h3>
             <p>
               <T>{x.text}</T>
             </p>
