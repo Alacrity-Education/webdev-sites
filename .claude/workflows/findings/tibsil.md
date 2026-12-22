@@ -12,7 +12,8 @@ The original has no dropdowns: a top bar and a grid "Produsele noastre" under it
 | Promoții | `/promotii` |
 | Modele case 3D | `/modele-case-3d` |
 | Avantaje | Avantaje > `/avantaje` |
-| Contact | button `/contact`; the form stays on the official site |
+| Contact | button `/contact`; both official forms (contact, house offer) are linked |
+| Ofertă de preț (box beside the pages) | linked from `/contact` and step 3 of `/cum-comandati` |
 | Produsele noastre (10 items) | "Produse" dropdown, same order and labels; Mansarde is a section of `/alte-produse` |
 | De ce o casă din lemn? | `/avantaje#de-ce`, with a link to the full text |
 | Cum puteți? | Avantaje > `/cum-comandati` |

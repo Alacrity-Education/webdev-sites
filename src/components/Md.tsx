@@ -6,8 +6,8 @@ import type { Action, Lang } from '@/types'
 /** Text from the content files: **bold** and [link](address). Nothing else. */
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
-/** Browsers break "într-o" and "Ioan-ul" after the hyphen; a word joiner keeps short pairs together. */
-export const joined = (s: string) => s.replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+/** Browsers break "într-o" and "Ioan-ul", "22-én" and "34-90" after the hyphen; a word joiner keeps short pairs together. */
+export const joined = (s: string) => s.replace(/((?:\p{L}|\p{N}){1,4})-(?=\p{L}{1,3}(?!\p{L})|\p{N})/gu, '$1-\u2060')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; lang: Lang; className?: string; children: React.ReactNode }> = ({ href, lang, className, children }) =>

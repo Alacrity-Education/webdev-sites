@@ -2,10 +2,11 @@ import React from 'react'
 import { A } from '@/components/Md'
 import { getCompany } from '@/data/site'
 import { t } from '@/strings'
+import type { Action } from '@/types'
 import { tel } from '@/utilities/siteMetadata'
 import { Section, type SectionProps } from './Section'
 
-export const Contact = async ({ form, formNote, ...section }: SectionProps & { form: { label: string; href: string }; formNote: string }) => {
+export const Contact = async ({ offer, form, formNote, ...section }: SectionProps & { offer: Action; form: Action; formNote: string }) => {
   const { lang } = section
   const s = t(lang)
   const c = await getCompany()
@@ -26,6 +27,11 @@ export const Contact = async ({ form, formNote, ...section }: SectionProps & { f
             </a>
           </p>
           <p>{formNote}</p>
+          <p>
+            <A href={offer.href} lang={lang}>
+              {offer.label}
+            </A>
+          </p>
           <p>
             <A href={form.href} lang={lang}>
               {form.label}
