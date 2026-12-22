@@ -178,8 +178,7 @@ p, li, dd { text-wrap: pretty; overflow-wrap: break-word; }
   .page-main { grid-column: 2; }
   .page-body:not(:has(.aside)) .page-main { grid-column: 1 / -1; }
 }
-.page-404 { padding-block: 4rem 5rem; }
-.page-404 h1 { margin-bottom: 0.75rem; }
+.page-404 { padding-block: clamp(2rem, 1.5rem + 2vw, 3.25rem) 4rem; }
 .page-404 .buttons { margin-top: 1.75rem; }
 
 .part > h2 { margin-bottom: 0.9rem; font-size: clamp(1.4375rem, 1.3rem + 0.5vw, 1.75rem); }

@@ -17,13 +17,11 @@ export default function GlobalNotFound() {
   return (
     <Shell>
       <main id="continut">
-        <div className="page-head">
-          <div className="wrap">
+        <div className="wrap page-404">
+          <div className="page-head">
             <h1>Pagina nu a fost găsită</h1>
             <p className="lead">Adresa nu există sau s-a schimbat (eroarea 404).</p>
           </div>
-        </div>
-        <div className="wrap page-404">
           <Buttons
             links={[
               { label: 'Pagina principală', href: '/' },
