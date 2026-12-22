@@ -296,6 +296,22 @@ main {
   }
 }
 
+@media (max-width: 22rem) {
+  .brand {
+    font-size: 0.95rem;
+    gap: 0.4rem;
+  }
+  .brand img {
+    height: 2rem;
+  }
+  .header-row {
+    gap: 0.5rem;
+  }
+  .menu-button {
+    min-width: 4.75rem;
+  }
+}
+
 /* Hero: the foyer, with the stair's balustrade as the edge of the page */
 .hero-photo {
   position: relative;
