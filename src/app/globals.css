@@ -77,7 +77,8 @@ a:hover { text-decoration-thickness: 2px; }
 .hero .button-line { border-color: #fff; background: transparent; color: #fff; }
 .hero .button:hover { border-color: var(--tint); background: var(--tint); color: var(--brand-dark); }
 .hero :focus-visible { outline-color: #fff; }
-@media (min-width: 56rem) {
+/* Beside the text only where the photo keeps the inn, the bridge and the lake */
+@media (min-width: 1100px) {
   .hero { display: grid; grid-template-columns: minmax(0, min(56%, 60rem)) minmax(0, 1fr); }
   .hero-photo { position: relative; aspect-ratio: auto; min-height: min(29.5vw, 31.5rem); }
   .hero-photo img { position: absolute; inset: 0; }
@@ -96,7 +97,8 @@ a:hover { text-decoration-thickness: 2px; }
 h2 + .intro { margin-top: 0.75rem; }
 .section .wrap > h2:first-child { margin-bottom: 1.75rem; }
 
-/* The inn's photos are 480 px wide: no column shows them much larger. */
+/* The inn's photos are 480 px wide: no column shows them much larger, also when it is alone on a tablet. */
+:is(.split, .pair-item) > .picture { max-width: 32rem; margin-inline: auto; }
 .split { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem clamp(2rem, 5vw, 4.5rem); align-items: center; }
 .split-text > * + * { margin-top: 1rem; }
 .split-text > .buttons { margin-top: 1.75rem; }
