@@ -28,7 +28,7 @@ p { text-wrap: pretty; }
 .site-footer :focus-visible { outline-color: #fff; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-.wrap { width: min(100% - 2 * var(--gutter), 74rem); margin-inline: auto; }
+.wrap { width: min(100% - 2 * var(--gutter), 80rem); margin-inline: auto; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip { position: absolute; left: 1rem; top: -5rem; z-index: 90; background: #fff; padding: .75rem 1rem; }
 .skip:focus { top: 1rem; }
@@ -90,7 +90,7 @@ p { text-wrap: pretty; }
 .find .week [data-today] { background: none; }
 .find p:last-child { margin-top: .75rem; }
 @media (min-width: 36rem) { .find { grid-template-columns: 211px minmax(0, 1fr); } }
-@media (min-width: 66rem) { .hero > .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 33rem); } }
+@media (min-width: 66rem) { .hero > .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 35rem); } }
 
 .page-head { padding-block: clamp(2rem, 4.5vw, 3.5rem) clamp(1.5rem, 3vw, 2.25rem); }
 .page-head .lead { max-width: 44rem; margin-top: .875rem; }

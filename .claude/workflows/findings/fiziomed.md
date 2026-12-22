@@ -36,7 +36,7 @@ The original menu is flat, so this one is too, in the same order. The front page
 
 ## For the next site
 
-- A clinic that publishes little needs few blocks. The model's blocks for results, staff, equipment, accreditation, preparation and test search, and the conditions in `src/data/site.ts`, were removed here.
+- This site needs few blocks. The model's blocks for results, staff, equipment, accreditation, preparation and test search, and the conditions in `src/data/site.ts`, were removed here.
 - `Hero` has a card with a small photo at its own size, the address and the hours (`.find` in `globals.css`). It suits any organisation whose only photo is small.
 - The name is live text, not a picture, because the organisation has no logo file.
 - Six short menu items and a phone number fit in one bar from 1320 px. Check 320 px too: the phone icon, the menu button and a two-line name were 5 px too wide.
