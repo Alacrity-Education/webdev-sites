@@ -20,7 +20,7 @@ const VIEWS = {
 } satisfies Record<string, { label: string; box: Box }>
 export type View = keyof typeof VIEWS
 
-/** [name, x, y, shown on phones in the whole-park view] */
+/** [name, x, y, shown on phones] */
 const PLACES: [string, number, number, boolean?][] = [
   ['Comana', 1985, 805, true],
   ['Vlad Țepeș', 1850, 1270, true],
@@ -40,6 +40,8 @@ const PLACES: [string, number, number, boolean?][] = [
   ['Pietrele', 1756, 2015, true],
   ['Zboiu', 3283, 1280],
 ]
+/** No room for these on phones while the whole park is shown. */
+const CROWDED = ['Balta Comana', 'Mihai Bravu']
 /** Fully protected areas, as named in the visiting strategy. */
 const AREAS: [string, number, number, boolean?][] = [
   ['Balta Comana', 1500, 830, true],
@@ -70,7 +72,14 @@ export const ParkMap: React.FC<{
       const pos = at(px, py)
       return (
         pos && (
-          <span className={kind} data-minor={!main || undefined} key={label} style={pos}>
+          <span
+            className={kind}
+            data-crowded={(current === 'parc' && CROWDED.includes(label)) || undefined}
+            data-edge={px < x + w * 0.08 ? 'start' : px > x + w * 0.92 ? 'end' : undefined}
+            data-minor={!main || undefined}
+            key={label}
+            style={pos}
+          >
             {label}
           </span>
         )

@@ -962,13 +962,22 @@ address {
     grid-template-columns: 1fr;
   }
   .facts.big {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 1.25rem 2rem;
   }
   .map-names span {
     font-size: 0.8125rem;
   }
-  .map-names [data-minor] {
+  .map-names [data-minor],
+  .map-names [data-crowded] {
     display: none;
+  }
+  .map-names [data-edge='start'] {
+    translate: -20% -50%;
+  }
+  .map-names [data-edge='end'] {
+    translate: -85% -50%;
   }
   .map-mark svg {
     width: 20px;

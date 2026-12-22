@@ -49,6 +49,8 @@ Official website: https://comanaparc.wixsite.com/parc-comana (Romanian only). Re
 - Wix photos: `<file>/v1/fill/w_1600,h_1067,al_c,q_80/name.jpg` gives a resized, centre-cropped copy, so large originals can still be linked. A wider ratio also cuts off a printed date.
 - `static.wixstatic.com` and `filesusr.com` have no `robots.txt`; they answer 403 for every address that does not exist, while real files load normally.
 - The park publishes its boundary and zones as shapefiles (Stereo 70). `ogr2ogr -skipfailures`, a Douglas-Peucker simplification and one small SVG in `public/harta/` gave a clean map without any map service.
+- Names on a map this wide do not all fit at 375 px: `ParkMap.tsx` hides the crowded ones in the whole-park view and moves the ones at the edges inwards. Check every view of a map at phone width.
+- The three bicycle leaflets are not linked; their facts are on `/tururi-ghidate`.
 - The trails were traced from the tourist map in the visiting strategy, after fitting that map to the published boundary (median error about 20 m). The published GPX of one trail and the published lengths of the others agree with the result.
 - Place names on the map are HTML placed in percentages over the SVG, so they keep their size on phones and when the view changes.
 - `thead { position: absolute }` made the page wider than a 320 px screen. `display: none` with labels in the cells does not.
