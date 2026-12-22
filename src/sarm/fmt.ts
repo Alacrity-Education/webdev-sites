@@ -2,6 +2,7 @@
 export const fmt = (t: string) =>
   t
     .replace(/(\d)–(?=\d)/g, '$1⁠–⁠')
+    .replace(/(?<!\p{L})a (\d+)-(?=a(?!\p{L}))/gu, 'a $1⁠-⁠') // a 33-a
     .replace(/(\p{L})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1⁠-⁠')
     .replace(/((?:^|[^\p{L}])(?:într|dintr|printr|s|l|i|ne|v))-(?=\p{L})/giu, '$1⁠-⁠')
     .replace(
