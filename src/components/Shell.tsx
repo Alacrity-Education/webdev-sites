@@ -44,7 +44,7 @@ export async function Shell({ children }: { children: ReactNode }) {
         <div className="wrap footer-end">
           <p><Ext href={PRIVACY}>Politica de confidențialitate</Ext></p>
           <p>
-            Propunere de redesign realizată de Alacrity. Site neoficial; site-ul oficial: <a href={OFFICIAL}>luceafarul-theatre.ro</a>
+            Propunere de redesign realizată de Alacrity. Site neoficial; site-ul oficial: <a className="nowrap" href={OFFICIAL}>luceafarul-theatre.ro</a>
           </p>
         </div>
       </footer>

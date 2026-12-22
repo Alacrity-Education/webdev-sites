@@ -28,7 +28,7 @@ Source: https://luceafarul-theatre.ro, read on 22 December 2026. Romanian only.
 ## Where official pages differ, and what is used
 
 - Ticket office, Sunday: `/bilete-cu-locuri...` (October 2026) says 9-18:30, `/contact` (October 2025) says 10-13 and 16-19. Used 9-18:30.
-- Ținutul mofturilor: 50 minutes in the header and the festival programme, 60 at the end of its page. Used 50.
+- Ținutul mofturilor: 60 minutes on the show page (2 October 2026), 50 in the earlier festival programme. Used 60; the festival programme on `/fitpti/2026` keeps its own text.
 - Hansel și Gretel: 4+ in the summary, "over 3" in the text. Used 4+.
 - Casa copiilor imaginari is 1 h 30 min.
 - Crăiasa Zăpezii: age 4+ comes from the article of 30 November 2026, the hall from the programme.
@@ -50,3 +50,7 @@ Source: https://luceafarul-theatre.ro, read on 22 December 2026. Romanian only.
 - `crawl.mjs` asks for linked photos three at a time. With 200 photos on one site, run a copy that takes one per second.
 - Fixed ports such as 4871 are often taken by another site: check the page title first.
 - Photos with children among the audience were left out (one gallery photo, and the main photo of Miko was replaced with one of the actress).
+- `getShows()` returns new objects on each call. Compare shows by `slug`, not with `===`: a show was listed among its own "other shows".
+- Pages outside a menu group's addresses (`/spectacole/...`) need `section` on that group in `links.ts`, or the menu marks nothing as current.
+- A web address written out in an article is wider than a phone. Give running text `overflow-wrap: anywhere` and check articles too, not only the main pages.
+- Checked on 22 December 2026 against the official pages: programme, prices, ages, durations, casts, team and festival programme.

@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 
 import { formatDate } from '@/site/dates'
 import type { Photo as PhotoData } from '@/site/data'
+import { glue } from '@/site/glue'
 
 /** A photo linked from the theatre's own website. */
 export const Photo = ({ photo, eager, className, alt }: { photo: PhotoData; eager?: boolean; className?: string; alt?: string }) => (
@@ -19,7 +20,7 @@ export const Photo = ({ photo, eager, className, alt }: { photo: PhotoData; eage
 
 export const Ext = ({ href, children, className }: { href: string; children: ReactNode; className?: string }) => (
   <a href={href} className={className} rel="noopener">
-    {children}
+    {typeof children === 'string' ? glue(children) : children}
     <span aria-hidden="true">{'\u00a0'}↗</span>
     <span className="sr"> (pe alt site)</span>
   </a>
@@ -39,7 +40,7 @@ export const PageHead = ({ title, lead, up }: { title: string; lead?: ReactNode;
     <div className="wrap">
       {up && <p className="up"><a href={up.href}>‹ {up.label}</a></p>}
       <h1>{title}</h1>
-      {lead && <p className="lead">{lead}</p>}
+      {lead && <p className="lead">{typeof lead === 'string' ? glue(lead) : lead}</p>}
     </div>
   </div>
 )

@@ -13,7 +13,7 @@ export default async function Page() {
   const checked = formatDate(p.checked)
   return (
     <>
-      <PageHead title="Program" lead="Prețul afișat este cel pentru adulți; școlarii plătesc 12 lei, iar la premiere 12,50 lei." />
+      <PageHead title="Program" lead="Biletul costă 48 lei pentru adulți și 12 lei pentru școlari, iar la premiere 50 lei și 12,50 lei." />
       <div className="wrap section">
         <Programme rows={toRows(p.events, shows)} built={buildTime()} checked={checked} />
         <p className="after">

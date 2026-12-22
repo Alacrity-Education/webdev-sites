@@ -10,7 +10,7 @@ import { usePathname } from 'next/navigation'
  */
 export type MenuLink = { label: string; href: string; external?: boolean }
 export type MenuGroup = { label: string; children: MenuLink[] }
-export type MenuItem = { label: string; href?: string; external?: boolean; children?: (MenuLink | MenuGroup)[] }
+export type MenuItem = { label: string; href?: string; external?: boolean; /** Another address whose pages belong to this item. */ section?: string; children?: (MenuLink | MenuGroup)[] }
 type Strings = { nav: string; open: string; close: string; external: string }
 
 const clean = (p: string) => p.replace(/[?#].*$/, '').replace(/\/$/, '') || '/'
@@ -111,7 +111,7 @@ export function SiteMenu({
   }
   const all = (item: MenuItem) => [...links(item), ...(item.href ? [item as MenuLink] : [])]
   const whole = items.some((i) => all(i).some((l) => at(l) && !l.href.includes('#')))
-  const inside = (item: MenuItem) => all(item).some((l) => at(l) && !(whole && l.href.includes('#')))
+  const inside = (item: MenuItem) => (item.section && path.startsWith(item.section)) || all(item).some((l) => at(l) && !(whole && l.href.includes('#')))
 
   return (
     <nav

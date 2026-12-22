@@ -20,11 +20,12 @@ export async function generateMetadata(props: Props) {
 }
 
 export default async function Page(props: Props) {
-  const s = await find(props)
   const shows = await getShows()
+  const { slug } = await props.params
+  const at = shows.findIndex((x) => x.slug === slug)
+  const s = shows[at]!
   const dates = (await getProgramme()).events.filter((e) => e.show === s.slug)
   const cat = CATEGORIES[s.category]
-  const at = shows.indexOf(s)
   const same = shows.filter((x) => x.category === s.category && x !== s)
   // The next three titles of the same kind, going round.
   const after = [...same.filter((x) => shows.indexOf(x) > at), ...same].slice(0, 3)

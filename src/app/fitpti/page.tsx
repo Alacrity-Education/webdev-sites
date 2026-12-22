@@ -30,7 +30,7 @@ export default async function Page() {
         <div className="wrap section">
           <h2>Toate edițiile</h2>
           <div className="table-wrap">
-            <table>
+            <table className="editions">
               <thead><tr><th scope="col">Ediția</th><th scope="col">Tema</th><th scope="col">Data</th><th scope="col">Program</th></tr></thead>
               <tbody>
                 {editions.map((e) => (

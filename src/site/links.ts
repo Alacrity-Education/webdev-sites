@@ -35,6 +35,7 @@ export const menu = (editions: Edition[]): MenuItem[] => [
   },
   {
     label: 'Repertoriu',
+    section: '/spectacole/',
     children: [
       { label: 'Tot repertoriul', href: '/repertoriu' },
       { label: 'Pentru copii, sala mare', href: '/repertoriu/sala-mare' },

@@ -9,7 +9,7 @@ import { buildTime } from '@/site/time'
 export const metadata = page('Spectacole pentru copii și tineret', `${FULL_NAME}: programul spectacolelor, repertoriul, bilete și Festivalul Internațional de Teatru pentru Publicul Tânăr.`)
 
 const DOORS: [Category, string, string][] = [
-  ['sala-mare', 'taramul-fermecat', 'Povești cu decoruri mari, muzică și dans'],
+  ['sala-mare', 'taramul-fermecat', 'Povești și basme pentru copii și familii'],
   ['sala-mica', 'degetica', 'Păpuși și marionete, aproape de public'],
   ['tineret', 'orasul', 'Teatru pentru liceeni și adulți tineri'],
 ]
