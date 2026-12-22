@@ -35,8 +35,13 @@ export default function Page() {
               <p>Filmul documentar la rezoluție mai bună: istoria colecției, o incursiune în subteran și expozițiile din Europa. În română și engleză. Editura Eurotip.</p>
               <p>20 lei în 2013</p>
             </article>
+            <article>
+              <h3>Revista „Patrimoniul natural”</h3>
+              <p>Editată de muzeu pentru simpozionul cu același nume. Primul număr a apărut în 2023, iar până în martie 2025 au apărut două.</p>
+              <p><Ext href="https://www.muzeuminbm.ro/wp-content/uploads/2018/11/Raport-de-activitate-MusMin-2022-2025.pdf">Raportul de activitate 2022–2025 (PDF)</Ext></p>
+            </article>
           </div>
-          <Missing>Prețurile actuale și lista publicațiilor de după 2013.</Missing>
+          <Missing>Prețurile actuale și lista completă a publicațiilor de după 2013.</Missing>
           <p className="muted source">Sursa: <Ext href="https://www.muzeuminbm.ro/media/publicatii/">Publicații</Ext></p>
         </div>
       </section>

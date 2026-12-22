@@ -47,7 +47,7 @@ export default async function Page() {
         </div>
         <div>
           <h2>Acces și grupuri</h2>
-          <p>Muzeul are rampă de acces, platformă elevatoare și toaletă pentru persoanele cu dizabilități. În expoziții sunt panouri explicative bilingve.</p>
+          <p>Muzeul are rampă de acces, platformă elevatoare și toaletă pentru persoanele cu dizabilități. În expoziții sunt panouri explicative bilingve. <Ext href="https://www.muzeuminbm.ro/wp-content/uploads/2018/11/Raport-de-activitate-MusMin-2022-2025.pdf">Raportul muzeului, 2025 (PDF)</Ext></p>
           <p>Pentru ghidaj și vizite de grup, sunați la {PHONES.map((p, i) => <span key={p}>{i ? ' sau ' : ''}<a href={tel(p)}>{p}</a></span>)} ori scrieți la <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. Pentru școli, vedeți și <a href="/educatie">programele educaționale</a>.</p>
           <Missing>
             <ul>

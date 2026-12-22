@@ -170,7 +170,7 @@ caption { text-align: left; font-weight: 700; font-size: 1.1875rem; color: var(-
 .bars + .missing { margin-top: 2rem; }
 
 .events { margin-top: 1.5rem; }
-.event { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0 1.1rem; padding-block: 1.35rem; border-top: 1px solid var(--line); }
+.event { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0 1.1rem; padding-block: 1.35rem; border-top: 1px solid var(--line); }
 .event:last-child { border-bottom: 1px solid var(--line); }
 .event-photo { aspect-ratio: 4 / 3; overflow: hidden; background: var(--tint); }
 .event-photo img { width: 100%; height: 100%; object-fit: cover; }

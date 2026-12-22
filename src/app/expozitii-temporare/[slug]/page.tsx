@@ -49,7 +49,7 @@ export default async function Page({ params }: Props) {
       {slug === 'la-sediu' && (
         <section className="section wrap">
           <h2>Deschise în octombrie 2026</h2>
-          <p>Muzeul a anunțat aceste patru expoziții la 28 octombrie 2026.</p>
+          <p>Muzeul le-a numit pe toate patru într-un anunț din 28 octombrie 2026. Sunați înainte de vizită, ca să aflați care sunt încă deschise.</p>
           <div className="shows-now">
             {t.current.map((s) => (
               <article key={s.title}>
@@ -59,7 +59,7 @@ export default async function Page({ params }: Props) {
               </article>
             ))}
           </div>
-          <Missing>Până când rămâne deschisă fiecare expoziție. Datele de închidere nu sunt publicate.</Missing>
+          <Missing>Până când rămâne deschisă fiecare expoziție. Singura dată publicată, 10 august 2026 pentru fluturi, a trecut, iar expoziția era deschisă și în octombrie.</Missing>
         </section>
       )}
       <section className={slug === 'la-sediu' ? 'section band' : 'section'}>

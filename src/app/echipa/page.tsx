@@ -1,4 +1,4 @@
-import { Ext, PageHead } from '@/components/Parts'
+import { Ext, Missing, PageHead } from '@/components/Parts'
 import { getTeam } from '@/site/data'
 import { COUNCIL, pageMeta } from '@/site/meta'
 
@@ -11,9 +11,10 @@ export default async function Page() {
       <PageHead title="Echipa" up={{ label: 'Contact', href: '/contact' }} />
       <section className="section wrap split">
         <div>
-          <h2>Oamenii muzeului</h2>
+          <h2>Oamenii muzeului, în ianuarie 2023</h2>
           <dl className="facts team">{items.map(([n, r]) => <div key={n}><dt>{n}</dt><dd>{r}</dd></div>)}</dl>
-          <p className="muted source">Sursa: <Ext href={source}>Echipa</Ext>, pagină actualizată în ianuarie 2023</p>
+          <p className="muted source">Sursa: <Ext href={source}>Echipa</Ext>, pagină actualizată la 10 ianuarie 2023. Anunțurile din 2026 o numesc și pe Teodora Ruskal, muzeograf.</p>
+          <Missing>Lista de astăzi a echipei.</Missing>
         </div>
         <div className="prose">
           <h2>Cum este organizat</h2>

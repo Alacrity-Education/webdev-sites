@@ -18,7 +18,7 @@ export default async function Home() {
       <section className="hero">
         <div className="hero-text">
           <h1>Muzeul florilor de mină</h1>
-          <p className="lead">Peste 1.000 de cristale, minereuri, roci și fosile din minele din jurul Băii Mari, în expoziția permanentă.</p>
+          <p className="lead">Peste 1.000 de cristale, minereuri, roci și fosile din zona Baia Mare și din nord-vestul României, în expoziția permanentă.</p>
           <Today hours={visit.hours} />
           <p className="actions">
             <a className="btn" href="/program-si-tarife">Program și tarife</a>
@@ -80,14 +80,14 @@ export default async function Home() {
         <h2>Evenimente recente</h2>
         <p className="muted">La {CHECKED}, pe site-ul muzeului nu era anunțat niciun eveniment viitor.</p>
         <div className="events">{events.slice(0, 4).map((e) => <EventRow key={e.id} e={e} />)}</div>
-        <p className="actions"><a className="btn btn-line" href="/evenimente">Toate evenimentele din 2026</a></p>
+        <p className="actions"><a className="btn btn-line" href="/evenimente">Mai multe evenimente din 2026</a></p>
       </section>
 
       <section className="section band">
         <div className="wrap split">
           <div>
             <h2>Colecțiile muzeului</h2>
-            <p>Muzeul avea 20.394 de piese la 1 ianuarie 2016. Au pornit de la 1.502 eșantioane neinventariate, aflate de mulți ani într-o magazie.</p>
+            <p>În 2021, muzeul avea 20.914 piese, împreună cu colecția didactică. Au pornit de la 1.502 eșantioane neinventariate, aflate de mulți ani într-o magazie.</p>
             <p className="actions"><a className="btn btn-line" href="/colectii">Despre colecții</a></p>
           </div>
           <BarTable

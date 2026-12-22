@@ -43,16 +43,18 @@ The original has eleven groups; four small ones moved into the seven that are le
 
 ## Open placeholders
 
-- Closing dates of the four temporary exhibitions open in October 2026.
-- Total number of pieces today (the latest total found is from 1 January 2016).
+- Closing dates of the four temporary exhibitions open in October 2026. The butterfly exhibition was announced until 10 August 2026 and was still open in October.
+- Total number of pieces today (the latest total found is 20.914, in the 2018–2021 activity report).
+- The team today: the official list is from January 2023, and posts from 2026 name one more curator.
 - Price of an educational lesson: 3 lei on a page from 2015, absent from the 2026 price list.
-- Prices at the stand and whether it sends by post; publications after 2013.
+- Prices at the stand and whether it sends by post; the full list of publications after 2013.
 - Parking and public transport; guided tours for groups of more than 10; hours on the 2027 public holidays.
 - The year of three exhibitions in the official lists.
 
 ## Official pages that disagree
 
-- Collection size: 20.394 pieces on 1 January 2016, and "over 16.000" on an undated page. The first is used, with its date. The four collections add up to it.
+- Collection size: 20.394 pieces on 1 January 2016 (collection page), 20.914 in 2021 with the teaching collection (activity report 2018–2021, page 5), "over 17.000" in a post from July 2026 and "over 16.000" on an undated page. The text gives 2016 and 2021 with their dates; the chart by collection is from 2016, the only split published.
+- "Jubiliară 50": opened in December 2025 in one post, official opening on 16 January 2026 in another. The page gives both.
 - Phone and e-mail: the price and education pages write them differently; the contact page is used.
 - The volcanism ended 7 or 7,1 million years ago, depending on the page. The geology pages keep their own figures; the exhibition page gives none.
 - Age of the Chiuzbaia flora: 6–10 million years on the site of the reserve, 5,5–11 on the collection page. The first is used.
@@ -63,9 +65,10 @@ The original has eleven groups; four small ones moved into the seven that are le
 
 ## For the next site
 
+- Read the activity reports (`pdftotext`), not only the pages: the newest collection total, the accessibility details and the magazine are only there.
 - `/wp-json/wp/v2/posts`, `/pages` and `/media` give the texts, the date each page was last changed and the photo sizes in a few requests.
 - The hero and the photos of the three protected areas are resized copies in `public/images/`. All the other photos are linked.
-- The ticket shop (easy2visit.com) refuses Claude in `robots.txt`. It is only linked, and nobody here has opened it. The 3D models are on a partner's platform (xplor3d.com): they are linked without thumbnails, and the links were not opened one by one.
+- The ticket shop (easy2visit.com) refuses Claude in `robots.txt`. It is only linked, and nobody here has opened it. The 3D models are on a partner's platform (xplor3d.com): they are linked without thumbnails. On 22 December 2026 its `robots.txt` answered with a server error, so the links were not opened: open one by hand before a presentation.
 - Many event photos show pupils. Those events use a photo of the hall instead.
 - The official gallery names its photos by mineral, mine and size: enough for a filter without writing anything new.
 - Pictures: the museum numbers its cases on hexagonal plinths and calls the hexagon its symbol. It is the only motif here.

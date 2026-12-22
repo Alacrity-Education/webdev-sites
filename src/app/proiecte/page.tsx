@@ -15,7 +15,7 @@ export default function Page() {
           </article>
           <article>
             <h2><Ext href="https://www.muzeuminbm.ro/category/afcn/">Minerale românești – contributor la patrimoniul cultural european</Ext></h2>
-            <p>În 2019, muzeul a adunat pentru prima dată într-o expoziție itinerantă mineralele descrise prima oară în România. Vernisajul a avut loc la 28 mai 2019, la Baia Mare. Expoziția a fost gândită să ajungă apoi la București și Cluj-Napoca.</p>
+            <p>În 2019, muzeul a adunat pentru prima dată într-o expoziție itinerantă mineralele descrise prima oară în România. Vernisajul a avut loc la 28 mai 2019, la Baia Mare. Sub numele „Zestrea minerală a României”, expoziția a avut 19 vernisaje în țară, ultimul la București, la 13 iunie 2024. <Ext href="https://www.muzeuminbm.ro/2024/06/longevitatea-unui-proiect-de-succes-zestrea-minerala-a-romaniei/">Anunțul muzeului</Ext></p>
           </article>
           <article>
             <h2><Ext href="https://www.muzeuminbm.ro/category/afcn/">Percepții senzoriale inedite – fascinația cristalelor</Ext></h2>
