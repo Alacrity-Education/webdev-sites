@@ -3,8 +3,9 @@ import React, { useEffect, useRef, useState } from 'react'
 import type { Media } from '@/types'
 import { Picture } from './Picture'
 
-/** A grid of photos. Each opens full size in a dialog with previous and next; without JavaScript it is a plain link. */
-export const Photos: React.FC<{ images: Media[]; email: string }> = ({ images, email }) => {
+/** A grid of photos. With `email`, the dialog offers to ask about the model.
+ * Each opens full size in a dialog with previous and next; without JavaScript it is a plain link. */
+export const Photos: React.FC<{ images: Media[]; email?: string }> = ({ images, email }) => {
   const [at, setAt] = useState<number | null>(null)
   const dialog = useRef<HTMLDialogElement>(null)
   const open = at !== null
@@ -31,7 +32,7 @@ export const Photos: React.FC<{ images: Media[]; email: string }> = ({ images, e
                 <Picture media={p} />
               </span>
               {p.caption && <span className="photo-caption">{p.caption}</span>}
-              <span className="sr">, vedeți fotografia mare</span>
+              <span className="sr">{p.caption && ', '}vedeți fotografia mare</span>
             </a>
           </li>
         ))}
@@ -58,7 +59,7 @@ export const Photos: React.FC<{ images: Media[]; email: string }> = ({ images, e
                   {at! + 1} din {images.length}
                 </span>
               </p>
-              {m.caption && (
+              {email && m.caption && (
                 <a href={`mailto:${email}?subject=${encodeURIComponent(`Întrebare despre ${m.caption}`)}`}>Întrebați despre acest model</a>
               )}
               <div className="viewer-buttons">

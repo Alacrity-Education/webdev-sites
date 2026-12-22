@@ -34,6 +34,11 @@ Built on 22 December 2026 from https://www.gianimobila.ro (Romanian only).
 - `public/og.jpg` is a cropped copy of the photo "Mobilă living Adoro". No other photo is copied.
 - The white square with coloured neighbours on the first screen comes from the logo.
 
+## Found by the check
+
+- "Deschidem luni" on a Saturday says that Sunday is closed. When some days have no published hours, write "următorul program publicat".
+- The photo viewer offers "Întrebați despre acest model" only in the catalogue, not for photos of the shop.
+
 ## For the next site
 
 - WordPress pages list every size of a photo in `srcset`. Reading them there gives addresses that exist, so files of 4000 px need no copy in git: link the 1536 px one.

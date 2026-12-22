@@ -181,6 +181,7 @@ p { text-wrap: pretty; }
 .ask .actions { margin: 0; }
 
 .placeholder-wrap { padding-bottom: var(--space); }
+.placeholder-wrap + .band:not(.pale) { padding-top: 0; }
 .pale + .placeholder-wrap { padding-top: var(--space); }
 .placeholder { max-width: 60rem; padding: 1rem 1.25rem; border: 2px dashed #a83c0c; }
 .placeholder strong { color: #a83c0c; }

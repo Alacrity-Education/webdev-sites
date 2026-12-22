@@ -10,6 +10,12 @@ const ROWS = [
   { label: 'Duminică', text: 'nepublicat', days: [6] },
 ]
 
+/** "Deschidem luni" would say that the days before it are closed, which the company does not publish. */
+const published = (s: ReturnType<typeof openStatus>) => ({
+  ...s,
+  detail: s.detail.replace(/^deschidem (?!azi|mâine)(.+), la (.+)$/, 'următorul program publicat: $1, de la $2'),
+})
+
 export const ShopHours: React.FC<{ hours: Hours }> = ({ hours }) => {
   const now = useNow()
   const today = now && todayInWeek(now, hours)
@@ -17,7 +23,7 @@ export const ShopHours: React.FC<{ hours: Hours }> = ({ hours }) => {
     ? null
     : weekday(now.ymd) === 6
       ? { open: false, label: 'Duminică', detail: 'sunați înainte de vizită' }
-      : openStatus(now, hours)
+      : published(openStatus(now, hours))
   return (
     <div className="hours">
       <p className="hours-now" data-open={status?.open || undefined}>
