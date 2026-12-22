@@ -1,0 +1,49 @@
+{
+  "id": 10,
+  "slug": "rezultate",
+  "title": "Rezultate",
+  "_status": "published",
+  "hero": {
+    "title": "Rezultate",
+    "lead": "Rezultatele se văd în serviciul online al laboratorului. Medicii și pacienții intră prin aceeași pagină."
+  },
+  "layout": [
+    {
+      "blockType": "results",
+      "audiences": [
+        {
+          "title": "Pentru pacienți",
+          "needs": "Aveți nevoie de CNP și de cod."
+        },
+        {
+          "title": "Pentru medici",
+          "needs": "Aveți nevoie de codul parafei și de parolă."
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Ridicare de la laborator",
+      "items": [
+        {
+          "label": "Program",
+          "text": "Luni–vineri 7:00–10:00, la ambele [adrese](/puncte-de-recoltare). Sâmbăta și duminica este închis."
+        },
+        {
+          "label": "Când sunt gata",
+          "text": "Între 1 și 10 zile lucrătoare, după analiză. Timpul este trecut lângă fiecare în [lista analizelor](/analize)."
+        },
+        {
+          "label": "Telefon",
+          "text": "[{{contact.phone}}](tel:{{contact.tel}})"
+        }
+      ],
+      "source": "Sursa: paginile oficiale [Contact](https://armedicalaborator.ro/?menu=26) și [Analize](https://armedicalaborator.ro/?menu=29), citite la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Rezultate",
+    "description": "Rezultatele analizelor de la Armedica Hunedoara: legătura către serviciul online pentru medici și pacienți și programul de eliberare."
+  }
+}

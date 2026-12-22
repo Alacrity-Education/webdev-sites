@@ -1,0 +1,51 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Centrul de Diagnostic Armedica: laborator de analize medicale și cabinete de specialitate, în Hunedoara."
+  },
+  "layout": [
+    {
+      "blockType": "photo",
+      "title": "Laborator din 2005",
+      "image": {
+        "$ref": "media/2"
+      },
+      "text": [
+        "Laboratorul de pe str. Grădinilor nr. 3A (Lipscani) a fost inaugurat în 2005. A fost conceput și dotat astfel încât să corespundă celor mai exigente cerințe de calitate.",
+        "Asigurăm o gamă largă de analize medicale de laborator, utile în diagnosticarea și monitorizarea diferitelor boli.",
+        "Studiind cererile de analize, conducerea laboratorului a hotărât lărgirea activității: din 2013 avem un punct de recoltare pe B-dul Dacia nr. 2."
+      ]
+    },
+    {
+      "blockType": "photo",
+      "tone": "pale",
+      "title": "Cum lucrăm",
+      "image": {
+        "$ref": "media/3"
+      },
+      "text": [
+        "Ne bazăm pe tehnologie avansată și pe profesionalismul personalului medical. Investim continuu și optimizăm metodele de lucru.",
+        "Suntem interesați în permanență să oferim un preț redus la analizele medicale, dar și siguranța autenticității rezultatelor.",
+        "Sursa: [pagina oficială „Despre noi”](https://armedicalaborator.ro/?menu=24), citită la {{checked}}."
+      ],
+      "actions": [
+        {
+          "label": "Aparatură",
+          "href": "/aparatura"
+        },
+        {
+          "label": "Personal",
+          "href": "/personal"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Despre noi",
+    "description": "Centrul de Diagnostic Armedica din Hunedoara: laborator inaugurat în 2005, punct de recoltare din 2013 și cabinete medicale."
+  }
+}

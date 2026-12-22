@@ -1,0 +1,43 @@
+{
+  "id": 8,
+  "slug": "analize",
+  "title": "Analize medicale uzuale",
+  "_status": "published",
+  "hero": {
+    "title": "Analize medicale uzuale",
+    "lead": "Analizele efectuate în laboratorul nostru, cu timpul de eliberare a rezultatului."
+  },
+  "layout": [
+    {
+      "blockType": "tests"
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Bine de știut",
+      "items": [
+        {
+          "label": "Nu găsiți analiza?",
+          "text": "Orice altă analiză o putem efectua în regim de subcontractare cu laboratoarele Synevo. Sunați la [{{contact.phone}}](tel:{{contact.tel}})."
+        },
+        {
+          "label": "Recoltare la domiciliu",
+          "text": "Faceți programare cu 24 de ore înainte de ziua recoltării."
+        },
+        {
+          "label": "Decontare prin casa de asigurări",
+          "text": "[Lista analizelor decontate și condițiile, PDF din 2018](https://armedicalaborator.ro/userfiles/norme.pdf). Sunt normele naționale publicate atunci; tarifele din document nu sunt prețurile laboratorului."
+        }
+      ],
+      "source": "Sursa: [pagina oficială cu analize](https://armedicalaborator.ro/?menu=29), citită la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "ce analize sunt decontate acum prin casa de asigurări și cu ce acte veniți."
+    }
+  ],
+  "meta": {
+    "title": "Analize medicale uzuale",
+    "description": "Lista celor 87 de analize uzuale de la Armedica Hunedoara, cu timpul de eliberare: hematologie, biochimie, imunologie, microbiologie, citologie."
+  }
+}
