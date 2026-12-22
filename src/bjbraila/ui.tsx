@@ -20,8 +20,7 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
       {isExternal(href) && (
         <>
           <span aria-hidden="true" className="ext">
-            {' '}
-            ↗
+            {'\u00a0'}↗
           </span>
           <span className="sr-only"> (pe alt site)</span>
         </>

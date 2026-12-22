@@ -462,7 +462,8 @@ export function Covers(p: {
   title?: string
   intro?: string
   id?: string
-  items: { title: string; text?: string; href?: string; image: Img }[]
+  /** Without `image` the title stands on a plain tile. */
+  items: { title: string; text?: string; href?: string; image?: Img }[]
   links?: LinkItem[]
 }) {
   return (
@@ -479,7 +480,11 @@ export function Covers(p: {
           return (
             <li key={i.title + (i.text ?? '')}>
               <div>
-                <Photo decorative img={i.image} sizes="13rem" />
+                {i.image ? (
+                  <Photo decorative img={i.image} sizes="13rem" />
+                ) : (
+                  <b aria-hidden="true">{i.title}</b>
+                )}
               </div>
               {i.href ? (
                 <a href={i.href} rel="noopener">

@@ -633,9 +633,8 @@ main > .wrap > .small {
   color: var(--ink);
 }
 .placeholder {
+  display: inline-block;
   padding: 0.05rem 0.4rem;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
 }
 .todo {
   max-width: 52rem;
@@ -865,12 +864,21 @@ main > .wrap > .small {
   align-items: flex-end;
   margin-bottom: 0.75rem;
 }
-.covers img {
+.covers img,
+.covers b {
   width: 100%;
   max-width: 13rem;
   aspect-ratio: 5 / 7;
   border: 1px solid var(--line);
   object-fit: cover;
+}
+.covers b {
+  display: flex;
+  align-items: flex-end;
+  padding: 1rem;
+  background: var(--brand);
+  color: var(--white);
+  font-size: 1.25rem;
 }
 .covers li {
   position: relative;
