@@ -1,0 +1,129 @@
+{
+  "id": 4,
+  "slug": "servicii",
+  "title": "Servicii",
+  "head": {
+    "title": "Servicii",
+    "lead": "Citești pe loc, lucrezi la calculator, primești ajutor la raft. Cele mai multe servicii sunt gratuite."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "sala",
+      "title": "Sala de lectură",
+      "body": [
+        "Este deschisă tuturor celor cu permis, oriunde ar locui.",
+        "Ceri câte 4 publicații o dată, de câte ori ai nevoie. Ultimele cereri se primesc la 15:30.",
+        "Aici rămân lucrările care nu se împrumută: enciclopedii, dicționare, albume de artă, monografii, hărți, atlase, reviste, ziare și colecțiile speciale."
+      ],
+      "image": {
+        "$ref": "media/30"
+      },
+      "caption": "Revistele elevilor din Jibou, ianuarie 2020"
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "id": "calculatoare",
+      "title": "Calculatoare și internet",
+      "items": [
+        {
+          "title": "Calculatoarele bibliotecii",
+          "body": [
+            "Sunt gratuite, cu permis, în sala de lectură. Le poți folosi cel mult 3 ore pe zi: internet, CD-uri și DVD-uri, redactare de texte.",
+            "Jocurile sunt limitate la 30 de minute."
+          ]
+        },
+        {
+          "title": "Wi-Fi",
+          "body": [
+            "Pe laptopul tău, fără limită de timp."
+          ]
+        },
+        {
+          "title": "Copii și elevi",
+          "body": [
+            "Copiii sub 8 ani vin cu un părinte sau cu tutorele. Elevii folosesc calculatoarele numai în afara orelor de curs."
+          ]
+        },
+        {
+          "title": "Bine de știut",
+          "body": [
+            "Accesul la internet este monitorizat. Salvează-ți munca pe stick, pe CD sau trimite-o prin e-mail: nu rămâne în calculator."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "gratuit",
+      "title": "Ce este gratuit",
+      "body": [
+        {
+          "list": [
+            "permisul de intrare;",
+            "consultarea publicațiilor în sala de lectură;",
+            "împrumutul acasă și prelungirea lui;",
+            "împrumutul interbibliotecar;",
+            "rezervarea titlurilor;",
+            "accesul la internet;",
+            "trimiterea de documente electronice, la cerere, până la 20 de pagini;",
+            "ajutorul bibliotecarului la raft, în catalog și în bazele de date;",
+            "expozițiile, serile literare, dezbaterile, lansările și prezentările de carte;",
+            "activitățile educative și recreative, cursurile de formare;",
+            "împrumutul acasă pentru persoanele cu nevoi speciale."
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Servicii cu plată: tarife",
+          "href": "/tarife"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "tone": "tint",
+      "id": "reguli",
+      "title": "Reguli",
+      "items": [
+        {
+          "key": "Copii",
+          "text": "Până la 6 ani, numai însoțiți de un adult, care răspunde de ei pe toată durata vizitei."
+        },
+        {
+          "key": "La raft",
+          "text": "Gențile, sacoșele și paltoanele rămân la garderobă. Cărțile consultate le așază la loc bibliotecarul."
+        },
+        {
+          "key": "Liniște",
+          "text": "Telefonul pe silențios. Fără mâncare, alcool, fumat, animale, role, trotinete sau biciclete."
+        },
+        {
+          "key": "Copii după documente",
+          "text": "Cel mult 50 de pagini dintr-un document. Nu se copiază cărți întregi, albume de artă, exemplare unice sau ediții de lux."
+        },
+        {
+          "key": "Fotografii după documente",
+          "text": "Poți fotografia lucrări de referință, exemplare unice sau partituri vechi, dacă nu le deteriorezi și respecți dreptul de autor."
+        },
+        {
+          "key": "Filmare și fotografiere în sală",
+          "text": "Numai cu acordul Consiliului Local Jibou, pe baza unei cereri scrise."
+        }
+      ],
+      "links": [
+        {
+          "label": "Regulamente și documente",
+          "href": "/documente"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Servicii",
+    "description": "Sala de lectură, calculatoarele, internetul și serviciile gratuite ale Bibliotecii Orășenești Jibou."
+  },
+  "_status": "published"
+}

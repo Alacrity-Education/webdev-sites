@@ -1,107 +1,60 @@
 {
-  "id": 21,
-  "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "id": 11,
+  "slug": "contact",
+  "title": "Program și contact",
+  "head": {
+    "title": "Program și contact",
+    "lead": "De luni până vineri, între 8:00 și 16:00, pe strada Firizei nr. 4."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "contact"
+    },
+    {
+      "blockType": "rows",
+      "tone": "tint",
+      "title": "Înainte să vii",
+      "items": [
+        {
+          "key": "15:30",
+          "text": "Ultimele cereri pentru sala de lectură."
+        },
+        {
+          "key": "15:45",
+          "text": "Ultimele înscrieri și ultimele cereri de împrumut acasă."
+        },
+        {
+          "key": "Schimbări",
+          "text": "Programul se poate modifica la inventar sau în concedii. Orice schimbare se afișează la sediu cu o zi înainte."
+        },
+        {
+          "key": "Sărbători legale",
+          "text": "Aici sunt socotite zile închise. Biblioteca nu a publicat un program separat de sărbători."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Primăria Jibou",
+      "body": [
+        "Biblioteca funcționează în subordinea Consiliului Local. Până la completarea contactului propriu, poți scrie sau suna la registratura primăriei:",
+        {
+          "list": [
+            "Telefon: [0260 644 713](tel:+40260644713)",
+            "E-mail: [registratura@primariajibou.ro](mailto:registratura@primariajibou.ro)"
+          ]
+        },
+        "Acestea sunt datele primăriei, nu ale bibliotecii."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "etajul și intrarea în clădirea C1, accesul pentru persoanele cu dizabilități și o fotografie a intrării."
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
+    "title": "Program și contact",
+    "description": "Programul, adresa și datele de contact ale Bibliotecii Orășenești Jibou."
   },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
   "_status": "published"
 }

@@ -1,15 +1,12 @@
 /**
  * The site's content, read from the JSON files in content/.
  *
- * Same calls as Payload's client (find, findByID, findGlobal, count), so the
- * components are unchanged from the CMS version of this site. Server only: do
- * not import it from a 'use client' component.
+ * Server only: do not import it from a 'use client' component.
  *
  * Relations are stored as {"$ref": "media/12"} and filled in up to `depth`
- * levels, like Payload does; past that they become the bare id.
+ * levels; past that they become the bare id. A broken one fails the build.
  */
-import type { Config } from '@/payload-types'
-import type { PayloadSDK } from '@payloadcms/sdk'
+import type { Page, Post, Site } from '@/lib/types'
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -121,37 +118,45 @@ const query = ({ collection, where, sort }: FindArgs, r = reader()) => {
   return { docs, r }
 }
 
-export const data = {
-  find: async (args: FindArgs) => {
-    const { docs, r } = query(args)
-    const limit = args.limit ?? 10
-    const page = args.page ?? 1
-    const all = limit === 0 || args.pagination === false
-    const size = limit || docs.length || 1
-    const slice = all
-      ? docs.slice(0, limit || undefined)
-      : docs.slice((page - 1) * size, page * size)
-    const totalPages = all ? 1 : Math.max(1, Math.ceil(docs.length / size))
-    return {
-      docs: slice.map((d) => r.resolve(d, args.depth ?? 2)),
-      totalDocs: docs.length,
-      totalPages,
-      limit: size,
-      page,
-      pagingCounter: (page - 1) * size + 1,
-      hasNextPage: page < totalPages,
-      hasPrevPage: page > 1,
-      nextPage: page < totalPages ? page + 1 : null,
-      prevPage: page > 1 ? page - 1 : null,
-    }
-  },
-  findByID: async (args: { collection: string; id: number | string; depth?: number }) => {
-    const r = reader()
-    const doc = r.all(args.collection).get(String(args.id))
-    if (!doc) throw new Error(`content/${args.collection}: no document with id ${args.id}`)
-    return r.resolve(doc, args.depth ?? 2)
-  },
-  findGlobal: async (args: { slug: string; depth?: number }) =>
-    reader().resolve(readJSON(path.join(ROOT, 'globals', `${args.slug}.json`)), args.depth ?? 2),
-  count: async (args: FindArgs) => ({ totalDocs: query(args).docs.length }),
-} as unknown as PayloadSDK<Config>
+export const getPages = () => query({ collection: 'pages' }).docs as unknown as Page[]
+
+export const getPage = (slug: string): Page | null => {
+  const { docs, r } = query({ collection: 'pages', where: { slug: { equals: slug } } })
+  return docs[0] ? (r.resolve(docs[0], 2) as Page) : null
+}
+
+/** Newest first. */
+export const getPosts = (): Post[] => {
+  const { docs, r } = query({ collection: 'posts', sort: '-publishedAt' })
+  // Same day: the lower id first.
+  return docs
+    .map((d) => r.resolve(d, 2) as Post)
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.id - b.id)
+}
+
+export const getPost = (slug: string): Post | null =>
+  getPosts().find((p) => p.slug === slug) ?? null
+
+/** Throws when an internal link points at a page that does not exist, so the build fails. */
+export const checkHref = (href: string): string => {
+  if (!href.startsWith('/')) return href
+  const path = href.split('#')[0]!
+  const ok =
+    path === '/' ||
+    getPages().some((p) => `/${p.slug}` === path) ||
+    getPosts().some((p) => `/activitati/${p.slug}` === path)
+  if (!ok) throw new Error(`content: the link "${href}" points at a page that does not exist`)
+  return href
+}
+
+const global = <T>(name: string) =>
+  reader().resolve(readJSON(path.join(ROOT, 'globals', `${name}.json`)), 2) as T
+
+export const getSite = () => {
+  const site = global<Site>('site')
+  for (const item of site.nav)
+    for (const child of item.children ?? [])
+      for (const { href } of 'children' in child ? child.children : [child]) checkHref(href)
+  checkHref(site.cta.href)
+  return site
+}

@@ -1,0 +1,35 @@
+import type { Metadata } from 'next'
+import { Figtree } from 'next/font/google'
+import React from 'react'
+
+import { Footer } from '@/components/Footer'
+import { Header } from '@/components/Header'
+import { SITE_URL } from '@/lib/meta'
+import './site-menu.css'
+import './globals.css'
+
+// latin-ext carries ă, ș, ț and the Hungarian ő.
+const sans = Figtree({ subsets: ['latin', 'latin-ext'], variable: '--font-sans', display: 'swap' })
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="ro" className={sans.variable}>
+      <head>
+        <link href="/favicon.ico" rel="icon" sizes="32x32" />
+        <link href="/favicon.svg" rel="icon" type="image/svg+xml" />
+      </head>
+      <body>
+        <a href="#continut" className="skip">Sari la conținut</a>
+        <Header />
+        <main id="continut" tabIndex={-1}>{children}</main>
+        <Footer />
+      </body>
+    </html>
+  )
+}
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  // A prototype carrying a real institution's name stays out of search results.
+  robots: { index: false, follow: false },
+}

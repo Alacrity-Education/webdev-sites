@@ -1,0 +1,122 @@
+{
+  "id": 3,
+  "slug": "imprumut",
+  "title": "Împrumut acasă",
+  "head": {
+    "title": "Împrumut acasă",
+    "lead": "Două cărți pentru două săptămâni, gratuit, cu permisul general."
+  },
+  "layout": [
+    {
+      "blockType": "rows",
+      "title": "Câte și pentru cât timp",
+      "items": [
+        {
+          "key": "La o vizită",
+          "text": "Cel mult 2 cărți tipărite și 2 documente audio-video."
+        },
+        {
+          "key": "Până la 5 cărți",
+          "text": "Pentru cărțile destinate copiilor de 0–6 ani și pentru cercetători, doctoranzi, masteranzi, studenți în an terminal și cadre didactice."
+        },
+        {
+          "key": "Termen",
+          "text": "14 zile. Înainte de un împrumut nou, le returnezi pe toate cele luate."
+        },
+        {
+          "key": "Ultima cerere",
+          "text": "Cu 15 minute înainte de închidere, adică la 15:45."
+        },
+        {
+          "key": "Verifică la primire",
+          "text": "Dacă observi pagini lipsă, sublinieri sau alte defecte, spune-i pe loc bibliotecarului."
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "id": "prelungire",
+      "title": "Prelungire și rezervare",
+      "items": [
+        {
+          "title": "Prelungești",
+          "body": [
+            "Personal, prin telefon sau prin e-mail, cu acordul bibliotecarului. Se adaugă 14 zile, de cel mult 2 ori, dacă nimeni altcineva nu a cerut cartea.",
+            "Documentele audio-video nu se prelungesc."
+          ]
+        },
+        {
+          "title": "Rezervi",
+          "body": [
+            "Dacă titlul este împrumutat, îl rezervi la bibliotecă sau prin e-mail. Când revine, te așteaptă 2 zile de la înștiințare."
+          ]
+        },
+        {
+          "title": "Vii cu o listă lungă?",
+          "body": [
+            "Trimite bibliografia înainte, prin e-mail, ca să aștepți mai puțin."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "numărul de telefon și adresa de e-mail pentru prelungiri, rezervări și liste."
+    },
+    {
+      "blockType": "prose",
+      "id": "interbibliotecar",
+      "title": "Împrumut interbibliotecar",
+      "body": [
+        "Dacă biblioteca nu are o carte, o poate cere de la altă bibliotecă din țară. Ceri la bibliotecar, iar solicitarea se rezolvă în cel mult 5 zile lucrătoare.",
+        {
+          "list": [
+            "Se pot aduce cel mult 4 documente tipărite, pentru cel mult 30 de zile.",
+            "Le citești numai în sala de lectură.",
+            "Nu se împrumută lucrări de referință, periodice, partituri, documente audio-video, exemplare unice sau foarte cerute."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "tone": "tint",
+      "id": "intarzieri",
+      "title": "Dacă întârzii",
+      "items": [
+        {
+          "key": "Primele 28 de zile",
+          "text": "Primești trei înștiințări, prin e-mail, SMS sau scrisoare. Nu plătești nimic."
+        },
+        {
+          "key": "După 28 de zile",
+          "text": "0,20 lei pe zi pentru fiecare volum, cel mult 15 lei de volum pentru adulți și 7,50 lei pentru copiii sub 14 ani."
+        },
+        {
+          "key": "Peste 60 de zile",
+          "text": "Se suspendă și dreptul de împrumut, pe o perioadă egală cu întârzierea, cel mult un an."
+        },
+        {
+          "key": "Ai un motiv?",
+          "text": "Cu acte justificative poți fi scutit de tarif, la decizia bibliotecarilor."
+        },
+        {
+          "key": "Carte pierdută sau deteriorată",
+          "text": "Aduci același titlu, în ediție neprescurtată, din același an sau mai nou, ori plătești contravaloarea lui, conform legii."
+        }
+      ],
+      "links": [
+        {
+          "label": "Toate tarifele",
+          "href": "/tarife"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Împrumut acasă",
+    "description": "Câte cărți poți lua acasă, pentru cât timp, cum prelungești și ce se întâmplă dacă întârzii."
+  },
+  "_status": "published"
+}
