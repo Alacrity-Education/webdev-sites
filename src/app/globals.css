@@ -102,6 +102,9 @@ figcaption { margin-top: 0.6rem; font-size: 1rem; line-height: 1.45; color: var(
 .feature .button { background: #fff; color: var(--ink); }
 .feature .button:focus-visible { outline-color: #fff; }
 
+/* A photo that has not loaded shows its description, which must not widen the column. */
+:is(.feature, .cards, .events, .gallery, .covers, .objects > li, .section-grid, .hero .wrap) > * { min-width: 0; }
+
 /* The seven sections */
 .cards { display: grid; gap: var(--gap); }
 .card { position: relative; }
