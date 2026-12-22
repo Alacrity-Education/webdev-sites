@@ -1,0 +1,64 @@
+{
+  "id": 4,
+  "slug": "servicii-medicale",
+  "title": "Servicii medicale",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii medicale",
+    "lead": "Fizioterapie, investigații și tratamente, cu programare la telefon sau la serviciul de primire.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      },
+      {
+        "label": "Servicii decontate de CAS",
+        "href": "/servicii-medicale-cas"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "groups",
+      "groups": [
+        {
+          "id": "fizioterapie",
+          "title": "Fizioterapie și masaj",
+          "items": [
+            "Fizioterapie",
+            "Kinetoterapie",
+            "Masaj, inclusiv masaj antistres"
+          ]
+        },
+        {
+          "id": "investigatii",
+          "title": "Investigații",
+          "items": [
+            "Ecografie",
+            "EKG",
+            "Osteodensitometrie"
+          ]
+        },
+        {
+          "id": "tratamente",
+          "title": "Tratamente și consiliere",
+          "items": [
+            "Infiltrații",
+            "Perfuzii",
+            "Injecții",
+            "Consiliere psihiatrică"
+          ]
+        }
+      ],
+      "source": "Lista de pe [pagina oficială](https://fizio-med.ro/servicii-medicale.html), citită la {{checked}}. Masajul antistres apare pe [prima pagină](https://fizio-med.ro/)."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "procedurile de fizioterapie, durata ședințelor și prețurile. Până atunci, întrebați la telefon."
+    }
+  ],
+  "meta": {
+    "title": "Servicii medicale",
+    "description": "Fizioterapie, kinetoterapie, masaj, ecografie, EKG, osteodensitometrie și tratamente la Fizio-Med Bârlad. Telefon {{contact.phone}}."
+  }
+}

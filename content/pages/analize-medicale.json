@@ -1,0 +1,32 @@
+{
+  "id": 2,
+  "slug": "analize-medicale",
+  "title": "Analize medicale",
+  "_status": "published",
+  "hero": {
+    "title": "Analize medicale",
+    "lead": "Clinica publică șase categorii de analize."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "items": [
+        "Hematologie",
+        "Coagulare",
+        "Biochimie",
+        "Imunologie",
+        "Microbiologie",
+        "Anatomie patologică"
+      ],
+      "source": "Lista de pe [pagina oficială](https://fizio-med.ro/analize-medicale.html), citită la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "lista analizelor din fiecare categorie, prețurile, orele de recoltare, pregătirea și felul în care se primesc rezultatele. Până atunci, întrebați la telefon, [{{contact.phone}}](tel:{{contact.tel}})."
+    }
+  ],
+  "meta": {
+    "title": "Analize medicale",
+    "description": "Categoriile de analize medicale de la Fizio-Med Bârlad: hematologie, coagulare, biochimie, imunologie, microbiologie, anatomie patologică."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": 5,
+  "slug": "servicii-medicale-cas",
+  "title": "Servicii decontate de CAS",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii decontate de CAS",
+    "lead": "Serviciile pe care clinica le arată ca decontate de casa de asigurări de sănătate (CAS).",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "items": [
+        "Consultații",
+        "Ecografii",
+        "Fiziokinetoterapie"
+      ],
+      "source": "Lista de pe [pagina oficială](https://fizio-med.ro/servicii-medicale-cas.html), citită la {{checked}}. Pagina nu are dată: întrebați la telefon ce se decontează acum."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "specialitățile și ecografiile decontate, actele necesare și data contractului cu casa de asigurări."
+    }
+  ],
+  "meta": {
+    "title": "Servicii decontate de CAS",
+    "description": "Serviciile arătate de Fizio-Med Bârlad ca decontate de CAS: consultații, ecografii, fiziokinetoterapie. Telefon {{contact.phone}}."
+  }
+}

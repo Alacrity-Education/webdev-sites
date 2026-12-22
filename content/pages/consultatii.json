@@ -1,0 +1,44 @@
+{
+  "id": 3,
+  "slug": "consultatii",
+  "title": "Consultații",
+  "_status": "published",
+  "hero": {
+    "title": "Consultații",
+    "lead": "Douăsprezece specialități, cu programare la telefon sau la serviciul de primire. Puteți alege ora consultației.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "items": [
+        "Cardiologie",
+        "Endocrinologie",
+        "Ginecologie",
+        "Medicină internă",
+        "Neurologie",
+        "Oftalmologie",
+        "Ortopedie",
+        "Pediatrie",
+        "Psihiatrie",
+        "Recuperare medicală",
+        "Reumatologie",
+        "Urologie"
+      ],
+      "source": "Lista de pe [pagina oficială](https://fizio-med.ro/consultatii.html), citită la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "medicii, zilele de consultații pentru fiecare specialitate și prețurile. Până atunci, întrebați la telefon."
+    }
+  ],
+  "meta": {
+    "title": "Consultații",
+    "description": "Consultații la Fizio-Med Bârlad în 12 specialități, de la cardiologie la urologie. Programări la {{contact.phone}}."
+  }
+}
