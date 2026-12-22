@@ -178,3 +178,8 @@ The order follows the original's. The footer has the same groups as columns, rea
 - Drawings made for discs of several colours all worked on the one blue. Check this before redrawing.
 - At 1024 px the bar with seven items needed tighter spacing and a no-wrap button. Test the exact breakpoint width.
 - A footer with one column per menu group leaves no room for an e-mail address in the same row. The address now has its own row.
+
+## Fixes after the independent check, 22 December 2026
+
+- The home page gave 1 September 2026 as the start of "înscrierile". The official poster has two steps: online pre-enrolment 1 July to 31 August, enrolment in person from 1 September. The home page now says both, like `/inscriere` and `/noutati`.
+- The number of courses on the first screen names the 2026–2027 offer.
