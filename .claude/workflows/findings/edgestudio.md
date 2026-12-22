@@ -17,9 +17,7 @@ Source: https://www.edge-studio.ro/ (read 22 December 2026). No robots.txt (404)
 - INFO, with presa and noutati: no content is published there on the reading date, so there is no page here
 - English switch: the English version has no complete text, so the site is in Romanian only
 
-Every project page links to its page on the official site. There, some addresses do not match the title
-(`portfolio=imobil-birouri-piperacity` is the cognac factory, `portfolio=reconversie-fabrica-de-coniac` is Piperacity,
-`design-interior` the treatment plant, `casa-vacanta` and `home-sweet-home` the fish farms). Go by the title.
+Every project page links to its page on the official site. Match projects by title, not by address.
 
 ## Open placeholders
 
