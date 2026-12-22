@@ -37,7 +37,7 @@ Source: https://ajvpsbc.ro/ (Romanian only), read on 22 December 2026.
 
 ## Links left out
 
-- The YouTube address on the official site gave 404 on 22 December 2026.
+- The link to YouTube.
 
 ## For the next site
 
