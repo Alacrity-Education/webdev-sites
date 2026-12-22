@@ -79,7 +79,7 @@ const Split: React.FC<Base & { image: Media; flip?: boolean; note?: string; list
         {list && (
           <ul className="ticks">
             {list.map((i) => (
-              <li key={i}>
+              <li key={i.slice(0, 24)}>
                 <Md>{i}</Md>
               </li>
             ))}
@@ -105,7 +105,7 @@ const Details: React.FC<Base & { groups?: Group[]; list?: string[]; rows?: Fact[
     {list && (
       <ul className="ticks ticks-wide">
         {list.map((i) => (
-          <li key={i}>
+          <li key={i.slice(0, 24)}>
             <Md>{i}</Md>
           </li>
         ))}
@@ -118,7 +118,7 @@ const Details: React.FC<Base & { groups?: Group[]; list?: string[]; rows?: Fact[
             <h3>{g.title}</h3>
             <ul className="ticks">
               {g.list.map((i) => (
-                <li key={i}>
+                <li key={i.slice(0, 24)}>
                   <Md>{i}</Md>
                 </li>
               ))}
