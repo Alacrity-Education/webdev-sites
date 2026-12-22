@@ -1,0 +1,114 @@
+{
+  "id": 12,
+  "_status": "published",
+  "slug": "en/building",
+  "lang": "en",
+  "other": "constructii",
+  "title": "Building",
+  "meta": {
+    "description": "Services of CONSTRUCT-BM Rădăuți: civil and industrial buildings, turnkey houses, apartment blocks, excavation, land levelling, roads and bridges."
+  },
+  "hero": {
+    "title": "Building",
+    "lead": "CONSTRUCT-BM Rădăuți carries out a wide range of construction works and related activities.",
+    "image": {
+      "$ref": "media/111"
+    },
+    "actions": [
+      {
+        "label": "Ask for an offer: +40 746 78 38 92",
+        "href": "tel:+40746783892"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "kinds",
+      "title": "Our services",
+      "items": [
+        {
+          "id": "buildings",
+          "title": "Buildings",
+          "list": [
+            "Civil buildings",
+            "Industrial buildings",
+            "Turnkey houses",
+            "Apartment blocks"
+          ],
+          "text": "From the works: two apartment blocks in Corsica, with 34 and 70 apartments.",
+          "photos": [
+            {
+              "image": {
+                "$ref": "media/117"
+              }
+            },
+            {
+              "image": {
+                "$ref": "media/112"
+              }
+            }
+          ]
+        },
+        {
+          "id": "earthworks",
+          "title": "Excavation and levelling",
+          "list": [
+            "Excavation and digging",
+            "Land levelling"
+          ],
+          "text": "From the works: clearing silt from the water intake in Putna.",
+          "photos": [
+            {
+              "image": {
+                "$ref": "media/115"
+              }
+            },
+            {
+              "image": {
+                "$ref": "media/114"
+              }
+            }
+          ]
+        },
+        {
+          "id": "roads",
+          "title": "Roads and bridges",
+          "list": [
+            "Building roads and bridges"
+          ],
+          "text": "From the works: bridges and culverts in Rădăuți, pavements and public parking in Siret.",
+          "photos": [
+            {
+              "image": {
+                "$ref": "media/131"
+              }
+            },
+            {
+              "image": {
+                "$ref": "media/132"
+              }
+            },
+            {
+              "image": {
+                "$ref": "media/133"
+              }
+            }
+          ],
+          "size": "small"
+        }
+      ],
+      "actions": [
+        {
+          "label": "List of works",
+          "href": "/en/works"
+        }
+      ]
+    },
+    {
+      "blockType": "note",
+      "text": [
+        "Text and photos come from [the company’s own site](https://www.construct-bm.ro/building.html), read on 22 December 2026. The site does not say at which work each photo was taken."
+      ]
+    }
+  ]
+}

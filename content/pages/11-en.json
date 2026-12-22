@@ -1,0 +1,168 @@
+{
+  "id": 11,
+  "_status": "published",
+  "slug": "en",
+  "lang": "en",
+  "other": "home",
+  "title": "About us",
+  "meta": {
+    "title": "CONSTRUCT-BM Rădăuți: buildings, excavation, roads and bridges",
+    "description": "Construction company in Rădăuți, Suceava county, Romania: civil and industrial buildings, turnkey houses, excavation, roads and bridges, equipment hire, crushing plant in Putna."
+  },
+  "hero": {
+    "title": "Buildings, excavation, roads and bridges",
+    "lead": "CONSTRUCT-BM is a construction company in Rădăuți, Suceava county, in northern Romania. It builds to order, hires out equipment and owns a crushing plant in Putna.",
+    "image": {
+      "$ref": "media/101"
+    },
+    "focus": "40% 50%",
+    "actions": [
+      {
+        "label": "Call +40 746 78 38 92",
+        "href": "tel:+40746783892"
+      },
+      {
+        "label": "See the works",
+        "href": "/en/works"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "company",
+      "title": "Based in Rădăuți, with works in Italy and France",
+      "text": [
+        "CONSTRUCT-BM has, according to its own site, over 18 years of experience. For 8 of them it worked in Italy, France and other countries of the European Union, under the name **Construzioni Edili di Buraciuc Marin**.",
+        "“We are a serious and professional company, with respect for our customers, our deadlines and the quality of our works.”"
+      ],
+      "image": {
+        "$ref": "media/112"
+      },
+      "flip": true
+    },
+    {
+      "blockType": "split",
+      "id": "crushing-plant",
+      "tone": "pale",
+      "title": "The crushing plant in Putna",
+      "text": [
+        "The company owns a crushing plant in Putna, Suceava county."
+      ],
+      "missing": {
+        "title": "aggregate sizes, prices, opening hours and delivery",
+        "text": "The company’s site does not publish them. Please ask by phone: [+40 746 78 38 92](tel:+40746783892)."
+      },
+      "image": {
+        "$ref": "media/102"
+      },
+      "more": [
+        {
+          "image": {
+            "$ref": "media/103"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/104"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/105"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "services",
+      "title": "What we build",
+      "text": [
+        "To order, quickly and professionally:"
+      ],
+      "list": [
+        "Civil buildings",
+        "Industrial buildings",
+        "Turnkey houses",
+        "Excavation and digging",
+        "Land levelling",
+        "Roads and bridges"
+      ],
+      "image": {
+        "$ref": "media/117"
+      },
+      "actions": [
+        {
+          "label": "All services",
+          "href": "/en/building"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "works",
+      "title": "From our works",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/121"
+          },
+          "caption": "Protective embankments and water intakes"
+        },
+        {
+          "image": {
+            "$ref": "media/122"
+          },
+          "caption": "Watercourses, excavation works"
+        },
+        {
+          "image": {
+            "$ref": "media/123"
+          },
+          "caption": "Protective embankments",
+          "focus": "50% 60%"
+        },
+        {
+          "image": {
+            "$ref": "media/124"
+          },
+          "caption": "Apartment blocks",
+          "focus": "50% 40%"
+        }
+      ],
+      "actions": [
+        {
+          "label": "List of works",
+          "href": "/en/works"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "rentals",
+      "tone": "pale",
+      "flip": true,
+      "title": "Equipment for hire",
+      "text": [
+        "Excavators, a wheel loader, a backhoe loader, trucks, dump trucks, formwork props and metal scaffolding. Prices are negotiable and given by phone, depending on the period and the type of work."
+      ],
+      "image": {
+        "$ref": "media/116"
+      },
+      "actions": [
+        {
+          "label": "Equipment list",
+          "href": "/en/rentals"
+        }
+      ]
+    },
+    {
+      "blockType": "note",
+      "text": [
+        "EU-funded project, completed on 31 March 2023: purchase of machinery for site preparation works, SMIS code 132856, Regional Operational Programme 2014–2020. [Details on the company’s site, in Romanian](https://www.construct-bm.ro/)",
+        "Text and photos come from [the company’s own site](https://www.construct-bm.ro/en-index.html), read on 22 December 2026. The figure of 18 years appears there without a date."
+      ]
+    }
+  ]
+}
