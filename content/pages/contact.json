@@ -1,107 +1,84 @@
 {
-  "id": 21,
+  "id": 13,
+  "slug": "contact",
   "title": "Contact",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Strada Domnească nr. 141, în fața Grădinii Publice din Galați."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "visit",
+      "heading": "Program, bilete și adresă",
+      "anchor": "program",
+      "tint": true,
+      "status": true
+    },
+    {
+      "blockType": "missing",
+      "body": "programul de sărbători. Până atunci, sunați înainte de o vizită într-o zi de sărbătoare legală."
+    },
+    {
+      "blockType": "pair",
+      "items": [
+        {
+          "blockType": "fees",
+          "heading": "Tarife",
+          "anchor": "bilete"
+        },
+        {
+          "blockType": "prose",
+          "heading": "Vizite cu ghid",
+          "anchor": "ghidaj",
+          "body": [
+            "Rezervați ghidajul în limba română cu cel puțin 24 de ore înainte, prin [e-mail](mailto:muzeuadj@yahoo.ro) sau la telefon, [0236 412 000](tel:+40236412000).",
+            "Spuneți ziua și ora vizitei, numărul de persoane și profilul grupului."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "confirmarea tarifelor pentru 2026 și 2027."
+    },
+    {
+      "blockType": "pair",
+      "items": [
+        {
+          "blockType": "list",
+          "heading": "Închirierea sălii",
+          "anchor": "sali",
+          "intro": "Muzeul pune la dispoziție o sală modernă pentru:",
+          "items": [
+            "expoziții temporare",
+            "conferințe și proiecții video",
+            "cursuri de formare profesională",
+            "concerte",
+            "evenimente festive"
+          ]
+        },
+        {
+          "blockType": "list",
+          "heading": "Magazinul muzeului",
+          "anchor": "magazin",
+          "intro": "La muzeu puteți cumpăra:",
+          "items": [
+            "icoane pictate pe lemn",
+            "miniaturi",
+            "replici ale unor obiecte din muzeu",
+            "oale de lut",
+            "vederi"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "accesul pentru persoane cu mobilitate redusă, parcarea și persoanele de contact."
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "title": "Contact",
+    "description": "Programul, tarifele, adresa și telefonul Muzeului eparhial din Galați, rezervarea ghidajului și închirierea sălii."
+  }
 }
