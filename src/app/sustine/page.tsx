@@ -1,6 +1,6 @@
 import { Copy } from '@/site/components/Copy'
-import { Ext, PageHead, Todo } from '@/site/components/ui'
-import { CIF, CONTRACT, EMAIL, IBAN, PHONE, SITE_NAME } from '@/site/facts'
+import { PageHead, Todo } from '@/site/components/ui'
+import { CIF, EMAIL, IBAN, PHONE, SITE_NAME } from '@/site/facts'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -54,10 +54,8 @@ export default function Page() {
             </li>
             <li className="card" id="firme">
               <h3>Sponsorizare de la firma ta</h3>
-              <p>Completezi contractul cu datele firmei și suma, apoi îl trimiți la <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. Primești înapoi contractul semnat.</p>
-              <p>
-                <Ext href={CONTRACT}>Contract de sponsorizare</Ext> (DOC, 52 KB)
-              </p>
+              <p>Cere contractul de sponsorizare la <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. Îl completezi cu datele firmei și suma, apoi îl trimiți înapoi. Primești contractul semnat.</p>
+              <p>Modelul din 2016 de pe site-ul oficial are un cont bancar vechi. Contul de mai sus este cel de pe pagina oficială pentru 3,5%.</p>
               <p>Întreabă-⁠ți contabilul cât din sponsorizare poți scădea din impozit.</p>
             </li>
             <li className="card" id="cumpara">

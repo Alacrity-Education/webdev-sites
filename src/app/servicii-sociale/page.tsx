@@ -30,6 +30,10 @@ export default async function Page() {
               ['Program', <Todo key="p">zile și ore</Todo>],
             ]}
           />
+          <p className="source">
+            Vârsta este cea de pe pagina oficială „Cine suntem?”, iar coplata apare în rapoartele 2017–2018 și 2019–2022.
+            Prezentarea din 2012 dădea 16–55 de ani și servicii gratuite.
+          </p>
         </div>
         <Pic className="shot" photo={croset} sizes="(min-width: 900px) 34rem, 100vw" />
       </section>

@@ -17,7 +17,6 @@ export const IBAN = 'RO27 BTRL RONC RT0P 6651 3401'
 
 export const NEWS_SITE = 'https://stiri.fundatiasperanta.ro/stiri/toate/'
 export const FAPTE_VERZI = 'https://fapteverzi.ro/ro/cinesuntem/'
-export const CONTRACT = `${UP}/2016/12/Contract-sponsorizare.doc`
 
 export const CATALOGUES = [
   ['Oferta Impact Plus', 'produse și servicii, 2017', '14,3 MB', `${UP}/2017/04/Oferta-produse-si-servicii-Impact-Plus.pdf`],

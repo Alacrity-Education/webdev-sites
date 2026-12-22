@@ -54,3 +54,8 @@ The original groups its pages only in the sidebar, so those groups became the dr
 - Alegreya Sans from Google Fonts has only old-style figures (`lining-nums` does nothing), so the zero in a bank account looks like the letter o. Changed to Cabin.
 - With seven menu items and a button, the bar needs about 1240 px. The two media queries in `site-menu.css` were moved to that width; the menu test still passes. `menu-test.mjs` does not notice the logo text running under the menu: compare their edges near the width where the bar appears.
 - Lists (products, projects, reports, news) are JSON files in `content/`, one per item.
+
+## Fixed after the independent check, 22 December 2026
+
+- `/servicii-sociale` names the sources for the ages and the co-payment; the Biodiversitatea period names both end dates.
+- The sponsorship contract published in 2016 contains an old Bancpost account. It is no longer linked; companies ask for the contract by e-mail. The account shown comes from the official 3.5% page.
