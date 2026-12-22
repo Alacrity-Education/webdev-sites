@@ -1,0 +1,150 @@
+{
+  "id": 8,
+  "slug": "imprumuturi",
+  "title": "Împrumuturi pentru membri",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Împrumuturi pentru membri",
+    "description": "Condițiile împrumuturilor pentru membrii C.A.R.P. Galați: sume, giranți, venituri și motive de refuz."
+  },
+  "hero": {
+    "title": "Împrumuturi pentru membri",
+    "lead": "Casa acordă împrumuturi numai membrilor, în limita fondurilor disponibile. Cererea poate fi refuzată.",
+    "group": "Împrumuturi"
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "heading": "Pe scurt",
+      "intro": "Regulile sunt publicate pe site-ul oficial fără dată. Întrebați la [{{contact.phone}}]({{contact.phoneHref}}) dacă s-au schimbat.",
+      "rows": [
+        [
+          "Cine poate cere",
+          "Membrii, din momentul înscrierii. Au prioritate cei cu contribuția și ratele plătite la zi."
+        ],
+        [
+          "Cât",
+          "Cel mult de 4 ori fondul social depus. Un singur împrumut în derulare."
+        ],
+        [
+          "Pentru ce",
+          "Nevoi personale."
+        ],
+        [
+          "Dobânda",
+          "10% pe an, calculată la sold, fixă. Se reține la data acordării. [Vedeți exemplul](/regulament-imprumuturi#dobanda)."
+        ],
+        [
+          "Durata",
+          "Cel mult 24 de rate lunare, egale."
+        ]
+      ],
+      "links": [
+        {
+          "label": "Acte necesare",
+          "href": "/acte-necesare-imprumut"
+        },
+        {
+          "label": "Regulamentul, pe scurt",
+          "href": "/regulament-imprumuturi"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "heading": "Câți giranți vi se cer",
+      "tint": true,
+      "intro": "Girantul este persoana care garantează împrumutul cu venitul ei.",
+      "head": [
+        "Împrumutul",
+        "Giranți",
+        "Venitul dumneavoastră"
+      ],
+      "rows": [
+        [
+          "100 – 4.000 lei",
+          "1 pensionar",
+          "nu este precizat un minim"
+        ],
+        [
+          "4.001 – 10.000 lei",
+          "2, din care unul poate fi salariat",
+          "peste 1.281 lei"
+        ],
+        [
+          "10.001 – 12.000 lei",
+          "3, din care unul poate fi salariat",
+          "peste 1.300 lei"
+        ],
+        [
+          "12.001 – 16.000 lei",
+          "3, din care unul poate fi salariat",
+          "peste 1.300 lei"
+        ],
+        [
+          "16.001 – 20.000 lei",
+          "4, din care unul poate fi salariat",
+          "peste 1.500 lei"
+        ],
+        [
+          "20.001 – 25.000 lei",
+          "4, din care unul poate fi salariat",
+          "peste 2.000 lei"
+        ]
+      ],
+      "note": "Veniturile dumneavoastră și ale giranților, împreună cu fondul social, trebuie să se apropie de valoarea împrumutului. Până la 20.000 lei se adaugă și ajutorul de deces prevăzut în grilă."
+    },
+    {
+      "blockType": "list",
+      "heading": "Situații diferite",
+      "items": [
+        "**Membri fără venituri:** pentru împrumuturi de până la 10.000 lei se cere un girant în plus. Regula privește persoanele casnice, șomerii, agricultorii și cei cu pensie de urmaș, de tutore sau de boală-handicap.",
+        "**Peste 80 de ani:** membrii buni platnici pot împrumuta de trei ori fondul social, cu giranți pensionari.",
+        "**Buni platnici:** în cazuri deosebite, numărul giranților poate fi modificat. Se pot acorda și împrumuturi fără giranți.",
+        "**Împrumut la nivelul fondului social:** regulamentul nu cere giranți."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Cine nu poate fi girant",
+      "items": [
+        "beneficiarii de ajutor de șomaj sau de ajutor social;",
+        "pensionarii de invaliditate, de boală sau de urmaș;",
+        "pensionarii în baza unor legi speciale (revoluționari);",
+        "persoanele care au calitatea de tutore."
+      ],
+      "note": "Cel puțin un girant trebuie să fie pensionar. Giranții vin la întocmirea contractului și semnează. Ei răspund alături de dumneavoastră dacă ratele nu sunt plătite."
+    },
+    {
+      "blockType": "missing",
+      "body": "tabelul de mai sus permite un girant salariat, dar aceeași pagină oficială spune și că „se admit numai giranți pensionari de drept la limita de vârstă”. Întrebați înainte de a veni cu un girant salariat.",
+      "label": "De confirmat cu C.A.R.P. Galați"
+    },
+    {
+      "blockType": "list",
+      "heading": "Când poate fi refuzată cererea",
+      "items": [
+        "nu aveți capacitate suficientă de rambursare;",
+        "aveți alt împrumut în derulare;",
+        "ați avut împrumuturi restante;",
+        "nu aveți garanții suficiente;",
+        "informațiile sau documentele sunt false."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Împrumuturi",
+      "href": "http://carpgalati.ro/index.php?page=acordare-%C3%AEmprumuturi"
+    },
+    {
+      "label": "Regulament acordare împrumuturi",
+      "href": "http://carpgalati.ro/index.php?page=regulament-acordare-imprumuturi"
+    },
+    {
+      "label": "Prevederi statutare privind acordarea împrumuturilor",
+      "href": "http://carpgalati.ro/index.php?page=conditii-de-acordare-a-imprumuturilor"
+    }
+  ]
+}
