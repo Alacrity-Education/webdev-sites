@@ -1,0 +1,77 @@
+{
+  "id": 10,
+  "slug": "sesiuni",
+  "title": "Sesiuni de finanțare",
+  "_status": "published",
+  "lead": "Vezi ce apeluri sunt deschise, până când poți depune și de unde iei documentele.",
+  "meta": {
+    "title": "Sesiuni de finanțare",
+    "description": "Sesiunile active și încheiate de depunere a proiectelor la GAL Valea Siretului de Sus, cu termene, bugete și documente."
+  },
+  "layout": [
+    {
+      "blockType": "callList",
+      "which": "active",
+      "heading": "Anunțuri active",
+      "id": "active",
+      "none": "Nicio sesiune nu este deschisă sau anunțată. Vezi [calendarul sesiunilor](/calendar)."
+    },
+    {
+      "blockType": "steps",
+      "heading": "Cum depui un proiect",
+      "id": "pasi",
+      "items": [
+        {
+          "title": "Alege intervenția",
+          "text": "Verifică pe [pagina intervențiilor](/interventii) dacă organizația ta poate depune și ce cheltuieli se finanțează."
+        },
+        {
+          "title": "Citește ghidul și descarcă anexele",
+          "text": "Fiecare apel are ghidul lui. Folosește documentele apelului la care depui."
+        },
+        {
+          "title": "Vorbește cu echipa GAL",
+          "text": "De luni până vineri, între 9.00 și 13.00, la sediul din Vorona sau la telefon [0231 588 743](tel:+40231588743)."
+        },
+        {
+          "title": "Pregătește contul și semnătura electronică",
+          "text": "Ai nevoie de un cont pe [afir.ro](https://www.afir.ro/) și de o semnătură electronică bazată pe certificat digital calificat."
+        },
+        {
+          "title": "Depune online",
+          "text": "Cererea de finanțare se depune pe afir.ro. Sesiunile se deschid la ora 9.00 și se închid la ora 23.59."
+        },
+        {
+          "title": "Urmărește evaluarea",
+          "text": "La apelurile de acum, evaluarea durează cel mult 40 de zile. Ai 5 zile să răspunzi la o cerere de informații și 5 zile să depui o contestație."
+        }
+      ]
+    },
+    {
+      "blockType": "callList",
+      "which": "archive",
+      "heading": "Anunțuri arhivă",
+      "id": "arhiva",
+      "none": ""
+    },
+    {
+      "blockType": "docs",
+      "heading": "Pe site-ul oficial",
+      "id": "oficial",
+      "groups": [
+        {
+          "items": [
+            {
+              "label": "Anunțuri active DR-36",
+              "href": "https://home.valeasiretuluidesus.ro/?page_id=3900"
+            },
+            {
+              "label": "Anunțuri arhivă DR-36",
+              "href": "https://home.valeasiretuluidesus.ro/?page_id=3902"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
