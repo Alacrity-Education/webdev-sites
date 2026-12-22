@@ -1,0 +1,120 @@
+{
+  "id": 3,
+  "slug": "tabloul-avocatilor",
+  "title": "Tabloul avocaților",
+  "_status": "published",
+  "hero": {
+    "title": "Tabloul avocaților",
+    "lead": "Avocații înscriși în {{name}}, după listele de pe site-ul oficial, consultate la {{checked}}."
+  },
+  "layout": [
+    {
+      "blockType": "lawyers",
+      "title": "Avocați definitivi",
+      "id": "definitivi",
+      "of": "definitivi",
+      "search": true,
+      "note": "Listele oficiale nu poartă o dată. Pentru adresa sediului, e-mail și instanțele la care avocatul poate pune concluzii, deschideți fișa de pe site-ul oficial: unele fișe menționează instanțe sau parchete la care avocatul este incompatibil.",
+      "actions": [
+        {
+          "label": "Lista oficială A–H",
+          "href": "https://www.baroulcaras-severin.ro/index.php/menu-combos/menus-with-image"
+        },
+        {
+          "label": "Lista oficială I–Ț",
+          "href": "https://www.baroulcaras-severin.ro/index.php/menu-combos/menus-with-image?id=18"
+        }
+      ]
+    },
+    {
+      "blockType": "lawyers",
+      "title": "Avocați stagiari",
+      "id": "stagiari",
+      "of": "stagiari",
+      "tone": "pale",
+      "note": "Avocații stagiari pot pune concluzii la judecătorii. Fișa oficială a domnului Ioan Olariu conține mențiunea „Incompatibil”.",
+      "actions": [
+        {
+          "label": "Lista oficială a stagiarilor",
+          "href": "https://www.baroulcaras-severin.ro/index.php/menu-combos/menus-with-sub-title"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Societăți civile profesionale",
+      "id": "societati",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "S.C.P.A. Ștefănigă & Ștefănigă"
+        },
+        {
+          "label": "Data înființării",
+          "value": "1 ianuarie 2008"
+        },
+        {
+          "label": "Avocați asociați",
+          "value": "Dan Ionuț Ștefănigă\nGherti Ștefănigă\nPetru Ștefănigă\nSergiu Ștefănigă"
+        },
+        {
+          "label": "Sediul principal",
+          "value": "Complexelor nr. 3, Băile Herculane\nTelefon [0255 514 339](tel:+40255514339)"
+        },
+        {
+          "label": "Sediul secundar",
+          "value": "Strada General Trapșa nr. 10, Caransebeș"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Pagina oficială",
+          "href": "https://www.baroulcaras-severin.ro/index.php/menu-combos/menus-with-image-and-subtitle"
+        }
+      ]
+    },
+    {
+      "blockType": "lawyers",
+      "title": "Avocați suspendați",
+      "id": "suspendati",
+      "of": "suspendati",
+      "tone": "pale",
+      "actions": [
+        {
+          "label": "Lista oficială a avocaților suspendați",
+          "href": "https://www.baroulcaras-severin.ro/index.php/menu-combos/menus-with-image-and-subtitle-2"
+        }
+      ]
+    },
+    {
+      "blockType": "lawyers",
+      "title": "Avocați incompatibili",
+      "id": "incompatibili",
+      "of": "incompatibili",
+      "actions": [
+        {
+          "label": "Lista oficială a avocaților incompatibili",
+          "href": "https://www.baroulcaras-severin.ro/index.php/menu-combos/avocati-incompatibili"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Avocați radiați",
+      "id": "radiati",
+      "tone": "pale",
+      "text": [
+        "Lista oficială cuprindea 23 de nume la {{checked}}."
+      ],
+      "actions": [
+        {
+          "label": "Lista oficială a avocaților radiați",
+          "href": "https://www.baroulcaras-severin.ro/index.php/menu-combos/menus-with-image-and-subtitle-3"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Tabloul avocaților din {{name}}: avocați definitivi și stagiari, cu localitatea, data înscrierii și telefonul."
+  }
+}

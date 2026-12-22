@@ -1,0 +1,113 @@
+{
+  "id": 9,
+  "slug": "documente",
+  "title": "Hotărâri și regulamente",
+  "_status": "published",
+  "hero": {
+    "title": "Hotărâri și regulamente",
+    "lead": "Documentele publicate de barou se deschid de pe site-ul oficial."
+  },
+  "layout": [
+    {
+      "blockType": "files",
+      "title": "Regulamente și hotărâri ale baroului",
+      "id": "regulamente",
+      "items": [
+        {
+          "title": "Regulamentul de organizare și funcționare a SAJ",
+          "href": "https://www.baroulcaras-severin.ro/source/Regulament_SAJ_Baroul%20C-S%2001%20dec%202026.pdf",
+          "meta": "PDF, decembrie 2026"
+        },
+        {
+          "title": "Hotărârea nr. 2 din 9 iunie 2026: coordonatorii SAJ",
+          "href": "https://www.baroulcaras-severin.ro/source/Hotarare%20responsabili%20SAJ.pdf",
+          "meta": "PDF, 2026"
+        },
+        {
+          "title": "Regulamentul pentru organizarea alegerilor organelor de conducere",
+          "href": "https://www.baroulcaras-severin.ro/source/regulament%20CONDUCERE%202025.pdf",
+          "meta": "PDF, 9 aprilie 2025"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "id": "taxe",
+      "title": "taxe și conturi",
+      "text": "Taxa de înscriere în barou, cotizația și conturile bancare. Site-ul oficial nu le publică. Informații la barou, telefon [{{contact.phone}}]({{contact.phoneHref}})."
+    },
+    {
+      "blockType": "files",
+      "title": "Formulare",
+      "id": "formulare",
+      "tone": "pale",
+      "items": [
+        {
+          "title": "Fișa de opțiuni pentru înscrierea în Registrul SAJ în 2027",
+          "href": "https://www.baroulcaras-severin.ro/source/Fisa%20optiuni%20pentru%20inscrierea%20in%20Registrul%20SAJ%20Caras-Severin.pdf",
+          "meta": "PDF"
+        },
+        {
+          "title": "Modelul cererii de înscriere la examenul de primire",
+          "href": "https://www.baroulcaras-severin.ro/source/concurs%20septembrie%202026/Cerere%20inscriere%20examen.pdf",
+          "meta": "PDF, sesiunea septembrie 2026"
+        }
+      ],
+      "note": "Site-ul oficial nu publică alte formulare."
+    },
+    {
+      "blockType": "files",
+      "title": "Prevenirea spălării banilor",
+      "id": "spalarea-banilor",
+      "intro": [
+        "Texte UNBR pentru aplicarea Legii nr. 129/2019. Ambele documente poartă mențiunea „Proiect” și data de 16 noiembrie 2023 în numele fișierului."
+      ],
+      "items": [
+        {
+          "title": "Reglementare sectorială în aplicarea Legii nr. 129/2019",
+          "href": "https://www.baroulcaras-severin.ro/source/1.%20Reglementari%20sectoriale%20UNBR%20-%20ONPCSB%20-%2016%2011%202023_f.pdf",
+          "meta": "PDF, proiect din 2023"
+        },
+        {
+          "title": "Procedura de control a organismului de autoreglementare UNBR",
+          "href": "https://www.baroulcaras-severin.ro/source/2.%20Proceduri%20de%20control%20UNBR%20-%20ONPCSB%20-%2016%2011%202023-f.pdf",
+          "meta": "PDF, proiect din 2023"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Reguli de bază ale UNBR",
+      "id": "unbr",
+      "tone": "pale",
+      "text": [
+        "UNBR este persoană juridică de interes public, cu patrimoniu și buget propriu. Este constituită și funcționează în baza Legii nr. 51/1995 privind organizarea și exercitarea profesiei de avocat și a Statutului profesiei de avocat."
+      ],
+      "actions": [
+        {
+          "label": "Textul de pe site-ul oficial",
+          "href": "https://www.baroulcaras-severin.ro/"
+        }
+      ]
+    },
+    {
+      "blockType": "files",
+      "title": "Arhivă",
+      "id": "arhiva",
+      "intro": [
+        "Pentru programul actual al instanțelor, întrebați direct judecătoria."
+      ],
+      "items": [
+        {
+          "title": "Hotărârile adunărilor generale ale judecătorilor de la Judecătoriile Reșița (8 iunie 2026) și Caransebeș (5 iunie 2026)",
+          "href": "https://www.baroulcaras-severin.ro/source/Adresa%20Jud.Resita+Adresa%20Jud.%20Caransebes.pdf",
+          "meta": "PDF, iunie 2026",
+          "status": "arhivă"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Regulamente, hotărâri, formulare și alte documente publicate de {{name}}."
+  }
+}

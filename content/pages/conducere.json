@@ -1,0 +1,66 @@
+{
+  "id": 2,
+  "slug": "conducere",
+  "title": "Conducere",
+  "_status": "published",
+  "hero": {
+    "title": "Conducere",
+    "lead": "Decanul, prodecanul și consilierii {{nameOf}}."
+  },
+  "layout": [
+    {
+      "blockType": "board",
+      "of": "council",
+      "id": "consiliul",
+      "note": "Componența este cea publicată pe site-ul oficial, consultat la {{checked}}. Pagina nu arată data alegerii.",
+      "actions": [
+        {
+          "label": "Pagina oficială",
+          "href": "https://www.baroulcaras-severin.ro/index.php/features"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Cum se alege conducerea",
+      "tone": "pale",
+      "text": [
+        "Potrivit regulamentului adoptat de Consiliul baroului la 9 aprilie 2025, Adunarea Generală Electivă alege:"
+      ],
+      "list": [
+        "decanul și 6 consilieri, care formează împreună Consiliul baroului, cu 7 membri;",
+        "Comisia de disciplină, cu 5 membri;",
+        "Comisia de cenzori, cu 3 membri."
+      ],
+      "after": [
+        "Prodecanul este ales de membrii noului consiliu, imediat după constituire."
+      ],
+      "actions": [
+        {
+          "label": "Regulamentul alegerilor",
+          "href": "https://www.baroulcaras-severin.ro/source/regulament%20CONDUCERE%202025.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "comisiile baroului",
+      "text": "Membrii Comisiei de disciplină și ai Comisiei de cenzori."
+    },
+    {
+      "blockType": "prose",
+      "title": "Înființarea baroului",
+      "text": [
+        "Site-ul oficial descrie înființarea {{nameOf}} ca „apariția unui vector de progres, de stimulare a gândirii libere, de integrare a comunității într-un efort comun de protejare a binelui, libertății, stabilității și adevărului”."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "istoricul baroului",
+      "text": "Anul înființării și momentele importante din istoria baroului."
+    }
+  ],
+  "meta": {
+    "description": "Decanul, prodecanul și consilierii {{nameOf}} și modul în care sunt aleși."
+  }
+}

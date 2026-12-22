@@ -1,0 +1,92 @@
+{
+  "id": 5,
+  "slug": "asistenta-judiciara",
+  "title": "Asistență judiciară",
+  "_status": "published",
+  "hero": {
+    "title": "Asistență judiciară",
+    "lead": "Serviciul de Asistență Juridică (SAJ) al baroului desemnează avocați din oficiu și primește cererile de asistență extrajudiciară."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Avocat din oficiu",
+      "id": "din-oficiu",
+      "text": [
+        "Baroul desemnează avocatul la solicitarea scrisă a instanței, a organului de urmărire sau de cercetare penală ori a administrației publice locale. Avocatul lucrează pe baza delegației eliberate de SAJ.",
+        "La urmărirea penală, serviciul este asigurat în fiecare zi a săptămânii, 24 de ore din 24."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Asistență extrajudiciară",
+      "id": "extrajudiciara",
+      "tone": "pale",
+      "text": [
+        "Cuprinde consultații, formularea de cereri, petiții și sesizări și reprezentarea în fața unor autorități sau instituții publice, altele decât cele judiciare. Se acordă persoanelor fizice care îndeplinesc condițiile prevăzute de lege."
+      ],
+      "list": [
+        "Cererea se depune la SAJ, la barou.",
+        "Cererea se soluționează în 30 de zile lucrătoare de la înregistrare, prin decizie a decanului sau a persoanei desemnate de decan.",
+        "SAJ comunică solicitantului numele avocatului desemnat, sediul profesional și datele de contact.",
+        "În cazuri de excepție, dacă întârzierea ar prejudicia drepturile unei persoane fără mijloace materiale, decanul poate aproba asistența gratuită."
+      ],
+      "after": [
+        "Sursa: [regulamentul SAJ, versiunea din decembrie 2026](https://www.baroulcaras-severin.ro/source/Regulament_SAJ_Baroul%20C-S%2001%20dec%202026.pdf), art. 1, 5 și 8. Informații la barou, telefon [{{contact.phone}}]({{contact.phoneHref}})."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "cererea de asistență extrajudiciară",
+      "text": "Formularul cererii, actele necesare și condițiile de venit.",
+      "tone": "pale"
+    },
+    {
+      "blockType": "duty",
+      "title": "Avocați de serviciu",
+      "id": "avocati-de-serviciu"
+    },
+    {
+      "blockType": "placeholder",
+      "title": "tabelele care lipsesc",
+      "text": "Avocații de serviciu din Reșița pentru ianuarie 2027 și tabelele pentru Caransebeș, Oravița și Moldova Nouă. Nu erau publicate la {{checked}}."
+    },
+    {
+      "blockType": "board",
+      "of": "coordinators",
+      "id": "coordonatori",
+      "tone": "pale",
+      "note": "Numiți prin Hotărârea nr. 2 a Consiliului baroului, din 9 iunie 2026.",
+      "actions": [
+        {
+          "label": "Hotărârea nr. 2 din 2026",
+          "href": "https://www.baroulcaras-severin.ro/source/Hotarare%20responsabili%20SAJ.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "files",
+      "title": "Curatori speciali",
+      "id": "curatori",
+      "intro": [
+        "Site-ul oficial publică o singură listă, actualizată pentru anul 2019: curatori pentru Tribunalul Caraș-Severin și judecătoriile Reșița, Caransebeș, Oravița și Moldova Nouă. O parte dintre avocații din ea nu mai apar în tabloul actual."
+      ],
+      "items": [
+        {
+          "title": "Lista curatorilor speciali pentru anul 2019",
+          "href": "https://www.baroulcaras-severin.ro/source/curatori%20speciali.pdf",
+          "meta": "PDF, 2019",
+          "status": "arhivă"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "lista actuală a curatorilor speciali",
+      "text": "Lista valabilă în 2026 și în 2027. Informații la barou, telefon [{{contact.phone}}]({{contact.phoneHref}})."
+    }
+  ],
+  "meta": {
+    "description": "Asistență judiciară și extrajudiciară prin {{name}}: avocat din oficiu, avocați de serviciu, coordonatori și curatori speciali."
+  }
+}
