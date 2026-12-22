@@ -20,7 +20,11 @@ export default function Announcements() {
       </PageHead>
       <Section title="2026">
         <h3>Post vacant: referent de specialitate marketing</h3>
-        <p>Concurs pentru un post unic, gradul profesional III, pe durată determinată de un an.</p>
+        <p>
+          Concurs pentru un post unic, gradul profesional III, pe durată determinată de un an. Dosarele se
+          depun la sediul teatrului <strong>până la 29 decembrie 2026, ora 13:00</strong>. Proba scrisă este la
+          11 ianuarie 2027, iar interviul la 15 ianuarie 2027. Condițiile și actele necesare sunt în anunț.
+        </p>
         <Docs
           items={[
             [
@@ -31,7 +35,7 @@ export default function Announcements() {
         />
         <h3>Promovare în grade profesionale</h3>
         <p>
-          Examen pentru actori și operator lumini sunet. Rezultatele sunt publicate pe{' '}
+          Examen pentru actori și operator lumini sunet, încheiat în noiembrie 2026. Rezultatele sunt pe{' '}
           <Ext href={ALL}>pagina oficială de anunțuri</Ext>.
         </p>
         <Docs items={[['Anunțul de examen (PDF)', 'anunturi/2026/Anunt exament promovare in grade profesionale.pdf']]} />

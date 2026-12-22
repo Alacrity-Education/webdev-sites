@@ -55,7 +55,14 @@ Plain React and one stylesheet; the template's blocks and CMS configuration are 
 | Page text | `src/app/<page>/page.tsx` |
 | Colours | top of `src/app/globals.css`: pink from the theatre's facade, yellow from the masks in the logo |
 
+## Goes out of date
+
+- `/anunturi`: the marketing post closes on 29 December 2026 and its results are due by 21 January 2027.
+- `/`, `/noutati` and the show pages say what was published on 22 December 2026.
+
 ## Useful for the next site
+
+- Open the newest PDF announcements: this one had an application deadline a week away that the web page did not mention.
 
 - Posters: 23 are changed copies (cropped partner strip and reservation mobile, resized, or converted from CMYK). 12 are linked.
 - CMYK posters need a real colour profile (`FOGRA39L_coated.icc` to `sRGB.icc`, both in texlive), not `-colorspace sRGB`.

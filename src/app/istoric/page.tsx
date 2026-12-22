@@ -1,6 +1,6 @@
 import React from 'react'
 import { pageMeta } from '@/site/meta'
-import { PageHead, Section } from '@/site/parts'
+import { Ext, PageHead, Section } from '@/site/parts'
 import { AWARDS, DIRECTORS, LANDMARKS, TIMELINE, TOURS } from './data'
 
 export const metadata = pageMeta(
@@ -72,6 +72,11 @@ export default function History() {
             </li>
           ))}
         </ul>
+        <p className="more">
+          <Ext href="https://teatrulvasilache.ro/istoric.html">
+            Istoricul complet, cu toate premiile și lista regizorilor
+          </Ext>
+        </p>
       </Section>
     </>
   )
