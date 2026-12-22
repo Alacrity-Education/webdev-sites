@@ -57,7 +57,7 @@ export default function Contact() {
             <Address />
             <p>Clădirea are firma albastră AD GARAGE deasupra recepției. Hala de tinichigerie și vopsitorie este în spatele curții.</p>
             <MapLink />
-            <p className="source">Harta se deschide la punctul arătat pe pagina de contact a firmei. Fotografia este din 2019.</p>
+            <p className="source">Harta se deschide la centrul hărții de pe pagina de contact a firmei. Fotografia este din 2019.</p>
           </div>
           <Photo name="curte" />
         </div>
@@ -69,11 +69,11 @@ export default function Contact() {
           <dl className="rows">
             <dt>Punct de lucru</dt>
             <dd>
-              Com. Căteasca, sat Recea <span className="nb">nr. 110 C</span>, jud. Argeș
+              Com. Căteasca, sat Recea <span className="nb">nr. 110 C</span>, jud. Argeș
             </dd>
             <dt>Sediul</dt>
             <dd>
-              Pitești, str. Frații Golești <span className="nb">nr. 95</span>, jud. Argeș
+              Pitești, str. Frații Golești <span className="nb">nr. 95</span>, jud. Argeș
             </dd>
           </dl>
           <Missing>dacă punctul de lucru din Recea este chiar service-⁠ul de pe A1 și de unde se ridică piesele.</Missing>

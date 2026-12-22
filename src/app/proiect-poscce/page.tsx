@@ -18,12 +18,12 @@ const rows: [string, React.ReactNode][] = [
   ['Asistența nerambursabilă', 'Fondul European de Dezvoltare Regională și bugetul de stat'],
   [
     'Schema de ajutor de stat',
-    'Ordinul ministrului economiei și finanțelor nr. 632/2008 pentru modificarea schemei „Ajutor de minimis pentru sprijinirea întreprinderilor mici și mijlocii în vederea accesului la broadband și la serviciile conexe”, cu modificările și completările ulterioare',
+    'Ordinul ministrului economiei și finanțelor nr. 632/2008 pentru modificarea schemei „Ajutor de minimis pentru sprijinirea întreprinderilor mici și mijlocii în vederea accesului la broadband și la serviciile conexe”, cu modificările și completările ulterioare',
   ],
   ['Contract de finanțare', 'nr. 2TIC3.1.1/2111/30.06.2014'],
   ['Începerea proiectului', '30 iunie 2014'],
   ['Durata de implementare', '3 luni'],
-  ['Locația', 'Regiunea Sud Muntenia, județul Argeș: Pitești, str. Frații Golești nr. 95, și comuna Căteasca, sat Recea nr. 110 C'],
+  ['Locația', 'Regiunea Sud Muntenia, județul Argeș: Pitești, str. Frații Golești nr. 95, și comuna Căteasca, sat Recea nr. 110 C'],
   [
     'Obiectiv',
     'Modernizarea conexiunii de internet broadband și achiziția de echipamente TIC, pentru operațiuni mai bune de service și de reparații auto',

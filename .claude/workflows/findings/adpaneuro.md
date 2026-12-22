@@ -16,6 +16,7 @@ The original menu is a flat bar, so this one is flat too, in the same order.
 | Programare online | `/programare`, the highlighted button, with a link to the firm's own form |
 | Contact | `/contact`, with a link to the firm's own form |
 | Terms page (outside the menu) | Summary on `/contact`, link in the footer |
+| Data-protection law text and cookie policy (outside the menu) | Not copied: they are about the original site's forms and cookies, and its form pages link to them |
 
 ## Open placeholders
 
@@ -25,6 +26,7 @@ The original menu is a flat bar, so this one is flat too, in the same order.
 
 ## Choices
 
+- The bank account on the original "Despre noi" page is left out; the other company data are on `/despre-noi#date-firma`.
 - Address on every page: "Pitești, A1, km 107, ieșirea Catanele", as in the firm's own footer. The other two addresses are on `/contact` and `/despre-noi`.
 - The map link opens the point on which the firm's own map is centred. OpenStreetMap has the workshop about 50 m from it.
 - Phone numbers: the three in the header of every original page. The landline is on the terms page and in the shop's notice.
@@ -36,5 +38,5 @@ The original menu is a flat bar, so this one is flat too, in the same order.
 ## For the next site
 
 - Seven short items with a highlighted button fit from 1120 px.
-- Archivo sets the space after a capital P very tight ("ITP și"). A little `word-spacing` fixes it.
+- Archivo sets the space after a capital P very tight ("ITP și"). A little `word-spacing` fixes it; large headings need more (0.14em).
 - A photo column with `aspect-ratio` keeps two photos of different shapes level.

@@ -85,11 +85,11 @@ export default function About() {
           <dd>RO16686330</dd>
           <dt>Sediul</dt>
           <dd>
-            Pitești, str. Frații Golești <span className="nb">nr. 95</span>, jud. Argeș
+            Pitești, str. Frații Golești <span className="nb">nr. 95</span>, jud. Argeș
           </dd>
           <dt>Punct de lucru</dt>
           <dd>
-            Com. Căteasca, sat Recea <span className="nb">nr. 110 C</span>, jud. Argeș
+            Com. Căteasca, sat Recea <span className="nb">nr. 110 C</span>, jud. Argeș
           </dd>
         </dl>
       </section>
