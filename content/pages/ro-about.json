@@ -1,0 +1,90 @@
+{
+  "id": 3,
+  "_status": "published",
+  "key": "about",
+  "lang": "ro",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "description": "Cine este Primalact: afacere de familie din Satu Mare, înființată în 1998, cu mărcile Primalact și La Ferma."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Primalact produce lactate proaspete și brânzeturi la Satu Mare, din lapte proaspăt și natural.",
+    "image": {
+      "$ref": "media/16"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Cum lucrăm",
+      "text": [
+        "Calitatea produselor Primalact se datorează profesionalismului, experienței și pasiunii specialiștilor, controlului riguros al parametrilor pe întregul parcurs al fabricației și ambalării în condiții de maximă igienă și siguranță. Firma caută soluții care să îmbine tradiția cu tehnologia modernă.",
+        "Am ales să rămânem „tradiționaliști” și să folosim numai lapte proaspăt și natural, pentru că nimic nu poate înlocui gustul și beneficiile acestuia."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți produsele",
+          "href": "/produse"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Istoric",
+      "id": "istoric",
+      "intro": [
+        "Firma lucrează la Satu Mare, lângă Munții Oașului."
+      ],
+      "items": [
+        {
+          "label": "1998",
+          "value": "Primalact se înființează ca afacere de familie."
+        },
+        {
+          "label": "2007",
+          "value": "Se lansează gama La Ferma, „gustul natural din Ardeal”. Cuprinde, după site-ul firmei, lapte, smântână, cașcaval, cașcaval afumat, brânză telemea și brânză de burduf."
+        }
+      ],
+      "note": "Din paginile [Istoric](https://primalact.ro/istoric.html) și [Despre noi](https://primalact.ro/despre_noi.html) ale firmei."
+    },
+    {
+      "blockType": "split",
+      "title": "La Ferma",
+      "text": [
+        "Numele și desenul de pe ambalajele La Ferma vorbesc despre un pământ binecuvântat, unde liniștea și armonia locului te îndeamnă să te oprești o clipă și să te bucuri de gustul natural al laptelui."
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "actions": [
+        {
+          "label": "Lapte La Ferma",
+          "href": "/produse/lapte-la-ferma"
+        },
+        {
+          "label": "Smântână La Ferma",
+          "href": "/produse/smantana-la-ferma"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Proiectul de mărire a fabricii",
+      "text": [
+        "Site-ul firmei descrie un proiect cu fonduri europene, în valoare de aproape 4 milioane de euro, după care capacitatea de procesare ar urma să fie de 100.000 de litri de lapte pe zi. Proiectul are două părți:"
+      ],
+      "list": [
+        "o hală de producție nouă, de 1.800 mp, cu echipament tehnologic nou;",
+        "o linie nouă pentru brânzeturile cu pastă opărită."
+      ],
+      "note": "Textul din [Despre noi](https://primalact.ro/despre_noi.html) nu are dată și vorbește despre proiect ca fiind în curs."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "stadiul proiectului",
+      "text": "Dacă investiția s-a încheiat, în ce an și care este capacitatea de azi. Aceste date trebuie să vină de la firmă."
+    }
+  ]
+}

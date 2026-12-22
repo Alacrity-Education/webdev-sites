@@ -1,0 +1,63 @@
+{
+  "id": 8,
+  "_status": "published",
+  "key": "products",
+  "lang": "en",
+  "slug": "en/products",
+  "title": "Products",
+  "meta": {
+    "description": "All the dairy products Primalact describes: milk, sour cream, yogurt, cașcaval, mozzarella, telemea, burduf, melted cheese and butter cream, with pack sizes."
+  },
+  "hero": {
+    "title": "Products",
+    "lead": "Natural products under the Primalact and La Ferma brands. Choose a product for its ingredients and nutrition.",
+    "image": {
+      "$ref": "media/15"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "range",
+      "group": "lapte",
+      "title": "Milk and sour cream"
+    },
+    {
+      "blockType": "range",
+      "group": "fermentate",
+      "title": "Yogurt and fermented milk"
+    },
+    {
+      "blockType": "range",
+      "group": "cascaval",
+      "title": "Cașcaval and mozzarella"
+    },
+    {
+      "blockType": "range",
+      "group": "branza",
+      "title": "Telemea, burduf and fresh cheese"
+    },
+    {
+      "blockType": "range",
+      "group": "topite",
+      "title": "Melted cheese and butter cream"
+    },
+    {
+      "blockType": "prose",
+      "title": "Prices and orders",
+      "text": [
+        "The company publishes no prices on its website. For prices and stock, call [+40 261 768 920](tel:+40261768920) or write to [office@primalact.ro](mailto:office@primalact.ro).",
+        "Pack sizes and fat content are those on the [company’s product pages](https://primalact.ro/produse.html), which have no date."
+      ],
+      "actions": [
+        {
+          "label": "Where to buy",
+          "href": "/en/contact#shops"
+        },
+        {
+          "label": "For shops and restaurants",
+          "href": "/en/distribution"
+        }
+      ]
+    }
+  ]
+}

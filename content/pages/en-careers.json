@@ -1,0 +1,51 @@
+{
+  "id": 12,
+  "_status": "published",
+  "key": "careers",
+  "lang": "en",
+  "slug": "en/careers",
+  "title": "Careers",
+  "meta": {
+    "description": "The jobs Primalact has published and how to send your CV to office@primalact.ro."
+  },
+  "hero": {
+    "title": "Careers",
+    "lead": "Send your CV to office@primalact.ro. Please ask by phone first which jobs are open now.",
+    "image": {
+      "$ref": "media/20"
+    },
+    "actions": [
+      {
+        "label": "Send your CV",
+        "href": "mailto:office@primalact.ro?subject=CV"
+      },
+      {
+        "label": "Call +40 261 768 921",
+        "href": "tel:+40261768921"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Jobs in the company’s notices",
+      "text": [
+        "The [English page](https://primalact.ro/en/cariere.html) lists three jobs:"
+      ],
+      "list": [
+        "sales manager",
+        "sales agent for the Oradea area",
+        "sales agent for the Cluj area"
+      ],
+      "after": [
+        "The [Romanian page](https://primalact.ro/cariere.html) lists sales agents for five areas: Timișoara, Arad, Brașov, Oradea and Cluj."
+      ],
+      "note": "Neither notice has a date, so the jobs may no longer be open."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "jobs open now",
+      "text": "The current list, with requirements and deadlines, has to come from the company."
+    }
+  ]
+}

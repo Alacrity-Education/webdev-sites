@@ -1,0 +1,63 @@
+{
+  "id": 7,
+  "_status": "published",
+  "key": "products",
+  "lang": "ro",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Toate produsele lactate descrise de Primalact: lapte, smântână, iaurt, cașcaval, mozzarella, telemea, burduf, brânză topită și cremă de unt, cu gramaje."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Produse naturale, sub mărcile Primalact și La Ferma. Alegeți un produs pentru ingrediente și valori nutritive.",
+    "image": {
+      "$ref": "media/15"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "range",
+      "group": "lapte",
+      "title": "Lapte și smântână"
+    },
+    {
+      "blockType": "range",
+      "group": "fermentate",
+      "title": "Iaurt și lapte fermentat"
+    },
+    {
+      "blockType": "range",
+      "group": "cascaval",
+      "title": "Cașcaval și mozzarella"
+    },
+    {
+      "blockType": "range",
+      "group": "branza",
+      "title": "Telemea, burduf și brânză de vaci"
+    },
+    {
+      "blockType": "range",
+      "group": "topite",
+      "title": "Brânză topită și cremă de unt"
+    },
+    {
+      "blockType": "prose",
+      "title": "Prețuri și comenzi",
+      "text": [
+        "Firma nu publică prețuri pe site. Pentru preț și stoc, sunați la [0261 768 920](tel:+40261768920) sau scrieți la [office@primalact.ro](mailto:office@primalact.ro).",
+        "Gramajele și procentele de grăsime sunt cele din [paginile de produs ale firmei](https://primalact.ro/produse.html), care nu au dată."
+      ],
+      "actions": [
+        {
+          "label": "Unde cumpărați",
+          "href": "/contact#magazine"
+        },
+        {
+          "label": "Pentru magazine și restaurante",
+          "href": "/distributie"
+        }
+      ]
+    }
+  ]
+}

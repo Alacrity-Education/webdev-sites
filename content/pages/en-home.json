@@ -1,0 +1,114 @@
+{
+  "id": 2,
+  "_status": "published",
+  "key": "home",
+  "lang": "en",
+  "slug": "en",
+  "title": "Home",
+  "meta": {
+    "title": "Primalact, the natural taste from Transylvania: dairy from Satu Mare",
+    "description": "Milk, sour cream, yogurt and cheese made in Satu Mare, Romania, under the Primalact and La Ferma brands. Products, shops and contact details."
+  },
+  "hero": {
+    "title": "The natural taste from Transylvania",
+    "lead": "Primalact makes milk, sour cream, yogurt and cheese in its factory in Satu Mare, Romania, under the Primalact and La Ferma brands.",
+    "image": {
+      "$ref": "media/1"
+    },
+    "actions": [
+      {
+        "label": "See the products",
+        "href": "/en/products"
+      },
+      {
+        "label": "Where to buy",
+        "href": "#shops"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "shelf",
+      "title": "Our products",
+      "intro": [
+        "The factory in Satu Mare makes over 40 types and assortments of dairy products. Here are those described on the company’s website, with pack sizes, ingredients and nutrition."
+      ],
+      "note": "The figure of over 40 is from the company’s [Products](https://primalact.ro/en/produse.html) page, which has no date.",
+      "actions": [
+        {
+          "label": "All products, with pack sizes",
+          "href": "/en/products"
+        }
+      ]
+    },
+    {
+      "blockType": "places",
+      "title": "Where to buy in Satu Mare",
+      "intro": null,
+      "mapLabel": "Search the address on Google Maps",
+      "items": [
+        {
+          "name": "In the Zorilor district",
+          "address": "Str. Pasteur 73, Satu Mare",
+          "detail": "Opposite the food market. The shop address on the company’s Romanian contact page.",
+          "map": "https://www.google.com/maps/search/?api=1&query=Strada%20Pasteur%2073%2C%20Satu%20Mare"
+        },
+        {
+          "name": "In the centre, on the Corzo",
+          "address": "Piața Libertății 6, Satu Mare",
+          "detail": "The shop on the company’s News page, announced with producer prices.",
+          "map": "https://www.google.com/maps/search/?api=1&query=Pia%C8%9Ba%20Libert%C4%83%C8%9Bii%206%2C%20Satu%20Mare"
+        }
+      ],
+      "note": "The company’s pages carry no date and do not say whether both shops are open today. Please call before you go.",
+      "actions": [
+        {
+          "label": "Call +40 261 768 920",
+          "href": "tel:+40261768920"
+        },
+        {
+          "label": "All contact details",
+          "href": "/en/contact"
+        }
+      ],
+      "id": "shops",
+      "tone": "brand"
+    },
+    {
+      "blockType": "split",
+      "title": "Fresh milk, since 1998",
+      "text": [
+        "Primalact was established in 1998 as a family business. Since 2007 it has also had the La Ferma brand: milk, sour cream, cașcaval, smoked cașcaval, telemea and brânză de burduf.",
+        "The company says it uses only fresh and natural milk."
+      ],
+      "note": "From the company’s [History](https://primalact.ro/en/istoric.html) and [About us](https://primalact.ro/despre_noi.html) pages.",
+      "image": {
+        "$ref": "media/2"
+      },
+      "actions": [
+        {
+          "label": "About Primalact",
+          "href": "/en/about-us"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "title": "For shops, restaurants and hotels",
+      "text": [
+        "The products are sold across Romania through modern and traditional retail, food service and the HORECA network, according to the company’s Distribution page.",
+        "If you would like to sell them in your shop, call or write for an offer."
+      ],
+      "image": {
+        "$ref": "media/3"
+      },
+      "actions": [
+        {
+          "label": "How to become a client",
+          "href": "/en/distribution"
+        }
+      ]
+    }
+  ]
+}
