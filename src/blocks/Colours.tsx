@@ -53,7 +53,7 @@ export async function ColourStrip({ only, ...section }: SectionProps & { only?: 
   const shown = only ? palette[only]!.map((c, i): (typeof pick)[number] => [only, i, c.swatches.map((_, n) => n)]) : pick
   return (
     <Section {...section}>
-      <div aria-hidden="true" className="strip">
+      <div aria-hidden="true" className={only ? 'strip strip-8' : 'strip'}>
         {shown.flatMap(([key, c, ns]) => ns.map((n) => <Sample chart={palette[key]![c]!} key={`${key}${c}-${n}`} n={n} />))}
       </div>
     </Section>
