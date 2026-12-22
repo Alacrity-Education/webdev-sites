@@ -23,8 +23,9 @@ Added: `/rezervari`, which gathers the phones, the cancellation rule and what to
 
 ## Choices where official pages differ
 
-- Address: Aleea Ștrandului nr. 3 (documents of 2025 and 2026) in the footer; the numbers 292, 292 bis and 293 of the unit pages are on `/contact`.
-- Tax code RO 1174552, as in the company's documents of 2025.
+- Address: Aleea Ștrandului nr. 3 (documents of 2026 and the Recuperare 10 poster) is used for Hotel Monteoru everywhere; its own page still says 292, explained on `/contact`. Montana (292 bis) and AquA (293) keep the numbers of their pages.
+- Tax code RO 1174552, as in the food waste plan (PDF made on 31 March 2026).
+- Recuperare 10, 800 lei: the poster file dates from 5 June 2024 (`Last-Modified`). The price is only on `/oferte-speciale`, with that year. The poster prints 0741 205 040 for bookings, the AquA page 0238 755 306: both are shown, to be confirmed by the resort.
 - Monte Mare prices are those of the 2026 poster.
 - Hotel Monteoru: rate periods III and IV overlap (15–24 September). Shown as published, with a note.
 - Peripheral neurological conditions are in both the indications and the contraindications. Both are shown, with advice to ask the doctor.
