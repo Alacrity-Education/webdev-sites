@@ -1,0 +1,96 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "layout": [
+    {
+      "blockType": "homeHero",
+      "title": "Casa de Cultură „Alexandru Giugaru” Huși",
+      "lead": "Folclor, șah, balet, film și sărbătorile orașului, sub numele unui mare actor de comedie născut la Huși.",
+      "image": {
+        "$ref": "media/10"
+      },
+      "caption": "Alexandru Giugaru, 1897–1986",
+      "links": [
+        {
+          "label": "Evenimente",
+          "href": "/evenimente"
+        },
+        {
+          "label": "Cine a fost Giugaru",
+          "href": "/despre-alexandru-giugaru"
+        }
+      ]
+    },
+    {
+      "blockType": "places"
+    },
+    {
+      "blockType": "agenda",
+      "heading": "Evenimente",
+      "limit": 4,
+      "link": {
+        "label": "Toate evenimentele",
+        "href": "/evenimente"
+      }
+    },
+    {
+      "blockType": "feature",
+      "image": {
+        "$ref": "media/2"
+      },
+      "heading": "Ansamblul folcloric „Trandafir de la Moldova”",
+      "text": "Înființat la Huși în 1999, cu dansatori și orchestră. A dansat la Zilele Hușilor, la Festivalul iei și pe scene din Franța, Elveția, Italia și Germania.",
+      "link": {
+        "label": "Despre ansamblu",
+        "href": "/ansamblul-folcloric"
+      }
+    },
+    {
+      "blockType": "groups",
+      "image": {
+        "$ref": "media/11"
+      },
+      "caption": "Mesele clubului de șah",
+      "items": [
+        {
+          "title": "Clubul de șah",
+          "text": "Copiii învață și joacă la mesele lungi din sala cu pian.",
+          "link": {
+            "label": "Despre club",
+            "href": "/clubul-de-sah"
+          }
+        },
+        {
+          "title": "Trupa de balet",
+          "text": "Balet pentru copii, în sala cu bară a Casei de Cultură.",
+          "link": {
+            "label": "Despre trupă",
+            "href": "/trupa-de-balet"
+          }
+        },
+        {
+          "title": "Galerie foto",
+          "text": "Ansamblul în parc, pe deal și pe scenele festivalurilor.",
+          "link": {
+            "label": "Vezi fotografiile",
+            "href": "/galerie-foto"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "visit",
+      "heading": "Unde suntem",
+      "link": {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    }
+  ],
+  "meta": {
+    "title": null,
+    "description": "Casa de Cultură „Alexandru Giugaru” din Huși: evenimente, ansamblul folcloric „Trandafir de la Moldova”, clubul de șah, trupa de balet și Cinema Dacia."
+  },
+  "_status": "published"
+}
