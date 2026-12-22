@@ -51,6 +51,11 @@ p, li, dd { text-wrap: pretty; }
 .logo strong, .logo small { display: block; line-height: 1.2; white-space: nowrap; }
 .logo strong { font-size: 1.1875rem; }
 .logo small { font-size: 0.875rem; color: var(--soft); }
+/* The menu's items fill the bar, so that a panel opens below it and covers nothing in it. */
+@media (min-width: 1024px) {
+  .site-header .sm-top, .site-header .sm-plain > a { min-height: var(--header); }
+  .site-header .sm :is(.sm-top, .sm-plain > a):focus-visible { outline-offset: -4px; }
+}
 @media (max-width: 1240px) and (min-width: 1024px) {
   .site-header .logo small { display: none; }
   .site-header .logo { gap: 0.5rem; }
@@ -179,6 +184,19 @@ tbody th { font-weight: 400; min-width: 9rem; }
 tfoot td { font-weight: 700; border-bottom: 0; }
 @media (max-width: 600px) { table { font-size: 0.9375rem; } th, td { padding-right: 0.7rem; } tbody th { min-width: 7.5rem; } }
 .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+thead .num { white-space: normal; }
+
+/* On phones each row of a call or result becomes a small block, so that no column is cut off. */
+@media (max-width: 700px) {
+  .table--cards { background: none; }
+  .table--cards :is(table, tbody, tr, th, td) { display: block; }
+  .table--cards thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .table--cards tbody { border-top: 2px solid var(--navy); }
+  .table--cards tr { padding-block: 0.8rem; border-bottom: 1px solid var(--line); }
+  .table--cards :is(th, td) { padding: 0; border: 0; }
+  .table--cards td { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0 1rem; margin-top: 0.4rem; text-align: left; white-space: normal; }
+  .table--cards td::before { content: attr(data-label); color: var(--soft); }
+}
 
 .docs li { padding-block: 0.3rem; }
 .docs .small { margin-left: 0.6rem; }
@@ -234,6 +252,7 @@ dd .missing { margin-top: 0.5rem; }
 .site-footer__contact address { display: grid; gap: 0.35rem 2.5rem; }
 @media (min-width: 900px) { .site-footer__contact { grid-template-columns: auto 1fr; align-items: center; } .site-footer__contact address { grid-template-columns: auto auto auto; justify-content: start; } .site-footer__contact address span:first-child { grid-column: 1 / -1; } }
 .site-footer__menu { columns: 15rem 4; column-gap: 2.5rem; padding-block: 2.25rem 1rem; }
+@media (min-width: 1100px) { .site-footer__menu { columns: auto; display: grid; grid-template-columns: 1fr 1.2fr 1.5fr 1fr 0.8fr; gap: 2rem; } }
 .site-footer nav { break-inside: avoid; margin-bottom: 1.75rem; }
 .site-footer h2 { color: #fff; font-size: 1.0625rem; letter-spacing: 0; margin-bottom: 0.4rem; }
 .site-footer li { font-size: 0.9375rem; line-height: 1.4; }

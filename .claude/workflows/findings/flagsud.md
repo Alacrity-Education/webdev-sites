@@ -17,6 +17,7 @@ No robots.txt (404) and no notice of a move. Checked 22.12.2026.
 | Legaturi, Cont@ct | `/legaturi`, `/contact` |
 | Home banner PAP 2021-2027 | `/pap-2021-2027`, first in Strategie, and a section on the home page |
 | Home sidebar: news, M1 guide, decision 4/2019, personal data statement | home page, `/comunicate`, `/masuri` |
+| Home banner on financial guarantees (2014) | `/anunturi-arhivate` |
 | Newsletter form | not repeated: forms cannot be submitted here |
 
 The yellow button leads to `/apeluri`.
@@ -52,3 +53,7 @@ The yellow button leads to `/apeluri`.
 - To test pages with many linked photos without loading the original site, start the browser with
   `--host-resolver-rules="MAP <host> 127.0.0.1:9"` (a small wrapper script in `BROWSER_PATH`), or fulfil the photos from local copies.
 - Give `serve.mjs` a port that is really free and check the page title: 4871 was another site's.
+- A results table with five columns hides the sum and the score on phones, even with a scroll shadow. Here `.table--cards`
+  turns each row into a small block below 700 px, with `data-label` on the cells.
+- Read page 2 of every call announcement: the conditions on eligible projects were there for sessions 6, 7 and 8.
+- Let the menu's items fill the bar's height, so that a panel opens below the bar and does not cover the button in it.

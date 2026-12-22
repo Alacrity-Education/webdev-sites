@@ -27,7 +27,7 @@ const CallItem: React.FC<{ call: Call }> = ({ call: c }) => {
         <CallState {...callPeriod(c)} checked={CHECKED} />
       </header>
       <p>Depunere din {tie(at(c.from, c.fromHour))}.</p>
-      <div className="table" role="region" aria-label={`Măsuri și termene, ${heading}`} tabIndex={0}>
+      <div className="table table--cards" role="region" aria-label={`Măsuri și termene, ${heading}`} tabIndex={0}>
         <table>
           <thead>
             <tr>
@@ -42,13 +42,17 @@ const CallItem: React.FC<{ call: Call }> = ({ call: c }) => {
                 <th scope="row">
                   <strong>Măsura {p.measure}</strong> {MEASURES[p.measure]}
                 </th>
-                <td>
-                  <strong>{tie(at(p.to, p.toHour))}</strong>
+                <td data-label="Termen limită">
+                  <span>
+                    <strong>{tie(at(p.to, p.toHour))}</strong>
                   {p.initial && <span className="small under">prelungit; inițial {tie(formatDate(p.initial))}</span>}
+                  </span>
                 </td>
-                <td className="num">
-                  {p.euro} euro
-                  {p.lei && <span className="small under">{p.lei} lei</span>}
+                <td className="num" data-label="Alocare">
+                  <span>
+                    {p.euro} euro
+                    {p.lei && <span className="small under">{p.lei} lei</span>}
+                  </span>
                 </td>
               </tr>
             ))}
@@ -115,7 +119,7 @@ export const ResultList: React.FC = async () => {
             <p>
               Lista finală din {tie(formatDate(c.selectedDate))}. <A href={`/apeluri#${callId(c)}`}>Vezi apelul</A>
             </p>
-            <div className="table" role="region" aria-label={`Proiecte selectate, ${heading}`} tabIndex={0}>
+            <div className="table table--cards" role="region" aria-label={`Proiecte selectate, ${heading}`} tabIndex={0}>
               <table>
                 <thead>
                   <tr>
@@ -133,10 +137,10 @@ export const ResultList: React.FC = async () => {
                         <strong>{tie(s.applicant)}</strong>
                         {s.project && <span className="under">{tie(s.project)}</span>}
                       </th>
-                      <td>{s.measure}</td>
-                      <td className="num">{s.eligible}</td>
-                      <td className="num">{s.aid}</td>
-                      <td className="num">{s.points}</td>
+                      <td data-label="Măsura">{s.measure}</td>
+                      <td className="num" data-label="Valoare eligibilă (lei)">{s.eligible}</td>
+                      <td className="num" data-label="Ajutor nerambursabil (lei)">{s.aid}</td>
+                      <td className="num" data-label="Punctaj">{s.points}</td>
                     </tr>
                   ))}
                 </tbody>
