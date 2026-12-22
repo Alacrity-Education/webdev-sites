@@ -45,6 +45,10 @@ The original has ten items and no groups. The four year items became one group, 
 - EGO car: donated on 25 April 1985 in one article, in 1986 in another. The exact date is used. The film is „Restul e tăcere” in the press and „Și totul e tăcere” on the history page; the press title is used.
 - Restoration: 2007–2013 on the history page; a press article links the renewal with 2015. The history page is used.
 - Mihail Dimitriu: court clerk („grefier”) in the article about Solomon, secretary of the bar in the 1941 article. The first is used.
+- Teodor Cincu's death: 4 June 1941 in the 2026 calendar, 5 June 1941 in an article from 2022. The newer page is used.
+- The town council's decision to found the museum: 3 August 1934 on the history page, 4 August in a press release from 2024. The history page quotes the decision's number, so it is used.
+- Movila Călugărița: the article counts four graves, one of them double; the poster shown on the same page says five. The article is used.
+- Museum's present name: on the council's agenda in August 2014, in use from 2015. Both are on the history page.
 - The clay bear from Mândrești was an exhibit of the month, but belongs to the village school's collection.
 
 ## For the next site

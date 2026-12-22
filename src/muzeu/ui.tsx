@@ -85,12 +85,21 @@ export const Inline: React.FC<{ text: string }> = ({ text }) => (
   </>
 )
 
-/** Paragraphs; a string that starts with "## " is a small heading, with "> " a quotation. */
+/** A fact the museum still has to supply. */
+export const Missing: React.FC<{ body: string }> = ({ body }) => (
+  <p className="todo">
+    <strong>De completat de muzeu:</strong> {keep(body)}
+  </p>
+)
+
+/** Paragraphs; "## " starts a small heading, "> " a quotation, "!! " a missing fact. */
 export const Paragraphs: React.FC<{ body: string[] }> = ({ body }) => (
   <>
     {body.map((p, i) =>
       p.startsWith('## ') ? (
         <h3 key={i}>{keep(p.slice(3))}</h3>
+      ) : p.startsWith('!! ') ? (
+        <Missing key={i} body={p.slice(3)} />
       ) : p.startsWith('> ') ? (
         <blockquote key={i}>
           <p>{keep(p.slice(2))}</p>

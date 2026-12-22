@@ -2,8 +2,9 @@ import React from 'react'
 import { getEvents, getMuseum } from './content'
 import { formatRange } from './dates'
 import { OpenNow, Seasons } from './OpenNow'
+import { Panorama } from './Panorama'
 import type { Block, EventDoc, Hero, LinkItem } from './types'
-import { A, Actions, Card, Facade, Inline, Paragraphs, Picture, keep } from './ui'
+import { A, Actions, Card, Facade, Inline, Missing, Paragraphs, Picture, keep } from './ui'
 
 type Of<T extends Block['blockType']> = Extract<Block, { blockType: T }>
 
@@ -100,6 +101,10 @@ async function Events({ intro, limit, links }: Of<'events'>) {
   )
 }
 
+/** 1 articol, 2 articole, 22 de articole. */
+const articles = (n: number) =>
+  n === 1 ? '1 articol' : `${n} ${n % 100 === 0 || n % 100 >= 20 ? 'de ' : ''}articole`
+
 const Links: React.FC<{ items: LinkItem[] }> = ({ items }) => (
   <ul className="links">
     {items.map((l) => (
@@ -194,9 +199,9 @@ const render = (b: Block) => {
     case 'panorama':
       return (
         <figure>
-          <div className="panorama" tabIndex={0} role="region" aria-label={`Panoramă: ${b.caption}`}>
+          <Panorama label={`Panoramă: ${b.caption}`}>
             <Picture image={b.image} sizes="1600px" />
-          </div>
+          </Panorama>
           <figcaption>{keep(b.caption)} <span className="swipe">Glisați spre stânga sau spre dreapta.</span></figcaption>
         </figure>
       )
@@ -211,6 +216,7 @@ const render = (b: Block) => {
               </li>
             ))}
           </ul>
+          <Actions links={b.links} />
         </>
       )
     case 'links':
@@ -227,7 +233,7 @@ const render = (b: Block) => {
           {b.groups.map((g, i) => (
             <details key={g.title} className="fold" open={i === 0}>
               <summary>
-                {g.title} <span className="note">{g.items.length} articole</span>
+                {g.title} <span className="note">{articles(g.items.length)}</span>
               </summary>
               <Links items={g.items} />
             </details>
@@ -235,11 +241,7 @@ const render = (b: Block) => {
         </>
       )
     case 'missing':
-      return (
-        <p className="todo">
-          <strong>De completat de muzeu:</strong> {keep(b.body)}
-        </p>
-      )
+      return <Missing body={b.body} />
     default:
       // A misspelt blockType must not silently drop content.
       throw new Error(`unknown blockType "${(b as { blockType: string }).blockType}"`)

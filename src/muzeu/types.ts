@@ -40,7 +40,7 @@ export type Block = { heading?: string; anchor?: string } & (
   | { blockType: 'facts'; intro?: string; items: { value: string; label: string }[] }
   | { blockType: 'timeline'; intro?: string; items: { date: string; text: string }[] }
   | { blockType: 'panorama'; image: Img; caption: string }
-  | { blockType: 'list'; intro?: string; items: string[] }
+  | { blockType: 'list'; intro?: string; items: string[]; links?: LinkItem[] }
   | { blockType: 'links'; intro?: string; items: LinkItem[] }
   | { blockType: 'archive'; intro?: string; groups: { title: string; items: LinkItem[] }[] }
   | { blockType: 'missing'; body: string }
