@@ -1,0 +1,102 @@
+{
+ "id": 1,
+ "slug": "home",
+ "title": "Acasă",
+ "meta": {
+  "title": "Messystech | Aparatură de măsură și control, București",
+  "description": "Messystech SRL, București: aparatură de măsură și control pentru presiune, temperatură, umiditate și nivel, regulatoare, valve industriale, consultanță și service."
+ },
+ "hero": {
+  "title": "Aparatură de măsură și control",
+  "lead": "Manometre, termometre, traductoare, regulatoare și valve pentru industrie. Messystech SRL din București oferă și consultanță de specialitate, plus service în garanție și postgaranție.",
+  "actions": [
+   {
+    "label": "Vedeți produsele",
+    "href": "/produse"
+   },
+   {
+    "label": "Cereți o ofertă",
+    "href": "/contact#cerere"
+   }
+  ]
+ },
+ "layout": [
+  {
+   "blockType": "categories",
+   "title": "Ce căutați?",
+   "text": "Firma anunță pe site-ul oficial peste 1.000 de produse, de la mărci europene. Lista de aici cuprinde produsele descrise acolo."
+  },
+  {
+   "blockType": "photos",
+   "title": "Din ofertă",
+   "items": [
+    {
+     "image": {
+      "$ref": "media/4"
+     },
+     "label": "Manometre cu contacte",
+     "href": "/produse/presiune#s2"
+    },
+    {
+     "image": {
+      "$ref": "media/12"
+     },
+     "label": "Valve industriale",
+     "href": "/produse/valve-industriale"
+    },
+    {
+     "image": {
+      "$ref": "media/7"
+     },
+     "label": "Regulatoare și contactoare",
+     "href": "/produse/regulatoare"
+    },
+    {
+     "image": {
+      "$ref": "media/11"
+     },
+     "label": "Sonde",
+     "href": "/produse/sonde-temperatura"
+    }
+   ]
+  },
+  {
+   "blockType": "columns",
+   "tone": "pale",
+   "columns": [
+    {
+     "title": "Pentru cine",
+     "text": [
+      "Produsele se folosesc în mai multe domenii:"
+     ],
+     "list": [
+      "industria energetică",
+      "industria chimică",
+      "industria alimentară",
+      "industria farmaceutică"
+     ]
+    },
+    {
+     "title": "Servicii",
+     "text": [
+      "Pe lângă aparate, firma oferă:"
+     ],
+     "list": [
+      "consultanță de specialitate",
+      "service în garanție și postgaranție",
+      "mentenanță"
+     ],
+     "link": {
+      "label": "Despre servicii",
+      "href": "/servicii"
+     }
+    }
+   ]
+  },
+  {
+   "blockType": "order",
+   "title": "Cum cereți o ofertă"
+  }
+ ],
+ "_status": "published"
+}
