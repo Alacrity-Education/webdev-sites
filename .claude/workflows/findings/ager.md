@@ -49,7 +49,7 @@ Read on 22 December 2026. 23 pages, Romanian only, like the original. Plain CSS,
 
 ## For the next site
 
-- The organisation's journal had its own live site with a 2026 issue, while the menu page led elsewhere. Look for it before calling publications old.
+- The association's journal has its own website, with a 2026 issue. Look for such sites before calling publications old.
 - Logos on a white background are often inside programme PDFs: `pdfimages -png`. This emblem was rebuilt from one: clean ellipses, traced letters.
 - Photographs can hold facts: the folder in the 2013 gallery gives the date and room of that year's assembly.
 - All photos are linked.

@@ -14,6 +14,7 @@ export const nb = (s: string) =>
       /(\d) (?=(?:de|lei|ani|puncte|membri|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu,
       '$1 ',
     )
+    .replace(/\b(0\d\d) (\d{3}) (\d\d) (\d\d)\b/g, '$1\u00a0$2\u00a0$3\u00a0$4')
     .replace(/(nr|art|Str|ora)\. (?=[\p{L}\d])/gu, '$1. ')
 
 export const Photo: React.FC<{ image: Img; eager?: boolean }> = ({ image, eager }) => (

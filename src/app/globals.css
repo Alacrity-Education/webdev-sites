@@ -137,6 +137,9 @@ figcaption {
 .prose > * + * {
   margin-top: 1rem;
 }
+.prose > .buttons:first-child {
+  margin-top: 0;
+}
 .prose > h3 {
   margin-top: 2rem;
 }
@@ -530,7 +533,7 @@ dt {
 .docs__short {
   display: grid;
   gap: 0.25rem 1.5rem;
-  grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(7.5rem, 1fr));
 }
 .docs__short a {
   display: inline-block;
