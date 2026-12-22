@@ -64,7 +64,7 @@ The original has a main bar with seven groups, a top bar and a left box that rep
 
 - Opening hours and prices were only in two pictures on the home page.
 - Addresses on the source contain runs of two or three spaces and `+`. Encode the spaces, keep their number.
-- An archive year with a single article shows the article itself, not a list. Count the ones that say there are no articles instead of the ones without a list.
+- An archive year with a single article shows the article itself, not a list. Look for the sentence that says there are no articles, and open every archive year before linking to it: only the years with content are linked here.
 - `museum.json` closes the museum on every legal holiday: `hoursOn` in `src/site/dates.ts` checks `isHoliday`.
 - Object photos with their own grey background look cut when cropped. `ground` in `content/media` holds the colour of that background, so the object is shown whole on it.
 - Take screenshots with the linked photos served from local copies: it avoids asking the museum's server for the same pictures at every check.
