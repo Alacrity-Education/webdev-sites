@@ -120,7 +120,11 @@ Run these from a checkout that has `node_modules`:
 - Open every dropdown and look at the longest panel yourself.
 - Blank pictures in full-page screenshots are usually lazy loading, not a fault. Scroll to the picture and capture the viewport before reporting it.
 - The tools use Brave or Chromium if installed; otherwise set `BROWSER_PATH`.
-- Use a free port and check the page title: other sites are built on the same machine.
+- Use a free port and check the page title: other sites are built on the same machine. `serve.mjs` stops without a clear message when its port is taken, and the test then runs on someone else's site.
+- `crawl.mjs` counts external links but does not open them. Request each linked document once and look inside: some load normally and hold only a title. Copy addresses from the raw `href`; double spaces and decomposed ș or ț get lost in extracted text.
+- YouTube answers 200 for private videos. Its `oembed` address shows whether a video is public.
+- Open linked enrolment forms: they may be closed. When a deadline has passed, say so.
+- After changing the menu breakpoint, test the widths just above it, in every language.
 - Dates go stale in a static site. Compute "open now", "next" and "ended" in the browser, in Romanian time, and test with Playwright's `page.clock.setFixedTime`, including 25 December and 1, 6 and 7 January.
 
 ## Publishing
