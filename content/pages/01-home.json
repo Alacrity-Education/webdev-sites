@@ -1,0 +1,130 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "title": "Acasă",
+  "hero": {
+    "title": "Uși metalice și uși de interior Kastilio",
+    "lead": "Select Doors Castilio, firmă din Voluntari înființată în 2007, importă și distribuie uși sub marca proprie, Kastilio.",
+    "actions": [
+      {
+        "label": "Găsiți un distribuitor",
+        "href": "#distribuitor"
+      },
+      {
+        "label": "Vedeți modelele",
+        "href": "/produse"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "rangeTiles",
+      "family": "metal",
+      "title": "Uși metalice",
+      "intro": [
+        "Alegeți după numărul de yale, după dimensiune sau după felul deschiderii."
+      ],
+      "actions": [
+        {
+          "label": "Toate ușile metalice",
+          "href": "/produse/usi-metalice"
+        }
+      ],
+      "note": "Desene schematice. Modelele se văd în fotografiile de pe site-ul oficial."
+    },
+    {
+      "blockType": "dealerFinder",
+      "id": "distribuitor",
+      "title": "Cumpărați de la distribuitorul din județ",
+      "intro": [
+        "Kastilio are distribuitori în București și în 28 de județe. Alegeți județul și sunați înainte de drum: lista publicată de firmă nu are dată."
+      ],
+      "actions": [
+        {
+          "label": "Lista completă",
+          "href": "/distribuitori"
+        }
+      ]
+    },
+    {
+      "blockType": "renderings",
+      "side": true,
+      "title": "Uși de interior",
+      "intro": [
+        "Foi de MDF de 8 mm, acoperite cu folie din PVC, pe structură din lemn. Se montează cu deschidere pe stânga sau pe dreapta."
+      ],
+      "items": [
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "code": "K-098",
+          "colour": "S2, stejar închis"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "code": "K-098",
+          "colour": "S3, stejar deschis"
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "code": "K-098",
+          "colour": "S6, wenge"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "code": "K-098-B",
+          "colour": "cu relief"
+        }
+      ],
+      "note": "Imagini scanate din agrementul tehnic din 2011 publicat de firmă. Nuanțele reale diferă.",
+      "actions": [
+        {
+          "label": "Toate ușile de interior",
+          "href": "/produse/usi-de-interior"
+        }
+      ]
+    },
+    {
+      "blockType": "figures",
+      "tone": "straw",
+      "figures": [
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Schița montării unei uși metalice, din instrucțiunile firmei."
+        }
+      ],
+      "title": "Înainte de montaj",
+      "text": [
+        "Păstrați ușa la loc închis, ferită de umezeală, și manipulați ușile una câte una. Nu folosiți soluții de curățat pe fețe și pe toc: nerespectarea instrucțiunilor duce la pierderea garanției."
+      ],
+      "actions": [
+        {
+          "label": "Instrucțiuni de montaj",
+          "href": "/informatii-utile/instructiuni-de-montaj"
+        },
+        {
+          "label": "Instrucțiuni de utilizare",
+          "href": "/informatii-utile/instructiuni-de-utilizare"
+        }
+      ]
+    },
+    {
+      "blockType": "contactStrip",
+      "title": "Contact"
+    }
+  ],
+  "meta": {
+    "title": "Kastilio | Uși metalice și uși de interior, Voluntari",
+    "description": "Uși metalice și uși de interior Kastilio, importate și distribuite de Select Doors Castilio din Voluntari, Ilfov. Modele, distribuitori pe județe, contact."
+  }
+}

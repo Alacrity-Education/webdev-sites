@@ -1,0 +1,61 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "hero": {
+    "title": "Produse",
+    "lead": "Două familii de uși, împărțite ca pe site-ul firmei. Modelele au coduri; spuneți codul când cereți un preț."
+  },
+  "layout": [
+    {
+      "blockType": "rangeTiles",
+      "family": "metal",
+      "title": "Uși metalice",
+      "actions": [
+        {
+          "label": "Modelele de uși metalice",
+          "href": "/produse/usi-metalice"
+        }
+      ]
+    },
+    {
+      "blockType": "rangeTiles",
+      "family": "interior",
+      "title": "Uși de interior",
+      "actions": [
+        {
+          "label": "Modelele de uși de interior",
+          "href": "/produse/usi-de-interior"
+        }
+      ],
+      "note": "Desenele sunt schematice și arată doar ce spune numele categoriei."
+    },
+    {
+      "blockType": "prose",
+      "id": "noi",
+      "tone": "straw",
+      "title": "Produse noi",
+      "text": [
+        "La „Produse noi”, site-ul oficial arată două uși metalice: **K-514**, cu 2 yale, și **K-504**, cu 1 yală. Anunțul nu are dată."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "accesorii",
+      "title": "Accesorii uși",
+      "text": [
+        "Firma are și o categorie de accesorii, dar nu a publicat încă produse în ea. Întrebați la departamentul Vânzări, la [0733 988 311](tel:+40733988311) sau [0720 795 533](tel:+40720795533)."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "fotografii, prețuri și dimensiuni",
+      "text": "Firma trebuie să trimită fotografiile modelelor pentru acest site. Prețurile, dimensiunile fiecărui model și stocul nu sunt publicate."
+    }
+  ],
+  "ask": true,
+  "meta": {
+    "description": "Uși metalice și uși de interior Kastilio: categorii, modele și culori publicate de Select Doors Castilio."
+  }
+}
