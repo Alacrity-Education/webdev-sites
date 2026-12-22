@@ -15,7 +15,7 @@ export default function Page() {
           <div>
             <h2>Restaurantul</h2>
             <p>Mâncare cu specific românesc, din mai 2010. Sala are 60–70 de locuri, iar terasa 80–90.</p>
-            <p>În fiecare zi se servește un meniu al zilei: ciorbă, felul al doilea și desert. Prețul publicat este de 10 lei, pe o pagină nedatată; întrebați cât costă acum. Restaurantul primește și evenimente restrânse.</p>
+            <p>În fiecare zi se servește un meniu al zilei: ciorbă, felul al doilea și desert. Pentru meniu și preț, sunați înainte. Restaurantul primește și evenimente restrânse.</p>
             <p className="buttons"><CallButton /></p>
           </div>
           <dl className="facts">
@@ -25,7 +25,7 @@ export default function Page() {
             <div><dt>Parcare</dt><dd>6–8 locuri lângă restaurant și club, 16 locuri la 50 de metri, în fața Liceului Constantin Brâncoveanu</dd></div>
           </dl>
         </div>
-        <div className="shots">
+        <div className="shots shots-even">
           <Picture photo={photos.hall} sizes="336px" />
           <Picture photo={photos.bar} sizes="320px" />
           <Picture photo={photos.tables} sizes="306px" />

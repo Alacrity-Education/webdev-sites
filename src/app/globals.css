@@ -133,6 +133,7 @@ main:focus, .results:focus { outline: none; }
 
 /* small photographs, never larger than their files */
 .shots { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-end; margin-top: 1.25rem; }
+.shots-even img { width: 306px; }
 .shots figure { max-width: 100%; }
 .shots img { aspect-ratio: 4 / 3; height: auto; object-fit: cover; border-radius: 6px; background: var(--tint); }
 .shots figcaption { font-size: 1rem; color: var(--soft); margin-top: 0.3rem; }
