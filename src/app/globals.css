@@ -59,6 +59,7 @@ p, .list li { max-width: 68ch; }
 .brand { background: var(--brand); color: #fff; }
 .brand h2 { color: #fff; }
 .history p { max-width: 60ch; }
+.history p:not(.buttons) a { color: #fff; }
 .more { margin: 2rem 0 0; font-weight: 600; }
 .note { color: var(--soft); }
 

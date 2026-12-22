@@ -76,3 +76,8 @@ Plain React and one stylesheet; the template's blocks and CMS configuration are 
 
 - The virtual tour is not linked; the theatre can say whether it is still wanted.
 - Link to the interview with Marcela Motoc goes to the official news page, which has the excerpt.
+
+## Fixes after the independent check, 22 December 2026
+
+- "Peste 238 de premiere" (p. 1), the order "Meritul Cultural" (p. 2) and 25.705 paying spectators (p. 29) come from the scanned 2025 activity report. `/istoric` links it beside each of them, with the printed page number; the home page names its two sources.
+- "La 22 decembrie 2026 nu era publicată o dată următoare" stays: it gives the date of the check and is in the past tense, so it does not become false.

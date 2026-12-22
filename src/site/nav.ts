@@ -4,6 +4,8 @@ export const SITE_NAME = 'Teatrul Vasilache Botoșani'
 export const OFFICIAL = 'https://teatrulvasilache.ro'
 export const TICKETS =
   'https://www.entertix.ro/g/334/teatrul-pentru-copii-si-tineret-vasilache.html'
+/** The theatre's 2025 activity report, a scan. */
+export const REPORT_2025 = `${OFFICIAL}/anunturi/2025/Raport2025.pdf`
 export const FACEBOOK = 'https://www.facebook.com/profile.php?id=61597432048878'
 export const PHONE = { label: '0231 514 353', href: 'tel:+40231514353' }
 export const EMAIL = 'secretariat@teatrulvasilache.ro'

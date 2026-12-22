@@ -2,7 +2,7 @@ import React from 'react'
 import { getPhoto, getShows } from '@/site/content'
 import { DateList, Status } from '@/site/Dates'
 import { pageMeta } from '@/site/meta'
-import { FACEBOOK, PHONE, TICKETS } from '@/site/nav'
+import { FACEBOOK, OFFICIAL, PHONE, REPORT_2025, TICKETS } from '@/site/nav'
 import { Ext, Section } from '@/site/parts'
 import { Pic } from '@/site/Pic'
 import { ShowCard } from '@/site/ShowCard'
@@ -106,6 +106,10 @@ export default async function Home() {
             Teatrul a fost înființat la 1 mai 1953 și poartă din 1973 numele păpușii Vasilache. A pus în
             scenă peste 238 de premiere și a primit peste 60 de premii și distincții. În ianuarie 2024 a
             fost decorat cu Ordinul „Meritul Cultural” în grad de Ofițer.
+          </p>
+          <p>
+            Surse: <Ext href={REPORT_2025}>raportul de activitate pe 2025</Ext> pentru premiere și ordin,{' '}
+            <Ext href={`${OFFICIAL}/istoric.html`}>istoricul teatrului</Ext> pentru premii.
           </p>
           <p className="buttons">
             <a className="btn yellow" href="/istoric">

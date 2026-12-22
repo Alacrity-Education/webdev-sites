@@ -1,6 +1,7 @@
 import React from 'react'
 import { pageMeta } from '@/site/meta'
 import { Ext, PageHead, Section } from '@/site/parts'
+import { REPORT_2025 } from '@/site/nav'
 import { AWARDS, DIRECTORS, LANDMARKS, TIMELINE, TOURS } from './data'
 
 export const metadata = pageMeta(
@@ -20,10 +21,18 @@ export default function History() {
       </PageHead>
       <Section>
         <ol className="timeline">
-          {TIMELINE.map(([year, text]) => (
+          {TIMELINE.map(([year, text, page]) => (
             <li key={year + text}>
               <strong>{year}</strong>
-              <p>{text}</p>
+              <p>
+                {text}
+                {page && (
+                  <>
+                    {' '}
+                    (<Ext href={REPORT_2025}>raportul de activitate pe 2025, p. {page}</Ext>)
+                  </>
+                )}
+              </p>
             </li>
           ))}
         </ol>

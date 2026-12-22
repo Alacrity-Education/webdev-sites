@@ -1,5 +1,6 @@
 // Source: https://teatrulvasilache.ro/istoric.html, and the theatre's 2025 activity report.
-type Row = [string, string]
+/** Year, text, and the page of the 2025 activity report where the text comes from it. */
+type Row = [string, string, number?]
 
 export const TIMELINE: Row[] = [
   ['1953', 'La 1 mai se înființează teatrul de păpuși din Botoșani, numit la început „Cravata Roșie”. Primul director este Max Weber. Prima premieră are loc la 25 iunie: „Micul gâscănel”, în regia Floricăi Teodoru și scenografia lui Tache Dobrescu.'],
@@ -11,8 +12,9 @@ export const TIMELINE: Row[] = [
   ['2011–2012', 'Două ediții ale concursului de artă păpușărească „Azi student, mâine actor”, cu finanțare de la Administrația Fondului Cultural Național.'],
   ['2013', '„Caravana Vasilache în Bucovina de Nord” duce „Punguța cu doi bani” la comunitățile românești din regiunea Cernăuți.'],
   ['2019', 'Matei Vișniec devine director onorific al teatrului, la premiera spectacolului „Omul de zăpadă care voia să întâlnească soarele”.'],
-  ['2024', 'Teatrul este decorat cu Ordinul „Meritul Cultural” în grad de Ofițer, categoria D, „Arta spectacolului”. Distincția este înmânată la 25 ianuarie.'],
-  ['2025', 'Teatrul numără peste 238 de premiere. Într-\u2060un singur an vin 25.705 spectatori cu bilet.'],
+  ['2024', 'Teatrul este decorat cu Ordinul „Meritul Cultural” în grad de Ofițer, categoria D, „Arta spectacolului”. Distincția este înmânată la 25 ianuarie.', 2],
+  ['2025', 'Teatrul numără peste 238 de premiere.', 1],
+  ['2025', 'Într-\u2060un singur an vin 25.705 spectatori cu bilet.', 29],
 ]
 
 export const AWARDS: [string, string[]][] = [
