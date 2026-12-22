@@ -1,0 +1,100 @@
+# culturacarei: findings
+
+Site: Centrul Cultural Carei, Romanian at `/`, Hungarian at `/hu`. 8 pages and 28 events per language.
+Source: https://www.culturacarei.ro/ , read on 22 December 2026.
+
+## How this branch is built
+
+The template's block system (`content/pages`, `src/blocks`, `src/Header`, daisyUI, Payload config) was deleted.
+The site is plain React components and one stylesheet, which made a separate identity quicker than restyling
+blocks, and brought `npx tsc --noEmit` from 16 errors to 0.
+
+| To change | Edit |
+|---|---|
+| An event | `content/events/<id>-<slug>.json`, one file for both languages |
+| Page text | `src/site/pages/<Page>.tsx`; facts shared by several pages (opening hours, prices, clubs) in `src/site/pages/copy.ts` |
+| Navigation, addresses, contact details, venue and month names | `src/site/i18n.ts` |
+| Colours, type, layout | `src/site/site.css` (colours are variables at the top) |
+| Fonts, `<html>` | `src/site/components/Shell.tsx` |
+| Titles, descriptions, social image | the `pageMeta(...)` call in each `src/app/**/page.tsx`; helper in `src/site/meta.ts` |
+
+Kept from the template: `src/data/index.ts` (the JSON reader; only its Payload types were removed), `scripts/`, `next.config.js`.
+`next.config.js` works without `src/payload.config.ts`.
+
+### Event file
+
+    { "id": 752, "slug": "tren-de-placere", "_status": "published",
+      "title": {"ro": "", "hu": ""}, "sub": {"ro": "", "hu": ""},
+      "kind": "teatru | muzica | film | copii | familie", "lang": ["ro", "hu"],
+      "venue": "teatru | deak | centru | castel | thermalis", "by": {"ro": "", "hu": ""},
+      "sessions": [{"at": "2027-01-15T18:00+02:00", "end": "optional", "note": {"ro": "", "hu": ""}}],
+      "status": "anulat | amanat (optional)", "price": {}, "duration": 50, "age": {}, "tickets": {},
+      "lead": {}, "body": {"ro": [""], "hu": [""]}, "credits": [[{"ro": "Regia", "hu": "Rendező"}, "Name"]],
+      "poster": {"$ref": "media/14"}, "published": "2026-12-15" }
+
+- `id` is the article number in the official site's address.
+- `at` needs the offset: +02:00 in winter, +03:00 from the last Sunday of March to the last Sunday of October.
+- `poster: null` gives a coloured plate with the title.
+- `when` replaces the list of dates and `span` the card date, for programmes lasting several days.
+
+## Reusable pieces
+
+- One root layout per language, so `<html lang>` is right without a script: `src/app/(ro)/layout.tsx`, `src/app/(hu)/layout.tsx`, both calling `Shell`.
+- Language switch that leads to the same page: `ROUTES` in `src/site/i18n.ts` and `twin()` in `src/site/components/Header.tsx`.
+- `src/site/components/Status.tsx`: `Status` ("Urmează" / "Încheiat") and `Until`. They recompute in the browser, so a static page stops presenting an event as current once it is over, without a rebuild. After the last event the home page falls back to a general headline.
+- `src/site/components/Archive.tsx`: month list with filters; shows everything without JavaScript.
+- `src/site/components/Pic.tsx`: `<img>` with two sizes, taken from `sizes.small` in the media file.
+- `Add to calendar` as a `data:` link: `src/site/pages/Event.tsx`.
+
+## Traps
+
+- **404 with several root layouts.** Next ignores `(ro)/not-found.tsx` for the export and writes its bare default as `out/404.html`. Fix that needs no config change: a normal page at `src/app/(ro)/404/page.tsx` re-exporting it; it becomes `out/404.html`. Check with `grep '<html' out/404.html`.
+- `scripts/build.sh` needs `out/index.html`, not `content/pages/home.json`, whatever its error message says.
+- `scripts/add-image.mjs` makes one 1920 px file only. The `-800.webp` copies and `sizes.small` were made afterwards with `sharp`; do the same for any new image over 1000 px wide. `scripts/` itself may not be changed. `altHu` in the media file is this site's own field.
+- The shell here is zsh: unquoted `--include=*.ts` fails, and `a(){...}` fails if `a` is an alias. Put longer scripts in a file and run them with `bash`.
+- Fonts: check ș ț ă and ő ű before choosing. Elsie, Federo and Philosopher lack some of them; Yeseva One, Gloock, Forum, Young Serif and Alegreya Sans have all. Both `latin` and `latin-ext` subsets are needed.
+- A 2x2 grid of images inside `aspect-ratio` needs `minmax(0, 1fr)` rows, otherwise the pictures' own heights push it out of shape.
+- `shot.mjs` turns animations off. To test expiry use Playwright's `page.clock.setFixedTime`.
+
+## Reading the source
+
+- The official list page (`/evenimente.html`) has 30 events, and the full text is only in each event's page. Some addresses contain ș, „ or |, so percent-encode them. Pages contain cut UTF-8 characters: decode with `errors='replace'`.
+- Many notices already contain a Hungarian version after the Romanian one: use it before translating.
+- Posters carry facts missing from the text (director, author).
+
+Differences found and what was used:
+
+- "Ioana Daboj", "Vincențiu Grama" in the text; "Ioana Dajbog", "Vicențiu Grama" on the theatre's poster. Poster used.
+- "Schilodul din Inishmaam" → Inishmaan. "Gall Joszef" → Gaál József. "Metamofoze" → Metamorfoze.
+- Ticket office: 09–15 (13 November 2026) against 12–16 (spring 2026). The newest is shown, with a note to phone first.
+- "Luceafărul" of 24 April 2026: the Romanian notice says postponed to autumn, the Hungarian one says cancelled for low interest. Both are stated.
+- The institution uses both "Művelődési Központ" and "Kulturális Központ". The first is used, as in its own menu and latest notices.
+
+## Images
+
+All from the official site; none is hotlinked. Files in `public/images/`, records in `content/media/`.
+
+| Ids | What | Source page |
+|---|---|---|
+| 1–7 | Theatre façade and hall | /teatrul-carei.html |
+| 8–10 | Courtyard | / (slider) |
+| 11–13 | Flauto Dolce, Sárik Péter Trio, still life | /galerie-foto.html (published March 2016) |
+| 14–28 | Event posters | the event pages linked from /evenimente.html |
+
+- The four-petal mark was redrawn as SVG from `/images/logo.jpg` (`src/site/components/Mark.tsx`).
+- Left out on purpose: photos of clubs (recognisable children), film posters (studios' rights), and posters that are mainly a photograph of a person or have a child on them. Those events use the coloured plate.
+- Partner theatres' posters were published by the institution as its own announcements; confirm reuse before this becomes an official site.
+
+## Open placeholders (marked "De completat" / "Kiegészítendő" on the page)
+
+- Dates of the three 2026–2027 subscription shows.
+- Club timetable and groups for 2026–2027; the club list comes from an undated poster.
+- Year the theatre reopened, restoration details, current number of seats.
+- Access for people with disabilities, parking, social media addresses.
+- Management, staff and public-interest documents.
+- Hungarian texts for events 737, 741, 744, 746, 750, 751, 752 and for all institutional pages are our translation and need a native reader.
+
+## What the brief or AGENTS.md should say
+
+- AGENTS.md describes only the block system. Say that a site may replace it with its own components, and what must stay: `scripts/`, `src/data`, `next.config.js`, `out/index.html`, `out/404.html`.
+- For a site in two languages, point to the root-layout pattern and the 404 fix above.
