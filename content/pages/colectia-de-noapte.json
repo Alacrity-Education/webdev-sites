@@ -1,0 +1,51 @@
+{
+  "id": 5,
+  "slug": "colectia-de-noapte",
+  "title": "Colecția de noapte",
+  "_status": "published",
+  "hero": {
+    "title": "Colecția de noapte",
+    "parent": {
+      "label": "Colecții",
+      "href": "/colectii"
+    },
+    "lead": "Designul se adaptează preferințelor dumneavoastră. Culorile și materialele se aleg din mostrele puse la dispoziție."
+  },
+  "layout": [
+    {
+      "blockType": "rooms",
+      "items": [
+        {
+          "title": "Dormitoare",
+          "href": "/dormitoare",
+          "text": "Dormitoare moderne și stil clasic",
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "title": "Paturi tapițate",
+          "href": "/paturi-tapitate",
+          "text": "Piele naturală, piele ecologică sau stofă",
+          "image": {
+            "$ref": "media/20"
+          }
+        },
+        {
+          "title": "Dressinguri",
+          "href": "/dressinguri",
+          "text": "La dimensiunile spațiului dumneavoastră",
+          "image": {
+            "$ref": "media/21"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "ask"
+    }
+  ],
+  "meta": {
+    "description": "Dormitoare moderne și clasice, paturi tapițate și dressinguri la comandă."
+  }
+}
