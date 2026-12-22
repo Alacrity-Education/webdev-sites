@@ -9,13 +9,14 @@ import { usePathname } from 'next/navigation'
  * A child with `children` is a small heading over its own links.
  */
 export type MenuLink = { label: string; href: string; external?: boolean }
-export type MenuGroup = { label: string; children: MenuLink[] }
+/** With `href`, the heading is itself a link to the group's page. */
+export type MenuGroup = { label: string; href?: string; children: MenuLink[] }
 export type MenuItem = { label: string; href?: string; external?: boolean; children?: (MenuLink | MenuGroup)[] }
 type Strings = { nav: string; open: string; close: string; external: string }
 
 const clean = (p: string) => p.replace(/[?#].*$/, '').replace(/\/$/, '') || '/'
 const links = (item: MenuItem): MenuLink[] =>
-  (item.children ?? []).flatMap((c) => ('children' in c ? c.children : [c]))
+  (item.children ?? []).flatMap((c) => ('children' in c ? [...(c.href ? [c as MenuLink] : []), ...c.children] : [c]))
 
 export function SiteMenu({
   items,
@@ -177,12 +178,13 @@ export function SiteMenu({
                 className="sm-panel"
                 data-panel={i}
                 data-long={links(item).length > 8 || undefined}
+                data-groups={item.children.filter((c) => 'children' in c).length || undefined}
                 hidden={open !== i}
               >
                 {item.children.map((c) =>
                   'children' in c ? (
                     <li key={c.label} className="sm-group">
-                      <span className="sm-group-title">{c.label}</span>
+                      <span className="sm-group-title">{c.href ? link(c as MenuLink) : c.label}</span>
                       <ul>{c.children.map((l) => <li key={l.label + l.href}>{link(l)}</li>)}</ul>
                     </li>
                   ) : (

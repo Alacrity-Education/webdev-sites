@@ -2,7 +2,7 @@ import Link from 'next/link'
 import React from 'react'
 
 import noutati from '../../content/noutati.json'
-import { cercuri, domenii, harta, locuri, numara } from './date'
+import { cercuri, domenii, formulareOnlineDeschise, harta, locuri, numara } from './date'
 import { formatDate } from './dates'
 import { Poza } from './Poza'
 import { A, Actiuni, Lipsa, T, tipo, type Legatura } from './Text'
@@ -146,12 +146,12 @@ export const TextSimplu = ({ id, titlu, p, lista, lipsa, poza, actiuni }: {
 )
 
 export const Fapte = ({ id, titlu, randuri, poza }: {
-  id?: string; titlu?: string; randuri: { eticheta: string; valoare?: string; lipsa?: string }[]; poza?: number
+  id?: string; titlu?: string; randuri: { id?: string; eticheta: string; valoare?: string; lipsa?: string }[]; poza?: number
 }) => (
   <Sectiune id={id} titlu={titlu} className={poza ? 'cu-poza prima' : ''}>
     <dl className="fapte">
       {randuri.map((r) => (
-        <div key={r.eticheta}>
+        <div key={r.eticheta} id={r.id}>
           <dt>{r.eticheta}</dt>
           <dd>{r.valoare ? <T>{r.valoare}</T> : <Lipsa>{r.lipsa!}</Lipsa>}</dd>
         </div>
@@ -191,7 +191,9 @@ export const Formulare = ({ id, titlu }: { id: string; titlu: string }) => (
             <h3><Link href={`/cercuri/${l.id}`}>{l.nume}</Link></h3>
             <p>{tipo(l.adresa)}{l.lipsa && <> <Lipsa>{l.lipsa}</Lipsa></>}</p>
             <p className="linkuri">
-              <A href={l.formular} aria-label={`Formular online pentru ${l.nume} (pe alt site)`}>Formular online</A>
+              {formulareOnlineDeschise && (
+                <A href={l.formular} aria-label={`Formular online pentru ${l.nume} (pe alt site)`}>Formular online</A>
+              )}
               <A href={l.fisa} aria-label={`Fișa de înscriere pentru ${l.nume} (pe alt site)`}>Fișa de înscriere</A>
             </p>
           </li>
@@ -218,12 +220,12 @@ export const Adrese = ({ titlu, lipsa }: { titlu: string; lipsa: string }) => (
   </div>
 )
 
-export const Distante = ({ titlu, text, locuri: puncte }: { titlu: string; text: string; locuri: [string, number][] }) => (
+export const Distante = ({ titlu, text, locuri: puncte }: { titlu: string; text: string; locuri: [string, number, string?][] }) => (
   <div className="pal">
     <Sectiune titlu={titlu} text={text}>
       <ul className="distante">
-        {puncte.map(([nume, km]) => (
-          <li key={nume}><span>{km ? `${km}\u00a0km` : 'în Deva'}</span> {tipo(nume)}</li>
+        {puncte.map(([nume, km, url]) => (
+          <li key={nume}><span>{km ? `${km}\u00a0km` : 'în Deva'}</span> <span className="loc">{url ? <A href={url}>{tipo(nume)}</A> : tipo(nume)}</span></li>
         ))}
       </ul>
     </Sectiune>

@@ -29,6 +29,9 @@ export type Loc = {
   lipsa?: string
 }
 
+/** The five online forms stopped taking answers; checked on 22 December 2026. Set to true when they reopen. */
+export const formulareOnlineDeschise: boolean = false
+
 export const cercuri = cercuriJson as Cerc[]
 export const locuri = locuriJson as Loc[]
 export const domenii = domeniiJson as { id: string; nume: string }[]

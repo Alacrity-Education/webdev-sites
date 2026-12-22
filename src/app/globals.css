@@ -54,9 +54,28 @@ a[href^='tel:'] { white-space: nowrap; }
 }
 @media (min-width: 1024px) {
   .bara .sm { font-size: 1rem; }
+  .bara .sm-list { gap: 0.2rem; }
+  .bara .sm-top, .bara .sm-plain > a { padding-inline: 0.45rem; }
   .sm-cta { margin-left: 0.5rem; }
 }
-@media (min-width: 1024px) and (max-width: 1160px) {
+/* Clubs under each town, in four columns; a phone shows only the towns */
+@media (min-width: 1024px) {
+  .bara .sm-panel[data-groups] { columns: auto; display: grid; grid-template-columns: 1.1fr 1fr 1fr 1.1fr; align-items: start; gap: 0 0.5rem; width: min(64rem, calc(100vw - 2rem)); max-width: none; font-size: 0.9375rem; }
+  .bara .sm-panel[data-groups] > li:first-child { grid-column: 1 / -1; font-weight: 600; }
+  .bara .sm-panel[data-groups] > li:nth-child(3) { grid-area: 2 / 2 / span 2 / span 2; }
+  .bara .sm-panel[data-groups] > li:nth-child(3) ul { columns: 2; column-gap: 0.5rem; }
+  .bara .sm-panel[data-groups] > li:nth-child(4) { grid-area: 3 / 1; }
+  .bara .sm-panel[data-groups] > li:nth-child(5) { grid-area: 2 / 4; }
+  .bara .sm-panel[data-groups] > li:nth-child(6) { grid-area: 3 / 4; }
+  .bara .sm-panel[data-groups] a { padding-block: 0.3rem; }
+  .bara .sm-group-title { padding: 0.4rem 0 0; font-size: 1.0625rem; }
+}
+@media (max-width: 1023.98px) {
+  .bara .sm-group > ul { display: none; }
+  .bara .sm-group-title { padding: 0; font-weight: inherit; color: inherit; }
+}
+@media (min-width: 1024px) and (max-width: 1099.98px) { .bara .sm-cta { display: none; } }
+@media (min-width: 1024px) and (max-width: 1299.98px) {
   .sigla img { height: 2.6rem; }
   .bara .sm { font-size: 0.9375rem; }
   .bara .container { padding-inline: 1.25rem; gap: 0.5rem; }
@@ -208,7 +227,7 @@ blockquote { font: 700 1.3125rem/1.35 var(--titluri); color: var(--albastru); ma
 
 .distante { columns: 2; column-gap: 3rem; max-width: 56rem; }
 .distante li { display: grid; grid-template-columns: 5.5rem 1fr; break-inside: avoid; padding-block: 0.55rem; border-bottom: 1px solid var(--linie); }
-.distante span { font-weight: 600; }
+.distante span:first-child { font-weight: 600; }
 @media (max-width: 47.99rem) { .distante { columns: 1; } }
 
 /* Club and town pages */
@@ -227,10 +246,10 @@ blockquote { font: 700 1.3125rem/1.35 var(--titluri); color: var(--albastru); ma
 .subsol { background: var(--albastru-inchis); color: #fff; }
 .subsol a { color: #fff; }
 .subsol :focus-visible { outline-color: #fff; }
-.subsol-coloane { display: grid; grid-template-columns: 1.75fr repeat(5, 1fr); gap: 2rem 1.75rem; padding-block: 3rem 2.5rem; font-size: 1rem; }
+.subsol-coloane { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: 2rem 1.75rem; padding-block: 3rem 2.5rem; font-size: 1rem; }
 .subsol strong, .subsol h2 { display: block; font: 700 1.125rem/1.3 var(--titluri); color: #fff; margin-bottom: 0.5rem; }
 .subsol li a { display: block; padding-block: 0.3rem; line-height: 1.35; text-decoration: none; }
 .subsol li a:hover { text-decoration: underline; }
 .neoficial p { padding-block: 1.25rem; border-top: 1px solid rgb(255 255 255 / 0.3); font-size: 1rem; }
-@media (max-width: 64rem) { .subsol-coloane { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 40.01rem) { .subsol address { grid-row: span 2; } }
 @media (max-width: 40rem) { .subsol-coloane { grid-template-columns: 1fr 1fr; } .subsol address { grid-column: 1 / -1; } }

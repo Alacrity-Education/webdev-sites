@@ -1,7 +1,6 @@
 import Link from 'next/link'
 import React from 'react'
 
-import type { MenuLink } from '@/components/SiteMenu'
 import { citesteMeniul } from '@/Header/meniu'
 import { SITE_OFICIAL, tipo } from '@/site/Text'
 
@@ -24,8 +23,8 @@ export async function Footer() {
           <nav key={g.label} aria-label={g.label}>
             <h2>{g.label}</h2>
             <ul>
-              {(g.children as MenuLink[]).map((l) => <li key={l.href}><Link href={l.href}>{tipo(l.label)}</Link></li>)}
-              {g.label === 'Activități' && simple.map((l) => <li key={l.href}><Link href={l.href!}>{l.label}</Link></li>)}
+              {g.children!.map((l) => <li key={l.href}><Link href={l.href}>{tipo(l.label)}</Link></li>)}
+              {g.label === 'Noutăți' && simple.map((l) => <li key={l.href}><Link href={l.href!}>{l.label}</Link></li>)}
             </ul>
           </nav>
         ))}
