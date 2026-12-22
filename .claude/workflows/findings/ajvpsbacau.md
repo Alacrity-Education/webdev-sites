@@ -23,7 +23,7 @@ Source: https://ajvpsbc.ro/ (Romanian only), read on 22 December 2026.
 - Fishing fees for 2027; fees of hunting members
 - Closed-season order after 2025
 - Members of the council, vice-presidents, auditors, club presidents
-- Trainee period, exam fee and papers, next hunting exam
+- Which trainee period is valid, exam fee and papers, next hunting exam
 
 ## Differences between official pages
 
@@ -31,6 +31,9 @@ Source: https://ajvpsbc.ro/ (Romanian only), read on 22 December 2026.
 - Women: the 2026 fee notice says 75% of the fee, the statute 50% above the age of 60. The notice is used for amounts, the statute is shown on its own page.
 - Hunting seasons were published on 21 June 2024 without a season year; shown with that date.
 - "Legislatie - Pescuit" lists OUG 23/2008, while the fishing rules of July 2025 cite Law 176/2024. Both are shown.
+
+- Members: "Informații generale" (October 2025) says 1,100 hunters and 6,600 anglers, "Despre noi" says 1,000 and 4,000. The first is used because its list of grounds per club matches the club pages; the other figures are named in the note on `/organizare/informatii-generale`.
+- Trainee period: "Informații generale" says at least 6 months, "Despre noi" at least one year, the 2022 statute gives none. Both are shown on `/vanatoare/obtinere-permis`.
 
 ## Links left out
 
