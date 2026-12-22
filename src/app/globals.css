@@ -65,6 +65,7 @@ strong { font-weight: 600; }
   .header-phone { order: 2; }
   .site-header .sm-top, .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); }
 }
+@media (min-width: 1400px) { .header-phone svg { display: none; } }
 @media (max-width: 1399.98px) { .header-phone-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 @media (max-width: 30rem) { :root { --header: 4.75rem; } .brand img { width: 3.625rem; } }
 
