@@ -8,7 +8,7 @@ export const SITE_TAGLINE =
 export const SITE_TITLE = SITE_NAME
 
 /** Social card image, relative to the site root (1200x630). */
-export const SITE_OG_IMAGE = '/og.jpg'
+export const SITE_OG_IMAGE = '/og-heniu.jpg'
 
 export const OFFICIAL_SITE = 'https://www.heniu.ro/'
 

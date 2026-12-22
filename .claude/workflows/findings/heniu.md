@@ -20,9 +20,10 @@ The original is one page without a menu, so the menu here is flat and follows it
 ## Choices
 
 - The official heading says "analize medicale gratuite", the text "vizite medicale gratuite" for learners. The pages use the second; the first appears only in the quoted list of arguments.
-- Vehicles are listed together officially. Assigning them to B, C, CE and D is ours, by vehicle type.
+- Vehicles are listed together officially. Assigning them to B, C, CE and D is ours, by vehicle type, and `/categorii` says so.
+- The official page carries the year 2011; the vehicle list and the list of documents say so beside the date we read it.
 - "Cea mai longevivă școală", "mii de cursanți" and the pass rate are the school's claims and are attributed to it.
-- There are no photos on the site. The vehicles are our own drawing (`src/heniu/Vehicle.tsx`), all at one scale.
+- The official banner pictures carry text and do not show the school's own building, rooms or vehicles, so they are not used. The vehicles are our own drawing (`src/heniu/Vehicle.tsx`), all at one scale.
 
 ## Open placeholders
 
