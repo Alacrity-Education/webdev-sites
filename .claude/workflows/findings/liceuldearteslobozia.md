@@ -29,7 +29,7 @@ Result lists and class lists carry pupils' names: linked or left out, never copi
 ## Where official pages disagree
 
 - The offer page titled 2025-2026 is dated 22 May 2026 and its grade IX places match the county brochure for 2026-2027. Used as 2026-2027, with a note on the page for grade V.
-- Preparatory class: that page gives 4 classes, the enrolment plan of March 2026 gives 3 plus one at Bora. The plan is used.
+- Preparatory class: that page gives 4 classes, the enrolment plan of March 2026 gives 3 plus one at Bora. The class lists of 1 September 2026 have five classes, A to E, so 4 plus one is used and the note names the plan.
 - Architecture appears in older offers and has no places in the 2026 plan.
 - Art Smart Vision ends on 31.01.2025 in the 2023 notice and on 31.12.2025 in the notice of June 2026. The newer one is used.
 - ArtRobotiX: team RO 145 in older texts, 19059 on the 2023-2024 certificate. The newer one is used.
