@@ -34,7 +34,7 @@ export const PHOTOS = {
   capela2: p('gallery/capele/capela2.jpg', 800, 600, 'Capelă mică, cu acoperiș peste intrare, între morminte', 'Small chapel with a covered entrance, among graves'),
   capela3: p('gallery/capele/20110409-dsc_1244.jpg', 800, 600, 'Intrarea unei capele, sub un acoperiș de lemn', 'The entrance of a chapel, under a wooden roof'),
   capelaStuparilor: p('gallery/capele/capela-stuparilor.jpg', 1200, 803, 'Capela din Cimitirul Stuparilor, cu o copertină de lemn în față', 'The chapel in Stuparilor Cemetery, with a wooden canopy in front'),
-  capelaInterior: p('uploads/2010/08/panorama_thumb.jpg', 270, 219, 'Interiorul unei capele, cu cruce pe perete și lumini lângă catafalc', 'The inside of a chapel, with a cross on the wall and lights by the bier'),
+  capelaInterior: p('uploads/2010/08/panorama_thumb.jpg', 270, 219, 'Interiorul unei capele, cu cruce pe peretele din lemn și un sicriu pe catafalc', 'The inside of a chapel, with a cross on the wood-panelled wall and a coffin on the bier'),
   mercedes: p('gallery/transport/mercedes_stanga.jpg', 800, 600, 'Mașină funerară de culoare închisă, cu cruce pe plafon', 'Dark hearse with a cross on the roof'),
   mercedesSpate: p('gallery/transport/mercedes_spate.jpg', 800, 600, 'Aceeași mașină funerară, văzută din spate', 'The same hearse, seen from behind'),
   viano: p('gallery/transport/viano_stanga.jpg', 800, 600, 'Mașină gri de tip van', 'Silver van'),

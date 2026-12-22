@@ -472,7 +472,7 @@ export const en: Record<PageId, PageDef> = {
         <div className="prose">
           <h2>Good to know</h2>
           <p>The certificate is issued only 24 hours after the death has been certified.</p>
-          <p>If the death was caused by violence, it is certified by a team from the Institute of Forensic Medicine (<a href="http://www.legmed.ro/">legmed.ro</a>, in Romanian).</p>
+          <p>If the death was caused by violence, it is certified by a team from the Institute of Forensic Medicine (<a href="https://www.legmed.ro/">legmed.ro</a>, in Romanian).</p>
           <h2>See also</h2>
           <p><L to="capele">Documents for a chapel</L></p>
           <p><L to="ajutor">Documents for the burial aid</L></p>

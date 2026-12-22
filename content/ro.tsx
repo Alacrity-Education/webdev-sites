@@ -472,7 +472,7 @@ export const ro: Record<PageId, PageDef> = {
         <div className="prose">
           <h2>De știut</h2>
           <p>Certificatul se eliberează doar după 24 de ore de la constatarea decesului.</p>
-          <p>Dacă decesul a fost cauzat de violență, constatarea o face o echipă a Institutului de Medicină Legală (<a href="http://www.legmed.ro/">legmed.ro</a>).</p>
+          <p>Dacă decesul a fost cauzat de violență, constatarea o face o echipă a Institutului de Medicină Legală (<a href="https://www.legmed.ro/">legmed.ro</a>).</p>
           <h2>Vedeți și</h2>
           <p><L to="capele">Actele pentru capelă</L></p>
           <p><L to="ajutor">Actele pentru ajutorul de înmormântare</L></p>

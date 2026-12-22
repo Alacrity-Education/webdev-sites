@@ -165,6 +165,7 @@ main:focus { outline: none; }
   .footer-contact dl { columns: 1; }
   .footer-menu { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .footer-group { border-bottom: 1px solid rgb(255 255 255 / 0.3); }
+  .footer-plain { border-bottom: 0; }
   .footer-title { display: none; }
   .footer-toggle { display: flex; width: 100%; min-height: 48px; align-items: center; justify-content: space-between; background: none; border: 0; padding: 0; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
   .footer-toggle[aria-expanded='true'] svg { rotate: 180deg; }

@@ -33,6 +33,7 @@ Addresses are the same as on the official site, in both languages (`content/rout
 - Document lists date from 2011. They carry a note to confirm by phone.
 - The Calea Șagului cemetery page is the newest (October 2024): the company no longer holds that concession.
 - Wake rooms: the Romanian list names Stuparilor and Calea Șagului; the page of the Eroilor funeral home (2014) and the English list add the rooms there. All three places are shown.
+- Calea Șagului funeral home: the English page also lists televisions, a mini bar, a DVD service and a smoking reception. The Romanian page, changed on the same day, does not; only what both list is shown. The English page alone says the refrigerated lid is free with a room.
 
 ## Useful for the next site
 
