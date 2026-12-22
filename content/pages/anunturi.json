@@ -1,0 +1,61 @@
+{
+  "id": 6,
+  "slug": "anunturi",
+  "title": "Anunțuri",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Anunțuri",
+    "description": "Anunțurile din 2026 ale Centrului Județean Teleorman: achiziții publice, informații publice, concursuri și rezultate."
+  },
+  "hero": {
+    "title": "Anunțuri",
+    "lead": "Anunțurile Centrului din 2026, cu legătură la textul și la documentele de pe site-ul oficial. Lista a fost verificată pe 22 decembrie 2026."
+  },
+  "layout": [
+    {
+      "blockType": "news",
+      "heading": "Cele mai noi",
+      "limit": 5
+    },
+    {
+      "blockType": "news",
+      "heading": "Achiziții publice",
+      "anchor": "achizitii-publice",
+      "tint": true,
+      "category": "achizitii",
+      "links": [
+        {
+          "label": "Anii anteriori",
+          "href": "https://www.culturateleorman.ro/category/anunturi/achizitii-publice/"
+        }
+      ]
+    },
+    {
+      "blockType": "news",
+      "heading": "Informații publice",
+      "anchor": "informatii",
+      "category": "informatii",
+      "links": [
+        {
+          "label": "Documentele instituției",
+          "href": "/informatii-publice"
+        }
+      ]
+    },
+    {
+      "blockType": "news",
+      "heading": "Diverse",
+      "anchor": "diverse",
+      "tint": true,
+      "category": "diverse",
+      "intro": "Concursuri de angajare, promovări și liste de funcții.",
+      "links": [
+        {
+          "label": "Anii anteriori",
+          "href": "https://www.culturateleorman.ro/category/anunturi/diverse/"
+        }
+      ]
+    }
+  ]
+}
