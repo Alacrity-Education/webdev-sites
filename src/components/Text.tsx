@@ -14,8 +14,8 @@ export const SmartLink = ({ lang, href, children, className }: LinkProps) => (
   </a>
 )
 
-/** Browsers break "Alege-ți" after the hyphen; a word joiner keeps it whole. */
-export const joined = (s: string) => s.replace(/(\p{L})-(?=\p{L})/gu, '$1\u2060-\u2060')
+/** Browsers break "Alege-ți" and "2022-ben" after the hyphen; a word joiner keeps them whole, and "8–16" too. */
+export const joined = (s: string) => s.replace(/([\p{L}\d])-(?=\p{L})/gu, '$1\u2060-\u2060').replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
 
 /** Text with [label](href), **bold** and _italic_. */
 export const Inline = ({ text, lang }: { text: string; lang: Lang }) => (
