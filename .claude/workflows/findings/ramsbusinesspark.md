@@ -32,7 +32,10 @@ The bar leaves out "RAMS" because the logo beside it says it. The names in the h
 
 - No page of the source carries a date. Free areas, tenant names, tariffs, "peste 50 de chiriași" and "44 de unități predate" stand beside a note that says so and asks visitors to phone first.
 - General number: 021 255 36 45, the only one that stands both in the footer and on the contact tabs. The Tineretului page uses only 0742 394 248, as the company asks, also in its header (`phone` in the page file).
-- The Tineretului page of the source gives "stația Berceni" as its metro station. That needs confirming, so it is a placeholder.
+- The Tineretului page of the source gives "stația Berceni" as its metro station. That needs confirming, so the placeholder quotes it.
+- The industrial park page lists two more bus lines (102, 104) than the other pages for the same address. The home and contact pages say so.
+- The fitness page gives only the street address. Its photo suggests the ground floor of the Dudești block, but no page says it, so the site does not either.
+- Two studio ranges stand on the Tineretului page: 47,80–50,80 m² for sale, and 40,75–48,29 m² from splitting a two-room flat. The site keeps both and says which is which.
 - The plan files and the page number the types of two-room flat the other way round. Here they are named by area.
 - The fitness instructor and his mobile number are left out, as are promises about results.
 - Two pictures of the office building are drawings from the project; the captions say so.

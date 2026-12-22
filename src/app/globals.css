@@ -64,6 +64,7 @@ figcaption { margin-top: .75rem; }
   .header-phone { order: 2; }
   .site-header .sm-top, .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); }
   .header-phone svg { display: none; }
+  .site-header .sm-cta { margin-left: .625rem; }
 }
 @media (max-width: 30rem) { :root { --header: 4.5rem; } .brand img { width: 8rem; } .header-phone-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 @media (max-width: 22rem) { .brand img { width: 7.25rem; } }
