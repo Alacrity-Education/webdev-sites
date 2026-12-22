@@ -38,6 +38,12 @@ export default async function EventPage({ params }: Args) {
               {e.time && `, ${tidy(e.time)}`}
             </dd>
           </div>
+          {e.current && (
+            <div>
+              <dt>Închidere</dt>
+              <dd>data nu este publicată</dd>
+            </div>
+          )}
           <div>
             <dt>Unde</dt>
             <dd>{tidy(e.place ?? '')}</dd>

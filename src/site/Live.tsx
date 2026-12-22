@@ -41,7 +41,7 @@ export const EventState = ({ start, end, current }: { start: string; end?: strin
     now.ymd < start
       ? 'Urmează'
       : current
-        ? 'Deschisă; data închiderii nu este publicată'
+        ? 'Deschisă'
         : now.ymd > (end ?? start)
           ? 'Încheiat'
           : 'În desfășurare'

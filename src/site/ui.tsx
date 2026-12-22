@@ -29,6 +29,8 @@ export const tidy = (t: string) =>
     .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
     .replace(/([\p{L}]{1,6})-(?=[\p{L}]{1,3}(?![\p{L}-]))/gu, '$1-\u2060')
     .replace(/(0\d{3}) (\d{3}) (\d{3})/g, '$1\u00a0$2\u00a0$3')
+    .replace(/(\d) de ani(?![\p{L}])/gu, '$1\u00a0de\u00a0ani')
+    .replace(/(?<![\p{L}])(nr\.|anexa) (?=\d)/gu, '$1\u00a0')
     .replace(/(\d) (?=(?:lei|leu|km|ani|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?![\p{L}]))/gu, '$1\u00a0')
 
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) => {

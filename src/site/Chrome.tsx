@@ -39,7 +39,7 @@ export async function SiteFooter() {
                     <ul>
                       {c.children.map((l) => (
                         <li key={l.label}>
-                          <A href={l.href}>{l.label}</A>
+                          <A href={l.href}>{tidy(l.label)}</A>
                         </li>
                       ))}
                     </ul>
@@ -47,7 +47,7 @@ export async function SiteFooter() {
                 ) : (
                   <ul key={c.label}>
                     <li>
-                      <A href={c.href}>{c.label}</A>
+                      <A href={c.href}>{tidy(c.label)}</A>
                     </li>
                   </ul>
                 ),

@@ -30,7 +30,7 @@ export const openStatus = (now: Now): { open: boolean | null; text: string } => 
   if (today === undefined) return { open: null, text: 'Pentru azi, confirmați programul la telefon' }
   if (today && now.minutes >= min(today[0]) && now.minutes < min(today[1]))
     return { open: true, text: `Deschis acum, până la ${today[1]}` }
-  if (today && now.minutes < min(today[0])) return { open: false, text: `Închis acum. Se deschide azi, la ${short(today[0])}` }
+  if (today && now.minutes < min(today[0])) return { open: false, text: `Închis acum. Se deschide azi, la\u00a0${short(today[0])}` }
   for (let i = 1; i < 8; i++) {
     const ymd = addDays(now.ymd, i)
     const h = hoursOn(ymd)
@@ -38,7 +38,7 @@ export const openStatus = (now: Now): { open: boolean | null; text: string } => 
     if (h === undefined) break
     if (h) {
       const day = i === 1 ? 'mâine' : `${DAYS[weekday(ymd)]}, ${dayNumber(ymd)} ${monthName(ymd)}`
-      return { open: false, text: `Închis acum. Se deschide ${day}, la ${short(h[0])}` }
+      return { open: false, text: `Închis acum. Se deschide ${day}, la\u00a0${short(h[0])}` }
     }
   }
   return { open: false, text: 'Închis acum. Pentru zilele următoare, confirmați programul la telefon' }

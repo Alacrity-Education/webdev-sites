@@ -4,8 +4,8 @@ Site: https://migl.webdev.alacrity.ro, branch `site/migl`. Source: https://migl.
 
 ## Reading the source
 
-- The home page is a frameset. The menu is its own page of image buttons: labels were read from the pictures, addresses from the links.
-- Pages use ISO-8859 encodings and ş/ţ with cedilla. The text here uses ș and ț with comma below.
+- The menu is a page of its own, made of pictures: read the labels from the pictures and the addresses from the links.
+- The text here uses ș and ț with comma below.
 - All 157 menu links answer. Several pages hold only "În lucru": they are named as placeholders here instead of being linked.
 - Current prices and hours are also in a scanned county council decision (PDF, pages 37 and 38). Look at the scan: it has one free-entry rule that the Servicii page does not list.
 
@@ -46,9 +46,12 @@ Site: https://migl.webdev.alacrity.ro, branch `site/migl`. Source: https://migl.
 - Free entry on the last Sunday of the month is only in the decision. It is listed, with a link to it.
 - Hortensia Papadat-Bengescu event: 3 December in the header, 5 December in the text and on the poster. 5 December is used.
 - Ambient cotidian opening: 25 August in the text, 26 August in the header and on the poster. 26 August is used.
+- Head of the museum: the older pages and the 2023 organisation chart say "Director"; the newest signed announcement (July 2026) says "Manager", which is used. That announcement writes the first names as Dragoș-Cristian; most pages write Cristian-Dragoș, which is kept.
+- The photographers' name is written both Makșay and Maksay. The 2026 pages use Maksay, so this site does too.
 - Annex of Casa Cuza Vodă: 2003 on the section page, 2004 on the 2009 history page. 2003 is used.
 - Older section pages give other phone numbers for Suhurlui and Ivești. The Contact page is used.
 - "Arheologia de la înălțime" is still in the list of current exhibitions, but its own page gives 11–13 June 2026. It is shown as past.
+- The 18 December 2026 festival had only its announcement online when read, so its page speaks of the announced programme.
 
 ## Open placeholders
 
@@ -74,6 +77,7 @@ Opening on 25–26 December and 1–2 January, and on 26–27 October; end dates
 
 ## For the next site
 
+- `legislatie.just.ro` answers 403 to scripts. The six addresses are the ones the museum links; open them in a browser to check them.
 - `src/site/hours.ts` handles two seasons, legal holidays and days with unpublished hours. It never says "open" for a day the museum has not confirmed.
 - `SiteMenu.tsx` here marks only the closest matching group. The shared version marks two groups when an event is also listed under Expoziții.
 - In the header, give `.sm-top` the full height of the bar at 1024 px and up. Otherwise the panel opens inside the bar.

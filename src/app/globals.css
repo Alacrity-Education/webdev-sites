@@ -164,6 +164,8 @@ figcaption { padding-top: 0.5rem; font-size: 1.0625rem; line-height: 1.4; color:
 .seasons [data-now] dt { font-weight: 700; }
 .tag { display: inline-block; margin-left: 0.5rem; padding: 0 0.5rem; background: var(--aur); font-weight: 700; font-size: 1rem; line-height: 1.5; color: var(--negru); }
 dd .tag { margin: 0; }
+.seasons .tag { margin-left: 0; }
+.seasons dt { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.5rem; }
 .event-facts { max-width: 34rem; margin-top: 1.5rem; }
 .columns { display: grid; gap: 2.5rem clamp(2rem, 5vw, 4rem); }
 .columns h3 { margin-bottom: 0.4rem; color: var(--verde); }
