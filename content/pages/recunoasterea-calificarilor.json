@@ -22,7 +22,7 @@
         "[Cererea-tip]({{forms.recunoastere.href}}).",
         "[Adeverința de la angajator]({{forms.angajator.href}}), când se cere experiență profesională.",
         "Documentele din lista calificării dumneavoastră, de mai jos.",
-        "Dovada plății taxei de {{fees.rows.3.1}}, în contul {{accounts.0.iban}}."
+        "Dovada plății taxei de {{norme.sums.conformity}}, în contul {{accounts.0.iban}}."
       ]
     },
     {
@@ -54,6 +54,17 @@
           "href": "https://oammr-mures.ro/wp-content/uploads/2025/08/Alte-titluri-de-calificare-de-asistent-medical_2025.pdf",
           "note": "Lista din 2025."
         }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Cât costă și cui plătiți",
+      "anchor": "taxe",
+      "tint": true,
+      "body": [
+        "{{norme.text.abroad}}",
+        "{{norme.text.romania}}",
+        "{{norme.text.card}}"
       ]
     },
     {

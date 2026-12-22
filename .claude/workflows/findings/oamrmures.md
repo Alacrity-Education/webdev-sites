@@ -27,8 +27,22 @@ New pages, written from notices, forms and decisions: `/aviz-anual`, `/cotizatie
 - Hours: the page header has 7–14:30, the contact page 7–15 with documents received until 14:30. The contact page is used.
 - Fees: Hotărârea 32/2016 is still cited on the recognition page; Hotărârea 31/2017, art. 9, repeals it (and 19/2015), with the same sum. Both are listed under older acts.
 - Insurance: the legislation page lists Hotărârea 5/2018; the notice of 26.02.2025 publishes Hotărârea 37/2024, which is used. It also has the sum for independent practice.
-- Dues and fees: Hotărârea 31/2017 was changed by 34/2018 (120 lei a year instead of 1% of the minimum wage; no fee for recognising EU titles in Romania) and by 21/2019 (no fee for the duplicate or for the courses for infirmiere). The Mureș site publishes only the 2017 text; the later two are linked from the Brașov branch. The notice of 30.09.2025 agrees with them, and adds a minimum of 10 lei a month for employees.
+- Dues and fees: Hotărârea 31/2017 was changed by 34/2018 (120 lei a year instead of 1% of the minimum wage) and by 21/2019 (no fee for the duplicate or for the courses for infirmiere). The Mureș site publishes only the 2017 text; the later two are linked from the Brașov branch. The notice of 30.09.2025 agrees with them, and adds a minimum of 10 lei a month for employees.
 - 24 December 2026: the reattestation page receives appeals from 7 to 12; there is no general notice for that day.
+
+## National sums: `content/globals/norme.json`
+
+Dues, fees, the exam fee and the insured sums set by the Order. The file is identical on all branch sites (compare with `md5sum`); change it
+everywhere or nowhere. Pages use `{{norme.sums.join}}`, `{{norme.text.courses}}` and the block `national` (`table`: `dues`, `fees`, `insurance`;
+`branch`: a sentence on what this branch itself prints). Read on 22.12.2026, with no later change in the list of decisions on oamr.ro:
+
+- 31/2017, changed by 34/2018 (dues; removes art. 8 f), 21/2019 (no fee for duplicates and for the courses for infirmiere), 25/2020 (new art. 8^1).
+- Recognition has two directions. A title from another EU/EEA/Swiss state used in Romania: 100 lei to the national Order (25/2020, which
+  repeals 40/2018). A Romanian title used abroad: certificate of conformity, 100 lei to the branch (31/2017, art. 8 e).
+- European professional card: 200 lei to the national Order (25/2020), only after the Order asks for payment.
+- Courses: free since 2020, at most 50 lei in the exceptions of 30/2019. Exam 2026: 150 lei to the branch, national notice of 30.06.2026.
+- Insurance: 37/2024 replaces 20/2023. Laboratories of units with beds are in the 10 000 euro group; independent laboratories are not named.
+- This branch prints a minimum of 10 lei a month for employees (notice of 30.09.2025); the national decision has none. Said on `/cotizatie`.
 
 ## Open placeholders
 
