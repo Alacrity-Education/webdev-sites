@@ -22,7 +22,7 @@ The original is a flat bar without groups, so the menu here is flat too, with th
 
 ## Open placeholders
 
-- A landline and opening hours. The published phone is a mobile number, so it is left out.
+- A landline and opening hours. The published phone is a mobile number, so it is left out; `/contact` links to the official contact page instead.
 - Winners of the 2025 and 2026 galas.
 - Visiting hours and a contact for the memorial house in Brăila.
 - How to become a member, dues, annual and financial reports.
@@ -32,17 +32,18 @@ The original is a flat bar without groups, so the menu here is flat too, with th
 
 - Seat: "strada Mănăstirea Căldărușani nr. 9" in the statute, "Strada Căldărușani nr. 9" on the contact page. The contact page is used.
 - Council: the statute has 6 specialist secretaries, the council page lists 4. Both are shown where they belong.
-- Founding: 1990 in the logo and by the 2015 speech. The speech also says "a year after" Ana Aslan's death, while press texts date it to May 1988. The site gives only 1990 and no date of death.
+- Founding: 1990 in the logo and by the 2015 speech. The speech also says "a year after" Ana Aslan's death, while a press text on the foundation's articles page dates it to 20 May 1988. `/ana-aslan` gives both 20 May 1988 and 1990.
 - Director for 36 years (home page) or 1958–1988 (a press text). The home page is used.
 - Congress theme 2026: the printed invitation adds "Românească" after "Gerontologia". The web page and the poster are used.
 - The 2026 congress poster shows a blue version of the logo; the website and the gala poster use the green tree, which is used here.
-- 1897, 1957 and 1974 are worked out from anniversaries the foundation announced; `/ana-aslan` says so.
+- Birth (1 January 1897), death (20 May 1988), the 1974 academy entry and the opening of the memorial house (24 September 2022) come from press texts on the foundation's articles page. 1957 is worked out from the anniversary marked in 2022; `/ana-aslan` says so.
+- Congress 2025: the announcements list gives 29–31 October, the congress page adds an online day on 1 November. The congress page is used.
 
 ## Photos
 
 All linked from the official site, none copied. `public/copac.svg` is the tree from the logo, traced. The gala album
 has photos of young performers and helpers; none of them is used here. The photos carry an emblem in the lower right
-corner: first-screen photos are drawn 18% taller than their frame so it is not cut in half.
+corner: first-screen photos are drawn 25% taller than their frame so it is not cut in half.
 
 ## For the next site
 

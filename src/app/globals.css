@@ -67,7 +67,7 @@ p { text-wrap: pretty; }
 .hero .btn-line:hover { color: var(--deep); }
 .hero-image { aspect-ratio: 4 / 3; overflow: hidden; }
 /* Taller than its frame, so the emblem in the photo's lower corner is not cut in half */
-.hero-image img { width: 100%; height: 118%; object-fit: cover; }
+.hero-image img { width: 100%; height: 125%; object-fit: cover; }
 .crumb { margin-bottom: .75rem; font-size: 1.0625rem; }
 .crumb a::before { content: '←'; margin-right: .5rem; }
 .crumb a { display: inline-block; padding-block: .25rem; }
