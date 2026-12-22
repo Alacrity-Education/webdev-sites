@@ -1,0 +1,114 @@
+{
+  "id": "services",
+  "_status": "published",
+  "slug": {
+    "ro": "servicii"
+  },
+  "title": "Servicii",
+  "description": "Serviciile Pensiunii Perla Bucovinei din Voroneț: restaurant, foișoare cu grătar, sală de conferințe, parcare, transfer, activități în zonă și turul mănăstirilor.",
+  "lead": "Restaurant, foișoare cu grătar, loc de joacă, sală de conferințe și parcare, plus idei de plimbări în zonă.",
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "facilitati",
+      "title": "Ce găsiți la pensiune",
+      "list": "services",
+      "image": {
+        "$ref": "media/24"
+      },
+      "source": "Surse: [Servicii](https://www.perlabucovinei.ro/servicii), [Tarife](https://www.perlabucovinei.ro/oferta_cazare_voronet) și [oferta de toamnă 2026](https://www.perlabucovinei.ro/oferte/2026/OFERTA-SPECIALA-toamna-2026-demipensiune.3zile.2026.pdf) pe perlabucovinei.ro, citite la {checked}."
+    },
+    {
+      "blockType": "split",
+      "id": "restaurant",
+      "tone": "tint",
+      "flip": true,
+      "title": "Restaurantul",
+      "image": {
+        "$ref": "media/13"
+      },
+      "body": [
+        "Restaurantul are mâncăruri tradiționale și proaspete din Bucovina și meniu internațional. Micul dejun, prânzul și cina se pot comanda à la carte. Micul dejun standard costă 33 lei de persoană, cu mai multe variante de meniu.",
+        "Pentru grupurile care iubesc folclorul, la cerere, pensiunea organizează cină câmpenească, grătare în aer liber și foc de tabără, cu muzică tradițională bucovineană."
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "tone": "tint",
+      "title": "Din bucătărie",
+      "wide": true,
+      "images": [
+        {
+          "$ref": "media/54"
+        },
+        {
+          "$ref": "media/55"
+        },
+        {
+          "$ref": "media/56"
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "tone": "tint",
+      "text": "programul restaurantului și meniul cu prețuri. Până atunci, întrebați la telefon."
+    },
+    {
+      "blockType": "facts",
+      "id": "zona",
+      "title": "Ce puteți face în zonă",
+      "items": [
+        {
+          "term": "Complexul de agrement Ariniș",
+          "text": "Piscină acoperită, două bazine exterioare, sală de sport, patinoar natural și șase terenuri de sport. Este la 3 km de pensiune."
+        },
+        {
+          "term": "Piscine și SPA",
+          "text": "Un complex SPA cu piscină și jacuzzi în Voroneț, la 200 m, și piscina cu apă sărată Piramya, în Gura Humorului."
+        },
+        {
+          "term": "Pârtia de schi Șoimul",
+          "text": "Are nocturnă și telescaun. Traseul telescaunului are circa 1,5 km și vedere spre Gura Humorului."
+        },
+        {
+          "term": "Escalada Park",
+          "text": "Parc de aventuri cu șase trasee, de la 4 ani, și minigolf cu 18 piste."
+        },
+        {
+          "term": "Plimbări",
+          "text": "Cu sania trasă de cai, cu trăsura, călare, cu bicicleta sau pe jos. Există trasee de trekking și de ciclism montan."
+        },
+        {
+          "term": "Aventură",
+          "text": "Rafting, ATV, paintball, tir cu arcul, alpinism la Piatra Șoimului, pescuit sportiv."
+        },
+        {
+          "term": "Mocănița",
+          "text": "Plimbare cu trenul cu aburi de la Moldovița."
+        },
+        {
+          "term": "Transrarău",
+          "text": "Drumul DJ175B, de 28 km, leagă satele Chiril și Pojorâta și urcă până la 1.400 m."
+        }
+      ],
+      "source": "Surse: [Servicii](https://www.perlabucovinei.ro/servicii) și [oferta de toamnă 2026](https://www.perlabucovinei.ro/oferte/2026/OFERTA-SPECIALA-toamna-2026-demipensiune.3zile.2026.pdf) pe perlabucovinei.ro, citite la {checked}. Activitățile sunt oferite de alții: verificați programul și prețurile înainte."
+    },
+    {
+      "blockType": "split",
+      "id": "tur",
+      "tone": "tint",
+      "title": "Turul mănăstirilor pictate, într-o zi",
+      "image": {
+        "$ref": "media/10"
+      },
+      "phones": true,
+      "body": [
+        "Pensiunea colaborează cu o companie autorizată pentru tururi cu ghid. Plecarea este la 8:00, pauza de prânz în jurul orei 13:00, iar întoarcerea la cină, la 20:00.",
+        "Traseul: Moldovița, Sucevița, Putna, Marginea (ceramică neagră), Dragomirna și orașul Suceava. În alte zile se pot vizita Mănăstirea Humorului, Râșca, Arbore, Cacica sau mănăstirile din Neamț.",
+        "Pentru preț și date, sunați la pensiune:"
+      ],
+      "source": "Sursa: [Servicii](https://www.perlabucovinei.ro/servicii) pe perlabucovinei.ro, pagină fără dată, citită la {checked}."
+    }
+  ]
+}

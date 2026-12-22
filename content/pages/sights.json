@@ -1,0 +1,59 @@
+{
+  "id": "sights",
+  "_status": "published",
+  "slug": {
+    "ro": "obiective"
+  },
+  "title": "Obiective turistice",
+  "description": "Mănăstirea Voroneț și Mănăstirea Humorului, lângă Pensiunea Perla Bucovinei din Voroneț, Gura Humorului.",
+  "lead": "Două mănăstiri cu fresce, la 300 m și la 8 km de pensiune.",
+  "layout": [
+    {
+      "blockType": "sights",
+      "items": [
+        {
+          "id": "voronet",
+          "title": "Mănăstirea Voroneț",
+          "image": {
+            "$ref": "media/60"
+          },
+          "body": [
+            "Biserica mănăstirii, cu hramul Sfântul Mare Mucenic Gheorghe, a fost construită între 26 mai și 14 septembrie 1488, în stil moldovenesc. Legenda originii ei amintește două mari personalități: ctitorul, voievodul Ștefan cel Mare, și Sfântul Daniil Sihastrul.",
+            "În 1547, mitropolitul Grigorie Roșca a adăugat pe latura de vest pridvorul închis și a împodobit lăcașul cu fresce exterioare. Culoarea dominantă este „albastrul de Voroneț”."
+          ]
+        },
+        {
+          "id": "humor",
+          "title": "Mănăstirea Humorului",
+          "image": {
+            "$ref": "media/61"
+          },
+          "body": [
+            "A fost ctitorită, probabil, în secolul al XIV⁠-⁠lea de vornicul Oană de la Tulova. Biserica veche a fost distrusă la începutul secolului al XVI⁠-⁠lea. În 1473, Ștefan cel Mare i⁠-⁠a dăruit un Tetraevanghel scris și împodobit cu miniaturi de ieromonahul Nicodim.",
+            "În 1530, logofătul Toader Bubuiog și soția sa, Anastasia, au ctitorit o biserică nouă, dedicată Adormirii Maicii Domnului, cu sprijinul domnitorului Petru Rareș. Este mică, în plan triconc, fără turlă, și are un pridvor deschis, apărut atunci pentru prima dată în Moldova."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "tint",
+      "title": "Mai departe de Voroneț",
+      "items": [
+        {
+          "term": "Distanțe",
+          "text": "[Cât este de la pensiune](page:location#distante) până la Moldovița, Sucevița, Putna și Cetatea de Scaun a Sucevei."
+        },
+        {
+          "term": "Tur cu ghid",
+          "text": "[Turul mănăstirilor pictate](page:services#tur), într⁠-⁠o singură zi."
+        },
+        {
+          "term": "Activități",
+          "text": "[Schi, piscine, parc de aventuri](page:services#zona) și alte idei din zonă."
+        }
+      ],
+      "source": "Sursa textelor despre mănăstiri: [Obiective](https://www.perlabucovinei.ro/obiective_turistice_bucovina) pe perlabucovinei.ro, citită la {checked}."
+    }
+  ]
+}

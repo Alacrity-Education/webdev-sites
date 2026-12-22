@@ -1,0 +1,105 @@
+{
+  "id": "rates",
+  "_status": "published",
+  "slug": {
+    "ro": "tarife"
+  },
+  "title": "Tarife",
+  "description": "Tarifele Pensiunii Perla Bucovinei din Voroneț pe perioade, oferte speciale, mic dejun, vouchere de vacanță și ora de sosire.",
+  "lead": "30 de locuri de cazare, în 12 camere duble și un apartament.",
+  "layout": [
+    {
+      "blockType": "offers",
+      "title": "Oferte speciale",
+      "page": "page:offers",
+      "source": "Sursa: ofertele publicate pe [perlabucovinei.ro](https://www.perlabucovinei.ro/), citite la {checked}. Prețurile sunt cele din documentele pensiunii.",
+      "id": "oferte"
+    },
+    {
+      "blockType": "rates",
+      "id": "tarife",
+      "tone": "tint",
+      "title": "Tarife pe noapte",
+      "actions": [
+        {
+          "label": "Rezervări",
+          "href": "page:booking"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "camere",
+      "title": "Camerele",
+      "list": "rooms",
+      "image": {
+        "$ref": "media/41"
+      },
+      "body": [
+        "Toate camerele au:"
+      ],
+      "source": "Sursa: [Tarife](https://www.perlabucovinei.ro/oferta_cazare_voronet) pe perlabucovinei.ro, citită la {checked}. Prima pagină a pensiunii scrie 10 camere; am folosit pagina de tarife, care este mai detaliată.",
+      "actions": [
+        {
+          "label": "Fotografii cu camerele",
+          "href": "page:gallery#camere"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "apartament",
+      "flip": true,
+      "title": "Apartamentul",
+      "image": {
+        "$ref": "media/48"
+      },
+      "body": [
+        "Livingul are două canapele extensibile, una pentru o persoană și una pentru două. Din el se intră în baie și în dormitorul cu pat matrimonial. Dormitorul are și un grup sanitar propriu, fără duș.",
+        "Oferta de Crăciun menționează și un pat matrimonial în living. Întrebați la telefon dacă aveți nevoie de el."
+      ],
+      "source": "Surse: [oferta de Crăciun 2026](https://www.perlabucovinei.ro/oferte/2026/Craciun-2026-oferta.pdf) și [oferta de Revelion 2027](https://www.perlabucovinei.ro/oferte/2026/REVELION_Perla_2027.pdf), citite la {checked}. Fotografia este din galeria de camere a pensiunii."
+    },
+    {
+      "blockType": "facts",
+      "id": "conditii",
+      "tone": "tint",
+      "title": "Ce trebuie să știți",
+      "items": [
+        {
+          "term": "Sosire și plecare",
+          "text": "Ziua de cazare începe la 15:00 și se termină la 11:00."
+        },
+        {
+          "term": "Mic dejun",
+          "text": "Nu este inclus în tarif. Mic dejun standard: 33 lei de persoană. Se poate comanda și à la carte, ca prânzul și cina."
+        },
+        {
+          "term": "Pat suplimentar",
+          "text": "40 lei pe noapte."
+        },
+        {
+          "term": "TVA și taxa hotelieră",
+          "text": "Tarifele includ TVA. Taxa hotelieră, 1% din tariful de cazare, se adaugă pentru fiecare noapte."
+        },
+        {
+          "term": "Vouchere de vacanță",
+          "text": "Pluxee (Sodexo), Edenred și Up România (Cheque Vacances), pentru cazare și masă."
+        },
+        {
+          "term": "Sărbători",
+          "text": "De Paște, Rusalii, 1 iunie, Sfânta Maria, Sfântul Andrei și 1 decembrie, Crăciun, Revelion și 24 ianuarie sunt pachete și tarife speciale."
+        },
+        {
+          "term": "Extrasezon",
+          "text": "În unele perioade sunt prețuri promoționale, afișate separat sau comunicate la rezervare."
+        },
+        {
+          "term": "Preț ferm",
+          "text": "Odată efectuată rezervarea, tarifele comunicate rămân ferme."
+        }
+      ],
+      "source": "Sursa: [Tarife](https://www.perlabucovinei.ro/oferta_cazare_voronet) pe perlabucovinei.ro, pagină fără dată, citită la {checked}. Confirmați prețul la telefon."
+    }
+  ]
+}

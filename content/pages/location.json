@@ -1,0 +1,103 @@
+{
+  "id": "location",
+  "_status": "published",
+  "slug": {
+    "ro": "locatie"
+  },
+  "title": "Locație",
+  "description": "Unde se află Pensiunea Perla Bucovinei: Voroneț, Gura Humorului. Harta, drumul din București și Suceava, distanțe până la mănăstiri.",
+  "lead": "În inima Bucovinei, în imediata apropiere a Mănăstirii Voroneț, la circa 40⁠–⁠60 km de mănăstirile Sucevița, Putna, Moldovița și Dragomirna.",
+  "layout": [
+    {
+      "blockType": "directions",
+      "id": "harta",
+      "title": "Cum ajungeți",
+      "image": {
+        "$ref": "media/62"
+      },
+      "routes": [
+        {
+          "from": "București – Suceava",
+          "via": "Cu avionul 1 h, cu mașina 5 h 30 min (E85, DN2), cu trenul 5 h 30 min."
+        },
+        {
+          "from": "Suceava – Perla Bucovinei",
+          "via": "Cu mașina 30 min (E576, DN17), cu trenul 30 min, până în Gara Gura Humorului."
+        },
+        {
+          "from": "De la gară, autogară sau aeroport",
+          "via": "Pensiunea oferă transfer. Întrebați la telefon de preț."
+        }
+      ],
+      "note": "Duratele și harta sunt cele publicate de pensiune, fără dată. Verificați traseul înainte de plecare."
+    },
+    {
+      "blockType": "facts",
+      "id": "distante",
+      "tone": "tint",
+      "line": true,
+      "title": "Distanțe de la pensiune",
+      "items": [
+        {
+          "term": "Mănăstirea Voroneț",
+          "text": "300 m"
+        },
+        {
+          "term": "Mănăstirea Humorului",
+          "text": "8 km"
+        },
+        {
+          "term": "Salina Cacica",
+          "text": "15 km"
+        },
+        {
+          "term": "Mănăstirea Moldovița",
+          "text": "32 km"
+        },
+        {
+          "term": "Cetatea de Scaun a Sucevei",
+          "text": "40 km"
+        },
+        {
+          "term": "Mănăstirea Sucevița",
+          "text": "55 km"
+        },
+        {
+          "term": "Marginea, centru de olărit",
+          "text": "60 km"
+        },
+        {
+          "term": "Mănăstirea Putna",
+          "text": "75 km"
+        },
+        {
+          "term": "Cetatea Neamț",
+          "text": "75 km"
+        }
+      ],
+      "source": "Sursa: [Locație](https://www.perlabucovinei.ro/locatie) pe perlabucovinei.ro; distanța până la Voroneț este din [oferta de toamnă 2026](https://www.perlabucovinei.ro/oferte/2026/OFERTA-SPECIALA-toamna-2026-demipensiune.3zile.2026.pdf). Citite la {checked}.",
+      "actions": [
+        {
+          "label": "Obiective turistice",
+          "href": "page:sights"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Punct de plecare pentru excursii",
+      "image": {
+        "$ref": "media/40"
+      },
+      "body": [
+        "De aici se poate pleca și spre mănăstirile din județul Neamț (Agapia, Secu, Sihăstria), la Cetatea Neamțului, la Muzeul de Istorie din Suceava, cu Sala Tronului, sau la casele memoriale Ciprian Porumbescu, Nicolae Labiș, Mihai Eminescu, Ion Creangă și Mihail Sadoveanu."
+      ],
+      "actions": [
+        {
+          "label": "Turul mănăstirilor",
+          "href": "page:services#tur"
+        }
+      ]
+    }
+  ]
+}

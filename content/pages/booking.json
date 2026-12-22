@@ -1,0 +1,62 @@
+{
+  "id": "booking",
+  "_status": "published",
+  "slug": {
+    "ro": "rezervari"
+  },
+  "title": "Rezervări",
+  "description": "Cum rezervați la Pensiunea Perla Bucovinei din Voroneț: pagina de rezervări a pensiunii, telefon sau e-mail.",
+  "lead": "Rezervați direct la pensiune: pe pagina ei de rezervări, la telefon sau prin e⁠-⁠mail.",
+  "layout": [
+    {
+      "blockType": "booking",
+      "form": {
+        "title": "Rezervare online",
+        "body": [
+          "Alegeți perioada pe pagina de rezervări a pensiunii, pe perlabucovinei.ro. Acolo aflați și prețul exact.",
+          "Pentru pachetele de sărbători, sunați: au reguli și termene de plată proprii."
+        ],
+        "action": {
+          "label": "Deschideți pagina de rezervări",
+          "href": "https://www.perlabucovinei.ro/rezervari"
+        }
+      },
+      "phoneText": "Pentru informații și rezervări.",
+      "emailText": "Scrieți perioada și numărul de persoane."
+    },
+    {
+      "blockType": "gap",
+      "text": "condițiile de anulare și de plată pentru cazarea obișnuită. Întrebați înainte de a rezerva."
+    },
+    {
+      "blockType": "facts",
+      "tone": "tint",
+      "title": "Pe scurt",
+      "items": [
+        {
+          "term": "Sosire și plecare",
+          "text": "De la 15:00, până la 11:00."
+        },
+        {
+          "term": "Mic dejun",
+          "text": "Separat, 33 lei de persoană."
+        },
+        {
+          "term": "Plata",
+          "text": "Cu cardul sau cu vouchere de vacanță Pluxee, Edenred și Up România."
+        },
+        {
+          "term": "Pachete de sărbători",
+          "text": "Avans 50% la comanda fermă. Termenul pentru diferență este în [fiecare ofertă](page:offers)."
+        }
+      ],
+      "source": "Surse: [Tarife](https://www.perlabucovinei.ro/oferta_cazare_voronet), [Servicii](https://www.perlabucovinei.ro/servicii) și ofertele de pe perlabucovinei.ro, citite la {checked}.",
+      "actions": [
+        {
+          "label": "Tarife și condiții",
+          "href": "page:rates#tarife"
+        }
+      ]
+    }
+  ]
+}
