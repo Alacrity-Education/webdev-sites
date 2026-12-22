@@ -10,8 +10,8 @@ export const Prose: React.FC<SectionProps & { text?: string[]; list?: string[]; 
       <Paragraphs lang={section.lang} text={text} />
       {list && (
         <ul className="bullets">
-          {list.map((l) => (
-            <li key={l}>
+          {list.map((l, i) => (
+            <li key={i}>
               <Md lang={section.lang}>{l}</Md>
             </li>
           ))}

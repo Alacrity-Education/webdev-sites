@@ -57,8 +57,8 @@ export const Md: React.FC<{ lang: Lang; children: string }> = ({ lang, children 
 
 export const Paragraphs: React.FC<{ lang: Lang; text?: string[] }> = ({ lang, text }) => (
   <>
-    {text?.map((p) => (
-      <p key={p}>
+    {text?.map((p, i) => (
+      <p key={i}>
         <Md lang={lang}>{p}</Md>
       </p>
     ))}
