@@ -1,0 +1,44 @@
+{
+  "id": "books",
+  "key": "books",
+  "slug": "publicatii",
+  "head": {
+    "title": "Publicații",
+    "lead": "Cărțile Centrului de Cultură prezentate în limba română."
+  },
+  "layout": [
+    {
+      "blockType": "books",
+      "title": "Carte nouă",
+      "group": "new"
+    },
+    {
+      "blockType": "books",
+      "title": "Cultură populară",
+      "group": "folk",
+      "tone": "tint"
+    },
+    {
+      "blockType": "books",
+      "title": "Județul Covasna",
+      "group": "land"
+    },
+    {
+      "blockType": "prose",
+      "title": "Lista completă și comenzi",
+      "body": [
+        "Lista completă, cu prețuri, este disponibilă în maghiară: [Kiadványok](/kiadvanyok). Tot acolo este menționat și volumul _Barangolás Háromszéken_, care are și o versiune în limba română.",
+        "Cărțile se pot comanda cu plata la livrare, la [0267 351 648](tel:+40267351648) sau [office@cultcov.ro](mailto:office@cultcov.ro)."
+      ],
+      "tone": "tint"
+    },
+    {
+      "blockType": "placeholder",
+      "text": "prețurile și stocul actual pentru edițiile în limba română."
+    }
+  ],
+  "meta": {
+    "title": "Publicații",
+    "description": "Cărțile Centrului de Cultură al Județului Covasna: dansuri populare, ouă încondeiate, conace, schițe de drumeție."
+  }
+}

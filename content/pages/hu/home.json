@@ -1,0 +1,112 @@
+{
+  "id": "home",
+  "key": "home",
+  "slug": "home",
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Háromszék élő kultúrája",
+      "text": "Kutatás, képzés és kiadványszerkesztés: a Kovászna Megyei Művelődési Központ a háromszéki hagyományokat, alkotókat és közösségeket szolgálja.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "caption": "Székelyföld Napok, 2025",
+      "links": [
+        {
+          "label": "Eseménynaptár",
+          "href": "/esemenynaptar"
+        },
+        {
+          "label": "Hírek",
+          "href": "/hirek"
+        }
+      ]
+    },
+    {
+      "blockType": "strip",
+      "items": [
+        {
+          "title": "Rendezvények",
+          "text": "Kaptár, Visor, Csoma-tárlat, Székelyföld Napok és a többi visszatérő program.",
+          "href": "/rendezvenyek"
+        },
+        {
+          "title": "Kézművesség és néptánc",
+          "text": "Műhelymunkák Csernátonban, néptáncegyüttesek, háromszéki mesterek.",
+          "href": "/zene-es-neptanc"
+        },
+        {
+          "title": "Pályázatok",
+          "text": "A 2026-os felhívások határidőkkel, feltételekkel és díjakkal.",
+          "href": "/palyazatok"
+        },
+        {
+          "title": "Közérdekű dokumentumok",
+          "text": "Szabályzat, szervezeti ábra, bérlisták, versenyvizsgák.",
+          "href": "/atlathatosag"
+        }
+      ]
+    },
+    {
+      "blockType": "news",
+      "title": "Hírek",
+      "limit": 3,
+      "more": {
+        "label": "Minden hír",
+        "href": "/hirek"
+      }
+    },
+    {
+      "blockType": "split",
+      "title": "Néptánc és kézművesség Csernátonban",
+      "body": [
+        "Pedagógusok, táncoktatók és hagyományőrzők évente öt napot tanulnak együtt. 2026-ban, a XXI. műhelymunkán a györgyfalvi táncok és énekek mellett nemezelés, bőrművesség és tűzzománc szerepelt a programban.",
+        "A Mozsika népzenei műhelymunkán népdalt és hangszeres népzenét tanulnak a résztvevők.",
+        "Források: [a 2026. július 13-i](/hirek/gyorgyfalvi-tancok-muhelymunka-2026) és [a 2025. augusztus 16-i beszámoló](/hirek/mozsika-nepzenei-muhelymunka-2025)."
+      ],
+      "image": {
+        "$ref": "media/4"
+      },
+      "caption": "A Mozsika népzenei műhelymunka záró napja, 2025. Fotó: Vargyasi Levente",
+      "links": [
+        {
+          "label": "Zene és néptánc",
+          "href": "/zene-es-neptanc"
+        },
+        {
+          "label": "Népi mesterségek",
+          "href": "/oroksegunk"
+        }
+      ],
+      "tone": "tint"
+    },
+    {
+      "blockType": "split",
+      "title": "Kiadványok Háromszékről",
+      "body": [
+        "Táncgyűjtés, tojásírás, népi mesterségek, kúriák, útirajzok és Benedek Elek meséi: a központ könyvei postai utánvétellel is megrendelhetők.",
+        "A legújabb a „Bereck – munkáltató könyv”, amelyet 2026 áprilisában mutattak be."
+      ],
+      "image": {
+        "$ref": "media/8"
+      },
+      "flip": true,
+      "links": [
+        {
+          "label": "Kiadványok",
+          "href": "/kiadvanyok"
+        }
+      ]
+    },
+    {
+      "blockType": "versions",
+      "title": "Három nyelven, eltérő tartalommal",
+      "intro": "A központ nem minden hírt jelentet meg mindhárom nyelven. Ami csak egy nyelven érhető el, azt itt jelöljük, és nem fordítjuk le.",
+      "tone": "tint"
+    }
+  ],
+  "meta": {
+    "title": "Kovászna Megyei Művelődési Központ",
+    "description": "A Kovászna Megyei Művelődési Központ hírei, rendezvényei, pályázatai, kiadványai és közérdekű dokumentumai. Sepsiszentgyörgy, Szabadság tér 2."
+  }
+}

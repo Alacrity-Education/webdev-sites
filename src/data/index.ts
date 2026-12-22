@@ -1,157 +1,139 @@
 /**
  * The site's content, read from the JSON files in content/.
  *
- * Same calls as Payload's client (find, findByID, findGlobal, count), so the
- * components are unchanged from the CMS version of this site. Server only: do
- * not import it from a 'use client' component.
+ * Server only: do not import it from a 'use client' component.
  *
- * Relations are stored as {"$ref": "media/12"} and filled in up to `depth`
- * levels, like Payload does; past that they become the bare id.
+ * Relations are stored as {"$ref": "media/12"}. A broken one, or a link to a page that does not
+ * exist, fails the build and is named in the error.
  */
-import type { Config } from '@/payload-types'
-import type { PayloadSDK } from '@payloadcms/sdk'
+import { BASE, LANGS, NEWS, type Lang } from '@/lib/i18n'
+import type { Book, Call, EventItem, Loc, Media, Page, Post, PostFile, PublicDoc, Site } from '@/lib/types'
 import fs from 'node:fs'
 import path from 'node:path'
 
-type Doc = Record<string, unknown> & { id: number | string }
-type Where = Record<string, unknown>
-
 const ROOT = path.join(process.cwd(), 'content')
 
-/** What a link to one of these carries, instead of the whole linked page. */
-const SUMMARY: Record<string, string[]> = {
-  pages: ['id', 'title', 'slug'],
-  posts: ['id', 'title', 'slug', 'categories', 'meta'],
-}
-
-const readJSON = (file: string) => {
+const readJSON = <R>(file: string): R => {
   try {
-    return JSON.parse(fs.readFileSync(file, 'utf8'))
+    return JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8')) as R
   } catch (err) {
-    throw new Error(`${path.relative(process.cwd(), file)}: ${(err as Error).message}`)
+    throw new Error(`content/${file}: ${(err as Error).message}`)
   }
 }
 
-const load = (collection: string): Map<string, Doc> => {
-  const dir = path.join(ROOT, collection)
-  const docs = new Map<string, Doc>()
-  if (!fs.existsSync(dir)) return docs
-  for (const name of fs.readdirSync(dir).sort()) {
-    if (!name.endsWith('.json')) continue
-    const doc = readJSON(path.join(dir, name)) as Doc
-    if (doc.id === undefined) throw new Error(`content/${collection}/${name}: missing "id"`)
-    if (docs.has(String(doc.id)))
-      throw new Error(`content/${collection}/${name}: id ${doc.id} is used twice`)
-    docs.set(String(doc.id), doc)
-  }
-  return docs
+const cache = new Map<string, unknown>()
+const once = <R>(key: string, make: () => R): R => {
+  if (process.env.NODE_ENV !== 'production') return make()
+  if (!cache.has(key)) cache.set(key, make())
+  return cache.get(key) as R
 }
 
-const reader = () => {
-  const cache = new Map<string, Map<string, Doc>>()
-  const all = (collection: string) => {
-    if (!cache.has(collection)) cache.set(collection, load(collection))
-    return cache.get(collection)!
-  }
-  const resolve = (value: unknown, depth: number): unknown => {
-    if (Array.isArray(value)) return value.map((v) => resolve(v, depth))
-    if (!value || typeof value !== 'object') return value
-    const ref = (value as { $ref?: string }).$ref
-    if (typeof ref === 'string') {
-      const [collection, id] = ref.split('/') as [string, string]
-      const doc = all(collection).get(id)
-      if (!doc) throw new Error(`content: "$ref": "${ref}" does not exist`)
-      if (depth <= 0) return doc.id
-      const keys = SUMMARY[collection]
-      const linked = keys
-        ? Object.fromEntries(Object.entries(doc).filter(([k]) => keys.includes(k)))
-        : doc
-      return resolve(linked, depth - 1)
-    }
-    return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, resolve(v, depth)]))
-  }
-  return { all, resolve }
-}
-
-const idOf = (v: unknown): string => {
-  if (v && typeof v === 'object') {
-    const o = v as { $ref?: string; id?: unknown }
-    return o.$ref ? o.$ref.split('/')[1]! : String(o.id)
-  }
-  return String(v)
-}
-
-const matches = (doc: Doc, where?: Where): boolean =>
-  Object.entries(where ?? {}).every(([field, cond]) => {
-    if (field === 'and') return (cond as Where[]).every((w) => matches(doc, w))
-    if (field === 'or') return (cond as Where[]).some((w) => matches(doc, w))
-    const raw = field.split('.').reduce<unknown>((o, k) => (o as Doc | undefined)?.[k], doc)
-    const values = (Array.isArray(raw) ? raw : [raw]).map(idOf)
-    return Object.entries(cond as Where).every(([op, want]) => {
-      if (op === 'equals') return values.includes(idOf(want))
-      if (op === 'not_equals') return !values.includes(idOf(want))
-      if (op === 'in') return (want as unknown[]).map(idOf).some((w) => values.includes(w))
-      if (op === 'not_in') return !(want as unknown[]).map(idOf).some((w) => values.includes(w))
-      if (op === 'exists') return (raw !== undefined && raw !== null) === want
-      throw new Error(`src/data: the "${op}" filter is not supported, add it there`)
-    })
+const folder = <R extends { id: string | number }>(name: string): R[] =>
+  once(name, () => {
+    const seen = new Set<string>()
+    return fs
+      .readdirSync(path.join(ROOT, name))
+      .filter((f) => f.endsWith('.json'))
+      .sort()
+      .map((f) => {
+        const doc = readJSON<R>(`${name}/${f}`)
+        if (doc.id === undefined) throw new Error(`content/${name}/${f}: missing "id"`)
+        if (seen.has(String(doc.id))) throw new Error(`content/${name}/${f}: id ${doc.id} is used twice`)
+        seen.add(String(doc.id))
+        return doc
+      })
   })
 
-type FindArgs = {
-  collection: string
-  where?: Where
-  depth?: number
-  limit?: number
-  page?: number
-  sort?: string | string[]
-  pagination?: boolean
+/** Replaces every {"$ref": "media/<id>"} with its record. */
+const resolve = <R>(value: R): R => {
+  if (Array.isArray(value)) return value.map(resolve) as R
+  if (!value || typeof value !== 'object') return value
+  const ref = (value as { $ref?: string }).$ref
+  if (typeof ref === 'string') {
+    const media = folder<Media>('media').find((m) => `media/${m.id}` === ref)
+    if (!media) throw new Error(`content: "$ref": "${ref}" does not exist`)
+    return media as R
+  }
+  return Object.fromEntries(Object.entries(value).map(([k, v]) => [k, resolve(v)])) as R
 }
 
-const query = ({ collection, where, sort }: FindArgs, r = reader()) => {
-  const docs = [...r.all(collection).values()].filter(
-    (d) => (d._status ?? 'published') === 'published' && matches(d, where),
+export const getPages = (lang: Lang) => folder<Page>(`pages/${lang}`)
+export const getPage = (lang: Lang, slug: string): Page | undefined => {
+  const page = getPages(lang).find((p) => p.slug === slug)
+  return page && resolve(page)
+}
+
+const tags = () => readJSON<Record<string, Record<Lang, string>>>('globals/tags.json')
+
+/** Posts published in one language, newest first; same day, the lower id first. */
+export const getPosts = (lang: Lang): Post[] =>
+  once(`posts:${lang}`, () =>
+    folder<PostFile>('posts')
+      .flatMap((post) => {
+        const text = post[lang]
+        if (!text) return []
+        const tagLabel = tags()[post.tag]?.[lang]
+        if (!tagLabel) throw new Error(`content: post ${post.id} has the unknown tag "${post.tag}"`)
+        return [resolve({ ...text, id: post.id, tag: post.tag, tagLabel, lang, langs: LANGS.filter((l) => post[l]) })]
+      })
+      .sort((a, b) => b.date.localeCompare(a.date) || a.id - b.id),
   )
-  const key = (Array.isArray(sort) ? sort[0] : sort) ?? '-createdAt'
-  const desc = key.startsWith('-')
-  const field = key.replace(/^-/, '')
-  docs.sort((a, b) => {
-    const [x, y] = [a[field] ?? '', b[field] ?? ''] as [string, string]
-    return (x < y ? -1 : x > y ? 1 : 0) * (desc ? -1 : 1)
-  })
-  return { docs, r }
+export const getPost = (lang: Lang, slug: string) => getPosts(lang).find((p) => p.slug === slug)
+/** Posts that do not exist in `lang`, in the language they were published in. */
+export const getOtherPosts = (lang: Lang) =>
+  LANGS.filter((l) => l !== lang)
+    .flatMap(getPosts)
+    .filter((p) => !p.langs.includes(lang))
+    // A post in two other languages is listed once, in the first of them.
+    .filter((p) => p.langs[0] === p.lang)
+    .sort((a, b) => b.date.localeCompare(a.date) || a.id - b.id)
+
+export const pagePath = (lang: Lang, slug: string) => (slug === 'home' ? BASE[lang] || '/' : `${BASE[lang]}/${slug}`)
+
+/** Addresses of the same page, or post, in the languages in which it exists. */
+export const pagePaths = (key: string): Loc<string> =>
+  Object.fromEntries(
+    LANGS.flatMap((lang) => {
+      const page = getPages(lang).find((p) => p.key === key)
+      return page ? [[lang, pagePath(lang, page.slug)]] : []
+    }),
+  )
+export const postPaths = (id: number): Loc<string> =>
+  Object.fromEntries(
+    LANGS.flatMap((lang) => {
+      const post = getPosts(lang).find((p) => p.id === id)
+      return post ? [[lang, `${NEWS[lang]}/${post.slug}`]] : []
+    }),
+  )
+
+/** Every address, for the language switch. */
+export const getPairs = (): Loc<string>[] =>
+  once('pairs', () => [
+    ...[...new Set(LANGS.flatMap((l) => getPages(l).map((p) => p.key)))].map(pagePaths),
+    ...[...new Set(LANGS.flatMap((l) => getPosts(l).map((p) => p.id)))].map(postPaths),
+  ])
+
+/** Throws when an internal link points at a page that does not exist, so the build fails. */
+export const checkHref = (href: string): string => {
+  if (!href.startsWith('/')) return href
+  const target = href.split('#')[0]
+  const known = once('paths', () => getPairs().flatMap((p) => Object.values(p)))
+  if (!known.includes(target!)) throw new Error(`content: the link "${href}" points at a page that does not exist`)
+  return href
 }
 
-export const data = {
-  find: async (args: FindArgs) => {
-    const { docs, r } = query(args)
-    const limit = args.limit ?? 10
-    const page = args.page ?? 1
-    const all = limit === 0 || args.pagination === false
-    const size = limit || docs.length || 1
-    const slice = all
-      ? docs.slice(0, limit || undefined)
-      : docs.slice((page - 1) * size, page * size)
-    const totalPages = all ? 1 : Math.max(1, Math.ceil(docs.length / size))
-    return {
-      docs: slice.map((d) => r.resolve(d, args.depth ?? 2)),
-      totalDocs: docs.length,
-      totalPages,
-      limit: size,
-      page,
-      pagingCounter: (page - 1) * size + 1,
-      hasNextPage: page < totalPages,
-      hasPrevPage: page > 1,
-      nextPage: page < totalPages ? page + 1 : null,
-      prevPage: page > 1 ? page - 1 : null,
-    }
-  },
-  findByID: async (args: { collection: string; id: number | string; depth?: number }) => {
-    const r = reader()
-    const doc = r.all(args.collection).get(String(args.id))
-    if (!doc) throw new Error(`content/${args.collection}: no document with id ${args.id}`)
-    return r.resolve(doc, args.depth ?? 2)
-  },
-  findGlobal: async (args: { slug: string; depth?: number }) =>
-    reader().resolve(readJSON(path.join(ROOT, 'globals', `${args.slug}.json`)), args.depth ?? 2),
-  count: async (args: FindArgs) => ({ totalDocs: query(args).docs.length }),
-} as unknown as PayloadSDK<Config>
+export const getSite = (lang: Lang) => {
+  const site = readJSON<Site>(`globals/site.${lang}.json`)
+  for (const item of site.nav) {
+    if (item.href) checkHref(item.href)
+    for (const child of item.children ?? [])
+      for (const { href } of 'children' in child ? child.children : [child]) checkHref(href)
+  }
+  checkHref(site.cta.href)
+  return site
+}
+
+export const getEvents = () => readJSON<EventItem[]>('globals/events.json')
+export const getCalls = () => readJSON<Call[]>('globals/calls.json')
+export const getBooks = () => readJSON<Book[]>('globals/books.json')
+export const getPublicDocs = () => readJSON<PublicDoc[]>('globals/documents.json')

@@ -1,0 +1,27 @@
+{
+  "id": "news",
+  "key": "news",
+  "slug": "hirek",
+  "head": {
+    "title": "Hírek",
+    "lead": "A központ saját hírei 2024 októberétől, a legfrissebbel kezdve."
+  },
+  "layout": [
+    {
+      "blockType": "news",
+      "title": "Magyar nyelvű hírek",
+      "intro": "Válogatás a hivatalos oldalról. A teljes archívum: [Aktuális hírek](https://www.kultkov.ro/index-akt.php?xc=1&lang=hu)."
+    },
+    {
+      "blockType": "others",
+      "id": "csak-romanul",
+      "title": "Csak románul megjelent hírek",
+      "intro": "Ezeket a híreket a központ csak román nyelven tette közzé. A hivatkozások a román szöveghez vezetnek.",
+      "tone": "tint"
+    }
+  ],
+  "meta": {
+    "title": "Hírek",
+    "description": "A Kovászna Megyei Művelődési Központ hírei: rendezvények, pályázatok, kiállítások, könyvbemutatók."
+  }
+}

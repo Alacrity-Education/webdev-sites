@@ -1,0 +1,92 @@
+{
+  "id": "home",
+  "key": "home",
+  "slug": "home",
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Cultura vie a județului Covasna",
+      "text": "Centrul de Cultură cercetează, păstrează și promovează cultura populară și inițiază proiecte despre identitatea spațiului nostru cultural.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "caption": "Zilele Ținutului Secuiesc, 2025",
+      "links": [
+        {
+          "label": "Calendarul evenimentelor",
+          "href": "/ro/evenimente"
+        },
+        {
+          "label": "Noutăți",
+          "href": "/ro/noutati"
+        }
+      ]
+    },
+    {
+      "blockType": "strip",
+      "items": [
+        {
+          "title": "Proiecte",
+          "text": "Stup, Visor, Expoziția Csoma, Bienala de Grafică, Cultura în aer liber.",
+          "href": "/ro/proiecte"
+        },
+        {
+          "title": "Dans și meșteșuguri",
+          "text": "Workshopul de la Cernat, meșterii populari, cercetarea dansului.",
+          "href": "/ro/dans-si-mestesuguri"
+        },
+        {
+          "title": "Concursuri și apeluri",
+          "text": "Apelurile din 2026, cu termene, condiții și premii.",
+          "href": "/ro/concursuri"
+        },
+        {
+          "title": "Transparență",
+          "text": "Regulament, organigramă, liste de funcții, concursuri de angajare.",
+          "href": "/ro/transparenta"
+        }
+      ]
+    },
+    {
+      "blockType": "news",
+      "title": "Noutăți",
+      "limit": 3,
+      "more": {
+        "label": "Toate noutățile",
+        "href": "/ro/noutati"
+      }
+    },
+    {
+      "blockType": "split",
+      "title": "Stup – Retrospectiva Filmului Documentar",
+      "body": [
+        "Filmele documentare ajung și în satele fără cinematograf. La ediția din 2024 au fost înscrise 16 documentare și au avut loc 49 de proiecții în 15 localități.",
+        "Sursa: [știrea despre Gala Laureaților, 21 octombrie 2024](/ro/noutati/stup4-gala-laureatilor)."
+      ],
+      "image": {
+        "$ref": "media/37"
+      },
+      "caption": "Gala Laureaților Stup4, 2024",
+      "links": [
+        {
+          "label": "Stup5, apelul din 2026",
+          "href": "/ro/noutati/stup5-retrospectiva-filmului-documentar"
+        },
+        {
+          "label": "Toate proiectele",
+          "href": "/ro/proiecte"
+        }
+      ],
+      "tone": "tint"
+    },
+    {
+      "blockType": "versions",
+      "title": "Trei limbi, conținut diferit",
+      "intro": "Centrul nu publică toate știrile în toate limbile. Ce există într-o singură limbă este marcat și nu este tradus."
+    }
+  ],
+  "meta": {
+    "title": "Centrul de Cultură al Județului Covasna",
+    "description": "Știri, evenimente, concursuri, publicații și documente publice ale Centrului de Cultură al Județului Covasna. Sfântu Gheorghe, Piața Libertății nr. 2."
+  }
+}
