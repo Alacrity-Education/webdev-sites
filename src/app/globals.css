@@ -166,6 +166,7 @@ p { text-wrap: pretty; }
 .photos li { flex: var(--r) 1 calc(var(--r) * var(--h)); min-width: 0; max-width: min(100%, var(--r) * 31rem); }
 .photos a { display: block; }
 .photos a:hover { outline: 3px solid var(--teal); outline-offset: 0; }
+@media (max-width: 64rem) { .photos { --h: 13rem; } }
 @media (max-width: 40rem) { .photos { --h: 11rem; gap: .625rem; } }
 
 .viewer { width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: clamp(.5rem, 2vw, 1.5rem); border: 0; background: none; color: var(--ink); }
