@@ -1,6 +1,7 @@
+import { Card } from '@/components/Card'
 import { IfPast } from '@/components/IfPast'
 import { Ext, Placeholder } from '@/components/Parts'
-import { BUILT_AT, concerts, GROUP, hallOf, isoOf, longDate, monthYear, weekday, type Concert as C } from '@/site/concerts'
+import { BUILT_AT, concerts, GROUP, hallOf, isoOf, longDate, onDay, type Concert as C } from '@/site/concerts'
 import { EVENTBOOK, href, SEAT_PLAN, type Lang } from '@/site/routes'
 import { atTime, t } from '@/site/strings'
 
@@ -19,34 +20,28 @@ export function Concert({ c, lang }: { c: C; lang: Lang }) {
   const festival = c.festival && (ro ? 'Festivalul Muzical Internațional „Constantin Silvestri”, ediția a XXXVI-a, 1–30 octombrie 2026' : 'XXXVI. „Constantin Silvestri” Nemzetközi Zenei Fesztivál, 2026. október 1–30.')
   const near = [concerts[i - 1], concerts[i + 1]]
   return (
-    <article className="concert" data-group={GROUP[c.type]}>
-      <header className="concert-head">
-        <div className="wrap concert-head-grid">
-          <p className="concert-date">
-            <span className="concert-day">{Number(c.date.slice(8))}</span>
-            <span>{monthYear(lang, c.date)}</span>
-            <span>{weekday(lang, c.date)}, {atTime(lang, c.time)}</span>
-          </p>
-          <div>
-            <p className="trail"><a href={href('concerts', lang)}>{s.nav.concerts}</a> · {s.types[c.type]}</p>
-            <h1>{x.title}</h1>
-            <p className="lead">{hallOf(c, lang)}{x.note ? ` · ${x.note}` : ''}</p>
-            {!cancelled && (
-              <IfPast iso={isoOf(c)} builtAt={BUILT_AT} past={null} ahead={
-                <p className="head-buy"><a className="btn btn-gold" href={EVENTBOOK} rel="noopener">{c.onSale ? s.ticketsOnline : s.ticketsCheck}<span className="sr"> {s.opensEventbook}</span></a>{c.priceLei && <strong className="head-price">{c.priceLei} {s.lei}</strong>}</p>} />
-            )}
-            {festival && <p><a href={`${href('festivals', lang)}#silvestri`}>{festival}</a></p>}
-          </div>
+    <article>
+      <header className="page-head">
+        <div className="wrap">
+          <p className="trail"><a href={href('concerts', lang)}>{s.nav.concerts}</a></p>
+          <h1>{x.title}</h1>
+          <p className="lead"><strong>{onDay(lang, c.date, longDate(lang, c.date))}, {atTime(lang, c.time)}</strong>{hallOf(c, lang)}</p>
+          <p>{s.types[c.type]}{x.note ? `, ${x.note}` : ''}</p>
+          {festival && <p><a href={`${href('festivals', lang)}#silvestri`}>{festival}</a></p>}
+          {!cancelled && (
+            <IfPast iso={isoOf(c)} builtAt={BUILT_AT} past={null} ahead={
+              <p className="actions"><a className="btn" href={EVENTBOOK} rel="noopener">{c.onSale ? s.ticketsOnline : s.ticketsCheck}<span className="sr"> {s.opensEventbook}</span></a>{c.priceLei && <strong>{c.priceLei} {s.lei}</strong>}</p>} />
+          )}
         </div>
       </header>
-      <div className="wrap block concert-body">
+      <div className="wrap section concert-body">
         <div>
           {cancelled && (
             <p className="alert"><strong>{s.cancelled}.</strong> {ro ? 'Concertul este marcat ca anulat în programul Filarmonicii. Pentru întrebări, sunați la secretariat: 0265 262 548.' : 'A hangverseny a Filharmónia műsorában töröltként szerepel. Kérdés esetén a titkárság: 0265 262 548.'}</p>
           )}
-          {!cancelled && <IfPast iso={isoOf(c)} builtAt={BUILT_AT} ahead={null} past={<p className="alert alert-quiet"><strong>{s.past}.</strong> {s.pastText}</p>} />}
+          {!cancelled && <IfPast iso={isoOf(c)} builtAt={BUILT_AT} ahead={null} past={<p className="alert"><strong>{s.past}.</strong> {s.pastText}</p>} />}
           <h2>{ro ? 'Interpreți' : 'Közreműködnek'}</h2>
-          <dl className="performers">
+          <dl className="facts">
             {x.performers.map((p, k) => (
               <div key={k}>
                 <dt>{p.role ?? (ro ? 'Solist' : 'Szólista')}</dt>
@@ -61,32 +56,32 @@ export function Concert({ c, lang }: { c: C; lang: Lang }) {
           {x.program.length
             ? <ul className="works">{x.program.map((w) => <Work key={w} line={w} />)}</ul>
             : <Placeholder>{ro ? 'De completat: lucrările din program nu sunt publicate pe site-ul actual.' : 'Kiegészítendő: a műsoron szereplő művek nincsenek közzétéve a jelenlegi oldalon.'}</Placeholder>}
-          {x.about && <><h2>{'Neumarkt Brass Quintet'}</h2><p className="measure">{x.about}</p></>}
-          {x.context && <ul className="context">{x.context.map((k) => <li key={k}>{k}</li>)}</ul>}
+          {x.about && <><h2>Neumarkt Brass Quintet</h2><p>{x.about}</p></>}
+          {x.context && <ul className="works quiet">{x.context.map((k) => <li key={k}>{k}</li>)}</ul>}
         </div>
         <aside className="concert-side">
           {c.poster && <img className="poster" src={c.poster} width={707} height={1000} loading="lazy" alt={ro ? `Afișul oficial al concertului din ${longDate(lang, c.date)}` : `A hangverseny hivatalos plakátja, ${longDate(lang, c.date)}`} />}
           {!cancelled && (
             <IfPast iso={isoOf(c)} builtAt={BUILT_AT} past={null} ahead={
-              <div className="buy">
+              <div className="card-body boxed">
                 <h2>{ro ? 'Bilete' : 'Jegyek'}</h2>
-                {c.priceLei && <p><strong className="price">{c.priceLei} {s.lei}</strong> {ro ? 'preț întreg, după loc' : 'teljes ár, helytől függően'}</p>}
-                <p><a className="btn btn-red" href={EVENTBOOK} rel="noopener">{c.onSale ? s.ticketsOnline : s.ticketsCheck}<span className="sr"> {s.opensEventbook}</span></a></p>
+                {c.priceLei && <p><strong>{c.priceLei} {s.lei}</strong>, {ro ? 'preț întreg, după loc' : 'teljes ár, helytől függően'}</p>}
                 <p>{ro ? 'Biletele cu reducere se cumpără doar la casă, până la ora 13:00 în ziua concertului.' : 'Kedvezményes jegy csak a jegyirodában váltható, a hangverseny napján 13 óráig.'} <a href={href('tickets', lang)}>{ro ? 'Prețuri și program' : 'Árak és nyitvatartás'}</a></p>
               </div>} />
           )}
-          <ul className="docs">
+          <ul className="plain">
             {c.programPdf && <li><Ext to={c.programPdf} lang={lang}>{ro ? 'Caietul-program (PDF)' : 'Műsorfüzet (PDF)'}</Ext></li>}
             {c.hall === 'mare' && <li><Ext to={SEAT_PLAN} lang={lang}>{ro ? 'Planul Sălii mari (PDF)' : 'A Nagyterem jegytérképe (PDF)'}</Ext></li>}
           </ul>
         </aside>
       </div>
-      <nav className="wrap near" aria-label={ro ? 'Alte concerte' : 'További hangversenyek'}>
-        {near.map((n, k) => n ? (
-          <a key={n.id} href={href('concerts', lang, n.id)} className={k ? 'near-next' : ''}>
-            <span>{longDate(lang, n.date)}{n.status === 'cancelled' ? ` · ${s.cancelled}` : ''}</span><strong>{n[lang].title}</strong>
-          </a>
-        ) : <span key={k} />)}
+      <nav className="wrap section" aria-label={ro ? 'Alte concerte' : 'További hangversenyek'}>
+        <ul className="cards cards-2">
+          {near.filter((n) => n).map((n) => (
+            <Card key={n.id} href={href('concerts', lang, n.id)} title={n[lang].title} level={2} struck={n.status === 'cancelled'} badge={n.status === 'cancelled' ? s.cancelled : undefined}
+              meta={`${onDay(lang, n.date, longDate(lang, n.date))}, ${atTime(lang, n.time)}`} />
+          ))}
+        </ul>
       </nav>
     </article>
   )

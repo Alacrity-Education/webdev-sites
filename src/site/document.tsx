@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { Alegreya_Sans, Piazzolla } from 'next/font/google'
 import type { ReactNode } from 'react'
 
+import '@/app/site-menu.css'
 import '@/app/globals.css'
 
 import type { Lang } from './routes'

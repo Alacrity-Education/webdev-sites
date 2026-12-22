@@ -37,11 +37,11 @@ export type Row = {
   month: string
   /** "decembrie 2026" / "2026. december" */
   monthLabel: string
-  /** "5 ianuarie" / "január 5." */
-  dayMonth: string
   monthName: string
   day: string
-  weekday: string
+  /** "miercuri, 23 decembrie" / "december 23., szerda" */
+  when: string
+  /** The same with the year. */
   dateLabel: string
   time: string
   group: Group
@@ -54,6 +54,7 @@ export type Row = {
   cancelled: boolean
   onSale: boolean
   priceLei?: string
+  poster?: string
   href: string
 }
 export type Group = 'simfonic' | 'cameral' | 'coral' | 'educativ'
@@ -86,6 +87,9 @@ const fmt = (lang: Lang, date: string, o: Intl.DateTimeFormatOptions) =>
 export const longDate = (lang: Lang, date: string) =>
   fmt(lang, date, { day: 'numeric', month: 'long', year: 'numeric' })
 export const weekday = (lang: Lang, date: string) => fmt(lang, date, { weekday: 'long' })
+/** Weekday and date in the order of the language. */
+export const onDay = (lang: Lang, date: string, label: string) =>
+  lang === 'ro' ? `${weekday(lang, date)}, ${label}` : `${label}, ${weekday(lang, date)}`
 export const monthYear = (lang: Lang, date: string) => lang === 'ro' ? `${monthName(lang, date)} ${date.slice(0, 4)}` : `${date.slice(0, 4)}. ${monthName(lang, date)}`
 export const monthName = (lang: Lang, date: string) => fmt(lang, date, { month: 'long' })
 
@@ -115,11 +119,10 @@ export const toRow = (c: Concert, lang: Lang): Row => {
     iso: isoOf(c),
     month: c.date.slice(0, 7),
     monthLabel: monthYear(lang, c.date),
-    dayMonth: fmt(lang, c.date, { day: 'numeric', month: 'long' }),
     monthName: monthName(lang, c.date),
     day: String(Number(c.date.slice(8))),
-    weekday: weekday(lang, c.date),
-    dateLabel: longDate(lang, c.date),
+    when: onDay(lang, c.date, fmt(lang, c.date, { day: 'numeric', month: 'long' })),
+    dateLabel: onDay(lang, c.date, longDate(lang, c.date)),
     time: c.time,
     group: GROUP[c.type],
     type: t(lang).types[c.type],
@@ -131,6 +134,7 @@ export const toRow = (c: Concert, lang: Lang): Row => {
     cancelled: c.status === 'cancelled',
     onSale: !!c.onSale,
     priceLei: c.priceLei,
+    poster: c.poster,
     href: href('concerts', lang, c.id),
   }
 }

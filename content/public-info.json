@@ -1,147 +1,255 @@
 [
   {
-    "ro": "Legislație și organizare",
-    "hu": "Jogszabályok és szervezet",
+    "id": "organizare",
+    "ro": "Organizarea instituției",
+    "hu": "Az intézmény szervezete",
     "links": [
-      [
-        "Legislație privind organizarea și funcționarea",
-        "Szervezésre és működésre vonatkozó jogszabályok",
-        "https://www.filarmonicams.ro/main/getPage/37"
-      ],
-      [
-        "Structura organizatorică",
-        "Szervezeti felépítés",
-        "https://www.filarmonicams.ro/main/getPage/16"
-      ],
-      [
-        "Regulamente",
-        "Működési szabályzatok",
-        "https://www.filarmonicams.ro/main/getPage/18"
-      ],
-      [
-        "Rapoarte de activitate",
-        "Tevékenységi jelentések",
-        "https://www.filarmonicams.ro/main/getPage/20"
-      ]
+      {
+        "ro": "Legislație privind organizarea și funcționarea instituției",
+        "hu": "Az intézmény szervezésére és működésére vonatkozó jogszabályok",
+        "url": "https://www.filarmonicams.ro/main/getPage/37",
+        "menu": true
+      },
+      {
+        "ro": "Structura organizatorică",
+        "hu": "A szervezeti felépítés",
+        "url": "https://www.filarmonicams.ro/main/getPage/16",
+        "menu": true
+      },
+      {
+        "ro": "Regulamente",
+        "hu": "Működési szabályzatok",
+        "url": "https://www.filarmonicams.ro/main/getPage/18",
+        "menu": true
+      },
+      {
+        "ro": "Carieră (posturi scoase la concurs)",
+        "hu": "Állásajánlatok (pályázatra kiírt állások)",
+        "url": "https://www.filarmonicams.ro/main/getPage/17",
+        "menu": true
+      }
     ]
   },
   {
-    "ro": "Acces la informații (Legea nr. 544/2001)",
-    "hu": "Hozzáférés az információkhoz (544/2001-es törvény)",
+    "id": "acces-informatii",
+    "ro": "Accesul la informații de interes public",
+    "hu": "Hozzáférés a közérdekű információkhoz",
+    "menu": "section",
     "links": [
-      [
-        "Persoana responsabilă și datele de contact",
-        "Felelős személy és elérhetőségei",
-        "https://www.filarmonicams.ro/main/getPage/54"
-      ],
-      [
-        "Solicitare de informații de interes public",
-        "Közérdekű adatigénylés",
-        "https://www.filarmonicams.ro/main/solicitare"
-      ],
-      [
-        "Contestarea deciziei și reclamații administrative",
-        "Fellebbezés és közigazgatási panasz",
-        "https://www.filarmonicams.ro/main/getPage/56"
-      ],
-      [
-        "Lista documentelor de interes public",
-        "Közérdekű dokumentumok listája",
-        "https://www.filarmonicams.ro/main/getPage/57"
-      ],
-      [
-        "Rapoarte anuale de aplicare a legii",
-        "Éves jelentések a törvény alkalmazásáról",
-        "https://www.filarmonicams.ro/main/getPage/68"
-      ],
-      [
-        "Buletin informativ",
-        "Közérdekű tájékoztató",
-        "https://www.filarmonicams.ro/main/getPage/69"
-      ]
+      {
+        "ro": "Asigurarea accesului la informații de interes public",
+        "hu": "A közérdekű információkhoz való hozzáférés biztosítása",
+        "url": "https://www.filarmonicams.ro/main/getPage/25"
+      },
+      {
+        "ro": "Persoana responsabilă de solicitările în baza Legii nr. 544/2001, date de contact",
+        "hu": "Az 544/2001-es törvény szerinti kérelmek felelőse és elérhetőségei",
+        "url": "https://www.filarmonicams.ro/main/getPage/54"
+      },
+      {
+        "ro": "Formular pentru solicitarea informațiilor de interes public",
+        "hu": "Űrlap a közérdekű adatigényléshez",
+        "url": "https://www.filarmonicams.ro/main/solicitare"
+      },
+      {
+        "ro": "Contestarea deciziei și formulare pentru reclamații administrative",
+        "hu": "A határozat elleni fellebbezés módja és a közigazgatási panaszok nyomtatványai",
+        "url": "https://www.filarmonicams.ro/main/getPage/56"
+      },
+      {
+        "ro": "Lista documentelor de interes public",
+        "hu": "Közérdekű dokumentumokat tartalmazó lista",
+        "url": "https://www.filarmonicams.ro/main/getPage/57"
+      },
+      {
+        "ro": "Lista categoriilor de documente produse și gestionate",
+        "hu": "Az előállított és kezelt dokumentumok kategóriáit tartalmazó lista",
+        "url": "https://www.filarmonicams.ro/main/getPage/58"
+      },
+      {
+        "ro": "Rapoarte anuale de aplicare a Legii nr. 544/2001",
+        "hu": "Az 544/2001-es törvény alkalmazásáról szóló éves jelentések",
+        "url": "https://www.filarmonicams.ro/main/getPage/68",
+        "menu": true
+      },
+      {
+        "ro": "Buletin informativ al informațiilor de interes public",
+        "hu": "Közérdekű tájékoztató",
+        "url": "https://www.filarmonicams.ro/main/getPage/69",
+        "menu": true
+      }
     ]
   },
   {
-    "ro": "Buget și achiziții",
-    "hu": "Költségvetés és beszerzések",
+    "id": "buget",
+    "ro": "Buget",
+    "hu": "Költségvetés",
+    "menu": "section",
     "links": [
-      [
-        "Buget",
-        "Költségvetés",
-        "https://www.filarmonicams.ro/main/getPage/59"
-      ],
-      [
-        "Execuția bugetară",
-        "A költségvetés végrehajtása",
-        "https://www.filarmonicams.ro/main/getPage/60"
-      ],
-      [
-        "Situația drepturilor salariale",
-        "Bérjogosultságok",
-        "https://www.filarmonicams.ro/main/getPage/61"
-      ],
-      [
-        "Bilanțuri contabile",
-        "Számviteli mérlegek",
-        "https://www.filarmonicams.ro/main/getPage/67"
-      ],
-      [
-        "Achiziții publice",
-        "Közbeszerzések",
-        "https://www.filarmonicams.ro/main/getPage/35"
-      ]
+      {
+        "ro": "Buget",
+        "hu": "Költségvetés",
+        "url": "https://www.filarmonicams.ro/main/getPage/59"
+      },
+      {
+        "ro": "Execuția bugetară (situația plăților)",
+        "hu": "A költségvetés végrehajtása (kifizetések helyzete)",
+        "url": "https://www.filarmonicams.ro/main/getPage/60"
+      },
+      {
+        "ro": "Situația drepturilor salariale pe funcții și a altor drepturi și beneficii",
+        "hu": "Bérezési jogok helyzete és egyéb jogok, juttatások",
+        "url": "https://www.filarmonicams.ro/main/getPage/61"
+      },
+      {
+        "ro": "Bilanțuri contabile",
+        "hu": "Számviteli mérlegek",
+        "url": "https://www.filarmonicams.ro/main/getPage/67"
+      }
     ]
   },
   {
-    "ro": "Carieră și integritate",
-    "hu": "Állások és integritás",
+    "id": "achizitii",
+    "ro": "Achiziții publice",
+    "hu": "Közbeszerzés",
+    "menu": "section",
     "links": [
-      [
-        "Posturi scoase la concurs",
-        "Meghirdetett állások",
-        "https://www.filarmonicams.ro/main/getPage/17"
-      ],
-      [
-        "Anunțuri",
-        "Hirdetések",
-        "https://www.filarmonicams.ro/main/getPage/22"
-      ],
-      [
-        "Declarații de avere și de interese",
-        "Vagyon- és érdekeltségi nyilatkozatok",
-        "https://www.filarmonicams.ro/main/getPage/11"
-      ],
-      [
-        "Integritate instituțională",
-        "Intézményi integritás",
-        "https://www.filarmonicams.ro/main/getPage/41"
-      ],
-      [
-        "Protecția datelor cu caracter personal",
-        "Személyes adatok védelme",
-        "https://www.filarmonicams.ro/main/getPage/39"
-      ],
-      [
-        "Petiții",
-        "Petíciók",
-        "https://www.filarmonicams.ro/main/getPage/46"
-      ]
+      {
+        "ro": "Achiziții publice: solicitări de ofertă",
+        "hu": "Közbeszerzés: ajánlatkérések",
+        "url": "https://www.filarmonicams.ro/main/getPage/35"
+      },
+      {
+        "ro": "Programul anual al achizițiilor publice",
+        "hu": "A közbeszerzés éves programja",
+        "url": "https://www.filarmonicams.ro/main/getPage/62"
+      },
+      {
+        "ro": "Centralizatorul achizițiilor publice și contractele cu valoare totală mai mare de 5000 euro",
+        "hu": "Közbeszerzések és 5000 eurót meghaladó összértékű szerződések központosítása",
+        "url": "https://www.filarmonicams.ro/main/getPage/63"
+      }
     ]
   },
   {
-    "ro": "Platforme naționale",
-    "hu": "Országos platformok",
+    "id": "declaratii",
+    "ro": "Declarații",
+    "hu": "Nyilatkozatok",
     "links": [
-      [
-        "e-consultare.gov.ro, platforma guvernamentală de transparență decizională",
-        "e-consultare.gov.ro, a kormány konzultációs platformja",
-        "https://e-consultare.gov.ro/"
-      ],
-      [
-        "Resurse pentru guvernare deschisă (SGG)",
-        "Nyílt kormányzati források (SGG)",
-        "https://sgg.gov.ro/1/resurse-utile/"
-      ]
+      {
+        "ro": "Declarații de avere și de interese",
+        "hu": "Vagyon- és érdeknyilatkozat",
+        "url": "https://www.filarmonicams.ro/main/getPage/11",
+        "menu": true
+      }
+    ]
+  },
+  {
+    "id": "protectia-datelor",
+    "ro": "Protecția datelor cu caracter personal",
+    "hu": "Személyes adatok védelme",
+    "menu": "section",
+    "links": [
+      {
+        "ro": "Responsabilul de protecția datelor la nivelul instituției",
+        "hu": "A személyes adatok védelméért intézményi szinten felelős személy",
+        "url": "https://www.filarmonicams.ro/main/getPage/64"
+      },
+      {
+        "ro": "Legislația în domeniu",
+        "hu": "Jogszabályok a területen",
+        "url": "https://www.filarmonicams.ro/main/getPage/65"
+      },
+      {
+        "ro": "Note de informare privind prelucrarea datelor cu caracter personal",
+        "hu": "Tájékoztató a személyes adatok feldolgozásával kapcsolatban",
+        "url": "https://www.filarmonicams.ro/main/getPage/66"
+      }
+    ]
+  },
+  {
+    "id": "integritate",
+    "ro": "Integritate instituțională",
+    "hu": "Intézményi integritás",
+    "menu": "group",
+    "links": [
+      {
+        "ro": "Toate documentele de integritate",
+        "hu": "Az integritási dokumentumok listája",
+        "url": "https://www.filarmonicams.ro/main/getPage/41"
+      },
+      {
+        "ro": "Codul de conduită",
+        "hu": "Magatartási szabályzat",
+        "url": "https://www.filarmonicams.ro/main/getPage/47"
+      },
+      {
+        "ro": "Declarația privind agenda de integritate organizațională",
+        "hu": "Napirendi nyilatkozat a szervezeti integritásról",
+        "url": "https://www.filarmonicams.ro/main/getPage/48"
+      },
+      {
+        "ro": "Planul de integritate al instituției",
+        "hu": "Az intézmény integritási terve",
+        "url": "https://www.filarmonicams.ro/main/getPage/49"
+      },
+      {
+        "ro": "Mecanismul de raportare a încălcărilor legii",
+        "hu": "Jogsértésjelentési mechanizmus",
+        "url": "https://www.filarmonicams.ro/main/getPage/50"
+      },
+      {
+        "ro": "Raport de implementare a măsurilor prevăzute în S.N.A. și în Planul de integritate",
+        "hu": "Jelentés az intézményi integritás tervében előírt intézkedések végrehajtásáról",
+        "url": "https://www.filarmonicams.ro/main/getPage/51"
+      },
+      {
+        "ro": "Situația incidentelor de integritate",
+        "hu": "Az integritási események helyzete",
+        "url": "https://www.filarmonicams.ro/main/getPage/52"
+      },
+      {
+        "ro": "Ghiduri și materiale informative relevante",
+        "hu": "Útmutatók és erre vonatkozó információs anyagok",
+        "url": "https://www.filarmonicams.ro/main/getPage/53"
+      }
+    ]
+  },
+  {
+    "id": "alte-documente",
+    "ro": "Alte documente",
+    "hu": "További dokumentumok",
+    "links": [
+      {
+        "ro": "Rapoarte de activitate",
+        "hu": "Tevékenységi jelentések",
+        "url": "https://www.filarmonicams.ro/main/getPage/20"
+      },
+      {
+        "ro": "Anunțuri",
+        "hu": "Hirdetések",
+        "url": "https://www.filarmonicams.ro/main/getPage/22"
+      },
+      {
+        "ro": "Organizarea și desfășurarea consultărilor cu copiii",
+        "hu": "Gyermekekkel folytatott konzultációk szervezése és lebonyolítása",
+        "url": "https://www.filarmonicams.ro/main/getPage/70"
+      },
+      {
+        "ro": "Petiții",
+        "hu": "Petíciók",
+        "url": "https://www.filarmonicams.ro/main/getPage/46"
+      },
+      {
+        "ro": "e-consultare.gov.ro, platforma guvernamentală de transparență decizională",
+        "hu": "e-consultare.gov.ro, a kormány konzultációs platformja",
+        "url": "https://e-consultare.gov.ro/"
+      },
+      {
+        "ro": "Resurse pentru guvernare deschisă (SGG)",
+        "hu": "Nyílt kormányzati források (SGG)",
+        "url": "https://sgg.gov.ro/1/resurse-utile/"
+      }
     ]
   }
 ]

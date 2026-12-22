@@ -7,7 +7,8 @@ const ro = {
   menu: 'Meniu',
   close: 'Închide',
   language: 'Limba',
-  mainNav: 'Navigare principală',
+  mainNav: 'Meniu principal',
+  footerNav: 'Harta site-ului',
   nav: {
     home: 'Acasă', concerts: 'Concerte', tickets: 'Bilete și vizită', about: 'Filarmonica',
     orchestra: 'Orchestra Simfonică', choir: 'Corul Mixt', quartet: 'Cvartetul „Tiberius”',
@@ -29,13 +30,13 @@ const ro = {
   ticketsCheck: 'Disponibilitate pe Eventbook',
   opensEventbook: '(site extern, eventbook.ro)',
   external: '(site extern)',
+  externalShort: 'site extern',
   cancelled: 'Anulat',
   past: 'Concert încheiat',
   pastText: 'Acest concert a avut loc. Îl păstrăm aici ca parte a arhivei stagiunii.',
   noneUpcoming: 'Nu mai sunt concerte anunțate în programul preluat pe acest site. Programul actualizat este pe site-ul oficial al Filarmonicii.',
   noneInGroup: 'Niciun concert din acest gen în perioada afișată.',
-  official: 'site-ul oficial',
-  pdf: 'PDF',
+  official: 'Programul oficial',
   lei: 'lei',
 }
 type Strings = typeof ro
@@ -48,8 +49,9 @@ const hu: Strings = {
   close: 'Bezárás',
   language: 'Nyelv',
   mainNav: 'Főmenü',
+  footerNav: 'Oldaltérkép',
   nav: {
-    home: 'Főoldal', concerts: 'Hangversenyek', tickets: 'Jegyek és látogatás', about: 'Filharmónia',
+    home: 'Főoldal', concerts: 'Koncertek', tickets: 'Jegyek és látogatás', about: 'Filharmónia',
     orchestra: 'Szimfonikus Zenekar', choir: 'Vegyeskar', quartet: '„Tiberius” Vonósnégyes',
     conductors: 'Karmesterek', festivals: 'Fesztiválok', education: 'Nevelőhangversenyek',
     gallery: 'Galéria', news: 'Hírek', contact: 'Kapcsolat', publicInfo: 'Közérdekű információk',
@@ -69,13 +71,13 @@ const hu: Strings = {
   ticketsCheck: 'Elérhetőség az Eventbookon',
   opensEventbook: '(külső oldal, eventbook.ro)',
   external: '(külső oldal)',
+  externalShort: 'külső oldal',
   cancelled: 'Törölve',
   past: 'Lezajlott hangverseny',
   pastText: 'Ez a hangverseny már lezajlott. Az évad archívumának részeként őrizzük meg itt.',
   noneUpcoming: 'Az itt közölt műsorban nincs több meghirdetett hangverseny. A friss műsor a Filharmónia hivatalos oldalán olvasható.',
   noneInGroup: 'Ebben a műfajban nincs hangverseny a megjelenített időszakban.',
-  official: 'hivatalos oldal',
-  pdf: 'PDF',
+  official: 'Hivatalos műsor',
   lei: 'lej',
 }
 

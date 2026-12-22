@@ -22,7 +22,9 @@ Site: https://filarmonicams.webdev.alacrity.ro, branch `site/filarmonicams`. Off
 | Phones, addresses, people | `content/contact.json`; the phone numbers in running text are in `src/views/Tickets.tsx` and `Concert.tsx` |
 | News, festivals, members | `content/news.json`, `content/festivals.json`, `content/rosters.json` |
 | Long texts | `content/text/{about,ensembles,education,gallery}.json` |
-| Menu and interface words | `src/site/strings.ts` |
+| Menu and footer groups, both languages | `src/site/menu.ts` |
+| Public-interest documents (page, menu, footer) | `content/public-info.json` |
+| Interface words | `src/site/strings.ts` |
 | Colours, type, layout | `src/app/globals.css` (tokens at the top) |
 
 Concert shape that works:
@@ -34,19 +36,58 @@ Concert shape that works:
   "hu": { "title": "", "performers": [], "program": [] } }
 ```
 
-- `type`: simfonic, vocal, opera, cameral, recital, coral, educativ, eveniment. It sets the colour and the filter. `hall`: mare, mica, or alt with `venue`.
-- `"status": "cancelled"` strikes the row, removes the ticket button and shows a notice. An empty `program` shows the marked placeholder.
-- `"Composer: work"` is split at the first colon; the list row then shows only the composers. A line without a colon is shown whole.
+- `type`: simfonic, vocal, opera, cameral, recital, coral, educativ, eveniment. It sets the label and the filter. `hall`: mare, mica, or alt with `venue`.
+- `"status": "cancelled"` strikes the title, removes the ticket button and shows a notice. An empty `program` shows the marked placeholder.
+- `"Composer: work"` is split at the first colon; the list card then shows only the composers. A line without a colon is shown whole.
 - `poster`, `programPdf`, `priceLei`, `onSale` are optional. Without `onSale` the button says availability is on Eventbook instead of promising tickets.
-- `onSale` and `priceLei` also drive the home hero (`NextConcert.tsx`) and the concert page header. Only 23 December 2026 was on sale on Eventbook on 22 December; set both fields when the January concerts appear there.
+- `onSale` and `priceLei` also drive the next-concert card on the home page (`NextConcert.tsx`) and the concert page header. Only 23 December 2026 was on sale on Eventbook on 22 December; set both fields when the January concerts appear there.
 
 ## Reusable parts
 
-- `src/components/useNow.ts` and `IfPast.tsx`: the browser clock moves a concert from "next" to "past" two hours after it starts, without a rebuild. Checked with a faked clock at 7 January 2027 (next is 13 January) and 10 February 2027 (says nothing further is announced and links to the official programme).
-- `src/components/Programme.tsx` (month groups, filters), `MonthGrid.tsx` (calendar that links days to concerts), `NextConcert.tsx` (home hero).
+- `src/components/useNow.ts` and `IfPast.tsx`: the browser clock moves a concert from "next" to "past" two hours after it starts, without a rebuild. Checked with a faked clock at 7 January 2027 (next is 13 January) and 10 February 2027 (says nothing further is announced and links to the official programme). Checked again after the second design pass, in both languages, also at 24 December 2026.
+- `src/components/Programme.tsx` (month groups, filters), `MonthGrid.tsx` (calendar that links days to concerts), `NextConcert.tsx` (next concert and the calendar of its month).
 - `src/components/Photo.tsx` with `content/images.json`: widths, alt text in both languages and source page for every photo.
 - `.prices` in `globals.css`: a price table that becomes stacked rows under 700 px. The explicit `role` attributes in `Tickets.tsx` keep it a table for screen readers after `display: grid`.
-- `public/brand/friza.svg`: repeating frieze drawn for this site, after the peacock vaults of the Palace of Culture.
+- `public/brand/friza.svg`: repeating frieze drawn for this site, after the peacock vaults of the Palace of Culture; used once, as the upper edge of the footer.
+
+## Menu
+
+The original has nine top-level items; here there are seven, in the same order, plus the logo (Home) and one button (Bilete / Jegyek). The Hungarian menu uses the original's Hungarian labels. All of it is in `src/site/menu.ts`; the header, the phone list and the footer read the same data. An arrow marks links to the official site.
+
+| Original item | Here |
+| --- | --- |
+| Home | the logo |
+| **Filarmonica**: Prezentare, Cartea de aur | `/filarmonica`, `/filarmonica#cartea-de-aur` |
+| Orchestra, Cor, Cvartetul, Dirijori | their pages under `/filarmonica/` |
+| Galerie foto cvartet (third level) | link on the quartet page to the official gallery |
+| Personalul de conducere, tehnic și administrativ | `/contact#conducere`, with a link to the full official list |
+| Prețuri bilete concert | `/bilete#preturi` |
+| Raport de activitate, Consultări cu copiii | official pages 20 and 70 |
+| Anunțuri | `/noutati` ("Noutăți și anunțuri"), which links to the official announcements |
+| **Concerte** | `/concerte` |
+| **Festivaluri** (page and three children) | "Toate festivalurile" and one section per festival. The three official child pages are empty, ours are not. Festivalul Muzicii de Divertisment and Săptămâna Tiberius were added: the original describes them only in the page text |
+| **Concerte educative** | `/concerte-educative` |
+| **Galerie**: Foto, Video, Audio | `/galerie`, `#video`, `#audio` |
+| **Informații de interes public** | group "Informații publice" (Hungarian "Közérdekű adatok"), first entry `/informatii-publice` |
+| Legislație, Structura, Regulamente, Carieră, Rapoarte Legea 544, Buletin, Declarații de avere | official pages 37, 16, 18, 17, 68, 69, 11 |
+| Asigurarea accesului, Buget, Achiziții publice, Protecția datelor, each with third-level children | one section each on `/informatii-publice`, where every child is a link to its official page |
+| **Contact**: Coordonate, Relații cu presa, Petiții | `/contact`, `/contact#presa`, official page 46 |
+| Program de funcționare, Program de audiențe | merged into `/contact#program`: both official pages are under construction |
+| **Integritate instituțională** and its seven children | headed group in "Informații publice", linking to official pages 41 and 47 to 53 |
+
+Dropped: the second "Buget" (same label and address as its parent), the empty parent page 39 of data protection (its three children are linked), the English link (under construction), the search box (no server), the top bar duplicate of Contact. The social links are in the footer.
+
+- `SiteMenu.tsx` differs from the shared component in one point: when a page appears in several groups (tickets under Filarmonica, contact under both), only one group is marked current, and a direct link wins over a link to a section.
+- Between 1024 and 1279 px the bar shows only the other language, not both; Hungarian labels need this to fit at 1024 px.
+- The footer groups fold on phones (`FooterGroup.tsx`); open they would add about 1600 px to every page.
+
+## Style
+
+- One photograph on the first screen (`concert-februarie`, now also 2400 px wide), chosen because the dark front of the stage gives the title a quiet background. Title contrast was measured on the brightest pixels behind it: at least 5:1 at 375, 1024, 1440 and 1920 px.
+- One card (`Card.tsx`) for concerts, festivals, news, ensembles, contact desks and document groups. One text-and-photo layout (`Duo` in `Parts.tsx`) for page heads, the Palace, access and conductors. One label-and-text list (`.facts`) for history, visitor rules, performers and discography. One section spacing (`--space`).
+- Burgundy with a light tint; gold only in the footer frieze and focus rings on dark areas. The colour per kind of concert is gone: the kind is written on the card.
+- Piazzolla for headings, Alegreya Sans for everything else.
+- Removed: arch crops, header frieze, green bands, overlapping box on the Palace photo, giant dates, coloured concert headers, pill buttons, two-column section headings, the sub-navigation strip on the ensemble pages (the dropdown replaces it).
 
 ## Reading the official site
 
@@ -68,7 +109,8 @@ Spelling corrected from the source, for the owner to confirm: Moses Hogan; "Sus 
 ## Traps
 
 - Full-page screenshots show empty boxes for `loading="lazy"` photos. Before the shot, set `loading = 'eager'` on all images and await `decode()`. The site itself is fine.
-- `.concert-head a { color }` also hit the button inside it (white on gold). Scope such rules with `:not(.btn)`.
+- A plain `a { color }` in the site's CSS beats the menu component, whose link colours are set with `:where()`. Use `:where(a:not(.sm a))`.
+- `::first-letter` works only on block boxes: a capitalised date inside `<strong>` needs `display: block`.
 - Long Hungarian compounds break in the middle in large headings; put a soft hyphen (`\u00ad`) at the word joint, as in `src/views/Others.tsx`.
 - Hungarian dates put the year first ("2026. december"). Use `monthYear` and `dayMonth` in `src/site/concerts.ts`, never "month + year" by hand.
 - The first publish of a new name waits for a certificate (the command says so); let it finish, it ends by printing the address.
@@ -80,13 +122,15 @@ Spelling corrected from the source, for the owner to confirm: Moses Hogan; "Sus 
 
 ## Checks done
 
-All 94 pages: no broken internal links or anchors, one `h1`, title, description and correct `lang`. No sideways scroll at 375, 768, 1024 and 1440 px. Text contrast computed at 375 and 1440 px against solid backgrounds: no failures. Keyboard focus visible, mobile menu closes with Escape. Outgoing links all answered on 22 December 2026.
+After the design pass: menu test on `/` and `/hu` at 1440, 1024 and 375 px by mouse, touch and keyboard; 94 pages crawled without broken links, sections or images; no sideways scroll on 19 page types at 320, 375, 768, 1024, 1100, 1280 and 1440 px. External links were not requested again.
+
+First pass, all 94 pages: no broken internal links or anchors, one `h1`, title, description and correct `lang`. No sideways scroll at 375, 768, 1024 and 1440 px. Keyboard focus visible, mobile menu closes with Escape. Outgoing links all answered on 22 December 2026.
 
 ## Second pass (check agent, 22 December 2026)
 
 Compared with the source: all 33 concerts (October to January), the price table, the audience rules, contacts, rosters, history and the Hungarian programme for December and January. Fixed:
 
-- The home hero always said "Bilete pe Eventbook", so from 24 December it would have promised tickets that were not on sale.
+- The next concert on the home page always said "Bilete pe Eventbook", so from 24 December it would have promised tickets that were not on sale.
 - "94 de concerte" in 2025 is "94 de evenimente artistice" in the activity report (page 39 and the conclusions).
 - The 5 October concert continued in the Great Hall. Only the poster says so: read the poster strip too, not just the programme page.
 - Refunds for card and online payments follow the ticket operator's rules (art. 2, par. 4b); the page only covered cash.
