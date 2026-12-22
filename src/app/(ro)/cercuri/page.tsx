@@ -6,7 +6,7 @@ export const metadata = pageMeta(
   'ro',
   ROUTES.clubs,
   'Cercuri',
-  'Cercurile gratuite ale Centrului Cultural Carei: teatru în română și maghiară, muzică, chitară, dans modern și dans popular.',
+  'Cercurile Centrului Cultural Carei: teatru în română și maghiară, muzică, chitară, dans modern și dans popular.',
 )
 
 export default function Page() {

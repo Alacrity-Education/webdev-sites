@@ -29,7 +29,7 @@ export const PRICES: { who: Two; price: number }[] = [
   { who: { ro: 'Elevi de gimnaziu', hu: 'Felső tagozatos diákok' }, price: 75 },
 ]
 /** `id` is the anchor used by the menu; `tone` is one petal of the logo. */
-export const CLUBS: { id: Two; name: Two; group?: string; lead?: string; tone: string; seen: Two }[] = [
+export const CLUBS: { id: Two; name: Two; group?: string; lead?: string; tone: string; seen: Two; fee?: Two }[] = [
   {
     id: { ro: 'muzica-usoara', hu: 'konnyuzene' },
     name: { ro: 'Muzică ușoară', hu: 'Könnyűzene' },
@@ -68,6 +68,7 @@ export const CLUBS: { id: Two; name: Two; group?: string; lead?: string; tone: s
     name: { ro: 'Chitară', hu: 'Gitár' },
     lead: 'Bogáti-Bokor Ákos',
     tone: 'yellow',
+    fee: { ro: 'taxă neprecizată, întreabă la sediu', hu: 'a díjról érdeklődjön a központban' },
     seen: {
       ro: 'Cercul a cântat la Song 4 XMas, pe 18 decembrie 2025. Este nevoie de instrument propriu la atelierul de vară.',
       hu: 'A kör a 2025. december 18-i Song 4 XMas műsorában játszott. A nyári műhelyhez saját hangszer kell.',

@@ -6,7 +6,7 @@ export const metadata = pageMeta(
   'hu',
   ROUTES.clubs,
   'Szakkörök',
-  'A Nagykárolyi Művelődési Központ ingyenes szakkörei: román és magyar színjátszás, zene, gitár, modern tánc és néptánc.',
+  'A Nagykárolyi Művelődési Központ szakkörei: román és magyar színjátszás, zene, gitár, modern tánc és néptánc.',
 )
 
 export default function Page() {

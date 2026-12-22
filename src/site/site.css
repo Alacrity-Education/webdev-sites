@@ -161,6 +161,7 @@ h1 + .intro { margin-top: 1rem; }
 /* The logo's petal, used only beside the names of the clubs */
 .petals { display: grid; gap: 0.7rem; font-size: 1.25rem; font-weight: 700; }
 .petal { display: grid; grid-template-columns: 1rem 1fr; gap: 0.7rem; align-items: baseline; }
+.fee { display: block; font-size: 1.0625rem; font-weight: 400; }
 .petal::before { content: ''; width: 1rem; height: 1rem; border-radius: 0 100% 0 100%; background: var(--tone); }
 .tone-red { --tone: #d8202a; }
 .tone-blue { --tone: #0b3aa6; }

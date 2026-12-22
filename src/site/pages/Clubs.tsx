@@ -27,8 +27,8 @@ export async function ClubsPage({ lang }: { lang: Lang }) {
         <h1>{ro ? 'Cercurile centrului' : 'A központ szakkörei'}</h1>
         <p className="intro">
           {ro
-            ? 'Opt cercuri de muzică, dans și teatru, în română și în maghiară. Afișul centrului anunță cercuri gratuite, cu înscriere la sediu.'
-            : 'Nyolc zenei, tánc- és színjátszó kör, románul és magyarul. A központ plakátja szerint a foglalkozások ingyenesek, jelentkezni a székhelyen lehet.'}
+            ? 'Opt cercuri de muzică, dans și teatru, în română și în maghiară. Șapte apar ca gratuite pe afișul centrului; la chitară, taxa nu este precizată. Înscrierile se fac la sediu.'
+            : 'Nyolc zenei, tánc- és színjátszó kör, románul és magyarul. Hét közülük a központ plakátja szerint ingyenes; a gitárkör díjáról nincs adat. Jelentkezni a székhelyen lehet.'}
         </p>
       </div>
       <ul className="wrap cards cards-clubs">
@@ -44,6 +44,12 @@ export async function ClubsPage({ lang }: { lang: Lang }) {
                 </p>
               )}
               <p>{c.seen[lang]}</p>
+              {c.fee && (
+                <p>
+                  <strong>{ro ? 'Cost: ' : 'Díj: '}</strong>
+                  {c.fee[lang]}
+                </p>
+              )}
             </div>
           </li>
         ))}

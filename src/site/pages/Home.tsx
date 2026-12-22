@@ -80,11 +80,11 @@ export async function HomePage({ lang }: { lang: Lang }) {
       <section className="sec tint">
         <div className="wrap split">
           <div>
-            <h2>{ro ? 'Cercuri gratuite pentru tineri' : 'Ingyenes szakkörök fiataloknak'}</h2>
+            <h2>{ro ? 'Cercuri pentru tineri' : 'Szakkörök fiataloknak'}</h2>
             <p>
               {ro
-                ? 'Teatru în română și în maghiară, muzică, dans modern și dansuri populare românești, maghiare și germane. Înscrierile se fac la sediu.'
-                : 'Színjátszás románul és magyarul, zene, modern tánc, valamint román, magyar és német néptánc. Jelentkezni a központ székhelyén lehet.'}
+                ? 'Teatru în română și în maghiară, muzică, dans modern și dansuri populare românești, maghiare și germane, anunțate ca gratuite pe afișul centrului. Pentru chitară, taxa nu este precizată. Înscrierile se fac la sediu.'
+                : 'Színjátszás románul és magyarul, zene, modern tánc, valamint román, magyar és német néptánc: ezek a központ plakátja szerint ingyenesek. A gitárkör díjáról nincs adat. Jelentkezni a központ székhelyén lehet.'}
             </p>
             <Link className="btn" href={ROUTES.clubs[lang]}>
               {ro ? 'Vezi cercurile' : 'A szakkörök'}

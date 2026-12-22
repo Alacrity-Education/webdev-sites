@@ -30,7 +30,10 @@ export function ClubNames({ lang }: { lang: Lang }) {
     <ul className="petals">
       {CLUBS.map((c) => (
         <li className={`petal tone-${c.tone}`} key={c.id.ro}>
-          <Link href={`${ROUTES.clubs[lang]}#${c.id[lang]}`}>{c.name[lang]}</Link>
+          <span>
+            <Link href={`${ROUTES.clubs[lang]}#${c.id[lang]}`}>{c.name[lang]}</Link>
+            {c.fee && <small className="fee">{c.fee[lang]}</small>}
+          </span>
         </li>
       ))}
     </ul>
