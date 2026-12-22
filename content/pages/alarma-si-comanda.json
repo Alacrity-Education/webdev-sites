@@ -1,0 +1,116 @@
+{
+  "id": 14,
+  "slug": "alarma-si-comanda",
+  "title": "Alarmă și comandă",
+  "_status": "published",
+  "hero": {
+    "title": "Sisteme de alarmă și de comandă",
+    "lead": "Alarmă fără fir pentru casă și o singură comandă pentru porți, garaj, rolete, lumini și irigații.",
+    "jump": [
+      {
+        "label": "Sistem de alarmă",
+        "href": "#alarma"
+      },
+      {
+        "label": "Sisteme de comandă",
+        "href": "#comanda"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "alarma",
+      "title": "Alarmă fără fir",
+      "text": [
+        "Nu cere cabluri prin zid. Casa se împarte în zone, iar alarma răspunde diferit pentru fiecare:"
+      ],
+      "facts": [
+        {
+          "label": "Galben",
+          "text": "grădina sau terasa: avertizare prin mesaj vocal"
+        },
+        {
+          "label": "Portocaliu",
+          "text": "uși și geamuri exterioare: pornește sirena"
+        },
+        {
+          "label": "Roșu",
+          "text": "interiorul: sunt anunțate forțele de ordine"
+        }
+      ],
+      "image": {
+        "$ref": "media/42"
+      }
+    },
+    {
+      "blockType": "columns",
+      "tone": "pale",
+      "title": "Din ce este făcut sistemul",
+      "items": [
+        {
+          "title": "Senzori",
+          "text": "Simt mișcarea, deschiderea ușilor și a ferestrelor sau spargerea geamului."
+        },
+        {
+          "title": "Centrală",
+          "text": "Primește semnalele și comandă tot sistemul. Are baterie, deci merge și fără curent."
+        },
+        {
+          "title": "Sirene",
+          "text": "De interior sau de exterior, cu semnal sonor, luminos sau prin telefon."
+        },
+        {
+          "title": "Taste și telecomenzi",
+          "text": "Pornesc tot sistemul sau doar o parte, de exemplu garajul ori parterul."
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "id": "comanda",
+      "title": "Sisteme de comandă",
+      "items": [
+        {
+          "title": "Telecomenzi",
+          "image": {
+            "$ref": "media/44"
+          },
+          "text": [
+            "Aceeași telecomandă poate acționa alarma, porțile, garajul, roletele, irigațiile și luminile, pe rând sau în grup."
+          ]
+        },
+        {
+          "title": "Selectoare și programare",
+          "image": {
+            "$ref": "media/43"
+          },
+          "text": [
+            "Încuietori cu cod sau cu card pentru intrare. Un ceas de programare deschide și închide la orele alese, și cât sunteți plecați."
+          ],
+          "specs": [
+            {
+              "label": "Din centrala de alarmă",
+              "text": "până la 16 funcții sau grupuri"
+            },
+            {
+              "label": "De la distanță",
+              "text": "Nice Opera și Nice Home, prin telefon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Cereți o ofertă pentru alarmă",
+      "text": "Spuneți-ne dacă este casă sau apartament, câte intrări și geamuri are și ce automatizări aveți deja.",
+      "subject": "Ofertă sistem de alarmă",
+      "note": "Datele de pe această pagină au fost publicate de firmă în 2012. Întrebați la telefon ce modele și ce prețuri sunt valabile azi."
+    }
+  ],
+  "meta": {
+    "title": "Alarmă și comandă",
+    "description": "Sisteme de alarmă fără fir și sisteme de comandă Nice la LEAL A.E.G. Suceava, legate de porți, garaj, rolete, lumini și irigații."
+  }
+}

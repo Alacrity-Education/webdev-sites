@@ -1,0 +1,193 @@
+{
+  "id": 3,
+  "slug": "descarcare-carduri",
+  "title": "Descărcare carduri",
+  "_status": "published",
+  "hero": {
+    "title": "Descărcare carduri de șofer",
+    "lead": "Cardurile de șofer și memoria tahografelor digitale se pot descărca la punctul nostru de lucru din Suceava.",
+    "jump": [
+      {
+        "label": "Unde venim",
+        "href": "#unde"
+      },
+      {
+        "label": "Arhiva descărcărilor",
+        "href": "#arhiva"
+      },
+      {
+        "label": "Tipuri de carduri",
+        "href": "#carduri"
+      },
+      {
+        "label": "Echipamente și programe",
+        "href": "#echipamente"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "unde",
+      "title": "Unde și când",
+      "facts": [
+        {
+          "label": "Adresă",
+          "text": "Str. Eroilor nr. 66, incinta COMAT, Suceava"
+        },
+        {
+          "label": "Program",
+          "text": "orele 08–16; zilele nu sunt publicate"
+        },
+        {
+          "label": "Telefon",
+          "text": "[0724 287 278](tel:+40724287278), [0230 532 233](tel:+40230532233)"
+        }
+      ],
+      "text": [
+        "Sunați înainte să veniți: programul a fost publicat în august 2013."
+      ],
+      "image": {
+        "$ref": "media/45"
+      },
+      "actions": [
+        {
+          "label": "Sunați 0724 287 278",
+          "href": "tel:+40724287278"
+        },
+        {
+          "label": "Căutați adresa pe hartă",
+          "href": "https://www.google.com/maps/search/?api=1&query=Strada+Eroilor+66%2C+Suceava"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "arhiva",
+      "tone": "pale",
+      "title": "Cereți o descărcare mai veche",
+      "text": [
+        "Dacă v-ați descărcat cardul la noi, aveți la dispoziție arhivele descărcărilor începând cu anul 2008."
+      ],
+      "items": [
+        {
+          "label": "Ce trimiteți",
+          "text": "toate caracterele seriei cardului de șofer, cele scrise după **5b**"
+        },
+        {
+          "label": "Unde",
+          "text": "[service@leal.ro](mailto:service@leal.ro?subject=Arhiva%20card%20sofer)"
+        }
+      ],
+      "source": "Sursa: pagina firmei despre descărcarea cardurilor, august 2013."
+    },
+    {
+      "blockType": "table",
+      "id": "carduri",
+      "title": "Cele patru carduri de tahograf",
+      "caption": "Cardurile sunt eliberate de Autoritatea Rutieră Română (ARR).",
+      "head": [
+        "Card",
+        "Valabilitate",
+        "La ce folosește"
+      ],
+      "rows": [
+        [
+          "De șofer",
+          "cel mult 5 ani",
+          "Înregistrează activitatea șoferului. Este personal și rămâne la el."
+        ],
+        [
+          "De companie",
+          "5 ani",
+          "Protejează datele firmei și permite descărcarea memoriei tahografului."
+        ],
+        [
+          "De control",
+          "2 ani",
+          "Identifică organul de control și îi permite să vadă, să tipărească și să descarce datele."
+        ],
+        [
+          "De service",
+          "1 an",
+          "Folosește la calibrarea tahografului. Este al personalului autorizat și are cod PIN."
+        ]
+      ],
+      "source": "Valabilități publicate de firmă în 2012. Verificați-le la ARR înainte de a cere un card."
+    },
+    {
+      "blockType": "products",
+      "id": "echipamente",
+      "title": "Dacă vreți să descărcați singuri",
+      "text": [
+        "Echipamente și programe VDO pentru firmele de transport."
+      ],
+      "items": [
+        {
+          "title": "Pe drum",
+          "image": {
+            "$ref": "media/50"
+          },
+          "list": [
+            "**Downloadkey II**: cheie de descărcare pentru flote mici și pentru șoferii cu vehicul propriu; preia datele din tahograf și de pe carduri.",
+            "**Cititor mobil de card**: pentru șoferii care nu trec pe la sediu; trimite datele direct în cheie."
+          ]
+        },
+        {
+          "title": "TIS-Compact II",
+          "image": {
+            "$ref": "media/51"
+          },
+          "text": [
+            "Set portabil cu cheie USB și cititor de card. Descarcă, arhivează și tipărește datele și arată pe loc încălcările timpilor de condus și de odihnă."
+          ],
+          "specs": [
+            {
+              "label": "Memorie",
+              "text": "256 MB"
+            },
+            {
+              "label": "Grafic de viteză",
+              "text": "ultimele 168 de ore de condus"
+            },
+            {
+              "label": "Card de companie",
+              "text": "nu este necesar pentru descărcarea cardului de șofer"
+            }
+          ]
+        },
+        {
+          "title": "La birou",
+          "image": {
+            "$ref": "media/52"
+          },
+          "list": [
+            "**Cititor de card**: se leagă prin USB la calculatorul coordonatorului de transport.",
+            "**Terminal de descărcare**: pentru flote mari; șoferii descarcă singuri, și în afara programului.",
+            "**DLD**: trimite datele fără fir, din vehicul în arhivă, prin rețeaua sediului sau prin internet mobil."
+          ]
+        },
+        {
+          "title": "Programe de arhivare și evaluare",
+          "list": [
+            "**TIS-Office**: se instalează la firmă, pe module; pentru flote mari conduse dintr-un centru.",
+            "**TIS-Web**: funcționează prin internet; taxa depinde de mărimea flotei și de funcțiile alese.",
+            "Rapoarte pentru șofer, vehicul, viteză, nereguli și firmă."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Întrebați despre descărcări",
+      "text": "Pentru echipamente, spuneți-ne câte vehicule și câți șoferi aveți.",
+      "subject": "Descărcare carduri tahograf",
+      "note": "Datele de pe această pagină au fost publicate de firmă în 2012. Întrebați la telefon ce modele și ce prețuri sunt valabile azi.",
+      "phone": "0724 287 278"
+    }
+  ],
+  "meta": {
+    "title": "Descărcare carduri",
+    "description": "Descărcare carduri de șofer și memorie de tahograf la Suceava, str. Eroilor nr. 66. Telefon 0724 287 278. Arhivă din 2008, echipamente VDO."
+  }
+}

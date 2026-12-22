@@ -1,0 +1,24 @@
+import React from 'react'
+import { Paragraphs } from '@/components/Md'
+
+export type SectionProps = { id?: string; title?: string; text?: string[]; tone?: 'plain' | 'pale' }
+
+export const Section: React.FC<SectionProps & { children?: React.ReactNode }> = ({
+  id,
+  title,
+  text,
+  tone,
+  children,
+}) => (
+  <section className={tone === 'pale' ? 'band pale' : 'band'} id={id}>
+    <div className="wrap">
+      {(title || text) && (
+        <div className="section-head stack">
+          {title && <h2>{title}</h2>}
+          <Paragraphs text={text} />
+        </div>
+      )}
+      {children}
+    </div>
+  </section>
+)
