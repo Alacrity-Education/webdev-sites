@@ -1,107 +1,47 @@
 {
-  "id": 21,
+  "id": 7,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Rogera: telefon/fax 0256 412 291, office@rogera.ro, Str. Nicolae Firu nr. 200, Chișoda, județul Timiș."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, sunați sau scrieți firmei: ce lucrare aveți, unde este și cât de mare este suprafața."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
+      "blockType": "contact",
+      "labels": {
+        "phone": "Telefon/fax",
+        "email": "E-mail",
+        "address": "Adresa",
+        "route": "Căutați adresa pe hartă",
+        "call": "Sunați:"
       }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "prose",
+      "title": "Formularul firmei",
+      "tone": "pale",
+      "text": [
+        "Puteți trimite un mesaj și prin formularul de pe [pagina de contact a firmei](http://www.rogera.ro/contact.html). Acolo este și harta publicată de firmă."
+      ]
+    },
+    {
+      "blockType": "note",
+      "text": "Datele de contact sunt cele de pe site-ul firmei, citit la 23 decembrie 2026. Programul de lucru nu este publicat: sunați înainte de a veni. Legătura spre hartă caută adresa; punctul exact nu este confirmat de firmă."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "De completat de firmă",
+      "items": [
+        "**Programul** de lucru.",
+        "**Un număr de mobil**, dacă există.",
+        "**Codul fiscal** și numărul de la Registrul Comerțului.",
+        "**Sigla** firmei; numele din antet este scris provizoriu cu litere simple."
+      ]
+    }
+  ]
 }
