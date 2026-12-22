@@ -110,7 +110,8 @@ export function SiteMenu({
     return !l.external && h !== '/' && (path === h || path.startsWith(h + '/'))
   }
   const all = (item: MenuItem) => [...links(item), ...(item.href ? [item as MenuLink] : [])]
-  const whole = items.some((i) => all(i).some((l) => at(l) && !l.href.includes('#')))
+  const whole =
+    (!!cta && at(cta)) || items.some((i) => all(i).some((l) => at(l) && !l.href.includes('#')))
   const inside = (item: MenuItem) => all(item).some((l) => at(l) && !(whole && l.href.includes('#')))
 
   return (

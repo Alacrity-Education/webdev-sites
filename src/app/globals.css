@@ -479,12 +479,13 @@ p + .bullets {
     padding-inline: 0.5rem;
   }
 }
-/* „Utile” is the long group: its three parts stand side by side. */
+/* Groups with headings stand side by side, one column each. */
 @media (min-width: 1200px) {
   .sm-panel:has(.sm-group) {
     display: grid;
     columns: auto;
-    grid-template-columns: repeat(3, minmax(12rem, 1fr));
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(12rem, 15rem);
     max-width: min(48rem, calc(100vw - 2rem));
   }
   .sm-panel[hidden] {
