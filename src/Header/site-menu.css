@@ -31,6 +31,7 @@
   .sm-top, .sm-plain > a { display: flex; align-items: center; gap: 0.4rem; min-height: 44px; padding: 0 0.6rem; font-weight: 600; white-space: nowrap; border-bottom: 3px solid transparent; }
   .sm-item:hover > .sm-top, .sm-plain > a:hover, .sm-top[aria-expanded='true'] { color: var(--sm-brand); }
   .sm-item[data-current] > .sm-top, .sm-item[data-current] > a { color: var(--sm-brand); border-bottom-color: currentColor; }
+  .sm-top:focus-visible, .sm-plain > a:focus-visible { outline-offset: -3px; } /* the items fill the bar; an outer ring is cut off at the top */
   .sm-panel { position: absolute; z-index: 60; top: 100%; left: 0; width: max-content; min-width: 15rem; max-width: min(22rem, calc(100vw - 2rem)); max-height: calc(100dvh - 7rem); overflow-y: auto; padding: 0.5rem !important; background: var(--sm-bg); border: 1px solid var(--sm-line); border-radius: var(--sm-radius); box-shadow: 0 10px 28px rgb(0 0 0 / 0.14); }
   .sm-panel[data-long] { columns: 2; column-gap: 0.5rem; width: max-content; max-width: min(40rem, calc(100vw - 2rem)); }
   .sm-panel li { break-inside: avoid; }
