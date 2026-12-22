@@ -47,7 +47,7 @@ export const Contact: React.FC<{ emailSource?: string }> = async ({ emailSource 
           </dl>
           <div className="actions after">
             <A className="btn" href={p.place}>
-              Traseu în Google Maps
+              Locul în Google Maps
             </A>
             {official.form && (
               <A className="btn btn-line" href={official.contact}>
