@@ -1,5 +1,5 @@
 import React from 'react'
-import { Buttons } from '@/components/Md'
+import { Buttons, joined } from '@/components/Md'
 import { getGlobal } from '@/data/site'
 import type { Questionnaire } from '@/types'
 import { Section, type SectionProps } from './Section'
@@ -15,7 +15,7 @@ export const Questionnaires: React.FC<SectionProps & { only?: string[] }> = asyn
         {items.map((q) => (
           <li className="card" id={q.id} key={q.id}>
             <H>{q.title}</H>
-            <p>{q.text}</p>
+            <p>{joined(q.text)}</p>
             {q.topics && (
               <ul className="dots">
                 {q.topics.map((t) => (
