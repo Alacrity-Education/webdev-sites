@@ -1,0 +1,139 @@
+{
+  "id": 5,
+  "_status": "published",
+  "lang": "hu",
+  "slug": "arajanlat",
+  "alternate": "/ro/oferta-de-pret",
+  "title": "Árajánlat",
+  "meta": {
+    "description": "Árajánlat két lépésben: telefonos egyeztetés, majd az űrlap a cég hivatalos oldalán."
+  },
+  "hero": {
+    "title": "Árajánlat",
+    "lead": "A cég nem közöl árlistát: telefonos egyeztetés után személyre szabott ajánlatot küld."
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "items": [
+        {
+          "title": "Telefonáljon",
+          "text": "Egyeztesse, melyik elemből mennyire van szüksége és hová.",
+          "phones": true
+        },
+        {
+          "title": "Töltse ki az űrlapot",
+          "text": "Az űrlap a cég hivatalos oldalán nyílik meg. Ezeket kéri:",
+          "list": [
+            "név, telefonszám, e-mail-cím",
+            "megye és helység",
+            "a termék; ha van, cégnév és megjegyzés"
+          ],
+          "actions": [
+            {
+              "label": "Űrlap megnyitása",
+              "href": "https://midanimpex.ro/?action=4&lang=hu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "estimate",
+      "title": "Mennyi kell belőle?",
+      "text": "Számolja ki hívás előtt, a cég táblázatai alapján.",
+      "note": "Tájékoztató számítás. Nem számol a nyílásokkal, a veszteséggel és a kitöltő betonnal. A végleges mennyiséget és az árat a cég adja meg.",
+      "start": 4,
+      "amount": 20,
+      "items": [
+        {
+          "label": "Zsalukő 12/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 90
+        },
+        {
+          "label": "Zsalukő 15/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 96
+        },
+        {
+          "label": "Zsalukő 20/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 72
+        },
+        {
+          "label": "Zsalukő 25/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 60
+        },
+        {
+          "label": "Zsalukő 30/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 48
+        },
+        {
+          "label": "Zsalukő 40/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 36
+        },
+        {
+          "label": "Betontégla 244 × 296 × 190 mm",
+          "unit": "m2",
+          "per": 17,
+          "pallet": 70,
+          "about": true
+        },
+        {
+          "label": "Betontégla 190 × 390 × 190 mm",
+          "unit": "m2",
+          "per": 13,
+          "pallet": 60,
+          "about": true
+        },
+        {
+          "label": "Betontégla 120 × 400 × 190 mm",
+          "unit": "m2",
+          "per": 13,
+          "pallet": 95,
+          "about": true
+        },
+        {
+          "label": "Oszloptégla 200 × 200 × 200 mm",
+          "unit": "m",
+          "per": 5,
+          "pallet": 120
+        },
+        {
+          "label": "Oszloptégla 250 × 250 × 200 mm",
+          "unit": "m",
+          "per": 5,
+          "pallet": 120
+        },
+        {
+          "label": "Oszloptégla 300 × 300 × 200 mm",
+          "unit": "m",
+          "per": 5,
+          "pallet": 72
+        },
+        {
+          "label": "Kéménytégla 318 × 318 × 190 mm",
+          "unit": "m",
+          "per": 5,
+          "pallet": 60,
+          "about": true
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "szállítás és átvétel",
+      "text": "A cég nem írja le, hogy szállít-e, hová és mennyiért, sem a legkisebb rendelhető mennyiséget. Kérdezzen rá telefonon."
+    }
+  ]
+}

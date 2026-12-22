@@ -1,0 +1,139 @@
+{
+  "id": 11,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "ro/oferta-de-pret",
+  "alternate": "/arajanlat",
+  "title": "Ofertă de preț",
+  "meta": {
+    "description": "Oferta de preț în doi pași: consultare telefonică, apoi formularul de pe site-ul oficial al firmei."
+  },
+  "hero": {
+    "title": "Ofertă de preț",
+    "lead": "Firma nu publică o listă de prețuri: după consultarea telefonică primiți o ofertă personalizată."
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "items": [
+        {
+          "title": "Sunați",
+          "text": "Stabiliți ce elemente vă trebuie, câte și unde.",
+          "phones": true
+        },
+        {
+          "title": "Completați formularul",
+          "text": "Formularul se deschide pe site-ul oficial al firmei. Vă cere:",
+          "list": [
+            "nume, telefon, e-mail",
+            "județul și localitatea",
+            "produsul; dacă este cazul, numele firmei și observații"
+          ],
+          "actions": [
+            {
+              "label": "Deschideți formularul",
+              "href": "https://midanimpex.ro/?action=4&lang=ro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "estimate",
+      "title": "Câte bucăți vă trebuie?",
+      "text": "Calculați înainte să sunați, după tabelele firmei.",
+      "note": "Calcul orientativ. Nu ține cont de goluri, pierderi și betonul de umplere. Cantitatea finală și prețul le stabilește firma.",
+      "start": 4,
+      "amount": 20,
+      "items": [
+        {
+          "label": "Bolțar de cofraj 12/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 90
+        },
+        {
+          "label": "Bolțar de cofraj 15/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 96
+        },
+        {
+          "label": "Bolțar de cofraj 20/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 72
+        },
+        {
+          "label": "Bolțar de cofraj 25/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 60
+        },
+        {
+          "label": "Bolțar de cofraj 30/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 48
+        },
+        {
+          "label": "Bolțar de cofraj 40/50/20 cm",
+          "unit": "m2",
+          "per": 10,
+          "pallet": 36
+        },
+        {
+          "label": "Bolțar de zidărie 244 × 296 × 190 mm",
+          "unit": "m2",
+          "per": 17,
+          "pallet": 70,
+          "about": true
+        },
+        {
+          "label": "Bolțar de zidărie 190 × 390 × 190 mm",
+          "unit": "m2",
+          "per": 13,
+          "pallet": 60,
+          "about": true
+        },
+        {
+          "label": "Bolțar de zidărie 120 × 400 × 190 mm",
+          "unit": "m2",
+          "per": 13,
+          "pallet": 95,
+          "about": true
+        },
+        {
+          "label": "Bolțar stâlp 200 × 200 × 200 mm",
+          "unit": "m",
+          "per": 5,
+          "pallet": 120
+        },
+        {
+          "label": "Bolțar stâlp 250 × 250 × 200 mm",
+          "unit": "m",
+          "per": 5,
+          "pallet": 120
+        },
+        {
+          "label": "Bolțar stâlp 300 × 300 × 200 mm",
+          "unit": "m",
+          "per": 5,
+          "pallet": 72
+        },
+        {
+          "label": "Coș de fum 318 × 318 × 190 mm",
+          "unit": "m",
+          "per": 5,
+          "pallet": 60,
+          "about": true
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "livrare și ridicare",
+      "text": "Firma nu precizează dacă livrează, unde și cu ce cost, nici cantitatea minimă de comandă. Întrebați la telefon."
+    }
+  ]
+}

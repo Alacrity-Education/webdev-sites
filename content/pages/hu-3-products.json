@@ -1,0 +1,399 @@
+{
+  "id": 3,
+  "_status": "published",
+  "lang": "hu",
+  "slug": "termekeink",
+  "alternate": "/ro/produse",
+  "title": "Termékeink",
+  "meta": {
+    "description": "Zsalukövek, betontégla, oszloptégla és kéménytégla: méretek, darab négyzetméterenként és raklaponként."
+  },
+  "hero": {
+    "title": "Termékeink",
+    "image": {
+      "$ref": "media/4"
+    },
+    "lead": "Négy termékcsoport méretekkel, darabszámmal és raklapozással. A táblázatok a cég hivatalos oldalának adatai, dátum nélkül; rendelés előtt egyeztesse őket telefonon."
+  },
+  "layout": [
+    {
+      "blockType": "jump",
+      "links": [
+        {
+          "label": "Zsalukövek",
+          "href": "#zsalukovek"
+        },
+        {
+          "label": "Kéménytégla",
+          "href": "#kemenytegla"
+        },
+        {
+          "label": "Betontégla (falazó)",
+          "href": "#betontegla"
+        },
+        {
+          "label": "Oszloptégla",
+          "href": "#oszloptegla"
+        }
+      ]
+    },
+    {
+      "blockType": "product",
+      "id": "zsalukovek",
+      "title": "Zsalukövek",
+      "photos": [
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        }
+      ],
+      "scale": 0.017,
+      "drawings": [
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 120,
+            "length": 500
+          },
+          "label": "12/50/20"
+        },
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 150,
+            "length": 500
+          },
+          "label": "15/50/20"
+        },
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 200,
+            "length": 500
+          },
+          "label": "20/50/20"
+        },
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 250,
+            "length": 500
+          },
+          "label": "25/50/20"
+        },
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 300,
+            "length": 500
+          },
+          "label": "30/50/20"
+        },
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 400,
+            "length": 500
+          },
+          "label": "40/50/20"
+        }
+      ],
+      "caption": "Elérhető méretek, milliméterben",
+      "columns": [
+        "Szélesség",
+        "Hosszúság",
+        "Magasság",
+        "db/m²",
+        "db/raklap (LAF)"
+      ],
+      "rows": [
+        {
+          "id": "zsaluko-12",
+          "cells": [
+            "120",
+            "500",
+            "200",
+            "10",
+            "90"
+          ]
+        },
+        {
+          "id": "zsaluko-15",
+          "cells": [
+            "150",
+            "500",
+            "200",
+            "10",
+            "96"
+          ]
+        },
+        {
+          "id": "zsaluko-20",
+          "cells": [
+            "200",
+            "500",
+            "200",
+            "10",
+            "72"
+          ]
+        },
+        {
+          "id": "zsaluko-25",
+          "cells": [
+            "250",
+            "500",
+            "200",
+            "10",
+            "60"
+          ]
+        },
+        {
+          "id": "zsaluko-30",
+          "cells": [
+            "300",
+            "500",
+            "200",
+            "10",
+            "48"
+          ]
+        },
+        {
+          "id": "zsaluko-40",
+          "cells": [
+            "400",
+            "500",
+            "200",
+            "10",
+            "36"
+          ]
+        }
+      ],
+      "notes": [
+        "LAF raklap: a cég román oldala Lafarge raklapot ír."
+      ]
+    },
+    {
+      "blockType": "product",
+      "id": "kemenytegla",
+      "title": "Kéménytégla",
+      "photos": [
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/8"
+        }
+      ],
+      "scale": 0.03,
+      "drawings": [
+        {
+          "d": {
+            "kind": "chimney",
+            "width": 318,
+            "length": 318,
+            "inner": 220
+          },
+          "label": "318 × 318, Ø 220"
+        }
+      ],
+      "caption": "Elérhető méretek, milliméterben",
+      "columns": [
+        "Hosszúság × szélesség",
+        "Magasság",
+        "Belső átmérő",
+        "db/m",
+        "db/raklap (LAF)"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "318 × 318",
+            "190",
+            "220",
+            "~5",
+            "60"
+          ]
+        }
+      ],
+      "notes": [
+        "LAF raklap: a cég román oldala Lafarge raklapot ír."
+      ]
+    },
+    {
+      "blockType": "product",
+      "id": "betontegla",
+      "title": "Betontégla (falazó)",
+      "photos": [
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        }
+      ],
+      "scale": 0.03,
+      "drawings": [
+        {
+          "d": {
+            "kind": "wall",
+            "width": 244,
+            "length": 296,
+            "cells": 6
+          },
+          "label": "244 × 296"
+        },
+        {
+          "d": {
+            "kind": "wall",
+            "width": 244,
+            "length": 296,
+            "cells": 4
+          },
+          "label": "244 × 296"
+        },
+        {
+          "d": {
+            "kind": "wall",
+            "width": 190,
+            "length": 390,
+            "cells": 2
+          },
+          "label": "190 × 390"
+        }
+      ],
+      "caption": "Elérhető méretek, milliméterben",
+      "columns": [
+        "Szélesség",
+        "Hosszúság",
+        "Magasság",
+        "db/m²",
+        "db/raklap (EURO)"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "244",
+            "296",
+            "190",
+            "~17",
+            "70"
+          ]
+        },
+        {
+          "cells": [
+            "190",
+            "390",
+            "190",
+            "~13",
+            "60"
+          ]
+        },
+        {
+          "cells": [
+            "120",
+            "400",
+            "190",
+            "~13",
+            "95"
+          ]
+        }
+      ],
+      "notes": [
+        "EURO: europaletta. A 120 × 400 mm-es mérethez a cég nem közöl rajzot.",
+        "A cég magyar táblázatában db/m, a románban db/m² szerepel; a méretek alapján négyzetméterről van szó."
+      ]
+    },
+    {
+      "blockType": "product",
+      "id": "oszloptegla",
+      "title": "Oszloptégla",
+      "photos": [
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        }
+      ],
+      "scale": 0.03,
+      "drawings": [
+        {
+          "d": {
+            "kind": "pillar",
+            "width": 200,
+            "length": 200
+          },
+          "label": "200 × 200"
+        },
+        {
+          "d": {
+            "kind": "pillar",
+            "width": 250,
+            "length": 250
+          },
+          "label": "250 × 250"
+        },
+        {
+          "d": {
+            "kind": "pillar",
+            "width": 300,
+            "length": 300
+          },
+          "label": "300 × 300"
+        }
+      ],
+      "caption": "Elérhető méretek, milliméterben",
+      "columns": [
+        "Hosszúság × szélesség",
+        "Magasság",
+        "Belső átmérő",
+        "db/m",
+        "db/raklap (LAF)"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "200 × 200",
+            "200",
+            "144",
+            "5",
+            "120"
+          ]
+        },
+        {
+          "cells": [
+            "250 × 250",
+            "200",
+            "194",
+            "5",
+            "120"
+          ]
+        },
+        {
+          "cells": [
+            "300 × 300",
+            "200",
+            "244",
+            "5",
+            "72"
+          ]
+        }
+      ],
+      "notes": [
+        "A belső átmérő a rajzon az üreg oldalhossza.",
+        "LAF raklap: a cég román oldala Lafarge raklapot ír."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "árak és műszaki adatok",
+      "text": "A cég oldalán az ár oszlopa üres. A szilárdság, a tömeg, a kitöltő beton mennyisége és a teljesítménynyilatkozat nincs közzétéve; ezeket a cégnek kell megadnia."
+    }
+  ],
+  "ask": true
+}

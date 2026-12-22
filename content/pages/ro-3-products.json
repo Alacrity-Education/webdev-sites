@@ -1,0 +1,398 @@
+{
+  "id": 9,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "ro/produse",
+  "alternate": "/termekeink",
+  "title": "Produse",
+  "meta": {
+    "description": "Bolțari de cofraj, bolțari de zidărie, bolțari stâlp și coșuri de fum: mărimi, bucăți pe metru pătrat și pe paletă."
+  },
+  "hero": {
+    "title": "Produse",
+    "image": {
+      "$ref": "media/4"
+    },
+    "lead": "Patru grupe de produse, cu mărimi, număr de bucăți și paletizare. Datele din tabele sunt de pe site-ul oficial al firmei, unde nu au dată; verificați-le la telefon înainte de comandă."
+  },
+  "layout": [
+    {
+      "blockType": "jump",
+      "links": [
+        {
+          "label": "Bolțari de cofraj",
+          "href": "#boltari-de-cofraj"
+        },
+        {
+          "label": "Coșuri de fum",
+          "href": "#cosuri-de-fum"
+        },
+        {
+          "label": "Bolțari de zidărie",
+          "href": "#boltari-de-zidarie"
+        },
+        {
+          "label": "Bolțari stâlp",
+          "href": "#boltari-stalp"
+        }
+      ]
+    },
+    {
+      "blockType": "product",
+      "id": "boltari-de-cofraj",
+      "title": "Bolțari de cofraj",
+      "photos": [
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        }
+      ],
+      "scale": 0.017,
+      "drawings": [
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 120,
+            "length": 500
+          },
+          "label": "12/50/20"
+        },
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 150,
+            "length": 500
+          },
+          "label": "15/50/20"
+        },
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 200,
+            "length": 500
+          },
+          "label": "20/50/20"
+        },
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 250,
+            "length": 500
+          },
+          "label": "25/50/20"
+        },
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 300,
+            "length": 500
+          },
+          "label": "30/50/20"
+        },
+        {
+          "d": {
+            "kind": "formwork",
+            "width": 400,
+            "length": 500
+          },
+          "label": "40/50/20"
+        }
+      ],
+      "caption": "Mărimi disponibile, în milimetri",
+      "columns": [
+        "Lățime",
+        "Lungime",
+        "Înălțime",
+        "buc/m²",
+        "buc/paletă (LAF)"
+      ],
+      "rows": [
+        {
+          "id": "cofraj-12",
+          "cells": [
+            "120",
+            "500",
+            "200",
+            "10",
+            "90"
+          ]
+        },
+        {
+          "id": "cofraj-15",
+          "cells": [
+            "150",
+            "500",
+            "200",
+            "10",
+            "96"
+          ]
+        },
+        {
+          "id": "cofraj-20",
+          "cells": [
+            "200",
+            "500",
+            "200",
+            "10",
+            "72"
+          ]
+        },
+        {
+          "id": "cofraj-25",
+          "cells": [
+            "250",
+            "500",
+            "200",
+            "10",
+            "60"
+          ]
+        },
+        {
+          "id": "cofraj-30",
+          "cells": [
+            "300",
+            "500",
+            "200",
+            "10",
+            "48"
+          ]
+        },
+        {
+          "id": "cofraj-40",
+          "cells": [
+            "400",
+            "500",
+            "200",
+            "10",
+            "36"
+          ]
+        }
+      ],
+      "notes": [
+        "Paletă LAF: palet Lafarge."
+      ]
+    },
+    {
+      "blockType": "product",
+      "id": "cosuri-de-fum",
+      "title": "Coșuri de fum",
+      "photos": [
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/8"
+        }
+      ],
+      "scale": 0.03,
+      "drawings": [
+        {
+          "d": {
+            "kind": "chimney",
+            "width": 318,
+            "length": 318,
+            "inner": 220
+          },
+          "label": "318 × 318, Ø 220"
+        }
+      ],
+      "caption": "Mărimi disponibile, în milimetri",
+      "columns": [
+        "Lungime × lățime",
+        "Înălțime",
+        "Diametru interior",
+        "buc/m",
+        "buc/paletă (LAF)"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "318 × 318",
+            "190",
+            "220",
+            "~5",
+            "60"
+          ]
+        }
+      ],
+      "notes": [
+        "Paletă LAF: palet Lafarge."
+      ]
+    },
+    {
+      "blockType": "product",
+      "id": "boltari-de-zidarie",
+      "title": "Bolțari de zidărie",
+      "photos": [
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        }
+      ],
+      "scale": 0.03,
+      "drawings": [
+        {
+          "d": {
+            "kind": "wall",
+            "width": 244,
+            "length": 296,
+            "cells": 6
+          },
+          "label": "244 × 296"
+        },
+        {
+          "d": {
+            "kind": "wall",
+            "width": 244,
+            "length": 296,
+            "cells": 4
+          },
+          "label": "244 × 296"
+        },
+        {
+          "d": {
+            "kind": "wall",
+            "width": 190,
+            "length": 390,
+            "cells": 2
+          },
+          "label": "190 × 390"
+        }
+      ],
+      "caption": "Mărimi disponibile, în milimetri",
+      "columns": [
+        "Lățime",
+        "Lungime",
+        "Înălțime",
+        "buc/m²",
+        "buc/paletă (EURO)"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "244",
+            "296",
+            "190",
+            "~17",
+            "70"
+          ]
+        },
+        {
+          "cells": [
+            "190",
+            "390",
+            "190",
+            "~13",
+            "60"
+          ]
+        },
+        {
+          "cells": [
+            "120",
+            "400",
+            "190",
+            "~13",
+            "95"
+          ]
+        }
+      ],
+      "notes": [
+        "EURO: europalet. Pentru mărimea 120 × 400 mm firma nu publică un desen."
+      ]
+    },
+    {
+      "blockType": "product",
+      "id": "boltari-stalp",
+      "title": "Bolțari stâlp",
+      "photos": [
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        }
+      ],
+      "scale": 0.03,
+      "drawings": [
+        {
+          "d": {
+            "kind": "pillar",
+            "width": 200,
+            "length": 200
+          },
+          "label": "200 × 200"
+        },
+        {
+          "d": {
+            "kind": "pillar",
+            "width": 250,
+            "length": 250
+          },
+          "label": "250 × 250"
+        },
+        {
+          "d": {
+            "kind": "pillar",
+            "width": 300,
+            "length": 300
+          },
+          "label": "300 × 300"
+        }
+      ],
+      "caption": "Mărimi disponibile, în milimetri",
+      "columns": [
+        "Lungime × lățime",
+        "Înălțime",
+        "Diametru interior",
+        "buc/m",
+        "buc/paletă (LAF)"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "200 × 200",
+            "200",
+            "144",
+            "5",
+            "120"
+          ]
+        },
+        {
+          "cells": [
+            "250 × 250",
+            "200",
+            "194",
+            "5",
+            "120"
+          ]
+        },
+        {
+          "cells": [
+            "300 × 300",
+            "200",
+            "244",
+            "5",
+            "72"
+          ]
+        }
+      ],
+      "notes": [
+        "Pe desen, diametrul interior este latura golului.",
+        "Paletă LAF: palet Lafarge."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "prețuri și date tehnice",
+      "text": "Pe site-ul firmei coloana de preț este goală. Rezistența, greutatea, cantitatea de beton de umplere și declarația de performanță nu sunt publicate; le poate da numai firma."
+    }
+  ],
+  "ask": true
+}
