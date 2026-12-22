@@ -32,6 +32,10 @@ Source: https://ajvpsbc.ro/ (Romanian only), read on 22 December 2026.
 - Hunting seasons were published on 21 June 2024 without a season year; shown with that date.
 - "Legislatie - Pescuit" lists OUG 23/2008, while the fishing rules of July 2025 cite Law 176/2024. Both are shown.
 
+## Links left out
+
+- The YouTube address on the official site gave 404 on 22 December 2026.
+
 ## For the next site
 
 - `src/site` comes from avpsialomita. New blocks: `activities`, `photos`, `map`, `list`, and `table` with `amounts` (sums stay beside their row on phones).
