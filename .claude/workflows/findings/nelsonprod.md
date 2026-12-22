@@ -24,7 +24,7 @@ The original menu is flat, with seven items. It is kept in the same order.
 
 - Places, flavours and prices of the soft ice cream machines in Timișoara.
 - Allergens of the ice cream; ingredients of the biscuits.
-- Prices of three biscuit boxes; weight of the pretzels.
+- Prices of three biscuit boxes. The weight of the pretzels (120 g) stands only on the label in the photo.
 - Opening hours, minimum order, wholesale prices, CUI and trade register number.
 - The street number, landline, fax and e-mail stand only on the lipie bags in the photos. Shown with that note.
 
@@ -32,6 +32,8 @@ The original menu is flat, with seven items. It is kept in the same order.
 
 - No page has a date, so every price list starts with a request to phone for the current price.
 - Lipie medie: 6 pieces on the page, 10 on the bag in the photo. The page's figure is shown, with a note.
+- Alaska and Islanda: the page names other flavours than the packs in the photos. The page's flavours are shown, with a note.
+- No count of ice cream varieties: 17 product pages, but one of them holds two products (Premium and Tutti Frutti).
 - Counties: "Alba" on Despre noi, "Alba Iulia" on a home slide. We use Alba; 16 counties in both lists.
 - Biscuit packs in the photos carry the brand Benei. The page says so and does not say that Nelson makes them.
 - "Market leader" and the list of retail chains are given as the company's own undated statement.
@@ -42,5 +44,6 @@ The original menu is flat, with seven items. It is kept in the same order.
 
 ## For the next site
 
+- Read the labels in product photos at three times their size: they can hold a weight that the text lacks, or contradict the text.
 - Packshots on white with a lot of empty space: enlarge them in the page with CSS `scale` inside a box with `overflow: hidden`. Set the factor per photo, or tall packs are cut.
 - A logo with a white rectangle behind it: flatten on white, then flood-fill from the corner to transparent. The white inside the outline stays, and the logo works on a dark footer.
