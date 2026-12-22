@@ -26,7 +26,9 @@ Pages outside the menu (events of 2019, newsletter) are left out.
 
 - Rooms: 33 (home page, November 2026). The accommodation pages of September 2026 say 24. Both are on `/cazare`.
 - Spa access: an extra on the accommodation pages (September 2026); the home page (November 2026) lists it among standard
-  services without saying it is free. Both are on `/spa` and `/cazare`, with a request to ask.
+  services without saying it is free. Both are on `/spa`, `/cazare` and `/camere`, with a request to ask.
+  The English page of 2023 (`en/rooms/`) says all rates include it; `/en/rooms` says so with its year.
+- TikTok: the official link is broken (`href="@salisspahotel"`), so it is left out until the hotel confirms the address.
 - Children free up to 3 (2026 pages), not 12 (older pages).
 - Interconnected rooms: named on the home page, without a rate or capacity. `/camere` says so.
 - Conference room: 40-70 seats (home page) and 40 (its own page). Both are shown.
