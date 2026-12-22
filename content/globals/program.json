@@ -1,0 +1,60 @@
+{
+  "id": 1,
+  "season": { "from": "2026-10-01", "to": "2027-03-31" },
+  "week": [["12:00", "17:00"], ["9:00", "17:00"], ["9:00", "17:00"], ["9:00", "17:00"], ["9:00", "17:00"], ["9:00", "17:00"], ["9:00", "17:00"]],
+  "special": {
+    "title": "Program de sărbători, iarna 2026–2027",
+    "periods": [
+      { "from": "2026-12-24", "to": "2026-12-25", "hours": null },
+      { "from": "2026-12-26", "to": "2026-12-27", "hours": ["9:00", "17:00"] },
+      { "from": "2026-12-28", "to": "2026-12-28", "hours": ["12:00", "17:00"] },
+      { "from": "2026-12-29", "to": "2026-12-31", "hours": ["9:00", "17:00"] },
+      { "from": "2027-01-01", "to": "2027-01-02", "hours": null }
+    ]
+  },
+  "year": 2026,
+  "adult": 55,
+  "includes": ["Muzeul Castelul Corvinilor", "Casa Breslelor", "Expoziția de Arheologie"],
+  "fees": [
+    {
+      "title": "Bilet de intrare",
+      "rows": [
+        { "label": "Adulți", "price": "55 lei" },
+        { "label": "Pensionari", "note": "pe baza cuponului de pensie", "price": "30 lei" },
+        { "label": "Elevi", "note": "pe baza carnetului de elev vizat pe anul în curs", "price": "15 lei" },
+        { "label": "Studenți", "note": "pe baza legitimației de student vizate pe anul în curs", "price": "15 lei" }
+      ]
+    },
+    {
+      "title": "Grupuri de minimum 20 de persoane",
+      "rows": [
+        { "label": "Adulți", "price": "45 lei de persoană" },
+        { "label": "Pensionari", "price": "25 lei de persoană" },
+        { "label": "Elevi și studenți", "price": "10 lei de persoană" }
+      ]
+    },
+    {
+      "title": "Ghidaj, fotografiere și filmare",
+      "rows": [
+        { "label": "Ghidaj în limba română", "price": "60 lei" },
+        { "label": "Ghidaj în limba engleză sau maghiară", "price": "100 lei" },
+        { "label": "Taxă foto", "price": "15 lei" },
+        { "label": "Taxă video", "price": "30 lei" },
+        { "label": "Album foto / operator", "price": "200 lei pe oră" }
+      ]
+    }
+  ],
+  "free": [
+    "copilul cu handicap și persoana care îl însoțește",
+    "adultul cu handicap grav sau accentuat și persoana care îl însoțește",
+    "copiii preșcolari",
+    "organizațiile care au ca unică activitate acordarea gratuită de servicii sociale"
+  ],
+  "safety": [
+    "Arhitectura scărilor și a căilor de acces poate fi periculoasă pentru copii, vârstnici și pentru persoanele cu dificultăți locomotorii.",
+    "Atenție la sectoarele aflate la înălțime. Nu vă aplecați peste parapete.",
+    "Evitați aglomerația în balcoane, pe scări și în galeriile aflate la înălțime.",
+    "Nu lăsați copiii nesupravegheați."
+  ],
+  "missing": ["programul și tarifele de după 31 martie 2027", "ora ultimei intrări și durata obișnuită a vizitei", "cum se plătește la casă", "parcarea și transportul public", "accesul cu căruciorul sau scaunul rulant"]
+}
