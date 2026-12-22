@@ -18,7 +18,7 @@ The original menu is flat, with seven items. Their labels (diacritics added) and
 | --- | --- |
 | Festivaluri | `/festivaluri`. The page listed six festivals, so the item is now a dropdown: three have a page, three a section |
 | Anunțuri | `/anunturi` |
-| Concursuri – Angajări | `/concursuri-angajari`, all documents linked, grouped by competition |
+| Concursuri – Angajări | `/concursuri-angajari`, documents grouped by competition |
 | Tecuciul literar-artistic | `/tecuciul-literar-artistic`, issues 45–73 and 78–81 as PDF links |
 | Transparența veniturilor | `/transparenta-veniturilor` |
 | Regulamentul (ROF) | `/regulamentul`, summary and the PDF |
@@ -31,8 +31,8 @@ The original menu is flat, with seven items. Their labels (diacritics added) and
 `/activitati` is new. It gathers what issue 81 of the magazine says about summer 2026, plus the groups and the library.
 It is linked from the home page and the footer, not from the menu, which already has seven items.
 Two posts with preselection results are not listed here; the festivals archive link leads to them.
-The 2019 and 2020 rules that the original festivals page links to are under „Ediții anterioare”. Its link for „Cântă de răsună lunca”
-(2021 edition) leads to a page that no longer exists, so the 2022 article is used.
+The 2019 and 2020 rules that the original festivals page links to are under „Ediții anterioare”.
+For „Cântă de răsună lunca” the 2022 article is used.
 
 ## Official pages that differ
 
@@ -53,11 +53,13 @@ The 2019 and 2020 rules that the original festivals page links to are under „E
 - Presentation of "Ritmuri pe portativ"; editions of "Cântă de răsună lunca" after 2022
 - Magazine issues 74–77 and those before 45
 - Organisation chart and staff; the current manager's declarations
+- 16 documents marked „De completat: documentul” on `/concursuri-angajari` (8) and `/transparenta-veniturilor` (8)
 - The logo as a vector file, and a photo of the building
 
 ## For the next site
 
 - `nb()` in `src/components/site/ui.tsx` keeps „2–3 septembrie”, „Str. 1 Decembrie”, „nr. 62” and „1.000 lei” on one line. Useful on any Romanian site.
+- `crawl.mjs` does not open external links. Request each linked document once (one per second) before publishing.
 - Check that registration texts say when the deadline has passed.
 - The newer logo exists only inside posters and photos. Its petals were redrawn by hand and the white signs traced from the
   largest photo with `potrace`. They hold at header size only; large uses need the original file.

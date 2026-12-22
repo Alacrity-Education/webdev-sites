@@ -124,17 +124,17 @@ export const Rows: React.FC<
   </Section>
 )
 
-/** Dated documents or links, one per line. */
+/** Dated documents or links, one per line. Without `href` the document is still to be supplied. */
 export const Docs: React.FC<
-  Common & { items: (LinkItem & { date?: string })[]; missing?: string; link?: LinkItem }
+  Common & { items: (Omit<LinkItem, 'href'> & { href?: string; date?: string })[]; missing?: string; link?: LinkItem }
 > = ({ items, ...section }) => (
   <Section {...section}>
     <ul className="docs">
       {items.map((d) => (
-        <li key={d.href + d.label}>
+        <li key={`${d.date}${d.label}`}>
           {d.date && <span className="docs__date">{d.date}</span>}
           <span>
-            <A href={d.href}>{nb(d.label)}</A>
+            {d.href ? <A href={d.href}>{nb(d.label)}</A> : nb(d.label)}
             {d.note && <span className="docs__note">{nb(d.note)}</span>}
           </span>
         </li>
