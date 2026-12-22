@@ -6,7 +6,7 @@ Taken over from `oamrtimis`. Facts of the branch are in `content/globals/filiala
 ## What changed against the model
 
 - No opening hours are published, so `hours` and `avizHours` are gone. `closure` has `from`, `to`, `resume` and `text`; the band and notes hide on the day public service resumes.
-- No fees, complete account, forms or jobs are published: those blocks are removed.
+- No fees, forms or jobs are published: those blocks are removed.
 - A notice can carry `when`, a period named by the notice, shown instead of its date.
 - The front page has a drawing (`public/dunarea.svg`, our own) instead of a photo: the official site has no photo of the branch. Its water has the colour of the band under it. It is not captioned as a real place.
 - No linked or copied photos. The conference poster is linked, not shown.
@@ -46,12 +46,26 @@ New: `/suspendare-transfer` (OUG 144/2008 on the branch site; transfer from the 
 - Address: nr. 5, bl. 4 used everywhere except the text of 2012 on Despre.
 - Reattestation: the order theory, then practice, follows Hotărârea 33/2024, not the 2009 methodology.
 - Reattestation file and length of the practical stage: taken from the methodology on the branch page (form of January 2022) and marked as to be confirmed, because Hotărârea 33/2024 amends a newer one (44/2023).
-- Course fee: the EMC programme of 2012 sets a maximum of 50 lei; quoted with its year, the current fee stays a placeholder.
+
+## National sums: `content/globals/norme.json`
+
+Dues, fees, the exam fee and the insured sums set by the Order. The file is identical on all branch sites (compare with `md5sum`); change it
+everywhere or nowhere. Pages use `{{norme.sums.join}}`, `{{norme.text.courses}}` and the block `national` (`table`: `dues`, `fees`, `insurance`;
+`branch`: a sentence on what this branch itself prints). Read on 22.12.2026, with no later change in the list of decisions on oamr.ro:
+
+- 31/2017, changed by 34/2018 (dues; removes art. 8 f), 21/2019 (no fee for duplicates and for the courses for infirmiere), 25/2020 (new art. 8^1).
+- Recognition has two directions. A title from another EU/EEA/Swiss state used in Romania: 100 lei to the national Order (25/2020, which
+  repeals 40/2018). A Romanian title used abroad: certificate of conformity, 100 lei to the branch (31/2017, art. 8 e).
+- European professional card: 200 lei to the national Order (25/2020), only after the Order asks for payment.
+- Courses: free since 2020, at most 50 lei in the exceptions of 30/2019. Exam 2026: 150 lei to the branch, national notice of 30.06.2026.
+- Insurance: 37/2024 replaces 20/2023. Laboratories of units with beds are in the 10 000 euro group; independent laboratories are not named.
+- The branch publishes no fees; the national ones are shown and marked as such. An older list on its home page has laboratories at 4000 euro.
+- The account on the PCUe page ends in XX and passes the IBAN check, so it is complete; it is now on `/cotizatie`.
 
 ## Open placeholders
 
 - Office hours; request form for the licence; whether e-mail requests are accepted and from which date they count.
-- Complete bank account; joining, certificate, status, reattestation, exam, cabinet and course fees; dues of members who do not practise.
+- Cabinet fee; fee of the 2027 exam.
 - Suspension and withdrawal procedure; whether the branch adds anything to the national transfer procedure.
 - Exam 2027; dates and places of the 2026–2027 courses; specialisations 2027.
 - Term of the council and its other members. Photos of the branch.

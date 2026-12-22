@@ -73,8 +73,14 @@
       "note": "Înscrierea se poate face la sediu, {{contact.address}}. Sursa: [Cursuri](https://www.oammr-mh.ro/?page_id=71), pagină actualizată la 30 septembrie 2026."
     },
     {
+      "blockType": "prose",
+      "body": [
+        "{{norme.text.courses}}"
+      ]
+    },
+    {
       "blockType": "missing",
-      "body": "Datele, locul și taxa fiecărui curs. Programul EMC din 2012 prevedea cel mult 50 de lei pentru cursurile ținute cu lectorii Ordinului; suma de acum nu este publicată. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+      "body": "Datele și locul fiecărui curs și dacă vreunul are taxă. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
     },
     {
       "blockType": "prose",

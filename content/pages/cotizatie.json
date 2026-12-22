@@ -6,39 +6,36 @@
   "updatedAt": "2026-12-22T00:00:00.000Z",
   "meta": {
     "title": "Cotizație și taxe",
-    "description": "Ce publică {{shortName}} despre cotizația de membru, taxe și contul bancar."
+    "description": "Cotizația de membru, taxele și contul bancar al {{shortName}}."
   },
   "hero": {
     "title": "Cotizație și taxe",
     "group": "Informații utile",
-    "lead": "Filiala publică puține sume. Confirmați suma și contul la secretariat înainte de a plăti."
+    "lead": "Cât se plătește, pentru ce și cui. Confirmați contul la secretariat înainte de prima plată."
   },
   "layout": [
     {
-      "blockType": "table",
+      "blockType": "national",
+      "table": "dues",
       "heading": "Cotizația de membru",
-      "head": [
-        "Situația",
-        "Cotizația",
-        "Unde este scris"
-      ],
-      "rows": [
-        [
-          "Salariat",
-          "1% din valoarea salariului de încadrare, lunar, pe statul de plată",
-          "[Statutul OAMGMAMR](https://www.oammr-mh.ro/?page_id=136), în forma publicată de filială"
-        ],
-        [
-          "Independent (PFI sau titular de cabinet)",
-          "10 lei pe lună, cu regularizare după declarația anuală de venit",
-          "[Informații utile]({{official}}), lista mai veche de documente pentru aviz"
-        ]
-      ],
-      "note": "Statutul de pe site-ul filialei este în forma valabilă până la 30 august 2016. Verificați dacă procentul este neschimbat."
+      "anchor": "cotizatia",
+      "branch": "Filiala publică 1% din salariul de încadrare pentru salariați, în [Statutul în forma din 2016](https://www.oammr-mh.ro/?page_id=136), și 10 lei pe lună, cu regularizare, pentru independenți, în [Informații utile]({{official}}). Hotărârile naționale de mai jos sunt mai noi."
     },
     {
-      "blockType": "missing",
-      "body": "Contul bancar complet, cotizația pentru cei care nu profesează și taxele de înscriere, de certificat, de reatestare și de examen. Contul de pe pagina PCUe are ultimele două caractere mascate, de aceea nu îl reproducem. Întrebați secretariatul: [{{contact.phone}}]({{contact.phoneHref}}) sau [{{contact.email}}](mailto:{{contact.email}})."
+      "blockType": "national",
+      "table": "fees",
+      "heading": "Taxe",
+      "anchor": "taxe",
+      "tint": true,
+      "branch": "Filiala cere dovada plății la unele dosare, dar nu publică sumele. Acestea sunt cele naționale."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Contul filialei",
+      "anchor": "cont",
+      "body": [
+        "**RO63 BTRL 0260 1205 E325 96XX**, Banca Transilvania. Contul se termină cu literele XX, așa cum apare pe [pagina PCUe](https://www.oammr-mh.ro/?page_id=2032). Confirmați-l la secretariat înainte de prima plată: [{{contact.phone}}]({{contact.phoneHref}})."
+      ]
     },
     {
       "blockType": "list",
