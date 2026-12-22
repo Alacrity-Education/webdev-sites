@@ -14,7 +14,7 @@ export type Vehicle = {
   prices: Price[]
   /** An offer whose dates have passed. */
   promo?: { amount: number; from: string; to: string }
-  /** The usual price, when the current one is "while stocks last". */
+  /** The price before the reduction, when the official page shows both. */
   was?: number
   warranty?: boolean
   rates?: boolean

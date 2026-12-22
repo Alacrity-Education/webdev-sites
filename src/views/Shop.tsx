@@ -58,7 +58,7 @@ export function Parts({ lang }: { lang: Lang }) {
             <h3>{x('Prețuri publicate pentru gama Terra', 'A Terra sorozat közzétett árai')}</h3>
             <table>
               <thead><tr><th>{x('Baterie', 'Akkumulátor')}</th><th className="num">{x('Preț cu TVA', 'Ár ÁFÁ-val')}</th></tr></thead>
-              <tbody>{terra.map((b) => <tr key={b.name + b.ah}><td>{b.name} 12 V, {b.ah} Ah</td><td className="num">{b.lei} lei</td></tr>)}</tbody>
+              <tbody>{terra.map((b) => <tr key={b.name + b.ah}><td>{b.name} 12 V, {b.ah} Ah</td><td className="num">{b.lei[lang]} {x('lei', 'lej')}</td></tr>)}</tbody>
             </table>
             <p className="small">{x('Prețuri afișate pe site-⁠ul oficial la 22 decembrie 2026, fără data stabilirii lor. Confirmați-⁠le la telefon.', 'A hivatalos oldalon 2026. december 22-én látható árak, keltezés nélkül. Kérjük, telefonon erősíttesse meg.')}</p>
             <p><Out lang={lang} to={SHOP + x('ro/Piese-de-schimb/0/Baterii-Rombat-6', 'hu/Cserealkatreszek/0/Rombat-akk--6')}>{x('Fișele bateriilor pe site-⁠ul oficial', 'Az akkumulátorok adatlapjai a hivatalos oldalon')}</Out></p>

@@ -30,6 +30,8 @@ ITP fee and hours, shop hours, current promotions, TBI Pay terms, snowmobiles, r
 
 - Linhai 500 Pro Max and 420 ProMax: the lower prices were an offer valid until 31 August 2025, so the usual prices are shown.
 - Dacia parts phone: the Contact page number is used; the Dacia product page gives the import parts number.
+- ATV e-mail: the Romanian Contact page gives magazin@, the Hungarian one a named mailbox. The shared address magazin@ is used in both languages.
+- Linhai M565L Pro Max: the page shows 6,650 € reduced to 6,199 €, with no end date, so both prices are shown.
 - Second service number (0744 898 927): only on the Service page, shown as such.
 - Oil change: 10,000 km on the Romanian page, 10,000 to 15,000 km on the Hungarian one. Each language keeps its own.
 

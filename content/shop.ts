@@ -17,13 +17,13 @@ export const batteries = [
 ]
 /** Prices in lei, VAT included. */
 export const terra = [
-  { name: 'Terra', ah: 180, lei: '667,9' },
-  { name: 'Terra Plus', ah: 180, lei: '685,6' },
-  { name: 'Terra Plus', ah: 195, lei: '715' },
-  { name: 'Terra Plus', ah: 235, lei: '920' },
-  { name: 'Terra Pro', ah: 154, lei: '642' },
-  { name: 'Terra Pro', ah: 200, lei: '819,9' },
-  { name: 'Terra Pro', ah: 240, lei: '1050,1' },
+  { name: 'Terra', ah: 180, lei: { ro: '667,90', hu: '667,90' } },
+  { name: 'Terra Plus', ah: 180, lei: { ro: '685,60', hu: '685,60' } },
+  { name: 'Terra Plus', ah: 195, lei: { ro: '715', hu: '715' } },
+  { name: 'Terra Plus', ah: 235, lei: { ro: '920', hu: '920' } },
+  { name: 'Terra Pro', ah: 154, lei: { ro: '642', hu: '642' } },
+  { name: 'Terra Pro', ah: 200, lei: { ro: '819,90', hu: '819,90' } },
+  { name: 'Terra Pro', ah: 240, lei: { ro: '1.050,10', hu: '1\u00a0050,10' } },
 ]
 /** Prices in euro, VAT included. */
 export const atvTyres = [

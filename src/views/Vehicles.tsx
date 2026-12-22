@@ -129,7 +129,7 @@ export function Detail({ lang, v }: { lang: Lang; v: Vehicle }) {
               <div key={p.v}><dt>{/^(T3b|T1b|L7e|Euro 5)$/.test(p.v) ? x(`Omologare ${p.v}`, `${p.v} homologáció`) : p.v || x('Preț afișat', 'Közzétett ár')}</dt><dd><strong>{euro(lang, p.amount)}</strong> {vat(lang, p.vat)}</dd></div>
             ))}
           </dl>
-          {v.was && <p>{x(`Redus de la ${euro(lang, v.was)} cu TVA, în limita stocului.`, `${euro(lang, v.was)} (ÁFÁ-val) helyett, a készlet erejéig.`)}</p>}
+          {v.was && <p>{x(`Redus de la ${euro(lang, v.was)} cu TVA.`, `${euro(lang, v.was)} (ÁFÁ-val) helyett.`)}</p>}
           {v.promo && <p>{x(`Oferta de ${euro(lang, v.promo.amount)} cu TVA a fost valabilă până la ${longDate('ro', v.promo.to)}.`, `A ${euro(lang, v.promo.amount)} (ÁFÁ-val) akciós ár ${longDate('hu', v.promo.to).replace(/\.$/, '')}-ig volt érvényes.`)}</p>}
           <ul className="ticks">
             {v.warranty && <li>{x('Garanție 2 ani, fără limită de kilometri', '2 év garancia, kilométer-korlátozás nélkül')}</li>}
@@ -139,7 +139,7 @@ export function Detail({ lang, v }: { lang: Lang; v: Vehicle }) {
           <p className="call">
             {x('Cereți o ofertă', 'Kérjen ajánlatot')}<Tel to={v.brand === 'Indian' ? 'indian' : 'atv'} className="big" />
           </p>
-          <p className="small">{x(`Preț publicat la ${READ.ro}. Întrebați ce este pe stoc.`, `${READ_ON} közzétett ár. A készletről érdeklődjön.`)}</p>
+          <p className="small">{x(`Preț afișat pe site-⁠ul oficial la ${READ.ro}. Întrebați ce este pe stoc.`, `A hivatalos oldalon ${READ_ON} látható ár. A készletről érdeklődjön.`)}</p>
         </div>
         <div className="vehicle-specs">
           <h2>{x('Date tehnice', 'Műszaki adatok')}</h2>

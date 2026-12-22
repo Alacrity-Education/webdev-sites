@@ -69,6 +69,7 @@ main:focus { outline: none; }
 .directory strong { font-size: 1.2rem; }
 .directory .tel { font-size: 1.5rem; font-weight: 700; justify-self: start; }
 .directory span { color: var(--soft); }
+.directory + p { margin-top: 1rem; }
 
 /* rows of links */
 .rows { list-style: none; border-top: 1px solid var(--line); margin-top: 1rem; }
