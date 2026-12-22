@@ -1,107 +1,72 @@
 {
-  "id": 21,
+  "id": 5,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați pentru programări, adresă și program.",
+    "actions": [
+      {
+        "label": "Sunați: 021 231 19 78",
+        "href": "tel:+40212311978"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@logos-consult.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "facts",
+      "title": "Telefon, e-mail, adrese",
+      "intro": [
+        "Sunați înainte de a veni. Telefonul și e-mailul sunt preluate din anunțuri ale cabinetului din 2011–2013, iar adresele, dintr-un program publicat fără an."
+      ],
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[021 231 19 78](tel:+40212311978)\nNumărul „cabinet Logos” din anunțurile din 2011–2013, unul dintre ele și pentru fax"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@logos-consult.ro](mailto:office@logos-consult.ro)\n[psihoterapielogos@gmail.com](mailto:psihoterapielogos@gmail.com)\nAdrese dintr-un anunț din 2012"
+        },
+        {
+          "label": "Cabinet Floreasca",
+          "value": "Str. Cap. Gh. Bulugea, nr. 14, ap. 2, București\n[Caută adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Str.%20Cap.%20Gh.%20Bulugea%2014%2C%20Bucure%C8%99ti)"
+        },
+        {
+          "label": "Cabinet Medelnicerului",
+          "value": "Medelnicerului, nr. 12, București\n[Caută adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Str.%20Medelnicerului%2012%2C%20Bucure%C8%99ti)"
+        },
+        {
+          "label": "Formular de contact",
+          "value": "[Formularul de pe site-ul oficial](https://logos-consult.ro/cabinet-psihoterapie-bucuresti.html)"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "De completat de cabinet: contact",
+      "items": [
+        "care dintre cele două cabinete este folosit acum",
+        "programul de lucru",
+        "cum ajungeți la cabinet",
+        "datele firmei (CUI, sediul social)"
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Congresul de Psihotraumatologie",
+      "text": [
+        "Informațiile despre congres sunt la [noutăți](/noutati#congres)."
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "Contact Logos Consult, cabinet de psihologie din București: telefon 021 231 19 78, e-mail office@logos-consult.ro și adresele cabinetelor."
+  }
 }
