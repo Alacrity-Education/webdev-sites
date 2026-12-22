@@ -1,0 +1,55 @@
+{
+  "id": 14,
+  "slug": "reatestare",
+  "title": "Reatestare",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Reatestare",
+    "description": "Reatestarea competenței profesionale după o întrerupere: cui i se aplică, dosar, probe și taxă, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Reatestare",
+    "group": "Exercitarea profesiei",
+    "lead": "Pentru cei care nu pot dovedi un an de experiență profesională în ultimii 5 ani."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "heading": "Cui i se aplică",
+      "body": [
+        "Celor care, la cererea certificatului de membru sau a avizului anual, nu fac dovada unei experiențe profesionale de cel puțin un an în ultimii 5 ani.",
+        "Nu este necesară în primii 4 ani de la obținerea calificării în România sau de la recunoașterea celei obținute în străinătate.",
+        "Se face la cerere, de către comisia filialei. Taxa este de {{fees.rows.4.1}}."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Dosarul",
+      "items": [
+        "Cerere, după anexa nr. 11 a metodologiei.",
+        "Copia cărții de identitate.",
+        "Dovada calității de membru.",
+        "Certificat de sănătate fizică și psihică, sau adeverință de la medicul de familie, eliberată cu cel mult 6 luni înainte, și aviz psihologic.",
+        "Cazier judiciar.",
+        "Documente care atestă experiența profesională anterioară.",
+        "Dovada plății taxei."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Probele",
+      "tint": true,
+      "items": [
+        "Proba teoretică: test-grilă cu 40 de întrebări. Punctajul minim este 7.",
+        "Stagiul practic: 504 ore, dacă aveți sub 3 ani de experiență în specialitate, sau 160 de ore, dacă aveți peste 3 ani, cu cel mult 8 ore pe zi. Punctajul minim este 7.",
+        "La cererea scrisă a candidatului, proba teoretică se poate relua în cel mult 30 de zile. Pentru a treia încercare se plătește jumătate din taxă."
+      ],
+      "note": "Filiala eliberează certificatul de reatestare în 10 zile de la promovarea ultimei probe. Surse: [Hotărârea nr. 44/2023]({{law.hg44}}), modificată prin [nr. 33/2024]({{law.hg33}}) și [nr. 30/2025]({{law.hg30}})."
+    },
+    {
+      "blockType": "missing",
+      "body": "Când se întrunește comisia filialei, unde se fac stagiile și contul pentru taxă."
+    }
+  ]
+}

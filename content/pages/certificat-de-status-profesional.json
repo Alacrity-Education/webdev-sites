@@ -1,0 +1,97 @@
+{
+  "id": 6,
+  "slug": "certificat-de-status-profesional",
+  "title": "Certificat de status profesional",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Certificat de status profesional",
+    "description": "Dosarul, taxa și termenul pentru certificatul de status profesional curent, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Certificat de status profesional",
+    "group": "Exercitarea profesiei",
+    "lead": "Se cere pentru a lucra în străinătate, ca persoană fizică independentă sau pentru a deschide un cabinet de practică independentă."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "heading": "Pe scurt",
+      "rows": [
+        [
+          "Termen",
+          "30 de zile de la înregistrarea cererii"
+        ],
+        [
+          "Valabilitate",
+          "3 luni de la eliberare"
+        ],
+        [
+          "Taxa",
+          "{{fees.rows.2.1}}"
+        ],
+        [
+          "Unde",
+          "La filiala al cărei membru sunteți. Se ridică personal sau prin persoană împuternicită cu procură notarială."
+        ]
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Dosarul",
+      "ordered": true,
+      "items": [
+        "Cerere, cu adresa de domiciliu, telefonul și e-mailul.",
+        "Copii după actul de identitate, actul care atestă dubla cetățenie și documentele de schimbare a numelui, după caz.",
+        "Copii după documentele de studii care atestă formarea în profesie. Pentru studii în străinătate: copia titlului de calificare și a documentului de recunoaștere.",
+        "Copia foii matricole sau a suplimentului la diplomă.",
+        "Copii după documentele de specializare postbază, dacă este cazul.",
+        "Adeverința cu perioada școlarizării, în original.",
+        "Adeverința cu perioada specializării postbază, după caz, în original.",
+        "Copia certificatului sau a adeverinței de grad principal.",
+        "Cartea de muncă ori contractul de muncă și actele adiționale, în copie certificată de angajator, și extrasul REVISAL semnat, parafat și înregistrat.",
+        "Certificatul de cazier judiciar în termen de valabilitate, în original.",
+        "Acordul pentru prelucrarea datelor personale.",
+        "Dovada plății taxei."
+      ],
+      "note": "Filiala certifică o parte din copii după documentele originale, deci aduceți și originalele. Surse: [metodologia publicată de filială]({{law.status}}) și, pentru taxă, [Hotărârea nr. 31/2017]({{law.hg31}}), art. 8."
+    },
+    {
+      "blockType": "list",
+      "heading": "Dacă nu sunteți membru",
+      "tint": true,
+      "items": [
+        "Foștii membri depun cererea la filiala unde au fost înscriși.",
+        "Cei care nu au fost niciodată membri și nu au profesat în România se adresează filialei din județul de domiciliu. Lista lor de documente este în art. 9 din metodologie."
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Un model de cerere și contul pentru taxa certificatului de status."
+    },
+    {
+      "blockType": "links",
+      "heading": "Regulile naționale",
+      "items": [
+        {
+          "label": "Metodologia certificatului de status",
+          "href": "{{law.status}}"
+        },
+        {
+          "label": "Hotărârea nr. 19 din 12 mai 2016",
+          "href": "{{law.hg19}}"
+        },
+        {
+          "label": "Hotărârea nr. 28 din 23 septembrie 2016",
+          "href": "{{law.hg28}}",
+          "note": "Modifică metodologia."
+        },
+        {
+          "label": "Hotărârea nr. 34 din 06.12.2017",
+          "href": "{{law.hg34}}",
+          "note": "Formulare-chestionar pentru state din afara Uniunii Europene."
+        }
+      ]
+    }
+  ]
+}

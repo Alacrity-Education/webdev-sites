@@ -1,0 +1,166 @@
+{
+  "id": 16,
+  "slug": "cursuri",
+  "title": "Cursuri și credite EMC",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Cursuri și credite EMC",
+    "description": "Cursurile, conferințele și creditele de educație medicală continuă la {{shortName}} și cursurile pentru infirmiere."
+  },
+  "hero": {
+    "title": "Cursuri și credite EMC",
+    "group": "Anunțuri",
+    "lead": "Certificatul de membru se avizează anual pe baza a 30 de credite de educație medicală continuă.",
+    "links": [
+      {
+        "label": "Cum vă înscrieți",
+        "href": "#inscriere"
+      },
+      {
+        "label": "Cursuri online",
+        "href": "{{national.emc}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "heading": "Cum vă înscrieți",
+      "anchor": "inscriere",
+      "image": {
+        "$ref": "media/3"
+      },
+      "caption": "Cursul „Mai mult decât o linie venoasă”, în sala filialei, 10 august 2026",
+      "body": [
+        "La cursurile filialei: personal, la telefon, [{{contact.phone}}]({{contact.phoneHref}}), sau pe e-mail, la [{{contact.email}}](mailto:{{contact.email}}).",
+        "Cursurile se țin, de regulă, în sala filialei, {{contact.address}}.",
+        "La cursul de resuscitare din septembrie 2026, înscrierea a fost valabilă după trimiterea [cererii]({{forms.curs.href}}) și a taxei de 50 lei, cel târziu cu o zi înainte.",
+        "Cursurile online sunt pe [platforma națională a Ordinului]({{national.emc}})."
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Calendarul cursurilor din 2027. La {{checkedText}}, toate cursurile anunțate de filială cu o dată erau încheiate."
+    },
+    {
+      "blockType": "rows",
+      "heading": "Cursuri anunțate în 2026",
+      "tint": true,
+      "intro": "Toate s-au ținut sau au fost anunțate pentru date trecute.",
+      "items": [
+        {
+          "when": "28 septembrie și 1 octombrie 2026",
+          "title": "Introducere în practica avansată de nursing",
+          "text": "12 credite, gratuit.",
+          "href": "https://oammrbv.ro/anunturi/curs-gratuit-introducere-in-practica-avansata-de-nursing-520"
+        },
+        {
+          "when": "29 septembrie 2026",
+          "title": "De la EKG la intervenție: urgențele cardiovasculare",
+          "text": "6 credite, gratuit.",
+          "href": "https://oammrbv.ro/anunturi/cand-inima-da-semnale-de-la-ekg-la-interventie-recunoasterea-urgentelor-cardiovasculare-in-practica-asistentului-medical-29-septembrie-2026-521"
+        },
+        {
+          "when": "15–17 septembrie 2026",
+          "title": "Resuscitare cardiopulmonară și cerebrală, SVB-DEA",
+          "text": "18 credite, 50 lei.",
+          "href": "https://oammrbv.ro/anunturi/resuscitare-cardiopulmonara-si-cerebrala-svb-dea-15-17092026-516"
+        },
+        {
+          "when": "11–13 august 2026",
+          "title": "Comunicarea ca instrument de îngrijire centrat pe pacient",
+          "text": "15 credite, gratuit.",
+          "href": "https://oammrbv.ro/anunturi/curs-gratuit-comunicarea-ca-instrument-de-ingrijire-centrat-pe-pacient-494"
+        },
+        {
+          "when": "10 august 2026",
+          "title": "Mai mult decât o linie venoasă",
+          "text": "Gratuit.",
+          "href": "https://oammrbv.ro/anunturi/curs-gratuit-mai-mult-decat-o-linie-venoasa-ingrijirea-fara-compromisuri-a-cateterelor-venoase-495"
+        },
+        {
+          "when": "21–23 și 28–30 iulie 2026",
+          "title": "Resuscitare cardiopulmonară și cerebrală, SVB-DEA",
+          "text": "Două serii.",
+          "href": "https://oammrbv.ro/anunturi/curs-resuscitare-cardiopulmonara-si-cerebrala-svb-dea-212223072026-486"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "heading": "Conferințe",
+      "anchor": "conferinte",
+      "items": [
+        {
+          "when": "11–13 februarie 2027",
+          "title": "Monitorizarea pacientului critic, a IV-a ediție",
+          "text": "Anunțată pentru Sibiu.",
+          "href": "https://oammrbv.ro/lumea-asistentei-medicale/a-iv-a-editie-a-conferintei-monitorizarea-pacientului-critic-11-13-februarie-2027-sibiu-548"
+        },
+        {
+          "when": "26 octombrie 2026",
+          "title": "Conferința aniversară „Un sfert de secol de excelență și dedicare”",
+          "text": "Articol despre conferința Ordinului național, cu data publicării.",
+          "href": "https://oammrbv.ro/aproape-de-comunitate/conferinta-aniversara-un-sfert-de-secol-de-excelenta-si-dedicare-541"
+        },
+        {
+          "when": "8–10 octombrie 2026",
+          "title": "Conferința APCI-IFIC pentru prevenirea și controlul infecțiilor",
+          "text": "Anunțată pentru Cluj-Napoca.",
+          "href": "https://oammrbv.ro/anunturi/conferinta-apci-ific-pentru-prevenirea-si-controlul-infectiilor-810-octombrie-2026-cluj-napoca-481"
+        }
+      ],
+      "links": [
+        {
+          "label": "Toate conferințele",
+          "href": "https://oammrbv.ro/tag/conferinte"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Cursuri pentru pregătirea infirmierelor",
+      "anchor": "infirmiere",
+      "tint": true,
+      "body": [
+        "Ultimul curs anunțat pe pagina filialei este programul de 360 de ore din 18 februarie – 23 mai 2019. Taxa stabilită la nivel național este de până la 1000 lei ([Hotărârea nr. 31/2017]({{law.hg31}})).",
+        "Pentru o serie nouă, întrebați filiala."
+      ],
+      "links": [
+        {
+          "label": "Anunțurile pentru infirmiere",
+          "href": "https://oammrbv.ro/tag/cursuri-pentru-pregatirea-infirmierelor"
+        },
+        {
+          "label": "Programul național de pregătire",
+          "href": "{{law.infirmiere}}"
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "heading": "Reguli și surse",
+      "items": [
+        {
+          "label": "Normele de creditare a formelor de EMC",
+          "href": "{{law.emc}}"
+        },
+        {
+          "label": "Hotărârea nr. 10 din 23.03.2021",
+          "href": "{{law.hg10}}",
+          "note": "Normele de creditare, adoptate în 2021."
+        },
+        {
+          "label": "Hotărârea nr. 45 din 09.12.2025",
+          "href": "{{law.hg45}}",
+          "note": "Modifică normele din 2021."
+        },
+        {
+          "label": "Toate cursurile de pe site-ul oficial",
+          "href": "https://oammrbv.ro/tag/cursuri"
+        }
+      ]
+    }
+  ]
+}

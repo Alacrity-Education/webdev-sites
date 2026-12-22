@@ -1,0 +1,82 @@
+{
+  "id": 4,
+  "slug": "certificat-de-membru",
+  "title": "Certificat de membru",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Certificat de membru",
+    "description": "Documentele, formularele și taxa pentru înscrierea în Ordin și certificatul de membru la {{shortName}}."
+  },
+  "hero": {
+    "title": "Certificat de membru",
+    "group": "Exercitarea profesiei",
+    "lead": "Certificatul se eliberează o singură dată, la înscrierea în Ordin. Apoi se avizează în fiecare an."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Formulare de completat",
+      "items": [
+        "[Cererea de înscriere și declarația pe proprie răspundere]({{forms.inscriere.href}})",
+        "[Declarația de consimțământ pentru datele personale]({{forms.gdpr.href}})",
+        "[Jurământul]({{forms.juramant.href}}), cu textul de [mai jos](#juramant)"
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Acte de adus",
+      "items": [
+        "Actele de studii de specialitate: diploma sau adeverința de absolvire care îi ține locul, după caz certificatul de echivalare ori diploma de reatestare. Copie și original.",
+        "Diploma de bacalaureat și, dacă este cazul, certificatul de grad principal. Copie și original.",
+        "Cartea de identitate, cu domiciliul sau viza de flotant în județul Brașov. Copie.",
+        "Certificatul de căsătorie sau hotărârea de divorț, dacă v-ați schimbat numele. Copie.",
+        "Certificatul de naștere. Copie.",
+        "Certificatul de cazier judiciar, valabil 6 luni. Original.",
+        "Adeverința de sănătate de la medicul de familie, eliberată cu cel mult 6 luni înainte, și avizul psihologic de la o unitate acreditată.",
+        "Autorizația originală, cu ștampila ASP, acolo unde este cazul.",
+        "Dovada plății: taxa de înscriere, {{fees.rows.0.1}}, și cotizația pentru luna înscrierii, 10 lei."
+      ],
+      "note": "Lista reunește [pagina filialei]({{pages.join}}) și [anunțul din 26.08.2020]({{pages.joinNotice}}), care este mai amplu. Regula națională din 2025 are o listă mai scurtă: [Hotărârea nr. 31 din 15.07.2025]({{law.hg31b}})."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Plata și trimiterea",
+      "tint": true,
+      "body": [
+        "Taxa se plătește în contul **{{accounts.0.iban}}**, Banca Transilvania, CIF {{contact.cif}}. Scrieți pe documentul de plată „TAXA INSCRIERE”.",
+        "Documentele se trimit scanate color, față-verso, în format PDF, la [{{contact.email}}](mailto:{{contact.email}})."
+      ],
+      "links": [
+        {
+          "label": "Toate taxele și conturile",
+          "href": "/cotizatie"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "În cât timp se eliberează certificatul și când se prezintă originalele, dacă dosarul se trimite pe e-mail."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Jurământul",
+      "anchor": "juramant",
+      "body": [
+        "În numele Vieții și al Onoarei, jur să îmi exercit profesia cu demnitate, să respect ființa umană și drepturile sale și să păstrez secretul profesional.",
+        "Jur că nu voi îngădui să se interpună între datoria mea și pacient considerații de naționalitate, rasă, religie, apartenență politică sau stare socială.",
+        "Voi păstra respectul deplin pentru viața umană chiar sub amenințare și nu voi utiliza cunoștințele mele medicale contrar legilor umanității.",
+        "Fac acest jurământ în mod solemn și liber!"
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Adeverința pentru concurs",
+      "anchor": "adeverinta-concurs",
+      "tint": true,
+      "body": [
+        "Pentru un concurs sau examen de ocupare a unui post, filiala eliberează, la cerere, o adeverință cu datele certificatului de membru și eventualele sancțiuni. Este valabilă 30 de zile de la emitere ([Hotărârea nr. 49 din 10.12.2025]({{law.hg49}}))."
+      ]
+    }
+  ]
+}

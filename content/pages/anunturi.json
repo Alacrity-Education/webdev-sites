@@ -1,0 +1,39 @@
+{
+  "id": 2,
+  "slug": "anunturi",
+  "title": "Anunțuri",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Anunțuri",
+    "description": "Anunțurile {{shortName}}: cele valabile și cele încheiate din a doua jumătate a anului 2026."
+  },
+  "hero": {
+    "title": "Anunțuri",
+    "lead": "Întâi anunțurile care vă folosesc acum, apoi cele încheiate, cu data la care le-a publicat filiala."
+  },
+  "layout": [
+    {
+      "blockType": "notices",
+      "heading": "Valabile acum",
+      "state": "current"
+    },
+    {
+      "blockType": "notices",
+      "heading": "Încheiate, iunie–decembrie 2026",
+      "state": "past",
+      "tint": true
+    },
+    {
+      "blockType": "links",
+      "heading": "Arhiva",
+      "items": [
+        {
+          "label": "Toate anunțurile de pe site-ul oficial",
+          "href": "{{pages.notices}}",
+          "note": "Inclusiv anunțurile din anii anteriori."
+        }
+      ]
+    }
+  ]
+}

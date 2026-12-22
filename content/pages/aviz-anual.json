@@ -1,0 +1,116 @@
+{
+  "id": 3,
+  "slug": "aviz-anual",
+  "title": "Aviz anual {{aviz.year}}",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Aviz anual {{aviz.year}}",
+    "description": "Documentele pentru avizul anual {{aviz.year}} la {{shortName}}: salariați, independenți și voluntari, asigurare de malpraxis și termen."
+  },
+  "hero": {
+    "title": "Aviz anual {{aviz.year}}",
+    "group": "Exercitarea profesiei",
+    "lead": "Alegeți forma în care lucrați și pregătiți documentele din listă. Cererea se depune la filiala de care aparțineți.",
+    "links": [
+      {
+        "label": "Salariat",
+        "href": "#salariat"
+      },
+      {
+        "label": "Independent",
+        "href": "#independent"
+      },
+      {
+        "label": "Voluntar",
+        "href": "#voluntar"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "avizFacts",
+      "heading": "Pe scurt"
+    },
+    {
+      "blockType": "check",
+      "body": "Dosarele depuse la sfârșitul lui decembrie 2026 se eliberează în cursul lunii ianuarie 2027. În acest interval nu aveți un aviz valabil, avertizează filiala.",
+      "label": "Atenție:"
+    },
+    {
+      "blockType": "missing",
+      "body": "Dacă dosarele trimise pe e-mail în zilele libere de sărbători sunt înregistrate la data trimiterii. Întrebați la {{contact.phone}}."
+    },
+    {
+      "blockType": "avizGroups",
+      "heading": "Documente, după forma în care lucrați"
+    },
+    {
+      "blockType": "list",
+      "heading": "Situații speciale",
+      "tint": true,
+      "anchor": "situatii-speciale",
+      "items": [
+        "**Absolvenți din 2025 și 2026, înscriși pe bază de adeverință:** diploma de absolvire, în copie și original sau în copie legalizată, și certificatul de membru, în original.",
+        "**Schimbare de nume sau de carte de identitate:** copia cărții de identitate (la cea electronică, față-verso, cu dovada domiciliului), copia certificatului de căsătorie sau a sentinței de divorț și certificatul de membru, în original.",
+        "**Revenire din concediul pentru creșterea copilului, până la 2 ani:** copii după cartea de identitate, certificatul de naștere al copilului și decizia AJPIS, plus cotizația redusă de 10 lei pe lună pentru perioada concediului.",
+        "**Certificat de grad principal obținut înainte de 2013:** verificați dacă l-ați transmis filialei."
+      ]
+    },
+    {
+      "blockType": "table",
+      "heading": "Asigurarea de malpraxis: sume minime",
+      "anchor": "asigurare",
+      "intro": "Valorile sunt minime, în echivalent lei.",
+      "head": [
+        "Unde lucrați",
+        "Suma minimă asigurată"
+      ],
+      "rows": [
+        [
+          "Spitalizare continuă sau de zi, UPU și CPU, servicii de urgență, ambulatorii ale spitalelor, centre de transfuzii",
+          "10 000 euro"
+        ],
+        [
+          "Medicină primară, cabinete școlare, cabinete medicale individuale, ambulatorii independente, unități mobile, unități medico-sociale",
+          "4000 euro"
+        ],
+        [
+          "Farmacii cu circuit închis sau deschis",
+          "2000 euro"
+        ],
+        [
+          "Igienă și sănătate publică: DSP, INSP, IML",
+          "2000 euro"
+        ],
+        [
+          "Regim independent: persoană fizică independentă sau titular de cabinet",
+          "20 000 euro"
+        ]
+      ],
+      "note": "Sursa: [Hotărârea nr. 37 din 09.12.2024]({{law.hg37}}), citată în [anunțul filialei]({{pages.avizNotice}})."
+    },
+    {
+      "blockType": "links",
+      "heading": "Documente",
+      "items": [
+        {
+          "label": "{{forms.aviz.label}}",
+          "href": "{{forms.aviz.href}}"
+        },
+        {
+          "label": "{{forms.avizPdf.label}}",
+          "href": "{{forms.avizPdf.href}}"
+        },
+        {
+          "label": "Ghidul sintetic al filialei pentru avizul 2027",
+          "href": "{{pages.guide}}"
+        },
+        {
+          "label": "Procedura națională: Hotărârea nr. 25 din 12.10.2023",
+          "href": "{{law.hg25}}"
+        }
+      ]
+    }
+  ]
+}

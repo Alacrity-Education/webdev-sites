@@ -1,0 +1,53 @@
+{
+  "id": 13,
+  "slug": "autorizarea-exercitarii-profesiei",
+  "title": "Autorizarea exercitării profesiei",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Autorizarea exercitării profesiei",
+    "description": "Cine poate exercita profesia de asistent medical sau moașă în România și în ce condiții, după {{shortName}}."
+  },
+  "hero": {
+    "title": "Autorizarea exercitării profesiei",
+    "group": "Exercitarea profesiei",
+    "lead": "Profesia se exercită pe baza certificatului de membru, avizat anual.",
+    "links": [
+      {
+        "label": "Avizul anual {{aviz.year}}",
+        "href": "/aviz-anual"
+      },
+      {
+        "label": "Certificatul de membru",
+        "href": "/certificat-de-membru"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Condiții",
+      "items": [
+        "titlu oficial de calificare de asistent medical generalist, moașă sau asistent medical;",
+        "lipsa cazurilor de nedemnitate sau incompatibilitate prevăzute de lege;",
+        "starea de sănătate potrivită exercitării profesiei;",
+        "calitatea de membru al Ordinului."
+      ],
+      "note": "Avizul anual se acordă numai după încheierea asigurării de răspundere civilă pentru anul respectiv."
+    },
+    {
+      "blockType": "list",
+      "heading": "Cine poate profesa în România",
+      "tint": true,
+      "items": [
+        "cetățenii români;",
+        "cetățenii unui stat din Uniunea Europeană, din Spațiul Economic European sau ai Elveției;",
+        "soțul unui cetățean român și descendenții sau ascendenții în linie directă aflați în întreținerea unui cetățean român, indiferent de cetățenie;",
+        "membrii de familie ai cetățenilor din UE, SEE sau Elveția;",
+        "cetățenii statelor terțe cu statut de rezident permanent în România;",
+        "beneficiarii statutului de rezident pe termen lung acordat de un stat din UE, din SEE sau de Elveția."
+      ],
+      "note": "Surse: [pagina filialei](https://oammrbv.ro/exercitarea-profesiei/autorizarea-exercitarii-profesiei) și [OUG nr. 144/2008]({{law.oug144}}). Pentru forma în vigoare, verificați și modificările ulterioare, printre care [OUG nr. 8/2025](https://oammrbv.ro/legislatie/ordonanta-de-urgenta-nr-82025)."
+    }
+  ]
+}

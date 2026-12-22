@@ -1,0 +1,94 @@
+{
+  "id": 9,
+  "slug": "suspendarea-calitatii-de-membru",
+  "title": "Suspendarea calității de membru",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Suspendarea calității de membru",
+    "description": "Suspendarea, reluarea și renunțarea la calitatea de membru, la {{shortName}}: situații, acte și formulare."
+  },
+  "hero": {
+    "title": "Suspendarea calității de membru",
+    "group": "Exercitarea profesiei",
+    "lead": "Cererea se depune la filiala unde sunteți înregistrat, personal sau prin împuternicit.",
+    "links": [
+      {
+        "label": "Suspendare",
+        "href": "#suspendare"
+      },
+      {
+        "label": "Reluarea activității",
+        "href": "#reluare"
+      },
+      {
+        "label": "Renunțare",
+        "href": "#renuntare"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Când puteți cere suspendarea",
+      "anchor": "suspendare",
+      "intro": "Pe o perioadă de până la 5 ani, pentru:",
+      "items": [
+        "concediu de maternitate;",
+        "concediu pentru creșterea copilului de până la 2 ani, sau 3 ani în cazul copilului cu handicap;",
+        "concediu pentru incapacitate temporară de muncă mai lung de 6 luni;",
+        "concediu paternal;",
+        "șomaj, pe durata șomajului;",
+        "rezidență temporară în altă țară, dacă depășește 6 luni;",
+        "alte motive obiective care fac imposibilă exercitarea profesiei pe o perioadă determinată."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Ce depuneți pentru suspendare",
+      "items": [
+        "[Cererea de suspendare]({{forms.suspendare.href}}).",
+        "Certificatul de membru și avizul de liberă practică, dacă este cazul, în original.",
+        "Copii, conforme cu originalul, ale documentelor care justifică cererea.",
+        "Cotizația trebuie să fie achitată până la data cererii."
+      ],
+      "note": "Președintele filialei decide în 5 zile de la înregistrare, iar suspendarea are efect de la aprobare. Pe durata ei nu aveți voie să profesați, nu datorați cotizație și nu trebuie să acumulați credite."
+    },
+    {
+      "blockType": "list",
+      "heading": "Reluarea activității",
+      "anchor": "reluare",
+      "tint": true,
+      "intro": "Cererea se depune cu cel puțin 5 zile înainte de reluarea activității.",
+      "items": [
+        "[Cererea de încetare a suspendării]({{forms.reluare.href}}).",
+        "Certificatul de cazier judiciar, în original.",
+        "Certificatul de sănătate fizică și psihică, în original, în termen de valabilitate."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Renunțarea la calitatea de membru",
+      "anchor": "renuntare",
+      "items": [
+        "[Cererea de renunțare]({{forms.renuntare.href}}).",
+        "Certificatul de membru și avizul de liberă practică, dacă este cazul, în original.",
+        "Copia deciziei de pensionare, dacă renunțați prin pensionare.",
+        "Cotizația trebuie să fie plătită la zi."
+      ],
+      "note": "După renunțare nu mai aveți drept de exercitare a profesiei. Pentru reînscriere: cazier judiciar și certificat de sănătate în original, copii ale documentelor personale și profesionale actualizate și taxa de {{fees.rows.0.1}}."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Suspendarea fără cerere",
+      "body": [
+        "Calitatea de membru se poate suspenda dacă nu ați realizat, în termen de 6 luni, numărul minim de credite pentru anul precedent. La fel, dacă nu ați plătit cotizația mai mult de 6 luni. Suspendarea încetează când realizați creditele sau achitați restanța."
+      ]
+    },
+    {
+      "blockType": "check",
+      "label": "De confirmat cu filiala:",
+      "body": "data de la care are efect suspendarea și termenul pentru renunțare. Textul de mai sus urmează [procedura din 2017]({{law.procSusp}}), aprobată prin [Hotărârea nr. 29/2017]({{law.hg29}}). [Pagina generală a filialei]({{pages.suspend}}) dă ca reper data depunerii cererii și cere ca renunțarea să fie anunțată cu cel puțin 15 zile lucrătoare înainte."
+    }
+  ]
+}

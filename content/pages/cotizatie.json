@@ -1,0 +1,44 @@
+{
+  "id": 8,
+  "slug": "cotizatie",
+  "title": "Cotizație, taxe și conturi",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Cotizație, taxe și conturi",
+    "description": "Cotizația de membru, taxele și conturile bancare ale {{shortName}}."
+  },
+  "hero": {
+    "title": "Cotizație, taxe și conturi",
+    "group": "Exercitarea profesiei",
+    "lead": "Cât se plătește, pentru ce și în ce cont."
+  },
+  "layout": [
+    {
+      "blockType": "accounts",
+      "heading": "Conturi",
+      "anchor": "conturi"
+    },
+    {
+      "blockType": "dues",
+      "heading": "Cotizația de membru",
+      "anchor": "cotizatia",
+      "tint": true
+    },
+    {
+      "blockType": "prose",
+      "body": [
+        "Pe durata suspendării calității de membru, cotizația nu se datorează ([procedura din 2017]({{law.procSusp}}), art. 12)."
+      ]
+    },
+    {
+      "blockType": "fees",
+      "heading": "Taxe",
+      "anchor": "taxe"
+    },
+    {
+      "blockType": "missing",
+      "body": "Contul pentru taxele de duplicat, certificat de status, conformitate, recunoaștere și reatestare. Filiala publică numai contul pentru cotizație și înscriere și pe cel al examenului din 2026."
+    }
+  ]
+}
