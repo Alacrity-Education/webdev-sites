@@ -66,7 +66,13 @@ export default async function Cruises() {
                 <li key={r}>{r}</li>
               ))}
             </ol>
-            <p>Tarif: 35 de lei de persoană.</p>
+            <p>
+              Tarif: 35 de lei de persoană.
+              <span className="note">
+                După pagina oficială a curselor, actualizată în iulie 2026.{' '}
+                <Ext href="https://www.culturabraila.ro/wp-content/uploads/2026/01/HCLM-467-ajustare-tarife.pdf">HCLM 467 din 31 iulie 2025</Ext> prevedea 30 de lei.
+              </span>
+            </p>
           </div>
           <div className="notice">
             <p>
@@ -130,6 +136,10 @@ export default async function Cruises() {
               </article>
             ))}
           </div>
+          <p className="note rates-note">
+            Tarifele de închiriere sunt de pe aceeași pagină oficială, din iulie 2026. În HCLM 467 din 31 iulie 2025, ele
+            erau 633,56 și 164,84 lei/oră pentru „Chira Chiralina”, 1648,36 și 691,49 lei/oră pentru „Lacu Sărat”.
+          </p>
         </div>
       </section>
 

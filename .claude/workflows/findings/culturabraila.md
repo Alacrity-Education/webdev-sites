@@ -83,3 +83,7 @@ The same way as centrulculturaldeva: no CMS layer or blocks, plain React, one st
 - A dark photo can be lightened evenly with `magick in.webp -level 0,46% out.jpg`.
 - `Pic` in `src/site/components/ui.tsx` takes both record shapes: `variants` from `add-photos.mjs` and `sizes.small` for linked photos.
 - For screenshots, answer the linked photos from local files with Playwright's `page.route`, so the official site gets no extra requests.
+
+## Fixed after the independent check, 22 December 2026
+
+- `/plimbari-pe-dunare` gives the source of the prices and the values in HCLM 467.
