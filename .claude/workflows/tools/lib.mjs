@@ -76,7 +76,7 @@ const photo = async (url, headers, gone) => {
     const r = await politeFetch(url, { headers }); const body = Buffer.from(await r.arrayBuffer())
     const keep = Object.fromEntries(['content-type', 'cross-origin-resource-policy'].flatMap((h) => (r.headers.has(h) ? [[h, r.headers.get(h)]] : [])))
     const answer = { status: r.status, headers: keep }
-    if (r.ok && /^image\//.test(keep['content-type'])) { await writeFile(f, body); await writeFile(f + '.json', JSON.stringify(answer)) }
+    if (r.ok && /^image\//i.test(keep['content-type'])) { await writeFile(f, body); await writeFile(f + '.json', JSON.stringify(answer)) }
     return { ...answer, body }
   })
   queue.set(siteOf(url), mine.catch(() => {})); return mine

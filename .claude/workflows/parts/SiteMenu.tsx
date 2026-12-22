@@ -107,7 +107,9 @@ export function SiteMenu({
   // page itself, so /colectii marks "Colecții" and not the group that points at one part of it.
   const at = (l: MenuLink) => {
     const h = clean(l.href)
-    return !l.external && h !== '/' && (path === h || path.startsWith(h + '/'))
+    // A home page (/ or /hu) starts every address, so only the exact address counts.
+    const home = /^\/([a-z]{2})?$/.test(h)
+    return !l.external && (path === h || (!home && path.startsWith(h + '/')))
   }
   const all = (item: MenuItem) => [...links(item), ...(item.href ? [item as MenuLink] : [])]
   const page = (l: MenuLink) => at(l) && !l.href.includes('#')

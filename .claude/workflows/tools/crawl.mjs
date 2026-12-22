@@ -33,7 +33,7 @@ await Promise.all([...sites].map(async ([site, list]) => {
   const gap = await gapOf(list[0][0]); let head = true
   if (gap) console.log(`${site}: ${list.length} linked photos, one every ${gap / 1000} s, about ${Math.ceil((list.length * gap) / 1000)} s`)
   const ask = async (k, method) => {
-    const r = await politeFetch(k, { method, headers: { referer: origin + '/' }, timeout: 20000 }), type = r.headers.get('content-type') || ''
+    const r = await politeFetch(k, { method, headers: { referer: origin + '/' }, timeout: 20000 }), type = (r.headers.get('content-type') || '').toLowerCase()
     const size = method === 'GET' ? (await r.arrayBuffer()).byteLength : +r.headers.get('content-length')
     return { r, type, size, good: r.ok && type.startsWith('image/') }
   }
