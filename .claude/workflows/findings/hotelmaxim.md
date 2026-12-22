@@ -27,13 +27,14 @@ The original menu has no groups, so this one is flat too.
 
 1. Restaurant opening hours, menu and prices.
 2. Check-in and check-out times, whether breakfast is included in the rate, payment, cancellation terms.
-3. Name and registration details of the company that runs the hotel.
+3. The company that runs the hotel. The data processing policy (updated 23 May 2019) names S.C. CARGO MS S.R.L. as data controller; the contact page shows this and asks the hotel to confirm it.
 
 ## Choices to know
 
 - Rates have no date and no unit on the official page. They are shown with the day we read them and a request to phone first, never "per night".
 - Parking: the Romanian page says "privată", the English one "free". Both languages here say private.
 - Room types: the home page of the hotel lists single, twin and double; the rate list adds double with extra bed, and triple. Each page here follows its own source.
+- The hotel's page describes the two restaurant areas as smoking and non-smoking. The text has no date, so the pages here say only "two separate areas".
 - The restaurant's name is written "Highline" in the text and "high line" in its logo. Here: High Line.
 - The three stars appear only inside the hotel's logo, which was traced from its own file. No text here mentions a category.
 - The routes are read from the hotel's own map, which has no date.
@@ -56,7 +57,7 @@ Take the model over like this. A plain checkout would leave the template's own f
 6. `content/pages/booking.json`: the booking link and what the sister's own form asks for. No form there: remove the box and keep phone and e-mail.
 7. `content/pages/guestbook.json`: belongs to this hotel only. Delete it, with its menu item, unless the sister publishes such messages on its own website.
 8. `content/pages/location.json`: the `directions` block needs a map published by the sister. Without one, use a `split` block and the map link.
-9. The `gap` blocks in `location`, `booking` and `contact`: write what is missing at the sister, and nothing that it does publish.
+9. The `gap` blocks in `location`, `booking` and `contact` (this one names a company and its registration numbers): write what is missing at the sister, and nothing that it does publish.
 10. `content/media/*.json`: every photo (address, both descriptions, `width`, `height`). `trim: 12` hides a frame drawn on this hotel's photos: remove it for photos without one.
 11. `public/logo.svg` and `public/logo-light.svg` (for the dark footer), `public/favicon.svg`, `public/og.jpg` (1200 × 630).
 12. `public/mark.svg`: the bullet in lists is the red accent of this hotel's logo. Draw one from the sister's logo.
@@ -64,7 +65,7 @@ Take the model over like this. A plain checkout would leave the template's own f
 14. English: only if the sister's website has it. If not, set `"languages": ["ro"]`, delete `src/app/(en)`, remove the English link from `notFound`; the texts then need only `"ro"`. This was tested.
 15. This file: write the sister's own, and delete `hotelmaxim.md` from its branch.
 
-Then search `content/`, `public/`, `src/` and `out/` for: Maxim, Arad, Radnei, Nădlac, Podgoria, High Line, 0257, 0722, hotelmaxim.
+Then search `content/`, `public/`, `src/` and `out/` for: Maxim, Arad, Radnei, Nădlac, Podgoria, High Line, 0257, 0722, CARGO, 6857173, hotelmaxim.
 
 Nothing here explains national rules, so there is no text to keep.
 
