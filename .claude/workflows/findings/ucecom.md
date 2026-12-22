@@ -35,7 +35,7 @@ Sources read on 22 December 2026: ucecom.ro (its `robots.txt` answers 404, so no
 
 ## Open placeholders
 
-Office hours; membership fee and application form; members of the Comisia de cenzori; university admission terms; course list, dates and prices. News on the official home page has no date. One council member has no function in the official list.
+Office hours; membership fee and application form; members of the Comisia de cenzori; university admission terms; course list, dates and prices; the bulletin archive for 2021. News on the official home page has no date. One council member has no function in the official list.
 
 ## Left out on purpose
 

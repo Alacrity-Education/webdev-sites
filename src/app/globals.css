@@ -488,6 +488,8 @@ figcaption {
   .news {
     grid-template-columns: 1fr 1fr;
   }
+}
+@media (min-width: 1200px) {
   .news li:has(img) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
@@ -543,7 +545,12 @@ figcaption {
     grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
   }
   .table[data-cells='3'] li {
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) 7rem minmax(0, 1.35fr);
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 1100px) {
+  .table[data-cells='3'] li {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) 8.5rem minmax(0, 1.35fr);
   }
 }
 
