@@ -1,0 +1,49 @@
+{
+  "id": 15,
+  "slug": "anunturi",
+  "title": "Evenimente și anunțuri",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Evenimente și anunțuri",
+    "description": "Anunțurile {{shortName}}: cele valabile, cele încheiate din 2026, locuri de muncă și arhiva."
+  },
+  "hero": {
+    "title": "Evenimente și anunțuri",
+    "lead": "Întâi anunțurile care vă folosesc acum, apoi cele încheiate.",
+    "links": [
+      {
+        "label": "Locuri de muncă",
+        "href": "#locuri-de-munca"
+      },
+      {
+        "label": "Arhiva pe ani",
+        "href": "#arhiva"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "notices",
+      "heading": "Valabile acum",
+      "state": "current"
+    },
+    {
+      "blockType": "notices",
+      "heading": "Încheiate, 2026",
+      "state": "past",
+      "tint": true
+    },
+    {
+      "blockType": "jobs",
+      "heading": "Locuri de muncă",
+      "anchor": "locuri-de-munca"
+    },
+    {
+      "blockType": "archive",
+      "heading": "Arhiva pe ani",
+      "anchor": "arhiva",
+      "intro": "Anunțurile mai vechi se deschid pe site-ul oficial."
+    }
+  ]
+}

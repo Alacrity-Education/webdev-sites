@@ -1,0 +1,67 @@
+{
+  "id": 3,
+  "slug": "certificat-de-membru",
+  "title": "Certificat de membru",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Certificat de membru",
+    "description": "Documentele pentru înscrierea în Ordin și obținerea certificatului de membru la {{shortName}}."
+  },
+  "hero": {
+    "title": "Certificat de membru",
+    "group": "Informații",
+    "lead": "Ce depuneți la filială ca să vă înscrieți în Ordin și să primiți certificatul de membru."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Formulare de completat",
+      "items": [
+        "[Cererea de înscriere și declarația de date personale]({{forms.inscriere.href}})",
+        "[Solicitarea certificatului de membru]({{forms.certificat.href}})",
+        "[Declarația pe proprie răspundere]({{forms.declaratie.href}})",
+        "[Jurământul]({{forms.juramant.href}}), al cărui text îl găsiți și [pe site](/juramant)"
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Acte de adus",
+      "items": [
+        "Diploma sau adeverința de absolvire a școlii sanitare: original și copie.",
+        "Cazier judiciar: original.",
+        "Certificat medical (tip A5) de la medicul de familie, cu aviz psihologic: original.",
+        "Buletin de identitate: copie.",
+        "Certificat de căsătorie: copie.",
+        "Certificat de naștere: copie.",
+        "Dovada plății taxei de înscriere, 100 lei, în contul {{accounts.0.iban}}."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "După angajare: avizul de liberă practică",
+      "tint": true,
+      "intro": "Certificatul de membru dovedește înscrierea. Pentru a profesa este nevoie și de aviz, iar pentru primul aviz filiala cere:",
+      "items": [
+        "Adeverință de la locul de muncă, după ce sunteți angajat ca asistent medical.",
+        "Copia asigurării de malpraxis, la [suma minimă pentru locul de muncă](/aviz-anual#asigurare)."
+      ],
+      "links": [
+        {
+          "label": "Avizul anual {{aviz.year}}",
+          "href": "/aviz-anual"
+        }
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "În cât timp se eliberează certificatul și dacă dosarul se poate trimite pe e-mail."
+    },
+    {
+      "blockType": "prose",
+      "body": [
+        "Sursa: [Certificat membru OAMGMAMR]({{pages.join}})."
+      ]
+    }
+  ]
+}

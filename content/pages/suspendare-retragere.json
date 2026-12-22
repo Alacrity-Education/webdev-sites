@@ -1,0 +1,89 @@
+{
+  "id": 6,
+  "slug": "suspendare-retragere",
+  "title": "Retragerea sau suspendarea din Ordin",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Retragerea sau suspendarea din Ordin",
+    "description": "Suspendarea, reluarea și renunțarea la calitatea de membru, la cerere, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Retragerea sau suspendarea din Ordin",
+    "group": "Informații",
+    "lead": "La cerere, la filiala unde sunteți înregistrat. Cererea se depune personal sau prin împuternicit.",
+    "links": [
+      {
+        "label": "Suspendare",
+        "href": "#suspendare"
+      },
+      {
+        "label": "Reluarea activității",
+        "href": "#reluare"
+      },
+      {
+        "label": "Renunțare",
+        "href": "#renuntare"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Când puteți cere suspendarea",
+      "anchor": "suspendare",
+      "intro": "Suspendarea se poate cere pe o perioadă de până la 5 ani, pentru:",
+      "items": [
+        "concediu de maternitate;",
+        "concediu pentru creșterea copilului de până la 2 ani, sau 3 ani în cazul copilului cu handicap;",
+        "concediu pentru incapacitate temporară de muncă mai lung de 6 luni;",
+        "concediu paternal;",
+        "șomaj, pe durata șomajului;",
+        "rezidență temporară în altă țară, dacă depășește 6 luni;",
+        "alte motive obiective care fac imposibilă exercitarea profesiei pe o perioadă determinată, de până la 5 ani."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Ce depuneți pentru suspendare",
+      "items": [
+        "[Cererea de suspendare]({{forms.suspendare.href}}).",
+        "Certificatul de membru și avizul de liberă practică, dacă este cazul, în original.",
+        "Copii, conforme cu originalul, ale documentelor care justifică cererea.",
+        "Cotizația achitată până la data cererii."
+      ],
+      "note": "Suspendarea are efect de la aprobarea cererii, în cel mult 5 zile de la depunere. Pe durata ei nu aveți voie să profesați, nu datorați cotizație și nu trebuie să acumulați credite."
+    },
+    {
+      "blockType": "list",
+      "heading": "Reluarea activității",
+      "anchor": "reluare",
+      "tint": true,
+      "intro": "Cererea se depune cu cel puțin 5 zile înainte de reluarea activității.",
+      "items": [
+        "[Cererea de încetare a suspendării]({{forms.reluare.href}}).",
+        "Cazier judiciar, în original.",
+        "Certificate de sănătate fizică și psihică, în termen de valabilitate."
+      ]
+    },
+    {
+      "blockType": "list",
+      "heading": "Renunțarea la calitatea de membru",
+      "anchor": "renuntare",
+      "items": [
+        "[Cererea de renunțare]({{forms.renuntare.href}}).",
+        "Certificatul de membru și avizul de liberă practică, dacă este cazul, în original.",
+        "Copia deciziei de pensionare, dacă renunțați prin pensionare.",
+        "Cotizația plătită la zi."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Suspendarea fără cerere",
+      "body": [
+        "Calitatea de membru se poate suspenda și pentru credite: când numărul minim pentru anul precedent nu a fost realizat în termen de 6 luni. La fel, când cotizația nu a fost plătită mai mult de 6 luni. Suspendarea încetează la data realizării creditelor sau a plății restanței.",
+        "Sursa: [Hotărârea nr. 29/2017]({{law.hg29}}) și [pagina filialei]({{pages.suspend}})."
+      ]
+    }
+  ]
+}

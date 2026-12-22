@@ -1,0 +1,41 @@
+{
+  "id": 4,
+  "slug": "duplicat-certificat",
+  "title": "Duplicat la certificatul de membru",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Duplicat la certificatul de membru",
+    "description": "Dosarul pentru duplicatul certificatului de membru, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Duplicat la certificatul de membru",
+    "group": "Informații",
+    "lead": "Pentru un certificat pierdut, furat, distrus sau deteriorat, depuneți un dosar la secretariatul filialei."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Dosarul",
+      "items": [
+        "Cerere pentru eliberarea duplicatului, adresată conducerii filialei.",
+        "Declarație scrisă de titular, cu elementele necesare pentru identificarea actului și împrejurările în care a fost pierdut, distrus complet sau deteriorat parțial.",
+        "Copia actului pierdut, dacă există.",
+        "Copia actului de identitate.",
+        "Dovada publicării anunțului în Monitorul Oficial, partea a III-a, sau într-un cotidian de largă circulație."
+      ],
+      "note": "Temei: art. 53 din [OUG nr. 144/2008]({{law.oug144}}) și art. 26 din [Statut]({{law.statut}}). Sursa: [pagina filialei]({{pages.duplicate}})."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Taxa",
+      "body": [
+        "100 lei, potrivit [Hotărârii nr. 31/2017]({{law.hg31}}). Pagina filialei despre duplicat nu menționează taxa."
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Un model de cerere pentru duplicat, contul în care se plătește taxa și termenul de eliberare."
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 17,
+  "slug": "galerie-foto",
+  "title": "Galerie foto",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Galerie foto",
+    "description": "Fotografii cu sediul {{shortName}}."
+  },
+  "hero": {
+    "title": "Galerie foto",
+    "group": "Informații",
+    "lead": "Sediul filialei, {{contact.address}}."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Intrarea în sediu"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Sediul, 14 octombrie 2009"
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Treptele de la intrare, 22 octombrie 2009"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Sediul, 22 octombrie 2009"
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Sediul iarna"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": 11,
+  "slug": "recunoastere-calificari",
+  "title": "Recunoaștere calificări",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Recunoaștere calificări",
+    "description": "Documentele pentru recunoașterea în alte state UE a calificării de asistent medical, la {{shortName}}."
+  },
+  "hero": {
+    "title": "Recunoaștere calificări",
+    "group": "Certificate",
+    "lead": "Pentru cei care vor să profeseze în alt stat al Uniunii Europene cu o calificare obținută în România."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "heading": "Documente pentru atestarea titlului de asistent medical generalist",
+      "ordered": true,
+      "items": [
+        "Cerere-tip.",
+        "Copia actului de identitate.",
+        "Documentele de schimbare a numelui, dacă este cazul: copie și original.",
+        "Diploma de bacalaureat: copie și original.",
+        "Documentul de studii de asistent medical generalist: copie și original.",
+        "Foaia matricolă sau suplimentul la diplomă: copie și original.",
+        "Adeverința cu perioada școlarizării, după caz, de la școala postliceală sau facultate: original.",
+        "Dovada că ați profesat, pentru cei care au terminat școala înainte de 2010: carte de muncă, raport de salariat din ReviSal, contract de muncă sau act adițional înregistrat, parafat și semnat de angajator, ori copie legalizată la notar."
+      ],
+      "note": "Documentele se aduc în original, pentru confruntare. Dacă nu se poate, se aduce copie legalizată de notar. Sursa: [pagina filialei]({{pages.recognition}})."
+    },
+    {
+      "blockType": "missing",
+      "body": "Cererea-tip pentru recunoaștere, listele pentru moașe și pentru celelalte specialități și durata eliberării."
+    },
+    {
+      "blockType": "prose",
+      "heading": "În format electronic",
+      "anchor": "electronic",
+      "tint": true,
+      "body": [
+        "Din 2 martie 2026, documentele se eliberează și electronic, prin [platforma ROePAS]({{national.electronic}}). Alegeți secțiunea „Caută servicii publice” și scrieți denumirea filialei la care sunteți membru; dacă nu sunteți membru, a filialei de domiciliu. Filiala primește în continuare și cereri pe hârtie.",
+        "Anunțul din 26.02.2026 apare pe site-ul oficial în două variante: pagina principală numește platforma ROePAS, iar pagina Recunoaștere calificări numește [PCUe](https://edirect.e-guvernare.ro). Am folosit varianta de pe pagina principală."
+      ]
+    },
+    {
+      "blockType": "links",
+      "heading": "Card profesional",
+      "anchor": "card-profesional",
+      "items": [
+        {
+          "label": "Recunoașterea în statele UE a titlurilor obținute în România",
+          "href": "{{national.titles}}",
+          "note": "Pagina Ordinului național la care trimite filiala pentru cardul profesional."
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "heading": "Documente emise",
+      "items": [
+        {
+          "label": "Lista recomandărilor, certificatelor și adeverințelor emise",
+          "href": "{{pages.recognised}}",
+          "note": "Listă nominală, ținută la zi pe site-ul oficial."
+        }
+      ]
+    }
+  ]
+}

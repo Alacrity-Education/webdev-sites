@@ -1,0 +1,76 @@
+{
+  "id": 12,
+  "slug": "educatie-medicala-continua",
+  "title": "Educație medicală continuă",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Educație medicală continuă",
+    "description": "Cursuri EMC online și cu prezență fizică, credite și publicații creditate pentru membrii {{shortName}}."
+  },
+  "hero": {
+    "title": "Educație medicală continuă",
+    "group": "Cursuri și examene",
+    "lead": "Pentru avizul pe {{aviz.year}} sunt necesare 30 de credite. Cursurile online și cele cu prezență fizică au platforme și conturi separate."
+  },
+  "layout": [
+    {
+      "blockType": "tasks",
+      "heading": "Înscriere la cursuri",
+      "anchor": "inscriere",
+      "items": [
+        {
+          "title": "Cursuri online",
+          "text": "Pe platforma națională EMC. Vă înregistrați prin crearea unui cont.",
+          "href": "{{national.emc}}"
+        },
+        {
+          "title": "Cursuri fizice",
+          "text": "Pe platforma filialei, cu alt cont. Acolo vedeți cursurile disponibile și creditele obținute la ele.",
+          "href": "{{pages.courses}}"
+        },
+        {
+          "title": "Cursuri la distanță (EMCD)",
+          "text": "Pe platforma perfmed.ro, în baza protocolului nr. 153/11.07.2018.",
+          "href": "{{national.distance}}"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "body": [
+        "Creditele de la cursurile online nu se văd pe platforma cursurilor fizice. Administratorii platformei le transmit în programul din care se eliberează avizele."
+      ]
+    },
+    {
+      "blockType": "missing",
+      "body": "Lista cursurilor cu prezență fizică din 2027. Calendarul se vede numai după autentificare în platforma filialei."
+    },
+    {
+      "blockType": "prose",
+      "heading": "Publicații creditate",
+      "anchor": "publicatii",
+      "tint": true,
+      "body": [
+        "Abonamentul la revista Ars Medica aduce 9 credite, dacă este făcut la un oficiu poștal **între 15 decembrie și 15 ianuarie**. Păstrați chitanța: pe baza ei primiți creditele de la filială.",
+        "Dacă revista întârzie sau ajunge deteriorată, anunțați întâi oficiul poștal, apoi redacția: 021 224 0055 sau [arsmedica@oamr.ro](mailto:arsmedica@oamr.ro).",
+        "Pagina oficială despre abonamente nu are dată. Confirmați perioada și creditele înainte să vă abonați. Sursa: [Publicații creditate]({{pages.publications}})."
+      ]
+    },
+    {
+      "blockType": "links",
+      "heading": "Reguli și surse",
+      "items": [
+        {
+          "label": "Programul național EMC al Ordinului",
+          "href": "{{law.emc}}",
+          "note": "Document din 2012, publicat la Legislație. Verificați punctajele în vigoare."
+        },
+        {
+          "label": "Pagina filialei despre educația medicală continuă",
+          "href": "{{pages.emc}}"
+        }
+      ]
+    }
+  ]
+}

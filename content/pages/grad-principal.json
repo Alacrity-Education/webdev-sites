@@ -1,0 +1,72 @@
+{
+  "id": 13,
+  "slug": "grad-principal",
+  "title": "Examene și concursuri: gradul principal",
+  "_status": "published",
+  "updatedAt": "2026-12-22T00:00:00.000Z",
+  "meta": {
+    "title": "Examenul de grad principal",
+    "description": "Examenul de grad principal la {{shortName}}: certificatele din 2026, dosarul și sesiunea următoare."
+  },
+  "hero": {
+    "title": "Examene și concursuri: gradul principal",
+    "group": "Cursuri și examene",
+    "lead": "Sesiunea 2026 s-a încheiat. Certificatele se ridică personal, cu buletinul, de la sediul filialei, în programul cu publicul."
+  },
+  "layout": [
+    {
+      "blockType": "missing",
+      "body": "Calendarul, suma de participare și tematica sesiunii 2027. La {{checkedText}} nu era publicat niciun anunț."
+    },
+    {
+      "blockType": "exam",
+      "heading": "{{exam.heading}}",
+      "anchor": "sesiunea-2026"
+    },
+    {
+      "blockType": "list",
+      "heading": "Ce s-a cerut la înscriere în 2026",
+      "anchor": "dosar",
+      "tint": true,
+      "intro": "Dosar cu șină, din carton. Pe copertă: numele și prenumele cu inițiala tatălui, numele purtat anterior, specialitatea și telefonul.",
+      "items": [
+        "Cererea de înscriere, cu datele de contact.",
+        "Copia actului de identitate, valabil până la data examenului.",
+        "Copia diplomei sau a certificatului de absolvire; originalul se prezintă la înscriere.",
+        "Copia atestatului de echivalare, după caz.",
+        "Pentru studii în străinătate: copia diplomei, traducerea legalizată și documentul de recunoaștere a calificării.",
+        "Adeverința angajatorului, cu minimum 5 ani de experiență profesională la data examenului.",
+        "Copia actelor de schimbare a numelui, după caz.",
+        "Dovada plății sumei de participare.",
+        "Pentru voluntari: contractul și certificatul de voluntariat.",
+        "Pentru cei care au profesat în alt stat: documentele care arată perioadele de exercitare și traducerea lor autorizată."
+      ],
+      "note": "Rezumat al anunțului din 01.07.2026, dat în baza Ordinului ministrului sănătății nr. 1137/2018. [Anunțul complet]({{official}}index.html) are și condițiile pentru specializările complementare."
+    },
+    {
+      "blockType": "links",
+      "heading": "Tematica",
+      "items": [
+        {
+          "label": "Tematica și bibliografia sesiunii 2026",
+          "href": "{{national.topics}}",
+          "note": "Pe site-ul Ordinului național."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Adeverința pentru concurs",
+      "anchor": "adeverinta-concurs",
+      "body": [
+        "La un concurs sau examen pentru ocuparea unui post, calitatea de membru se dovedește cu certificatul de membru și cu o adeverință de la filială. Adeverința este valabilă 30 de zile de la emitere ([Hotărârea nr. 35/2015]({{law.hg35}}))."
+      ],
+      "links": [
+        {
+          "label": "Cererea pentru adeverință",
+          "href": "{{forms.concurs.href}}"
+        }
+      ]
+    }
+  ]
+}
