@@ -23,6 +23,8 @@ export type Course = {
   name: string
   dept: string
   years: number
+  /** Source of the duration, where official pages differ. */
+  yearsNote?: string
   /** Lei per year. */
   fee: number
   summary: string

@@ -42,9 +42,9 @@ https://www.scoaladearte.ro/ (`robots.txt` allows everything except `/wp-admin/`
 
 The 2026–2027 enrolment regulation (August 2026) is used everywhere.
 
-- Dans clasic: 5 years in the regulation and syllabus, 2 on the home page. Inițiere fanfară: 2 years in the regulation, 3 in the syllabus and on the home page.
+- Dans clasic: 5 years in the regulation and syllabus, 2 on the home page, whose list is for 2024–2025. Inițiere fanfară: 2 years in the regulation, 3 in the syllabus and on the home page.
 - Asistență artistică: one semester, 650 lei for every course in the regulation; the home page has two other values.
-- Phone: 0364 736 694 (regulation, 2026–2027 structure, December press releases). Some November 2026 releases still print 0264 592 576.
+- Phone: 0364 736 694 (regulation, 2026–2027 structure, December press releases). Some November and December 2026 releases still print 0264 592 576.
 - E-mail: scoaladeartecluj@yahoo.com is the one in every recent document.
 - Fees and rules on the terms page are from an earlier year and are not used.
 

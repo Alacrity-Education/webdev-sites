@@ -43,7 +43,7 @@ export default async function CoursePage({ params }: Args) {
     'ziua și ora cursurilor',
   ].filter(Boolean)
   const rows: [string, React.ReactNode][] = [
-    ['Durata', years(c.years)],
+    ['Durata', c.yearsNote ? `${years(c.years)}. ${c.yearsNote}` : years(c.years)],
     ['Taxa', `${lei(c.fee)} pe an, plus 50 de lei la înscriere`],
     ['Ore', c.hours],
     ['Predă', c.teachers.join(', ')],
