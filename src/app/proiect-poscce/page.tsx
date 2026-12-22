@@ -1,12 +1,12 @@
-import type { Metadata } from 'next'
 import React from 'react'
 import { Out, PageHead } from '@/components/Bits'
 import { company, pages } from '@/site/company'
+import { pageMeta } from '@/site/meta'
 
-export const metadata: Metadata = {
-  title: 'Proiect POSCCE',
-  description: 'Proiect cofinanțat prin Fondul European de Dezvoltare Regională: accesul firmei Paneuro la broadband și servicii conexe, 2014.',
-}
+export const metadata = pageMeta(
+  'Proiect POSCCE',
+  'Proiect cofinanțat prin Fondul European de Dezvoltare Regională: accesul firmei Paneuro la broadband și servicii conexe, 2014.',
+)
 
 const img = 'https://www.adpaneuro.ro/public/images/'
 const rows: [string, React.ReactNode][] = [

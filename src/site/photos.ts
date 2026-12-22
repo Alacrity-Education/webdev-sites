@@ -1,4 +1,4 @@
-/** The firm's own photos, from the front page of http://www.adpaneuro.ro/. Two are linked; the ITP one is a cropped copy. */
+/** The firm's own photos, from the front page of http://www.adpaneuro.ro/. Two are linked; the ITP one is a cropped and lightened copy. */
 export const photos = {
   curte: {
     alt: 'Curtea service-ului: clădirea cu firma AD GARAGE și intrarea la recepție în dreapta, hala de tinichigerie în spate',
@@ -13,10 +13,10 @@ export const photos = {
     height: 466,
   },
   itp: {
-    alt: 'Intrarea în stația ITP, cu firma „Stație ITP” deasupra ușii',
-    src: '/foto/intrare-itp.webp',
-    width: 685,
-    height: 457,
+    alt: 'Hala stației ITP, cu un autoturism roșu în interior',
+    src: '/foto/hala-itp.webp',
+    width: 565,
+    height: 274,
   },
 } as const
 export type PhotoName = keyof typeof photos

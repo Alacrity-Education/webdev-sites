@@ -1,14 +1,13 @@
-import type { Metadata } from 'next'
 import React from 'react'
 import { Out, PageHead, Photo, Tel } from '@/components/Bits'
 import { company, pages } from '@/site/company'
 import { detailed, others } from '@/site/services'
+import { pageMeta } from '@/site/meta'
 
-export const metadata: Metadata = {
-  title: 'Despre noi și servicii',
-  description:
-    'Serviciile AD Paneuro Pitești: mecanică și electrică auto, tinichigerie, vopsitorie, injecție, climatizare, roți, ITP și piese. Datele firmei.',
-}
+export const metadata = pageMeta(
+  'Despre noi și servicii',
+  'Serviciile AD Paneuro Pitești: mecanică și electrică auto, tinichigerie, vopsitorie, injecție, climatizare, roți, ITP și piese. Datele firmei.',
+)
 
 export default function About() {
   return (

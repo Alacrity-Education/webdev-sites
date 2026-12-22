@@ -1,12 +1,12 @@
-import type { Metadata } from 'next'
 import React from 'react'
 import { Out, PageHead, Tel } from '@/components/Bits'
 import { company, pages, shop } from '@/site/company'
+import { pageMeta } from '@/site/meta'
 
-export const metadata: Metadata = {
-  title: 'Cere ofertă pentru piese sau service',
-  description: 'Ofertă pentru piese auto sau reparații la AD Paneuro Pitești: piese 0726 196 051, service 0747 054 530, sau formularul firmei.',
-}
+export const metadata = pageMeta(
+  'Cere ofertă pentru piese sau service',
+  'Ofertă pentru piese auto sau reparații la AD Paneuro Pitești: piese 0726 196 051, service 0747 054 530, sau formularul firmei.',
+)
 
 export default function Quote() {
   return (

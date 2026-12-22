@@ -1,12 +1,12 @@
-import type { Metadata } from 'next'
 import React from 'react'
 import { Address, Hours, MapLink, Missing, Out, PageHead, Photo, Tel } from '@/components/Bits'
 import { company, pages } from '@/site/company'
+import { pageMeta } from '@/site/meta'
 
-export const metadata: Metadata = {
-  title: 'Contact',
-  description: 'AD Paneuro, Pitești, A1, km 107, ieșirea Catanele. Service 0747 054 530, ITP 0740 222 240, piese 0726 196 051.',
-}
+export const metadata = pageMeta(
+  'Contact',
+  'AD Paneuro, Pitești, A1, km 107, ieșirea Catanele. Service 0747 054 530, ITP 0740 222 240, piese 0726 196 051.',
+)
 
 export default function Contact() {
   return (

@@ -32,7 +32,7 @@ The original menu is a flat bar, so this one is flat too, in the same order.
 - Phone numbers: the three in the header of every original page. The landline is on the terms page and in the shop's notice.
 - "Automobil la schimb" and the guarantee are in the firm's own words, with a note to ask by phone.
 - The 2014 project page gives another phone and e-mail for the beneficiary; they are left out as contacts.
-- Photos: two are linked from the firm's front page, dated 2019 by their captions. The ITP photo is a cropped copy.
+- Photos: two are linked from the firm's front page, dated 2019 by their captions. The ITP photo (`banners/%23itppaneuro.jpg`) is a copy, cropped to the hall and lightened: a filter draws white streaks over its edges. A better one is needed from the firm.
 - The logo is redrawn as SVG from the published PNG. The red dots in lists come from it.
 
 ## For the next site
