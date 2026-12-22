@@ -40,6 +40,8 @@ Left out: `/ciorna-automata`, a stray draft with only the relocation notice.
 ## Worth knowing
 
 - The Liveni of George Enescu is the village now called George Enescu, in the commune of that name. A map search for "Liveni" finds another village, in Manoleasa.
+- Units with a `note` (closures, a planned move) also show "Sunați înainte de vizită" next to their hours, on every page. Add or remove the note and the reminder follows.
+- The official pages on E.C.H.R.E. and EVIA describe plans, not results, so the project texts here do the same.
 - All photos are linked. The site has smaller copies at `-480x`, `-980x` or `-1024x`, not always all of them: ask with HEAD before listing them in `variants`.
 - Some gallery lists and posters show children or pupils' names, so those galleries are only linked.
 - The building drawing (`public/cladire.svg`) was traced with potrace from the cover of Acta Moldaviae Septentrionalis XIII, where it is three times larger than in the logo. It is used as a CSS mask, so one file serves the logo, the footer and empty cards.

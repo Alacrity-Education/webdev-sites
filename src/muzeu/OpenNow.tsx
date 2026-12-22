@@ -6,11 +6,19 @@ import { useNow } from './useNow'
 /**
  * "Deschis acum" from the published weekly hours, in Romanian time. The museum
  * publishes no hours for public holidays, so on those days this says to call.
- * Nothing is shown until the browser knows the time.
+ * Nothing is shown until the browser knows the time. `callFirst` adds a reminder
+ * for museums whose page warns about closures or a move.
  */
-export const OpenNow: React.FC<{ hours: Hours; short?: boolean }> = ({ hours, short }) => {
+export const OpenNow: React.FC<{ hours: Hours; short?: boolean; callFirst?: boolean }> = ({ hours, short, callFirst }) => {
   const now = useNow()
-  if (!now) return <span className="open-now is-empty">{' '}</span>
+  const call = callFirst && <span className="call-first">Sunați înainte de vizită</span>
+  if (!now)
+    return (
+      <>
+        <span className="open-now is-empty">{' '}</span>
+        {call}
+      </>
+    )
   if (isHoliday(now.ymd)) return <span className="open-now">Sărbătoare legală: sunați înainte</span>
   const s = openStatus(now, hours)
   let detail = s.detail
@@ -20,9 +28,12 @@ export const OpenNow: React.FC<{ hours: Hours; short?: boolean }> = ({ hours, sh
     if (isHoliday(next)) detail = 'urmează o sărbătoare legală, sunați înainte'
   }
   return (
-    <span className={`open-now${s.open ? ' is-open' : ''}`}>
-      {s.label}
-      {(!short || s.open) && `, ${detail.replace(/\b0(\d:)/, '$1')}`}
-    </span>
+    <>
+      <span className={`open-now${s.open ? ' is-open' : ''}`}>
+        {s.label}
+        {(!short || s.open) && `, ${detail.replace(/\b0(\d:)/, '$1')}`}
+      </span>
+      {call}
+    </>
   )
 }

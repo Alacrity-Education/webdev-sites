@@ -18,7 +18,7 @@ export const Hours: React.FC<{ unit: Unit; short?: boolean }> = ({ unit, short }
   unit.hours ? (
     <>
       <span className="hours">{keep(unit.hoursText!)}</span>
-      <OpenNow hours={unit.hours} short={short} />
+      <OpenNow hours={unit.hours} short={short} callFirst={!!unit.note} />
     </>
   ) : (
     <span className="todo-inline">Program nepublicat. Sunați înainte.</span>
@@ -221,7 +221,7 @@ export const EventCard: React.FC<{ e: EventDoc; level?: 'h2' | 'h3' }> = ({ e, l
     image={e.image}
     level={level}
   >
-    <p className="card-facts">{e.place}</p>
+    {e.place && <p className="card-facts">{keep(e.place)}</p>}
   </Card>
 )
 

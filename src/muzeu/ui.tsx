@@ -55,6 +55,7 @@ export const keep = (t: string) =>
     .replace(/(\p{L})-(?=\p{L})/gu, '$1⁠-⁠')
     .replace(/(\d{4}) (\d{6})/g, '$1 $2')
     .replace(/(\d) (lei|m|km|euro)\b/g, '$1 $2')
+    .replace(/(duminică,) (?=\d)/g, '$1\u00a0')
     .replace(/\bnr\. (\d)/g, 'nr. $1')
 
 /** Marks allowed in content strings: **bold** and [text](address). */
