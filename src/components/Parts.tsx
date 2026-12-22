@@ -59,6 +59,8 @@ export const Card = ({ l }: { l: Location }) => (
 )
 
 export const mapsUrl = (l: Location) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(l.maps)}`
+/** „10:00–18:00”, fără rupere de rând la liniuță. */
+export const range = (h: [string, string]) => h.join('\u2060–\u2060')
 export const tel = (phone: string) => `tel:+4${phone.replace(/\D/g, '')}`
 
 export const FeesTable = ({ fees }: { fees: Fee[] }) => (

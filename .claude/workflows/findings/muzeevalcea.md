@@ -37,8 +37,8 @@ Site: https://muzeevalcea.webdev.alacrity.ro, branch `site/muzeevalcea`. Officia
 
 ## Open placeholders
 
-- Muzeul Viei și Vinului, Drăgășani: description, photos, hours, price. The museum's own page here takes the place of the outside link in the original menu.
-- When the summer and winter hours start; holiday hours. The home page therefore says only whether today is a visiting day.
+- Muzeul Viei și Vinului, Drăgășani: description, photos, closing day, price. Its hours are on the official page `?f=muzee&m=4`, which no menu links to; the outside link in the original menu (muzeuldragasani.ro) did not answer on 22 December 2026, so the page here takes its place.
+- When the summer and winter hours start at the other seven museums (only the Drăgășani page gives months: April–October, November–March); holiday hours. The home page therefore says only whether today is a visiting day.
 - Price for pupils and students who come alone (only groups of 10 or more are listed).
 - Booking, wheelchair access, parking.
 - Upcoming events (newest published: March–April 2023); current announcements; cover of the Perișani catalogue.
@@ -56,6 +56,8 @@ Site: https://muzeevalcea.webdev.alacrity.ro, branch `site/muzeevalcea`. Officia
 
 ## For the next site
 
+- **An SVG `clipPath` id can collide with a section id.** The map's `id="judet"` was also a section on `/muzee`, so there the rivers ran out of the county and over the credit line, while the home page looked right.
+- **Try the numbers a menu skips.** The menu has `m=1, 2, 3, 5…`; page `m=4` existed and held opening hours first reported as missing.
 - **`SiteMenu` marks the wrong group when only the button links to a page.** A group with a link such as `/program-tarife#tarife` was marked current on `/program-tarife`, because `cta` was not counted. Fixed here in `src/components/SiteMenu.tsx` (`whole` also looks at `cta`); worth moving to `parts/`.
 - **Tests without load on the source site.** The browser tools load every linked photo at once. Route the source domain to local copies (`context.route`) for screenshots, and check the real photos one at a time with a pause; the photo loop at the end of `crawl.mjs` asks for three at once.
 - `map_to_area` in Overpass gives outline, rivers and museum positions in one query. Two public servers returned errors, a third answered. Nominatim answers a county outline with `county=` and `polygon_geojson=1`, not with a free search. Clip the rivers to the outline with `clipPath`.

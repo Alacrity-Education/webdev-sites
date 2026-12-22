@@ -1,5 +1,5 @@
 import { CountyMap } from '@/components/CountyMap'
-import { Card, EventFeature, FeesTable, Photo } from '@/components/Parts'
+import { Card, EventFeature, FeesTable, Photo, range } from '@/components/Parts'
 import { Today } from '@/components/Today'
 import { getEvents, getLocations, getProgram } from '@/site/data'
 import { CHECKED, FULL_NAME, pageMeta } from '@/site/meta'
@@ -33,8 +33,8 @@ export default async function Home() {
         <div className="wrap">
           <h2>Program și tarife</h2>
           <dl className="hours">
-            <div><dt>Vara</dt><dd>{program.summer.join('–')}</dd></div>
-            <div><dt>Iarna</dt><dd>{program.winter.join('–')}</dd></div>
+            <div><dt>Vara</dt><dd>{range(program.summer)}</dd></div>
+            <div><dt>Iarna</dt><dd>{range(program.winter)}</dd></div>
             <div><dt>Luni</dt><dd>închis</dd></div>
           </dl>
           <FeesTable fees={program.fees} />

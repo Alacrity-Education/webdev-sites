@@ -1,6 +1,6 @@
 import { Gallery } from '@/components/Gallery'
-import { Card, Ext, mapsUrl, Missing, Photo, tel } from '@/components/Parts'
-import { getLocations, getProgram, GROUPS } from '@/site/data'
+import { Card, Ext, mapsUrl, Missing, Photo, range, tel } from '@/components/Parts'
+import { getLocations, getProgram } from '@/site/data'
 import { meta } from '@/site/meta'
 
 type Props = { params: Promise<{ slug: string }> }
@@ -13,7 +13,7 @@ const find = async (props: Props) => {
 }
 export const generateMetadata = async (props: Props) => {
   const { l } = await find(props)
-  return meta(l.name, `${l.lead} Program, bilete, adresă și fotografii.`, l.image?.url)
+  return meta(l.name, `${l.lead} ${l.image ? 'Program, bilete, adresă și fotografii.' : 'Program și adresă.'}`, l.image?.url)
 }
 
 export default async function Museum(props: Props) {
@@ -25,7 +25,7 @@ export default async function Museum(props: Props) {
       <div className="page-head museum-head" data-photo={!!l.image}>
         <div className="wrap">
           <div>
-            <p className="kicker"><a href="/muzee">Muzee</a> / {l.group === 'ramnicu' ? GROUPS.ramnicu : l.place}</p>
+            <p className="kicker"><a href="/muzee">Muzee</a> / {l.place}</p>
             <h1>{l.name}</h1>
             <p className="lead">{l.lead}</p>
           </div>
@@ -42,15 +42,8 @@ export default async function Museum(props: Props) {
         <dl className="facts">
           <div>
             <dt>Program</dt>
-            {fee ? (
-              <>
-                <dd>Vara {program.summer.join('–')}</dd>
-                <dd>Iarna {program.winter.join('–')}</dd>
-                <dd>Luni închis</dd>
-              </>
-            ) : (
-              <dd className="todo">De completat de muzeu</dd>
-            )}
+            {(l.hours ?? [`Vara ${range(program.summer)}`, `Iarna ${range(program.winter)}`, 'Luni închis']).map((h) => <dd key={h}>{h}</dd>)}
+            {l.hoursNote && <dd className="note">{l.hoursNote}</dd>}
           </div>
           <div>
             <dt>Bilete</dt>

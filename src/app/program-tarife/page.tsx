@@ -1,4 +1,4 @@
-import { Ext, FeesTable, Missing, PageHead, tel } from '@/components/Parts'
+import { Ext, FeesTable, Missing, PageHead, range, tel } from '@/components/Parts'
 import { Today } from '@/components/Today'
 import { getProgram } from '@/site/data'
 import { EMAIL, pageMeta, PHONE } from '@/site/meta'
@@ -14,12 +14,12 @@ export default async function Visit() {
         <section className="section" id="program">
           <h2>Program de vizitare</h2>
           <dl className="hours">
-            <div><dt>Vara</dt><dd>{p.summer.join('–')}</dd></div>
-            <div><dt>Iarna</dt><dd>{p.winter.join('–')}</dd></div>
+            <div><dt>Vara</dt><dd>{range(p.summer)}</dd></div>
+            <div><dt>Iarna</dt><dd>{range(p.winter)}</dd></div>
             <div><dt>Luni</dt><dd>închis</dd></div>
           </dl>
-          <p>Programul este același la toate muzeele, cu excepția Muzeului Viei și Vinului din Drăgășani, pentru care nu este publicat.</p>
-          <Missing><p>Datele la care încep programul de vară și cel de iarnă și programul de sărbători. Până atunci, sunați la <a href={tel(PHONE)}>{PHONE}</a> înainte de vizită.</p></Missing>
+          <p>Orele sunt aceleași la toate muzeele. Pagina <a href="/muzee/muzeul-viei-si-vinului">Muzeului Viei și Vinului</a> din Drăgășani precizează și lunile: vara înseamnă aprilie–octombrie, iar iarna, noiembrie–martie. Pentru acest muzeu nu este indicată o zi de închidere.</p>
+          <Missing><p>Datele la care încep programul de vară și cel de iarnă la celelalte șapte muzee și programul de sărbători. Până atunci, sunați la <a href={tel(PHONE)}>{PHONE}</a> înainte de vizită.</p></Missing>
         </section>
 
         <section className="section" id="tarife">
@@ -44,7 +44,7 @@ export default async function Visit() {
                 <summary>{f.title}</summary>
                 <table>
                   <tbody>
-                    {f.other.map((o) => <tr key={o.label}><th scope="row">{o.label}</th><td>{o.lei} lei / {o.per}</td></tr>)}
+                    {f.other.map((o) => <tr key={o.label}><th scope="row">{o.label}</th><td>{o.lei} lei / {o.per}</td></tr>)}
                   </tbody>
                 </table>
               </details>
@@ -53,7 +53,7 @@ export default async function Visit() {
               <summary>Servicii de arheologie</summary>
               <table>
                 <tbody>
-                  {p.archaeology.map((a) => <tr key={a}><th scope="row">{a[0]!.toUpperCase() + a.slice(1)}</th><td>{p.archaeologyLei} lei / zi</td></tr>)}
+                  {p.archaeology.map((a) => <tr key={a}><th scope="row">{a[0]!.toUpperCase() + a.slice(1)}</th><td>{p.archaeologyLei} lei / zi</td></tr>)}
                 </tbody>
               </table>
               <p className="note">Tarife valabile pentru cel mult două zile. Pentru perioade mai lungi se întocmește deviz.</p>
@@ -63,7 +63,7 @@ export default async function Visit() {
 
         <section className="section" id="grupuri">
           <h2>Grupuri și ghidaj</h2>
-          <p>Ghidajul costă 30 de lei pe tur. Pentru grupuri, sunați la <a href={tel(PHONE)}>{PHONE}</a> sau scrieți la <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</p>
+          <p>Ghidajul costă 30 de lei pe tur, la toate muzeele din lista de tarife, în afară de Colecția „Alexandru Bălintescu”, unde nu este prevăzut. Pentru grupuri, sunați la <a href={tel(PHONE)}>{PHONE}</a> sau scrieți la <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.</p>
           <Missing><p>Cum se fac programările, accesul cu scaun rulant și locurile de parcare la fiecare muzeu.</p></Missing>
         </section>
       </div>

@@ -20,6 +20,9 @@ export type Location = {
   phoneNote?: string
   /** Cheia din content/globals/program.json → fees. */
   fees?: string
+  /** Doar dacă programul diferă de cel comun din content/globals/program.json. */
+  hours?: string[]
+  hoursNote?: string
   image?: Img
   imageFit?: 'contain'
   gallery: Img[]
@@ -58,14 +61,16 @@ export type Publications = {
   regiment: { image: Img; url: string }
 }
 
-/** Ține pe același rând „într-o”, „Petre-Govora”, „nr. 4” și „Gh. Petrașcu”. */
+/** Ține pe același rând „într-o”, „Petre-Govora”, „nr. 4”, „Gh. Petrașcu”, „3 km” și „10:00–18:00”. */
 const glue = <T,>(v: T): T => {
   if (typeof v === 'string')
     return (/^(https?:|\/)/.test(v)
       ? v
       : v
           .replace(/(\p{L})-(?=\p{L})/gu, '$1-\u2060')
-          .replace(/(?<!\p{L})(Gh|[Nn]r|Str|Th|I\.G|\p{Lu})\. (?=[\p{Lu}\d])/gu, '$1.\u00a0')) as T
+          .replace(/(?<!\p{L})(Gh|[Nn]r|Str|Th|I\.G|\p{Lu})\. (?=[\p{Lu}\d])/gu, '$1.\u00a0')
+          .replace(/(\d) (?=(km|lei)(?!\p{L}))/gu, '$1\u00a0')
+          .replace(/(:\d\d)–(?=\d)/g, '$1\u2060–\u2060')) as T
   if (Array.isArray(v)) return v.map(glue) as T
   if (v && typeof v === 'object')
     return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, ['slug', 'maps', 'key', 'fees'].includes(k) && typeof x !== 'object' ? x : k === 'near' ? x : glue(x)])) as T

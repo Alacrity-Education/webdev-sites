@@ -39,6 +39,7 @@ main:focus { outline: none; }
 .btn-white { background: #fff; border-color: #fff; color: var(--brand-dark); }
 .btn-white:hover { background: var(--tint); border-color: var(--tint); color: var(--brand-dark); }
 .ext { font-size: 0.85em; }
+a[href^='tel:'] { white-space: nowrap; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip { position: absolute; left: -999px; z-index: 100; padding: 0.75rem 1.25rem; background: #fff; }
 .skip:focus { left: 1rem; top: 1rem; }
@@ -61,7 +62,7 @@ main:focus { outline: none; }
   .sm .sm-cta a { padding-inline: 0.75rem; white-space: nowrap; }
   .brand img { width: 46px; }
 }
-@media (max-width: 379px) { .brand small { white-space: normal; } .brand img { width: 48px; } }
+@media (max-width: 399px) { .brand-long { display: none; } .brand small { font-size: 1.0625rem; font-weight: 700; } .brand img { width: 48px; } }
 
 /* Prima pagină */
 .hero { display: grid; background: var(--brand); color: #fff; }
@@ -172,7 +173,7 @@ td { white-space: nowrap; font-weight: 600; }
 
 .facts { display: grid; gap: 1.5rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); padding-block: 1.75rem; border-bottom: 1px solid var(--line); }
 .facts dt { font-weight: 700; color: var(--brand-dark); }
-.facts-plain { padding-top: 0; margin-bottom: 1.5rem; }
+.facts-plain { padding-top: 0; margin-bottom: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 255px), 1fr)); }
 .facts dd { overflow-wrap: anywhere; }
 .todo { color: var(--muted); font-style: italic; }
 .article { padding-block: clamp(2.25rem, 4vw, 3.5rem); display: grid; gap: clamp(2.5rem, 5vw, 4rem); }
@@ -198,6 +199,7 @@ td { white-space: nowrap; font-weight: 600; }
 .lightbox::backdrop { background: rgb(15 28 36 / 0.82); }
 .lightbox img { width: auto; max-height: calc(100dvh - 13rem); margin-inline: auto; object-fit: contain; }
 .lightbox-bar { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-top: 1rem; }
+@media (max-width: 479px) { .lightbox-bar .btn { flex: 1; justify-content: center; padding-inline: 0.5rem; } }
 .lightbox figcaption { text-align: center; }
 
 .list { padding-left: 1.2rem; margin-block: 0.5rem 1rem; max-width: 68ch; }

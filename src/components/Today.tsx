@@ -3,6 +3,8 @@
 import { DAYS, isHoliday, weekday } from '@/site/dates'
 import { useNow } from '@/site/useNow'
 
+import { range } from './Parts'
+
 /**
  * Ce se poate spune sigur despre ziua de azi. Muzeul nu publică datele la care
  * trece de la programul de vară la cel de iarnă și nici programul de sărbători,
@@ -10,7 +12,7 @@ import { useNow } from '@/site/useNow'
  */
 export function Today({ summer, winter }: { summer: [string, string]; winter: [string, string] }) {
   const now = useNow()
-  const hours = `vara ${summer[0]}–${summer[1]}, iarna ${winter[0]}–${winter[1]}`
+  const hours = `vara ${range(summer)}, iarna ${range(winter)}`
   if (!now) return <p className="today">Marți–duminică: {hours}. Luni închis.</p>
   const day = weekday(now.ymd)
   if (day === 0) return <p className="today"><strong>Astăzi, luni, muzeele sunt închise.</strong> Marți–duminică: {hours}.</p>
