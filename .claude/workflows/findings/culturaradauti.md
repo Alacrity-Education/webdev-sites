@@ -23,6 +23,7 @@ Two official sites, each with its own menu. The one here follows the institution
 | Site-uri CulturaRadauti | the same dropdown, seven external links |
 | Home: Ecouri în presă | `/evenimente#presa` |
 | Home: Diagrama sălii | `/sala-de-spectacole` |
+| Hall pages: 360° tour | button on `/sala-de-spectacole`, external |
 | Contact form | e-mail links with a ready subject |
 
 ## How the site is built
@@ -57,6 +58,8 @@ Linked from the official sites, with the sizes they already serve as `srcset`. C
 | Construction | started in 1937; teachers' contributions approved in 1944 | as published, by year |
 | The ensemble's landline | 0230 562 565 on its own site, which is the museum's number; 0230 561 735 elsewhere | 0230 561 735 |
 | Second "Cipru 2014" video | listed as a performance, is a television interview | described as an interview programme |
+| One Arcanul recording | the video itself says July 2015 | 2015 |
+| The ensemble's hours | only on its own contact page, undated | shown with that source, to be confirmed |
 
 ## Open placeholders
 
@@ -64,11 +67,13 @@ Linked from the official sites, with the sizes they already serve as `srcset`. C
 - Events after 18 December 2026; dates of Arcanul 2027.
 - Courses, timetable and fees for 2026–2027; next audition for the ensemble.
 - Hall: accessibility, equipment, hire terms.
-- Current management and staff; confirmation of the ensemble's leaders; rehearsal times; the choir's current members.
+- Current management and staff; confirmation of the ensemble's leaders; exact rehearsal times; the choir's current members.
 - Awards after 2012; recent recordings.
 
 ## For the next site
 
+- Take the year of a linked video from its own description or publishing date, not from the page that lists it.
+- Check what pictures and sliders link to: the hall's 360° tour opens from one.
 - Mobile numbers appear on the official pages and posters without saying whose they are: left out.
 - The date fields of the events plugin can differ from the text and the poster. Compare all three.
 - WordPress sizes: `/wp-json/wp/v2/media?search=<file name>&_fields=source_url,media_details`. When that finds nothing, the `srcset` of the event page has them.

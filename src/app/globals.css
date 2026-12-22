@@ -80,6 +80,10 @@ a:hover {
   outline: 3px solid var(--brand);
   outline-offset: 3px;
 }
+/* A phone number stays on one line. */
+a[href^='tel:'] {
+  white-space: nowrap;
+}
 .sr-only {
   position: absolute;
   width: 1px;
@@ -310,10 +314,9 @@ figcaption {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-@media (max-width: 800px) {
+@media (max-width: 640px) {
   .cards {
     grid-template-columns: minmax(0, 1fr);
-    max-width: 32rem;
   }
 }
 /* On phones a poster card is a row, so the list stays short. */
