@@ -66,6 +66,7 @@ figcaption { margin-top: .75rem; }
   .header-phone svg { display: none; }
 }
 @media (max-width: 30rem) { :root { --header: 4.5rem; } .brand img { width: 8rem; } .header-phone-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
+@media (max-width: 22rem) { .brand img { width: 7.25rem; } }
 
 /* First screen: the photo stands on a lime square, as the building does in the logo. */
 .head { padding-block: clamp(2.25rem, 5vw, 4.5rem); }
