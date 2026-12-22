@@ -10,13 +10,15 @@ import { useNow } from '@/lib/useNow'
 
 type Props = { hours: Hours; lang: Lang }
 
+/** Until the browser knows the date, the ordinary hours, with a link to the holiday hours and the
+ *  Thursday and Friday note in the section #program of the same page. */
 export const OpenNow = ({ hours, lang }: Props) => {
   const now = useNow()
   const s = now && openStatus(now, hours, lang)
   return (
     <p className="open-now" data-open={s?.open || undefined}>
       <span aria-hidden="true" className="dot" />
-      {s ? <span><strong>{s.label}</strong>{s.detail && `, ${s.detail}`}</span> : <span>{T[lang].usual}: {span(hours.week[0]!, lang)}</span>}
+      {s ? <span><strong>{s.label}</strong>{s.detail && `, ${s.detail}`}</span> : <span>{T[lang].ordinary}: {span(hours.week[0]!, lang)}. <a href="#program">{T[lang].seeHours}</a></span>}
     </p>
   )
 }

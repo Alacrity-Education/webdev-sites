@@ -109,6 +109,7 @@ main:focus { outline: none; }
 .open-now { display: flex; align-items: baseline; gap: 0.6rem; margin-top: 1.25rem; min-height: 1.8rem; font-size: 1.1875rem; }
 .open-now .dot { flex: none; width: 0.7rem; height: 0.7rem; border: 2px solid currentColor; border-radius: 50%; }
 .open-now[data-open] .dot { background: var(--pale); border-color: var(--pale); }
+.open-now a { color: inherit; }
 @media (max-width: 900px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
   .hero-text { padding: 2rem var(--pad); }
