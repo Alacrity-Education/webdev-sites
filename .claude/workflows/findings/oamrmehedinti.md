@@ -45,6 +45,8 @@ New: `/suspendare-transfer` (OUG 144/2008 on the branch site; transfer from the 
 - Phone: 0741 035 971 (Contact, January 2026) used; the landline appears on older pages and on oamr.ro.
 - Address: nr. 5, bl. 4 used everywhere except the text of 2012 on Despre.
 - Reattestation: the order theory, then practice, follows Hotărârea 33/2024, not the 2009 methodology.
+- Reattestation file and length of the practical stage: taken from the methodology on the branch page (form of January 2022) and marked as to be confirmed, because Hotărârea 33/2024 amends a newer one (44/2023).
+- Course fee: the EMC programme of 2012 sets a maximum of 50 lei; quoted with its year, the current fee stays a placeholder.
 
 ## Open placeholders
 
