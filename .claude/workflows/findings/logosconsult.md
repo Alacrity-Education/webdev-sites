@@ -44,6 +44,8 @@ Source: https://logos-consult.ro/, read on 22 December 2026. Six pages: `/`, `/d
 
 - With `/images/` excluded by robots.txt, linked photos would make our own test tools fetch excluded addresses. A drawing avoids it.
 - A calendar without a year: check the weekdays against more than one year before dating it.
+- The name and the menu button were 10 px wider than a 320 px screen, on every page. Compare `scrollWidth` with `clientWidth`
+  at 320 px; `menu-test.mjs` passed.
 - On a one-page language version, give the first menu item the page itself (`/en`), not a `#section`; otherwise every item is
   marked as current.
 - `.ext::after { content: "↗" / " (pe alt site)" }` with a `:lang(en)` variant gives screen readers the note in the right language.
