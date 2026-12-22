@@ -19,6 +19,7 @@ const S = {
     holiday: 'Sărbătoare legală',
     call: 'sunați înainte de vizită',
     until: (t: string) => `până la ${t}`,
+    untilCall: (t: string) => `până la ${t}, dar sunați înainte de vizită`,
     today: (t: string) => `se deschide azi la ${t}`,
     tomorrow: (t: string) => `se deschide mâine la ${t}`,
     on: (day: string, date: string, t: string) => `se deschide ${day}, ${date}, la ${t}`,
@@ -28,6 +29,7 @@ const S = {
     closed: 'Most zárva',
     holiday: 'Munkaszüneti nap',
     call: 'látogatás előtt érdeklődjön telefonon',
+    untilCall: (t: string) => `ma ${t}-ig, de látogatás előtt érdeklődjön telefonon`,
     until: (t: string) => `ma ${t}-ig`,
     today: (t: string) => `ma ${t}-kor nyit`,
     tomorrow: (t: string) => `holnap ${t}-kor nyit`,
@@ -84,9 +86,11 @@ export const dayOn = (ymd: string, h: Hours): { hours: DayHours; kind: 'usual' |
 export const openStatus = (now: Now, h: Hours, lang: Lang): { open: boolean; label: string; detail: string } => {
   const s = S[lang]
   const { hours, kind } = dayOn(now.ymd, h)
+  // The official pages disagree about ordinary Thursdays and Fridays.
+  const unsure = !h.special.some((d) => d.date === now.ymd) && [3, 4].includes(weekday(now.ymd))
   if (kind === 'holiday') return { open: false, label: s.holiday, detail: s.call }
   if (hours && now.minutes < minutes(hours[0])) return { open: false, label: s.closed, detail: s.today(clock(hours[0], lang)) }
-  if (hours && now.minutes < minutes(hours[1])) return { open: true, label: s.open, detail: s.until(clock(hours[1], lang)) }
+  if (hours && now.minutes < minutes(hours[1])) return { open: true, label: s.open, detail: (unsure ? s.untilCall : s.until)(clock(hours[1], lang)) }
   for (let i = 1; i <= 21; i++) {
     const ymd = addDays(now.ymd, i)
     const next = dayOn(ymd, h).hours

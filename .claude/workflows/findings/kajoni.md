@@ -37,6 +37,9 @@ is partial; it is not remade.
 - Local collections from the two old libraries: 15,000 (RO), 15,500 (HU). Each language follows its page.
 - Predecessor: founded in 1950 (presentation) or 1948–1950 (history page). The second is used.
 
+- Bindery: the Romanian hours page says second floor; the Hungarian one and the bindery page say basement. The site says basement and notes the difference.
+- On ordinary Thursdays and Fridays "open now" also asks visitors to phone first, because the hours are disputed.
+
 ## Open placeholders
 
 - Confirmation of Thursday and Friday hours; hours on 1, 6 and 7 January 2027.
