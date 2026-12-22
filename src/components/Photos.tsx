@@ -45,7 +45,7 @@ export const Photos = ({ images, lang, first = images.length }: { images: Media[
       </ul>
       {!all && first < images.length && (
         <p className="actions">
-          <button type="button" className="button" onClick={() => setAll(true)}>{t.showAll} {images.length} {t.photos}</button>
+          <button type="button" className="button" onClick={() => setAll(true)}>{t.showAll.replace('{n}', String(images.length))}</button>
         </p>
       )}
       {m && (
