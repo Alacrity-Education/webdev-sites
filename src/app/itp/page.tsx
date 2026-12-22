@@ -25,7 +25,7 @@ export default function Page() {
           <h2>Prețuri</h2>
           <dl className="prices">
             <div><dt>Autoturisme</dt><dd>90 lei</dd></div>
-            <div><dt>Auto marfă și persoane, sub 3,5&nbsp;t</dt><dd>140 lei</dd></div>
+            <div><dt>Auto marfă și persoane, <span className="nowrap">sub 3,5 t</span></dt><dd>140 lei</dd></div>
             <div><dt>Remorci sub 3,5 tone</dt><dd>50 – 70 lei</dd></div>
           </dl>
           <Source page="itp.html">Întrebați prețul actual la <Tel n={ITP} />.</Source>

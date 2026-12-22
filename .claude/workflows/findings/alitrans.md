@@ -26,11 +26,12 @@ departure and arrival stay paired. The Ulmu return 14:30 to 18:00 takes much lon
 
 ## Open placeholders
 
-Bus station address, ticket office hours, stops, days of operation; what the 2 lei ticket and the 60 lei pass cover; opening hours of the head office
+Bus station address, ticket office hours, stops, days of operation; routes and timetable of the local transport inside the town; what the 2 lei ticket and the 60 lei pass cover; opening hours of the head office
 and of the taxi dispatch; taxi fares; coach hire and freight rates and a phone of their own; address of the inspection station.
 
 ## Choices between official pages
 
+- The local transport page covers two things: transport for the people of Călărași (vehicles) and county routes run under route licences (the timetable). The site keeps them apart.
 - Local vehicles: "over 20" on the home page, 16 buses and 4 minibuses on the local transport page. The specific page is used.
 - Taxis: "over 40" on the home page, 46 with a breakdown on the taxi page. The specific page is used.
 - The experience ("over 18 years") is quoted with its date; no founding year is worked out from it.

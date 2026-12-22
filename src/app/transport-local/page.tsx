@@ -6,7 +6,7 @@ import { Gap, Head, OfficePhones, Picture, Source } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Transport local: orar și bilete',
-  description: 'Orarul autobuzelor Ali Trans Com din Călărași spre Ciocănești, Ulmu, Borcea, Jegălia și Fetești, prețul biletului și al abonamentului.',
+  description: 'Transport local în Călărași și orarul curselor Ali Trans Com spre Ciocănești, Ulmu, Borcea, Jegălia și Fetești, prețul biletului și al abonamentului.',
 }
 
 const Trips = ({ from, to, trips }: { from: string; to: string; trips: Trip[] }) => (
@@ -24,7 +24,7 @@ export default function Page() {
     <>
       <Head
         title="Transport local"
-        lead="Autobuze și microbuze din Călărași spre Ciocănești, Ulmu, Borcea, Jegălia și Fetești."
+        lead="Transport local pentru locuitorii din Călărași și curse spre Ciocănești, Ulmu, Borcea, Jegălia și Fetești."
         photo={photos.busRed}
       >
         <p className="buttons"><a className="btn" href="#orar">Orar</a> <a className="btn btn-line" href="#bilete">Bilete</a> <a className="btn btn-line" href="#autogara">Autogara</a></p>
@@ -32,6 +32,7 @@ export default function Page() {
 
       <section className="wrap section" id="orar">
         <h2>Graficul de circulație</h2>
+        <p className="intro">Curse județene și interjudețene, conform licențelor de traseu ale companiei.</p>
         <Source page="transport_local.html">
           Zilele de circulație nu sunt publicate. Întrebați înainte de drum la <OfficePhones />.
         </Source>
@@ -42,8 +43,8 @@ export default function Page() {
             <Trips from={r.town} to="Călărași" trips={r.back} />
             {r.back.some((t) => t.odd) && (
               <p className="note" id="nota-ulmu">
-                * Ora este cea publicată, dar drumul ar dura 3 ore și 30 de minute, față de 1 oră și 20 de minute la
-                celelalte curse. Verificați la telefon.
+                * Ora este cea publicată, dar drumul ar dura <span className="nowrap">3 ore</span> și 30 de minute, față de <span className="nowrap">1 oră</span> și 20 de minute la
+                celelalte curse. Verificați la <OfficePhones />.
               </p>
             )}
           </article>
@@ -59,7 +60,7 @@ export default function Page() {
               <div><dt>Abonament</dt><dd>60 lei</dd></div>
             </dl>
             <Source page="transport_local.html">
-              Site-ul oficial nu spune pentru ce trasee și ce perioadă sunt aceste prețuri. Întrebați la telefon înainte.
+              Site-ul oficial nu spune pentru ce trasee și ce perioadă sunt aceste prețuri. Întrebați înainte la <OfficePhones />.
             </Source>
           </div>
           <div className="prose">
@@ -74,11 +75,11 @@ export default function Page() {
 
       <section className="wrap section two two-photo">
         <div className="prose">
-          <h2>Mașinile</h2>
-          <p>Compania anunță 16 autobuze și 4 microbuze pentru transportul local, cu aer condiționat.</p>
+          <h2>Transportul local din Călărași</h2>
+          <p>Compania anunță 16 autobuze și <span className="nowrap">4 microbuze</span> cu aer condiționat pentru transportul local.</p>
           <p>Mașinile sunt verificate înainte de fiecare cursă, spălate și dezinfectate, și sunt conduse de șoferi cu experiență.</p>
-          <p>Transportul județean și interjudețean se face conform licențelor de traseu ale companiei.</p>
           <Source page="transport_local.html" />
+          <Gap>Traseele și orarul din oraș nu sunt publicate pe site-ul oficial. Întrebați la <OfficePhones />.</Gap>
         </div>
         <Picture photo={photos.busRow} />
       </section>
