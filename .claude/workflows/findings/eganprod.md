@@ -34,7 +34,9 @@ The home page is new: products, factory, species, source of the snails, contact.
 | National ranking | 6th place | ranked 6 times | 6th place, difference stated on the French page |
 | Sorting of meat | by size | by weight | both, on the French page |
 | Storage after freezing | in the freezer | at -18 °C | both |
-| Experience | RO: over 14 years; EN: 14 years | over 14 years | over 14 years, difference stated on the English home page |
+| Experience | RO: over 14 years; EN: 14 years | over 14 years | over 14 years, difference stated on the English home and about pages |
+| Name of Helix aspersa | RO: "melcul roman"; EN: "Romanian snail" | petit gris, "escargot roman" | each language's own name |
+| Areas where no snails are bought | RO: polluted; EN: "rainy" | polluted | polluted, in all three languages |
 
 ## Open placeholders
 
@@ -50,3 +52,4 @@ The home page is new: products, factory, species, source of the snails, contact.
 - `crawl.mjs` does not know the French notice ("Site non officiel") and reports each French page. The notice is there.
 - A logo on a busy photo can still be traced: enlarge 14 times, blur, separate by colour, then `potrace` one layer per colour.
 - Overpass (OpenStreetMap data) answered 406 to plain `curl`, so there is no drawn map; the map link opens the point from the company's own map.
+- Common names of species: use the name from the same language's page. "Roman snail" is the usual English name of Helix pomatia, so a literal translation of "melcul roman" would name the wrong species.
