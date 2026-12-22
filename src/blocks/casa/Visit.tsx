@@ -29,6 +29,7 @@ const PlaceCard: React.FC<{ place: Place; link?: LinkItem }> = ({ place: p, link
           <a href={p.phoneHref}>{p.phone}</a>
           <br />
           <a href={`mailto:${p.email}`}>{p.email}</a>
+          {p.phoneNote && <span className="small">{nb(p.phoneNote)}</span>}
         </dd>
       </div>
     </dl>

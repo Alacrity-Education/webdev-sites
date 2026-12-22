@@ -34,6 +34,7 @@ export type Place = {
   hours: string[]
   phone: string
   phoneHref: string
+  phoneNote?: string
   email: string
   map: string
 }
