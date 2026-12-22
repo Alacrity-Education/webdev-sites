@@ -48,9 +48,9 @@ export const CALENDAR: CalItem[] = [
   },
   {
     start: '2026-05-28',
-    end: '2026-05-29',
-    title: 'Festivalul Național de Cântece de Cătănie și Cântece Patriotice',
+    title: '„Cântecul Neamului”, festival național de cântece de cătănie și cântece patriotice',
     by: `Primăria, Consiliul Local și ${CC}`,
+    href: '/evenimente/cantecul-neamului-2026',
   },
   { start: '2026-06-01', title: 'Ziua Internațională a Copilului', by: OR },
   {

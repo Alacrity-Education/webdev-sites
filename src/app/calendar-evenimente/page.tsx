@@ -25,9 +25,9 @@ export default function Calendar() {
       <section className="band">
         <div className="wrap">
           <p className="notice">
-            Festivalul de Poezie, „Viorel Costin”, aniversarea Ansamblului „Mara” și festivalul
-            național de colinde apar cu datele din anunțurile lor, publicate după calendar.{' '}
-            <Todo>calendarul pe 2027</Todo>
+            „Cântecul Neamului”, Festivalul de Poezie, „Viorel Costin”, aniversarea Ansamblului
+            „Mara” și festivalul național de colinde apar cu datele din anunțurile lor, publicate
+            după calendar. <Todo>calendarul pe 2027</Todo>
           </p>
           <div className="agenda">
             {months.map((m) => (

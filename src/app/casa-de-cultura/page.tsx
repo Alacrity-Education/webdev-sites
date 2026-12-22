@@ -84,7 +84,9 @@ export default async function House() {
                 </a>
               </li>
               <li>
-                <a href="/ansamblu-mara">Ansamblul Folcloric „Mara”</a>
+                <a href="/evenimente/cantecul-neamului-2026">
+                  Festivalul-Concurs Național „Cântecul Neamului”
+                </a>
               </li>
             </ul>
           </div>
@@ -99,8 +101,9 @@ export default async function House() {
           </p>
           <p>
             Din anii ’60–’70 aici au activat o orchestră simfonică, un cor mixt, teatrul popular
-            „Liviu Rebreanu”, un teatru de păpuși, Ansamblul Folcloric „Mara”, cenaclurile literare
-            „George Coșbuc” și „Alexandru Ivasiuc” și „Universitatea populară”, cu zeci de cursuri.
+            „Liviu Rebreanu”, un teatru de păpuși,{' '}
+            <a href="/ansamblu-mara">Ansamblul Folcloric „Mara”</a>, cenaclurile literare „George
+            Coșbuc” și „Alexandru Ivasiuc” și „Universitatea populară”, cu zeci de cursuri.
             Formațiile au câștigat premii la concursuri naționale și internaționale.
           </p>
           <p>
