@@ -92,17 +92,20 @@ a[href^='tel:'] { white-space: nowrap; }
 .pl-under { stroke: var(--sky); stroke-width: 4; stroke-dasharray: 14 8; }
 .power-line text { fill: #fff; font-size: 19px; font-weight: 600; }
 @media (max-width: 1023.98px) {
-  .hero-home { padding-top: 2.25rem; }
+  /* Room under the names in the drawing; its ground fills it. */
+  .hero-home { padding-block: 2.25rem .625rem; }
   /* --w: width of the whole drawing; --c: the point of it that stands in the middle of the screen. */
   .power-line { --w: min(150vw, 78rem); --c: .444; width: var(--w); margin: calc(var(--w) * -.055) 0 0 calc(50% - var(--w) * var(--c)); }
   .power-line text { font-size: 22px; }
 }
 /* Phones: from the house to the transformer station, without the workshop. */
 @media (max-width: 559.98px) {
+  .hero-home { padding-bottom: 1rem; }
   .power-line { --w: 170vw; --c: .51; }
   .pl-far { display: none; }
-  .power-line text { font-size: 30px; }
+  .power-line text { font-size: 32px; transform: translateY(8px); }
 }
+@media (max-width: 374.98px) { .power-line text { font-size: 36px; transform: translateY(12px); } }
 @media (min-width: 1024px) {
   .hero-home { height: 41.25rem; padding-top: 4.25rem; }
   .hero-home .hero-text { width: 48%; max-width: 37rem; }

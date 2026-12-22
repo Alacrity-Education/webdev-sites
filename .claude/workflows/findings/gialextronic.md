@@ -12,7 +12,7 @@ The original menu is flat, so this one is too. Same labels, same order.
 | DESPRE NOI (`despre_noi.html`) | `/despre-noi` |
 | SERVICII (`servicii.html`) | `/servicii`, the 12 services in five groups with `#anchors` |
 | PORTOFOLIU (`clienti.html`) | `/portofoliu`: clients first, then the captioned photos from the page headers |
-| CONTACT (`contact.html`) | `/contact`; the message form is linked on the official site |
+| CONTACT (`contact.html`) | `/contact`: phone, fax, two e-mail addresses, address. Messages go by e-mail; there is no form |
 
 ## Open placeholders
 
@@ -29,6 +29,7 @@ The original menu is flat, so this one is too. Same labels, same order.
 
 ## For the next site
 
+- A form on a linked page can be served by another website: request its address too before linking to it.
 - Originals only 466 px wide: use them in cards and beside text, at most at their own size, and draw the first screen instead. `src/components/PowerLine.tsx` is one SVG that keeps its scale and runs past the edges; `--w` and `--c` in `globals.css` choose which part a phone shows.
 - `public/images/electrician-tablou.webp` is a crop of `image/poza03.jpg`; all other photos are linked.
 - Logo in `src/components/Logo.tsx`: arc redrawn, letters from Liberation Sans outlines, coloured by CSS.
