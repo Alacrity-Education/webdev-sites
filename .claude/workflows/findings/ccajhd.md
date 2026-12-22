@@ -36,7 +36,7 @@ Official site: https://ccajhd.ro/ (Romanian only). Checked 22 December 2026.
 - Exact dates and places of coming events, the 2027 programme, the 2027 festival rules.
 - "Forma", Mina Petrila, Casa-Muzeu Avram Iancu, Casa Memorială: hours, ticket prices, addresses, phones.
 - Budgets for 2024–2026, balance sheets from 2023 on.
-- Miorița: where to buy or read it, date of no. 31.
+- Miorița: where to buy or read it, year of nos. 29 and 30, date of no. 31.
 - Photo authors.
 
 ## Where official pages differ
@@ -48,11 +48,13 @@ Official site: https://ccajhd.ro/ (Romanian only). Checked 22 December 2026.
 | School fees | school page, 2026/2027 | lower ones in the 2025 report |
 | Adults, dance and traditional art | 500 lei (school page, 2026/2027) | free (2025 report) |
 | Festival edition in 2025 | not numbered | XI and XII in the same report |
-| "Illusorium", "Memoria obiectului", "Echoes from the Shadows", "Salonul de iarnă" at Forma | left out | dates that contradict each other |
+| "Dialoguri peste timp", "Illusorium", "Memoria obiectului", "Echoes from the Shadows", "Salonul de iarnă" at Forma | left out | dates that contradict each other |
 | Casa Regională a Creației Populare | from 1956 (history text) | 1968 (list of names) |
 
 ## For the next site
 
+- A magazine's missing years can be on its cover PDFs. Nos. 27 (2021) and 28 (2022) were found there.
+- The law link (`legislatie.just.ro`) answers 403 to scripts; open it by hand before a presentation.
 - WordPress keeps smaller versions of uploads even when its pages only use the thumbnail and the original. Check `<name>-768x<h>.jpg` and `<name>-1536x<h>.jpg` with a slow `curl -I`; if they exist, use them in `srcSet` on linked photos. No copies needed. Here: field `srcSet` in `content/media`, read by `Picture` in `src/site/ui.tsx`.
 - Two photos are cropped copies in `public/images/`, to leave children in the background out of the picture.
 - Browser tests load linked photos from the official site every time. Route those addresses to local copies in Playwright (`context.route`), and check the real addresses once, slowly.
