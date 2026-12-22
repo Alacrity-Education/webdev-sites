@@ -1,0 +1,148 @@
+{
+  "id": 5,
+  "slug": "divertisment",
+  "title": "Divertisment",
+  "_status": "published",
+  "meta": {
+    "title": "Divertisment",
+    "description": "Piscina acoperită cu apă termală, piscina exterioară, saunele, tarifele de intrare și locurile de vizitat lângă complexul Casa Românească din Călimănești."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Divertisment",
+      "lead": "Piscine, saune și locuri de vizitat pe Valea Oltului."
+    },
+    {
+      "blockType": "hours",
+      "heading": "Program piscine și saune",
+      "only": [
+        "Piscine",
+        "Saune"
+      ]
+    },
+    {
+      "blockType": "poolPrices",
+      "tint": true,
+      "id": "intrare",
+      "heading": "Cât costă intrarea",
+      "body": [
+        "Oaspeții cazați în complex intră gratuit la ambele piscine și la saune. Pentru ceilalți vizitatori:"
+      ],
+      "image": {
+        "$ref": "media/10"
+      },
+      "missing": "data de la care sunt valabile aceste tarife."
+    },
+    {
+      "blockType": "rows",
+      "heading": "Piscine și saune",
+      "items": [
+        {
+          "title": "Piscina acoperită",
+          "body": [
+            "Are apă termală."
+          ]
+        },
+        {
+          "title": "Piscina exterioară",
+          "body": [
+            "Are apă geotermală și hidromasaj. În sezonul estival masa se poate servi pe terase, din meniul de bar și restaurant."
+          ]
+        },
+        {
+          "title": "Piscina pentru copii",
+          "body": [
+            "Este numai pentru ei și are tobogane."
+          ]
+        },
+        {
+          "title": "Saune",
+          "body": [
+            "Una umedă și una uscată."
+          ]
+        },
+        {
+          "title": "Internet",
+          "body": [
+            "Gratuit în zona piscinelor."
+          ]
+        }
+      ],
+      "missing": "fotografii cu piscina acoperită și cu saunele. Site-ul oficial nu are."
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "heading": "Reguli la piscină",
+      "body": [
+        [
+          "Copiii de 0–13 ani intră numai supravegheați de un adult; cei de până la 3 ani poartă scutece speciale pentru piscină.",
+          "Dușul înainte de saună și de piscină și papucii sunt obligatorii.",
+          "În apă se intră numai în costum de baie.",
+          "Nu se sare, nu se aleargă, nu se mănâncă și nu se fumează în piscină.",
+          "Accesul este interzis persoanelor cu plăgi deschise, dermatite sau alte boli transmisibile."
+        ]
+      ],
+      "links": [
+        {
+          "label": "Regulamentul general (PDF)",
+          "href": "https://www.casa-romaneasca.ro/pdf/termeni-conditii-casa-romaneasca.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "heading": "De vizitat în apropiere",
+      "lead": "La cerere, complexul poate organiza trasee turistice și excursii tematice.",
+      "items": [
+        {
+          "title": "Traseu de 1–2 ore",
+          "body": [
+            "Castrul roman Arutela, Mănăstirea Cozia, Mănăstirea Turnu și stațiunea Călimănești-Căciulata."
+          ]
+        },
+        {
+          "title": "Spre Sibiu",
+          "body": [
+            "Cascada Lotrișor, stațiunea Voineasa, Mănăstirea Turnu și Mănăstirea Cornetu."
+          ]
+        },
+        {
+          "title": "Spre Râmnicu Vâlcea",
+          "body": [
+            "Muzeul Satului, Muzeul de Istorie, Filarmonica „Ion Dumitrescu”, Biblioteca Județeană „Antim Ivireanul”, Episcopia Râmnicului, galeriile de artă, teatrele „Anton Pann” și „Ariel” și Grădina Zoologică.",
+            "Băile Olănești, Băile Govora, Muzeul Trovanților de la Pietrari și Mănăstirea Hurezi, aflată în patrimoniul UNESCO."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "tint": true,
+      "heading": "Fotografii",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/12"
+        }
+      ]
+    },
+    {
+      "blockType": "contact",
+      "heading": "Contact"
+    },
+    {
+      "blockType": "source",
+      "text": "Surse: [pagina Divertisment](https://casa-romaneasca.ro/divertisment.html), [pagina principală](https://casa-romaneasca.ro/) și [regulamentul din aprilie 2026](https://www.casa-romaneasca.ro/pdf/termeni-conditii-casa-romaneasca.pdf), citite la 22 decembrie 2026."
+    }
+  ]
+}
