@@ -28,6 +28,20 @@ export const Picture: React.FC<{ image: Img; sizes?: string; eager?: boolean; al
 
 const file = (href: string) => href.match(/\.(pdf|docx?|jpe?g|png)$/i)?.[1]?.toUpperCase()
 
+/** Lets a long e-mail address break before the @, not in the middle of a word. */
+const mailBreak = (c: React.ReactNode) => {
+  const at = typeof c === 'string' ? c.match(/^(\S+)(@\S+)$/) : null
+  return at ? (
+    <>
+      {at[1]}
+      <wbr />
+      {at[2]}
+    </>
+  ) : (
+    c
+  )
+}
+
 export const A: React.FC<{ href: string; className?: string; plain?: boolean; children: React.ReactNode }> = ({
   href,
   className,
@@ -43,7 +57,7 @@ export const A: React.FC<{ href: string; className?: string; plain?: boolean; ch
   const kind = file(href)
   return (
     <a href={href} className={className}>
-      {children}
+      {mailBreak(children)}
       {/^https?:/.test(href) &&
         !plain &&
         (kind ? (
