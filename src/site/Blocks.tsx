@@ -86,20 +86,22 @@ const render = (b: Block) => {
       return <Prose {...b} />
     case 'contact':
       return <Contact />
-    case 'list':
+    case 'list': {
+      const List = b.ordered ? 'ol' : 'ul'
       return (
         <>
           <Intro text={b.intro} />
-          <ul className="plain-list">
+          <List className="plain-list">
             {b.items.map((t) => (
               <li key={t}>
                 <Inline text={t} />
               </li>
             ))}
-          </ul>
+          </List>
           <Actions links={b.link && [b.link]} />
         </>
       )
+    }
     case 'cards':
       return (
         <>

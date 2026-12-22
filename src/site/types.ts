@@ -37,7 +37,7 @@ export type ProgramItem = { when?: string; title: string; note?: string; place?:
 
 export type Block = { heading?: string; anchor?: string; tint?: boolean } & (
   | { blockType: 'prose'; body: string[]; image?: Img; caption?: string; links?: LinkItem[] }
-  | { blockType: 'list'; intro?: string; items: string[]; link?: LinkItem }
+  | { blockType: 'list'; ordered?: boolean; intro?: string; items: string[]; link?: LinkItem }
   | { blockType: 'cards'; intro?: string; items: { title: string; text?: string; href?: string; image?: Img }[]; link?: LinkItem }
   | { blockType: 'entries'; intro?: string; items: Entry[] }
   | { blockType: 'links'; intro?: string; items: LinkItem[] }

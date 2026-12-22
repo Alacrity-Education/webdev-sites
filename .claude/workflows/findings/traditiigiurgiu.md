@@ -40,6 +40,7 @@ Source: https://traditiigiurgiu.ro/ (robots.txt allows everything except `/wp-ad
 - „Mugurel de sălcioară” 2026: poster 4 April (used), yearly programme 11 April.
 - Mica Unire 2026: news 24 January, yearly programme 23 January.
 - „Tradiții și culori de sărbători” 2026: two deadlines for sending works, 24 April and 1 May, for different stages.
+- „Șezătoarea”: the file listed under 2025 is the 2024 rules (20th edition, 16 February – 25 April 2024), so it is listed under 2024 here.
 - The institution's former name is still in some documents. The new name is used here.
 
 ## For the next site

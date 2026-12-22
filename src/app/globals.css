@@ -98,6 +98,7 @@ figcaption { padding-top: 0.5rem; font-size: 0.9375rem; line-height: 1.45; color
 /* Sections */
 .block { padding-top: var(--spatiu); }
 .block-missing:not(:has(h2)) { padding-top: 1.5rem; }
+.is-tint + .block-missing { padding-top: var(--spatiu); }
 .is-tint { margin-top: var(--spatiu); padding-block: var(--spatiu); background: var(--tenta); }
 .is-tint + .is-tint { margin-top: 0; }
 .intro { max-width: 44rem; margin-bottom: 1.5rem; }
@@ -174,6 +175,8 @@ figcaption { padding-top: 0.5rem; font-size: 0.9375rem; line-height: 1.45; color
 .plain-list { max-width: 44rem; padding-left: 1.3rem; list-style: disc; }
 .plain-list li { padding: 0.2rem 0 0.2rem 0.25rem; }
 .plain-list li::marker { color: var(--auriu); }
+ol.plain-list { list-style: decimal; }
+ol.plain-list li::marker { color: var(--rosu); font-weight: 700; }
 .block-list .actions { margin-top: 1.25rem; }
 .facts { max-width: 58rem; }
 .facts > div { display: grid; gap: 0 2rem; padding-block: 0.7rem; border-bottom: 1px solid var(--linie); }
