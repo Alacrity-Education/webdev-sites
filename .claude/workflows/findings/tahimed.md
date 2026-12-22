@@ -13,7 +13,7 @@ Official website: https://tahimed.ro/ (read 22 December 2026, Romanian only, no 
 | Top line: Drepturile si obligatiile pacientilor | `/drepturile-pacientilor`, with a link to the full text |
 | Top line: Contacte utile | `/contacte-utile` |
 | Analize | `/analize` |
-| Rezultate | `/rezultate`, with separate links for patients and doctors |
+| Rezultate | `/rezultate`; both buttons open the official "Rezultate" page, which holds the two login forms |
 | Chestionare: Evaluari, Pacienti, Medici | `/chestionare#evaluari`, `#pacienti`, `#medici`; all open on the official site |
 | Contact | `/contact` |
 | Cabinete medicale | `/cabinete-medicale` |
@@ -43,6 +43,7 @@ Official website: https://tahimed.ro/ (read 22 December 2026, Romanian only, no 
 
 ## For the next site
 
+- Results links: open them as a visitor does. The address in a login form's `action` only takes the submitted form; link to the page that shows the form.
 - `lab.json` has `contact.fax` and `practice.phone`; `{{practice.tel}}` is worked out like `{{contact.tel}}`.
 - `Contact.tsx` shows the week tables, `Visit.tsx` the hours with the days under them, `cards` in `Simple.tsx` two equal choices.
 - The microscope's table runs across the whole screen: a very wide `rect`, `overflow: visible` on the drawing and `overflow: hidden` on `.hero`.
