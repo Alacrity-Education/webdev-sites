@@ -6,6 +6,7 @@ Source: http://www.avpsialomita.ro/ (Romanian only), read on 22 December 2026.
 
 `robots.txt` allows the pages and excludes `/images/`, where all documents, photos, maps and the logo are.
 Nothing under `/images/` was opened. Documents are links for visitors. Automatic checks must not request them.
+Dates of the general meetings are printed on `/index.php/statut/convocatoare`, an open page that is only linked from the menu script; those of the Cocora group on `/index.php/cocora`.
 No photos are used: `public/balta.svg` and `public/semn.svg` are our own drawings, and the colours are ours, not taken from the logo.
 
 ## Original menu and where each item went
