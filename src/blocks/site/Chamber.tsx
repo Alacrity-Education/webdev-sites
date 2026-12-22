@@ -16,7 +16,7 @@ export const HomeHero: React.FC<{ title: string; lead: string; note: string }> =
         <form className="finder" action="/executori" role="search">
           <label htmlFor="cauta">Localitate sau nume</label>
           <div>
-            <input id="cauta" name="q" type="search" placeholder="de exemplu Sovata" />
+            <input id="cauta" name="q" type="search" placeholder="de exemplu Iernut" />
             <button type="submit" className="button">
               Caută
             </button>

@@ -31,6 +31,8 @@ The original has a flat bar of ten items and a second bar of three. They are gro
 - Dates: announced for 27–29 August; the photo archive has folders for 28 and 29 August.
 - Locality names use today's spelling (â). The search also accepts î, no diacritics and hyphens.
 - Editions 2009–2017 on ccdsu.ro are linked at their `.php` address.
+- The list also gives www.huruba.ro for Hurubă Eugen. It answered 403, so only www.executare.eu is linked.
+- "Adrese utile" on the Utilitare page answers 404 and has no link here.
 - Address of Vlas, "1 Dec 1918", is written in full.
 
 ## Open placeholders
@@ -43,6 +45,7 @@ legislatie.just.ro, portal.just.ro and ujmag.ro refuse ClaudeBot, and monitorulo
 
 ## For the next site
 
+- The example in a search field should give a result: "Sovata" led to a court with no bailiff in office.
 - `public/harta.svg` holds the ten court districts, joined from OpenStreetMap commune boundaries with shapely (`coverage_simplify` keeps shared borders identical). Communes that are not in the official list went to the district around them, so the map is marked as approximate. OSM lists the commune Cozma as "Socolu de Câmpie".
 - Overpass answers 406 to curl's default name and is often full: give a generic client name and retry with pauses.
 - A large photo archive can be read in part: Python's `zipfile` over HTTP `Range` requests lists it and takes single photos.

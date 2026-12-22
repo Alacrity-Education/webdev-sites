@@ -56,7 +56,7 @@ export const ExecutorSearch: React.FC<{ executors: Executor[]; courts: Court[]; 
           <input
             type="search"
             value={q}
-            placeholder="de exemplu Sovata sau Reghin"
+            placeholder="de exemplu Iernut sau Reghin"
             onChange={(e) => update(e.target.value, slug)}
           />
         </label>

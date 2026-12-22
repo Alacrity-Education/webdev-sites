@@ -258,6 +258,13 @@ a.small {
   --sm-line: var(--line);
   font-size: 1.0625rem;
 }
+/* "Închide" is wider than "Meniu": a fixed width keeps the name beside it still. */
+@media (max-width: 1279.98px) {
+  .sm-burger {
+    width: 6.6rem;
+    white-space: nowrap;
+  }
+}
 @media (min-width: 1280px) {
   .sm {
     font-size: 1rem;
@@ -276,7 +283,6 @@ a.small {
 }
 .page-hero h1 {
   max-width: 24em;
-  color: var(--brand);
 }
 .page-hero .lead {
   margin-top: 1rem;
@@ -514,7 +520,8 @@ figcaption {
   font-weight: 400;
 }
 .filters button {
-  min-height: 3rem;
+  height: 3rem;
+  padding-block: 0;
   font: inherit;
   font-weight: 600;
   cursor: pointer;
