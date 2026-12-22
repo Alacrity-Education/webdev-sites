@@ -35,7 +35,7 @@ Adresele paginilor sunt cele de pe site-ul oficial. Nu au fost preluate: căutar
 - Filmele pentru legenda corbului și legenda fântânii: nu sunt publice pe YouTube, deci nu apar.
 - Fotografii mari cu sălile și turnurile. Cele publicate au 250–300 px.
 
-## Diferențe între paginile oficiale (textele au rămas ca în sursă)
+## Diferențe între paginile oficiale (textele au rămas ca în sursă, cu o notă „De confirmat” la fântână și la turnul Neboisa)
 
 - Fântâna: 30 m în Turul castelului, 28 m în legendă.
 - Turnul Neboisa: 5 niveluri și galerie de peste 33 m în Scurtă istorie; 4 niveluri și 35,50 m în Tur.

@@ -29,6 +29,8 @@ export type Section = {
   list?: string[]
   /** Paragrafe afișate după liste. */
   after?: string[]
+  /** Unde paginile oficiale dau cifre diferite. */
+  note?: string
   quotes?: { who: string; about: string; text: string }[]
   poem?: string[][]
   portraits?: Img[]

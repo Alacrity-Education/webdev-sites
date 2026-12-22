@@ -51,6 +51,7 @@ function Part({ s }: { s: Section }) {
           </div>
         )}
         <P body={s.after} />
+        {s.note && <p className="note"><Rich>{s.note}</Rich></p>}
       </div>
       {s.image && !small && (
         <figure className="wide">
