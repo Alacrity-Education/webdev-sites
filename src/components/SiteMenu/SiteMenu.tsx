@@ -2,6 +2,8 @@
 import React, { useCallback, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
 import { usePathname } from 'next/navigation'
 
+import { nb } from '@/components/site/ui'
+
 /**
  * Main navigation with dropdowns. One list in the DOM: a bar on wide screens,
  * an expandable list behind the menu button on small ones (see site-menu.css).
@@ -94,7 +96,7 @@ export function SiteMenu({
         setSheet(false)
       }}
     >
-      {l.label}
+      {nb(l.label)}
       {l.external && (
         <>
           <span aria-hidden="true" className="sm-ext"> ↗</span>

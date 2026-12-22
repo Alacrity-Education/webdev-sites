@@ -7,6 +7,7 @@ import type { Img, LinkItem } from './content'
 export const nb = (s: string) =>
   s
     .replace(/([\p{L}\d])-(?=[\p{L}\d])/gu, '$1-⁠')
+    .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
     .replace(
       /(\d) (?=(?:de|lei|euro|chf|usd|ani|luni|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/giu,
       '$1 ',

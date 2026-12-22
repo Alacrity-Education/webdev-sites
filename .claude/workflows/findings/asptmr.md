@@ -52,3 +52,9 @@ Bucharest (https://asptmr.ro). Read on 22 December 2026. Romanian only, as the o
 - The emblem is traced from the 412 px PNG in four layers (patch, outline, hands, sleeves), 32 KB.
 - With seven long menu labels the bar needs 1240 px. Both media queries in `site-menu.css` were raised.
 - All 13 pictures are linked. A staff mobile number in old job announcements is left out.
+
+## Independent check, 22 December 2026
+
+- All 14 project sheets, the food allowance pictures, the list of rights, the questions and both stories were compared again with the official pages: no difference in facts.
+- The text about the support groups is a shortened version of the article; the page now says so.
+- Menu labels go through `nb()` too, so „TB-MDR” and „2014–2015” no longer break on phones.
