@@ -56,12 +56,11 @@ export const Poster = ({ show, lang, sizes, eager }: { show: Show; lang: Lang; s
     </div>
   ) : (
     <div className="poster plain" data-tone={show.id % 3} aria-hidden="true">
-      <span className="plain-title">{show.title[lang]}</span>
-      <span>{show.by[lang]}</span>
+      <span>{show.title[lang]}</span>
     </div>
   )
 
-export const Cards = ({ shows, lang, level = 2 }: { shows: Show[]; lang: Lang; level?: 2 | 3 }) => {
+export const Cards = ({ shows, lang, level = 2 }: { shows: Show[]; lang: Lang; level?: 2 | 3 | 4 }) => {
   const H = `h${level}` as 'h2'
   return (
     <ul className="cards">

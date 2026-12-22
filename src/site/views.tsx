@@ -22,9 +22,9 @@ const NoneAhead = ({ lang }: P) => {
       <p>
         {
           {
-            ro: `Verificat pe ${d}: pe site-\u2060ul teatrului nu era publicat programul pentru decembrie 2026 sau ianuarie 2027, iar ultima reprezentație anunțată era cea din 18 decembrie 2026.`,
-            en: `Checked on ${d}: the theatre’s website had no programme for December 2026 or January 2027, and the last performance announced was on 18 December 2026.`,
-            hu: `Ellenőrizve: ${d} A színház honlapján nem volt közzétéve sem a 2026. decemberi, sem a 2027. januári program; az utolsó meghirdetett előadás dátuma 2026. december 18. volt.`,
+            ro: `Verificat pe ${d}: pe site-\u2060ul teatrului nu era publicat niciun program lunar (PDF) mai nou decât cel din noiembrie 2026, iar ultima reprezentație anunțată era cea din 18 decembrie 2026.`,
+            en: `Checked on ${d}: the theatre’s website had no monthly programme (PDF) newer than November 2026, and the last performance announced was on 18 December 2026.`,
+            hu: `Ellenőrizve: ${d} A színház honlapján nem volt a 2026. novemberinél újabb havi program (PDF); az utolsó meghirdetett előadás dátuma 2026. december 18. volt.`,
           }[lang]
         }
       </p>
@@ -74,22 +74,22 @@ export async function Home({ lang }: P) {
     ro: {
       welcome: 'Bun venit pe site-ul Teatrului „Andrei Mureșanu”, căruia prietenii îi spun scurt TAM: un spațiu în care cultura prinde viață prin spectacole ce îmbină tradiția și inovația.',
       drawing: 'Clădirea teatrului, cu fațada din lamele colorate (desen simplificat după schițele publicate de teatru)',
-      lately: 'Anunțate pentru decembrie 2026', all: 'Toată toamna 2026', allShows: 'Toate cele 20 de spectacole', newest: 'Cele mai noi premiere din repertoriul curent.',
-      book: 'Rezervări la telefon', online: 'Bilete online', onlineText: 'Programul din noiembrie 2026 trimite la platforma Entertix.', find: 'Unde suntem', more: 'Bilete și prețuri', how: 'Contact și hartă',
+      lately: 'Anunțate pentru decembrie 2026', all: 'Toată toamna 2026', allShows: 'Toate cele 20 de spectacole', newest: 'Cele mai noi premiere', others: 'Tot în repertoriu',
+      book: 'Rezervări la telefon', online: 'Bilete online', onlineText: 'Programul din noiembrie 2026 trimite la platforma Entertix.', find: 'Unde suntem', more: 'Bilete și rezervări', how: 'Contact și hartă',
       about: 'Înființat în 1987, TAM este singurul teatru de limbă română din regiunea Harghita-Covasna și singurul din regiune care produce spectacole pentru copii în limba română.', team: 'Echipa',
     },
     en: {
       welcome: 'Welcome to the website of the “Andrei Mureșanu” Theatre, which friends call TAM for short: a place where culture comes alive through performances that combine tradition and innovation.',
       drawing: 'The theatre building, with its façade of coloured slats (simplified drawing after the sketches published by the theatre)',
-      lately: 'Announced for December 2026', all: 'All of autumn 2026', allShows: 'All 20 shows', newest: 'The newest premieres in the current repertoire.',
-      book: 'Booking by phone', online: 'Tickets online', onlineText: 'The November 2026 programme refers to the Entertix platform.', find: 'Where we are', more: 'Tickets and prices', how: 'Contact and map',
+      lately: 'Announced for December 2026', all: 'All of autumn 2026', allShows: 'All 20 shows', newest: 'Newest premieres', others: 'Also in the repertoire',
+      book: 'Booking by phone', online: 'Tickets online', onlineText: 'The November 2026 programme refers to the Entertix platform.', find: 'Where we are', more: 'Tickets and booking', how: 'Contact and map',
       about: 'Established in 1987, TAM is the only Romanian-language theatre in the Harghita-Covasna region, and the only one in the region that produces shows for children in Romanian.', team: 'The team',
     },
     hu: {
       welcome: 'Üdvözlünk az „Andrei Mureșanu” Színház honlapján, amelyet barátaink röviden TAM-nak hívnak: itt a kultúra a hagyományt és az innovációt ötvöző előadásokon keresztül elevenedik meg.',
       drawing: 'A színház épülete a színes lamellás homlokzattal (egyszerűsített rajz a színház által közzétett vázlatok alapján)',
-      lately: '2026 decemberére meghirdetve', all: 'A teljes 2026-os ősz', allShows: 'Mind a 20 előadás', newest: 'A repertoár legújabb bemutatói.',
-      book: 'Telefonos foglalás', online: 'Jegyek online', onlineText: 'A 2026. novemberi program az Entertix felületre irányít.', find: 'Hol vagyunk', more: 'Jegyek és árak', how: 'Kapcsolat és térkép',
+      lately: '2026 decemberére meghirdetve', all: 'A teljes 2026-os ősz', allShows: 'Mind a 20 előadás', newest: 'Legújabb bemutatók', others: 'További előadások',
+      book: 'Telefonos foglalás', online: 'Jegyek online', onlineText: 'A 2026. novemberi program az Entertix felületre irányít.', find: 'Hol vagyunk', more: 'Jegyek és foglalás', how: 'Kapcsolat és térkép',
       about: 'Az 1987-ben alapított TAM az egyetlen román nyelvű színház a Hargita-Kovászna régióban, és a régióban egyedüliként készít román nyelvű előadásokat gyerekeknek.', team: 'A csapat',
     },
   }[lang]
@@ -118,9 +118,9 @@ export async function Home({ lang }: P) {
           <div>
             <NoneAhead lang={lang} />
             <p className="more">
-              <Ext lang={lang} href={PROGRAMME_PDF.url}>
+              <a className="btn" href={PROGRAMME_PDF.url} rel="noopener">
                 {pdfLabel(lang)}
-              </Ext>
+              </a>
             </p>
           </div>
           <div>
@@ -133,8 +133,10 @@ export async function Home({ lang }: P) {
         </div>
       </Section>
       <Section title={t.shows} tint>
-        <p>{x.newest}</p>
-        <Cards lang={lang} shows={shows.slice(0, 8)} level={3} />
+        <h3>{x.newest}</h3>
+        <Cards lang={lang} shows={shows.slice(0, 4)} level={4} />
+        <h3 className="gap">{x.others}</h3>
+        <Cards lang={lang} shows={['mobila-si-durere', 'sakura-sandwich', 'la-ronde', 'richard-iii'].map((k) => shows.find((s) => s.slug === k)!)} level={4} />
         <p className="more">
           <a href={href(lang, 'shows')}>{x.allShows}</a>
           <a href={href(lang, 'archive')}>{t.archive}</a>
@@ -321,7 +323,7 @@ export async function ShowPage({ lang, show }: P & { show: Show }) {
   return (
     <div className="section">
       <article className="wrap show">
-        <div className="show-poster">
+        <div className="show-poster" data-plain={show.poster ? undefined : true}>
           <Poster show={show} lang={lang} sizes="(min-width: 768px) 420px, 90vw" eager />
           {show.poster && <p className="sr">{show.poster.alt}</p>}
         </div>

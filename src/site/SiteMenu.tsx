@@ -105,9 +105,10 @@ export function SiteMenu({
   )
   // A link to a #section counts only when no item, and not the header button, links to the
   // page itself, so /colectii marks "Colecții" and not the group that points at one part of it.
+  // The home page of a language (/en) needs an exact match: every page of it starts the same.
   const at = (l: MenuLink) => {
     const h = clean(l.href)
-    return !l.external && h !== '/' && (path === h || path.startsWith(h + '/'))
+    return !l.external && h !== '/' && (path === h || (!/^\/(en|hu)$/.test(h) && path.startsWith(h + '/')))
   }
   const all = (item: MenuItem) => [...links(item), ...(item.href ? [item as MenuLink] : [])]
   const page = (l: MenuLink) => at(l) && !l.href.includes('#')
