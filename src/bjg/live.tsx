@@ -54,7 +54,7 @@ export const OpenNow: React.FC<{ hours: SectionHours }> = ({ hours }) => {
     <div className="open-now">
       {s ? (
         <p>
-          <strong className={s.open ? 'is-open' : ''}>{s.label}</strong> {s.detail}
+          <strong className={s.open ? 'is-open' : ''}>{s.label}.</strong> {s.detail}
         </p>
       ) : null}
       <ul className="week">

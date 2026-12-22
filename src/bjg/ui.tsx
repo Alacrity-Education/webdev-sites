@@ -46,7 +46,8 @@ export const Rich: React.FC<{ text: string }> = ({ text }) => (
             {part.slice(2, -2)}
           </mark>
         )
-      return <React.Fragment key={i}>{part}</React.Fragment>
+      // A word joiner keeps ranges such as 8:00–14:00 on one line.
+      return <React.Fragment key={i}>{part.replace(/(\d–)(?=\d)/g, '$1\u2060')}</React.Fragment>
     })}
   </>
 )

@@ -41,12 +41,14 @@ Added by us: `/inscriere`, from the front page and the users' regulation (PDF, F
 
 - Hours on public holidays, step-free access and parking.
 - Calendar for 2027; list of subscriptions for 2025 and 2026.
-- Hours of some commune libraries and an institutional phone for each.
+- Hours of ten commune libraries and a phone for eleven libraries in the county. Where the library's page gives only a mobile number, the table points to that page and does not repeat it.
 - Full text of „Jurnal de literatură”.
 
 ## Which source was used
 
-- Hours 8:00–17:00 from the contact page; the 2025 regulation says 8:00–18:00.
+- Hours 8:00–17:00 from the contact page (updated in November 2026); the February 2025 regulation says 8:00–18:00.
+- Four sections at three addresses: both loan sections are at Str. Ștefan cel Mare nr. 14. Write „patru secții”, not „patru locuri”.
+- „Biblioteca vine la tine!” is offered in periods of extreme weather (2026 calendar), so say that wherever it is mentioned.
 - Loans: 3 volumes in the pages of the sections, 4 documents in total in the regulation. Both are shown.
 - Number of catalogue records: two different figures are published, so none is shown.
 - Author houses: four, from the 2026 calendar.
@@ -61,3 +63,4 @@ Added by us: `/inscriere`, from the front page and the users' regulation (PDF, F
 - A shape from the logo works as a CSS mask (`public/b.svg`) on the main photo.
 - A one-column CSS grid with a long heading needs `minmax(0, 1fr)`: at 320 px the front page was 34 px too wide without it.
 - Open-now was tested with a fixed clock on 22, 24 and 25 December and 8 January.
+- Time ranges such as 8:00–14:00 break after the dash on phones. `Rich` in `src/bjg/ui.tsx` adds a word joiner after the dash.
