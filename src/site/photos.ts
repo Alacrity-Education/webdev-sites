@@ -1,0 +1,27 @@
+/** Photos on https://www.mirfo.ro/, linked. The site names no place or client, so the texts say only what is visible. */
+export const photos = {
+  '0': 'Stație cu un ciur albastru pe o platformă înaltă și benzi transportoare',
+  '1': 'Model 3D al unei stații cu benzi transportoare și cinci grămezi de material',
+  '2': 'Stație cu ciururi, o bandă transportoare lungă și un spălător albastru',
+  '3': 'Două benzi transportoare care depun pietriș în grămezi înalte',
+  '4': 'Stație albastră de concasare; o autobasculantă roșie așteaptă deasupra buncărului de alimentare',
+  '5': 'Stație albastră cu ciururi, benzi transportoare și spălător',
+  '7': 'Spălător albastru cu inscripția S15-60ViE, cu spirala la vedere',
+  '8': 'Concasor conic albastru montat într-o stație, văzut de aproape',
+  '9': 'Stație albastră cu două benzi transportoare care depun material',
+  e0: 'Spălător verde cu inscripția S8-50ViE, lângă benzi transportoare',
+  e1: 'Motor vibrator albastru montat între doi pereți metalici, văzut de aproape',
+  e2: 'Spălător albastru cu spirală, văzut dintr-un capăt',
+  e3: 'Concasor conic albastru pe un suport metalic',
+  e4: 'Ecran al unui program de control pentru concasor, cu grafice și butoane',
+  e5: 'Concasor conic Svedala pe o platformă cu balustrade galbene',
+  e6: 'Utilaje albastre într-o curte, cel din față cu motor vibrator și arcuri',
+  e7: 'Bandă transportoare cu pietriș într-un tunel din tablă ondulată',
+  e8: 'Concasor cu impact Barmac pe un cadru metalic',
+  service: 'Bărbat în salopetă roșie și cască albă în fața unei stații de concasare',
+  schimb1: 'Bucșe, inele și alte piese de concasor',
+  schimb2: 'Bucșe și piese din metal galben',
+  uzura1: 'Conuri și plăci de uzură pentru concasoare',
+  uzura2: 'Conuri de uzură și o placă striată',
+}
+export type PhotoId = keyof typeof photos
