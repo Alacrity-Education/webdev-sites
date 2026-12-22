@@ -59,7 +59,7 @@ export const Related: React.FC<{ title: string; items: Action[] }> = ({ title, i
 export const Placeholder: React.FC<{ text: string }> = ({ text }) => (
   <div className="wrap placeholder-wrap">
     <p className="placeholder">
-      <strong>De completat:</strong> {text}
+      <strong>De completat:</strong> <Md>{text}</Md>
     </p>
   </div>
 )

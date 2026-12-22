@@ -64,7 +64,7 @@ p { text-wrap: pretty; }
 @media (max-width: 22rem) { .brand { font-size: 1.0625rem; } .brand img { width: 3.25rem; } .header-row { gap: .25rem; } }
 
 /* First screen: text and photo as the two halves of the shield */
-.hero { display: grid; background: var(--burgundy); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr); background: var(--burgundy); }
 .hero-image { width: 100%; height: clamp(16rem, 64vw, 26rem); object-fit: cover; }
 .hero .hero-text { padding: 2.25rem var(--gutter) 2.5rem; color: #fff; }
 .hero h1 { color: #fff; }
@@ -182,6 +182,7 @@ p { text-wrap: pretty; }
 .ask .actions { margin: 0; }
 
 .placeholder-wrap { padding-bottom: var(--space); }
+.placeholder-wrap + .band:not(.pale) { padding-top: 0; }
 .pale + .placeholder-wrap { padding-top: var(--space); }
 .placeholder { max-width: 60rem; padding: 1rem 1.25rem; border: 2px dashed var(--burgundy); }
 .placeholder strong { color: var(--burgundy); }

@@ -1,5 +1,5 @@
 import React from 'react'
-import { A } from '@/components/Md'
+import { A, Md } from '@/components/Md'
 import { Picture } from '@/components/Picture'
 import { getCompany } from '@/data/site'
 import type { Media } from '@/types'
@@ -55,7 +55,7 @@ export const Showroom = async ({ image, title, note, tone }: SectionProps & { im
                 ))}
                 <strong className="line">Sunați înainte de vizită.</strong>
                 <span className="line source">
-                  {c.hoursNote} (<A href={c.contactPage}>pagina de contact</A>)
+                  <Md>{c.hoursNote}</Md> (<A href={c.contactPage}>pagina de contact</A>)
                 </span>
               </dd>
             </div>
@@ -68,7 +68,7 @@ export const Showroom = async ({ image, title, note, tone }: SectionProps & { im
               Căutați adresa pe hartă
             </A>
           </p>
-          {note && <p className="source">{note}</p>}
+          {note && <p className="source"><Md>{note}</Md></p>}
         </div>
         <Picture className="split-image" media={image} sizes="(min-width: 56rem) 36rem, 100vw" />
       </div>

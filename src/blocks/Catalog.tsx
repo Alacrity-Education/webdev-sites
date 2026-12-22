@@ -1,5 +1,5 @@
 import React from 'react'
-import { A, Paragraphs } from '@/components/Md'
+import { A, Md, Paragraphs } from '@/components/Md'
 import { Photos } from '@/components/Photos'
 import { getCompany } from '@/data/site'
 import type { Action, Media } from '@/types'
@@ -34,7 +34,7 @@ export const Catalog = async ({ groups }: { groups: Group[] }) => {
                 {g.facts.map((f) => (
                   <div key={f.label}>
                     <dt>{f.label}</dt>
-                    <dd>{f.text}</dd>
+                    <dd><Md>{f.text}</Md></dd>
                   </div>
                 ))}
               </dl>
