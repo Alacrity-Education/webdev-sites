@@ -78,7 +78,7 @@ export default async function Home() {
           <Fact title="Adulți">35 de lei</Fact>
         </dl>
         <p>
-          Online, pe Eventim, sau la casieria teatrului, cu numerar, de luni până vineri între 9:00 și 14:00.{' '}
+          Prețuri publicate de teatru în ianuarie 2026. Biletele se cumpără online, pe Eventim, sau la casieria teatrului, cu numerar, de luni până vineri între 9:00 și 14:00.{' '}
           <a href="/bilete">Reduceri, gratuități și reguli</a>.
         </p>
         <p className="buttons">

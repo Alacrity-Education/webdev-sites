@@ -16,6 +16,8 @@ const rows = (events: Event[]) => {
     if (same) same.times.push(e.time)
     else out.push({ ...e, times: [e.time] })
   }
+  // Past dates come newest first, but the hours of one day still read from morning on.
+  for (const o of out) o.times.sort()
   return out
 }
 
