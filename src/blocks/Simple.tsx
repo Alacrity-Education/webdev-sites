@@ -37,8 +37,8 @@ export const Facts: React.FC<SectionProps & { items: Spec[]; source?: string }> 
 
 /** Short texts side by side. */
 export const Columns: React.FC<
-  SectionProps & { items: { title: string; text?: string; image?: Media }[]; actions?: Action[] }
-> = ({ items, actions, ...section }) => {
+  SectionProps & { items: { title: string; text?: string; image?: Media }[]; actions?: Action[]; source?: string }
+> = ({ items, actions, source, ...section }) => {
   const H = section.title ? 'h3' : 'h2'
   return (
     <Section {...section}>
@@ -55,6 +55,7 @@ export const Columns: React.FC<
           </li>
         ))}
       </ul>
+      {source && <p className="source">{joined(source)}</p>}
       <Buttons actions={actions} />
     </Section>
   )

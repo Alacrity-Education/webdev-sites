@@ -1,6 +1,15 @@
 # leal (LEAL A.E.G., Suceava)
 
-Official website: https://leal.ro/ (read 22 December 2026, Romanian only, no robots.txt, a plain copyright line in the footer).
+Official website: https://leal.ro/ (Romanian only, no robots.txt, a plain copyright line in the footer).
+
+Sources of the content:
+
+- Home page, read on 22 December 2026: phones, e-mail, the three trades and the main menu.
+- Product, about and contact pages of the three sections: read in the Internet Archive copies, mostly from 2017 and 2019. The texts themselves are dated January 2012, and the card download page 5 August 2013.
+- Photos: linked from the firm's own addresses, which open.
+
+The addresses (Str. Eroilor 66 and Str. Viitorului 2) stand only in the archived pages, so the site gives their date and asks visitors to phone first.
+
 A firm with two trades: doors, gates and automation, and tachographs. Three menu groups, each with its own section of the original website.
 The product texts date from January 2012 and the card download page from August 2013, so every product page asks visitors to phone first.
 
@@ -47,10 +56,12 @@ The three groups keep their original order and labels.
 - Air Top table: one column with a repeated heading is left out.
 - Legal texts about tachographs and speed limiters from 2005-2007 are left out, and so are the card download points in other cities.
 - The firm is a partner of Tachonan Service, which it presents as the authorised VDO partner. The site does not call LEAL itself authorised.
+- VDO axle weighing is named in the firm's list of products, without data. The site asks visitors to phone.
 - The map button searches for the address: no confirmed point is published.
 
 ## For the next site
 
+- When texts come from archived copies, write it here and put the date of publication on the page, addresses included.
 - Many product pictures are 130 to 300 px wide. The `products` block shows each at its own size beside its text and never enlarges it.
 - The photo on the first screen is cut at the slope of the long stroke in the logo; the logo mark is redrawn as a small SVG.
 - Technical drawings can hold facts missing from the text (minimum lintel heights, names of panel colours). Read them.
