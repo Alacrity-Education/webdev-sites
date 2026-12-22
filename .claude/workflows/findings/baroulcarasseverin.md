@@ -24,6 +24,7 @@ Sister of `baroulsatumare`: same structure, own colour, dropdown menu and pages.
 | SAJ: Regulament SAJ | `/inscriere-saj#regulament` |
 | SAJ: Înscriere în SAJ | `/inscriere-saj`, with the 2027 form; the 2019 notice is under old versions |
 | Contact | `/contact` |
+| Home page: "Acces avocați" sign-in form | not brought over: a static site has no accounts |
 | Home page: exams | `/examen`, new group "Anunțuri" |
 | Home page: decisions, regulations, anti-money-laundering texts, UNBR rules | `/documente` |
 | Home page: special curators | `/asistenta-judiciara#curatori` |
@@ -39,6 +40,11 @@ Sister of `baroulsatumare`: same structure, own colour, dropdown menu and pages.
 - 2027 exam sessions
 - insurance house: contact, legislation, procedures, forms
 - members of the discipline and auditors' commissions; history of the bar
+
+## Official pages that disagree
+
+- Insurance house members at the end of 2025: 96 in the financial report, 95 in the activity report. The page gives both.
+- Horațiu-Augustin Matuschka: member in the activity report, vice-president in the financial report. The page says so.
 
 ## For the next site
 

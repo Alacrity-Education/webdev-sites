@@ -54,7 +54,7 @@ export const LawyerList: React.FC<{ list: Lawyer[]; search?: boolean }> = ({ lis
                 <td>{l.town}</td>
                 {full && (
                   <td>
-                    <span className="only-phone">înscris în barou la </span>
+                    <span className="only-phone">Înscriere în barou: </span>
                     {l.since && date(l.since)}
                   </td>
                 )}

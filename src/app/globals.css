@@ -109,6 +109,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .tag { display: inline-block; padding: .125rem .625rem; border-radius: var(--radius); background: var(--brand); color: #fff; font: 600 1rem/1.5 var(--f-sans), Arial, sans-serif; white-space: nowrap; }
 .tag-past { background: #e4e9e6; color: #3d4944; }
 h2 .tag, h3 .tag, .files .tag { margin-left: .625rem; vertical-align: .125em; }
+@media (max-width: 47.99rem) { .news h3 .tag, .news h2 .tag { display: table; margin: .25rem 0; } }
 .duty-period { font-size: 1.5rem; }
 
 /* Registers */
