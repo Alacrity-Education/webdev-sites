@@ -27,7 +27,7 @@ Read on 22 December 2026: 13 pages, no `robots.txt` (404), no terms page. Footer
 - The pages carry no date. Every page here ends with its sources, the reading date and a request to check by phone. The pallet capacity (10.000 a month) has its own note.
 - Three years, all kept: founded 1992, active from 2001, cardboard packaging from 2003.
 - The crates are cardboard, not wood.
-- Left out: comparisons with other producers' prices, the statement about the European Union (no source), the header collage (its left half shows another company's boxes).
+- Left out: comparisons with other producers' prices, the statement about the European Union (no source), the header collage.
 - No map link: OpenStreetMap has two streets with this name in Bacău and no number 18 on either.
 - Dimensions of the crates are not published; the page says so.
 - The logo is redrawn from the 121 px original: strokes as curves, lettering traced.
