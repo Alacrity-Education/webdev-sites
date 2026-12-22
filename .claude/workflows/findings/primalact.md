@@ -27,7 +27,7 @@ translated from the Romanian one. The contact form is linked, not copied.
 - Opening hours of the shops, and whether both are open.
 - Prices, minimum order, delivery areas.
 - Photos of iaurt, sana, chefir and lapte bătut.
-- Energy value of the 25% sour cream; the nutrition values of the other products, to check against today's labels.
+- Energy value of the 25% sour cream; the type of milk in the ingredients of the 3.5% milk; the nutrition values of the other products, to check against today's labels.
 - Which address is the registered office and which the factory; registration number.
 - Whether the factory extension is finished, and today's capacity.
 - Jobs open now; today's list of clients.
@@ -55,3 +55,4 @@ translated from the Romanian one. The contact form is linked, not copied.
 - Rosario, like Alegreya Sans, has only old-style figures and no `lnum` in the Google file. Ysabeau Office has lining
   figures, ș and ț.
 - A photo that bleeds past the text column must not bleed further than the page margin: 3rem overflowed at 1024 px.
+- Look at the footer between 960 and 1200 px: with 16 products in one group its columns became one word wide.

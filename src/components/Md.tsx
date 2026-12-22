@@ -12,7 +12,7 @@ export const joined = (s: string) =>
   s
     .replace(/vis-a-vis/g, 'vis-⁠a-⁠vis')
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-⁠')
-    .replace(/(\d) (?=(?:ianuarie|decembrie|December|g|kg|l|kcal|kJ|mp|%)(?![\p{L}\d]))/gu, '$1 ')
+    .replace(/(\d) (?=(?:ianuarie|decembrie|December|g|kg|l|litru|litre|kcal|kJ|mp|%)(?![\p{L}\d]))/gu, '$1 ')
     .replace(/((?:nr\.|str\.|Str\.)) (?=[\p{L}\d])/gu, '$1 ')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
