@@ -1,0 +1,224 @@
+{
+  "id": 3,
+  "slug": "hotel-montana",
+  "title": "Hotel Montana",
+  "_status": "published",
+  "meta": {
+    "title": "Hotel Montana",
+    "description": "Hotel Montana din Sărata Monteoru: trei tipuri de camere duble, tarife 2026, servicii, pizzeria Rigoletto și Diva’s Caffe. Telefon 0238 751 060.",
+    "image": null
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Hotel Montana",
+      "lead": "Hotel de 2 stele, deschis tot anul, cu camere duble de 14–18 m². La parter are cafeneaua Diva’s Caffe și pizzeria Rigoletto.",
+      "image": {
+        "$ref": "media/201"
+      },
+      "unit": "montana",
+      "jump": [
+        {
+          "label": "Camere",
+          "href": "#camere"
+        },
+        {
+          "label": "Tarife",
+          "href": "#tarife"
+        },
+        {
+          "label": "Servicii",
+          "href": "#servicii"
+        },
+        {
+          "label": "Imagini",
+          "href": "#imagini"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "id": "camere",
+      "heading": "Camere",
+      "items": [
+        {
+          "title": "Dublă Deluxe cu pat matrimonial",
+          "image": {
+            "$ref": "media/221"
+          },
+          "body": [
+            "Aproximativ 18 m². Mobilier din esențe exotice, televizor, cablu, telefon și baie proprie."
+          ]
+        },
+        {
+          "title": "Dublă cu pat matrimonial",
+          "image": {
+            "$ref": "media/222"
+          },
+          "body": [
+            "Aproximativ 14 m². Mobilier modern, televizor, cablu, telefon, baie proprie și balcon."
+          ]
+        },
+        {
+          "title": "Dublă cu 2 paturi",
+          "image": {
+            "$ref": "media/223"
+          },
+          "body": [
+            "Aproximativ 14 m². Mobilier modern, televizor, cablu, telefon și baie proprie."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "id": "tarife",
+      "tint": true,
+      "heading": "Tarife 2026",
+      "lead": "Lei pe cameră și noapte, cu TVA și mic dejun incluse. Ultima perioadă publicată s-a încheiat pe 5 decembrie 2026: cereți tariful actual la 0238 751 060.",
+      "tables": [
+        {
+          "columns": [
+            "Perioada",
+            "Dublă Deluxe matrimonială",
+            "Dublă matrimonială",
+            "Dublă cu 2 paturi"
+          ],
+          "rows": [
+            [
+              [
+                "1 ianuarie – 5 septembrie"
+              ],
+              [
+                "1 persoană: 280 lei",
+                "2 persoane: **320 lei**"
+              ],
+              [
+                "1 persoană: 260 lei",
+                "2 persoane: **300 lei**"
+              ],
+              [
+                "1 persoană: 240 lei",
+                "2 persoane: **280 lei**"
+              ]
+            ],
+            [
+              [
+                "6 septembrie – 5 decembrie"
+              ],
+              [
+                "1 persoană: 260 lei",
+                "2 persoane: **300 lei**"
+              ],
+              [
+                "1 persoană: 240 lei",
+                "2 persoane: **280 lei**"
+              ],
+              [
+                "1 persoană: 240 lei",
+                "2 persoane: **260 lei**"
+              ]
+            ]
+          ]
+        }
+      ],
+      "note": [
+        "Prânz și cină din meniul zilei: 85 lei pe zi. Pensiune completă: 120 lei pe zi.",
+        "Copiii de 0–8 ani pot sta gratuit în camera părinților.",
+        "Se adaugă taxa pentru promovarea turismului în comuna Merei: 1,50 lei de persoană pe zi, cel mult 5 zile (HCL Merei nr. 51 / 13.07.2023).",
+        "Internet wireless gratuit în recepție și în restaurantul Aquarius; parcare gratuită în curte, supravegheată video.",
+        "Discounturi disponibile pentru cazări pe termen lung, rezervări de grupuri și carduri de fidelitate."
+      ],
+      "missing": "tarifele pentru 2027."
+    },
+    {
+      "blockType": "prose",
+      "id": "servicii",
+      "heading": "Servicii oferite",
+      "image": {
+        "$ref": "media/212"
+      },
+      "caption": "Restaurantul Rigoletto",
+      "body": [
+        [
+          "Internet wireless fără costuri suplimentare (întrebați la recepție dacă ajunge și în camera dumneavoastră)",
+          "Restaurant cu specific italian, cu pizza la cuptor pe lemne",
+          "Cafe-bar: Diva’s Caffe, 30 de locuri, potrivit și pentru aniversări",
+          "Uși și ferestre izolate fonic",
+          "Încălzire centrală",
+          "Televizor color și televiziune prin cablu",
+          "Serviciu de trezire",
+          "Recepție 24 de ore",
+          "Room service",
+          "Parcare gratuită cu supraveghere video și serviciu de pază",
+          "Seif la recepție",
+          "Spațiu de depozitare a bagajelor",
+          "Paturi pliante",
+          "Serviciu de informare turistică",
+          "Plata prin card",
+          "Articole sanitare și de strictă necesitate",
+          "Suveniruri și cărți poștale",
+          "Facilități pentru persoanele cu handicap",
+          "Loc de joacă pentru copii, împrejmuit, cu acces gratuit"
+        ]
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "imagini",
+      "tint": true,
+      "heading": "Imagini",
+      "images": [
+        {
+          "$ref": "media/201"
+        },
+        {
+          "$ref": "media/207"
+        },
+        {
+          "$ref": "media/205"
+        },
+        {
+          "$ref": "media/211"
+        },
+        {
+          "$ref": "media/214"
+        },
+        {
+          "$ref": "media/212"
+        },
+        {
+          "$ref": "media/206"
+        },
+        {
+          "$ref": "media/210"
+        },
+        {
+          "$ref": "media/202"
+        },
+        {
+          "$ref": "media/215"
+        },
+        {
+          "$ref": "media/208"
+        },
+        {
+          "$ref": "media/204"
+        },
+        {
+          "$ref": "media/209"
+        },
+        {
+          "$ref": "media/213"
+        },
+        {
+          "$ref": "media/203"
+        }
+      ]
+    },
+    {
+      "blockType": "source",
+      "text": "Sursa: [Hotel Montana](https://monteoruspa.ro/hotel_montana.html), [Tarife](https://monteoruspa.ro/hotel_montana/tarife.html), [Servicii oferite](https://monteoruspa.ro/hotel_montana/servicii_oferite.html), consultate la 22 decembrie 2026."
+    }
+  ]
+}

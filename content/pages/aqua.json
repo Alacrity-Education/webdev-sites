@@ -1,0 +1,165 @@
+{
+  "id": 5,
+  "slug": "aqua",
+  "title": "AquA relax & spa",
+  "_status": "published",
+  "meta": {
+    "title": "AquA relax & spa",
+    "description": "Baza de tratament AquA relax & spa din Sărata Monteoru: bazine cu apă sărată, fizioterapie, masaj, program și telefon pentru programări.",
+    "image": null
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "AquA relax & spa",
+      "lead": "Baza de tratament a stațiunii, deschisă tot anul. Terapia pornește de la apa sărată extrasă prin forajele proprii.",
+      "image": {
+        "$ref": "media/102"
+      },
+      "unit": "aqua",
+      "jump": [
+        {
+          "label": "Program",
+          "href": "#program"
+        },
+        {
+          "label": "Tratamente",
+          "href": "/aqua/tratamente"
+        },
+        {
+          "label": "Tarife",
+          "href": "/aqua/tarife"
+        },
+        {
+          "label": "Imagini",
+          "href": "#imagini"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "id": "program",
+      "heading": "Program",
+      "lead": "Program publicat fără dată. Sunați la 0238 755 306 înainte de a veni, mai ales de sărbători.",
+      "tables": [
+        {
+          "columns": [
+            "Ziua",
+            "Orar"
+          ],
+          "rows": [
+            [
+              "Luni–vineri",
+              "08:30–20:30"
+            ],
+            [
+              "Sâmbătă",
+              "08:30–16:30"
+            ]
+          ]
+        }
+      ],
+      "missing": "programul de duminică și de sărbători."
+    },
+    {
+      "blockType": "rows",
+      "tint": true,
+      "heading": "Ce găsiți în centru",
+      "items": [
+        {
+          "title": "Sala bazinelor",
+          "body": [
+            "Piscine cu apă sărată placate cu microceramică de sticlă, separate pentru femei și bărbați, cu încălzire în pardoseală și fotolii de relaxare."
+          ]
+        },
+        {
+          "title": "Cabinete",
+          "body": [
+            "Cabinete de proceduri, cabinet de consultații și sală de masaj. Vedeți [tratamentele](/aqua/tratamente) și [aparatura](/aqua/dotari)."
+          ]
+        },
+        {
+          "title": "Sala de kinetoterapie",
+          "body": [
+            "La etajul superior, alături de alte cabinete de proceduri și de o zonă de relaxare."
+          ]
+        },
+        {
+          "title": "Acces din hotel",
+          "body": [
+            "Zona de relaxare are acces direct din [Hotel Monteoru](/hotel-monteoru)."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "heading": "Pentru pacienți",
+      "items": [
+        {
+          "title": "Indicații și contraindicații",
+          "href": "/aqua/indicatii",
+          "body": [
+            "Afecțiunile pentru care stațiunea recomandă cura balneară."
+          ]
+        },
+        {
+          "title": "Tarife tratamente",
+          "href": "/aqua/tarife",
+          "body": [
+            "Pachete și proceduri individuale, lista din 16.02.2025."
+          ]
+        },
+        {
+          "title": "Echipa medicală",
+          "href": "/aqua/echipa-medicala",
+          "body": [
+            "Kinetoterapeut, asistenți medicali și maseur, conduși de un medic specialist."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "imagini",
+      "tint": true,
+      "heading": "Imagini",
+      "images": [
+        {
+          "$ref": "media/101"
+        },
+        {
+          "$ref": "media/102"
+        },
+        {
+          "$ref": "media/111"
+        },
+        {
+          "$ref": "media/103"
+        },
+        {
+          "$ref": "media/107"
+        },
+        {
+          "$ref": "media/109"
+        },
+        {
+          "$ref": "media/110"
+        },
+        {
+          "$ref": "media/104"
+        },
+        {
+          "$ref": "media/112"
+        },
+        {
+          "$ref": "media/115"
+        }
+      ]
+    },
+    {
+      "blockType": "source",
+      "text": "Sursa: [AquA relax & spa](https://monteoruspa.ro/aqua_spa.html), consultată la 22 decembrie 2026."
+    }
+  ]
+}
