@@ -93,6 +93,7 @@ async function UnitCards() {
               <Card key={u.slug} title={u.name} href={`/sectii/${u.slug}`} text={u.summary} image={u.image}>
                 <p className="card-facts">
                   <span>{keep(u.address)}</span>
+                  {u.addressCheck && <small>{keep(u.addressCheck)}</small>}
                   <Hours unit={u} />
                   {u.phone && <Tel n={u.phone} />}
                 </p>
@@ -138,6 +139,7 @@ async function UnitTable({ contact }: { contact?: boolean }) {
             </td>
             <td>
               {keep(u.address)} <A href={mapHref(u.map)}>Hartă</A>
+              {u.addressCheck && <small className="block-link">{keep(u.addressCheck)}</small>}
             </td>
             <td>
               {u.phone ? <Tel n={u.phone} /> : <Inline text={u.phoneNote!} />}

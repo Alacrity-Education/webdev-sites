@@ -57,6 +57,7 @@ export default async function UnitPage({ params }: Args) {
             <dd>
               {keep(u.address)} <A href={mapHref(u.map)}>Hartă</A>
               {u.addressNote && <small>{keep(u.addressNote)}</small>}
+              {u.addressCheck && <small>{keep(u.addressCheck)}</small>}
             </dd>
           </div>
           <div>

@@ -47,3 +47,9 @@ Left out: `/ciorna-automata`, a stray draft with only the relocation notice.
 - The building drawing (`public/cladire.svg`) was traced with potrace from the cover of Acta Moldaviae Septentrionalis XIII, where it is three times larger than in the logo. It is used as a CSS mask, so one file serves the logo, the footer and empty cards.
 - Seven menu items plus a button do not fit a 1024 px bar in Romanian: the menu becomes a list below 1280 px.
 - Alegreya Sans has ș and ț, but old-style figures by default: set `font-variant-numeric: lining-nums`.
+
+## Fixes after the independent check, 22 December 2026
+
+- `addressCheck` in `content/units/` is shown beside the address on the cards, in both tables and on the unit's page.
+- Galeriile de Artă: nr. 13 in the contest rules of May 2026 and in the exhibition rules of October 2026 (docx, art. 3), nr. 12 on the Secții and Contact pages, nr. 3 in the ROF of July 2024.
+- Also marked: Casa Memorială „Nicolae Iorga” (14 on the site, 12 in the ROF) and Săveni (10 on the site, 40 in the ROF).

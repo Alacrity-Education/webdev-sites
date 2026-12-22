@@ -25,6 +25,8 @@ export type Unit = {
   town: string
   address: string
   addressNote?: string
+  /** Shown beside the address everywhere, when official sources disagree about it. */
+  addressCheck?: string
   map: string
   /** Null when the museum publishes no visiting hours for it. */
   hours: Hours | null
