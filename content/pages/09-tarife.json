@@ -1,0 +1,59 @@
+{
+  "id": 9,
+  "slug": "tarife",
+  "title": "Tarife",
+  "_status": "published",
+  "meta": {
+    "title": "Tarife",
+    "description": "Tarifele serviciilor Camerei Notarilor Publici Suceava, cu TVA, și datele pentru plata prin bancă."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Tarife",
+      "lead": "Tarifele serviciilor Camerei includ TVA. Informațiile cerute se eliberează numai după plată.",
+      "parent": {
+        "label": "Date generale",
+        "href": "/date-generale"
+      }
+    },
+    {
+      "blockType": "fees",
+      "heading": "Serviciile Camerei",
+      "services": [
+        "apostila",
+        "succesiuni",
+        "arhiva",
+        "relatii"
+      ],
+      "source": "Tarife citite la 22 decembrie 2026 pe paginile serviciilor: [apostilă]({{services.apostila.source}}), [succesiuni]({{services.succesiuni.source}}), [arhivă]({{services.arhiva.source}}), [relații cu publicul]({{services.relatii.source}})."
+    },
+    {
+      "blockType": "payment",
+      "id": "plata",
+      "tint": true,
+      "heading": "Cum plătiți",
+      "lead": "În numerar, la casierie, sau prin bancă, în contul Camerei.",
+      "source": "Sursa: [pagina de contact a Camerei]({{site}}/contacte/sediu_sv.html), citită la 22 decembrie 2026."
+    },
+    {
+      "blockType": "prose",
+      "id": "onorarii",
+      "heading": "Onorariile notarilor",
+      "body": [
+        "Onorariile pentru actele făcute la notar nu sunt tarife ale Camerei. Uniunea Națională a Notarilor Publici le explică pe o pagină separată."
+      ],
+      "missing": "normele în vigoare. Camera publică numai textul apărut în Monitorul Oficial nr. 133 din 22 februarie 2011.",
+      "links": [
+        {
+          "label": "Taxe și onorarii, pagina Uniunii",
+          "href": "{{union}}/taxe-si-onorarii/"
+        },
+        {
+          "label": "Textul din 2011 (PDF, 4,5 MB)",
+          "href": "{{site}}/legislatie/legis_cadru/OMJ%20tarife/OMJ%20Norme%20privind%20tarifele%20onorarii%20notari.pdf"
+        }
+      ]
+    }
+  ]
+}

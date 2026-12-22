@@ -1,0 +1,70 @@
+{
+  "id": 7,
+  "slug": "relatii-cu-publicul",
+  "title": "Relații cu publicul",
+  "_status": "published",
+  "meta": {
+    "title": "Relații cu publicul",
+    "description": "Serviciul Relații cu publicul al Camerei Notarilor Publici Suceava: istoricul unei proprietăți, rapoarte de evaluare, tarife."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Relații cu publicul",
+      "lead": "Istoricul unei proprietăți, extrase din rapoartele de evaluare, imagini din arhivă.",
+      "parent": {
+        "label": "Date generale",
+        "href": "/date-generale"
+      }
+    },
+    {
+      "blockType": "rows",
+      "heading": "Program și contact",
+      "items": [
+        {
+          "title": "Program",
+          "body": [
+            "{{hours.sentence}}"
+          ]
+        },
+        {
+          "title": "Sediu",
+          "body": [
+            "{{offices.0.address.0}}, {{offices.0.address.1}}",
+            "Telefon {{offices.0.phone}}, e-mail [{{offices.0.email}}](mailto:{{offices.0.email}})"
+          ]
+        }
+      ],
+      "source": "Sursa: [Serviciul Relații cu clienții]({{site}}/date_gen/secretariat.html), citită la 22 decembrie 2026."
+    },
+    {
+      "blockType": "fees",
+      "tint": true,
+      "heading": "Tarife",
+      "services": [
+        "relatii"
+      ],
+      "links": [
+        {
+          "label": "Date pentru plată",
+          "href": "/tarife#plata"
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "heading": "Cereri",
+      "groups": [
+        {
+          "items": [
+            {
+              "label": "Informații și extrase din rapoartele de evaluare ale imobilelor (PDF)",
+              "href": "{{site}}/date_gen/cerere%20val%20expertiza%20cnpsv.pdf"
+            }
+          ]
+        }
+      ],
+      "missing": "modelele de cerere pentru celelalte trei servicii din tabel."
+    }
+  ]
+}

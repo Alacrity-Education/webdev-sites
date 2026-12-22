@@ -1,0 +1,125 @@
+{
+  "id": 5,
+  "slug": "apostila",
+  "title": "Apostilă și supralegalizare",
+  "_status": "published",
+  "meta": {
+    "title": "Apostilă și supralegalizare",
+    "description": "Apostila și supralegalizarea actelor notariale la Suceava și Botoșani: program, tarife, acte necesare și cereri."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Apostilă și supralegalizare",
+      "lead": "Pentru acte notariale care vor fi folosite în străinătate. La Suceava și la Botoșani.",
+      "parent": {
+        "label": "Date generale",
+        "href": "/date-generale"
+      }
+    },
+    {
+      "blockType": "rows",
+      "heading": "Program și sedii",
+      "items": [
+        {
+          "title": "Program",
+          "body": [
+            "Depunerea cererilor: **{{services.apostila.receive}}**.",
+            "Ridicarea actelor: **{{services.apostila.release}}**, a doua zi după depunere."
+          ]
+        },
+        {
+          "title": "Suceava",
+          "meta": "județul Suceava",
+          "body": [
+            "{{offices.0.address.0}}, telefon {{offices.0.phone}} sau {{offices.0.phone2}}"
+          ]
+        },
+        {
+          "title": "Botoșani",
+          "meta": "județul Botoșani",
+          "body": [
+            "{{offices.1.address.0}}, telefon {{offices.1.phone}}"
+          ]
+        }
+      ],
+      "source": "Sursa: [Birou Apostilă și Supralegalizare]({{site}}/date_gen/apostila.html), citită la 22 decembrie 2026."
+    },
+    {
+      "blockType": "fees",
+      "tint": true,
+      "heading": "Tarife",
+      "services": [
+        "apostila"
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "acte",
+      "heading": "Acte necesare",
+      "body": [
+        [
+          "Cererea tip, completată.",
+          "Copia actului de identitate al titularului sau al persoanei care aduce actul.",
+          "Actul notarial: original, copie legalizată sau traducere legalizată, în numărul de exemplare dorit.",
+          "Dovada plății tarifului."
+        ],
+        {
+          "h": "Pentru copii și traduceri legalizate"
+        },
+        [
+          "Actul original trebuie să fie deja apostilat sau supralegalizat de instituțiile competente.",
+          "La traducere se atașează și copia actului original.",
+          "Fiecare pagină a traducerii poartă ștampila și semnătura traducătorului.",
+          "Pentru traducerile din română într-o limbă străină nu se acceptă parafa și semnătura notarului stagiar."
+        ],
+        {
+          "h": "Dacă depune altcineva"
+        },
+        [
+          "Prin mandatar: procura notarială sau împuternicirea avocațială, în original.",
+          "Pentru o persoană juridică: delegația sau actul care dovedește calitatea de reprezentant.",
+          "Soțul, soția sau rudele până la gradul II: acte de stare civilă."
+        ]
+      ],
+      "source": "Surse: [informațiile despre procedură]({{site}}/date_gen/apostila/Informatii%20procedura%20apostilare%20supralegalizare.pdf) și [cererea de apostilare]({{site}}/date_gen/apostila/Cerere%20tip%20apostilare.pdf)."
+    },
+    {
+      "blockType": "prose",
+      "id": "supralegalizare",
+      "tint": true,
+      "heading": "După supralegalizare",
+      "body": [
+        "După Cameră, actul supralegalizat trebuie dus la Ministerul Afacerilor Externe, apoi la misiunea diplomatică sau oficiul consular din România al statului în care va fi folosit."
+      ],
+      "source": "Sursa: [cererea de supralegalizare]({{site}}/date_gen/apostila/Cerere%20tip%20supralegalizare.pdf)."
+    },
+    {
+      "blockType": "docs",
+      "heading": "Cereri și informații",
+      "groups": [
+        {
+          "items": [
+            {
+              "label": "Cerere de apostilare (PDF)",
+              "href": "{{site}}/date_gen/apostila/Cerere%20tip%20apostilare.pdf"
+            },
+            {
+              "label": "Cerere de supralegalizare (PDF)",
+              "href": "{{site}}/date_gen/apostila/Cerere%20tip%20supralegalizare.pdf"
+            },
+            {
+              "label": "Informații despre procedură (PDF)",
+              "href": "{{site}}/date_gen/apostila/Informatii%20procedura%20apostilare%20supralegalizare.pdf"
+            },
+            {
+              "label": "Lista statelor pentru apostilă și supralegalizare, actualizată la 14 martie 2017 (PDF)",
+              "href": "{{site}}/date_gen/apostila/Lista%20state%20supralegalizare%20si%20apostilare.pdf"
+            }
+          ]
+        }
+      ],
+      "missing": "o listă a statelor mai nouă decât cea din 2017."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": 12,
+  "slug": "informatii-publice",
+  "title": "Informații de interes public",
+  "_status": "published",
+  "meta": {
+    "title": "Informații de interes public",
+    "description": "Audiențele președintelui, Ziua porților deschise, protecția datelor și alte informații publicate de Camera Notarilor Publici Suceava."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Informații de interes public",
+      "lead": "Audiențe, Ziua porților deschise, protecția datelor.",
+      "parent": {
+        "label": "Date generale",
+        "href": "/date-generale"
+      }
+    },
+    {
+      "blockType": "prose",
+      "id": "audiente",
+      "heading": "Audiențe",
+      "body": [
+        "Președintele Camerei primește publicul **{{audiences}}**, la sediul din Suceava, {{offices.0.address.0}}.",
+        "Programarea este obligatorie, prin cerere scrisă depusă la secretariat."
+      ],
+      "source": "Sursa: [Alte informații de interes public]({{site}}/date_gen/public.html), citită la 22 decembrie 2026."
+    },
+    {
+      "blockType": "docs",
+      "id": "porti",
+      "tint": true,
+      "heading": "Ziua porților deschise",
+      "lead": "Consultații notariale gratuite. Ultima ediție publicată: 25 octombrie 2023, între orele 9 și 13, la sediile din Suceava și Botoșani.",
+      "groups": [
+        {
+          "items": [
+            {
+              "label": "Comunicat 2023 (PDF)",
+              "href": "{{site}}/date_gen/porti/COMUNICAT%20DE%20PRESA%20Ziua%20Portilor%20Deschise%202023.pdf"
+            },
+            {
+              "label": "Comunicat 2022 (PDF)",
+              "href": "{{site}}/date_gen/porti/Comunicat%20Presa%20Ziua%20Portilor%20Deschise%202022.pdf"
+            },
+            {
+              "label": "Anunț 2021 (PDF)",
+              "href": "{{site}}/date_gen/porti/Comunicat%20Ziua%20Portilor%20Deschise%202021.pdf"
+            },
+            {
+              "label": "Toate edițiile",
+              "href": "{{site}}/date_gen/porti.html"
+            }
+          ]
+        }
+      ],
+      "missing": "edițiile de după 2023."
+    },
+    {
+      "blockType": "rows",
+      "heading": "Alte informații",
+      "items": [
+        {
+          "title": "Protecția datelor personale",
+          "body": [
+            "Nota de informare a Camerei despre datele personale."
+          ],
+          "links": [
+            {
+              "label": "Nota de informare",
+              "href": "{{site}}/legislatie/termeni.htm"
+            }
+          ]
+        },
+        {
+          "title": "Procese civile transfrontaliere",
+          "body": [
+            "Rețeaua judiciară europeană în materie civilă și comercială are un site cu informații și puncte de contact din statele membre."
+          ],
+          "links": [
+            {
+              "label": "Site-ul rețelei",
+              "href": "https://e-justice.europa.eu/ejncivil"
+            }
+          ]
+        },
+        {
+          "title": "Anunțuri mai vechi",
+          "body": [
+            "Cursurile Institutului Notarial Român din 2019 și alte anunțuri mai vechi au rămas pe site-ul Camerei."
+          ],
+          "links": [
+            {
+              "label": "Pagina cu anunțuri",
+              "href": "{{site}}/date_gen/public.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

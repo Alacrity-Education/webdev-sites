@@ -1,0 +1,1026 @@
+{
+  "id": 3,
+  "_about": "Toate datele Camerei stau în acest fișier: denumire, sedii, program, tarife, conducere, concedii, birouri. Paginile le citesc prin blocuri sau prin {{cale.catre.valoare}}. Harta este în map.json.",
+  "read": "2026-12-22",
+  "name": "Camera Notarilor Publici Suceava",
+  "shortName": "CNP Suceava",
+  "counties": [
+    "Suceava",
+    "Botoșani"
+  ],
+  "official": "https://www.cnpsv.ro/",
+  "site": "https://www.cnpsv.ro",
+  "register": "https://uniuneanotarilor.ro/cauta-notar/",
+  "union": "https://uniuneanotarilor.ro",
+  "motto": "Să trăiești cinstit, să nu vatămi pe nimeni, să dai fiecăruia ceea ce i se cuvine.",
+  "notaryCount": {
+    "value": 81,
+    "year": 2026,
+    "source": "https://www.cnpsv.ro/contacte/sediu_sv.html"
+  },
+  "offices": [
+    {
+      "title": "Sediul principal, Suceava",
+      "town": "Suceava",
+      "address": [
+        "Str. Curtea Domnească nr. 6",
+        "720004 Suceava, jud. Suceava"
+      ],
+      "phone": "0330 803 876",
+      "phone2": "0749 237 252",
+      "phone2Label": "Apostilă, al doilea telefon",
+      "fax": "0330 803 231",
+      "email": "office@cnpsv.ro",
+      "county": "Suceava",
+      "services": "Secretariat, evidența succesiunilor, apostilă și supralegalizare, arhivă",
+      "courts": "Suceava, Fălticeni, Gura Humorului, Câmpulung Moldovenesc, Vatra Dornei, Rădăuți",
+      "map": "https://www.openstreetmap.org/search?query=Strada%20Curtea%20Domneasc%C4%83%206%2C%20Suceava"
+    },
+    {
+      "title": "Sediul secundar, Botoșani",
+      "town": "Botoșani",
+      "address": [
+        "Str. Victoriei nr. 4, parter",
+        "Botoșani, jud. Botoșani"
+      ],
+      "phone": "0331 404 520",
+      "fax": "0331 404 521",
+      "email": "office@cnpsv.ro",
+      "county": "Botoșani",
+      "services": "Apostilă și supralegalizare, arhivă",
+      "courts": "Botoșani, Dorohoi, Săveni, Darabani",
+      "map": "https://www.openstreetmap.org/search?query=Strada%20Victoriei%204%2C%20Boto%C8%99ani"
+    }
+  ],
+  "hours": {
+    "sentence": "De luni până vineri, între orele 8 și 16.",
+    "text": "luni–vineri, 8–16",
+    "open": {
+      "week": [
+        [
+          "08:00",
+          "16:00"
+        ],
+        [
+          "08:00",
+          "16:00"
+        ],
+        [
+          "08:00",
+          "16:00"
+        ],
+        [
+          "08:00",
+          "16:00"
+        ],
+        [
+          "08:00",
+          "16:00"
+        ],
+        null,
+        null
+      ],
+      "special": {
+        "periods": []
+      },
+      "holidays": "ask"
+    }
+  },
+  "services": {
+    "apostila": {
+      "name": "Apostilă și supralegalizare",
+      "receive": "luni–vineri, 9–11",
+      "release": "luni–vineri, 13–15",
+      "source": "https://www.cnpsv.ro/date_gen/apostila.html",
+      "fees": [
+        {
+          "operation": "Apostilarea sau supralegalizarea unui document",
+          "fee": "60,5 lei"
+        },
+        {
+          "operation": "Apostilarea sau supralegalizarea unui document, în regim de urgență",
+          "fee": "90 lei"
+        }
+      ]
+    },
+    "arhiva": {
+      "name": "Arhivă",
+      "source": "https://www.cnpsv.ro/date_gen/arhiva.html",
+      "fees": [
+        {
+          "operation": "Copie certificată a unui act notarial, dacă cererea are toate datele de identificare",
+          "fee": "86 lei"
+        },
+        {
+          "operation": "Copie certificată a actului notarial, însoțită de documentele care au stat la baza lui",
+          "fee": "242 lei / exemplar"
+        },
+        {
+          "operation": "Informații scrise din arhivă, dacă cererea are toate datele de identificare",
+          "fee": "74 lei / răspuns"
+        },
+        {
+          "operation": "Informații scrise din arhivă, dacă cererea are doar o parte din date (cercetarea opiselor și registrelor)",
+          "fee": "74 lei + 13 lei / an / notariat de stat"
+        }
+      ]
+    },
+    "relatii": {
+      "name": "Relații cu publicul",
+      "source": "https://www.cnpsv.ro/date_gen/secretariat.html",
+      "fees": [
+        {
+          "operation": "Salvarea pe CD a imaginilor digitale ale documentelor din arhivă",
+          "fee": "40 lei / document"
+        },
+        {
+          "operation": "Certificat cu istoricul unei proprietăți, după documentele păstrate de Cameră",
+          "fee": "605 lei"
+        },
+        {
+          "operation": "Informații și extrase din rapoartele de evaluare ale imobilelor",
+          "fee": "76 lei"
+        },
+        {
+          "operation": "Informații despre documente care nu se află în păstrarea Camerei",
+          "fee": "61 lei"
+        }
+      ]
+    },
+    "succesiuni": {
+      "name": "Evidența succesiunilor",
+      "source": "https://www.cnpsv.ro/date_gen/succesiuni.html",
+      "fees": [
+        {
+          "operation": "Informații scrise despre dezbaterea unei succesiuni (verificarea unui defunct)",
+          "fee": "74 lei"
+        },
+        {
+          "operation": "Mențiuni în evidența procedurilor succesorale (cereri de anunțare, notarea dezbaterii în instanță etc.)",
+          "fee": "182 lei"
+        },
+        {
+          "operation": "Radierea unui debit înscris în registrul de evidență",
+          "fee": "60,5 lei"
+        },
+        {
+          "operation": "Anexa 24: sesizarea pentru deschiderea procedurii succesorale",
+          "fee": "21 lei"
+        }
+      ]
+    }
+  },
+  "payment": {
+    "holder": "Camera Notarilor Publici Suceava",
+    "iban": "RO28 BTRL RONC RT04 0290 6501",
+    "bank": "Banca Transilvania, Sucursala Suceava",
+    "fiscalCode": "RO7948490",
+    "source": "https://www.cnpsv.ro/contacte/sediu_sv.html"
+  },
+  "council": [
+    {
+      "name": "Ilie Valeriana",
+      "role": "Președinte",
+      "court": "Suceava"
+    },
+    {
+      "name": "Puscasu Gabriel Tiberiu",
+      "role": "Vicepreședinte",
+      "court": "Botoșani"
+    },
+    {
+      "name": "Pricop Dorin Emanoil",
+      "role": "Membru",
+      "court": "Darabani"
+    },
+    {
+      "name": "Rotaru Raul Gabriel",
+      "role": "Membru",
+      "court": "Vatra Dornei"
+    },
+    {
+      "name": "Amarie I. Ioan",
+      "role": "Membru",
+      "court": "Dorohoi"
+    },
+    {
+      "name": "Marian Viorica",
+      "role": "Membru",
+      "court": "Botoșani"
+    },
+    {
+      "name": "Dimbu Bogdan Dumitru",
+      "role": "Membru",
+      "court": "Fălticeni"
+    }
+  ],
+  "audiences": "luni și joi, 16–17",
+  "leaves": [
+    {
+      "name": "Agache Dumitrita Gabriela",
+      "town": "Vatra Dornei",
+      "from": "2026-12-21",
+      "to": "2026-12-30"
+    },
+    {
+      "name": "Scraba-Luminita Ana-Maria",
+      "town": "Câmpulung Moldovenesc",
+      "from": "2026-12-28",
+      "to": "2027-01-08"
+    }
+  ],
+  "leavesSource": "https://www.cnpsv.ro/date_gen/activitatenot.html",
+  "roster": [],
+  "notariesSource": "https://www.cnpsv.ro/contacte/birouri_not.html",
+  "towns": [
+    {
+      "name": "Suceava",
+      "county": "Suceava",
+      "offices": [
+        {
+          "kind": "SPN",
+          "name": "Ilie Valeriana – Luca Robert Gabriel",
+          "address": "Aleea Trandafirilor, bl. 10, sc. A, ap. 1",
+          "postcode": "720069",
+          "phones": [
+            "0230 523 534"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Loștun Ion",
+          "address": "Aleea Trandafirilor nr. 12, ap. 10",
+          "postcode": "720069",
+          "phones": [
+            "0230 522 414"
+          ]
+        },
+        {
+          "kind": "SPN",
+          "name": "M&C Bobric",
+          "address": "Str. Ștefan cel Mare nr. 62, ap. 4",
+          "people": "Bobric Mircea-Eugen, Bobric Elena-Crenguta",
+          "postcode": "720062",
+          "phones": [
+            "0230 524 147"
+          ]
+        },
+        {
+          "kind": "SPN",
+          "name": "Busuioc Ovidiu și Busuioc Ana Elena",
+          "address": "Str. Ștefan cel Mare nr. 53, bl. G, sc. A, ap. 4",
+          "postcode": "720053",
+          "phones": [
+            "0230 213 822"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Cirligeanu Virginia-Laura",
+          "address": "Str. Mihai Viteazu nr. 29, sc. B, ap. 3",
+          "postcode": "720059",
+          "phones": [
+            "0230 531 919"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Cuciureanu Claudiu-Alexandru",
+          "address": "Aleea Trandafirilor nr. 12, ap. 11",
+          "postcode": "720069",
+          "phones": [
+            "0230 210 633"
+          ]
+        },
+        {
+          "kind": "SPN",
+          "name": "Curcă Mihai și Curcă Gabriela Iuliana",
+          "address": "Str. Mihai Eminescu nr. 10, sc. A, et. 1",
+          "phones": [
+            "0330 803 233"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Negura Adina-Loredana",
+          "address": "Str. Ștefan cel Mare nr. 30",
+          "phones": [
+            "0330 402 412"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Nechita Raluca",
+          "address": "Str. Ștefan cel Mare nr. 47, sc. A, ap. 1",
+          "phones": [
+            "0230 530 936"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Loștun Razvan-Laurian",
+          "address": "Str. Mihai Viteazu nr. 9, bl. 9, sc. B, ap. 9",
+          "phones": [
+            "0230 212 000"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Ilie Delia",
+          "address": "Str. Anastasie Crimca nr. 1, bl. 1, sc. C, parter, ap. 4",
+          "phones": [
+            "0330 803 358"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Nastasa Mihaela",
+          "address": "Calea Unirii nr. 54",
+          "phones": [
+            "0330 881 719"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Olaru Mihaela-Violeta",
+          "address": "Str. Ștefan cel Mare nr. 47, bl. A1, sc. B, ap. 4, parter",
+          "phones": [
+            "0374 631 632"
+          ]
+        },
+        {
+          "kind": "SPN",
+          "name": "Rotaru și Asociații",
+          "address": "Str. Mihai Viteazu nr. 23, parter",
+          "people": "Rotaru Raul Gabriel, Ilisoi Daniel",
+          "phones": [
+            "0330 207 513"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "kind": "BIN",
+          "name": "Loștun Razvan-Laurian",
+          "locality": "Liteni",
+          "address": "Bl. P+2, ap. 5/II, parter",
+          "phones": []
+        },
+        {
+          "kind": "BIN",
+          "name": "Loștun Razvan-Laurian",
+          "locality": "Bosanci",
+          "address": "",
+          "phones": []
+        }
+      ]
+    },
+    {
+      "name": "Fălticeni",
+      "county": "Suceava",
+      "offices": [
+        {
+          "kind": "SPN",
+          "name": "Apostol",
+          "address": "Str. Nicu Gane nr. 5, bl. 5, parter",
+          "people": "Apostol Maria, Apostol Ștefan, Apostol Dragos-Nicolae, Irofte Anca",
+          "postcode": "725200",
+          "phones": [
+            "0230 542 985",
+            "0230 206 395"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Iordache Raluca Andrea",
+          "address": "Str. Republicii, bl. 40, sc. A, ap. 3",
+          "phones": [],
+          "emails": [
+            "bnp.iordache@yahoo.ro"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Liuta Elena-Daniela",
+          "address": "Bd. 2 Grăniceri, bl. 9, sc. A, ap. 3, parter",
+          "postcode": "725200",
+          "phones": [
+            "0330 100 113"
+          ]
+        },
+        {
+          "kind": "SPN",
+          "name": "Dimbu, Cornea și Asociații",
+          "address": "Str. Republicii, bl. 32, parter",
+          "people": "Dimbu Bogdan-Dumitru, Bob Miruna",
+          "phones": [
+            "0230 545 050"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "kind": "SPN",
+          "name": "Dimbu, Cornea și Asociații",
+          "locality": "Mălini",
+          "address": "",
+          "phones": [
+            "0230 545 050"
+          ]
+        },
+        {
+          "kind": "SPN",
+          "name": "Apostol",
+          "locality": "Vadu Moldovei",
+          "address": "",
+          "phones": [
+            "0230 542 985"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gura Humorului",
+      "county": "Suceava",
+      "offices": [
+        {
+          "kind": "BIN",
+          "name": "Pelepco Lacramioara Gabriela",
+          "address": "Bd. Bucovina nr. 3, bl. 13, sc. B, ap. 3",
+          "postcode": "725300",
+          "phones": [
+            "0230 206 232",
+            "0724 396 775"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Dumitru Mihaela",
+          "address": "Str. Mănăstirea Humorului nr. 4",
+          "phones": [
+            "0230 235 122",
+            "0722 987 257"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Câmpulung Moldovenesc",
+      "county": "Suceava",
+      "offices": [
+        {
+          "kind": "BIN",
+          "name": "Paziuc Camelia",
+          "address": "Str. Ioan Halauceanu nr. 1, bl. 70, sc. A, parter, ap. 7",
+          "postcode": "725100",
+          "phones": [
+            "0230 370 764"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Scraba-Luminita Doru-Paul",
+          "address": "Str. Arboroasa nr. 2, ap. 1, parter",
+          "phones": [
+            "0230 311 077"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Catargiu Tudor Marian",
+          "address": "Str. Ioan Halauceanu nr. 5",
+          "postcode": "725100",
+          "phones": [
+            "0230 313 504"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Scraba-Luminita Ana-Maria",
+          "address": "Calea Transilvaniei nr. 3, ap. 1",
+          "phones": [
+            "0230 310 166"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Dorina Rotaru",
+          "address": "Calea Transilvaniei nr. 13",
+          "postcode": "725100",
+          "phones": [
+            "0230 311 718"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Taran Liliana",
+          "address": "Calea Transilvaniei nr. 15",
+          "postcode": "725100",
+          "phones": [
+            "0230 311 800"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Vatra Dornei",
+      "county": "Suceava",
+      "offices": [
+        {
+          "kind": "BIN",
+          "name": "Vasilut Niculina",
+          "address": "Str. Mihai Eminescu nr. 28",
+          "phones": [
+            "0230 374 558"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Rey Oltica-Veronica",
+          "address": "Str. Mihai Eminescu nr. 20, ap. 1, parter",
+          "phones": [
+            "0230 370 399"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Agache Dumitrita Gabriela",
+          "address": "Str. Vicilicilor nr. 3, parter",
+          "phones": []
+        },
+        {
+          "kind": "BIN",
+          "name": "Lacatus Artemizia",
+          "address": "Str. Mihai Eminescu nr. 8",
+          "phones": [
+            "0730 008 898"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Rădăuți",
+      "county": "Suceava",
+      "offices": [
+        {
+          "kind": "BIN",
+          "name": "Buzdugă Dana-Alina",
+          "address": "Str. Volovățului nr. 19B, sc. A, ap. 1, parter",
+          "postcode": "725400",
+          "phones": [
+            "0230 565 101",
+            "0722 639 488"
+          ],
+          "emails": [
+            "buzduga.dana@enp.ro"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Sehlanec Ana",
+          "address": "Piața Unirii nr. 70A",
+          "postcode": "725400",
+          "phones": [
+            "0230 565 004"
+          ],
+          "emails": [
+            "sehlanec.ana@yahoo.com"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Bratiloveanu Silvia",
+          "address": "Piața Unirii nr. 70D",
+          "postcode": "725400",
+          "phones": [
+            "0230 565 004"
+          ],
+          "emails": [
+            "silvia.bratiloveanu@yahoo.com"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Mandici Alexandru",
+          "address": "Piața Unirii nr. 65",
+          "phones": [
+            "0230 237 947",
+            "0745 879 094"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Mandici Magda Elena",
+          "address": "Piața Unirii nr. 65",
+          "phones": [
+            "0230 237 947",
+            "0740 172 137"
+          ]
+        },
+        {
+          "kind": "SPN",
+          "name": "Fomin și Asociații",
+          "address": "Str. Volovățului nr. 4 și Str. Ștefan cel Mare nr. 3",
+          "people": "Fomin Simion, Fomin Elena, Fomin Larisa",
+          "postcode": "725400",
+          "phones": [
+            "0230 567 333"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Covariuc Ioan",
+          "address": "Str. Volovățului nr. 2",
+          "postcode": "725400",
+          "phones": [
+            "0230 563 397"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Frunza Carmen-Vasilica",
+          "address": "Piața Unirii nr. 4A",
+          "postcode": "725400",
+          "phones": [
+            "0230 565 434"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Humeniuc Anca",
+          "address": "Piața Unirii nr. 67",
+          "phones": [
+            "0230 560 655",
+            "0744 764 257"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Suraki Elena",
+          "address": "Str. Ștefan cel Mare nr. 59, parter",
+          "phones": [
+            "0230 708 679"
+          ],
+          "locality": "Milișăuți"
+        }
+      ],
+      "secondary": [
+        {
+          "kind": "BIN",
+          "name": "Sehlanec Ana",
+          "locality": "Vicovu de Sus",
+          "address": "",
+          "phones": [
+            "0230 565 004"
+          ]
+        },
+        {
+          "kind": "SPN",
+          "name": "Fomin și Asociații",
+          "locality": "Straja",
+          "address": "",
+          "phones": [
+            "0230 567 333"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Suraki Elena",
+          "locality": "Cajvana",
+          "address": "Nr. 1881",
+          "phones": [
+            "0230 708 679"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Stănciulescu-Olarean Andra-Alina",
+          "locality": "Marginea",
+          "address": "Str. Calea Administrației nr. 61",
+          "phones": [
+            "0774 300 600"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Siret",
+      "county": "Suceava",
+      "offices": [
+        {
+          "kind": "BIN",
+          "name": "Stănciulescu-Olarean Andra-Alina",
+          "address": "Str. Alexandru cel Bun nr. 3",
+          "phones": [
+            "0735 237 237",
+            "0230 281 193"
+          ],
+          "emails": [
+            "olarean.andra-alina@cnpsv.ro"
+          ]
+        }
+      ],
+      "secondary": [
+        {
+          "kind": "BIN",
+          "name": "Sehlanec Ana",
+          "locality": "Negostina",
+          "address": "Nr. 1, com. Bălcăuți",
+          "phones": [
+            "0230 281 229",
+            "0230 565 004"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dolhasca",
+      "county": "Suceava",
+      "offices": [
+        {
+          "kind": "BIN",
+          "name": "Uta Dan",
+          "address": "Nr. 419",
+          "phones": [
+            "0230 573 414",
+            "0766 358 151"
+          ],
+          "emails": [
+            "notarutadandolhasca@yahoo.com"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Botoșani",
+      "county": "Botoșani",
+      "offices": [
+        {
+          "kind": "SPN",
+          "name": "Aniței și Asociații",
+          "address": "Bd. Mihai Eminescu nr. 73",
+          "people": "Aniței Reta, Vatavu Ana-Maria, Bunduc Elena Diana",
+          "postcode": "710211",
+          "phones": [
+            "0231 533 525"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Humelnicu Coca",
+          "address": "Str. Cuza Vodă nr. 2, bl. 7D, sc. C",
+          "postcode": "710172",
+          "phones": [
+            "0231 518 374"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Miler Ramona",
+          "address": "Str. Cuza Vodă, bl. 6A, bl. C1, sc. B, ap. 24",
+          "postcode": "710172",
+          "phones": [
+            "0331 401 059"
+          ]
+        },
+        {
+          "kind": "SPN",
+          "name": "Agachi Cornelia – Agachi Stelian",
+          "address": "Calea Națională nr. 103A",
+          "postcode": "710051",
+          "phones": [
+            "0231 515 111"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Roman Elena",
+          "address": "Str. Marchian nr. 62, bl. A4, sc. B, ap. 16",
+          "postcode": "710224",
+          "phones": [
+            "0231 518 868"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Puscasu Gabriel-Tiberiu",
+          "address": "Calea Națională nr. 99",
+          "postcode": "710050",
+          "phones": [
+            "0231 515 190"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Poduț Valentina",
+          "address": "Str. Marchian nr. 66, bl. Turn, ap. 3, parter",
+          "postcode": "710224",
+          "phones": [
+            "0231 529 409"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Poduț Adelina-Maria",
+          "address": "Str. Marchian nr. 3, parter",
+          "phones": [
+            "0231 531 111"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Iordache Cristina-Carmen",
+          "address": "Str. Octav Onicescu nr. 6, sc. B, parter",
+          "phones": [
+            "0331 103 224",
+            "0331 103 225",
+            "0331 103 226"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Nastasa Alexandru",
+          "address": "Calea Națională nr. 72",
+          "phones": [
+            "0231 531 999"
+          ]
+        },
+        {
+          "kind": "SPN",
+          "name": "Notarias",
+          "address": "Calea Națională nr. 101, bl. A1-A2, parter",
+          "people": "Marian Viorica",
+          "phones": [
+            "0231 550 173"
+          ]
+        },
+        {
+          "kind": "SPN",
+          "name": "Integritas",
+          "address": "Str. Marchian nr. 4, parter",
+          "people": "Bobu Lili, Stanciu-Sfaiter Ecaterina Roxana",
+          "phones": [
+            "0231 533 225"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Mustiata Marta Magdalena",
+          "address": "Str. George Enescu nr. 3",
+          "phones": [
+            "0749 030 635"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Ilascu-Bidasca Oana",
+          "address": "Calea Națională nr. 70 (fostă nr. 154, et. 1)",
+          "phones": [
+            "0231 540 610"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Clim Irina-Mihaela",
+          "address": "",
+          "phones": [
+            "0231 570 007"
+          ],
+          "locality": "Trușești"
+        },
+        {
+          "kind": "BIN",
+          "name": "Iftime Emanuela",
+          "address": "Str. Calea Națională nr. 61",
+          "phones": [
+            "0331 110 916"
+          ],
+          "locality": "Bucecea"
+        }
+      ],
+      "secondary": [
+        {
+          "kind": "BIN",
+          "name": "Puscasu Gabriel-Tiberiu",
+          "locality": "Flămânzi",
+          "address": "Imobilul cu nr. cadastral 143",
+          "phones": [
+            "0231 515 190"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Humelnicu Coca",
+          "locality": "Vorona",
+          "address": "Str. Vorona nr. 4",
+          "phones": [
+            "0231 588 589"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dorohoi",
+      "county": "Botoșani",
+      "offices": [
+        {
+          "kind": "SPN",
+          "name": "Teodorescu Dorina – Pricop Luiza",
+          "address": "Str. Alexandru Ioan Cuza, ap. 1",
+          "postcode": "715200",
+          "phones": [
+            "0231 611 371",
+            "0744 615 035",
+            "0744 537 842"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Amarie Ioan",
+          "address": "Str. Al. I. Cuza nr. 10, bl. 12, sc. B, ap. 2",
+          "postcode": "715200",
+          "phones": [
+            "0231 615 178",
+            "0744 613 949"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Amarie I. Ioan",
+          "address": "Str. Spiru Haret nr. 4, ap. 3",
+          "postcode": "715200",
+          "phones": [
+            "0231 610 101",
+            "0744 520 580"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Amarie Alexandru",
+          "address": "Str. Al. I. Cuza nr. 10, bl. 12, sc. B, ap. 1 și 2",
+          "phones": [
+            "0231 615 178",
+            "0743 713 789"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Darabani",
+      "county": "Botoșani",
+      "offices": [
+        {
+          "kind": "BIN",
+          "name": "Pricop Dorin-Emanoil",
+          "address": "Str. 1 Decembrie nr. 107, bl. B2, parter",
+          "phones": [
+            "0231 631 280"
+          ],
+          "emails": [
+            "notarpricop@gmail.com"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Puscasu Ioana Cristina",
+          "address": "Str. 1 Decembrie nr. 213",
+          "phones": [
+            "0231 573 841"
+          ],
+          "emails": [
+            "bin.puscasuioana@gmail.com"
+          ]
+        }
+      ],
+      "secondary": []
+    },
+    {
+      "name": "Săveni",
+      "county": "Botoșani",
+      "offices": [
+        {
+          "kind": "BIN",
+          "name": "Cosorianu-Puscasu Lenuta",
+          "address": "Str. Dr. Ciucă, bl. A1, sc. A, parter",
+          "phones": [
+            "0231 541 439"
+          ]
+        },
+        {
+          "kind": "BIN",
+          "name": "Lazar Adelina",
+          "address": "Str. Dr. Ciucă, bl. A1, sc. A, parter",
+          "phones": [
+            "0231 541 439"
+          ]
+        }
+      ],
+      "secondary": []
+    }
+  ]
+}

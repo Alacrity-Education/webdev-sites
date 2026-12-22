@@ -1,0 +1,73 @@
+{
+  "id": 16,
+  "slug": "contact",
+  "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "title": "Contact",
+    "description": "Adresele, telefoanele și programul sediilor din Suceava și Botoșani ale Camerei Notarilor Publici Suceava."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Contact",
+      "lead": "Două sedii: la Suceava, sediul principal, și la Botoșani, sediul secundar."
+    },
+    {
+      "blockType": "offices",
+      "heading": "Sediile Camerei",
+      "source": "Sursa: [pagina de contact a Camerei]({{site}}/contacte/sediu_sv.html), citită la 22 decembrie 2026."
+    },
+    {
+      "blockType": "rows",
+      "tint": true,
+      "heading": "După subiect",
+      "items": [
+        {
+          "title": "Un birou notarial",
+          "body": [
+            "Adresele și telefoanele notarilor sunt în lista pe localități."
+          ],
+          "links": [
+            {
+              "label": "Birouri notariale",
+              "href": "/birouri-notariale"
+            }
+          ]
+        },
+        {
+          "title": "Anexa 24, verificarea unui defunct",
+          "body": [
+            "Serviciul este la sediul din Suceava, telefon {{offices.0.phone}}."
+          ],
+          "links": [
+            {
+              "label": "Evidența succesiunilor",
+              "href": "/succesiuni"
+            }
+          ]
+        },
+        {
+          "title": "Audiență la președinte",
+          "body": [
+            "Program: {{audiences}}, la Suceava, cu programare prin cerere scrisă."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "camere",
+      "heading": "Camere notariale",
+      "body": [
+        "Notarii publici din România sunt organizați în 15 camere. Lista lor, cu date de contact, este pe site-ul Uniunii Naționale a Notarilor Publici."
+      ],
+      "links": [
+        {
+          "label": "Cele 15 camere, pagina Uniunii",
+          "href": "{{union}}/cadru-organizatoric/"
+        }
+      ]
+    }
+  ]
+}

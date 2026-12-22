@@ -1,0 +1,89 @@
+{
+  "id": 15,
+  "slug": "legislatie",
+  "title": "Legislație",
+  "_status": "published",
+  "meta": {
+    "title": "Legislație",
+    "description": "Legea notarilor publici, regulamentul de aplicare, statutele și codul deontologic, publicate de Camera Notarilor Publici Suceava."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Legislație",
+      "lead": "Documentele publicate de Cameră. Pot exista forme mai noi: verificați data fiecărui text."
+    },
+    {
+      "blockType": "docs",
+      "id": "cadru",
+      "heading": "Cadrul legal",
+      "groups": [
+        {
+          "title": "Notari publici",
+          "items": [
+            {
+              "label": "Legea notarilor publici nr. 36/1995, republicată în 2018 (PDF, 17 MB)",
+              "href": "{{site}}/date_gen/cadru_legal/legea_notarilor_republicata_2018.pdf"
+            },
+            {
+              "label": "Regulamentul de aplicare a Legii nr. 36/1995 (PDF, 4,5 MB)",
+              "href": "{{site}}/date_gen/cadru_legal/regulament_legea_36_1995.pdf"
+            },
+            {
+              "label": "Norme privind onorariile notarilor, din 2011 (PDF, 4,5 MB)",
+              "href": "{{site}}/legislatie/legis_cadru/OMJ%20tarife/OMJ%20Norme%20privind%20tarifele%20onorarii%20notari.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Texte generale",
+          "items": [
+            {
+              "label": "Constituția României",
+              "href": "{{site}}/date_gen/cadru_legal/constitutia.htm"
+            },
+            {
+              "label": "Codul civil, republicat în iulie 2011 (PDF, 11 MB)",
+              "href": "{{site}}/legislatie/legis_cadru/Codul%20civil/Noul%20Cod%20Civil%20-%20republicat%20iulie%202011.pdf"
+            }
+          ]
+        }
+      ],
+      "source": "Surse: [Cadrul legal]({{site}}/date_gen/cadrulegal.html) și [Legislație cadru]({{site}}/legislatie/legis_cadru/legis_cadru.php).",
+      "links": [
+        {
+          "label": "Cadrul legislativ, pagina Uniunii",
+          "href": "{{union}}/cadru-legislativ/"
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "id": "statute",
+      "tint": true,
+      "heading": "Statute și cod deontologic",
+      "groups": [
+        {
+          "items": [
+            {
+              "label": "Statutul Uniunii Naționale a Notarilor Publici din România, 2014",
+              "href": "{{site}}/date_gen/statut_UNNPR.html"
+            },
+            {
+              "label": "Uniunea Internațională a Notariatului Latin: organizare",
+              "href": "{{site}}/date_gen/statut_UINL.html"
+            },
+            {
+              "label": "Statutul Casei de Asigurări a Notarilor Publici",
+              "href": "{{site}}/date_gen/statut_casa.html"
+            },
+            {
+              "label": "Codul deontologic al notarilor publici, 2001, cu modificările din 2015",
+              "href": "{{site}}/date_gen/cod_deonto.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 14,
+  "slug": "structura-camerei",
+  "title": "Structura Camerei",
+  "_status": "published",
+  "meta": {
+    "title": "Structura Camerei",
+    "description": "Colegiul director al Camerei Notarilor Publici Suceava, președintele și programul de audiențe."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Structura Camerei",
+      "lead": "Colegiul director și președintele Camerei Notarilor Publici Suceava."
+    },
+    {
+      "blockType": "council",
+      "id": "colegiu",
+      "heading": "Colegiul director",
+      "missing": "durata mandatului și scrierea cu diacritice a numelor.",
+      "source": "Pagina oficială nu are dată. Sursa: [Colegiul director]({{site}}/structura/colegiu_dir.html), citită la 22 decembrie 2026."
+    },
+    {
+      "blockType": "prose",
+      "id": "presedinte",
+      "tint": true,
+      "heading": "Președinte",
+      "body": [
+        "Notar public **{{council.0.name}}**.",
+        "Audiențe: **{{audiences}}**, la sediul din Suceava, {{offices.0.address.0}}. Programarea este obligatorie, prin cerere scrisă depusă la secretariat."
+      ],
+      "source": "Sursa: [Alte informații de interes public]({{site}}/date_gen/public.html), citită la 22 decembrie 2026."
+    }
+  ]
+}

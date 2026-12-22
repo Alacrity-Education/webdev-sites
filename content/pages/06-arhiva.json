@@ -1,0 +1,148 @@
+{
+  "id": 6,
+  "slug": "arhiva",
+  "title": "Serviciul Arhivă",
+  "_status": "published",
+  "meta": {
+    "title": "Serviciul Arhivă",
+    "description": "Copii certificate și informații din arhivele notariale păstrate de Camera Notarilor Publici Suceava: tarife și cereri."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Serviciul Arhivă",
+      "lead": "Copii certificate și informații scrise din arhivele notariale păstrate de Cameră, la Suceava și la Botoșani.",
+      "parent": {
+        "label": "Date generale",
+        "href": "/date-generale"
+      }
+    },
+    {
+      "blockType": "rows",
+      "heading": "Program și sedii",
+      "items": [
+        {
+          "title": "Program",
+          "body": [
+            "{{hours.sentence}}"
+          ]
+        },
+        {
+          "title": "Suceava",
+          "meta": "județul Suceava",
+          "body": [
+            "{{offices.0.address.0}}, telefon {{offices.0.phone}}"
+          ]
+        },
+        {
+          "title": "Botoșani",
+          "meta": "județul Botoșani",
+          "body": [
+            "{{offices.1.address.0}}, telefon {{offices.1.phone}}"
+          ]
+        }
+      ],
+      "source": "Sursa: [Serviciul Arhivă]({{site}}/date_gen/arhiva.html), citită la 22 decembrie 2026."
+    },
+    {
+      "blockType": "fees",
+      "tint": true,
+      "heading": "Tarife",
+      "services": [
+        "arhiva"
+      ],
+      "links": [
+        {
+          "label": "Date pentru plată",
+          "href": "/tarife#plata"
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "heading": "Cereri",
+      "lead": "Alegeți cererea după cât de multe date aveți despre act.",
+      "groups": [
+        {
+          "items": [
+            {
+              "label": "Copie a unui act autentic (PDF)",
+              "href": "{{site}}/date_gen/arhiva/cerere%20eliberare%20copie%20act%20autentic.pdf"
+            },
+            {
+              "label": "Copie a unui act autentic și a documentelor atașate (PDF)",
+              "href": "{{site}}/date_gen/arhiva/cerere%20eliberare%20copie%20act%20autentic%20si%20documente%20atasate.pdf"
+            },
+            {
+              "label": "Copie a unui certificat de moștenitor (PDF)",
+              "href": "{{site}}/date_gen/arhiva/cerere%20eliberare%20copie%20certificat%20mostenitor.pdf"
+            },
+            {
+              "label": "Informații despre un act, când aveți toate datele (PDF)",
+              "href": "{{site}}/date_gen/arhiva/cerere%20eliberare%20informatii%20act%20arhiva%20date%20complete.pdf"
+            },
+            {
+              "label": "Informații despre un act, când aveți doar o parte din date (PDF)",
+              "href": "{{site}}/date_gen/arhiva/cerere%20eliberare%20informatii%20act%20arhiva%20date%20partiale.pdf"
+            },
+            {
+              "label": "Verificare și copie, când aveți doar o parte din date (PDF)",
+              "href": "{{site}}/date_gen/arhiva/cerere%20verificare%20si%20eliberare%20copie%20act%20arhiva%20date%20partiale.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "id": "fonduri",
+      "tint": true,
+      "heading": "Unde se află arhiva căutată",
+      "lead": "Fostele notariate de stat și raionale. Birourile notariale închise sunt în lista completă, pe site-ul oficial.",
+      "items": [
+        {
+          "title": "La Suceava",
+          "meta": "sediul Camerei",
+          "body": [
+            [
+              "Notariatul de Stat Suceava, 1953–1995",
+              "Notariatul de Stat Rădăuți, 1953–1995",
+              "Notariatul de Stat Câmpulung Moldovenesc, 1953–1995",
+              "Notariatul Raional Fălticeni, 1952–1968",
+              "Notariatul Raional Gura Humorului, 1953–1968",
+              "Notariatul Raional Vatra Dornei, 1952–1968"
+            ]
+          ]
+        },
+        {
+          "title": "La Botoșani",
+          "meta": "sediul secundar al Camerei",
+          "body": [
+            [
+              "Notariatul de Stat Botoșani, 1953–1995",
+              "Notariatul de Stat Dorohoi, 1953–1995"
+            ]
+          ]
+        },
+        {
+          "title": "La Arhivele Naționale Botoșani",
+          "meta": "telefon 0231 584 047",
+          "body": [
+            [
+              "Notariatul Raional Săveni, 1952–1967",
+              "Notariatul Raional Darabani, 1952–1960",
+              "Notariatul Raional Trușești, 1952–1960"
+            ]
+          ]
+        }
+      ],
+      "source": "Sursa: [Serviciul Arhivă]({{site}}/date_gen/arhiva.html), citită la 22 decembrie 2026.",
+      "links": [
+        {
+          "label": "Lista completă a arhivelor",
+          "href": "{{site}}/date_gen/arhiva.html"
+        }
+      ]
+    }
+  ]
+}

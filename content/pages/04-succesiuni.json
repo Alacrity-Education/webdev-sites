@@ -1,0 +1,83 @@
+{
+  "id": 4,
+  "slug": "succesiuni",
+  "title": "Evidența succesiunilor",
+  "_status": "published",
+  "meta": {
+    "title": "Evidența succesiunilor",
+    "description": "Anexa 24, verificarea unui defunct în registrul Camerei Notarilor Publici Suceava, tarife și cereri."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Moșteniri: evidența succesiunilor",
+      "lead": "Anexa 24, verificarea unui defunct și alte mențiuni. Sediul din Suceava, {{hours.text}}, telefon {{offices.0.phone}}.",
+      "parent": {
+        "label": "Date generale",
+        "href": "/date-generale"
+      }
+    },
+    {
+      "blockType": "prose",
+      "id": "notar-competent",
+      "heading": "Ce notar se ocupă de moștenire?",
+      "body": [
+        "Camera păstrează evidența procedurilor succesorale. La cerere, comunică în scris dacă moștenirea unei persoane a fost sau nu dezbătută: vedeți [verificarea unui defunct](#verificare).",
+        "Regula după care se stabilește notarul competent este explicată de Uniunea Națională a Notarilor Publici."
+      ],
+      "missing": "cum sunt repartizate moștenirile între notarii din județele Suceava și Botoșani. Camera nu publică o listă.",
+      "links": [
+        {
+          "label": "Notarul competent, pagina Uniunii",
+          "href": "{{union}}/procedura-succesorala/"
+        },
+        {
+          "label": "Birouri notariale pe localități",
+          "href": "/birouri-notariale"
+        }
+      ]
+    },
+    {
+      "blockType": "steps",
+      "id": "anexa-24",
+      "tint": true,
+      "heading": "Anexa 24: sesizarea pentru deschiderea procedurii",
+      "lead": "O ridică moștenitorii prezumtivi, numai de la sediul din Suceava, pentru persoanele care au avut ultimul domiciliu în județul Suceava.",
+      "items": [
+        "Completați [cererea pentru Anexa 24]({{site}}/date_gen/succesiuni/cerere%20eliberare%20anexa.pdf).",
+        "Atașați o copie a certificatului de deces și o copie a actului dumneavoastră de identitate. Aduceți și originalul certificatului de deces.",
+        "Plătiți {{services.succesiuni.fees.3.fee}}, la casieria din Suceava sau prin [bancă](/tarife#plata).",
+        "Ridicați anexa cel mai devreme a doua zi după depunerea cererii."
+      ],
+      "missing": "cum se ridică Anexa 24 pentru persoanele cu ultimul domiciliu în județul Botoșani.",
+      "source": "Surse: [Serviciul Evidența Succesiuni]({{site}}/date_gen/succesiuni.html) pentru tariful actual și [Decizia nr. 6 din 2 aprilie 2015]({{site}}/date_gen/succesiuni/decizia_6_2015.pdf) pentru județ, original și termen. Decizia are un tarif și un cont mai vechi."
+    },
+    {
+      "blockType": "steps",
+      "id": "verificare",
+      "heading": "Verificarea unui defunct",
+      "lead": "Aflați dacă procedura succesorală a fost dezbătută, după registrul de evidență al Camerei.",
+      "items": [
+        "Completați [cererea de verificare]({{site}}/date_gen/succesiuni/cerere%20verificare%20defunct.pdf).",
+        "Atașați o copie a certificatului de deces.",
+        "Depuneți cererea la sediul din Suceava, prin curier sau prin e-mail, la [{{offices.0.email}}](mailto:{{offices.0.email}}).",
+        "Plătiți {{services.succesiuni.fees.0.fee}}, la casierie sau prin [bancă](/tarife#plata). Răspunsul se comunică numai după plată."
+      ],
+      "source": "Sursa: [Serviciul Evidența Succesiuni]({{site}}/date_gen/succesiuni.html), citită la 22 decembrie 2026."
+    },
+    {
+      "blockType": "fees",
+      "tint": true,
+      "heading": "Tarife",
+      "services": [
+        "succesiuni"
+      ],
+      "links": [
+        {
+          "label": "Date pentru plată",
+          "href": "/tarife#plata"
+        }
+      ]
+    }
+  ]
+}

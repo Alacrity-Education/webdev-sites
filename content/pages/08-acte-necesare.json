@@ -1,0 +1,120 @@
+{
+  "id": 8,
+  "slug": "acte-necesare",
+  "title": "Acte necesare",
+  "_status": "published",
+  "meta": {
+    "title": "Acte necesare",
+    "description": "Ce acte se depun la Camera Notarilor Publici Suceava și unde găsiți actele necesare pentru vânzare, moștenire, divorț sau procură."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Acte necesare",
+      "lead": "Ce depuneți la serviciile Camerei și unde găsiți lista pentru actele făcute la notar.",
+      "parent": {
+        "label": "Date generale",
+        "href": "/date-generale"
+      }
+    },
+    {
+      "blockType": "rows",
+      "heading": "La Camera Notarilor Publici",
+      "items": [
+        {
+          "title": "Apostilă sau supralegalizare",
+          "body": [
+            [
+              "Cererea tip",
+              "Copia actului de identitate",
+              "Actul notarial, în numărul de exemplare dorit",
+              "Dovada plății"
+            ]
+          ],
+          "links": [
+            {
+              "label": "Cazuri speciale și cereri",
+              "href": "/apostila#acte"
+            }
+          ]
+        },
+        {
+          "title": "Anexa 24",
+          "meta": "deschiderea procedurii succesorale",
+          "body": [
+            [
+              "Cererea completată",
+              "Copia certificatului de deces; originalul se prezintă",
+              "Copia actului de identitate al solicitantului",
+              "Plata tarifului"
+            ]
+          ],
+          "links": [
+            {
+              "label": "Pașii pentru Anexa 24",
+              "href": "/succesiuni#anexa-24"
+            }
+          ]
+        },
+        {
+          "title": "Verificarea unui defunct",
+          "body": [
+            [
+              "Cererea completată",
+              "Copia certificatului de deces",
+              "Plata tarifului"
+            ]
+          ],
+          "links": [
+            {
+              "label": "Pașii pentru verificare",
+              "href": "/succesiuni#verificare"
+            }
+          ]
+        },
+        {
+          "title": "Copii și informații din arhivă",
+          "body": [
+            "Cererea potrivită, după datele pe care le aveți despre act, și plata tarifului."
+          ],
+          "links": [
+            {
+              "label": "Cererile pentru arhivă",
+              "href": "/arhiva"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "id": "la-notar",
+      "tint": true,
+      "heading": "La biroul notarial",
+      "missing": "listele de acte pentru vânzare, donație, procură, moștenire sau divorț. Camera nu le publică.",
+      "lead": "Uniunea Națională a Notarilor Publici explică pe site-ul ei actele cerute la procedurile obișnuite. Lista exactă o primiți de la notarul ales.",
+      "groups": [
+        {
+          "items": [
+            {
+              "label": "Vânzarea unui apartament, a unei case sau a unui teren; procuri (întrebări frecvente)",
+              "href": "{{union}}/intrebari-frecvente/"
+            },
+            {
+              "label": "Moștenirea: procedura succesorală",
+              "href": "{{union}}/procedura-succesorala/"
+            },
+            {
+              "label": "Divorțul la notar",
+              "href": "{{union}}/divort/"
+            },
+            {
+              "label": "Toate procedurile notariale",
+              "href": "{{union}}/proceduri-notariale/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": 10,
+  "slug": "activitate-notariala",
+  "title": "Permanență, concedii și citații",
+  "_status": "published",
+  "meta": {
+    "title": "Permanență, concedii și citații",
+    "description": "Concediile anunțate ale birourilor notariale, programul de permanență și citațiile notariale din județele Suceava și Botoșani."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Permanență, concedii și citații",
+      "lead": "Modificări în activitatea birourilor notariale din județele Suceava și Botoșani.",
+      "parent": {
+        "label": "Date generale",
+        "href": "/date-generale"
+      }
+    },
+    {
+      "blockType": "roster",
+      "id": "permanenta",
+      "heading": "Notar de serviciu",
+      "missing": "programul de permanență: zilele, orele, notarul și telefonul. Camera nu publică un astfel de program. Pentru întrebări: {{offices.0.phone}}.",
+      "links": [
+        {
+          "label": "Birouri notariale pe localități",
+          "href": "/birouri-notariale"
+        }
+      ]
+    },
+    {
+      "blockType": "leaves",
+      "id": "concedii",
+      "tint": true,
+      "heading": "Concedii anunțate",
+      "source": "Sursa: [Modificări în activitatea notarială]({{site}}/date_gen/activitatenot.html), citită la 22 decembrie 2026."
+    },
+    {
+      "blockType": "prose",
+      "id": "citatii",
+      "heading": "Citații notariale",
+      "body": [
+        "Notarii citează aici persoane care pot avea drepturi la o moștenire. Citațiile conțin date personale, de aceea rămân numai pe site-ul Camerei."
+      ],
+      "links": [
+        {
+          "label": "Citațiile publicate de Cameră",
+          "href": "{{site}}/date_gen/citatii_notariale.html"
+        }
+      ]
+    }
+  ]
+}

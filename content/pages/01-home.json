@@ -1,0 +1,101 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Camera Notarilor Publici Suceava",
+  "_status": "published",
+  "meta": {
+    "title": "Camera Notarilor Publici Suceava: birouri notariale, tarife, contact",
+    "description": "Birourile notariale din județele Suceava și Botoșani, serviciile Camerei Notarilor Publici Suceava, tarife, acte necesare și contact."
+  },
+  "layout": [
+    {
+      "blockType": "homeHero",
+      "title": "Camera Notarilor Publici Suceava",
+      "lead": "Găsiți un notar public în județele Suceava și Botoșani: alegeți orașul de pe hartă.",
+      "links": [
+        {
+          "label": "Găsește un notar",
+          "href": "/birouri-notariale"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "directory",
+      "heading": "Ce căutați?",
+      "items": [
+        {
+          "title": "Un notar din orașul meu",
+          "text": "Birourile și societățile notariale pe localități, cu adresă și telefon.",
+          "href": "/birouri-notariale"
+        },
+        {
+          "title": "O moștenire",
+          "text": "Anexa 24, verificarea unui defunct și unde aflați ce notar este competent.",
+          "href": "/succesiuni"
+        },
+        {
+          "title": "Acte necesare",
+          "text": "Ce depuneți pentru apostilă, Anexa 24 și verificarea unui defunct.",
+          "href": "/acte-necesare"
+        },
+        {
+          "title": "Tarife",
+          "text": "Tarifele serviciilor Camerei și datele pentru plată.",
+          "href": "/tarife"
+        },
+        {
+          "title": "Apostilă și supralegalizare",
+          "text": "Program, tarife și cereri pentru actele notariale folosite în străinătate.",
+          "href": "/apostila"
+        },
+        {
+          "title": "Un act din arhivă",
+          "text": "Copii și informații din arhivele notariale păstrate de Cameră.",
+          "href": "/arhiva"
+        },
+        {
+          "title": "Notar de serviciu și concedii",
+          "text": "Concediile anunțate ale birourilor și programul de permanență.",
+          "href": "/activitate-notariala"
+        },
+        {
+          "title": "Examene și concursuri",
+          "text": "Notar stagiar, definitivat, schimbare de sediu, admitere.",
+          "href": "/examene"
+        }
+      ]
+    },
+    {
+      "blockType": "offices",
+      "tint": true,
+      "short": true,
+      "heading": "Sediile Camerei",
+      "links": [
+        {
+          "label": "Toate datele de contact",
+          "href": "/contact"
+        }
+      ],
+      "source": "În 2026 sunt în funcție {{notaryCount.value}} de notari publici. Sursa: [pagina de contact a Camerei]({{site}}/contacte/sediu_sv.html), citită la 22 decembrie 2026."
+    },
+    {
+      "blockType": "leaves",
+      "heading": "Concedii anunțate",
+      "source": "Sursa: [Modificări în activitatea notarială]({{site}}/date_gen/activitatenot.html), citită la 22 decembrie 2026.",
+      "links": [
+        {
+          "label": "Permanență și citații",
+          "href": "/activitate-notariala"
+        }
+      ]
+    },
+    {
+      "blockType": "motto",
+      "source": "Motto-ul Camerei, de pe prima pagină a site-ului oficial"
+    }
+  ]
+}

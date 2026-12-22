@@ -1,0 +1,41 @@
+{
+  "id": 3,
+  "slug": "birouri-notariale",
+  "title": "Birouri notariale",
+  "_status": "published",
+  "meta": {
+    "title": "Birouri notariale",
+    "description": "Birourile și societățile notariale din județele Suceava și Botoșani, pe localități, cu adresă și telefon."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Birouri notariale",
+      "lead": "Birourile individuale și societățile notariale din județele Suceava și Botoșani, pe localități.",
+      "parent": {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    },
+    {
+      "blockType": "notaries",
+      "missing": "programul de lucru al birourilor, telefoanele care lipsesc și scrierea cu diacritice a numelor. Camera nu le publică.",
+      "source": "Lista este cea publicată de Cameră, fără dată, citită la 22 decembrie 2026. Numele sunt scrise ca în documentele ei, de aceea unele nu au diacritice. Sursa: [Birouri notariale]({{site}}/contacte/birouri_not.html). Înainte de drum, sunați la birou sau verificați în registrul național."
+    },
+    {
+      "blockType": "prose",
+      "id": "registru",
+      "tint": true,
+      "heading": "Registrul național",
+      "body": [
+        "Uniunea Națională a Notarilor Publici din România are un motor de căutare cu notarii din toată țara, după nume, localitate și județ."
+      ],
+      "links": [
+        {
+          "label": "Caută în registrul național",
+          "href": "{{register}}"
+        }
+      ]
+    }
+  ]
+}
