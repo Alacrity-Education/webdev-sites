@@ -64,3 +64,7 @@ Added by us: `/inscriere`, from the front page and the users' regulation (PDF, F
 - A one-column CSS grid with a long heading needs `minmax(0, 1fr)`: at 320 px the front page was 34 px too wide without it.
 - Open-now was tested with a fixed clock on 22, 24 and 25 December and 8 January.
 - Time ranges such as 8:00–14:00 break after the dash on phones. `Rich` in `src/bjg/ui.tsx` adds a word joiner after the dash.
+
+## Fixes after the independent check, 22 December 2026
+
+- Hours 8:00–17:00 come from the contact page (last changed on 27 November 2026, from the WordPress API); the users' regulation of February 2025 says 8:00–18:00. `OpenNow` in `src/bjg/live.tsx` prints both under the hours, so the home page and all four sections show it; `/contact` has it in its first paragraph.

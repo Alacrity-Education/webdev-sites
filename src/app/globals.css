@@ -386,6 +386,15 @@ main > section + section:not(:has(h2)) {
   border-radius: 50%;
   background: #1c8a4b;
 }
+.open-now .hours-source {
+  max-width: 28rem;
+  margin-block: 0.75rem 0;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+.visit .open-now .hours-source {
+  color: #dcdcf5;
+}
 .visit .open-now {
   margin-top: 1rem;
 }
