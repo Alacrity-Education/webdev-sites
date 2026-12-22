@@ -14,8 +14,8 @@ const TEME: [Tema | '', string][] = [
   ['organizare', 'Statut și conducere'],
 ]
 const LISTE = {
-  hotarari: { sedinte: hotarari, unu: 'o hotărâre', multe: 'hotărâri', act: 'hotărârea', exemplu: 'tarif, cotizație, Țuțora' },
-  decizii: { sedinte: decizii, unu: 'o decizie', multe: 'decizii', act: 'decizia', exemplu: 'buget, cotizații, organigramă' },
+  hotarari: { sedinte: hotarari, unu: 'O hotărâre', multe: 'hotărâri', act: 'hotărârea', exemplu: 'De exemplu: Țuțora' },
+  decizii: { sedinte: decizii, unu: 'O decizie', multe: 'decizii', act: 'decizia', exemplu: 'De exemplu: organigramă' },
 }
 const cheie = (s: Sedinta, a: Sedinta['acte'][number], act: string) =>
   simplu(`${a.titlu} ${act} nr ${a.nr} ${formatDate(s.data)} ${s.data.split('-').reverse().join('.')}`)
@@ -25,7 +25,8 @@ export const ListaSedinte: React.FC<{ lista: keyof typeof LISTE }> = ({ lista })
   const l = LISTE[lista]
   const [text, setText] = useState('')
   const [tema, setTema] = useState('')
-  const cuvinte = simplu(text).split(' ').filter(Boolean)
+  // Without the ending, so that "organigramă" also finds "organigramei"
+  const cuvinte = simplu(text).split(' ').filter(Boolean).map((c) => (c.length > 5 ? c.replace(/[aeiu]+$/, '') : c))
   const aici = l.sedinte
     .map((s) => ({
       ...s,
@@ -48,7 +49,7 @@ export const ListaSedinte: React.FC<{ lista: keyof typeof LISTE }> = ({ lista })
         </fieldset>
       </form>
       <p role="status" className="mic stare-lista">
-        {n ? `${numar(n, l.unu, l.multe)}, din ${numar(aici.length, 'o ședință', 'ședințe')}` : `Niciun rezultat. Încearcă un singur cuvânt sau alege „Toate”.`}
+        {n ? `${numar(n, l.unu, l.multe)}, ${aici.length === 1 ? 'dintr-o ședință' : `din ${numar(aici.length, '', 'ședințe')}`}` : `Niciun rezultat. Încearcă un singur cuvânt sau alege „Toate”.`}
       </p>
       {aici.map((s) => (
         <section key={s.data + s.url + s.acte[0]!.titlu} className="sedinta">

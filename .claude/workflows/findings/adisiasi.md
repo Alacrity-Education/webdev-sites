@@ -43,3 +43,4 @@ Audience hours, who holds them and how to sign up; office hours; phone and addre
 - An association's scanned decisions hold the tariffs; the service regulation holds zones, bin colours, frequency and complaint deadlines.
 - Scans of 2019 and 2020 had a text layer full of errors: read tariffs from the page image.
 - A flat logo of 512 px traced well per colour: enlarge 4 times, map to the logo's own colours, then `potrace` each colour and join the paths.
+- A search that lists several towns must not pick the first one on Enter: choose only an exact name or a single match. In lists of decisions, search without the word ending ("organigramă" and "organigramei").

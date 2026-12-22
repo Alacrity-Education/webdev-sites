@@ -184,7 +184,7 @@ const PUBELE = [
   { cul: 'albastru', nume: 'Hârtie și carton', da: 'hârtie și carton, curate și mărunțite.' },
   { cul: 'galben', nume: 'Plastic și metal', da: 'deșeuri reciclabile din plastic și din metal.' },
   { cul: 'verde', nume: 'Sticlă', da: 'sticlă albă sau colorată.', nu: 'porțelan și ceramică.' },
-  { cul: 'maro', nume: 'Deșeuri reziduale', da: 'resturi de carne și pește, lactate, ouă întregi, scutece, excremente ale animalelor de companie, cenușă de cărbune, lemn tratat sau vopsit, conținutul sacului de aspirator, mucuri de țigări, veselă și geamuri sparte; grăsimi și uleiuri, dacă nu se colectează separat.', nu: 'deșeuri periculoase, din construcții sau din toaletarea pomilor.' },
+  { cul: 'maro', nume: 'Deșeuri reziduale', da: 'resturi de carne și pește, lactate, ouă întregi, scutece, excremente ale animalelor de companie, cenușă de cărbune, lemn tratat sau vopsit, resturi vegetale tratate cu pesticide, conținutul sacului de aspirator, mucuri de țigări, veselă și geamuri sparte; grăsimi și uleiuri, dacă nu se colectează separat.', nu: 'deșeuri periculoase, din construcții sau din toaletarea pomilor.' },
 ]
 
 export const Pubele = ({ scurt, actiuni, ...p }: Baza & { scurt?: boolean; actiuni?: Legatura[] }) => (

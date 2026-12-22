@@ -15,6 +15,7 @@ const toate: Loc[] = zone
 export const Cauta: React.FC = () => {
   const id = useId()
   const camp = useRef<HTMLInputElement>(null)
+  const lista = useRef<HTMLUListElement>(null)
   const [text, setText] = useState('')
   const [ales, setAles] = useState<Loc | null>(null)
   const q = simplu(text)
@@ -35,8 +36,10 @@ export const Cauta: React.FC = () => {
         role="search"
         onSubmit={(e) => {
           e.preventDefault()
-          if (gasite[0]) alege(gasite[0])
-          else camp.current?.focus()
+          // Only an exact name or a single match is chosen; otherwise the list stays, to choose from
+          const una = gasite.find((l) => l.cheie === q) ?? (gasite.length === 1 ? gasite[0] : undefined)
+          if (una) alege(una)
+          else (lista.current?.querySelector('button') ?? camp.current)?.focus()
         }}
       >
         <label htmlFor={id}>Cine colectează deșeurile în localitatea ta?</label>
@@ -58,7 +61,7 @@ export const Cauta: React.FC = () => {
       </form>
       <div aria-live="polite">
         {!ales && q && gasite.length > 0 && (
-          <ul className="cauta-lista">
+          <ul ref={lista} className="cauta-lista">
             {gasite.map((l) => (
               <li key={l.nume}>
                 <button type="button" onClick={() => alege(l)}>
