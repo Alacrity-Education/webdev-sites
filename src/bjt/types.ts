@@ -49,8 +49,8 @@ export type PageDoc = {
   layout: Block[]
   meta: { title?: string; description: string }
 }
-export type Nav = { items: LinkItem[] }
-export type FooterDoc = {
-  columns: { title: string; links: LinkItem[] }[]
-  social: LinkItem[]
-}
+/** content/globals/header.json. `href` on a group is where the footer sends it. */
+export type NavGroup = { label: string; href: string; children: LinkItem[] }
+export type NavItem = { label: string; href?: string; children?: (LinkItem | NavGroup)[] }
+export type Nav = { items: NavItem[]; cta: LinkItem }
+export type FooterDoc = { social: LinkItem[] }

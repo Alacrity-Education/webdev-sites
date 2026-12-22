@@ -28,6 +28,19 @@ export const EventStatus: React.FC<{ start: string; end?: string; openEnd?: bool
   return <span className={`status status-${state}`}>{label}</span>
 }
 
+/** Legal holidays (Labour Code, art. 139), as MM-DD. Easter and Pentecost follow
+ *  the Orthodox date (Meeus, Julian calendar + 13 days, valid until 2099). */
+const FIXED = '01-01 01-02 01-06 01-07 01-24 05-01 06-01 08-15 11-30 12-01 12-25 12-26'.split(' ')
+export const isHoliday = (iso: string) => {
+  if (FIXED.includes(iso.slice(5))) return true
+  const y = +iso.slice(0, 4)
+  const d = (19 * (y % 19) + 15) % 30
+  const e = (2 * (y % 4) + 4 * (y % 7) - d + 34) % 7
+  const easter = Date.UTC(y, 2, 22 + d + e + 13)
+  // Good Friday, Easter Sunday and Monday, Pentecost Sunday and Monday
+  return [-2, 0, 1, 49, 50].includes((Date.parse(iso) - easter) / 864e5)
+}
+
 /** The usual timetable, with today's line written out. It never claims "open
  *  now": the library does not publish its public-holiday timetable. */
 export const Today: React.FC<{ main: Hours; late: Hours }> = ({ main, late }) => {
@@ -42,12 +55,19 @@ export const Today: React.FC<{ main: Hours; late: Hours }> = ({ main, late }) =>
         timeZone: 'UTC',
       }).format(date)
     : null
-  const weekend = day === 0 || day === 6
+  const holiday = now ? isHoliday(now) : false
+  const none = day === 0 || day === 6 || holiday
   return (
     <div className="today">
       <p className="today-now">
-        <span>{label ? `Program obișnuit azi, ${label}` : 'Program obișnuit, luni–joi'}</span>
-        {label && weekend ? (
+        <span>
+          {!label
+            ? 'Program obișnuit, luni–joi'
+            : holiday
+              ? `Azi, ${label}, sărbătoare legală`
+              : `Program obișnuit azi, ${label}`}
+        </span>
+        {none ? (
           <strong className="closed">Fără program afișat</strong>
         ) : (
           <strong>{day === 5 ? main.vi : main.luJo}</strong>

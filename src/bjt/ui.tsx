@@ -22,7 +22,7 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
           <span aria-hidden="true" className="ext">
             ↗
           </span>
-          <span className="sr-only"> (site extern)</span>
+          <span className="sr-only"> (pe alt site)</span>
         </>
       )}
     </a>
@@ -83,53 +83,5 @@ export const Photo: React.FC<{ img: Img; sizes?: string; eager?: boolean; classN
       srcSet={small ? `${small.url} ${small.width}w, ${img.url} ${img.width}w` : undefined}
       width={img.width}
     />
-  )
-}
-
-/** The library's own spiral stair, redrawn: stepped white panels with keyhole
- *  openings and an oxblood handrail. The openings are real holes, so the photo
- *  behind shows through. */
-export const Balustrade: React.FC = () => {
-  const W = 110
-  const RISE = 13
-  const N = 18
-  const H = 330
-  const top = (i: number) => H - 70 - i * RISE
-  const joints = Array.from({ length: N - 1 }, (_, i) => i + 1)
-  let d = `M0 ${H}`
-  for (let i = 0; i < N; i++) d += `L${i * W} ${top(i)}L${(i + 1) * W} ${top(i)}`
-  d += `L${N * W} ${H}Z`
-  for (const i of joints) {
-    const x = i * W
-    const y = top(i) + 44
-    d += `M${x - 9} ${top(i - 1)}L${x} ${top(i - 1)}L${x} ${top(i)}L${x + 9} ${top(i)}L${x + 9} ${y - 16}A19 19 0 1 1 ${x - 9} ${y - 16}Z`
-  }
-  const rail = (x: number) => H - 142 - (x / W) * RISE
-  return (
-    <svg
-      aria-hidden="true"
-      className="balustrade"
-      focusable="false"
-      preserveAspectRatio="xMinYMax slice"
-      viewBox={`0 0 ${N * W} ${H}`}
-    >
-      <path d={d} fill="var(--plaster)" fillRule="evenodd" />
-      {joints.map((i) => (
-        <rect
-          fill="var(--rail)"
-          height={top(i) + 46 - rail(i * W)}
-          key={i}
-          width="6"
-          x={i * W - 3}
-          y={rail(i * W)}
-        />
-      ))}
-      <path
-        d={`M-10 ${rail(-10)}L${N * W + 10} ${rail(N * W + 10)}`}
-        fill="none"
-        stroke="var(--rail)"
-        strokeWidth="12"
-      />
-    </svg>
   )
 }

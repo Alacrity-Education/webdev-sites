@@ -1,37 +1,51 @@
 {
   "id": 14,
   "slug": "informatii-publice",
-  "title": "Informații publice",
+  "title": "Informații de interes public",
   "meta": {
     "description": "Documentele de interes public ale Bibliotecii Județene Tulcea: Legea 544/2001, bugete, achiziții, regulamente, declarații și anunțuri."
   },
   "layout": [
     {
       "blockType": "pageHead",
-      "title": "Informații publice",
+      "title": "Informații de interes public",
       "lead": "Documentele oficiale rămân pe site-ul bibliotecii. Aici sunt grupate ca să ajungeți repede la ele."
     },
     {
       "blockType": "linkGroups",
       "groups": [
         {
+          "id": "legea-544",
           "title": "Cereri în baza Legii 544/2001",
+          "text": "Responsabil: ec. Ovidiu Ghionu.",
           "links": [
             {
               "label": "Cerere de informații, anexa 2",
               "href": "https://tulcealibrary.ro/informatii-de-interes-public/solicitare-informatii-legislatie/formular-anexa-2-tip-cerere-de-informatii-de-interes-public/"
             },
             {
-              "label": "Reclamație administrativă, anexa 2a",
+              "label": "Reclamație pentru lipsa răspunsului, anexa 2a",
               "href": "https://tulcealibrary.ro/informatii-de-interes-public/solicitare-informatii-legislatie/formular-anexa-2a-reclamatie-administrativa-in-cazul-neprimirii-vreunui-raspuns-la-cererea-de-informatii-publice/"
+            },
+            {
+              "label": "Reclamație pentru răspuns negativ, anexa 2b (DOCX)",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2021/05/Formular-Anexa-2b-Reclamat%CC%A7ie-administrativa%CC%86-i%CC%82n-cazul-ra%CC%86spunsului-negativ-la-cerere.docx"
+            },
+            {
+              "label": "Scrisoare de răspuns la cerere, anexa 3a (DOCX)",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2021/05/Formular-Anexa-3a-Scrisoare-de-ra%CC%86spuns-la-cerere.docx"
+            },
+            {
+              "label": "Răspuns la reclamație, anexa 3b (DOCX)",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2021/05/Formular-Anexa-3b-Ra%CC%86spuns-la-reclamat%CC%A7ie.docx"
+            },
+            {
+              "label": "Procedura de furnizare a informațiilor (PDF)",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2021/05/Procedura-privind-furnizarea-informat%CC%A6iilor-de-interes-public-BJT-scan.pdf"
             },
             {
               "label": "Lista documentelor de interes public",
               "href": "https://tulcealibrary.ro/informatii-de-interes-public/solicitare-informatii-legislatie/lista-cu-documente-de-interes-public/"
-            },
-            {
-              "label": "Buletin informativ",
-              "href": "https://tulcealibrary.ro/informatii-de-interes-public/buletin-informativ-legea-5442001/"
             },
             {
               "label": "Rapoarte de aplicare a legii",
@@ -40,35 +54,7 @@
           ]
         },
         {
-          "title": "Bani publici",
-          "links": [
-            {
-              "label": "Venituri proprii 2026",
-              "href": "https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/venituri-proprii/venituri-proprii-anul-2026/"
-            },
-            {
-              "label": "Subvenții 2026",
-              "href": "https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2026/"
-            },
-            {
-              "label": "Situația plăților",
-              "href": "https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/situatia-platilor/"
-            },
-            {
-              "label": "Bilanț contabil 2025",
-              "href": "https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2025/"
-            },
-            {
-              "label": "Achiziții publice 2026",
-              "href": "https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/programul-anual-al-achizitiilor-publice/achizitii-publice-anul-2026/"
-            },
-            {
-              "label": "Drepturi salariale",
-              "href": "https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/situatia-drepturilor-salariale-precum-si-alte-drepturi/"
-            }
-          ]
-        },
-        {
+          "id": "organizare",
           "title": "Organizare",
           "links": [
             {
@@ -76,12 +62,16 @@
               "href": "https://tulcealibrary.ro/institutie/conducere/"
             },
             {
-              "label": "Organigramă",
-              "href": "https://tulcealibrary.ro/institutie/organigrama-stat-de-functii/organigrama-bibliotecii-judetene-tulcea/"
+              "label": "Legislația bibliotecii",
+              "href": "https://tulcealibrary.ro/institutie/legislatie-regulamente/legislatia-bibliotecii-judetene-tulcea/"
             },
             {
               "label": "Regulament de organizare și funcționare",
               "href": "https://tulcealibrary.ro/institutie/organizare/regulament-de-organizare-si-functionare/"
+            },
+            {
+              "label": "Regulament intern (PDF)",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2025/09/Regulament-Intern-BJT.pdf"
             },
             {
               "label": "Regulamentul utilizatorilor (PDF)",
@@ -90,6 +80,26 @@
             {
               "label": "Codul etic și de conduită",
               "href": "https://tulcealibrary.ro/institutie/organizare/codul-etic-si-de-conduita-al-b-j-tulcea/"
+            },
+            {
+              "label": "Organigrame",
+              "href": "https://tulcealibrary.ro/institutie/organigrama-stat-de-functii/organigrama-bibliotecii-judetene-tulcea/"
+            },
+            {
+              "label": "State de funcții",
+              "href": "https://tulcealibrary.ro/institutie/organigrama-stat-de-functii/state-de-functii/"
+            },
+            {
+              "label": "Posturi scoase la concurs",
+              "href": "https://tulcealibrary.ro/institutie/organizare/cariera-posturi-scoase-la-concurs/"
+            },
+            {
+              "label": "Transparență decizională",
+              "href": "https://tulcealibrary.ro/institutie/organizare/transparenta-decizionala/"
+            },
+            {
+              "label": "Programe, proiecte, strategii",
+              "href": "https://tulcealibrary.ro/institutie/programe-proiecte-strategii/"
             },
             {
               "label": "Rapoarte",
@@ -105,24 +115,106 @@
               "href": "https://tulcealibrary.ro/informatii-de-interes-public/anunturi-publice/"
             },
             {
-              "label": "Posturi scoase la concurs",
-              "href": "https://tulcealibrary.ro/institutie/organizare/cariera-posturi-scoase-la-concurs/"
-            },
-            {
-              "label": "Transparență decizională",
-              "href": "https://tulcealibrary.ro/institutie/organizare/transparenta-decizionala/"
-            },
-            {
               "label": "Declarații de avere și de interese",
               "href": "https://tulcealibrary.ro/informatii-de-interes-public/formulare-tip/declaratii-de-avere-si-interese/"
+            },
+            {
+              "label": "Contract colectiv de muncă",
+              "href": "https://tulcealibrary.ro/informatii-de-interes-public/contract-colectiv-de-munca/"
             },
             {
               "label": "Strategia Națională Anticorupție",
               "href": "https://tulcealibrary.ro/informatii-de-interes-public/strategia-nationala-anticoruptie/"
             }
           ]
+        },
+        {
+          "title": "Resurse ale administrației publice",
+          "links": [
+            {
+              "label": "Resurse pentru guvernarea deschisă",
+              "href": "https://sgg.gov.ro/1/resurse-utile/",
+              "note": "Secretariatul General al Guvernului"
+            },
+            {
+              "label": "E-Consultare",
+              "href": "https://e-consultare.gov.ro",
+              "note": "consultări publice"
+            },
+            {
+              "label": "Fii pregătit",
+              "href": "https://fiipregatit.ro/",
+              "note": "platforma pentru situații de urgență"
+            }
+          ]
         }
       ]
+    },
+    {
+      "blockType": "table",
+      "id": "bugete",
+      "title": "Bugete aprobate",
+      "columns": [
+        "Document",
+        "Pe ani"
+      ],
+      "rows": [
+        [
+          "Venituri proprii",
+          "[2026](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/venituri-proprii/venituri-proprii-anul-2026/), [2025](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/venituri-proprii/venituri-proprii-anul-2025/), [2024](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/venituri-proprii/venituri-proprii-anul-2024/), [2023](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/venituri-proprii/venituri-proprii-anul-2023/), [2022](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/venituri-proprii/venituri-proprii-anul-2022/), [2021](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/venituri-proprii/venituri-proprii-anul-2021/), [2019](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/venituri-proprii/venituri-proprii-anul-2019/), [2018](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/venituri-proprii/venituri-proprii-anul-2018/), [2017](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/venituri-proprii/venituri-proprii-anul-2017/), [2016](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/venituri-proprii/venituri-proprii-anul-2016/)"
+        ],
+        [
+          "Subvenții",
+          "[2026](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2026/), [2025](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2025/), [2024](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2024/), [2023](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2023/), [2022](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2022/), [2021](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2021/), [2020](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2020/), [2019](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2019/), [2018](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2018/), [2017](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2017/), [2016](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/subventii/subventii-anul-2016/)"
+        ],
+        [
+          "Situația plăților",
+          "[Toate documentele](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/situatia-platilor/)"
+        ],
+        [
+          "Situația drepturilor salariale",
+          "[Toate documentele](https://tulcealibrary.ro/informatii-de-interes-public/bugete-aprobate/situatia-drepturilor-salariale-precum-si-alte-drepturi/)"
+        ]
+      ]
+    },
+    {
+      "blockType": "table",
+      "id": "bilanturi",
+      "title": "Bilanțuri contabile",
+      "columns": [
+        "Document",
+        "Pe ani"
+      ],
+      "rows": [
+        [
+          "Bilanț contabil",
+          "[2025](https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2025/), [2024](https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2024/), [2023](https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2023/), [2022](https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2022/), [2021](https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2021/), [2020](https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2020/), [2019](https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2019/), [2018](https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2018/), [2017](https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2017/), [2016](https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2016/), [2015](https://tulcealibrary.ro/informatii-de-interes-public/bilanturi-contabile/bilanturi-contabile-anul-2015/)"
+        ]
+      ]
+    },
+    {
+      "blockType": "table",
+      "id": "achizitii",
+      "title": "Achiziții publice",
+      "columns": [
+        "Document",
+        "Pe ani"
+      ],
+      "rows": [
+        [
+          "Programul anual al achizițiilor publice",
+          "[2026](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/programul-anual-al-achizitiilor-publice/achizitii-publice-anul-2026/), [2025](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/programul-anual-al-achizitiilor-publice/achizitii-publice-anul-2025/), [2024](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/programul-anual-al-achizitiilor-publice/achizitii-publice-anul-2024/), [2023](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/programul-anual-al-achizitiilor-publice/achizitii-publice-anul-2023/), [2022](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/programul-anual-al-achizitiilor-publice/achizitii-publice-anul-2022/), [2021](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/programul-anual-al-achizitiilor-publice/achizitii-publice-anul-2021/), [2020](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/programul-anual-al-achizitiilor-publice/achizitii-publice-anul-2020/), [2018](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/programul-anual-al-achizitiilor-publice/achizitii-publice-anul-2018/), [2017](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/programul-anual-al-achizitiilor-publice/achizitii-publice-anul-2017/)"
+        ],
+        [
+          "Centralizator",
+          "[Deschide documentul](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/centralizator-achizitii-publice/)"
+        ],
+        [
+          "Contracte de peste 5.000 de euro",
+          "[2016](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/contracte-cu-valoare-de-peste-5000-euro/contracte-cu-valoare-de-peste-5000-euro-anul-2016/), [2015](https://tulcealibrary.ro/informatii-de-interes-public/achizitii-publice/contracte-cu-valoare-de-peste-5000-euro/contracte-cu-valoare-de-peste-5000-euro-anul-2015/)"
+        ]
+      ],
+      "note": "Anii care lipsesc din tabele nu au documente pe site-ul oficial."
     }
   ]
 }

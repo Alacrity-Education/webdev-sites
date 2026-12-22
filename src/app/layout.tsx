@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Literata, Sofia_Sans, Sofia_Sans_Extra_Condensed } from 'next/font/google'
+import { Sofia_Sans } from 'next/font/google'
 import React from 'react'
 
 import { Footer } from '@/Footer/Component'
@@ -11,16 +11,10 @@ import './globals.css'
 
 // latin-ext carries ș and ț; without it they fall back to another font.
 const sans = Sofia_Sans({ subsets: ['latin', 'latin-ext'], variable: '--f-sans', display: 'swap' })
-const display = Sofia_Sans_Extra_Condensed({
-  subsets: ['latin', 'latin-ext'],
-  variable: '--f-display',
-  display: 'swap',
-})
-const serif = Literata({ subsets: ['latin', 'latin-ext'], variable: '--f-serif', display: 'swap' })
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html className={`${sans.variable} ${display.variable} ${serif.variable}`} lang="ro">
+    <html className={sans.variable} lang="ro">
       <head>
         <link href="/favicon.svg" rel="icon" type="image/svg+xml" />
       </head>

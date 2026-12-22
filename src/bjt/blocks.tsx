@@ -1,10 +1,9 @@
 import React from 'react'
 
-import { CATALOG_URL } from '@/utilities/siteMetadata'
 import { getEvents, getSections } from './data'
 import { EventStatus, Today } from './live'
 import type { EventDoc, Img, LinkItem, Section } from './types'
-import { A, Balustrade, Paras, Photo, Rich } from './ui'
+import { A, Paras, Photo, Rich } from './ui'
 
 const Links: React.FC<{ links?: LinkItem[] }> = ({ links }) =>
   links?.length ? (
@@ -33,100 +32,92 @@ const tel = (s: Section) => `tel:+4${(s.phone ?? '').replace(/\D/g, '')}`
 
 /* ── Front page ─────────────────────────────────────────────────────────── */
 
-export async function HomeHero(p: {
-  title: string
-  lead: string
-  image: Img
-  links: LinkItem[]
-  hoursNote: string
-}) {
-  const sections = await getSections()
-  const main = sections.find((s) => s.slug === 'imprumut-adulti')!.hours!
-  const late = sections.find((s) => s.slug === 'mediateca')!.hours!
+export function HomeHero(p: { title: string; lead: string; image: Img; links: LinkItem[] }) {
   return (
     <section className="hero">
-      <div className="hero-photo">
-        <Photo eager img={p.image} />
-        <Balustrade />
-      </div>
-      <div className="wrap hero-grid">
-        <div className="hero-text">
+      <Photo eager img={p.image} />
+      <div className="wrap">
+        <div>
           <h1>{p.title}</h1>
           <p className="lead">
             <Rich text={p.lead} />
           </p>
-          <Links links={p.links} />
         </div>
-        <div className="hero-hours">
-          <Today late={late} main={main} />
-          <p className="small">
-            <Rich text={p.hoursNote} />
-          </p>
-        </div>
+        <Links links={p.links} />
       </div>
     </section>
   )
 }
 
-const EventRow: React.FC<{ e: EventDoc; level?: 2 | 3 }> = ({ e, level = 3 }) => {
-  const H = `h${level}` as 'h2' | 'h3'
+/** Today's usual hours. The two rows come from the slugs `imprumut-adulti` and `mediateca`. */
+export async function TodayHours(p: { note: string }) {
+  const sections = await getSections()
+  const main = sections.find((s) => s.slug === 'imprumut-adulti')!.hours!
+  const late = sections.find((s) => s.slug === 'mediateca')!.hours!
   return (
-    <li className="event-row">
-      <p className="event-when">{e.when}</p>
-      <div>
-        <p className="event-kind">
-          {e.kind} <EventStatus end={e.end} openEnd={e.openEnd} start={e.start} />
-        </p>
-        <H>
-          <A href={`/evenimente/${e.slug}`}>{e.title}</A>
-        </H>
-        <p>{e.excerpt}</p>
-      </div>
-    </li>
-  )
-}
-
-export async function HomeEvents(p: { title: string; featured: string; limit: number }) {
-  const events = await getEvents()
-  const first = events.find((e) => e.slug === p.featured)
-  if (!first) throw new Error(`homeEvents: no event with slug "${p.featured}"`)
-  const rest = events.filter((e) => e !== first).slice(0, p.limit)
-  return (
-    <section className="wrap home-events">
-      <Head title={p.title} />
-      <div className="home-events-grid">
-        <article className="featured">
-          {first.image && (
-            <Photo img={first.image} sizes="(min-width: 60rem) 260px, 60vw" />
-          )}
-          <div>
-            <p className="event-kind">
-              {first.kind}{' '}
-              <EventStatus end={first.end} openEnd={first.openEnd} start={first.start} />
-            </p>
-            <h3>
-              <A href={`/evenimente/${first.slug}`}>{first.title}</A>
-            </h3>
-            <p className="event-when">{first.when}</p>
-            <p>{first.excerpt}</p>
-          </div>
-        </article>
-        <ul className="event-list">
-          {rest.map((e) => (
-            <EventRow e={e} key={e.slug} />
-          ))}
-        </ul>
-      </div>
-      <p className="actions">
-        <A className="btn btn-line" href="/evenimente">
-          Toate evenimentele
-        </A>
+    <section aria-label="Program" className="wrap">
+      <Today late={late} main={main} />
+      <p className="small">
+        <Rich text={p.note} />
       </p>
     </section>
   )
 }
 
-/** The card, drawn as steps because it is a sequence. `tone` puts it on teal. */
+const EventRow: React.FC<{ e: EventDoc }> = ({ e }) => (
+  <li className="event-row">
+    <p className="event-when">{e.when}</p>
+    <div>
+      <p className="event-kind">
+        {e.kind} <EventStatus end={e.end} openEnd={e.openEnd} start={e.start} />
+      </p>
+      <h2>
+        <A href={`/evenimente/${e.slug}`}>{e.title}</A>
+      </h2>
+      <p>{e.excerpt}</p>
+    </div>
+    {e.image && <Photo img={{ ...e.image, alt: '' }} sizes="9rem" />}
+  </li>
+)
+
+/** `featured` comes first, then the newest others that have a picture. */
+export async function HomeEvents(p: { title: string; featured: string; limit: number }) {
+  const events = await getEvents()
+  const first = events.find((e) => e.slug === p.featured)
+  if (!first) throw new Error(`homeEvents: no event with slug "${p.featured}"`)
+  const shown = [first, ...events.filter((e) => e !== first && e.image).slice(0, p.limit - 1)]
+  return (
+    <section className="wrap">
+      <Head title={p.title} />
+      <ul className="cards">
+        {shown.map((e) => (
+          <li className="card" key={e.slug}>
+            {e.image && (
+              <Photo
+                className="poster-thumb"
+                img={{ ...e.image, alt: '' }}
+                sizes="(min-width: 60rem) 400px, 100vw"
+              />
+            )}
+            <div>
+              <p className="event-kind">
+                {e.kind} <EventStatus end={e.end} openEnd={e.openEnd} start={e.start} />
+              </p>
+              <h3>
+                <A href={`/evenimente/${e.slug}`}>{e.title}</A>
+              </h3>
+              <p className="event-when">{e.when}</p>
+              <p>{e.excerpt}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+      <Links links={[{ label: 'Toate evenimentele', href: '/evenimente' }]} />
+    </section>
+  )
+}
+
+/** A numbered sequence. `tone: "teal"` makes it the page's one coloured section. */
 export function Steps(p: {
   title: string
   intro?: string
@@ -155,27 +146,24 @@ export function Steps(p: {
   )
 }
 
-/** The building in section: floors stacked top to bottom, rooms as cells. */
-export async function Building(p: { title: string; intro?: string }) {
+/** All sections, grouped by floor from the top down. */
+export async function Floors(p: { title: string; intro?: string }) {
   const sections = await getSections()
   const floors = [...new Set(sections.map((s) => s.floor))]
   return (
-    <section className="wrap" id="cladirea">
+    <section className="wrap" id="etaje">
       <Head intro={p.intro} title={p.title} />
-      <div className="building">
-        <div aria-hidden="true" className="fins" />
+      <div className="floors">
         {floors.map((floor) => (
-          <div className="floor" key={floor}>
+          <div key={floor}>
             <h3>{floor}</h3>
             <ul>
               {sections
                 .filter((s) => s.floor === floor)
                 .map((s) => (
                   <li key={s.slug}>
-                    <A href={`/sectii#${s.slug}`}>
-                      <strong>{s.name}</strong>
-                      <span>{s.short}</span>
-                    </A>
+                    <A href={`/sectii#${s.slug}`}>{s.name}</A>
+                    <span>{s.short}</span>
                   </li>
                 ))}
             </ul>
@@ -262,19 +250,25 @@ export function Split(p: {
   )
 }
 
-/** Two short texts side by side, without photos. */
-export function Pair(p: { items: { title: string; text: string[]; links?: LinkItem[] }[] }) {
+/** Short texts as cards, each with its own link. */
+export function Cards(p: {
+  title?: string
+  items: { title: string; text: string[]; links?: LinkItem[] }[]
+}) {
   return (
-    <section className="wrap pair">
-      {p.items.map((i) => (
-        <div key={i.title}>
-          <h2>{i.title}</h2>
-          <div className="prose">
-            <Paras items={i.text} />
-          </div>
-          <Links links={i.links} />
-        </div>
-      ))}
+    <section className="wrap">
+      <Head title={p.title} />
+      <ul className="cards">
+        {p.items.map((i) => (
+          <li className="card" key={i.title}>
+            <div>
+              {p.title ? <h3>{i.title}</h3> : <h2>{i.title}</h2>}
+              <Paras items={i.text} />
+              <Links links={i.links} />
+            </div>
+          </li>
+        ))}
+      </ul>
     </section>
   )
 }
@@ -332,7 +326,7 @@ export function Table(p: {
 /** Something the library still has to supply, impossible to mistake for content. */
 export function Placeholder(p: { text: string }) {
   return (
-    <div className="wrap">
+    <div className="wrap todo-wrap">
       <p className="todo">
         <strong>De completat de bibliotecă:</strong> <Rich text={p.text} />
       </p>
@@ -340,47 +334,10 @@ export function Placeholder(p: { text: string }) {
   )
 }
 
-/** Collection sizes as shelves: the length of the shelf is the number of volumes. */
-export function Shelves(p: {
-  title: string
-  intro?: string
-  items: { label: string; value: number; text: string; href: string }[]
-  note?: string
-}) {
-  const max = Math.max(...p.items.map((i) => i.value))
-  return (
-    <section className="wrap">
-      <Head intro={p.intro} title={p.title} />
-      <dl className="shelves">
-        {p.items.map((i) => (
-          <div key={i.label}>
-            <dt>
-              <A href={i.href}>{i.label}</A>
-            </dt>
-            <dd>
-              <span
-                aria-hidden="true"
-                className="shelf"
-                style={{ width: `${(i.value / max) * 100}%` }}
-              />
-              <span>{i.text}</span>
-            </dd>
-          </div>
-        ))}
-      </dl>
-      {p.note && (
-        <p className="small">
-          <Rich text={p.note} />
-        </p>
-      )}
-    </section>
-  )
-}
-
 export function LinkGroups(p: {
   title?: string
   intro?: string
-  groups: { title: string; links: LinkItem[] }[]
+  groups: { id?: string; title: string; text?: string; links: LinkItem[] }[]
   id?: string
 }) {
   return (
@@ -388,8 +345,9 @@ export function LinkGroups(p: {
       <Head intro={p.intro} title={p.title} />
       <div className="link-groups">
         {p.groups.map((g) => (
-          <div key={g.title}>
-            <h3>{g.title}</h3>
+          <div id={g.id} key={g.title}>
+            {p.title ? <h3>{g.title}</h3> : <h2>{g.title}</h2>}
+            {g.text && <p>{g.text}</p>}
             <ul>
               {g.links.map((l) => (
                 <li key={l.href}>
@@ -434,7 +392,7 @@ export async function SectionList() {
     <div className="wrap section-list">
       {sections.map((s) => (
         <article className={s.image ? 'has-photo' : ''} id={s.slug} key={s.slug}>
-          {s.image && <Photo img={s.image} sizes="(min-width: 60rem) 380px, 100vw" />}
+          {s.image && <Photo img={s.image} sizes="(min-width: 60rem) 300px, 100vw" />}
           <div>
             <p className="floor-tag">{s.floor}</p>
             <h2>{s.name}</h2>
@@ -500,27 +458,11 @@ export async function EventList() {
   const events = await getEvents()
   return (
     <section className="wrap">
-      <ul className="event-list full">
+      <ul className="event-list">
         {events.map((e) => (
-          <EventRow e={e} key={e.slug} level={2} />
+          <EventRow e={e} key={e.slug} />
         ))}
       </ul>
-    </section>
-  )
-}
-
-export function CatalogBand(p: { title: string; text: string }) {
-  return (
-    <section className="band-teal catalog-band">
-      <div className="wrap">
-        <h2>{p.title}</h2>
-        <p>
-          <Rich text={p.text} />
-        </p>
-        <A className="btn btn-light" href={CATALOG_URL}>
-          Deschide catalogul online
-        </A>
-      </div>
     </section>
   )
 }

@@ -22,8 +22,11 @@
           "label": "Fă-ți permis",
           "href": "/permis"
         }
-      ],
-      "hoursNote": "Biblioteca nu afișează program pentru sâmbătă, duminică și zilele de sărbătoare. Înainte de o vizită în aceste zile, sunați la [0240 513 833](tel:+40240513833). [Programul fiecărei secții](/program)"
+      ]
+    },
+    {
+      "blockType": "todayHours",
+      "note": "Biblioteca nu afișează program pentru sâmbătă, duminică și zilele de sărbătoare. Înainte de o vizită în aceste zile, sunați la [0240 513 833](tel:+40240513833). [Programul fiecărei secții](/program)"
     },
     {
       "blockType": "homeEvents",
@@ -35,7 +38,7 @@
       "blockType": "steps",
       "tone": "teal",
       "title": "Permisul se face gratuit",
-      "intro": "Vă trebuie un act de identitate și câteva minute. Permisul este valabil cinci ani și se vizează anual.",
+      "intro": "Vă trebuie un act de identitate. Permisul este valabil cinci ani și se vizează anual.",
       "items": [
         {
           "title": "Aduceți actul",
@@ -62,7 +65,7 @@
       ]
     },
     {
-      "blockType": "building",
+      "blockType": "floors",
       "title": "Ce găsiți la fiecare etaj",
       "intro": "Clădirea din strada Isaccei funcționează ca bibliotecă din 1984. Alegeți o secție pentru program, telefon și colecții."
     },
@@ -106,7 +109,7 @@
       ]
     },
     {
-      "blockType": "pair",
+      "blockType": "cards",
       "items": [
         {
           "title": "Recomandarea lunii noiembrie",
@@ -118,6 +121,10 @@
             {
               "label": "Citiți cronica",
               "href": "https://tulcealibrary.ro/baiatul-salbatic-de-paolo-cognetti/"
+            },
+            {
+              "label": "Alte recomandări",
+              "href": "https://tulcealibrary.ro/category/recomandarea-lunii/"
             }
           ]
         },
@@ -132,13 +139,20 @@
               "href": "/biblioteci-judet"
             }
           ]
+        },
+        {
+          "title": "Aflați acum dacă avem cartea",
+          "text": [
+            "Catalogul arată online ce documente are biblioteca. Dacă un titlu este împrumutat, îl puteți [rezerva](/catalog) prin telefon sau e-mail."
+          ],
+          "links": [
+            {
+              "label": "Deschide catalogul online",
+              "href": "https://tinread.tulcealibrary.ro/opac"
+            }
+          ]
         }
       ]
-    },
-    {
-      "blockType": "catalogBand",
-      "title": "Aflați acum dacă avem cartea",
-      "text": "Catalogul arată online ce documente are biblioteca. Dacă un titlu este împrumutat, îl puteți [rezerva](/catalog) prin telefon sau e-mail."
     }
   ]
 }

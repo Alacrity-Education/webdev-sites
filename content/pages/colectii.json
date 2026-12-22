@@ -21,46 +21,37 @@
       ]
     },
     {
-      "blockType": "shelves",
-      "title": "Cât ține fiecare raft",
-      "intro": "Lungimea rafturilor este proporțională cu numărul de documente din fiecare secție.",
-      "items": [
-        {
-          "label": "Împrumut adulți",
-          "value": 120000,
-          "text": "peste 120.000 de volume",
-          "href": "/sectii#imprumut-adulti"
-        },
-        {
-          "label": "Sala de lectură „Valentin Serbu”",
-          "value": 80000,
-          "text": "peste 80.000 de documente",
-          "href": "/sectii#lectura-adulti"
-        },
-        {
-          "label": "Limbi străine",
-          "value": 22000,
-          "text": "22.000 de cărți",
-          "href": "/sectii#limbi-straine"
-        },
-        {
-          "label": "Împrumut copii",
-          "value": 18500,
-          "text": "18.500 de cărți",
-          "href": "/sectii#imprumut-copii"
-        },
-        {
-          "label": "Lectură pentru copii",
-          "value": 10000,
-          "text": "peste 10.000 de volume",
-          "href": "/sectii#centrul-copii-tineret"
-        },
-        {
-          "label": "Mediateca",
-          "value": 5500,
-          "text": "peste 5.500 de documente",
-          "href": "/sectii#mediateca"
-        }
+      "blockType": "table",
+      "title": "Câte documente are fiecare secție",
+      "columns": [
+        "Secția",
+        "Documente"
+      ],
+      "rows": [
+        [
+          "[Împrumut adulți](/sectii#imprumut-adulti)",
+          "peste 120.000 de volume"
+        ],
+        [
+          "[Sala de lectură „Valentin Serbu”](/sectii#lectura-adulti)",
+          "peste 80.000 de documente"
+        ],
+        [
+          "[Limbi străine](/sectii#limbi-straine)",
+          "22.000 de cărți"
+        ],
+        [
+          "[Împrumut copii](/sectii#imprumut-copii)",
+          "18.500 de cărți"
+        ],
+        [
+          "[Lectură pentru copii](/sectii#centrul-copii-tineret)",
+          "peste 10.000 de volume"
+        ],
+        [
+          "[Mediateca](/sectii#mediateca)",
+          "peste 5.500 de documente"
+        ]
       ],
       "note": "Cifrele sunt cele de pe paginile secțiilor. Site-ul oficial nu precizează anul la care se referă."
     },
@@ -148,6 +139,100 @@
         {
           "label": "Indicele revistei „Carpații”",
           "href": "https://tulcealibrary.ro/colectii/indice-de-materii-al-revistei-carpatii-pe-anii-1954-1962/"
+        }
+      ]
+    },
+    {
+      "blockType": "linkGroups",
+      "id": "digitizate",
+      "title": "Colecții de văzut online",
+      "intro": "Linkurile duc la paginile și documentele de pe site-ul oficial.",
+      "groups": [
+        {
+          "id": "biblioteca-virtuala",
+          "title": "Biblioteca virtuală în limbi străine",
+          "links": [
+            {
+              "label": "Francisco Franco, un siglo de España",
+              "href": "https://tulcealibrary.ro/colectii/biblioteca-virtuala-in-limbi-straine/francisco-franco-un-siglo-de-espana/"
+            },
+            {
+              "label": "Cărți",
+              "href": "https://tulcealibrary.ro/colectii/biblioteca-virtuala-in-limbi-straine/carti/"
+            },
+            {
+              "label": "România, Dobrogea și Delta Dunării",
+              "href": "https://tulcealibrary.ro/colectii/biblioteca-virtuala-in-limbi-straine/romania-dobrogea-si-delta-dunarii/"
+            },
+            {
+              "label": "Limba coreeană",
+              "href": "https://tulcealibrary.ro/colectii/biblioteca-virtuala-in-limbi-straine/limba-coreeana/"
+            }
+          ]
+        },
+        {
+          "title": "Albume, scrisori, reviste",
+          "links": [
+            {
+              "label": "Albume",
+              "href": "https://tulcealibrary.ro/colectii/albume/"
+            },
+            {
+              "label": "Corespondență",
+              "href": "https://tulcealibrary.ro/colectii/corespondenta/"
+            },
+            {
+              "label": "Plicuri",
+              "href": "https://tulcealibrary.ro/category/colectii/plicuri/"
+            },
+            {
+              "label": "Reviste de informare și cultură",
+              "href": "https://tulcealibrary.ro/reviste-de-informare-si-cultura/"
+            }
+          ]
+        },
+        {
+          "id": "filatelie",
+          "title": "Emisiuni și vignete filatelice",
+          "links": [
+            {
+              "label": "Emisiuni filatelice de Crăciun",
+              "href": "https://tulcealibrary.ro/category/emisiuni_si_vignete_filatelice/emisiuni-filatelice-de-craciun/"
+            },
+            {
+              "label": "Emisiuni filatelice Europa",
+              "href": "https://tulcealibrary.ro/category/emisiuni_si_vignete_filatelice/emisiuni-filatelice-europa/"
+            },
+            {
+              "label": "Album foto cu vignete",
+              "href": "https://tulcealibrary.ro/envira/album-foto-vignete-filatelice/"
+            }
+          ]
+        },
+        {
+          "title": "Emisiuni filatelice, documente PDF",
+          "links": [
+            {
+              "label": "Lucas Cranach, 1972",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2017/01/Emisiune-Lucas-Cranach.pdf"
+            },
+            {
+              "label": "Albrecht Dürer, 1972",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2017/01/Emisiune-Albrecht-Durer.pdf"
+            },
+            {
+              "label": "Adorația Magilor, 1973",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2017/01/Emisiune-Adoratia-Magilor.pdf"
+            },
+            {
+              "label": "Nașterea Domnului, 1974",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2017/01/Emisiune-Nasterea-Domnului.pdf"
+            },
+            {
+              "label": "Arta Indiei și a Persiei",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2017/01/Emisiune-Arta-Indiei-si-Persiei.pdf"
+            }
+          ]
         }
       ]
     },

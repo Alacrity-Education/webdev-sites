@@ -129,9 +129,11 @@
     },
     {
       "blockType": "linkGroups",
+      "id": "teme",
       "title": "Porniți de la o temă",
       "groups": [
         {
+          "id": "locuri",
           "title": "Locuri",
           "links": [
             {
@@ -147,18 +149,27 @@
               "href": "https://tulcealibrary.ro/portal/dunarea-si-delta-dunarii-in-colectiile-bibliotecii-judetene-tulcea/"
             },
             {
-              "label": "Sfântu Gheorghe-Deltă în presă și cărți",
-              "href": "https://tulcealibrary.ro/portal/sfantu-gheorghe-delta-in-colectiile-bjt/"
-            },
-            {
               "label": "Cetăți și situri arheologice",
               "href": "https://tulcealibrary.ro/portal/cetati-si-situri-arheologice/"
+            },
+            {
+              "label": "Obiective turistice",
+              "href": "https://tulcealibrary.ro/portal/obiective-turistice/"
             }
           ]
         },
         {
+          "id": "comunitate",
           "title": "Comunitate",
           "links": [
+            {
+              "label": "Memorie și cunoaștere locală",
+              "href": "https://tulcealibrary.ro/portal/memorie-si-cunoastere-locala/"
+            },
+            {
+              "label": "Ziua Dobrogei, 14 noiembrie 1878",
+              "href": "https://tulcealibrary.ro/portal/ziua-dobrogei-14-noiembrie-1878/"
+            },
             {
               "label": "Comunități etnice",
               "href": "https://tulcealibrary.ro/portal/comunitati-etnice-in-colectiile-bibliotecii-judetene-tulcea/"
@@ -172,62 +183,129 @@
               "href": "https://tulcealibrary.ro/portal/istoria-presei-culturale-si-didactice-tulcene/"
             },
             {
-              "label": "Bisericile din județ",
-              "href": "https://tulcealibrary.ro/portal/bisericile-din-judetul-tulcea/"
+              "label": "Evenimente tradiționale",
+              "href": "https://tulcealibrary.ro/portal/evenimente-traditionale-in-comunitate/"
             },
             {
-              "label": "Ziua Dobrogei, 14 noiembrie 1878",
-              "href": "https://tulcealibrary.ro/portal/ziua-dobrogei-14-noiembrie-1878/"
+              "label": "Asociații și fundații",
+              "href": "https://tulcealibrary.ro/portal/asociatii-si-fundatii-in-tulcea/"
             }
           ]
         },
         {
-          "title": "Personalități: arte și litere",
+          "id": "biserici",
+          "title": "Biserici, mănăstiri, schituri",
           "links": [
             {
-              "label": "Scriitori",
-              "href": "https://tulcealibrary.ro/category/personalia/scriitori/"
+              "label": "Bisericile orașului Tulcea",
+              "href": "https://tulcealibrary.ro/portal/bisericile-orasului-tulcea/"
+            },
+            {
+              "label": "Bisericile din județ",
+              "href": "https://tulcealibrary.ro/portal/bisericile-din-judetul-tulcea/"
+            },
+            {
+              "label": "Hramurile bisericilor din județ",
+              "href": "https://tulcealibrary.ro/portal/bisericile-din-judetul-tulcea/hramurile-bisericilor-din-judetul-tulcea/"
+            },
+            {
+              "label": "Mănăstiri și schituri",
+              "href": "https://tulcealibrary.ro/portal/bisericile-din-judetul-tulcea/manastiri-si-schituri/"
+            },
+            {
+              "label": "Slujitori ai bisericilor înhumați în cimitirele mănăstirilor",
+              "href": "https://tulcealibrary.ro/portal/bisericile-din-judetul-tulcea/slujitori-ai-bisericilor-tulcene-inhumati-in-cimitirele-manastirilor/"
+            },
+            {
+              "label": "Sfinți dobrogeni: misionari și izbăvitori",
+              "href": "https://tulcealibrary.ro/portal/misionari-si-izbavitori/"
+            }
+          ]
+        },
+        {
+          "id": "sfantu-gheorghe",
+          "title": "Sfântu Gheorghe-Deltă în colecții",
+          "links": [
+            {
+              "label": "Ziarul „Delta”",
+              "href": "https://tulcealibrary.ro/portal/sfantu-gheorghe-delta-in-colectiile-bjt/ziarul-delta/"
+            },
+            {
+              "label": "Ziarul „Acum”",
+              "href": "https://tulcealibrary.ro/portal/sfantu-gheorghe-delta-in-colectiile-bjt/ziarul-acum/"
+            },
+            {
+              "label": "Ziarul „Obiectiv”",
+              "href": "https://tulcealibrary.ro/portal/sfantu-gheorghe-delta-in-colectiile-bjt/ziarul-obiectiv/"
+            },
+            {
+              "label": "Alte publicații",
+              "href": "https://tulcealibrary.ro/portal/sfantu-gheorghe-delta-in-colectiile-bjt/alte-publicatii/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "linkGroups",
+      "id": "personalia",
+      "title": "Personalia",
+      "groups": [
+        {
+          "title": "Arte și litere",
+          "links": [
+            {
+              "label": "Actori",
+              "href": "https://tulcealibrary.ro/category/personalia/actori/"
             },
             {
               "label": "Artiști plastici",
               "href": "https://tulcealibrary.ro/category/personalia/artisti-plastici/"
             },
             {
-              "label": "Sculptori",
-              "href": "https://tulcealibrary.ro/category/personalia/sculptori/"
-            },
-            {
               "label": "Muzicieni",
               "href": "https://tulcealibrary.ro/category/personalia/muzicieni/"
             },
             {
-              "label": "Actori",
-              "href": "https://tulcealibrary.ro/category/personalia/actori/"
+              "label": "Scenografi",
+              "href": "https://tulcealibrary.ro/category/personalia/scenografi/"
+            },
+            {
+              "label": "Scriitori",
+              "href": "https://tulcealibrary.ro/category/personalia/scriitori/"
             }
           ]
         },
         {
-          "title": "Personalități: știință și viață publică",
+          "title": "Știință și viață publică",
           "links": [
             {
-              "label": "Oameni de știință și universitari",
-              "href": "https://tulcealibrary.ro/category/personalia/oameni-de-stiinta-cadre-universitare-membri-ai-academiilor/"
-            },
-            {
-              "label": "Istorici",
-              "href": "https://tulcealibrary.ro/category/personalia/istorici/"
+              "label": "Administrație, armată, politică",
+              "href": "https://tulcealibrary.ro/category/personalia/administratie-armata-politica/"
             },
             {
               "label": "Etnografi",
               "href": "https://tulcealibrary.ro/category/personalia/etnografi/"
             },
             {
-              "label": "Teologi",
-              "href": "https://tulcealibrary.ro/category/personalia/teologi/"
+              "label": "Etnologi",
+              "href": "https://tulcealibrary.ro/category/personalia/etnologi/"
+            },
+            {
+              "label": "Istorici",
+              "href": "https://tulcealibrary.ro/category/personalia/istorici/"
+            },
+            {
+              "label": "Oameni de știință și universitari",
+              "href": "https://tulcealibrary.ro/category/personalia/oameni-de-stiinta-cadre-universitare-membri-ai-academiilor/"
             },
             {
               "label": "Sportivi",
               "href": "https://tulcealibrary.ro/category/personalia/sportivi/"
+            },
+            {
+              "label": "Teologi",
+              "href": "https://tulcealibrary.ro/category/personalia/teologi/"
             }
           ]
         }
@@ -248,7 +326,8 @@
           "label": "Pagina revistei",
           "href": "https://tulcealibrary.ro/revista-bibliotecii"
         }
-      ]
+      ],
+      "id": "litere-tulcene"
     },
     {
       "blockType": "prose",

@@ -1,40 +1,484 @@
 {
   "items": [
     {
-      "label": "Program",
-      "href": "/program"
+      "label": "Instituție",
+      "children": [
+        {
+          "label": "Istoria bibliotecii",
+          "href": "/despre#istoric"
+        },
+        {
+          "label": "Panait Cerna",
+          "href": "/despre#panait-cerna"
+        },
+        {
+          "label": "Legislația bibliotecii",
+          "href": "https://tulcealibrary.ro/institutie/legislatie-regulamente/legislatia-bibliotecii-judetene-tulcea/"
+        },
+        {
+          "label": "Conducere",
+          "href": "https://tulcealibrary.ro/institutie/conducere/"
+        },
+        {
+          "label": "Viziune, misiune, obiective",
+          "href": "/despre#misiune"
+        },
+        {
+          "label": "Programe, proiecte, strategii",
+          "href": "https://tulcealibrary.ro/institutie/programe-proiecte-strategii/"
+        },
+        {
+          "label": "Rapoarte",
+          "href": "https://tulcealibrary.ro/institutie/rapoarte-si-studii/"
+        },
+        {
+          "label": "Organizare",
+          "href": "/informatii-publice#organizare",
+          "children": [
+            {
+              "label": "Codul etic și de conduită",
+              "href": "https://tulcealibrary.ro/institutie/organizare/codul-etic-si-de-conduita-al-b-j-tulcea/"
+            },
+            {
+              "label": "Regulament de organizare și funcționare",
+              "href": "https://tulcealibrary.ro/institutie/organizare/regulament-de-organizare-si-functionare/"
+            },
+            {
+              "label": "Regulament intern (PDF)",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2025/09/Regulament-Intern-BJT.pdf"
+            },
+            {
+              "label": "Transparență decizională",
+              "href": "https://tulcealibrary.ro/institutie/organizare/transparenta-decizionala/"
+            },
+            {
+              "label": "Organigrame",
+              "href": "https://tulcealibrary.ro/institutie/organigrama-stat-de-functii/organigrama-bibliotecii-judetene-tulcea/"
+            },
+            {
+              "label": "State de funcții",
+              "href": "https://tulcealibrary.ro/institutie/organigrama-stat-de-functii/state-de-functii/"
+            },
+            {
+              "label": "Carieră, posturi scoase la concurs",
+              "href": "https://tulcealibrary.ro/institutie/organizare/cariera-posturi-scoase-la-concurs/"
+            }
+          ]
+        },
+        {
+          "label": "Compartimente și servicii",
+          "href": "/sectii",
+          "children": [
+            {
+              "label": "Toate secțiile, pe etaje",
+              "href": "/sectii"
+            },
+            {
+              "label": "Carte în limbi străine",
+              "href": "/sectii#limbi-straine"
+            },
+            {
+              "label": "Colecții speciale și Depozit legal local",
+              "href": "/sectii#colectii-speciale"
+            },
+            {
+              "label": "Sala de lectură pentru adulți",
+              "href": "/sectii#lectura-adulti"
+            },
+            {
+              "label": "Cabinetul de informatizare",
+              "href": "https://tulcealibrary.ro/institutie/compartimente-servicii/etaj-1/cabinetul-de-infomatizare/"
+            },
+            {
+              "label": "Împrumut carte pentru copii",
+              "href": "/sectii#imprumut-copii"
+            },
+            {
+              "label": "Împrumut carte pentru adulți",
+              "href": "/sectii#imprumut-adulti"
+            },
+            {
+              "label": "Mediateca și Serviciul pentru nevăzători",
+              "href": "/sectii#mediateca"
+            },
+            {
+              "label": "Ludoteca",
+              "href": "/sectii#ludoteca"
+            },
+            {
+              "label": "Centrul pentru copii și tineret",
+              "href": "/sectii#centrul-copii-tineret"
+            },
+            {
+              "label": "Informare locală",
+              "href": "/sectii#informare-locala"
+            }
+          ]
+        }
+      ]
     },
     {
-      "label": "Permis",
-      "href": "/permis"
+      "label": "Informații de interes public",
+      "children": [
+        {
+          "label": "Solicitare informații, Legea 544/2001",
+          "href": "/informatii-publice#legea-544"
+        },
+        {
+          "label": "Bugete aprobate",
+          "href": "/informatii-publice#bugete"
+        },
+        {
+          "label": "Bilanțuri contabile",
+          "href": "/informatii-publice#bilanturi"
+        },
+        {
+          "label": "Contract colectiv de muncă",
+          "href": "https://tulcealibrary.ro/informatii-de-interes-public/contract-colectiv-de-munca/"
+        },
+        {
+          "label": "Declarații de avere și de interese",
+          "href": "https://tulcealibrary.ro/informatii-de-interes-public/formulare-tip/declaratii-de-avere-si-interese/"
+        },
+        {
+          "label": "Achiziții publice",
+          "href": "/informatii-publice#achizitii"
+        },
+        {
+          "label": "Anunțuri publice",
+          "href": "https://tulcealibrary.ro/informatii-de-interes-public/anunturi-publice/"
+        },
+        {
+          "label": "Strategia Națională Anticorupție",
+          "href": "https://tulcealibrary.ro/informatii-de-interes-public/strategia-nationala-anticoruptie/"
+        },
+        {
+          "label": "Resurse pentru guvernarea deschisă",
+          "href": "https://sgg.gov.ro/1/resurse-utile/"
+        }
+      ]
     },
     {
-      "label": "Secții",
-      "href": "/sectii"
+      "label": "Servicii",
+      "children": [
+        {
+          "label": "Program",
+          "href": "/program"
+        },
+        {
+          "label": "Permis și împrumut",
+          "href": "/permis"
+        },
+        {
+          "label": "Servicii gratuite",
+          "href": "/servicii#gratuite"
+        },
+        {
+          "label": "Servicii contra cost",
+          "href": "/servicii#tarife"
+        },
+        {
+          "label": "Copii și școli",
+          "href": "/copii-si-scoli"
+        },
+        {
+          "label": "Pagina utilizatorului",
+          "href": "/catalog",
+          "children": [
+            {
+              "label": "Catalog, rezervări, prelungiri",
+              "href": "/catalog"
+            },
+            {
+              "label": "Regulamentul utilizatorilor (PDF)",
+              "href": "https://tulcealibrary.ro/wp-content/uploads/2018/12/regulamentul-utilizatorilor-bibliotecii-judetene-panait-cerna-tulcea.pdf"
+            },
+            {
+              "label": "Propuneri de achiziții",
+              "href": "/catalog#propuneri"
+            },
+            {
+              "label": "Donații",
+              "href": "/colectii#donatii"
+            },
+            {
+              "label": "Depozit legal local",
+              "href": "/colectii#depozit-legal"
+            },
+            {
+              "label": "Abonamente periodice",
+              "href": "https://tulcealibrary.ro/abonamente-periodice/"
+            },
+            {
+              "label": "Întreabă bibliotecarul",
+              "href": "/contact#intreaba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Portal",
+      "children": [
+        {
+          "label": "Istorie locală",
+          "href": "/istorie-locala"
+        },
+        {
+          "label": "Memorie și cunoaștere locală",
+          "href": "https://tulcealibrary.ro/portal/memorie-si-cunoastere-locala/"
+        },
+        {
+          "label": "Biblioteca virtuală locală",
+          "href": "https://tulcealibrary.ro/portal/biblioteca-virtuala-locala/"
+        },
+        {
+          "label": "Bibliotecile publice din județ",
+          "href": "/biblioteci-judet"
+        },
+        {
+          "label": "Revista „Litere tulcene”",
+          "href": "/istorie-locala#litere-tulcene"
+        },
+        {
+          "label": "Locuri",
+          "href": "/istorie-locala#locuri",
+          "children": [
+            {
+              "label": "Istoria orașului Tulcea",
+              "href": "https://tulcealibrary.ro/portal/istoria-orasului-tulcea/"
+            },
+            {
+              "label": "Istoria satelor, comunelor și orașelor",
+              "href": "https://tulcealibrary.ro/portal/istoria-satelor-comunelor-si-oraselor-judetului-tulcea/"
+            },
+            {
+              "label": "Dunărea și Delta Dunării",
+              "href": "https://tulcealibrary.ro/portal/dunarea-si-delta-dunarii-in-colectiile-bibliotecii-judetene-tulcea/"
+            },
+            {
+              "label": "Cetăți și situri arheologice",
+              "href": "https://tulcealibrary.ro/portal/cetati-si-situri-arheologice/"
+            },
+            {
+              "label": "Obiective turistice",
+              "href": "https://tulcealibrary.ro/portal/obiective-turistice/"
+            },
+            {
+              "label": "Sfântu Gheorghe-Deltă",
+              "href": "/istorie-locala#sfantu-gheorghe"
+            }
+          ]
+        },
+        {
+          "label": "Comunitate",
+          "href": "/istorie-locala#comunitate",
+          "children": [
+            {
+              "label": "Ziua Dobrogei, 14 noiembrie 1878",
+              "href": "https://tulcealibrary.ro/portal/ziua-dobrogei-14-noiembrie-1878/"
+            },
+            {
+              "label": "Comunități etnice",
+              "href": "https://tulcealibrary.ro/portal/comunitati-etnice-in-colectiile-bibliotecii-judetene-tulcea/"
+            },
+            {
+              "label": "Învățământul în Dobrogea",
+              "href": "https://tulcealibrary.ro/portal/invatamantul-in-dobrogea/"
+            },
+            {
+              "label": "Istoria presei culturale și didactice",
+              "href": "https://tulcealibrary.ro/portal/istoria-presei-culturale-si-didactice-tulcene/"
+            },
+            {
+              "label": "Sfinți dobrogeni",
+              "href": "https://tulcealibrary.ro/portal/misionari-si-izbavitori/"
+            },
+            {
+              "label": "Biserici, mănăstiri, schituri",
+              "href": "/istorie-locala#biserici"
+            },
+            {
+              "label": "Asociații și fundații",
+              "href": "https://tulcealibrary.ro/portal/asociatii-si-fundatii-in-tulcea/"
+            },
+            {
+              "label": "Evenimente tradiționale",
+              "href": "https://tulcealibrary.ro/portal/evenimente-traditionale-in-comunitate/"
+            }
+          ]
+        },
+        {
+          "label": "Personalia",
+          "href": "/istorie-locala#personalia",
+          "children": [
+            {
+              "label": "Actori",
+              "href": "https://tulcealibrary.ro/category/personalia/actori/"
+            },
+            {
+              "label": "Administrație, armată, politică",
+              "href": "https://tulcealibrary.ro/category/personalia/administratie-armata-politica/"
+            },
+            {
+              "label": "Artiști plastici",
+              "href": "https://tulcealibrary.ro/category/personalia/artisti-plastici/"
+            },
+            {
+              "label": "Etnografi",
+              "href": "https://tulcealibrary.ro/category/personalia/etnografi/"
+            },
+            {
+              "label": "Etnologi",
+              "href": "https://tulcealibrary.ro/category/personalia/etnologi/"
+            },
+            {
+              "label": "Istorici",
+              "href": "https://tulcealibrary.ro/category/personalia/istorici/"
+            },
+            {
+              "label": "Muzicieni",
+              "href": "https://tulcealibrary.ro/category/personalia/muzicieni/"
+            },
+            {
+              "label": "Oameni de știință și universitari",
+              "href": "https://tulcealibrary.ro/category/personalia/oameni-de-stiinta-cadre-universitare-membri-ai-academiilor/"
+            },
+            {
+              "label": "Scenografi",
+              "href": "https://tulcealibrary.ro/category/personalia/scenografi/"
+            },
+            {
+              "label": "Scriitori",
+              "href": "https://tulcealibrary.ro/category/personalia/scriitori/"
+            },
+            {
+              "label": "Sportivi",
+              "href": "https://tulcealibrary.ro/category/personalia/sportivi/"
+            },
+            {
+              "label": "Teologi",
+              "href": "https://tulcealibrary.ro/category/personalia/teologi/"
+            }
+          ]
+        }
+      ]
     },
     {
       "label": "Colecții",
-      "href": "/colectii"
+      "children": [
+        {
+          "label": "Prezentarea colecțiilor",
+          "href": "/colectii"
+        },
+        {
+          "label": "Fondul „Traian Popescu”",
+          "href": "/colectii#traian-popescu"
+        },
+        {
+          "label": "Revista „Carpații”, indice analitic",
+          "href": "https://tulcealibrary.ro/colectii/indice-de-materii-al-revistei-carpatii-pe-anii-1954-1962/"
+        },
+        {
+          "label": "Albume",
+          "href": "https://tulcealibrary.ro/colectii/albume/"
+        },
+        {
+          "label": "Corespondență",
+          "href": "https://tulcealibrary.ro/colectii/corespondenta/"
+        },
+        {
+          "label": "Plicuri",
+          "href": "https://tulcealibrary.ro/category/colectii/plicuri/"
+        },
+        {
+          "label": "Reviste de informare și cultură",
+          "href": "https://tulcealibrary.ro/reviste-de-informare-si-cultura/"
+        },
+        {
+          "label": "Biblioteca virtuală în limbi străine",
+          "href": "/colectii#biblioteca-virtuala",
+          "children": [
+            {
+              "label": "Francisco Franco, un siglo de España",
+              "href": "https://tulcealibrary.ro/colectii/biblioteca-virtuala-in-limbi-straine/francisco-franco-un-siglo-de-espana/"
+            },
+            {
+              "label": "Cărți",
+              "href": "https://tulcealibrary.ro/colectii/biblioteca-virtuala-in-limbi-straine/carti/"
+            },
+            {
+              "label": "România, Dobrogea și Delta Dunării",
+              "href": "https://tulcealibrary.ro/colectii/biblioteca-virtuala-in-limbi-straine/romania-dobrogea-si-delta-dunarii/"
+            },
+            {
+              "label": "Limba coreeană",
+              "href": "https://tulcealibrary.ro/colectii/biblioteca-virtuala-in-limbi-straine/limba-coreeana/"
+            }
+          ]
+        },
+        {
+          "label": "Emisiuni și vignete filatelice",
+          "href": "/colectii#filatelie",
+          "children": [
+            {
+              "label": "Emisiuni filatelice de Crăciun",
+              "href": "https://tulcealibrary.ro/category/emisiuni_si_vignete_filatelice/emisiuni-filatelice-de-craciun/"
+            },
+            {
+              "label": "Emisiuni filatelice Europa",
+              "href": "https://tulcealibrary.ro/category/emisiuni_si_vignete_filatelice/emisiuni-filatelice-europa/"
+            },
+            {
+              "label": "Emisiuni din anii 1972–1974",
+              "href": "/colectii#filatelie"
+            },
+            {
+              "label": "Album foto",
+              "href": "https://tulcealibrary.ro/envira/album-foto-vignete-filatelice/"
+            }
+          ]
+        }
+      ]
     },
     {
-      "label": "Istorie locală",
-      "href": "/istorie-locala"
-    },
-    {
-      "label": "Copii și școli",
-      "href": "/copii-si-scoli"
-    },
-    {
-      "label": "Evenimente",
-      "href": "/evenimente"
-    },
-    {
-      "label": "Despre",
-      "href": "/despre"
+      "label": "Proiecte",
+      "children": [
+        {
+          "label": "Evenimente",
+          "href": "/evenimente"
+        },
+        {
+          "label": "Proiecte culturale 2026 (PDF)",
+          "href": "https://tulcealibrary.ro/wp-content/uploads/2026/01/Proiecte-Culturale-2026.pdf"
+        },
+        {
+          "label": "Proiecte culturale 2014–2025",
+          "href": "/evenimente#proiecte"
+        },
+        {
+          "label": "Derulate",
+          "href": "/evenimente#proiecte",
+          "children": [
+            {
+              "label": "Centrul de Informare și Documentare pentru minorități",
+              "href": "https://tulcealibrary.ro/proiecte/centrul-de-informare-si-documentare-pentru-minoritati/"
+            },
+            {
+              "label": "Centrul INFOnet",
+              "href": "https://tulcealibrary.ro/proiecte/centrul-infonet/"
+            }
+          ]
+        }
+      ]
     },
     {
       "label": "Contact",
       "href": "/contact"
     }
-  ]
+  ],
+  "cta": {
+    "label": "Catalog online",
+    "href": "https://tinread.tulcealibrary.ro/opac"
+  }
 }
