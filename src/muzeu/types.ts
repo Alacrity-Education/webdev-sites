@@ -43,7 +43,7 @@ export type Block = Section &
     | { blockType: 'fees' }
     | { blockType: 'cards'; intro?: string; items: CardItem[]; links?: LinkItem[] }
     | { blockType: 'residents'; intro?: string; current?: string; links?: LinkItem[] }
-    | { blockType: 'facts'; items: { value: string; label: string }[] }
+    | { blockType: 'facts'; items: { value: string; label: string; source?: LinkItem }[] }
     | { blockType: 'timeline'; intro?: string; items: { date: string; text: string }[] }
     | { blockType: 'works'; intro?: string; items: Work[]; links?: LinkItem[] }
     | { blockType: 'events'; intro?: string; list?: EventList; limit?: number; except?: number; links?: LinkItem[] }

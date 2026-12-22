@@ -177,6 +177,7 @@ main > .tone-nisip:last-child { margin-bottom: calc(var(--spatiu) * -1); }
 .facts > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
 .facts dd { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 800; line-height: 1.1; color: var(--rosu); }
 .facts dt { line-height: 1.35; }
+.facts small { display: block; margin-top: 0.35rem; font-size: 0.9375rem; }
 @media (min-width: 820px) { .facts { grid-template-columns: repeat(4, 1fr); } }
 
 .timeline { max-width: 54rem; }

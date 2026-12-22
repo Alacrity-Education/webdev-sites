@@ -220,7 +220,14 @@ const render = (b: Block) => {
         <dl className="facts">
           {b.items.map((f) => (
             <div key={f.label}>
-              <dt>{f.label}</dt>
+              <dt>
+                {f.label}
+                {f.source && (
+                  <small>
+                    Sursa: <A href={f.source.href}>{f.source.label}</A>
+                  </small>
+                )}
+              </dt>
               <dd>{f.value}</dd>
             </div>
           ))}

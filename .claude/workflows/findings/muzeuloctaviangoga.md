@@ -61,3 +61,9 @@ When the museum reopens: change `closure` in `museum.json`, remove the strip in 
 - `focusPhone` in a media file: a second focal point for the narrow card picture on phones. Photos of two books side by side otherwise show the empty table between them.
 - Alegreya Sans has old-style figures by default: set `font-variant-numeric: lining-nums`.
 - The emblem `public/castel.svg` is redrawn from the museum's own.
+
+## Fixes after the independent check, 22 December 2026
+
+- The four figures on the home page have a source link each (`source` on a `facts` item). 14.310 items and 19.457 visitors are in the scanned 2024 activity report, pages 2 and 4 (read by OCR); 309 is on the Colecții page; "peste 6.000 de volume" is in the text of the exhibition „Două cărți în franceză”.
+- "Guestbook" is now "Cartea de oaspeți"; the link still goes to the official page.
+- `/contact` says which document the phone number comes from; the estate page says that the official site gives 28.000 m² and the regulations 33.551 m².
