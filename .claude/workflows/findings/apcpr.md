@@ -25,7 +25,7 @@ Checked on 22 December 2026.
 | Sidebar, Info utile: Bunăstarea animalelor | Info utile > Bunăstarea animalelor, `/bunastarea-animalelor` |
 | Sidebar: Login Membri | external link, footer and `/membri` |
 | Banner: Porcul românesc bine crescut | own menu item, `/porcul-romanesc-bine-crescut` |
-| Termeni și condiții | not carried over: no text published |
+| Termeni și condiții | not carried over |
 | Banners of fairs and of the news agency | not carried over: other organisations |
 
 The original menu is flat. Two groups were added because the label and the events, which visitors look for, would have made nine top-level items. Conferences had no page of their own; `/evenimente` gathers them from the presentation page and the news.
@@ -49,6 +49,7 @@ The original menu is flat. Two groups were added because the label and the event
 - "70% din porcii livrați către abatoare" has no date; it is only on the presentation page, with that remark. The home page uses the dated 45% share of consumption (2024).
 - Study dates: first half of 2025 in the release; May 2025, with interviews in July 2025, on the infographic. Both are given.
 - The meeting with the Prime Minister is listed on 1 October 2025; the text is dated 2 October.
+- The label: the announcement of 20 October 2025 speaks of the future ("vor putea utiliza", visible from 2026). No later page confirms where it is used, so the site keeps the future tense.
 - Address: the written one, Str. Poiana Florilor nr. 15, is used.
 
 ## For the next site
