@@ -35,7 +35,7 @@ export const Viewer: React.FC<{ slides: Slide[]; at: number | null; setAt: (n: n
         <img alt={s.alt} height={s.height} key={s.url} src={s.url} width={s.width} />
         <div className="viewer-bar">
           <p aria-live="polite">
-            <strong>{s.title}</strong>
+            <strong>{s.title}</strong>{' '}
             <span className="viewer-count">
               {at + 1} din {slides.length}
             </span>
