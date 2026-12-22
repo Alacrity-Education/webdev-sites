@@ -8,10 +8,10 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 1. Read `/robots.txt` of every source site in its own request, before opening any page. Follow "Reading existing websites" in `AGENTS.md`.
 2. Look for a "we have a new website" notice and for a second official site. Two of the 11 organisations had moved; another kept its current news on a second domain.
 3. Write down the original menu as a tree, then design. Skipping this cost the whole batch a second pass.
-4. Look for copyright and terms notices too: in the footer, on a separate legal page, or as a picture. A notice that forbids reuse counts as a refusal (see `AGENTS.md`).
+4. Look for copyright and terms notices too: in the footer, on a separate legal page, or as a picture. A notice that forbids reuse counts as a refusal (see `AGENTS.md`). The page can have another name ("Disclaimer", "Privacy-Copyright"), and branches or magazines on their own domain can have their own terms. Do this before the first helper starts, and look for a newer website of the same organisation.
 5. Test one photo early, from the host that really serves it: it can refuse although the site opens. Read that host's `robots.txt` first.
 6. A menu item is not proof of a page. Many load normally and are empty: fetch each one before linking to it. Take addresses from the links, not from the titles.
-7. Facts are often only in posters or scanned PDFs (dates, opening hours, fees, rules). Look at them (`pdftoppm -r 80 -png file.pdf out`) before calling a fact missing, then try activity reports, the reports of the parent body (town hall, county council), requests for quotes and job notices: these often give event dates, addresses and new managers. On WordPress, `/wp-json/wp/v2/posts?search=...` and `/wp-json/tribe/events/v1/events` often hold newer facts than the menu pages, if robots.txt allows them.
+7. Facts are often only in posters or scanned PDFs (dates, opening hours, fees, rules). Look at them (`pdftoppm -r 80 -png file.pdf out`) before calling a fact missing, read scanned decisions to the last annex, then try activity reports, the reports of the parent body (town hall, county council), requests for quotes and job notices: these often give event dates, addresses and new managers. On WordPress, `/wp-json/wp/v2/posts?search=...` and `/wp-json/tribe/events/v1/events` often hold newer facts than the menu pages, if robots.txt allows them.
 8. Official pages contradict each other on prices, hours and founding years. Use the most recent or most specific page, and report the difference.
 9. An announcement proves a plan, not that the event took place. Write "announced for", unless a report or photos confirm it.
 10. If no upcoming event is published, say so with the date you checked, and show past events with full dates.
@@ -94,6 +94,7 @@ Menu notes:
 - Check the digits of a font first. Alegreya Sans has only old-style figures, so a zero looks like an "o" in an IBAN. Write IBANs in groups of four and check them (mod 97).
 - Never put a word joiner inside a link address: it breaks the link.
 - Give the phone menu button a fixed width: "Închide" is wider than "Meniu" and made the name beside it wrap.
+- Caption a photo with a place or person only if the source names it.
 - Linked photos break when the organisation changes its website. Run `crawl.mjs` again shortly before a presentation.
 - `scripts/add-image.mjs` makes one 1920 px file. Add smaller copies with `srcset`, or use `add-photos.mjs`.
 - `sizes="100vw"` is wrong for a wide photo cropped into a tall box: the browser picks a file that is too small.
@@ -121,7 +122,7 @@ Run these from a checkout that has `node_modules`:
 - Blank pictures in full-page screenshots are usually lazy loading, not a fault. Scroll to the picture and capture the viewport before reporting it.
 - The tools use Brave or Chromium if installed; otherwise set `BROWSER_PATH`.
 - Use a free port and check the page title: other sites are built on the same machine. `serve.mjs` stops without a clear message when its port is taken, and the test then runs on someone else's site.
-- `crawl.mjs` counts external links but does not open them. Request each linked document once and look inside: some load normally and hold only a title. Copy addresses from the raw `href`; double spaces and decomposed ș or ț get lost in extracted text.
+- `crawl.mjs` counts external links but does not open them. Request each linked document once and look inside: some load normally and hold only a title. Compare the document with the title of its link: some open the wrong PDF. Copy addresses from the raw `href`; double spaces and decomposed ș or ț get lost in extracted text.
 - YouTube answers 200 for private videos. Its `oembed` address shows whether a video is public.
 - Open linked enrolment forms: they may be closed. When a deadline has passed, say so.
 - After changing the menu breakpoint, test the widths just above it, in every language.
