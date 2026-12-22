@@ -48,3 +48,7 @@ The two 2018 brochures are not linked, because their last page has personal mobi
 - The logo was redrawn as SVG by hand over an enlarged copy; `potrace` was too rough at 120 px.
 - Pictures published only at 160 px look blurred in a normal gallery: use `"small": true` on the block.
 - A ready port can belong to another site: check the page title.
+
+## Fixed after the independent check, 22 December 2026
+
+- Competition 2025: `/evenimente/2025` names the regulation and gives the shorter period of the press release. The home card gives the dates of the regulation.
