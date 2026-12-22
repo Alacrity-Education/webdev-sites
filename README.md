@@ -23,8 +23,10 @@ In Claude Code, in this folder:
 > Run the build-websites workflow for: "bakery", a bakery in Botoșani with a menu
 > and opening hours; "robotics-club", a high school robotics club looking for sponsors.
 
-Each site gets its own agent, branch and folder, then a second agent checks the
-published site and fixes what it finds.
+Every site gets one Opus 5.6 agent and two helpers of its own (Sonnet 5.6, read-only).
+The helpers work in parallel first: one researches the subject and its current website,
+the other maps the code. The Opus agent then builds the site in its own branch and
+folder, and a fresh Opus 5.6 agent checks the published site and fixes what it finds.
 
 ## How publishing works
 

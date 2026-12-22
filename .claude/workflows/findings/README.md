@@ -1,0 +1,104 @@
+# Findings from earlier sites
+
+Required reading before building or checking a site. It combines what the agents learned on the
+first batch: 11 redesign prototypes for Romanian cultural institutions, December 2026.
+
+## Before building
+
+1. Read `/robots.txt` of every source site in its own request, before opening any page. Follow "Reading existing websites" in `AGENTS.md`.
+2. Look for a "we have a new website" notice and for a second official site. Two of the 11 organisations had moved; another kept its current news on a second domain.
+3. Write down the original menu as a tree, then design. Skipping this cost the whole batch a second pass.
+4. A menu item is not proof of a page. Many load normally and are empty: fetch each one before linking to it. Take addresses from the links, not from the titles.
+5. Facts are often only in pictures or scanned PDFs (opening hours, fees, rules). Look at them (`pdftoppm -r 80 -png file.pdf out`) before calling a fact missing.
+6. Official pages contradict each other on prices, hours and founding years. Use the most recent or most specific page, and report the difference.
+7. If no upcoming event is published, say so with the date you checked, and show past events with full dates.
+8. Check that the account can push, uses its GitHub noreply commit address and, if it publishes, is signed in to `cf`. The `cf` sign-in stopped working mid-run once.
+
+## What must not end up in the repository
+
+Git history keeps what a later commit removes, so check before the first commit.
+
+- Images that we did not make or modify (see "Images and people" in `AGENTS.md`).
+- Names of pupils or students. Posters and result lists carry them, so read the picture, not only the caption.
+- Recognisable children, personal mobile numbers and personal e-mail addresses. Contact pages and club posters often list staff mobiles.
+
+## Template traps
+
+| Trap | Fix |
+| --- | --- |
+| `src/app/(frontend)/not-found.tsx` is not exported: `out/404.html` is Next's English page | One language: move `layout.tsx`, `not-found.tsx`, `globals.css` and `css.d.ts` to `src/app/`. Several root layouts: `src/app/global-not-found.tsx`, with its own `<html>`, and `experimental.globalNotFound: true`. Check with `grep -o '<title>[^<]*' out/404.html` |
+| `public/_redirects` sends `/ro/*` and `/en/*` to the home page | Delete it |
+| Alacrity data outside `content/` | Check `docs/`, `src/utilities/structuredData.ts`, `src/utilities/siteMetadata.ts`, `src/Footer/`, `src/Header/`, `src/components/Logo`, `src/components/PageLoader`, the favicon, the share image, and `lang="en"` in the layout |
+| `posts` route publishes placeholder pages | Delete it if there are no posts |
+| Deleting blocks, heros or collections adds type errors | `src/payload.config.ts` imports them. Remove it and the CMS wrapper in `next.config.js` too, or leave the files unused |
+| `postcss.config.js` deleted | Keep it, with `plugins: {}` if Tailwind is gone; otherwise Next finds another one further up |
+| `scripts/webdev build` passes with type errors | Run `npx tsc --noEmit` too |
+| `npx eslint src` crashed on one site | There is no lint result to rely on |
+
+You may replace the template's blocks with a few of your own and plain CSS. In most of these sites
+that was quicker than restyling them. Keep `scripts/`, `.github/`, `.npmrc`, `package.json`, the lock
+file, `src/data/`, a static export, `out/index.html` and `out/404.html`. Never change `scripts/` on a site branch.
+
+For two languages, use one root layout per language (`src/app/(ro)/layout.tsx`, `src/app/(hu)/layout.tsx`),
+so `<html lang>` is right, and keep all addresses in one table so the switch leads to the same page.
+
+## Parts to copy
+
+In `.claude/workflows/parts/`. Copy them into the site and set the colours.
+
+| File | What it is |
+| --- | --- |
+| `SiteMenu.tsx`, `site-menu.css` | Dropdown menu: mouse, touch, keyboard, phone list. `menu-test.mjs` tests it |
+| `dates.ts`, `useNow.ts` | Romanian dates, "open now", special opening hours, legal holidays including Orthodox Easter, all in Romanian time |
+| `add-photos.mjs` | Adds many photos at three widths, with alt text, focal point and source page |
+
+Menu notes:
+
+- A group's button only opens the group. Put the group's own page first inside the panel.
+- Panels must touch the bar. With a gap, the panel closes while the mouse moves down to it.
+- A bare `a { color }` in the site's CSS beats the menu's colours. Use `:where(a:not(.sm a))`.
+- With three groups and more than 30 links, set three columns. In one site a column fell outside the panel while the test passed.
+- Links to a section need an `id` and `scroll-padding-top` equal to the sticky header's height.
+
+## Text, type and images
+
+- Load `latin` and `latin-ext` for ș, ț and ă; for Hungarian also check ő and ű. Marcellus has no ș or ț.
+- Browsers break "Alege-ți" and "într-o" after the hyphen. Insert a word joiner (U+2060). Put a soft hyphen in long Hungarian compounds.
+- Hungarian dates put the year first.
+- `scripts/add-image.mjs` makes one 1920 px file. Add smaller copies with `srcset`, or use `add-photos.mjs`.
+- `sizes="100vw"` is wrong for a wide photo cropped into a tall box: the browser picks a file that is too small.
+- Small logos: enlarge the largest published copy 10 to 16 times, threshold it, and trace it with `potrace`.
+- Give a replaced picture a new file name, or caches serve the old one.
+- Maps: draw them from OpenStreetMap data as SVG and keep the credit. Text in an SVG shrinks on phones, so enlarge it there.
+- Put large SVG paths in a file under `public/` and use `<use href>`. Inline, React writes them twice into every page.
+
+## Checking
+
+Run these from a checkout that has `node_modules`:
+
+| Command | What it does |
+| --- | --- |
+| `node .claude/workflows/tools/serve.mjs out <port>` | Serves a build like the live host, including the 404 page |
+| `node .claude/workflows/tools/crawl.mjs <origin>` | Every page, link, `#section` and image; title, language, noindex and the unofficial-site notice |
+| `node .claude/workflows/tools/menu-test.mjs <url> <outdir>` | Every dropdown by mouse, touch and keyboard at three widths. Only for `SiteMenu` |
+| `node .claude/workflows/tools/contrast.mjs <origin>` | Text contrast on plain backgrounds |
+| `node .claude/workflows/tools/shot.mjs <outdir> <name> <url>` | Screenshots at 1440 and 375 px |
+
+- Look at 320, 375, 768, 1024 and 1440 px. Several faults showed only between phone and desktop.
+- Open every dropdown and look at the longest panel yourself.
+- Blank pictures in full-page screenshots are usually lazy loading, not a fault. Scroll to the picture and capture the viewport before reporting it.
+- The tools use Brave or Chromium if installed; otherwise set `BROWSER_PATH`.
+- Use a free port and check the page title: other sites are built on the same machine.
+- Dates go stale in a static site. Compute "open now", "next" and "ended" in the browser, in Romanian time, and test with Playwright's `page.clock.setFixedTime`.
+
+## Publishing
+
+- For up to a minute after publishing, pages can load without styles. Wait, then check again.
+- `scripts/webdev ship "message"` commits without a `Co-Authored-By` line. Commit first, then run it without a message.
+- If `ship` says "No authentication token found", the commit is pushed but not published. Someone has to sign in to `cf`.
+- The shell is zsh: quote patterns and paths such as `'src/app/(frontend)/page.tsx'`, or the whole command stops.
+
+## Still open
+
+- Nothing has been tested in Safari, on real phones or with a screen reader.
+- The 404 page and `_redirects` are not fixed on `main`, so every new site repeats that work.

@@ -19,6 +19,54 @@ taken or memory is short, `ship` waits for the GitHub build of the commit instea
 (about 2 to 3 minutes) and publishes that. Do not run `next build` directly: it
 skips the counter.
 
+## Agents per site
+
+Rule for every batch: one Opus 5.6 agent **per site**, with two helpers **per site**.
+Do not share helpers between sites. The `build-websites` workflow starts them itself,
+because agents inside a workflow cannot start their own. If you build a site without
+the workflow, start the two helpers yourself. They are read-only: only the site's main
+agent edits, commits and publishes.
+
+## Findings from earlier sites
+
+Read `.claude/workflows/findings/README.md` before building or checking a site: template traps,
+parts to copy (`.claude/workflows/parts/`) and test commands (`.claude/workflows/tools/`).
+On the site branch, write what you learn in `.claude/workflows/findings/<site>.md`. Site branches are
+deleted after the presentation, so the coordinating agent moves what applies to every site into the README on `main`.
+
+## Reading existing websites
+
+- Read `/robots.txt` before opening any website, including ones you are linked to. Keep to any `Crawl-delay`.
+- If it refuses Claude (`ClaudeBot`, `Claude-User`, `Claude-Web`, `anthropic-ai`) or all robots, or the site answers 403 or asks for a login, stop. Do not work around it. Report it to the coordinating agent, who asks Alex: Alex decides case by case what happens with that site.
+- Never set a browser User-Agent (such as `Mozilla/5.0`) in `curl` or a script: it hides the refusal. Keep the tool's default.
+- First check the home page for a notice that the organisation has moved to a new website, and report it before building: the address you were given may be the old one.
+
+## Images and people
+
+- An image may be committed if we made it or modified it, and only on the site's branch, never on `main`.
+- Staff names and staff photos that the organisation publishes may be shown.
+- Leave out recognisable children, pupils' and students' names, and personal phone numbers and e-mail addresses.
+
+## Menus
+
+A remake keeps the flow visitors already know from the organisation's existing website.
+
+- Open every menu of the existing site first and write down the whole tree. Keep its main groups, order and labels, with real dropdowns wherever it groups pages. Tidy only duplicates, dead entries, typos, and more than about seven top-level items. A flat menu is right only if the original has no groups.
+- Every original item ends up somewhere: a page or section here, or a link marked as external to that page on the official site (documents, archives, public-interest pages). No empty pages.
+- The template has dropdowns: `itemType: "parent"` with `columns` in `content/globals/header.json`, drawn by `src/Header/Nav/`.
+- They must work by mouse, touch and keyboard (Enter/Space opens, Escape closes, `aria-expanded`, visible focus), stay inside the screen, and become an expandable list on phones. The footer repeats the same groups.
+
+## Visual style
+
+Simple, in the spirit of eminescuipotesti.ro, ccbt.ro and alacrity.education. Take the simplicity, not the look.
+
+- Plain bar: logo left, short menu right, at most one highlighted button.
+- First screen: one large real photograph, or one simple drawing, with a short title.
+- White or near-white background, even spacing, one or two colours from the organisation's logo as flat areas, at most one accent.
+- One sans-serif family, two at most; bold section headings in the brand colour; plain left-aligned text.
+- One card style and one set of buttons everywhere.
+- One motif taken from the organisation, used sparingly. No competing shapes or patterns.
+
 ## Who can publish
 
 These agents run in T3 Code. Only Alex's and Luchian's accounts are signed in to
@@ -62,7 +110,8 @@ Rules for content files:
 ## Limits
 
 - This repository is public, including every branch. No secrets, private data or unpublished personal details in code, content or commit messages.
-- Never push to `main` from a site, and never touch another site's branch or folder.
+- Never push to `main` from a site, and never touch another site's branch or folder. Only the coordinating agent pushes workflow changes to `main`.
+- Site branches are temporary: they exist to present a prototype and are deleted afterwards. Keep nothing there that is needed later.
 - The live CMS (cms.alacrity.ro) is only read, for images the copied content uses. Never write to it.
 - Forms are displayed but cannot be submitted: there is no server behind these sites.
 - Remove Alacrity's own text, people and images from a site that is not about Alacrity. Do not invent testimonials, partners, statistics or people: leave a clearly marked placeholder and report it.
