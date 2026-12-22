@@ -1,0 +1,46 @@
+{
+  "id": 12,
+  "slug": "proiecte",
+  "title": "Proiecte",
+  "_status": "published",
+  "meta": {
+    "title": "Proiecte",
+    "description": "Festivaluri, tabere, spectacole și proiecte educaționale ale Școlii Populare de Arte „George Enescu” Botoșani."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Proiecte",
+      "lead": "Festivaluri, tabere de meșteșuguri, spectacole și ateliere pentru copii. Data este a evenimentului sau, unde școala nu a precizat-o, a publicării.",
+      "image": {
+        "$ref": "media/7"
+      }
+    },
+    {
+      "blockType": "newsPage",
+      "kind": "culturale",
+      "id": "culturale",
+      "title": "Proiecte culturale",
+      "links": [
+        {
+          "label": "Toate proiectele culturale",
+          "href": "https://scoaladeartebotosani.ro/category/proiecte-culturale/",
+          "external": true
+        }
+      ]
+    },
+    {
+      "blockType": "newsPage",
+      "kind": "educationale",
+      "id": "educationale",
+      "title": "Proiecte educaționale și voluntariat",
+      "links": [
+        {
+          "label": "Toate proiectele educaționale",
+          "href": "https://scoaladeartebotosani.ro/category/proiecte-educationale-voluntariat/",
+          "external": true
+        }
+      ]
+    }
+  ]
+}

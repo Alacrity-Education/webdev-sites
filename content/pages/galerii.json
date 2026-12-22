@@ -1,0 +1,119 @@
+{
+  "id": 13,
+  "slug": "galerii",
+  "title": "Galerii",
+  "_status": "published",
+  "meta": {
+    "title": "Galerii",
+    "description": "Lucrări ale secțiilor de pictură și pictură decorativă, galerii foto și video ale școlii."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Galerii",
+      "lead": "Lucrări din ateliere, apoi fotografii și filme de la spectacole."
+    },
+    {
+      "blockType": "works",
+      "title": "Pictură, grafică și pictură decorativă",
+      "images": [
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/14"
+        },
+        {
+          "$ref": "media/27"
+        }
+      ],
+      "links": [
+        {
+          "label": "Secția de pictură și grafică",
+          "href": "/sectii/pictura-grafica"
+        },
+        {
+          "label": "Secția de pictură decorativă",
+          "href": "/sectii/pictura-decorativa"
+        }
+      ]
+    },
+    {
+      "blockType": "docSections",
+      "jump": false,
+      "sections": [
+        {
+          "id": "foto",
+          "title": "Galerii foto",
+          "paragraphs": [
+            "Albumele se deschid pe site-ul oficial."
+          ],
+          "docs": [
+            {
+              "label": "Fantezii pianistice, ediția a II-a",
+              "href": "https://scoaladeartebotosani.ro/foto-concurs-pian-2020/",
+              "note": "25 mai 2019"
+            },
+            {
+              "label": "Gala de 50 de ani",
+              "href": "https://scoaladeartebotosani.ro/spectacolul-de-gala-cu-prilejul-aniversarii-a-50-de-ani-de-la-infiintare/",
+              "note": "iunie 2018"
+            },
+            {
+              "label": "Concursul Național de Dans „Tărâmul dansului”",
+              "href": "https://scoaladeartebotosani.ro/concursul-national-de-dans-taramul-dansului-2018/",
+              "note": "2018"
+            },
+            {
+              "label": "Expoziție de sculptură",
+              "href": "https://scoaladeartebotosani.ro/expozitie-de-sculptura/",
+              "note": "2018"
+            },
+            {
+              "label": "Concursul de dans popular „Plai botoșănean”",
+              "href": "https://scoaladeartebotosani.ro/concursul-de-dans-popular-plai-botosanean/",
+              "note": "2018"
+            },
+            {
+              "label": "Aniversarea a 48 de ani",
+              "href": "https://scoaladeartebotosani.ro/aniversare-48-ani/",
+              "note": "2016"
+            },
+            {
+              "label": "Toate galeriile foto",
+              "href": "https://scoaladeartebotosani.ro/category/galerii-foto/"
+            }
+          ]
+        },
+        {
+          "id": "video",
+          "title": "Galerie video",
+          "paragraphs": [
+            "Producții interne, aniversări și spectacole ale cursanților."
+          ],
+          "docs": [
+            {
+              "label": "Galeria video",
+              "href": "https://scoaladeartebotosani.ro/galerie-video/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
