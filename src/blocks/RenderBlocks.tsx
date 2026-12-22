@@ -4,7 +4,7 @@ import { Contact, MapBlock } from './site/Contact'
 import { Gallery } from './site/Gallery'
 import { HomeHero, PageHero } from './site/Heroes'
 import { Slope } from './site/Slope'
-import { Cards, Facts, Prose, Rows } from './site/Text'
+import { Cards, Facts, Prose, Rows, Source } from './site/Text'
 
 /** blockType in content/pages/*.json -> component. Each block draws its own section. */
 const blocks = {
@@ -18,6 +18,7 @@ const blocks = {
   prose: Prose,
   rows: Rows,
   slope: Slope,
+  source: Source,
 }
 
 export type Block = { blockType: keyof typeof blocks } & Record<string, unknown>

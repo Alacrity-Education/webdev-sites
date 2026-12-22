@@ -1,6 +1,6 @@
 import React from 'react'
 
-import { type Common, nb, Rich, Section } from '@/components/site/ui'
+import { type Common, nb, Section } from '@/components/site/ui'
 
 const facts = [
   { value: '1200 m', label: 'lungimea pârtiei' },
@@ -21,8 +21,8 @@ const chairs = [150, 215, 345, 405, 535, 595, 725, 785]
 const cable = (x: number) => 286 - ((x - 90) * 206) / 760
 
 /** The published figures, drawn. The lift line has its real incline: 262 m over 1000 m. */
-export const Slope: React.FC<Common & { source?: string }> = ({ source, ...rest }) => (
-  <Section {...rest}>
+export const Slope: React.FC<Common> = (props) => (
+  <Section {...props}>
     <div
       className="slope"
       role="img"
@@ -59,10 +59,5 @@ export const Slope: React.FC<Common & { source?: string }> = ({ source, ...rest 
         </div>
       ))}
     </dl>
-    {source && (
-      <p className="small source">
-        <Rich text={source} />
-      </p>
-    )}
   </Section>
 )

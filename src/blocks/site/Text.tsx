@@ -47,8 +47,8 @@ export const Prose: React.FC<Common & { body: Piece[]; image?: Img; caption?: st
 
 /** The one card style: picture on top, then text. With `href` the title is a link. */
 export const Cards: React.FC<
-  Common & { source?: string; items: { title: string; image?: Img; href?: string; body?: Piece[]; more?: LinkItem }[] }
-> = ({ items, source, ...rest }) => (
+  Common & { items: { title: string; image?: Img; href?: string; body?: Piece[]; more?: LinkItem }[] }
+> = ({ items, ...rest }) => (
   <Section {...rest}>
     <ul className="cards">
       {items.map((c) => (
@@ -68,18 +68,12 @@ export const Cards: React.FC<
         </li>
       ))}
     </ul>
-    {source && (
-      <p className="small source">
-        <Rich text={source} />
-      </p>
-    )}
   </Section>
 )
 
 /** Short facts side by side: a figure or a few words, and what it is. */
-export const Facts: React.FC<Common & { items: { value: string; label: string }[]; source?: string }> = ({
+export const Facts: React.FC<Common & { items: { value: string; label: string }[] }> = ({
   items,
-  source,
   links,
   missing,
   ...rest
@@ -93,11 +87,6 @@ export const Facts: React.FC<Common & { items: { value: string; label: string }[
         </div>
       ))}
     </dl>
-    {source && (
-      <p className="small source">
-        <Rich text={source} />
-      </p>
-    )}
     <Missing text={missing} />
     <Buttons links={links} line />
   </Section>
@@ -120,4 +109,13 @@ export const Rows: React.FC<Common & { items: { title: string; id?: string; body
       ))}
     </div>
   </Section>
+)
+
+/** One line at the end of a page: the official pages its facts come from. */
+export const Source: React.FC<{ text: string }> = ({ text }) => (
+  <div className="wrap source">
+    <p className="small">
+      <Rich text={text} />
+    </p>
+  </div>
 )
