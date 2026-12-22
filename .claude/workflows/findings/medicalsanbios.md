@@ -41,3 +41,7 @@ The original menu is flat, so this one is too.
 - Laboratories publish hours for taking samples and hours for the building. "Open now" beside the first would be wrong at noon, so `openStatus` in `src/hours/dates.ts` speaks of taking samples only.
 - A no-break space in `contact.phone` in `lab.json` keeps the number on one line everywhere.
 - A curved shape sized in percent flattens on wide screens and cut the drawing at 1920 px; its horizontal radius needs an upper limit.
+- With a logo, a name, a phone icon and the menu button in one row, measure the bar from 320 to 420 px in small steps: 361 to 390 px ran past the edge while 320 passed.
+- Between 1200 and 1360 px the phone number becomes an icon, so the five menu items stay visible on small laptops.
+- The search knows a few everyday names (`ALSO` in `src/utilities/text.ts`); each one must point to a test that is in the list.
+- A total on the home page that includes doubtful entries needs the same note as the list itself.

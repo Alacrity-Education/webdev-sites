@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import React from 'react'
-import { A } from '@/components/Md'
+import { A, Md } from '@/components/Md'
 import { TestSearch } from '@/components/TestSearch'
 import { getGlobal, getLab } from '@/data/site'
 import type { TestGroup, Tests } from '@/types'
@@ -16,7 +16,9 @@ export const TestsBlock: React.FC<SectionProps> = async (section) => {
     <Section {...section}>
       <TestSearch example={t.example} groups={t.groups} phone={contact.phone} />
       <p className="after">{t.footnote}</p>
-      <p className="after">{t.noPrices}</p>
+      <p className="after">
+        <Md>{t.noPrices}</Md>
+      </p>
       <Source>
         Lista de pe <A href={t.source}>pagina oficială</A>, citită la {checked}. Lista nu are dată.
       </Source>
@@ -26,8 +28,9 @@ export const TestsBlock: React.FC<SectionProps> = async (section) => {
 
 /** Front page: the search box, which opens the list, and the groups. */
 export const TestsTeaser: React.FC<SectionProps & { href: string }> = async ({ href, ...section }) => {
-  const t = await getGlobal<Tests>('tests')
+  const [t, { checked }] = await Promise.all([getGlobal<Tests>('tests'), getLab()])
   const { groups } = t
+  const unsure = groups.flatMap((g) => g.tests).filter((x) => x.name.endsWith('*')).length
   return (
     <Section {...section}>
       <form action={href} className="search" role="search">
@@ -51,6 +54,9 @@ export const TestsTeaser: React.FC<SectionProps & { href: string }> = async ({ h
           <span>{count(total(groups), 'analiză', 'analize')}</span>
         </li>
       </ul>
+      <Source>
+        Numărate în lista de pe <A href={t.source}>pagina oficială</A>, citită la {checked}. {count(unsure, 'analiză are', 'analize au')} asterisc în listă: întrebați la telefon dacă se fac.
+      </Source>
     </Section>
   )
 }

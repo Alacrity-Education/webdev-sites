@@ -29,7 +29,9 @@ export const Results: React.FC<SectionProps & { steps: string[]; forgot: string;
           <p>
             <Md>{forgot}</Md>
           </p>
-          <Missing>{missing}</Missing>
+          <Missing>
+            <Md>{missing}</Md>
+          </Missing>
         </div>
       </div>
     </Section>

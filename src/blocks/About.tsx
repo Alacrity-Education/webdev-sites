@@ -31,7 +31,9 @@ export const About: React.FC<Props> = async ({ staffTitle, staff, accreditationT
             ))}
           </dl>
           <div className="after">
-            <Missing>{a.missing}</Missing>
+            <Missing>
+              <Md>{a.missing}</Md>
+            </Missing>
           </div>
         </div>
       </div>
