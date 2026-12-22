@@ -1,55 +1,68 @@
 'use client'
 
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
+import React, { useEffect, useRef, useState } from 'react'
 
-import type { Header } from '@/payload-types'
-
+import type { HeaderData } from '@/components/ccs/content'
 import { Logo } from '@/components/Logo/Logo'
-import { HeaderNav, HighlightBanner, HighlightButton, MobileHeaderNav } from './Nav'
 
-interface HeaderClientProps {
-  data: Header
-}
+export const HeaderClient: React.FC<{ data: HeaderData }> = ({ data }) => {
+  const path = usePathname()
+  const [open, setOpen] = useState(false)
+  const button = useRef<HTMLButtonElement>(null)
 
-export const HeaderClient: React.FC<HeaderClientProps> = ({ data }) => {
-  // Named so a page transition leaves the header in place: it stays above the
-  // content lifting in beneath it rather than being part of that content. See
-  // ::view-transition-group(site-header) in globals.css.
+  useEffect(() => setOpen(false), [path])
+  useEffect(() => {
+    if (!open) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return
+      setOpen(false)
+      button.current?.focus()
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [open])
+
+  const current = (href: string) =>
+    path === href ? 'page' : path.startsWith(`${href}/`) ? 'true' : undefined
+
   return (
-    <nav className="fixed top-0 z-50 flex flex-col" style={{ viewTransitionName: 'site-header' }}>
-      {/*<HighlightBanner highlightBanner={data.highlightBanner} />*/}
-      <div className="navbar z-10 absolute top-0 inset-x-0 flex flex-row h-max items-center py-2 px-4 lg:px-8 w-screen ">
-
-
-        <div className="navbar-start h-max">
-          <Link href="/" aria-label="Alacrity Education home page" className=" h-max text-primary md:text-xl">
-            <Logo loading="eager" priority="high"  />
-          </Link>
-        </div>
-        <MobileHeaderNav data={data} highlightButton={data.highlightButton} />
-        <HeaderNav data={data} />
-
-        <HighlightButton highlightButton={data.highlightButton} />
-
+    <header className="site-header">
+      <a className="skip" href="#continut">
+        Sari la conținut
+      </a>
+      <div className="wrap site-header__bar">
+        <Link href="/" className="site-header__logo" aria-label="CCS Iași, pagina principală">
+          <Logo />
+        </Link>
+        <button
+          ref={button}
+          type="button"
+          className="menu-button"
+          aria-expanded={open}
+          aria-controls="meniu"
+          onClick={() => setOpen(!open)}
+        >
+          {open ? 'Închide' : 'Meniu'}
+        </button>
+        <nav id="meniu" className="site-nav" data-open={open} aria-label="Meniu principal">
+          <ul>
+            {data.nav.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} aria-current={current(l.href)}>
+                  {l.label}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link href={data.cta.href} className="button" aria-current={current(data.cta.href)}>
+                {data.cta.label}
+              </Link>
+            </li>
+          </ul>
+        </nav>
       </div>
-      {/* h-23, not h-22: the white band is `grow` inside this fixed height, so
-          a unit here is a unit of white under the navbar. It replaces the pt-1
-          that used to sit on the nav itself — that padded the whole column
-          down, moving the logo and links with it, rather than giving them more
-          room to sit in. */}
-      <div className='flex flex-col h-23 relative z-0'>
-        <div className='bg-base-100 grow'></div>
-      <div className="progressive-blur-container h-8 w-screen relative z-0   rotate-180 ">
-        <div className="blur-filter opacity-80"></div>
-        <div className="blur-filter opacity-80"></div>
-        <div className="blur-filter opacity-80"></div>
-        <div className="blur-filter opacity-80"></div>
-        <div className="blur-filter opacity-80"></div>
-        <div className="blur-filter opacity-80"></div>
-        <div className="blur-filter opacity-80"></div>
-        <div className='absolute inset-0 bg-linear-to-t from-base-100 to-transparent/50 z-10'></div>
-        </div>
-      </div>
-    </nav>
+    </header>
   )
 }

@@ -1,21 +1,32 @@
-import Link from 'next/link'
+import type { Metadata } from 'next'
 import React from 'react'
 
-import { Button } from '@/components/ui/button'
-import { PageTransition } from '@/components/PageTransition'
+import { PageHero } from '@/blocks/ccs/PageHero'
+import { A } from '@/components/ccs/ui'
+
+export const metadata: Metadata = { title: 'Pagina nu a fost găsită | CCS Iași' }
 
 export default function NotFound() {
   return (
-    <PageTransition>
-    <div className="container py-28">
-      <div className="prose max-w-none">
-        <h1 style={{ marginBottom: 0 }}>404</h1>
-        <p className="mb-4">This page could not be found.</p>
+    <main id="continut">
+      <PageHero
+        title="Pagina asta nu e în program"
+        lead="Adresa nu există sau s-a schimbat (eroarea 404)."
+      />
+      <div className="wrap section">
+        <ul className="notfound">
+          {[
+            ['Cluburi', '/cluburi'],
+            ['Evenimente', '/evenimente'],
+            ['Săli', '/sali'],
+            ['Pagina principală', '/'],
+          ].map(([label, href]) => (
+            <li key={href}>
+              <A href={href!}>{label}</A>
+            </li>
+          ))}
+        </ul>
       </div>
-      <Button asChild variant="default">
-        <Link href="/">Go home</Link>
-      </Button>
-    </div>
-    </PageTransition>
+    </main>
   )
 }

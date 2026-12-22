@@ -1,0 +1,91 @@
+{
+  "id": 7,
+  "slug": "inscrieri",
+  "title": "Înscrieri",
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Înscrieri",
+      "lead": "Alegi cursul și completezi formularul de pe site-ul oficial.",
+      "image": {
+        "$ref": "media/12"
+      },
+      "focus": "60% 60%"
+    },
+    {
+      "blockType": "courses",
+      "heading": "Cursurile din formularul oficial",
+      "items": [
+        {
+          "club": {
+            "$ref": "clubs/6"
+          },
+          "what": "Chitară"
+        },
+        {
+          "club": {
+            "$ref": "clubs/5"
+          },
+          "what": "Canto"
+        },
+        {
+          "club": {
+            "$ref": "clubs/9"
+          },
+          "what": "Pictură, fotografie, desen, grafică"
+        },
+        {
+          "club": {
+            "$ref": "clubs/11"
+          },
+          "what": "Voluntariat"
+        },
+        {
+          "club": {
+            "$ref": "clubs/8"
+          },
+          "what": "Teatru"
+        },
+        {
+          "club": {
+            "$ref": "clubs/4"
+          },
+          "what": "Street dance"
+        },
+        {
+          "club": {
+            "$ref": "clubs/2"
+          },
+          "what": "Dans modern și sportiv"
+        },
+        {
+          "club": {
+            "$ref": "clubs/1"
+          },
+          "what": "Dans popular; orchestră (instrument popular) sau voce"
+        }
+      ],
+      "aside": {
+        "title": "Ce îți cere formularul",
+        "items": [
+          "Nume și prenume",
+          "E-mail și telefon",
+          "Studii",
+          "Cursul dorit",
+          "De ce ai ales Casa de Cultură a Studenților și de unde ai aflat de ea"
+        ],
+        "link": {
+          "label": "Deschide formularul oficial",
+          "href": "https://www.ccsiasi.ro/inscrieri"
+        },
+        "note": "Pentru Tazu Dance, înscrierile se fac pe tazudance.ro."
+      },
+      "placeholder": "Orarul, tarifele și perioadele de înscriere nu sunt publicate pe site-ul oficial."
+    }
+  ],
+  "meta": {
+    "title": "Înscrieri",
+    "description": "Cum te înscrii la cursurile Casei de Cultură a Studenților Iași: ce cursuri apar în formularul oficial și ce date îți cere."
+  },
+  "_status": "published"
+}

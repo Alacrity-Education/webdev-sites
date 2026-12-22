@@ -30,6 +30,7 @@ const svg = path.extname(file).toLowerCase() === '.svg'
 const filename = `${id}-${base}.${svg ? 'svg' : 'webp'}`
 const dest = `public/images/${filename}`
 let info
+let sizes = {}
 if (svg) {
   await writeFile(dest, await readFile(file))
   info = { ...(await sharp(file).metadata()), size: (await readFile(file)).length }
@@ -37,8 +38,15 @@ if (svg) {
   info = await sharp(file)
     .rotate()
     .resize({ width: 1920, withoutEnlargement: true })
-    .webp({ quality: 82 })
+    .webp({ quality: 80 })
     .toFile(dest)
+  // Smaller copies for srcset (src/components/ccs/Photo.tsx).
+  for (const w of [480, 960]) {
+    if (info.width <= w) continue
+    const small = `${id}-${base}-${w}.webp`
+    const s = await sharp(file).rotate().resize({ width: w }).webp({ quality: 78 }).toFile(`public/images/${small}`)
+    sizes[`w${w}`] = { url: `/images/${small}`, width: s.width, height: s.height }
+  }
 }
 const now = new Date().toISOString()
 await writeFile(
@@ -54,7 +62,7 @@ await writeFile(
       filesize: info.size,
       width: info.width,
       height: info.height,
-      sizes: {},
+      sizes,
       createdAt: now,
       updatedAt: now,
     },

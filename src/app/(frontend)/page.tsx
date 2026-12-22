@@ -1,5 +1,9 @@
-import PageTemplate, { generateMetadata } from './[slug]/page'
+import PageTemplate, { generateMetadata as pageMetadata } from './[slug]/page'
 
-export default PageTemplate
+const params = Promise.resolve({})
 
-export { generateMetadata }
+export default function Home() {
+  return <PageTemplate params={params} />
+}
+
+export const generateMetadata = () => pageMetadata({ params })

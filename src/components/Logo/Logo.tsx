@@ -1,27 +1,13 @@
-import clsx from 'clsx'
 import React from 'react'
 
-interface Props {
-  className?: string
-  loading?: 'lazy' | 'eager'
-  priority?: 'auto' | 'high' | 'low'
-}
+import { LOGO_IASI, LOGO_MAIN } from './paths'
 
-export const Logo = (props: Props) => {
-  const { loading: loadingFromProps, priority: priorityFromProps, className } = props
-
-  const loading = loadingFromProps || 'lazy'
-  const priority = priorityFromProps || 'low'
-  //{/*<div className={"md:text-xl font-bold text-primary"}>Alacrity Education</div>*/ }
-  return (
-    /* eslint-disable @next/next/no-img-element */
-<div className='flex flex-row justify-center gap-1'>
-      <img src="/logo.png" className='h-10 sm:h-12' />
-      <div className='divider divider-horizontal divider-primary px-0 mx-0'></div>
-      <div className="flex justify-center text-sm sm:text-base text-primary font-semibold flex-col">
-        <p className='-mb-1'>Alacrity</p>
-        <p>Education</p>
-      </div>
-</div>
-  )
-}
+/** The institution's logo. Colours come from CSS: --logo-main and --logo-iasi. */
+export const Logo: React.FC<{ className?: string }> = ({ className }) => (
+  <svg className={className} viewBox="230 225 5290 1490" aria-hidden="true" focusable="false">
+    <g transform="translate(0 2000) scale(.1 -.1)" fillRule="evenodd">
+      <path d={LOGO_MAIN} style={{ fill: 'var(--logo-main, #00577b)' }} />
+      <path d={LOGO_IASI} style={{ fill: 'var(--logo-iasi, #5f6b70)' }} />
+    </g>
+  </svg>
+)

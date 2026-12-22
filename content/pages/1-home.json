@@ -1,0 +1,133 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "layout": [
+    {
+      "blockType": "facade",
+      "sign": [
+        "Casa de Cultură",
+        "a Studenților"
+      ],
+      "lead": "Dansezi, cânți, joci teatru, desenezi, scrii sau organizezi? La Casa de Cultură a Studenților din Iași ai unsprezece cluburi și formații din care să alegi.",
+      "links": [
+        {
+          "label": "Găsește un club",
+          "href": "/cluburi"
+        },
+        {
+          "label": "Vezi evenimentele",
+          "href": "/evenimente"
+        },
+        {
+          "label": "Alege o sală",
+          "href": "/sali"
+        }
+      ],
+      "windows": [
+        {
+          "club": {
+            "$ref": "clubs/1"
+          },
+          "image": {
+            "$ref": "media/3"
+          },
+          "label": "Doina Carpaților",
+          "focus": "62% 50%"
+        },
+        {
+          "club": {
+            "$ref": "clubs/2"
+          },
+          "image": {
+            "$ref": "media/4"
+          },
+          "label": "The Sky",
+          "focus": "62% 50%"
+        },
+        {
+          "club": {
+            "$ref": "clubs/8"
+          },
+          "image": {
+            "$ref": "media/7"
+          },
+          "label": "Teatrul Ludic",
+          "focus": "22% 50%"
+        },
+        {
+          "club": {
+            "$ref": "clubs/11"
+          },
+          "image": {
+            "$ref": "media/10"
+          },
+          "label": "Fabrica de voluntari",
+          "focus": "50% 40%"
+        },
+        {
+          "club": {
+            "$ref": "clubs/9"
+          },
+          "image": {
+            "$ref": "media/13"
+          },
+          "label": "ConceptART",
+          "focus": "55% 50%"
+        }
+      ]
+    },
+    {
+      "blockType": "clubIndex",
+      "variant": "compact",
+      "heading": "Eu vreau să…",
+      "link": {
+        "label": "Toate cluburile, pe larg",
+        "href": "/cluburi"
+      }
+    },
+    {
+      "blockType": "agenda",
+      "variant": "home",
+      "heading": "Ce este pe scenă",
+      "limit": 3,
+      "link": {
+        "label": "Festivaluri și arhivă",
+        "href": "/evenimente"
+      }
+    },
+    {
+      "blockType": "hallScale",
+      "heading": "Nouă săli, la scară",
+      "lead": "De la o sală de repetiții de 63 m² la o sală de spectacole cu 477 de locuri. Pătratele au suprafața reală a sălilor, la aceeași scară.",
+      "link": {
+        "label": "Detalii și fotografii",
+        "href": "/sali"
+      }
+    },
+    {
+      "blockType": "photoStory",
+      "image": {
+        "$ref": "media/17"
+      },
+      "heading": "Lângă Piața Mihai Eminescu, din 1962",
+      "text": [
+        "Instituția există din 1957 și s-a mutat în clădirea de azi în 1962. Prin cenaclurile și pe scenele ei au trecut Marin Sorescu, Ioan Petru Culianu și grupul Divertis."
+      ],
+      "link": {
+        "label": "Povestea casei",
+        "href": "/despre"
+      }
+    },
+    {
+      "blockType": "visit",
+      "variant": "short",
+      "heading": "Unde ne găsești"
+    }
+  ],
+  "meta": {
+    "title": "Casa de Cultură a Studenților Iași: cluburi, evenimente, săli",
+    "description": "Casa de Cultură a Studenților din Iași: 11 cluburi și formații, festivaluri studențești și nouă săli de spectacol, repetiții și conferințe, pe str. Vasile Conta nr. 30."
+  },
+  "_status": "published"
+}
