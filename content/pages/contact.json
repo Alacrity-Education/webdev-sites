@@ -27,28 +27,31 @@
       "heading": "Date de contact"
     },
     {
-      "blockType": "table",
+      "blockType": "links",
       "tint": true,
       "heading": "Pentru ce scrieți",
-      "head": [
-        "Subiect",
-        "Adresa de e-mail"
-      ],
-      "rows": [
-        [
-          "Informații, cursuri și înscrieri",
-          "[centrulculturalvrancea@gmail.com](mailto:centrulculturalvrancea@gmail.com)"
-        ],
-        [
-          "Comenzi din magazin",
-          "[comenzi@centrulculturalvrancea.ro](mailto:comenzi@centrulculturalvrancea.ro)"
-        ],
-        [
-          "Sesizări de integritate",
-          "[integritate.institutionala@centrulculturalvrancea.ro](mailto:integritate.institutionala@centrulculturalvrancea.ro)"
-        ]
-      ],
-      "note": "Există și un [formular de contact pe site-ul oficial](https://www.centrulculturalvrancea.ro/contact/)."
+      "items": [
+        {
+          "label": "centrulculturalvrancea@gmail.com",
+          "href": "mailto:centrulculturalvrancea@gmail.com",
+          "note": "Informații, cursuri și înscrieri"
+        },
+        {
+          "label": "comenzi@centrulculturalvrancea.ro",
+          "href": "mailto:comenzi@centrulculturalvrancea.ro",
+          "note": "Comenzi din magazin"
+        },
+        {
+          "label": "integritate.institutionala@centrulculturalvrancea.ro",
+          "href": "mailto:integritate.institutionala@centrulculturalvrancea.ro",
+          "note": "Sesizări de integritate"
+        },
+        {
+          "label": "Formularul de contact",
+          "href": "https://www.centrulculturalvrancea.ro/contact/",
+          "note": "Pe site-ul oficial"
+        }
+      ]
     },
     {
       "blockType": "cards",

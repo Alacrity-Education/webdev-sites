@@ -60,7 +60,7 @@ export const A: React.FC<{ href: string; className?: string; plain?: boolean; ch
 
 /** Keeps ranges and hyphenated words such as „într-o” on one line, with word joiners. */
 export const keep = (t: string) =>
-  t.replace(/(\d) (?=(lei|euro|ani|mp|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)\b)/g, '$1\u00a0').replace(/ – /g, '\u00a0– ').replace(/([\dIVX])–(?=[\dIVX])/g, '$1\u2060–\u2060').replace(/(\p{L}{1,6})-(?=\p{L}{1,4}(?!\p{L}))/gu, '$1\u2060-\u2060')
+  t.replace(/ediția a /g, 'ediția\u00a0a\u00a0').replace(/(\d) (?=(lei|euro|ani|mp|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)\b)/g, '$1\u00a0').replace(/ – /g, '\u00a0– ').replace(/([\dIVX])–(?=[\dIVX])/g, '$1\u2060–\u2060').replace(/(\p{L}{1,6})-(?=\p{L}{1,4}(?!\p{L}))/gu, '$1\u2060-\u2060')
 
 /** Inline marks allowed in content strings: **bold**, *italic*, [text](address). */
 export const Inline: React.FC<{ text: string }> = ({ text }) => (
