@@ -16,7 +16,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 1rem); -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: #fff; color: var(--ink); font: 400 1.0625rem/1.6 var(--f-sans), Arial, sans-serif; }
+body { display: flex; flex-direction: column; min-height: 100vh; margin: 0; background: #fff; color: var(--ink); font: 400 1.0625rem/1.6 var(--f-sans), Arial, sans-serif; }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 address { font-style: normal; }
@@ -150,10 +150,12 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
 .tone-pale + .placeholder-wrap { padding-top: var(--space); }
 .placeholder { max-width: 42rem; padding: 1rem 1.25rem; border: 2px dashed var(--muted); }
 .source { padding-bottom: var(--space); color: var(--muted); font-size: .9375rem; }
-.placeholder-wrap:has(+ .source) { padding-bottom: 1.5rem; }
+.placeholder-wrap:has(+ .source), .band:has(+ .source) { padding-bottom: 1.5rem; }
+/* The "not found" page has only a title */
+main > .hero:last-child { padding-bottom: var(--space); }
 
 /* Footer */
-.site-footer { color: #fff; background: #fff; }
+.site-footer { margin-top: auto; color: #fff; background: #fff; }
 .site-footer .roof { height: clamp(1.75rem, 5vw, 4rem); margin-bottom: -1px; }
 .offer + .roof, main:has(> :is(.offer, .tone-pale):last-child) + .site-footer { background: var(--pale); }
 .site-footer > .wrap { width: 100%; padding: 2rem max(var(--gutter), (100% - 72rem) / 2) 2rem; background: var(--navy); }

@@ -27,7 +27,8 @@ A flat menu of five items, so this site has no dropdowns either. Same order and 
 
 ## Choices to confirm with the company
 
-- Phone 0348 430 170, taken from the contact page.
+- Phone 0348 430 170, taken from the contact page; the front page gives another number. `/contact` says so.
+- Street address: only on the front page and on "Despre noi", not on the contact page.
 - 106 employees in total, while the trades listed add up to 64: both are on the page, marked for confirmation.
 - ISO 9001:2001 and ISO 14001:2005: certified in 2007, not presented as current.
 - Turnover is left out: the original gives it without a year.

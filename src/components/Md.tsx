@@ -69,7 +69,7 @@ export const Buttons: React.FC<{ actions?: Action[] }> = ({ actions }) =>
     <p className="actions">
       {actions.map((a) => (
         <A className={a.href.startsWith('tel:') ? 'btn' : 'btn btn-line'} href={a.href} key={a.href}>
-          {a.label}
+          {joined(a.label)}
         </A>
       ))}
     </p>
