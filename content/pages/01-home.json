@@ -1,0 +1,144 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "APCPR – Asociația Producătorilor de Carne de Porc din România",
+    "description": "APCPR reprezintă fermele comerciale de porci din România: comunicate de presă, eticheta „Porcul românesc bine crescut”, membri, aderare și conferințe."
+  },
+  "layout": [
+    {
+      "blockType": "homeHero",
+      "title": "Asociația Producătorilor de Carne de Porc din România",
+      "lead": "Din 1991 reprezentăm și susținem interesele fermelor comerciale autorizate, în relația cu autoritățile din țară și din Uniunea Europeană.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "links": [
+        {
+          "label": "Cum devii membru",
+          "href": "/aderare"
+        },
+        {
+          "label": "Despre asociație",
+          "href": "/prezentare-apcpr"
+        }
+      ]
+    },
+    {
+      "blockType": "latestNews",
+      "heading": "Știri și comunicate de presă",
+      "count": 3,
+      "links": [
+        {
+          "label": "Toate știrile",
+          "href": "/stiri"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "heading": "Porcul românesc bine crescut",
+      "paragraphs": [
+        "Eticheta propusă de APCPR pentru carnea de porc din ferme românești: animale hrănite cu cereale românești, crescute cu grijă și respect pentru bunăstarea lor.",
+        "Pot folosi eticheta doar fermele și producătorii autorizați, membri APCPR, care respectă criteriile de bunăstare animală, siguranță și calitate."
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "links": [
+        {
+          "label": "Ce înseamnă eticheta",
+          "href": "/porcul-romanesc-bine-crescut"
+        }
+      ]
+    },
+    {
+      "blockType": "points",
+      "heading": "Membri și aderare",
+      "items": [
+        {
+          "title": "Cine face parte",
+          "text": "Ferme de creștere a porcilor, prestatori de servicii pentru filiera cărnii de porc, unități de învățământ și cercetare. [Vezi membrii](/membri)"
+        },
+        {
+          "title": "Ce primești",
+          "text": "Reprezentare în țară și în Uniunea Europeană, informări despre piață și legislație, publicația trimestrială PORC INFO. [Vezi avantajele](/membri#avantaje)"
+        },
+        {
+          "title": "Cum te înscrii",
+          "text": "Trimiți cererea prin e-mail și completezi formularul. Consiliul Director aprobă aderarea. [Vezi pașii](/aderare)"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "tint": true,
+      "heading": "Conferințe și evenimente",
+      "lead": "Niciun eveniment viitor nu era anunțat pe site-ul oficial la 22 decembrie 2026. Evenimente recente:",
+      "items": [
+        {
+          "title": "2025",
+          "text": [
+            "Conferința APCPR „Creșterea porcului românesc: prezent și viitor”"
+          ]
+        },
+        {
+          "title": "8 aprilie 2025",
+          "text": [
+            "Conferință de presă despre riscul febrei aftoase, la București, cu Asociația Crescătorilor de Vaci HolsteinRo. [Citește comunicatul](/stiri/febra-aftoasa-conferinta-de-presa)"
+          ]
+        },
+        {
+          "title": "20 martie 2025",
+          "text": [
+            "Adunarea Generală a Membrilor, la Academia de Științe Agricole și Silvice, București. [Citește comunicatul](/stiri/adunarea-generala-2025)"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Toate evenimentele",
+          "href": "/evenimente"
+        }
+      ]
+    },
+    {
+      "blockType": "figures",
+      "heading": "Carnea de porc în România",
+      "items": [
+        {
+          "value": "72%",
+          "text": "dintre români spun că preferă carnea de porc românească.",
+          "source": "Studiu APCPR realizat de Izi Data, 2025. [Comunicatul din 20 octombrie 2025](/stiri/studiu-carne-de-porc-romaneasca)"
+        },
+        {
+          "value": "45%",
+          "text": "din consum era acoperit de producția internă în 2024, față de 70% în 2015–2016.",
+          "source": "[Comunicatul APCPR din 9 iulie 2025](/stiri/importuri-carne-de-porc)"
+        },
+        {
+          "value": "peste 200",
+          "text": "de ferme comerciale autorizate și peste 80 de abatoare, cu peste 20.000 de angajați.",
+          "source": "Date APCPR. [Comunicatul din 20 octombrie 2025](/stiri/studiu-carne-de-porc-romaneasca)"
+        }
+      ]
+    },
+    {
+      "blockType": "band",
+      "heading": "Vrei să faci parte din asociație?",
+      "text": "Scrie echipei executive din București la executiv.apcpr@gmail.com.",
+      "links": [
+        {
+          "label": "Pașii de aderare",
+          "href": "/aderare"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}

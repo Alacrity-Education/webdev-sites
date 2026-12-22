@@ -1,0 +1,79 @@
+{
+  "id": 6,
+  "slug": "aderare",
+  "title": "Aderare",
+  "meta": {
+    "title": "Aderare",
+    "description": "Cum devii membru APCPR: cererea prin e-mail, formularul de aderare și datele necesare."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Aderare",
+      "lead": "Calitatea de membru se dobândește după aprobarea cererii de aderare de către Consiliul Director."
+    },
+    {
+      "blockType": "points",
+      "heading": "Cum te înscrii",
+      "numbered": true,
+      "items": [
+        {
+          "title": "Trimite solicitarea",
+          "text": "Scrie la [executiv.apcpr@gmail.com](mailto:executiv.apcpr@gmail.com) că dorești să devii membru."
+        },
+        {
+          "title": "Completează formularul",
+          "text": "[Formularul de aderare](https://www.apcporc.ro/aderare) se completează pe site-ul oficial, unde alegi și datele de autentificare pentru secțiunea membrilor."
+        },
+        {
+          "title": "Echipa te contactează",
+          "text": "Echipa executivă din București te contactează în cel mai scurt timp. Consiliul Director aprobă cererea."
+        }
+      ],
+      "links": [
+        {
+          "label": "Deschide formularul oficial",
+          "href": "https://www.apcporc.ro/aderare"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "date",
+      "tint": true,
+      "heading": "Pregătește aceste date",
+      "paragraphs": [
+        "Formularul cere:"
+      ],
+      "list": [
+        "denumirea firmei și CIF-ul",
+        "adresa sediului și județul sau sectorul",
+        "telefon sau fax și mobil",
+        "persoana de contact și e-mailul oficial",
+        "efectivul total de porcine",
+        "capacitatea fermei (numărul total de locuri de cazare)"
+      ],
+      "image": {
+        "$ref": "media/63"
+      }
+    },
+    {
+      "blockType": "prose",
+      "heading": "Categorii și cotizație",
+      "paragraphs": [
+        "Fermele și asociațiile de producători devin membri permanenți, cu drept de vot. Prestatorii de servicii și unitățile de învățământ sau cercetare devin membri observatori."
+      ],
+      "missing": "grila de cotizații și statutul nu sunt publicate; cere-le echipei executive.",
+      "links": [
+        {
+          "label": "Categorii de membri",
+          "href": "/membri#categorii"
+        },
+        {
+          "label": "Avantajele membrilor",
+          "href": "/membri#avantaje"
+        }
+      ]
+    }
+  ]
+}

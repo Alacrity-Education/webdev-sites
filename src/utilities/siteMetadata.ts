@@ -1,34 +1,17 @@
-/**
- * Site-wide metadata defaults.
- *
- * Kept in one module because the same name previously appeared as a literal in
- * six places — the SEO plugin, the OG defaults, generateMeta and three page
- * titles — which is how they drifted out of sync in the first place.
- */
+/** Site-wide metadata defaults, in one module so the name is written once. */
+export const SITE_NAME = 'APCPR'
 
-export const SITE_NAME = 'Alacrity Education'
-
-export const SITE_TAGLINE = 'Chaotic curiosity, rigorous engineering'
+export const SITE_TAGLINE =
+  'Asociația Producătorilor de Carne de Porc din România: știri, membri, aderare, evenimente'
 
 /** Used where there is no document of its own to name. */
-export const SITE_TITLE = `${SITE_NAME} | ${SITE_TAGLINE}`
+export const SITE_TITLE = 'APCPR – Asociația Producătorilor de Carne de Porc din România'
 
-/**
- * Social card image, relative to the site root. The navbar mark doubles as the
- * social image; it is square rather than the 1200x630 the platforms prefer, so
- * cards render it small rather than full-bleed.
- */
-export const SITE_OG_IMAGE = '/logo.png'
+/** Social card image, 1200x630: a worker among pigs in a barn. */
+export const SITE_OG_IMAGE = '/og.jpg'
 
-/**
- * Titles a page. A document gets `Its Title | Alacrity Education` rather than
- * the full tagline appended, which would run past what search results show.
- */
+/** Titles a page: `Its title | site name`. */
 export const titleFor = (docTitle?: string | null): string => {
   if (!docTitle) return SITE_TITLE
-  // SEO titles written in the CMS often carry the brand already
-  // ("About Us | Alacrity Education"); appending it again doubles it.
-  return docTitle.toLowerCase().includes(SITE_NAME.toLowerCase())
-    ? docTitle
-    : `${docTitle} | ${SITE_NAME}`
+  return docTitle.includes(SITE_NAME) ? docTitle : `${docTitle} | ${SITE_NAME}`
 }
