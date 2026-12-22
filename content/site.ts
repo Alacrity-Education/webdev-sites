@@ -36,9 +36,9 @@ const hu = {
   todo: 'Pótlandó',
   aboutTitle: 'Rólunk', aboutMeta: 'Rólunk és elérhetőség',
   aboutDesc: 'Pegazus Kft., Székelyudvarhely, Vizigótok út 5. Telefon: +40 747 139 977. Nyitvatartás, cégadatok, térkép.',
-  aboutBody: ['Több éves szakmai tapasztalatunkkal és tanácsainkkal segítjük ügyfeleinket, hogy a számukra legmegfelelőbb megoldást megtalálják.', 'Zárakat, hagyományos és termopán ajtó- és ablakvasalatokat, kilincseket, tömítő profilokat és egyéb, ajtók és ablakok gyártásához, javításához, felújításához szükséges alapanyagokat forgalmazunk.', 'Üzletünkben szögek, csavarok, kézi szerszámok, hegesztéshez és csiszoláshoz szükséges alapanyagok, munkavédelmi felszerelések is vannak: széles termékválaszték minden mesterembernek.'],
+  aboutBody: ['Több éves szakmai tapasztalatunkkal és tanácsainkkal segítjük ügyfeleinket, hogy a számukra legmegfelelőbb megoldást megtalálják.', 'Zárakat, hagyományos és termopán ajtó- és ablakvasalatokat, kilincseket, tömítő profilokat és egyéb, ajtók és ablakok gyártásához, javításához, felújításához szükséges alapanyagokat forgalmazunk.', 'Üzletünkben szegek, csavarok, kézi szerszámok, hegesztéshez és csiszoláshoz szükséges alapanyagok, munkavédelmi felszerelések is vannak: széles termékválaszték minden mesterembernek.'],
   contact: 'Elérhetőség', companyData: 'Cégadatok', companyName: 'Cégnév', tax: 'Adószám', registry: 'Cégjegyzékszám', facebook: 'A Pegazus a Facebookon',
-  todoTitle: 'Amit a cég még megadhat', todoItems: ['Fénykép az üzletről', 'Újdonságok és akciók', 'Szolgáltatások (például tanácsadás, méretre vágás, kiszállítás: van-e, milyen feltételekkel)', 'Referenciák: termékek és családi házak'],
+  todoTitle: 'Amit a cég még megadhat', todoItems: ['Fénykép az üzletről', 'Újdonságok és akciók', 'Szolgáltatások (például méretre vágás, kiszállítás: van-e, milyen feltételekkel)', 'Referenciák: termékek és családi házak'],
   footerTodo: 'Aktuális, szolgáltatások, referenciák',
   lostTitle: 'Ez az oldal nem található', lost: 'A cím hibás, vagy az oldal máshová került.',
 }
@@ -80,7 +80,7 @@ const ro: Words = {
   aboutDesc: 'Pegazus S.R.L., Odorheiu Secuiesc, str. Vizigoților nr. 5. Telefon: +40 747 139 977. Orar, date de identificare, hartă.',
   aboutBody: ['Cu experiența noastră de mai mulți ani și cu sfaturile noastre îi ajutăm pe clienți să aleagă soluțiile cele mai potrivite.', 'Comercializăm broaște, feronerie pentru ferestre și uși obișnuite și termopane, mânere, garnituri de etanșare, scule și materiale pentru fabricarea, repararea și montarea ferestrelor și ușilor.', 'În magazin mai găsiți cuie pentru construcții, șuruburi, scule de mână, materiale pentru sudură și șlefuire și haine de protecție.'],
   contact: 'Date de contact', companyData: 'Date de identificare', companyName: 'Denumire', tax: 'Cod fiscal', registry: 'Nr. registrul comerțului', facebook: 'Pegazus pe Facebook',
-  todoTitle: 'Ce mai poate completa firma', todoItems: ['Fotografie cu magazinul', 'Noutăți și promoții', 'Servicii (de exemplu consultanță, tăiere la dimensiune, livrare: dacă există și în ce condiții)', 'Referințe: produse și case'],
+  todoTitle: 'Ce mai poate completa firma', todoItems: ['Fotografie cu magazinul', 'Noutăți și promoții', 'Servicii (de exemplu tăiere la dimensiune, livrare: dacă există și în ce condiții)', 'Referințe: produse și case'],
   footerTodo: 'Actualități, servicii, referințe',
   lostTitle: 'Pagina nu a fost găsită', lost: 'Adresa este greșită sau pagina a fost mutată.',
 }
@@ -121,7 +121,7 @@ const en: Words = {
   aboutDesc: 'Pegazus Ltd., Str. Vizigoților nr. 5, Odorheiu Secuiesc, Romania. Phone: +40 747 139 977. Opening hours, company details, map.',
   aboutBody: ['We help our clients find the best solutions with our advice and several years of professional expertise.', 'We supply locks, hardware for windows and doors, handles, sealing profiles, and materials and tools for making, repairing and installing windows.', 'In our shop you can also find nails, screws, hand tools, raw materials for welding and grinding, safety equipment and a wide range of products for all craftsmen.'],
   contact: 'Contact', companyData: 'Company details', companyName: 'Name', tax: 'VAT number', registry: 'Trade register', facebook: 'Pegazus on Facebook',
-  todoTitle: 'What the company can still add', todoItems: ['A photo of the shop', 'News and promotions', 'Services (for example advice, cutting to size, delivery: whether offered and on what terms)', 'References: products and houses'],
+  todoTitle: 'What the company can still add', todoItems: ['A photo of the shop', 'News and promotions', 'Services (for example cutting to size, delivery: whether offered and on what terms)', 'References: products and houses'],
   footerTodo: 'Current, services, references',
   lostTitle: 'Page not found', lost: 'The address is wrong or the page has moved.',
 }

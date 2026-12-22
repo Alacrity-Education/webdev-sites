@@ -31,7 +31,7 @@ export function About({ lang }: { lang: Lang }) {
               [w.companyName, company[lang]],
               [w.tax, ids.tax],
               [w.registry, ids.registry],
-              ['IBAN', <span key="i" className="iban">{ids.iban}, {ids.bank}</span>],
+              ['IBAN', <><span className="line iban">{ids.iban}</span><span className="line">{ids.bank}</span></>],
             ]} />
           </section>
         </div>

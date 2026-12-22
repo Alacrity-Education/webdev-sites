@@ -39,6 +39,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .btn:hover { background: var(--deep); border-color: var(--deep); color: #fff; }
 .btn-line { background: #fff; color: var(--blue); }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0; }
+.lost .actions { margin-bottom: 1.5rem; }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
@@ -72,10 +73,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .tiles li { min-width: 0; }
 .tiles a { display: block; font-size: 1.15rem; line-height: 1.3; }
 .tiles p { margin: 0.35rem 0 0; }
-.tile-pic { display: block; aspect-ratio: 3 / 2; margin-bottom: 0.8rem; background: var(--pale); overflow: hidden; }
+.tile-pic { display: block; aspect-ratio: 3 / 2; margin-bottom: 0.8rem; background: var(--pale); }
 .tile-pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .brands { display: flex; flex-wrap: wrap; align-items: center; gap: 1.75rem 3rem; margin-bottom: 1.5rem; }
 .brands img { display: block; max-width: 100%; }
+
+/* This picture has a white strip on its right side; the lists show it without the strip. */
+.tile-pic, .cat-pic { overflow: hidden; }
+:is(.tile-pic, .cat-pic) img[src$='/zaropontok.png'] { transform: scale(1.085); transform-origin: 8% 50%; }
 
 /* Inner pages */
 .page-head { background: var(--pale); padding-block: 1.5rem clamp(2rem, 4vw, 3rem); }

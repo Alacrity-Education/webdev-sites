@@ -45,7 +45,7 @@ English has no text of its own for entrance locks, internal locks and shutter ha
 - First picture: our own drawing of a window, two doors and two terrace doors (`src/components/Scene.tsx`). Its numbers and the list below lead to the 13 product groups.
 - All product pictures are linked and never drawn larger than they are (430 px at most, one drawing 630 px).
 - The logo is traced with `potrace` from the published PNG, in colour and in white.
-- The two YouTube videos of the original are left out: `oembed` answers 404 for both.
+- The two YouTube videos of the original are left out: it could not be confirmed that they are public.
 - The map link is a street search and says so.
 - The Facebook address is taken from the official page and was not opened.
 
@@ -56,3 +56,4 @@ English has no text of its own for entrance locks, internal locks and shutter ha
 - An `.x ~ ul` rule for the folding footer group also hid the second list after it. Look at the footer on a phone.
 - In the phone menu, single links after a titled group look like part of that group. A line above the first one helps (`site-menu.css`).
 - Text that comes from data files can be tied in one place (`src/site/tidy.ts`): "19 mm" and "mm-es" stay on one line.
+- A linked picture can have a white strip inside it. In a list it then looks narrower than its neighbours: scale it a little inside a box with `overflow: hidden`.

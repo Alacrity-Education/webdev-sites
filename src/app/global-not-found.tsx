@@ -20,7 +20,7 @@ export default function NotFound() {
         <div className="wrap page-head lost">
           <h1>{words('hu').lostTitle}</h1>
           <p className="lead">{words('hu').lost} <Tel /></p>
-          <p><a className="btn" href="/">{words('hu').home}</a> <a className="btn btn-line" href={href('products', 'hu')}>{words('hu').products}</a></p>
+          <p className="actions"><a className="btn" href="/">{words('hu').home}</a> <a className="btn btn-line" href={href('products', 'hu')}>{words('hu').products}</a></p>
           {LANGS.filter((l) => l !== 'hu').map((l) => (
             <p key={l} lang={l}>{words(l).lostTitle}. <a href={href('home', l)}>{words(l).home}</a></p>
           ))}
