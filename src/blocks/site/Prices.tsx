@@ -58,6 +58,23 @@ export const PlaceTables: React.FC<{ places: Place[]; columns: string[] }> = ({ 
 export const RoomPrices: React.FC<Common & { notes?: Piece[] }> = async ({ notes, ...rest }) => {
   const { rooms, packages } = await getPrices()
   const { reception } = (await getFooter()).contact
+  /** Above the tables: which packages are still to come. A package that has ended is no longer named. */
+  const holidays = (ahead: typeof packages) => (
+    <p className="notice">
+      <strong>
+        {ahead.length > 1
+          ? 'În majoritatea nopților rămase din decembrie, pachetele de sărbători înlocuiesc tarifele obișnuite:'
+          : 'La sfârșitul lui decembrie, pachetul de sărbători înlocuiește tarifele obișnuite:'}
+      </strong>{' '}
+      {ahead.map((p, i) => (
+        <React.Fragment key={p.id}>
+          {i > 0 && ' și '}
+          <A href={`/oferte-evenimente#${p.id}`}>{nb(`${p.title} (${formatRange(p.from, p.to)})`)}</A>
+        </React.Fragment>
+      ))}
+      . Pentru celelalte nopți, întrebați ce tarif se aplică: <a href={reception.href}>{nb(reception.number)}</a>.
+    </p>
+  )
   return (
     <Section {...rest} heading={`Tarife de cazare, ${formatRange(rooms.from, rooms.to)}`}>
       <Until
@@ -79,6 +96,9 @@ export const RoomPrices: React.FC<Common & { notes?: Piece[] }> = async ({ notes
           </p>
         </During>
       ))}
+      <Until day={packages[0].to} then={<Until day={rooms.to}>{holidays(packages.slice(1))}</Until>}>
+        {holidays(packages)}
+      </Until>
       <PlaceTables places={rooms.places} columns={rooms.columns} />
       {notes && (
         <div className="prose after-table">
