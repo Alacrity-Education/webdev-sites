@@ -275,7 +275,9 @@ main > section + section:not(:has(h2)) {
 /* First screen: the reading room, seen through the B of the logo */
 .hero {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.75rem;
+  padding-top: 1.25rem;
 }
 .b-photo {
   width: calc(100% - 1.5rem);
