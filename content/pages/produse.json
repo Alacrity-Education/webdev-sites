@@ -1,0 +1,91 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Produsele prezentate de AGRIMEX 2000: Agristar 75 WDG, Murtonik 20:20:20, Vydan 25 EC, Cypermethrin 20EC, Guardian și sămânță certificată."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Pesticide, îngrășământ foliar și sămânță certificată."
+  },
+  "layout": [
+    {
+      "blockType": "notice",
+      "title": "Sunați înainte de a comanda",
+      "text": "Lista de mai jos este cea de pe site-ul oficial, dintr-o pagină datată 14 iunie 2010. Unele produse pot să nu mai fie în ofertă sau să nu mai fie autorizate. Întrebați la [0249 414 646](tel:+40249414646) ce este disponibil acum și la ce preț."
+    },
+    {
+      "blockType": "products",
+      "title": "Pesticide și îngrășământ foliar",
+      "items": [
+        {
+          "name": "AGRISTAR 75 WDG",
+          "kind": "Erbicid",
+          "use": "Pentru păioase",
+          "extra": "Pe eticheta din fotografie: tribenuron-metil 75%, plic de 8 g",
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "name": "MURTONIK 20:20:20",
+          "kind": "Îngrășământ foliar",
+          "use": "Conform site-ului oficial, se poate aplica împreună cu Agristar, Vydan și Cypermethrin",
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "name": "VYDAN 25 EC",
+          "kind": "Tratament foliar",
+          "use": "Pentru fuzarioză, septorioză, rugină și făinare",
+          "image": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "name": "CYPERMETHRIN 20EC",
+          "kind": "Insecticid",
+          "use": "Pentru combaterea ploșniței",
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "name": "GUARDIAN",
+          "kind": "Erbicid",
+          "use": "Pentru floarea-soarelui și porumb",
+          "image": {
+            "$ref": "media/6"
+          }
+        }
+      ],
+      "note": "Pentru combinații și doze, întrebați firma și urmați eticheta produsului."
+    },
+    {
+      "blockType": "split",
+      "id": "samanta",
+      "tone": "pale",
+      "title": "Sămânță certificată",
+      "text": [
+        "Vindem sămânță certificată de porumb, floarea-soarelui, soia și altele."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0249 414 646",
+          "href": "tel:+40249414646"
+        }
+      ],
+      "image": {
+        "$ref": "media/1"
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "title": "oferta actuală",
+      "text": "Lista produselor vândute acum, soiurile și hibrizii de semințe, ambalajele și prețurile."
+    }
+  ]
+}
