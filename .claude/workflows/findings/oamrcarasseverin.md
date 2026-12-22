@@ -25,7 +25,7 @@ New pages from the notices and decisions the branch publishes: `/cotizatie`, `/f
 
 - Suspension: the branch page (undated) and Hotărârea 29/2017 differ on when it takes effect, unemployment and sick leave. The decision is used; the differences are listed on the page.
 - Insurance: the branch page has a shorter list than Hotărârea 20/2023. The decision is used.
-- Dues: Hotărârea 34/2018 replaced the sums of Hotărârea 31/2017 and matches the branch page.
+- Dues: Hotărârea 34/2018 replaced the sums of Hotărârea 31/2017 and matches the branch page. Hotărârea 21/2019 removed the fees for the duplicate and for the courses for infirmiere; this branch does not publish it, so it is linked from the Brașov branch.
 - Hotărârea 34/2018 removed the fee of art. 8 f), for titles obtained in other EU states and recognised in Romania. The 100 lei of the notice of 02.03.2026 is for Romanian titles used abroad, so both stand.
 - Stamp certificate: the 2024 notice gives Monday to Thursday 10–14, the contact page Tuesday and Thursday 10–13. Both are quoted.
 
