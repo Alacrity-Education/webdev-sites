@@ -20,7 +20,9 @@ Flat menu, no dropdowns, so ours is flat too.
 | Footer: ANPC | footer |
 | Contact form | link to the form on the official site |
 
-Romanian only.
+Romanian only: the texts are published in Romanian.
+
+The front page names the two certificates with the dates they ended, because the original shows them on every page.
 
 ## Open placeholders
 
@@ -34,5 +36,6 @@ Romanian only.
 
 - `src/components/Drawing.tsx` draws pieces of stone in isometric view from their sizes, all at one scale. It suits any firm that sells pieces by size and has no product photos. A range of lengths is dashed.
 - The front page reads its figures from the same file as the full table (`content/globals/basalt.json`), so the two cannot disagree.
+- `focus` in a media file sets which part of a cropped photo stays visible.
 - Photos of 650 px look sharp when the hero is split in two, with the photo at most 46rem wide.
 - The ANPC website refuses automated requests, so that link has to be checked by hand.

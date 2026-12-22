@@ -1,4 +1,4 @@
-export type Media = { id: number; alt: string; url: string; width: number; height: number }
+export type Media = { id: number; alt: string; url: string; width: number; height: number; focus?: string }
 export type Action = { label: string; href: string }
 export type Hero = { title: string; lead?: string; image?: Media; actions?: Action[]; home?: boolean }
 export type Block = { blockType: string } & Record<string, unknown>

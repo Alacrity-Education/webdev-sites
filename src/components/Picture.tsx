@@ -11,6 +11,7 @@ export const Picture: React.FC<{ media: Media; priority?: boolean }> = ({ media,
     height={media.height}
     loading={priority ? 'eager' : 'lazy'}
     src={media.url}
+    style={media.focus ? { objectPosition: media.focus } : undefined}
     width={media.width}
   />
 )
