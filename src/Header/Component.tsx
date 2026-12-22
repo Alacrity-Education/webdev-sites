@@ -1,11 +1,25 @@
-import { HeaderClient } from './Component.client'
-import { getCachedGlobal } from '@/utilities/getGlobals'
+import Link from 'next/link'
 import React from 'react'
 
-import type { Header } from '@/payload-types'
+import { getMenu } from './getMenu'
+import { SiteMenu } from './SiteMenu'
 
 export async function Header() {
-  const headerData: Header = await getCachedGlobal('header', 1)()
-
-  return <HeaderClient data={headerData} />
+  return (
+    <header className="site-header">
+      <a href="#continut" className="skip">
+        Sari la conținut
+      </a>
+      <div className="wrap">
+        <Link href="/" className="brand" aria-label="Liceul de Arte „Hariclea Darclée” Brăila, prima pagină">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo.webp" alt="" width={133} height={140} />
+          <span>
+            Liceul de Arte <strong>„Hariclea Darclée”</strong> Brăila
+          </span>
+        </Link>
+        <SiteMenu items={await getMenu()} />
+      </div>
+    </header>
+  )
 }

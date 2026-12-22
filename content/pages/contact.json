@@ -1,107 +1,116 @@
 {
-  "id": 21,
+  "id": 23,
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
-  },
+  "slug": "contact",
+  "_status": "published",
+  "updatedAt": "2026-12-22T12:00:00.000Z",
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
+      "blockType": "pageHead",
+      "title": "Contact",
+      "lead": "Sediul liceului este pe Bulevardul Alexandru Ioan Cuza nr. 184. Pe durata lucrărilor la corpul B se intră numai prin intrarea principală.",
+      "image": {
+        "$ref": "media/23"
       }
+    },
+    {
+      "blockType": "rows",
+      "id": "date",
+      "tone": "tint",
+      "title": "Date de contact",
+      "rows": [
+        {
+          "label": "Adresa",
+          "value": "Bulevardul Alexandru Ioan Cuza nr. 184, Brăila, 810130",
+          "href": "https://www.openstreetmap.org/?mlat=45.274939&mlon=27.969535#map=17/45.274939/27.969535"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "0339 401 458",
+          "href": "tel:+40339401458"
+        },
+        {
+          "label": "E-mail",
+          "value": "liceuldearta@yahoo.com",
+          "href": "mailto:liceuldearta@yahoo.com"
+        },
+        {
+          "label": "Facebook",
+          "value": "LAHDBraila",
+          "href": "https://www.facebook.com/LAHDBraila"
+        },
+        {
+          "label": "Semnalarea violenței, anonim",
+          "value": "sesizari-lahd@liceuldeartebr.ro",
+          "href": "mailto:sesizari-lahd@liceuldeartebr.ro"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "id": "program",
+      "title": "Program",
+      "rows": [
+        {
+          "label": "Secretariat",
+          "value": "Luni–joi 8:00–16:30, vineri 8:00–14:00",
+          "valueNote": "Anunțul liceului nu are dată și a fost publicat pentru vacanță"
+        },
+        {
+          "label": "Audiențe la director",
+          "value": "Marți 16:30–18:00, vineri 10:00–11:30",
+          "valueNote": "Anul școlar 2026–2027"
+        },
+        {
+          "label": "Audiențe la directorul adjunct",
+          "value": "Marți 8:00–9:00, joi 11:00–12:00",
+          "valueNote": "Anul școlar 2026–2027"
+        }
+      ],
+      "todo": "Programul secretariatului în timpul cursurilor."
+    },
+    {
+      "blockType": "rows",
+      "id": "conducere",
+      "tone": "tint",
+      "title": "Conducerea liceului",
+      "rows": [
+        {
+          "label": "Director",
+          "value": "Prof. dr. Gheorghe Antonescu"
+        },
+        {
+          "label": "Director adjunct",
+          "value": "Prof. înv. primar Viorica Ioniță",
+          "valueNote": "După programul directorilor din 10 septembrie 2026"
+        },
+        {
+          "label": "Contabil-șef",
+          "value": "Ec. Valentina Rodica Pipera"
+        },
+        {
+          "label": "Secretar-șef",
+          "value": "Roxana Amalia Amza"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "corpuri",
+      "title": "Unde se află corpurile liceului",
+      "paragraphs": [
+        "Corpul A este pe Bulevardul Alexandru Ioan Cuza nr. 184. Corpul C este pe Bulevardul Panait Istrati nr. 34, iar corpurile D și E sunt pe Calea Galați."
+      ],
+      "links": [
+        {
+          "label": "Săli și ateliere",
+          "href": "/despre-noi#cladiri"
+        }
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "title": "Contact",
+    "description": "Adresa, telefonul, programul secretariatului, audiențele și conducerea Liceului de Arte „Hariclea Darclée” din Brăila."
+  }
 }
