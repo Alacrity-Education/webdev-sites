@@ -1,16 +1,26 @@
 'use client'
 import Link from 'next/link'
-import React, { useState } from 'react'
+import React, { useRef, useState } from 'react'
 import { YouTube } from './Embed'
 import { formatDate } from './dates'
 import type { NewsDoc } from './types'
+import { keep } from './ui'
+
+const FIRST = 12
 
 /** All news with a filter by the centre's own categories. `plain` leaves out the filter. */
 export const NewsList: React.FC<{ news: NewsDoc[]; plain?: boolean }> = ({ news, plain }) => {
   const [cat, setCat] = useState('')
   const [all, setAll] = useState(false)
   const found = news.filter((n) => !cat || n.cat === cat)
-  const shown = plain || all || cat ? found : found.slice(0, 12)
+  // The older items are in the page for visitors without JavaScript; the stylesheet hides them otherwise.
+  const folded = !plain && !all && !cat && found.length > FIRST
+  const list = useRef<HTMLOListElement>(null)
+  const showAll = () => {
+    setAll(true)
+    // The button goes away, so the keyboard continues from the first item it brought in.
+    requestAnimationFrame(() => list.current?.children[FIRST]?.querySelector<HTMLElement>('h3 a')?.focus())
+  }
   return (
     <>
       {!plain && (
@@ -22,9 +32,9 @@ export const NewsList: React.FC<{ news: NewsDoc[]; plain?: boolean }> = ({ news,
           ))}
         </div>
       )}
-      <ol className="news">
-        {shown.map((n) => (
-          <li key={n.id}>
+      <ol className="news" ref={list}>
+        {found.map((n, i) => (
+          <li key={n.id} className={folded && i >= FIRST ? 'later' : undefined}>
             <p className="news-meta">
               <time dateTime={n.date}>{formatDate(n.date)}</time>
               {!plain && <span>{n.cat}</span>}
@@ -32,10 +42,10 @@ export const NewsList: React.FC<{ news: NewsDoc[]; plain?: boolean }> = ({ news,
             <div>
               <h3>
                 {n.href.startsWith('/') ? (
-                  <Link href={n.href}>{n.title}</Link>
+                  <Link href={n.href}>{keep(n.title)}</Link>
                 ) : (
                   <a href={n.href}>
-                    {n.title}
+                    {keep(n.title)}
                     {n.href.endsWith('.pdf') ? <span className="file">{'\u00a0(PDF)'}</span> : <><span aria-hidden="true">{'\u00a0↗'}</span><span className="sr-only"> (pe site-ul oficial)</span></>}
                   </a>
                 )}
@@ -46,8 +56,8 @@ export const NewsList: React.FC<{ news: NewsDoc[]; plain?: boolean }> = ({ news,
           </li>
         ))}
       </ol>
-      {shown.length < found.length && (
-        <button type="button" className="button more" onClick={() => setAll(true)}>
+      {folded && (
+        <button type="button" className="button more" onClick={showAll}>
           Arată toate cele {found.length} de noutăți
         </button>
       )}

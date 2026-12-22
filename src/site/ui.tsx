@@ -44,6 +44,7 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
 export const keep = (t: string) =>
   t
     .replace(/(\d) (?=(de ani|ani|ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)\b)/g, '$1\u00a0')
+    .replace(/(ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie) (?=\d{4}(?!\d))/g, '$1\u00a0')
     .replace(/ – /g, '\u00a0– ')
     .replace(/nr\. (?=\d)/g, 'nr.\u00a0')
     .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')

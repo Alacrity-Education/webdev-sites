@@ -50,3 +50,5 @@ The order of the bar is unchanged, so there is no highlighted button.
 - `content/pages` is read without subfolders. For a nested address, name the file `a--b.json` and write the slug as `a/b`.
 - Before taking screenshots, check the page title: the first port tried was already serving another site.
 - To keep to one request a second on the original site, screenshots took linked photos from a local cache filled one at a time.
+- `crawl.mjs` asks for linked photos three at a time. For one request a second, run a copy with `l.splice(0, 1)` and a pause before each `fetch`.
+- `/noutati` holds all 50 items in the HTML. CSS (`@media (scripting: enabled)`) hides the older ones until the button is pressed, so the page is complete without JavaScript.
