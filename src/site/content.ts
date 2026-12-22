@@ -12,6 +12,8 @@ const source = data as unknown as Loose
 export const FONDS = '/vanatoare/fonduri-gestionate'
 export const ha = (n: number) => `${String(n).replace(/\B(?=(\d{3})+$)/g, '.')}\u00a0ha`
 
+const cap = (s: string) => s.charAt(0).toLocaleUpperCase('ro') + s.slice(1)
+
 /** In the order of their numbers. */
 export const getFonds = cache(
   async () => (await source.find({ collection: 'fonds', limit: 0, depth: 0, sort: 'id' })).docs as Fond[],
@@ -37,7 +39,7 @@ const fondPage = (f: Fond, all: Fond[]): PageDoc => {
     },
     hero: { number: f.id, title: f.name, lead: `Fond cinegetic gestionat de A.V.P.S. Ialomița. Suprafață totală: **${ha(f.total)}**.` },
     layout: [
-      { blockType: 'facts', heading: 'Limite', items: [['Nord', f.north], ['Est', f.east], ['Sud', f.south], ['Vest', f.west]] },
+      { blockType: 'facts', heading: 'Limite', items: [['Nord', cap(f.north)], ['Est', cap(f.east)], ['Sud', cap(f.south)], ['Vest', cap(f.west)]] },
       {
         blockType: 'table',
         heading: 'Suprafața pe categorii de folosință',
@@ -62,6 +64,7 @@ const fondPage = (f: Fond, all: Fond[]): PageDoc => {
           },
         ],
       },
+      ...(f.documents ? [{ blockType: 'links' as const, heading: 'Documentele grupei', items: f.documents }] : []),
       {
         blockType: 'cards',
         heading: 'Alte fonduri',

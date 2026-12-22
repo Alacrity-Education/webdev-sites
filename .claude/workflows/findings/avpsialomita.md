@@ -17,7 +17,7 @@ No photos are used: `public/balta.svg` and `public/semn.svg` are our own drawing
 | Documente asociatie | group; its page is `/documente`, the statute is also in the menu |
 | - Convocatoare | `/documente/convocatoare` |
 | Vanatoare | group |
-| - Fonduri gestionate | `/vanatoare/fonduri-gestionate`, with one page for each of the 16 grounds |
+| - Fonduri gestionate | `/vanatoare/fonduri-gestionate`, with one page for each of the 16 grounds; the Cocora page also links the two 2017 papers of its group |
 | - Cotizatii membri | `/vanatoare/cotizatii-membri` |
 | - Hotarire cotizatii suplimentare, Hotarire tarife, Tarife 2020 | links to the official documents |
 | - Model cerere tip | `/vanatoare/model-cerere-tip` |
@@ -51,5 +51,6 @@ Left out: contact form and newsletter form (nothing can be submitted here), the 
 
 ## For the next site
 
+- Look at the bottom of every sub-page: the two Cocora papers sit under the table and were missed at first.
 - The hunting ground pages are generated from `content/fonds/*.json` in `src/site/content.ts`.
 - `Table` in `src/site/Blocks.tsx` stacks its rows below 720 px and keeps the table roles.

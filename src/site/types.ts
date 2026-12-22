@@ -51,6 +51,8 @@ export type Fond = {
   official: string
   /** Number of photos on the official sheet. */
   photos: number
+  /** Papers of the local group, published on the official page of the ground. */
+  documents?: { label: string; href: string; note?: string }[]
 }
 
 export type Site = {
