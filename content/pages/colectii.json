@@ -1,0 +1,142 @@
+{
+  "id": 3,
+  "slug": "colectii",
+  "title": "Colecții",
+  "meta": {
+    "description": "Fondul Banatica, depozitul legal al județului, cărți vechi și bibliofile, secții în engleză, franceză și germană."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Colecții",
+      "lead": "Un fond enciclopedic de literatură, știință și artă, cu un loc aparte pentru cartea despre Banat.",
+      "image": {
+        "$ref": "media/4"
+      },
+      "toc": [
+        {
+          "label": "Banatica",
+          "href": "#banatica"
+        },
+        {
+          "label": "Limbi străine",
+          "href": "#limbi-straine"
+        },
+        {
+          "label": "Fonduri speciale",
+          "href": "#fonduri"
+        },
+        {
+          "label": "Pentru sala de lectură",
+          "href": "#referinta"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Banatica",
+      "id": "banatica",
+      "image": {
+        "$ref": "media/5"
+      },
+      "text": [
+        "Cărți și documente despre Banat, o sursă de documentare pentru cercetători. Fondul se află la [Centrul de Carte „Banatica”](/contact#banatica), în Casa de Cultură, la etajul 2.",
+        "În 2018 biblioteca a prezentat și colecția digitală „Banatul de Munte la Centenarul Marii Uniri”: surse de epocă despre Banatul de Munte dinainte și până la Marea Unire."
+      ],
+      "links": [
+        {
+          "label": "Despre colecția digitală",
+          "href": "/evenimente/banatul-de-munte-centenar-2018"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "adresa la care se poate consulta în prezent colecția digitală „Banatul de Munte la Centenarul Marii Uniri”."
+    },
+    {
+      "blockType": "split",
+      "title": "Limbi străine",
+      "id": "limbi-straine",
+      "flip": true,
+      "image": {
+        "$ref": "media/6"
+      },
+      "text": [
+        "Biblioteca are secții separate pentru cartea în limbile engleză, franceză și germană. Permisul de bibliotecă este valabil în toate.",
+        "Secția Germană poartă numele lui Alexander Tietz și găzduiește prezentări de carte și expoziții."
+      ],
+      "links": [
+        {
+          "label": "Adrese și program",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "title": "Fonduri speciale",
+      "id": "fonduri",
+      "intro": "Colecțiile numărau 69.608 volume la începutul lunii ianuarie 2012, ultima cifră publicată.",
+      "columns": [
+        "Fond",
+        "Volume",
+        "Ce cuprinde"
+      ],
+      "rows": [
+        [
+          "Carte curentă",
+          "66.466",
+          "Documente cu caracter enciclopedic"
+        ],
+        [
+          "Documente metodice",
+          "1.092",
+          "Bibliologie și biblioteconomie, unele documente despre județ"
+        ],
+        [
+          "Fond bibliofil",
+          "821",
+          "Cărți cu autograful autorului"
+        ],
+        [
+          "Depozit legal",
+          "760",
+          "Publicații editate în județul Caraș⁠-⁠Severin"
+        ],
+        [
+          "Patrimoniu",
+          "469",
+          "Carte veche românească și străină"
+        ]
+      ],
+      "note": "Depozitul legal și fondurile de patrimoniu și bibliofil se consultă la bibliotecă."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "numărul actual de volume, pe fonduri."
+    },
+    {
+      "blockType": "prose",
+      "title": "Pentru sala de lectură",
+      "id": "referinta",
+      "text": [
+        "Sala de lectură are 15 locuri de studiu. Aici se consultă dicționare, enciclopedii, lexicoane, ghiduri, atlase, istorii și tratate. Câteva dintre cele mai valoroase:"
+      ],
+      "list": [
+        "Britannica",
+        "Universalis",
+        "Bordas",
+        "Les Grands Maîtres de la Peinture",
+        "Tout l’Univers",
+        "albume de artă Citadelles"
+      ],
+      "links": [
+        {
+          "label": "Caută în catalog",
+          "href": "https://ebibliophil.ro/bjcs"
+        }
+      ]
+    }
+  ]
+}
