@@ -34,6 +34,7 @@ The playful names of the rooms are kept; each menu item has a short plain note u
 - Age of the company: "10 years" and "21 de ani" on undated pages. Only "din 2001" is used.
 - Rush charge: 50% or 75% in one part of the terms, up to 200% in another. The site says only that a charge may apply.
 - Smallest unit for simultaneous and consecutive interpreting: one day in one part of the terms, half a day in another. The site says "in general, per day or half-day".
+- Interpreters: "in general 2 per event" in one part of the terms, two for each language pair at simultaneous and consecutive interpreting in another. Both are shown.
 - The English identification page of the original is from 2011 and has another address, capital and accounts. `/en/company-details` uses the Romanian page, changed on 18 February 2026.
 - The Romanian page lists four jobs, the English one two. Neither has a date, so visitors are asked to write or call first.
 - The terms define a working day as at most 8 hours between 9:30 and 18:00. This is a definition in a contract, not opening hours, so it is not shown.
