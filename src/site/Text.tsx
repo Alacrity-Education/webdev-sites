@@ -1,7 +1,7 @@
 import React from 'react'
 
 export const SITE_OFICIAL = 'https://palatulcopiilorcraiova.ro'
-export const TELEFON = '0351 413 110'
+export const TELEFON = '0351 413 110'
 
 /** Keeps "într-o", "site-ul" and "8:00–9:50", "nr. 20" and the phone number on one line. */
 export const tipo = (s: string) =>
@@ -14,7 +14,7 @@ export const Leg = ({ url, children, className }: { url: string; children: React
     {children}
     {extern(url) && (
       <>
-        <span aria-hidden="true" className="ext"> ↗</span>
+        <span aria-hidden="true" className="ext"> ↗</span>
         <span className="ascuns"> (pe alt site)</span>
       </>
     )}
@@ -31,5 +31,5 @@ export const Actiuni = ({ actiuni }: { actiuni?: Actiune[] }) =>
 
 /** A fact the organisation has not published yet. */
 export const Lipsa = ({ children }: { children: React.ReactNode }) => (
-  <p className="lipsa"><strong>De completat:</strong> {children}</p>
+  <p className="lipsa"><strong>De completat:</strong> {typeof children === 'string' ? tipo(children) : children}</p>
 )

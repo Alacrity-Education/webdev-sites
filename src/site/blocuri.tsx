@@ -328,7 +328,7 @@ export const Contact = () => (
           <div><dt>Adresa</dt><dd>Strada Simion Bărnuțiu nr. 20, 200382 Craiova, județul Dolj<br /><Leg url="https://www.openstreetmap.org/search?query=Strada%20Simion%20B%C4%83rnu%C8%9Biu%2C%20Craiova">Vezi strada pe hartă</Leg></dd></div>
           <div><dt>Telefon și fax</dt><dd><a href="tel:+40351413110">{TELEFON}</a></dd></div>
           <div><dt>E-mail</dt><dd><a href="mailto:pccraiova@gmail.com">pccraiova@gmail.com</a></dd></div>
-          <div><dt>Director</dt><dd>prof. Eugenia Pascu<br />Audiențe: marți 10:00–12:00 și joi 14:00–16:00</dd></div>
+          <div><dt>Director</dt><dd>prof. Eugenia Pascu<br />{tipo('Audiențe: marți 10:00–12:00 și joi 14:00–16:00')}</dd></div>
           <div><dt>Rețele</dt><dd><Leg url="https://www.facebook.com/palatulcopiilor.craiova">Facebook</Leg><br /><Leg url="https://www.youtube.com/channel/UCyjofkuwxQJTLZKBmxbuNUg">YouTube</Leg></dd></div>
         </dl>
         <Lipsa>programul secretariatului.</Lipsa>

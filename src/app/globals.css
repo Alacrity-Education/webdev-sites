@@ -27,6 +27,7 @@ h3 { font-weight: 800; font-size: 1.375rem; }
 .ascuns { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .sari { position: absolute; left: 1rem; top: -5rem; z-index: 100; background: #fff; padding: 0.75rem 1rem; }
 .sari:focus { top: 0.5rem; }
+main { overflow-wrap: anywhere; }
 .ext { font-size: 0.85em; }
 
 /* Header */
@@ -75,6 +76,7 @@ select { width: 100%; min-height: 48px; padding: 0.4rem 2.5rem 0.4rem 0.8rem; bo
 @media (min-width: 1100px) { .cauta { grid-template-columns: repeat(3, minmax(0, 13rem)) auto; } .erou-jos .cauta { grid-template-columns: 1fr repeat(3, 12rem) auto; } .erou-jos strong, .cauta > button { grid-column: auto; } }
 .cauta-stare { min-height: 1.5em; margin-top: 1.25rem; font-weight: 700; color: var(--verde); }
 .rezultate { list-style: none; border-top: 1px solid var(--linie); margin-top: 0.5rem; }
+.rezultate:empty { display: none; }
 .rezultate > li { padding-block: 1.1rem; border-bottom: 1px solid var(--linie); display: grid; gap: 0.5rem 2rem; }
 .rezultate h2 { font-size: 1.375rem; }
 .rezultate ul { list-style: none; display: grid; gap: 0.35rem; }
@@ -157,7 +159,7 @@ select { width: 100%; min-height: 48px; padding: 0.4rem 2.5rem 0.4rem 0.8rem; bo
 /* One circle */
 .cerc { display: grid; gap: 2rem 3.5rem; }
 .cerc .actiuni { margin-top: 0; }
-@media (min-width: 900px) { .cerc { grid-template-columns: 1fr 24rem; } .cerc .proza { font-size: 1.3125rem; } .cerc { grid-template-rows: auto 1fr; row-gap: 1.5rem; } .cerc .fapte { grid-area: 1 / 2 / span 2; } .cerc .actiuni { grid-column: 1; } }
+@media (min-width: 900px) { .cerc { grid-template-columns: 1fr 24rem; } .cerc .proza { font-size: 1.3125rem; } .cerc { grid-template-rows: auto 1fr; row-gap: 1.5rem; } .cerc .fapte { grid-area: 1 / 2 / span 2; } .cerc .actiuni { grid-column: 1; align-self: start; } }
 .fapte > div { padding-block: 0.75rem; border-top: 1px solid var(--linie); }
 .fapte > div:last-child { border-bottom: 1px solid var(--linie); }
 .fapte dt { font-weight: 700; color: var(--stins); font-size: 1rem; }
@@ -172,7 +174,8 @@ select { width: 100%; min-height: 48px; padding: 0.4rem 2.5rem 0.4rem 0.8rem; bo
 @media (max-width: 799.98px) {
   .orar li { display: block; position: relative; padding-left: 7.75rem; }
   .orar li > strong { position: absolute; left: 0; }
-  .orar li > span + span::before { content: ', '; }
+  .orar li > span + span:not(:last-child)::before { content: ', '; }
+  .orar li > span:last-child { display: block; }
   .orar-lista li > span:nth-of-type(2) small { display: inline; }
   .orar-lista li > span:nth-of-type(2) small::before { content: ', '; }
 }
@@ -229,7 +232,7 @@ select { width: 100%; min-height: 48px; padding: 0.4rem 2.5rem 0.4rem 0.8rem; bo
 .subsol a { color: #fff; }
 .subsol a:focus-visible { outline-color: #fff; }
 .subsol-coloane { display: grid; gap: 2rem 1.75rem; }
-.subsol address { font-style: normal; }
+.subsol address { font-style: normal; font-size: 1.0625rem; }
 .subsol address strong { display: block; line-height: 1.2; margin-bottom: 0.3rem; font-size: 1.25rem; }
 .subsol h2 { font-size: 1.1875rem; color: #fff; margin-bottom: 0.6rem; }
 .subsol nav ul { list-style: none; display: grid; gap: 0.4rem; font-size: 1.0625rem; line-height: 1.3; }
