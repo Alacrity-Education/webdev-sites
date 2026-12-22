@@ -38,6 +38,7 @@ Hearing aids (Widex), accessories, repairs and Interacoustics audiology equipmen
 - The equipment discount that ended on 30 September 2016 and the "În curând" note for Widex Unique are left out.
 - The course programme is published in English; the Romanian here is our translation.
 - Phone numbers are regrouped by area code (`025.073.40.76` is 0250 734 076).
+- Two collaborator contacts from the official page are left out until the firm confirms them: the web address of Audionet and the e-mail address of Proaudiologica. Their phones and addresses are shown.
 - "Str. Hadman Sendrea" (Iași) is written Hatman Șendrea.
 
 ## For the next site
