@@ -141,7 +141,7 @@ figcaption { margin-top: .625rem; }
 .cards-whole img { object-fit: contain; background: #fff; border: 1px solid var(--line); }
 .cards p { font-size: 1rem; line-height: 1.45; margin-top: .125rem; }
 .cards .price { font-weight: 700; }
-@media (max-width: 26rem) { .cards:not(.cards-tall) { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 20.5rem) { .cards:not(.cards-tall) { grid-template-columns: minmax(0, 1fr); } }
 @media (min-width: 48rem) { .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.25rem 1.5rem; } }
 @media (min-width: 68rem) { .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 

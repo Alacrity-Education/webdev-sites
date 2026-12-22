@@ -36,7 +36,7 @@
           "title": "Santorini supraterană",
           "href": "https://pacificstore.ro/html/santorini_s.html",
           "image": {
-            "$ref": "media/69"
+            "$ref": "media/67"
           },
           "size": "2220 × 2220 × 1000 mm",
           "price": "18.500 lei (2016)",
@@ -46,7 +46,7 @@
           "title": "Santorini încastrabilă",
           "href": "https://pacificstore.ro/html/santorini_i.html",
           "image": {
-            "$ref": "media/70"
+            "$ref": "media/68"
           },
           "size": "Dimensiuni de confirmat",
           "price": "18.500 lei (2016)",
@@ -56,7 +56,7 @@
           "title": "Miami",
           "href": "https://pacificstore.ro/html/miami.html",
           "image": {
-            "$ref": "media/71"
+            "$ref": "media/69"
           },
           "size": "2220 × 2220 × 1000 mm",
           "price": "18.500 lei (2016)",
@@ -76,9 +76,9 @@
           "title": "Dallas",
           "href": "https://pacificstore.ro/html/dallas.html",
           "image": {
-            "$ref": "media/72"
+            "$ref": "media/70"
           },
-          "size": "7500 × 2200 × 1420/1540 mm",
+          "size": "7500 × 2200 × ​1420/1540 mm",
           "price": "119.320 lei (2016)",
           "text": "10 persoane, 8325 litri. Numai pe comandă."
         },
@@ -86,9 +86,9 @@
           "title": "America",
           "href": "https://pacificstore.ro/html/america.html",
           "image": {
-            "$ref": "media/73"
+            "$ref": "media/71"
           },
-          "size": "11000 × 2220 × 1480/1580 mm",
+          "size": "11000 × 2220 × ​1480/1580 mm",
           "price": "174.460 lei (2016)",
           "text": "20 de persoane, 15400 litri. Numai pe comandă."
         }
@@ -96,115 +96,74 @@
       "note": "La Miami, Rodos și Santorini încastrabilă, fișele spun că prețul de 18.500 lei include TVA și transportul în orice localitate din țară și că garanția e de 3 ani (2016). În lista oficială, prețul pentru Rodos apare „185.00 lei”; am folosit prețul din fișă."
     },
     {
-      "blockType": "table",
+      "blockType": "cards",
+      "shape": "whole",
       "title": "Alte șase modele",
       "tone": "pale",
-      "caption": "Dimensiuni în cm. Toate au încălzitor de 3 kW, suflantă de aer, generator de ozon, aromaterapie și cromoterapie.",
-      "columns": [
-        "Model",
-        "Dimensiuni",
-        "Locuri",
-        "Jeturi",
-        "Pompe",
-        "Preț publicat"
+      "intro": [
+        "Toate au încălzitor de 3 kW, suflantă de aer, generator de ozon, aromaterapie și cromoterapie."
       ],
-      "rows": [
-        [
-          "California",
-          "221 × 221 × 94",
-          "6",
-          "57",
-          "2",
-          "la telefon"
-        ],
-        [
-          "Oregon",
-          "229 × 229 × 94",
-          "6",
-          "57",
-          "2",
-          "la telefon"
-        ],
-        [
-          "Florida",
-          "221 × 179 × 77",
-          "3",
-          "37",
-          "1",
-          "la telefon"
-        ],
-        [
-          "Montana",
-          "222 × 191 × 93",
-          "6",
-          "47",
-          "2",
-          "la telefon"
-        ],
-        [
-          "Georgia",
-          "238 × 232 × 95",
-          "5",
-          "50",
-          "2",
-          "la telefon"
-        ],
-        [
-          "Pacific",
-          "diametru 231, înălțime 95",
-          "7",
-          "43",
-          "2",
-          "5.250 euro fără TVA (2016)"
-        ]
+      "items": [
+        {
+          "title": "California",
+          "image": {
+            "$ref": "media/72"
+          },
+          "size": "221 × 221 × 94 cm",
+          "text": "6 locuri, 57 de jeturi, 2 pompe",
+          "price": "Preț la telefon"
+        },
+        {
+          "title": "Oregon",
+          "image": {
+            "$ref": "media/73"
+          },
+          "size": "229 × 229 × 94 cm",
+          "text": "6 locuri, 57 de jeturi, 2 pompe",
+          "price": "Preț la telefon"
+        },
+        {
+          "title": "Florida",
+          "image": {
+            "$ref": "media/74"
+          },
+          "size": "221 × 179 × 77 cm",
+          "text": "3 locuri, 37 de jeturi, o pompă",
+          "price": "Preț la telefon"
+        },
+        {
+          "title": "Montana",
+          "image": {
+            "$ref": "media/75"
+          },
+          "size": "222 × 191 × 93 cm",
+          "text": "6 locuri, 47 de jeturi, 2 pompe",
+          "price": "Preț la telefon"
+        },
+        {
+          "title": "Georgia",
+          "image": {
+            "$ref": "media/76"
+          },
+          "size": "238 × 232 × 95 cm",
+          "text": "5 locuri, 50 de jeturi, 2 pompe",
+          "price": "Preț la telefon"
+        },
+        {
+          "title": "Pacific",
+          "image": {
+            "$ref": "media/77"
+          },
+          "size": "diametru 231, înălțime 95 cm",
+          "text": "7 locuri, 43 de jeturi, 2 pompe",
+          "price": "5.250 euro fără TVA (2016)"
+        }
       ],
       "note": "Sursa: [lista oficială](https://pacificstore.ro/html/minipiscine.html), 19 iunie 2016. Pagina de promoții descrie o altă variantă „Pacific”, cu diametrul de 206 cm: întrebați care e disponibilă."
     },
     {
-      "blockType": "album",
-      "photos": [
-        {
-          "image": {
-            "$ref": "media/74"
-          },
-          "caption": "California"
-        },
-        {
-          "image": {
-            "$ref": "media/75"
-          },
-          "caption": "Oregon"
-        },
-        {
-          "image": {
-            "$ref": "media/76"
-          },
-          "caption": "Florida"
-        },
-        {
-          "image": {
-            "$ref": "media/77"
-          },
-          "caption": "Montana"
-        },
-        {
-          "image": {
-            "$ref": "media/78"
-          },
-          "caption": "Georgia"
-        },
-        {
-          "image": {
-            "$ref": "media/79"
-          },
-          "caption": "Pacific"
-        }
-      ]
-    },
-    {
       "blockType": "prose",
       "title": "Montaj și opțiuni",
-      "tone": "pale",
       "text": [
         "Minipiscina se poate cumpăra fără trepte sau fără prelată. Montajul se face contra cost, în orice localitate din țară."
       ],
