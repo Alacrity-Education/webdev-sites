@@ -1,6 +1,13 @@
 import React from 'react'
 
-import { euro, getGlobal, getInterventions, type FooterData, type Img, type LinkItem } from '@/components/gal/content'
+import {
+  euro,
+  getGlobal,
+  getInterventions,
+  type FooterData,
+  type Img,
+  type LinkItem,
+} from '@/components/gal/content'
 import { formatDate } from '@/components/gal/dates'
 import { TerritoryMap } from '@/components/gal/TerritoryMap'
 import { A, Buttons, Figure, Part, Rich, tie } from '@/components/gal/ui'
@@ -126,7 +133,9 @@ export const ContactCard: React.FC = async () => {
           <dd>
             {c.address}
             <br />
-            <A href="https://www.openstreetmap.org/search?query=Vorona%2C%20Boto%C8%99ani">Comuna Vorona pe hartă</A>
+            <A href="https://www.openstreetmap.org/search?query=Vorona%2C%20Boto%C8%99ani">
+              Comuna Vorona pe hartă
+            </A>
           </dd>
         </div>
         <div>

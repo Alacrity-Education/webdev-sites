@@ -65,26 +65,28 @@ export const HomeCalls: React.FC<{
           which="active"
           asOf={CHECKED}
           // The one that closes first comes first.
-          items={(await getCalls()).sort((a, b) => a.to.localeCompare(b.to)).map((c) => ({
-            key: c.number,
-            from: c.from,
-            to: c.to,
-            node: (
-              <div className="call-row">
-                <h3>
-                  <A href={`/sesiuni#${callId(c)}`}>{tie(c.title)}</A>
-                </h3>
-                <p className="call-row__when">
-                  {formatRange(c.from, c.to)}
-                  <CallState from={c.from} to={c.to} />
-                </p>
-                <p className="call-row__sum">
-                  <strong>{euro(c.budget)}</strong>
-                  {c.max && <span>cel mult {euro(c.max)} pe proiect</span>}
-                </p>
-              </div>
-            ),
-          }))}
+          items={(await getCalls())
+            .sort((a, b) => a.to.localeCompare(b.to))
+            .map((c) => ({
+              key: c.number,
+              from: c.from,
+              to: c.to,
+              node: (
+                <div className="call-row">
+                  <h3>
+                    <A href={`/sesiuni#${callId(c)}`}>{tie(c.title)}</A>
+                  </h3>
+                  <p className="call-row__when">
+                    {formatRange(c.from, c.to)}
+                    <CallState from={c.from} to={c.to} />
+                  </p>
+                  <p className="call-row__sum">
+                    <strong>{euro(c.budget)}</strong>
+                    {c.max && <span>cel mult {euro(c.max)} pe proiect</span>}
+                  </p>
+                </div>
+              ),
+            }))}
           none={
             <p>
               <Rich text={none} />
@@ -163,7 +165,10 @@ export const HomeResults: React.FC<{
   </section>
 )
 
-export const HomeNews: React.FC<{ heading: string; count: number }> = async ({ heading, count }) => (
+export const HomeNews: React.FC<{ heading: string; count: number }> = async ({
+  heading,
+  count,
+}) => (
   <section className="section">
     <div className="wrap">
       <Head heading={heading} link={{ label: 'Toate noutățile', href: '/noutati' }} />

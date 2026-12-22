@@ -6,7 +6,13 @@ import { Buttons, DocList, Figure, Missing, Part, Rich, tie } from '@/components
 type Common = { heading?: string; id?: string }
 
 export const Text: React.FC<
-  Common & { paragraphs?: string[]; list?: string[]; after?: string[]; missing?: string; links?: LinkItem[] }
+  Common & {
+    paragraphs?: string[]
+    list?: string[]
+    after?: string[]
+    missing?: string
+    links?: LinkItem[]
+  }
 > = ({ paragraphs = [], list, after = [], missing, links, ...part }) => (
   <Part {...part}>
     {paragraphs.map((p) => (

@@ -18,7 +18,11 @@ export const CallState: React.FC<Period> = (p) => {
   const s = state(p, now)
   return (
     <span className={`state state--${s}`}>
-      {s === 'open' ? 'Deschisă' : s === 'soon' ? `Se deschide la ${formatDate(p.from)}` : 'Încheiată'}
+      {s === 'open'
+        ? 'Deschisă'
+        : s === 'soon'
+          ? `Se deschide la ${formatDate(p.from)}`
+          : 'Încheiată'}
     </span>
   )
 }

@@ -3,7 +3,12 @@ import React from 'react'
 import { BOTOSANI, MAP, PLACES, SEAT, SIRET } from './territory'
 
 /** Label positions, set by eye where the middle of the shape is not the best place. */
-const NUDGE: Record<string, [number, number]> = { blandesti: [-22, 0] }
+const NUDGE: Record<string, [number, number]> = {
+  blandesti: [-22, 0],
+  cosula: [14, 14],
+  cristesti: [-14, -8],
+  liteni: [-22, 0],
+}
 
 /** The 14 localities, the Siret and the seat at Vorona. */
 export const TerritoryMap: React.FC = () => (

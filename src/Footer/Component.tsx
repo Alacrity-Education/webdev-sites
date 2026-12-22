@@ -43,7 +43,11 @@ export async function Footer() {
             </address>
           </div>
           {items.map((i) => (
-            <nav key={i.label} aria-label={`${i.label} (subsol)`} data-wide={i.children!.some((c) => 'children' in c) || undefined}>
+            <nav
+              key={i.label}
+              aria-label={`${i.label} (subsol)`}
+              data-wide={i.children!.some((c) => 'children' in c) || undefined}
+            >
               <h2>{i.label}</h2>
               {i.children!.some((c) => 'children' in c) ? (
                 <div>

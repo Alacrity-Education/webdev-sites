@@ -1,7 +1,14 @@
 import React from 'react'
 
 import { ByState, CallState } from '@/components/gal/Calls.client'
-import { callId, CHECKED, euro, getCalls, getInterventions, type Call } from '@/components/gal/content'
+import {
+  callId,
+  CHECKED,
+  euro,
+  getCalls,
+  getInterventions,
+  type Call,
+} from '@/components/gal/content'
 import { formatDate, formatRange } from '@/components/gal/dates'
 import { A, DocList, Missing, Part, Rich, tie } from '@/components/gal/ui'
 
@@ -24,7 +31,7 @@ export const CallItem: React.FC<{ call: Call; short?: boolean }> = ({ call: c, s
         )}
       </h3>
       <p className="call__period">
-        <CallState from={c.from} to={c.to} /> {!short && formatRange(c.from, c.to)}
+        <CallState from={c.from} to={c.to} /> {!short && <span>{formatRange(c.from, c.to)}</span>}
       </p>
       <dl className="call__facts">
         {facts.map(
@@ -54,27 +61,32 @@ export const CallList: React.FC<{
   heading?: string
   id?: string
   none?: string
-}> = async ({ which, none, ...part }) => (
-  <Part {...part}>
-    <ByState
-      which={which}
-      asOf={CHECKED}
-      items={(await getCalls()).map((c) => ({
-        key: c.number,
-        from: c.from,
-        to: c.to,
-        node: <CallItem call={c} />,
-      }))}
-      none={
-        none && (
-          <p>
-            <Rich text={none} />
-          </p>
-        )
-      }
-    />
-  </Part>
-)
+}> = async ({ which, none, ...part }) => {
+  const calls = await getCalls()
+  // Newest first; among the active ones, the one that closes first.
+  if (which === 'active') calls.sort((a, b) => a.to.localeCompare(b.to))
+  return (
+    <Part {...part}>
+      <ByState
+        which={which}
+        asOf={CHECKED}
+        items={calls.map((c) => ({
+          key: c.number,
+          from: c.from,
+          to: c.to,
+          node: <CallItem call={c} />,
+        }))}
+        none={
+          none && (
+            <p>
+              <Rich text={none} />
+            </p>
+          )
+        }
+      />
+    </Part>
+  )
+}
 
 /** The published estimated calendar, one row per intervention. */
 export const Calendar: React.FC<{

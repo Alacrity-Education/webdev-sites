@@ -26,11 +26,7 @@ export const A: React.FC<
   return (
     <a href={href} rel="noopener" {...rest}>
       {children}
-      {type ? (
-        <span className="filetype"> ({type})</span>
-      ) : (
-        <span aria-hidden="true">&nbsp;↗</span>
-      )}
+      {type ? <span className="filetype"> ({type})</span> : <span aria-hidden="true">&nbsp;↗</span>}
       <span className="sr-only"> (pe alt site)</span>
     </a>
   )
@@ -41,7 +37,10 @@ const DAY_MONTH =
 
 /** Browsers break "într-o" after the hyphen and "11 octombrie" at the space; both stay together. */
 export const tie = (s: string) =>
-  s.replace(/(\p{L})-(\p{L})/gu, '$1-\u2060$2').replace(DAY_MONTH, '$1\u00a0')
+  s
+    .replace(/(\p{L})-(\p{L})/gu, '$1-\u2060$2')
+    .replace(DAY_MONTH, '$1\u00a0')
+    .replace(/ km²/g, '\u00a0km²')
 
 /** Paragraph text from JSON; the only markup understood is [label](href). */
 export const Rich: React.FC<{ text: string }> = ({ text }) => (
@@ -89,8 +88,14 @@ export const Photo: React.FC<{ image: Img; sizes?: string; eager?: boolean }> = 
 }
 
 /** A photo with its own caption and author, both from the media record. */
-export const Figure: React.FC<{ image: Img; caption?: string; sizes?: string }> = ({ image, caption, sizes }) => {
-  const words = [caption ?? image.caption, image.credit && `Foto: ${image.credit}`].filter(Boolean).join('. ')
+export const Figure: React.FC<{ image: Img; caption?: string; sizes?: string }> = ({
+  image,
+  caption,
+  sizes,
+}) => {
+  const words = [caption ?? image.caption, image.credit && `Foto: ${image.credit}`]
+    .filter(Boolean)
+    .join('. ')
   return (
     <figure className="picture">
       <Photo image={image} sizes={sizes} />

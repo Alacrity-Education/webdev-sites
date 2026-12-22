@@ -79,6 +79,9 @@ p, li, dd { text-wrap: pretty; overflow-wrap: break-word; }
   .site-header .logo small { font-size: 0.8125rem; }
 }
 @media (max-width: 350px) {
+  .logo img { width: 5rem; }
+  .site-header__bar { gap: 0.25rem; }
+  .site-header .sm-burger { gap: 0.4rem; padding: 0; }
   .site-header .logo img { width: 3.25rem; }
   .site-header .logo strong { font-size: 0.875rem; }
   .site-header .logo small { font-size: 0.75rem; }
@@ -201,6 +204,7 @@ p, li, dd { text-wrap: pretty; overflow-wrap: break-word; }
 .rows > div { display: grid; gap: 0.1rem 2rem; padding-block: 0.75rem; border-top: 1px solid var(--line); }
 .rows > div:last-child { border-bottom: 1px solid var(--line); }
 .rows dt { font-weight: 700; }
+.page-main > .part:first-child > :is(.rows, .news):first-child > :first-child { border-top: 0; padding-top: 0; }
 .rows + .missing { margin-top: 1rem; }
 .rows--big dd { font-size: 1.1875rem; }
 @media (min-width: 640px) { .rows > div { grid-template-columns: 13rem 1fr; } }
@@ -249,6 +253,7 @@ tfoot td { font-weight: 700; border-bottom: 0; }
 .part > h2 + .call { padding-top: 0; border-top: 0; }
 .call:last-child { padding-bottom: 0; }
 .call__period { margin-top: 0.35rem; }
+.call__period > span { white-space: nowrap; }
 .call__facts { display: flex; flex-wrap: wrap; gap: 0.6rem 2.25rem; margin-block: 0.9rem; }
 .call__facts dt { font-size: 1rem; color: var(--soft); }
 .call__facts dd { font-weight: 600; }
@@ -267,13 +272,13 @@ tfoot td { font-weight: 700; border-bottom: 0; }
 dd .missing { margin-top: 0.5rem; }
 
 /* Footer */
-.funding { display: grid; gap: 1rem; padding-block: 1.5rem; border-top: 1px solid var(--line); }
+.funding { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; padding-block: 1.5rem; border-top: 1px solid var(--line); }
 .funding img { width: 100%; max-width: 46rem; }
 .funding p { font-size: 1rem; color: var(--soft); max-width: 58rem; }
 .river--footer { height: clamp(1.75rem, 4vw, 3.75rem); margin-bottom: -1px; }
 .river--footer .river__bank { fill: var(--tint); }
 .site-footer { background: var(--tint); padding-block: 1.5rem 1.75rem; }
-.site-footer__grid { display: grid; gap: 2.25rem 2.5rem; }
+.site-footer__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem 2.5rem; }
 .site-footer address { display: grid; gap: 0.6rem; margin-top: 1rem; font-size: 1.0625rem; max-width: 22rem; }
 .site-footer h2 { font-size: 1.125rem; margin-bottom: 0.4rem; }
 .site-footer h3 { font-size: 1rem; margin-bottom: 0.15rem; }

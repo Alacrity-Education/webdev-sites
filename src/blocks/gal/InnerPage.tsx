@@ -25,7 +25,11 @@ export const InnerPage: React.FC<{
     <main id="continut" className="page">
       <div className="wrap page-body">
         <header className="page-head">
-          {group && <p className="page-head__group">{[group.parent, group.label].filter(Boolean).join(' / ')}</p>}
+          {group && (
+            <p className="page-head__group">
+              {[group.parent, group.label].filter(Boolean).join(' / ')}
+            </p>
+          )}
           <h1>
             <Rich text={title} />
           </h1>

@@ -14,7 +14,12 @@ export const Logo: React.FC = () => (
 
 /** The logo's river: a thin blue crescent with the page colour under it. */
 export const River: React.FC<{ className?: string }> = ({ className = '' }) => (
-  <svg className={`river ${className}`} viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+  <svg
+    className={`river ${className}`}
+    viewBox="0 0 1440 100"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+  >
     <path className="river__bank" d="M0 92C420 34 760 34 1440 80V100H0Z" />
     <path className="river__water" d="M0 92C360-4 700-8 1440 80 760 34 420 34 0 92Z" />
   </svg>
