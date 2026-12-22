@@ -1,8 +1,8 @@
 import React from 'react'
 import { Bank } from '@/site/components/Bank'
-import { Ext, PageHead, Pic } from '@/site/components/ui'
+import { Ext, PageHead, Pic, Todo } from '@/site/components/ui'
 import { photo } from '@/site/content'
-import { ADDRESS, CARD, CARD_OTHER, CONTRACT, EMAIL, FORM230, PAGO, TEAMING } from '@/site/facts'
+import { ADDRESS, CARD, CARD_OTHER, CONTRACT, EMAIL, FORM230, PAGO } from '@/site/facts'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta('/en/get-involved', 'Support ACDB', 'Give by card, bank transfer or monthly, donate food, or volunteer.', 'en')
@@ -44,11 +44,11 @@ export default async function Page() {
               Sign up once on Teaming with an e-mail address and a card. The donation of 1 euro repeats every month, with
               no fees.
             </p>
+            <p>
+              <Todo lang="en">the current link to ACDB’s Teaming group</Todo>
+            </p>
             <p className="actions">
-              <Ext className="btn" href={TEAMING} lang="en">
-                Give 1 euro a month
-              </Ext>
-              <Ext className="btn btn-line" href={PAGO} lang="en">
+              <Ext className="btn" href={PAGO} lang="en">
                 Donate with PAGO
               </Ext>
             </p>
@@ -99,7 +99,7 @@ export default async function Page() {
               <li>We read your application. If you are a good match, we invite you to an interview.</li>
             </ol>
             <p className="more">
-              <a href="/en/rehabilitation-centre#donate-food">Donate food instead</a>
+              <a href="/en/rehabilitation-centre#donate-food">You can also donate food</a>
             </p>
           </div>
           <Pic className="shot" lang="en" photo={await photo(26)} sizes="(min-width: 900px) 36rem, 100vw" />

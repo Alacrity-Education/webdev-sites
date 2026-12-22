@@ -33,7 +33,7 @@ p, li, dd { text-wrap: pretty; }
 .small { font-size: 1rem; color: var(--soft); }
 .todo { padding: 0.05rem 0.5rem; background: #fff6bf; border: 1px dashed #8a7400; border-radius: 4px; color: #4a3f00; font-size: 1rem; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
-.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0.5rem 1.35rem; border: 2px solid var(--teal); border-radius: 6px; background: var(--teal); color: #fff; font-weight: 700; line-height: 1.25; text-decoration: none; }
+.btn { display: inline-block; padding: 0.7rem 1.35rem; border: 2px solid var(--teal); border-radius: 6px; background: var(--teal); color: #fff; font-weight: 700; line-height: 1.25; text-decoration: none; }
 .btn:hover { background: var(--deep); border-color: var(--deep); }
 .btn-line { background: none; color: var(--teal); }
 .btn-line:hover { color: #fff; }
@@ -41,7 +41,7 @@ p, li, dd { text-wrap: pretty; }
 .btn-lime:hover { background: #fff; border-color: #fff; }
 .btn-ghost { background: none; border-color: #fff; }
 .btn-ghost:hover { background: #fff; border-color: #fff; color: var(--deep); }
-.btn-big { min-height: 56px; font-size: 1.25rem; }
+.btn-big { padding-block: 0.85rem; font-size: 1.25rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 
 /* header */
@@ -145,6 +145,7 @@ blockquote footer { margin-top: 0.5rem; font-size: 1rem; color: var(--soft); }
 .card:hover :is(h2, h3) a { text-decoration: underline; color: var(--teal); }
 .card:has(a:focus-visible) { outline: 3px solid var(--teal); outline-offset: 5px; border-radius: 4px; }
 .card a:focus-visible { outline: none; }
+@media (max-width: 599px) { .cards.pair { grid-template-columns: 1fr 1fr; gap: 1.75rem 1rem; } .pair .card img { aspect-ratio: 4 / 3; } }
 @media (min-width: 600px) { .three, .four { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 900px) { .three { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 1000px) { .four { grid-template-columns: repeat(4, 1fr); } .four .card img { aspect-ratio: 3 / 2; } }

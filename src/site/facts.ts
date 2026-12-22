@@ -18,7 +18,6 @@ export const YOUTUBE = 'https://www.youtube.com/channel/UCQeucLzEiJOYaRsG5UvFd-w
 export const CIF = 'RO15641623'
 export const IBAN = 'RO05 CARP 0400 0133 0624 RO01'
 export const PAGO = 'https://doneaza.pago.ro/acdb/'
-export const TEAMING = 'https://www.teaming.net/centrulpentrureabilitareafauneis%C4%83lbatice-acdb'
 export const FORM230 = 'https://formular230.ro/acdb'
 export const CONTRACT = 'https://docs.google.com/document/d/1iQgxSnQ9NQC8QqhaIPtPheyaN_yHA2ts/edit'
 export const CARD = [

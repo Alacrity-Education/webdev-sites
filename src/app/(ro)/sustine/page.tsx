@@ -1,8 +1,8 @@
 import React from 'react'
 import { Bank } from '@/site/components/Bank'
-import { Bullets, Ext, PageHead, Pic } from '@/site/components/ui'
+import { Bullets, Ext, PageHead, Pic, Todo } from '@/site/components/ui'
 import { photo } from '@/site/content'
-import { ADDRESS, CARD, CARD_OTHER, CENTRE, CONTRACT, EMAIL, FORM230, PAGO, TEAMING } from '@/site/facts'
+import { ADDRESS, CARD, CARD_OTHER, CENTRE, CONTRACT, EMAIL, FORM230, PAGO } from '@/site/facts'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -75,10 +75,8 @@ export default async function Page() {
               fiecare lună, fără comisioane, și primești un e-mail la fiecare retragere.
             </p>
             <p>Potrivit ACDB, 10 donatori asigură hrana animalelor pentru o zi, iar 100, medicamente și consumabile pentru o săptămână.</p>
-            <p className="actions">
-              <Ext className="btn" href={TEAMING}>
-                Donează 1 euro pe lună
-              </Ext>
+            <p>
+              <Todo>linkul actual al grupului ACDB de pe Teaming</Todo>
             </p>
           </div>
           <Pic className="shot" photo={await photo(41)} />

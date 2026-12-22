@@ -44,11 +44,12 @@ export default async function Home() {
             </p>
             <blockquote>
               <p>
-                „Profesioniști și voluntari îngrijesc animale rănite sau rămase orfane, cu perspectiva întoarcerii în
+                „În centre precum cel al Asociației pentru Conservarea Diversității Biologice, de la Petrești,
+                profesioniști și voluntari îngrijesc animale rănite sau rămase orfane, cu perspectiva întoarcerii în
                 natură atunci când aceasta este posibilă.”
               </p>
               <footer>
-                Despre Centru, în mesajul Președintelui României la Climate Change Summit, 14 octombrie 2026
+                Din mesajul Președintelui României la Climate Change Summit, 14 octombrie 2026
               </footer>
             </blockquote>
             <p className="actions">
@@ -66,7 +67,7 @@ export default async function Home() {
       <section className="band tint">
         <div className="wrap">
           <h2>Specii cheie</h2>
-          <ul className="cards four">
+          <ul className="cards four pair">
             {pick.map((s) => (
               <Card href={`/specii-cheie/${s.slug}`} key={s.slug} photo={s.photo} sub={<i>{s.latin}</i>} title={s.name} />
             ))}
@@ -94,7 +95,7 @@ export default async function Home() {
           <ul className="ways">
             <li>
               <h3>Donează</h3>
-              <p>Cu cardul, prin transfer bancar sau 1 euro pe lună.</p>
+              <p>Cu cardul, prin transfer bancar sau cu PAGO.</p>
               <a href="/sustine#card">Alege cum donezi</a>
             </li>
             <li>

@@ -30,6 +30,7 @@ Romanian pages, which are the newer ones.
 - An emergency phone number for the Centre (the official page names individuals, so it is linked instead).
 - Opening hours of the office and of the Centre, and whether the Centre can be visited.
 - Annual reports for 2024 and 2025.
+- The current link to the Teaming group for monthly donations.
 - Period and, for some, funder of the projects that do not publish them.
 
 ## Official pages that disagree

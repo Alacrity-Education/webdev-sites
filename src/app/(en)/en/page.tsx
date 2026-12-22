@@ -54,7 +54,7 @@ export default async function Home() {
       <section className="band tint">
         <div className="wrap">
           <h2>Key species</h2>
-          <ul className="cards four">
+          <ul className="cards four pair">
             {pick.map((s) => (
               <Card
                 href={`/en/key-species#${s.slug}`}
@@ -87,7 +87,7 @@ export default async function Home() {
           <ul className="ways">
             <li>
               <h3>Donate</h3>
-              <p>By card, by bank transfer or 1 euro a month.</p>
+              <p>By card, by bank transfer or with PAGO.</p>
               <a href="/en/get-involved#card">Choose how to give</a>
             </li>
             <li>
