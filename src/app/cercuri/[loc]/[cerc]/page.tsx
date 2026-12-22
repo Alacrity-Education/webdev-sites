@@ -70,7 +70,7 @@ export default async function PaginaCerc({ params }: Args) {
             <A href={l.fisa} className="buton buton-simplu">Fișa de înscriere</A>
           </p>
           <p><A href="/inscrieri">Cum te înscrii</A></p>
-          {c.oficial && <p><A href={SITE_OFICIAL + c.oficial}>Pagina cercului</A></p>}
+          {c.oficial && <p><A href={SITE_OFICIAL + c.oficial}>Pagina cercului pe site-ul oficial</A></p>}
         </aside>
       </div>
       <div className="pal">
