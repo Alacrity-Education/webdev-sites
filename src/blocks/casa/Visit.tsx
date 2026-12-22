@@ -74,8 +74,7 @@ export const Visit = async ({
           ) : (
             <>
               <p>
-                Noutățile apar și pe <A href={contact.facebook}>pagina de Facebook</A> a Casei de
-                Cultură.
+                Casa de Cultură are și o <A href={contact.facebook}>pagină de Facebook</A>.
               </p>
               <h3>Program și bilete</h3>
               <Missing text="orarul instituției, locul de unde se cumpără biletele și prețurile." />
