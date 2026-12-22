@@ -1,0 +1,151 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Fundația Serafim România",
+    "description": "Fundația Serafim România, din Roman, sprijină persoane cu dizabilități, vârstnici și familii defavorizate cu bunuri, echipamente și transport."
+  },
+  "layout": [
+    {
+      "blockType": "homeHero",
+      "title": "Deschide-ți inima!",
+      "lead": "Fundația Serafim din Roman sprijină oamenii defavorizați și marginalizați social.",
+      "image": {
+        "$ref": "media/1"
+      },
+      "links": [
+        {
+          "label": "Ajută și tu",
+          "href": "/ajuta-si-tu"
+        },
+        {
+          "label": "Vezi proiectele",
+          "href": "/proiecte"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "fundatia",
+      "heading": "Fundația Serafim",
+      "paragraphs": [
+        "Suntem o organizație neguvernamentală, nonprofit și apolitică, înregistrată în anul 2008.",
+        "Fundația este filiala română a organizației cu același nume din Olanda, [Stichting Serafim Helpt](https://serafim.nl/), care derulează din 1993 proiecte umanitare în mai multe țări din Europa, Africa, Asia și America de Sud."
+      ],
+      "image": {
+        "$ref": "media/16"
+      },
+      "caption": "Bannerul fundației în fața unui centru educativ, 2018",
+      "links": [
+        {
+          "label": "Vezi fotografii",
+          "href": "/galerie-foto"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "tint": true,
+      "items": [
+        {
+          "title": "Misiunea noastră",
+          "text": [
+            "Sprijinim complex categoriile sociale defavorizate și marginalizate. Vrem să creăm un spirit de întrajutorare și respect reciproc în comunitatea în care lucrăm.",
+            "Construim pârghiile socio-economice de care au nevoie oamenii aflați în situații disperate, ca să se integreze social și să își dobândească demnitatea."
+          ]
+        },
+        {
+          "title": "Scopul fundației",
+          "text": [
+            "Ajutăm persoane defavorizate din punct de vedere social, profesional, financiar și medical. Le oferim susținere materială, sprijin moral, consiliere, lobby și advocacy."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "heading": "Proiecte",
+      "items": [
+        {
+          "title": "Donații",
+          "text": "Echipamente medicale, alimente, produse de igienă și haine pentru oameni și instituții.",
+          "href": "/proiecte/donatii",
+          "image": {
+            "$ref": "media/19"
+          }
+        },
+        {
+          "title": "Centrul Comunitar",
+          "text": "Produse tehnico-medicale pentru persoane cu dizabilități locomotorii, la Mircești.",
+          "href": "/proiecte/centrul-comunitar",
+          "image": {
+            "$ref": "media/21"
+          }
+        },
+        {
+          "title": "Grădinița Ecuador",
+          "text": "O grădiniță construită în satul Duran și inaugurată în decembrie 2011.",
+          "href": "/proiecte/gradinita-ecuador",
+          "image": {
+            "$ref": "media/23"
+          }
+        }
+      ],
+      "links": [
+        {
+          "label": "Toate proiectele",
+          "href": "/proiecte"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "transport",
+      "tint": true,
+      "heading": "Transport gratuit pentru persoane cu mobilitate redusă",
+      "paragraphs": [
+        "Fundația are un microbuz adaptat, cu lift, pentru persoanele care se deplasează greu. Transportul este gratuit în Roman, Cordun, Săbăoani, Gherăești și Mircești.",
+        "Pentru detalii, sună la [0722 133 381](tel:+40722133381).",
+        "Sursa: afișul fundației, reprodus în [raportul pe 2023 al Stichting Serafim Helpt](https://serafim.nl/wp-content/uploads/2024/05/Stichting-Serafim-Helpt-jaarverslag-2023.pdf)."
+      ],
+      "missing": "confirmarea că serviciul funcționează în prezent, cum se face programarea și programul de lucru."
+    },
+    {
+      "blockType": "figures",
+      "heading": "Anul 2022 în cifre",
+      "items": [
+        {
+          "value": "157.486 lei",
+          "text": "bunuri donate instituțiilor care ajută persoane cu dizabilități, vârstnici și oameni cu dificultăți economice"
+        },
+        {
+          "value": "819.304 lei",
+          "text": "bunuri de strictă necesitate pentru instituții ucrainene care au ajutat refugiați"
+        },
+        {
+          "value": "peste 7 tone",
+          "text": "de alimente, medicamente, saltele și pături într-un singur transport la Cernăuți, pe 17 martie 2022"
+        }
+      ],
+      "missing": "cifrele pentru 2023, 2024 și 2025."
+    },
+    {
+      "blockType": "latestNews",
+      "tint": true,
+      "heading": "Știri",
+      "count": 3,
+      "links": [
+        {
+          "label": "Toate știrile",
+          "href": "/stiri"
+        }
+      ]
+    },
+    {
+      "blockType": "contact",
+      "heading": "Contactează-ne",
+      "short": true
+    }
+  ]
+}

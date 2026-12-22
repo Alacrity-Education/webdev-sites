@@ -1,0 +1,72 @@
+{
+  "id": 11,
+  "slug": "ajuta-si-tu",
+  "title": "Ajută și tu",
+  "meta": {
+    "title": "Ajută și tu",
+    "description": "Cum poți sprijini Fundația Serafim România: donații în bani, bunuri, 3,5% din impozitul pe venit sau sponsorizare."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Ajută și tu",
+      "lead": "Poți dona bani sau bunuri, poți redirecționa 3,5% din impozit sau poți sponsoriza prin firma ta."
+    },
+    {
+      "blockType": "accounts",
+      "id": "conturi",
+      "heading": "Donează bani"
+    },
+    {
+      "blockType": "rows",
+      "tint": true,
+      "heading": "Alte moduri de a ajuta",
+      "items": [
+        {
+          "title": "Redirecționează 3,5% din impozitul pe venit",
+          "id": "impozit",
+          "text": [
+            "Nu te costă nimic. Este o parte din impozitul pe care îl plătești deja statului și pe care o poți îndrepta către o organizație neguvernamentală.",
+            "Datele pentru formularul 230: FUNDAȚIA SERAFIM, CIF 23806510, IBAN RO81 BTRL RONC RT0V 6871 5201.",
+            "Completează formularul de mână, în două exemplare; unul rămâne la tine. Depune-l la [sediul fundației](/contact) sau trimite-l prin scrisoare recomandată la administrația finanțelor publice din localitatea ta."
+          ],
+          "missing": "formularul 230 și termenul valabile pentru anul acesta. Site-ul oficial are formularul pentru veniturile din 2022, cu termen 25 mai 2023."
+        },
+        {
+          "title": "Donează bunuri",
+          "id": "bunuri",
+          "text": [
+            "Primim produse de care te poți dispensa sau care nu mai pot fi vândute, de exemplu cu defecte exterioare sau aproape de termenul de expirare. Avem nevoie de:"
+          ],
+          "list": [
+            "haine și jucării",
+            "produse alimentare",
+            "produse de curățenie și îngrijire personală",
+            "materiale și consumabile sanitare"
+          ],
+          "missing": "unde și când se pot aduce bunurile.",
+          "links": [
+            {
+              "label": "Sună sau scrie înainte",
+              "href": "/contact"
+            }
+          ]
+        },
+        {
+          "title": "Sponsorizează un copil nevoiaș",
+          "id": "sponsorizare",
+          "text": [
+            "Firmele pot oferi o sponsorizare, care poate fi considerată cheltuială deductibilă."
+          ],
+          "missing": "condițiile fiscale actuale și modelul de contract de sponsorizare.",
+          "links": [
+            {
+              "label": "Cere detalii",
+              "href": "/contact"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": 3,
+  "slug": "proiecte/centrul-comunitar",
+  "title": "Centrul Comunitar",
+  "meta": {
+    "title": "Centrul Comunitar",
+    "description": "Centrul Comunitar de produse tehnico-medicale pentru persoane cu handicap, deschis de Fundația Serafim la Mircești."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "back": {
+        "label": "Toate proiectele",
+        "href": "/proiecte"
+      },
+      "title": "Centrul Comunitar",
+      "lead": "Produse tehnico-medicale pentru persoane cu handicap, la Mircești.",
+      "image": {
+        "$ref": "media/21"
+      }
+    },
+    {
+      "blockType": "rows",
+      "items": [
+        {
+          "title": "Despre centru",
+          "text": [
+            "Centrul a fost deschis în comuna Mircești, în parteneriat cu Primăria Comunei Mircești. Își propune servicii mai bune pentru persoanele cu handicap locomotor și pentru vârstnicii care se deplasează greu."
+          ]
+        },
+        {
+          "title": "Pentru cine",
+          "text": [
+            "Grupul țintă este de 100 de persoane cu afecțiuni locomotorii parțiale sau totale: persoane cu handicap fizic, bătrâni și persoane cu afecțiuni temporare. Ele locuiesc în Roman și în alte 6 comune învecinate."
+          ]
+        },
+        {
+          "title": "Ce produse",
+          "text": [
+            "Lista de pe poarta centrului:"
+          ],
+          "list": [
+            "cărucioare cu rotile și cărucioare electrice",
+            "cadre de mers fixe sau cu rotile",
+            "cârje de diferite tipuri",
+            "paturi electrice de spital",
+            "elevatoare pentru persoane imobilizate",
+            "scaune WC speciale"
+          ]
+        },
+        {
+          "title": "Cum ceri un produs",
+          "missing": "adresa exactă, programul, actele necesare și dacă centrul este deschis în prezent.",
+          "links": [
+            {
+              "label": "Întreabă fundația",
+              "href": "/contact"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
