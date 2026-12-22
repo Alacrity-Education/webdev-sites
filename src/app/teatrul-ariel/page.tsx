@@ -49,9 +49,12 @@ export default async function Ariel() {
             checked={CHECKED}
             empty="Încă niciun spectacol trecut."
             events={all}
-            limit={8}
+            limit={4}
             show="past"
           />
+          <p className="more">
+            <a href="/program">Tot programul Centrului Cultural</a>
+          </p>
         </div>
       </section>
       <section className="band tint">

@@ -214,6 +214,7 @@ p {
 .sm-burger {
   flex: none;
   min-width: 6.4rem;
+  justify-content: flex-end;
 }
 .sm {
   --sm-brand: var(--wine);
@@ -279,7 +280,7 @@ p {
   gap: 2rem 4rem;
 }
 .hero-row h1 span {
-  display: inline-block;
+  display: block;
 }
 .hero-row h1 + p {
   margin-top: 0.9rem;
@@ -386,12 +387,18 @@ p {
     position: absolute;
     color: var(--ink);
     top: 52%;
-    right: -2rem;
+    right: -1.75rem;
     height: 1.9rem;
-    width: calc(100% - 6.6rem);
+    width: calc(100% - 5.1rem);
   }
   .parts li:first-child .part-arc {
-    width: calc(100% - 10.9rem);
+    width: calc(100% - 9.4rem);
+  }
+}
+
+@media (max-width: 380px) {
+  .prices {
+    font-size: 1rem;
   }
 }
 
@@ -673,6 +680,7 @@ figcaption {
   border-bottom: 1px solid var(--line);
 }
 .hours dd {
+  white-space: nowrap;
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
