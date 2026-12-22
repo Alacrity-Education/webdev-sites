@@ -57,7 +57,7 @@ The template's CMS layer and blocks were deleted; plain React and one stylesheet
 
 - The red strip on the home page and the list under „Urmează” pick the next event in the browser, on Romanian time. Without one, they say so with the date in `CHECKED` (`facts.ts`).
 - The rope under page headings and the wheel on the library card are drawn from the emblem. The emblem file is cut from a 2338 px poster, where it is larger than in the logo file.
-- 14 pictures are linked. The resized copies replace files of 0.9 to 16 MB, or are crops.
+- 15 pictures are linked. The resized copies replace files of 0.9 to 16 MB, or are crops.
 
 ## For the next site
 
