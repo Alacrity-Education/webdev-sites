@@ -29,6 +29,8 @@ period of the Industria Binelui project.
 ## Facts and choices
 
 - 47 members (Despre noi, April and July 2026 news). Older pages give 46 and 44.
+- August 2014 and 32 members: news of 23 November 2017 (fonss.ro/5-noi-ong-uri-fonss). An older post says the founding papers were signed on 28 April 2014.
+- General assembly of 14 December 2023: the date is on the slide in the photo itself. The official catalogue (fonss.ro/business-directory) counts one record.
 - The board was elected at the end of 2023 for three years. Check it again after January 2027.
 - The county filter is derived from the published addresses: 15 counties and Bucharest. The federation reports services in 26.
 - News items are short summaries that link to the full text on the official site. News, press and procurement notices share `content/news/`, told apart by `tags`.
