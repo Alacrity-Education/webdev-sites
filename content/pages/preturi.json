@@ -1,0 +1,105 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "preturi",
+  "title": "Prețuri",
+  "meta": {
+    "title": "Prețuri și stadii de finisare",
+    "description": "Prețurile publicate de BuildEco pentru case din lemn la roșu și la cheie, ce include fiecare stadiu, cât durează și ce mai construiește firma."
+  },
+  "hero": {
+    "title": "Prețuri și stadii de finisare",
+    "lead": "Casa poate fi predată la roșu sau la cheie. Prețul se calculează pe metru pătrat.",
+    "image": {
+      "$ref": "media/58"
+    },
+    "caption": "Casă finisată, din galeria firmei.",
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "compare",
+      "tone": "pale",
+      "title": "La roșu sau la cheie",
+      "items": [
+        {
+          "title": "La roșu",
+          "text": "Casa este ridicată, dar nu are instalații și finisaje.",
+          "rows": [
+            {
+              "label": "Preț publicat",
+              "value": "150 euro/mp"
+            },
+            {
+              "label": "Prețul include",
+              "value": "Manoperă și materiale"
+            },
+            {
+              "label": "Nu include",
+              "value": "Instalații electrice, utilități (apă, gaze), finisaje interioare și exterioare"
+            },
+            {
+              "label": "Durată",
+              "value": "2 săptămâni, montarea la fața locului"
+            }
+          ]
+        },
+        {
+          "title": "La cheie",
+          "text": "Casa este complet finisată, în interior și în exterior.",
+          "rows": [
+            {
+              "label": "Preț publicat",
+              "value": "340 euro/mp"
+            },
+            {
+              "label": "Construcția include",
+              "value": "Toate instalațiile electrice și utilitățile, pardoselile, faianța și vopseaua"
+            },
+            {
+              "label": "Durată",
+              "value": "3 luni"
+            }
+          ]
+        }
+      ],
+      "note": "Prețurile și duratele sunt cele de pe [pagina de prețuri a firmei](http://www.buildeco.ro/preturi.html), citită la 22 decembrie 2026. Pagina nu spune din ce an sunt și dacă includ TVA; nota de copyright a site-ului este din 2021. **Cereți firmei prețul actual.**"
+    },
+    {
+      "blockType": "placeholder",
+      "title": "condițiile prețului",
+      "text": "Data prețurilor, TVA, ce se plătește separat (proiect, autorizație, fundație, transport), eșalonarea plăților și garanția nu sunt publicate pe site-ul firmei."
+    },
+    {
+      "blockType": "split",
+      "title": "Ce mai construiește firma",
+      "text": [
+        "Gama publicată pe pagina de prețuri:"
+      ],
+      "list": [
+        "Case de locuit",
+        "Case de vacanță",
+        "Cabane",
+        "Hale comerciale",
+        "Depozite",
+        "Lucrări de finisaje interioare și exterioare",
+        "Mobilier de grădină"
+      ],
+      "image": {
+        "$ref": "media/60"
+      },
+      "caption": "Interior cu tavan și mobilier din lemn, de pe site-ul firmei.",
+      "actions": [
+        {
+          "label": "Vedeți galeria",
+          "href": "/galerie"
+        }
+      ]
+    }
+  ]
+}

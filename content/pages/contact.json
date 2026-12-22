@@ -1,107 +1,79 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact și cerere de ofertă",
+    "description": "Cereți o ofertă de la BuildEco: telefon 0745 033 324, e-mail buildeconsb@gmail.com, Târgu Mureș. Ce să hotărâți înainte să scrieți."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Cereți o ofertă",
+    "lead": "Sunați sau trimiteți un e-mail. Mesajul se deschide cu întrebările deja scrise; completați ce știți.",
+    "actions": [
+      {
+        "label": "Sunați: 0745 033 324",
+        "href": "tel:+40745033324"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:buildeconsb@gmail.com?subject=Cerere%20de%20ofert%C4%83&body=Bun%C4%83%20ziua%2C%0D%0A%0D%0ADoresc%20o%20ofert%C4%83%20pentru%3A%0D%0A-%20Ce%20construiesc%20%28cas%C4%83%2C%20caban%C4%83%2C%20foi%C8%99or%2C%20mobilier%20de%20gr%C4%83din%C4%83%2C%20altceva%29%3A%0D%0A-%20Proiectul%20%28am%20proiect%20%2F%20doresc%20un%20proiect%20propus%20de%20firm%C4%83%29%3A%0D%0A-%20Stadiul%20de%20predare%20%28la%20ro%C8%99u%20%2F%20la%20cheie%29%3A%0D%0A-%20Suprafa%C8%9Ba%20aproximativ%C4%83%2C%20%C3%AEn%20mp%3A%0D%0A-%20Localitatea%3A%0D%0A%0D%0ANume%20%C8%99i%20telefon%3A%0D%0A"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0745 033 324](tel:+40745033324)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[buildeconsb@gmail.com](mailto:buildeconsb@gmail.com)"
+        },
+        {
+          "label": "Persoana de contact",
+          "value": "Nagy Sándor"
+        },
+        {
+          "label": "Localitatea",
+          "value": "Târgu Mureș, România"
+        },
+        {
+          "label": "Facebook",
+          "value": "[Pagina indicată pe site-ul firmei](https://www.facebook.com/case.dinlemn.79)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Ce hotărâți înainte de ofertă",
+      "text": [
+        "Aceste alegeri țin de client, după cum scrie firma pe site:"
+      ],
+      "list": [
+        "**Ce construiți:** casă, cabană, foișor, pergolă, terasă, mobilier de grădină, hală sau depozit.",
+        "**După ce proiect:** al dumneavoastră sau unul propus de firmă.",
+        "**În ce stadiu primiți construcția:** [la roșu sau la cheie](/preturi)."
+      ],
+      "image": {
+        "$ref": "media/59"
+      },
+      "caption": "Curte amenajată, cu mobilier din lemn, de pe site-ul firmei."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "adresa și programul",
+      "text": "Strada și numărul sediului, programul de lucru, denumirea juridică și codul fiscal nu sunt publicate pe site-ul firmei."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "pașii ofertei",
+      "text": "Firma nu publică în cât timp răspunde, ce acte cere și cum decurge contractarea."
+    }
+  ]
 }
