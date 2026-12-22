@@ -1,0 +1,49 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Laborator de analize medicale în Vatra Dornei, județul Suceava."
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "title": "Centrul de Sănătate Bucovina",
+      "text": [
+        "Laboratorul a fost înființat în 2004 și se află într-o dezvoltare continuă a serviciilor oferite pacienților.",
+        "Răspundem cerințelor medicilor și spitalelor prin furnizarea de informații în vederea diagnosticării.",
+        "Scopul nostru este să oferim pacienților rezultate precise și să îi asigurăm de profesionalismul personalului angajat."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Pe scurt",
+      "items": [
+        {
+          "label": "Analize",
+          "text": "[Analize medicale uzuale](/analize): hematologie, biochimie, imunologie și microbiologie"
+        },
+        {
+          "label": "Acreditare RENAR",
+          "text": "Certificatul publicat, nr. LM 451, a avut valabilitate până la 12 februarie 2022. [Vedeți datele și documentele](/acreditari)"
+        },
+        {
+          "label": "Adresă",
+          "text": "{{points.0.address.0}}, {{city}}"
+        },
+        {
+          "label": "Telefon",
+          "text": "[{{contact.phone}}](tel:{{contact.tel}})"
+        }
+      ],
+      "source": "Surse: paginile oficiale [Despre noi](https://centrulmedicaldorna.ro/?menu=24), [Acreditări](https://centrulmedicaldorna.ro/?menu=24&smenu=12) și [Contact](https://centrulmedicaldorna.ro/?menu=26), citite la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Despre noi",
+    "description": "Centrul de Sănătate Bucovina din Vatra Dornei: laborator de analize medicale înființat în 2004."
+  }
+}

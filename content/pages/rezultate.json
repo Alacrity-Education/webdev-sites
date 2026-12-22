@@ -1,0 +1,53 @@
+{
+  "id": 7,
+  "slug": "rezultate",
+  "title": "Rezultate",
+  "_status": "published",
+  "hero": {
+    "title": "Rezultate",
+    "lead": "Medicii și pacienții intră de pe pagina oficială a laboratorului."
+  },
+  "layout": [
+    {
+      "blockType": "results",
+      "audiences": [
+        {
+          "title": "Medici",
+          "needs": "Aveți nevoie de codul de parafă și de parolă."
+        },
+        {
+          "title": "Pacienți",
+          "needs": "Aveți nevoie de CNP și de cod."
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Ridicare de la laborator",
+      "items": [
+        {
+          "label": "Eliberare rezultate",
+          "text": "{{points.0.services.2.time}}. Laboratorul este deschis de luni până vineri."
+        },
+        {
+          "label": "Adresă",
+          "text": "{{points.0.address.0}}, {{city}}"
+        },
+        {
+          "label": "Telefon",
+          "text": "[{{contact.phone}}](tel:{{contact.tel}})"
+        }
+      ],
+      "source": "Surse: paginile oficiale [Rezultate](https://centrulmedicaldorna.ro/?menu=25) și [Contact](https://centrulmedicaldorna.ro/?menu=26), citite la {{checked}}."
+    },
+    {
+      "blockType": "placeholder",
+      "text": "în cât timp sunt gata rezultatele și de unde primește pacientul codul."
+    }
+  ],
+  "meta": {
+    "title": "Rezultate",
+    "description": "Rezultatele analizelor de la Centrul de Sănătate Bucovina, Vatra Dornei: legătura către pagina oficială pentru medici și pacienți și programul de eliberare."
+  }
+}
