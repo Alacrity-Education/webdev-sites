@@ -39,3 +39,5 @@ row under the logo. Service pages end with the list "Servicii", which the origin
 - The clothes rail on the home page (`public/umerase.svg`) is our drawing; each piece stands for a service.
 - Code started from the `buildeco` branch. New blocks: `Shops`, `Services`, `Steps`, `Quote`.
 - With seven long labels, a menu row under the logo works from 1200 px. The header sticks with a negative `top`, so only the menu row stays on screen. The menu's button is placed in the logo row, which keeps `menu-test.mjs` valid.
+- Pages of the original that its menu does not list (news and promotions, about, jobs, suggestions, a short English page) were left out: they have no dates, and the offers on their posters may have ended.
+- A long phone button in the phone menu was cut at 320 px although `menu-test.mjs` passed: `a[href^='tel:'] { white-space: nowrap }` also applied to it. Look at the 320 px screenshot of the open menu.

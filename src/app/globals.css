@@ -58,6 +58,11 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .sm-burger { min-width: 6.25rem; }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--blue); color: #fff; text-decoration: none; }
 .call:hover { background: var(--blue-deep); }
+@media (max-width: 359.98px) {
+  .header-row { column-gap: .5rem; }
+  .brand .logo { width: 7rem; }
+  .site-header .sm-cta a { white-space: normal; }
+}
 @media (min-width: 1200px) {
   :root { --header: 3.25rem; --logo-row: 6.25rem; }
   .site-header { top: calc(-1 * var(--logo-row)); }
