@@ -4,9 +4,12 @@ import { notFound } from 'next/navigation'
 import { Img } from '@/components/Img'
 import { PageHead } from '@/components/PageHead'
 import { Body, Links } from '@/components/Text'
-import { getPost, getPosts } from '@/data'
+import { getMedia, getPost, getPosts } from '@/data'
 import { formatDate } from '@/lib/dates'
 import { metaFor } from '@/lib/meta'
+
+/** Building with the round window, in every article heading; the article's own picture stands beside the text. */
+const HEAD_IMAGE = 6
 
 type Args = { params: Promise<{ slug: string }> }
 
@@ -17,7 +20,7 @@ export default async function PostPage({ params }: Args) {
   if (!post) notFound()
   return (
     <article>
-      <PageHead title={post.title} lead={post.summary} />
+      <PageHead title={post.title} lead={post.summary} image={getMedia(HEAD_IMAGE)} />
       <div className="wrap post">
         <aside>
           <dl>

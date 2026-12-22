@@ -50,6 +50,32 @@ There is no `header.json`, `footer.json`, `members/` or `categories/`.
 - **zsh stops a command when a glob matches nothing.** Use `bash` scripts for
   batches of files.
 
+## Found while checking the published site
+
+- **An empty ring in a page heading looks like a missing picture.** `PageHead`
+  without `image` drew a white circle on all articles, `/informatii-publice` and
+  the 404 page. Articles now use the building photo (`HEAD_IMAGE` in
+  `src/app/noutati/[slug]/page.tsx`, read with `getMedia(id)` from `src/data`).
+  Pass `image` to every `PageHead`.
+- **A last block with `tone: "ink"` melts into the footer**, which has the same
+  colour. Use `grey` for the last block of a page.
+- **An announcement is not a report.** Several source articles were published
+  before the event, and the text said who "spoke" or what "was done". Compare
+  "Publicat" with the event date; if only the announcement exists, write
+  "invitați anunțați" or "programul anunțat". The archive heading is
+  "Evenimente trecute" for the same reason.
+- **"Pe loc" was not in the regulation** (the card page said it is issued on the
+  spot). Check short headlines against the source too, not only body text.
+- **An arrow in an `inline-flex` link drifts to the far edge when the label wraps**
+  at 375 px. `More` in `src/components/Text.tsx` keeps it with the last word.
+- The `news` block takes `skip: ["Program"]` to leave out kinds of article.
+- All 38 links to bjteleorman.ro answered 200. The catalogue (`/opac`,
+  `/opac/search`) answers 403 to automated requests, so its result page still
+  needs one look in an ordinary browser.
+- `montage` (ImageMagick) joins the screenshot slices of a page side by side,
+  which makes reading 130 of them practical:
+  `montage home-375-?.png -tile x1 -geometry +10+0 -gravity north home.png`
+
 ## Content shapes that work here
 
 Holiday or other special hours, in `site.json` under `hours.special`; `null` means closed:

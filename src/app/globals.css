@@ -57,8 +57,9 @@ main > .block.tone-grey:last-child, main > .block.tone-ink:last-child { margin-b
 .skip:focus { position: absolute; z-index: 20; top: 0.75rem; left: 0.75rem; padding: 0.75rem 1.25rem; background: var(--ink); color: var(--white); }
 
 .links { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; margin-top: 1.75rem; }
-.more { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; font-weight: 640; }
-.arrow { flex: none; transition: translate 0.2s; }
+.more { display: inline-block; padding-block: 0.55rem; font-weight: 640; }
+.nowrap { white-space: nowrap; }
+.arrow { display: inline; margin-left: 0.6rem; vertical-align: -0.02em; transition: translate 0.2s; }
 .more:hover .arrow { translate: 6px 0; }
 
 /* ── Header ─────────────────────────────────────────────── */

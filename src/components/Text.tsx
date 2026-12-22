@@ -41,9 +41,16 @@ export const Arrow = () => (
   </svg>
 )
 
-export const More = ({ link }: { link: LinkItem }) => (
-  <SmartLink href={link.href} className="more">{link.label}<Arrow /></SmartLink>
-)
+/** The arrow stays on the line of the last word when the label wraps. */
+export const More = ({ link }: { link: LinkItem }) => {
+  const cut = link.label.lastIndexOf(' ') + 1
+  return (
+    <SmartLink href={link.href} className="more">
+      {link.label.slice(0, cut)}
+      <span className="nowrap">{link.label.slice(cut)}<Arrow /></span>
+    </SmartLink>
+  )
+}
 
 export const Links = ({ links }: { links?: LinkItem[] }) =>
   links?.length ? <p className="links">{links.map((l) => <More key={l.href + l.label} link={l} />)}</p> : null

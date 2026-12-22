@@ -56,8 +56,8 @@ export const AgendaList = ({ items, today, show }: { items: AgendaItem[]; today:
         </section>
       )}
       {show === 'all' && past.length > 0 && (
-        <section aria-label="Au avut loc" className="past" id="arhiva">
-          <h3 className="agenda-label">Au avut loc</h3>
+        <section aria-label="Evenimente trecute" className="past" id="arhiva">
+          <h3 className="agenda-label">Evenimente trecute</h3>
           {months.map((m) => (
             <details key={m} open={m === months[0]}>
               <summary>{monthName(m + '-01')} {m.slice(0, 4)}</summary>

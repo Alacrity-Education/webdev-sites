@@ -185,7 +185,7 @@ const Timeline = (b: T.TimelineBlock) => (
 const News = (b: T.NewsBlock) => (
   <Side b={b} title={b.title} intro={b.intro}>
     <ul className="news">
-      {getPosts().slice(0, b.limit).map((p) => (
+      {getPosts().filter((p) => !b.skip?.includes(p.kind)).slice(0, b.limit).map((p) => (
         <li key={p.slug}>
           <p className="meta">{p.kind} · publicat {formatDate(p.publishedAt)}</p>
           <h3><SmartLink href={`/noutati/${p.slug}`}>{p.title}</SmartLink></h3>

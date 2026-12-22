@@ -105,7 +105,7 @@ export type TimelineBlock = Base<'timeline'> & {
   title: string
   items: { year: string; text: string }[]
 }
-export type NewsBlock = Base<'news'> & { title: string; intro?: string; limit?: number; more?: LinkItem }
+export type NewsBlock = Base<'news'> & { title: string; intro?: string; limit?: number; /** Kinds of article to leave out. */ skip?: string[]; more?: LinkItem }
 export type DocsBlock = Base<'docs'> & {
   title: string
   intro?: string
