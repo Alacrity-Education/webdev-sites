@@ -1,0 +1,118 @@
+{
+  "id": 10,
+  "slug": "en/spa",
+  "lang": "en",
+  "twin": "spa",
+  "title": "Spa",
+  "_status": "published",
+  "meta": {
+    "title": "Spa",
+    "description": "Spa in Turda, at Salis Spa Hotel: freshwater pool, saltwater jacuzzi, dry sauna, hammam. Pool access prices."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Spa",
+      "lead": "Freshwater pool, saltwater jacuzzi, dry sauna and hammam.",
+      "image": {
+        "$ref": "media/17"
+      }
+    },
+    {
+      "blockType": "prices",
+      "heading": "Pool access",
+      "lead": "Prices from the poster published by the hotel on 11 September 2026. Please confirm by phone before you come.",
+      "groups": [
+        {
+          "lines": [
+            {
+              "name": "Adults",
+              "prices": [
+                {
+                  "label": "3 hours",
+                  "value": "50 lei"
+                },
+                {
+                  "label": "all day",
+                  "value": "100 lei"
+                }
+              ]
+            },
+            {
+              "name": "Children",
+              "prices": [
+                {
+                  "label": "3 hours",
+                  "value": "30 lei"
+                },
+                {
+                  "label": "all day",
+                  "value": "75 lei"
+                }
+              ]
+            },
+            {
+              "name": "Pensioners",
+              "prices": [
+                {
+                  "label": "3 hours",
+                  "value": "40 lei"
+                },
+                {
+                  "label": "all day",
+                  "value": "60 lei"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Call: 0751 450 708",
+          "href": "tel:+40751450708"
+        },
+        {
+          "label": "Massages and treatments",
+          "href": "/en/massage"
+        }
+      ],
+      "missing": "spa opening hours, the age limit for the children’s price, and whether pool access covers the jacuzzi, sauna and hammam."
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "heading": "For hotel guests",
+      "image": {
+        "$ref": "media/19"
+      },
+      "body": [
+        "Spa access is not included in the room rate: the accommodation pages, from September 2026, list it as an extra.",
+        "The hotel’s poster also mentions a fitness room."
+      ],
+      "caption": "The hammam."
+    },
+    {
+      "blockType": "gallery",
+      "heading": "Photographs of the spa",
+      "images": [
+        {
+          "$ref": "media/17"
+        },
+        {
+          "$ref": "media/18"
+        },
+        {
+          "$ref": "media/19"
+        },
+        {
+          "$ref": "media/20"
+        }
+      ]
+    },
+    {
+      "blockType": "source",
+      "text": "Sources, on the official website, read on 22 December 2026: [“Spa”](https://salisspahotel.ro/servicii/spa-turda/) (updated on 11 September 2026), [home page](https://salisspahotel.ro/) (updated on 25 November 2026), [“Camere”](https://salisspahotel.ro/cazare/camere/) (updated on 17 September 2026)."
+    }
+  ]
+}

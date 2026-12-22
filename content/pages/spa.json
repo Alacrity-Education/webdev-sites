@@ -1,0 +1,118 @@
+{
+  "id": 9,
+  "slug": "spa",
+  "lang": "ro",
+  "twin": "en/spa",
+  "title": "Spa",
+  "_status": "published",
+  "meta": {
+    "title": "Spa",
+    "description": "Spa în Turda, la Salis Spa Hotel: piscină cu apă dulce, jacuzzi cu apă sărată, saună uscată, hammam. Tarifele de acces la piscină."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Spa",
+      "lead": "Piscină cu apă dulce, jacuzzi cu apă sărată, saună uscată și hammam.",
+      "image": {
+        "$ref": "media/17"
+      }
+    },
+    {
+      "blockType": "prices",
+      "heading": "Acces la piscină",
+      "lead": "Tarife de pe afișul publicat de hotel la 11 septembrie 2026. Confirmați la telefon înainte de a veni.",
+      "groups": [
+        {
+          "lines": [
+            {
+              "name": "Adulți",
+              "prices": [
+                {
+                  "label": "3 ore",
+                  "value": "50 lei"
+                },
+                {
+                  "label": "toată ziua",
+                  "value": "100 lei"
+                }
+              ]
+            },
+            {
+              "name": "Copii",
+              "prices": [
+                {
+                  "label": "3 ore",
+                  "value": "30 lei"
+                },
+                {
+                  "label": "toată ziua",
+                  "value": "75 lei"
+                }
+              ]
+            },
+            {
+              "name": "Pensionari",
+              "prices": [
+                {
+                  "label": "3 ore",
+                  "value": "40 lei"
+                },
+                {
+                  "label": "toată ziua",
+                  "value": "60 lei"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Sunați: 0751 450 708",
+          "href": "tel:+40751450708"
+        },
+        {
+          "label": "Masaje și tratamente",
+          "href": "/masaj"
+        }
+      ],
+      "missing": "programul spa-ului, vârsta până la care se aplică tariful pentru copii și dacă accesul la piscină cuprinde jacuzzi, saună și hammam."
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "heading": "Pentru oaspeții cazați",
+      "image": {
+        "$ref": "media/19"
+      },
+      "body": [
+        "Accesul la spa nu este inclus în tariful camerei: paginile despre cazare, din septembrie 2026, îl trec contra cost.",
+        "Afișul hotelului menționează și o sală de fitness."
+      ],
+      "caption": "Hammamul."
+    },
+    {
+      "blockType": "gallery",
+      "heading": "Fotografii din spa",
+      "images": [
+        {
+          "$ref": "media/17"
+        },
+        {
+          "$ref": "media/18"
+        },
+        {
+          "$ref": "media/19"
+        },
+        {
+          "$ref": "media/20"
+        }
+      ]
+    },
+    {
+      "blockType": "source",
+      "text": "Surse, pe site-ul oficial, consultate la 22 decembrie 2026: [„Spa”](https://salisspahotel.ro/servicii/spa-turda/) (actualizată la 11 septembrie 2026), [pagina principală](https://salisspahotel.ro/) (actualizată la 25 noiembrie 2026), [„Camere”](https://salisspahotel.ro/cazare/camere/) (actualizată la 17 septembrie 2026)."
+    }
+  ]
+}

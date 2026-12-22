@@ -1,0 +1,58 @@
+{
+  "id": 28,
+  "slug": "en/contact",
+  "lang": "en",
+  "twin": "contact",
+  "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "title": "Contact",
+    "description": "Salis Spa Hotel, Piața Basarabiei no. 44, Turda. Reception and bookings: 0751 450 708, receptie@salisspahotel.ro."
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Contact",
+      "lead": "Reception is open day and night. Bookings are made on the same number."
+    },
+    {
+      "blockType": "contact"
+    },
+    {
+      "blockType": "prose",
+      "tint": true,
+      "id": "rezervare",
+      "heading": "How to book",
+      "image": {
+        "$ref": "media/30"
+      },
+      "caption": "The hotel entrance, photograph from 2016. The front may look different today.",
+      "body": [
+        "Call reception on 0751 450 708. It is open day and night.",
+        "For direct bookings, the hotel announces 10% off the reception price.",
+        "You may also want to ask about:",
+        [
+          "the rate for your dates and room",
+          "arrival and departure times",
+          "payment and cancellation terms",
+          "spa access, which is paid for separately"
+        ]
+      ],
+      "links": [
+        {
+          "label": "Call: 0751 450 708",
+          "href": "tel:+40751450708"
+        },
+        {
+          "label": "Rooms and rates",
+          "href": "/en/rooms"
+        }
+      ],
+      "missing": "the name and registration details of the company that runs the hotel."
+    },
+    {
+      "blockType": "source",
+      "text": "Sources, on the official website, read on 22 December 2026: [“Contact”](https://salisspahotel.ro/turda/contact/) (updated on 11 September 2026), [home page](https://salisspahotel.ro/) (updated on 25 November 2026)."
+    }
+  ]
+}
