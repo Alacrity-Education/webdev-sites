@@ -1,0 +1,80 @@
+{
+  "id": 3,
+  "slug": "tarife",
+  "title": "Tarife",
+  "_status": "published",
+  "hero": {
+    "title": "Tarife",
+    "lead": "Prețurile publicate de clinică pentru consultații și operații. Sunați înainte ca să confirmați prețul.",
+    "actions": [{ "label": "Sunați {{contact.phone}}", "href": "tel:{{contact.tel}}" }]
+  },
+  "layout": [
+    {
+      "blockType": "prices",
+      "id": "consultatii",
+      "title": "Consultații și investigații",
+      "valid": "Valabile de la 1 iunie 2021",
+      "items": [
+        {
+          "name": "Consultație oftalmologică standard",
+          "note": "Include verificarea refracției, prescripția de ochelari, examenul biomicroscopic, fundul de ochi, presiunea intraoculară, biometria și pahimetria.",
+          "price": "250 lei"
+        },
+        { "name": "Tomografie retiniană", "note": "Ambii ochi. Include consultația și controalele comparative timp de 1 an.", "price": "300 lei" },
+        { "name": "Tomografie și analiză de nerv optic (glaucom)", "price": "300 lei" },
+        { "name": "Examinare și fotografiere de fund de ochi", "price": "250 lei" },
+        { "name": "Examinare de câmp vizual computerizat", "price": "150 lei" },
+        { "name": "Măsurarea presiunii intraoculare", "price": "50 lei" },
+        { "name": "Extracție de corp străin cornean", "note": "Include toate controalele până la vindecarea corneei.", "price": "200 lei" },
+        { "name": "Lavaj de căi lacrimale, adulți", "price": "250 lei" },
+        { "name": "Tratament ortoptic, 10 ședințe", "price": "150 lei" },
+        { "name": "Tratament pleioptic, 10 ședințe", "price": "150 lei" },
+        { "name": "Tratament combinat, 10 ședințe", "price": "180 lei" },
+        { "name": "Examinare pentru referat (pensie sau handicap)", "price": "250 lei" },
+        { "name": "Consultație de control", "note": "În 14 zile de la prima consultație.", "price": "gratuit" }
+      ]
+    },
+    {
+      "blockType": "prices",
+      "id": "cataracta",
+      "tone": "pale",
+      "title": "Operația de cataractă",
+      "valid": "Valabile de la 1 februarie 2026",
+      "text": ["Facoemulsificare cu ultrasunete și implantare de cristalin artificial foldabil. Prețul depinde de cristalin. Controalele sunt gratuite timp de 30 de zile de la operație."],
+      "items": [
+        { "name": "MINI, hidrofil (Sifi, Italia)", "note": "Corectează vederea la distanță. Necesită ochelari pentru aproape. Nu asigură protecție retiniană.", "price": "3900 lei" },
+        { "name": "EVOLUX, hidrofil (Sifi, Italia)", "note": "Corectează vederea la distanță. Necesită ochelari pentru aproape. Nu asigură protecție retiniană.", "price": "4600 lei" },
+        { "name": "AcrySof IQ, hidrofob asferic (Alcon)", "note": "Corectează vederea la distanță. Necesită ochelari pentru aproape. Protejează retina.", "price": "4100 lei" },
+        { "name": "Clareon, hidrofob asferic (Alcon)", "price": "4300 lei" },
+        { "name": "Tecnis Eyhance, hidrofob asferic (Johnson & Johnson)", "price": "3200 lei" },
+        { "name": "IQ Toric, hidrofob asferic (Alcon)", "note": "Corectează vederea la distanță. Necesită ochelari pentru aproape. Protejează retina.", "price": "4700 lei" },
+        { "name": "Clareon PanOptix, hidrofob asferic trifocal (Alcon)", "note": "Corectează vederea la distanță. Nu necesită ochelari pentru aproape. Protejează retina.", "price": "6800 lei" },
+        { "name": "Toric PanOptix, hidrofob asferic trifocal", "price": "7000 lei" },
+        { "name": "Tecnis cu filtru galben, hidrofob asferic (Johnson & Johnson)", "price": "4100 lei" },
+        { "name": "„Eyhence”, hidrofob asferic (Johnson & Johnson)", "price": "4200 lei" },
+        { "name": "Odyssey, EDOF trifocal (Johnson & Johnson)", "price": "7000 lei" }
+      ],
+      "after": "Lista clinicii are două poziții cu nume apropiate, „Tecnis Eyhance” (3200 lei) și „Eyhence” (4200 lei). Întrebați la telefon care vi se potrivește."
+    },
+    {
+      "blockType": "prices",
+      "id": "alte-operatii",
+      "title": "Alte operații",
+      "valid": "Valabile de la 1 februarie 2026",
+      "items": [
+        { "name": "Trabeculectomie (glaucom)", "price": "2000 lei" },
+        { "name": "Iridectomie profilactică sau curativă (glaucom)", "price": "700 lei" },
+        { "name": "Pterigion", "price": "1500 lei" },
+        { "name": "Șalazion", "price": "500 lei" },
+        { "name": "Ectropion sau entropion", "price": "1500 lei" },
+        { "name": "Xantelasmă", "price": "1500 lei" },
+        { "name": "Capsulotomie cu laser YAG", "price": "500 lei" },
+        { "name": "Eviscerație", "price": "2000 lei" }
+      ],
+      "after": "Controalele de după operație sunt gratuite timp de 30 de zile.",
+      "source": "Din [lista de tarife a clinicii](https://oculusmed.ro/tarife), citită la {{checked}}."
+    },
+    { "blockType": "placeholder", "text": "prețul operației de strabism, prețurile de la optică și dacă există servicii decontate de Casa de Asigurări de Sănătate. Până atunci, întrebați la [{{contact.phone}}](tel:{{contact.tel}})." }
+  ],
+  "meta": { "description": "Tarifele publicate de clinica Oculus Med din Focșani: consultații, investigații, operații de cataractă, glaucom și altele, cu data de la care sunt valabile." }
+}

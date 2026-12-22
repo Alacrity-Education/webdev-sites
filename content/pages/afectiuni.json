@@ -1,0 +1,71 @@
+{
+  "id": 5,
+  "slug": "afectiuni",
+  "title": "Afecțiuni",
+  "_status": "published",
+  "hero": { "title": "Afecțiuni", "lead": "Patru boli și tulburări de vedere, pe scurt, după articolele publicate de clinică." },
+  "layout": [
+    {
+      "blockType": "articles",
+      "items": [
+        {
+          "id": "glaucom",
+          "title": "Glaucom",
+          "text": [
+            "Sub acest nume intră mai multe afecțiuni în care crește presiunea din ochi. Fibrele nervului optic se pierd treptat, iar în final se ajunge la orbire.",
+            "La început boala nu avertizează: nu doare, iar vederea este bună.",
+            "**Atacul de glaucom** este o urgență medico-chirurgicală. Clinica îl descrie așa: durere puternică la ochi și în jumătatea de cap de aceeași parte, ochi înroșit, vedere scăzută, cercuri colorate în jurul luminilor, vărsături."
+          ],
+          "facts": [
+            { "label": "Factori de risc", "text": "vârsta peste 40 de ani, rude de sânge cu glaucom, tensiune arterială mare sau mică, diabet, dislipidemii, miopie severă sau hipermetropie mare, sindrom Raynaud, migrene" },
+            { "label": "La clinică", "text": "presiunea intraoculară, câmpul vizual, grosimea corneei, unghiul de filtrație, tomografia nervului optic" }
+          ],
+          "links": [{ "label": "Operația de glaucom", "href": "/chirurgie#glaucom" }, { "label": "Articolul complet", "href": "https://oculusmed.ro/afectiuni/57-glaucomul" }]
+        },
+        {
+          "id": "vicii-de-refractie",
+          "title": "Miopie, hipermetropie, presbiopie, astigmatism",
+          "text": ["În aceste vicii de refracție, lumina nu se proiectează exact pe retină."],
+          "facts": [
+            { "label": "Miopie", "text": "imaginea se formează în fața retinei; se corectează cu lentile „de minus”" },
+            { "label": "Hipermetropie", "text": "imaginea se formează în spatele retinei; se corectează cu lentile „de plus”. Necorectată din timp, de la 2–3 ani, poate duce la ambliopie" },
+            { "label": "Presbiopie", "text": "scade vederea de aproape, în jurul vârstei de 40 de ani" },
+            { "label": "Astigmatism", "text": "corneea nu are aceeași dioptrie peste tot, iar imaginea este neclară și deformată; se corectează cu lentile cilindrice" },
+            { "label": "La clinică", "text": "consultație, prescriere de ochelari și lentile de contact, [optică medicală](/despre-noi#optica)" }
+          ],
+          "links": [{ "label": "Corectarea prin operație", "href": "/chirurgie#vicii-de-refractie" }, { "label": "Articolul complet", "href": "https://oculusmed.ro/afectiuni/58-miopia-hipermetropia-presbiopia-astigmatismul" }]
+        },
+        {
+          "id": "retinopatia-diabetica",
+          "title": "Retinopatie diabetică",
+          "text": [
+            "Este o complicație a diabetului la nivelul vaselor mici din retină. Nu are simptome până când este afectată zona centrală a retinei.",
+            "Articolul clinicii vorbește despre un examen oftalmologic periodic, o dată pe an, pentru persoanele cu diabet."
+          ],
+          "facts": [
+            { "label": "Semne de alarmă", "text": "puncte negre în câmpul vizual, vedere încețoșată sau dublă, vedere slabă noaptea, culori percepute altfel" },
+            { "label": "La clinică", "text": "examen și fotografiere de fund de ochi, tomografie retiniană" },
+            { "label": "Tratament", "text": "clinica o numește printre bolile pentru care oferă intervenții, dar nu publică procedurile; întrebați la [{{contact.phone}}](tel:{{contact.tel}})" }
+          ],
+          "links": [{ "label": "Articolul complet", "href": "https://oculusmed.ro/afectiuni/59-retinopatia-diabetica" }]
+        },
+        {
+          "id": "cataracta",
+          "title": "Cataractă",
+          "text": [
+            "Cristalinul își pierde transparența, iar vederea scade treptat. Cea mai frecventă formă este cea legată de vârstă.",
+            "Cataracta nu doare și nu înroșește ochiul dacă nu se complică. Durerile violente de ochi și de cap, cu vărsături, pot arăta o formă complicată, pe care clinica o numește urgență medico-chirurgicală.",
+            "Unii pacienți observă că pot citi din nou fără ochelari, dar văd mai slab la distanță. Clinica recomandă și atunci un control la medic."
+          ],
+          "facts": [
+            { "label": "Tratament", "text": "operația; potrivit clinicii, nu există medicamente care să vindece cataracta" },
+            { "label": "La clinică", "text": "biometrie, keratometrie, microscopie speculară a corneei și operația" }
+          ],
+          "links": [{ "label": "Operația de cataractă", "href": "/chirurgie#cataracta" }, { "label": "Articolul complet", "href": "https://oculusmed.ro/afectiuni/60-cataracta" }]
+        }
+      ],
+      "source": "Rezumat după articolele clinicii, citite la {{checked}}. Textele informează și nu țin loc de consultație."
+    }
+  ],
+  "meta": { "description": "Glaucom, vicii de refracție, retinopatie diabetică și cataractă, pe scurt, după articolele clinicii Oculus Med din Focșani." }
+}

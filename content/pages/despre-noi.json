@@ -1,0 +1,84 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Clinica Oculus Med funcționează din 1995, cu consultații oftalmologice, prescriere de ochelari și optică medicală. Din 2003 face și operații."
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "title": "Cum a început",
+      "text": [
+        "Partea chirurgicală a început în 2003, odată cu înființarea societății Oculus-Med. În acel an, dr. Laurentiu Bodolan a trecut cu totul în sectorul privat. Lucrase din 1991 la compartimentul de oftalmologie al Spitalului Municipal Adjud.",
+        "Clinica are sala ei de operație. Operațiile se fac în ambulatoriu, adică fără internare."
+      ]
+    },
+    {
+      "blockType": "groups",
+      "id": "investigatii",
+      "tone": "pale",
+      "title": "Consultații și investigații",
+      "groups": [
+        {
+          "title": "Generale",
+          "items": ["Consultație oftalmologică standard (completă)", "Examen și fotografiere de fund de ochi", "Prescriere de ochelari și lentile de contact", "Autorefractometrie computerizată"]
+        },
+        {
+          "title": "Pentru glaucom",
+          "items": [
+            "Aplanotonometrie: măsurarea presiunii intraoculare",
+            "Gonioscopie: examinarea unghiului de filtrație",
+            "Perimetrie computerizată: câmpul vizual",
+            "Pahimetrie corneană: grosimea corneei",
+            "Tomografie în coerență optică a nervului optic"
+          ]
+        },
+        {
+          "title": "Pentru cataractă",
+          "items": ["Biometrie prin imersie: calculul dioptriei cristalinului artificial", "Keratometrie computerizată și manuală", "Microscopie speculară corneană: numărul și forma celulelor endoteliale"]
+        },
+        {
+          "title": "Pentru retină",
+          "items": ["Tomografie în coerență optică: secțiuni ale retinei în două sau trei dimensiuni, metodă neinvazivă și neiradiantă"]
+        }
+      ],
+      "actions": [
+        { "label": "Tarifele investigațiilor", "href": "/tarife#consultatii" },
+        { "label": "Operațiile clinicii", "href": "/chirurgie" }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "optica",
+      "title": "Optică medicală",
+      "text": ["Magazinul clinicii vinde ochelari de vedere și de soare. Execuția ochelarilor este verificată de medicii clinicii."],
+      "items": [
+        { "label": "Rame", "text": "din acetat, ruthinium, titan și alte materiale" },
+        { "label": "Lentile", "text": "sferice, asferice, cilindrice, bifocale sau multifocale (progresive)" },
+        { "label": "Tratamente", "text": "antireflex multistrat și împotriva zgârieturilor; lentile colorate, fotocrome sau cu indice de refracție mare, mai subțiri" },
+        { "label": "Lentile de contact", "text": "moi, pentru corectarea vederii, estetice sau protetice, și soluții de întreținere" }
+      ]
+    },
+    { "blockType": "placeholder", "text": "prețurile din magazinul de optică și mărcile de rame. Până atunci, întrebați la [{{contact.phone}}](tel:{{contact.tel}})." },
+    {
+      "blockType": "people",
+      "id": "echipa",
+      "tone": "pale",
+      "title": "Echipa",
+      "items": [
+        { "label": "Dr. Laurentiu Bodolan", "text": "medic primar oftalmolog" },
+        { "label": "Dr. Mihaela Bodolan", "text": "medic specialist oftalmolog" },
+        { "label": "Dr. Mihail Carstea", "text": "medic primar anestezie-terapie intensivă" },
+        { "label": "Mirela Soitu", "text": "asistent" },
+        { "label": "Nicu Vlad", "text": "asistent" },
+        { "label": "Marinela Petrea", "text": "optician" },
+        { "label": "Claudia Mocanu", "text": "optician" }
+      ],
+      "source": "Din [pagina Despre noi a clinicii](https://oculusmed.ro/despre-noi), citită la {{checked}}. Numele sunt scrise ca acolo. Pentru programare la un anumit medic, sunați înainte."
+    }
+  ],
+  "meta": { "description": "Istoria clinicii Oculus Med din Focșani, investigațiile, magazinul de optică medicală și echipa." }
+}

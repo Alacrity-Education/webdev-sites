@@ -1,0 +1,39 @@
+{
+  "id": 6,
+  "slug": "noutati",
+  "title": "Noutăți",
+  "_status": "published",
+  "hero": { "title": "Noutăți", "lead": "Aparatele și cristalinele prezentate de clinică la această rubrică. Anunțurile sunt publicate fără dată." },
+  "layout": [
+    {
+      "blockType": "articles",
+      "jump": false,
+      "items": [
+        {
+          "id": "verion",
+          "title": "VERION, sistem de ghidare",
+          "text": [
+            "În cabinet, sistemul măsoară puterea și diametrul corneei și reține reperele fiecărui ochi. Cu aceste date se alege cristalinul artificial.",
+            "În sala de operație, datele sunt proiectate direct pe ochi, în timp real. Chirurgul vede locul inciziei, poziția cristalinului și orientarea celui toric, folosit la pacienții cu astigmatism."
+          ],
+          "links": [{ "label": "Anunțul clinicii", "href": "https://oculusmed.ro/noutati/116--verion-image-guided-system" }]
+        },
+        {
+          "id": "centurion",
+          "title": "CENTURION, aparat pentru operația de cataractă",
+          "text": ["A înlocuit aparatul anterior din sala de operație. Este folosit la facoemulsificare, operația de cataractă cu ultrasunete. Clinica scrie că reduce timpul operației."],
+          "links": [{ "label": "Operația de cataractă", "href": "/chirurgie#cataracta" }, { "label": "Anunțul clinicii", "href": "https://oculusmed.ro/noutati/115--centurion-vision-system" }]
+        },
+        {
+          "id": "panoptix",
+          "title": "PanOptix, cristalin trifocal",
+          "text": ["Un cristalin artificial al firmei Alcon. Pe lângă distanță și aproape, are un al treilea focar, pentru distanța intermediară, la care se lucrează de obicei la calculator."],
+          "facts": [{ "label": "Tarif", "text": "[6800 lei Clareon PanOptix, 7000 lei Toric PanOptix](/tarife#cataracta), operația cu acest cristalin, de la 1 februarie 2026" }],
+          "links": [{ "label": "Anunțul clinicii", "href": "https://oculusmed.ro/noutati/114-panoptix" }]
+        }
+      ],
+      "source": "Din [rubrica Noutăți a clinicii](https://oculusmed.ro/noutati), citită la {{checked}}."
+    }
+  ],
+  "meta": { "description": "Sistemul VERION, aparatul CENTURION și cristalinul trifocal PanOptix, prezentate de clinica Oculus Med din Focșani." }
+}
