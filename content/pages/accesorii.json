@@ -1,0 +1,81 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "accesorii",
+  "title": "Accesorii",
+  "meta": {
+    "description": "Accesorii pentru ferestre: dispozitivul automat de ventilație GECCO, glafuri interioare și exterioare, plase de insecte."
+  },
+  "hero": {
+    "title": "Accesorii",
+    "lead": "Ventilație automată, glafuri și plase de insecte pentru ferestrele dumneavoastră.",
+    "actions": [
+      {
+        "label": "Găsiți un magazin",
+        "href": "/localizare"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "gecco",
+      "title": "Ventilație automată GECCO",
+      "tone": "pale",
+      "images": [
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        }
+      ],
+      "caption": "Clapeta GECCO, cu roșu, în două poziții.",
+      "text": [
+        "GECCO (GEALAN Climate Control) este disponibil la cerere pentru ferestrele GEALAN. Reglează schimbul dintre aerul de afară și cel din casă.",
+        "În poziția normală clapeta stă deschisă și aerul circulă. La vânt puternic ea închide singură canalul de ventilație și oprește curentul.",
+        "Fereastra ajută astfel la echilibrul umidității și al temperaturii din încăpere și previne formarea mucegaiului."
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "glafuri",
+      "title": "Glafuri interioare și exterioare",
+      "small": true,
+      "images": [
+        {
+          "$ref": "media/14"
+        }
+      ],
+      "text": [
+        "Glafurile protejează zidul și completează fereastra. Cele exterioare îmbunătățesc și aspectul fațadei."
+      ],
+      "list": [
+        "Nuanțe de la imitații de marmură până la lemn",
+        "Suprafață laminată, rezistentă la umezeală și zgârieturi",
+        "Ușor de întreținut"
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "plase",
+      "title": "Plase de insecte",
+      "tone": "pale",
+      "items": [
+        {
+          "label": "Cu rulouri",
+          "value": "Integrate în rulouri sau adăugate ulterior"
+        },
+        {
+          "label": "Fără rulouri",
+          "value": "Cu ramă fixă sau mobilă"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "rulouri exterioare și jaluzele verticale",
+      "text": "Firma le anunță în pliantul său, dar nu publică modele, culori sau dimensiuni. Întrebați [la telefon](/contact) sau în magazin."
+    }
+  ]
+}

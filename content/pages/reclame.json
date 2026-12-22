@@ -1,0 +1,31 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "reclame",
+  "title": "Reclame",
+  "meta": {
+    "description": "Spoturile publicitare Romcco, video și audio."
+  },
+  "hero": {
+    "title": "Reclame",
+    "lead": "Spoturile publicitare Romcco, difuzate în presa audio și video."
+  },
+  "layout": [
+    {
+      "blockType": "spots",
+      "video": {
+        "title": "Spot video",
+        "text": "„Oferă-ți liniștea căminului tău.”",
+        "href": "https://www.youtube.com/watch?v=fT5T4FJiLXU",
+        "image": {
+          "$ref": "media/15"
+        }
+      },
+      "audio": {
+        "title": "Spot audio",
+        "text": "Se redă direct de pe site-ul oficial.",
+        "src": "https://romalumil.ro/sites/default/files/Spot%20Romcco.mp3"
+      }
+    }
+  ]
+}
