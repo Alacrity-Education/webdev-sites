@@ -7,6 +7,8 @@ import noutatiJson from '../../content/noutati.json'
 export type Cerc = {
   slug: string
   nume: string
+  /** The name in the official enrolment offer, which the form asks for word for word. */
+  oferta: string
   domeniu: string
   loc: string
   profesor: string

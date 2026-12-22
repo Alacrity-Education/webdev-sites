@@ -111,6 +111,13 @@ export default async function PaginaCerc({ params }: Args) {
             <dd>{c.profesor}</dd>
           </div>
           <div>
+            <dt>Denumirea din ofertă</dt>
+            <dd>
+              {c.oferta}
+              <p className="mic">Scrie-o la fel pe cererea de înscriere.</p>
+            </dd>
+          </div>
+          <div>
             <dt>Pentru cine</dt>
             <dd>
               {c.varsta ? (
@@ -126,6 +133,7 @@ export default async function PaginaCerc({ params }: Args) {
               {loc.titlu}
               <br />
               {loc.adresa ?? <Lipsa>adresa clubului</Lipsa>}
+              {loc.nota && <p className="mic">{loc.nota}</p>}
             </dd>
           </div>
           <div>
@@ -143,7 +151,7 @@ export default async function PaginaCerc({ params }: Args) {
       </div>
 
       <Vecini
-        titlu="Același cerc, în altă parte"
+        titlu="Cercuri asemănătoare, în alte localități"
         lista={cercuri.filter((x) => x.desen === c.desen && x.loc !== c.loc)}
         cuLoc
       />

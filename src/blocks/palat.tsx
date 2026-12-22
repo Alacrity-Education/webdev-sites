@@ -201,7 +201,10 @@ export const Harta: React.FC<{ titlu: string; text?: string }> = (p) => {
                   </span>
                   <span>
                     <strong>{l.nume}</strong>
-                    <span>{l.adresa ? l.adresa.replace(/, [^,]+$/, '') : l.titlu}</span>
+                    <span>
+                      {l.adresa ? l.adresa.replace(/, [^,]+$/, '') : l.titlu}
+                      {l.nota && ' (de confirmat)'}
+                    </span>
                   </span>
                 </Link>
               </li>

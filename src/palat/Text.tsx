@@ -5,10 +5,11 @@ import React from 'react'
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, ...rest }) =>
   href.startsWith('/') ? <Link href={href} {...rest} /> : <a href={href} {...rest} />
 
-/** Romanian line breaking: no line starts with a dash, and "site-ul", "1 iulie" stay whole. */
+/** Romanian line breaking: no line starts with a dash, and "site-ul", "1 iulie", "2026–2027" stay whole. */
 export const tipo = (s: string) =>
   s
     .replace(/ – /g, '\u00a0– ')
+    .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
     .replace(/(\p{L})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(ian|feb|mar|apr|mai|iun|iul|aug|sep|oct|noi|dec)\p{L}*)/gu, '$1\u00a0')
 
@@ -32,6 +33,6 @@ export const T: React.FC<{ children: string }> = ({ children }) => (
 /** A gap only the institution can fill. Always visible as such. */
 export const Lipsa: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <span className="lipsa">
-    <strong>De completat:</strong> {children}
+    <strong>De completat:</strong> {typeof children === 'string' ? tipo(children) : children}
   </span>
 )

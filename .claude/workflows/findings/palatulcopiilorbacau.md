@@ -13,7 +13,7 @@
 
 | To change | Edit |
 | --- | --- |
-| A circle: teacher, age, description, drawing | `content/cercuri.json` |
+| A circle: teacher, age, description, drawing | `content/cercuri.json` (`nume` is the display name, `oferta` the name in the official offer) |
 | Addresses, coordinates, building text | `content/locuri.json` |
 | Areas and their colours | `content/domenii.json` |
 | News | `content/noutati.json` (newest first; `/noutati/<slug>` is generated) |
@@ -62,12 +62,24 @@
 - Fonts: League Spartan and Andika, from Google Fonts through `next/font`.
 - The Google Maps links are searches built from the addresses. They were not opened.
 
+## Added by the check
+
+What a crawl and an overflow test do not find; each was found by reading the pages against the saved sources.
+
+- **Tidied names against an instruction to copy names.** The site told parents to write the circle's exact name on the form, but 13 display names were rewritten ("Pictură și desen" for "Pictură / Desen"). Now each circle page has a "Denumirea din ofertă" row from `oferta`. When a source says a name must be copied exactly, keep the original string as its own field.
+- **A placeholder the source could fill.** The contact page gives the Facebook page only by name, but the project pages link to its posts, so the address was in the saved HTML. Search all downloaded pages for `facebook.com/`, `instagram.com/` and `maps` before reporting a contact detail as missing.
+- **An unsupported detail.** "În centrul orașului" had no source and was removed. For each adjective or place detail in the copy, search the saved sources for it.
+- **A caveat shown on one page only.** The unconfirmed Moinești address had its note on Contact and Despre, not on the home list or circle pages. `nota` in `content/locuri.json` is now used in all four places.
+- **"Same circle" was matched by drawing**, so Pictură and Pictură de șevalet were called the same. The heading now says "Cercuri asemănătoare".
+- Year and hour ranges broke after the dash on phones ("2026–" / "2027"). `tipo()` now keeps them together, also inside `Lipsa`.
+- The eTwinning School 2024-2025 title is stated only in the header image of the official site, not in any text. Look at the header image, not only the HTML.
+- Useful order: crawl the live sitemap, screenshot, then compare `content/*.json` with the sources. The third step found nearly everything.
+
 ## Open placeholders
 
 - Timetable for 2026-2027 (the last one published is for 2021-2022).
 - Addresses of the clubs in Onești and Târgu Ocna; confirmation of the one in Moinești, found only in an older text.
 - Friday hours of the secretariat: the official page gives two different closing times.
-- Address of the Facebook page.
 - Photographs of the buildings and rooms, without recognisable children.
 - Age limits for most circles.
 - Descriptions for 13 circles: Dans modern, Educație rutieră, Handbal 1, Judo, Muzică folk, Pictură de șevalet and Teatru (Bacău); Atelierul fanteziei and Sculptură (Buhuși); Muzică și dansuri populare and Protecția mediului (Moinești); Muzică vocal-instrumentală (Onești); Pictură (Târgu Ocna).
