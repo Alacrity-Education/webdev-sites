@@ -64,6 +64,8 @@ export type Site = {
   phoneHref: string
   email: string
   cui: string
+  /** A document of the chamber whose letterhead prints it; the contact page does not. */
+  cuiSource: string
   map: string
 }
 export type Nav = { items: MenuItem[] }

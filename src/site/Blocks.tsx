@@ -82,7 +82,12 @@ async function Contact() {
       </div>
       <div>
         <dt>CUI</dt>
-        <dd>{s.cui}</dd>
+        <dd>
+          {s.cui}
+          <p className="note">
+            Din antetul <A href={s.cuiSource}>anunțului Camerei pentru examenele din 2015</A>.
+          </p>
+        </dd>
       </div>
       <div>
         <dt>Program</dt>
