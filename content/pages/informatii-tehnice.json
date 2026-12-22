@@ -1,0 +1,124 @@
+{
+  "id": 7,
+  "_status": "published",
+  "slug": "informatii-tehnice",
+  "title": "Informații tehnice",
+  "meta": {
+    "description": "Montajul țiglelor din beton IMCOP: înclinare, șipci, fixare, hidroizolație, cantități și condițiile garanției de 30 de ani."
+  },
+  "hero": {
+    "title": "Informații tehnice",
+    "lead": "Indicații de montaj pentru Clasic și Avantaj, cantități și condițiile garanției."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Indicații de montaj",
+      "id": "montaj",
+      "items": [
+        {
+          "label": "Înclinare maximă",
+          "value": "90°, cu condiția respectării prescripțiilor de fixare"
+        },
+        {
+          "label": "Înclinare minimă",
+          "value": "22° pentru garanție. Vezi [cele două valori publicate](/informatii-tehnice#inclinare)"
+        },
+        {
+          "label": "Distanța dintre căpriori",
+          "value": "maximum 800 mm"
+        },
+        {
+          "label": "Distanța dintre șipci",
+          "value": "maximum 343 mm"
+        },
+        {
+          "label": "Dimensiunea șipcilor",
+          "value": "30 × 50 mm"
+        },
+        {
+          "label": "Necesarul de șipci",
+          "value": "2,9–3,1 ml/mp, în funcție de suprapunere"
+        },
+        {
+          "label": "Hidroizolație",
+          "value": "Este necesară montarea sub țiglă a unui strat de hidroizolație"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Înclinarea minimă: 22° sau 15°",
+      "id": "inclinare",
+      "tone": "pale",
+      "text": [
+        "Certificatul de garanție spune că țiglele nu trebuie montate pe șarpante cu panta mai mică de 22°, iar pliantul din septembrie 2017 dă aceeași valoare. Pagina „Informații tehnice” de pe imcop.ro indică 15°.",
+        "Pentru un acoperiș sub 22° cereți răspunsul IMCOP în scris înainte de proiectare: [0264 414 041](tel:+40264414041)."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Prescripții minime de fixare",
+      "id": "fixare",
+      "list": [
+        "**Până la 45°:** toate țiglele și lateralele aflate pe perimetru se fixează cu cuie.",
+        "**Peste 45°:** toate țiglele și lateralele se fixează cu cuie.",
+        "Coamele se montează cu cleme.",
+        "Găurile de fixare se pregătesc anterior montajului, prin găurire cu burghiul."
+      ]
+    },
+    {
+      "blockType": "estimate",
+      "title": "Ce cantități îmi trebuie?",
+      "id": "cantitati",
+      "note": "Calcul cu necesarul publicat de IMCOP: 9,8–10,6 țigle/mp la o suprapunere de 75, respectiv 100 mm, 3 laterale la metrul de pazie, 3 coame la metru, 2,9–3,1 m de șipci/mp. Suprafața se măsoară pe pantă. Nu cuprinde pierderile la tăiere, aerisirile, coamele de capăt și ramificațiile. Confirmați lista cu partenerul sau cu IMCOP înainte de comandă.",
+      "tone": "pale"
+    },
+    {
+      "blockType": "prose",
+      "title": "Garanția de 30 de ani",
+      "id": "garantie",
+      "text": [
+        "Țiglele din beton produse de IMCOP sunt garantate 30 de ani de la data livrării, în condițiile SR EN 490 și SR EN 491, a Declarației de performanță și a Certificatului de garanție eliberate la livrarea produselor. Certificatul acoperă rezistența la îngheț-dezgheț, impermeabilitatea și rezistența mecanică a țiglelor și a accesoriilor din beton.",
+        "**Condițiile din certificat:**"
+      ],
+      "list": [
+        "structura șarpantei și învelitoarea sunt realizate în conformitate cu normativele în vigoare;",
+        "dimensiunile căpriorilor și forma șarpantei sunt stabilite prin proiect tehnic, de un proiectant autorizat;",
+        "șipcile și contrașipcile sunt montate în același plan, cu abateri de cel mult 5 mm;",
+        "panta șarpantei nu este mai mică de 22°;",
+        "țiglele se suprapun pe cel puțin 7,5 cm."
+      ],
+      "after": [
+        "**Ce nu acoperă:** defecțiunile cauzate de impacturi mecanice. Sub influența condițiilor atmosferice se pot produce schimbări de culoare și aspect.",
+        "**Reclamații:** în scris, la IMCOP, B-dul Nicolae Titulescu 16/12, 400420 Cluj-Napoca, cu declarația de performanță sau certificatul de garanție, documentele de livrare (factură, chitanță) și datele reclamantului și ale imobilului. Remedierea se face în 15 zile calendaristice de la data la care cumpărătorul a anunțat neconformitatea."
+      ],
+      "actions": [
+        {
+          "label": "Certificatul complet (PDF)",
+          "href": "https://www.imcop.ro/photos/fixed_elements/catalogCertificatdegarantieonline.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Fabricație și marcaj",
+      "id": "marcaj",
+      "tone": "pale",
+      "image": {
+        "$ref": "media/4"
+      },
+      "cover": true,
+      "text": [
+        "Mod de realizare: compactare și extrudare de mare presiune. Produs în conformitate cu SR EN 490.",
+        "Originalul IMCOP este marcat pe spatele țiglei."
+      ],
+      "actions": [
+        {
+          "label": "Documente",
+          "href": "/documente"
+        }
+      ]
+    }
+  ]
+}
