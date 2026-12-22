@@ -36,6 +36,8 @@ New pages, from notices and forms: `/cotizatie`, `/grad-principal`, `/recunoaste
 - Reattestation documents: the list of the 2023 methodology is used, not the one of 2013.
 - Licence 2027: one heading of the notice names 2026. The text and the rest of the notice are for 2027.
 
+- Volunteers: the list for the 2027 licence is short; the notice of 13.09.2024 adds where volunteering is allowed and that the contract is registered at the office. Both are on `/aviz-anual#voluntar`.
+
 ## Open placeholders
 
 - Schedule between Christmas and Epiphany.
