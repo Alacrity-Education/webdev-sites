@@ -42,8 +42,8 @@ export default async function InterventionPage({ params }: Args) {
   ].filter((r): r is [string, string] => Boolean(r[1]))
   const guide = item.guide ? [{ label: 'Ghidul solicitantului', href: item.guide }] : []
   const official = [
-    { label: 'Pagina oficială a intervenției', href: item.source },
-    ...(item.guides ? [{ label: 'Pagina oficială cu ghiduri și anexe', href: item.guides }] : []),
+    ...(item.guides ? [{ label: 'Ghidurile, pe site-ul oficial', href: item.guides }] : []),
+    { label: 'Anexele, pe site-ul oficial', href: item.source },
   ]
   return (
     <InnerPage path={`/interventii/${slug}`} title={item.title} lead={item.lead}>

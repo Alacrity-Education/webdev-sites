@@ -13,10 +13,13 @@ Language: Romanian only, like the original. Active in 2024–2026: notices up to
 | LEADER 2023-2027: Finanțare FSE+ (informații generale, VSS 7) | "Finanțare prin FSE+": `/fse` and `/interventii/vss-7` |
 | LEADER 2023-2027: activități, noutăți, planuri de informare, documente, proceduri, achiziții | "Activitate și documente" |
 | SDL 2014-2020: SDL, măsuri, finanțare, evaluare, achiziții, galerie | Same group, four pages. Measure sheets, guides and annexes link to the official pages |
-| Arhivă site: finanțare, măsuri, rapoarte, planuri, microregiune, noutăți | `/arhiva`, one section per item, linking to the official pages |
+| Arhivă site: finanțare, măsuri, rapoarte, planuri, microregiune, noutăți, comunicate (also "Blog") | `/arhiva`, one section per item, linking to the official pages |
 | Contactați-ne: contact, linkuri utile | Same group |
 
 The highlighted button is "Sesiuni active".
+
+Not separate entries here: Istoric, Solicită consultanță, Rapoarte de contestații (arhivă), Galerie foto (arhivă), Anexe 01/2A. Proiecte finalizate is a placeholder on `/proiecte`.
+The intervention pages link to the official "Ghid" and "Anexe" pages, not to the VSS title pages.
 
 ## Placeholders still open
 
@@ -25,7 +28,7 @@ The highlighted button is "Sesiuni active".
 - Schedule of the animation meetings for the next quarter.
 - List and photos of finished 2023–2027 projects.
 - Recent photos of meetings, projects and the office.
-- Town hall website addresses for Cristești, Liteni and Răchiți.
+- Town hall website addresses for Bălușeni, Cristești, Liteni and Răchiți. The known address for Bălușeni did not open on 22 December 2026.
 - The next calls for VSS 2, VSS 5 and VSS 6 are in the calendar, without a notice yet.
 
 ## Official documents that differ, and what is shown
