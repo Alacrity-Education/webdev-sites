@@ -173,6 +173,8 @@ photo).
 - Buila Trail Race: sources differ on date and edition.
 - The UNESCO geopark candidacy was withdrawn in July 2024, and co-administration of the park ended in 2016. Older pages
   still describe both as current.
+- Ranger Junior participants: discover-oltenia.ro/proiecte/ shows "7000+" in its figures and "peste 5000" in an older text on the same
+  page; kogayon.ro also says 5000. The site uses 7000 and names the page and the month it was read.
 - Vârful Stogu is published as 981 m, which looks low for the ridge. Shown as published.
 
 ## Image sources
