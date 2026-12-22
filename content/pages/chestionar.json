@@ -1,0 +1,38 @@
+{
+  "id": 4,
+  "slug": "chestionar",
+  "title": "Chestionar",
+  "_status": "published",
+  "hero": {
+    "title": "Chestionar de evaluare a satisfacției pacienților",
+    "lead": "Nouă întrebări cu răspunsuri la alegere. Se completează pe site-ul oficial al laboratorului.",
+    "actions": [
+      {
+        "label": "Completați chestionarul",
+        "href": "https://medicalsanbios.ro/?pg=chestionar"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "title": "Ce întreabă",
+      "items": [
+        "de câte ori ați folosit serviciile laboratorului",
+        "dacă ați venit din proprie inițiativă sau la recomandarea cuiva",
+        "ce informații v-a dat personalul",
+        "prin ce v-a mulțumit personalul medical",
+        "prin ce v-a nemulțumit personalul medical",
+        "cum v-a părut laboratorul",
+        "dacă v-au ajutat rezultatele",
+        "dacă s-au făcut toate analizele recomandate",
+        "dacă ați reveni la acest laborator"
+      ],
+      "source": "Întrebările sunt rezumate de pe [pagina oficială](https://medicalsanbios.ro/?pg=chestionar), citită la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Chestionar",
+    "description": "Chestionarul de evaluare a satisfacției pacienților laboratorului Medical San Bios Buzău: ce întreabă și unde se completează."
+  }
+}

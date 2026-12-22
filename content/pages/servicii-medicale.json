@@ -1,0 +1,66 @@
+{
+  "id": 2,
+  "slug": "servicii-medicale",
+  "title": "Servicii medicale",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii medicale",
+    "lead": "Laboratorul publică aici Anexa 17: analizele din pachetul de bază și tarifele decontate de casa de asigurări de sănătate.",
+    "actions": [
+      {
+        "label": "Deschideți Anexa 17 (PDF, 7,7 MB)",
+        "href": "https://medicalsanbios.ro/docs/Servicii_medicale_2024.pdf"
+      },
+      {
+        "label": "Lista analizelor din laborator",
+        "href": "/analize"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Ce găsiți în document",
+      "items": [
+        {
+          "label": "Titlu",
+          "text": "„Condițiile acordării pachetului de bază de servicii medicale în ambulatoriul de specialitate pentru specialitățile paraclinice”"
+        },
+        {
+          "label": "Conținut",
+          "text": "108 investigații, cu cod și tarif decontat, în lei"
+        },
+        {
+          "label": "Grupe",
+          "text": "hematologie; biochimie serică și urinară; imunologie și imunochimie; microbiologie; examinări histopatologice, citologice și imunohistochimice"
+        },
+        {
+          "label": "Note",
+          "text": "cine poate recomanda fiecare investigație și când se decontează"
+        },
+        {
+          "label": "Format",
+          "text": "6 pagini scanate în aprilie 2024"
+        }
+      ],
+      "source": "Sursa: [documentul de pe site-ul oficial](https://medicalsanbios.ro/docs/Servicii_medicale_2024.pdf), citit la {{checked}}."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Înainte de a veni",
+      "text": [
+        "Tarifele din anexă sunt cele decontate de casa de asigurări, nu prețurile laboratorului. Anexa cuprinde și investigații care nu apar în [lista laboratorului](/analize).",
+        "Documentul este din 2024, iar tarifele se pot schimba. Pentru situația de azi, sunați la [{{contact.phone}}](tel:{{contact.tel}})."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "ce analize face laboratorul prin casa de asigurări și cu ce acte veniți. Site-ul oficial nu spune."
+    }
+  ],
+  "meta": {
+    "title": "Servicii medicale",
+    "description": "Anexa 17, publicată de laboratorul Medical San Bios Buzău: investigațiile din pachetul de bază și tarifele decontate de casa de asigurări de sănătate."
+  }
+}
