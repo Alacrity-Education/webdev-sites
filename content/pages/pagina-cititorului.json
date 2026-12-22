@@ -1,0 +1,128 @@
+{
+  "id": 12,
+  "slug": "pagina-cititorului",
+  "title": "Pagina cititorului",
+  "_status": "published",
+  "meta": {
+    "description": "Sugestii, opinii și propuneri de cărți pentru Biblioteca Județeană „I.A. Bassarabescu” Giurgiu."
+  },
+  "layout": [
+    {
+      "blockType": "pageHead",
+      "title": "Pagina cititorului",
+      "lead": "Spuneți bibliotecii ce merge bine, ce lipsește și ce cărți ați vrea să găsiți la raft.",
+      "toc": [
+        {
+          "label": "Sugestii și opinii",
+          "href": "#sugestii"
+        },
+        {
+          "label": "Propunere de achiziție",
+          "href": "#achizitii"
+        },
+        {
+          "label": "Chestionare",
+          "href": "#chestionare"
+        }
+      ]
+    },
+    {
+      "blockType": "demoForm",
+      "id": "sugestii",
+      "title": "Sugestii și opinii ale cititorilor",
+      "intro": "Sugestiile despre serviciile bibliotecii sunt binevenite.",
+      "fields": [
+        {
+          "label": "Nume",
+          "required": true
+        },
+        {
+          "label": "E-mail",
+          "type": "email",
+          "required": true
+        },
+        {
+          "label": "Subiect"
+        },
+        {
+          "label": "Mesaj",
+          "long": true
+        }
+      ],
+      "official": {
+        "label": "Formularul oficial de sugestii",
+        "href": "https://www.bjgiurgiu.ro/sugestii-si-opinii-ale-cititorilor/"
+      }
+    },
+    {
+      "blockType": "demoForm",
+      "id": "achizitii",
+      "title": "Propunere de achiziție",
+      "intro": "Propuneți un titlu pe care biblioteca să îl cumpere.",
+      "fields": [
+        {
+          "label": "Nume",
+          "required": true
+        },
+        {
+          "label": "E-mail",
+          "type": "email",
+          "required": true
+        },
+        {
+          "label": "Titlul cărții"
+        },
+        {
+          "label": "Autor sau editor"
+        },
+        {
+          "label": "ISBN"
+        },
+        {
+          "label": "Editura"
+        },
+        {
+          "label": "Localitatea"
+        },
+        {
+          "label": "Anul apariției"
+        },
+        {
+          "label": "Forma (hârtie sau alt suport)"
+        },
+        {
+          "label": "Alte mențiuni",
+          "long": true
+        }
+      ],
+      "official": {
+        "label": "Formularul oficial de achiziție",
+        "href": "https://www.bjgiurgiu.ro/formular-pentru-propunere-de-achizitie-de-citre-cititori/"
+      }
+    },
+    {
+      "blockType": "linkGroups",
+      "id": "chestionare",
+      "title": "Chestionare",
+      "groups": [
+        {
+          "title": "Răspundeți pe site-ul oficial",
+          "links": [
+            {
+              "label": "Chestionar de evaluare a serviciilor",
+              "href": "https://www.bjgiurgiu.ro/chestionar/"
+            },
+            {
+              "label": "Chestionar privind lectura",
+              "href": "https://www.bjgiurgiu.ro/chestionar-lectura/"
+            },
+            {
+              "label": "Chestionar privind căsuțele de autor",
+              "href": "https://www.bjgiurgiu.ro/chestionar-privind-casutele-de-autor-pentru-cititor/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
