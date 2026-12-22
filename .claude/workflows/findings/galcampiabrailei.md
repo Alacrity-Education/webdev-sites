@@ -56,6 +56,10 @@ Finanțări comes first because visitors look for calls; the other groups keep t
 
 ## For the next site
 
+- A table with four or more columns hides its last figures on a phone, even with a shadow at the edge. `.table--stack`
+  shows each row as a label and value list; the ARIA roles keep it a table for screen readers.
+- Say on the home page which calls have no published result, or the results table looks complete when it is not.
+- A menu item can lead to pages that its parent page does not link: the six changes to the 2018 calendar are linked one by one.
 - A grid column that holds a linked photo needs `minmax(0, 1fr)`: if the photo does not load, its alt text and size push the page wide.
 - Seven menu items and a button need about 1200 px. Below that this site uses the phone list (breakpoint changed in `site-menu.css`).
 - Do not name applicants whose projects were rejected; give the numbers and link the report.

@@ -79,6 +79,7 @@ p, li, dd { text-wrap: pretty; }
 
 /* Home sections */
 .section { padding-block: clamp(3rem, 2rem + 4vw, 5rem); }
+.section:not(.section--tint) + .section:not(.section--tint) { padding-top: 0; }
 .section--tint { background: var(--tint); }
 .section__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 2rem; margin-bottom: 0.75rem; }
 .section .lead { margin-bottom: 1.5rem; }
@@ -139,6 +140,7 @@ p, li, dd { text-wrap: pretty; }
 .part > p, .part > .bullets { max-width: 44rem; }
 .part > * + p, .part > * + ul, .part > * + ol, .part > * + dl { margin-top: 1rem; }
 .part > h2 + * { margin-top: 0; }
+.part > p + .table { margin-top: 1rem; }
 .part > .table + p { margin-top: 0.75rem; }
 
 .bullets li { position: relative; padding-left: 1.4rem; }
@@ -175,6 +177,19 @@ thead th { border-bottom: 2px solid var(--brand); color: var(--brand); line-heig
 tbody th { font-weight: 400; min-width: 9rem; }
 tfoot td { font-weight: 700; border-bottom: 0; }
 @media (max-width: 600px) { table { font-size: 0.9375rem; } th, td { padding-right: 0.7rem; } tbody th { min-width: 7.5rem; } }
+@media (max-width: 350px) { table { font-size: 0.875rem; } th, td { padding-right: 0.5rem; } tbody th { min-width: 0; } }
+/* On phones each row becomes a small list, so that no figure is hidden beyond the edge. The roles in the markup keep it a table for screen readers. */
+@media (max-width: 600px) {
+  .table--stack { overflow: visible; background: none; }
+  .table--stack :is(table, tbody, tr, th) { display: block; }
+  .table--stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .table--stack table { position: relative; border-top: 2px solid var(--brand); font-size: 1rem; }
+  .table--stack tbody tr { padding-block: 0.8rem; border-bottom: 1px solid var(--line); }
+  .table--stack tbody :is(th, td) { padding: 0; border: 0; }
+  .table--stack tbody th { margin-bottom: 0.35rem; font-weight: 600; }
+  .table--stack td { display: flex; justify-content: space-between; gap: 1rem; padding-block: 0.1rem !important; text-align: right; }
+  .table--stack td::before { content: attr(data-label); color: var(--soft); }
+}
 .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 
 .docs li { padding-block: 0.3rem; }

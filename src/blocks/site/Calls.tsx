@@ -160,32 +160,32 @@ export const Calendar: React.FC = async () => {
   return (
     <Part heading="Calendar 2027, intervenții FEADR" id="calendar-2027">
       <CalendarSource />
-      <div className="table" role="region" aria-label="Calendar 2027" tabIndex={0}>
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Intervenția</th>
-              <th scope="col">Lansare</th>
-              <th scope="col" className="num">
+      <div className="table table--stack">
+        <table role="table">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th role="columnheader" scope="col">Intervenția</th>
+              <th role="columnheader" scope="col">Lansare</th>
+              <th role="columnheader" scope="col" className="num">
                 În sesiune
               </th>
-              <th scope="col" className="num">
+              <th role="columnheader" scope="col" className="num">
                 Total intervenție
               </th>
             </tr>
           </thead>
-          <tbody>
+          <tbody role="rowgroup">
             {sessions.map((s) => {
               const i = nameOf(items, s.intervention)
               return (
-                <tr key={s.intervention}>
-                  <th scope="row">
+                <tr key={s.intervention} role="row">
+                  <th role="rowheader" scope="row">
                     <A href={`/interventii/${i.slug}`}>{tie(i.name)}</A>{' '}
                     <span className="small">{i.code}</span>
                   </th>
-                  <td>{s.quarter}</td>
-                  <td className="num">{s.session ? euro(s.session) : 'fără sesiune'}</td>
-                  <td className="num">{s.total ? euro(s.total) : 'închisă'}</td>
+                  <td role="cell" data-label="Lansare">{s.quarter}</td>
+                  <td role="cell" data-label="În sesiune" className="num">{s.session ? euro(s.session) : 'fără sesiune'}</td>
+                  <td role="cell" data-label="Total intervenție" className="num">{s.total ? euro(s.total) : 'închisă'}</td>
                 </tr>
               )
             })}
@@ -201,33 +201,33 @@ export const ResultsTable: React.FC = async () => {
   const calls = (await getCalls()).filter((c) => c.selected !== undefined)
   const items = await getInterventions()
   return (
-    <div className="table" role="region" aria-label="Rezultatele apelurilor" tabIndex={0}>
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Intervenția</th>
-            <th scope="col">Termen de depunere</th>
-            <th scope="col" className="num">
+    <div className="table table--stack">
+      <table role="table" aria-label="Rezultatele apelurilor">
+        <thead role="rowgroup">
+          <tr role="row">
+            <th role="columnheader" scope="col">Intervenția</th>
+            <th role="columnheader" scope="col">Termen de depunere</th>
+            <th role="columnheader" scope="col" className="num">
               Depuse
             </th>
-            <th scope="col" className="num">
+            <th role="columnheader" scope="col" className="num">
               Selectate
             </th>
-            <th scope="col" className="num">
+            <th role="columnheader" scope="col" className="num">
               Valoare
             </th>
           </tr>
         </thead>
-        <tbody>
+        <tbody role="rowgroup">
           {calls.map((c) => (
-            <tr key={c.id}>
-              <th scope="row">
+            <tr key={c.id} role="row">
+              <th role="rowheader" scope="row">
                 <A href={`/apeluri#${callId(c)}`}>{tie(nameOf(items, c.intervention).name)}</A>
               </th>
-              <td>{tie(formatDate(c.to))}</td>
-              <td className="num">{c.submitted}</td>
-              <td className="num">{c.selected}</td>
-              <td className="num">{euro(c.value!)}</td>
+              <td role="cell" data-label="Termen de depunere">{tie(formatDate(c.to))}</td>
+              <td role="cell" data-label="Proiecte depuse" className="num">{c.submitted}</td>
+              <td role="cell" data-label="Proiecte selectate" className="num">{c.selected}</td>
+              <td role="cell" data-label="Valoare" className="num">{euro(c.value!)}</td>
             </tr>
           ))}
         </tbody>
