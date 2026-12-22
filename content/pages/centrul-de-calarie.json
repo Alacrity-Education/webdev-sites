@@ -1,0 +1,85 @@
+{
+  "id": 2,
+  "slug": "centrul-de-calarie",
+  "title": "Centrul de călărie",
+  "_status": "published",
+  "meta": {
+    "title": "Centrul de călărie",
+    "description": "Prețuri pentru plimbări călare, plimbări pe ponei, lecții individuale în manej și abonament la Centrul de Echitație Poiana Brașov.",
+    "image": {
+      "$ref": "media/13"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Centrul de călărie",
+      "lead": "Plimbări, lecții în manej, ponei pentru copii, trăsură și sanie."
+    },
+    {
+      "blockType": "priceList",
+      "id": "preturi",
+      "heading": "Prețuri",
+      "image": {
+        "$ref": "media/15"
+      },
+      "lead": "Pentru programare, sunați la [0728 026 952](tel:+40728026952) sau [0728 026 954](tel:+40728026954)."
+    },
+    {
+      "blockType": "rows",
+      "tint": true,
+      "heading": "Cum decurg plimbările și lecțiile",
+      "items": [
+        {
+          "title": "Plimbări călare",
+          "body": [
+            "Traseul trece în jurul complexului. Fiecare cal este însoțit de un ghid, care merge alături pe tot parcursul drumului."
+          ]
+        },
+        {
+          "title": "Lecții în manej",
+          "body": [
+            "Instructorii lucrează atât cu începători, cât și cu călăreți care au experiență. Lecțiile se desfășoară sub supravegherea permanentă a personalului."
+          ]
+        },
+        {
+          "title": "Echipament",
+          "body": [
+            "Echipamentul de protecție este obligatoriu și inclus în preț."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "ponei",
+      "heading": "Ponei pentru copiii de 3–7 ani",
+      "image": {
+        "$ref": "media/18"
+      },
+      "body": [
+        "Cei mai mici călăreți se plimbă pe ponei, pe un traseu pitoresc. Părinții îi pot însoți pas cu pas.",
+        "**65 lei** pentru 15 minute, **130 lei** pentru 30 de minute (preț publicat, consultat la 22 decembrie 2026)."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "trasura",
+      "flip": true,
+      "heading": "Trăsură și sanie",
+      "image": {
+        "$ref": "media/10"
+      },
+      "body": [
+        "Centrul organizează plimbări cu trăsura sau cu sania trasă de cai, în funcție de sezon, vreme și disponibilitate.",
+        "Întrebați înainte de drum dacă se merge în ziua respectivă: [0728 026 952](tel:+40728026952)."
+      ],
+      "missing": "prețul, durata și numărul de locuri pentru trăsură și sanie. Site-ul oficial nu le publică."
+    },
+    {
+      "blockType": "contact",
+      "tint": true,
+      "heading": "Program și telefoane"
+    }
+  ]
+}

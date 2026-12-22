@@ -1,0 +1,76 @@
+{
+  "id": 6,
+  "slug": "rezervari",
+  "title": "Rezervări",
+  "_status": "published",
+  "meta": {
+    "title": "Rezervări",
+    "description": "Cum rezervați prin telefon o plimbare călare, o lecție sau o cabană la Centrul de Echitație Poiana Brașov.",
+    "image": {
+      "$ref": "media/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "pageHero",
+      "title": "Rezervări",
+      "lead": "Cel mai simplu este prin telefon, luni–duminică, în timpul programului."
+    },
+    {
+      "blockType": "contact",
+      "heading": "La ce număr sunați"
+    },
+    {
+      "blockType": "rows",
+      "tint": true,
+      "heading": "Ce să aveți pregătit",
+      "items": [
+        {
+          "title": "Pentru o cabană",
+          "body": [
+            [
+              "Numele, telefonul și adresa de e-mail",
+              "Data sosirii și data plecării",
+              "Câte persoane sunteți și ce cabană preferați",
+              "Dacă veniți cu un animal de companie"
+            ],
+            "O rezervare este valabilă numai după ce primiți confirmarea."
+          ]
+        },
+        {
+          "title": "Pentru călărie",
+          "body": [
+            [
+              "Vârsta călăreților și dacă au mai călărit",
+              "Plimbare, lecție în manej, trăsură sau sanie",
+              "Ziua și ora dorite"
+            ]
+          ]
+        }
+      ],
+      "links": [
+        {
+          "label": "Formularul de pe site-ul oficial",
+          "href": "https://www.centrudeechitatie.ro/centrudeechitatie.ro/index.php?option=com_formmaker&view=formmaker&id=6&Itemid=111"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "heading": "Înainte să rezervați",
+      "body": [
+        "Prețurile pentru călărie sunt publicate. Tarifele de cazare se află numai la telefon."
+      ],
+      "links": [
+        {
+          "label": "Prețuri echitație",
+          "href": "/centrul-de-calarie"
+        },
+        {
+          "label": "Condiții de cazare",
+          "href": "/pensiune#conditii"
+        }
+      ]
+    }
+  ]
+}
