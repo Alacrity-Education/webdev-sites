@@ -1,0 +1,93 @@
+/** From the team pages of the official site. The photo is a path in its uploads folder; '' when none is published. */
+export type Person = [name: string, role: string, photo: string]
+
+export const conducerea: Person[] = [
+  ['Dan Tudor', 'Manager', '2023/05/Dan_TUDOR.jpg'],
+  ['Dan Marius Zarafescu', 'Director general adjunct', ''],
+  ['Cătălin Ilina', 'Director tehnic', '2023/04/catalin-ilina.jpeg'],
+  ['Mihaela Nină', 'Contabil șef', ''],
+  ['Araxy Negoșanu', 'Șef serviciu Resurse umane – Salarizare', '2023/05/araxy_negosanu1.jpg'],
+  ['Florea Crăciunescu', 'Șef serviciu Tehnic – Producție – Patrimoniu – Deservire scenă', ''],
+  ['Marian Jinga', 'Șef serviciu Relații publice – Marketing', '/images/portret-marian-jinga-mic-e1684178352671.webp'],
+]
+export const drama: Person[] = [
+  ['Dan Andrei', 'Actor', '2023/04/danandreiX.png'],
+  ['Daniela Butușină', 'Actriță', '2023/04/daniela-butusinaX.jpg'],
+  ['Paula Chirilă', 'Actriță', '2023/04/paula-chirila-600x640.jpg'],
+  ['Teodora Colț', 'Actriță', '2026/04/teo_colt.jpg'],
+  ['Cristina Ciucu', 'Scenograf', '2023/04/cristina-ciucu-600x640.jpg'],
+  ['Bogdan Cioabă', 'Regizor', '2023/01/bogdan-cioaba-1.jpg'],
+  ['Lia Deaconu', '', '2023/04/lia-diaconu.jpg'],
+  ['Alina Diaconu', 'Actriță', '2023/04/alina-diaconu.jpeg'],
+  ['Florin Dobre', 'Actor', '2023/04/florin-dobre-600x640.jpg'],
+  ['Petrișor Diamantu', 'Actor', '2023/04/petrisor_diamantu.jpeg'],
+  ['Mirela Dinu', 'Actriță', '2023/04/mireladinuX.jpg'],
+  ['Luana Lute', 'Actriță', '2023/04/luana-lute-600x640.jpg'],
+  ['Ada Dumitru', 'Actriță', '2023/04/adadumitrux.jpg'],
+  ['Adrian Duță', 'Actor', '2023/04/duta.jpg'],
+  ['Gabriel Gheorghe', 'Actor', '2023/04/gabriel_gheorghe.jpg'],
+  ['Ioana Podăreanu', 'Actriță', '2023/04/ioana-podareanu.jpeg'],
+  ['Puiu Mărgescu', 'Actor', '2023/04/margescu-600x640.jpg'],
+  ['Daniela Marinache', 'Actriță', '/images/portret-daniela-marinache-1.webp'],
+  ['Cătălin Mirea', 'Actor', '/images/portret-cataliin-mirea6x8-1.webp'],
+  ['Cornelia Niculescu', 'Actriță', '2023/04/cornelia-niculescu-site.jpg'],
+  ['Ramona Olteanu', 'Actriță', '2023/04/ramona-olteanu6x8-1.png'],
+  ['Marius Pieca', 'Actor', '2023/04/marius-pieca2.png'],
+  ['Mirela Popescu', 'Actriță', '2023/04/mirela-popescu-site.jpg'],
+  ['Vlad Popescu', 'Actor', '2023/04/vlad-popescu.jpeg'],
+  ['Gogu Preda', 'Actor', '/images/portret-gogu-preda-profil-mic.webp'],
+  ['Adrian Titieni', 'Actor', '2023/04/adrian-titienix.jpg'],
+  ['Robert Tudor', 'Actor', '/images/portret-robert-tudo1r.webp'],
+  ['Miruna Lia Varodi', 'Scenograf', '2023/04/miruna-varodi-1.jpg'],
+  ['Șerban Ghilvaci', 'Actor', '2023/12/362268600_3162673053877794_6476995882797093687_n-615x640.jpg'],
+  ['Marius Furtună', 'Actor', '2023/04/marius-furtuna2.jpg'],
+  ['Andreea Drugulescu', 'Actriță', '2023/01/andreea_drugulescu_site.jpeg'],
+]
+export const solisti: Person[] = [
+  ['Marius Bălan', 'Solist vocal', '2023/01/balan.jpg'],
+  ['Robert Chelmuș', 'Solist vocal', '/images/portret-robertchelmusx.webp'],
+  ['Claudia Diaconescu', 'Solist vocal', '/images/portret-claudia-diaconescux.webp'],
+  ['Cristian Lincan', 'Solist vocal', '/images/portret-cristian-lincan.webp'],
+  ['Cristina Neacșu', 'Solist vocal', '2023/01/cristina-neacsu.jpg'],
+  ['Iulia Pupezescu', 'Solist vocal', '2023/01/iulia-pupezescu-600x640.jpg'],
+]
+export const orchestra: Person[] = [
+  ['George Diaconescu', 'Instrumentist', '2023/01/george-diaconescu.jpg'],
+  ['Răzvan Mihăiță', 'Instrumentist', ''],
+  ['Anton Dumitru', 'Instrumentist', ''],
+  ['Ștefan Daniel Gilă', 'Instrumentist', '2023/01/stefan-gila.jpg'],
+  ['Bogdan Alin Giurea', 'Instrumentist', ''],
+  ['Bogdan Folea', 'Instrumentist', ''],
+  ['Alexandru Iordache', '', ''],
+  ['Ionuț Iulian Mihalcea', 'Instrumentist', '2023/01/ionut-mihalcea.jpg'],
+  ['Vicențiu Mircea Perniu', 'Instrumentist', ''],
+  ['Alin Ion Petra', 'Instrumentist', ''],
+  ['Bogdan Cîrstea', 'Instrumentist', ''],
+  ['Robert Fulfuc', 'Instrumentist', ''],
+]
+export const balet: Person[] = [
+  ['Ruxandra Maria Dimulescu', 'Balerină', ''],
+  ['Valentin Dobriță', 'Balerin', ''],
+  ['Andreea Dragnea', 'Balerină', '2023/01/andreea_dragnea.jpg'],
+  ['Maria Popa', 'Balerină', '2023/01/maria-popa.jpeg'],
+  ['Loredana Elena Prioteasa', 'Balerină', '2023/01/loredana-prioteasa.jpg'],
+  ['Lorena Sandu', 'Balerină', '2023/01/lorena-sandu.jpg'],
+  ['Vlad Sandu', 'Balerin', '2023/01/vlad-sandu.jpg'],
+  ['Ramona Titov', 'Balerină', '2023/01/ramona-titov.jpg'],
+  ['Daniel Maricescu', 'Balerin', '2023/01/daniel-maricescu.jpg'],
+]
+export const aschiuta: Person[] = [
+  ['Andreea Botescu Boțîrcă', 'Actriță', '2023/01/andreea-botircwq322.png'],
+  ['Cristina Dumitru', 'Actriță', '2023/01/cristina-dumitru.jpg'],
+  ['Aurelia Floroiu', 'Actriță', '/images/portret-aura-floroiu-mic-1.webp'],
+  ['Cristina Ionela Muscalu', 'Actriță', '2023/01/cristina-muscalu-600x640.png'],
+  ['Ionuț Oanță', 'Actor', '2023/01/ionu-oanta-600x640.png'],
+  ['Olga Podaru', 'Actriță', '2023/01/olga-600x640.jpg'],
+  ['Gabriela Roșu', 'Actriță', '/images/portret-gabi-rosu-8x6-1.webp'],
+  ['Mihai Savu', 'Actor', '/images/portret-mihai-savu.webp'],
+  ['George Slătioreanu', 'Actor', '2023/01/george-slatioreanu-600x640.png'],
+]
+export const colaboratori: Person[] = [
+  ['Ioana Flora', 'Actriță', '2023/12/ioana-flora1-600x640.jpg'],
+  ['Larisa Trăistaru', 'Actor', '2023/04/larisa-traistaru.jpg'],
+]
