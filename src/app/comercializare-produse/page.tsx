@@ -10,7 +10,7 @@ export default function Shop() {
     <>
       <PageHead title="Comercializare produse" lead="Pentru mașină și pentru drum: uleiuri, aditivi, accesorii auto, produse alimentare și nealimentare."><Goods /></PageHead>
       <section className="wrap section">
-        <h2>Ce găsiți în magazin</h2>
+        <h2>Ce găsiți la noi</h2>
         <div className="cards">
           <Card icon="oil" title="Pentru mașină">O gamă variată de uleiuri, aditivi și accesorii auto.</Card>
           <Card icon="bag" title="De larg consum">Produse alimentare și nealimentare.</Card>

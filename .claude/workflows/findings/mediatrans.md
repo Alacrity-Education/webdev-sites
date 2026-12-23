@@ -38,7 +38,7 @@ Flat menu of five items, no dropdowns. Same order and labels, with diacritics ad
 - Colours: `#0299DC` (the name) and `#383838` (the header) from the original page. `#0369A1` is the darker blue for text and buttons. Amber appears only in drawings.
 - `CarZone` in `src/components/Drawings.tsx`: one car drawn six times, blue on the part that is cleaned. It explains the services without photos.
 - `public/harta.svg` is drawn from OpenStreetMap data, which has the station at Strada Drumul de Centură 67, 37 m from the marker on the firm's own contact map. Keep the credit line.
-- The "seven steps" of the exterior wash are only counted in the original, not listed as seven. The list here is not numbered.
+- The "seven steps" of the exterior wash are only counted in the original, not listed as seven. The list here is not numbered and starts with "Cuprinde:", so its eight points do not read as the seven steps.
 
 ## For the next site
 

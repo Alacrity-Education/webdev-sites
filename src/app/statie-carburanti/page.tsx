@@ -12,7 +12,7 @@ export default function Fuel() {
       <section className="wrap section split">
         <div>
           <h2>Drumul de Centură nr.{' '}67, Galați</h2>
-          <p>Alimentați autoturisme, autoutilitare și camioane în același loc. Stația este pe Drumul de Centură, între Strada Brăilei și Strada Prelungirea Brăilei.</p>
+          <p>Alimentați autoturisme, autoutilitare și camioane în același loc.</p>
           <p className="actions"><CallButton /><a className="button button-line" href={company.map}>Vedeți pe hartă</a></p>
         </div>
         <Missing items={['tipurile de carburant de la pompă', 'prețurile zilei', 'programul stației', 'modalitățile de plată']} />

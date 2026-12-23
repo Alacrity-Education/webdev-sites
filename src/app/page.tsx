@@ -31,7 +31,7 @@ export default function Home() {
       <section className="wrap section">
         <div className="section-head">
           <h2>Spălătoria auto</h2>
-          <p>Aceeași mașină, șase servicii. Partea colorată în albastru este cea pe care o curățăm.</p>
+          <p>Aceeași mașină, șase servicii. Albastrul arată unde lucrăm.</p>
         </div>
         <ul className="zones">
           {wash.map((w) => (
