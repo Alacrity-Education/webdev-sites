@@ -123,6 +123,7 @@ a[href^='tel:'] { white-space: nowrap; }
 /* Sections */
 .band { padding-block: var(--space); }
 .band:not(.tone-pale) + .band:not(.tone-pale), .placeholder-wrap + .band:not(.tone-pale) { padding-top: 0; }
+.tone-pale + .tone-pale { padding-top: 0; }
 .tone-pale { background: var(--pale); }
 .section-head { max-width: 46rem; min-width: 0; }
 .section-head > * + *, .prose > * + * { margin-top: .875rem; }
