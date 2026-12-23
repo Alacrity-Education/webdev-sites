@@ -1,0 +1,374 @@
+{
+  "id": 4,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "echipamente",
+  "title": "Echipamente",
+  "other": "/en/equipment",
+  "translated": true,
+  "meta": {
+    "description": "Stații radio Motorola mobile și portabile, repetoare, antene fixe VHF și UHF, microfoane și accesorii de dispecerat, cu manuale de utilizare."
+  },
+  "hero": {
+    "title": "Echipamente",
+    "lead": "Terminale radio convenționale, repetoare, antene și accesorii. Sunați înainte de comandă: modelele și stocul se pot schimba.",
+    "actions": [
+      {
+        "label": "Sunați: 0372 876 543",
+        "href": "tel:+40372876543"
+      },
+      {
+        "label": "Cereți o factură proformă",
+        "href": "mailto:comercial@radiotelecomunicatii.ro?subject=Cerere%20factur%C4%83%20proform%C4%83&body=Nume%20%C8%99i%20prenume%3A%0D%0ACompania%3A%0D%0AAdresa%20%C8%99i%20datele%20de%20la%20registrul%20comer%C8%9Bului%3A%0D%0ATelefon%3A%0D%0ACe%20solicita%C8%9Bi%20%28model%2C%20cantitate%29%3A%0D%0ADori%C8%9Bi%20r%C4%83spunsul%20prin%20e-mail%20sau%20telefon%3A%0D%0A"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "title": "Terminale mobile și fixe, seria guvernamentală",
+      "id": "mobile-guvernamentale",
+      "items": [
+        {
+          "name": "Motorola GM380",
+          "text": "Pentru locații fixe: stații de bază și dispecerate.",
+          "points": [
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5, DTMF",
+            "Opțional: modul de secretizare vocală, modul de transfer de date",
+            "Apelare pe linie privată și funcție de megafon"
+          ],
+          "image": {
+            "$ref": "media/7"
+          },
+          "manual": "https://radiotelecomunicatii.ro/download/Manual%20Utilizare%20Motorola%20GM380.pdf"
+        },
+        {
+          "name": "Motorola GM360",
+          "text": "Pentru stații de bază, dispecerate și vehicule.",
+          "points": [
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5",
+            "Opțional: modul de secretizare vocală, modul de transfer de date",
+            "Apelare pe linie privată și funcție de megafon"
+          ],
+          "image": {
+            "$ref": "media/8"
+          },
+          "manual": "https://radiotelecomunicatii.ro/download/Manual%20Utilizare%20Motorola%20GM360.pdf"
+        },
+        {
+          "name": "Motorola GM340",
+          "text": "Model simplificat, foarte fiabil, pentru vehicule.",
+          "points": [
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5",
+            "Opțional: modul de secretizare vocală, modul de transfer de date",
+            "Apelare pe linie privată și funcție de megafon"
+          ],
+          "image": {
+            "$ref": "media/9"
+          },
+          "manual": "https://radiotelecomunicatii.ro/download/Manual%20Utilizare%20Motorola%20GM340.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "catalog",
+      "title": "Terminale portabile, seria guvernamentală",
+      "id": "portabile-guvernamentale",
+      "tone": "pale",
+      "items": [
+        {
+          "name": "Motorola GP380",
+          "text": "Pentru rețele complexe, cu interconectare telefonică sau control de la distanță.",
+          "points": [
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5"
+          ],
+          "image": {
+            "$ref": "media/10"
+          },
+          "manual": "https://radiotelecomunicatii.ro/download/Manual%20Utilizare%20Motorola%20GP380.pdf"
+        },
+        {
+          "name": "Motorola GP360",
+          "text": "Pentru rețele simple sau complexe.",
+          "points": [
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5"
+          ],
+          "image": {
+            "$ref": "media/11"
+          },
+          "manual": "https://radiotelecomunicatii.ro/download/Manual%20Utilizare%20Motorola%20GP360.pdf"
+        },
+        {
+          "name": "Motorola GP340",
+          "text": "Model simplificat, robust, pentru agenți de teren.",
+          "points": [
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5"
+          ],
+          "image": {
+            "$ref": "media/12"
+          },
+          "manual": "https://radiotelecomunicatii.ro/download/Manual%20Utilizare%20Motorola%20GP340.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "catalog",
+      "title": "Terminale mobile și fixe, seria civilă",
+      "id": "mobile-civile",
+      "items": [
+        {
+          "name": "Motorola CM160",
+          "text": "Pentru stații de bază, dispecerate și vehicule.",
+          "points": [
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5",
+            "Opțional: modul de secretizare vocală, modul de transfer de date",
+            "Apelare pe linie privată și funcție de megafon"
+          ],
+          "image": {
+            "$ref": "media/13"
+          },
+          "manual": "https://radiotelecomunicatii.ro/download/Manual%20Utilizare%20Motorola%20CM140%20si%20CM160.pdf"
+        },
+        {
+          "name": "Motorola CM140",
+          "text": "Model simplificat, foarte fiabil, pentru vehicule.",
+          "points": [
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5",
+            "Opțional: modul de secretizare vocală, modul de transfer de date",
+            "Apelare pe linie privată și funcție de megafon"
+          ],
+          "image": {
+            "$ref": "media/14"
+          },
+          "manual": "https://radiotelecomunicatii.ro/download/Manual%20Utilizare%20Motorola%20CM140%20si%20CM160.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "catalog",
+      "title": "Terminale portabile, seria civilă",
+      "id": "portabile-civile",
+      "tone": "pale",
+      "items": [
+        {
+          "name": "Motorola CP140",
+          "text": "Pentru rețele simple sau complexe. Alte modele din serie: CP160 (în imagine), CP180 și CP200.",
+          "points": [
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5"
+          ],
+          "image": {
+            "$ref": "media/15"
+          },
+          "manual": "https://radiotelecomunicatii.ro/download/Manual%20Utilizare%20Motorola%20CP140.pdf"
+        },
+        {
+          "name": "Motorola CP040",
+          "text": "Model simplificat, robust, pentru agenți de teren.",
+          "points": [
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5"
+          ],
+          "image": {
+            "$ref": "media/16"
+          },
+          "manual": "https://radiotelecomunicatii.ro/download/Manual%20Utilizare%20Motorola%20CP040.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "catalog",
+      "title": "Repetoare",
+      "id": "repetoare",
+      "intro": [
+        "Sisteme de retransmisie pentru uz profesional și civil. La cerere, și alte sisteme de legătură punct-la-punct și punct-multipunct."
+      ],
+      "items": [
+        {
+          "name": "Motorola GR300",
+          "text": "Retranslator de voce pentru rețele care acoperă zone mari.",
+          "points": [
+            "Se controlează de la distanță",
+            "Poate exclude anumiți utilizatori din rețea",
+            "Se interconectează cu telefonia și cu alte rețele radio",
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5"
+          ],
+          "image": {
+            "$ref": "media/17"
+          },
+          "manual": "https://radiotelecomunicatii.ro/download/GR300%20Manual.pdf",
+          "manualLabel": "Manual de service din 1993 (PDF, în engleză)"
+        },
+        {
+          "name": "Motorola GDR700",
+          "text": "Retranslator de voce pentru rețele care acoperă zone mari, cu operațiuni digitale și transfer de date.",
+          "points": [
+            "Se controlează de la distanță",
+            "Poate exclude anumiți utilizatori din rețea",
+            "Se interconectează cu telefonia și cu alte rețele radio",
+            "Semnalizare: MDC, CTCSS (DCS/TPL), Select 5"
+          ],
+          "image": {
+            "$ref": "media/18"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "catalog",
+      "title": "Antene fixe",
+      "id": "antene",
+      "tone": "pale",
+      "intro": [
+        "Pentru antene de vehicule, autospeciale sau terminale portabile, cereți detalii la telefon. Garanția se confirmă la comandă."
+      ],
+      "items": [
+        {
+          "name": "Antenă pentru aviație, VHF 108–136 MHz",
+          "text": "Bandă largă, pentru controlul traficului aerian și stații de bază ale aviației civile.",
+          "points": [
+            "Garanție: 5 ani"
+          ],
+          "image": {
+            "$ref": "media/19"
+          }
+        },
+        {
+          "name": "Antenă de bandă largă, VHF 136–174 MHz",
+          "text": "Pentru dispecerate și stații de bază.",
+          "points": [
+            "Garanție: 5 ani"
+          ],
+          "image": {
+            "$ref": "media/20"
+          }
+        },
+        {
+          "name": "Antenă de câștig mare, VHF 136–174 MHz",
+          "text": "Pentru dispecerate și stații de bază cu frecvență dedicată.",
+          "points": [
+            "Câștig: 5,15 dB",
+            "Garanție: 3 ani"
+          ],
+          "image": {
+            "$ref": "media/21"
+          }
+        },
+        {
+          "name": "Antenă de câștig mare, UHF 420–470 MHz",
+          "text": "Pentru dispecerate și stații de bază cu frecvență dedicată.",
+          "points": [
+            "Câștig: 8,15 dB",
+            "Construcție din fibră de sticlă",
+            "Garanție: 5 ani"
+          ],
+          "image": {
+            "$ref": "media/22"
+          }
+        },
+        {
+          "name": "Antenă directivă Scatter, VHF sau UHF",
+          "text": "Pentru dispecerate, stații de bază, stații client sau retransmisie, pe frecvență dedicată.",
+          "points": [
+            "Câștig: 8,15 dB",
+            "Construcție din aliaj de aluminiu",
+            "Garanție: 5 ani"
+          ],
+          "image": {
+            "$ref": "media/23"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "catalog",
+      "title": "Accesorii",
+      "id": "accesorii",
+      "items": [
+        {
+          "name": "Microfon de masă",
+          "text": "Pentru dispecerate și alte stații fixe, unde operatorul are mai multe sarcini.",
+          "points": [
+            "Permite lucrul de la distanță",
+            "Cu pedala PTT, operatorul rămâne cu mâinile libere",
+            "Opțional: funcție mute"
+          ],
+          "image": {
+            "$ref": "media/26"
+          }
+        },
+        {
+          "name": "Microfon de mână original",
+          "text": "Pentru terminalele mobile din seriile GM și CM.",
+          "points": [
+            "Sensibilitate mare",
+            "Reduce zgomotul de fond"
+          ],
+          "image": {
+            "$ref": "media/27"
+          }
+        },
+        {
+          "name": "Interfață de decodificare D/CTCSS",
+          "text": "Identifică apelantul în rețelele convenționale care nu au această funcție.",
+          "points": [
+            "Pentru dispecerate",
+            "Semnalizare: CTCSS (DCS/TPL)",
+            "Maximum 150 de indicative"
+          ],
+          "image": {
+            "$ref": "media/25"
+          }
+        },
+        {
+          "name": "Sistem AVL",
+          "text": "Localizează vehicule și alte obiecte aflate în deplasare.",
+          "points": [
+            "Pentru dispecerate cu autovehicule sau autospeciale",
+            "Afișează poziția pe o hartă digitală sau transmite coordonatele la cerere"
+          ],
+          "image": {
+            "$ref": "media/24"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "figure",
+      "title": "Producători",
+      "text": [
+        "Mărcile disponibile în prezent se confirmă la cererea de ofertă."
+      ],
+      "image": {
+        "$ref": "media/6"
+      }
+    },
+    {
+      "blockType": "call",
+      "title": "Cereți preț și disponibilitate",
+      "phones": [
+        {
+          "label": "0372 876 543",
+          "href": "tel:+40372876543"
+        },
+        {
+          "label": "0735 864 444",
+          "href": "tel:+40735864444"
+        }
+      ],
+      "text": [
+        "Pentru oferte și informații comerciale: [comercial@radiotelecomunicatii.ro](mailto:comercial@radiotelecomunicatii.ro).",
+        "Pentru suport tehnic: [tehnic@radiotelecomunicatii.ro](mailto:tehnic@radiotelecomunicatii.ro).",
+        "Pentru o factură proformă, scrieți modelul și cantitatea dorită, numele, adresa și datele de înregistrare ale firmei."
+      ],
+      "actions": [
+        {
+          "label": "Cereți o ofertă prin e-mail",
+          "href": "mailto:comercial@radiotelecomunicatii.ro?subject=Cerere%20de%20ofert%C4%83"
+        },
+        {
+          "label": "Cereți o factură proformă",
+          "href": "mailto:comercial@radiotelecomunicatii.ro?subject=Cerere%20factur%C4%83%20proform%C4%83&body=Nume%20%C8%99i%20prenume%3A%0D%0ACompania%3A%0D%0AAdresa%20%C8%99i%20datele%20de%20la%20registrul%20comer%C8%9Bului%3A%0D%0ATelefon%3A%0D%0ACe%20solicita%C8%9Bi%20%28model%2C%20cantitate%29%3A%0D%0ADori%C8%9Bi%20r%C4%83spunsul%20prin%20e-mail%20sau%20telefon%3A%0D%0A"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": 2,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "servicii",
+  "title": "Servicii",
+  "other": "/en/services",
+  "translated": true,
+  "meta": {
+    "description": "Serviciile RADIOCOM Bihor: radiocomunicații, semnalizare specială, monitorizare GPS, rețele IT, telefonie, interfonie, audioficare și consultanță tehnică."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "De la consultanță și proiectare la instalare, întreținere și reparații, pentru comunicații de voce și date."
+  },
+  "layout": [
+    {
+      "blockType": "lists",
+      "title": "Radiocomunicații",
+      "id": "radiocomunicatii",
+      "lists": [
+        {
+          "items": [
+            "Servicii și consultanță tehnică de radiocomunicații",
+            "Sisteme și echipamente profesionale",
+            "Documentație și documentare tehnică",
+            "Proiecte și dosare pentru autorizații și licențe",
+            "Cursuri de specializare"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate serviciile de radiocomunicații",
+          "href": "/radiocomunicatii"
+        }
+      ]
+    },
+    {
+      "blockType": "figure",
+      "tone": "pale",
+      "title": "Semnalizare specială",
+      "id": "semnalizare-speciala",
+      "text": [
+        "Echipamente speciale de avertizare optică și acustică pentru vehicule cu regim de circulație prioritară.",
+        "Dotări și instalații auxiliare de semnalizare luminoasă și acustică pentru autospeciale, vehicule rutiere cu regim de circulație prioritară și transporturi excepționale."
+      ],
+      "image": {
+        "$ref": "media/2"
+      },
+      "actions": [
+        {
+          "label": "Sunați: 0372 876 543",
+          "href": "tel:+40372876543"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "modelele de rampe luminoase și sirene",
+      "text": "Lista echipamentelor și fișele lor tehnice."
+    },
+    {
+      "blockType": "prose",
+      "title": "Localizare și monitorizare GPS",
+      "id": "monitorizare-gps",
+      "text": [
+        "Dispozitive profesionale pentru monitorizarea de la distanță a vehiculelor și persoanelor prin GPS/GPRS: administrarea flotei, controlul consumului de carburant, garda și localizarea persoanelor, monitorizarea autoturismelor personale."
+      ],
+      "actions": [
+        {
+          "label": "Cum funcționează monitorizarea GPS",
+          "href": "/monitorizare-gps"
+        }
+      ]
+    },
+    {
+      "blockType": "lists",
+      "tone": "pale",
+      "title": "Infrastructură IT",
+      "id": "infrastructura-it",
+      "intro": [
+        "Rețelistică și cablare structurată pentru sisteme informatice și de telecomunicații, cu soluții personalizate."
+      ],
+      "lists": [
+        {
+          "items": [
+            "Servicii IT",
+            "Consultanță hardware și software",
+            "Proiectarea, instalarea, configurarea și întreținerea rețelelor de date",
+            "Sisteme IT și videoconferință",
+            "Instalații de date și putere pentru comunicații și automatizări"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "lists",
+      "title": "Telecomunicații, telefonie, interfonie și audioficare",
+      "id": "telecomunicatii",
+      "intro": [
+        "Sisteme de telecomunicații simple sau complexe, cu sau fără fir, centrale și rețele de telefonie."
+      ],
+      "lists": [
+        {
+          "items": [
+            "Servicii generale de telecomunicații",
+            "Consiliere tehnică specializată",
+            "Sisteme de telefonie și teleconferință",
+            "Sisteme de audioficare și relee de putere",
+            "Interfoane de interior și exterior"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "lists",
+      "tone": "pale",
+      "title": "Consultanță",
+      "id": "consultanta",
+      "lists": [
+        {
+          "items": [
+            "Consultanță tehnică generală pentru alegerea soluției potrivite",
+            "Consiliere juridică generală, nespecializată, legată de serviciile tehnice solicitate",
+            "Alte servicii conexe, la cerere"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Spuneți-ne ce aveți nevoie",
+      "phones": [
+        {
+          "label": "0372 876 543",
+          "href": "tel:+40372876543"
+        },
+        {
+          "label": "0735 864 444",
+          "href": "tel:+40735864444"
+        }
+      ],
+      "text": [
+        "Pentru oferte și informații comerciale: [comercial@radiotelecomunicatii.ro](mailto:comercial@radiotelecomunicatii.ro).",
+        "Pentru suport tehnic: [tehnic@radiotelecomunicatii.ro](mailto:tehnic@radiotelecomunicatii.ro).",
+        "Pentru o factură proformă, scrieți modelul și cantitatea dorită, numele, adresa și datele de înregistrare ale firmei."
+      ],
+      "actions": [
+        {
+          "label": "Cereți o ofertă prin e-mail",
+          "href": "mailto:comercial@radiotelecomunicatii.ro?subject=Cerere%20de%20ofert%C4%83"
+        },
+        {
+          "label": "Cereți o factură proformă",
+          "href": "mailto:comercial@radiotelecomunicatii.ro?subject=Cerere%20factur%C4%83%20proform%C4%83&body=Nume%20%C8%99i%20prenume%3A%0D%0ACompania%3A%0D%0AAdresa%20%C8%99i%20datele%20de%20la%20registrul%20comer%C8%9Bului%3A%0D%0ATelefon%3A%0D%0ACe%20solicita%C8%9Bi%20%28model%2C%20cantitate%29%3A%0D%0ADori%C8%9Bi%20r%C4%83spunsul%20prin%20e-mail%20sau%20telefon%3A%0D%0A"
+        }
+      ]
+    }
+  ]
+}

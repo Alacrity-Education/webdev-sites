@@ -1,0 +1,120 @@
+{
+  "id": 5,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "monitorizare-gps",
+  "title": "Monitorizare GPS",
+  "other": "/en/services",
+  "translated": false,
+  "meta": {
+    "description": "Monitorizare GPS pentru flote, vehicule și persoane: poziție în timp real, foi de parcurs automate, alerte, consum de carburant, rapoarte EasyTrack."
+  },
+  "hero": {
+    "title": "Localizare și monitorizare GPS",
+    "lead": "Urmărirea de la distanță a vehiculelor și persoanelor prin GPS/GPRS, pentru flote, utilaje, autocamioane și autoturisme personale.",
+    "actions": [
+      {
+        "label": "Sunați: 0372 876 543",
+        "href": "tel:+40372876543"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "figure",
+      "title": "Cum funcționează EasyTrack",
+      "id": "easytrack",
+      "text": [
+        "EasyTrack este un sistem profesional de localizare și gestionare a flotei."
+      ],
+      "items": [
+        "**Modulul GPS** se instalează pe fiecare vehicul și transmite prin GPRS poziția și informațiile de la senzori.",
+        "**Serverul** primește, păstrează și prelucrează datele.",
+        "**Harta și rapoartele** se văd într-o pagină web, de pe orice calculator conectat la internet, de către utilizatorii autorizați."
+      ],
+      "image": {
+        "$ref": "media/3"
+      },
+      "actions": [
+        {
+          "label": "Prezentarea EasyTrack (PDF)",
+          "href": "https://radiotelecomunicatii.ro/easytrack.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "lists",
+      "tone": "pale",
+      "title": "Ce puteți urmări",
+      "intro": [
+        "Funcțiile și harta versiunii actuale se confirmă la cererea de ofertă."
+      ],
+      "lists": [
+        {
+          "title": "Vehicule în timp real",
+          "items": [
+            "Poziția pe harta României",
+            "Ora, direcția și viteza",
+            "Motor pornit sau oprit, informații de la senzori",
+            "Puncte și adrese de interes"
+          ]
+        },
+        {
+          "title": "Foi de parcurs și alerte",
+          "items": [
+            "Foi de parcurs generate automat pentru fiecare vehicul",
+            "Alerte prin e-mail sau SMS",
+            "Deplasare neautorizată",
+            "Depășirea vitezei"
+          ]
+        },
+        {
+          "title": "Costuri și rapoarte",
+          "items": [
+            "Consum și alimentări cu carburant",
+            "Revizii, reparații, taxe și asigurări",
+            "Activitatea vehiculelor",
+            "Arhivă permanentă"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Alte sisteme de localizare",
+      "text": [
+        "**Sisteme profesionale AVL**, pentru determinarea periodică sau urmărirea permanentă a poziției vehiculelor. Vedeți [sistemul AVL pentru dispecerate](/echipamente#accesorii).",
+        "**Sisteme semiprofesionale**, pentru vehicule individuale și grupuri restrânse, persoane sau alte categorii de obiecte."
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Cereți o ofertă pentru flota dumneavoastră",
+      "phones": [
+        {
+          "label": "0372 876 543",
+          "href": "tel:+40372876543"
+        },
+        {
+          "label": "0735 864 444",
+          "href": "tel:+40735864444"
+        }
+      ],
+      "text": [
+        "Pentru oferte și informații comerciale: [comercial@radiotelecomunicatii.ro](mailto:comercial@radiotelecomunicatii.ro).",
+        "Pentru suport tehnic: [tehnic@radiotelecomunicatii.ro](mailto:tehnic@radiotelecomunicatii.ro).",
+        "Pentru o factură proformă, scrieți modelul și cantitatea dorită, numele, adresa și datele de înregistrare ale firmei."
+      ],
+      "actions": [
+        {
+          "label": "Cereți o ofertă prin e-mail",
+          "href": "mailto:comercial@radiotelecomunicatii.ro?subject=Cerere%20de%20ofert%C4%83"
+        },
+        {
+          "label": "Cereți o factură proformă",
+          "href": "mailto:comercial@radiotelecomunicatii.ro?subject=Cerere%20factur%C4%83%20proform%C4%83&body=Nume%20%C8%99i%20prenume%3A%0D%0ACompania%3A%0D%0AAdresa%20%C8%99i%20datele%20de%20la%20registrul%20comer%C8%9Bului%3A%0D%0ATelefon%3A%0D%0ACe%20solicita%C8%9Bi%20%28model%2C%20cantitate%29%3A%0D%0ADori%C8%9Bi%20r%C4%83spunsul%20prin%20e-mail%20sau%20telefon%3A%0D%0A"
+        }
+      ]
+    }
+  ]
+}

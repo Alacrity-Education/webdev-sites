@@ -1,107 +1,102 @@
 {
-  "id": 21,
+  "id": 8,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "contact",
   "title": "Contact",
+  "other": "/en/contact",
+  "translated": true,
+  "meta": {
+    "description": "Contact RADIOCOM Bihor: Str. Primăriei nr. 18, etaj II, Oradea. Telefon 0372 876 543, mobil 0735 864 444. Secția Operativă Hunedoara, Deva."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați înainte de a veni la birou.",
+    "actions": [
+      {
+        "label": "Sunați: 0372 876 543",
+        "href": "tel:+40372876543"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@radiotelecomunicatii.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "RADIOCOM Bihor, Oradea",
+      "id": "oradea",
+      "items": [
+        {
+          "label": "Adresă",
+          "value": "Str. Primăriei nr. 18, etaj II, Oradea, județul Bihor\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada%20Prim%C4%83riei%2018%2C%20Oradea)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0372 876 543](tel:+40372876543)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0735 864 444](tel:+40735864444)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@radiotelecomunicatii.ro](mailto:office@radiotelecomunicatii.ro)"
+        },
+        {
+          "label": "Suport tehnic",
+          "value": "Serviciul Tehnic Operativ\n[tehnic@radiotelecomunicatii.ro](mailto:tehnic@radiotelecomunicatii.ro)"
+        },
+        {
+          "label": "Suport comercial",
+          "value": "Serviciul Informații Comerciale\n[comercial@radiotelecomunicatii.ro](mailto:comercial@radiotelecomunicatii.ro)"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Cereți o ofertă",
+          "href": "mailto:comercial@radiotelecomunicatii.ro?subject=Cerere%20de%20ofert%C4%83"
+        },
+        {
+          "label": "Cereți o factură proformă",
+          "href": "mailto:comercial@radiotelecomunicatii.ro?subject=Cerere%20factur%C4%83%20proform%C4%83&body=Nume%20%C8%99i%20prenume%3A%0D%0ACompania%3A%0D%0AAdresa%20%C8%99i%20datele%20de%20la%20registrul%20comer%C8%9Bului%3A%0D%0ATelefon%3A%0D%0ACe%20solicita%C8%9Bi%20%28model%2C%20cantitate%29%3A%0D%0ADori%C8%9Bi%20r%C4%83spunsul%20prin%20e-mail%20sau%20telefon%3A%0D%0A"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Secția Operativă Hunedoara, Deva",
+      "id": "deva",
+      "intro": [
+        "Confirmați telefonic înainte de vizită."
+      ],
+      "items": [
+        {
+          "label": "Adresă",
+          "value": "Str. Mihai Viteazu nr. 32, etaj II, Deva, județul Hunedoara\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada%20Mihai%20Viteazu%2032%2C%20Deva)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0372 876 543](tel:+40372876543)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office.deva@radiotelecomunicatii.ro](mailto:office.deva@radiotelecomunicatii.ro)"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele în care birourile sunt deschise."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "datele firmei",
+      "text": "Codul unic de înregistrare și numărul de la registrul comerțului."
+    }
+  ]
 }
