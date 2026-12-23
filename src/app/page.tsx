@@ -78,7 +78,7 @@ export default async function Home() {
 
       <section className="section wrap">
         <h2>Evenimente recente</h2>
-        <p className="muted">În decembrie 2026 nu este anunțat niciun eveniment viitor.</p>
+        <p className="muted">Pentru evenimentele viitoare, întrebați la muzeu.</p>
         <div className="events">{events.slice(0, 4).map((e) => <EventRow key={e.id} e={e} />)}</div>
         <p className="actions"><a className="btn btn-line" href="/evenimente">Mai multe evenimente din 2026</a></p>
       </section>
