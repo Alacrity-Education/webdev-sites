@@ -7,8 +7,8 @@ Asociația Kogayon, `site/kogayon`, https://kogayon.webdev.alacrity.ro. 13 Roman
 ## Second pass: menu
 
 The original has one flat list of 11 links, with no groups. **The groups are ours: this is a regrouping, not a copy.**
-The labels and their relative order are kept inside and between groups as far as grouping allows. The park and its trails
-were never in that menu (only in an image box at the foot of each page), so their group follows the park's own page tree.
+The labels and their relative order are kept inside and between groups as far as grouping allows. The group of the park and its trails
+follows the park's own page tree.
 
 New tree (same in English, where links to Romanian pages carry an `RO` mark):
 
@@ -29,9 +29,9 @@ New tree (same in English, where links to Romanian pages carry an `RO` mark):
 | 4 Educație ecologică - Ranger Junior | `/ranger-junior` |
 | 5 Ecoturism - Oltenia de sub Munte | `/proiecte` |
 | 6 Galerie Kogayon | `/galerie`, with links to the 7 official albums |
-| 7 Documente | `/rapoarte`; press reviews and old brochures by link to the official page |
+| 7 Documente | `/rapoarte`; press reviews and brochures by link to the official page |
 | 8 Implică-te | `/voluntariat` (`#informeaza-ne`, `#sprijin`); donation only on the official page |
-| 9 Forum | **dropped**: forum.kogayon.ro does not resolve |
+| 9 Forum | not carried over |
 | 10 Parteneri | `/asociatia#parteneri`, with a link to the official page |
 | 11 Contact | `/contact` |
 
@@ -44,12 +44,12 @@ New tree (same in English, where links to Romanian pages carry an `RO` mark):
 | Comunități and its 4 pages | `/parcul#comunitati`, official pages listed below it (external) |
 | Turism: reguli, cazare, obiective naturale and antropice, cățărare | `/vizitare#reguli`, `#cazare`, `#obiective`, with the official pages linked |
 | Descriere trasee (19) | `/trasee`, one menu link; each trail has its page |
-| Rezervația Muzeul Trovanților (trovanti.ro) | `/arii-protejate#trovanti`; **trovanti.ro is not linked**, it does not resolve |
+| Rezervația Muzeul Trovanților (trovanti.ro) | `/arii-protejate#trovanti`; trovanti.ro is not linked |
 | Doneaza 3,5% | official page, external |
 | Noutăți, newsletter, sondaj 2024 | `/noutati` with a link to the old news, footer, `/rapoarte` |
 
-carpates.org and coalitiapentrumediu.ro no longer show the organisations they belonged to. No page here links to them, to
-trovanti.ro or to the forum (`grep -rE 'carpates|coalitia|trovanti\.ro|forum\.kogayon' content src`).
+Do not link carpates.org, coalitiapentrumediu.ro, trovanti.ro or the forum (check with
+`grep -rE 'carpates|coalitia|trovanti\.ro|forum\.kogayon' content src`).
 
 New pages: `/vizitare` (access, rules, lodging moved out of `/parcul`), `/arii-protejate` (the Trovanți section moved out of
 `/proiecte`), `/galerie` (the photo set moved out of `/parcul`). No page was removed.
@@ -144,7 +144,7 @@ photo).
 - Screenshots of one element miss lazy images further down. Scroll the page first.
 - The official gallery images are at most 800 px wide. Use them in columns, not full width. The large photos come from
   the association's second site, discover-oltenia.ro.
-- The official logo exists only as a 203 x 142 px PNG on a cream ground, so it shows as a small cream tile in the white bar.
+- The official logo is a 203 x 142 px PNG on a cream ground, so it shows as a small cream tile in the white bar.
 
 ## Found by the check of the published site
 
@@ -154,28 +154,23 @@ photo).
   Vânturarița Mare is closed. Read each `traseul-<n>` page to the last paragraph. All lengths, altitudes, times and winter
   rules in `content/trails/` were compared with those pages by script, with no differences.
 - **English pages need English image text.** `altEn` in `content/media/*.json` and `lang` on `Hero` cover alt and credit.
-- News and programme text on discover-oltenia.ro can differ for one event (four dates announced, three days reported).
-  Use the report for what happened and the programme for place and hour.
-- Poveștile Pădurii: kogayon.ro gives 2 to 4 hours, discover-oltenia.ro 3 to 5. The site shows 2 to 4.
+- For an event, take what happened from the report and place and hour from the programme.
+- Poveștile Pădurii: the site shows 2 to 4 hours, as kogayon.ro does.
 - `Toamna cu gust` (24 October 2026) was left out: a guesthouse held it, and the association only recommended it.
 
 ## What the brief or AGENTS.md should have said
 
-- The association runs two public sites. kogayon.ro has the trails, park rules, older reports and gallery;
-  discover-oltenia.ro has the current news, events, projects, team and recent reports. Read both from the start.
+- The association runs two public sites. kogayon.ro has the trails, park rules, reports and gallery;
+  discover-oltenia.ro has news, events, projects, team and reports. Read both from the start.
 - AGENTS.md describes only the template's blocks. It should say that replacing them is allowed, and which files to keep.
 - AGENTS.md should mention `public/_redirects` and the root layout rule for sites in two languages.
 
-## Facts where the sources disagree
+## Choices between sources
 
-- Founding year: the 2025 report says active since 2003, the 2024 report says 2004. The site uses 2003.
-- Difficulty of trails 2, 10, 11, 12 and 17 differs between pages. The stricter rating is used, and `/trasee` says so.
-- Buila Trail Race: sources differ on date and edition.
-- The UNESCO geopark candidacy was withdrawn in July 2024, and co-administration of the park ended in 2016. Older pages
-  still describe both as current.
-- Ranger Junior participants: discover-oltenia.ro/proiecte/ shows "7000+" in its figures and "peste 5000" in an older text on the same
-  page; kogayon.ro also says 5000. The site uses 7000 and names the page and the month it was read.
-- Vârful Stogu is published as 981 m, which looks low for the ridge. Shown as published.
+- Founding year: 2003, from the 2025 report.
+- Trails 2, 10, 11, 12 and 17: the stricter difficulty rating is used, and `/trasee` says so.
+- The UNESCO geopark candidacy was withdrawn in July 2024, and co-administration of the park ended in 2016. Do not present either as current.
+- Ranger Junior participants: the site uses 7000 and names the page and the month it was read.
 
 ## Image sources
 
@@ -195,10 +190,10 @@ From discover-oltenia.ro (ids in `content/media/`):
 
 Logo: https://kogayon.ro/files/7013/7693/3919/logo.png. The maps, waymarks and favicon were drawn for this site.
 
-## Open placeholders
+## Questions for the association
 
-- Office opening hours; park ticket price; date of the next guided hike; Ranger Junior 2027 camp dates.
-- Activity reports for 2015 to 2018 and 2020 to 2022: not found on either site.
-- Vector or larger logo.
-- Permission and photographer names for the photos; only three files carry a credit.
-- Confirmation of the points under "Facts where the sources disagree", and of the current state of the waymarks.
+- Which office opening hours and park ticket price apply? When is the next guided hike, and when are the Ranger Junior 2027 camps?
+- Can the association send the activity reports for 2015 to 2018 and 2020 to 2022?
+- Can it send a vector or larger logo?
+- Who took the photos, and may they be used?
+- In which year was it founded, how difficult are trails 2, 10, 11, 12 and 17, what are the date and edition of the Buila Trail Race, what is the altitude of Vârful Stogu, and what is the state of the waymarks?
