@@ -9,7 +9,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
  *  "nr. 4/A", "800 mm" and "6 culori" stay on one line. */
 export const joined = (s: string) =>
   s
-    .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L})|mail)/gu, '$1-\u2060')
+    .replace(/(\p{L}{1,4})-(?=\p{L}{1,4}(?!\p{L})|mail)/gu, '$1-\u2060')
     .replace(/(nr\.|str\.|jud\.) (?=\S)/g, '$1\u00a0')
     .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
     .replace(/(\d) (?=culori|mm)/g, '$1\u00a0')

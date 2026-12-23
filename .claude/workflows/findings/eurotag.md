@@ -27,7 +27,8 @@ The original menu is flat, so this one is too.
 ## Facts and dates
 
 - Staff (about 50) and the machine list are from 2016 and always carry the year. The digital lines followed in 2021 and 2023.
-- "Transport gratuit" and "suport tehnic" are only for contract customers: that footnote stands only in the picture of the sleeve page.
+- "Transport gratuit" and "suport tehnic" are only for contract customers: that footnote stands only in the picture of the sleeve page. They are rows of the table, not steps of the work.
+- The list of materials stands only in the company history, under 2006, so both tables say so.
 - Left out: the comparison with other Romanian printers and "among the best presses in the world".
 - The printers in the picture on "Etichete" are not named on the page, so they are not captioned as Zebra or TSC.
 - The product brands in the picture of bottles are not presented as clients.
