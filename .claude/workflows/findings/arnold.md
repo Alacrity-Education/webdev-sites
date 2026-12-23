@@ -1,6 +1,6 @@
 # arnold
 
-Redesign prototype for ARNOLD SRL, construction company with a Caparol showroom, Sfântu Gheorghe. Source: https://arnoldsrl.ro/ (Romanian, read on 22 December 2026). The site carries "Copyright © 2012" and no other date, so everything that changes with time is shown with that note.
+Redesign prototype for ARNOLD SRL, construction company with a Caparol showroom, Sfântu Gheorghe. Source: https://arnoldsrl.ro/ (Romanian).
 
 ## Original menu and where each item went
 
@@ -18,20 +18,20 @@ Left out: the article about the Beijing stadium and the supplier's letter on the
 
 ## Open placeholders
 
-- Address and opening hours of the showroom and the depot; office hours. The site gives one address (contact page and certificates) and does not say what is there, so it is labelled "Adresă", not "Sediu".
-- Current certificates (the published ones were valid until 16 September 2014), current number of employees, length of the warranty on works, who awarded the prizes.
+- Address and opening hours of the showroom and the depot; office hours. The one address on the site is labelled "Adresă".
+- Certificates in force today (the page dates the earlier ones, 2011 to 2014), current number of employees, length of the warranty on works, who awarded the prizes.
 - Year, place and kind of each reference work; captions for the photos.
 - Current Caparol range and prices.
 
 ## Notes
 
-- `exterior/22.jpg` is the same file as `exterior/16.jpg`, so the gallery shows it once. The showroom page here has four photos.
+- The showroom page here has four photos.
 - "10 years" is the producer's warranty on materials, not the company's own.
 - The Craiova roof (over 1 million mp) was done "through ARCON ELINTECH". Both words stay.
 - Health claims about paints are left out or attributed to the product description.
-- The source text on renders mixes "silicatic" and "siliconic" between two products. Only what is clear is kept.
+- Question for the firm: which of the two renders is "silicatic" and which "siliconic"?
 - Two product names are written as on the packaging: ElectroShield, Natur- & Kunststeinsiegel.
-- Photos have no captions in the source. The alt texts describe what is visible and name no building.
+- The alt texts describe what is visible and name no building.
 - Photos are 600 px wide: beside the text or in a grid, never across the page. All are linked. Product pictures are 120 px and shown at that size.
 - The logo is a roll of waterproofing membrane, redrawn from the banner. The same roll sits on the edge of the footer; large photos take the logo's one rounded corner.
 - Code started from the `buildeco` branch. New blocks: `Services`, `Works`, `Links`, `Products`, `Samples`; `Jump` marks the current page.
