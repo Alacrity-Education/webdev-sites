@@ -1,0 +1,121 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "sistem-de-control-hc900",
+  "group": "solutii-modulare-de-conducere-a-procesului",
+  "title": "Sistem de control HC900",
+  "lead": "Controler hibrid modular și scalabil, pentru reglarea buclelor de proces, comandă secvențială și achiziție de date.",
+  "sections": [
+    {
+      "id": "hc900",
+      "title": "Controlerul hibrid HC900",
+      "index": [
+        [
+          "HC900",
+          "Controler hibrid modular"
+        ]
+      ],
+      "wide": {
+        "$ref": "media/9"
+      },
+      "text": [
+        "HC900 are trei componente: un regulator cu blocuri de I/O, o interfață operator cu display color și un software de configurare intuitiv. Conexiunea Ethernet deschisă simplifică integrarea în rețeaua de comunicație existentă. Redundanța procesoarelor, a surselor de alimentare și a comunicației maximizează perioada de funcționare și evită opririle accidentale.",
+        "Este potrivit pentru procese termice, tratarea apei, industria alimentară și a băuturilor, energetică, industria farma, fabricație de bunuri și industria de semiconductori."
+      ],
+      "specs": [
+        [
+          "Rackuri",
+          "4, 8 sau 12 module I/O"
+        ],
+        [
+          "Procesoare",
+          "C30 și C50 pentru aplicații neredundante; C70 pentru arhitectură redundantă; C70R pentru procesor redundant și comunicație redundantă"
+        ],
+        [
+          "Semnale I/O",
+          "până la 1920, în funcție de procesor"
+        ],
+        [
+          "Intrări analogice universale",
+          "până la 480, în funcție de procesor"
+        ],
+        [
+          "Rackuri la distanță",
+          "C50 și C70: unul direct sau până la 4 printr-un switch Ethernet extern; C70R: unul direct sau până la 5 printr-un switch extern"
+        ]
+      ],
+      "lists": [
+        {
+          "title": "Regulator",
+          "items": [
+            "Concept modular I/O",
+            "Reglare PID cu bucle multiple",
+            "Programator, planificator",
+            "Secvențial, timere, contoare",
+            "Algoritmi de proces, calcule matematice",
+            "Memorare de profiluri de referință și rețete",
+            "Panouri terminale (RTP)",
+            "Redundanță pentru procesor și alimentare"
+          ]
+        },
+        {
+          "title": "Software de configurare",
+          "items": [
+            "Conectarea blocurilor de funcții prin drag & drop",
+            "Configurarea ecranelor operator",
+            "Încărcarea configurațiilor prin Ethernet, modem sau comunicație serială",
+            "Înregistrări grafice tipărite",
+            "Exportul bazei de date în format CSV sau TAB DELIMITED"
+          ]
+        }
+      ],
+      "docs": [
+        {
+          "label": "Broșură HC900 Control System",
+          "href": "https://www.controlstarautomation.ro/produse/solutii-modulare-de-conducere-a-procesului/sistem-de-control-hc900/honeywell-hc900-control-system-brochure-csa.pdf",
+          "note": "PDF, în engleză, iunie 2009, 1,2 MB"
+        },
+        {
+          "label": "Specificații HC900 Hybrid Controller",
+          "href": "https://www.controlstarautomation.ro/produse/solutii-modulare-de-conducere-a-procesului/sistem-de-control-hc900/honeywell-hc900-hybrid-controller-specifications-csa.pdf",
+          "note": "PDF, în engleză, august 2010, 3,4 MB"
+        },
+        {
+          "label": "Specificații 900 Control Station",
+          "href": "https://www.controlstarautomation.ro/produse/solutii-modulare-de-conducere-a-procesului/sistem-de-control-hc900/honeywell-900-control-station-specifications-csa.pdf",
+          "note": "PDF, în engleză, mai 2011, 3,2 MB"
+        },
+        {
+          "label": "Software Hybrid Control Designer",
+          "href": "https://www.controlstarautomation.ro/produse/solutii-modulare-de-conducere-a-procesului/sistem-de-control-hc900/honeywell-hc900-hybrid-control-designer-software-specifications-csa.pdf",
+          "note": "PDF, în engleză, noiembrie 2010, 2,0 MB"
+        }
+      ]
+    },
+    {
+      "id": "ecrane-hc900",
+      "title": "Ecrane operator",
+      "index": [
+        [
+          "900 Control Station",
+          "Interfață operator pentru HC900"
+        ]
+      ],
+      "text": [
+        "Interfața operator color afișează schema instalației, programatoarele și buclele de reglare."
+      ],
+      "gallery": [
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/12"
+        }
+      ]
+    }
+  ],
+  "source": "https://www.controlstarautomation.ro/solutii-modulare-de-conducere-a-procesului/sistem-de-control-hc900/"
+}
