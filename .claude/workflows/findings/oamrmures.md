@@ -1,7 +1,7 @@
 # oamrmures: OAMGMAMR Filiala Mureș
 
-Source: https://oammr-mures.ro/, read on 22 December 2026. `robots.txt` closes only `/wp-admin/`.
-No terms page; the footer has a plain copyright line. Romanian only. Sister site of `oamrtimis`: same structure, own facts, colours and drawing.
+Source: https://oammr-mures.ro/, read on 22 December 2026. `robots.txt` allows the pages used.
+Romanian only. Sister site of `oamrtimis`: same structure, own facts, colours and drawing.
 
 ## Original menu and where each item went
 
@@ -22,13 +22,13 @@ The original menu is flat, with seven items. The labels and the order are kept.
 New pages, written from notices, forms and decisions: `/aviz-anual`, `/cotizatie`, `/certificat-de-membru`, `/duplicat-certificat`,
 `/suspendare-renuntare`, `/transfer`, `/certificat-de-status-profesional`, `/adeverinte`, `/grad-principal`.
 
-## Where official pages differ
+## Sources used
 
-- Hours: the page header has 7–14:30, the contact page 7–15 with documents received until 14:30. The contact page is used.
-- Fees: Hotărârea 32/2016 is still cited on the recognition page; Hotărârea 31/2017, art. 9, repeals it (and 19/2015), with the same sum. Both are listed under older acts.
-- Insurance: the legislation page lists Hotărârea 5/2018; the notice of 26.02.2025 publishes Hotărârea 37/2024, which is used. It also has the sum for independent practice.
-- Dues and fees: Hotărârea 31/2017 was changed by 34/2018 (120 lei a year instead of 1% of the minimum wage) and by 21/2019 (no fee for the duplicate or for the courses for infirmiere). The Mureș site publishes only the 2017 text; the later two are linked from the Brașov branch. The notice of 30.09.2025 agrees with them, and adds a minimum of 10 lei a month for employees.
-- 24 December 2026: the reattestation page receives appeals from 7 to 12; there is no general notice for that day.
+- Hours: the contact page (7–15, documents received until 14:30).
+- Fees: Hotărârea 31/2017; Hotărârea 32/2016 and 19/2015 are listed under older acts.
+- Insurance: Hotărârea 37/2024, from the notice of 26.02.2025. It also has the sum for independent practice.
+- Dues and fees: Hotărârea 31/2017 as changed by 34/2018 (120 lei a year) and 21/2019 (no fee for the duplicate or for the courses for infirmiere), the later two linked from the Brașov branch. The notice of 30.09.2025 adds a minimum of 10 lei a month for employees.
+- 24 December 2026: appeals are received from 7 to 12 (reattestation page).
 
 ## National sums: `content/globals/norme.json`
 
@@ -42,19 +42,19 @@ everywhere or nowhere. Pages use `{{norme.sums.join}}`, `{{norme.text.courses}}`
 - European professional card: 200 lei to the national Order (25/2020), only after the Order asks for payment.
 - Courses: free since 2020, at most 50 lei in the exceptions of 30/2019. Exam 2026: 150 lei to the branch, national notice of 30.06.2026.
 - Insurance: 37/2024 replaces 20/2023. Laboratories of units with beds are in the 10 000 euro group; independent laboratories are not named.
-- This branch prints a minimum of 10 lei a month for employees (notice of 30.09.2025); the national decision has none. Said on `/cotizatie`.
+- The minimum of 10 lei a month for employees comes from the branch's notice of 30.09.2025; `/cotizatie` says so.
 
-## Open placeholders
+## Questions for the branch
 
-- Office hours from 24 December 2026 to 7 January 2027.
-- Licence 2027: whether files are still received after 17 December 2026, when licences can be collected, whether the REGES extract applies to those who are not employees.
-- Transfer: documents, fee, duration, arriving members.
-- Duration for the membership, duplicate and status certificates and for the competition and stamp certificates; fee for a duplicate course diploma.
-- Exam 2027: dates, fee, topics. Courses 2027 with attendance. Next reattestation date. Current term of the council.
+- What are the office hours from 24 December 2026 to 7 January 2027?
+- Licence 2027: are files received after 17 December 2026, when can licences be collected, and does the REGES extract apply to those who are not employees?
+- Transfer: which documents, fee and duration, and what about arriving members?
+- How long do the membership, duplicate and status certificates and the competition and stamp certificates take, and what is the fee for a duplicate course diploma?
+- Exam 2027: dates, fee, topics? Which courses with attendance are held in 2027, when is the next reattestation, and what is the term of the council?
 
 ## For the next site
 
-- Read the archive of notices for newer decisions before using the ones on the legislation page.
-- `special.periods` can carry `text` and `ask: true`: days for which nothing was announced. The site then asks visitors to call and never promises the usual hours.
+- Read the archive of notices too, besides the legislation page: decisions are also there.
+- `special.periods` can carry `text` and `ask: true`: days with unknown hours. The site then asks visitors to call and never promises the usual hours.
 - The second hours list is now `documentHours` (when documents are received). Set `limit` on a `notices` block for the home page.
-- The only photo of the building is 486×103 px, so the first screen has a drawing made after it (`public/sediu-desen.svg`).
+- The photo of the building is 486×103 px, so the first screen has a drawing made after it (`public/sediu-desen.svg`).
