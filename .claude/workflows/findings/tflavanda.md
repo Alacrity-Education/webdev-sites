@@ -1,6 +1,6 @@
 # tflavanda
 
-Source: https://www.tflavanda.ro/ (Romanian only), read on 22 December 2026. `robots.txt` closes only system folders,
+Source: https://www.tflavanda.ro/ (Romanian only). `robots.txt` closes only system folders,
 among them `/cache/`, where the small copies of the photos are: link the originals under `/images/`. No terms page, a plain copyright line.
 
 ## Original menu and where each item went
@@ -31,8 +31,9 @@ The site has two menus: a bar of six items and a column of six services. Here th
 
 ## Choices to confirm with the company
 
-- Street number: 253E is on the contact page and in the brochure (file dated July 2016), 252A in the contact column. Used 253E; the contact page names both.
-- "Aproape două decenii" is quoted, with a note that the text has no date.
+- Is the street number 253E or 252A? The site uses 253E and asks visitors to confirm it by phone.
+- Which certificates are in force today? The page names ISO 9001 and ISO 14001; does the firm also hold one for occupational health and safety (OHSAS 18001 earlier, ISO 45001 now)?
+- "Aproape două decenii" is quoted as published.
 - Partners Schüco / Alukönigstahl and Hörmann, wood terraces, glass railings and shading: from the aluminium page and its brochure.
 - Photos are captioned with a place only where the references page names it. Brochure pictures are not used.
 - Logo redrawn as SVG from the published one, window and lettering side by side.
