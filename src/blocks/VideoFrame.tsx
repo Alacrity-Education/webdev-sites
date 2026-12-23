@@ -1,14 +1,16 @@
 'use client'
-import React, { useState } from 'react'
+import React, { useCallback, useState } from 'react'
 
 /** Nothing is loaded from YouTube before the visitor asks for the film. */
 export const VideoFrame: React.FC<{ id: string; title: string }> = ({ id, title }) => {
   const [open, setOpen] = useState(false)
+  // The button disappears when pressed; without this, keyboard focus falls back to the top of the page.
+  const focus = useCallback((el: HTMLIFrameElement | null) => el?.focus({ preventScroll: true }), [])
   return open ? (
     <iframe
       allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
       allowFullScreen
-      autoFocus
+      ref={focus}
       referrerPolicy="strict-origin-when-cross-origin"
       src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`}
       title={title}
