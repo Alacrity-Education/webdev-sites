@@ -1,7 +1,6 @@
 # echitatiepoiana
 
-Source: https://www.centrudeechitatie.ro/, read on 22 December 2026. Romanian only. No `robots.txt` (404), no terms page;
-the footer has only a copyright line.
+Source: https://www.centrudeechitatie.ro/, read on 22 December 2026. Romanian only.
 
 ## Original menu and where each item went
 
@@ -25,23 +24,18 @@ the footer has only a copyright line.
 - Blocks are in `src/blocks/site/`. All photos are linked. `public/harta.svg` is drawn from OpenStreetMap; its labels are HTML,
   so they keep their size on phones.
 
-## Open placeholders
+## Questions for the centre
 
-- Price, length and capacity of carriage and sleigh rides.
-- Accommodation rates (the centre gives them by phone).
-- Rooms and capacity of Vila Bursucul, Vila Vulpea and Vila Căprioara: their own pages have only photos. The general Cazare page
-  describes 4 ground-floor and 4 upper-floor apartments without names; that is quoted on `/cazare`.
-- Restaurant menu and prices. Hours, price and registration for the Christmas programme.
-- The year the riding centre was founded. Directions by bus. The date from which the price list applies.
-
-## Where official pages differ
-
-- Check-in and check-out: 15:30 and 11:00 on Pensiune (used), 14:00 and 12:00 on the cabin pages (mentioned).
-- Pets: accepted for 75 lei a night on Pensiune (used), not allowed on most cabin pages (mentioned).
-- Restaurant: general hours on Contact, but open by events and reservations on Pensiune (used).
-- Horses: 7 horses and 2 ponies "at present" (used), about 30 "family members" in the same text (mentioned).
-- The poster says "Detalii și rezervări în privat" and gives no phone; the site sends visitors to the reception for details only.
-- The poster gives no year; 2026 comes from the date of the image file.
+- Price, length and capacity of carriage and sleigh rides?
+- Accommodation rates (the centre gives them by phone)?
+- Rooms and capacity of Vila Bursucul, Vila Vulpea and Vila Căprioara? The general description of 4 ground-floor and 4 upper-floor apartments is quoted on `/cazare`.
+- Restaurant menu and prices. Hours, price and registration for the Christmas programme?
+- The year the riding centre was founded. Directions by bus. The date from which the price list applies?
+- Check-in and check-out: 15:30 and 11:00, or 14:00 and 12:00? The first are used, the others mentioned.
+- Are pets accepted in the cabins? The Pensiune rule (75 lei a night) is used, the cabin rule mentioned.
+- When is the restaurant open? By events and reservations is used.
+- How many horses are there now? 7 horses and 2 ponies are used, about 30 "family members" mentioned.
+- Is the Christmas programme the one of 2026? The site sends visitors to the reception for details.
 
 ## For the next site
 
