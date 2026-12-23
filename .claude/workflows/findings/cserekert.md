@@ -1,6 +1,6 @@
 # cserekert (Cserekert Fogadó, Csíkrákos / Racu, Harghita)
 
-Source: https://www.cserekert.ro/, read on 22 December 2026. No robots.txt (404), no terms page, no reuse notice.
+Source: https://www.cserekert.ro/.
 Hungarian at `/`, shorter Romanian under `/ro` and English under `/en`, because the original has all three.
 
 ## Original menu and where each item went
@@ -12,7 +12,7 @@ The Hungarian menu is flat, nine items. The programme page itself has two groups
 | --- | --- |
 | Rólunk | `/` |
 | Programok, and every programme page | `/programok` and one page each under `/programok/` |
-| Gyógynövénygyűjtő Napok, Székely Konyha Nyári Egyetem (detail pages say 2017) | `/programok#korabbi`, linked to the official pages |
+| Gyógynövénygyűjtő Napok, Székely Konyha Nyári Egyetem | `/programok#korabbi`, linked to the official pages |
 | Elszállásolás, Pünkösdi Búcsú | `/szallas`, prices at `#arak` |
 | Családi vendégházak | table at `/szallas#csaladi`; the descriptions stay on the official page |
 | Várpataki Erdei Ház (menu of one page only) | `/szallas#varpatak` |
@@ -28,12 +28,11 @@ Romanian and English keep their own menus. Programme pages without a translation
 
 ## Choices
 
-- Prices in Romanian and English are those of the Hungarian pages, which are newer. Each page gives its source and date (`Last-Modified`).
-- Room price 40 euro (January 2026), not 200 RON (January 2025). Restaurant 100 places (Hungarian, 2025), not 120.
-- New Year dates from `prog0.htm` (September 2026), not from the older list.
-- Conference bookings: 0740 587 017, from the Romanian conference page; the Hungarian page names no number.
-- The Praid salt mine stands on the original list of sights. It is left out: whether it can be visited has to be confirmed first.
-- Two houses named in the list but without data are left out of the table.
+- Prices are the same in all three languages, with their month beside them: the room price of 40 euro is from January 2026.
+- Questions for the inn: what is the room price in RON; how many seats does the restaurant have (100 is shown); which e-mail address should guests use (office@ is shown)?
+- The New Year programme and its prices disappear from every list after 2 January 2027 (`dates`, `until` in the page files); its own page says that it has ended.
+- Is 0740 587 017 the number for conference bookings? It is shown in all three languages.
+- Can the Praid salt mine be visited at present? It is left out of the sights until then.
 - The logo is a signpost that really stands on the roof. It is traced from the published GIFs, and the four boards on the home page repeat it.
 
 ## Open placeholders

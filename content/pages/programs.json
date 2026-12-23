@@ -5,7 +5,7 @@
   "slug": "programok",
   "key": "programs",
   "title": "Programok",
-  "description": "A Cserekert Fogadó programjai: szilveszter, disznóvágás, lovas szán, szekeres piknik, diáktábor, székely lakodalom, csillagtúrák, árakkal és létszámmal.",
+  "description": "A Cserekert Fogadó programjai: disznóvágás, lovas szán, szekeres piknik, diáktábor, székely lakodalom, csillagtúrák, árakkal és létszámmal.",
   "lead": "Meghirdetett időpontok és egész évben rendelhető csoportos programok. Minden részletről telefonon vagy e-mailben ad tájékoztatást a fogadó.",
   "layout": [
     {
@@ -18,7 +18,8 @@
           "href": "page:szilveszter",
           "text": "Négy éjszaka szállással, étkezéssel és programokkal.",
           "price": "495 euró/fő",
-          "meta": "2026. december 29. – 2027. január 2."
+          "meta": "2026. december 29. – 2027. január 2.",
+          "until": "2027-01-02"
         },
         {
           "title": "Hagyományőrző húsvéti ünnepek",
@@ -30,12 +31,11 @@
         {
           "title": "Csíksomlyói pünkösdi búcsú",
           "href": "page:rooms#arak",
-          "text": "Szállás félpanzióval a búcsú idejére. A 2027-es időpontot és árat a fogadó oldala még nem közli.",
+          "text": "Szállás félpanzióval a búcsú idejére. A 2027-es időpontról és árról érdeklődjön telefonon.",
           "price": "50 euró/fő/éj",
           "meta": "legutóbb: 2026. május 20–26."
         }
-      ],
-      "source": "Forrás: [cserekert.ro/programok.htm](https://www.cserekert.ro/programok.htm) és az egyes programok oldalai."
+      ]
     },
     {
       "blockType": "offers",
@@ -143,17 +143,17 @@
         },
         {
           "title": "Gyerekzsúrok",
-          "text": "Gyerekzsúrokat is vállalnak, ellátással és foglalkoztatással. Részleteket a fogadó oldala nem közöl; érdeklődjön telefonon: 0745 180 649.",
+          "text": "Gyerekzsúrokat is vállalnak, ellátással és foglalkoztatással. Részletekről érdeklődjön telefonon: 0745 180 649.",
           "price": "ár egyeztetés szerint"
         }
       ],
-      "source": "Az árak a fogadó oldalairól származnak, amelyeket 2023 és 2025 között módosítottak utoljára; a pontos dátum az egyes programoknál olvasható. Kérjük, megrendelés előtt telefonon erősíttesse meg őket."
+      "source": "2023 és 2025 közötti árak. Kérjük, megrendelés előtt telefonon erősíttesse meg őket."
     },
     {
       "blockType": "lists",
       "id": "korabbi",
       "title": "Korábbi programok",
-      "text": "A fogadó programlistáján ma is szerepelnek, de a részletes oldaluk 2017-es időpontot közöl. Új időpontról érdeklődjön telefonon: 0745 180 649.",
+      "text": "A legutóbbi időpontok 2017-ből valók. Új időpontról érdeklődjön telefonon: 0745 180 649.",
       "groups": [
         {
           "title": "Gyógynövénygyűjtő Napok",

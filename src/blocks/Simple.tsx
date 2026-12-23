@@ -33,7 +33,7 @@ const List: React.FC<{ items: string[]; lang: Lang }> = ({ items, lang }) => (
   </ul>
 )
 
-/** Text beside a photo. */
+/** Text beside a photo. With `dates` it is an event, and disappears when the last day is over. */
 export const Split = ({
   title,
   body,
@@ -42,22 +42,27 @@ export const Split = ({
   flip,
   source,
   actions,
+  dates,
   lang,
   ...section
-}: Props & { body?: string[]; list?: string[]; image: Media; flip?: boolean; source?: string; actions?: Action[] }) => (
-  <Section lang={lang} {...section}>
-    <div className={flip ? 'split flip' : 'split'}>
-      <div className="split-text">
-        {title && <h2>{title}</h2>}
-        <Paragraphs items={body} lang={lang} />
-        {list && <List items={list} lang={lang} />}
-        <Source lang={lang}>{source}</Source>
-        <Buttons actions={actions} lang={lang} />
+}: Props & { body?: string[]; list?: string[]; image: Media; flip?: boolean; source?: string; actions?: Action[]; dates?: { from: string; to: string } }) => {
+  const block = (
+    <Section lang={lang} {...section}>
+      <div className={flip ? 'split flip' : 'split'}>
+        <div className="split-text">
+          {dates && <EventStatus lang={lang} {...dates} />}
+          {title && <h2>{title}</h2>}
+          <Paragraphs items={body} lang={lang} />
+          {list && <List items={list} lang={lang} />}
+          <Source lang={lang}>{source}</Source>
+          <Buttons actions={actions} lang={lang} />
+        </div>
+        <Picture lang={lang} media={image} />
       </div>
-      <Picture lang={lang} media={image} />
-    </div>
-  </Section>
-)
+    </Section>
+  )
+  return dates ? <UntilEnd to={dates.to}>{block}</UntilEnd> : block
+}
 
 export const Prose = ({ body, list, source, actions, lang, ...section }: Props & { body?: string[]; list?: string[]; source?: string; actions?: Action[] }) => (
   <Section lang={lang} {...section}>
@@ -106,16 +111,21 @@ export const Cards = ({ items, source, actions, lang, ...section }: Props & { it
   </Section>
 )
 
-type Fact = { term: string; text: string }
+/** An entry of a list that belongs to an event: it disappears after the day in `until`. */
+const Until: React.FC<{ day?: string; children: React.ReactNode }> = ({ day, children }) => (day ? <UntilEnd to={day}>{children}</UntilEnd> : <>{children}</>)
+
+type Fact = { term: string; text: string; until?: string }
 const FactList: React.FC<{ items: Fact[]; lang: Lang }> = ({ items, lang }) => (
   <dl className="facts">
     {items.map((f) => (
-      <div key={f.term}>
-        <dt>{f.term}</dt>
-        <dd>
-          <Text lang={lang}>{f.text}</Text>
-        </dd>
-      </div>
+      <Until day={f.until} key={f.term}>
+        <div>
+          <dt>{f.term}</dt>
+          <dd>
+            <Text lang={lang}>{f.text}</Text>
+          </dd>
+        </div>
+      </Until>
     ))}
   </dl>
 )
@@ -128,22 +138,24 @@ export const Facts = ({ items, source, actions, lang, ...section }: Props & { it
 )
 
 /** Programmes in a list: name, price, group size and season. Rows stack on a phone. */
-export const Offers = ({ items, source, lang, ...section }: Props & { items: { title: string; href?: string; text: string; price?: string; meta?: string }[]; source?: string }) => (
+export const Offers = ({ items, source, lang, ...section }: Props & { items: { title: string; href?: string; text: string; price?: string; meta?: string; until?: string }[]; source?: string }) => (
   <Section lang={lang} {...section}>
     <ul className="offers">
       {items.map((o) => (
-        <li key={o.title}>
-          <div>
-            <h3>{o.href ? <a href={o.href}>{o.title}</a> : o.title}</h3>
-            <p>
-              <Text lang={lang}>{o.text}</Text>
+        <Until day={o.until} key={o.title}>
+          <li>
+            <div>
+              <h3>{o.href ? <a href={o.href}>{o.title}</a> : o.title}</h3>
+              <p>
+                <Text lang={lang}>{o.text}</Text>
+              </p>
+            </div>
+            <p className="offer-meta">
+              {o.price && <strong>{o.price}</strong>}
+              {o.meta && <span>{o.meta}</span>}
             </p>
-          </div>
-          <p className="offer-meta">
-            {o.price && <strong>{o.price}</strong>}
-            {o.meta && <span>{o.meta}</span>}
-          </p>
-        </li>
+          </li>
+        </Until>
       ))}
     </ul>
     <Source lang={lang}>{source}</Source>
@@ -151,7 +163,8 @@ export const Offers = ({ items, source, lang, ...section }: Props & { items: { t
 )
 
 type Part = { title: string; body?: string[]; items?: string[] }
-/** One programme: the text and the day plan, with price, group size and the way to order beside them. */
+/** One programme: the text and the day plan, with price, group size and the way to order beside them.
+ *  With `dates` the way to order gives way to the link in `ended` when the last day is over. */
 export const Program = async ({
   image,
   facts,
@@ -161,6 +174,7 @@ export const Program = async ({
   phone,
   source,
   actions,
+  ended,
   lang,
 }: Props & {
   image?: Media
@@ -169,26 +183,39 @@ export const Program = async ({
   body: string[]
   parts?: Part[]
   phone?: string
-  source: string
+  source?: string
   actions?: Action[]
+  ended?: Action
 }) => {
   const site = await getSite(lang)
   const t = UI[lang]
   const number = phone ?? site.phones[0]!.number
+  const order = (
+    <>
+      <h2>{t.ask}</h2>
+      <p className="program-phone">
+        <a href={tel(number)}>{number}</a>
+      </p>
+      <p>
+        <Mail address={site.email} />
+      </p>
+      <Buttons actions={[...(actions ?? []), ...(site.form ? [site.form] : [])]} lang={lang} />
+    </>
+  )
+  const note = <Source lang={lang}>{source}</Source>
   return (
     <Section lang={lang}>
       <div className="program">
         <aside className="program-side">
           {dates && <EventStatus lang={lang} {...dates} />}
           <FactList items={facts} lang={lang} />
-          <h2>{t.ask}</h2>
-          <p className="program-phone">
-            <a href={tel(number)}>{number}</a>
-          </p>
-          <p>
-            <Mail address={site.email} />
-          </p>
-          <Buttons actions={[...(actions ?? []), ...(site.form ? [site.form] : [])]} lang={lang} />
+          {dates ? (
+            <UntilEnd after={<Buttons actions={ended && [ended]} lang={lang} />} to={dates.to}>
+              {order}
+            </UntilEnd>
+          ) : (
+            order
+          )}
         </aside>
         <div className="program-main">
           {image && <Picture eager lang={lang} media={image} />}
@@ -200,7 +227,7 @@ export const Program = async ({
               {p.items && <List items={p.items} lang={lang} />}
             </div>
           ))}
-          <Source lang={lang}>{source}</Source>
+          {dates ? <UntilEnd to={dates.to}>{note}</UntilEnd> : note}
         </div>
       </div>
     </Section>
