@@ -1,6 +1,6 @@
 # presint (PRESINT COM SRL, Brăila)
 
-Source: https://presint.ro/, read on 23 December 2026. Five pages here; Romanian only.
+Source: https://presint.ro/. Five pages here; Romanian only.
 
 ## Original menu and where each item went
 
@@ -22,7 +22,7 @@ Baling twine, chains and lubricants are named in the strip under the header of t
 - The wordmark is redrawn as geometry in `src/components/Logo.tsx`; colours come from it and from the banner.
 - Three photos of the shelves are linked and never shown above their own size. Makes and dealers are text, not logos.
 - "Piese pentru aceste mărci" joins the list on the home page of the source with the one on its parts page.
-- County outlines: Natural Earth (public domain), cut to the south-east and rounded to one unit. Ilfov is a ring, so its name stands outside.
+- County outlines: Natural Earth (public domain), cut to the south-east and rounded to one unit. Ilfov is a ring, so its name stands outside, with a line to the ring.
 - The e-mail button opens a message with the fields of a request already listed.
 
 ## For the next site
@@ -34,9 +34,9 @@ Baling twine, chains and lubricants are named in the strip under the header of t
 
 - Opening hours?
 - Fiscal code and trade register number?
-- For which producers is the firm dealer or representative today, and which makes are in stock?
-- Which counties are served today?
+- For which producers is the firm dealer or representative, and which makes are in stock?
+- Which counties are served?
 - Years of experience, or the founding year?
 - Is service done in a workshop or at the customer's farm? Delivery terms?
-- Which agricultural machines are sold, if any?
+- Which agricultural machines are sold?
 - Larger photos of the premises and the stock; a vector file of the logo?

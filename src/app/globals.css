@@ -144,6 +144,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .map-served { fill: var(--blue); stroke: #fff; stroke-width: 1.5; }
 .map text { fill: #fff; font-size: 16px; font-weight: 700; text-anchor: middle; }
 .map .map-beside { fill: var(--ink); }
+.map-lead { fill: none; stroke: var(--ink); stroke-width: 2; }
 .map circle { fill: var(--wheat); stroke: var(--ink); stroke-width: 2; }
 @media (min-width: 56rem) { .map-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 

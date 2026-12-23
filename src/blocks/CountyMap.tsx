@@ -2,7 +2,7 @@ import React from 'react'
 import { joined, Paragraphs } from '@/components/Md'
 import { OTHER, SERVED } from './counties-map'
 
-/** The counties served (Ilfov is too thin for its name, which stands below it): a list, and the same counties on a map with the company's own place marked. */
+/** The counties served (Ilfov is too thin for its name, which stands below it, joined by a line): a list, and the same counties on a map with the company's own place marked. */
 export const CountyMap: React.FC<{ title: string; id?: string; text: string[]; items: string[] }> = ({ title, id, text, items }) => (
   <section className="band tone-pale" id={id}>
     <div className="wrap map-grid">
@@ -25,6 +25,7 @@ export const CountyMap: React.FC<{ title: string; id?: string; text: string[]; i
             {c.name}
           </text>
         ))}
+        <path className="map-lead" d="M52 316V337" />
         <circle cx="254" cy="173" r="6" />
       </svg>
     </div>
