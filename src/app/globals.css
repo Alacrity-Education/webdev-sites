@@ -148,7 +148,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .chart-track > span { display: block; height: 100%; border-radius: 0 2px 2px 0; background: #bcd6e2; }
 .fits .chart-track > span { background: #3669a0; }
 .chart-track::after { content: ''; position: absolute; top: -.1875rem; bottom: -.1875rem; left: var(--wanted); width: 2px; margin-left: -1px; background: var(--ink); }
-@media (min-width: 48rem) { .chart-ask { grid-template-columns: auto minmax(0, 1fr) 16rem; } }
+@media (min-width: 60rem) { .chart-ask { grid-template-columns: auto minmax(0, 1fr) 16rem; } }
 @media (min-width: 60rem) { .chart-groups { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* Product groups */
