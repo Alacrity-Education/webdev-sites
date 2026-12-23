@@ -32,6 +32,7 @@ The original is flat, in two languages, with English as the default. Both langua
 - Blueback paper is written two ways. Here: BlueBack, as on the Romanian page.
 - "In the past seven years" has no date, so no founding year is given.
 - Capacity figures and machine models have no date; both carry a request to phone first.
+  The 3.2 m on the first screen links to the machine's description, where that note stands.
 - Address: "Sos. Odai nr. 235B, Bucuresti 1". The map point is the one from the official contact page.
 
 ## For the next site

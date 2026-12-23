@@ -181,7 +181,8 @@ a:hover { text-decoration-thickness: 2px; }
 .map-label { transform: translate(-50%, 0); }
 .map-pin { transform: translate(-50%, 14px); background: var(--ink); color: #fff; }
 .map-pin::before { content: ''; position: absolute; left: 50%; top: -24px; width: 20px; height: 20px; margin-left: -10px; border: 5px solid var(--orange); border-radius: 50%; background: #fff; }
-.map figcaption { margin-top: .5rem; font-size: 1rem; }
+.map figcaption { margin-top: .25rem; font-size: 1rem; }
+.map figcaption a { display: inline-block; padding-block: .3rem; }
 
 .placeholders { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); padding-block: clamp(2.5rem, 5vw, 4rem); }
 .placeholder { padding: 1.25rem 1.5rem; border: 2px dashed var(--orange); }

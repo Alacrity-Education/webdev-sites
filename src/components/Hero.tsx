@@ -40,7 +40,7 @@ export const Hero: React.FC<{ hero: HeroData; home?: boolean }> = ({ hero, home 
         {hero.measure && (
           <p className="measure">
             <span>
-              <strong>{joined(hero.measure[0])}</strong> {hero.measure[1]}
+              <strong>{joined(hero.measure[0])}</strong> <Md>{hero.measure[1]}</Md>
             </span>
           </p>
         )}
