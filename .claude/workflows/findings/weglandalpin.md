@@ -25,7 +25,7 @@ Source: http://www.weglandalpin.ro/ (five languages, read on 23 December 2026).
 
 ## Questions for the company
 
-- Which certificates and railway approvals are in force now (ISO, FSC, railway supplier licence, homologation)?
+- Which certificates and railway approvals are in force now (ISO, FSC, railway supplier licence, homologation, forestry attestation)?
 - Are the mat prices current, and do they include VAT?
 - Which garden sleeper sizes are usual or in stock, and at what price?
 - With which oil are garden sleepers treated?
