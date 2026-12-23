@@ -115,7 +115,7 @@ export default async function CategoryPage(args: Args) {
             </section>
           )}
           <p className="source">
-            Confirmați telefonic datele și standardele înainte de comandă. Pe site-ul firmei: <A href={c.official}>{c.title}</A>
+            Confirmați telefonic datele înainte de comandă și cereți certificatul în vigoare. Pe site-ul firmei: <A href={c.official}>{c.title}</A>
           </p>
           <p className="next">
             Categoria următoare: <Link href={categoryHref(next)}>{next.title}</Link>
