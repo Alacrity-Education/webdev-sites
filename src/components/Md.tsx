@@ -7,8 +7,8 @@ import { tel } from '@/utilities/phone'
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" and "Ioan-ul" after the hyphen; a word joiner keeps short pairs together.
- *  The same for "luni–vineri" and "8:00–10:00". */
-export const joined = (s: string) => s.replace(/(\S)–(?=\S)/g, '$1\u2060–\u2060').replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+ *  The same for "luni–vineri" and "8:00–10:00". "nr. 7" and "ora 8:00" stay on one line. */
+export const joined = (s: string) => s.replace(/\b(nr\.|art\.|ora) (?=\d)/g, '$1\u00a0').replace(/(\S)–(?=\S)/g, '$1\u2060–\u2060').replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>

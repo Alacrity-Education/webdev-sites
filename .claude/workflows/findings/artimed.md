@@ -33,7 +33,6 @@ Official website: https://artimed.ro/ (read 23 December 2026, Romanian only).
 - Colours (petrol, road yellow) are ours.
 - Departments are shown without names of people.
 - The request form is linked, not copied: a Word file on the clinic's website.
-- The government decision on workers' health surveillance is named without its number, with its place in Monitorul Oficial.
 
 ## For the next site
 
