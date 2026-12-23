@@ -20,7 +20,7 @@ No page carries a date, so everything that changes with time is shown with a req
 - Opening hours and a contact person for offers (`/contact`).
 - Rental prices and conditions; which machines are available today (`/servicii`).
 - Year, place, size and client of each work, larger photos (`/lucrari`).
-- Today's number of employees (the site says 40 on average), permits and certificates, founding year (`/despre-noi`).
+- Permits and certificates, founding year (`/despre-noi`).
 - Length of the warranty, name of the quality system, the letters of recommendation (`/noutati`).
 
 ## Notes
