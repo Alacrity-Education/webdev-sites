@@ -1,107 +1,61 @@
 {
-  "id": 21,
+  "id": 4,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Electro Tiron, Str. Lacul Ursului nr. 50, Sector 6, București. Mobil 0744 542 891, telefon/fax 021 220 25 74."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați-ne sau scrieți-ne pentru o ofertă.",
+    "actions": [
+      {
+        "label": "Sunați: 0744 542 891",
+        "href": "tel:+40744542891"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:electro.tiron@yahoo.com?subject=Cerere%20de%20ofert%C4%83"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "beside": true,
+      "items": [
+        {
+          "label": "Persoana de contact",
+          "value": "Vasile Tiron, director general"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0744 542 891](tel:+40744542891)"
+        },
+        {
+          "label": "Telefon/fax",
+          "value": "[021 220 25 74](tel:+40212202574)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[electro.tiron@yahoo.com](mailto:electro.tiron@yahoo.com)\n[office@electro-tiron.ro](mailto:office@electro-tiron.ro)"
+        },
+        {
+          "label": "Sediul societății",
+          "value": "Str. Lacul Ursului nr. 50, Sector 6, București\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+Lacul+Ursului+50+Bucure%C8%99ti)"
+        },
+        {
+          "label": "Denumirea firmei",
+          "value": "ELECTRO TIRON SRL"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele de lucru. Până la completare, sunați înainte să veniți la sediu."
+    }
+  ]
 }

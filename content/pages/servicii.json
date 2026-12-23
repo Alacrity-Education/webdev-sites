@@ -1,0 +1,114 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Proiectare, execuție, reparare și modernizare de rețele electrice, stații și posturi de transformare la 0,4–20 kV, branșamente, blocuri BMPTd și instalații interioare."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "Proiectare și lucrări electrice, de la rețeaua de 20 kV la instalația din clădire."
+  },
+  "layout": [
+    {
+      "blockType": "services",
+      "items": [
+        {
+          "id": "retele",
+          "symbol": "retea",
+          "name": "Rețele electrice",
+          "text": "Proiectăm rețele electrice, le executăm, le reparăm sau le modernizăm.",
+          "facts": [
+            "0,4–20 kV"
+          ]
+        },
+        {
+          "id": "posturi",
+          "symbol": "post",
+          "name": "Stații electrice și posturi de transformare",
+          "text": "Proiectăm stații electrice și posturi de transformare, le executăm, le reparăm sau le modernizăm.",
+          "facts": [
+            "0,4–20 kV"
+          ]
+        },
+        {
+          "id": "bransamente",
+          "symbol": "bransament",
+          "name": "Branșamente aeriene și subterane",
+          "text": "Executăm branșamente electrice aeriene și subterane."
+        },
+        {
+          "id": "bmpt",
+          "symbol": "bloc",
+          "name": "Blocuri de măsură și protecție",
+          "text": "Blocuri de măsură și protecție pentru branșament electric trifazat.",
+          "facts": [
+            "Cod BMPTd",
+            "10–63 A",
+            "400 V c.a."
+          ]
+        },
+        {
+          "id": "interioare",
+          "symbol": "interior",
+          "name": "Instalații electrice interioare",
+          "text": "Executăm instalații electrice interioare pentru construcții civile și industriale."
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "galerie",
+      "title": "Galerie foto",
+      "tone": "pale",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Celule electrice, cu schema circuitului pe panouri"
+        },
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Transformator, în spatele plasei de protecție"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Întrerupător automat și bare de distribuție"
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Cutie de distribuție în aer liber"
+        }
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Cereți o ofertă",
+      "phone": {
+        "label": "0744 542 891",
+        "href": "tel:+40744542891"
+      },
+      "text": [
+        "Spuneți-ne ce lucrare aveți și unde se află. Ne puteți suna și la telefon/fax [021 220 25 74](tel:+40212202574)."
+      ],
+      "actions": [
+        {
+          "label": "Scrieți un e-mail",
+          "href": "mailto:electro.tiron@yahoo.com?subject=Cerere%20de%20ofert%C4%83"
+        },
+        {
+          "label": "Toate datele de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}
