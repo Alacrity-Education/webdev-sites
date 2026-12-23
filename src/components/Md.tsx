@@ -12,8 +12,8 @@ export const joined = (s: string) =>
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/((?:nr\.|str\.|Ø)) (?=\S)/g, '$1\u00a0')
-    // Sizes and prices stay whole: "1700 × 750 mm", "8.350 lei".
-    .replace(/(\d) × (?=\d)/g, '$1\u00a0×\u00a0')
+    // Sizes and prices stay whole: "1700 × 750 mm", "8.350 lei". Three figures may break before the last one.
+    .replace(/(\d+) × (\d+)( × (?=\d))?/g, (_, a, b, more) => `${a}\u00a0×\u00a0${b}${more ? '\u00a0× ' : ''}`)
     .replace(/(\d) (?=(?:mm|cm|lei|ani|kW|litri|euro|mc)(?!\p{L}))/gu, '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */

@@ -47,4 +47,4 @@ Denumirea completă, codul fiscal, sediul social; zilele de program și magazine
 - `Cards.tsx` cu `more`: câteva exemple cu fotografie, apoi lista completă pliată.
 - Imaginile GIF animate au fost înlocuite cu un cadru fix (`public/images/`).
 - Verificați pe planșa de contact numele fiecărei fotografii înainte de a scrie legenda: numerotarea poate avea goluri.
-- `200 × 220 mm` cu spații care nu se rup poate lărgi pagina pe telefon când are patru numere.
+- `Md.tsx` ține dimensiunile pe un rând; cele cu trei valori se pot rupe doar înaintea ultimei, altfel ies din coloană pe telefon.

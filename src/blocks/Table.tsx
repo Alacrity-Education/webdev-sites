@@ -18,8 +18,8 @@ export const SpecTable: React.FC<Rows> = ({ caption, columns, rows }) => (
       </tr>
     </thead>
     <tbody>
-      {rows.map((r) => (
-        <tr key={r[0]}>
+      {rows.map((r, n) => (
+        <tr key={n}>
           <th scope="row">
             <Md>{r[0]!}</Md>
           </th>
