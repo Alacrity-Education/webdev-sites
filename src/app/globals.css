@@ -38,6 +38,8 @@ main:focus { outline: none; }
 .buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
 .intro { margin-top: 0.75rem; }
 .source { font-size: 1rem; color: var(--soft); max-width: 46rem; margin-top: 1rem; }
+.confirm { max-width: 46rem; margin-top: 1rem; padding: 0.9rem 1.1rem; border-left: 6px solid var(--yellow); background: #fff6d6; font-weight: 600; }
+.confirm + .two, .confirm + .departures { margin-top: 1.75rem; }
 .gap { border: 2px dashed #9a7a12; background: #fffbea; padding: 0.9rem 1.1rem; border-radius: 4px; max-width: 46rem; }
 .prose > * + *, .two h2 + * { margin-top: 0.9rem; }
 .prose > p, .prose > ul { max-width: 44rem; }
@@ -98,7 +100,7 @@ main:focus { outline: none; }
 
 /* timetable: one block for each route */
 .route { display: grid; grid-template-columns: 14rem repeat(2, minmax(0, 1fr)); gap: 0.75rem 3rem; padding-block: 1.75rem; border-bottom: 1px solid var(--line); }
-#orar > .source + .route { margin-top: 1.5rem; border-top: 2px solid var(--ink); }
+#orar > .confirm + .route { margin-top: 1.5rem; border-top: 2px solid var(--ink); }
 .route h3 { font-size: 1.5rem; }
 .route h3 span { display: block; margin-top: 0.3rem; font-size: 1rem; font-weight: 400; color: var(--soft); }
 .trips { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; align-self: start; }
@@ -189,3 +191,8 @@ main:focus { outline: none; }
   .route { column-gap: 1rem; }
   .lines div { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* town transport: vehicles beside a photo, then the fares */
+.town { margin-top: 1.25rem; }
+#bilete { margin-top: 2.75rem; }
+.confirm + .prices { margin-top: 1.25rem; }

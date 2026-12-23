@@ -1,4 +1,4 @@
-/** Photographs of the company's own website, linked from there. The official gallery has no captions. */
+/** Photographs of the company's own website, linked from there. */
 export type Photo = { url: string; width: number; height: number; alt: string; focus?: string }
 
 const g = (n: string, width: number, height: number, alt: string, focus?: string): Photo => ({

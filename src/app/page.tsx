@@ -1,12 +1,12 @@
-import { FACEBOOK, ITP, ITP_EMAIL, LEGAL, MAP, OFFICE, PAGE_DATE, READ, STREET, TAXI, TOWN } from '@content/company'
+import { FACEBOOK, ITP, ITP_EMAIL, LEGAL, MAP, OFFICE, STREET, TAXI, TOWN } from '@content/company'
 import { photos } from '@content/photos'
 import { routes } from '@content/routes'
-import { Gap, Head, Mail, OfficePhones, Picture, Source, Tel } from '@/components/Bits'
+import { Confirm, Gap, Head, Mail, Note, OfficePhones, Picture, Published, Tel } from '@/components/Bits'
 
 const cards = [
   { href: '/autocare', title: 'Autocare', photo: photos.coaches, text: 'Pentru excursii școlare, competiții sportive, nunți, petreceri de firmă și circuite. Autocare MAN de 35 până la 50 de locuri și microbuze de 19 locuri.' },
   { href: '/itp', title: 'ITP', photo: photos.itp, text: 'Stație autorizată RAR. Programările se fac la telefon, iar inspecția durează, în medie, 30 de minute.' },
-  { href: '/transport-marfuri', title: 'Transport mărfuri', photo: photos.truckGreen, text: '13 camioane MAN și 15 remorci, cu bene și prelate, urmărite prin GPS.' },
+  { href: '/transport-marfuri', title: 'Transport mărfuri', photo: photos.truckGreen, text: 'Camioane MAN cu bene și prelate, urmărite prin GPS.' },
 ]
 
 export default function Home() {
@@ -28,7 +28,8 @@ export default function Home() {
       </section>
 
       <section className="wrap section" id="orar">
-        <h2>Plecări din Călărași</h2>
+        <h2>Plecări din Călărași, orar publicat la <Published /></h2>
+        <Confirm>Înainte de drum, confirmați la telefon orele și zilele de circulație: <OfficePhones />.</Confirm>
         <ul className="departures">
           {routes.map((r) => (
             <li key={r.slug}>
@@ -38,9 +39,6 @@ export default function Home() {
           ))}
         </ul>
         <p className="buttons"><a className="btn" href="/transport-local">Sosiri și curse de întoarcere</a></p>
-        <Source page="transport_local.html">
-          Zilele de circulație nu sunt publicate. Întrebați înainte de drum la <OfficePhones />.
-        </Source>
       </section>
 
       <section className="band">
@@ -55,10 +53,6 @@ export default function Home() {
               </a>
             ))}
           </div>
-          <p className="source">
-            Cifrele sunt de pe paginile acestor servicii de pe alitrans.ro, datate <span className="nowrap">{PAGE_DATE}</span>,
-            citite la <span className="nowrap">{READ}</span>.
-          </p>
         </div>
       </section>
 
@@ -76,7 +70,7 @@ export default function Home() {
             <div><dt>călători pe an, pe toate destinațiile</dt><dd>peste 1.130.000</dd></div>
             <div><dt>de experiență în transportul de persoane</dt><dd>peste 18 ani</dd></div>
           </dl>
-          <Source page="index.html">Cifre publicate de companie.</Source>
+          <Note>Cifre publicate la <Published />.</Note>
         </div>
       </section>
 
@@ -94,7 +88,7 @@ export default function Home() {
               <div><dt>Facebook</dt><dd><a href={FACEBOOK}>pagina Ali Trans Com</a></dd></div>
             </dl>
             <p><strong>Sugestii și reclamații:</strong> la telefon sau pe e-mail, la <Mail />.</p>
-            <Gap>Programul de lucru al sediului și al dispeceratului nu este publicat pe site-ul oficial.</Gap>
+            <Gap>Programul de lucru al sediului și al dispeceratului.</Gap>
           </div>
         </div>
       </section>

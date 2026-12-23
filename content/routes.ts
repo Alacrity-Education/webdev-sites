@@ -1,5 +1,5 @@
 /**
- * "GRAFIC CIRCULATIE" on alitrans.ro/transport_local.html, read on 22 December 2026.
+ * "GRAFIC CIRCULATIE" on alitrans.ro/transport_local.html, 1 July 2015.
  * Every pair is one trip: departure, arrival. The pairs are the official ones; only their order changed,
  * so that the day starts with the first trip.
  */

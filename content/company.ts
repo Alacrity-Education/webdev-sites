@@ -1,8 +1,7 @@
-/** Contact data as published on alitrans.ro, read on 22 December 2026. */
+/** Contact data from alitrans.ro. */
 export const OFFICIAL = 'https://alitrans.ro/'
-export const READ = '22 decembrie 2026'
-/** The date every official page gives for its last change. */
-export const PAGE_DATE = '1 iulie 2015'
+/** The date of the timetable, the prices and the figures. */
+export const PUBLISHED = '1 iulie 2015'
 export const NAME = 'Ali Trans Com'
 export const LEGAL = 'SC ALI TRANS COM SRL'
 export const STREET = 'Strada Locomotivei nr. 2-4'

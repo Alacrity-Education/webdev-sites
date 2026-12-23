@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 import { ITP, ITP_EMAIL } from '@content/company'
 import { photos } from '@content/photos'
-import { CallButton, Gap, Head, Mail, Source, Tel } from '@/components/Bits'
+import { CallButton, Confirm, Gap, Head, Mail, Published, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'ITP: programări, prețuri, program',
@@ -20,24 +20,25 @@ export default function Page() {
       >
         <p className="buttons"><CallButton n={ITP}>Programări</CallButton></p>
       </Head>
-      <div className="wrap section two">
+      <div className="wrap section">
+        <Confirm>Confirmați prețul și programul când vă programați, la <Tel n={ITP} /> sau <Mail to={ITP_EMAIL} />.</Confirm>
+        <div className="two">
         <section>
-          <h2>Prețuri</h2>
+          <h2>Prețuri publicate la <Published /></h2>
           <dl className="prices">
             <div><dt>Autoturisme</dt><dd>90 lei</dd></div>
             <div><dt>Auto marfă și persoane, <span className="nowrap">sub 3,5 t</span></dt><dd>140 lei</dd></div>
             <div><dt>Remorci sub 3,5 tone</dt><dd>50 – 70 lei</dd></div>
           </dl>
-          <Source page="itp.html">Întrebați prețul actual la <Tel n={ITP} />.</Source>
         </section>
         <section>
-          <h2>Programul stației</h2>
+          <h2>Program publicat la <Published /></h2>
           <dl className="prices">
             <div><dt>Luni – vineri</dt><dd>08:00 – 16:00</dd></div>
             <div><dt>Sâmbătă</dt><dd>08:00 – 11:30</dd></div>
           </dl>
-          <Source page="itp.html">Verificați programul când vă programați, la <Tel n={ITP} /> sau <Mail to={ITP_EMAIL} />.</Source>
         </section>
+        </div>
       </div>
       <div className="band">
         <div className="wrap section two">
@@ -63,7 +64,7 @@ export default function Page() {
         </div>
       </div>
       <div className="wrap section">
-        <Gap>Site-ul oficial nu dă o adresă separată pentru stația ITP. Întrebați la programare unde veniți cu mașina.</Gap>
+        <Gap>Adresa stației ITP. Întrebați la programare unde veniți cu mașina.</Gap>
       </div>
     </>
   )

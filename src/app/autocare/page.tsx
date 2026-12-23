@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 import { OFFICE } from '@content/company'
 import { photos } from '@content/photos'
-import { CallButton, Gap, Head, Mail, OfficePhones, Picture, Source } from '@/components/Bits'
+import { CallButton, Gap, Head, Mail, OfficePhones, Picture } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Autocare pentru excursii și evenimente',
@@ -39,7 +39,6 @@ export default function Page() {
           <dl className="prices">
             {seats.map(([name, n]) => <div key={n}><dt>{name}</dt><dd>{n}</dd></div>)}
           </dl>
-          <Source page="autocare.html">Numerele sunt scrise ca pe site-ul oficial.</Source>
         </section>
       </div>
       <div className="band">
@@ -57,7 +56,7 @@ export default function Page() {
           <section className="prose">
             <h2>Rezervare și preț</h2>
             <p>Sunați la <OfficePhones /> sau scrieți la <Mail />.</p>
-            <Gap>Tarifele și un telefon separat pentru autocare nu sunt publicate pe site-ul oficial. Numerele de mai sus sunt ale sediului central.</Gap>
+            <Gap>Tarifele și un telefon separat pentru autocare. Numerele de mai sus sunt ale sediului central.</Gap>
           </section>
         </div>
       </div>

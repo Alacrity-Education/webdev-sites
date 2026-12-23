@@ -15,7 +15,7 @@ export default function Page() {
     <>
       <Head
         title="Galerie foto"
-        lead={<>{shown} de fotografii alese din cele 139 ale companiei. <a href={`${OFFICIAL}galerie_foto.html`}>Vezi toată galeria pe site-ul oficial</a></>}
+        lead={<>{shown} de fotografii cu mașinile și clădirile companiei. <a href={`${OFFICIAL}galerie_foto.html`}>Vezi toată galeria pe alitrans.ro</a></>}
       />
       <div className="wrap section-tail">
         {gallery.map((g) => (

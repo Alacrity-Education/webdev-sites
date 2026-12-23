@@ -1,7 +1,8 @@
 # alitrans
 
-Source: https://alitrans.ro/ (Romanian only), read on 22 December 2026. There is no `robots.txt` (404), no terms page and no copyright notice.
-Every official page gives 1 July 2015 as its date; the site repeats that date beside every price, timetable and figure.
+Source: https://alitrans.ro/ (Romanian only).
+The timetable, prices and figures are dated 1 July 2015. That date stands in their headings, with a request to phone above the times and prices.
+There is no "next departure" or "today" mark on this timetable.
 
 ## Original menu and where each item went
 
@@ -22,25 +23,24 @@ The suggestions form became a phone and e-mail line in the contact section.
 ## Timetable
 
 `content/routes.ts` holds the 17 departures and 17 returns of the official table. Only the order of the returns changed (06:00 first);
-departure and arrival stay paired. The Ulmu return 14:30 to 18:00 takes much longer than the others: shown as published, with a note.
+departure and arrival stay paired. Question for the company: when does the 14:30 trip from Ulmu arrive? The page asks people to phone.
 
 ## Open placeholders
 
-Bus station address, ticket office hours, stops, days of operation; routes and timetable of the local transport inside the town; what the 2 lei ticket and the 60 lei pass cover; opening hours of the head office
+Bus station address, ticket office hours, stops, days of operation; routes and timetable of the local transport inside the town; validity of the 2 lei ticket and the 60 lei pass (shown under town transport); opening hours of the head office
 and of the taxi dispatch; taxi fares; coach hire and freight rates and a phone of their own; address of the inspection station.
 
-## Choices between official pages
+## Choices and questions for the company
 
-- The local transport page covers two things: transport for the people of Călărași (vehicles) and county routes run under route licences (the timetable). The site keeps them apart.
-- Local vehicles: "over 20" on the home page, 16 buses and 4 minibuses on the local transport page. The specific page is used.
-- Taxis: "over 40" on the home page, 46 with a breakdown on the taxi page. The specific page is used.
+- Town transport (vehicles, fares) and county routes (the timetable) are kept apart.
+- How many vehicles are in use today? Shown: 16 buses, 4 minibuses and 46 taxis, with their date.
 - The experience ("over 18 years") is quoted with its date; no founding year is worked out from it.
 
 ## Photos and look
 
 - All photos are linked; the largest is 118 KB and none is wider than 800 px, so no picture fills the screen.
-- The gallery has no captions. The low building with a canopy may be the bus station, but no page says so: it is described, not named.
-- There is no logo file. The name is set in wide capitals like the lettering on the buses; red comes from the banner and the red bus,
+- Is the low building with a canopy the bus station? It is described, not named.
+- Does the company have a logo file? The name is set in wide capitals like the lettering on the buses; red comes from the banner and the red bus,
   yellow and the chequered band from the taxis (used only beside the taxi number).
 
 ## For the next site

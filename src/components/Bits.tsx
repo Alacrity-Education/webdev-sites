@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-import { EMAIL, OFFICE, OFFICIAL, PAGE_DATE, READ } from '@content/company'
+import { EMAIL, OFFICE, PUBLISHED } from '@content/company'
 import type { Photo } from '@content/photos'
 
 const hard = (s: string) => s.replaceAll(' ', ' ')
@@ -13,18 +13,18 @@ export const CallButton = ({ n, children }: { n: string; children: ReactNode }) 
 )
 export const OfficePhones = () => <><Tel n={OFFICE[0]} /> sau <Tel n={OFFICE[1]} /></>
 
-/** Something the official site does not publish. */
+/** Something the company still has to supply. */
 export const Gap = ({ children }: { children: ReactNode }) => (
   <div className="gap"><strong>De completat de companie.</strong> {children}</div>
 )
 
-/** Where prices, hours and figures come from, and whom to ask before relying on them. */
-export const Source = ({ page, children }: { page: string; children?: ReactNode }) => (
-  <p className="source">
-    {children}{children ? ' ' : ''}Sursa: <a href={OFFICIAL + page}>alitrans.ro/{page}</a>, pagină datată{' '}
-    <span className="nowrap">{PAGE_DATE}</span>, citită la <span className="nowrap">{READ}</span>.
-  </p>
-)
+/** The date of old times, prices and figures, for headings. */
+export const Published = () => <span className="nowrap">{PUBLISHED}</span>
+
+/** Stands above old times and prices: whom to phone before relying on them. */
+export const Confirm = ({ children }: { children: ReactNode }) => <p className="confirm">{children}</p>
+
+export const Note = ({ children }: { children: ReactNode }) => <p className="source">{children}</p>
 
 export const Picture = ({ photo, eager }: { photo: Photo; eager?: boolean }) => (
   <img
