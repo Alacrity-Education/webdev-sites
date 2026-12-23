@@ -1,0 +1,156 @@
+:root {
+  --teal: #1f9fa5; /* the lettering of the logo; for shapes */
+  --deep: #137a80; /* the same teal, dark enough for text and white lettering */
+  --ink: #191516; /* the road of the logo */
+  --soft: #575c5d;
+  --line: #d3dedf;
+  --tint: #eef6f6;
+  --bar: 80px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: calc(var(--bar) + 1rem); -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 400 1.125rem/1.55 var(--font-sans), system-ui, sans-serif; color: var(--ink); background: #fff; }
+h1, h2, h3, p, ul, dl, dd, dt { margin: 0; }
+ul { padding: 0; list-style: none; }
+img, svg { display: block; max-width: 100%; }
+h1, h2, h3 { color: var(--deep); line-height: 1.12; text-wrap: balance; font-stretch: 88%; }
+h1 { font-size: clamp(2.6rem, 1.6rem + 4vw, 4.75rem); font-weight: 700; letter-spacing: -0.01em; line-height: 1.02; }
+h2 { font-size: clamp(1.8rem, 1.5rem + 1.2vw, 2.5rem); font-weight: 700; }
+h3 { font-size: 1.4rem; font-weight: 700; }
+:where(a:not(.sm a)) { color: var(--deep); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+:where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--deep); outline-offset: 2px; border-radius: 3px; }
+main:focus { outline: none; }
+.wrap { width: min(100% - 2.5rem, 1240px); margin-inline: auto; }
+.section { padding-block: clamp(2.75rem, 5.5vw, 5rem); }
+.band { background: var(--tint); }
+.skip { position: absolute; left: -999px; z-index: 99; background: #fff; padding: 0.75rem 1rem; }
+.skip:focus { left: 1rem; top: 1rem; }
+.nb, .tel { white-space: nowrap; }
+.tel { font-weight: 600; font-variant-numeric: tabular-nums; }
+.mail { overflow-wrap: anywhere; }
+.lead { font-size: clamp(1.2rem, 1.1rem + 0.4vw, 1.4rem); line-height: 1.45; max-width: 40rem; margin-top: 1rem; }
+.intro { margin-top: 0.75rem; max-width: 40rem; }
+.more { margin-top: 1.5rem; font-weight: 600; }
+.buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
+.btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0.55rem 1.35rem; background: var(--deep); color: #fff; border: 2px solid var(--deep); border-radius: 5px; font-weight: 600; text-decoration: none; }
+.btn:hover { text-decoration: underline; }
+.btn-line { background: transparent; color: var(--deep); }
+.gap { border: 2px dashed #7c9091; padding: 0.85rem 1.1rem; border-radius: 5px; max-width: 46rem; margin-top: 1rem; }
+
+/* header */
+.site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+.header-row { display: flex; align-items: center; gap: 1rem; min-height: var(--bar); }
+.brand { flex: none; margin-right: auto; }
+.brand img { width: 172px; height: auto; }
+.sm { --sm-ink: var(--ink); --sm-brand: var(--deep); --sm-tint: var(--tint); --sm-line: var(--line); --sm-radius: 5px; }
+.sm-burger { min-width: 6.6rem; justify-content: flex-end; }
+.sm-cta a { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.call { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 5px; background: var(--deep); color: #fff; }
+.langs { display: flex; }
+.langs a { display: grid; place-items: center; min-width: 44px; min-height: 44px; font-weight: 600; color: var(--soft); }
+.langs a[aria-current] { color: var(--deep); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
+
+/* first screen and page heads: the road of the logo on its teal */
+.hero, .page-head, .offer { position: relative; overflow: hidden; background: var(--deep); color: #fff; }
+.hero h1, .page-head h1, .offer h2 { color: #fff; }
+.road-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+.hero { min-height: clamp(34rem, 44vw, 44rem); display: flex; align-items: center; }
+.hero-text { position: relative; padding-block: 3rem; }
+.hero-text > * { max-width: min(35rem, 46vw); }
+.hero .btn, .offer .btn { background: #fff; border-color: #fff; color: #0f666b; }
+.hero .btn-line, .offer .btn-line { background: transparent; color: #fff; }
+.hero :focus-visible, .offer :focus-visible { outline-color: #fff; }
+.go { offset-path: path('M800 780C800 600 1160 600 1160 430S900 330 900 190 1240 90 1300-120'); offset-rotate: auto; }
+.go-1 { offset-distance: 38%; }
+.go-2 { offset-distance: 77%; }
+.go-3 { offset-distance: 52%; }
+@media (prefers-reduced-motion: no-preference) {
+  .go { animation: drive 3.2s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
+  .go-3 { animation-name: come; }
+  @keyframes drive { from { offset-distance: 0%; } }
+  @keyframes come { from { offset-distance: 100%; } }
+}
+.page-head .wrap { position: relative; padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+.page-head h1, .page-head .lead { max-width: min(38rem, 52vw); }
+
+/* vehicles on one road */
+.fleet { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 2.5rem; }
+.side { width: min(88%, 340px); height: auto; position: relative; z-index: 1; margin-bottom: -7px; }
+.ground { height: 30px; background: linear-gradient(90deg, #fff 60%, transparent 0) 0 60% / calc(100% / 9) 3px repeat-x, var(--ink); }
+.fleet h3 { margin-top: 1.5rem; }
+.fleet h3, .figure { padding-right: 1.5rem; }
+.figure { margin-top: 0.5rem; }
+.figure strong { display: block; font-size: clamp(2rem, 1.4rem + 1.8vw, 3rem); font-stretch: 88%; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem clamp(2rem, 6vw, 6rem); margin-top: 2rem; }
+.two p { margin-top: 0.6rem; max-width: 34rem; }
+.fleet + .two { margin-top: 3.5rem; }
+.two + .gap { margin-top: 2.5rem; }
+.two-top { margin-top: 0; }
+.two-top .lead { margin-top: 0; }
+
+/* offer */
+.offer .section { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 3rem; }
+.offer .lead { max-width: 32rem; }
+
+/* about, contact */
+.aside-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 3rem clamp(2rem, 7vw, 7rem); align-items: start; }
+.text > * { max-width: 40rem; }
+.text > * + * { margin-top: 1.1rem; }
+.text h2 { margin-top: 2.5rem; }
+.facts dl > div { padding-block: 1rem; border-bottom: 1px solid var(--line); }
+.facts dt { font-size: 2.4rem; font-weight: 700; font-stretch: 88%; line-height: 1.1; }
+.contact { display: grid; grid-template-columns: 1.5fr 1.2fr 1fr 1.2fr; gap: 2rem; margin-bottom: 3rem; }
+.contact > div { min-width: 0; }
+.contact dt { color: var(--soft); margin-bottom: 0.4rem; }
+.contact .phones dd { font-size: clamp(1.8rem, 1.4rem + 1.2vw, 2.3rem); font-stretch: 88%; line-height: 1.35; }
+.missing > section + section { margin-top: 2.5rem; }
+.missing h1 { font-size: clamp(2.4rem, 1.6rem + 2.4vw, 3.5rem); }
+.missing ul { display: flex; flex-wrap: wrap; gap: 0 1.75rem; }
+.missing li a { display: inline-block; padding-block: 0.6rem; font-weight: 600; }
+
+/* footer */
+.site-footer { background: var(--ink); color: #fff; font-size: 1rem; }
+.site-footer a { color: #fff; }
+.site-footer :focus-visible { outline-color: #fff; }
+.footer-top { display: grid; grid-template-columns: 1.2fr 1.3fr 1fr auto; gap: 2rem; padding-block: 3rem 2rem; line-height: 1.75; }
+.footer-top address { font-style: normal; }
+.footer-top .langs { flex-direction: column; }
+.footer-top .langs a { font-weight: 400; color: #fff; }
+.footer-top li a, .footer-top .langs a { display: inline-block; min-height: 0; padding-block: 0.1rem; }
+.disclaimer { border-top: 1px solid #575052; padding-block: 1.25rem 1.75rem; font-size: 0.9375rem; }
+
+@media (min-width: 1024px) {
+  .call { display: none; }
+}
+@media (max-width: 1023.98px) {
+  .hero { flex-direction: column; align-items: stretch; min-height: 0; }
+  .hero-text { padding-block: 2.5rem 1.5rem; }
+  .hero .road-art { position: static; order: 2; height: 18rem; }
+  .hero .wrap { flex: none; }
+  .hero-text > * { max-width: 100%; }
+  .hero .lead { max-width: 40rem; }
+  .sm-extra .langs { gap: 0.5rem; margin-left: -0.6rem; }
+  .contact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  :root { --bar: 68px; }
+  body { font-size: 1.0625rem; }
+  .brand img { width: 140px; }
+  .header-row { gap: 0.6rem; }
+  .page-head h1, .page-head .lead { max-width: 100%; }
+  .page-head .road-art { position: absolute; inset: auto 0 0; height: 7rem; }
+  .page-head .wrap { padding-bottom: 8.5rem; }
+  .fleet, .two, .aside-grid { grid-template-columns: minmax(0, 1fr); }
+  .fleet { gap: 2.75rem; }
+  .side { width: min(76%, 300px); }
+  .btn { flex: 1 1 100%; justify-content: center; }
+}
+@media (max-width: 480px) {
+  .contact, .footer-top { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 359.98px) {
+  .brand img { width: 122px; }
+  .sm-burger { min-width: 5.6rem; }
+}
