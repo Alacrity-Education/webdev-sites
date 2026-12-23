@@ -92,11 +92,11 @@ figcaption, .note { color: var(--muted); font-size: 1rem; line-height: 1.45; }
 /* The battery's case, with a lid, holds the search and the kinds of batteries. */
 .case { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem 4rem; padding: 2.25rem clamp(1.25rem, 4vw, 3rem) 2.25rem; background: var(--case); color: #fff; border-radius: .25rem .25rem .75rem .75rem; }
 .case::before { content: ''; position: absolute; inset: 0 -.5rem auto; height: .875rem; background: var(--ink); border-radius: .25rem; }
-.case-form { display: grid; gap: .75rem; align-content: center; }
+.case-form { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; align-content: center; }
 .case-form label { font-size: clamp(1.25rem, 2vw, 1.5rem); font-weight: 700; line-height: 1.25; }
 .case-row { display: flex; align-items: center; gap: .625rem; font-size: 1.375rem; font-weight: 700; }
 .case-row input { flex: 0 1 6.5rem; width: 6.5rem; min-width: 0; height: 3.25rem; padding: 0 .875rem; border: 0; border-radius: var(--radius); background: #fff; color: var(--ink); font: inherit; }
-.case-row .btn { flex: none; min-height: 3.25rem; font-size: 1.0625rem; }
+.case-row .btn { flex: none; padding-inline: 1.125rem; min-height: 3.25rem; font-size: 1.0625rem; }
 .case .hint { color: #d2d2d4; font-size: 1rem; }
 .case-types { align-self: center; border-top: 1px solid #4a4a4d; }
 .case-types li { border-bottom: 1px solid #4a4a4d; }
