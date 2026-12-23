@@ -9,7 +9,7 @@ export type SectionProps = {
   tone?: 'plain' | 'pale'
   /** What the company still has to supply. */
   missing?: string
-  /** Where the facts come from and when they were read. */
+  /** A short line at the end of the section. */
   source?: string
   actions?: Action[]
 }

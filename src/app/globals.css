@@ -158,7 +158,9 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1.0625rem; line-
 .kinds button:hover { text-decoration: underline; }
 .kinds button[aria-pressed='true'] { background: var(--brand); color: #fff; }
 .prices { width: 100%; max-width: 60rem; border-collapse: collapse; text-align: left; line-height: 1.35; }
+.price-rule { max-width: 46rem; margin-bottom: 1.25rem; }
 .prices th { font-weight: 400; }
+.prices thead small { display: block; font-size: 1rem; white-space: nowrap; }
 .prices .kind th { padding-top: 1.75rem; font: 700 1.75rem/1.1 var(--f-sign), sans-serif; color: var(--brand); }
 .prices td { font-weight: 700; font-variant-numeric: tabular-nums; }
 .check { display: block; font-size: 1rem; font-weight: 600; color: var(--red); }
@@ -176,7 +178,7 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1.0625rem; line-
   .prices .kind th { padding-bottom: .25rem; }
   .prices tr:not(.kind) th { font-weight: 600; margin-bottom: .25rem; }
   .prices tbody tr td { display: grid; grid-template-columns: 1fr auto; }
-  .prices td::before { content: attr(data-label); font-weight: 400; }
+  .prices td::before { content: attr(data-label); font-weight: 400; white-space: pre-line; }
   .check { grid-column: 1 / -1; text-align: right; }
 }
 

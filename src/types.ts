@@ -27,7 +27,7 @@ export type Page = {
   meta: { title?: string; description: string }
 }
 
-/** content/globals/imagistica.json. `check` marks a figure that looks mistyped on the official page. */
+/** content/globals/imagistica.json. `check` marks a figure to confirm by phone. */
 export type PriceRow = { name: string; without: string; with: string; check?: boolean }
 export type PriceGroup = { name: string; rows: PriceRow[] }
 
@@ -37,8 +37,6 @@ export type Firm = {
   company: string
   kind: string
   official: Record<'url' | 'label' | 'contact' | 'transport' | 'imaging' | 'about' | 'facebook', string>
-  /** When the official pages were last read. */
-  checked: string
   /** Phones as people read them, one in each field. */
   contact: Record<'dispatch' | 'phone' | 'sign' | 'email' | 'email2' | 'tulcea' | 'alexandria', string>
   /** Hours published for phone calls. */

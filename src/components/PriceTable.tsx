@@ -34,13 +34,23 @@ export const PriceTable: React.FC<{ groups: PriceGroup[] }> = ({ groups }) => {
         </p>
       </div>
       {count > 0 && (
+        <p className="price-rule">
+          Prețul cu transport MAS este însoțit de tarifele pe kilometru: <span className="line-sm">ambulanța A1 3,5 RON/km,</span>{' '}
+          <span className="line-sm">ambulanța A2 2,5 RON/km.</span> Întrebați la telefon dacă se adaugă la preț.
+        </p>
+      )}
+      {count > 0 && (
         <table className="prices">
           <caption className="sr">Tarife RMN și CT la clinica Sanamed, august 2022</caption>
           <thead>
             <tr>
               <th scope="col">Investigația</th>
               <th scope="col">Preț fără transport</th>
-              <th scope="col">Preț cu transport MAS</th>
+              <th scope="col">
+                Preț cu transport MAS
+                <small>A1 3,5 RON/km</small>
+                <small>A2 2,5 RON/km</small>
+              </th>
             </tr>
           </thead>
           {shown.map((g) => (
@@ -54,7 +64,7 @@ export const PriceTable: React.FC<{ groups: PriceGroup[] }> = ({ groups }) => {
                 <tr key={r.name}>
                   <th scope="row">{r.name}</th>
                   <td data-label="Fără transport">{r.without}</td>
-                  <td data-label="Cu transport MAS">
+                  <td data-label={'Cu transport MAS\nA1 3,5 RON/km, A2 2,5 RON/km'}>
                     {r.with}
                     {r.check && <span className="check">de confirmat</span>}
                   </td>

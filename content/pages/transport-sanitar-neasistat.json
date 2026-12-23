@@ -17,7 +17,9 @@
     {
       "blockType": "rates",
       "title": "Tarife pe kilometru",
-      "source": "Tarife din august 2022. Sunați pentru prețul de azi."
+      "text": [
+        "Tarife din august 2022. Sunați pentru prețul de azi."
+      ]
     },
     {
       "blockType": "facts",
@@ -42,7 +44,7 @@
         },
         {
           "label": "Programul",
-          "text": "Dacă transportul se poate face la ora de care aveți nevoie. La telefon se răspunde {{hours}} (program din 2022)."
+          "text": "Dacă transportul se poate face la ora de care aveți nevoie. La telefon se răspunde {{hours}} (program publicat în 2022)."
         }
       ],
       "missing": "condițiile de tarifare și programul dispeceratului."
@@ -66,14 +68,14 @@
       "text": [
         "Facem transport sanitar neasistat și pe apă. Pentru trasee, porturi și preț, sunați la [{{contact.dispatch}}](tel:{{contact.dispatch}})."
       ],
-      "missing": "datele ambarcațiunii, zona, tariful și o fotografie mai mare."
+      "missing": "datele ambarcațiunii, zona, tariful și o fotografie."
     },
     {
       "blockType": "gallery",
       "tone": "pale",
       "title": "Ambulanțe și mașini ale firmei",
       "text": [
-        "Fotografii mai vechi, cele mai multe din 2014 și 2015. Sunați la [{{contact.dispatch}}](tel:{{contact.dispatch}})."
+        "Pentru ambulanța potrivită, sunați la [{{contact.dispatch}}](tel:{{contact.dispatch}})."
       ],
       "items": [
         {

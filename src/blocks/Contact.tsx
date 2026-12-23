@@ -7,7 +7,7 @@ import { data } from '@/data'
 import { tel } from '@/utilities/phone'
 import { Section } from './Section'
 
-/** Everything the contact page and the 2022 banner of the official site publish. The two main numbers are in the band above. */
+/** Address, e-mails and hours. The two main numbers are in the band above. */
 export const Contact = async () => {
   const [{ contact, address, official, company, map, hours }, photo] = await Promise.all([getFirm(), data.findByID({ collection: 'media', id: 2 })])
   return (
@@ -38,7 +38,7 @@ export const Contact = async () => {
             </div>
             <div>
               <dt>Program</dt>
-              <dd>Telefoane: {joined(hours)} (program din august 2022).</dd>
+              <dd>La telefon: {joined(hours)} (program publicat în 2022).</dd>
             </div>
             <div>
               <dt>Alt număr</dt>
