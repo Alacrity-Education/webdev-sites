@@ -1,7 +1,6 @@
 # kodagro (KODAGRO SRL, Gănești, Mureș)
 
 Source: https://kodagro.ro/, read on 23 December 2026. Five menu pages and one project page, Romanian only.
-No robots.txt rules, no terms page, a plain "all rights reserved" line in the footer, no notice of a move.
 
 ## Original menu (flat, no groups) and where it went
 
@@ -20,18 +19,11 @@ No robots.txt rules, no terms page, a plain "all rights reserved" line in the fo
 - Logo traced with `potrace` from the banner of the official site; its fine lines are redrawn as strokes. The ear alone is the motif of the title bands.
 - First screen: the wheat field the firm uses as page background, cropped to 2:1 and resized. The other photos are linked.
 - Photos are cropped to 3:2 with CSS. One photo of ploughed land is left out.
-- Areas: the crop table and the chart differ for 2011 (597 and 610 ha) and 2012 (722,35 and 730 ha). Each page uses its own source; the home page uses the table.
-- Crop lists differ between pages: the home page lists what is sold (2022), Prezentare what was grown (2012). Each carries its date.
+- Areas: the home page uses the crop table.
+- Crop lists: the home page lists what is sold (2022), Prezentare what was grown (2012). Each carries its date.
 - Seed is stated for wheat only.
-- E-mail: the contact page's address is used; the 2022 project notice has another one.
-- Dates of the pages (HTTP `Last-Modified`): home 19 December 2022, project 21 December 2022, contact 2 August 2021, the other three 12 September 2012.
-- The machine list on the home page is partial: the official page names four and its full list is not available. The placeholder on Prezentare says so.
-- The place is Gănești, as on the official site; no village is named there.
-
-## Open placeholders
-
-Opening hours and mobile number; seed varieties, packs, prices, quantities and delivery; crops and areas today;
-full list of machines; what became of the 2012 plan (storage, silos).
+- E-mail: the contact page's address is used.
+- The place is Gănești, as on the official site.
 
 ## For the next site
 
@@ -42,6 +34,10 @@ full list of machines; what became of the 2012 plan (storage, silos).
 
 ## Questions for the company
 
-- Which area figures are right: 597 and 722.35 ha (crop table) or 610 and 730 ha (chart) for 2011 and 2012? The home page uses the table.
+- Which area figures apply for 2011 and 2012?
 - Should the bank account be shown? It was left out.
 - Is the wheat seed certified, and for which lots? The pages say "sămânță de grâu".
+- Which opening hours and mobile number apply?
+- Which seed varieties, packs, prices, quantities and delivery terms apply?
+- Which crops and areas are there today, and what is the full list of machines?
+- What is the state of the 2012 plan (storage, silos)?
