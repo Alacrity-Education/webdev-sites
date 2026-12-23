@@ -1,107 +1,103 @@
 {
-  "id": 21,
+  "id": 12,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Telefoane, e-mail, adresa sediului AEROQ din București și datele firmei. Ce trebuie să conțină o cerere de ofertă."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "AEROQ SA, Str. Feleacu nr. 14B, sector 1, 014186 București.",
+    "actions": [
+      {
+        "label": "Sunați: 031 805 6943",
+        "href": "tel:+40318056943"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:aeroq@mb.roknet.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Secretariat și sediu",
+      "items": [
+        {
+          "label": "Telefon fix",
+          "value": "[031 805 6943](tel:+40318056943)\n[031 805 6944](tel:+40318056944)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0745 010 108](tel:+40745010108)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[aeroq@mb.roknet.ro](mailto:aeroq@mb.roknet.ro)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Feleacu nr. 14B, sector 1, 014186 București\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada%20Feleacu%2014B%2C%20Bucure%C8%99ti)"
+        }
+      ],
+      "note": "Sunați înainte de a veni la sediu."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "bullets",
+      "id": "oferta",
+      "title": "Cererea de ofertă",
+      "tone": "pale",
+      "intro": [
+        "Scrieți în mesaj:"
+      ],
+      "items": [
+        "organizația și persoana de contact",
+        "telefonul și adresa de e-mail",
+        "principalele domenii de activitate",
+        "numărul de salariați",
+        "ce doriți să certificați: sistemul de management, după ce standard, sau produsul"
+      ],
+      "note": "Puteți folosi și formularele de pe aeroq.ro: [cerere de certificare](https://aeroq.ro/formular2.php), [curs pentru auditori](https://aeroq.ro/formular.php).",
+      "actions": [
+        {
+          "label": "Scrieți cererea pe e-mail",
+          "href": "mailto:aeroq@mb.roknet.ro?subject=Cerere%20de%20ofert%C4%83&body=Organiza%C8%9Bia%3A%20%0D%0APersoana%20de%20contact%3A%20%0D%0ATelefon%3A%20%0D%0APrincipalele%20domenii%20de%20activitate%3A%20%0D%0ANum%C4%83rul%20de%20salaria%C8%9Bi%3A%20%0D%0ACertificarea%20dorit%C4%83%3A%20%0D%0AAlte%20informa%C8%9Bii%3A%20%0D%0A"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "AEROQ SA"
+        },
+        {
+          "label": "CIF",
+          "value": "RO 2785546"
+        },
+        {
+          "label": "Registrul comerțului",
+          "value": "J1991002904403"
+        },
+        {
+          "label": "Capital social",
+          "value": "99.519,90 lei"
+        },
+        {
+          "label": "IBAN",
+          "value": "RO46 RNCB 0082 0441 7268 0001\nBCR Unirea"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "Programul secretariatului",
+      "text": "zilele și orele în care se poate suna sau veni la sediu."
+    }
+  ]
 }
