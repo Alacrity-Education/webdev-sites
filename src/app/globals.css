@@ -128,7 +128,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .band h2 + .ways { margin-top: 1.5rem; }
 .ways > section { min-width: 0; padding-top: 1.125rem; border-top: 3px solid var(--sky); }
 .ways p { margin-top: .375rem; }
-.banner { display: block; width: fit-content; border: 1px solid var(--line); }
+.banner { display: block; width: fit-content; max-width: 100%; border: 1px solid var(--line); }
 p + .banner { margin-top: 1rem; }
 .banner + p { margin-top: 1rem; }
 
