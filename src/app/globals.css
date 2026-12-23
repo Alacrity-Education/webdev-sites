@@ -1,5 +1,5 @@
 /* Blue and navy from the Water Health logo, on white. One motif: the white wave that cuts the logo,
-   used once, between the title and the photograph of the home page. */
+   used once, between the title and the drawing of the home page. */
 :root {
   --ink: #1d2733;
   --navy: #144997;
@@ -70,10 +70,6 @@ a[href^='tel:'] { white-space: nowrap; }
 .hero-home .hero-photo img { width: 100%; height: clamp(17rem, 35vw, 27rem); object-fit: cover; background: var(--navy); }
 .wave { position: absolute; z-index: 1; left: 0; top: 0; width: 100%; height: clamp(3.25rem, 10vw, 7.5rem); color: #fff; }
 .wave-above { fill: var(--blue); }
-.hero-split { display: grid; gap: 2rem clamp(2rem, 5vw, 4.5rem); }
-.hero-split > * { min-width: 0; }
-.hero-split .hero-photo img { width: 100%; height: clamp(14rem, 30vw, 24rem); object-fit: cover; border-radius: var(--radius); background: var(--pale); }
-@media (min-width: 860px) { .hero-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; } }
 
 /* Sections */
 .band { padding-block: var(--space); }

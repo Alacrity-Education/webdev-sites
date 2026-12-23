@@ -7,8 +7,8 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3
 export const OFFICIAL_URL = 'https://waterhealth.ro/'
 
 const share = {
-  ro: { url: '/og.jpg', width: 1200, height: 630, alt: 'Sigla Water Health și un pârâu de munte' },
-  en: { url: '/og.jpg', width: 1200, height: 630, alt: 'The Water Health logo and a mountain stream' },
+  ro: { url: '/og-bazine.jpg', width: 1200, height: 630, alt: 'Sigla Water Health și desenul a trei bazine de epurare' },
+  en: { url: '/og-bazine.jpg', width: 1200, height: 630, alt: 'The Water Health logo and a drawing of three treatment basins' },
 }
 
 export const baseMetadata: Metadata = {

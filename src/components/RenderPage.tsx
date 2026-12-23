@@ -10,7 +10,7 @@ export const RenderPage: React.FC<{ page: Page }> = ({ page: { hero, lang, layou
   const home = slug === '/' || slug === '/en'
   return (
     <>
-      <section className={`hero ${home ? 'hero-home' : hero.media ? 'hero-split wrap' : 'wrap'}`}>
+      <section className={`hero ${home ? 'hero-home' : 'wrap'}`}>
         <div className="hero-text">
           <h1>{joined(hero.title)}</h1>
           {hero.lead && (

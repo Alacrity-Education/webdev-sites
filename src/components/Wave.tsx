@@ -1,6 +1,6 @@
 import React from 'react'
 
-/** The wave that cuts the logo in two, as a white band over the top of the photograph, with the blue of the
+/** The wave that cuts the logo in two, as a white band over the top of the drawing, with the blue of the
  *  title continued above it. The only motif of the site. */
 export const Wave: React.FC = () => (
   <svg aria-hidden="true" className="wave" focusable="false" preserveAspectRatio="none" viewBox="0 0 1200 120">
