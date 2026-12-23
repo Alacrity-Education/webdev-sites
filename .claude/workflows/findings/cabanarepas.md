@@ -1,6 +1,6 @@
 # cabanarepas
 
-Source: http://schi-sovata.ro/ (Romanian only), read on 22 December 2026. No robots.txt rules, no terms page.
+Source: http://schi-sovata.ro/ (Romanian only), read on 22 December 2026.
 
 ## Original menu and where each item went
 
@@ -15,15 +15,15 @@ Seven items, no groups, so the menu here is flat too. Same order, with diacritic
 | Galerie foto | `/galerie-foto`, in four groups |
 | Contact | `/contact`; the booking form is linked, not copied |
 | Partie de schi | `/partie-de-schi` |
-| WebCam (header link to another site) | left out, as the brief asks |
+| WebCam (header link to another site) | left out |
 
-## Open placeholders
+## Questions for the owner
 
 Postal address; route by car, road in winter, parking; room rates with their year; arrival and departure hours;
 lift hours and fares with their year; slope difficulty; equipment rental; payment; phone hours; name of the
-company that runs the lodge; whether guests can use the sauna shown in the gallery.
+company that runs the lodge; whether guests can use the sauna shown in the gallery?
 
-The names Cerepes, Sabas and Tekeres are written as in the source: their Romanian spelling with diacritics is not confirmed.
+How are the names Cerepes, Sabas and Tekeres spelled in Romanian?
 
 ## Useful for the next site
 
