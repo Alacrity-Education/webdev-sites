@@ -60,7 +60,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .call:hover { background: var(--blue-deep); }
 @media (min-width: 1024px) { .call { display: none; } }
 @media (max-width: 479.98px) { .logo { width: 10.5rem; } }
-@media (max-width: 374.98px) { .header-row { gap: .5rem; } .logo { width: 9rem; } }
+@media (max-width: 374.98px) { .header-row { gap: .375rem; } .site-header .logo { width: 8rem; } }
 
 /* First screens */
 .hero .actions { margin-top: 1.5rem; }
