@@ -29,7 +29,7 @@ The original menu is flat, without groups, so this one is flat too, in the same 
   CNIPMMR 2007 and Chamber of Commerce 2008, 2009 and 2010. Places are taken from the diplomas; the place on the
   CNIPMMR diploma is not legible and is not given.
 - Home and the English About page name only ISO 9001; the Certifications page also has ISO/TS 16949. Both certificates ran
-  to 2 August 2014, and the page says so.
+  to 2 August 2014, and the page gives that date.
 - The English pages do not mention upholstery. The English text here follows the Romanian pages.
 
 ## Placeholders for the company
@@ -52,3 +52,9 @@ The original menu is flat, without groups, so this one is flat too, in the same 
 - The phone menu's side padding should equal the page's (`var(--gutter)`), or its links sit left of the logo on tablets.
 - Links: mfe.gov.ro answers 403 to command-line requests and inforegio.ro could not be verified, so the first is linked
   as printed in the release and the second is plain text. Open both in a browser before a presentation.
+
+## Questions for the company
+
+- Which address is the seat today: Str. Constantin Tănase nr. 22/A or Str. Anghel I. Saligny nr. 12 (2021)?
+- Which certificates are in force? Those shown ended on 2 August 2014; the project of 2021 names ISO 14001:2015 and IATF 16949:2016.
+- Do the figures on the Resources page still apply after the new hall?
