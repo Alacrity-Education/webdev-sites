@@ -26,10 +26,10 @@ Clothing production agent in Bucharest. Official site: https://www.alexinternati
 
 - Colour: the wine red of the company's name. Motif: a running stitch that joins the stages of an order.
 - The first picture is the thread cones of the original contact page.
-- 66 of the 74 product photos are shown. Photos in which another company's label is visible are left out.
+- 65 of the 74 product photos are shown. Photos in which another company's name or emblem can be recognised are left out.
 - `zigzag-dress.webp` is a smaller copy of a heavy photo. All others are linked.
-- "Over 25 years" and "more than 40 factories" are the company's statements, without a founding year.
-- Location is the point on the company's own map; no street is given.
+- "Over 25 years" and "more than 40 factories" are the company's statements on its home page.
+- The location link opens the point on the company's own map.
 
 ## For the next site
 
