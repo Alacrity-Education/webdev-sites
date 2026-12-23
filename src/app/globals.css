@@ -50,18 +50,19 @@ a[href^='tel:'] { white-space: nowrap; }
 /* Header. The lime bar of the logo runs in from the left edge of the screen. */
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header); }
-.brand { position: relative; flex: none; margin-right: auto; }
-.brand::before { content: ''; position: absolute; right: calc(100% - 1px); top: 0; width: 100vw; height: 50.7%; background: var(--lime); }
-/* These widths make the lime bar a whole number of pixels high, so both parts of it meet. */
-.brand .logo { width: 166px; }
+/* --bar, the height of the lime bar, and the box of twice that height are whole pixels, so the bar and
+   the logo's own part of it end on the same line. The logo's bar is just over 183 of its 361 units high. */
+.brand { --bar: 28px; position: relative; flex: none; height: calc(2 * var(--bar)); margin-right: auto; }
+.brand::before { content: ''; position: absolute; right: calc(100% - 1px); top: 0; width: 100vw; height: var(--bar); background: var(--lime); }
+.brand .logo { width: calc(var(--bar) * 1086 / 183.6); max-width: none; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--brand); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); --sm-button: var(--ink); }
 .sm-cta a { white-space: nowrap; }
 .sm-burger { min-width: 6.5rem; }
 .lang { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .6rem; font-weight: 600; text-decoration: underline !important; text-underline-offset: .25em; }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius); background: var(--ink); color: #fff; }
 @media (min-width: 1024px) { .call { display: none; } .sm-cta { margin-left: .5rem; } }
-@media (max-width: 1023.98px) { :root { --header: 4.75rem; } .lang { padding: 0; } .brand .logo { width: 142px; } }
-@media (max-width: 374.98px) { .header-row { gap: .5rem; } .brand .logo { width: 118px; } }
+@media (max-width: 1023.98px) { :root { --header: 4.75rem; } .lang { padding: 0; } .brand { --bar: 24px; } }
+@media (max-width: 374.98px) { .header-row { gap: .5rem; } .brand { --bar: 20px; } }
 
 /* First screens */
 .hero { background: var(--pale); padding-block: clamp(2rem, 4vw, 3.25rem); }
