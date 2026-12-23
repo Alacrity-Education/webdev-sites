@@ -25,6 +25,8 @@ labels, under six headings that follow nearly the same order. The headings are o
 - Data sheets are linked where the firm keeps them, about 600 files. The sheets of France Air are from its 2014 catalogue and in
   French, so every page with them says so and asks visitors to confirm important data.
 - Short notes under a model ("Regulator VAV") are copied only where the source page ties them clearly to that model.
+- Capacities and uses of the Carel humidifiers are condensed from the firm's own descriptions into one note per model.
+- The "for distributors" text comes from the company presentation on the original Home page.
 - One photo per section, linked. The logo is redrawn as SVG from the firm's own artwork.
 - Colours from the logo: blue, and red only for the main button and for warm or extracted air in the drawing.
 - Figures on deliveries (300 products in stock, 10 000 under two weeks) stand with a request to confirm by phone.
@@ -37,6 +39,7 @@ labels, under six headings that follow nearly the same order. The headings are o
 - Is there a price list or a minimum order, and where do you deliver?
 - Are there newer France Air sheets than those of 2014, and a catalogue newer than 2017–2018?
 - Which building is in the photo of the contact page? From which years are the references?
+- Which sheet belongs to the Alize bath vents S and C (self-adjusting)? What is the largest airflow of DEFUMAIR XR?
 - Which sheets belong to the flexible ducts for special uses, to Loran units and to the Minib thermostats?
 
 ## For the next site

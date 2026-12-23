@@ -11,7 +11,7 @@ export async function Related({ slug }: { slug: string }) {
   if (!group) throw new Error(`content/globals/catalog.json: "${slug}" is in no group`)
   return (
     <nav aria-labelledby="alte-produse" className="wrap related">
-      <h2 id="alte-produse">{joined(group.title)}: și alte produse</h2>
+      <h2 id="alte-produse">Alte produse: {joined(group.title.toLowerCase())}</h2>
       <ul>
         {group.items
           .filter((i) => i.slug !== slug)
