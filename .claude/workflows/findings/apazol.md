@@ -1,7 +1,6 @@
 # apazol
 
-Source: https://apazol.ro/ (Romanian only, 13 small pages), read on 23 December 2026. No `robots.txt` (404), no terms page;
-the footers carry only a copyright line with "Toate drepturile rezervate". No notice of a newer website.
+Source: https://apazol.ro/ (Romanian only, 13 small pages), read on 23 December 2026.
 
 ## Original menu and where each item went
 
@@ -19,35 +18,29 @@ The original menu is flat, so this one is too. Same order and labels.
 | CONTACT | `/contact`, the button in the bar |
 | Noutăți (link in service pages, two items from March 2011) | left out: they only announce the website and Apazol Services |
 
-## Open placeholders
+## Questions for the company
 
-- Opening hours and a phone number for breakdowns outside them.
-- List of plant for hire, prices, area served.
-- Certificates valid today and transport licences.
-- Not marked on the pages: a large photo of the company's own vehicles, dated works, current clients.
+- Opening hours, and a phone number for breakdowns outside them?
+- List of plant for hire, prices, area served?
+- Which certificates are valid today, and which transport licences?
+- A large photo of the company's own vehicles, dated works, current clients?
+- Which figures apply to goods transport, aggregates, tracked excavators and cranes? Those of the services page are shown, under a request to phone first.
+- Which address in Berceni is used for what? Each is shown as published.
+- How are "Korsnan Packing" and the village "Zalhana" spelled?
+- Is equipment rented out, and which?
 
-## Choices between official pages
+## Choices
 
-| Subject | Values | Used here |
-| --- | --- | --- |
-| Goods transport | home 0-70 t; services 0-30 t general and up to 80 t oversize; transport page 3.5-14 t and 8-19 europallets | the services page; makes, 3.5-14 t and europallets stand under palletised goods |
-| Aggregates | home 0-24 m³; services 18-20-24 m³; aggregates page 0-40 t | the services page |
-| Tracked excavators | services 3.5-50 t; excavations page 14 t | the services page |
-| Cranes | services 10, 18, 35 t; excavations page 10 t with a 15 m boom | both, they agree |
-| Berceni | about page no. 568 B (base); interventions page Str. Prof. Voicu Ion no. 658B (Apazol Services) | each as published |
-
-- The services page is the most complete. Its figures are shown under a request to phone first; the front page has none.
+- Makes, 3.5-14 t and europallets stand under palletised goods.
 - Pipe works are done by Apazol Services SRL, a company of the same group. The pages say so.
 - Rental stands only in the scope of the certificates and in the text about them.
-- Both TÜV certificates ended in March 2017. They are shown with their dates and linked, not copied: their margin reserves reproduction.
-- Clients are grouped by service, from the service pages. Mayr Melnhof Packing Romania is only in the general list. "Korsnan Packing" and
-  the village name "Zalhana" are kept as published.
+- The TÜV certificates are shown with their dates and linked, not copied: their margin reserves reproduction.
+- Clients are grouped by service, from the service pages. Mayr Melnhof Packing Romania is only in the general list.
 - Left out: names and mobile numbers of managers, bank accounts.
 
 ## Photos and look
 
-- The four photos of work are linked. They are 250 x 95 px, so they stay at that size. The larger pictures on the site are composites or
-  cut-outs of vehicles and are not used.
+- The four photos of work are linked and shown at their own size. Composites and cut-outs of vehicles are not used.
 - The first screen is our own drawing: a cut through the ground with a tipper, an excavator and the uncovered pipe. It shows the three
   trades at once. The same ground and pipe return as a thin line under inner page titles.
 - Blue comes from the site and the logo; the mark is a redrawn version of the road in the logo. Type: Sofia Sans.
@@ -57,7 +50,3 @@ The original menu is flat, so this one is too. Same order and labels.
 
 - Drawings that must line up with a full-width band: give all of them one CSS unit (`--u`) and size everything with `calc(n * var(--u))`.
 - With small photos only, a list with the photo at its natural size beside each title looks better than enlarged cards.
-
-## Questions for the company
-
-- Is equipment rented out, and which? The pages only ask visitors to phone.
