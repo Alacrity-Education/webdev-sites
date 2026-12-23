@@ -17,12 +17,12 @@ Flat, four items, kept in the same order with the same labels, in both languages
 
 ## Decisions
 
-- The portfolio is grouped by kind of work (drinking water, district heating, irrigation and dams, tanks). The original is one list; every work in it is here once.
+- The portfolio is grouped by kind of work (drinking water, district heating, irrigation and dams, tanks). Every work is here once.
 - The pipe on the home page places four works on the water supply of Bucharest by kind: source, treatment, pumping, network. It does not say that the four are connected.
 - Colours: navy #000066 and red #e41313 from the company's website. The name is drawn as outlines from the free font C059 Bold (`public/aqua-montaj-alb.svg`). The three red arrows come from the headings of the company's website.
-- All 12 photographs are linked. They are small prints (190 to 663 px wide) and are never shown larger than they are.
-- The Bucharest prefix 021 was added to the telephone numbers so that they can be dialled.
-- Works, quality system and authorisation carry no year: the pages ask visitors to request the documents in force, and to call first.
+- All 12 photographs are linked and not enlarged.
+- Telephone numbers are written with the Bucharest prefix.
+- The pages ask visitors to request the documents in force and to call first. Quality system and authorisation stand under "Din prezentarea firmei (2006)".
 
 ## Open placeholders
 
@@ -43,5 +43,5 @@ Flat, four items, kept in the same order with the same labels, in both languages
 
 - Two languages with one page table: each page in `content/pages/` has `lang`, `slug` (the full address) and `other` (the same page in the other language); the language link and `hreflang` read them.
 - `src/app/global-not-found.tsx` with `experimental.globalNotFound` gives the Romanian 404 page with two root layouts.
-- With small photographs, a photo column as wide as the largest original (663 px) looks better than a full-width picture.
+- A photo column as wide as the largest photograph (663 px) looks better than a full-width picture.
 - `src/blocks/RenderBlocks.tsx` holds all blocks in one file: pipe (`route`), `list`, `products`, `works`, `facts`, `call`, `placeholder`.
