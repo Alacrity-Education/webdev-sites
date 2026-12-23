@@ -1,7 +1,6 @@
 # eganprod: Egan Prod, snail meat and shells (Fântânele, Mureș)
 
-Source: https://www.eganprod.ro/, read on 22 December 2026. There is no `robots.txt` (404), no terms page,
-no copyright notice and no notice of a move. Romanian, English and French exist in full, five pages each.
+Source: https://www.eganprod.ro/, read on 22 December 2026. Romanian, English and French, five pages each.
 
 ## Original menu and where each item went
 
@@ -24,7 +23,7 @@ The home page is new: products, factory, species, source of the snails, contact.
 - `public/logo.svg` was traced from the logo in the site's header picture. The snail is the only motif.
 - Photos are linked from eganprod.ro (at most 800x600, so the first photo fills half the screen). `public/og.jpg` is a changed copy of `gallery/pic10.jpg`.
 - Of the nutrition text, only the sentence about composition is kept, attributed to the company. Statements about illnesses are left out.
-- The company describes a quality system based on HACCP. No certificate is published, so the pages never say "certified".
+- The company describes a quality system based on HACCP. The pages never say "certified".
 
 ## One value per fact, the same in all three languages
 
@@ -39,12 +38,12 @@ Each language uses its own name for Helix aspersa.
 - What does the ranking say, and for which year?
 - Is the meat sorted by size or by weight? What is the storage temperature?
 
-## Open placeholders
+## Questions on the pages still to be filled
 
-- Prices, minimum order, delivery times and countries.
-- Size grades, shelf life, documents that come with the goods, packing of the snail foam.
-- Certificates and veterinary approvals with dates, tax number, Trade Register number, founding year, year of the ranking.
-- Working hours, sales contact, places, season and prices for live snails.
+- Prices, minimum order, delivery times and countries?
+- Size grades, shelf life, documents that come with the goods, packing of the snail foam?
+- Certificates and veterinary approvals with dates, tax number, Trade Register number, founding year, year of the ranking?
+- Working hours, sales contact, places, season and prices for live snails?
 
 ## For the next site
 
