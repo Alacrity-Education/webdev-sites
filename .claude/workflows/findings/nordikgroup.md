@@ -19,9 +19,9 @@ Flat, five items, in a left column.
 | Contact | `/contact`: phone, e-mail, fax, address. The form is replaced by an e-mail with headings |
 | Adrese utile (side box) | "Adrese utile" on `/contact` |
 
-- The home page and "Despre noi" also exist in English; the services, gallery and contact pages do not. The prototype is in Romanian only.
+- The home page and "Despre noi" also exist in English; the services, gallery and contact pages do not. The prototype is in Romanian only; the footer links to the English home page.
 - Left out of "Adrese utile": the currency converter, corpus.org and artri.ro (no page of that content opened), ancesiac.ro (the domain now leads to a domain seller) and the DoingBusiness address for the forwarders' union (it opens a general page).
-- `customs.ro` and `wcoomd.org` refuse ClaudeBot in `robots.txt`, so these links were not opened. `mfinante.gov.ro` did not answer our request. Open these three by hand.
+- `customs.ro` and `wcoomd.org` refuse ClaudeBot in `robots.txt`, so these links were not opened. `mfinante.gov.ro` and `www.intrastat.ro` did not answer our requests. Open these four by hand.
 - The customs authority is shown under its present name, Autoritatea Vamală Română.
 
 ## Facts and choices
@@ -29,7 +29,7 @@ Flat, five items, in a left column.
 - Phone, fax, e-mail and address come from the picture at the top of every page. The street is written "Cireasov" there; the ș is ours.
 - The trade register number J28/221/2001 comes from the company's sign in the first gallery photo.
 - That photo shows the sign in front of the building lettered "Vama Slatina". The site does not say the office is there, so neither do we.
-- The contact page has names and mobile numbers for each department. They are not copied; `/contact` links to that page.
+- The contact page has names and mobile numbers for forwarding, courier work and Intrastat, none for customs. They are not copied; `/contact` links to that page.
 - Courier times (pick-up in 15–30 minutes, delivery in 24 hours or by 10 in the morning) are undated and stand under a request to phone.
 - "Over 20 years of experience" is undated and is left out.
 - The Intrastat section keeps the definition and who must declare. Laws, regulations and thresholds are left out, because they change.

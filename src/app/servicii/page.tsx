@@ -117,13 +117,15 @@ export default function Services() {
           <div>
             <p className="lead">Preluăm și distribuim documente și marfă în Slatina și în județul Olt, cu mijloace și personal propriu.</p>
             <p>Pentru restul țării și pentru străinătate colaborăm cu firme specializate.</p>
+            <ul>
+              <li>urmărirea pe internet a coletului sau a corespondenței</li>
+              <li>informații despre modalități de expediere cu costuri reduse</li>
+            </ul>
             <h3>Termene</h3>
             <p>Sunați la <Tel n={PHONE} /> ca să confirmați termenul pentru expediția dumneavoastră.</p>
             <ul>
               <li>preluarea comenzii în 15–30 de minute de la apel</li>
               <li>livrare la destinație în 24 de ore sau până la ora 10 dimineața</li>
-              <li>urmărirea pe internet a coletului sau a corespondenței</li>
-              <li>informații despre modalități de expediere cu costuri reduse</li>
             </ul>
             <Gap>tarifele și adresa paginii unde se urmăresc coletele.</Gap>
           </div>

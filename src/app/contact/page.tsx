@@ -24,7 +24,7 @@ export default function Contact() {
       <section className="section wrap split" aria-label="Date de contact">
         <div>
           <Phones />
-          <p><a href={DEPARTMENTS}>Telefoanele fiecărui departament</a>, pe nordikgroup.ro</p>
+          <p><a href={DEPARTMENTS}>Telefoane pentru expediții, curierat și Intrastat</a>, pe nordikgroup.ro</p>
         </div>
         <div>
           <h2>Adresa</h2>

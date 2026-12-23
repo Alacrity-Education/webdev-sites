@@ -1,5 +1,7 @@
 /** Contact data shown on every page of nordikgroup.ro. */
 export const OFFICIAL = 'https://nordikgroup.ro/'
+/** The company's own English page. */
+export const ENGLISH = 'https://nordikgroup.ro/index-en.html'
 export const LEGAL = 'Nordik Group SRL'
 export const STREET = 'Str. Cireașov nr. 35'
 export const TOWN = 'Slatina, județul Olt'
@@ -9,7 +11,7 @@ export const EMAIL = 'office@nordikgroup.ro'
 export const REGISTER = 'J28/221/2001'
 /** Searches the address: the company publishes no exact point. */
 export const MAP = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Strada Cireașov 35, Slatina, Olt')}`
-/** The company's own page with a phone number for each department. */
+/** The company's own page with phone numbers for forwarding, courier work and Intrastat. */
 export const DEPARTMENTS = 'https://nordikgroup.ro/contact.html'
 
 const request = [

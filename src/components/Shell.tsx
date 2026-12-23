@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-import { FAX, LEGAL, OFFICIAL, PHONE, STREET, TOWN } from '@content/company'
+import { ENGLISH, FAX, LEGAL, OFFICIAL, PHONE, STREET, TOWN } from '@content/company'
 import { menu, services } from '@/site/menu'
 
 import { Logo, Mail, Tel, telHref } from './Bits'
@@ -28,7 +28,8 @@ export function Shell({ children }: { children: ReactNode }) {
           <p className="footer-contact">
             <span className="big"><Tel n={PHONE} /></span><br />
             <Mail /><br />
-            Fax <span className="tel">{FAX}</span>
+            Fax <span className="tel">{FAX}</span><br />
+            <a href={ENGLISH} hrefLang="en"><span lang="en">English</span>, pe nordikgroup.ro</a>
           </p>
           <nav aria-label="Meniul din subsol">
             <ul>
