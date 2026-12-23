@@ -1,0 +1,115 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "despre",
+  "title": "Despre",
+  "meta": {
+    "description": "Povestea LactoHa: ferma, aprovizionarea cu lapte, fabrica și vânzarea produselor. Zărnești, județul Brașov."
+  },
+  "hero": {
+    "title": "Despre LactoHa",
+    "lead": "O fermă și o fabrică de lactate de lângă Zărnești, pornite dintr-o afacere de familie."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "De la 2 bovine la o fabrică",
+      "text": [
+        "Am pornit cu 2 bovine și cu multă dorință și muncă. Am construit o fermă modernă și apoi, cu ambiție și dăruire, o fabrică de lactate ridicată de la zero.",
+        "La început făceam doar lapte și cașcaval. Cu utilajele cumpărate mai târziu, gama s-a lărgit: brânzeturi, smântână, iaurturi.",
+        "Ferma administrează peste 50 ha de pășune și are peste 100 de bovine și peste 300 de ovine. Firma a publicat cifrele într-un text fără dată, în care spune și că a început „în urmă cu 13 ani”."
+      ],
+      "image": {
+        "$ref": "media/4"
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "title": "anul înființării",
+      "text": "Lipsește de pe site-ul firmei. Tot de completat: mărimea de azi a fermei."
+    },
+    {
+      "blockType": "prose",
+      "title": "Aprovizionarea cu lapte",
+      "id": "aprovizionare",
+      "tone": "pale",
+      "text": [
+        "Laptele vine de la ferma proprie și de la producătorii din zona Zărnești. Îl adunăm prin peste 10 centre de colectare din zona Munților Piatra Craiului, departe de orașele industriale."
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Fabricarea produselor lactate",
+      "id": "fabrica",
+      "text": [
+        "Producția se desfășoară în condiții de igienă controlată, sub control sanitar-veterinar. Utilajele sunt din inox și automatizate."
+      ],
+      "image": {
+        "$ref": "media/5"
+      },
+      "caption": "Fabrica din Zărnești"
+    },
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Recepție și pasteurizare",
+          "value": "Sală de recepție a laptelui; sală de pasteurizare pentru lapte și smântână"
+        },
+        {
+          "label": "Produse proaspete",
+          "value": "Sală de ambalare; cameră de termostatare"
+        },
+        {
+          "label": "Brânzeturi",
+          "value": "Sală de fabricație; sală de maturare pentru telemea; cameră de maturare pentru caș baschiu"
+        },
+        {
+          "label": "Cașcaval",
+          "value": "Sală de fabricație; săli pentru maturarea I și a II-a; sală de ambalare"
+        },
+        {
+          "label": "Depozite",
+          "value": "Separate pentru produse proaspete, brânzeturi, cașcaval, ambalaje și materiale de igienizare"
+        },
+        {
+          "label": "Laboratoare",
+          "value": "Unul pentru recepția materiei prime, unul pentru produsele finite"
+        },
+        {
+          "label": "Utilaje pentru lapte",
+          "value": "Vane de recepție cu agitare și răcire; răcitor cu plăci; instalații automate de pasteurizare; separatoare centrifugale în sistem închis; vană de normalizare"
+        },
+        {
+          "label": "Utilaje pentru produse",
+          "value": "Vane pentru smântână și iaurt; vane mecanizate pentru brânzeturi; crinte de presare a cașului; agregat de format cașcaval"
+        },
+        {
+          "label": "Ambalare",
+          "value": "Mașină automată pentru lapte la pungă; mașină automată pentru produse vâscoase; mașină de ambalat în vid"
+        }
+      ],
+      "note": "Dotarea este cea publicată de firmă pe lactoha.ro, fără dată."
+    },
+    {
+      "blockType": "prose",
+      "title": "Vânzarea produselor",
+      "id": "vanzare",
+      "tone": "pale",
+      "text": [
+        "Vindem prin rețeaua proprie de distribuție. Pentru cantități mai mari sau pentru lapte ambalat sub marca dumneavoastră, trimiteți o cerere de ofertă."
+      ],
+      "actions": [
+        {
+          "label": "Cereți o ofertă",
+          "href": "/cereri-oferte"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "punctele de vânzare și zona de livrare",
+      "text": "Firma nu le publică. Tot de completat: certificatele și autorizațiile pe care vrea să le arate."
+    }
+  ]
+}

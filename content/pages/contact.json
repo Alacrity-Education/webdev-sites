@@ -1,107 +1,71 @@
 {
-  "id": 21,
+  "id": 6,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "LACTOHA SRL, Zărnești, județul Brașov. Telefon 0720 005 724, fax 0268 327 793, e-mail info@lactoha.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "LACTOHA SRL, Zărnești, județul Brașov",
+    "actions": [
+      {
+        "label": "Sunați: 0720 005 724",
+        "href": "tel:+40720005724"
+      },
+      {
+        "label": "Cereți o ofertă",
+        "href": "/cereri-oferte"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0720 005 724](tel:+40720005724)"
+        },
+        {
+          "label": "Fax",
+          "value": "0268 327 793"
+        },
+        {
+          "label": "E-mail",
+          "value": "[info@lactoha.ro](mailto:info@lactoha.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Ciobanului nr. 101, Zărnești, județul Brașov"
+        },
+        {
+          "label": "Hartă",
+          "value": "[Căutați strada pe Google Maps](https://www.google.com/maps/search/?api=1&query=Strada+Ciobanului+101+Z%C4%83rne%C8%99ti)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "prose",
+      "title": "Înainte de a veni",
+      "id": "adresa",
+      "tone": "pale",
+      "text": [
+        "**Confirmați adresa la telefon.** Pagina de contact a firmei dă strada Ciobanului nr. 101, iar imaginea din antetul site-ului ei dă strada Izvorului nr. 101. Am folosit pagina de contact.",
+        "Întrebați și dacă puteți cumpăra direct de la fabrică: firma nu publică un magazin propriu."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0720 005 724",
+          "href": "tel:+40720005724"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Nu este publicat pe site-ul firmei. Tot de completat: codul unic de înregistrare și numărul de la registrul comerțului."
+    }
+  ]
 }

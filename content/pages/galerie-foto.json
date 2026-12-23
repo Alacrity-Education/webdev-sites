@@ -1,0 +1,67 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "galerie-foto",
+  "title": "Galerie foto",
+  "meta": {
+    "description": "Fotografii cu produsele LactoHa și cu fabrica din Zărnești."
+  },
+  "hero": {
+    "title": "Galerie foto",
+    "lead": "Produsele și fabrica, în fotografiile publicate de firmă."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Brânzeturi ambalate și etichetate"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Cașcaval ambalat, în trei mărimi"
+        },
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Smântână la găleată, telemea și cașcaval"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Cașcaval cu eticheta LactoHa Tămaș"
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          },
+          "caption": "Smântână la găleată"
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "Capacul paharului de smântână, 180 g"
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Fabrica din Zărnești"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "fotografii mari și recente",
+      "text": "Sunt necesare imagini cu ferma, animalele, producția și ambalajele de azi."
+    }
+  ]
+}

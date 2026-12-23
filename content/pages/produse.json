@@ -1,0 +1,186 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Brânzeturi, lapte de consum, iaurt, smântână și unt de la LactoHa, Zărnești: gama publicată de firmă, cu ambalaje și procente de grăsime."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Brânzeturi, lapte de consum, produse lactate acide, smântână și unt."
+  },
+  "layout": [
+    {
+      "blockType": "notice",
+      "text": "**Întrebați ce este disponibil acum.** Lista este cea publicată de firmă pe lactoha.ro, fără dată și fără prețuri.",
+      "actions": [
+        {
+          "label": "Sunați: 0720 005 724",
+          "href": "tel:+40720005724"
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "title": "Brânzeturi",
+      "id": "branzeturi",
+      "intro": [
+        "Firma publică aceleași valori pentru toate cele șase: **grăsime minimum 48% în substanța uscată, proteine minimum 34%, păstrare la 4-8 °C.**"
+      ],
+      "items": [
+        {
+          "name": "Brânză tip Mozzarella",
+          "text": "După o rețetă clasică italiană, din lapte proaspăt. Ambalată în vid.",
+          "image": {
+            "$ref": "media/8"
+          },
+          "white": true
+        },
+        {
+          "name": "Brânză proaspătă de vacă",
+          "image": {
+            "$ref": "media/9"
+          },
+          "white": true
+        },
+        {
+          "name": "Brânză Cedar",
+          "image": {
+            "$ref": "media/10"
+          },
+          "white": true
+        },
+        {
+          "name": "Telemea",
+          "image": {
+            "$ref": "media/11"
+          },
+          "white": true
+        },
+        {
+          "name": "Cașcaval",
+          "text": "Ambalat în vid.",
+          "image": {
+            "$ref": "media/12"
+          },
+          "white": true
+        },
+        {
+          "name": "Cașcaval afumat",
+          "image": {
+            "$ref": "media/13"
+          },
+          "white": true
+        }
+      ],
+      "note": "La tipul Mozzarella, un al doilea text al firmei dă alte valori: minimum 40% grăsime în substanța uscată și păstrare la 2-8 °C. Luați în seamă eticheta produsului."
+    },
+    {
+      "blockType": "facts",
+      "title": "Alte brânzeturi din lista firmei",
+      "items": [
+        {
+          "label": "Brânzeturi proaspete",
+          "value": "Brânză proaspătă de vacă cu smântână\nUrdă"
+        },
+        {
+          "label": "Telemea",
+          "value": "Din lapte de vacă, de bivoliță și de oaie"
+        },
+        {
+          "label": "Cașcaval din lapte de vacă",
+          "value": "„Bobalna ®” și „Tarnita” afumat, cu denumirile scrise ca în lista firmei"
+        },
+        {
+          "label": "Cașcaval tip Tămaș",
+          "value": "Din laptele oilor care pasc pe colinele Țării Bârsei"
+        },
+        {
+          "label": "Brânzeturi tradiționale frământate",
+          "value": "Burduf"
+        }
+      ],
+      "note": "Pe eticheta de cașcaval Tămaș din imaginea de mai sus scrie „din lapte pasteurizat de vacă”. Dacă vreți cașcaval din lapte de oaie, cereți-l anume."
+    },
+    {
+      "blockType": "facts",
+      "title": "Lapte de consum",
+      "id": "lapte-consum",
+      "tone": "pale",
+      "intro": [
+        "Lapte pasteurizat, sub marca LactoHa sau sub marca cumpărătorului."
+      ],
+      "items": [
+        {
+          "label": "Grăsime",
+          "value": "2,5% și 3%\nA treia variantă este publicată incomplet („1,%”): întrebați la telefon"
+        },
+        {
+          "label": "Ambalaj",
+          "value": "Pungă de plastic\nPahar de plastic cu capac din folie de aluminiu"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Iaurt și alte produse lactate acide",
+      "id": "iaurt",
+      "items": [
+        {
+          "label": "Iaurt",
+          "value": "Mai multe feluri, printre care dietetic și cu fructe"
+        },
+        {
+          "label": "Alte produse",
+          "value": "Lapte bătut, sana, chefir"
+        },
+        {
+          "label": "Ambalaj",
+          "value": "Pahar de 200, 400 și 500 g\nGălețușă de 1 kg\nSticlă PET de 1 kg"
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "title": "Smântână",
+      "id": "smantana",
+      "tone": "pale",
+      "intro": [
+        "Produs tradițional din lapte pasteurizat de vacă. Grăsime minimum 25%. Se păstrează la 4 °C. Controlat sanitar-veterinar."
+      ],
+      "items": [
+        {
+          "name": "Găleată de 1000 ml",
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "name": "Pahar de 180 g",
+          "text": "25% grăsime.",
+          "image": {
+            "$ref": "media/6"
+          }
+        }
+      ],
+      "note": "Lista generală a firmei mai cuprinde smântână fermentată cu 14% grăsime, smântână dulce și frișcă, plus alte ambalaje: pahar de 200 și 400 g, găletușă de 1 kg și sticlă PET de 1 kg."
+    },
+    {
+      "blockType": "facts",
+      "title": "Unt",
+      "id": "unt",
+      "items": [
+        {
+          "label": "Grăsime",
+          "value": "65% și 74%"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "prețuri, ingrediente, alergeni și termene de valabilitate",
+      "text": "Nu sunt publicate pe site-ul firmei. Tot de completat: gramajele brânzeturilor și sortimentele de iaurt cu fructe."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMaxYMax slice">
+  <!-- Desen propriu, după motivul din siglă: soarele și creasta. -->
+  <g fill="#f2d13f">
+    <path id="r" d="M0-172c8 0 11 12 9 25s-5 21-9 21-7-8-9-21 1-25 9-25z" transform="translate(985 318) rotate(-8) scale(1.12)"/>
+    <use href="#r" transform="rotate(-27 985 318)"/><use href="#r" transform="rotate(27 985 318)"/><use href="#r" transform="rotate(-54 985 318)"/><use href="#r" transform="rotate(-81 985 318)"/>
+  </g>
+  <circle cx="985" cy="318" r="128" fill="#f9be61"/>
+  <path d="M-20 644 210 596l150 22 190-70 96 22 160-116 62 26L1040 300l56 52 40-18L1318 118l64 104 44-26 104 150 90 26v360H-20z" fill="#1f9cc6" stroke="#fff" stroke-width="14" stroke-linejoin="round"/>
+  <!-- fețele de calcar -->
+  <path d="M1318 118l64 104 44-26 104 150 90 26v96l-94-56-50 26-66-104-30 34-40-76-22 30z" fill="#bfe3ef"/>
+  <path d="M1040 300l56 52 40-18-26 74 30 66-54-44-20 40-22-74-26 14z" fill="#bfe3ef"/>
+  <path d="M806 454l62 26 40-42-10 62 20 50-52-34-22 22-14-44z" fill="#bfe3ef"/>
+  <!-- pășunea, albă ca laptele -->
+  <path d="M-20 672c240-48 420-36 640-14 250 25 430-78 980-54v120H-20z" fill="#fff"/>
+  <!-- bidonul de lapte -->
+  <g transform="translate(-70 0)">
+    <path d="M1262 634c-9 0-15-6-15-15V486c0-24 24-32 30-52h66c6 20 30 28 30 52v133c0 9-6 15-15 15z" fill="#5b3f77"/>
+    <path d="M1268 408h84c5 0 8 3 8 8v12c0 5-3 8-8 8h-84c-5 0-8-3-8-8v-12c0-5 3-8 8-8zM1284 392h52c4 0 6 2 6 6v10h-64v-10c0-4 2-6 6-6z" fill="#452d5e"/>
+    <path d="M1247 504h126v14h-126zM1247 590h126v14h-126z" fill="#452d5e"/>
+    <path d="M1247 498c-26 2-26 52 0 54M1373 498c26 2 26 52 0 54" fill="none" stroke="#452d5e" stroke-width="10"/>
+  </g>
+  <!-- roata de cașcaval -->
+  <g transform="translate(-60 0)">
+    <path d="M1404 566h94v48h-94z" fill="#fde7bd"/>
+    <path d="M1498 566l-47 33v48l47-33z" fill="#fff1d6"/>
+    <path d="M1451 599c14 3 30 5 47 5 52 0 94-17 94-38v48c0 21-42 38-94 38-17 0-33-2-47-5z" fill="#f0a83e"/>
+    <path d="M1498 566h-94c0-21 42-38 94-38s94 17 94 38-42 38-94 38c-17 0-33-2-47-5z" fill="#fbcf85"/>
+  </g>
+</svg>

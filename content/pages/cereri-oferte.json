@@ -1,0 +1,61 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "cereri-oferte",
+  "title": "Cereri oferte",
+  "meta": {
+    "description": "Cum cereți o ofertă de la LactoHa: telefon 0720 005 724, e-mail info@lactoha.ro sau formularul de pe site-ul oficial."
+  },
+  "hero": {
+    "title": "Cereri oferte",
+    "lead": "Cel mai simplu este să sunați. Puteți și să scrieți un e-mail sau să folosiți formularul firmei.",
+    "actions": [
+      {
+        "label": "Sunați: 0720 005 724",
+        "href": "tel:+40720005724"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:info@lactoha.ro?subject=Cerere%20de%20ofert%C4%83"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Ce să ne spuneți",
+      "list": [
+        "numele dumneavoastră și firma, dacă este cazul",
+        "un număr de telefon la care vă putem suna",
+        "produsele, ambalajul și cantitatea",
+        "localitatea în care aveți nevoie de ele",
+        "pentru lapte la pungă: dacă îl vreți sub marca LactoHa sau sub marca dumneavoastră"
+      ],
+      "actions": [
+        {
+          "label": "Vedeți produsele",
+          "href": "/produse"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Formularul de pe site-ul oficial",
+      "tone": "pale",
+      "text": [
+        "Formularul cere numele, firma, telefonul, adresa de e-mail și mesajul. Numele și telefonul sunt obligatorii. Firma promite că nu folosește datele în alte scopuri."
+      ],
+      "actions": [
+        {
+          "label": "Deschideți formularul",
+          "href": "https://lactoha.ro/cerere-oferta.php"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "comanda minimă, prețurile și condițiile de livrare",
+      "text": "Nu sunt publicate pe site-ul firmei. Le aflați la telefon."
+    }
+  ]
+}
