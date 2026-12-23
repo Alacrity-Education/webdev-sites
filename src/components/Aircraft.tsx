@@ -7,7 +7,7 @@ const LABELS: { lines: string[]; x: number; y: number; end?: boolean; to: string
   { lines: ['Engines and', 'engine components'], x: 180, y: 300, end: true, to: 'M190 296H240L276 306', dot: [276, 306] },
   { lines: ['Hydraulic', 'systems'], x: 180, y: 522, end: true, to: 'M190 518H214L246 414', dot: [246, 414] },
   { lines: ['Landing', 'gears'], x: 580, y: 226, to: 'M570 222H480L383 167', dot: [383, 167] },
-  { lines: ['Airframe', 'components'], x: 580, y: 300, to: 'M570 296H470L396 246', dot: [396, 246] },
+  { lines: ['Airframe', 'components'], x: 580, y: 300, to: 'M570 296H545L500 246H396', dot: [396, 246] },
   { lines: ['Wheels', 'and brakes'], x: 580, y: 522, to: 'M570 518H520L428 402', dot: [428, 402] },
 ]
 

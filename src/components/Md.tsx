@@ -11,6 +11,7 @@ export const joined = (s: string) =>
     .replace(/(\d) (?=(?:January|February|March|April|May|June|July|August|September|October|November|December)\b)/g, '$1\u00a0')
     .replace(/\b([A-Za-z])-(?=[a-z])/g, '$1-\u2060')
     .replace(/1st (?=floor)/g, '1st\u00a0')
+    .replace(/\bBuilding (?=[A-Z]\b)/g, 'Building\u00a0')
     .replace(/\b(Sector|Building|Boeing|Airbus|Part|ISO|No\.|DPA|issue|edition) (?=\d)/g, '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
