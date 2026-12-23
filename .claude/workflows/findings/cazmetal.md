@@ -12,7 +12,7 @@ The original menu is flat, so this one is too, with the same order and labels.
 | Despre noi | `/despre-noi` (text, mission, ISO certificate) |
 | Clienti | `/despre-noi#clienti`, also on the front page |
 | Servicii, six tabs | `/servicii`, one row per tab; "confectii metalice" is `#confectii-metalice` |
-| "Ceea ce facem" (no menu item): mission; projects, documents, design, optimisation | `/despre-noi`; `/servicii#proiectare` |
+| "Ceea ce facem" (no menu item): mission; projects, documents, design, optimisation, prices | `/despre-noi`; `/servicii#proiectare` |
 | Produse, two lists | `/produse#confectii` and `/produse#depozitare` |
 | Galerie | `/galerie` |
 | Contact | `/contact` |

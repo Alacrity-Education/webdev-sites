@@ -123,6 +123,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .thickness strong { white-space: nowrap; }
 @media (min-width: 48rem) { .thickness { --unit: 1.5px; } }
 @media (max-width: 30rem) { .thickness h3 { font-size: 1.3125rem; } }
+@media (max-width: 22rem) { .thickness h3 { font-size: 1.125rem; } }
 
 /* Client names */
 .names { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 0 2rem; }
