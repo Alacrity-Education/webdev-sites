@@ -1,6 +1,6 @@
 # transilvaniagolf
 
-Source: https://transilvaniagolf.ro/ (Romanian only), read on 22 December 2026. No robots.txt rules, no terms page.
+Source: https://transilvaniagolf.ro/ (Romanian only), read on 22 December 2026.
 
 ## Original menu and where each item went
 
@@ -17,24 +17,28 @@ Nine items plus Contact and Galerie, no groups. To stay near seven, Membri, Even
 | Turnee | `/turnee`: every date from 2013 to 2020; winners are linked, not copied |
 | Evenimente | `/evenimente` |
 | Magazin | `/magazin` |
-| Galerie | `/galerie`; photo 12 is left out, being the same view as 15 |
+| Galerie | `/galerie`; photo 12 is not used (same view as 15) |
 | Contact | `/contact`, the highlighted button |
 | Ofera sprijin (home page) | `/club#sprijin` |
 
 ## Which source was used
 
-- Fees: the list for season 2023, the newest one published. The page gives no separate year for membership fees.
-- TGC Back Nine: the Club page says planned, the Teren page says under construction. The site says planned.
+- Fees: the list for season 2023.
+- TGC Back Nine is shown as planned.
 - Phones: the two on the contact page everywhere; the shop's own list only on `/magazin`.
-- Shop in Cluj-Napoca: Calea Baciului 2-4, as on the shop page. A letter to the club from 2014, linked on `/academy`, has number 204.
-- Support form: it is form 230 (personal income tax), filled in for 2019, and is linked with that year.
-- The 2019 and 2020 CAV events both carry number six in the source; copied as published.
+- Shop in Cluj-Napoca: Calea Baciului 2-4, as on the shop page.
+- Support form: form 230 (personal income tax), linked with its year, 2019.
 
-## Open placeholders
+## Questions for the club
 
-Opening hours and season dates; current fees; calendar after 2020 and entry conditions; next beginners' session, lesson
-length and price; par, hole lengths and scorecard; guest rooms and their prices; how to become a member; street address
-and access road; this year's form 230; events after 2013.
+- What are the opening hours, season dates and current fees?
+- What is the calendar, with the entry conditions?
+- When is the next beginners' session, how long is a lesson and what does it cost?
+- What are the par, hole lengths and scorecard?
+- Are there guest rooms, at what prices, and how does one become a member?
+- What are the street address and access road?
+- Which form 230 applies this year, and which events should be listed?
+- Is the TGC Back Nine planned or under construction?
 
 ## Useful for the next site
 
