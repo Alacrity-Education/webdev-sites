@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 
-import { AskByMail, CallButton, Gap, PageHead, Source, Star } from '@/components/Bits'
-import { official } from '@content/company'
+import { AskByMail, CallButton, Gap, PageHead, Star } from '@/components/Bits'
 import { offers, outings } from '@content/offer'
 
 export const metadata: Metadata = {
@@ -26,7 +25,6 @@ export default function Oferta() {
           ))}
         </div>
         <p>Confirmați la telefon vehiculele disponibile și numărul de locuri.</p>
-        <Source page={official.offer} />
       </div>
       <section className="band">
         <div className="wrap section">

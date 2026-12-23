@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
-import { Gap, Mail, PageHead, Source, Tel } from '@/components/Bits'
-import { FACEBOOK, official, PHONE, PHONE_2, PHONE_CLIENTS } from '@content/company'
+import { Gap, Mail, PageHead, Tel } from '@/components/Bits'
+import { FACEBOOK, PHONE, PHONE_2, PHONE_CLIENTS } from '@content/company'
 
 export const metadata: Metadata = {
   title: 'Contact',
@@ -20,7 +20,6 @@ export default function Contact() {
           <div><dt>E-mail</dt><dd><Mail /></dd></div>
           <div><dt>Facebook</dt><dd><a href={FACEBOOK}>Pagina Copil Trans</a></dd></div>
         </dl>
-        <Source page={official.contact} />
         <Gap>adresa sediului, programul în care se răspunde la telefon, datele de înregistrare ale firmei, numărul licenței de transport.</Gap>
       </div>
     </>

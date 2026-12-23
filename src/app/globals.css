@@ -76,6 +76,7 @@ main:focus { outline: none; }
 .road li { text-align: center; font-weight: 800; font-size: clamp(0.9rem, 0.75rem + 0.6vw, 1.25rem); line-height: 1.2; color: var(--ink); }
 .road .star { display: block; margin: -19px auto 0.4rem; color: var(--red); position: relative; z-index: 2; }
 .departures { padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+.departures .warn { margin-top: clamp(1.75rem, 3vw, 2.5rem); }
 .ends { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem clamp(2rem, 5vw, 4rem); margin-top: clamp(1.75rem, 3vw, 2.5rem); }
 .ends dl { margin-top: 0.75rem; }
 .ends dl > div { display: grid; grid-template-columns: 8rem minmax(0, 1fr); align-items: baseline; padding-block: 0.5rem 0.35rem; border-top: 1px solid var(--line); }

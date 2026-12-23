@@ -38,7 +38,3 @@ export const Star = () => (
     <path d="M12 1.6l3.1 6.8 7.4.8-5.5 5 1.5 7.3L12 17.8l-6.5 3.7L7 14.2l-5.5-5 7.4-.8z" />
   </svg>
 )
-
-export const Source = ({ page }: { page: { label: string; url: string } }) => (
-  <p className="small">Sursa: <a href={page.url}>copiltrans.ro, {page.label}</a></p>
-)

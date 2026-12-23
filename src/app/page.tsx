@@ -1,5 +1,5 @@
 import { CallButton, Star, Tel } from '@/components/Bits'
-import { PHONE } from '@content/company'
+import { PHONE, PHONE_2 } from '@content/company'
 import photo from '@content/media/1-microbuz-copil-trans.json'
 import { offers } from '@content/offer'
 import { directions } from '@content/timetable'
@@ -23,6 +23,7 @@ export default function Home() {
           {directions[0]!.stops.map((s) => <li key={s}><Star /><span>{s}</span></li>)}
         </ol>
         <div className="wrap">
+          <p className="warn"><strong>Confirmați ora la telefon înainte de plecare:</strong> <Tel n={PHONE} /> sau <Tel n={PHONE_2} />.</p>
           <div className="ends">
             {directions.map((d) => (
               <div key={d.id}>
@@ -35,7 +36,7 @@ export default function Home() {
             ))}
           </div>
           <div className="after">
-            <p>Confirmați ora la telefon înainte de plecare. Pentru sâmbătă și sărbători, sunați la <Tel n={PHONE} />.</p>
+            <p>Pentru sâmbătă și sărbători, sunați la <Tel n={PHONE} />.</p>
             <a className="btn btn-line" href="/orar">Orele la fiecare oprire</a>
           </div>
         </div>
@@ -61,7 +62,7 @@ export default function Home() {
         <div>
           <h2>Bun venit la Copil Trans</h2>
           <p>Societatea Copil Trans se pune în slujba celor care au nevoie de transport în comun, un transport în siguranță și la timp.</p>
-          <p>Dispunem de licență de transport persoane și punem în față siguranța clienților. Suntem flexibili la cerințele lor.</p>
+          <p>Punem în față siguranța clienților și suntem flexibili la cerințele lor. Dispunem de licență de transport persoane; cereți licența în vigoare.</p>
         </div>
       </section>
     </>

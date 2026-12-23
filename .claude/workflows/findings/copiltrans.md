@@ -1,7 +1,6 @@
 # copiltrans
 
-Source: https://copiltrans.ro/ (Romanian only), read on 23 December 2026. There is no `robots.txt` (404), no terms page and no notice of a move;
-the footer has a general copyright line. Built with four pages and plain CSS, on the file layout of `viltrans`.
+Source: https://copiltrans.ro/ (Romanian only), read on 23 December 2026. There is no `robots.txt` (404) and no terms page. Built with four pages and plain CSS, on the file layout of `viltrans`.
 
 ## Original menu and where each item went
 
@@ -17,21 +16,21 @@ The original menu is flat, so this one is too.
 
 ## Facts
 
-- The timetable has no date on the page. The server gives 29 August 2025 as the last change of the file. The pages ask people to phone before they leave, on the home page too.
-- `content/timetable.ts` holds every published time. Run III from Negrești-Oaș takes 35 minutes to Orașu Nou, the others 20: copied as published, to be confirmed by the company.
-- Only Monday to Friday and Sunday are published. Saturday and holidays: "phone us".
-- Vehicles (minibuses of 19 seats, one coach of 50) come from an undated page, whose file dates from 2014, so the pages ask people to confirm them by phone.
+- The request to phone stands above the times, on the home page too. Question: from which date is the timetable valid?
+- `content/timetable.ts` holds every published time. Question: at what time does run III from Negrești-Oaș reach Orașu Nou?
+- Question: does the line run on Saturdays and holidays? Until then: "phone us".
+- Vehicles (minibuses of 19 seats, one coach of 50) are to be confirmed by phone. Question: which vehicles are in use now?
 - Phones: 0766 499 800 and 0757 185 871 stand in the header of every official page; 0766 499 811 (customer relations) only on the contact page.
 
 ## Open placeholders
 
-Company address (the site gives none) and registration data, validity date of the timetable, fares, boarding places, reservations, Saturday and holiday service,
+Company address and registration data, validity date of the timetable, fares, boarding places, reservations, Saturday and holiday service,
 hours when the phone is answered, hire prices, current vehicles, booking and cancellation terms, licence number, larger photos of the vehicles.
 
 ## Left out on purpose
 
 - The second e-mail address on the contact page: a personal one. The company's general address is used.
-- The launch text "Ce ne dorim" ("prin lansarea acestui site").
+- The text "Ce ne dorim", written for the launch of the website.
 - The banner picture of a child with goggles: a drawing of the minibus takes its place.
 
 ## Pictures

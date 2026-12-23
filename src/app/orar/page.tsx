@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
-import { CallButton, Gap, PageHead, Source, Tel } from '@/components/Bits'
+import { CallButton, Gap, PageHead, Tel } from '@/components/Bits'
 import { Timetable } from '@/components/Timetable'
-import { official, PHONE, PHONE_2 } from '@content/company'
+import { PHONE, PHONE_2 } from '@content/company'
 import { directions } from '@content/timetable'
 
 export const metadata: Metadata = {
@@ -24,7 +24,6 @@ export default function Orar() {
             </section>
           ))}
         </div>
-        <Source page={official.timetable} />
       </div>
       <section className="band">
         <div className="wrap section">
