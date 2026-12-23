@@ -10,6 +10,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/\ben-gros/g, 'en-\u2060gros')
     .replace(/((?:Sector|Sectorului|nr\.|Str\.|str\.|ISO|jud\.|com\.|Tg\.|Rm\.)) (?=[\d\p{Lu}])/gu, '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */

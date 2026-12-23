@@ -22,7 +22,7 @@ The original menu is flat, so this one is too. Same labels and order.
 - The originals are 600 px wide, so no photo is shown much larger than that.
 - The equipment on `/produse` is the list of suppliers, sorted by use.
 - "Muzeul Municipiului", "Patinoarul Moghioroș", "Hotel Amzei" and the Baba Novac branch stand once in the list of works.
-- ISO 9001 carries its year, 2006, in the heading, and visitors are asked to request the certificate and authorisations in force.
+- ISO 9001 comes from the text in the picture at the top of the original home page (`images/flash.jpg`). It carries its year, 2006, in the heading, and visitors are asked to request the certificate and authorisations in force.
 - The home page opens with black on the logo's cyan. White on that cyan is hard to read; black gives a contrast of about 9 to 1.
 - `public/og.jpg` is a capture of the first screen.
 
