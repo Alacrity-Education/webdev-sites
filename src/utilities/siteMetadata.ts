@@ -5,6 +5,9 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3
 /** The company's own site, linked from the footer of every page. */
 export const OFFICIAL_URL = 'http://sistemgas.ro/'
 
+/** The picture shown when a link to the site is shared (public/og.jpg). */
+const shareImage = { url: '/og.jpg', width: 1200, height: 630, alt: 'Sigla SistemGas și titlul „GPL și instalații de gaz, din Timișoara”, cu desenul unui rezervor' }
+
 /** Defaults for every page. */
 export const baseMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -12,6 +15,8 @@ export const baseMetadata: Metadata = {
   // An unofficial prototype under a real company's name: never indexed.
   robots: { index: false, follow: false },
   icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }] },
+  openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', images: [shareImage] },
+  twitter: { card: 'summary_large_image' },
 }
 
 export const pageMetadata = (page: { slug: string; title: string; meta: { title?: string; description: string } }): Metadata => {
@@ -22,6 +27,6 @@ export const pageMetadata = (page: { slug: string; title: string; meta: { title?
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path, images: [shareImage] },
   }
 }
