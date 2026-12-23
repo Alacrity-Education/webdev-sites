@@ -1,0 +1,49 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi"
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Mături de lucru și mături de decor",
+      "text": [
+        "SC Brushes and Brooms S.R.L. este o firmă din județul Bihor. Catalogul ei are 12 mături: mari, mici, industriale și decorative.",
+        "Mătura împletită și mătura tradițională sunt făcute manual. Mătura de curte este din paie de grâu, pentru exterior, iar cea industrială este pentru suprafețe asfaltate."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți măturile",
+          "href": "/produse"
+        }
+      ],
+      "image": {
+        "$ref": "media/4"
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "id": "istoric",
+      "title": "Istoric",
+      "items": [
+        "Anul înființării și povestea firmei",
+        "Cum și unde se fac măturile",
+        "Fotografii din atelier"
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "id": "parteneri",
+      "title": "Parteneri",
+      "items": [
+        "Numele partenerilor și, dacă doresc, siglele lor"
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Brushes & Brooms, firmă din județul Bihor: mături mari, mici, industriale și decorative."
+  }
+}
