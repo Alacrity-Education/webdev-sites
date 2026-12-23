@@ -22,6 +22,6 @@ export const pageMetadata = (page: { slug: string; title: string; meta: { title?
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'hu_HU', title, description, url: path },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'hu_HU', title, description, url: path, images: [{ url: '/roland-const-og.png', width: 1200, height: 630, alt: 'Rajz: családi ház' }] },
   }
 }
