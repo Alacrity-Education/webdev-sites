@@ -2,7 +2,7 @@
 
 Școala Populară de Arte Tulcea, a department of Centrul Cultural „Jean Bart” Tulcea. Sources read on
 22 December 2026: https://scoalapopularatulcea.ro/ and https://teatruljeanbart.ro/ (contact page, poetry contest).
-`robots.txt` on both allows everything except `/wp-admin/`. Romanian only.
+`robots.txt` on both allows the public pages. Romanian only.
 
 ## Original menu and where each item went
 
@@ -20,23 +20,23 @@
 
 Added: "Toate cursurile" (`/cursuri`) and "Structura anului școlar" (`/inscrieri#an-scolar`).
 
-## Placeholders on the pages
+## Questions for the school (placeholders on the pages)
 
-- Fees for 2026–2027 and the enrolment fee. The page shows 2025–2026, the latest published, and says so.
-- Enrolment period, where and when the form is handed in, date of the practical test.
-- Day and hour of each course; minimum age for the piano course (suspended).
-- School e-mail, opening hours of the school and of the secretariat, name of the coordinator, history 1978–2010.
-- Next event of the school.
-- The logo: the 2026 enrolment poster carries a small drawing (treble clef and palette). Nothing says it is the school's logo, so ask before using it.
-- Photos for canto, orgă / acordeon, chitară, pian and dansuri populare: only photos without recognisable pupils are used.
+- What are the fees for 2026–2027 and the enrolment fee? The page shows those of 2025–2026 with their year.
+- What is the enrolment period, where and when is the form handed in, and when is the practical test?
+- On which day and hour is each course, and what is the minimum age for the piano course?
+- What are the school's e-mail, the opening hours of the school and of the secretariat, the name of the coordinator and the history 1978–2010?
+- What is the next event of the school?
+- Is the drawing on the 2026 enrolment poster (treble clef and palette) the school's logo, and may it be used?
+- Can the school send photos for canto, orgă / acordeon, chitară, pian and dansuri populare without recognisable pupils?
+- Which phone numbers should the school show?
 
-## Where official pages differ
+## Sources used
 
-- Name: "Școala Populară de Arte Tulcea" (site title, 2026 poster), "de Arte și Meserii" (texts, form), "de Artă" (contact). The first is used.
-- Fees 2025–2026 include chitară, pian and dansuri populare, which are now marked as suspended. Shown as suspended.
-- Phone: the contact page gives 0240 514 675 for the school; the 2026 poster gives 0240 519 329, the theatre's office. Both are shown with their place.
-  Both also list a mobile number for the school; it is left out, and the school can decide whether to show it.
-- Hotărârea nr. 31 is tied here to the change of 2010, as the sentence on the official page reads, not to the founding in 1978.
+- Name: "Școala Populară de Arte Tulcea", from the site title and the 2026 poster.
+- Chitară, pian and dansuri populare are shown as suspended.
+- Phone: 0240 514 675 for the school (contact page) and 0240 519 329, the theatre's office (2026 poster), each with its place.
+- Hotărârea nr. 31 is tied here to the change of 2010, as the sentence on the official page reads.
 
 ## Images
 
