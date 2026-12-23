@@ -1,0 +1,77 @@
+{
+  "id": 109,
+  "_status": "published",
+  "lang": "en",
+  "slug": "en/how-to-order",
+  "other": "/cum-comandati",
+  "title": "How to order",
+  "hero": {
+    "title": "How to order",
+    "lead": "From your client account, with a request for a quote or by phone."
+  },
+  "meta": {
+    "description": "How to order from Divers Util Service: client account, request for a quote by e-mail, or phone."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "You have a client account",
+      "text": [
+        "Once logged in you see the prices, without VAT, and add products to your cart."
+      ],
+      "actions": [
+        {
+          "label": "Log in",
+          "href": "https://www.diversutilservice.ro/en/account/login_page"
+        },
+        {
+          "label": "Shopping cart",
+          "href": "https://www.diversutilservice.ro/en/cart"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "You want an account",
+      "text": [
+        "With an account you can buy our products online. To register you need:"
+      ],
+      "list": [
+        "an e-mail address and a password",
+        "the company name, tax number (CUI) and trade register number",
+        "the company’s bank",
+        "the registered address",
+        "the name of the contact person"
+      ],
+      "actions": [
+        {
+          "label": "Create an account",
+          "href": "https://www.diversutilservice.ro/en/account/register"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Without an account",
+      "tone": "pale",
+      "text": [
+        "Pick the parts from the [product list](/en/products), then send the request from the [contact page](/en/contact#cerere). Or call us with the code or the size of the part."
+      ],
+      "actions": [
+        {
+          "label": "Call 0723 519 268",
+          "href": "tel:+40723519268"
+        },
+        {
+          "label": "Product list",
+          "href": "/en/products"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "delivery and payment terms",
+      "text": "Until then, please ask us by phone about transport, delivery time and payment."
+    }
+  ]
+}
