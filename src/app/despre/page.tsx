@@ -5,7 +5,7 @@ import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
   'Despre firmă | Infra Plan',
-  'Infra Plan S.R.L., București: viziune, sisteme de management pentru calitate, mediu și securitate în muncă, organigramă și documente publicate.',
+  'Infra Plan S.R.L., București: viziune, sisteme de management pentru calitate, mediu și securitate în muncă, organigramă și documente.',
 )
 
 const anre = [
@@ -81,9 +81,9 @@ export default function About() {
       </div>
 
       <section className="wrap block" id="documente">
-        <h2>Autorizații și certificate publicate</h2>
+        <h2>Autorizații și certificate din 2008–2009</h2>
         <p>
-          Documentele de mai jos sunt din 2008 și 2009, iar perioadele de valabilitate scrise pe ele s-{'⁠'}au încheiat. Cereți firmei documentele
+          Documentele de mai jos sunt din 2008 și 2009, iar valabilitatea lor s-{'⁠'}a încheiat. Cereți-ne documentele
           în vigoare.
         </p>
         <Missing>autorizațiile ANRE și certificatele ISO în vigoare, cu număr și dată.</Missing>
@@ -109,7 +109,6 @@ export default function About() {
             </li>
           ))}
         </ul>
-        <p className="small">Fiecare legătură deschide imaginea documentului de pe infraplan.ro.</p>
       </section>
 
       <section className="wrap block after">

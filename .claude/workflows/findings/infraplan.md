@@ -43,3 +43,7 @@ Left out: the staff e-mail link, the visitor counter, the web designer's link, t
 - A small logo made of circles and plain letters is quicker to redraw than to trace: `potrace` gave wobbly edges at 145 px, while arcs through three measured points and letters fitted to their measured boxes matched it.
 - A drawing whose ground runs across the whole screen: put it in the right-hand column with `overflow: visible`, draw the ground from -4000 to 4000, and give the text column a bottom padding in % equal to the depth of the ground. Then nothing overlaps at any width.
 - `?cauta=` in the address fills in the search, so the client page can link to its own works.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.

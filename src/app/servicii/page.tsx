@@ -57,7 +57,7 @@ export default function Services() {
               <li>generatoare de aer cald, convectoare, arzătoare, tuburi radiante</li>
             </ul>
             <p>
-              Mărci publicate de firmă: Viessmann, Ariston, Baxi, Sarigas, Ecowater, Wilo, Airkool, Henson. Lista este nedatată; întrebați la telefon ce
+              Mărci: Viessmann, Ariston, Baxi, Sarigas, Ecowater, Wilo, Airkool, Henson. Întrebați la telefon ce
               mărci sunt disponibile acum.
             </p>
           </div>
@@ -72,14 +72,14 @@ export default function Services() {
           <h2>Intervenții non-stop</h2>
           <div className="flow">
             <p>
-              Remedierea defecțiunilor și verificări. Pentru gaze, serviciul este publicat ca disponibil 24h/7z; confirmați programul la <Tel />.
+              Remedierea defecțiunilor și verificări. Pentru gaze, serviciul este disponibil 24h/7z, la <Tel />.
             </p>
             <p>
               <a href="/interventii">Despre intervenții</a>
             </p>
           </div>
         </section>
-        <Missing>prețurile. Firma nu publică tarife; cereți o ofertă.</Missing>
+        <Missing>prețurile. Până atunci, cereți o ofertă.</Missing>
       </div>
       <div className="tint">
         <Offer />

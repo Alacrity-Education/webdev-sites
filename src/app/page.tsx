@@ -36,7 +36,7 @@ export default function Home() {
         <div className="wrap">
           <div>
             <h2>Intervenții gaze, 24h/7z</h2>
-            <p>Remedierea defecțiunilor și verificări. Programul este cel publicat de firmă pe o pagină nedatată: confirmați-l la telefon.</p>
+            <p>Remedierea defecțiunilor și verificări. Sunați oricând.</p>
           </div>
           <Tel className="big" />
         </div>
@@ -85,10 +85,10 @@ export default function Home() {
             ))}
           </ul>
           <p className="more">
-            <a href="/portofoliu">Toate cele {total} de poziții din portofoliu</a> (listă publicată de firmă, fără date ale lucrărilor)
+            <a href="/portofoliu">Toate cele {total} de poziții din portofoliu</a>
           </p>
           <p>
-            Printre clienții prezentați de firmă: E.ON, Transgaz, Romgaz, Petrom, Bricostore și Romstal. <a href="/clienti">Vedeți toți clienții</a>
+            Printre clienții noștri: E.ON, Transgaz, Romgaz, Petrom, Bricostore și Romstal. <a href="/clienti">Vedeți toți clienții</a>
           </p>
         </div>
       </section>

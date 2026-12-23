@@ -12,7 +12,7 @@ export default function Clients() {
   return (
     <>
       <Head title="O parte din clienții noștri">
-        <p>Siglele sunt cele prezentate de firmă pe site-{'⁠'}ul ei. Unde există, legătura duce la lucrările din portofoliu.</p>
+        <p>Unde există, legătura duce la lucrările din portofoliu.</p>
       </Head>
       <div className="wrap block">
         <ul className="clients">
