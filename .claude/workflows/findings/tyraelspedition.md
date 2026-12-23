@@ -1,6 +1,6 @@
 # tyraelspedition
 
-Source: https://tyrael-spedition.ro/ (three pages, Romanian only), read on 23 December 2026.
+Source: https://tyrael-spedition.ro/. Romanian only.
 
 ## Menu
 
@@ -32,7 +32,7 @@ opening (1 April 2015) stands on Contact with its date and a request to phone fi
 
 - No photos: all pictures are our own drawings (`src/components/Loads.tsx`). Own vehicle photos can replace them.
 - The logo is reset as paths from Liberation Sans Bold Italic, with the grey lettering, the step between the two lines and the orange bar of the original.
-- First screen: a trailer whose load changes with the four kinds of transport. Once a visitor chooses one, it also sets the subject of the offer e-mail; before that the subject is general.
+- First screen: white, with the load at the left on one dark line and the four kinds of transport as a list at the right. The loads are orange, like the bar of the logo. Once a visitor chooses one, it also sets the subject of the offer e-mail; before that the subject is general.
 - Offers go through phone and `mailto:` with a short prefilled list (what, from where, to where, when). No form.
 
 ## For the next site

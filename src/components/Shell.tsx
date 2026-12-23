@@ -22,7 +22,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <main id="continut" tabIndex={-1}>{children}</main>
       <footer className="site-footer">
         <div className="wrap footer-top">
-          <a className="footer-logo" href="/"><img src="/brand/logo-white.svg" width={1835} height={550} alt="Tyrael Spedition, prima pagină" /></a>
+          <a className="footer-logo" href="/"><img src="/brand/logo.svg" width={1835} height={550} alt="Tyrael Spedition, prima pagină" /></a>
           <p>
             Mobil: <Tel n={PHONE} /><br />
             Fix: <Tel n={LANDLINE} /><br />

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function Services() {
   return (
     <>
-      <PageHead title="Transport național și internațional" lead="Transportăm mărfuri oriunde în țară și, în principal, în Europa. Camioanele noastre au ajuns și ajung și pe alte continente." />
+      <PageHead title="Transport național și internațional" lead="Transportăm mărfuri oriunde în țară și, în principal, în Europa. Camioanele noastre au ajuns și ajung și pe alte continente. Întrebați pentru destinații din afara Europei." />
       <div className="wrap services">
         {services.map((s) => (
           <section key={s.id} id={s.id}>

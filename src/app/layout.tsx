@@ -14,9 +14,9 @@ export const metadata: Metadata = {
   title: { default: 'Tyrael Spedition: transport la timp!', template: '%s | Tyrael Spedition' },
   description: 'Transport național și internațional: mărfuri generale, utilaje agricole, autovehicule, transporturi specializate în construcții. Telefon 0748 170 707.',
   icons: { icon: '/brand/favicon.svg' },
-  openGraph: { type: 'website', locale: 'ro_RO', siteName: 'Tyrael Spedition', images: [{ url: '/brand/share-2.png', width: 1200, height: 630 }] },
+  openGraph: { type: 'website', locale: 'ro_RO', siteName: 'Tyrael Spedition', images: [{ url: '/brand/share-3.png', width: 1200, height: 630 }] },
 }
-export const viewport: Viewport = { themeColor: '#e56506' }
+export const viewport: Viewport = { themeColor: '#ffffff' }
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (

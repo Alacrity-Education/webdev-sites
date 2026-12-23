@@ -2,8 +2,8 @@ import type { LoadId } from '@content/company'
 
 /** Our own drawings. Every load stands on y = 400, between x = 90 and x = 880. */
 const DARK = '#1d1916'
-const LIGHT = '#fff'
-const SHADE = '#dcd6d0'
+const LIGHT = '#e56506'
+const SHADE = '#f7c9a2'
 
 const Box = ({ x, w, h, y = 384 }: { x: number; w: number; h: number; y?: number }) => (
   <g>
@@ -105,19 +105,7 @@ export function Load({ id }: { id: LoadId }) {
 
 /** One load on its own, standing on the bottom edge. */
 export const LoadPicture = ({ id }: { id: LoadId }) => (
-  <svg className="load" viewBox="60 40 860 360" aria-hidden="true">
+  <svg key={id} className="load" viewBox="60 40 860 360" aria-hidden="true">
     <Load id={id} />
-  </svg>
-)
-
-/** A low trailer that leaves the picture on the right, with one load on it. */
-export const Trailer = ({ id }: { id: LoadId }) => (
-  <svg className="trailer" viewBox="0 40 1120 470" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
-    <g key={id} className="on-deck"><Load id={id} /></g>
-    <path fill={DARK} d="M64 400h846l58-96h152v30h-134l-58 96H64z" />
-    <path fill={DARK} d="M66 400v30h-2L22 442V412l42-12z" />
-    <path fill={LIGHT} d="M76 410h34v10H76z" />
-    {[172, 276, 380].map((x) => <Wheel key={x} x={x} y={464} r={46} hub={23} />)}
-    <path fill={DARK} d="M700 430h22v66h-22zM686 496h50v14h-50z" />
   </svg>
 )

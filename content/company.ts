@@ -1,4 +1,4 @@
-/** Company data as published on tyrael-spedition.ro (home, servicii.php, contact.php), 23 December 2026. */
+/** Company data from tyrael-spedition.ro (home, servicii.php, contact.php). */
 export const OFFICIAL = 'https://tyrael-spedition.ro/'
 export const PHONE = '0748 170 707'
 export const LANDLINE = '0250 711 967'
