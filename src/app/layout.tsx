@@ -12,7 +12,8 @@ const sans = Instrument_Sans({ subsets: ['latin', 'latin-ext'], variable: '--fon
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
   title: { default: 'Ako Cecic: transport internațional de mărfuri și ADR', template: '%s | Ako Cecic' },
-  description: 'Transport internațional de mărfuri generale și transport ADR specializat: România, Slovacia, Austria, Cehia. Oferte la office@akocecic.ro.',
+  description: 'Transport internațional de mărfuri generale și transport ADR specializat: România, Slovacia, Austria, Cehia. Informații din aprilie 2025.',
+  formatDetection: { email: false },
   icons: { icon: '/brand/favicon.svg' },
   openGraph: { type: 'website', locale: 'ro_RO', siteName: 'Ako Cecic', images: [{ url: '/brand/share.png', width: 1200, height: 630 }] },
 }

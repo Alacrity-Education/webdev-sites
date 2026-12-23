@@ -1,6 +1,8 @@
 export const NAME = 'Ako Cecic'
 export const LEGAL_NAME = 'S.C. Ako Cecic S.R.L.'
 export const EMAIL = 'office@akocecic.ro'
+/** Shown on every page, under the header and in the footer. */
+export const DATED = 'Informații din aprilie 2025. Confirmați-le când cereți oferta.'
 /** Shown as text in the footer. */
 export const OFFICIAL = 'akocecic.ro'
 
@@ -25,18 +27,3 @@ export const REQUEST = [
   'Pentru marfă ADR: numărul ONU și clasa de pericol',
   'Un număr de telefon la care să primiți răspuns',
 ]
-
-const body = [
-  'Bună ziua,',
-  '',
-  'Vă rog să îmi trimiteți o ofertă de transport:',
-  '',
-  'Loc de încărcare: ',
-  'Loc de descărcare: ',
-  'Marfa și ambalajul: ',
-  'Greutate și dimensiuni: ',
-  'Data încărcării: ',
-  'Marfă ADR (număr ONU, clasă): ',
-  'Telefon: ',
-].join('\r\n')
-export const MAILTO = `mailto:${EMAIL}?subject=${encodeURIComponent('Cerere de ofertă transport')}&body=${encodeURIComponent(body)}`

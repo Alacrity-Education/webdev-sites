@@ -1,4 +1,4 @@
-import { AdrPlate, CountryMap, Mail, OfferButton } from '@/components/Bits'
+import { AdrPlate, CountryMap, Mail } from '@/components/Bits'
 
 export default function Home() {
   return (
@@ -7,7 +7,7 @@ export default function Home() {
         <div className="hero-text">
           <h1>Transport internațional <span className="nb">de mărfuri</span></h1>
           <p className="lead">Mărfuri generale și transport ADR specializat: România, Slovacia, Austria, Cehia.</p>
-          <p><OfferButton /></p>
+          <p><a className="btn" href="/transport">Servicii și țări</a></p>
         </div>
         <CountryMap />
       </div>
@@ -25,14 +25,13 @@ export default function Home() {
               <p>Transport ADR specializat.</p>
             </div>
           </div>
-          <p className="more"><a href="/transport">Servicii și țări</a></p>
         </div>
       </section>
 
       <section className="wrap section ask">
         <div>
           <h2>Aveți marfă de transportat?</h2>
-          <p>Scrieți-ne de unde pleacă marfa, unde trebuie să ajungă, ce este și cât cântărește.</p>
+          <p>Pregătiți datele: de unde pleacă marfa, unde trebuie să ajungă, ce este și cât cântărește.</p>
         </div>
         <div>
           <p className="big"><Mail /></p>

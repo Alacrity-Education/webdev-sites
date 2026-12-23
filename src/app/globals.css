@@ -26,6 +26,7 @@ main:focus { outline: none; }
 .band { background: var(--tint); }
 .nb { white-space: nowrap; }
 .mail { overflow-wrap: anywhere; }
+.big .gap { vertical-align: middle; letter-spacing: 0; }
 .big { font-size: clamp(1.5rem, 1.1rem + 1.9vw, 2.4rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.25; }
 .lead { font-size: 1.25rem; line-height: 1.45; max-width: 40rem; margin-top: 0.9rem; }
 .skip { position: absolute; left: -999px; z-index: 99; background: #fff; padding: 0.75rem 1rem; }
@@ -42,8 +43,13 @@ main:focus { outline: none; }
 .sm { --sm-ink: var(--ink); --sm-brand: var(--green); --sm-tint: var(--tint); --sm-line: var(--line); --sm-radius: 4px; --sm-button: var(--orange); --sm-button-ink: #14201f; }
 .sm-burger { min-width: 6.4rem; justify-content: flex-end; }
 
+/* the date of the information, on every page */
+.dated { background: var(--tint); border-bottom: 1px solid var(--line); padding-block: 0.6rem; font-size: 1rem; }
+.dated .wrap { display: block; }
+.footer-dated { margin-top: 0.75rem; }
+
 /* first screen: the four countries, with the text in the free corner below Austria */
-.hero { --w: min(100vw - 2.5rem, 1240px, max(56rem, (100svh - 25rem) / 0.355)); display: grid; padding-block: 2.25rem 3rem; }
+.hero { --w: min(100vw - 2.5rem, 1240px, max(56rem, (100svh - 28rem) / 0.355)); display: grid; padding-block: 2.25rem 3rem; }
 .hero > * { grid-area: 1 / 1; }
 .hero-text { align-self: start; justify-self: start; z-index: 1; width: 47%; margin-top: calc(var(--w) * 0.355); }
 .hero h1 { font-size: clamp(2.4rem, 4.2vw, 3.5rem); }

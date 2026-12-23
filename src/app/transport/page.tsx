@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import { COUNTRIES } from '@content/company'
-import { AdrPlate, Gap, Mail, OfferButton, PageHead } from '@/components/Bits'
+import { AdrPlate, Gap, Mail, PageHead } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Transport',
@@ -52,11 +52,11 @@ export default function Transport() {
       <section className="wrap section ask">
         <div>
           <h2>Cereți o ofertă</h2>
-          <p>Pentru marfă ADR, treceți în mesaj numărul ONU și clasa de pericol.</p>
+          <p>Pentru marfă ADR, treceți în cerere numărul ONU și clasa de pericol.</p>
         </div>
         <div>
           <p className="big"><Mail /></p>
-          <p className="more"><OfferButton /></p>
+          <p className="more"><a href="/contact#oferta">Ce să cuprindă cererea de ofertă</a></p>
         </div>
       </section>
     </>

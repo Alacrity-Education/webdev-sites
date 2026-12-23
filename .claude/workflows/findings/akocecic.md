@@ -2,7 +2,7 @@
 
 S.C. Ako Cecic S.R.L., international road transport of general goods and ADR goods.
 Source: archived copy of the company's one-page site, 4 April 2025
-(https://web.archive.org/web/20250404085106/https://akocecic.ro/). Copies from 2021, 2022 and 2024 have the same text.
+(https://web.archive.org/web/20250404085106/https://akocecic.ro/).
 
 ## Original menu and where it went
 
@@ -11,7 +11,7 @@ The original is one page in Romanian, without a menu.
 | Original | Here |
 | --- | --- |
 | Heading: services and four countries | `/` (first screen) and `/transport` |
-| E-mail address | `/contact`, the home page and the footer of every page |
+| E-mail address | `/contact`, `/transport`, the home page and the footer of every page, as plain text marked "de confirmat" |
 
 The flat menu (Acasă, Transport, Contact) is ours.
 
@@ -28,14 +28,16 @@ Set `PHONE` and `ADDRESS` in `content/company.ts`; every page then shows them.
 
 - Which phone number and address should be published?
 - Are the services and the four countries still current?
-- Is office@akocecic.ro still in use?
+- Which e-mail address should be published?
 - Which vehicles and ADR classes does the company offer?
 - Is there a logo, and are there photographs of the vehicles?
 
 ## Our own choices
 
+- Every page carries the line "Informații din aprilie 2025. Confirmați-le când cereți oferta." under the header and in the footer (`DATED` in `content/company.ts`).
+- No e-mail links, e-mail buttons or forms until the company confirms its contact data.
 - Colours (dark green, the orange of the ADR plate), the lettering of the name and the drawing are ours.
-- The list of what to write in a request for an offer and the one-line meaning of ADR are our text. The offer button opens an e-mail with those lines; nothing is sent from the site.
+- The list of what to write in a request for an offer and the one-line meaning of ADR are our text.
 - The outlines come from Natural Earth 1:50m (public domain), in an equal-area projection, so sizes and positions are true.
 
 ## For the next site

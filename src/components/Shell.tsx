@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-import { LEGAL_NAME, NAME, OFFICIAL } from '@content/company'
+import { DATED, LEGAL_NAME, NAME, OFFICIAL } from '@content/company'
 import { menu } from '@/site/menu'
 
 import { Address, Mail, Phone } from './Bits'
@@ -13,15 +13,19 @@ export function Shell({ children }: { children: ReactNode }) {
       <header className="site-header">
         <div className="wrap header-row">
           <a className="brand" href="/" aria-label={`${NAME}, prima pagină`}>{NAME}</a>
-          <SiteMenu items={menu} cta={{ label: 'Cereți o ofertă', href: '/contact#oferta' }} />
+          <SiteMenu items={menu} cta={{ label: 'Cererea de ofertă', href: '/contact#oferta' }} />
         </div>
       </header>
-      <main id="continut" tabIndex={-1}>{children}</main>
+      <main id="continut" tabIndex={-1}>
+        <p className="dated"><span className="wrap">{DATED}</span></p>
+        {children}
+      </main>
       <footer className="site-footer">
         <div className="wrap footer-top">
           <div>
             <p className="footer-name">{LEGAL_NAME}</p>
             <p>Transport internațional de mărfuri generale și transport ADR specializat</p>
+            <p className="footer-dated">{DATED}</p>
           </div>
           <dl>
             <div><dt>E-mail</dt><dd><Mail /></dd></div>

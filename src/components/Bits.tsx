@@ -1,9 +1,9 @@
 import type { ReactNode } from 'react'
 
-import { ADDRESS, COUNTRIES, EMAIL, MAILTO, PHONE, REQUEST } from '@content/company'
+import { ADDRESS, COUNTRIES, EMAIL, PHONE, REQUEST } from '@content/company'
 
-export const Mail = () => <a className="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
-export const OfferButton = () => <a className="btn" href={MAILTO}>Cereți o ofertă pe e-mail</a>
+/** Plain text until the company confirms the address. */
+export const Mail = () => <><span className="mail">{EMAIL}</span> <span className="gap">de confirmat</span></>
 
 /** Something the company still has to supply. */
 export const Gap = ({ children }: { children?: ReactNode }) => (

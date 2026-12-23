@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 
 import { LEGAL_NAME } from '@content/company'
-import { Address, Gap, Mail, OfferButton, PageHead, Phone, RequestList } from '@/components/Bits'
+import { Address, Gap, Mail, PageHead, Phone, RequestList } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Contact',
-  description: 'Contact Ako Cecic: office@akocecic.ro. Ce să scrieți într-o cerere de ofertă pentru transport de mărfuri generale sau ADR.',
+  description: 'Contact Ako Cecic. Ce să scrieți într-o cerere de ofertă pentru transport de mărfuri generale sau ADR.',
 }
 
 export default function Contact() {
@@ -27,8 +27,7 @@ export default function Contact() {
         <div className="wrap section ask">
           <div>
             <h2>Cererea de ofertă</h2>
-            <p>Butonul deschide un e-mail cu aceste rânduri, gata de completat.</p>
-            <p className="more"><OfferButton /></p>
+            <p>Ce să cuprindă, ca firma să vă poată răspunde.</p>
           </div>
           <RequestList />
         </div>
