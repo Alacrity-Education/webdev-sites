@@ -8,7 +8,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3
 export const OFFICIAL_URL = 'https://emitranscom.ro/'
 
 /** The picture shown when a link to the site is shared: the company's own photo. */
-const shareImage = { url: `${OFFICIAL_URL}imagini/galerie/2010_04_27_11_23_07_800x600.jpg`, width: 800, height: 600, alt: 'Lucrări de excavare, nivelare și compactare' }
+const shareImage = (lang: string) => ({ url: `${OFFICIAL_URL}imagini/galerie/2010_04_27_11_23_07_800x600.jpg`, width: 800, height: 600, alt: lang === 'en' ? 'Excavation, levelling and compaction works' : 'Lucrări de excavare, nivelare și compactare' })
 
 export const baseMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -16,7 +16,7 @@ export const baseMetadata: Metadata = {
   // An unofficial prototype under a real company's name: never indexed.
   robots: { index: false, follow: false },
   icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }] },
-  openGraph: { type: 'website', siteName: SITE_NAME, images: [shareImage] },
+  openGraph: { type: 'website', siteName: SITE_NAME, images: [shareImage('ro')] },
   twitter: { card: 'summary_large_image' },
 }
 
@@ -31,6 +31,6 @@ export const pageMetadata = (page: Page): Metadata => {
     title,
     description,
     alternates: { canonical: path, languages: pairOf(path) },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: page.lang === 'en' ? 'en_GB' : 'ro_RO', title, description, url: path, images: [shareImage] },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: page.lang === 'en' ? 'en_GB' : 'ro_RO', title, description, url: path, images: [shareImage(page.lang)] },
   }
 }
