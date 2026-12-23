@@ -2,7 +2,7 @@
 
 Source: https://vasistas.ro/ (Romanian only), read on 22 December 2026. The footer has a plain copyright line, 2009; no terms page.
 `robots.txt` closes `/images` and `/img` to every robot, so nothing from those folders was opened, copied or linked.
-Photos used here come from `/foto` and `/tipuri`, which are open.
+Photos used here come from `/foto`, which is open. "Alte tipuri de construcții" has text only.
 
 ## Original menu and where each item went
 

@@ -119,8 +119,7 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
 
 /* Kinds of work */
 .types { display: grid; gap: 1.75rem 2.5rem; grid-template-columns: minmax(0, 1fr); }
-.types > li { display: grid; gap: .75rem 1.25rem; align-content: start; min-width: 0; }
-.types img { width: 10rem; height: 3.75rem; object-fit: cover; }
+.types > li { min-width: 0; padding-top: 1rem; border-top: 4px solid var(--orange); }
 .types p { margin-top: .375rem; }
 .types h3 a { color: var(--navy); }
 @media (min-width: 56rem) { .types { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
