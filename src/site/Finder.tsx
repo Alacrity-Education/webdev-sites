@@ -96,7 +96,7 @@ export function Finder({ counties, reps, shapes }: { counties: County[]; reps: R
                           </React.Fragment>
                         ))}
                       </p>
-                      <p>{d.phones.length ? <Phones list={d.phones} /> : <span className="muted">Telefon nepublicat</span>}</p>
+                      <p>{d.phones.length ? <Phones list={d.phones} /> : <span className="muted">Telefon: întrebați la IMCOP</span>}</p>
                       {d.web && <p className="muted">{d.web}</p>}
                     </li>
                   ))}

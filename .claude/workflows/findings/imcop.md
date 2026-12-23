@@ -16,20 +16,23 @@ Source: https://imcop.ro/ (read 22 December 2026). Language: Romanian only. Foot
 | Contact | `/contact` |
 | Noutăți (hidden in the original, empty) | dropped |
 
-## Choices between sources
+## Questions for the company
 
-- Minimum slope: 22° in the warranty certificate and the 2017 leaflet, 15° on the technical page. Both are shown; 22° is the main value.
-- Factory street number: 56 (Contact page, 2021 declarations). The certificate and the leaflet have 1; the contact page says so.
-- Accessory weights: product pages and 2021 declarations, not the 2017 leaflet.
-- Avantaj colours: the page announces eight and shows six; both are said.
+- What is the minimum slope? The site gives 22°, the value in the warranty certificate, and asks for a written answer below it.
+- Is the factory at Str. Octavian Goga 56? This is the number used.
+- Which colours does Avantaj have now? Six are shown; for the others the site asks visitors to phone.
+
+## Choices
+
+- Calculator: thousands dots are accepted ("1.200,5"), and the area under the side tiles (0.28 x 0.33 m each) is taken off the tiles.
 - Only in the 2017 leaflet, marked so: the Solzi profile, finishes, pallets, ridge clip, metal snow guard, the two general e-mail addresses.
-- One partner appears twice in the list for Mureș; it is shown once. 159 partners.
+- 159 partners.
 - Diacritics were added to place and street names in the partner list; company names are as published. E-mail and fax of partners stay on the official list.
 - The warranty section also says who checks a claim and what IMCOP pays for, as in the certificate.
 
 ## Open placeholders
 
-Prices and delivery; opening hours of the office and the factory; whether Solzi and all finishes are still made; a large photo of a roof.
+Prices and delivery; opening hours of the office and the factory; whether Solzi and all finishes are still made; a large photo of a roof (the home page shows none).
 
 ## For the next site
 
