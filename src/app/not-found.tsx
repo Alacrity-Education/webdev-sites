@@ -5,6 +5,7 @@ import { Buttons } from '@/components/Md'
 export const metadata: Metadata = {
   title: 'Pagina nu a fost găsită | Wolker Residence',
   description: 'Adresa nu există sau a fost schimbată.',
+  openGraph: { images: ['/og.jpg'] },
 }
 
 export default function NotFound() {

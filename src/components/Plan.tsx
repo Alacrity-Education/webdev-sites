@@ -27,7 +27,8 @@ const Drawing: React.FC<{ floor: Floor; on: string | null; set: (id: string | nu
           {r.name}
         </text>
         <text className="room-area" x={x} y={y + 32}>
-          {r.area} m²
+          {r.area}
+          <tspan className="room-unit"> m²</tspan>
         </text>
       </g>
     )
@@ -96,6 +97,7 @@ export const Plan: React.FC<{ lists?: boolean; originals?: Media[] }> = ({ lists
           </div>
         ))}
       </div>
+      <p className="plan-unit-note">Suprafețele de pe plan sunt în m².</p>
       {originals && (
         <div className="plan-originals">
           <h3>Planurile cu toate cotele</h3>

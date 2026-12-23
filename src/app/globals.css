@@ -114,13 +114,21 @@ figcaption { margin-top: .75rem; }
 .pale .room polygon { fill: #fff; }
 .room-out polygon { fill: #d3ecf8; }
 .room[data-on] polygon { fill: var(--sky); }
-.room text { fill: var(--ink); font-size: 32px; font-weight: 650; text-anchor: middle; }
-.room .room-area { font-size: 29px; font-weight: 400; }
+.room text { fill: var(--ink); font-size: 28px; font-weight: 650; text-anchor: middle; }
+.room .room-area { font-size: 26px; font-weight: 400; }
+.plan-unit-note { display: none; margin-top: 1rem; color: var(--muted); font-size: 1rem; }
+/* A small drawing needs larger text; without the unit it still fits the narrow rooms. */
+@media (max-width: 68rem) {
+  .room text { font-size: 41px; }
+  .room .room-area { font-size: 38px; transform: translateY(9px); }
+  .room-unit { display: none; }
+  .plan-unit-note { display: block; }
+}
 .plan-door { fill: #fff; }
 .plan-window { fill: var(--sky); stroke: var(--ink); stroke-width: 3; }
 .plan-stairs polyline { fill: none; stroke: #9aa8b3; stroke-width: 2.5; }
 .plan-steps { fill: none; stroke: #9aa8b3; stroke-width: 2.5; }
-@media (min-width: 46rem) { .plan { grid-template-columns: repeat(2, minmax(0, 1fr)); } .room text { font-size: 28px; } .room .room-area { font-size: 26px; } }
+@media (min-width: 46rem) { .plan { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 46rem) {
   .plan-lists { grid-template-columns: minmax(0, 1fr); gap: 3.5rem; }
   .plan-lists .plan-floor { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); column-gap: clamp(2rem, 6vw, 5rem); align-items: center; }
