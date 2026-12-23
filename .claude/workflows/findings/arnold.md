@@ -16,12 +16,12 @@ Redesign prototype for ARNOLD SRL, construction company with a Caparol showroom,
 
 Left out: the article about the Beijing stadium and the supplier's letter on the Caparol page (material of the manufacturer).
 
-## Open placeholders
+## Questions for the firm
 
-- Address and opening hours of the showroom and the depot; office hours. The one address on the site is labelled "Adresă".
-- Certificates in force today (the page dates the earlier ones, 2011 to 2014), current number of employees, length of the warranty on works, who awarded the prizes.
-- Year, place and kind of each reference work; captions for the photos.
-- Current Caparol range and prices.
+- Address and opening hours of the showroom and the depot; office hours?
+- Certificates in force today, current number of employees, length of the warranty on works, who awarded the prizes?
+- Year, place and kind of each reference work; captions for the photos?
+- Current Caparol range and prices?
 
 ## Notes
 
@@ -32,7 +32,7 @@ Left out: the article about the Beijing stadium and the supplier's letter on the
 - Question for the firm: which of the two renders is "silicatic" and which "siliconic"?
 - Two product names are written as on the packaging: ElectroShield, Natur- & Kunststeinsiegel.
 - The alt texts describe what is visible and name no building.
-- Photos are 600 px wide: beside the text or in a grid, never across the page. All are linked. Product pictures are 120 px and shown at that size.
+- Photos are shown beside the text or in a grid, never across the page. All are linked. Product pictures are shown at 120 px.
 - The logo is a roll of waterproofing membrane, redrawn from the banner. The same roll sits on the edge of the footer; large photos take the logo's one rounded corner.
 - Code started from the `buildeco` branch. New blocks: `Services`, `Works`, `Links`, `Products`, `Samples`; `Jump` marks the current page.
 - To spare the source site, photos already downloaded for viewing can be copied into the test tools' cache (`/tmp/webdev-photos-<uid>/<host>/<sha1 of the address>`, plus a `.json` with status and headers).
