@@ -1,78 +1,103 @@
-import React, { Fragment } from 'react'
+import Link from 'next/link'
+import React from 'react'
 
-import type { Page } from '@/payload-types'
+import { Facts } from '@/components/Facts'
+import { RoundPhoto } from '@/components/RoundPhoto'
+import type { BandBlock, Block, FactsBlock, OperationsBlock, Shot, WorkBlock } from '@/types'
 
-import { ArchiveBlock } from '@/blocks/ArchiveBlock/Component'
-import { CallToActionBlock } from '@/blocks/CallToAction/Component'
-import { ContentBlock } from '@/blocks/Content/Component'
-import { FormBlock } from '@/blocks/Form/Component'
-import { MediaBlock } from '@/blocks/MediaBlock/Component'
-import { CarouselLogoBlock } from '@/blocks/CarouselLogoBlock/Component'
-import { GalleryBlock } from '@/blocks/GalleryBlock/Component'
-import { CardBlock } from './CardBlock/Component'
-import { Timeline } from '@/blocks/Timeline/Component'
-import { StatsBlock } from '@/blocks/StatsBlock/Component'
-import { PersonCardBlock } from '@/blocks/PersonCardBlock/Component'
-import ContactMap from '@/blocks/Form/Map'
-import { MapBlockComponent } from '@/blocks/Map/Component'
-import { ContactBlockComponent } from '@/blocks/Contact/Component'
+/** Round photos in a chain, each cut by the one before it, as in the company's own strips. */
+const Chain: React.FC<{ shots: Shot[] }> = ({ shots }) => (
+  <ul className="chain" style={{ '--n': shots.length } as React.CSSProperties}>
+    {shots.map((s) => (
+      <li key={s.alt}>
+        <RoundPhoto shot={s} />
+      </li>
+    ))}
+  </ul>
+)
 
-const blockComponents = {
-  archive: ArchiveBlock,
-  content: ContentBlock,
-  cta: CallToActionBlock,
-  formBlock: FormBlock,
-  mediaBlock: MediaBlock,
-  carouselLogoBlock: CarouselLogoBlock,
-  galleryBlock: GalleryBlock,
-  cardBlock: CardBlock,
-  timeline: Timeline,
-  statsBlock: StatsBlock,
-  personCardBlock: PersonCardBlock,
-  mapBlock: MapBlockComponent,
-  contactBlock: ContactBlockComponent,
-}
+/** What the shop does: one round photo, the operation, the machines it is done on. */
+const Operations: React.FC<OperationsBlock> = ({ title, items }) => (
+  <section className="wrap section">
+    <h2>{title}</h2>
+    <ul className="operations">
+      {items.map((i) => (
+        <li key={i.href}>
+          <RoundPhoto shot={i.shot} />
+          <h3>
+            <Link href={i.href}>{i.title}</Link>
+          </h3>
+          <p>{i.text}</p>
+        </li>
+      ))}
+    </ul>
+  </section>
+)
 
-export const RenderBlocks: React.FC<{
-  blocks: Page['layout'][0][]
-}> = (props) => {
-  const { blocks } = props
+/** The one flat area in the logo's purple. */
+const Band: React.FC<BandBlock> = ({ title, action, shots }) => (
+  <section className="band">
+    <div className="wrap band-in">
+      <div>
+        <h2>{title}</h2>
+        <p className="actions">
+          <Link className="btn btn-light" href={action.href}>
+            {action.label}
+          </Link>
+        </p>
+      </div>
+      <Chain shots={shots} />
+    </div>
+  </section>
+)
 
-  const hasBlocks = blocks && Array.isArray(blocks) && blocks.length > 0
+const Work: React.FC<WorkBlock> = ({ id, title, text, shots }) => (
+  <section className="wrap work" id={id}>
+    <div className="work-text">
+      <h2>{title}</h2>
+      <p>{text}</p>
+    </div>
+    <figure>
+      <Chain shots={shots} />
+      <figcaption>{shots.map((s) => s.caption).join(' · ')}</figcaption>
+    </figure>
+  </section>
+)
 
-  if (hasBlocks) {
-    return (
-      <Fragment>
-        {blocks.map((block, index) => {
-          const { blockType } = block
+const FactsSection: React.FC<FactsBlock & { todo: string }> = ({ id, title, text, list, facts, action, pale, todo }) => (
+  <section className={pale ? 'pale' : undefined} id={id}>
+    <div className="wrap section facts-section">
+      <div>
+        <h2>{title}</h2>
+        {text && <p>{text}</p>}
+        {list && (
+          <ul className="dots">
+            {list.map((l) => (
+              <li key={l}>{l}</li>
+            ))}
+          </ul>
+        )}
+        {action && (
+          <p className="actions">
+            <Link className="btn" href={action.href}>
+              {action.label}
+            </Link>
+          </p>
+        )}
+      </div>
+      <Facts facts={facts} todo={todo} />
+    </div>
+  </section>
+)
 
-          if (blockType && blockType in blockComponents) {
-            const Block = blockComponents[blockType]
-
-            if (Block) {
-              // Special handling for FormBlock to include map component
-              if (blockType === 'formBlock') {
-                return (
-                  <div className="my-16" key={index}>
-                    {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                    <FormBlock {...block} disableInnerContainer mapComponent={ContactMap} />
-                  </div>
-                )
-              }
-
-              return (
-                <div className="my-16" key={index}>
-                  {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                  <Block {...block} disableInnerContainer />
-                </div>
-              )
-            }
-          }
-          return null
-        })}
-      </Fragment>
-    )
-  }
-
-  return null
-}
+export const RenderBlocks: React.FC<{ blocks: Block[]; todo: string }> = ({ blocks, todo }) => (
+  <>
+    {blocks.map((b, i) => {
+      if (b.blockType === 'operations') return <Operations key={i} {...b} />
+      if (b.blockType === 'band') return <Band key={i} {...b} />
+      if (b.blockType === 'work') return <Work key={i} {...b} />
+      if (b.blockType === 'facts') return <FactsSection key={i} todo={todo} {...b} />
+      throw new Error(`content/pages: unknown blockType "${(b as { blockType: string }).blockType}"`)
+    })}
+  </>
+)

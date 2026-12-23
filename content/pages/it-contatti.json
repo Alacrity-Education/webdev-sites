@@ -1,0 +1,70 @@
+{
+  "id": 9,
+  "_status": "published",
+  "lang": "it",
+  "key": "contact",
+  "slug": "it/contatti",
+  "title": "Contatti",
+  "meta": {
+    "title": "Contatti",
+    "description": "Dati di contatto di SC GIOMARIO SRL (GMR), Beiuș, Romania, e richiesta di offerta per particolari lavorati."
+  },
+  "hero": {
+    "title": "Contatti",
+    "lead": "SC GIOMARIO SRL, Beiuș, provincia di Bihor, Romania"
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Dati di contatto",
+      "facts": [
+        {
+          "label": "Telefono",
+          "todo": true
+        },
+        {
+          "label": "E-mail",
+          "todo": true
+        },
+        {
+          "label": "Località",
+          "value": "Beiuș, provincia di Bihor, Romania"
+        },
+        {
+          "label": "Via e numero",
+          "todo": true
+        },
+        {
+          "label": "Orari",
+          "todo": true
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "pale": true,
+      "id": "offerta",
+      "title": "Richiesta di offerta",
+      "text": "Potete richiedere un’offerta per:",
+      "list": [
+        "tornitura su centri di tornitura a CNC",
+        "fresatura, filettatura e foratura su centri verticali a CNC",
+        "particolari grandi, su macchine manuali"
+      ],
+      "facts": [
+        {
+          "label": "Dove inviarla",
+          "todo": true
+        },
+        {
+          "label": "Che cosa deve contenere",
+          "todo": true
+        },
+        {
+          "label": "Formato dei disegni",
+          "todo": true
+        }
+      ]
+    }
+  ]
+}

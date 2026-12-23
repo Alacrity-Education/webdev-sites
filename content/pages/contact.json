@@ -1,107 +1,70 @@
 {
-  "id": 21,
+  "id": 3,
+  "_status": "published",
+  "lang": "ro",
+  "key": "contact",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Date de contact SC GIOMARIO SRL (GMR), Beiuș, județul Bihor, și cererea de ofertă pentru piese prelucrate prin așchiere."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "SC GIOMARIO SRL, Beiuș, județul Bihor"
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "facts": [
+        {
+          "label": "Telefon",
+          "todo": true
+        },
+        {
+          "label": "E-mail",
+          "todo": true
+        },
+        {
+          "label": "Localitate",
+          "value": "Beiuș, județul Bihor"
+        },
+        {
+          "label": "Strada și numărul",
+          "todo": true
+        },
+        {
+          "label": "Program",
+          "todo": true
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "pale": true,
+      "id": "oferta",
+      "title": "Cerere de ofertă",
+      "text": "Puteți cere ofertă pentru:",
+      "list": [
+        "strunjire pe centre cu comandă numerică",
+        "frezare, filetare și găurire pe centre cu ax vertical",
+        "piese de dimensiuni mai mari, pe mașini clasice"
+      ],
+      "facts": [
+        {
+          "label": "Unde se trimite",
+          "todo": true
+        },
+        {
+          "label": "Ce trebuie să conțină",
+          "todo": true
+        },
+        {
+          "label": "Formatul desenelor",
+          "todo": true
+        }
+      ]
+    }
+  ]
 }

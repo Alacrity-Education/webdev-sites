@@ -1,0 +1,154 @@
+{
+  "id": 4,
+  "_status": "published",
+  "lang": "en",
+  "key": "home",
+  "slug": "en",
+  "title": "Home",
+  "meta": {
+    "title": "Mechanical chip removal",
+    "description": "SC GIOMARIO SRL, Beiuș, Romania: parts produced using CNC chip removal machines. Turning, milling, screw cutting, drilling."
+  },
+  "hero": {
+    "title": "Mechanical chip removal",
+    "lead": "Parts produced using CNC chip removal machines, in Beiuș, Bihor county, Romania.",
+    "shot": {
+      "round": {
+        "image": {
+          "$ref": "media/1"
+        },
+        "cx": 157,
+        "cy": 189,
+        "r": 135
+      },
+      "alt": "A flange with holes, clamped on the machine table under the tool of a vertical spindle",
+      "caption": "A flange being machined under the vertical spindle"
+    },
+    "actions": [
+      {
+        "label": "Request a quote",
+        "href": "/en/contact#quote"
+      },
+      {
+        "label": "See our machining",
+        "href": "/en/machining"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "band",
+      "title": "Industrial components for various industries",
+      "action": {
+        "label": "See our machining",
+        "href": "/en/machining#industrial-components"
+      },
+      "shots": [
+        {
+          "round": {
+            "image": {
+              "$ref": "media/2"
+            },
+            "cx": 644,
+            "cy": 185,
+            "r": 92
+          },
+          "alt": "A round part with bores and threaded holes, wet with coolant",
+          "caption": "A part with bores and threaded holes"
+        },
+        {
+          "round": {
+            "image": {
+              "$ref": "media/1"
+            },
+            "cx": 607,
+            "cy": 190,
+            "r": 131
+          },
+          "alt": "A flanged metal sleeve after machining",
+          "caption": "Flanged sleeve"
+        }
+      ]
+    },
+    {
+      "blockType": "operations",
+      "title": "What we do",
+      "items": [
+        {
+          "title": "Turning",
+          "text": "On CNC turning centres.",
+          "href": "/en/machining#turning",
+          "shot": {
+            "round": {
+              "image": {
+                "$ref": "media/2"
+              },
+              "cx": 167,
+              "cy": 188,
+              "r": 151
+            },
+            "alt": "A part held in the chuck of a CNC lathe, next to the tool turret",
+            "caption": "CNC lathe: the part and the tool turret"
+          }
+        },
+        {
+          "title": "Milling, screw cutting, drilling",
+          "text": "On CNC vertical machining centres.",
+          "href": "/en/machining#milling-screw-cutting-drilling",
+          "shot": {
+            "round": {
+              "image": {
+                "$ref": "media/1"
+              },
+              "cx": 426,
+              "cy": 188,
+              "r": 111
+            },
+            "alt": "Inside a machining centre, with its door open",
+            "caption": "Machining centre"
+          }
+        },
+        {
+          "title": "Larger pieces",
+          "text": "On classic machine tools.",
+          "href": "/en/machining#classic-machine-tools",
+          "shot": {
+            "round": {
+              "image": {
+                "$ref": "media/3"
+              },
+              "cx": 566,
+              "cy": 192,
+              "r": 154
+            },
+            "alt": "A milling head above a part held in a vice, with chips around it",
+            "caption": "Milling a part held in a vice"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "pale": true,
+      "title": "Request a quote",
+      "facts": [
+        {
+          "label": "Phone",
+          "todo": true
+        },
+        {
+          "label": "E-mail",
+          "todo": true
+        },
+        {
+          "label": "Town",
+          "value": "Beiuș, Bihor county, Romania"
+        }
+      ],
+      "action": {
+        "label": "Contact details",
+        "href": "/en/contact"
+      }
+    }
+  ]
+}

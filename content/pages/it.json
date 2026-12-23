@@ -1,0 +1,154 @@
+{
+  "id": 7,
+  "_status": "published",
+  "lang": "it",
+  "key": "home",
+  "slug": "it",
+  "title": "Home",
+  "meta": {
+    "title": "Asportazione meccanica del truciolo",
+    "description": "SC GIOMARIO SRL, Beiuș, Romania: particolari lavorati con macchine a CNC. Tornitura, fresatura, filettatura, foratura."
+  },
+  "hero": {
+    "title": "Asportazione meccanica del truciolo",
+    "lead": "Particolari lavorati con macchine a CNC, a Beiuș, provincia di Bihor, Romania.",
+    "shot": {
+      "round": {
+        "image": {
+          "$ref": "media/1"
+        },
+        "cx": 157,
+        "cy": 189,
+        "r": 135
+      },
+      "alt": "Una flangia con fori, bloccata sulla tavola della macchina sotto l’utensile di un mandrino verticale",
+      "caption": "Una flangia in lavorazione sotto il mandrino verticale"
+    },
+    "actions": [
+      {
+        "label": "Richiedi un’offerta",
+        "href": "/it/contatti#offerta"
+      },
+      {
+        "label": "Vedi le lavorazioni",
+        "href": "/it/lavorazioni"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "band",
+      "title": "Componenti industriali per vari settori di attività",
+      "action": {
+        "label": "Vedi le lavorazioni",
+        "href": "/it/lavorazioni#componenti-industriali"
+      },
+      "shots": [
+        {
+          "round": {
+            "image": {
+              "$ref": "media/2"
+            },
+            "cx": 644,
+            "cy": 185,
+            "r": 92
+          },
+          "alt": "Un pezzo rotondo con alesature e fori filettati, bagnato di refrigerante",
+          "caption": "Pezzo con alesature e fori filettati"
+        },
+        {
+          "round": {
+            "image": {
+              "$ref": "media/1"
+            },
+            "cx": 607,
+            "cy": 190,
+            "r": 131
+          },
+          "alt": "Un manicotto metallico flangiato dopo la lavorazione",
+          "caption": "Manicotto flangiato"
+        }
+      ]
+    },
+    {
+      "blockType": "operations",
+      "title": "Le nostre lavorazioni",
+      "items": [
+        {
+          "title": "Tornitura",
+          "text": "Su centri di tornitura a CNC.",
+          "href": "/it/lavorazioni#tornitura",
+          "shot": {
+            "round": {
+              "image": {
+                "$ref": "media/2"
+              },
+              "cx": 167,
+              "cy": 188,
+              "r": 151
+            },
+            "alt": "Un pezzo nel mandrino di un tornio a CNC, accanto alla torretta portautensili",
+            "caption": "Tornio a CNC: il pezzo e la torretta portautensili"
+          }
+        },
+        {
+          "title": "Fresatura, filettatura, foratura",
+          "text": "Su centri verticali a CNC.",
+          "href": "/it/lavorazioni#fresatura-filettatura-foratura",
+          "shot": {
+            "round": {
+              "image": {
+                "$ref": "media/1"
+              },
+              "cx": 426,
+              "cy": 188,
+              "r": 111
+            },
+            "alt": "L’interno di un centro di lavoro, con la porta aperta",
+            "caption": "Centro di lavoro"
+          }
+        },
+        {
+          "title": "Particolari grandi",
+          "text": "Su macchine manuali.",
+          "href": "/it/lavorazioni#macchine-manuali",
+          "shot": {
+            "round": {
+              "image": {
+                "$ref": "media/3"
+              },
+              "cx": 566,
+              "cy": 192,
+              "r": 154
+            },
+            "alt": "Una testa di fresatura sopra un pezzo bloccato in morsa, con trucioli intorno",
+            "caption": "Fresatura di un pezzo bloccato in morsa"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "pale": true,
+      "title": "Richiedete un’offerta",
+      "facts": [
+        {
+          "label": "Telefono",
+          "todo": true
+        },
+        {
+          "label": "E-mail",
+          "todo": true
+        },
+        {
+          "label": "Località",
+          "value": "Beiuș, provincia di Bihor, Romania"
+        }
+      ],
+      "action": {
+        "label": "Dati di contatto",
+        "href": "/it/contatti"
+      }
+    }
+  ]
+}

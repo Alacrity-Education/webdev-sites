@@ -1,0 +1,154 @@
+/* Colours from the company's logo: its purple for headings, buttons and the one flat area; its light grey for lines and
+   pale areas. Motif: the flange of the logo, once, around the first photo; every photo is round, as the company shows them. */
+:root {
+  --ink: #1f1c26;
+  --muted: #5b5665;
+  --brand: #472f79;
+  --brand-deep: #35225c;
+  --ring: #c6c6c6;
+  --pale: #f4f3f6;
+  --line: #d9d6df;
+  --header: 5.5rem;
+  --space: clamp(3rem, 6vw, 5.5rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 1rem); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 1.125rem/1.6 var(--f-sans), 'Trebuchet MS', Arial, sans-serif; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3 { color: var(--brand); font-weight: 700; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(2.125rem, 4.6vw, 3.75rem); line-height: 1.06; letter-spacing: -.015em; }
+h2 { font-size: clamp(1.625rem, 2.8vw, 2.375rem); letter-spacing: -.008em; }
+h3 { font-size: 1.375rem; }
+:where(a:not(.sm a)) { color: var(--brand); text-underline-offset: .2em; }
+:where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+
+.wrap { width: min(100% - 2 * clamp(1.125rem, 4vw, 3rem), 76rem); margin-inline: auto; }
+.section { padding-block: var(--space); }
+.pale { background: var(--pale); }
+.lead { max-width: 34rem; margin-top: 1.25rem; font-size: clamp(1.1875rem, 1.6vw, 1.375rem); line-height: 1.5; }
+.skip { position: absolute; z-index: 100; left: 1rem; top: -5rem; padding: .75rem 1rem; background: #fff; }
+.skip:focus { top: .5rem; }
+
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.btn { display: inline-flex; align-items: center; min-height: 3rem; padding: .5rem 1.375rem; border: 2px solid var(--brand); border-radius: 6px; background: var(--brand); color: #fff; font-weight: 600; text-decoration: none; }
+.btn:hover { background: var(--brand-deep); border-color: var(--brand-deep); }
+.btn-line { background: none; color: var(--brand); }
+.btn-line:hover { background: var(--pale); border-color: var(--brand); }
+.btn-light { background: #fff; border-color: #fff; color: var(--brand); }
+.btn-light:hover { background: var(--pale); border-color: var(--pale); }
+.band :focus-visible { outline-color: #fff; }
+
+/* Header */
+.site-header { position: sticky; z-index: 50; top: 0; background: #fff; border-bottom: 1px solid var(--line); }
+.site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--brand); --sm-tint: var(--pale); --sm-line: var(--line); }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header); }
+.logo-link { text-decoration: none; }
+.logo { display: flex; align-items: center; gap: .625rem; color: var(--brand); }
+.logo-mark { flex: none; width: 3.75rem; height: 3.75rem; }
+.logo-text { display: grid; gap: .3125rem; }
+.logo-letters { display: block; height: 2.125rem; width: auto; justify-self: start; }
+.logo-tag { color: var(--ink); font-size: .9375rem; line-height: 1; }
+.langs { display: flex; gap: .125rem; }
+.langs a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; font-weight: 600; text-decoration: none; }
+.langs a[aria-current] { color: var(--brand); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .35em; }
+.langs a:hover { text-decoration: underline; text-underline-offset: .35em; }
+
+/* Photos: a round part of a linked strip */
+.round { position: relative; display: block; width: 100%; aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: #dcd9e2; }
+.round img { position: absolute; max-width: none; height: auto; color: transparent; }
+
+/* A chain: every next photo starts .73 of a diameter later and is cut by the one before it, with a small gap. The cut
+   also hides the grey ring of the neighbour in the strip. */
+.chain { display: flex; --d: calc(100% / (1 + .73 * (var(--n) - 1))); }
+.chain li { flex: none; width: var(--d); }
+.chain li + li { margin-left: calc(var(--d) * -.27); }
+.chain li + li .round { mask-image: radial-gradient(ellipse 55.5% 55.5% at -23% 50%, transparent 99.4%, #000 100%); }
+
+/* First screen: the flange with a photo in its bore */
+.hero { display: grid; gap: 2.5rem clamp(2rem, 5vw, 5rem); padding-block: clamp(2.25rem, 4vw, 4rem); }
+.hero-text { min-width: 0; }
+.hero-flange { position: relative; overflow: clip; /* the turning square around the flange is wider than it */ width: min(100%, 35rem); margin-inline: auto; aspect-ratio: 1; }
+.hero-flange svg { display: block; width: 100%; }
+.hero-flange .round { position: absolute; inset: 22.6%; width: auto; }
+@media (min-width: 800px) {
+  .hero { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero-flange svg { animation: index .9s cubic-bezier(.3, 0, .2, 1) both; }
+  @keyframes index { from { rotate: -60deg; } }
+}
+
+/* The flat purple area */
+.band { background: var(--brand); color: #fff; }
+.band h2 { color: #fff; max-width: 18ch; }
+.band-in { display: grid; gap: 2.5rem; align-items: center; padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+.band .chain { max-width: 25rem; }
+@media (min-width: 800px) {
+  .band-in { grid-template-columns: minmax(0, 1fr) minmax(0, 25rem); gap: 4rem; }
+}
+
+/* Operations */
+.operations { display: grid; gap: 2.5rem clamp(2rem, 4vw, 4rem); margin-top: 2.25rem; }
+.operations .round { max-width: 15rem; margin-bottom: 1.25rem; }
+.operations p { margin-top: .5rem; }
+.operations h3 a { text-decoration-thickness: 1px; }
+@media (min-width: 720px) { .operations { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 719.98px) {
+  .operations li { display: grid; grid-template-columns: 7rem minmax(0, 1fr); column-gap: 1.25rem; align-content: center; }
+  .operations .round { grid-row: 1 / 3; margin: 0; align-self: center; }
+  .operations h3 { align-self: end; }
+}
+
+/* Page heads and the page with the machining work */
+.page-head { background: var(--pale); padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+.work { display: grid; gap: 2rem clamp(2rem, 5vw, 5rem); padding-block: clamp(2.5rem, 5vw, 4.25rem); }
+.work + .work { border-top: 1px solid var(--line); }
+.work-text p { margin-top: 1rem; max-width: 32rem; }
+.work .chain { max-width: 28rem; }
+figcaption { margin-top: .875rem; color: var(--muted); font-size: 1rem; line-height: 1.4; }
+@media (min-width: 800px) { .work { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); align-items: center; } }
+
+/* Facts, and the mark for a detail that is still missing */
+.facts-section { display: grid; gap: 2rem clamp(2rem, 5vw, 5rem); }
+.facts-section > div > p:not(.actions) { margin-top: 1rem; max-width: 32rem; }
+@media (min-width: 800px) { .facts-section { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); } }
+.facts > div { display: grid; grid-template-columns: minmax(0, 11.5rem) minmax(0, 1fr); gap: .25rem 1.5rem; padding-block: .875rem; border-top: 1px solid var(--line); }
+.facts > div:last-child { border-bottom: 1px solid var(--line); }
+.facts dt { font-weight: 600; }
+.todo { display: inline-block; padding: 0 .5rem; border: 1px dashed #7a7486; border-radius: 4px; color: var(--muted); }
+.dots { margin-top: 1rem; }
+.dots li { position: relative; padding-left: 1.5rem; }
+.dots li + li { margin-top: .375rem; }
+.dots li::before { content: ''; position: absolute; left: 0; top: .5em; width: .625rem; height: .625rem; border: 2px solid var(--brand); border-radius: 50%; }
+@media (max-width: 479.98px) { .facts-section .facts > div { grid-template-columns: minmax(0, 1fr); } }
+
+/* Footer */
+.site-footer { background: var(--pale); border-top: 1px solid var(--line); font-size: 1rem; }
+.pale + .site-footer, main:has(> .pale:last-child) + .site-footer { border-top-color: var(--ring); }
+.footer-grid { display: grid; gap: 2rem 3rem; padding-block: 3rem 2rem; }
+.site-footer h2 { font-size: 1.125rem; margin-bottom: .625rem; }
+.footer-name { color: var(--brand); font-weight: 700; font-size: 1.25rem; }
+.site-footer .facts > div { grid-template-columns: 5.5rem minmax(0, 1fr); gap: .75rem; padding-block: .25rem; border: 0; }
+.footer-links a, .site-footer .langs a { display: inline-flex; align-items: center; min-height: 2.25rem; }
+.site-footer .langs { flex-direction: column; gap: 0; }
+.site-footer .langs a { justify-content: start; }
+.notice { padding-block: 1.25rem 2rem; border-top: 1px solid var(--line); color: var(--muted); }
+@media (min-width: 640px) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) {
+  .footer-grid { grid-template-columns: 1.3fr 1.6fr .8fr .8fr; }
+  .site-header .sm-plain > a { border-top: 3px solid transparent; }
+  .sm-list { justify-content: flex-end; }
+  .sm-extra { margin-inline: .5rem; }
+}
+@media (max-width: 1023.98px) {
+  :root { --header: 4.75rem; }
+  .logo-mark { width: 3.25rem; height: 3.25rem; }
+  .logo-letters { height: 1.875rem; }
+  .sm-burger { min-width: 6.25rem; }
+}
+@media (max-width: 479.98px) {
+  .logo-tag { display: none; }
+}
