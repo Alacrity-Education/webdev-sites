@@ -9,8 +9,8 @@ export const FactList: React.FC<{ items: Fact[] }> = ({ items }) => (
     {items.map((f) => (
       <div key={f.label}>
         <dt>{f.label}</dt>
-        {f.value.split('\n').map((line) => (
-          <dd key={line}>
+        {f.value.split('\n').map((line, n) => (
+          <dd key={n}>
             <Md>{line}</Md>
           </dd>
         ))}
