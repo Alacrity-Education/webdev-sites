@@ -51,7 +51,7 @@ export default function Home() {
         <div className="split">
           {routes.map((r) => <Stops key={r.slug} stops={r.stops.map((s) => s.replace(/ \(.*/, ''))} label={`Traseul ${r.name}`} />)}
         </div>
-        <p className="warn"><strong>Sună înainte de a pleca la drum: <Tel n={PHONE} />.</strong> Orarul publicat este cel din {TIMETABLE_DATE} și se poate să se fi schimbat.</p>
+        <p className="warn"><strong>Sună înainte de a pleca la drum: <Tel n={PHONE} />.</strong> Orarul este din {TIMETABLE_DATE} și se poate să se fi schimbat.</p>
         <p><a className="btn btn-line" href="/curse">Orarul din {TIMETABLE_DATE}</a></p>
       </section>
 
