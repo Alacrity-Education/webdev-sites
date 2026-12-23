@@ -15,7 +15,7 @@ Source: https://betmobil.ro/ (Romanian only). `robots.txt` answers 404, so no ru
 | CONSULTANTA | `/consultanta` |
 | CONTACT | `/contact` |
 
-Coring is one of the three services on the original front page; here it is `/servicii#carotare`, also in the dropdown.
+Coring is one of the three services on the original front page, where its tile leads to carotaribucuresti.ro; here it is `/servicii#carotare`, also in the dropdown.
 
 ## Placeholders
 
@@ -27,6 +27,7 @@ Coring is one of the three services on the original front page; here it is `/ser
 - What are the opening hours and company registration data?
 - What are the rates, and is there a minimum order or a minimum rental time?
 - Which materials and depths can be cored, and where?
+- Should the coring section also link to carotaribucuresti.ro?
 - How many pumps and vans are there today, and is every pump a P 715?
 - Is about 100 m or more the usual horizontal distance without a relay?
 - Are there larger photos of the team, the vibrators and a coring job?
