@@ -1,0 +1,111 @@
+{
+  "id": 6,
+  "slug": "medicina-muncii",
+  "title": "Medicina muncii",
+  "_status": "published",
+  "hero": {
+    "title": "Medicina muncii",
+    "lead": "Servicii pentru angajatori și angajați, la clinică sau la sediul firmei.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:{{contact.email}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "feature",
+      "id": "descriere",
+      "title": "Descriere",
+      "image": {
+        "$ref": "media/18"
+      },
+      "text": [
+        "Echipa se ocupă de evaluarea posturilor și a condițiilor de muncă, de prevenirea bolilor profesionale și de recuperarea după accidente de muncă.",
+        "Oferta financiară se negociază în funcție de numărul de angajați, de deplasarea echipelor medicale și de fidelitatea clientului.",
+        "Investigațiile de medicina muncii nu sunt decontate de CNAS. Plata lor revine integral angajatorului."
+      ]
+    },
+    {
+      "blockType": "groups",
+      "id": "principii",
+      "title": "Principii",
+      "tone": "pale",
+      "text": [
+        "Clinica își numește cinci principii de lucru: profesionalism, promptitudine, eficiență, calitate și confort."
+      ],
+      "groups": [
+        {
+          "title": "Examene medicale",
+          "items": [
+            "La angajare",
+            "Periodic",
+            "La reluarea activității",
+            "De bilanț, la încetarea activității",
+            "Analize și explorări, după expunere și postul de muncă"
+          ]
+        },
+        {
+          "title": "Evidență și raportare",
+          "items": [
+            "Înregistrarea bolilor legate de profesie",
+            "Semnalarea cazurilor de boală profesională",
+            "Confidențialitate: secretul medical și secretul industrial al firmei"
+          ]
+        },
+        {
+          "title": "În firma dumneavoastră",
+          "items": [
+            "Cabinete medicale organizate la client",
+            "Examene clinice și paraclinice pe loc",
+            "Informări anuale despre starea de sănătate din firmă",
+            "Informări pentru grupurile expuse la risc"
+          ]
+        }
+      ],
+      "source": "Din [pagina de medicina muncii](https://medclass.ro/medicina_muncii.html) a clinicii, citită la {{checked}}."
+    },
+    {
+      "blockType": "facts",
+      "title": "Programul medicilor",
+      "text": [
+        "Orele sunt cele de pe site-ul clinicii, unde nu au dată. Sunați înainte de a veni."
+      ],
+      "items": [
+        {
+          "label": "Dr. Traciuc Romeo",
+          "text": "Luni, miercuri, vineri 08:00–09:00; marți, joi 16:00–18:00"
+        },
+        {
+          "label": "Dr. Vasile Dan",
+          "text": "Luni–vineri 09:00–14:00"
+        }
+      ],
+      "source": "Din [pagina cabinetului](https://medclass.ro/servicii/medicina_de_intreprindere.html), citită la {{checked}}."
+    },
+    {
+      "blockType": "text",
+      "id": "legislatie",
+      "title": "Legislație",
+      "tone": "pale",
+      "text": [
+        "Site-ul clinicii reproduce fragmente din Legea nr. 319/2006 a securității și sănătății în muncă: obligațiile angajatorilor, infracțiunile și contravențiile. Amenzile și articolele se pot schimba, așa că verificați forma în vigoare a legii."
+      ],
+      "actions": [
+        {
+          "label": "Fragmentele, pe site-ul clinicii",
+          "href": "https://medclass.ro/medicina_muncii.html#legislatie"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Medicina muncii",
+    "description": "Medicina muncii la Med Class, Roman: examene la angajare și periodice, analize după postul de lucru, consultații la sediul firmei."
+  }
+}

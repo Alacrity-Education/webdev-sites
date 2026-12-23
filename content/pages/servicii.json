@@ -1,0 +1,74 @@
+{
+  "id": 3,
+  "slug": "servicii",
+  "title": "Servicii",
+  "_status": "published",
+  "hero": {
+    "title": "Cabinete și program",
+    "lead": "Alegeți cabinetul sau ziua. Programările se fac la telefon.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "schedule",
+      "mode": "week",
+      "missing": "programul de sâmbătă, titlurile medicilor și programul cabinetelor de mai jos."
+    },
+    {
+      "blockType": "groups",
+      "id": "fara-program",
+      "title": "În clădire, fără program publicat",
+      "tone": "pale",
+      "text": [
+        "Ghidul clinicii, pe etaje, mai cuprinde aceste cabinete. Pentru orele lor, sunați la [{{contact.phone}}](tel:{{contact.tel}})."
+      ],
+      "groups": [
+        {
+          "title": "Parter",
+          "items": [
+            "Centru de permanență"
+          ]
+        },
+        {
+          "title": "Etaj I",
+          "items": [
+            "Medicină generală",
+            "Homeopatie"
+          ]
+        },
+        {
+          "title": "Etaj II",
+          "items": [
+            "Psihologia muncii"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Analize, explorări și optică",
+      "text": [
+        "Investigațiile, laboratorul și serviciul la domiciliu au o pagină a lor, la fel și magazinul de optică."
+      ],
+      "actions": [
+        {
+          "label": "Explorări și analize",
+          "href": "/explorari-analize"
+        },
+        {
+          "label": "Optică medicală",
+          "href": "/optica-medicala"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Servicii",
+    "description": "Programul pe zile al cabinetelor Med Class din Roman: medicină de familie, oftalmologie, ORL, cardiologie, ginecologie, stomatologie și altele."
+  }
+}

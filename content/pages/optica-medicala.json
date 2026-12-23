@@ -1,0 +1,76 @@
+{
+  "id": 5,
+  "slug": "optica-medicala",
+  "title": "Optică medicală",
+  "_status": "published",
+  "hero": {
+    "title": "Optică medicală",
+    "lead": "Magazinul de optică este la parter, pe același nivel cu cabinetul de oftalmologie.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "photos",
+      "items": [
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        }
+      ]
+    },
+    {
+      "blockType": "groups",
+      "title": "Ce găsiți în magazin",
+      "groups": [
+        {
+          "title": "Pentru vedere",
+          "items": [
+            "Rame",
+            "Lentile corectoare bifocale și progresive",
+            "Lentile de contact"
+          ]
+        },
+        {
+          "title": "Pe lângă ele",
+          "items": [
+            "Ochelari de soare",
+            "Accesorii"
+          ]
+        }
+      ],
+      "source": "Lista este cea de pe [firma opticii](/galerie#parter), dintr-o fotografie fără dată publicată de clinică."
+    },
+    {
+      "blockType": "feature",
+      "title": "Consultație la oftalmologie",
+      "tone": "pale",
+      "image": {
+        "$ref": "media/5"
+      },
+      "text": [
+        "Cabinetul de oftalmologie are program publicat pentru doi medici, în toate zilele lucrătoare. Sunați înainte de a veni, ca să confirmați ora."
+      ],
+      "actions": [
+        {
+          "label": "Programul la oftalmologie",
+          "href": "/servicii#oftalmologie"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "orele magazinului, mărcile de rame și lentile, prețurile și termenul de execuție al ochelarilor."
+    }
+  ],
+  "meta": {
+    "title": "Optică medicală",
+    "description": "Optica medicală Med Class din Roman: rame, lentile corectoare bifocale și progresive, lentile de contact, accesorii și ochelari de soare."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": 4,
+  "slug": "explorari-analize",
+  "title": "Explorări și analize",
+  "_status": "published",
+  "hero": {
+    "title": "Explorări și analize",
+    "lead": "Laborator la parter, explorări în cabinete și recoltare la domiciliu pentru cei care nu se pot deplasa.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "feature",
+      "id": "laborator",
+      "title": "Laborator de analize medicale",
+      "image": {
+        "$ref": "media/6"
+      },
+      "text": [
+        "Laboratorul este la parter. Clinica menționează un contract cu CAS Neamț pentru analize; întrebați la telefon ce se decontează acum și ce acte aduceți.",
+        "Firma laboratorului anunță: hematologie, biochimie, bacteriologie, parazitologie, imunologie, virusologie, citologie și genetică. Fotografia cu firma nu are dată, așa că verificați la telefon analiza de care aveți nevoie."
+      ],
+      "missing": "lista analizelor, prețurile, orele de recoltare și felul în care se primesc rezultatele."
+    },
+    {
+      "blockType": "groups",
+      "id": "explorari",
+      "title": "Explorări",
+      "tone": "pale",
+      "groups": [
+        {
+          "title": "Ecografie",
+          "items": [
+            "Ecografie abdominală",
+            "Ecografie pelviană",
+            "Ecocardiografie Doppler 3D",
+            "Ecografie endovaginală"
+          ]
+        },
+        {
+          "title": "Inimă, respirație, auz",
+          "items": [
+            "Electrocardiografie",
+            "Spirometrie",
+            "Audiometrie"
+          ]
+        },
+        {
+          "title": "Altele",
+          "items": [
+            "Refractokeratometrie",
+            "Electrocauterizări"
+          ]
+        }
+      ],
+      "source": "Din [lista de servicii](https://medclass.ro/servicii.html) a clinicii, citită la {{checked}}. Clinica nu publică prețuri și nici descrierea explorărilor."
+    },
+    {
+      "blockType": "placeholder",
+      "id": "pregatire",
+      "title": "Pregătire pentru analize",
+      "text": "instrucțiunile clinicii: ce mâncați, ce beți și la ce oră veniți. Până atunci, întrebați la [{{contact.phone}}](tel:{{contact.tel}}) când vă programați."
+    },
+    {
+      "blockType": "text",
+      "id": "domiciliu",
+      "title": "Îngrijiri la domiciliu",
+      "tone": "pale",
+      "text": [
+        "Pe site-ul clinicii, serviciul de îngrijiri la domiciliu apare lângă o listă cu ecografie abdominală și pelviană, spirometrie, audiometrie, electrocardiografie și recoltare de analize pentru persoane netransportabile.",
+        "Numai recoltarea este legată clar de cei care nu se pot deplasa. Întrebați la telefon care dintre celelalte se fac acasă."
+      ],
+      "actions": [
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        }
+      ],
+      "missing": "zona în care se deplasează echipa, condițiile și prețul.",
+      "source": "Din [prima pagină](https://medclass.ro/) a site-ului clinicii, citită la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Explorări și analize",
+    "description": "Laborator de analize medicale, ecografii, electrocardiografie, spirometrie, audiometrie și recoltare la domiciliu la Med Class, Roman."
+  }
+}

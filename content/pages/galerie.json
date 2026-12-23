@@ -1,0 +1,103 @@
+{
+  "id": 7,
+  "slug": "galerie",
+  "title": "Galerie",
+  "_status": "published",
+  "hero": {
+    "title": "Galerie",
+    "lead": "Clădirea, cabinetele și aparatele, în ordinea etajelor. Fotografiile sunt publicate de clinică, fără dată."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "groups": [
+        {
+          "id": "cladirea",
+          "title": "Clădirea",
+          "items": [
+            {
+              "$ref": "media/1"
+            }
+          ]
+        },
+        {
+          "id": "parter",
+          "title": "Parter",
+          "items": [
+            {
+              "$ref": "media/2"
+            },
+            {
+              "$ref": "media/3"
+            },
+            {
+              "$ref": "media/4"
+            },
+            {
+              "$ref": "media/5"
+            },
+            {
+              "$ref": "media/6"
+            },
+            {
+              "$ref": "media/7"
+            }
+          ]
+        },
+        {
+          "id": "etaj-1",
+          "title": "Etaj I",
+          "items": [
+            {
+              "$ref": "media/9"
+            },
+            {
+              "$ref": "media/8"
+            },
+            {
+              "$ref": "media/11"
+            },
+            {
+              "$ref": "media/12"
+            },
+            {
+              "$ref": "media/13"
+            },
+            {
+              "$ref": "media/14"
+            }
+          ]
+        },
+        {
+          "id": "etaj-2",
+          "title": "Etaj II",
+          "items": [
+            {
+              "$ref": "media/15"
+            },
+            {
+              "$ref": "media/16"
+            },
+            {
+              "$ref": "media/10"
+            },
+            {
+              "$ref": "media/17"
+            },
+            {
+              "$ref": "media/18"
+            },
+            {
+              "$ref": "media/19"
+            }
+          ]
+        }
+      ],
+      "source": "Din [galeria clinicii](https://medclass.ro/galerie.html), citită la {{checked}}."
+    }
+  ],
+  "meta": {
+    "title": "Galerie",
+    "description": "Fotografii din centrul medical Med Class din Roman: optica, laboratorul, cabinetele și sălile de așteptare, pe etaje."
+  }
+}
