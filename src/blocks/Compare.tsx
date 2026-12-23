@@ -27,10 +27,10 @@ export const CompareTable: React.FC<{ columns: string[]; rows: Props['rows']; la
       {rows.map((r) => (
         <tr key={r.label}>
           <th scope="row">{joined(r.label)}</th>
-          {/* One value for all columns when it is the same. */}
-          {r.values.map((v, i) => (
-            <td colSpan={r.values.length === 1 ? columns.length : undefined} data-label={r.values.length > 1 ? columns[i] : undefined} key={i}>
-              {joined(v)}
+          {/* A single value holds for every column: repeated in the table, written once where the rows are stacked. */}
+          {columns.map((c, i) => (
+            <td className={r.values.length === 1 && i > 0 ? 'same' : undefined} data-label={r.values.length > 1 ? c : undefined} key={c}>
+              {joined(r.values.length === 1 ? r.values[0]! : r.values[i]!)}
             </td>
           ))}
         </tr>

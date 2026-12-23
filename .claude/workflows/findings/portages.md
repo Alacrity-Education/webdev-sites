@@ -36,9 +36,9 @@ Same order. The product groups inside the "Produse" pages are the columns of the
 
 ## For the next site
 
-- Look for a photo gallery at the bottom of the product pages: it can hold better pictures than the slider.
+- Product pages can end with a photo gallery: look at the whole page before choosing pictures.
 - `Drawings.tsx` has simple line drawings of a swing gate, a sliding gate, a sectional door and a garage section that shows the lintel.
-- `Compare.tsx` is a table that stacks on phones and spans the columns when a value is the same for all.
+- `Compare.tsx` is a table that stacks on phones; a value that is the same for all is repeated in the table and written once on phones.
 - A product dropdown with three groups: three grid columns, with the group's own page across the top.
 
 ## Questions for the firm

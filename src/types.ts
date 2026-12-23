@@ -11,7 +11,7 @@ export type Page = {
   title: string
   hero: Hero
   layout: Block[]
-  /** Ends with the short invitation to ask for a price. */
-  offer?: boolean
+  /** Ends with the short invitation to ask for a price; a string replaces its usual text. */
+  offer?: boolean | string
   meta: { title?: string; description: string }
 }
