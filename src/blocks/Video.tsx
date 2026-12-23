@@ -30,7 +30,7 @@ export const Video: React.FC<{ title: string; id?: string; tone?: 'pale'; text: 
       </div>
       <figure>
         <video aria-label={title} controls height={poster.height} playsInline poster={poster.url} preload="none" src={src} width={poster.width}>
-          <a href={src}>Deschideți filmul</a>
+          Browserul nu poate reda filmul.
         </video>
         <figcaption>{joined(caption)}</figcaption>
       </figure>
