@@ -32,14 +32,12 @@ The newest project had no menu item of its own; it is now Proiecte > ProfesioNex
 - The two partner associations and the clients are shown as text, without links.
 - Phone 0726 752 446 and the project's e-mail address appear only in ProfesioNex documents. They are not shown as company contacts, because the project has ended.
 
-## Differences between official pages
+## Questions for the firm
 
-- Age limit for the data-entry course: 64 on the web page, 65 in the PDF. Not shown; enrolment closed in 2024.
-- The item of 26 October 2020 says "first series" in its title and "second series" in its text. Shown as the second.
-- The item of 8 November 2019 is titled as a trainer selection, but its text and document describe the launch conference. Shown as the launch.
-- The work point is on B-dul Regele Ferdinand; 2024 project documents write "str. Grănicerilor (B-dul Regele Ferdinand)". Both are on the contact page.
-- Work points: the contact pages give only Baia Mare; the site description also names three other towns. The home and contact pages say so.
-- Registered office: "Griviței 94A" on the contact page, other forms in a 2020 notice. The contact page is used.
+- Which postal form of the Baia Mare address should be used: B-dul Regele Ferdinand or str. Grănicerilor?
+- Are the work points in Cluj-Napoca, Târgu Lăpuș and Sighetu Marmației open, and at which addresses?
+- What is the full address of the registered office? The one on the contact page is used.
+- Was the group of 26 October 2020 the second series? It is listed as the second.
 
 ## Open placeholders
 
@@ -47,7 +45,7 @@ The newest project had no menu item of its own; it is now Proiecte > ProfesioNex
 - Addresses and phones in Cluj-Napoca, Târgu Lăpuș and Sighetu Marmației.
 - Opening hours.
 - Photos from courses and exams.
-- Documents for the course series announced on 1 October 2020, 26 October 2020 and 18 January 2021. They are listed without a link; a marker below the list names them.
+- Documents for the course series announced on 1 October 2020, 26 October 2020 and 18 January 2021. A marker below the list names them.
 
 ## For the next site
 

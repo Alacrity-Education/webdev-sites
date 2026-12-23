@@ -2,7 +2,7 @@ import React from 'react'
 import { A, joined } from '@/components/Md'
 import { Phones } from '@/components/Phone'
 import { getFirm } from '@/data/site'
-import { Section, type SectionProps, Source } from './Section'
+import { Section, type SectionProps } from './Section'
 
 const Lines: React.FC<{ lines: string[] }> = ({ lines }) => (
   <address>
@@ -16,7 +16,7 @@ const Lines: React.FC<{ lines: string[] }> = ({ lines }) => (
 
 /** Phones, e-mail, addresses and the company's registration data. `short` leaves the last two rows out. */
 export const Contact: React.FC<SectionProps & { short?: boolean }> = async ({ short, ...section }) => {
-  const { contact, address, seat, map, official, checked, legalName, cui, register } = await getFirm()
+  const { contact, address, seat, map, legalName, cui, register } = await getFirm()
   return (
     <Section {...section}>
       <dl className="facts">
@@ -55,10 +55,6 @@ export const Contact: React.FC<SectionProps & { short?: boolean }> = async ({ sh
             </div>
           </>
         )}
-      </dl>
-      <Source>
-        Date de pe <A href={`${official.url}contact.html`}>pagina oficială de contact</A>, citită la {joined(checked)}.
-      </Source>
-    </Section>
+      </dl>    </Section>
   )
 }
