@@ -163,7 +163,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 }
 .lightbox { width: min(100vw - 1.5rem, 54rem); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 1rem; border: 0; border-radius: var(--radius); color: var(--ink); }
 .lightbox::backdrop { background: rgb(27 30 19 / .88); }
-.lightbox img { width: auto; max-height: calc(100dvh - 13rem); margin-inline: auto; object-fit: contain; }
+.lightbox img { width: min(100%, (100dvh - 13rem) * 4 / 3); aspect-ratio: 4 / 3; margin-inline: auto; }
 .lightbox figcaption { text-align: center; color: var(--ink); }
 .lightbox-bar { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; margin-top: 1rem; }
 @media (max-width: 30rem) { .lightbox-bar .btn { flex: 1; padding-inline: .5rem; } }
