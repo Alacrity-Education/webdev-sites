@@ -1,0 +1,112 @@
+{
+  "id": 4,
+  "slug": "resurse",
+  "lang": "ro",
+  "pair": "en/resources",
+  "title": "Resurse",
+  "_status": "published",
+  "meta": {
+    "description": "Oamenii, calitatea și spațiul de producție VALTRYP: de la 50 mp în 1995 la 7.500 mp cumpărați în 2000."
+  },
+  "hero": {
+    "title": "Resurse",
+    "lead": "Oamenii, felul de lucru și spațiul în care VALTRYP îmbracă volane.",
+    "photo": {
+      "$ref": "media/23"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "items": [
+        {
+          "title": "Motivație",
+          "text": "Firma vrea să producă accesorii și piese pentru autovehicule la un nivel calitativ înalt. De aceea spune că a investit și investește în angajarea, pregătirea și motivarea unui personal competent."
+        },
+        {
+          "title": "Calitate",
+          "text": "VALTRYP execută finisajele „la nivel calitativ superior pentru fiecare din elementele de serie produse, calitatea fiind argumentul forță”."
+        }
+      ]
+    },
+    {
+      "blockType": "space",
+      "id": "evolutie",
+      "tone": "pale",
+      "title": "Evoluția spațiului",
+      "intro": [
+        "Pătratele sunt desenate la scară, după suprafața publicată de firmă."
+      ],
+      "items": [
+        {
+          "when": "1995",
+          "area": 50,
+          "label": "aproximativ 50 mp",
+          "text": "Primul spațiu al firmei."
+        },
+        {
+          "when": "1996–2000",
+          "area": 600,
+          "label": "aproximativ 600 mp",
+          "text": "Spațiu închiriat, după creșterea producției și a numărului de muncitori."
+        },
+        {
+          "when": "2000",
+          "area": 2100,
+          "label": "2.100 mp suprafață utilă",
+          "text": "Spațiu cumpărat, cu o suprafață totală de 7.500 mp, împărțit în mai multe hale de producție."
+        }
+      ],
+      "note": "Cifrele sunt din pagina Resurse a site-ului oficial, care nu are dată. În 2021 firma a anunțat și [finalizarea proiectului pentru o hală nouă de producție](/realizari#hala)."
+    },
+    {
+      "blockType": "gallery",
+      "title": "În hală",
+      "images": [
+        {
+          "$ref": "media/22"
+        },
+        {
+          "$ref": "media/24"
+        },
+        {
+          "$ref": "media/21"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "hala nouă",
+      "text": "Adresa, suprafața și fotografii ale halei anunțate în 2021. Fotografiile de mai sus sunt din paginile Despre și Resurse și nu spun în ce clădire au fost făcute."
+    },
+    {
+      "blockType": "enquiry",
+      "id": "oferta",
+      "title": "Întrebați de o comandă",
+      "text": [
+        "Spuneți ce piesă aveți, ce material vreți și câte bucăți. Firma răspunde la telefon și pe e-mail de luni până vineri, între 8:00 și 17:00."
+      ],
+      "subject": "Cerere de ofertă",
+      "fields": [
+        "Piesa (volan, mâner, husă, tapițerie)",
+        "Materialul",
+        "Numărul de bucăți",
+        "Firma, numele și telefonul"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Despre",
+      "href": "https://valtryp.ro/index.php?page=despre"
+    },
+    {
+      "label": "Resurse",
+      "href": "https://valtryp.ro/index.php?page=resurse"
+    },
+    {
+      "label": "Realizări",
+      "href": "https://valtryp.ro/index.php?page=realizari"
+    }
+  ]
+}

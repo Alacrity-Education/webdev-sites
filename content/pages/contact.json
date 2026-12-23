@@ -1,107 +1,81 @@
 {
-  "id": 21,
+  "id": 7,
+  "slug": "contact",
+  "lang": "ro",
+  "pair": "en/contact",
   "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "description": "Telefon, e-mail, program și adresă VALTRYP SRL, Oradea, județul Bihor."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Cel mai sigur este să sunați. Pentru o ofertă puteți scrie pe e-mail, cu piesa, materialul și numărul de bucăți."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "facts",
+      "id": "adresa",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[+40 259 416 640](tel:+40259416640)\n[+40 359 809 569](tel:+40359809569)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[+40 745 362 357](tel:+40745362357)\n[+40 745 300 696](tel:+40745300696)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@valtryp.ro](mailto:office@valtryp.ro)"
+        },
+        {
+          "label": "Fax",
+          "value": "+40 259 416 660"
+        },
+        {
+          "label": "Program la telefon și e-mail",
+          "value": "Luni–vineri, 8:00–17:00\nPagina oficială nu are dată: sunați înainte de o vizită."
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Constantin Tănase nr. 22/A, Oradea 410079, județul Bihor\n[Caută adresa pe Google Maps](https://www.google.com/maps/search/?api=1&query=Strada+Constantin+T%C4%83nase+22A%2C+Oradea%2C+410079)"
+        },
+        {
+          "label": "Altă adresă, din 2021",
+          "value": "Str. Anghel I. Saligny nr. 12, Oradea\nEste sediul firmei în anunțul din 30 septembrie 2021. Întrebați la telefon unde să veniți sau unde să trimiteți piesele."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "sediul și punctul de lucru",
+      "text": "Care dintre cele două adrese este sediul de azi și unde se primesc vizitele și livrările."
+    },
+    {
+      "blockType": "enquiry",
+      "id": "oferta",
+      "title": "Întrebați de o comandă",
+      "text": [
+        "Spuneți ce piesă aveți, ce material vreți și câte bucăți. Firma răspunde la telefon și pe e-mail de luni până vineri, între 8:00 și 17:00."
+      ],
+      "subject": "Cerere de ofertă",
+      "fields": [
+        "Piesa (volan, mâner, husă, tapițerie)",
+        "Materialul",
+        "Numărul de bucăți",
+        "Firma, numele și telefonul"
+      ]
     }
   ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+  "sources": [
+    {
+      "label": "Realizări",
+      "href": "https://valtryp.ro/index.php?page=realizari"
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "label": "Contact",
+      "href": "https://valtryp.ro/index.php?page=contact"
+    }
+  ]
 }

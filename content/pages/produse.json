@@ -1,0 +1,138 @@
+{
+  "id": 5,
+  "slug": "produse",
+  "lang": "ro",
+  "pair": "en/products",
+  "title": "Produse",
+  "_status": "published",
+  "meta": {
+    "description": "Fotografii cu volane VALTRYP în piele neagră sau gri, piele perforată, lemn și piele, și cu un mâner pentru schimbătorul de viteze."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Volane și mânere pentru schimbătoare de viteze în piele, lemn și piele sau lemn, huse din piele pentru schimbătoare și tapițerie auto.",
+    "photo": {
+      "$ref": "media/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "id": "piele",
+      "title": "Volane în piele",
+      "images": [
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/7"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "piele-perforata",
+      "title": "Volane cu piele perforată",
+      "images": [
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/14"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "lemn",
+      "title": "Volane în lemn și piele",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/15"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/16"
+        }
+      ]
+    },
+    {
+      "blockType": "range",
+      "id": "schimbator",
+      "title": "Schimbătoare de viteze și tapițerie",
+      "photo": {
+        "$ref": "media/3"
+      },
+      "items": [
+        {
+          "title": "Mânere",
+          "text": "În piele, lemn și piele sau lemn."
+        },
+        {
+          "title": "Huse",
+          "text": "Din piele, pentru schimbătoare de viteze."
+        },
+        {
+          "title": "Tapițerie auto",
+          "text": "Execuție de tapițerie pentru autovehicule."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "descrierea produselor",
+      "text": "Denumiri, modele de mașini, tipuri de piele și de ață, culori, cantitatea minimă, plus fotografii cu huse și tapițerie. Site-ul oficial arată doar fotografii; descrierile de aici spun ce se vede în ele."
+    },
+    {
+      "blockType": "enquiry",
+      "id": "oferta",
+      "title": "Întrebați de o comandă",
+      "text": [
+        "Spuneți ce piesă aveți, ce material vreți și câte bucăți. Firma răspunde la telefon și pe e-mail de luni până vineri, între 8:00 și 17:00."
+      ],
+      "subject": "Cerere de ofertă",
+      "fields": [
+        "Piesa (volan, mâner, husă, tapițerie)",
+        "Materialul",
+        "Numărul de bucăți",
+        "Firma, numele și telefonul"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Despre",
+      "href": "https://valtryp.ro/index.php?page=despre"
+    },
+    {
+      "label": "Produse",
+      "href": "https://valtryp.ro/index.php?page=produse"
+    }
+  ]
+}

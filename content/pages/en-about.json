@@ -1,0 +1,111 @@
+{
+  "id": 12,
+  "slug": "en/about",
+  "lang": "en",
+  "pair": "despre",
+  "title": "About",
+  "_status": "published",
+  "meta": {
+    "description": "VALTRYP SRL, founded in Oradea in 1995: what the company does, its former name and its details."
+  },
+  "hero": {
+    "title": "About VALTRYP",
+    "lead": "A company in Oradea, Bihor county, Romania, that makes accessories and other parts for motor vehicles.",
+    "photo": {
+      "$ref": "media/20"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "What the company does",
+      "text": [
+        "VALTRYP wraps steering wheels and gear knobs in leather, wood and leather, or wood. It makes leather gear gaiters and car upholstery.",
+        "The company says it wants to develop both its contracts and its production, with equal weight on reliability and quality. It describes continuous improvement as a constant aim."
+      ],
+      "actions": [
+        {
+          "label": "See the products",
+          "href": "/en/products"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Company details",
+      "items": [
+        {
+          "label": "Name",
+          "value": "VALTRYP SRL, since May 2011"
+        },
+        {
+          "label": "Former name",
+          "value": "VALTRYP TOUR CONSTRUCTION SRL"
+        },
+        {
+          "label": "Founded",
+          "value": "1995, with entirely Romanian capital"
+        },
+        {
+          "label": "Sole shareholder and manager",
+          "value": "Trip Vasile Valeriu"
+        },
+        {
+          "label": "Activity code (CAEN)",
+          "value": "2932"
+        },
+        {
+          "label": "Seat",
+          "value": "Str. Constantin Tănase nr. 22A, Oradea, Bihor county, Romania\nThe announcement of 30 September 2021 gives another address: [see the Contact page](/en/contact#address)"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "In the workshop",
+      "wide": true,
+      "images": [
+        {
+          "$ref": "media/19"
+        },
+        {
+          "$ref": "media/21"
+        }
+      ],
+      "more": {
+        "label": "Space and people, on the Resources page",
+        "href": "/en/resources"
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "title": "customers and capacity",
+      "text": "Which brands or customers the company works for, how many people it employs and how many parts it can deliver a month. The official website does not give this information."
+    },
+    {
+      "blockType": "enquiry",
+      "id": "quote",
+      "title": "Ask about an order",
+      "text": [
+        "Say which part you have, which material you want and how many pieces. The company answers by phone and e-mail from Monday to Friday, 8 AM to 5 PM."
+      ],
+      "subject": "Request for a quote",
+      "fields": [
+        "Part (steering wheel, gear knob, gaiter, upholstery)",
+        "Material",
+        "Number of pieces",
+        "Company, name and phone"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "About",
+      "href": "https://valtryp.ro/index.php?page=despre"
+    },
+    {
+      "label": "Achievements",
+      "href": "https://valtryp.ro/index.php?page=realizari"
+    }
+  ]
+}

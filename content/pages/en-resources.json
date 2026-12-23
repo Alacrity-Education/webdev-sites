@@ -1,0 +1,112 @@
+{
+  "id": 14,
+  "slug": "en/resources",
+  "lang": "en",
+  "pair": "resurse",
+  "title": "Resources",
+  "_status": "published",
+  "meta": {
+    "description": "People, quality and production space at VALTRYP: from 50 m² in 1995 to the 7,500 m² bought in 2000."
+  },
+  "hero": {
+    "title": "Resources",
+    "lead": "The people, the way of working and the space in which VALTRYP wraps steering wheels.",
+    "photo": {
+      "$ref": "media/23"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "items": [
+        {
+          "title": "Motivation",
+          "text": "The company wants to make vehicle accessories and parts to a high standard of quality. For this it says it has invested, and still invests, in hiring, training and motivating skilled staff."
+        },
+        {
+          "title": "Quality",
+          "text": "VALTRYP says it finishes every part it makes in series to a high standard, and calls quality its strongest argument."
+        }
+      ]
+    },
+    {
+      "blockType": "space",
+      "id": "evolution",
+      "tone": "pale",
+      "title": "How the space has grown",
+      "intro": [
+        "The squares are drawn to scale, from the areas published by the company."
+      ],
+      "items": [
+        {
+          "when": "1995",
+          "area": 50,
+          "label": "about 50 m²",
+          "text": "The first space the company had."
+        },
+        {
+          "when": "1996–2000",
+          "area": 600,
+          "label": "about 600 m²",
+          "text": "Rented space, after production and the number of workers grew."
+        },
+        {
+          "when": "2000",
+          "area": 2100,
+          "label": "2,100 m² usable",
+          "text": "Purchased premises with a total area of 7,500 m², divided into several production halls."
+        }
+      ],
+      "note": "The figures come from the Resources page of the official website, which has no date. In 2021 the company also announced [the completion of the project for a new production hall](/en/achievements#hall)."
+    },
+    {
+      "blockType": "gallery",
+      "title": "In the hall",
+      "images": [
+        {
+          "$ref": "media/22"
+        },
+        {
+          "$ref": "media/24"
+        },
+        {
+          "$ref": "media/21"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "the new hall",
+      "text": "Address, area and photos of the hall announced in 2021. The photos above come from the About and Resources pages, which do not say in which building they were taken."
+    },
+    {
+      "blockType": "enquiry",
+      "id": "quote",
+      "title": "Ask about an order",
+      "text": [
+        "Say which part you have, which material you want and how many pieces. The company answers by phone and e-mail from Monday to Friday, 8 AM to 5 PM."
+      ],
+      "subject": "Request for a quote",
+      "fields": [
+        "Part (steering wheel, gear knob, gaiter, upholstery)",
+        "Material",
+        "Number of pieces",
+        "Company, name and phone"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "About",
+      "href": "https://valtryp.ro/index.php?page=despre"
+    },
+    {
+      "label": "Resources",
+      "href": "https://valtryp.ro/index.php?page=resurse"
+    },
+    {
+      "label": "Achievements",
+      "href": "https://valtryp.ro/index.php?page=realizari"
+    }
+  ]
+}

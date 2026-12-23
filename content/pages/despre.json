@@ -1,0 +1,111 @@
+{
+  "id": 2,
+  "slug": "despre",
+  "lang": "ro",
+  "pair": "en/about",
+  "title": "Despre",
+  "_status": "published",
+  "meta": {
+    "description": "VALTRYP SRL, înființată în 1995 la Oradea: ce face firma, istoricul numelui și datele ei."
+  },
+  "hero": {
+    "title": "Despre VALTRYP",
+    "lead": "Firmă din Oradea, județul Bihor, care produce accesorii și alte piese pentru autovehicule.",
+    "photo": {
+      "$ref": "media/20"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Activitatea",
+      "text": [
+        "VALTRYP îmbracă volane și mânere pentru schimbătoare de viteze în piele, lemn și piele sau lemn. Face huse din piele pentru schimbătoare de viteze și execută tapițerie auto.",
+        "Firma își propune să își dezvolte relațiile contractuale și producția, punând accentul „deopotrivă pe seriozitate și calitate”. Descrie îmbunătățirea continuă ca pe un obiectiv constant."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți produsele",
+          "href": "/produse"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "VALTRYP SRL, din mai 2011"
+        },
+        {
+          "label": "Denumirea anterioară",
+          "value": "VALTRYP TOUR CONSTRUCTION SRL"
+        },
+        {
+          "label": "Înființată",
+          "value": "1995, cu capital integral românesc"
+        },
+        {
+          "label": "Acționar unic și administrator",
+          "value": "Trip Vasile Valeriu"
+        },
+        {
+          "label": "Cod CAEN",
+          "value": "2932"
+        },
+        {
+          "label": "Sediu",
+          "value": "Str. Constantin Tănase nr. 22A, Oradea, județul Bihor\nAnunțul din 30 septembrie 2021 dă altă adresă: [vedeți pagina Contact](/contact#adresa)"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "În atelier",
+      "wide": true,
+      "images": [
+        {
+          "$ref": "media/19"
+        },
+        {
+          "$ref": "media/21"
+        }
+      ],
+      "more": {
+        "label": "Spațiul și oamenii, în pagina Resurse",
+        "href": "/resurse"
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "title": "clienți și capacitate",
+      "text": "Pentru ce mărci sau clienți lucrează firma, câți angajați are și câte piese poate livra pe lună. Site-ul oficial nu dă aceste informații."
+    },
+    {
+      "blockType": "enquiry",
+      "id": "oferta",
+      "title": "Întrebați de o comandă",
+      "text": [
+        "Spuneți ce piesă aveți, ce material vreți și câte bucăți. Firma răspunde la telefon și pe e-mail de luni până vineri, între 8:00 și 17:00."
+      ],
+      "subject": "Cerere de ofertă",
+      "fields": [
+        "Piesa (volan, mâner, husă, tapițerie)",
+        "Materialul",
+        "Numărul de bucăți",
+        "Firma, numele și telefonul"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Despre",
+      "href": "https://valtryp.ro/index.php?page=despre"
+    },
+    {
+      "label": "Realizări",
+      "href": "https://valtryp.ro/index.php?page=realizari"
+    }
+  ]
+}

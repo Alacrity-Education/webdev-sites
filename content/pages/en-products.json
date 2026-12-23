@@ -1,0 +1,138 @@
+{
+  "id": 15,
+  "slug": "en/products",
+  "lang": "en",
+  "pair": "produse",
+  "title": "Products",
+  "_status": "published",
+  "meta": {
+    "description": "Photos of VALTRYP steering wheels in black or grey leather, perforated leather, and wood with leather, and of a gear knob."
+  },
+  "hero": {
+    "title": "Products",
+    "lead": "Steering wheels and gear knobs in leather, wood and leather, or wood, leather gear gaiters and car upholstery.",
+    "photo": {
+      "$ref": "media/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "id": "leather",
+      "title": "Steering wheels in leather",
+      "images": [
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/7"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "perforated-leather",
+      "title": "Steering wheels with perforated leather",
+      "images": [
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/14"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "wood",
+      "title": "Steering wheels in wood and leather",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/15"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/16"
+        }
+      ]
+    },
+    {
+      "blockType": "range",
+      "id": "gearshift",
+      "title": "Gearshift parts and upholstery",
+      "photo": {
+        "$ref": "media/3"
+      },
+      "items": [
+        {
+          "title": "Gear knobs",
+          "text": "In leather, wood and leather, or wood."
+        },
+        {
+          "title": "Gear gaiters",
+          "text": "Made of leather."
+        },
+        {
+          "title": "Car upholstery",
+          "text": "Upholstery work for motor vehicles."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "product descriptions",
+      "text": "Names, car models, types of leather and thread, colours, minimum quantity, and photos of gaiters and upholstery. The official website shows photos only; the captions here describe what is visible in them."
+    },
+    {
+      "blockType": "enquiry",
+      "id": "quote",
+      "title": "Ask about an order",
+      "text": [
+        "Say which part you have, which material you want and how many pieces. The company answers by phone and e-mail from Monday to Friday, 8 AM to 5 PM."
+      ],
+      "subject": "Request for a quote",
+      "fields": [
+        "Part (steering wheel, gear knob, gaiter, upholstery)",
+        "Material",
+        "Number of pieces",
+        "Company, name and phone"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "About",
+      "href": "https://valtryp.ro/index.php?page=despre"
+    },
+    {
+      "label": "Products",
+      "href": "https://valtryp.ro/index.php?page=produse"
+    }
+  ]
+}
