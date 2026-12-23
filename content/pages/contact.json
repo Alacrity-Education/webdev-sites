@@ -1,107 +1,66 @@
 {
-  "id": 21,
+  "id": 14,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Puncte de lucru Onix Confort: Piatra Neamț, Suceava, Bacău, Iași și Roman. Telefoane, fax, e-mail și datele firmei."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați echipa mobilă sau punctul de lucru cel mai apropiat.",
+    "actions": [
+      {
+        "label": "Sunați: 0742 481 877",
+        "href": "tel:+40742481877"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:onixconfort@gmail.com"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "locations",
+      "title": "Puncte de lucru",
+      "note": "Sunați înainte de drum pentru program și stoc."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul punctelor de lucru",
+      "text": "Zilele și orele de deschidere pentru fiecare oraș."
+    },
+    {
+      "blockType": "facts",
+      "title": "Datele firmei",
+      "tone": "pale",
+      "items": [
+        {
+          "label": "Echipa mobilă",
+          "value": "[0742 481 877](tel:+40742481877)"
+        },
+        {
+          "label": "Fax",
+          "value": "0233 220 306"
+        },
+        {
+          "label": "E-mail",
+          "value": "[onixconfort@gmail.com](mailto:onixconfort@gmail.com)"
+        },
+        {
+          "label": "Formular de contact",
+          "value": "[Deschideți formularul](https://www.onixconfort.ro/contact_68)"
+        },
+        {
+          "label": "Sediu social",
+          "value": "S.C. Onix Confort S.R.L.\nSăvinești, județul Neamț"
+        },
+        {
+          "label": "Date fiscale",
+          "value": "RO 6684030\nJ27/125/1994"
+        }
+      ]
+    }
+  ]
 }

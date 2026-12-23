@@ -1,0 +1,188 @@
+{
+  "id": 15,
+  "_status": "published",
+  "slug": "instructiuni",
+  "title": "Instrucțiuni de exploatare",
+  "meta": {
+    "description": "Instrucțiuni pentru bateriile de pornire: verificarea tensiunii în 10 zile, depozitare, montare, exploatare și reîncărcare."
+  },
+  "hero": {
+    "title": "Instrucțiuni de exploatare",
+    "lead": "Pentru baterii de pornire. Nu cumpărați o baterie cu performanțe sub necesitățile mașinii: este suprasolicitată și ține mai puțin."
+  },
+  "layout": [
+    {
+      "blockType": "notice",
+      "title": "În primele 10 zile de la cumpărare",
+      "text": "Este obligatorie verificarea tensiunii de încărcare a releului electric, la un service Rombat sau, în localitățile unde nu există, la un service auto. Tensiunea trebuie să fie în limitele **14–14,4 V**."
+    },
+    {
+      "blockType": "prose",
+      "title": "Verificarea după cumpărare",
+      "text": [
+        "Dacă tensiunea de încărcare nu se încadrează în interval, remediați deficiența. Numai atunci când tensiunea de încărcare este corectă, ea se menționează în certificat și acesta devine valid.",
+        "Verificarea tensiunii de încărcare se face gratuit, atât la cumpărare cât și în perioada de garanție, la societățile service autorizate de Rombat și menționate în certificat.",
+        "Verificați densitatea electrolitului (cu excepția construcțiilor etanșe). Dacă este sub 1,24 g/cm³, bateria se va reîncărca."
+      ]
+    },
+    {
+      "blockType": "grid",
+      "id": "depozitare",
+      "tone": "pale",
+      "title": "Depozitarea și întreținerea",
+      "intro": [
+        "Bateriile livrate încărcate cu electrolit se depozitează în încăperi închise și uscate, cu ventilație corespunzătoare, la temperaturi între 5 și 30 °C și umiditate relativă mai mică de 80%, ferite de surse de căldură și radiații solare. După perioada maximă de depozitare sau neutilizare din tabel, bateriile se reîncarcă după metoda de la [regimul de reîncărcare](/instructiuni#reincarcare)."
+      ],
+      "label": "Perioada maximă de depozitare",
+      "head": [
+        "Baterii",
+        "Perioada maximă"
+      ],
+      "rows": [
+        [
+          "Premier",
+          "6 luni"
+        ],
+        [
+          "Tornada",
+          "6 luni"
+        ],
+        [
+          "Calciu / Cyclon",
+          "6 luni"
+        ],
+        [
+          "Pilot",
+          "6 luni"
+        ],
+        [
+          "Terra, Terra Plus, Terra Pro",
+          "2 luni"
+        ],
+        [
+          "Terra 2S",
+          "2 luni"
+        ]
+      ],
+      "after": [
+        "Depozitarea la temperaturi peste 30 °C reduce dramatic durata maxim admisă fără reîncărcare. În acest caz se controlează lunar tensiunea la bornele bateriei, iar dacă scade sub 12,4 V, bateria se reîncarcă."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "montare",
+      "title": "Montarea",
+      "list": [
+        "Se scot din funcțiune toți consumatorii electrici.",
+        "Suprafețele de contact electric ale bornelor și ale papucilor de prindere ai cablurilor se curăță de oxizi până la apariția luciului metalic, apoi se protejează cu vaselină neutră antiacidă.",
+        "Papucii se fixează pe borne ferm, fără deteriorări mecanice.",
+        "Se folosesc numai papuci de prindere corespunzători realizării unui contact electric bun.",
+        "Ordinea de conectare în circuit: întâi borna pozitivă, apoi cea negativă, cu legare la masă.",
+        "La autovehiculele cu alimentare la 24 Vcc este obligatoriu ca cele două baterii înseriate să fie identice constructiv, ambele funcționale și cu aceeași stare de încărcare (aceeași densitate și tensiune la borne).",
+        "La autovehiculele cu alimentare la 24 Vcc se interzice cuplarea directă la bornele oricărei baterii a unor consumatori de 12 V. Pentru aceștia se folosește un convertor 24 Vcc / 12 Vcc."
+      ],
+      "after": [
+        "**Recomandare:** dacă una dintre baterii se defectează, este indicată înlocuirea ambelor."
+      ]
+    },
+    {
+      "blockType": "grid",
+      "id": "exploatare",
+      "tone": "pale",
+      "title": "Exploatarea",
+      "intro": [
+        "Verificați nivelul electrolitului cel puțin la intervalele din tabel. Nivelul trebuie să fie cu 26 ± 2 mm deasupra plăcilor, la toate tipurile de baterii. Verificarea se face cu un tub de sticlă gradat, numai de către personal de service autorizat."
+      ],
+      "label": "Cât de des se verifică nivelul electrolitului",
+      "head": [
+        "Baterii",
+        "Verificare"
+      ],
+      "rows": [
+        [
+          "Tornado, Calciu, Cyclon",
+          "o dată pe an"
+        ],
+        [
+          "Full Option, Pilot",
+          "o dată la 9 luni"
+        ],
+        [
+          "Terra Pro, Terra Plus, Terra",
+          "o dată la 3 luni"
+        ],
+        [
+          "Terra 2S",
+          "o dată la 2 luni"
+        ]
+      ],
+      "after": [
+        "Dacă nivelul electrolitului scade sub valoarea indicată, se completează cu apă distilată sau demineralizată, **niciodată cu acid sau apă de la robinet**. Se verifică și ca orificiile de aerisire ale dopurilor să nu fie obturate.",
+        "Dacă bateria se supraîncarcă (consum exagerat de electrolit, scăderea nivelului) sau se subîncarcă (densitatea electrolitului scade sub 1,24 g/cm³), se verifică instalația electrică a autovehiculului: releu regulator, alternator. La folosirea mai ales în oraș, cu porniri frecvente și parcursuri scurte (taximetru), bateria se poate descărca (densitate sub 1,24 g/cm³) deși instalația este corect reglată.",
+        "**Nu lăsați bateria descărcată** (densitate sub 1,2 g/cm³) la temperaturi sub 0 °C: electrolitul îngheață și distruge plăcile.",
+        "Tensiunea releului trebuie să se mențină la 14,2 ± 0,2 V.",
+        "Evitați folosirea îndelungată a bateriilor cu starea de încărcare sub 70%. Echivalează cu o subdimensionare capacitivă, care duce la defectul de suprasolicitare, și **se pierde dreptul la garanție**.",
+        "Ori de câte ori bateria s-a descărcat cu motorul oprit (de regulă accidental, de durată), eliminați cauza, verificați imediat starea de încărcare și luați măsurile de la [regimul de reîncărcare](/instructiuni#reincarcare).",
+        "Păstrați bateria curată și uscată. Praful depus pe capac poate duce la descărcarea ei cu mașina oprită și, în consecință, la suprasolicitare."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "reincarcare",
+      "title": "Regimul de reîncărcare",
+      "text": [
+        "Se reîncarcă pe redresor orice baterie aflată în una sau mai multe dintre situațiile:"
+      ],
+      "list": [
+        "descărcată accidental (sub 75%);",
+        "depozitată, la finalul fiecărui interval din tabelul de la [depozitare](/instructiuni#depozitare);",
+        "descărcată și reclamată ca defectă, înaintea prezentării la service pentru diagnosticare."
+      ],
+      "after": [
+        "Reîncărcarea se poate face, de regulă, cu orice redresor comercial de curent continuu care asigură la ieșire o tensiune între 13,5 V și 16,5 V și un curent între 4 A și 25 A.",
+        "În principiu, curentul de încărcare este de circa 5–10% din capacitatea nominală (Cn), până când apar degajări uniforme de gaze în toate elementele bateriei, iar densitatea electrolitului se stabilizează în jurul valorii de 1,28 ± 0,01 g/cm³.",
+        "Spre finalul încărcării, tensiunea la bornele bateriei atinge 15,80–16,50 V la 25 °C (atenție: în regim de funcționare a redresorului). Pe toată durata încărcării pe redresor, dopurile bateriei se scot. Este recomandată reîncărcarea în ateliere specializate."
+      ]
+    },
+    {
+      "blockType": "grid",
+      "title": "Gradul de încărcare",
+      "intro": [
+        "Valori informative, la 25 °C."
+      ],
+      "label": "Gradul de încărcare, tensiunea în gol și densitatea electrolitului",
+      "head": [
+        "Grad de încărcare",
+        "Tensiune în gol",
+        "Densitate"
+      ],
+      "rows": [
+        [
+          "25%, risc major",
+          "12 V",
+          "1,16 g/cm³"
+        ],
+        [
+          "50%, risc",
+          "12,3 V",
+          "1,20 g/cm³"
+        ],
+        [
+          "75%, alertă",
+          "12,55 V",
+          "1,24 g/cm³"
+        ],
+        [
+          "100%, admis",
+          "12,8 V",
+          "1,28 g/cm³"
+        ]
+      ]
+    },
+    {
+      "blockType": "notice",
+      "title": "Pericol de explozie",
+      "text": "Este strict interzisă prezența flăcărilor deschise sau producerea de scântei lângă bateria montată pe mașină sau pusă la încărcat pe redresor. Transportați, depozitați și montați bateriile în poziție normală de utilizare, pentru a evita scurgerile de electrolit."
+    }
+  ]
+}

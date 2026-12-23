@@ -1,0 +1,122 @@
+{
+  "id": 16,
+  "_status": "published",
+  "slug": "intrebari-frecvente",
+  "title": "F.A.Q.",
+  "meta": {
+    "description": "Cum alegeți bateria, de ce se descarcă, cum îi prelungiți durata de viață și ce este o baterie AGM VRLA."
+  },
+  "hero": {
+    "title": "F.A.Q.",
+    "lead": "Cum alegeți bateria, de ce se descarcă, cum o faceți să țină mai mult și ce înseamnă AGM VRLA."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "id": "alegere",
+      "title": "Cum aleg bateria potrivită?",
+      "text": [
+        "Tipul de acumulator potrivit modelului dumneavoastră este în manualul mașinii. Aceeași informație o găsiți în catalogul fabricantului de baterii, la cel care vinde bateriile.",
+        "Acumulatorul pornește motorul și alimentează consumatorii electrici când motorul este oprit sau când generatorul nu dă destulă energie, la consumul de vârf. Cei mai uzuali acumulatori auto sunt cei acizi, cu plăci din plumb, și diferă prin capacitate, notată Ah."
+      ],
+      "actions": [
+        {
+          "label": "Căutați după Ah",
+          "href": "/produse"
+        }
+      ]
+    },
+    {
+      "blockType": "services",
+      "id": "cauze",
+      "tone": "pale",
+      "title": "De ce se descarcă bateria?",
+      "intro": [
+        "Mai puțin de 1% din problemele întâlnite la acumulatori vin din erori de fabricație. Cele mai frecvente defecte țin de descărcare, care are zece cauze principale."
+      ],
+      "items": [
+        {
+          "title": "1. Radio, TV, DVD player, ladă frigorifică",
+          "text": "Aparatele radio și de navigație și alte echipamente electronice consumă mult. Dacă acumulatorul nu se și încarcă în același timp, se poate ajunge la o descărcare joasă."
+        },
+        {
+          "title": "2. Încălzirea auxiliară",
+          "text": "Aerul cald este distribuit de ventilator. Dacă ventilatorul nu este decuplat la o tensiune joasă, acumulatorul se descarcă. La fel se întâmplă când acumulatorul este prea mic sau prea mare."
+        },
+        {
+          "title": "3. Regulator de tensiune defect",
+          "text": "Regulatorul din alternator asigură încărcarea optimă. Când se defectează, acumulatorul se poate descărca complet sau se poate supraîncărca și supraîncălzi."
+        },
+        {
+          "title": "4. Lumini rămase aprinse",
+          "text": "La parcare, dezactivați cel puțin faza scurtă și verificați încă o dată din exterior că luminile sunt stinse."
+        },
+        {
+          "title": "5. Scurtcircuit la instalația electrică",
+          "text": "Acumulatorul pierde multă energie într-un timp foarte scurt. Energia se transformă în căldură care, în cel mai rău caz, poate cauza un incendiu."
+        },
+        {
+          "title": "6. Drumuri scurte",
+          "text": "Se consumă mai multă energie decât poate da generatorul. Iarna, renunțați la încălzirea lunetei și a scaunelor dacă folosiți mult mașina pe distanțe scurte."
+        },
+        {
+          "title": "7. Acumulator nepotrivit",
+          "text": "Un acumulator cu gel, de exemplu, se înlocuiește cu unul de același tip, deoarece încărcarea și descărcarea sunt setate pentru el. Altfel pierde din putere și ține mai puțin."
+        },
+        {
+          "title": "8. Generator defect",
+          "text": "Generatorul nu mai alimentează acumulatorul în timpul mersului, iar consumatorii îl descarcă până la capăt."
+        },
+        {
+          "title": "9. Defect al unității de comandă",
+          "text": "Dacă unitățile de comandă nu se decuplează la oprirea contactului, de exemplu din cauza unui senzor defect, ele continuă să consume energie."
+        },
+        {
+          "title": "10. Consumator montat ulterior",
+          "text": "Un sistem de încălzire a scaunelor legat la o sursă permanentă de curent, de exemplu la brichetă, descarcă rapid acumulatorul când motorul este oprit."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "recomandari",
+      "title": "Cum prelungesc viața bateriei?",
+      "text": [
+        "Un acumulator se uzează, la fel ca plăcuțele de frână. Conform producătorilor, poate fi folosit pentru șase până la șapte mii de porniri. Utilizat corect, asta înseamnă o durată de viață de peste patru ani."
+      ],
+      "list": [
+        "La revizia tehnică periodică, cereți verificarea tensiunii de alimentare, a nivelului de încărcare și a puterii de pornire, precum și a pierderilor de energie ale mașinii oprite.",
+        "Verificați acumulatorii mai vechi de cel puțin două ori pe an, iar în sezonul rece chiar lunar.",
+        "Țineți acumulatorul curat și uscat: umezeala de pe capac poate produce scurtcircuite și autodescărcare.",
+        "Lubrifiați componentele metalice, strângeți bornele și fixați ferm acumulatorul în locul lui.",
+        "Evitați descărcarea joasă din cauza luminilor.",
+        "La pornire, apăsați pedala de ambreiaj: scade rezistența față de demaror și consumul de energie.",
+        "În momentul pornirii, decuplați toți consumatorii: radio, climatizare, încălzire.",
+        "La o staționare mai lungă, demontați acumulatorul și racordați redresorul electronic."
+      ],
+      "actions": [
+        {
+          "label": "Instrucțiuni de exploatare",
+          "href": "/instructiuni"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "agm-vrla",
+      "tone": "pale",
+      "title": "Ce este o baterie AGM VRLA?",
+      "text": [
+        "Acumulatorii AGM VRLA sunt folosiți mai ales în aplicații industriale și telecomunicații. AGM (Absorbent Glass Mat, fibră de sticlă absorbantă) este o tehnologie modernă de tip plumb-acid: plăcile sunt despărțite de separatori microporoși din fibră de sticlă, în care se află electrolitul. Separatorii pot absorbi tot acidul din acumulator, fără a atinge limita de saturație.",
+        "Sistemul este etanș, dar are o supapă de control al presiunii, prin care ies gazele în exces ce pot apărea la încărcare. De aici vine prescurtarea VRLA (Valve Regulated Lead Acid, plumb-acid cu valvă regulatoare).",
+        "Acești acumulatori sunt capsulați și nu necesită întreținere."
+      ],
+      "actions": [
+        {
+          "label": "Baterii de tracțiune și staționare",
+          "href": "/produse/tractiune-si-stationare"
+        }
+      ]
+    }
+  ]
+}
