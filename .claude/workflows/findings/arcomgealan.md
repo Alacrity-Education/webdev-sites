@@ -121,3 +121,7 @@ Pages speak to visitors, so these notes on sources, dates and open points stand 
 - `content/pages/showroom.json`
   - Programul de mai sus vine dintr-o fotografie fără dată. Firma trebuie să confirme orele de azi și zilele de sărbătoare.
   - Sursa: [pagina „Showroom”](https://arcom-gealan.ro/showroom_termopane_gealan.html), citită la 23 decembrie 2026.
+
+## Questions for the company
+
+- Which certificates are in force?
