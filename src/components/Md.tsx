@@ -7,7 +7,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" and "dintr-un" after the hyphen; a word joiner keeps short pairs together.
  *  Dates ("22 decembrie"), short references ("sector 5", "nr. 41") and voltages
- *  ("0,4 kV ÷ 20 kV") stay on one line. */
+ *  ("0,4 kV ÷ 20 kV") and the company's name stay on one line. */
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
@@ -16,6 +16,7 @@ export const joined = (s: string) =>
     .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
     .replace(/(\d) (?=kV)/g, '$1\u00a0')
     .replace(/ ÷ /g, '\u00a0÷\u00a0')
+    .replace(/NICO ELECTROSERVICE/g, 'NICO\u00a0ELECTROSERVICE')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>

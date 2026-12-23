@@ -20,12 +20,12 @@ NICO ELECTROSERVICE SRL, electrical installations, București. Source: https://n
 
 - Texts are the company's own, with diacritics added; "SC" left out of the name.
 - The ANRE certificate is on its own page only, with its validity in the heading. The home page makes no certification claim.
-- Voltages stand only in the company's list on `/servicii`, with a request to phone about the certificates in force.
+- Voltages stand only in the company's list on `/servicii`, with a request to phone about the certificates in force; the home page repeats the request.
 - First screen: own drawing (`src/components/Scene.tsx`) of the works the company names. No photos; the certificate is linked.
 
 ## Open placeholders
 
-List of works, open positions, office hours.
+List of works, open positions, office hours, ANRE certificates in force with their voltages.
 
 ## Questions for the company
 
