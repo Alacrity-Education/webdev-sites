@@ -37,7 +37,7 @@ Pages outside the original menu:
 - Address, telephone and activities of the depot: the public notice of 20 March 2026, which agrees with the contact page.
 - The notice says "24 ore/zi si 5 zile/saptamana" about the technological activity. It is not shown, because it is not an opening time.
 - Tank sizes: the offer says 1.000–50.000 l, the general article mentions 100.000 l. Both are shown, each with its source.
-- Authorisations and clients have no date on the official site, and the page says so.
+- Authorisations and clients have no date on the official site.
 - The name and mobile number of the safety officer stay in the PDF.
 
 ## Notes for the next site
@@ -47,3 +47,7 @@ Pages outside the original menu:
 - The map point comes from the Stereo 70 coordinates in the public notice, converted to WGS 84. Notices under Law 59/2016 can give coordinates: a good source for a confirmed point.
 - `/autogas` has no menu entry. `also` in `header.json` marks "Servicii" while it is open.
 - The home page drawing is CSS and real text: the telephone number on the tank is a link.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
