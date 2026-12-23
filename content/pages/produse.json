@@ -1,0 +1,121 @@
+{
+  "id": 12,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "title": "Produse",
+    "description": "Lambriuri, podele de stejar suedez, pavaj Thermowood, profile, scări interioare și coșuri de fum din inox la depozitul din Oradea."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Material lemnos din Finlanda, Suedia, Germania și Siberia, la depozitul din Oradea. Sunați pentru stoc și preț.",
+    "actions": [
+      {
+        "label": "Sunați: 0359 467 052",
+        "href": "tel:+40359467052"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "title": "Pentru casă și grădină",
+      "items": [
+        {
+          "title": "Lambriuri",
+          "href": "/produse/lambriuri",
+          "image": {
+            "$ref": "media/9"
+          },
+          "text": "Peste 20 de sortimente, pentru interior și exterior"
+        },
+        {
+          "title": "Podele din stejar suedez",
+          "href": "/produse/podele",
+          "image": {
+            "$ref": "media/10"
+          },
+          "text": "Și pentru încălzire în pardoseală; podele din pin boreal"
+        },
+        {
+          "title": "Material lemnos pentru pavaj",
+          "href": "/produse/pavaj-thermowood",
+          "image": {
+            "$ref": "media/52"
+          },
+          "text": "Larice siberian, pin și frasin Thermowood; bambus"
+        },
+        {
+          "title": "Profile de închidere și mascare",
+          "href": "/produse/lambriuri#profile",
+          "image": {
+            "$ref": "media/53"
+          },
+          "text": "Colțare și șipci din pin"
+        },
+        {
+          "title": "Scări interioare din lemn",
+          "href": "/produse#scari-interioare",
+          "image": {
+            "$ref": "media/54"
+          },
+          "text": "Stejar, fag, salcâm",
+          "focus": "100% 85%"
+        },
+        {
+          "title": "Coșuri de fum din inox",
+          "href": "/produse#cosuri-de-fum",
+          "image": {
+            "$ref": "media/55"
+          },
+          "text": "Izolate, pentru cazane pe lemne sau gaz"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Pentru saune",
+      "tone": "pale",
+      "list": [
+        "[Saune finlandeze, infracabine, combicabine](/saune/saune-finlandeze-infracabine-combicabine)",
+        "[Materiale pentru saune unicat](/saune/materiale-saune-unicat)",
+        "[Sobe SAWO, sobe pe lemne, infraradiatoare și panouri de comandă](/saune/sobe-si-panouri-de-comanda)",
+        "[Uși, accesorii și uleiuri pentru aromaterapie](/saune/usi-si-accesorii)"
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Scări interioare din lemn, cu balustradă",
+      "text": [
+        "Avem lemn de stejar, fag și salcâm pentru toate părțile scării: trepte, contratrepte, podest de odihnă, mână curentă și stâlpi. Lucrăm și cu meranti."
+      ],
+      "image": {
+        "$ref": "media/54"
+      },
+      "id": "scari-interioare",
+      "focus": "100% 70%",
+      "caption": "Scară și mână curentă din larice siberian"
+    },
+    {
+      "blockType": "split",
+      "title": "Coșuri de fum din inox",
+      "text": [
+        "Coșurile sunt din inox termorezistent, izolate, cu exteriorul din tablă de aluminiu. Se potrivesc la cazane pe combustibil solid sau pe gaz, sunt ușoare și se montează simplu.",
+        "Dimensionarea și deplasarea la fața locului sunt gratuite.",
+        "În comuna Cetariu am montat un coș cu diametrul de 200 mm și lungimea de 11 m, pentru un cazan de 60 kW."
+      ],
+      "image": {
+        "$ref": "media/56"
+      },
+      "id": "cosuri-de-fum",
+      "flip": true,
+      "focus": "50% 30%",
+      "caption": "Coș de fum din inox montat pe fațadă"
+    }
+  ]
+}
