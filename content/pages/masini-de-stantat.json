@@ -1,0 +1,215 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "masini-de-stantat",
+  "title": "Mașini de ștanțat",
+  "meta": {
+    "description": "Mașini CNC de ștanțat Euromac BX, ZX Flex și MTX Flex: comparație între modele, aplicații, tehnologie și scule."
+  },
+  "hero": {
+    "title": "Mașini CNC de ștanțat Euromac",
+    "lead": "Prese hidraulice de ștanțat cu cadru monobloc în C, comandă CNC și scule Thick Turret, Multitool sau tip Trumpf®.",
+    "crumbs": [
+      {
+        "label": "Acasă",
+        "href": "/"
+      }
+    ],
+    "image": {
+      "$ref": "media/4"
+    },
+    "tabs": {
+      "label": "Mașini de ștanțat",
+      "items": [
+        {
+          "label": "Prezentare",
+          "href": "/masini-de-stantat"
+        },
+        {
+          "label": "BX",
+          "href": "/masini-de-stantat/bx"
+        },
+        {
+          "label": "ZX Flex",
+          "href": "/masini-de-stantat/zx-flex"
+        },
+        {
+          "label": "MTX Flex 6 și 12",
+          "href": "/masini-de-stantat/mtx-flex"
+        },
+        {
+          "label": "Încărcare automată",
+          "href": "/masini-de-stantat/incarcare-automata"
+        },
+        {
+          "label": "Scule",
+          "href": "/masini-de-stantat/scule"
+        }
+      ]
+    }
+  },
+  "layout": [
+    {
+      "blockType": "table",
+      "id": "modele",
+      "title": "Modelele, comparate",
+      "caption": "Date tehnice publicate în 2013. Configurația actuală se confirmă înainte de comandă.",
+      "columns": [
+        "Caracteristică",
+        "[BX](/masini-de-stantat/bx)",
+        "[ZX Flex](/masini-de-stantat/zx-flex)",
+        "[MTX Flex 6](/masini-de-stantat/mtx-flex)",
+        "[MTX Flex 12](/masini-de-stantat/mtx-flex)"
+      ],
+      "rows": [
+        [
+          "Forța maximă de ștanțare (kN)",
+          "300 sau 220",
+          "300 sau 220",
+          "300 sau 220",
+          "300 sau 220"
+        ],
+        [
+          "Grosimea tablei (mm)",
+          "0,5–10 sau 0,5–12,5",
+          "0,5–10 sau 0,5–5",
+          "0,5–10 sau 0,5–5",
+          "0,5–10 sau 0,5–5"
+        ],
+        [
+          "Axa Y cu sculă singulară (mm)",
+          "1000 sau 1250",
+          "1000, 1250 sau 1500",
+          "1250 sau 1500",
+          "1250 sau 1500"
+        ],
+        [
+          "Locașuri de scule",
+          "1 de tip D",
+          "1 de tip D",
+          "6 de tip D, din care 3 indexabile",
+          "6 de tip D, din care 3 indexabile, și 6 de tip B"
+        ],
+        [
+          "Scule într-o configurație",
+          "–",
+          "–",
+          "până la 60",
+          "până la 66"
+        ],
+        [
+          "Ronțăire (lovituri/min)",
+          "340",
+          "780",
+          "1000",
+          "1000"
+        ],
+        [
+          "Viteză programabilă (CPS)",
+          "nu",
+          "da",
+          "da",
+          "da"
+        ],
+        [
+          "Putere instalată (kW)",
+          "6 sau 7,5",
+          "8,5",
+          "8,5",
+          "8,5"
+        ]
+      ]
+    },
+    {
+      "blockType": "model",
+      "id": "aplicatii",
+      "title": "Aplicații",
+      "tone": "pale",
+      "list": [
+        "**Materiale:** oțel normal, oțel inoxidabil, aluminiu, bronz și cupru, în orice ordine.",
+        "**Formate:** 1000 × 2000, 1250 × 2500 și 1500 × 3000 mm, formate agabaritice, bare și platbande de până la 10.000 mm. Cadrul în C lasă masa accesibilă pe trei părți.",
+        "**Scule:** tip Thick Turret până la dimensiunea D (Ø 88,9 mm), Multitool cu 4, 6 sau 10 scule și adaptor pentru scule tip Trumpf®.",
+        "**Operații:** ștanțare, ronțăire, deformare, filetare, gravare, marcare, nervurare, îndoire, extrudare, fante de aerisire și site.",
+        "**Forță:** până la 300 kN, pentru table mai groase, găuri mai mari dintr-o singură lovitură și scule speciale."
+      ],
+      "links": [
+        {
+          "label": "Video: aplicații standard",
+          "href": "https://www.youtube.com/watch?v=Vi0UZSttZhw"
+        },
+        {
+          "label": "Video: aplicații speciale",
+          "href": "https://www.youtube.com/watch?v=ma6UE6iir6U"
+        }
+      ]
+    },
+    {
+      "blockType": "photos",
+      "title": "Exemple de piese",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/21"
+          },
+          "caption": "Decupaje în tablă"
+        },
+        {
+          "image": {
+            "$ref": "media/22"
+          },
+          "caption": "Platbande perforate"
+        },
+        {
+          "image": {
+            "$ref": "media/23"
+          },
+          "caption": "Panou perforat"
+        },
+        {
+          "image": {
+            "$ref": "media/24"
+          },
+          "caption": "Platbandă prinsă în clește"
+        }
+      ]
+    },
+    {
+      "blockType": "model",
+      "id": "tehnologie",
+      "title": "Tehnologie",
+      "tone": "pale",
+      "text": [
+        "Caracteristicile comune mașinilor de ștanțat Euromac:"
+      ],
+      "image": {
+        "$ref": "media/25"
+      },
+      "list": [
+        "**Cadru monobloc din fontă normalizată Meehanite®**, 65 kg/mm², proiectat prin metoda elementelor finite, pentru o ștanțare precisă.",
+        "**Cilindru hidraulic integrat în cadru**, cu ghidare lungă și durificată, care reduce uzura sculelor și aliniază poansonul cu matrița.",
+        "**Autoindexare:** sculele singulare până la stația D (Ø 88,9 mm) și Multitool-urile se rotesc la orice unghi între 0° și 360°.",
+        "**CPS, viteză programabilă controlată:** viteza sculei se reglează după aplicație, iar poansonul se oprește precis la punctul inferior, pentru filetare, îndoire, deformare, nervurare și marcare.",
+        "**Software TopPunch®:** programare intuitivă, inclusiv în timp ce mașina lucrează.",
+        "**Fișiere DXF** și alte formate, convertite în cod CNC Euromac cu pachete CAD-CAM externe.",
+        "**Tele-Service (TSN):** legătură la distanță între mașină și service-ul Euromac.",
+        "**Clești poziționați automat** înainte de fiecare program, la modelele ZX și MTX.",
+        "**Gresare automată**, opțională, pentru sculele cu canale de ungere și Multitool-uri."
+      ],
+      "links": [
+        {
+          "label": "Video: facilități comune",
+          "href": "https://www.youtube.com/watch?v=IfGUpolZW_g"
+        },
+        {
+          "label": "Video: trapa de evacuare a pieselor mici",
+          "href": "https://www.youtube.com/watch?v=mHRNQ9Cak1Y"
+        },
+        {
+          "label": "Video: sistemul hibrid FLEX",
+          "href": "https://www.youtube.com/watch?v=7QNNpjGWpww"
+        }
+      ]
+    }
+  ],
+  "offer": "mașină CNC de ștanțat Euromac"
+}

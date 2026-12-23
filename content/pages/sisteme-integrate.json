@@ -1,0 +1,103 @@
+{
+  "id": 13,
+  "_status": "published",
+  "slug": "sisteme-integrate",
+  "title": "Sisteme integrate și automatizare",
+  "meta": {
+    "description": "Celula de îndoire SafanDarley R-Brake, cu abkant de 100 de tone și braț robotic, și soluții pentru automatizarea producției."
+  },
+  "hero": {
+    "title": "Sisteme integrate și automatizarea producției",
+    "lead": "Abkantul și robotul, într-un singur sistem SafanDarley, sau o celulă completă de îndoire automată.",
+    "crumbs": [
+      {
+        "label": "Acasă",
+        "href": "/"
+      }
+    ],
+    "image": {
+      "$ref": "media/16"
+    },
+    "tabs": {
+      "label": "Pe această pagină",
+      "items": [
+        {
+          "label": "R-Brake 100T-3100",
+          "href": "#r-brake"
+        },
+        {
+          "label": "Automatizarea producției",
+          "href": "#automatizare"
+        }
+      ]
+    }
+  },
+  "layout": [
+    {
+      "blockType": "model",
+      "id": "r-brake",
+      "title": "R-Brake 100T-3100",
+      "text": [
+        "Brațul robotic se deplasează orizontal pe o traversă aflată deasupra abkantului E-Brake. Podeaua din fața mașinii rămâne liberă pentru mesele cu tablă și cu piese îndoite.",
+        "Primul sistem integrat dezvoltat de SafanDarley a fost I-Brake, un abkant cu două brațe robotice care pot lucra împreună la o tablă lungă sau pot îndoi două produse în același ciclu."
+      ],
+      "list": [
+        "Trecere simplă și rapidă la îndoirea manuală.",
+        "Masă de zero în dotarea standard.",
+        "Opțional: sistem de recunoaștere vizuală, detectarea tablelor duble cu senzor de greutate și prepoziționare a tablei.",
+        "Opțional: programare off-line cu software-ul de simulare RoboWave."
+      ],
+      "links": [
+        {
+          "label": "Broșură R-Brake (PDF în engleză, 2012)",
+          "href": "https://data-consult.ro/assets/03/sisteme-integrate/R-Brake-INT.pdf"
+        },
+        {
+          "label": "Video: R-Brake",
+          "href": "https://www.youtube.com/watch?v=ctYhoQ9mJwg"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "title": "Date tehnice",
+      "tone": "pale",
+      "caption": "Date tehnice publicate în 2013. Configurația actuală se confirmă înainte de comandă.",
+      "columns": [
+        "Caracteristică",
+        "R-Brake 100T-3100"
+      ],
+      "rows": [
+        [
+          "Forța de presare (t)",
+          "100"
+        ],
+        [
+          "Lungimea de lucru (mm)",
+          "3100"
+        ],
+        [
+          "Capacitatea brațului robotic (kg)",
+          "50; opțional 70"
+        ],
+        [
+          "Lungimea traversei (m)",
+          "6; opțional 10"
+        ]
+      ]
+    },
+    {
+      "blockType": "model",
+      "id": "automatizare",
+      "title": "Automatizarea producției",
+      "image": {
+        "$ref": "media/17"
+      },
+      "text": [
+        "Pe lângă îndoire, se pot automatiza ștanțarea, sudura în puncte și tot traseul tablei prin atelier. Astfel, produsele noi și schimbările din fluxul de lucru se introduc mai ușor.",
+        "SafanDarley realizează soluții la cheie pentru tăiere și îndoire. Un model de simulare arată din timp costul pe produs și perioada estimată de recuperare a investiției."
+      ]
+    }
+  ],
+  "offer": "sisteme integrate și automatizare"
+}

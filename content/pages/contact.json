@@ -1,107 +1,63 @@
 {
-  "id": 21,
+  "id": 16,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Data Consult SRL, Str. Crișului nr. 16, Brașov. Telefon 0268 306 366, e-mail office@data-consult.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă sau o întrebare despre utilaje, sunați sau scrieți-ne un e-mail.",
+    "crumbs": [
+      {
+        "label": "Acasă",
+        "href": "/"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ],
+    "actions": [
+      {
+        "label": "Sunați: 0268 306 366",
+        "href": "tel:+40268306366"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@data-consult.ro?subject=Cerere%20de%20ofert%C4%83&body=Nume%3A%0D%0AFirma%3A%0D%0ATelefon%3A%0D%0AMesaj%3A%0D%0A"
+      }
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "SC Data Consult SRL"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Crișului nr. 16, bl. 14, sc. D, ap. 8, Brașov"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0268 306 366](tel:+40268306366)"
+        },
+        {
+          "label": "Fax",
+          "value": "0268 306 367"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@data-consult.ro](mailto:office@data-consult.ro)"
+        }
+      ],
+      "note": "Sunați înainte de a veni la sediu."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Până la completare, sunați la [0268 306 366](tel:+40268306366)."
+    }
+  ]
 }

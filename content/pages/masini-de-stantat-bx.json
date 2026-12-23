@@ -1,0 +1,199 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "masini-de-stantat/bx",
+  "title": "BX",
+  "meta": {
+    "description": "Mașina CNC de ștanțat Euromac BX: caracteristici, date tehnice, broșură și video."
+  },
+  "hero": {
+    "title": "Mașina de ștanțat BX",
+    "lead": "Un locaș de sculă de tip D, cu rotire până la 360° la varianta Autoindex. La cerere, și fără stație indexabilă.",
+    "crumbs": [
+      {
+        "label": "Acasă",
+        "href": "/"
+      },
+      {
+        "label": "Mașini de ștanțat",
+        "href": "/masini-de-stantat"
+      }
+    ],
+    "image": {
+      "$ref": "media/1"
+    },
+    "tabs": {
+      "label": "Mașini de ștanțat",
+      "items": [
+        {
+          "label": "Prezentare",
+          "href": "/masini-de-stantat"
+        },
+        {
+          "label": "BX",
+          "href": "/masini-de-stantat/bx"
+        },
+        {
+          "label": "ZX Flex",
+          "href": "/masini-de-stantat/zx-flex"
+        },
+        {
+          "label": "MTX Flex 6 și 12",
+          "href": "/masini-de-stantat/mtx-flex"
+        },
+        {
+          "label": "Încărcare automată",
+          "href": "/masini-de-stantat/incarcare-automata"
+        },
+        {
+          "label": "Scule",
+          "href": "/masini-de-stantat/scule"
+        }
+      ]
+    }
+  },
+  "layout": [
+    {
+      "blockType": "model",
+      "title": "Caracteristici",
+      "list": [
+        "Un locaș de sculă de tip D, cu rotire până la 360°.",
+        "Scule singulare tip Thick Turret, Multitool-uri Euromac cu 4, 6 sau 10 scule și adaptoare pentru scule tip Trumpf®.",
+        "Masă standard din oțel durificat; opțional, masă cu perii sau cu perii și bile.",
+        "Reglaj manual al cleștilor.",
+        "Ronțăire cu până la 340 lovituri/min.",
+        "Fără sistem CPS (viteză programabilă)."
+      ],
+      "text": [
+        "Pe lângă [tehnologia comună](/masini-de-stantat#tehnologie) mașinilor de ștanțat Euromac, modelul BX are:"
+      ],
+      "links": [
+        {
+          "label": "Broșură BX (PDF, 2008)",
+          "href": "https://data-consult.ro/assets/01/masini-de-stantat/masini-de-stantat-bx.pdf"
+        },
+        {
+          "label": "Video: BX Autoindex",
+          "href": "https://www.youtube.com/watch?v=O9OCBWMbdrQ"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "title": "Date tehnice",
+      "caption": "Date tehnice publicate în 2013. Configurația actuală se confirmă înainte de comandă.",
+      "columns": [
+        "Caracteristică",
+        "BX 1000/30-1250",
+        "BX Autoindex 1000/30-1250 și 1250/30-2250",
+        "BX Autoindex 1000/50-1250 și 1000/50-2250"
+      ],
+      "rows": [
+        [
+          "Forța maximă de ștanțare (kN)",
+          "300",
+          "300",
+          "220"
+        ],
+        [
+          "Axa Y cu Multitool (mm)",
+          "1050",
+          "1050 sau 1300",
+          "1050"
+        ],
+        [
+          "Axa Y cu sculă singulară (mm)",
+          "1000",
+          "1000 sau 1250",
+          "1000"
+        ],
+        [
+          "Axa X (mm)",
+          "1250",
+          "1250 sau 2250",
+          "1250 sau 2250"
+        ],
+        [
+          "Repoziționare automată pe axa X (mm)",
+          "până la 10.000",
+          "până la 10.000",
+          "până la 10.000"
+        ],
+        [
+          "Rotirea sculelor",
+          "nu",
+          "da",
+          "da"
+        ],
+        [
+          "Ștanțare cu pas de 20 mm (lovituri/min)*",
+          "200",
+          "200",
+          "180"
+        ],
+        [
+          "Grosimea tablei (mm)",
+          "0,5–10",
+          "0,5–10",
+          "0,5–12,5"
+        ],
+        [
+          "Greutatea maximă a tablei, la viteză redusă și masă cu perii și bile (kg)",
+          "200",
+          "200",
+          "200"
+        ],
+        [
+          "Diametrul maxim al poansonului în stația autoindexabilă (mm)",
+          "–",
+          "81",
+          "81"
+        ],
+        [
+          "Putere instalată (kW)",
+          "6",
+          "7,5",
+          "7,5"
+        ],
+        [
+          "Gabarit la X = 1250 (mm)",
+          "2230 × 2790",
+          "2230 × 2790",
+          "2230 × 2790"
+        ],
+        [
+          "Gabarit la X = 2250 (mm)",
+          "–",
+          "3970 × 3190",
+          "3970 × 2790"
+        ]
+      ],
+      "note": "* Frecvența depinde de lungimea cursei sculei și a cilindrului, de accelerația, decelerația și viteza axelor. Cleștii opționali prind table de până la 12,5 mm, iar cei pentru materiale preîndoite, de până la 23 mm."
+    },
+    {
+      "blockType": "photos",
+      "title": "Detalii",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/26"
+          },
+          "caption": "Stația de scule"
+        },
+        {
+          "image": {
+            "$ref": "media/27"
+          },
+          "caption": "Pupitrul de comandă"
+        },
+        {
+          "image": {
+            "$ref": "media/28"
+          },
+          "caption": "Platbande perforate"
+        }
+      ]
+    }
+  ],
+  "offer": "mașina de ștanțat Euromac BX"
+}
