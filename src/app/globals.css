@@ -76,7 +76,9 @@ a[href^='tel:'] { white-space: nowrap; }
 .hero-grid { display: grid; gap: 1.25rem clamp(2rem, 6vw, 6rem); }
 .hero-grid > * { min-width: 0; }
 .hero-strip { margin-top: clamp(2rem, 3.5vw, 3.25rem); }
-.hero-strip img { width: 100%; height: clamp(15rem, 33vw, 34rem); object-fit: cover; }
+.hero-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .25rem; }
+.hero-strip .crop { border-radius: 0; }
+@media (min-width: 48rem) { .hero-strip { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 .hero-wide { margin-top: clamp(1.75rem, 3vw, 2.5rem); }
 /* A part of a photo (crop in content/media), without a changed copy of the file */
 .crop { position: relative; display: block; width: 100%; overflow: hidden; border-radius: var(--radius); background: var(--pale); }
@@ -124,6 +126,8 @@ a[href^='tel:'] { white-space: nowrap; }
 /* Women, men, children */
 .cards { display: grid; gap: 2.25rem 1.75rem; }
 .cards > li { position: relative; min-width: 0; }
+.card-plain { aspect-ratio: 4 / 5; background: var(--wine); }
+.card-plain::before { content: ''; position: absolute; inset: 1rem; border: 3px dashed var(--thread); border-radius: var(--radius); }
 .cards h3 { margin-top: 1rem; font-size: 1.375rem; }
 .cards p { margin-top: .25rem; }
 .card-link { text-decoration: none; }

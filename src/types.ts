@@ -15,6 +15,8 @@ export type Hero = {
   /** Title and address of the page this one belongs to. */
   parent?: Action
   photo?: Media
+  /** Home page only: a row of garments from edge to edge. */
+  photos?: Media[]
   /** `wide`: under the text. `portrait`: beside it, narrow. Otherwise beside it, 3 to 2. */
   shape?: 'wide' | 'portrait'
   actions?: Action[]

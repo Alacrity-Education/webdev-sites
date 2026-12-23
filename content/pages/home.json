@@ -10,9 +10,6 @@
   "hero": {
     "title": "Clothing production in Romania",
     "lead": "For over 25 years we have been the link between customers abroad and Romanian factories. We represent more than 40 of them, for woven and knitted clothing.",
-    "photo": {
-      "$ref": "media/1"
-    },
     "actions": [
       {
         "label": "Contact us",
@@ -21,6 +18,26 @@
       {
         "label": "See our products",
         "href": "/our-products"
+      }
+    ],
+    "photos": [
+      {
+        "$ref": "media/25"
+      },
+      {
+        "$ref": "media/24"
+      },
+      {
+        "$ref": "media/27"
+      },
+      {
+        "$ref": "media/26"
+      },
+      {
+        "$ref": "media/28"
+      },
+      {
+        "$ref": "media/29"
       }
     ]
   },
@@ -83,10 +100,7 @@
         {
           "title": "Children’s clothing",
           "href": "/clothing-production/childrens-clothing-production",
-          "text": "Woven, from very simple T-shirts to jackets and coats. Knitted, from caps to cardigans.",
-          "photo": {
-            "$ref": "media/7"
-          }
+          "text": "Woven, from very simple T-shirts to jackets and coats. Knitted, from caps to cardigans."
         }
       ],
       "tone": "pale"

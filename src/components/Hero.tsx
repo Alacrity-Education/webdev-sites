@@ -1,9 +1,9 @@
 import React from 'react'
 import type { Hero as HeroData } from '@/types'
 import { A, Buttons, joined, Md } from './Md'
-import { Photo, Picture } from './Picture'
+import { Picture } from './Picture'
 
-/** First screen of every page. On the home page the photo runs from edge to edge under the text. */
+/** First screen of every page. On the home page a row of garments runs from edge to edge under the text. */
 export const Hero: React.FC<{ hero: HeroData; home?: boolean }> = ({ hero, home }) => {
   const beside = hero.photo && !home && hero.shape !== 'wide'
   return (
@@ -38,8 +38,15 @@ export const Hero: React.FC<{ hero: HeroData; home?: boolean }> = ({ hero, home 
         )}
       </div>
       {hero.photo && !beside && (
-        <div className={home ? 'hero-strip' : 'wrap hero-wide'}>
-          {home ? <Photo eager media={hero.photo} /> : <Picture eager media={hero.photo} />}
+        <div className="wrap hero-wide">
+          <Picture eager media={hero.photo} />
+        </div>
+      )}
+      {hero.photos && (
+        <div className="hero-strip">
+          {hero.photos.map((p) => (
+            <Picture eager key={p.id} media={p} ratio={3 / 4} />
+          ))}
         </div>
       )}
     </section>

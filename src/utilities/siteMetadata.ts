@@ -22,6 +22,6 @@ export const pageMetadata = (page: { slug: string; title: string; meta: { title?
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'en_GB', title, description, url: path, images: [{ url: '/images/share-alex-international.jpg', width: 1200, height: 630, alt: 'Alex International: clothing production in Romania, over a photo of coloured thread cones' }] },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'en_GB', title, description, url: path, images: [{ url: '/images/share-alex-international.jpg', width: 1200, height: 630, alt: 'Alex International: clothing production in Romania, with a row of women’s jackets' }] },
   }
 }
