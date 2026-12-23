@@ -19,7 +19,7 @@ export const Contact = ({ lang }: { lang: 'ro' | 'hu' }) => {
             <div><dt>{t.address}</dt><dd className="big">{company.address[lang].map((l) => <span key={l} className="line">{l}</span>)}</dd></div>
             <div><dt>{t.hours}</dt><dd>{t.hoursText}</dd></div>
           </dl>
-          <h2>{t.way.title}</h2>
+          <h2 id="drum">{t.way.title}</h2>
           {t.way.items.map(([from, how]) => <p key={from}><strong>{from}:</strong> {how}</p>)}
         </div>
         <StreetMap lang={lang} />

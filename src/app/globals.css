@@ -7,8 +7,9 @@ img, svg { max-width: 100%; }
 h1, h2, p, dl, dd, blockquote, figure { margin: 0; }
 h1, h2 { font-weight: 800; line-height: 1.08; text-wrap: balance; }
 h1 { font-size: clamp(2.35rem, 1.5rem + 3.6vw, 4.25rem); letter-spacing: -0.02em; line-height: 1; }
+@media (max-width: 374px) { h1 { font-size: 2rem; } } /* room for "Sepsiszentgyörgyön" */
 h2 { font-size: clamp(1.7rem, 1.35rem + 1.4vw, 2.4rem); letter-spacing: -0.01em; }
-p + p, h2 + p, h2 + ul { margin-top: 1rem; }
+p + p, h1 + p, h2 + p, h2 + ul { margin-top: 1rem; }
 ul { margin: 0; padding-left: 1.2rem; }
 li::marker { color: var(--red); }
 strong { font-weight: 600; }
@@ -16,6 +17,7 @@ strong { font-weight: 600; }
 :where(a:hover:not(.sm a)) { color: var(--red); }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 main:focus { outline: none; }
+a[href^='tel:'] { white-space: nowrap; }
 [hidden] { display: none !important; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip { position: absolute; left: 1rem; top: -4rem; z-index: 99; background: #fff; padding: 0.6rem 1rem; }
@@ -110,7 +112,6 @@ blockquote { margin-top: 1rem; max-width: 54rem; font-size: clamp(1.35rem, 1.1re
 .facts dt { font-size: 1.6rem; font-weight: 800; line-height: 1.2; }
 .photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 400px)); gap: 1rem; margin-top: 1.5rem; }
 .photos .photo { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
-.photos p { align-self: end; margin: 0; padding: 0 1rem; }
 
 /* Product list */
 .group { display: grid; gap: 1.25rem 2.5rem; grid-template-columns: minmax(0, 1fr); padding-block: 2.25rem; border-top: 2px solid var(--ink); }
@@ -128,7 +129,8 @@ blockquote { margin-top: 1rem; max-width: 54rem; font-size: clamp(1.35rem, 1.1re
 .order .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.75rem; }
 .order p { margin-right: auto; }
 .order-clear { min-height: 44px; border: 0; background: none; font: inherit; font-size: 1rem; text-decoration: underline; cursor: pointer; }
-@media (max-width: 719px) { .order-call { display: none; } .order .button { flex: 1 1 9rem; padding-inline: 0.6rem; } .order p { flex: 1 0 40%; margin: 0; } .order-clear { order: -1; } .order p { order: -2; } }
+@media (max-width: 859px) { .order-call { display: none; } }
+@media (max-width: 719px) { .order .button { flex: 1 1 9rem; padding-inline: 0.6rem; } .order p { flex: 1 0 40%; margin: 0; } .order-clear { order: -1; } .order p { order: -2; } }
 
 /* Contact */
 .details > div { padding: 1rem 0; border-top: 1px solid var(--line); }

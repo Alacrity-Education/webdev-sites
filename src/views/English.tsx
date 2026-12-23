@@ -23,6 +23,7 @@ export const English = () => (
         {t.about.map((p) => (
           <p key={p}>{p}</p>
         ))}
+        <p className="note">{t.certificate}</p>
       </div>
       <Photo media={photo(1)} lang="en" />
     </section>

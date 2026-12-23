@@ -8,7 +8,10 @@ export const About = ({ lang }: { lang: 'ro' | 'hu' }) => {
     <>
       <div className="wrap page-head"><h1>{t.title}</h1></div>
       <div className="wrap section split">
-        <div className="prose">{t.text.map((p) => <p key={p}>{p}</p>)}</div>
+        <div className="prose">
+          {t.text.map((p) => <p key={p}>{p}</p>)}
+          <p className="note">{t.certificate}</p>
+        </div>
         <dl className="facts">
           {t.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
         </dl>
@@ -23,7 +26,6 @@ export const About = ({ lang }: { lang: 'ro' | 'hu' }) => {
         <h2>{t.photos}</h2>
         <div className="photos">
           {[1, 2, 3, 4, 5].map((id) => <Photo key={id} media={photo(id)} lang={lang} />)}
-          <p className="note">{t.certificate}</p>
         </div>
       </section>
     </>

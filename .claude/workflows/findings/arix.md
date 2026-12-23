@@ -13,7 +13,7 @@ The original opens with a language choice, then has a flat menu of three items. 
 | Despre noi / Rólunk / About us | `/despre-noi`, `/hu/rolunk`, `/en#about` |
 | Produse / Termékek / Products | `/produse`, `/hu/termekek`, `/en#products` (links to the Romanian list) |
 | Contact / Kapcsolat / Contact | `/contact`, `/hu/kapcsolat`, `/en#contact` |
-| Certificates (pictures on "Despre noi") | one dated sentence on the same page |
+| Certificates (pictures on "Despre noi") | one dated sentence in the "Despre noi" text, in all three languages |
 | Street sketch and map of Romania (on "Contact") | our own street map and directions |
 
 ## Open placeholders (box on the contact page)
@@ -49,3 +49,4 @@ The original opens with a language choice, then has a flat menu of three items. 
 - Where all photos are tiny, take the drawing style from the logo and draw the goods: it fills the first screen and stays sharp.
 - `api.openstreetmap.org/api/0.6/map.json?bbox=` answers curl's default name; two requests covered 2 × 3 km. Search its answer for the firm's name before calling the location unknown.
 - `SiteMenu` marks every item that points at a section of the page being read. If a language has one page only, switch the mark off in CSS.
+- With `overflow-x: clip` on the body a too long word is cut off without a scrollbar. Compare `document.documentElement.scrollWidth` with `clientWidth` at 320 px in every language: "Sepsiszentgyörgyön" in the main title needed a smaller size there.

@@ -37,7 +37,7 @@ export const Home = ({ lang }: { lang: 'ro' | 'hu' }) => {
             <p className="big">{company.phones.map((p) => <a key={p.href} className="line" href={p.href}>{p.label}</a>)}</p>
             <p className="big"><a href={`mailto:${company.email}`}>{company.email}</a></p>
             <p><strong>{contact.hours}:</strong> {contact.hoursText}</p>
-            <p className="actions"><a className="button" href={to.contact}>{contact.way.title}</a></p>
+            <p className="actions"><a className="button" href={`${to.contact}#drum`}>{contact.way.title}</a></p>
           </div>
           <StreetMap lang={lang} />
         </div>

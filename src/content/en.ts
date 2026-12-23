@@ -33,6 +33,7 @@ export const english = {
     'In the beginning, it sold only materials for installations and heating systems, especially pipes. It has followed the needs of the market, continually widened its range of products and services, and developed partnerships with companies in Romania and abroad.',
     'Today it offers its clients, who come from several counties, a wide range of products, retail and wholesale: water, gas and central heating installations, steelwork and metal wares.',
   ],
+  certificate: 'In 2003 the company was certified to ISO 9001:2000 by SRAC (certificate no. 1335), valid until 20 June 2006. Please ask by phone about current certificates.',
   missionTitle: 'Our mission',
   mission: 'Satisfy the needs of our clients, at high standards, for the benefit of both the company and the clients.',
   products: 'Products',
