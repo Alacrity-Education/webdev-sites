@@ -49,3 +49,16 @@ service; used excavators in stock; rates for transport and rental.
 - `src/blocks/Table.tsx` accepts groups without a title.
 - Logos inside a communiqué or a brochure can be much larger than the ones on the pages. Look at every extracted picture:
   a PDF of a funded project also carries the logos of the agencies.
+
+## Source notes taken off the pages
+
+The pages now speak only to visitors. The earlier wording, with the source and date of each fact:
+
+- * Pentru C6/7,5 lista dă numai Dmax 31,5 mm. Nu spune consistența și nici dacă betonul se livrează cu cifa sau cu pompa: întrebați la telefon.
+- Comunicatul anunță începerea proiectului. Un comunicat despre finalizare nu era publicat pe site-ul oficial la 22 decembrie 2026.
+- Din comunicatul de lansare publicat de firmă.
+- Preț publicat la 2 februarie 2017: **13.500 €, fără TVA**. Întrebați la telefon dacă vehiculul mai este de vânzare și la ce preț.
+- Un singur anunț este publicat, din 2 februarie 2017. Sunați pentru disponibilitate înainte de a veni.
+- Vindem și excavatoare compacte și miniexcavatoare Takeuchi second hand. Pe site-ul oficial nu este publicat acum niciun astfel de utilaj (verificat la 22 decembrie 2026), așa că întrebați la telefon ce este disponibil.
+- [Formularul de pe site-ul oficial](https://tipautoimpex.ro/contact/)
+- În desen: 1600 × 800 × 800 mm, cu partea de sus în două ape. Denumirea din listă spune 40 la înălțime: confirmați la telefon.
