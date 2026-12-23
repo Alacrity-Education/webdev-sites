@@ -1,0 +1,180 @@
+{
+  "id": 2,
+  "slug": "ro",
+  "lang": "ro",
+  "pair": "home",
+  "title": "Prima pagină",
+  "_status": "published",
+  "meta": {
+    "title": "Green Seas: reparații navale în Portul Constanța",
+    "description": "Green Seas LTD repară nave în Portul Constanța, la cheu sau în timpul voiajului: lăcătușerie și sudură, lucrări mecanice și electrice, suport offshore și spălare de magazii."
+  },
+  "hero": {
+    "title": "Reparații navale, la cheu sau în voiaj",
+    "lead": "Lăcătușerie și sudură, lucrări mecanice, reparații electrice și suport offshore. Avem propriul atelier în Portul Constanța și echipe care se deplasează la bord.",
+    "photo": {
+      "$ref": "media/1"
+    },
+    "actions": [
+      {
+        "label": "Faceți o programare",
+        "href": "/ro/contact#programare"
+      },
+      {
+        "label": "Vedeți serviciile",
+        "href": "/ro/servicii"
+      }
+    ],
+    "note": "Lucrăm 24/24 h. Vă rugăm să sunați înainte de a veni la birou sau la atelier."
+  },
+  "layout": [
+    {
+      "blockType": "notice",
+      "text": "**Spălăm și magazii de marfă navale**, cu pompe și surse de curent proprii.",
+      "action": {
+        "label": "Spălare magazii navale",
+        "href": "/ro/spalare-magazii"
+      }
+    },
+    {
+      "blockType": "ship",
+      "title": "Ce reparăm la o navă",
+      "intro": [
+        "Lucrăm pentru toate tipurile de nave: maritime, fluviale, nave tehnice și echipamente plutitoare."
+      ],
+      "items": [
+        {
+          "title": "Lăcătușerie și sudură",
+          "text": "Corp, punte, magazii, tancuri, capace, tubulaturi",
+          "href": "/ro/servicii#lacatuserie",
+          "x": 47,
+          "y": 60
+        },
+        {
+          "title": "Lucrări mecanice",
+          "text": "Motoare, pompe, compresoare, boilere, valvule",
+          "href": "/ro/servicii#mecanice",
+          "x": 18.5,
+          "y": 58
+        },
+        {
+          "title": "Lucrări electrice",
+          "text": "Electromotoare, generatoare, iluminat, cablaj, refrigerare",
+          "href": "/ro/servicii#electrice",
+          "x": 23.5,
+          "y": 47
+        },
+        {
+          "title": "Lucrări electronice",
+          "text": "Radar, loch, EPIRB, GPS, compas, girocompas",
+          "href": "/ro/servicii#electronice",
+          "x": 18,
+          "y": 8
+        },
+        {
+          "title": "Control nedistructiv",
+          "text": "Ultrasunete, lichide penetrante, radiații X",
+          "href": "/ro/servicii#control",
+          "x": 83,
+          "y": 60
+        },
+        {
+          "title": "Servicii subacvatice",
+          "text": "Cu scafandri autorizați",
+          "href": "/ro/servicii#subacvatice",
+          "x": 9,
+          "y": 94
+        },
+        {
+          "title": "Echipamente de siguranță",
+          "text": "Bărci și plute de salvare, protecție antiincendiu",
+          "href": "/ro/servicii#siguranta",
+          "x": 6.5,
+          "y": 33
+        },
+        {
+          "title": "Testare macarale",
+          "text": "Macarale, gruie, bigi",
+          "href": "/ro/servicii#macarale",
+          "x": 37,
+          "y": 22
+        },
+        {
+          "title": "Spălare magazii",
+          "text": "Spălare cu presiune, la rece sau la cald",
+          "href": "/ro/spalare-magazii",
+          "x": 64.75,
+          "y": 67
+        }
+      ],
+      "more": {
+        "label": "Lista completă a serviciilor",
+        "href": "/ro/servicii"
+      }
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "O echipă de reparații pregătită oricând",
+      "text": [
+        "Echipa noastră este formată din sudori, lăcătuși și navaliști de înaltă calificare. O conduce un colectiv de ingineri coordonat de unul dintre cei mai experimentați specialiști ai Portului Constanța.",
+        "Baza noastră de reparații, cu atelier și platformă, se află în port. Oferim și suport offshore, inclusiv servicii în domeniul petrolier."
+      ],
+      "actions": [
+        {
+          "label": "Clienți din domeniul petrolier",
+          "href": "/ro/portofoliu#petrolier"
+        }
+      ],
+      "photo": {
+        "$ref": "media/3"
+      }
+    },
+    {
+      "blockType": "columns",
+      "title": "Cum lucrăm",
+      "items": [
+        {
+          "title": "Preț și termen din contract",
+          "text": "Facem reparațiile la prețurile și termenele contractate."
+        },
+        {
+          "title": "Lucrări garantate",
+          "text": "Toate lucrările noastre sunt garantate. Cereți condițiile odată cu oferta."
+        },
+        {
+          "title": "Managementul calității",
+          "text": "Am dezvoltat și implementat Sistemul de Management al Calității sub directa supervizare a Bureau Veritas. [Politica noastră](/ro/managementul-calitatii)"
+        }
+      ]
+    },
+    {
+      "blockType": "clients",
+      "group": "short",
+      "title": "Din portofoliul nostru",
+      "more": {
+        "label": "Lista completă a clienților",
+        "href": "/ro/portofoliu"
+      }
+    },
+    {
+      "blockType": "enquiry",
+      "id": "programare",
+      "title": "Faceți o programare",
+      "text": [
+        "Spuneți-ne ce navă aveți, unde se află și ce trebuie reparat. Răspundem la telefon și prin e-mail."
+      ],
+      "subject": "Cerere pentru reparații navale",
+      "fields": [
+        "Numele și tipul navei",
+        "Portul sau poziția și perioada",
+        "Lucrarea necesară",
+        "Compania, numele și telefonul"
+      ]
+    }
+  ],
+  "source": {
+    "label": "Prima pagină",
+    "href": "https://www.greenseas.ro/ro/"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": 5,
+  "slug": "cargo-hold-washing",
+  "lang": "en",
+  "pair": "ro/spalare-magazii",
+  "title": "Cargo-hold washing",
+  "_status": "published",
+  "meta": {
+    "description": "Cargo-hold washing by Green Seas LTD in Constanța: up to 700 m² per hour, high-pressure pumps, own power supply, biodegradable detergents. Figures from 2011."
+  },
+  "hero": {
+    "title": "Cargo-hold washing",
+    "lead": "We wash the cargo holds of ships 24 hours a day, 7 days a week. The figures on this page are from our 2011 leaflet: please phone for the equipment and speed available now.",
+    "photo": {
+      "$ref": "media/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Equipment and speed (2011)",
+      "items": [
+        {
+          "label": "Washing speed",
+          "value": "Up to 700 m² per hour"
+        },
+        {
+          "label": "High-pressure pumps",
+          "value": "1 motor pump, 900 bar\n6 electric pumps, 250 bar\n1 high-temperature electric pump, 200 bar, 130 °C"
+        },
+        {
+          "label": "Pumping out the residual water",
+          "value": "2 motor pumps, 5 HP\n1 motor pump, 9 HP\n2 membrane air-pressure pumps\n1 submersible electric pump"
+        },
+        {
+          "label": "Power supply",
+          "value": "From the ship, through our own 440 V to 380 V transformers\nIndependent, from our own diesel generators"
+        },
+        {
+          "label": "Detergents",
+          "value": "Biodegradable ones are preferred, depending on the cleaning needed"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "What the ship or the port provides",
+      "text": [
+        "The washing speed depends on good access to:"
+      ],
+      "list": [
+        "fresh water",
+        "electricity",
+        "lifting services (a crane)"
+      ]
+    },
+    {
+      "blockType": "enquiry",
+      "id": "appointment",
+      "title": "Make an appointment",
+      "text": [
+        "Tell us which ship, where she is and what needs repair. We answer by phone and e-mail."
+      ],
+      "subject": "Ship repair enquiry",
+      "fields": [
+        "Ship name and type",
+        "Port or position, and dates",
+        "Work needed",
+        "Company, name and phone"
+      ]
+    }
+  ],
+  "source": {
+    "label": "Leaflet (PDF)",
+    "href": "https://www.greenseas.ro/comunicateng.pdf"
+  }
+}

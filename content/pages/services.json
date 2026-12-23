@@ -1,0 +1,127 @@
+{
+  "id": 3,
+  "slug": "services",
+  "lang": "en",
+  "pair": "ro/servicii",
+  "title": "Services",
+  "_status": "published",
+  "meta": {
+    "description": "Ship repair services of Green Seas LTD in the Port of Constanța: steel, mechanical, electrical and electronic works, testing, divers, safety equipment, crane tests."
+  },
+  "hero": {
+    "title": "Services",
+    "lead": "We repair all types of ships: sea-going and river vessels, technical ships and floating equipment. We work with the ship alongside, or on board during her voyage."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "What we do",
+      "items": [
+        {
+          "id": "steel",
+          "label": "Steel works",
+          "value": "Hull, deck, holds, tanks, hatch covers, accommodation, pipelines"
+        },
+        {
+          "id": "mechanical",
+          "label": "Mechanical works",
+          "value": "Main engine, auxiliary engine, pumps, coolers, compressors, boilers, generators, valves"
+        },
+        {
+          "id": "electrical",
+          "label": "Electrical works",
+          "value": "Electric motor repairs, generators, lights and cables, refrigeration repairs"
+        },
+        {
+          "id": "electronic",
+          "label": "Electronic works",
+          "value": "Service and repair of navigation equipment: radar, speed log, GPS"
+        },
+        {
+          "id": "testing",
+          "label": "Non-destructive testing",
+          "value": "Ultrasonic, dye penetrant, X-ray"
+        },
+        {
+          "id": "underwater",
+          "label": "Underwater repairs",
+          "value": "With specialised divers"
+        },
+        {
+          "id": "safety",
+          "label": "Safety services",
+          "value": "Firefighting equipment and life-saving equipment: life rafts, lifeboats"
+        },
+        {
+          "id": "cranes",
+          "label": "Deck cranes",
+          "value": "Tests of cranes, davits and derricks"
+        },
+        {
+          "id": "offshore",
+          "label": "Offshore support",
+          "value": "Oil rig maintenance services"
+        },
+        {
+          "label": "Other works",
+          "value": "Maintenance works\nTechnical expertise\nCarpentry, furniture, carpets\nTank cleaning for gas-free"
+        },
+        {
+          "label": "Cargo-hold washing",
+          "value": "[Equipment and working conditions](/cargo-hold-washing)"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "welding",
+      "tone": "pale",
+      "title": "Welding",
+      "text": [
+        "Our welders are authorised for “WATER BACK” welding, an ABS patent of OK Welding Marine LTD, Belfast.",
+        "Our welding procedures are authorised by Lloyd’s Register, Bureau Veritas, ABS and DNV. Ask us for the approvals in force for your ship’s class."
+      ],
+      "photo": {
+        "$ref": "media/4"
+      }
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "id": "base",
+      "title": "Our base in the port",
+      "text": [
+        "We have our own repair base, with a workshop and a platform, in the Port of Constanța, at Rădăcina Mol 3.",
+        "We work 24/24 h. Please phone before you come."
+      ],
+      "actions": [
+        {
+          "label": "Contact and directions",
+          "href": "/contact"
+        }
+      ],
+      "photo": {
+        "$ref": "media/5"
+      }
+    },
+    {
+      "blockType": "enquiry",
+      "id": "appointment",
+      "title": "Make an appointment",
+      "text": [
+        "Tell us which ship, where she is and what needs repair. We answer by phone and e-mail."
+      ],
+      "subject": "Ship repair enquiry",
+      "fields": [
+        "Ship name and type",
+        "Port or position, and dates",
+        "Work needed",
+        "Company, name and phone"
+      ]
+    }
+  ],
+  "source": {
+    "label": "Services",
+    "href": "https://www.greenseas.ro/services.html"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": 7,
+  "slug": "portfolio",
+  "lang": "en",
+  "pair": "ro/portofoliu",
+  "title": "Portfolio",
+  "_status": "published",
+  "meta": {
+    "description": "Ship owners, charterers and offshore companies in the portfolio of Green Seas LTD, ship repairs in Constanța."
+  },
+  "hero": {
+    "title": "Portfolio",
+    "lead": "Ship owners, charterers and offshore companies we have worked for. For recent works, please ask us by phone or e-mail."
+  },
+  "layout": [
+    {
+      "blockType": "clients",
+      "group": "owners",
+      "id": "owners",
+      "title": "Ship owners and charterers"
+    },
+    {
+      "blockType": "clients",
+      "group": "offshore",
+      "id": "oil-rigs",
+      "tone": "pale",
+      "title": "Oil rig maintenance services"
+    },
+    {
+      "blockType": "placeholder",
+      "title": "completed works",
+      "text": "Ship, type of work, year and photos for a few recent repairs."
+    },
+    {
+      "blockType": "enquiry",
+      "id": "appointment",
+      "title": "Make an appointment",
+      "text": [
+        "Tell us which ship, where she is and what needs repair. We answer by phone and e-mail."
+      ],
+      "subject": "Ship repair enquiry",
+      "fields": [
+        "Ship name and type",
+        "Port or position, and dates",
+        "Work needed",
+        "Company, name and phone"
+      ]
+    }
+  ],
+  "source": {
+    "label": "Portfolio",
+    "href": "https://www.greenseas.ro/portfolio.html"
+  }
+}

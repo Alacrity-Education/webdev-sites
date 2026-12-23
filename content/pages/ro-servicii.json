@@ -1,0 +1,127 @@
+{
+  "id": 4,
+  "slug": "ro/servicii",
+  "lang": "ro",
+  "pair": "services",
+  "title": "Servicii",
+  "_status": "published",
+  "meta": {
+    "description": "Serviciile Green Seas LTD în Portul Constanța: lăcătușerie și sudură, lucrări mecanice, electrice și electronice, control nedistructiv, scafandri, echipamente de siguranță."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "Reparăm toate tipurile de nave: maritime, fluviale, nave tehnice și echipamente plutitoare. Lucrăm cu nava la cheu sau la bord, în timpul voiajului."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Ce facem",
+      "items": [
+        {
+          "id": "lacatuserie",
+          "label": "Lăcătușerie și sudură",
+          "value": "Corp, punte, magazii, tancuri, capace de magazii, suprastructură, tubulaturi"
+        },
+        {
+          "id": "mecanice",
+          "label": "Lucrări mecanice",
+          "value": "Motor principal, motor auxiliar, pompe, schimbătoare de căldură, compresoare, boilere, generatoare, valvule"
+        },
+        {
+          "id": "electrice",
+          "label": "Lucrări electrice",
+          "value": "Reparare de electromotoare, generatoare, instalații de iluminat, cablaj, reparații de refrigerare"
+        },
+        {
+          "id": "electronice",
+          "label": "Lucrări electronice",
+          "value": "Service și reparații pentru echipamente de navigație: radar, loch, EPIRB, GPS, compas magnetic, girocompas"
+        },
+        {
+          "id": "control",
+          "label": "Control nedistructiv",
+          "value": "Ultrasunete, lichide penetrante, radiații X"
+        },
+        {
+          "id": "subacvatice",
+          "label": "Servicii subacvatice",
+          "value": "Cu scafandri autorizați"
+        },
+        {
+          "id": "siguranta",
+          "label": "Echipamente de siguranță",
+          "value": "Service pentru bărci și plute de salvare și pentru protecția antiincendiu"
+        },
+        {
+          "id": "macarale",
+          "label": "Testare",
+          "value": "Macarale, gruie, bigi"
+        },
+        {
+          "id": "offshore",
+          "label": "Suport offshore",
+          "value": "Servicii în domeniul petrolier"
+        },
+        {
+          "label": "Alte lucrări",
+          "value": "Lucrări de întreținere\nExpertize tehnice\nTâmplărie, mobilier, covoare\nCurățarea și degazarea tancurilor"
+        },
+        {
+          "label": "Spălare magazii navale",
+          "value": "[Echipamente și condiții de lucru](/ro/spalare-magazii)"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "sudura",
+      "tone": "pale",
+      "title": "Sudură",
+      "text": [
+        "Sudorii noștri sunt autorizați ABS în procedeul de sudură „WATER BACK”, patent al OK Welding Marine LTD, Belfast.",
+        "Avem proceduri de sudură autorizate de Lloyd’s Register, Bureau Veritas, ABS și DNV. Cereți-ne autorizațiile în vigoare pentru clasa navei dumneavoastră."
+      ],
+      "photo": {
+        "$ref": "media/4"
+      }
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "id": "baza",
+      "title": "Baza noastră din port",
+      "text": [
+        "Avem propria bază de reparații, cu atelier și platformă, în Portul Constanța, la Rădăcina Mol 3.",
+        "Lucrăm 24/24 h. Vă rugăm să sunați înainte de a veni."
+      ],
+      "actions": [
+        {
+          "label": "Contact și adrese",
+          "href": "/ro/contact"
+        }
+      ],
+      "photo": {
+        "$ref": "media/5"
+      }
+    },
+    {
+      "blockType": "enquiry",
+      "id": "programare",
+      "title": "Faceți o programare",
+      "text": [
+        "Spuneți-ne ce navă aveți, unde se află și ce trebuie reparat. Răspundem la telefon și prin e-mail."
+      ],
+      "subject": "Cerere pentru reparații navale",
+      "fields": [
+        "Numele și tipul navei",
+        "Portul sau poziția și perioada",
+        "Lucrarea necesară",
+        "Compania, numele și telefonul"
+      ]
+    }
+  ],
+  "source": {
+    "label": "Servicii",
+    "href": "https://www.greenseas.ro/ro/servicii.html"
+  }
+}

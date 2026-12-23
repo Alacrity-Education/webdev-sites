@@ -1,107 +1,78 @@
 {
-  "id": 21,
+  "id": 11,
+  "slug": "contact",
+  "lang": "en",
+  "pair": "ro/contact",
   "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "description": "Phone numbers, e-mail, office and workshop address of Green Seas LTD, ship repairs in the Port of Constanța."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "We work 24/24 h. Please phone before you come to the office or the workshop."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Phone and fax",
+          "value": "[+40 241 587 900](tel:+40241587900)"
+        },
+        {
+          "label": "Phone",
+          "value": "[+40 241 583 770](tel:+40241583770)\n[+40 241 582 040](tel:+40241582040)"
+        },
+        {
+          "label": "Managing Director",
+          "value": "[+40 744 662 490](tel:+40744662490)"
+        },
+        {
+          "label": "Technical Manager",
+          "value": "[+40 745 085 943](tel:+40745085943)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@greenseas.ro](mailto:office@greenseas.ro)"
+        },
+        {
+          "label": "Office",
+          "value": "Green Seas LTD, 11 Ovidiu Square, bl. A Sfat, ground floor, Constanța, Romania\n[Search for the office address on Google Maps](https://www.google.com/maps/search/?api=1&query=Pia%C8%9Ba%20Ovidiu%2011%2C%20Constan%C8%9Ba)"
+        },
+        {
+          "label": "Workshop",
+          "value": "Port of Constanța, Rădăcina Mol 3\n[Open the point from our contact map on Google Maps](https://www.google.com/maps/search/?api=1&query=44.152159%2C28.637527)"
+        },
+        {
+          "label": "Contact form",
+          "value": "[Use the form on the official website](https://www.greenseas.ro/contact.html)"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "company details",
+      "text": "Registered company name, tax number and trade register number."
+    },
+    {
+      "blockType": "enquiry",
+      "id": "appointment",
+      "title": "Make an appointment",
+      "text": [
+        "Tell us which ship, where she is and what needs repair. We answer by phone and e-mail."
+      ],
+      "subject": "Ship repair enquiry",
+      "fields": [
+        "Ship name and type",
+        "Port or position, and dates",
+        "Work needed",
+        "Company, name and phone"
+      ]
     }
   ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  "source": {
+    "label": "Contact",
+    "href": "https://www.greenseas.ro/contact.html"
+  }
 }

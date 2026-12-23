@@ -1,0 +1,54 @@
+{
+  "id": 8,
+  "slug": "ro/portofoliu",
+  "lang": "ro",
+  "pair": "portfolio",
+  "title": "Portofoliu",
+  "_status": "published",
+  "meta": {
+    "description": "Armatori, operatori și companii din domeniul petrolier aflate în portofoliul Green Seas LTD, reparații navale în Constanța."
+  },
+  "hero": {
+    "title": "Portofoliu",
+    "lead": "Armatori, operatori și companii din domeniul petrolier pentru care am lucrat. Pentru lucrări recente, întrebați-ne la telefon sau prin e-mail."
+  },
+  "layout": [
+    {
+      "blockType": "clients",
+      "group": "owners",
+      "id": "armatori",
+      "title": "Operatori și armatori"
+    },
+    {
+      "blockType": "clients",
+      "group": "offshore",
+      "id": "petrolier",
+      "tone": "pale",
+      "title": "Servicii în domeniul petrolier"
+    },
+    {
+      "blockType": "placeholder",
+      "title": "lucrări realizate",
+      "text": "Nava, tipul lucrării, anul și fotografii pentru câteva reparații recente."
+    },
+    {
+      "blockType": "enquiry",
+      "id": "programare",
+      "title": "Faceți o programare",
+      "text": [
+        "Spuneți-ne ce navă aveți, unde se află și ce trebuie reparat. Răspundem la telefon și prin e-mail."
+      ],
+      "subject": "Cerere pentru reparații navale",
+      "fields": [
+        "Numele și tipul navei",
+        "Portul sau poziția și perioada",
+        "Lucrarea necesară",
+        "Compania, numele și telefonul"
+      ]
+    }
+  ],
+  "source": {
+    "label": "Portofoliu",
+    "href": "https://www.greenseas.ro/ro/portofoliu.html"
+  }
+}

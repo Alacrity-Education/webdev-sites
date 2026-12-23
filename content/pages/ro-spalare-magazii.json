@@ -1,0 +1,78 @@
+{
+  "id": 6,
+  "slug": "ro/spalare-magazii",
+  "lang": "ro",
+  "pair": "cargo-hold-washing",
+  "title": "Spălare magazii navale",
+  "_status": "published",
+  "meta": {
+    "description": "Spălare de magazii navale de la Green Seas LTD, Constanța: până la 700 m² pe oră, pompe de înaltă presiune, surse de curent proprii, detergenți biodegradabili. Cifre din 2011."
+  },
+  "hero": {
+    "title": "Spălare magazii navale",
+    "lead": "Spălăm magaziile de marfă ale navelor 24 de ore pe zi, 7 zile pe săptămână. Cifrele de pe această pagină sunt din pliantul nostru din 2011: sunați pentru echipamentele și viteza disponibile acum.",
+    "photo": {
+      "$ref": "media/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Echipamente și viteză (2011)",
+      "items": [
+        {
+          "label": "Viteza de spălare",
+          "value": "Până la 700 m² pe oră"
+        },
+        {
+          "label": "Pompe de înaltă presiune",
+          "value": "1 motopompă, 900 bar\n6 electropompe, 250 bar\n1 electropompă de înaltă temperatură, 200 bar, 130 °C"
+        },
+        {
+          "label": "Evacuarea apei murdare",
+          "value": "2 motopompe, 5 CP\n1 motopompă, 9 CP\n2 pompe cu membrană\n1 electropompă submersibilă"
+        },
+        {
+          "label": "Alimentare electrică",
+          "value": "De la bordul navei, prin transformatoarele noastre de la 440 V la 380 V\nIndependent, de la generatoarele noastre diesel"
+        },
+        {
+          "label": "Detergenți",
+          "value": "De preferință biodegradabili, în funcție de necesități"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Ce asigură nava sau portul",
+      "text": [
+        "Viteza de spălare depinde de accesul la:"
+      ],
+      "list": [
+        "apă dulce",
+        "electricitate",
+        "macara"
+      ]
+    },
+    {
+      "blockType": "enquiry",
+      "id": "programare",
+      "title": "Faceți o programare",
+      "text": [
+        "Spuneți-ne ce navă aveți, unde se află și ce trebuie reparat. Răspundem la telefon și prin e-mail."
+      ],
+      "subject": "Cerere pentru reparații navale",
+      "fields": [
+        "Numele și tipul navei",
+        "Portul sau poziția și perioada",
+        "Lucrarea necesară",
+        "Compania, numele și telefonul"
+      ]
+    }
+  ],
+  "source": {
+    "label": "Pliant (PDF)",
+    "href": "https://www.greenseas.ro/ro/comunicat.pdf"
+  }
+}
