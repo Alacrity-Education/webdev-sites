@@ -31,7 +31,9 @@ agent edits, commits and publishes.
 
 Read `.claude/workflows/findings/README.md` before building or checking a site: template traps,
 parts to copy (`.claude/workflows/parts/`) and test commands (`.claude/workflows/tools/`).
-On the site branch, write what you learn in `.claude/workflows/findings/<site>.md`. Site branches are
+On the site branch, write what you learn in `.claude/workflows/findings/<site>.md`: sources, decisions,
+technical lessons and neutral questions for the organisation, never remarks about its current website
+(the repository is public; those go in your report). Site branches are
 deleted after the presentation, so the coordinating agent moves what applies to every site into the README on `main`.
 
 ## Reading existing websites

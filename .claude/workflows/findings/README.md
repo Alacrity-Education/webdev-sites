@@ -13,7 +13,7 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 5. Test one photo early, from the host that really serves it: it can refuse although the site opens. Read that host's `robots.txt` first.
 6. A menu item is not proof of a page. Many load normally and are empty: fetch each one before linking to it. Take addresses from the links, not from the titles.
 7. Facts are often only in posters or scanned PDFs (dates, opening hours, fees, rules). Look at them (`pdftoppm -r 80 -png file.pdf out`) before calling a fact missing, read scanned decisions to the last annex, then try activity reports, the reports of the parent body (town hall, county council), requests for quotes and job notices: these often give event dates, addresses and new managers. On WordPress, `/wp-json/wp/v2/posts?search=...` and `/wp-json/tribe/events/v1/events` often hold newer facts than the menu pages, if robots.txt allows them.
-8. Official pages contradict each other on prices, hours and founding years. Use the most recent or most specific page, and write the difference in the findings file and your report, not on the page.
+8. Official pages contradict each other on prices, hours and founding years. Use the most recent or most specific page, and write the difference in your report only (`problems`), neither on the page nor in the findings file.
 9. An announcement proves a plan, not that the event took place. Write "announced for", unless a report or photos confirm it.
 10. If no upcoming event is published, say so with the date you checked, and show past events with full dates.
 11. Give each site its own subfolder in the scratch folder: agents that share one overwrite each other's files.
@@ -23,7 +23,7 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 
 - The home page said something that an inner page contradicted: an age range, a free course whose fee is unknown, a status that had ended. Read the home page last, against every inner page.
 - Figures without a date. Prices, hours, staff numbers and quantities on the home page need their validity ("from 1 June 2025") or a short request to phone first; leave out figures too old to help a visitor.
-- Research notes as page text. Pages speak to visitors, in the organisation's voice. "The official page does not say", "page read on 22 December", file names, comparisons between two official pages and remarks on their errors or gaps belong in the findings file. On the page write one short line, such as "Confirm by phone before you come", and at most one source link per page. Before the last commit, search the built pages for "site-ul oficial", "pagina oficială", "nu precizează", "nedatat" and "citit" and keep only the footer notice and what a visitor needs.
+- Research notes as page text. Pages speak to visitors, in the organisation's voice. "The official page does not say", "page read on 22 December", file names, comparisons between two official pages and remarks on their errors or gaps belong in your report (`problems`), nowhere in this public repository. On the page write one short line, such as "Confirm by phone before you come", and at most one source link per page. Before the last commit, search the built pages for "site-ul oficial", "pagina oficială", "nu precizează", "nedatat" and "citit" and keep only the footer notice and what a visitor needs.
 - An old timetable or price list with its date only in small print. Put the date in the heading and the request to phone above the table, and mark no "next departure" or "today" in it.
 - Events that end while the prototype is online. Every page and language that lists the event must change after the end date, not only the home page. Test with the clock moved past it.
 - Certificates shown as valid after they expired, or for a withdrawn standard (OHSAS 18001 ended in 2021). Give the validity in one neutral sentence, or ask visitors to request the current one.
@@ -36,6 +36,14 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 - Links to other sites that now lead somewhere else. Request every external link and look where it ends, after reading that host's `robots.txt`; do not request Facebook or other hosts that refuse robots, and list those links as unchecked.
 - Copied titles with cedilla letters (ş, ţ). Write ș and ț.
 - "Today" marked in a weekly table on a legal holiday, while "open now" said closed. Use `todayInWeek` from `dates.ts` for the mark.
+- Lists of doctors with days and hours: the request to confirm the doctor, the day and the hour by phone stands above the list, in normal text size.
+- Instructions for patients (collecting a sample, preparing for a test) with a step missing. Copy them completely, in the organisation's words, even when they are awkward to write.
+- Conditions left out of a price table ("plus 2.50 lei per km", "without VAT"). A condition in a column heading or a footnote belongs in the heading of our table too.
+- Services, numbers or claims that we inferred: a phone number given to a department the organisation does not name for it, a rental offer read from the scope of a certificate. Leave a gap instead.
+- Two published figures for the same thing on one page. Show one and ask visitors to confirm it.
+- Old pages rewritten in the present tense: staff, clients, brands, promotions, "we are authorised". Give the year beside the statement or ask visitors to confirm.
+- Official notices about funded projects (EU, PNRR) shortened or rewritten. Copy them word for word, with their titles and logos.
+- No share picture (`og:image`) on some pages. Check every page.
 - Markdown left in the text. Search the built pages for `](`.
 
 ## What must not end up in the repository
@@ -44,6 +52,9 @@ Git history keeps what a later commit removes, so check before the first commit.
 
 - Images that we did not make or modify (see "Images and people" in `AGENTS.md`).
 - Personal details that the organisation's own public website does not publish.
+
+- Remarks about the organisation's current website, in any file or commit message: its age, errors, gaps, contradictions or security. The repository is public, and the organisation may read it. The findings file holds the sources, where each menu item went, decisions, technical lessons and neutral questions ("Which opening hours apply now?"). Everything else goes in your report.
+- Addresses of admin or control pages.
 
 ## Template traps
 
