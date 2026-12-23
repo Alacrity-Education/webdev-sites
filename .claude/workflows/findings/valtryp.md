@@ -21,7 +21,8 @@ The original menu is flat, without groups, so this one is flat too, in the same 
 ## Where official pages differ, and what is used here
 
 - Address: Str. Constantin Tănase 22/A on Contact, About and the 2011 certificates; Str. Anghel I. Saligny 12 as the
-  seat in the announcement of 30 September 2021. The first is in the footer, both are on the contact page.
+  seat in the announcement of 30 September 2021. The first is in the footer with a link to
+  the second; both are on the contact page.
 - PNRR project: 25.04.2025 to 24.11.2025 in the first release, 24.04.2025 to 17.03.2026 in the completion release.
   The newer one is used, the first is mentioned.
 - Awards: the page text names CNIPMMR 2007 and 2008 and Chamber of Commerce 2008 and 2009; the photographed diplomas are
@@ -48,5 +49,6 @@ The original menu is flat, without groups, so this one is flat too, in the same 
 - `Space`: squares whose area is in proportion to the figures. `Documents`: certificate or announcement as image plus text.
 - Logo redrawn from a 241 px copy with Liberation Serif Bold outlines fitted to the letters (fontTools), sharper than a trace.
 - Product photos on pure white stand on a white page without a frame: a cheap, clean first screen.
+- The phone menu's side padding should equal the page's (`var(--gutter)`), or its links sit left of the logo on tablets.
 - Links: mfe.gov.ro answers 403 to command-line requests and inforegio.ro could not be verified, so the first is linked
   as printed in the release and the second is plain text. Open both in a browser before a presentation.

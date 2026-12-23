@@ -15,6 +15,8 @@ export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(DATE, '$1\u00a0')
+    .replace(/ – /g, '\u00a0– ') // no line starts with a dash
+    .replace(/(\d)–(?=\d)/g, '$1–\u2060') // "2008–2010"
     .replace(/(\d) (?=(?:mp|m²|lei|de mp)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/((?:ISO|TS|IATF|SMIS|nr\.|No\.)) (?=\d)/g, '$1\u00a0')
 
