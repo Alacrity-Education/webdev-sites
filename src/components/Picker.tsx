@@ -50,7 +50,7 @@ export function Picker({ models, contact, start, children }: { models: Model[]; 
               })}
             </div>
             <p className="picker-note" id="doar-moderne">
-              {missing ? 'Parasolarele există numai la modelele moderne.' : ''}
+              {missing ? 'Firma arată parasolare numai la modele moderne.' : ''}
             </p>
           </fieldset>
         </form>
