@@ -3,14 +3,14 @@ import { A } from '@/components/Md'
 import { WeekHours } from '@/components/WeekHours'
 import { getLab } from '@/data/site'
 import { tel } from '@/utilities/phone'
-import { Section, Source } from './Section'
+import { Section } from './Section'
 import { Address } from './Visit'
 
 const directions = (address: string[]) => `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(address.join(', '))}`
 
 /** Phone, e-mail and address beside the published week. */
 export const Contact: React.FC = async () => {
-  const { contact, points, official, checked } = await getLab()
+  const { contact, points } = await getLab()
   const p = points[0]!
   return (
     <Section>
@@ -51,9 +51,6 @@ export const Contact: React.FC = async () => {
           {p.services.map((s) => s.hours && <WeekHours hours={s.hours} key={s.label} unknown={s.unknown} />)}
         </div>
       </div>
-      <Source>
-        Date de pe <A href={official.contact}>pagina oficială de contact</A>, citită la {checked}. Adresa este căutată pe hartă după stradă și număr.
-      </Source>
     </Section>
   )
 }

@@ -1,6 +1,5 @@
 import Link from 'next/link'
 import React from 'react'
-import { A } from '@/components/Md'
 import { TestSearch } from '@/components/TestSearch'
 import { getGlobal, getLab } from '@/data/site'
 import type { TestGroup, Tests } from '@/types'
@@ -13,7 +12,7 @@ const total = (groups: TestGroup[]) => groups.reduce((n, g) => n + g.tests.lengt
 
 /** The whole list, with search and groups. */
 export const TestsBlock: React.FC<SectionProps> = async (section) => {
-  const [t, { checked, contact }] = await Promise.all([getGlobal<Tests>('tests'), getLab()])
+  const [t, { contact }] = await Promise.all([getGlobal<Tests>('tests'), getLab()])
   const groups = filled(t)
   const call = <a href={tel(contact.phone)}>{contact.phone}</a>
   if (!groups.length)
@@ -27,7 +26,7 @@ export const TestsBlock: React.FC<SectionProps> = async (section) => {
       <TestSearch example={t.example} groups={groups} phone={contact.phone} />
       {t.footnote && <p className="after">{t.footnote}</p>}
       {t.pricesFrom || t.noPrices ? (
-        <p className="after">{t.pricesFrom ? `Prețuri publicate la ${t.pricesFrom}.` : t.noPrices}</p>
+        <p className="after">{t.pricesFrom ? `Prețuri din ${t.pricesFrom}.` : t.noPrices}</p>
       ) : (
         !groups.some((g) => g.tests.some((x) => x.price)) && (
           <div className="after">
@@ -35,9 +34,9 @@ export const TestsBlock: React.FC<SectionProps> = async (section) => {
           </div>
         )
       )}
-      {t.source && (
+      {t.source && t.updated && (
         <Source>
-          Lista de pe <A href={t.source}>pagina oficială</A>, {t.updated && `actualizată la ${t.updated}, `}citită la {checked}.
+          Listă din {t.updated}.
         </Source>
       )}
     </Section>

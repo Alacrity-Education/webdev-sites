@@ -33,7 +33,7 @@ export const Consultations: React.FC<SectionProps & { short?: boolean; actions?:
               <strong>{c.doctor}</strong>, {c.role}
             </p>
             <p className="card-source">
-              <A href={c.source}>Pagina oficială</A>, actualizată la {c.updated}
+              <A href={c.source}>Detalii, pe site-ul oficial</A>, din {c.updated}
             </p>
           </li>
         ))}
