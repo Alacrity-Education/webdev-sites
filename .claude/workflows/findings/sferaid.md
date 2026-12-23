@@ -16,6 +16,8 @@ Flat, seven items, kept in the same order with the same labels.
 | Portofoliu | `/servicii#portofoliu`, with a placeholder for the works |
 | Contact | `/contact` |
 
+On the home page of the source, outside the menu: the public environmental notice of 1 October 2026 (Asociația de Dezvoltare Intercomunitară "Investiții Rediu-Movileni", gas network in Rediu and Movileni) is a section of the home page, `/#anunt`, with a link to its full text at Gazeta de Mediu. The page does not state a role for the firm in that project. The newsletter sign-up is not carried over, because forms cannot be submitted here.
+
 Outside the menu: the "Solicită ofertă" button led to an offer form. The form stays on the company's site and is linked from `/contact#oferta` and from the red band on the other pages.
 
 ## Decisions
@@ -40,6 +42,8 @@ Outside the menu: the "Solicită ofertă" button led to an offer form. The form 
 - Is air conditioning and ventilation work carried out today?
 - In which towns does the firm work?
 - Which telephone number should be shown first?
+- How long should the environmental notice of 1 October 2026 stay on the home page, and what is the firm's role in that project?
+- Should the newsletter sign-up be kept?
 - Are there photographs of the firm's own team and works to replace the illustrative ones?
 
 ## Notes for the next site

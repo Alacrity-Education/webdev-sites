@@ -62,7 +62,8 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--ink); color: #fff; }
 .call:hover { background: var(--deep); }
 @media (min-width: 1280px) { .call { display: none; } .site-header .sm-cta { margin-left: .5rem; } .site-header .sm-plain > a { padding-inline: .5rem; } }
-@media (max-width: 374.98px) { .header-row { gap: .5rem; } .logo { width: 7.75rem; } .hero-home .pipes li a { font-size: 1.0625rem; padding-right: .375rem; } }
+@media (max-width: 399.98px) { .header-row { gap: .5rem; } .logo { width: 10rem; } }
+@media (max-width: 374.98px) { .logo { width: 7.75rem; } .hero-home .pipes li a { font-size: 1.0625rem; padding-right: .375rem; } }
 
 /* First screens */
 .hero .lead { margin-top: 1.125rem; }
