@@ -13,8 +13,7 @@ const split = (events: EventDoc[], today: string) => ({
 
 const None: React.FC<{ checked: string }> = ({ checked }) => (
   <p className="todo">
-    <strong>De completat de instituție:</strong> evenimentele viitoare. Niciunul nu era anunțat pe site-ul oficial la{' '}
-    {keep(formatDate(checked))}.
+    <strong>De completat de instituție:</strong> evenimentele viitoare. La {keep(formatDate(checked))} nu era anunțat niciunul.
   </p>
 )
 
