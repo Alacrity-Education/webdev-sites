@@ -1,0 +1,76 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "distributie",
+  "title": "Distribuție",
+  "hero": {
+    "title": "Distribuție",
+    "lead": "Materiale și utilaje pentru firmele care produc tâmplărie PVC. Alegeți o grupă ca să vedeți modelele, dimensiunile și codurile."
+  },
+  "layout": [
+    {
+      "blockType": "groups",
+      "items": [
+        {
+          "title": "Glafuri de interior",
+          "brand": "Duma-Board",
+          "text": "Din PVC dur, în șase lățimi, de la 150 la 400 mm, și cinci culori. Și rama Duma-Frame, pentru finisarea ferestrei.",
+          "href": "/distributie/glafuri",
+          "sills": [
+            150,
+            200,
+            250,
+            300,
+            350,
+            400
+          ]
+        },
+        {
+          "title": "Profile PVC",
+          "brand": "Schonline",
+          "text": "Patru sisteme pentru ferestre, cu lățimi de 60, 70 și 80 mm și cu 3, 4 sau 5 camere.",
+          "href": "/distributie/profile-pvc",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "title": "Utilaje",
+          "brand": "Erik & Krauss",
+          "text": "Șase modele de utilaje pentru prelucrarea profilelor din PVC și aluminiu.",
+          "href": "/distributie/utilaje",
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "title": "Plase de țânțari",
+          "brand": "Sinax",
+          "text": "Plase pentru insecte, colțare, balamale, ghidaje, piese de fixare și închizătoare.",
+          "href": "/distributie/plase-de-tantari",
+          "image": {
+            "$ref": "media/3"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "feronerie",
+      "tone": "pale",
+      "title": "Feronerie și alte mărci",
+      "text": [
+        "Distribuim feronerie pentru tâmplăria PVC și produse ale companiilor **Delta Aluminium**, **Roto** și **VBH**. Pentru modele și disponibilitate, sunați-ne sau [scrieți ce vă trebuie](/comenzi)."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "lista de feronerie",
+      "text": "Modelele de feronerie și produsele Delta Aluminium, Roto și VBH aflate acum în ofertă."
+    }
+  ],
+  "ask": true,
+  "meta": {
+    "description": "Produsele distribuite de VeerAll: glafuri Duma-Board, profile PVC Schonline, utilaje Erik & Krauss, plase de țânțari Sinax, feronerie."
+  }
+}

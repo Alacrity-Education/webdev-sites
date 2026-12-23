@@ -1,0 +1,92 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "title": "Acasă",
+  "hero": {
+    "title": "Materiale și utilaje pentru tâmplăria PVC",
+    "lead": "VeerAll distribuie din Timișoara profile, glafuri, feronerie, plase de țânțari și utilaje pentru prelucrarea profilelor.",
+    "actions": [
+      {
+        "label": "Vedeți produsele",
+        "href": "/distributie"
+      },
+      {
+        "label": "Cereți o ofertă",
+        "href": "/comenzi"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "groups",
+      "items": [
+        {
+          "title": "Glafuri de interior",
+          "brand": "Duma-Board",
+          "text": "Din PVC dur, în șase lățimi, de la 150 la 400 mm, și cinci culori. Și rama Duma-Frame, pentru finisarea ferestrei.",
+          "href": "/distributie/glafuri",
+          "sills": [
+            150,
+            200,
+            250,
+            300,
+            350,
+            400
+          ]
+        },
+        {
+          "title": "Profile PVC",
+          "brand": "Schonline",
+          "text": "Patru sisteme pentru ferestre, cu lățimi de 60, 70 și 80 mm și cu 3, 4 sau 5 camere.",
+          "href": "/distributie/profile-pvc",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "title": "Utilaje",
+          "brand": "Erik & Krauss",
+          "text": "Șase modele de utilaje pentru prelucrarea profilelor din PVC și aluminiu.",
+          "href": "/distributie/utilaje",
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "title": "Plase de țânțari",
+          "brand": "Sinax",
+          "text": "Plase pentru insecte, colțare, balamale, ghidaje, piese de fixare și închizătoare.",
+          "href": "/distributie/plase-de-tantari",
+          "image": {
+            "$ref": "media/3"
+          }
+        }
+      ],
+      "title": "Ce distribuim",
+      "note": "Modelele, culorile și stocul se confirmă la telefon înainte de comandă."
+    },
+    {
+      "blockType": "prose",
+      "id": "despre-noi",
+      "split": true,
+      "title": "VeerAll îți deschide geamul: privește viitorul!",
+      "text": [
+        "Societatea VeerAll distribuie materiale folosite în industria tâmplăriei PVC. Importăm în România produse Duma-Board, Erik & Krauss și Schonline.",
+        "Distribuim și produse ale companiilor Sinax, Delta Aluminium, Roto și VBH."
+      ]
+    },
+    {
+      "blockType": "visit",
+      "title": "Vă așteptăm la o ceașcă de cafea",
+      "text": [
+        "Continuăm discuția la sediul nostru din Timișoara. Sunați înainte de a veni."
+      ]
+    }
+  ],
+  "ask": true,
+  "meta": {
+    "title": "VeerAll | Materiale și utilaje pentru tâmplăria PVC, Timișoara",
+    "description": "VeerAll, Timișoara: distribuitor de profile PVC, glafuri, feronerie, plase de țânțari și utilaje pentru producătorii de tâmplărie PVC."
+  }
+}
