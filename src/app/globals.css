@@ -145,7 +145,6 @@ h3 + .bullets { margin-top: .5rem; }
 @media (min-width: 48rem) { .range { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .range-end { padding-block: 0 var(--space); }
 .tone-pale + .range-end { padding-top: var(--space); }
-.range-end .actions { margin-top: 1.5rem; }
 
 /* Photos */
 .photo-row { display: flex; flex-wrap: wrap; gap: .75rem; }

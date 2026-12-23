@@ -54,7 +54,7 @@ export const BrandRange = async ({ brand, note }: { brand: string; note?: string
   return (
     <>
       {b.groups.map((g, i) => (
-        <Section id={`grupa-${i + 1}`} intro={g.intro ? [g.intro] : undefined} key={g.name} title={g.name} tone={i % 2 ? 'pale' : undefined}>
+        <Section id={`grupa-${i + 1}`} intro={i === 0 && note ? [note] : undefined} key={g.name} title={g.name} tone={i % 2 ? 'pale' : undefined}>
           <ul className="range">
             {g.items.map((r) => (
               <li key={r.name}>
@@ -71,11 +71,6 @@ export const BrandRange = async ({ brand, note }: { brand: string; note?: string
         </Section>
       ))}
       <div className="wrap range-end">
-        {note && (
-          <p className="note">
-            <Md>{note}</Md>
-          </p>
-        )}
         <Buttons
           actions={[
             { label: 'Cerere de ofertă', href: '/cerere-de-oferta' },

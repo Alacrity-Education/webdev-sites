@@ -28,7 +28,7 @@ export type Page = {
   meta: { title?: string; description: string }
 }
 export type RangeItem = { name: string; href?: string; items?: string[]; text?: string }
-export type RangeGroup = { name: string; href?: string; intro?: string; items: RangeItem[] }
+export type RangeGroup = { name: string; href?: string; items: RangeItem[] }
 export type Brand = {
   id: number
   slug: string
