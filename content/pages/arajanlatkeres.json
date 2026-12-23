@@ -1,0 +1,75 @@
+{
+  "id": 7,
+  "_status": "published",
+  "slug": "arajanlatkeres",
+  "title": "Árajánlatkérés",
+  "meta": {
+    "description": "Kérjen személyre szóló árajánlatot a Roland Const Kft.-től telefonon, e-mailben vagy a cég űrlapján."
+  },
+  "hero": {
+    "title": "Árajánlatkérés",
+    "lead": "Személyre szóló ajánlatot szeretne? Hívjon, vagy írja meg e-mailben, mit építene.",
+    "text": [
+      "Az e-mail gomb egy levelet nyit meg, benne a cég űrlapjának kérdéseivel: csak ki kell tölteni."
+    ],
+    "actions": [
+      {
+        "label": "E-mail a kérdésekkel",
+        "href": "mailto:office@roland-const.ro?subject=%C3%81raj%C3%A1nlatk%C3%A9r%C3%A9s&body=Tisztelt%20Roland%20Const%21%0D%0A%0D%0A%C3%81raj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni.%0D%0A%0D%0AN%C3%A9v%3A%0D%0ATelefon%3A%0D%0A%0D%0AAz%20%C3%A9p%C3%ADtkez%C3%A9s%20helye%20%28v%C3%A1ros/falu%29%3A%0D%0A%C3%89p%C3%ADt%C3%A9si%20telek%20%28van/nincs%29%3A%0D%0AA%20telek%20m%C3%A9rete%2C%20sz%C3%A9less%C3%A9ge%2C%20hossza%3A%0D%0A%C3%89p%C3%ADt%C3%A9si%20enged%C3%A9ly%20vagy%20terv%20%28van/nincs%29%3A%0D%0ATervezett%20id%C5%91pont%3A%0D%0A%0D%0AAlapter%C3%BCletek%20%28m%C2%B2%29%0D%0AF%C3%B6ldszint%3A%0D%0AEmelet%3A%0D%0APince%3A%0D%0AGar%C3%A1zs%3A%0D%0AKocsibe%C3%A1ll%C3%B3%3A%0D%0AFedett%20terasz%3A%0D%0ANy%C3%ADlt%20terasz%3A%0D%0A%0D%0AMegjegyz%C3%A9s%3A"
+      },
+      {
+        "label": "Hívjon: +40 744 224 699",
+        "href": "tel:+40744224699"
+      },
+      {
+        "label": "A cég űrlapja",
+        "href": "https://roland-const.ro/arajanlatkeres"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "tone": "pale",
+      "title": "Ezt érdemes előkészíteni",
+      "intro": [
+        "A cég ezeket kérdezi az árajánlathoz:"
+      ],
+      "items": [
+        {
+          "title": "A telek",
+          "list": [
+            "Van-e már építési telke",
+            "A telek mérete, szélessége és hossza",
+            "Az építkezés helye (város vagy falu)",
+            "Van-e építési engedély vagy terv"
+          ]
+        },
+        {
+          "title": "Az épület",
+          "list": [
+            "Földszint, emelet, pince: hány m²",
+            "Garázs és kocsibeálló",
+            "Fedett és nyílt terasz"
+          ]
+        },
+        {
+          "title": "Az építkezés",
+          "list": [
+            "Tervezett időpont",
+            "Anyagi forrás: készpénz, hitel vagy ingatlaneladás",
+            "Önerő euróban",
+            "Név, telefon, e-mail"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Típusházat választana?",
+      "text": [
+        "Írja meg a típus számát is. A nyolc ház adatait [itt hasonlíthatja össze](/tipus-hazak)."
+      ]
+    }
+  ]
+}
