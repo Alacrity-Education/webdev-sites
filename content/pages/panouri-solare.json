@@ -1,0 +1,134 @@
+{
+  "id": 3,
+  "slug": "panouri-solare",
+  "title": "Panouri solare",
+  "_status": "published",
+  "hero": {
+    "title": "Panouri solare",
+    "lead": "Parcul de la Crevedia are 8.400 de panouri fotovoltaice, invertoare și transformator într-o stație compactă și racord la rețeaua publică de 20 kV.",
+    "image": {
+      "$ref": "media/4"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "chain",
+      "title": "Drumul energiei prin parc",
+      "items": [
+        {
+          "icon": "panel",
+          "title": "Panouri",
+          "text": "8.400 de panouri de 245 Wp, legate în șiruri. Fiecare șir se poate izola pentru întreținere sau în caz de defecțiune."
+        },
+        {
+          "icon": "box",
+          "title": "Cutii de protecție",
+          "text": "Conductorii șirurilor ajung aici, apoi intră în stația de transformare."
+        },
+        {
+          "icon": "inverter",
+          "title": "Invertoare",
+          "text": "Invertoare SMA SC 500HE-11, în camera de joasă tensiune a stației."
+        },
+        {
+          "icon": "station",
+          "title": "Transformator",
+          "text": "Un transformator ridicător și celulele de medie tensiune, în aceeași incintă."
+        },
+        {
+          "icon": "pole",
+          "title": "Rețeaua de 20 kV",
+          "text": "O linie subterană face legătura cu linia electrică aeriană din apropiere."
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Panourile",
+      "image": {
+        "$ref": "media/2"
+      },
+      "rows": [
+        {
+          "label": "Tip",
+          "text": "3BB, 245 Wp"
+        },
+        {
+          "label": "Producător",
+          "text": "BOSCH/PV-SOLARSYS"
+        },
+        {
+          "label": "Celule",
+          "text": "siliciu cristalin"
+        },
+        {
+          "label": "Eficiență",
+          "text": "14,8%"
+        },
+        {
+          "label": "Durată de viață",
+          "text": "estimată la peste 25 de ani, fără o scădere semnificativă a randamentului"
+        },
+        {
+          "label": "Materiale",
+          "text": "celule fotovoltaice de înalt randament, sticlă temperată, cadru de aluminiu anodizat"
+        },
+        {
+          "label": "Diode",
+          "text": "module dotate cu diode by-pass"
+        },
+        {
+          "label": "Certificare",
+          "text": "conform standardelor europene în domeniu"
+        }
+      ],
+      "note": "Date tehnice din 2012."
+    },
+    {
+      "blockType": "facts",
+      "title": "Stația de transformare și protecția",
+      "flip": true,
+      "image": {
+        "$ref": "media/119"
+      },
+      "rows": [
+        {
+          "label": "Clădire",
+          "text": "stație compactă, în anvelopă de beton, cu ventilație forțată"
+        },
+        {
+          "label": "Invertoare",
+          "text": "SMA SC 500HE-11"
+        },
+        {
+          "label": "Tensiune",
+          "text": "valorile la temperatura minimă, maximă și nominală de funcționare se încadrează în intervalul admis de invertor"
+        },
+        {
+          "label": "Protecție la descărcări atmosferice",
+          "text": "linia de la module este legată la pământ prin descărcătoare de supratensiune, cu indicație optică de nefuncționare"
+        },
+        {
+          "label": "Racordare",
+          "text": "conexiune directă în linia electrică aeriană de 20 kV, la rețeaua de interes public"
+        }
+      ],
+      "note": "Date tehnice din 2012.",
+      "actions": [
+        {
+          "label": "Fotografii din timpul construcției",
+          "href": "/making-of"
+        }
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Vorbiți cu Sun Terminal",
+      "text": "Pentru date actuale despre parc sau despre energia produsă, sunați sau scrieți."
+    }
+  ],
+  "meta": {
+    "description": "Date tehnice ale parcului solar de la Crevedia: panouri de 245 Wp, invertoare SMA, stație de transformare, racord la 20 kV."
+  }
+}
