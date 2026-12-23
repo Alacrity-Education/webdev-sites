@@ -1,0 +1,91 @@
+{
+  "id": 25,
+  "slug": "produse/greutate-variabila",
+  "title": "Etichetarea produselor cu greutate variabilă",
+  "_status": "published",
+  "ask": "Sistem de etichetare pentru produse cu greutate variabilă",
+  "words": "sistem cantarire cantar pret gramaj",
+  "meta": {
+    "description": "Sistem de cântărire și etichetare cu preț, greutate și cod de bare, cu imprimantă de etichete, tastatură și cântarul pe care îl aveți deja."
+  },
+  "hero": {
+    "title": "Etichetarea produselor cu greutate variabilă",
+    "lead": "Etichete cu greutate, preț și cod de bare, cu cântarul digital pe care îl aveți deja. Machetele de etichetă vi le facem gratuit.",
+    "image": {
+      "$ref": "media/38"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "title": "Cum funcționează",
+      "items": [
+        {
+          "title": "Cântăriți produsul",
+          "text": "Îl așezați pe cântar și citiți greutatea."
+        },
+        {
+          "title": "Introduceți greutatea",
+          "text": "La tastatura legată de imprimantă scrieți greutatea în grame și apăsați Enter."
+        },
+        {
+          "title": "Lipiți eticheta",
+          "text": "Imprimanta scoate eticheta cu prețul calculat. O lipiți și treceți la următorul produs."
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "title": "Ce scrie pe etichetă",
+      "tone": "pale",
+      "columns": [
+        {
+          "title": "Mereu la fel",
+          "list": [
+            "Sigla și datele firmei",
+            "Denumirea produsului",
+            "Ingredientele",
+            "Alte texte și elemente grafice"
+          ]
+        },
+        {
+          "title": "Diferit la fiecare produs",
+          "list": [
+            "Greutatea",
+            "Prețul unitar și prețul produsului",
+            "Codul de bare, care conține și greutatea",
+            "Data de expirare, calculată din data tipăririi"
+          ]
+        },
+        {
+          "title": "Ce vă trebuie",
+          "list": [
+            "O imprimantă de etichete în rolă",
+            "O tastatură obișnuită de calculator",
+            "Cântarul dumneavoastră digital"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Avantaje",
+      "list": [
+        "Folosiți multe dimensiuni de etichete, nu una singură",
+        "Așezați câmpurile oriunde pe etichetă",
+        "Păstrați sute de machete în memoria imprimantei",
+        "Data de expirare se tipărește automat"
+      ]
+    },
+    {
+      "blockType": "links",
+      "title": "Vedeți cum merge",
+      "items": [
+        {
+          "label": "Film: etichetarea la greutate variabilă",
+          "href": "https://www.youtube.com/watch?v=BJzcdK7S1UE"
+        }
+      ]
+    }
+  ]
+}

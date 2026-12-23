@@ -1,0 +1,158 @@
+{
+  "id": 5,
+  "slug": "produse",
+  "title": "Toate produsele",
+  "_status": "published",
+  "meta": {
+    "description": "Imprimante de etichete, cititoare de coduri de bare, aplicatoare, roluitoare, marcatoare de preț, etichete și riboane de la Ultra Factor."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Căutați un model sau alegeți o categorie."
+  },
+  "layout": [
+    {
+      "blockType": "search"
+    },
+    {
+      "blockType": "cards",
+      "title": "Echipamente",
+      "look": "product",
+      "items": [
+        {
+          "title": "Imprimante Godex",
+          "text": "Zece modele, de birou, industriale și mobile",
+          "href": "/produse/imprimante-godex",
+          "image": {
+            "$ref": "media/6"
+          }
+        },
+        {
+          "title": "Imprimante Zebra",
+          "text": "LP2824 plus, GK420T, S4M, ZM600",
+          "href": "/produse/imprimante-zebra",
+          "image": {
+            "$ref": "media/13"
+          }
+        },
+        {
+          "title": "Cititoare cu fir",
+          "text": "Godex și Motorola-Symbol",
+          "href": "/produse/cititoare",
+          "image": {
+            "$ref": "media/9"
+          }
+        },
+        {
+          "title": "Cititoare mobile",
+          "text": "Cititoare de buzunar și terminale portabile",
+          "href": "/produse/cititoare-mobile",
+          "image": {
+            "$ref": "media/14"
+          }
+        },
+        {
+          "title": "Aplicatoare manuale",
+          "text": "AP65-60 și AP65-100",
+          "href": "/produse/aplicatoare-manuale",
+          "image": {
+            "$ref": "media/10"
+          }
+        },
+        {
+          "title": "Aplicator electric",
+          "text": "Dispenser pentru volume mari",
+          "href": "/produse/aplicator-electric",
+          "image": {
+            "$ref": "media/15"
+          }
+        },
+        {
+          "title": "Roluitoare de etichete",
+          "text": "Godex T10 și T20",
+          "href": "/produse/roluitoare",
+          "image": {
+            "$ref": "media/16"
+          }
+        },
+        {
+          "title": "Marcatoare de preț",
+          "text": "Etichete de 21 × 12 mm",
+          "href": "/produse/marcatoare-pret",
+          "image": {
+            "$ref": "media/17"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "title": "Sisteme și soluții",
+      "look": "plain",
+      "tone": "pale",
+      "items": [
+        {
+          "title": "Sistem de imprimare",
+          "text": "Șase componente, de la etichetă la aplicare",
+          "href": "/produse/sistem-imprimare"
+        },
+        {
+          "title": "Sistem de cântărire",
+          "text": "Pentru produse cu greutate variabilă",
+          "href": "/produse/greutate-variabila"
+        },
+        {
+          "title": "Aplicator pentru sticle și borcane",
+          "text": "Godex AP16-F",
+          "href": "/produse/aplicator-sticle-borcane"
+        },
+        {
+          "title": "Aplicator de linie",
+          "text": "AG2000 și AG1000",
+          "href": "/solutii/aplicator-linie"
+        },
+        {
+          "title": "Tăiere și stivuire",
+          "text": "Pentru etichete textile",
+          "href": "/solutii/cutter-stacker"
+        },
+        {
+          "title": "Gestiune",
+          "text": "Program pentru stocuri și facturare",
+          "href": "/solutii/gestiune"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "title": "Consumabile",
+      "look": "product",
+      "items": [
+        {
+          "title": "Etichete autocolante",
+          "text": "76 de dimensiuni în listă",
+          "href": "/consumabile/etichete",
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "title": "Riboane",
+          "text": "Pentru transfer termic",
+          "href": "/consumabile/riboane",
+          "image": {
+            "$ref": "media/8"
+          }
+        },
+        {
+          "title": "Creioane de curățare",
+          "text": "Pentru capul de imprimare",
+          "href": "/consumabile/curatare-cap",
+          "image": {
+            "$ref": "media/18"
+          }
+        }
+      ]
+    }
+  ]
+}
