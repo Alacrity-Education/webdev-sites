@@ -31,7 +31,6 @@ export const Band: React.FC<{ closure: Closure; contact: Branch['contact'] }> = 
           <div>
             <dt>Program cu publicul</dt>
             <dd>Sunați înainte să veniți</dd>
-            <dd className="small">Orele nu sunt afișate pe site-ul oficial.</dd>
           </div>
         )}
         <div>

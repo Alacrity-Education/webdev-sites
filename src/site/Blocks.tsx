@@ -226,7 +226,7 @@ async function Render(b: Block) {
               <dt>Program cu publicul</dt>
               <dd>
                 De completat de filială
-                <span className="note">Site-ul oficial nu afișează zilele și orele. Sunați înainte să veniți.</span>
+                <span className="note"> Sunați înainte să veniți.</span>
               </dd>
             </div>
             <div>
