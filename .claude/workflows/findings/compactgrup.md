@@ -30,7 +30,7 @@ The original bar is flat, with five items; the gallery is linked from the front 
 
 ## Choices
 
-- Sections such as "68*81" have no unit on the original; they are written in millimetres here, and the pages say so.
+- Sections such as "68*81" have no unit on the original; they are written in millimetres here, and the front page and both product pages say so.
 - The heat-transfer value is quoted exactly as published.
 - The firm's comparison with other materials is left out; "ecological" is attributed to the firm.
 - The postcode and registration numbers come from the firm's document of November 2015. The person named there is left out.
@@ -43,3 +43,4 @@ The original bar is flat, with five items; the gallery is linked from the front 
 - Two photos of one door, closed and open, from the same spot: `src/components/Door.tsx` cuts the closed one into its leaves with `clip-path` and turns them on their hinges over the open one. Only the two linked photos are needed. Look for such pairs in galleries.
 - Cross-sections drawn in SVGs with the same `viewBox` in equal columns are automatically at one scale (`src/blocks/Profiles.tsx`).
 - `src/blocks/Facts.tsx` takes a photo beside the rows, which is tighter than a text-and-photo block followed by a table.
+- `site-menu.css` puts a 3 px line under each menu item, which lifts the labels 2 px above a phone number or button beside them. A transparent `border-top` of the same width puts them back on one line.

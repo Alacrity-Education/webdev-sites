@@ -57,7 +57,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header); }
-.brand { flex: none; margin-right: auto; color: var(--ink); }
+.brand { flex: none; margin-right: auto; padding-block: .5rem; color: var(--ink); }
 .logo { display: block; height: auto; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--link); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); --sm-button: var(--cyan); --sm-button-ink: var(--ink); }
 .sm-cta a { white-space: nowrap; }
@@ -67,7 +67,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .sm-burger { min-width: 6.25rem; }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 2px solid var(--ink); color: var(--ink); }
 .call:hover { background: var(--ink); color: #fff; }
-@media (min-width: 1280px) { .call { display: none; } .site-header :is(.sm-top, .sm-plain > a) { padding-inline: .5rem; } }
+@media (min-width: 1280px) { .call { display: none; } .site-header :is(.sm-top, .sm-plain > a) { padding-inline: .5rem; border-top: 3px solid transparent; } }
 @media (max-width: 1279.98px) { .sm .bar-phone { padding-inline: 0; } .site-header .sm-list { padding-inline: var(--gutter) !important; } }
 @media (max-width: 29.98rem) { .header-row { gap: .5rem; } .brand .logo { width: 158px; } .sm-burger { min-width: 5.75rem; } }
 @media (max-width: 22.49rem) { .brand .logo { width: 128px; } }
@@ -199,7 +199,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 /* Something the company still has to supply */
 .placeholder-wrap { padding-bottom: var(--space); }
 .placeholder-wrap + .placeholder-wrap { margin-top: calc(1.25rem - var(--space)); }
-.tone-pale + .placeholder-wrap { padding-top: var(--space); }
+.tone-pale + .placeholder-wrap { padding-top: 2rem; }
 .placeholder { max-width: 60rem; padding: 1rem 1.25rem; border: 2px dashed #9a6700; border-radius: var(--radius); }
 .placeholder strong { color: #7d5300; }
 
