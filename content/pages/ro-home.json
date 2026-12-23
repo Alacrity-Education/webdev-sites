@@ -1,0 +1,157 @@
+{
+  "id": 1,
+  "lang": "ro",
+  "key": "home",
+  "slug": "home",
+  "title": "Acasă",
+  "_status": "published",
+  "meta": {
+    "title": "Vinaria SA Sibiu | Vinuri și aperitive cu plante aromatice",
+    "description": "Colecția Vinaria din Sibiu: Cabernet Ausbruch, Fetească Albă, Riesling Dry, Cabernet Sauvignon și aperitivele Bitter Sibiu și Floris Sibiu."
+  },
+  "hero": {
+    "title": "Vinuri și aperitive cu plante aromatice",
+    "lead": "Vinaria SA din Sibiu: vinurile din colecția Vinaria și aperitivele Bitter Sibiu și Floris Sibiu, după rețete proprii.",
+    "bouquet": "Desen: o sticlă Vinaria din care crește un buchet de plante aromatice și viță de vie",
+    "actions": [
+      {
+        "label": "Vedeți produsele",
+        "href": "/produse"
+      },
+      {
+        "label": "Sunați: 0269 210173",
+        "href": "tel:+40269210173"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "range",
+      "title": "Colecția Vinaria",
+      "text": [
+        "Pentru disponibilitate și prețuri, sunați înainte: [0269 210173](tel:+40269210173)."
+      ],
+      "items": [
+        {
+          "name": "Cabernet Ausbruch",
+          "kind": "Vin roșu licoros",
+          "href": "/produse#cabernet-ausbruch",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "name": "Fetească Albă",
+          "kind": "Vin alb, sec sau demisec",
+          "href": "/produse#feteasca-alba",
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "name": "Riesling Dry",
+          "kind": "Vin alb, sec și demisec",
+          "href": "/produse#riesling-dry",
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "name": "Cabernet Sauvignon",
+          "kind": "Vin roșu",
+          "href": "/produse#cabernet-sauvignon",
+          "image": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "name": "Bitter Sibiu",
+          "kind": "Aperitiv din vin și plante",
+          "href": "/produse#bitter",
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "name": "Floris Sibiu",
+          "kind": "Aperitiv din vin și plante",
+          "href": "/produse#floris",
+          "image": {
+            "$ref": "media/6"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "plants",
+      "title": "Plante din zona Sibiului",
+      "tone": "pale",
+      "text": [
+        "Sibiul se află într-o zonă bogată în plante aromate, din flora spontană sau cultivate. În băuturile Vinaria, extractele de plante întâlnesc vinuri alese."
+      ],
+      "items": [
+        {
+          "name": "ienupăr",
+          "drawing": "ienupar"
+        },
+        {
+          "name": "smirnă",
+          "drawing": "smirna"
+        },
+        {
+          "name": "anghinare",
+          "drawing": "anghinare"
+        },
+        {
+          "name": "angelică",
+          "drawing": "angelica"
+        },
+        {
+          "name": "coada șoricelului",
+          "drawing": "coada-soricelului"
+        },
+        {
+          "name": "coriandru",
+          "drawing": "coriandru"
+        },
+        {
+          "name": "pelin",
+          "drawing": "pelin"
+        },
+        {
+          "name": "soc",
+          "drawing": "soc"
+        },
+        {
+          "name": "sulfină",
+          "drawing": "sulfina"
+        }
+      ]
+    },
+    {
+      "blockType": "points",
+      "title": "Din „Țara vinurilor”",
+      "items": [
+        {
+          "label": "Podgoria Târnave",
+          "text": "Vinaria este situată în cea mai reprezentativă podgorie a zonei viticole Transilvania. Pe o hartă întocmită de Ioan Honterus în 1532, regiunea apare ca „Țara vinurilor”."
+        },
+        {
+          "label": "Rețete proprii",
+          "text": "Aperitivele pe bază de vin și extracte de plante aromatice sunt concepute după rețetele Vinaria."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Despre noi",
+          "href": "/despre-noi"
+        }
+      ]
+    },
+    {
+      "blockType": "contact",
+      "title": "Contact",
+      "tone": "pale"
+    }
+  ]
+}

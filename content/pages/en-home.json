@@ -1,0 +1,157 @@
+{
+  "id": 7,
+  "lang": "en",
+  "key": "home",
+  "slug": "home",
+  "title": "Home",
+  "_status": "published",
+  "meta": {
+    "title": "Vinaria SA Sibiu | Wines, and aperitifs with aromatic plants",
+    "description": "The Vinaria collection from Sibiu, Romania: Cabernet Ausbruch, Fetească Albă, Riesling Dry, Cabernet Sauvignon and the aperitifs Bitter Sibiu and Floris Sibiu."
+  },
+  "hero": {
+    "title": "Wines, and aperitifs with aromatic plants",
+    "lead": "Vinaria SA of Sibiu, Romania: the wines of the Vinaria collection and the aperitifs Bitter Sibiu and Floris Sibiu, made to its own recipes.",
+    "bouquet": "Drawing: a Vinaria bottle with a bouquet of aromatic plants and grapevine growing from it",
+    "actions": [
+      {
+        "label": "See the products",
+        "href": "/en/products"
+      },
+      {
+        "label": "Call: +40 269 210173",
+        "href": "tel:+40269210173"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "range",
+      "title": "The Vinaria collection",
+      "text": [
+        "For availability and prices, please phone first: [+40 269 210173](tel:+40269210173)."
+      ],
+      "items": [
+        {
+          "name": "Cabernet Ausbruch",
+          "kind": "Sweet, liqueur-like red wine",
+          "href": "/en/products#cabernet-ausbruch",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "name": "Fetească Albă",
+          "kind": "White wine, dry or medium-dry",
+          "href": "/en/products#feteasca-alba",
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "name": "Riesling Dry",
+          "kind": "White wine, dry and medium-dry",
+          "href": "/en/products#riesling-dry",
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "name": "Cabernet Sauvignon",
+          "kind": "Red wine",
+          "href": "/en/products#cabernet-sauvignon",
+          "image": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "name": "Bitter Sibiu",
+          "kind": "Aperitif from wine and plants",
+          "href": "/en/products#bitter",
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "name": "Floris Sibiu",
+          "kind": "Aperitif from wine and plants",
+          "href": "/en/products#floris",
+          "image": {
+            "$ref": "media/6"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "plants",
+      "title": "Plants of the Sibiu area",
+      "tone": "pale",
+      "text": [
+        "Sibiu lies in an area rich in aromatic plants, wild or cultivated. In Vinaria’s drinks, plant extracts meet selected wines."
+      ],
+      "items": [
+        {
+          "name": "juniper",
+          "drawing": "ienupar"
+        },
+        {
+          "name": "myrrh",
+          "drawing": "smirna"
+        },
+        {
+          "name": "artichoke",
+          "drawing": "anghinare"
+        },
+        {
+          "name": "angelica",
+          "drawing": "angelica"
+        },
+        {
+          "name": "yarrow",
+          "drawing": "coada-soricelului"
+        },
+        {
+          "name": "coriander",
+          "drawing": "coriandru"
+        },
+        {
+          "name": "wormwood",
+          "drawing": "pelin"
+        },
+        {
+          "name": "elder",
+          "drawing": "soc"
+        },
+        {
+          "name": "sweet clover",
+          "drawing": "sulfina"
+        }
+      ]
+    },
+    {
+      "blockType": "points",
+      "title": "From the “Wine Country”",
+      "items": [
+        {
+          "label": "The Târnave vineyards",
+          "text": "Vinaria is situated in the Târnave vineyards, the most representative of the Transylvanian wine region. A map drawn by Ioan Honterus in 1532 shows the area as the “Wine Country”."
+        },
+        {
+          "label": "Its own recipes",
+          "text": "The aperitifs based on wine and extracts of aromatic plants are made to recipes conceived by Vinaria."
+        }
+      ],
+      "actions": [
+        {
+          "label": "About us",
+          "href": "/en/about-us"
+        }
+      ]
+    },
+    {
+      "blockType": "contact",
+      "title": "Contact",
+      "tone": "pale"
+    }
+  ]
+}

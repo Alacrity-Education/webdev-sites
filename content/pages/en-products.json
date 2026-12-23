@@ -1,0 +1,135 @@
+{
+  "id": 9,
+  "lang": "en",
+  "key": "products",
+  "slug": "products",
+  "title": "Products",
+  "_status": "published",
+  "meta": {
+    "title": "Products",
+    "description": "Wines: Cabernet Ausbruch, Fetească Albă, Riesling Dry, Cabernet Sauvignon. Aperitifs from wine and plants: Bitter Sibiu and Floris Sibiu."
+  },
+  "hero": {
+    "title": "Products",
+    "lead": "Four wines and two aperitifs from wine and plants. The photographs show older bottles; for availability and prices, please phone first.",
+    "actions": [
+      {
+        "label": "Call: +40 269 210173",
+        "href": "tel:+40269210173"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "title": "Wines",
+      "id": "wines",
+      "items": [
+        {
+          "id": "cabernet-ausbruch",
+          "name": "Cabernet Ausbruch",
+          "kind": "Sweet, liqueur-like red wine",
+          "text": [
+            "Ruby red, strong and vigorous, with a complex flavour. A rich, generous wine from noble red grapes picked in late autumn."
+          ],
+          "facts": [
+            {
+              "label": "How to serve",
+              "value": "with dessert, as dessert, between meals or as an aperitif"
+            }
+          ],
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "id": "feteasca-alba",
+          "name": "Fetească Albă",
+          "kind": "White wine, dry or medium-dry",
+          "text": [
+            "A wine of great finesse, round, velvety, ample and full-bodied, from the Romanian grape of the same name, whose cultivation goes far back in history. Its fine character can develop an interesting secondary aroma from fermentation."
+          ],
+          "facts": [
+            {
+              "label": "How to serve",
+              "value": "young or with a bottle bouquet"
+            }
+          ],
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "id": "riesling-dry",
+          "name": "Riesling Dry",
+          "kind": "White wine, dry and medium-dry",
+          "text": [
+            "A wine of high standing, with the discreet perfume of vine blossom. A pleasant, distinct and delicate aroma, and a smooth, attractive taste."
+          ],
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "id": "cabernet-sauvignon",
+          "name": "Cabernet Sauvignon",
+          "kind": "Red wine",
+          "text": [
+            "A vigorous, full-bodied wine, rich in extract, with an intense red colour. The same grape made the name of Romanian wine areas such as Valea Călugărească and Sâmburești."
+          ],
+          "facts": [
+            {
+              "label": "How to serve",
+              "value": "with roast pork and, above all, with wild boar"
+            }
+          ],
+          "image": {
+            "$ref": "media/4"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "title": "Aperitifs",
+      "id": "aperitifs",
+      "tone": "pale",
+      "items": [
+        {
+          "id": "bitter",
+          "name": "Bitter Sibiu",
+          "kind": "Aperitif from wine and plants",
+          "text": [
+            "Made to an original, traditional formula that brings together the qualities of selected wines and the aromas of plants."
+          ],
+          "facts": [
+            {
+              "label": "How to serve",
+              "value": "always well chilled: neat, in cocktails or in fruit salads"
+            }
+          ],
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "id": "floris",
+          "name": "Floris Sibiu",
+          "kind": "Aperitif from wine and plants",
+          "text": [
+            "Made to an original, traditional formula that brings together the qualities of selected wines and the aromas of plants."
+          ],
+          "facts": [
+            {
+              "label": "How to serve",
+              "value": "always well chilled: neat, in cocktails or in fruit salads"
+            }
+          ],
+          "image": {
+            "$ref": "media/6"
+          }
+        }
+      ]
+    }
+  ]
+}

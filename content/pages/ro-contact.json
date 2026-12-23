@@ -1,0 +1,41 @@
+{
+  "id": 6,
+  "lang": "ro",
+  "key": "contact",
+  "slug": "contact",
+  "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "title": "Contact",
+    "description": "Vinaria SA, Str. Mitropoliei nr. 6, 550179 Sibiu. Telefon +40 269 210173, fax +40 269 210917, office@vinaria.ro."
+  },
+  "hero": {
+    "title": "Contact",
+    "lead": "Pentru produse, disponibilitate și prețuri, sunați sau scrieți. Înainte de o vizită, sunați."
+  },
+  "layout": [
+    {
+      "blockType": "contact",
+      "full": true,
+      "missing": "programul de lucru."
+    },
+    {
+      "blockType": "text",
+      "title": "Scrieți un mesaj",
+      "tone": "pale",
+      "text": [
+        "Puteți trimite un mesaj și prin formularul de pe site-ul Vinaria."
+      ],
+      "actions": [
+        {
+          "label": "Trimiteți un e-mail",
+          "href": "mailto:office@vinaria.ro"
+        },
+        {
+          "label": "Formularul de contact",
+          "href": "https://www.vinaria.ro/contact/ro/"
+        }
+      ]
+    }
+  ]
+}

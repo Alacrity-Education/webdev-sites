@@ -1,0 +1,135 @@
+{
+  "id": 3,
+  "lang": "ro",
+  "key": "products",
+  "slug": "produse",
+  "title": "Produse",
+  "_status": "published",
+  "meta": {
+    "title": "Produse",
+    "description": "Vinuri: Cabernet Ausbruch, Fetească Albă, Riesling Dry, Cabernet Sauvignon. Aperitive din vin și plante: Bitter Sibiu și Floris Sibiu."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Patru vinuri și două aperitive din vin și plante. Fotografiile arată sticle mai vechi; pentru disponibilitate și prețuri, sunați înainte.",
+    "actions": [
+      {
+        "label": "Sunați: 0269 210173",
+        "href": "tel:+40269210173"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "title": "Vinuri",
+      "id": "vinuri",
+      "items": [
+        {
+          "id": "cabernet-ausbruch",
+          "name": "Cabernet Ausbruch",
+          "kind": "Vin roșu licoros",
+          "text": [
+            "Roșu rubiniu, puternic, viguros, cu o aromă gustativă complexă. Un vin bogat și generos, din struguri roșii nobili, culeși toamna târziu."
+          ],
+          "facts": [
+            {
+              "label": "Se servește",
+              "value": "la desert, ca desert, între mese sau ca aperitiv"
+            }
+          ],
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "id": "feteasca-alba",
+          "name": "Fetească Albă",
+          "kind": "Vin alb, sec sau demisec",
+          "text": [
+            "Vin de aleasă finețe, rotund, catifelat, amplu, corpolent, din soiul românesc cu același nume, a cărui cultură se pierde adânc în istorie. Pe fondul fineții soiului poate dezvolta o interesantă aromă secundară de fermentație."
+          ],
+          "facts": [
+            {
+              "label": "Se servește",
+              "value": "tânăr sau cu buchet de sticlă"
+            }
+          ],
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "id": "riesling-dry",
+          "name": "Riesling Dry",
+          "kind": "Vin alb, sec și demisec",
+          "text": [
+            "Vin de înaltă ținută, cu parfumul discret al florilor de viță. Aromă plăcută, distinctă și delicată, gust suav și atractiv."
+          ],
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "id": "cabernet-sauvignon",
+          "name": "Cabernet Sauvignon",
+          "kind": "Vin roșu",
+          "text": [
+            "Vin viguros, corpolent și extractiv, cu o culoare roșie intensă. Același soi a făcut faima unor areale viticole ca Valea Călugărească și Sâmburești."
+          ],
+          "facts": [
+            {
+              "label": "Se servește",
+              "value": "cu friptură de porc și, mai ales, cu mistreț"
+            }
+          ],
+          "image": {
+            "$ref": "media/4"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "title": "Aperitive",
+      "id": "aperitive",
+      "tone": "pale",
+      "items": [
+        {
+          "id": "bitter",
+          "name": "Bitter Sibiu",
+          "kind": "Aperitiv din vin și plante",
+          "text": [
+            "Produs după o formulă originală, tradițională, care îmbină armonios însușirile vinurilor alese cu aromele plantelor."
+          ],
+          "facts": [
+            {
+              "label": "Se servește",
+              "value": "întotdeauna bine răcit: simplu, în cocteiluri sau în salate de fructe"
+            }
+          ],
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "id": "floris",
+          "name": "Floris Sibiu",
+          "kind": "Aperitiv din vin și plante",
+          "text": [
+            "Produs după o formulă originală, tradițională, care îmbină armonios însușirile vinurilor alese cu aromele plantelor."
+          ],
+          "facts": [
+            {
+              "label": "Se servește",
+              "value": "întotdeauna bine răcit: simplu, în cocteiluri sau în salate de fructe"
+            }
+          ],
+          "image": {
+            "$ref": "media/6"
+          }
+        }
+      ]
+    }
+  ]
+}
