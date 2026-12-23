@@ -115,7 +115,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .band-next, .band + .part { padding-top: 0; }
 .tone-pale { background: var(--pale); }
 .tone-navy { background: var(--navy); color: #fff; }
-.tone-navy h2 { color: #fff; }
+.tone-navy h2, .tone-navy img { color: #fff; }
 .stack > * + * { margin-top: 2rem; }
 .prose { max-width: 42rem; min-width: 0; }
 .prose > * + * { margin-top: .875rem; }
