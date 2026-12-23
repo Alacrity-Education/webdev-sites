@@ -1,0 +1,157 @@
+{
+  "id": 3,
+  "slug": "agrement",
+  "title": "Agrement",
+  "_status": "published",
+  "hero": {
+    "title": "Agrement",
+    "lead": "Tenis, squash, fitness, sporturi de contact și loc de joacă pentru copii. Sunați înainte să veniți, pentru program, tarife și rezervări.",
+    "image": {
+      "$ref": "media/10"
+    },
+    "lines": [
+      "sport",
+      "joaca"
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "jump",
+      "items": [
+        {
+          "label": "Tenis",
+          "href": "#tenis"
+        },
+        {
+          "label": "Squash",
+          "href": "#squash"
+        },
+        {
+          "label": "Fitness",
+          "href": "#fitness"
+        },
+        {
+          "label": "Sporturi de contact",
+          "href": "#sporturi-de-contact"
+        },
+        {
+          "label": "Loc de joacă",
+          "href": "#loc-de-joaca"
+        },
+        {
+          "label": "Vestiare și hol",
+          "href": "#vestiare"
+        }
+      ]
+    },
+    {
+      "blockType": "hall",
+      "id": "tenis",
+      "title": "Teren de tenis",
+      "text": "Teren de tenis de câmp, în sală.",
+      "line": "sport",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        }
+      ]
+    },
+    {
+      "blockType": "hall",
+      "id": "squash",
+      "title": "Sală de squash",
+      "text": "Teren cu parchet și perete de sticlă.",
+      "line": "sport",
+      "images": [
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        }
+      ]
+    },
+    {
+      "blockType": "hall",
+      "id": "fitness",
+      "title": "Sală de fitness",
+      "line": "sport",
+      "drawing": "fitness",
+      "missing": "fotografii și dotări"
+    },
+    {
+      "blockType": "hall",
+      "id": "sporturi-de-contact",
+      "title": "Sală pentru sporturi de contact",
+      "text": "Sală cu saltele și saci de box.",
+      "line": "sport",
+      "images": [
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        }
+      ]
+    },
+    {
+      "blockType": "hall",
+      "id": "loc-de-joaca",
+      "title": "Loc de joacă pentru copii",
+      "line": "joaca",
+      "drawing": "joaca",
+      "missing": "fotografii și vârsta copiilor"
+    },
+    {
+      "blockType": "gallery",
+      "id": "vestiare",
+      "tone": "pale",
+      "title": "Vestiare, hol și alte săli",
+      "images": [
+        {
+          "$ref": "media/15"
+        },
+        {
+          "$ref": "media/16"
+        },
+        {
+          "$ref": "media/17"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/14"
+        }
+      ],
+      "captions": true,
+      "note": "Toate fotografiile din pagină sunt din 2013 și 2014."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "Program și tarife",
+      "text": "programul, tarifele și regulile de rezervare pentru fiecare sală și pentru locul de joacă. Până atunci, le aflați la telefon."
+    }
+  ],
+  "meta": {
+    "description": "Teren de tenis, squash, fitness, sală pentru sporturi de contact și loc de joacă pentru copii la Prodcomplex, Târgu Mureș. Telefoane pentru rezervări."
+  }
+}
