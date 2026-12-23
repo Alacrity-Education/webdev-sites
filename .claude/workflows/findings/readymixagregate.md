@@ -29,15 +29,15 @@ The original menu is flat, so this one is too.
 - What are the loading days and hours at each pit?
 - Which sorts are available at Zimandu Nou, and which at Codlea?
 - Is transport offered?
-- Which declarations of performance apply now?
-- Are the contacts of both pits current, and which number should customers call first?
-- What is the current stage of the photovoltaic park in Dâmbovița county?
-- Is the Hungarian version still wanted, and who answers in Hungarian?
+- Which declarations of performance should be shown?
+- Which contacts should be shown for each pit, and which number should customers call first?
+- What should be said about the stage of the photovoltaic park in Dâmbovița county?
+- Who answers in Hungarian?
 
 ## Decisions
 
 - The Hungarian pages are translated from the Romanian ones, so both languages give the same facts. Official notices stay in Romanian, marked `lang="ro"`.
-- Notices about the environmental procedure and the funded project are copied word for word, without added diacritics. The short project table uses the figures of the closing press release.
+- Notices about the environmental procedure and the funded project are copied word for word.
 - The number in the header is the dispatch office at Zimandu Nou; the text says so where Codlea is meant.
 - Published roles, phones and e-mail addresses are shown without staff names.
 - Sorts, contacts and pits are stored once, in `content/globals/company.json`, and used by every page and by the footer.
@@ -46,8 +46,8 @@ The original menu is flat, so this one is too.
 ## Notes
 
 - The logo is traced with `potrace` from a larger published copy; the rhombus is drawn as geometry. The rhombus is the only motif: grains drawn to one scale (`src/components/Grain.tsx`), map marks, the edge of the first screen.
-- The photos are at most 750 px wide, so the first screen keeps the photo at that size beside a flat colour panel instead of stretching it.
-- Two photos are cropped copies, because the published files have a frame or a label inside the picture. The two funding logos are embedded in the source page and have no address to link to.
+- The first screen keeps the photo at its own size beside a flat colour panel.
+- Two photos are cropped copies. The two funding logos are embedded in the source page and have no address to link to.
 - The outline of Romania comes from Natural Earth (public domain, `world-atlas` package); the pits stand at the positions of the company's own map, Oradea at the town.
 - Two languages: one root layout each (`src/app/(ro)`, `src/app/(hu)`), one shared `Shell`, and `global-not-found.tsx`. Each page file names its counterpart in `other`, which the language link uses.
 - The bar needs 1360 px with seven Hungarian items, a language link and a phone button.
