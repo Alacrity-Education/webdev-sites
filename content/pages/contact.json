@@ -1,107 +1,76 @@
 {
-  "id": 21,
+  "id": 12,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Carmita Classic, Alba Iulia: telefon vânzări 0751 338 473, e-mail carmitaclassic@gmail.com. Cum comandați și cât costă livrarea."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru comenzi și întrebări, cel mai simplu este să ne sunați.",
+    "actions": [
+      {
+        "label": "Sunați: 0751 338 473",
+        "href": "tel:+40751338473"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:carmitaclassic@gmail.com"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon vânzări",
+          "value": "[0751 338 473](tel:+40751338473)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[carmitaclassic@gmail.com](mailto:carmitaclassic@gmail.com)"
+        },
+        {
+          "label": "Localitate",
+          "value": "Alba Iulia, județul Alba"
+        },
+        {
+          "label": "Adresa de pe etichete",
+          "value": "Str. Arnsberg nr. 36, Alba Iulia. Sunați înainte de a veni."
+        },
+        {
+          "label": "Internet",
+          "value": "[carmitaclassic.ro](https://carmitaclassic.ro/)\n[uleivegetalpur.ro](http://www.uleivegetalpur.ro)\n[Facebook](https://www.facebook.com/carmitaulei)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "steps",
+      "id": "comanda",
+      "title": "Cum comandați",
+      "tone": "pale",
+      "items": [
+        {
+          "title": "La telefon",
+          "text": "Sunați la [0751 338 473](tel:+40751338473) și spuneți-ne ce produse doriți și în ce cantitate."
+        },
+        {
+          "title": "În magazinul online",
+          "text": "Apăsați „Comandă” lângă produs. Se deschide pagina lui din magazinul nostru online, de unde îl puneți în [coș](https://carmitaclassic.ro/index.php?pagina=pg_prod_comanda&id=x)."
+        },
+        {
+          "title": "Livrare prin curier",
+          "text": "Transportul costă 19 lei și este gratuit la comenzile mai mari de 250 lei. Tarife la 23 decembrie 2026."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "program, plată, livrare",
+      "text": "Programul de lucru, metodele de plată, termenul de livrare și dacă puteți ridica produsele personal."
+    }
+  ]
 }
