@@ -37,20 +37,20 @@ The original menu is flat, so this one is too.
 | Box: Documente-utile | `/documente-utile`, also in the menu; the 2016 list is on `/tabloul-avocatilor` |
 | Box: Oferta master | `/documente-utile`, section Arhivă |
 
-## Open placeholders
+## Questions for the bar
 
-- weekdays of the 07:30-15:30 schedule
-- list of special curators and address of the national legal aid register
-- how to ask for legal aid, and the contact person
-- insurance house: address, phone, hours, contributions, forms
-- fees and bank accounts in force
-- exam calendar and fee for 2027
-- texts of the 2008 congress decisions, and newer congresses
+- On which weekdays is the 07:30-15:30 schedule?
+- List of special curators and address of the national legal aid register?
+- How to ask for legal aid, and the contact person?
+- Insurance house: address, phone, hours, contributions, forms?
+- Fees and bank accounts in force?
+- Exam calendar and fee for 2027?
+- Texts of the 2008 congress decisions, and later congresses?
+- Is the October-December 2026 roster the one for Carei? It is shown so.
 
 ## For the next site
 
 - `robots.txt` closes `/images/` and `/media/`. Documents there are linked by the address found in the page and were
   not opened, so nothing on this site describes their content beyond the title and file name. Do not request them in a link check.
-- Council and insurance house members are undated at the source; the page says when it was read.
-- The October-December 2026 roster is taken to be the one for Carei because the same title carries that name in November.
+- The page says when the council and insurance house members were read.
 - Cuprum has no ș or ț (browsers silently use another font for those letters). Fira Sans Condensed has both.
