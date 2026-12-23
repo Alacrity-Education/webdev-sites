@@ -1,13 +1,13 @@
 # pensiuneasiva
 
-Redesign proposal for the guest house and restaurant Pensiunea Siva (SC SIVA TRANS SRL), Horezu, Vâlcea, https://pensiuneasiva.ro/.
+Prototype for the guest house and restaurant Pensiunea Siva (SC SIVA TRANS SRL), Horezu, Vâlcea, https://pensiuneasiva.ro/.
 Romanian only, as on the original. Eight pages. Sister of `hotelmaxim`, with the single-language code of `hanuldinmeri`.
 
 ## What was read, 22 December 2026
 
-`robots.txt` allows all robots. There is no terms page; the footer has a plain copyright line.
+`robots.txt` allows all robots.
 Read: all ten pages of the site, the two policies, and two PDF files of the restaurant (nutrition values, food waste plan).
-The rates name their periods, up to 31 March 2027, and the nutrition file is from 20 December 2026. The other pages have no date.
+The rates name their periods, up to 31 March 2027.
 
 ## Original menu and where each item went
 
@@ -27,27 +27,31 @@ The original menu is flat, so this one is flat too, in the same order. Only Reze
 | Inchirieri Auto (tile and footer) | tile on the home page and footer, `/servicii#inchirieri` |
 | Policies, Facebook, Normandia (footer) | footer and `/contact`, as external links |
 
-## Open placeholders (dashed boxes on the pages)
+## Questions for the firm (dashed boxes on the pages)
 
-1. Restaurant opening hours and the prices of the menu.
-2. Price of breakfast, payment, deposit, cancellation, children and extra beds.
-3. Prices of the paid services.
-4. Which room a guest gets at the single rate: the list of rooms has no single room.
+1. What are the restaurant opening hours and the prices of the menu?
+2. What are the price of breakfast, the payment, deposit and cancellation terms, and the rules for children and extra beds?
+3. What are the prices of the paid services?
+4. Which room does a guest get at the single rate?
+5. How many seats does the restaurant have in all, and how many the conference room?
+6. Is the parking listed under services free or paid?
+7. Can guests book through Booking.com?
+8. Is Prosciutto e Funghi on the menu?
 
 ## Choices to know
 
-- Restaurant: the page gives 120 seats in all and two rooms of 80 and 25. The two rooms are shown; ask the firm for the total.
-- Conference room: 20 seats on its own page and on the home page, 30 on Servicii. 20 is used; larger groups are asked to phone.
-- The two large rooms are "suite" on the home and rates pages and "apartamente" on Servicii and in the gallery. "Suite" is used here.
-- Parking: the home page is the most exact (motorcycles and bicycles at the guest house, cars in the paid town car park). Servicii lists parking under both free and paid services: ask the firm.
-- Phone: 0733 032 941 is on every page about rooms, food and contact. The two policy pages and one picture show another number, which is left out.
-- The policy mentions bookings through Booking.com, but the site has no such link, so none is given.
-- Three stars appear only in the logo and on the street sign. No text here mentions a category.
-- Coaches: the home page names the departure towns without times, so visitors are asked to check with Normandia.
+- Restaurant: the two rooms of 80 and 25 seats are shown.
+- Conference room: 20 seats is used; larger groups are asked to phone.
+- The two large rooms are called "suite" here.
+- Parking: motorcycles and bicycles at the guest house, cars in the paid town car park, as on the home page.
+- Phone: 0733 032 941.
+- No Booking.com link is given.
+- No text here mentions a category.
+- Coaches: visitors are asked to check the times with Normandia.
 - `microbuz-vito.jpg` is cropped from the picture on the car hire page, without the persons in it.
-- The fair at Bistrița (8 September) is named by its place, not by the wording of the official page.
-- Pizzas come from the nutrition file; the poster also shows Prosciutto e Funghi: ask the firm whether it is on the menu.
-- Events: "team-building" and festive meals stand only in the picture of the home page tile ("poate gazdui"), so the home page is named as a source too.
+- The fair at Bistrița (8 September) is named by its place.
+- Pizzas come from the nutrition file.
+- Events: "team-building" and festive meals come from the picture of the home page tile ("poate gazdui"), so the home page is named as a source too.
 - The gallery leaves out near duplicates, the oven photo with the maker's address and the small food pictures.
 
 ## For the next site
