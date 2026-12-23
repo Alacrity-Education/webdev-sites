@@ -1,6 +1,6 @@
 # teraimpex
 
-Source: https://www.teraimpex.ro/ (read on 23 December 2026), its pages and about 50 PDF catalogues. Romanian only.
+Source: https://www.teraimpex.ro/, its pages and about 50 PDF catalogues. Romanian only.
 A supplier of school laboratories and workshops: the offer is in the PDFs, one or more per laboratory.
 
 ## Original menu and where each item went
@@ -32,8 +32,8 @@ A supplier of school laboratories and workshops: the offer is in the PDFs, one o
 
 ## Content choices
 
-- Ten price lists are data (`content/labs/*.json`): name, code, price without VAT. Only documents from 2026 give prices on the pages; older ones are linked with their month.
-- Where two catalogues list one article, the newest price is shown.
+- Ten price lists are data (`content/labs/*.json`): name, code, price without VAT. Prices on the pages come from the 2026 documents; the others are linked with their month.
+- Where two catalogues list one article, the price stands with the name, month and link of its catalogue (`source` on the product; the conveyor 050464 has it).
 - The date and size of each document come from the server's headers (`Last-Modified`, `Content-Length`).
 - An offer list with quantities stays in the visitor's browser and opens as an e-mail. The total is the sum of the list prices, marked as indicative.
 - Only the general phone numbers and e-mail address are shown.
@@ -44,13 +44,15 @@ A supplier of school laboratories and workshops: the offer is in the PDFs, one o
 ## Open placeholders and questions for the company
 
 - What are the opening hours?
-- Which courses are offered now, with dates and fees?
+- Which courses should be listed, with which dates and fees?
 - How many laboratories have been equipped to date?
 - What is the relation between SC TERA IMPEX SRL and SC TRD SRL, and which address should visitors use?
-- Are the ordering terms (delivery times, free transport above 5000 RON, returns) the current ones?
-- Is the fax number still in use?
-- Are the prices of the 2026 catalogues valid in 2027?
-- Can more recent photos of the workshop and the courses be supplied?
+- Which ordering terms (delivery times, free transport, returns) should the site give?
+- Should the fax number be shown?
+- Until when do the prices of the 2026 catalogues apply?
+- Which price applies to the conveyor 050464?
+- Which photos of the workshop and the courses may be used?
+- Which photos may be used for biology, chemistry, natural sciences and CAD-CAM?
 
 ## For the next site
 
@@ -60,4 +62,3 @@ A supplier of school laboratories and workshops: the offer is in the PDFs, one o
 - Copy the conditions of a licence (schools only, signed agreement, upgrade of an earlier package) beside its price.
 - Lists with `partial: true` hold a selection of the PDF; the page says so.
 - A long dropdown reads better with the longest group last, across the whole panel, in three columns.
-- The three links to conatex.com were not opened by a script. Open them once by hand.

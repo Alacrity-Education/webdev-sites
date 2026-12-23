@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Section } from '@/types'
-import { joined } from './Md'
+import { A, joined } from './Md'
 import { price } from './price'
 import { RequestButton } from './RequestButton'
 
@@ -21,10 +21,15 @@ export const Products: React.FC<{ from: string; partial?: boolean; sections: Sec
             <li id={productId(i, k)} key={p.name + p.code}>
               <div>
                 <p className="product-name">{joined(p.name)}</p>
-                {(p.code || p.note) && (
+                {(p.code || p.note || p.source) && (
                   <p className="product-meta">
                     {p.code && <span>cod {p.code}</span>}
                     {p.note && <span>{joined(p.note)}</span>}
+                    {p.source && (
+                      <span>
+                        preț din <A href={p.source.href}>{p.source.label}</A>, {joined(p.source.meta!)}
+                      </span>
+                    )}
                   </p>
                 )}
               </div>

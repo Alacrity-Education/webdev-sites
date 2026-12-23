@@ -11,7 +11,7 @@ export type Contact = {
 /** A document or a page on the company's own site, with the month it was published and its size. */
 export type Doc = { label: string; href: string; meta?: string; text?: string }
 /** One line of a price list. `price` is euro without VAT; anything else is text. */
-export type Product = { name: string; code?: string; price: number | string; note?: string }
+export type Product = { name: string; code?: string; price: number | string; note?: string; /** The document of this price, if it is not the one of the list. */ source?: Doc }
 export type Section = { title: string; products: Product[] }
 export type Lab = {
   id: number
