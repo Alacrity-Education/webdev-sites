@@ -1,7 +1,7 @@
 # mecfil
 
-Source: https://mecfil.ro/ (Romanian only, nine pages). `robots.txt` closes only `/wp-admin/`. Contact data: the contact
-page, last changed in November 2019. Technical data: the service pages and the machine list, October and November 2012.
+Source: https://mecfil.ro/ (Romanian only, nine pages). `robots.txt` closes only `/wp-admin/`. Technical data come from the service
+pages and the machine list.
 
 ## Original menu and where each item went
 
@@ -28,19 +28,18 @@ The button "Cere ofertă" leads to `/contact#oferta`: the company takes requests
 ## Questions for the company
 
 - Which machines are in the workshop now, how many, and at which largest sizes? How many gear hobbing machines FD 500?
-- Are the size of the zinc baths and the 80 kg barrel still right?
+- What are the sizes of the zinc baths and the load of the barrel?
 - Which certificate is in force, for which activities and until when?
 - When is the workshop open for visits and deliveries?
 - How many people work there now?
 - Which materials do you machine, to what tolerances, and what is the largest welded part?
 - How should customers send drawings, and to which address?
-- Which newer photos of parts and of the workshop may be shown?
+- Which photos of parts and of the workshop may be shown?
 
 ## Choices to confirm with the company
 
-- Technical data carry the year 2012 and a request to phone first.
+- Technical data carry a request to phone first.
 - The gallery is grouped by workshop and shows parts and workshop pictures; captions only describe what is visible.
-- "Vig" is written WIG.
 - Logo redrawn as SVG from the published one, with the tagline as published.
 - One photo is a cropped copy (`public/images/piese-flansa-sudate.webp`); the others are linked.
 
