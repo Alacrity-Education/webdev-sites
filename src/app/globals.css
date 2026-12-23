@@ -210,7 +210,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .facts > div { display: grid; gap: .125rem 2rem; padding-block: .875rem; border-bottom: 1px solid var(--line); }
 .facts > div:first-child { padding-top: 0; }
 .facts dt { font-weight: 700; }
-.facts dd { grid-column: -2 / -1; }
+.facts dd > span { display: block; }
 @media (min-width: 64rem) { .facts > div { grid-template-columns: 13rem minmax(0, 1fr); align-items: baseline; } }
 
 .placeholder-wrap { padding-block: 0 var(--space); }
