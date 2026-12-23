@@ -145,8 +145,8 @@ footer h2 { font-size: 1.25rem; margin-bottom: 0.6rem; }
   .dark .buttons { justify-content: flex-end; }
   .three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .cols { grid-template-columns: 1fr 1fr 1.2fr; }
-  .cols ul { columns: 2; column-gap: 2rem; }
 }
+@media (min-width: 1000px) { .cols ul { columns: 2; column-gap: 2rem; } }
 /* the stripes run in from the edge of the screen, beside the title */
 @media (min-width: 860px) {
   .stripes { position: absolute; left: 0; top: clamp(1.9rem, 4.2vw, 3.2rem); width: calc((100% - min(100% - 2.5rem, 75rem)) / 2 + 7.5rem); }

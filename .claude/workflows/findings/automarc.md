@@ -48,5 +48,5 @@ The original menu is a flat bar without groups, so this one is flat too, in the 
 
 - Read the QR codes on a firm's pages (`zbarimg file.png`): here they held a phone number that no page text gives.
 - `overpass-api.de` answered 406 to plain `curl`. `api.openstreetmap.org/api/0.6/map?bbox=...` answered for an area of 3 by 3 km (7 MB), enough for a small map. Place names and pins as HTML over the SVG keep their size on phones.
-- A second local build can stop with "next/font/google queries have exactly one entry". Delete `.next` and build again; a clean build passes.
+- A second local build can stop with "next/font/google queries have exactly one entry". Delete `.next` and build again; a clean build passes. A clean build can also stop once with "module-not-found" for the Google font; the same code passes on the next try. The GitHub build of one commit failed at the same step and never went online: look at `gh run list --branch site/<name>` when a commit is not live after 5 minutes, and push again.
 - With one large picture (2 by 2 cells) first, a three-column gallery is full with 3 or 6 pictures.
