@@ -41,7 +41,7 @@ export function Gallery({ photos, wide }: { photos: Media[]; wide?: boolean }) {
       <div className="gallery">
         {inRows(photos, wide ? 5 : 3, !wide).map((row) => {
           const ratio = row.reduce((sum, n) => sum + photos[n]!.width / photos[n]!.height, 0)
-          const height = Math.min(...row.map((n) => photos[n]!.height * room(photos[n]!)), row.length > 1 || ratio < 1 ? 380 : 565)
+          const height = Math.min(...row.map((n) => photos[n]!.height * room(photos[n]!)), row.length > 1 || ratio < 1 ? 405 : 565)
           return (
             <div className="gallery-row" key={row[0]} style={{ '--max': `${Math.round(ratio * height)}px` } as React.CSSProperties}>
               {row.map((n) => {

@@ -35,7 +35,7 @@ Redesign prototype for AGATEX Timișoara, wood and metal products. Source: https
 - Plastics are described on "Despre noi" but are no longer in the menu: the page asks visitors to phone for what is available.
 - Left out as old or undated: share capital in old lei, the export percentage, the director's name.
 - Left out as unclear: the length and moisture figures for dowels.
-- "Calea Stan Vidrighin" and the crossing with Strada Cerna come from the map on the contact page; the address itself is written there as "Stan Vidrighin nr. 18".
+- The address is written as "Stan Vidrighin nr. 18", without the kind of street. The map on the contact page says "Calea Stan Vidrighin", so the pages say that; the crossing with Strada Cerna comes from the same map.
 
 ## For the next site
 
