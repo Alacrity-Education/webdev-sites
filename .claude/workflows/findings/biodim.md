@@ -1,6 +1,6 @@
 # biodim (sister of bioanaliza)
 
-Official website: https://www.biodim.ro/ (read 22 December 2026, Romanian only, no robots.txt, a general copyright line in the footer).
+Official website: https://www.biodim.ro/ (read 22 December 2026, Romanian only).
 
 ## Original menu and where each item went
 
@@ -25,20 +25,19 @@ Official website: https://www.biodim.ro/ (read 22 December 2026, Romanian only, 
 - The front page has a green first screen, then points, results, tests, laboratory. The menu is a bar from 1100 px.
 - The wordmark was traced from `images/logo.png` on the official site. The typeface is Source Sans 3.
 
-## Open placeholders
+## Questions for the laboratory
 
-- Saturday, Sunday and holiday hours; until when samples are taken; e-mail address.
-- The accreditation certificate in force. The published one was valid until 5 November 2021.
-- Prices, preparation rules, tests covered by the health insurance house.
-- When results are ready and how to collect them on paper.
-- Privacy policy.
+- Saturday, Sunday and holiday hours; until when are samples taken; e-mail address?
+- Which accreditation certificate is in force?
+- Prices, preparation rules, tests covered by the health insurance house?
+- When are results ready and how are they collected on paper?
+- Privacy policy?
 
 ## Choices to check
 
-- Accreditation: the presentation says 2007, the certificate says 23 November 2009. `/despre-noi` shows both.
-- Address: the contact page says Ciprian Porumbescu nr. 57-59 (used here), the annex nr. 57, the certificate str. Joseph Gabriel nr. 22 (shown only as the address on the certificate).
-- The staff list mentions a collection point at Clinica Sf. Maria. The contact page lists only str. Romulus nr. 62, so the two are not equated.
+- Since which year is the laboratory accredited: 2007 or 2009? `/despre-noi` shows both.
+- Which address applies: Ciprian Porumbescu nr. 57-59 (used here) or nr. 57? The address str. Joseph Gabriel nr. 22 is shown only as the one on the certificate.
+- Is the collection point at Clinica Sf. Maria the one in str. Romulus nr. 62? The two are not equated.
 - The official list of tests has 93 lines: 92 tests, plus a collection fee that is mentioned under the list. The five groups are ours, after the certificate's annex; the list says so. "Pylori" follows the annex, and the search also accepts "pilori".
-- In the official list, five tests (Acid uric seric, Ag HBs, Albumina, Amilazemie, Anti HCV) are followed by a bare number without currency, heading or date. The site does not present these numbers as prices.
-- Links under "Contacte utile" go to the institutions' current addresses.
+- What do the numbers after five tests (Acid uric seric, Ag HBs, Albumina, Amilazemie, Anti HCV) stand for? The site does not present them as prices.
 - Names of people are written as published, without added diacritics.
