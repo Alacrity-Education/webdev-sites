@@ -22,10 +22,10 @@ its own workshop and about printing on eight category pages. `/produse` has the 
 ## Content choices
 
 - 197 products; 223 linked pictures (218 from the catalogue, 5 group drawings); diacritics added, model names, codes, sizes and standards kept as published.
-- Order of the text: a product's name and code stand at the end of its block in the source, at the top here.
-- Two products carry a visible note asking for confirmation: helmet 116-F9 (EN 352 given for a helmet) and boots 43-IT ("joasă tensiune" beside IT values).
-- Left out: lines on the earplug container that belong to the rain capes, the maker's name under the alcohol tester, two claims about its use by authorities, and one sign picture.
-- The list of organisations the firm printed for is undated, so it is shown as text, with that remark.
+- Each product starts with its name and code, then the description.
+- Two products, helmet 116-F9 and boots 43-IT, carry a visible request to confirm the standard or the voltage.
+- The texts keep to what describes each product. One sign picture and two statements about users of the alcohol tester are not used.
+- The organisations the firm printed for are listed as text.
 - The drawing on the first screen is the firm's own illustration (`images/categorii/corp.jpg`), traced as `public/santier.svg`; the cone is ours, after the one on its fifth group page. The logo is redrawn from `images/sigla.gif`.
 
 ## Placeholders
@@ -45,6 +45,7 @@ founded, CUI and trade register number, certificates in force, photos of the pre
 
 ## Questions for the company
 
-- Which standard applies to helmet 116-F9: EN 352 or EN 397?
+- Which standard applies to helmet 116-F9?
 - What is the working voltage of the 43-IT boots?
-- From which years are the printing clients? Product data were read on 23 December 2026.
+- Which printing clients may the page name, and from which years?
+- Which certificates are in force?
