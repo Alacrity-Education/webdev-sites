@@ -137,7 +137,7 @@ a[href^='tel:'] { white-space: nowrap; }
 
 /* Text beside a photo */
 .split { display: grid; gap: 2rem 4rem; grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 60rem) { .split { grid-template-columns: minmax(0, 44rem) minmax(0, 28rem); align-items: center; justify-content: space-between; gap: 2rem; } .split > .photo { justify-self: end; } }
+@media (min-width: 60rem) { .split { grid-template-columns: minmax(0, 44rem) minmax(0, 28rem); align-items: start; justify-content: space-between; gap: 2rem; } .split > .photo { justify-self: end; } }
 
 /* Services page */
 .services { display: grid; gap: 2.5rem 4rem; grid-template-columns: minmax(0, 1fr); }

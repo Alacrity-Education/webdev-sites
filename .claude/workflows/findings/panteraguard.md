@@ -19,7 +19,7 @@ A flat menu of five items; kept flat, same order and labels.
 
 - Operating licence (number, validity), area served, how prices are set (`/servicii`).
 - Training authorisations in force; dates, length and price of courses (`/instruire`).
-- Opening hours, dispatch phone number, privacy information (`/contact`).
+- Opening hours, dispatch phone number, privacy information (`/contact`). A dispatch number is painted on the car in one photo of the source page, but its last digits cannot be read with certainty, so it is not given.
 
 ## Choices to confirm with the company
 
@@ -28,7 +28,7 @@ A flat menu of five items; kept flat, same order and labels.
 - The emblem in the header is redrawn from the banner, in the flat form it has on the cars.
 - Diacritics added. Repeated lines in the cleaning lists are shown once; hand tools are summed up as "unelte de mână".
 - The two certificates and the plan to buy ATVs are left out.
-- The administrative office is shown first, as the address for visits; the registered office is on `/contact`.
+- The administrative office is shown first, as the address for visits; the registered office is on `/contact`. The map link opens the institute building at that address in OpenStreetMap (way 166324277).
 
 ## For the next site
 
