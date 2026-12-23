@@ -1,0 +1,68 @@
+{
+  "id": 4,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "/produse",
+  "other": "/en/products",
+  "title": "Produse",
+  "meta": {
+    "description": "Produse Aqua Montaj: rezervoare ecologice pentru combustibili lichizi, confecții metalice de mare gabarit, tablouri și pupitre electrice."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Rezervoare, confecții metalice și tablouri electrice. Pentru dimensiuni, termene și prețuri, cereți o ofertă."
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "items": [
+        {
+          "id": "rezervoare",
+          "title": "Rezervoare ecologice pentru combustibili lichizi",
+          "text": "În diverse variante constructive. Printre lucrările executate sunt rezervoare cu pereți dubli pentru stocarea carburanților, cu SHELL România și Luk-Oil România ca beneficiari principali.",
+          "photos": [
+            {
+              "$ref": "media/11"
+            }
+          ]
+        },
+        {
+          "id": "confectii",
+          "title": "Confecții metalice de mare complexitate și gabarit",
+          "text": "Am montat utilaje și confecții metalice și în sisteme de irigații: [vedeți lucrările](/portofoliu#irigatii).",
+          "photos": [
+            {
+              "$ref": "media/9"
+            },
+            {
+              "$ref": "media/10"
+            }
+          ]
+        },
+        {
+          "id": "tablouri",
+          "title": "Tablouri și pupitre electrice",
+          "text": "Montăm și echipamente electrice pentru 0,4, 6 și 10 kV.",
+          "photos": [
+            {
+              "$ref": "media/12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Pentru o ofertă, sunați sau scrieți",
+      "text": "Str. Fântânica nr. 41, Sector 2, București. Sunați înainte de a veni.",
+      "phone": {
+        "label": "021 250 30 73",
+        "href": "tel:+40212503073"
+      },
+      "mail": {
+        "label": "aqua@webline.ro",
+        "href": "mailto:aqua@webline.ro"
+      }
+    }
+  ]
+}

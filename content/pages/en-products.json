@@ -1,0 +1,68 @@
+{
+  "id": 9,
+  "_status": "published",
+  "lang": "en",
+  "slug": "/en/products",
+  "other": "/produse",
+  "title": "Products",
+  "meta": {
+    "description": "Aqua Montaj products: ecological tanks for liquid fuels, large metal structures, electrical panels and control desks."
+  },
+  "hero": {
+    "title": "Products",
+    "lead": "Tanks, metal structures and electrical panels. Ask for a quote with sizes, delivery times and prices."
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "items": [
+        {
+          "id": "tanks",
+          "title": "Ecological tanks for liquid fuels",
+          "text": "In various designs. Completed works include double-walled tanks for fuel storage, with SHELL Romania and Luk-Oil Romania as the main beneficiaries.",
+          "photos": [
+            {
+              "$ref": "media/11"
+            }
+          ]
+        },
+        {
+          "id": "structures",
+          "title": "Large, highly complex metal structures",
+          "text": "We have also assembled machinery and metal structures in irrigation systems: [see the works](/en/portfolio#irrigation).",
+          "photos": [
+            {
+              "$ref": "media/9"
+            },
+            {
+              "$ref": "media/10"
+            }
+          ]
+        },
+        {
+          "id": "panels",
+          "title": "Electrical panels and control desks",
+          "text": "We also assemble electrical equipment for 0.4, 6 and 10 kV.",
+          "photos": [
+            {
+              "$ref": "media/12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "For a quote, call or write",
+      "text": "41 Fântânica Street, Sector 2, Bucharest. Please call before you visit.",
+      "phone": {
+        "label": "+40 21 250 30 73",
+        "href": "tel:+40212503073"
+      },
+      "mail": {
+        "label": "aqua@webline.ro",
+        "href": "mailto:aqua@webline.ro"
+      }
+    }
+  ]
+}
