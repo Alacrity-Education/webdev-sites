@@ -1,0 +1,27 @@
+/** Smaller or converted copies of the photos shown on http://mancarmotors.ro/ : alt text, width, height. */
+export const photos = {
+  'hale-deschise': ['Trei uși deschise ale atelierului, pe un perete albastru: în prima, un microbuz alb Volkswagen', 1051, 500],
+  fatada: ['Fațada albastră a atelierului, cu două porți deschise și două porți albe închise, pe una scrie Direcție', 921, 500],
+  terasa: ['Terasă acoperită, cu flori la ghivece, în curtea atelierului', 894, 500],
+  curte: ['Curtea pavată, cu terasa cu flori și clădirea albastră în spate', 600, 307],
+  totem: ['Panoul firmei de la drum: Mancar Motors, electrică, mecanică, vopsitorie, tinichigerie, tester', 450, 600],
+  'rampa-directie': ['Poartă pe jumătate ridicată; înăuntru, elevatorul cu patru coloane pentru reglarea direcției', 800, 600],
+  'sala-asteptare': ['Sala de așteptare: banchetă, automat de cafea, televizor și tablouri cu mașini', 667, 500],
+  'sala-asteptare-2': ['Banchetă albă cu albastru sub un perete cu tablouri, în sala de așteptare', 667, 500],
+  'microbuz-elevator': ['Microbuz alb pe elevator, cu trei mecanici la lucru', 667, 500],
+  diagnoza: ['Mecanic cu un laptop, așezat în ușa deschisă a unei mașini argintii', 667, 500],
+  'mecanic-motor': ['Mecanic aplecat peste motorul unei mașini negre', 667, 500],
+  'mecanic-duba': ['Mecanic la motorul unei utilitare albe Volkswagen LT 46', 600, 407],
+  'duba-rampa': ['Utilitară argintie pe elevatorul cu patru coloane, cu capota ridicată', 667, 500],
+  'itp-masina': ['Mașină argintie cu capota ridicată în hala ITP, lângă un tehnician', 667, 500],
+  'itp-calculator': ['Dulapul cu calculator și monitor din hala ITP', 667, 500],
+  'itp-tester': ['Tehnician la calculatorul din hala ITP; în față, un aparat pe cărucior', 667, 500],
+  'fata-demontata': ['Mecanic lângă o mașină cu bara din față demontată', 667, 500],
+  'fata-demontata-2': ['Mașină gri cu capota ridicată și bara din față demontată, în atelier', 496, 358],
+  'vopsitor-audi': ['Vopsitor care lucrează la capota unui Audi argintiu, în zona de pregătire', 667, 500],
+  'vopsitor-capota': ['Vopsitor lângă un Audi argintiu, pe podeaua cu grătar', 667, 500],
+  'vopsire-piese': ['Vopsitor cu mască și combinezon, în spatele unor piese de caroserie albe', 667, 500],
+  'usi-vopsitorie': ['Ușile vopsitoriei, cu un panou MaxMeyer alături', 409, 392],
+  'golf-elevator': ['Volkswagen Golf negru între coloanele unui elevator', 500, 472],
+} as const satisfies Record<string, readonly [string, number, number]>
+export type PhotoName = keyof typeof photos
