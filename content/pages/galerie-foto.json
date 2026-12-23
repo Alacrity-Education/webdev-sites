@@ -1,0 +1,79 @@
+{
+  "id": 5,
+  "slug": "galerie-foto",
+  "_status": "published",
+  "layout": [
+    {
+      "blockType": "head",
+      "title": "Galerie foto",
+      "lead": "Monumente, piatră și lucrări din atelierul nostru."
+    },
+    {
+      "blockType": "photos",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        }
+      ]
+    },
+    {
+      "blockType": "albums",
+      "items": [
+        {
+          "title": "Monumente funerare",
+          "text": "Monumente și cruci",
+          "href": "https://myalbum.com/album/w1pkIIAuv5FR"
+        },
+        {
+          "title": "Gravură",
+          "text": "Gravură pe marmură și granit",
+          "href": "https://myalbum.com/album/dScvI2PHU2PA"
+        },
+        {
+          "title": "Placări",
+          "text": "Marmură, granit și piatră decorativă",
+          "href": "https://myalbum.com/album/WPPvqqnS5SKN"
+        },
+        {
+          "title": "Felinare și vaze",
+          "text": "Fotografii cu modele",
+          "href": "https://myalbum.com/album/9HPqiKWNHTrG"
+        },
+        {
+          "title": "Hala 1 și Hala 2",
+          "text": "Atelierul firmei",
+          "href": "https://myalbum.com/album/OVZyJaAiEEyU"
+        }
+      ],
+      "title": "Albume",
+      "text": "Cele cinci albume ale firmei se deschid pe MyAlbum."
+    },
+    {
+      "blockType": "tour",
+      "id": "tur-virtual",
+      "title": "Tur virtual",
+      "text": "Atelierul este în Pitești, pe Str. Basarabiei nr. 10. Halele se văd și în albumul de fotografii.",
+      "image": {
+        "$ref": "media/5"
+      },
+      "action": {
+        "label": "Hala 1 și Hala 2",
+        "href": "https://myalbum.com/album/OVZyJaAiEEyU"
+      },
+      "missing": "Panorama la 360° a atelierului."
+    }
+  ],
+  "meta": {
+    "title": "Galerie foto",
+    "description": "Fotografii cu monumente funerare, gravură, placări și atelierul Marmoserv Construct din Pitești."
+  }
+}
