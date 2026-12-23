@@ -130,7 +130,10 @@ a[href^='tel:'] { white-space: nowrap; }
 .ways p { margin-top: .375rem; }
 .banner { display: block; width: fit-content; max-width: 100%; border: 1px solid var(--line); }
 p + .banner { margin-top: 1rem; }
-.banner + p { margin-top: 1rem; }
+.banner-text { padding: 1rem 1.125rem; border: 1px solid var(--line); border-top: 0; overflow-wrap: anywhere; }
+.banner-text p + p { margin-top: .5rem; }
+.banner-text + p { margin-top: 1rem; }
+@media (min-width: 60rem) { .banner-text { display: none; } }
 
 /* The seven groups */
 .cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }

@@ -138,6 +138,24 @@ const Render: React.FC<{ block: Block; c: Contact; groups: Group[] }> = ({ block
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img alt={b.image.alt} decoding="async" height={b.image.height} loading="lazy" src={b.image.url} width={b.image.width} />
           </a>
+          {/* The words of the banner, for screens on which the picture is too small to read. */}
+          <div className="banner-text">
+            <p>Finanțat de Uniunea Europeană NextGenerationEU</p>
+            <p>Guvernul României</p>
+            <p>Planul Național de Redresare și Reziliență</p>
+            <p>
+              <strong>„PNRR: Fonduri pentru România modernă și reformată!”</strong>
+            </p>
+            <p>
+              Website - <A href="https://mfe.gov.ro/pnrr/">https://mfe.gov.ro/pnrr/</A>
+            </p>
+            <p>
+              Facebook - <A href="https://www.facebook.com/PNRROficial">https://www.facebook.com/<wbr />PNRROficial</A>
+            </p>
+            <p>
+              <A href={b.href}>Află mai multe</A>
+            </p>
+          </div>
           {b.link && (
             <p>
               <A className="more" href={b.link.href}>
