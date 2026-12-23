@@ -1,6 +1,6 @@
 # radiotelecomunicatii
 
-Source: https://radiotelecomunicatii.ro/ (Romanian, with a shorter English version; read in December 2026).
+Source: https://radiotelecomunicatii.ro/ (Romanian, with a shorter English version).
 
 ## Menu
 
@@ -28,11 +28,11 @@ The bar keeps the original labels and order. Servicii and Echipamente open as dr
 
 ## Questions for the firm
 
-- Which phone numbers apply now, for Oradea and for Deva? Is the Deva section open to visitors?
-- Which radio models, repeaters and antennas are supplied now, and with what warranty?
-- Is the offer of reconditioned equipment still open?
+- Which phone numbers apply, for Oradea and for Deva? Is the Deva section open to visitors?
+- Which radio models, repeaters and antennas are supplied, and with what warranty?
+- Which reconditioned models are available?
 - Which light bars and sirens are supplied?
-- Which manufacturers does the firm represent today?
+- Which manufacturers does the firm represent?
 - Which version of EasyTrack is offered?
 - Are there photos of the firm's own installations?
 
@@ -41,11 +41,12 @@ The bar keeps the original labels and order. Servicii and Echipamente open as dr
 - Reconditioned equipment is shown without quantities, with a request to phone first.
 - The propagation map carries its date, April 2009.
 - Card for CP140: the picture shows the CP160 of the same series, and the card says so.
-- Product pictures are about 200 px wide and are never enlarged (`Picture.tsx` sets the limit).
+- Product pictures are shown at their own size (`Picture.tsx` sets the limit).
+- The four fields of work have small drawings of our own (`src/components/Drawing.tsx`). The first sentence names the firm.
 
 ## For the next site
 
 - First screen: `src/components/Scene.tsx`. Mast, signal line and vehicle are separate drawings; only the straight parts of the line stretch, so the drawing fits every width without shrinking.
 - Two languages: `src/i18n/lang.ts` keeps the language of the page in a React `cache()`, set by the layout and by the page, so blocks need no language prop. `other` in each page file gives the address for the language link.
-- Logo: a striped logo of 253 px was redrawn as rectangles, row by row, instead of traced.
+- Logo: a striped logo was redrawn as rectangles, row by row, instead of traced.
 - `next/font/google` sometimes fails to fetch during a build (`module-not-found` in `internal/font/google`): run the build again.

@@ -1,5 +1,6 @@
 import React from 'react'
 import { Buttons, joined, Md, Paragraphs } from '@/components/Md'
+import { Drawing, type DrawingName } from '@/components/Drawing'
 import { Picture } from '@/components/Picture'
 import type { Action, Media } from '@/types'
 
@@ -9,15 +10,16 @@ type Props = {
   tone?: 'pale'
   text?: string[]
   items?: string[]
-  image: Media
+  image?: Media
+  drawing?: DrawingName
   caption?: string
   actions?: Action[]
 }
 
-/** Text on the left, a picture with its caption on the right. */
-export const Figure: React.FC<Props> = ({ title, id, tone, text, items, image, caption, actions }) => (
+/** Text on the left, a picture with its caption, or a small drawing, on the right. */
+export const Figure: React.FC<Props> = ({ title, id, tone, text, items, image, drawing, caption, actions }) => (
   <section className={`band${tone ? ` tone-${tone}` : ''}`} id={id}>
-    <div className={image.width < 400 ? 'wrap split split-small' : 'wrap split'}>
+    <div className={!image || image.width < 400 ? 'wrap split split-small' : 'wrap split'}>
       <div className="stack-s">
         <h2>{joined(title)}</h2>
         <Paragraphs text={text} />
@@ -33,7 +35,8 @@ export const Figure: React.FC<Props> = ({ title, id, tone, text, items, image, c
         <Buttons actions={actions} />
       </div>
       <figure>
-        <Picture media={image} />
+        {image && <Picture media={image} />}
+        {drawing && <Drawing name={drawing} />}
         {caption && <figcaption>{joined(caption)}</figcaption>}
       </figure>
     </div>
