@@ -4,7 +4,8 @@ import { Circuits, Supply } from './Circuits'
 import { Buttons, joined, Md } from './Md'
 import { Breaker, Sym } from './Symbols'
 
-/** First screen on the logo's blue. At home the wiring diagram carries the four services;
+/** First screen on the logo's blue. At home the blue ends at the green bar and the wiring diagram
+ *  below it, on white, carries the four services;
  *  a service page shows the end of its own circuit. */
 export const Hero: React.FC<{ hero: HeroData }> = ({ hero }) => {
   const text = (
@@ -20,10 +21,11 @@ export const Hero: React.FC<{ hero: HeroData }> = ({ hero }) => {
   )
   if (hero.circuits)
     return (
-      <section className="hero hero-home">
-        <div className="wrap hero-top">
-          {text}
-          <Supply />
+      <section className="hero hero-home">        <div className="hero-blue">
+          <div className="wrap hero-top">
+            {text}
+            <Supply />
+          </div>
         </div>
         <div className="bar" />
         <div className="wrap">
