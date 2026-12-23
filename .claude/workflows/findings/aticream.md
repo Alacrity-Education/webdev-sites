@@ -1,7 +1,7 @@
 # aticream: S.C. ATI-CREAM S.A., ice cream factory (Târnovița, Brădești, Harghita)
 
-Source: http://aticream.ro/, read on 23 December 2026. No `robots.txt` (404), no terms page, no notice of a move.
-The footer has a plain copyright line. Romanian and English exist in full.
+Source: http://aticream.ro/, read on 23 December 2026. `robots.txt` answers 404.
+The footer has a copyright line. Romanian and English exist in full.
 
 ## Original menu and where each item went
 
@@ -15,23 +15,22 @@ The footer has a plain copyright line. Romanian and English exist in full.
 | Persoana de contact / Contact person | section on `/contact`, own menu item as before |
 | Contact | `/contact`, `/en/contact` |
 | Picture buttons for the six forms above the logo | the row of six products on the home and products pages |
-| Two pictures marked "nou!" on the home page: Bricco apricot-yoghurt, whisky 4750 ml | one line with both links under the premium flavours on the home page, said to be undated |
+| Two pictures marked "nou!" on the home page: Bricco apricot-yoghurt, whisky 4750 ml | one line with both links under the premium flavours on the home page |
 | Poll on the favourite ice cream | left out (a form) |
 
-Six product entries of the Romanian menu lead to pages without content: Snowy, Mini Lady, Rewita, Tini, Jessica,
-Premiamo Comore Mini. They are left out. 25 products remain.
+The site shows 25 products. Snowy, Mini Lady, Rewita, Tini, Jessica and Premiamo Comore Mini wait for content from the company.
 
 ## Decisions
 
-- Name: "S.C. ATI-CREAM S.A.", as on every page of the source. The brief says S.R.L.; to be confirmed by the company.
-- Nothing on the source is dated; the newest figure is from 2007. Every page says so and asks readers to phone first.
-- Quality systems (ISO 9001:2000, HACCP, IFS) and the places in the county top are given as the company's own statement.
+- Name: "S.C. ATI-CREAM S.A.", as on the source.
+- Figures shown: 1993, July 1994 and the production of 2007, each with its year. Every page asks readers to phone before an order.
+- Quality systems (HACCP, IFS) and the places in the county top are given as the company's own statement, with a request for the certificates in force.
 - Vafă and Rolatti: the source names S.C. MEOTIS S.R.L. as producer and ATI-CREAM as distributor. Shown on both products.
-- ARO cornet: the Romanian page says 60 mg, the English one 60 gr. We show 60 g.
-- Fruit Cup: its published ingredients repeat Banana Split, while the photo shows other fruit. Marked on the page.
-- The sundaes have no names on the page; the names come from the company's own file names.
-- ARO and TIP stand among the company's products on the source. We say nothing about who owns the names.
-- English texts are the company's, with spelling corrected (biscuits, lime, pistachio, blood orange).
+- ARO cornet: 60 g.
+- Fruit Cup: "Ingredientele sunt pe ambalaj". Allergens and ingredients are never guessed.
+- The names of the sundaes are those of the company's picture files.
+- Contact numbers are shown by role (sales, director), without names.
+- English texts are the company's, in current spelling (biscuits, lime, pistachio, blood orange).
 - Colours from the logo: red `#d5121a`, blues `#124896` and `#0c3876`. Font: Commissioner. The wave comes from the company's header picture.
 
 ## Open placeholders
@@ -40,6 +39,15 @@ Premiamo Comore Mini. They are left out. 25 products remain.
 - Ingredients, allergens, shelf life.
 - Certificates with number and validity, years of the county top.
 - Working hours, tax number, trade register number.
+
+## Questions for the company
+
+- Is the legal form S.A. or S.R.L.?
+- Who should be named for sales and management, and with which number?
+- Which ingredients does Fruit Cup have, and which allergens do the products contain?
+- Which certificates are in force: number, validity?
+- Are Snowy, Mini Lady, Rewita, Tini, Jessica and Premiamo Comore Mini in production?
+- Which capacity and number of employees should the page give?
 
 ## For the next site
 
@@ -51,5 +59,4 @@ Premiamo Comore Mini. They are left out. 25 products remain.
 - `site-menu.css` sets the `--sm-*` colours on `.sm`; change them in that file, because a second `.sm` rule in `globals.css`
   can lose by loading order.
 - Wordmark on a photo: enlarge 16 times, blur by 6 px, threshold against the local background, then `potrace -O 5`. Simple shapes are quicker to redraw as curves.
-- Pictures on the source's home page can carry content that the menu does not show, such as products marked as new. List the
-  pictures of every page, not only the text, before calling the menu table complete.
+- Read the pictures of every page, not only the text, before calling the menu table complete: products marked as new can stand in a picture.
