@@ -3,7 +3,7 @@ import type { Hero as HeroData } from '@/types'
 import { A, Buttons, joined, Md } from './Md'
 import { Picture } from './Picture'
 
-/** First screen. Home: title and lead side by side over a wide photo of the shop. Other pages: title alone. */
+/** First screen. Home: a tall photo of the shop from the left edge of the screen, the text beside it. Other pages: title alone. */
 export const Hero: React.FC<{ hero: HeroData; home?: boolean }> = ({ hero, home }) => (
   <section className={home ? 'hero hero-home' : 'hero'}>
     <div className="wrap">
@@ -36,7 +36,7 @@ export const Hero: React.FC<{ hero: HeroData; home?: boolean }> = ({ hero, home 
           </ul>
         </nav>
       )}
-      {hero.image && <Picture className="hero-photo" focus={hero.focus} media={hero.image} priority sizes="(max-width: 45rem) 130vw, 75rem" />}
+      {hero.image && <Picture className="hero-photo" focus={hero.focus} media={hero.image} priority sizes="(max-width: 56rem) 130vw, 60rem" />}
     </div>
   </section>
 )

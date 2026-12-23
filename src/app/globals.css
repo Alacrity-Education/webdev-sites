@@ -77,10 +77,13 @@ main { flex: 1; }
 .jump { margin-top: 1.25rem; }
 .jump ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 .jump a { display: inline-block; padding-block: .375rem; }
-.hero-photo { width: 100%; height: clamp(16rem, 42vw, 32rem); margin-top: clamp(1.75rem, 3vw, 2.5rem); object-fit: cover; border-radius: var(--radius); background: var(--pale); }
+.hero-home { padding-top: 0; }
+.hero-home .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem clamp(2rem, 5vw, 4.5rem); }
+/* The photo stands at the left edge of the screen; on phones it fills the width, above the title. */
+.hero-photo { order: -1; width: calc(100% + 2 * var(--gutter)); max-width: none; height: clamp(15rem, 62vw, 26rem); margin-inline: calc(-1 * var(--gutter)); object-fit: cover; background: var(--pale); }
 @media (min-width: 56rem) {
-  .hero-home .hero-text { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 6fr); gap: 1.5rem 4rem; align-items: end; }
-  .hero-home .hero-text > * { margin: 0; }
+  .hero-home .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+  .hero-photo { --out: max(var(--gutter), (100vw - var(--page)) / 2); width: calc(100% + var(--out)); height: clamp(30rem, 46vw, 40rem); margin-inline: calc(-1 * var(--out)) 0; }
 }
 
 /* Address, phone, hours */
