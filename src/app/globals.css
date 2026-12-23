@@ -83,7 +83,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .line-band { padding-block: clamp(1.5rem, 3vw, 2.5rem) var(--space); overflow: hidden; }
 .symbol { flex: none; overflow: visible; }
 .symbol .ink, .symbol .wire { fill: none; stroke: var(--ink); stroke-width: 3.5; }
-.symbol .wire { stroke: var(--brand); stroke-width: 5; }
+.symbol .wire { stroke: var(--brand); stroke-width: 6; }
 .symbol .solid { fill: var(--ink); }
 .line { margin-top: 1.75rem; }
 .line li { position: relative; display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 1.25rem; padding-bottom: 2.25rem; }
@@ -95,16 +95,16 @@ a[href^='tel:'] { white-space: nowrap; }
 .line li::before { content: ''; position: absolute; background: var(--brand); }
 @media (max-width: 59.98rem) {
   .line .wire-end, .services .wire-end { display: none; }
-  .line li:not(:last-child)::before { left: 33.5px; width: 5px; top: 78px; bottom: 6px; }
+  .line li:not(:last-child)::before { left: 33px; width: 6px; top: 78px; bottom: 6px; }
   .line li:last-child::before { content: none; }
 }
 @media (min-width: 60rem) {
   .line { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .line li { display: block; padding: 0 1.25rem 0 0; }
   .line li > div { margin-top: 1rem; }
-  .line li:not(:last-child)::before { left: 72px; right: 0; top: 31.5px; height: 5px; }
+  .line li:not(:last-child)::before { left: 72px; right: 0; top: 31px; height: 6px; }
   /* From the left edge of the screen to the first symbol */
-  .line li:first-child::after { content: ''; position: absolute; right: 100%; width: 100vw; top: 31.5px; height: 5px; background: var(--brand); }
+  .line li:first-child::after { content: ''; position: absolute; right: 100%; width: 100vw; top: 31px; height: 6px; background: var(--brand); }
 }
 
 /* Sections */
