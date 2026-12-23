@@ -1,0 +1,41 @@
+import React from 'react'
+import { Buttons, joined, Md } from '@/components/Md'
+import { type Lang, T } from '@/i18n'
+import type { Action } from '@/types'
+
+/** What every section of a page may have around its own part. */
+export type SectionProps = {
+  lang: Lang
+  id?: string
+  title?: string
+  text?: string[]
+  tone?: 'pale'
+  actions?: Action[]
+  /** Something the firm still has to supply. */
+  missing?: string
+}
+
+/** Title, text, the block's own part, buttons. */
+export const Section: React.FC<SectionProps & { children?: React.ReactNode }> = ({ lang, title, text, tone, id, actions, missing, children }) => (
+  <section className={tone ? `band ${tone}` : 'band'} id={id}>
+    <div className="wrap flow">
+      {title && <h2>{joined(title)}</h2>}
+      {text && (
+        <div className="prose-width stack">
+          {text.map((p, i) => (
+            <p key={i}>
+              <Md lang={lang}>{p}</Md>
+            </p>
+          ))}
+        </div>
+      )}
+      {children}
+      <Buttons actions={actions} lang={lang} />
+      {missing && (
+        <p className="placeholder">
+          <strong>{T[lang].missing}</strong> <Md lang={lang}>{missing}</Md>
+        </p>
+      )}
+    </div>
+  </section>
+)

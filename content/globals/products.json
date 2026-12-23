@@ -1,0 +1,211 @@
+{
+  "services": [
+    {
+      "key": "chemistry",
+      "label": {
+        "ro": "Chimie și microbiologie",
+        "en": "Chemistry and microbiology"
+      },
+      "href": {
+        "ro": "/analize-fizico-chimice-microbiologice",
+        "en": "/en/physical-chemical-microbiological-analysis"
+      }
+    },
+    {
+      "key": "electrical",
+      "label": {
+        "ro": "Electrosecuritate",
+        "en": "Electrical safety"
+      },
+      "href": {
+        "ro": "/incercari-electrosecuritate",
+        "en": "/en/electrical-safety-tests"
+      }
+    },
+    {
+      "key": "emc",
+      "label": {
+        "ro": "Compatibilitate electromagnetică",
+        "en": "Electromagnetic compatibility"
+      },
+      "href": {
+        "ro": "/compatibilitate-electromagnetica",
+        "en": "/en/electromagnetic-compatibility"
+      }
+    },
+    {
+      "key": "energy",
+      "label": {
+        "ro": "Energie și zgomot",
+        "en": "Energy and noise"
+      },
+      "href": {
+        "ro": "/probe-energetice-zgomot",
+        "en": "/en/energy-and-noise-tests"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "label": {
+        "ro": "Produse alimentare",
+        "en": "Food"
+      },
+      "services": [
+        "chemistry"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Hrană pentru animale",
+        "en": "Animal feed"
+      },
+      "services": [
+        "chemistry"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Apă",
+        "en": "Water"
+      },
+      "services": [
+        "chemistry"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Produse cosmetice și de igienă personală",
+        "en": "Cosmetics and personal hygiene products"
+      },
+      "services": [
+        "chemistry"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Detergenți și alte produse de uz casnic",
+        "en": "Detergents and other household products"
+      },
+      "services": [
+        "chemistry"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Ambalaje",
+        "en": "Packaging"
+      },
+      "services": [
+        "chemistry"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Utilaje și suprafețe de lucru",
+        "en": "Equipment and work surfaces"
+      },
+      "services": [
+        "chemistry"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Produse electrocasnice",
+        "en": "Household appliances"
+      },
+      "services": [
+        "electrical",
+        "emc",
+        "energy"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Produse electronice",
+        "en": "Electronic products"
+      },
+      "services": [
+        "electrical",
+        "emc"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Echipamente de birou",
+        "en": "Office equipment"
+      },
+      "services": [
+        "electrical",
+        "emc"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Echipamente de telecomunicații",
+        "en": "Telecommunication equipment"
+      },
+      "services": [
+        "electrical",
+        "emc"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Corpuri de iluminat",
+        "en": "Lighting fixtures"
+      },
+      "services": [
+        "electrical",
+        "emc"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Scule electrice și utilaje industriale",
+        "en": "Electric tools and industrial machinery"
+      },
+      "services": [
+        "electrical",
+        "emc"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Echipamente electromedicale",
+        "en": "Medical electrical equipment"
+      },
+      "services": [
+        "electrical",
+        "emc"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Elemente pentru instalații electrice",
+        "en": "Components for electrical installations"
+      },
+      "services": [
+        "electrical"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Baterii și acumulatori",
+        "en": "Batteries and accumulators"
+      },
+      "services": [
+        "electrical"
+      ]
+    },
+    {
+      "label": {
+        "ro": "Lămpi electrice",
+        "en": "Electric lamps"
+      },
+      "services": [
+        "energy"
+      ]
+    }
+  ]
+}
