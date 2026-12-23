@@ -1,0 +1,45 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "portofoliu",
+  "title": "Portofoliu",
+  "meta": {
+    "description": "Fotografii cu lucrări Ruady Service: biblioteci și nișe luminate, construite în perete."
+  },
+  "hero": {
+    "title": "Portofoliu",
+    "lead": "Biblioteci și nișe luminate, construite în perete."
+  },
+  "layout": [
+    {
+      "blockType": "works",
+      "photos": [
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/1"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Vreți ceva asemănător?",
+      "text": [
+        "Facem amenajarea ca un tot unitar: design discutat cu dumneavoastră, execuție și finisaje.",
+        "[Vedeți ce cuprind amenajările](/amenajari) sau [cereți o ofertă](/contact)."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "Locul, anul și o scurtă descriere pentru fiecare lucrare.",
+        "Fotografii cu lucrări de instalații și de curățenie."
+      ]
+    }
+  ]
+}

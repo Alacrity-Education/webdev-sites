@@ -1,0 +1,45 @@
+{
+  "id": 11,
+  "_status": "published",
+  "slug": "en/portfolio",
+  "title": "Portfolio",
+  "meta": {
+    "description": "Photos of work by Ruady Service: bookshelves and lit niches, built into the wall."
+  },
+  "hero": {
+    "title": "Portfolio",
+    "lead": "Bookshelves and lit niches, built into the wall."
+  },
+  "layout": [
+    {
+      "blockType": "works",
+      "photos": [
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/1"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Would you like something similar?",
+      "text": [
+        "We offer interior work as a complete package: a design discussed with you, the work itself and the finishes.",
+        "[See what our interior work covers](/en/interiors) or [ask for a quote](/en/contact)."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "The place, the year and a short description of each job.",
+        "Photos of plumbing and cleaning work."
+      ]
+    }
+  ]
+}

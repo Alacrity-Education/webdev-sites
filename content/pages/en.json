@@ -1,0 +1,104 @@
+{
+  "id": 9,
+  "_status": "published",
+  "slug": "en",
+  "title": "Home",
+  "meta": {
+    "title": "Ruady Service – cleaning, plumbing, interiors, Bucharest",
+    "description": "Ruady Service, Bucharest: cleaning, plumbing and heating, interiors, goods and furniture transport. Phone 0722 974 760."
+  },
+  "hero": {
+    "title": "The handyman for your home",
+    "lead": "Ruady Service does cleaning, plumbing and heating, interior work, and goods and furniture transport, for homes and companies.",
+    "actions": [
+      {
+        "label": "Call 0722 974 760",
+        "href": "tel:+40722974760"
+      },
+      {
+        "label": "Ask for a quote",
+        "href": "/en/contact"
+      }
+    ],
+    "wall": [
+      {
+        "label": "Cleaning",
+        "href": "/en/cleaning",
+        "drawing": "/curatenie.svg"
+      },
+      {
+        "label": "Plumbing",
+        "href": "/en/plumbing-and-heating",
+        "drawing": "/instalatii.svg"
+      },
+      {
+        "label": "Interiors",
+        "href": "/en/interiors",
+        "drawing": "/amenajari.svg"
+      },
+      {
+        "label": "Transport",
+        "href": "/en/transport",
+        "drawing": "/transport.svg"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "rows",
+      "title": "What you can order",
+      "rows": [
+        {
+          "title": "Cleaning",
+          "href": "/en/cleaning",
+          "text": "For offices and homes, shops, hotels, banks and institutions: dust, floors, carpets, toilets, furniture."
+        },
+        {
+          "title": "Plumbing, gas and heating",
+          "href": "/en/plumbing-and-heating",
+          "text": "Installation and repairs: heating boilers, water heaters, radiators, sanitary fittings, cookers, washing machines, air conditioning, refrigerators."
+        },
+        {
+          "title": "Interiors",
+          "href": "/en/interiors",
+          "text": "Painting, floor and wall tiles, parquet, plasterboard, doors, windows and electrical work."
+        },
+        {
+          "title": "Transport services",
+          "href": "/en/transport",
+          "text": "Goods and furniture, in Bucharest and across Romania, with staff for loading and unloading."
+        }
+      ]
+    },
+    {
+      "blockType": "works",
+      "tone": "pale",
+      "title": "Some of our work",
+      "intro": [
+        "Bookshelves and lit niches, built into the wall."
+      ],
+      "actions": [
+        {
+          "label": "Portfolio",
+          "href": "/en/portfolio"
+        }
+      ],
+      "photos": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/3"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "In business since 2002",
+      "text": [
+        "Ruady Service was founded in early 2002, after a survey carried out in Bucharest and other parts of Romania. The survey showed the need for a reliable company for many kinds of work, at home or at your company.",
+        "[More about us](/en/about-us)"
+      ]
+    }
+  ]
+}
