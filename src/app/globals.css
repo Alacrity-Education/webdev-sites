@@ -122,6 +122,7 @@ strong { font-weight: 700; }
 .detail section + section { margin-top: 2.5rem; }
 .detail h2 + * { margin-top: .75rem; }
 .points { max-width: 44rem; }
+.prose + .points { margin-top: .5rem; }
 .points > li { position: relative; padding: .3125rem 0 .3125rem 1.5rem; }
 .points > li::before { content: ''; position: absolute; left: 0; top: .875rem; width: .5rem; height: .5rem; background: var(--red); }
 .detail aside { align-self: start; padding: 1.5rem; background: var(--pale); }
@@ -139,7 +140,7 @@ strong { font-weight: 700; }
 .contact dd > * { display: block; width: fit-content; }
 .contact div:not(:first-child) dd > :not(a + a, address + a) { font-size: 1.1875rem; line-height: 1.55; }
 @media (min-width: 40rem) { .contact { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 62rem) { .contact { grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); } }
+@media (min-width: 62rem) { .contact { grid-template-columns: repeat(auto-fit, minmax(16.2rem, 1fr)); } }
 
 .people { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem 3rem; }
 .people > li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1.25rem; align-items: start; }
@@ -175,7 +176,8 @@ main > :last-child { padding-bottom: calc(var(--space) + 1.25rem); }
 .site-footer nav ul { margin-top: .375rem; }
 .footer-notice { margin-top: 2.25rem; padding-top: 1.125rem; border-top: 1px solid rgb(255 255 255 / .3); }
 @media (min-width: 30rem) { .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); } .footer-top > div { grid-column: 1 / -1; } }
-@media (min-width: 62rem) { .footer-top { grid-template-columns: minmax(0, 1.7fr) repeat(4, minmax(0, 1fr)); } .footer-top > div { grid-column: auto; } }
+@media (min-width: 62rem) { .footer-top { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 80rem) { .footer-top { grid-template-columns: minmax(0, 1.7fr) repeat(4, minmax(max-content, 1fr)); column-gap: 2rem; } .footer-top > div { grid-column: auto; } }
 
 @media (max-width: 40rem) { :root { --header: 4.5rem; } .header-row { gap: .5rem; } .brand { gap: .5rem; } .brand img { width: 1.75rem; } .brand strong { font-size: 1.0625rem; } .brand small { display: none; } }
 @media (max-width: 29.99rem) { .sm-burger { min-width: 0; font-size: 0 !important; } .sm-burger .sm-bars { margin-inline: .5rem; } }
