@@ -57,7 +57,7 @@ export const pagesOf = (lang: Lang) => {
     const version = r.v?.prices.length === 1 && r.v.prices[0]!.v ? `, ${r.v.prices[0]!.v}` : ''
     const name = r.v ? fullName(r.v) + version : NAMES[r.page][lang]
     const title = r.page === 'home' && !r.v ? x('Autosport, service auto în Miercurea-Ciuc', 'Autosport, autószerviz Csíkszeredában') : `${name} | Autosport`
-    const description = r.v ? x(`${name}: date tehnice și prețul publicat de Autosport, Miercurea-Ciuc.`, `${name}: műszaki adatok és az Autosport (Csíkszereda) által közzétett ár.`) : DESC[r.page][lang]
+    const description = r.v ? x(`${name}: date tehnice și preț, la Autosport, Miercurea-Ciuc.`, `${name}: műszaki adatok és ár az Autosportnál, Csíkszeredában.`) : DESC[r.page][lang]
     const url = href(r.page, lang, r.id)
     return {
       title,

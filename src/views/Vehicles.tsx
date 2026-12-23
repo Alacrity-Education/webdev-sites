@@ -4,7 +4,6 @@ import { longDate } from '@/site/dates'
 import { NAMES } from '@/site/names'
 import { href, pick, READ, type Lang } from '@/site/routes'
 
-const READ_ON = '2026. december 22-én'
 const NB = '\u00a0'
 export const euro = (lang: Lang, n: number) =>
   `${String(n).replace(/\B(?=(\d{3})+$)/g, lang === 'ro' ? '.' : NB)}${NB}€`
@@ -25,8 +24,8 @@ export function PriceNote({ lang }: { lang: Lang }) {
   return (
     <p className="note">
       {pick(lang)(
-        <>Prețurile, modelele și anii sunt cei afișați pe site-⁠ul oficial la {READ.ro}. Întrebați la <Tel to="atv" /> ce este pe stoc și care este prețul de azi.</>,
-        <>Az árak, modellek és évjáratok a hivatalos oldalon {READ_ON} közzétett adatok. A készletről és a mai árról érdeklődjön a <Tel to="atv" /> számon.</>,
+        <>Prețuri din {READ.ro}. Întrebați la <Tel to="atv" /> ce este pe stoc și care este prețul de azi.</>,
+        <>Az árak 2026. decemberiek. A készletről és a mai árról érdeklődjön a <Tel to="atv" /> számon.</>,
       )}
     </p>
   )
@@ -42,7 +41,7 @@ export function Card({ v, lang, level = 3 }: { v: Vehicle; lang: Lang; level?: 2
     <li className="card">
       <a href={href(v.cat, lang, v.slug)}>
         <span className="card-photo">
-          {v.photo ? <Picture v={v} /> : <span className="no-photo">{x('Fără fotografie pe site-⁠ul oficial', 'A hivatalos oldalon nincs fotó')}</span>}
+          {v.photo ? <Picture v={v} /> : <span className="no-photo">{x('Fără fotografie', 'Nincs fotó')}</span>}
         </span>
         <span className="card-text">
           <H>{fullName(v)}</H>
@@ -96,7 +95,7 @@ const PARTS: Record<string, [string, string]> = {
 }
 const COOL: Record<string, [string, string]> = { liquid: ['lichid', 'folyadék'], oil: ['ulei', 'olaj'], air: ['aer', 'levegő'] }
 
-/** Both prices the official model page prints, with the offer's dates. It is not ours to say which one applies. */
+/** Both prices of a model on offer, with the offer's dates. */
 function Offer({ lang, v }: { lang: Lang; v: Vehicle }) {
   const x = pick(lang)
   const p = v.prices[0]!
@@ -105,13 +104,13 @@ function Offer({ lang, v }: { lang: Lang; v: Vehicle }) {
   return (
     <>
       <dl className="prices">
-        <div><dt>{x('Tăiat pe pagina oficială', 'A hivatalos oldalon áthúzva')}</dt><dd><strong>{euro(lang, p.amount)}</strong> {vat(lang, p.vat)}</dd></div>
+        <div><dt>{x('Preț inițial', 'Eredeti ár')}</dt><dd><strong>{euro(lang, p.amount)}</strong> {vat(lang, p.vat)}</dd></div>
         <div><dt>{x(`Preț promoțional, ${dates}`, `Akciós ár, ${dates}`)}</dt><dd><strong>{euro(lang, o.amount)}</strong> {vat(lang, p.vat)}</dd></div>
       </dl>
       <p>
         {x(
-          `Pagina oficială a modelului afișează încă ambele prețuri, cu oferta valabilă în perioada de mai sus, în limita stocului. În titlul ei scrie ${euro('ro', o.amount)} ${vat('ro', o.head)}. Cereți prețul de azi la `,
-          `A modell hivatalos román oldalán ma is mindkét ár szerepel; az akció a fenti időszakra és a készlet erejéig szólt. Az oldal címsorában ${euro('hu', o.amount)} (${vat('hu', o.head)}) áll. A mai árról érdeklődjön: `,
+          `Oferta a fost pentru perioada de mai sus, în limita stocului. Întrebați care este prețul de azi și dacă include TVA, la `,
+          `az akció a fenti időszakra és a készlet erejéig szólt. Kérdezze meg a mai árat, és hogy tartalmazza-e az ÁFÁ-t: `,
         )}
         <Tel to="atv" />.
       </p>
@@ -147,13 +146,13 @@ export function Detail({ lang, v }: { lang: Lang; v: Vehicle }) {
       </Head>
       <div className="wrap section vehicle">
         <div className="vehicle-photo">
-          {v.photo ? <Picture v={v} eager /> : <Gap lang={lang}>{x('fotografia modelului. Pe site-⁠ul oficial nu există.', 'a modell fotója. A hivatalos oldalon nincs.')}</Gap>}
+          {v.photo ? <Picture v={v} eager /> : <Gap lang={lang}>{x('fotografia modelului.', 'a modell fotója.')}</Gap>}
         </div>
         <div className="vehicle-buy">
           <h2>{x('Preț', 'Ár')}</h2>
           {v.promo ? <Offer lang={lang} v={v} /> : <dl className="prices">
             {v.prices.map((p) => (
-              <div key={p.v}><dt>{/^(T3b|T1b|L7e|Euro 5)$/.test(p.v) ? x(`Omologare ${p.v}`, `${p.v} homologáció`) : p.v || x('Preț afișat', 'Közzétett ár')}</dt><dd><strong>{euro(lang, p.amount)}</strong> {vat(lang, p.vat)}</dd></div>
+              <div key={p.v}><dt>{/^(T3b|T1b|L7e|Euro 5)$/.test(p.v) ? x(`Omologare ${p.v}`, `${p.v} homologáció`) : p.v || x('Preț', 'Ár')}</dt><dd><strong>{euro(lang, p.amount)}</strong> {vat(lang, p.vat)}</dd></div>
             ))}
           </dl>}
           {v.was && <p>{x(`Redus de la ${euro(lang, v.was)} cu TVA.`, `${euro(lang, v.was)} (ÁFÁ-val) helyett.`)}</p>}
@@ -165,14 +164,14 @@ export function Detail({ lang, v }: { lang: Lang; v: Vehicle }) {
           <p className="call">
             {x('Cereți o ofertă', 'Kérjen ajánlatot')}<Tel to={v.brand === 'Indian' ? 'indian' : 'atv'} className="big" />
           </p>
-          <p className="small">{x(`${v.promo ? 'Prețuri afișate' : 'Preț afișat'} pe site-⁠ul oficial la ${READ.ro}. Întrebați ce este pe stoc.`, `A hivatalos oldalon ${READ_ON} látható ár. A készletről érdeklődjön.`)}</p>
+          <p className="small">{x(`${v.promo ? 'Prețuri' : 'Preț'} din ${READ.ro}. Întrebați ce este pe stoc.`, `2026. decemberi ár. A készletről érdeklődjön.`)}</p>
         </div>
         <div className="vehicle-specs">
           <h2>{x('Date tehnice', 'Műszaki adatok')}</h2>
           {known.length ? (
             <dl className="specs">{known.map(([k, val]) => <div key={k}><dt>{k}</dt><dd>{val.split(' / ').map((l, i) => <span key={i}>{i > 0 && <br />}{l}</span>)}</dd></div>)}</dl>
           ) : (
-            <Gap lang={lang}>{x('datele tehnice. Pagina oficială a modelului nu le conține.', 'a műszaki adatok. A modell hivatalos oldalán nem szerepelnek.')}</Gap>
+            <Gap lang={lang}>{x('datele tehnice.', 'a műszaki adatok.')}</Gap>
           )}
           <p><Out to={v.source} lang={lang}>{x('Descrierea completă pe site-⁠ul oficial', 'Teljes leírás a hivatalos oldalon (románul)')}</Out></p>
         </div>

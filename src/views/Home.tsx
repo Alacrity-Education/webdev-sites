@@ -41,7 +41,7 @@ export const Places = ({ lang }: { lang: Lang }) => {
         <h3>{x('Magazin: piese, accesorii, ATV', 'Üzlet: alkatrész, tartozék, ATV')}</h3>
         <p>{places.shop.street[lang]}, {city[lang]}</p>
         <p><Mail to={mails.shop} /></p>
-        <p>{x('Programul magazinului nu este publicat. Sunați înainte de vizită.', 'Az üzlet nyitvatartása nincs közzétéve. Kérjük, telefonáljon, mielőtt jönne.')}</p>
+        <p>{x('Pentru programul magazinului, sunați înainte de vizită.', 'Az üzlet nyitvatartásáról kérjük, telefonáljon, mielőtt jönne.')}</p>
         <p><Out to={places.shop.map} lang={lang}>{x('Magazinul pe hartă', 'Az üzlet a térképen')}</Out></p>
       </section>
     </div>

@@ -66,7 +66,7 @@ export function Service({ lang }: { lang: Lang }) {
             <p>{x('Autosport este service partener Auto Check Center (ACC).', 'Az Autosport az Auto Check Center (ACC) partnerszervize.')}</p>
           </div>
           <h2 id="promotii">{x('Promoții', 'Promóciók')}</h2>
-          <Gap lang={lang}>{x('promoțiile actuale. Pagina oficială nu conținea nicio ofertă la 22 decembrie 2026.', 'az aktuális akciók. A hivatalos oldalon 2026. december 22-én nem szerepelt ajánlat.')}</Gap>
+          <Gap lang={lang}>{x('promoțiile actuale.', 'az aktuális akciók.')}</Gap>
         </div>
         <aside className="call-box">
           <h2>{x('Sunați la service', 'Hívja a szervizt')}</h2>
@@ -173,7 +173,7 @@ export const Itp = ({ lang }: { lang: Lang }) => {
       <p>{x('Puteți cere pregătirea mașinii pentru ITP chiar la Autosport.', 'Szervizünkben helyben átvizsgáljuk a járművet, elvégezzük a szükséges javításokat, majd a hatósági vizsgáztatást is.')}</p>
       <h2>{x('Vă reamintim când expiră', 'Értesítjük a lejáratról')}</h2>
       <p>{x('Înregistrăm perioada de valabilitate a ITP-⁠ului și vă anunțăm înainte să expire.', 'Rögzítjük a következő lejárati időpontot, és közeledtével értesítjük Önt.')}</p>
-      <Gap lang={lang}>{x('tariful ITP și programul stației, dacă diferă de cel al service-⁠ului. Nu sunt publicate pe site-⁠ul oficial.', 'a vizsga díja és a vizsgaállomás nyitvatartása, ha eltér a szervizétől. A hivatalos oldalon nem szerepelnek.')}</Gap>
+      <Gap lang={lang}>{x('tariful ITP și programul stației, dacă diferă de cel al service-⁠ului.', 'a vizsga díja és a vizsgaállomás nyitvatartása, ha eltér a szervizétől.')}</Gap>
     </Page>
   )
 }

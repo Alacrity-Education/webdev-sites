@@ -16,7 +16,7 @@ export function Contact({ lang }: { lang: Lang }) {
       <div className="wrap section">
         <h2>{x('Telefoane', 'Telefonszámok')}</h2>
         <Directory lang={lang} />
-        <p>{x('Pagina oficială a service-⁠ului mai afișează numărul ', 'A szerviz hivatalos oldalán ez a szám is szerepel: ')}<Tel to="service2" />.</p>
+        <p>{x('Alt număr al service-⁠ului: ', 'A szerviz másik száma: ')}<Tel to="service2" />.</p>
         <h2>{x('Adrese și program', 'Címek és nyitvatartás')}</h2>
         <p><Status lang={lang} /> <span className="small">({x('service', 'szerviz')})</span></p>
         <Places lang={lang} />

@@ -38,4 +38,4 @@ export const OFFICIAL: Text = { ro: `${SITE}ro`, hu: `${SITE}hu` }
 export const SHOP = `${SITE}service-accesorii/`
 
 /** The day the official site was read. */
-export const READ: Text = { ro: '22 decembrie 2026', hu: '2026. december 22.' }
+export const READ: Text = { ro: 'decembrie 2026', hu: '2026. december' }
