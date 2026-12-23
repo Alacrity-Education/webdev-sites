@@ -1,0 +1,291 @@
+{
+  "id": 13,
+  "slug": "geo5",
+  "title": "GEO5",
+  "_status": "published",
+  "hero": {
+    "title": "GEO5, programe de calcul geotehnic",
+    "lead": "O suită de programe pentru probleme geotehnice, realizată conform Eurocod 7 (EN 1997-1) și LRFD (standardul AASHTO)."
+  },
+  "layout": [
+    {
+      "blockType": "rows",
+      "items": [
+        {
+          "title": "Cum lucrează programele",
+          "text": [
+            "Aplicațiile GEO5 sunt integrate: rezultatele unei analize pot fi folosite de un alt program. Toate analizele permit verificarea structurii după teoria stărilor limită sau după factorul de siguranță, iar orice coeficient poate fi setat manual.",
+            "Programele permit toate abordările de calcul și factori parțiali standard sau definiți de utilizator, pentru toate situațiile de proiectare."
+          ]
+        },
+        {
+          "title": "Încercare și documentație",
+          "actions": [
+            {
+              "label": "Versiune de probă gratuită, în engleză",
+              "href": "https://www.finesoftware.eu/geotechnical-software/trial-version/"
+            },
+            {
+              "label": "Tutoriale video, în engleză",
+              "href": "https://www.finesoftware.eu/geotechnical-software/video-tutorials/"
+            },
+            {
+              "label": "Ghidul utilizatorului în română, PDF, 51 MB",
+              "href": "https://proexrom.ro/proexrom/wp-content/uploads/Ghidul-tradus-v1.2.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Prețuri",
+          "text": [
+            "Sunați la [0332 730 987](tel:+40332730987) pentru o ofertă."
+          ],
+          "actions": [
+            {
+              "label": "Prețurile producătorului, în engleză",
+              "href": "https://www.finesoftware.eu/geotechnical-software/price-list/"
+            },
+            {
+              "label": "Lista de prețuri din 13 ianuarie 2025, PDF, în engleză",
+              "href": "https://proexrom.ro/proexrom/wp-content/uploads/Lista-de-preturi.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "modules",
+      "tone": "pale",
+      "title": "Module",
+      "text": "Alegeți un modul ca să vedeți ce calculează.",
+      "groups": [
+        {
+          "title": "Teren și taluzuri",
+          "items": [
+            {
+              "title": "Teren",
+              "list": [
+                "model digital al terenului din puncte, limite și foraje",
+                "import și export în format TXT sau DXF și din măsurători geodezice",
+                "volumul excavațiilor sau al rambleului",
+                "definirea simplă a structurilor și clasificarea pământului",
+                "stratificația geotehnică, din foraje",
+                "nivelul pânzei freatice",
+                "interfață grafică 3D, cu linii de contur",
+                "exportul datelor în alte programe GEO5",
+                "administrarea lucrărilor pentru programele GEO5"
+              ]
+            },
+            {
+              "title": "Stabilitatea taluzului",
+              "list": [
+                "verificare conform EN 1997-1 sau după abordarea clasică (stări limită, factor de siguranță)",
+                "introducerea simplă a terenului și a stratificației",
+                "bază de date a pământurilor",
+                "optimizarea suprafețelor de alunecare circulare și poligonale, cu restricții",
+                "orice tip de suprasarcină: bandă, trapezoidală, încărcare concentrată",
+                "orice tip de ancoraje și geoarmături",
+                "apa, prin nivelul piezometric sau presiunea din pori",
+                "efectele seismului",
+                "parametri totali sau efectivi ai pământurilor",
+                "import și export DXF"
+              ]
+            },
+            {
+              "title": "Stabilitatea masivului de rocă",
+              "list": [
+                "alunecare în lungul suprafețelor drepte sau poligonale",
+                "modele de materiale: Mohr-Coulomb, Hoek-Brown, Barton-Bandis",
+                "suprafețe de alunecare liniare, accidentate sau în trepte",
+                "orice tip de ancoraj și suprasarcină: bandă, trapezoidală, liniară",
+                "apa din îmbinări și fisurile din tensiune",
+                "efectele seismului"
+              ]
+            },
+            {
+              "title": "Taluzuri țintuite",
+              "list": [
+                "verificare conform EN 1997-1, LRFD sau după abordarea clasică (stare limită, factor de siguranță)",
+                "orice tip de suprasarcină: bandă, trapezoidală, încărcare concentrată",
+                "stabilitatea internă: răsturnare, alunecare, capacitate portantă",
+                "efectele seismului (Mononobe-Okabe, Arrango)",
+                "stabilitatea externă, cu programul Stabilitatea taluzului"
+              ]
+            },
+            {
+              "title": "Tasarea",
+              "list": [
+                "teorii de tasare: Janbu, Buisman, Soft soil, indice și coeficient de compresiune, tasare secundară după Lade",
+                "reducerea zonei afectate, prin rezistența structurală sau pământ incompresibil",
+                "modul edometric, cu curba de încărcare edometrică",
+                "orice tip de suprasarcină: bandă, trapezoidală, încărcare concentrată"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Pereți și ziduri de sprijin",
+          "items": [
+            {
+              "title": "Proiectarea și verificarea pereților de sprijin",
+              "list": [
+                "comportamentul structurii în timpul construcției, prin analiză elastoplastică neliniară",
+                "pereți din piloți, pereți mulați, palplanșe și altele",
+                "stratificație generală a pământului",
+                "structuri ancorate, sprijinite și neancorate",
+                "orice tip de ancoraj și suprasarcină: bandă, trapezoidală, concentrată",
+                "apa în fața și în spatele structurii",
+                "stabilitatea internă a ancorajului",
+                "teren din spatele structurii definit de utilizator",
+                "efectele seismului (Mononobe-Okabe, Arrango)",
+                "înfășurătoarea forțelor interne pentru fazele de construcție",
+                "stabilitatea externă, cu programul Stabilitatea taluzului"
+              ]
+            },
+            {
+              "title": "Ziduri de beton armat, de greutate, prefabricate, de gabioane, din zidărie și culee",
+              "list": [
+                "verificare conform EN 1997-1, LRFD sau după abordarea clasică (stare limită, factor de siguranță)",
+                "stabilitatea internă: răsturnare, alunecare, capacitate portantă",
+                "proiectarea betonului armat: EN 1992 (EC2), CSN, BS, PN, IS, ACI, GB, SNIP",
+                "bază de date a pământurilor",
+                "orice tip de suprasarcină: bandă, trapezoidală, încărcare concentrată",
+                "apa în fața sau în spatele structurii și apa sub presiune",
+                "diverse tipuri de presiune în fața structurii: în repaos, pasivă și altele",
+                "efectele seismului (Mononobe-Okabe, Arrango)",
+                "stabilitatea externă, cu programul Stabilitatea taluzului",
+                "capacitatea portantă a terenului, cu programul Fundații de suprafață"
+              ]
+            },
+            {
+              "title": "Zid de pământ stabilizat mecanic",
+              "list": [
+                "bază de date a geoarmăturilor (geogrile)",
+                "taluz simplu sau blocuri prefabricate la fața zidului",
+                "stabilitatea internă: alunecarea pe geoarmătură, ruperea sau smulgerea geoarmăturii",
+                "stabilitatea globală pentru suprafețe circulare de alunecare: Bishop, Spencer"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Fundații și piloți",
+          "items": [
+            {
+              "title": "Fundații de suprafață",
+              "list": [
+                "capacitatea portantă verticală și orizontală: EN 1997-1, IS, Brinch-Hansen și altele",
+                "tasări, după diverse teorii",
+                "verificare conform EN 1997-1, LRFD sau după abordarea clasică (stare limită, factor de siguranță)",
+                "proiectarea betonului armat: EN 1992 (EC2), CSN, BS, PN, IS, ACI, GB, SNIP",
+                "fundație centrică, excentrică, continuă, circulară și altele",
+                "proiectare automată a fundației, opțional",
+                "stratificație generală a pământului",
+                "perne de balast",
+                "teren drenat, nedrenat sau rocă"
+              ]
+            },
+            {
+              "title": "Piloți",
+              "list": [
+                "capacitatea portantă verticală: Tomlinson, NAVFAC DM 7.2, metoda tensiunilor efective",
+                "tasări și curba încărcare-deformație: Poulos, Masopust",
+                "curba încărcare-deformație prin metoda resortului (FEM)",
+                "verificare conform EN 1997-1 sau după abordarea clasică",
+                "influența tehnologiei",
+                "diferite forme ale secțiunii transversale",
+                "diametru variabil cu adâncimea",
+                "coeficientul de pat din jurul pilotului: Vesic, Matlock și Reese, CSN sau definit de utilizator",
+                "frecarea negativă",
+                "proiectarea secțiunilor de beton armat: EN 1992 (EC2), BS, PN, IS, AS, ACI, GB, SNIP, CSN"
+              ]
+            },
+            {
+              "title": "Piloți CPT",
+              "list": [
+                "capacitatea portantă a pilotului din teste CPT",
+                "EN 1997-2, NEN 6743, LCPC (Bustamante), Schmertmann",
+                "import de teste CPT în format TXT, gINT sau standard NEN",
+                "influența frecării negative",
+                "curba încărcare-tasare"
+              ]
+            },
+            {
+              "title": "Grup de piloți",
+              "list": [
+                "analiza grupului de piloți și a radierului",
+                "metoda resorturilor (FEM), cu rigiditate calculată automat din parametrii pământului",
+                "capacitatea portantă în pământuri necoezive: NAVFAC, tensiuni efective, CSN",
+                "tasări în pământuri coezive, cu o fundație fictivă",
+                "curba încărcare-tasare în pământuri necoezive"
+              ]
+            },
+            {
+              "title": "Grindă",
+              "list": [
+                "modelul Winkler-Pasternak, cu parametrii pământului C1 și C2",
+                "constante calculate din deformația straturilor",
+                "forțe, momente, încărcări uniform distribuite și trapezoidale",
+                "orice număr de cazuri de încărcare și combinații",
+                "combinații automate conform EN 1990"
+              ]
+            },
+            {
+              "title": "Placă",
+              "text": "Analizează talpa fundației și radierele de orice formă.",
+              "list": [
+                "rețea de discretizare automată, mai deasă în jurul punctelor sau al liniilor",
+                "terenul de fundare de sub placă",
+                "grinzi, prin parametrii secțiunii transversale",
+                "forțe și încărcări de deformare",
+                "orice număr de cazuri de încărcare",
+                "combinații automate conform EN 1990",
+                "armătura necesară pentru momentul încovoietor și forța tăietoare"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Element finit",
+          "items": [
+            {
+              "title": "FEM",
+              "text": "Modelează tasarea terenului, stabilitatea taluzului, excavații, grinzi de fundare și altele.",
+              "list": [
+                "modele de material: liniar elastic, liniar elastic modificat, Mohr-Coulomb, Drucker-Prager, Cam Clay",
+                "rețea de discretizare automată și corectarea modelului geometric",
+                "condiții de capăt automate",
+                "grinzi și elemente de contact",
+                "ancoraje, geotextile, georețele",
+                "suprasarcină uniform distribuită sau trapezoidală",
+                "stabilitate prin reducerea coeziunii și a unghiului de frecare"
+              ]
+            },
+            {
+              "title": "Tunel (necesită FEM)",
+              "list": [
+                "două opțiuni pentru modelarea sprijinirii cu elemente tip grindă",
+                "corecții topologice și rețea de discretizare automate",
+                "orice număr de etape de construcție",
+                "factor de relaxare pentru comportamentul 3D al pământului în timpul excavației",
+                "reprezentarea grafică a forțelor interne din sprijinire"
+              ]
+            },
+            {
+              "title": "Fluxul de apă (necesită FEM)",
+              "text": "Analizează starea de echilibru a apei care curge prin masa de pământ.",
+              "list": [
+                "contacte parțial permeabile și grinzi",
+                "distribuția presiunii porilor, a vitezelor de curgere și a nivelului apei subterane",
+                "modelul logaritmic-liniar și modelul Van Genuchten"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Suita GEO5 pentru calcule geotehnice: module pentru taluzuri, ziduri de sprijin, fundații, piloți și element finit, conform Eurocod 7."
+  }
+}
