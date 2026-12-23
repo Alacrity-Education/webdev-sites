@@ -102,6 +102,7 @@ a[href^='tel:'] { white-space: nowrap; }
   .goods-end .note { padding-bottom: 1.5rem; }
 }
 .columns { display: grid; gap: 2.75rem clamp(2.5rem, 6vw, 5.5rem); }
+.columns section { scroll-margin-top: 2rem; }
 .columns h2, .contact h2 { margin-bottom: 1rem; }
 @media (min-width: 48rem) {
   .split { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
