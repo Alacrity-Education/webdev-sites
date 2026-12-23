@@ -40,6 +40,7 @@ The original is a flat list. "Produse și servicii" leads to 16 categories, whic
 - Linked from the company's site, always at the www address. They are small (250 to 1000 px), so no picture is shown larger than its own size.
 - The five documents are over 600 kB each, so resized copies are in `public/images/`; each links to the original scan.
 - The two banners with people have text in the picture and are not used. The phone picture shows another company's app and is not used.
+- The sketch on `/contact` uses OpenStreetMap street positions, so its caption carries the credit.
 - The mark is redrawn by hand from the banner (`src/components/Logo.tsx`): one half, then the same half turned by 180 degrees.
 
 ## For the next site

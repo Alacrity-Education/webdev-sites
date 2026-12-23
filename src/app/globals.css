@@ -168,7 +168,8 @@ a[href^='tel:'] { white-space: nowrap; }
 :is(.protect-business, .tiles) h3 a::after { content: ''; position: absolute; inset: 0; }
 :is(.protect-business, .tiles) li:hover h3 a { text-decoration: underline; }
 @media (min-width: 40rem) { .protect-business { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 64rem) { .protect { grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: 2.5rem; } .protect-business li { grid-template-columns: 10rem minmax(0, 1fr); } }
+@media (min-width: 64rem) { .protect { grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: 2.5rem; } }
+@media (min-width: 78rem) { .protect-business li { grid-template-columns: 10rem minmax(0, 1fr); } }
 
 /* Services with the picture of their device */
 .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
@@ -186,7 +187,7 @@ a[href^='tel:'] { white-space: nowrap; }
 @media (min-width: 64rem) {
   .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   /* Heading beside the tiles, three in a row */
-  .stack:has(> .tiles-side) { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: 1.5rem 4rem; }
+  .stack:has(> .tiles-side) { display: grid; grid-template-columns: minmax(0, 18rem) minmax(0, 1fr); gap: 1.5rem 4rem; }
   .stack:has(> .tiles-side) > * { grid-column: 2; margin-top: 0; }
   .stack:has(> .tiles-side) > .section-head { grid-column: 1; }
   .tiles-side { grid-template-columns: repeat(3, minmax(0, 1fr)); }

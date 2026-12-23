@@ -2,7 +2,7 @@ import React from 'react'
 import { A, joined } from '@/components/Md'
 import { Section, type SectionProps } from './Section'
 
-/** Sketch of the streets around the office, after the map the company publishes. Not to scale. */
+/** Sketch of the streets around the office, after OpenStreetMap. Not to scale. */
 export const Where: React.FC<SectionProps & { address: string; map: string }> = ({ address, map, ...section }) => (
   <Section {...section}>
     <figure className="where">
@@ -21,7 +21,7 @@ export const Where: React.FC<SectionProps & { address: string; map: string }> = 
         </g>
       </svg>
       <figcaption>
-        {joined(address)}. Schiță, nu la scară. <A href={map}>Vedeți punctul pe OpenStreetMap</A>
+        {joined(address)}. Schiță, nu la scară. <A href={map}>Vedeți punctul pe OpenStreetMap</A>. Datele hărții: © contribuitorii OpenStreetMap.
       </figcaption>
     </figure>
   </Section>
