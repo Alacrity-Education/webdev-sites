@@ -72,8 +72,9 @@ figcaption { margin-top: .75rem; }
 .first { padding-block: clamp(2rem, 4vw, 3.5rem) var(--space); }
 .first > .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem clamp(2rem, 6vw, 5.5rem); align-items: end; }
 .first .lead { margin-top: 1rem; max-width: 36rem; }
-.photo-tower { display: block; width: min(100%, 24rem); height: auto; margin-inline: auto; }
-@media (min-width: 60rem) { .first > .wrap { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); } .photo-tower { width: 100%; max-height: calc(100dvh - 9rem); } }
+.photo-tower { position: relative; width: min(100%, 24rem); aspect-ratio: 618 / 884; margin-inline: auto; }
+.photo-tower > * { position: absolute; inset: 0; width: 100%; height: 100%; }
+@media (min-width: 60rem) { .first > .wrap { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); } .photo-tower { width: min(100%, (100dvh - 9rem) * .699); } }
 .search, .filters { display: grid; gap: 1rem; }
 .search { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 42rem; margin-top: 1.75rem; }
 .search .wide, .deal { grid-column: 1 / -1; }

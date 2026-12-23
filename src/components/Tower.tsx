@@ -15,21 +15,26 @@ export const Tower: React.FC<{ className?: string }> = ({ className }) => (
   </svg>
 )
 
-/** Two stripes hold a photo from the agency's offers. Without the photos they are yellow, as in the logo. */
+/** Two stripes hold a photo from the agency's offers, as a background: a missing photo leaves the stripe yellow. */
 const PHOTOS = [
-  { d: FIRST, file: 'zona_metrou_brancoveanu_vila_teren+e16a498c1ca44980adee288a286f9d60.jpg', x: 70, y: 0, w: 787, h: 525 },
-  { d: SECOND, file: 'camere_intrare_parcul_migiu_acirc+1fee9dbb042e4ec1b1189285241aee32.jpg', x: -210, y: 100, w: 1035, h: 690 },
+  { d: FIRST, file: 'zona_metrou_brancoveanu_vila_teren+e16a498c1ca44980adee288a286f9d60.jpg', size: '127.3%', at: '-26% -3.9%' },
+  { d: SECOND, file: 'camere_intrare_parcul_migiu_acirc+1fee9dbb042e4ec1b1189285241aee32.jpg', size: '167.5%', at: '56.6% 44.3%' },
 ]
 export const PhotoTower = () => (
-  <svg aria-label="Turnul din sigla agenției, cu fotografii ale unei case cu grădină și ale unui apartament" className="photo-tower" role="img" viewBox="26 14 618 884">
-    <path d={TOP + FIRST + SECOND + THIRD + LAST + BASE} fill="#faeb03" />
-    {PHOTOS.map((p, i) => (
-      <g clipPath={`url(#stripe-${i})`} key={p.file}>
-        <clipPath id={`stripe-${i}`}>
-          <path d={p.d} />
+  <div aria-label="Turnul din sigla agenției, cu fotografii ale unei case cu grădină și ale unui apartament" className="photo-tower" role="img">
+    <svg aria-hidden="true" viewBox="26 14 618 884">
+      {PHOTOS.map((p, i) => (
+        <clipPath clipPathUnits="objectBoundingBox" id={`stripe-${i}`} key={p.file}>
+          <path d={p.d} transform="scale(.00161812 .00113122) translate(-26 -14)" />
         </clipPath>
-        <image height={p.h} href={`${SOURCE}galleries/properties/${p.file}`} width={p.w} x={p.x} y={p.y} />
-      </g>
+      ))}
+      <path d={TOP + FIRST + SECOND + THIRD + LAST + BASE} fill="#faeb03" />
+    </svg>
+    {PHOTOS.map((p, i) => (
+      <div
+        key={p.file}
+        style={{ clipPath: `url(#stripe-${i})`, background: `url("${SOURCE}galleries/properties/${p.file}") ${p.at} / ${p.size} auto no-repeat` }}
+      />
     ))}
-  </svg>
+  </div>
 )

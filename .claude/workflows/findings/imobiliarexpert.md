@@ -37,7 +37,7 @@ The three forms (valuation, offer or request, contact) stay on the agency's webs
 ## Choices
 
 - `content/listings/oferte.json` holds 1,336 offers as they stood on 23 December 2026: title, zone, price, rooms, area, photo name. Short keys are explained in `src/types.ts`. Titles are the agency's; only spaces and cedilla letters were changed.
-- Every price stands with "la 23 decembrie 2026" and a request to phone. "Preț la cerere" also replaces amounts that read as a price per m² or belong to the other kind of deal.
+- Every price stands with "la 23 decembrie 2026" and a request to phone. Offers without a clear total price say "Preț la cerere".
 - The seven exclusive offers have their own page. The others open on the agency's website, where the photos, the agent and the message form are.
 - Photos are linked. `public/logo.svg` is redrawn from the logo. The tower on the first screen is the logo's tower with two photos from offers in its stripes; without photos the stripes are yellow.
 - Code base: `site/ambientintermed`, with other blocks, colours and first screen.
@@ -46,5 +46,5 @@ The three forms (valuation, offer or request, contact) stay on the agency's webs
 
 - `ListingsView.tsx`, `filters.ts`, `Search.tsx`: long lists with filters kept in the address, 24 cards at a time, no server. 400 offers make a page of about 230 KB before compression.
 - `saved.ts`: saved offers in `localStorage`, shared by every card, the bar and the saved page.
-- `Tower.tsx`: photos cut to the shape of a logo with `clipPath`. A solid shape under each photo shows when the photo is missing.
+- `Tower.tsx`: photos cut to the shape of a logo. They are CSS backgrounds under a `clipPath`; an SVG `<image>` shows a huge broken-picture icon when the photo is missing.
 - A flex item with `min-width: 44px` can shrink below its text and overlap its neighbour while the page itself does not overflow: give it `flex: none`.
