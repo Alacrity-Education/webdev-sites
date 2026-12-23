@@ -67,10 +67,11 @@ sup { font-size: .7em; line-height: 0; }
 @media (max-width: 22rem) { .header-row { gap: .25rem; } }
 
 /* First screen: a title line, then one wide photo with a slab cut like the blocks of the mark */
-.hero { padding-top: clamp(1.75rem, 3.6vw, 3rem); }
+/* The photo stands first on the screen; the title stays first in the source. */
+.hero { display: flex; flex-direction: column; gap: clamp(1.5rem, 3vw, 2.5rem); padding-top: clamp(1rem, 2vw, 1.75rem); }
 .hero-text { display: grid; gap: 1.25rem clamp(2rem, 5vw, 4.5rem); }
 .hero-text .actions { margin-top: 1.25rem; }
-.hero-figure { position: relative; margin-top: clamp(1.75rem, 3vw, 2.5rem); background: var(--pale); }
+.hero-figure { position: relative; order: -1; background: var(--pale); }
 .hero-image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .hero-figure figcaption { padding: 1rem 2.75rem 1.125rem 1.25rem; background: var(--blue); color: #fff; line-height: 1.4; }
 .hero-figure figcaption a { display: block; font-size: 1.1875rem; font-weight: 600; }
