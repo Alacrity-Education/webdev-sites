@@ -4,6 +4,9 @@ import type { PriceGroup, PriceRow } from '@/types'
 
 const plain = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
 
+/** Singular and plural find the same rows: "coroane" finds "coroană", "implanturi" finds "implant". */
+const stem = (w: string) => (w.length > 4 ? w.replace(/(uri|ii|[aeiu])$/, '') : w)
+
 export const PriceTable: React.FC<{ name: string; rows: PriceRow[] }> = ({ name, rows }) => (
   <table className="prices">
     <caption className="sr">{name}</caption>
@@ -26,7 +29,7 @@ export const PriceTable: React.FC<{ name: string; rows: PriceRow[] }> = ({ name,
 
 export const PriceFinder: React.FC<{ groups: PriceGroup[] }> = ({ groups }) => {
   const [query, setQuery] = useState('')
-  const words = plain(query).split(/\s+/).filter(Boolean)
+  const words = plain(query).split(/\s+/).filter(Boolean).map(stem)
   // The name of the group counts too: "ortodontie consultatie" finds one row.
   const found = (group: string, rows: PriceRow[]) =>
     rows.filter((r) => words.every((w) => plain(`${group} ${r.label}`).includes(w)))

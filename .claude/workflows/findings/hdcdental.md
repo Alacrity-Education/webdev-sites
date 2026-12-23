@@ -21,7 +21,7 @@ The footer's link to the European ODR platform is left out: that platform is clo
 
 - Prices are the published list, without a date there: every page that shows one asks visitors to phone first.
   Rows with two values ("Megagen / Straumann 600/850") are two rows here. Obvious typing errors are corrected and diacritics added.
-- "de la" stands before the two implant prices on `/implant` and on the home page, as on the official implant page; the full list gives them without it.
+- "de la" stands before the two implant prices everywhere, as on the official implant page; the official full list gives the same amounts without it.
 - Children's consultation is "00,00 RON" in the official list: shown as "0 RON" in the full list only.
 - Address: the official contact page names the corner of Bd. Constantin Brâncoveanu, the company details name Str. Buciumașilor nr. 4-6. Both are shown together.
   The official home page announces the "new location" there, without a date.
@@ -39,5 +39,5 @@ The footer's link to the European ODR platform is left out: that platform is clo
 
 - `src/components/Tooth.tsx`: six drawings whose gum line meets at both sides, so they form one row of links on the first screen (three in a row on phones) and serve again as section pictures.
 - `src/blocks/Prices.tsx`: the home and implant pages look their prices up in `prices.json` by name; a wrong name stops the build, so pages cannot disagree.
-- `src/components/PriceFinder.tsx`: search in a long price list, without diacritics, group names included.
+- `src/components/PriceFinder.tsx`: search in a long price list, without diacritics, singular or plural, group names included.
 - The call button sits outside `SiteMenu`, so it stays in the bar on phones. With six short items and that button the full bar fits from 1024 px.
