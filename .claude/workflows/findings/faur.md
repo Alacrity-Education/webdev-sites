@@ -1,6 +1,6 @@
 # faur
 
-Redesign prototype for FAUR SA, heavy machine builder in Bucharest. Source: https://faur.ro/ (Romanian and English), read on 23 December 2026.
+Redesign prototype for FAUR SA, heavy machine builder in Bucharest. Source: https://faur.ro/ (Romanian and English), as plain text without links, read on 23 December 2026.
 `robots.txt` allows the pages, `/AGA/`, `/documente/` and `/video/`, and closes `/images/`, `/media/` and `/templates/`.
 
 ## Original menu and where each item went
@@ -14,7 +14,7 @@ and "Profilul companiei" form the first group, "Compania"; the six product group
 | Dotare tehnica | `/dotare-tehnica` |
 | Calitate; footer "Protectia mediului" | `/calitate`, `/calitate#mediu` |
 | Noutati | `/noutati` (A380, LDH 450 CP, list of machine tools) |
-| AGA | `/aga`: links to the company's own files, newest first, and to the full archive |
+| AGA | `/aga`: names of the company's documents, newest first, on request |
 | Foto/Video | `/foto-video` |
 | Confectii metalice | `/confectii-metalice` |
 | Metalurgie: furnale, reductoare, siderurgie | `/confectii-metalice/metalurgie` (`#furnale`, `#reductoare`, `#siderurgie`) |
@@ -28,26 +28,26 @@ and "Profilul companiei" form the first group, "Compania"; the six product group
 | Motoare termice: eight items | `/motoare-termice` |
 | Acoperiri metalice | `/acoperiri-metalice` |
 | Sitemap | the footer lists every page |
-| Footer "Descarca prezentarea" (.pps) | link on `/foto-video` |
-| Contact | `/contact`; the form is linked, not copied |
+| Footer "Descarca prezentarea" (.pps) | named on `/foto-video`, on request |
+| Contact | `/contact`; phone and e-mail instead of the form |
 
 ## Questions for the company
 
 - Opening hours, and the person or address for requests for offers?
 - Which certificates and permits are in force (ISO 9001, ISO 14001, welding, AFER, ISCIR, CNCAN)?
 - Which products and coating services are offered today?
-- Current staff, export share and customers that may be named? The pages use the 2014 export share and a customer list from about 2010.
+- Current staff, export share and customers that may be named?
 - Original logo file and photos of the products? The name is set as text.
-- Heat treatment furnace: which inner size applies? The site shows 10.000 x 6000 x 5500 mm.
-- Crankshaft grinding: up to which length? The site shows 2500 mm.
-- Values left out until confirmed: height of the 100 tf crane, size of the membrane station, thickness limits for shell rolling by an outside firm,
-  height of the Ø 6800 mm wind rotor and of the Francis spiral case, size of the converter tank, mass of vertical mill rollers, mass of the generator set
-  housing, length of the heat treatment furnace made as a product, output of the rotary kiln.
-- Locomotive engines: is the first make in the list Maybach?
+- What are the inner dimensions of the heat treatment furnace?
+- Up to which length are crankshafts ground?
+- Which dimensions of the finished products may be shown?
+- Which engine makes do you fit in locomotives?
 - Are the 450 HP locomotive and the machine tools of July 2011 still for sale?
 
 ## Choices
 
+- No links to the official address: documents are named and given on request.
+- Grinding: internal, external and rotary grinder, with their published sizes.
 - Photos: four pictures from the company's own presentation (`/video/faur-prezentare.pps`), cropped and converted. Nothing from `/images/` is linked,
   copied or requested. The tram photo is cropped so that no number plate shows.
 - Colours come from the locomotive in the first photo: violet, with the yellow of its front. The chevrons of that front are the only motif.

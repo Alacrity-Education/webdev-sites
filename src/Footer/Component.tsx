@@ -2,7 +2,7 @@ import React from 'react'
 import { A, joined } from '@/components/Md'
 import { getGlobal } from '@/data/site'
 import type { Action, Contact, Lang } from '@/types'
-import { OFFICIAL_URL } from '@/utilities/siteMetadata'
+import { OFFICIAL } from '@/utilities/siteMetadata'
 import { STRINGS } from '@/utilities/strings'
 
 type FooterData = Record<Lang, { label: string; links: Action[] }[]>
@@ -47,7 +47,7 @@ export async function Footer({ lang }: { lang: Lang }) {
           </nav>
         </div>
         <p className="footer-notice">
-          {s.notice} <A href={OFFICIAL_URL}>faur.ro</A>
+          {s.notice} {OFFICIAL}
         </p>
       </div>
     </footer>

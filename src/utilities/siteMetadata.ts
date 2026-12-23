@@ -4,8 +4,8 @@ import type { Page } from '@/types'
 
 export const SITE_NAME = 'FAUR SA'
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
-/** The company's own site, linked from the footer of every page. */
-export const OFFICIAL_URL = 'https://faur.ro/'
+/** The company's own site, plain text in the footer of every page. */
+export const OFFICIAL = 'faur.ro'
 
 const images = [{ url: '/images/share.jpg', width: 1200, height: 630 }]
 
