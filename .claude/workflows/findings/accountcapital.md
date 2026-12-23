@@ -1,6 +1,6 @@
 # accountcapital
 
-Accounting firm for medical businesses, București. Official site: https://www.accountcapital.ro/, read on 23 December 2026.
+Accounting firm for medical businesses, București. Official site: https://www.accountcapital.ro/.
 Six pages, plain CSS and typed JSON. The code base comes from `site/docontab`; the blocks, drawing and style are new.
 
 ## Original menu and where each item went
@@ -26,7 +26,6 @@ The original menu is flat and leads to sections of one page, so this one is flat
 - "Din 2008" instead of a number of years. The two figures shown carry the year 2021.
 - Names of people are written as published. Texts and client quotes have diacritics added.
 - Only the photo of Doina Radulescu is copied (resized). The logo and the desk photo are linked.
-- The free check of three trial balances is shown with a request to phone first.
 
 ## Open placeholders
 
@@ -40,7 +39,7 @@ The original menu is flat and leads to sections of one page, so this one is flat
 - Is the team list current, and may we have photos of the colleagues?
 - How many clients today, and what total for the EU-funded projects?
 - Which certificates are in force (CECCAR, CCF, ISO 9001)?
-- Is the free check of the last three trial balances still offered?
+- Which free services are offered now?
 
 ## For the next site
 
