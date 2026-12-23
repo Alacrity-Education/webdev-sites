@@ -21,19 +21,19 @@ Left out: newsletter field, search box, Facebook and Twitter icons (they lead to
 ## Open placeholders
 
 - Prices, rental conditions, transport, installation, opening hours.
-- Job openings.
-- Technical data of the QUBE PA360 amplifier: the published sheet is that of the BRH speaker.
-- Not published, so left out: legal data, team, founding year, service area.
+- Requirements and conditions of the technician post, which `/cariere` names with a request to phone.
+- Technical data of the QUBE PA360 amplifier. Question: can the company send its sheet?
+- Legal data, team, founding year, service area.
 
 ## Decisions
 
-- The equipment list has no date and the newest event is from 5 February 2012. Every equipment page and the home page ask visitors to phone first.
-- The printed address has no city. "Iași" comes from the map on the company's contact page.
-- "Închiriere" does not appear on the company's pages, so the site uses it only in the placeholder.
-- Product data is a selection translated from the published sheets; names, quantities and types are as published. Two sheets belong to a close model (FBT HI MAXX 4A, Tascam CD-MD1): the cards say so.
+- The equipment pages say "Listă publicată în jurul anului 2012" above the quantities and ask visitors to phone first. Question: what does the company have today?
+- "Iași" in the address comes from the map on the company's contact page.
+- Question: does the company rent out equipment without its technicians? "Închiriere" stands only in the placeholder.
+- Product data is a selection translated from the published sheets; names, quantities and types are as published. Question: which exact models are the FBT HI MAXX 4A and the Tascam CD-MD1?
 - Subgroups on the Sunet and Lumini pages are ours, made from the published product types.
-- One gallery photo stood under the wrong event and one appears twice: each is shown once. Posters are left out.
-- The video of "Rich Colours Event" (2009) is no longer public, so it is not linked.
-- Photos are all linked from the official site; none is over 1 MB. The largest is 1000 px wide, so the home photo is never wider than 1216 px.
+- Each photo is shown once. Posters are left out, and so are the photos with recognisable guests; performers and the company's technicians stay.
+- Question: is there a public address for the film of "Rich Colours Event" (2009)?
+- Photos are linked from the official site; none is over 1 MB. Cropped copies in `public/images/`: the share picture (default for every page without a large photo), a desk and two screens. The largest is 1000 px wide, so the home photo is never wider than 1216 px.
 - Colours: red and dark grey of the site; the logo is redrawn as SVG (rings by hand, letters with `potrace`). Font: Titillium Web, near the letters of the logo.
 - Code started from the `ecofresh` branch; the photo viewer comes from `scalaevents`.
