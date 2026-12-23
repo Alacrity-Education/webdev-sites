@@ -1,107 +1,76 @@
 {
-  "id": 21,
+  "id": 7,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Amper Proiect, Str. Abraham Lincoln nr. 19, 410252 Oradea. Telefon și fax 0359 405 489, office@amperproiect.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Amper Proiect vă stă la dispoziție.",
+    "actions": [
+      {
+        "label": "Sunați: 0359 405 489",
+        "href": "tel:+40359405489"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@amperproiect.ro?subject=Cerere%20de%20ofert%C4%83"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0359 405 489](tel:+40359405489)"
+        },
+        {
+          "label": "Fax",
+          "value": "0359 405 489"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@amperproiect.ro](mailto:office@amperproiect.ro)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Trimiteți un mesaj prin formular](https://amperproiect.ro/contact/)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Abraham Lincoln nr. 19, 410252 Oradea\n[Căutați adresa pe hartă](https://www.google.com/maps?q=Strada+Abraham+Lincoln+19,+410252+Oradea)"
+        }
+      ],
+      "note": "Vă rugăm să ne sunați înainte de o vizită."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "points",
+      "tone": "pale",
+      "title": "Când cereți o ofertă",
+      "intro": [
+        "Ne ajută să știm de la început:"
+      ],
+      "items": [
+        "ce lucrare aveți: proiectare, execuție sau amândouă",
+        "unde se află clădirea sau terenul",
+        "la ce tensiune și ce putere vă trebuie, dacă știți",
+        "ce documente aveți deja, de exemplu un proiect sau un aviz"
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele la care răspundeți la telefon și primiți vizite."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "datele firmei",
+      "text": "CUI și numărul din Registrul Comerțului."
+    }
+  ]
 }

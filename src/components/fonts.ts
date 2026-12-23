@@ -1,0 +1,4 @@
+import { Fira_Sans } from 'next/font/google'
+
+// Close to the lettering of the company's logo. latin-ext carries ș, ț and ă.
+export const sans = Fira_Sans({ subsets: ['latin', 'latin-ext'], weight: ['400', '500', '700'], variable: '--f-sans', display: 'swap' })
