@@ -49,7 +49,7 @@ lists in the HTML. The labels were kept and grouped in six dropdowns and Contact
 
 | Original item | Here |
 | --- | --- |
-| ADMITERE: Specializări, Coregrafie, Arte plastice, Arhitectură, Muzică, Teatru | "Secții" and its five pages. The originals hold photos or are empty; the photo pages are linked from `/galerie-foto#albume` |
+| ADMITERE: Specializări, Coregrafie, Arte plastice, Arhitectură, Muzică, Teatru | "Secții" and its five pages. The photo pages are linked from `/galerie-foto#albume` |
 | ADMITERE: Arhitectura, Arta actorului, Arte plastice, Muzica (2025 test notices) | `/admitere`, `/clasele-i-iv-v` |
 | PREZENTA IN COMUNITATE: Proiecte europene | `/proiecte-erasmus#etwinning` |
 | PREZENTA IN COMUNITATE: Prezenta in comunitate, Participări concursuri/festivaluri | `/prezenta-in-comunitate`, `/rezultate#concursuri` |
@@ -64,41 +64,37 @@ lists in the HTML. The labels were kept and grouped in six dropdowns and Contact
 
 New: "Secții" with a page for each of the five fields, written from the development plan 2026–2030; "Clasele I, a IV-a și a V-a" and "Pregătiri gratuite", from notices on the home page.
 
-## Open placeholders
+## Questions for the school
 
-- Name of the chief secretary: the post was filled by a contest that ended on 25 November 2026, and the result is published without a name.
-- Admission calendar and places for 2027–2028; dates of the free preparation in spring 2027.
-- Secretariat hours during term. The published notice has no date and its file name says "holiday".
-- Full teacher lists for the five sections; works of the architecture section.
-- Whether a choreography class exists at high-school level.
-- Anthem lyrics. End date of the works at building B. Street numbers of buildings D and E.
-- Up to which grade after-school is free, and its hours.
-- Transfer conditions and dates. Scholarship conditions for 2026–2027. Euro 200 dates.
-- Baccalaureate, National Evaluation and Cambridge dates for 2027.
-- Events and contest dates for 2027. None was announced on 22 December 2026.
-- A large version of the logo.
+- Who is the chief secretary?
+- Admission calendar and places for 2027–2028; dates of the free preparation in spring 2027?
+- Secretariat hours during term?
+- Full teacher lists for the five sections; works of the architecture section?
+- Is there a choreography class at high-school level?
+- Anthem lyrics. End date of the works at building B. Street numbers of buildings D and E?
+- Up to which grade is after-school free, and what are its hours? Both versions are shown, with a placeholder.
+- Transfer conditions and dates. Scholarship conditions for 2026–2027. Euro 200 dates?
+- Baccalaureate, National Evaluation and Cambridge dates for 2027?
+- Events and contest dates for 2027?
+- A large version of the logo?
+- Who is the deputy director? Viorica Ioniță is named, from the directors' timetable of 10 September 2026.
+- Buildings D and E: D 33 and E 31, or D 31 and E 33? "Calea Galați" is used, without numbers.
+- Is building C at Panait Istrati 34? That number is used.
+- Is the postcode 810130? It is used.
+- How is the piano teacher's name spelled: "Cojocari" or "Cojocaru"?
+- Which is the "Ars Nova" theme for grades IX–X? "între pământ și cer" is used.
 
-## Where official pages disagree
+## Choices
 
-| Subject | Used here | Also found |
-| --- | --- | --- |
-| Deputy director | Viorica Ioniță, directors' timetable of 10 September 2026 | Mihaela-Cristina Oprea, contact page and the August 2026 notice |
-| Chief secretary | left out, with a placeholder | Roxana Amalia Amza, contact page; the post was announced as vacant in November 2026 |
-| Buildings D and E | "Calea Galați", without numbers | D 33 and E 31 in the plan; D 31 and E 33 in the 2026 preparation notice |
-| Building C | Panait Istrati 34, plan and SmartLab | 31, a 2025 message |
-| Postcode | 810130, contact page | 810048, letterheads |
-| Free after-school | both, with a placeholder | prep classes; up to grade II |
-| Web address | darclee.weebly.com | darclee.ro in some letterheads; do not link it |
-| Piano teacher | left out | "Galina Cojocari" and "Galina Cojocaru" |
-| "Ars Nova" theme, grades IX–X | "între pământ și cer", contest page | "între cer și rădăcină", poster |
+- The web address is darclee.weebly.com. Do not link darclee.ro.
 
 ## For the next site
 
 - The opening title, "Arta dăruiește aripi", is the motto on the school's own 2026–2027 offer poster.
-- Check the staff on a contact page against recent personnel contests and dated documents.
+- Check staff names against recent, dated documents.
 - Booklets and schedules of olympiads carry pupils' names. Link the official page, not the file.
-- Almost every fact was in a scanned PDF. `pdftoppm -r 90 -png` and reading by eye was the way; `pdftotext` works only on a few.
+- Many facts are in scanned PDFs. `pdftoppm -r 90 -png` and reading by eye is the way.
 - `pdfimages -j <poster>.pdf` gives the photographs of a poster at full size, without the layout. The opening picture comes from there. Its black background let a 1083 px photo fill a wide screen.
 - Cropping to hands, instruments or masks made it possible to show music, theatre, dance and drawing without recognisable pupils.
-- Result lists, admission lists and the prep-class leaflet are not linked file by file. Link the official page instead, so that no names or personal numbers appear here.
+- Result lists, admission lists and the prep-class leaflet are not linked file by file. Link the official page instead, so that no names or numbers appear here.
 - Addresses of the school's files contain Romanian letters: percent-encode them.
