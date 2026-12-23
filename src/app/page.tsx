@@ -7,7 +7,7 @@ const cargo = [
   ['Frigorific', 'pentru marfă la temperatură controlată'],
   ['Agabaritic', 'pentru încărcături cu dimensiuni depășite'],
   ['ADR', 'pentru mărfuri periculoase'],
-  ['Grupaje', 'mai multe încărcături într-un singur camion'],
+  ['Grupaje', 'mai multe încărcături într-⁠un singur camion'],
   ['Transport expres', 'pentru marfa urgentă'],
 ]
 

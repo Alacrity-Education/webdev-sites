@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 export default function Contact() {
   return (
     <>
-      <Head title="Contact" lead="Pentru o comandă sau o întrebare, sunați-ne ori scrieți-ne un e-mail." />
+      <Head title="Contact" lead="Pentru o comandă sau o întrebare, sunați-⁠ne ori scrieți-⁠ne un e-⁠mail." />
       <Order />
       <section className="section wrap beside">
         <Picture photo={photos.building} />

@@ -31,7 +31,7 @@ main:focus { outline: none; }
 .skip:focus { left: 1rem; top: 1rem; }
 .tel { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .mail { overflow-wrap: anywhere; }
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.4em; min-height: 50px; padding: 0.5rem 1.4rem; border: 2px solid var(--navy); border-radius: 999px; background: var(--navy); color: #fff; font-weight: 700; text-decoration: none; }
+.btn { text-align: center; display: inline-flex; align-items: center; justify-content: center; gap: 0.4em; min-height: 50px; padding: 0.5rem 1.4rem; border: 2px solid var(--navy); border-radius: 999px; background: var(--navy); color: #fff; font-weight: 700; text-decoration: none; }
 .btn:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
 .btn-line { background: #fff; color: var(--navy); }
 .btn-white { background: #fff; border-color: #fff; color: var(--navy); }
@@ -106,6 +106,11 @@ main:focus { outline: none; }
 .cargo dt { font-weight: 700; color: var(--navy); }
 .strip { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: flex-end; gap: 1rem; padding-top: clamp(2rem, 4vw, 3rem); }
 
+/* between phone and desktop the four photos shrink together and stay in one row */
+@media (min-width: 620.02px) and (max-width: 1040px) {
+  .strip { display: grid; grid-template-columns: minmax(0, 347fr) repeat(3, minmax(0, 201fr)); }
+}
+
 /* the ring from the original service buttons: two halves that chase each other */
 .rings { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2rem; margin-top: 1.75rem; }
 .rings p { margin: 0.8rem auto 0; max-width: 20rem; text-align: center; text-wrap: balance; }
@@ -126,6 +131,7 @@ main:focus { outline: none; }
 .phones dd { font-size: 1.25rem; font-weight: 700; }
 .phones > div:nth-child(-n + 2) dd { font-size: clamp(1.7rem, 1.4rem + 1vw, 2.3rem); line-height: 1.2; }
 .phones a { color: #fff; }
+.phones .mail { font-size: clamp(1rem, 5vw, 1.25rem); }
 
 /* footer */
 .site-footer { padding-block: 2.5rem 1.5rem; }

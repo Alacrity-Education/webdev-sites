@@ -11,7 +11,7 @@ export const Mail = () => <a className="mail" href={`mailto:${EMAIL}`}>{EMAIL}</
 export const OrderButtons = () => (
   <p className="buttons">
     <a className="btn" href={`tel:+4${PHONE.replaceAll(' ', '')}`}>Sunați <span className="tel">{PHONE}</span></a>
-    <a className="btn btn-line" href={ORDER}>Scrieți un e-mail</a>
+    <a className="btn btn-line" href={ORDER}>Scrieți un e-⁠mail</a>
   </p>
 )
 
@@ -51,7 +51,7 @@ export const Order = () => (
         <h2 id="comanda">Comandați un transport</h2>
         <p>Vă răspundem 24 de ore din 24, cu informații sau pentru o comandă, oriunde în Europa.</p>
         <p>Pregătiți locul și data încărcării, destinația, marfa cu greutatea și dimensiunile ei și un număr de telefon.</p>
-        <p className="buttons"><a className="btn btn-white" href={ORDER}>Trimiteți comanda pe e-mail</a></p>
+        <p className="buttons"><a className="btn btn-white" href={ORDER}>Trimiteți comanda pe e-⁠mail</a></p>
       </div>
       <Phones />
     </div>

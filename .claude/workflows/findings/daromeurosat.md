@@ -46,3 +46,4 @@ Flat, five items, one language.
 
 - When all photos are tiny, a map of the area served makes a first screen that says something true about a haulier. Merge the countries that need no label into one shape: the file stays small and no border has to be chosen.
 - An SVG with `overflow: visible` and data wider than its `viewBox` fills any screen width beside a text column.
+- A row of photos kept at their published size wraps between phone and desktop widths. Give it a grid with columns in proportion to the photo widths.

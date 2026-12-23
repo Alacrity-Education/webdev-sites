@@ -62,15 +62,15 @@ export default function Services() {
           <Picture photo={photos.workshop} />
         </div>
         <div>
-          <p>Am început prin a ne repara singuri camioanele. Cu timpul, am deschis service-ul și pentru alte firme.</p>
+          <p>Am început prin a ne repara singuri camioanele. Cu timpul, am deschis service-⁠ul și pentru alte firme.</p>
           <ul>
             <li>diagnostic și reparații rapide</li>
-            <li>reparații și întreținere multi-marcă, pentru autotractoare și semiremorci</li>
-            <li>piese de bază mereu în stoc; restul vin rapid, printr-o rețea de furnizori</li>
+            <li>reparații și întreținere multi-⁠marcă, pentru autotractoare și semiremorci</li>
+            <li>piese de bază mereu în stoc; restul vin rapid, printr-⁠o rețea de furnizori</li>
             <li>stație de vulcanizare</li>
           </ul>
           <p>Sunați înainte să veniți: <Tel n={PHONE} />.</p>
-          <Gap>programul depozitului, al service-ului și al stației de vulcanizare.</Gap>
+          <Gap>programul depozitului, al service-⁠ului și al stației de vulcanizare.</Gap>
         </div>
       </section>
       <Order />
