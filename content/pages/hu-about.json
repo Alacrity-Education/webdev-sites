@@ -1,0 +1,68 @@
+{
+  "id": 42,
+  "_status": "published",
+  "lang": "hu",
+  "key": "about",
+  "slug": "hu/magunkrol",
+  "title": "Magunkról",
+  "meta": {
+    "description": "A Wegland Alpin 1994-ben alakult Máramarosszigeten, székhelye 2000 óta Arad megyében van: fűrészelés, gyalulás és faimpregnálás."
+  },
+  "hero": {
+    "title": "Magunkról",
+    "lead": "A Wegland Alpin 1994-ben alakult Máramarosszigeten, Máramaros megyében. Székhelyét 2000-ben Arad megyébe helyezte át."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Amivel foglalkozunk",
+      "image": {
+        "$ref": "media/80"
+      },
+      "text": [
+        "Fő tevékenységünk a fűrészelés, a gyalulás és a faimpregnálás (1610-es kód).",
+        "Kitermelt vagy vásárolt fával dolgozunk: talpfa, deszka és összeszerelt tábla készül belőle, a maradékból tűzifa lesz."
+      ],
+      "actions": [
+        {
+          "label": "Technológia",
+          "href": "/hu/technologia"
+        },
+        {
+          "label": "Bizonyítványok",
+          "href": "/hu/bizonyitvanyok"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "prices",
+      "tone": "pale",
+      "title": "Árstratégiák",
+      "text": [
+        "A legjobb ár-minőség arányra törekszünk. Ügyfeleink értékelik a termékek minőségét, és ehhez mért árat fizetnek.",
+        "A minőség három erőforráson alapul:"
+      ],
+      "list": [
+        "az emberek, a legfontosabb erőforrás: szakértelem nélkül a jó gép sem hoz eredményt",
+        "a felszerelés és a technológia",
+        "az alapanyag minősége"
+      ],
+      "after": [
+        "Figyeljük a termelésben sokat számító költségeket: az alapanyag beszerzését és felhasználását, a termelékenységet és a szállítást."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "market",
+      "title": "Értékesítési terület",
+      "text": [
+        "Romániában országszerte vannak ügyfeleink, akikkel szoros kapcsolatot tartunk. Külföldön Angliában, Olaszországban, Németországban, Szlovéniában és más országokban értékesítünk.",
+        "Szakvásárokon veszünk részt, ahol új ügyfelekkel és jelenlegi partnereinkkel találkozunk, és követjük az iparág irányait."
+      ]
+    },
+    {
+      "blockType": "offer"
+    }
+  ]
+}

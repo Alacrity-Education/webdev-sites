@@ -1,0 +1,164 @@
+{
+  "id": 1,
+  "_status": "published",
+  "lang": "ro",
+  "key": "home",
+  "slug": "home",
+  "title": "Prima pagină",
+  "meta": {
+    "title": "Wegland Alpin | Traverse, cherestea și lemn impregnat, Lipova",
+    "description": "Wegland Alpin din Lipova, județul Arad, taie, rindeluiește și impregnează lemnul: traverse de grădină și de cale ferată, cherestea, bușteni, panouri și lemn de foc."
+  },
+  "hero": {
+    "title": "Traverse de lemn pentru grădină și cale ferată",
+    "lead": "Tăiem, rindeluim și impregnăm lemnul la Lipova, județul Arad. Traversele de grădină se aleg după culoare, nervuri și mărime.",
+    "actions": [
+      {
+        "label": "Sunați: 0726 664 420",
+        "href": "tel:+40726664420"
+      },
+      {
+        "label": "Traverse de grădină",
+        "href": "/traverse-de-gradina"
+      }
+    ],
+    "strip": [
+      {
+        "$ref": "media/1"
+      },
+      {
+        "$ref": "media/10"
+      },
+      {
+        "$ref": "media/6"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "tiles",
+      "title": "Ce producem și vindem",
+      "items": [
+        {
+          "title": "Traverse de grădină",
+          "href": "/traverse-de-gradina",
+          "image": {
+            "$ref": "media/11"
+          },
+          "text": "Stejar, fag, carpen și cer, pentru alei, trepte, terase și straturi de flori."
+        },
+        {
+          "title": "Traverse lemn",
+          "href": "/traverse-lemn",
+          "image": {
+            "$ref": "media/27"
+          },
+          "text": "Pentru cale ferată, metrou, tramvai, poduri rulante și linii industriale."
+        },
+        {
+          "title": "Panouri asamblate",
+          "href": "/panouri-asamblate",
+          "image": {
+            "$ref": "media/77"
+          },
+          "text": "Lemn de esență tare pentru drumuri temporare, sub excavatoare și macarale."
+        },
+        {
+          "title": "Cherestea",
+          "href": "/cherestea",
+          "image": {
+            "$ref": "media/55"
+          },
+          "text": "Netivită, semitivită sau tivită; verde, zvântată sau uscată."
+        },
+        {
+          "title": "Bușteni",
+          "href": "/busteni",
+          "image": {
+            "$ref": "media/69"
+          },
+          "text": "Vindem și cumpărăm bușteni de diferite specii și clase de calitate."
+        },
+        {
+          "title": "Lemn de foc",
+          "href": "/lemn-de-foc",
+          "image": {
+            "$ref": "media/79"
+          },
+          "text": "Esență tare din prelucrarea lemnului, livrată vrac, cu plata la tonă."
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Pentru grădină, lemnul se alege din ochi",
+      "image": {
+        "$ref": "media/5"
+      },
+      "text": [
+        "Carpenul este mai deschis la culoare, cerul roșu mai închis. Unele traverse au inima colorată, nervuri pronunțate sau urme de nod.",
+        "Totul depinde de efectul pe care îl doriți. Dimensiunile sunt foarte variate, după cerere."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți traversele de grădină",
+          "href": "/traverse-de-gradina"
+        }
+      ]
+    },
+    {
+      "blockType": "offer"
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "title": "Traverse pentru cale ferată, după EN 13145",
+      "image": {
+        "$ref": "media/28"
+      },
+      "text": [
+        "Le facem din stejar, cer sau fag, după cerință, și le impregnăm cu ulei de creozot prin metoda vid-presiune."
+      ],
+      "actions": [
+        {
+          "label": "Traverse și dimensiuni",
+          "href": "/traverse-lemn"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Firma",
+      "items": [
+        {
+          "label": "1994",
+          "value": "Înființată la Sighetu Marmației, județul Maramureș."
+        },
+        {
+          "label": "2000",
+          "value": "Sediul se mută în județul Arad."
+        },
+        {
+          "label": "Clienți",
+          "value": "În toată România și peste hotare: Anglia, Italia, Germania, Slovenia și alte țări."
+        },
+        {
+          "label": "Sediu",
+          "value": "Str. Lugojului Nr. 26C, Lipova, Arad"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Despre firmă",
+          "href": "/despre-noi"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}

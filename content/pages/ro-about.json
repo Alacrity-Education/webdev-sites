@@ -1,0 +1,68 @@
+{
+  "id": 41,
+  "_status": "published",
+  "lang": "ro",
+  "key": "about",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "description": "Wegland Alpin, înființată în 1994 la Sighetu Marmației, cu sediul în județul Arad din 2000: tăierea, rindeluirea și impregnarea lemnului."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Wegland Alpin s-a înființat în 1994 la Sighetu Marmației, județul Maramureș. În anul 2000 și-a mutat sediul în județul Arad."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Ce facem",
+      "image": {
+        "$ref": "media/80"
+      },
+      "text": [
+        "Activitatea principală este tăierea și rindeluirea lemnului și impregnarea lemnului (cod 1610).",
+        "Lucrăm cu lemn din exploatări forestiere sau cumpărat: din el facem traverse, cherestea și panouri asamblate, iar ce rămâne devine lemn de foc."
+      ],
+      "actions": [
+        {
+          "label": "Tehnologie",
+          "href": "/tehnologie"
+        },
+        {
+          "label": "Certificări și diplome",
+          "href": "/certificari-si-diplome"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "preturi",
+      "tone": "pale",
+      "title": "Strategii de prețuri",
+      "text": [
+        "Căutăm cel mai bun raport între preț și calitate. Clienții noștri apreciază calitatea produselor și plătesc un preț pe măsura ei.",
+        "Calitatea se sprijină pe trei resurse:"
+      ],
+      "list": [
+        "oamenii, resursa principală: fără o operare profesională, nici echipamentele bune nu dau randament",
+        "echipamentul și tehnologia",
+        "calitatea materiei prime"
+      ],
+      "after": [
+        "Urmărim costurile care cântăresc mult în producție: achiziția și folosirea materiei prime, productivitatea și expedierea mărfii."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "piata",
+      "title": "Piața de desfacere",
+      "text": [
+        "În România avem clienți pe tot cuprinsul țării, cu care păstrăm o legătură strânsă. Peste hotare vindem în Anglia, Italia, Germania, Slovenia și în alte țări.",
+        "Participăm la târguri de profil, unde întâlnim clienți noi și partenerii actuali și urmărim tendințele din industrie."
+      ]
+    },
+    {
+      "blockType": "offer"
+    }
+  ]
+}

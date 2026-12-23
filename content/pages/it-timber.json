@@ -1,0 +1,108 @@
+{
+  "id": 28,
+  "_status": "published",
+  "lang": "it",
+  "key": "timber",
+  "slug": "it/legname",
+  "title": "Legname",
+  "meta": {
+    "description": "Legname di quercia, faggio, tiglio, cerro, acero di monte, ciliegio e frassino dal deposito di Lipova: non refilato o refilato, fresco o essiccato."
+  },
+  "hero": {
+    "title": "Legname",
+    "lead": "Legname di sette specie dal nostro deposito centrale di Lipova, in misure standard o tagliato su richiesta.",
+    "actions": [
+      {
+        "label": "Chiami: +40 726 664 420",
+        "href": "tel:+40726664420"
+      }
+    ],
+    "strip": [
+      {
+        "$ref": "media/50"
+      },
+      {
+        "$ref": "media/55"
+      },
+      {
+        "$ref": "media/60"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Che cosa trova in deposito",
+      "items": [
+        {
+          "label": "Specie",
+          "value": "Quercia, faggio, tiglio, cerro, acero di monte, ciliegio, frassino"
+        },
+        {
+          "label": "Bordi",
+          "value": "Non refilato, semirefilato e refilato"
+        },
+        {
+          "label": "Umidità",
+          "value": "Fresco, stagionato all’aria ed essiccato"
+        },
+        {
+          "label": "Misure",
+          "value": "Tavole refilate in misure e qualità standard o su ordinazione"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "L’essiccazione",
+      "image": {
+        "$ref": "media/63"
+      },
+      "text": [
+        "Dopo il taglio il legname viene pallettizzato per spessore e qualità e stagiona all’aria nel deposito.",
+        "L’essiccazione è completamente automatizzata: il computer la controlla con sonde e psicrometri."
+      ],
+      "actions": [
+        {
+          "label": "Tecnologia",
+          "href": "/it/tecnologia"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "title": "Fotografie per specie",
+      "photos": [
+        {
+          "$ref": "media/47"
+        },
+        {
+          "$ref": "media/49"
+        },
+        {
+          "$ref": "media/65"
+        },
+        {
+          "$ref": "media/51"
+        },
+        {
+          "$ref": "media/53"
+        },
+        {
+          "$ref": "media/56"
+        },
+        {
+          "$ref": "media/58"
+        },
+        {
+          "$ref": "media/61"
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "product": "Legname"
+    }
+  ]
+}

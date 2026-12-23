@@ -1,0 +1,108 @@
+{
+  "id": 27,
+  "_status": "published",
+  "lang": "hu",
+  "key": "timber",
+  "slug": "hu/deszka",
+  "title": "Deszka",
+  "meta": {
+    "description": "Tölgy, bükk, hárs, cser, hegyi juhar, cseresznye és kőris deszka a lipovai raktárból: szélezetlen, félig szélezett vagy szélezett, nyers vagy szárított."
+  },
+  "hero": {
+    "title": "Deszka",
+    "lead": "Hétféle fából, lipovai központi raktárunkból, szabványos méretben vagy igény szerint vágva.",
+    "actions": [
+      {
+        "label": "Hívjon: +40 726 664 420",
+        "href": "tel:+40726664420"
+      }
+    ],
+    "strip": [
+      {
+        "$ref": "media/50"
+      },
+      {
+        "$ref": "media/55"
+      },
+      {
+        "$ref": "media/60"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Mit talál a raktárban",
+      "items": [
+        {
+          "label": "Fafajok",
+          "value": "Tölgy, bükk, hárs, cser, hegyi juhar, cseresznye, kőris"
+        },
+        {
+          "label": "Szélek",
+          "value": "Szélezetlen, félig szélezett és szélezett"
+        },
+        {
+          "label": "Nedvesség",
+          "value": "Nyers, előszárított és szárított"
+        },
+        {
+          "label": "Méretek",
+          "value": "Szélezett deszkák szabványos méretben és minőségben vagy rendelésre"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "A szárítás",
+      "image": {
+        "$ref": "media/63"
+      },
+      "text": [
+        "Vágás után a deszkát vastagság és minőség szerint raklapra rakjuk, és a raktárban természetes úton szárad.",
+        "A szárítás teljesen automatizált; számítógép követi szondákkal és pszichrométerekkel."
+      ],
+      "actions": [
+        {
+          "label": "Technológia",
+          "href": "/hu/technologia"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "title": "Fényképek fafajok szerint",
+      "photos": [
+        {
+          "$ref": "media/47"
+        },
+        {
+          "$ref": "media/49"
+        },
+        {
+          "$ref": "media/65"
+        },
+        {
+          "$ref": "media/51"
+        },
+        {
+          "$ref": "media/53"
+        },
+        {
+          "$ref": "media/56"
+        },
+        {
+          "$ref": "media/58"
+        },
+        {
+          "$ref": "media/61"
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "product": "Deszka"
+    }
+  ]
+}

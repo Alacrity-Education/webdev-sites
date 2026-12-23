@@ -1,0 +1,108 @@
+{
+  "id": 26,
+  "_status": "published",
+  "lang": "ro",
+  "key": "timber",
+  "slug": "cherestea",
+  "title": "Cherestea",
+  "meta": {
+    "description": "Cherestea de stejar, fag, tei, cer, paltin, cireș și frasin din depozitul de la Lipova: netivită, semitivită sau tivită, verde, zvântată sau uscată."
+  },
+  "hero": {
+    "title": "Cherestea",
+    "lead": "Cherestea din șapte specii, din depozitul nostru central de la Lipova, la dimensiuni standard sau tăiată la cerere.",
+    "actions": [
+      {
+        "label": "Sunați: 0726 664 420",
+        "href": "tel:+40726664420"
+      }
+    ],
+    "strip": [
+      {
+        "$ref": "media/50"
+      },
+      {
+        "$ref": "media/55"
+      },
+      {
+        "$ref": "media/60"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Ce găsiți în depozit",
+      "items": [
+        {
+          "label": "Specii",
+          "value": "Stejar, fag, tei, cer, paltin, cireș, frasin"
+        },
+        {
+          "label": "Margini",
+          "value": "Netivită, semitivită și tivită"
+        },
+        {
+          "label": "Umiditate",
+          "value": "Verde, zvântată și uscată"
+        },
+        {
+          "label": "Dimensiuni",
+          "value": "Scânduri tivite la dimensiuni și calități standard sau după comandă"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Uscarea",
+      "image": {
+        "$ref": "media/63"
+      },
+      "text": [
+        "După debitare, cheresteaua se paletizează pe grosimi și calitate și se zvântă natural în depozit.",
+        "Uscarea este complet automatizată. Calculatorul o urmărește prin sonde și psihrometre."
+      ],
+      "actions": [
+        {
+          "label": "Tehnologie",
+          "href": "/tehnologie"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "title": "Fotografii pe specii",
+      "photos": [
+        {
+          "$ref": "media/47"
+        },
+        {
+          "$ref": "media/49"
+        },
+        {
+          "$ref": "media/65"
+        },
+        {
+          "$ref": "media/51"
+        },
+        {
+          "$ref": "media/53"
+        },
+        {
+          "$ref": "media/56"
+        },
+        {
+          "$ref": "media/58"
+        },
+        {
+          "$ref": "media/61"
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "product": "Cherestea"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": 45,
+  "_status": "published",
+  "lang": "en",
+  "key": "about",
+  "slug": "en/about-us",
+  "title": "About us",
+  "meta": {
+    "description": "Wegland Alpin, founded in 1994 in Sighetu Marmației and based in Arad county since 2000: cutting, planing and impregnating wood."
+  },
+  "hero": {
+    "title": "About us",
+    "lead": "Wegland Alpin was founded in 1994 in Sighetu Marmației, Maramureș county. In 2000 it moved its head office to Arad county."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "What we do",
+      "image": {
+        "$ref": "media/80"
+      },
+      "text": [
+        "Our main activity is cutting, planing and impregnating wood (code 1610).",
+        "We work with wood from forest exploitation or purchase: it becomes sleepers, timber and mats, and what is left becomes firewood."
+      ],
+      "actions": [
+        {
+          "label": "Technology",
+          "href": "/en/technology"
+        },
+        {
+          "label": "Certificates",
+          "href": "/en/certificates"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "prices",
+      "tone": "pale",
+      "title": "Price strategies",
+      "text": [
+        "We aim for the best balance of price and quality. Our customers value the quality of the products and pay a price that matches it.",
+        "Quality rests on three resources:"
+      ],
+      "list": [
+        "people, the main resource: without skilled operation even good equipment does not perform",
+        "equipment and technology",
+        "the quality of the raw material"
+      ],
+      "after": [
+        "We watch the costs that weigh most in production: buying and using raw material, productivity and shipping."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "market",
+      "title": "Markets",
+      "text": [
+        "In Romania we have customers all over the country and keep in close touch with them. Abroad we sell in England, Italy, Germany, Slovenia and other countries.",
+        "We take part in trade fairs, where we meet new customers and current partners and follow trends in the industry."
+      ]
+    },
+    {
+      "blockType": "offer"
+    }
+  ]
+}

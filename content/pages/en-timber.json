@@ -1,0 +1,108 @@
+{
+  "id": 30,
+  "_status": "published",
+  "lang": "en",
+  "key": "timber",
+  "slug": "en/timber",
+  "title": "Timber",
+  "meta": {
+    "description": "Oak, beech, linden, Turkey oak, sycamore, cherry and ash timber from the Lipova warehouse: unedged or edged, fresh or dried."
+  },
+  "hero": {
+    "title": "Timber",
+    "lead": "Timber in seven species from our central warehouse in Lipova, in standard sizes or cut to order.",
+    "actions": [
+      {
+        "label": "Call: +40 726 664 420",
+        "href": "tel:+40726664420"
+      }
+    ],
+    "strip": [
+      {
+        "$ref": "media/50"
+      },
+      {
+        "$ref": "media/55"
+      },
+      {
+        "$ref": "media/60"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "What the warehouse offers",
+      "items": [
+        {
+          "label": "Species",
+          "value": "Oak, beech, linden, Turkey oak, sycamore, cherry, ash"
+        },
+        {
+          "label": "Edges",
+          "value": "Unedged, semi-edged and edged"
+        },
+        {
+          "label": "Moisture",
+          "value": "Fresh, air-dried and kiln-dried"
+        },
+        {
+          "label": "Sizes",
+          "value": "Edged boards in standard sizes and grades, or to order"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Drying",
+      "image": {
+        "$ref": "media/63"
+      },
+      "text": [
+        "After cutting, the timber is palletised by thickness and grade and dries naturally in the yard.",
+        "Kiln drying is fully automated: a computer follows it through probes and psychrometers."
+      ],
+      "actions": [
+        {
+          "label": "Technology",
+          "href": "/en/technology"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "title": "Photos by species",
+      "photos": [
+        {
+          "$ref": "media/47"
+        },
+        {
+          "$ref": "media/49"
+        },
+        {
+          "$ref": "media/65"
+        },
+        {
+          "$ref": "media/51"
+        },
+        {
+          "$ref": "media/53"
+        },
+        {
+          "$ref": "media/56"
+        },
+        {
+          "$ref": "media/58"
+        },
+        {
+          "$ref": "media/61"
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "product": "Timber"
+    }
+  ]
+}

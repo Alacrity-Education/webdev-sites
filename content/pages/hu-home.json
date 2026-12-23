@@ -1,0 +1,164 @@
+{
+  "id": 2,
+  "_status": "published",
+  "lang": "hu",
+  "key": "home",
+  "slug": "hu",
+  "title": "Kezdőlap",
+  "meta": {
+    "title": "Wegland Alpin | Talpfák, deszka és impregnált fa, Lipova",
+    "description": "A lipovai (Arad megye) Wegland Alpin fát fűrészel, gyalul és impregnál: kerti és vasúti talpfák, deszka, fatönk, összeszerelt táblák és tűzifa."
+  },
+  "hero": {
+    "title": "Fa talpfák kertbe és vasúthoz",
+    "lead": "Fát fűrészelünk, gyalulunk és impregnálunk Lipován, Arad megyében. A kerti talpfát szín, erezet és méret szerint választhatja ki.",
+    "actions": [
+      {
+        "label": "Hívjon: +40 726 664 420",
+        "href": "tel:+40726664420"
+      },
+      {
+        "label": "Kerti talpfák",
+        "href": "/hu/kerti-talpfa"
+      }
+    ],
+    "strip": [
+      {
+        "$ref": "media/1"
+      },
+      {
+        "$ref": "media/10"
+      },
+      {
+        "$ref": "media/6"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "tiles",
+      "title": "Amit gyártunk és eladunk",
+      "items": [
+        {
+          "title": "Kerti talpfák",
+          "href": "/hu/kerti-talpfa",
+          "image": {
+            "$ref": "media/11"
+          },
+          "text": "Tölgy, bükk, gyertyán és cser: sétányokhoz, lépcsőkhöz, teraszokhoz, virágágyásokhoz."
+        },
+        {
+          "title": "Vasúti talpfa",
+          "href": "/hu/vasuti-talpfa",
+          "image": {
+            "$ref": "media/27"
+          },
+          "text": "Vasúthoz, metróhoz, villamoshoz, futódarukhoz és iparvágányokhoz."
+        },
+        {
+          "title": "Összeszerelt táblák",
+          "href": "/hu/osszeszerelt-tablak",
+          "image": {
+            "$ref": "media/77"
+          },
+          "text": "Keményfa táblák ideiglenes utakhoz, kotrógépek és daruk alá."
+        },
+        {
+          "title": "Deszka",
+          "href": "/hu/deszka",
+          "image": {
+            "$ref": "media/55"
+          },
+          "text": "Szélezetlen, félig szélezett vagy szélezett; nyers, előszárított vagy szárított."
+        },
+        {
+          "title": "Fatönk",
+          "href": "/hu/fatonk",
+          "image": {
+            "$ref": "media/69"
+          },
+          "text": "Különböző fafajú és minőségű fatönköket adunk el és vásárolunk."
+        },
+        {
+          "title": "Tűzifa",
+          "href": "/hu/tuzifa",
+          "image": {
+            "$ref": "media/79"
+          },
+          "text": "Keményfa a feldolgozásból, ömlesztve szállítva, tonnánkénti fizetéssel."
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Kertbe szemre választják a fát",
+      "image": {
+        "$ref": "media/5"
+      },
+      "text": [
+        "A gyertyán világosabb, a vörös cser sötétebb. Van, ahol színes a geszt, erős az erezet vagy látszanak a csomók.",
+        "Minden a kívánt hatástól függ. A méretek nagyon változatosak, igény szerint."
+      ],
+      "actions": [
+        {
+          "label": "Kerti talpfák megtekintése",
+          "href": "/hu/kerti-talpfa"
+        }
+      ]
+    },
+    {
+      "blockType": "offer"
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "title": "Vasúti talpfa az EN 13145 szerint",
+      "image": {
+        "$ref": "media/28"
+      },
+      "text": [
+        "Tölgyből, cserből vagy bükkből készítjük, igény szerint, és vákuum-nyomásos eljárással kreozotolajjal impregnáljuk."
+      ],
+      "actions": [
+        {
+          "label": "Talpfák és méretek",
+          "href": "/hu/vasuti-talpfa"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "A cég",
+      "items": [
+        {
+          "label": "1994",
+          "value": "Megalapítás Máramarosszigeten, Máramaros megyében."
+        },
+        {
+          "label": "2000",
+          "value": "A székhely Arad megyébe költözik."
+        },
+        {
+          "label": "Ügyfelek",
+          "value": "Egész Romániában és külföldön: Anglia, Olaszország, Németország, Szlovénia és más országok."
+        },
+        {
+          "label": "Székhely",
+          "value": "Str. Lugojului Nr. 26C, Lipova, Arad"
+        }
+      ],
+      "actions": [
+        {
+          "label": "A cégről",
+          "href": "/hu/magunkrol"
+        },
+        {
+          "label": "Kapcsolat",
+          "href": "/hu/kapcsolat"
+        }
+      ]
+    }
+  ]
+}
