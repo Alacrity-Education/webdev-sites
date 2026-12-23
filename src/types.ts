@@ -89,7 +89,7 @@ export type Staff = Record<string, { source: string; people: { name: string; rol
 export type Accreditation = {
   source: string
   facts: { label: string; text: string }[]
-  documents: { label: string; href: string; image: Media }[]
+  documents?: { label: string; href: string; image: Media }[]
 }
 
 /** content/globals/preparation.json: only rules the laboratory publishes. No rules: the page asks visitors to call. */
