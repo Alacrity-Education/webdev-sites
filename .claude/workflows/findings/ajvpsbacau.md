@@ -18,22 +18,18 @@ Source: https://ajvpsbc.ro/ (Romanian only), read on 22 December 2026.
 | Foto, Video | `/foto` (the page "Video" holds one photo) |
 | Contact | `/contact` (header button) |
 
-## Open placeholders
+## Questions for the association
 
-- Fishing fees for 2027; fees of hunting members
-- Closed-season order after 2025
-- Members of the council, vice-presidents, auditors, club presidents
-- Exam fee and papers, next hunting exam
-
-## Differences between official pages
-
-- Number of grounds: "Fonduri gestionate" says 25 in Bacău and one in Neamț, "Informatii generale" says 26 and one. The lists have 26 in total, which is used.
-- Women: the 2026 fee notice says 75% of the fee, the statute 50% above the age of 60. The notice is used for amounts, the statute is shown on its own page.
-- Hunting seasons were published on 21 June 2024 without a season year; shown with that date.
-- "Legislatie - Pescuit" lists OUG 23/2008, while the fishing rules of July 2025 cite Law 176/2024. Both are shown.
-
-- Members: "Informații generale" (October 2025) says 1,100 hunters and 6,600 anglers; used, with its date. A stored page behind the home page (not shown to visitors) has other figures; not cited on the site.
-- Trainee period: "Informații generale" says at least 6 months; shown with "confirmați la sediu". The stored page says one year and the 2022 statute gives none; not cited on the site.
+- Fishing fees for 2027; fees of hunting members?
+- Closed-season order after 2025?
+- Members of the council, vice-presidents, auditors, club presidents?
+- Exam fee and papers, next hunting exam?
+- How many hunting grounds are in Bacău and in Neamț? 26 in total are shown.
+- Which fee reduction applies to women? The amounts follow the 2026 fee notice; the statute is shown on its own page.
+- For which season are the hunting dates of 21 June 2024? They are shown with that date.
+- Which fishing laws should be listed? OUG 23/2008 and Law 176/2024 are shown.
+- How many hunters and anglers are members now? The site shows 1,100 and 6,600 (October 2025).
+- How long is the trainee period? The site shows at least 6 months, with "confirmați la sediu".
 
 ## Links left out
 
