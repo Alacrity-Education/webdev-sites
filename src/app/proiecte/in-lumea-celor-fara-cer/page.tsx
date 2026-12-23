@@ -16,7 +16,6 @@ export default async function Page() {
         </div>
         <h2>{archive.length} de mărturii (PDF)</h2>
         <ul className="archive">{archive.map((d) => { const [who, job] = d.label.split(' - '); return <li key={d.url}><Ext href={d.url}>{job}, {who}</Ext></li> })}</ul>
-        <p className="muted source">Sursa: <Ext href="https://www.muzeuminbm.ro/in-lumea-celor-fara-cer/">pagina oficială</Ext></p>
       </section>
     </>
   )

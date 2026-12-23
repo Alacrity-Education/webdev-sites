@@ -20,8 +20,7 @@ export default async function Page() {
           {lessons.map((l) => <div key={l.title}><dt>{l.title} <span>{l.time}</span></dt><dd>{l.text}</dd></div>)}
         </dl>
         <p>Lecțiile se țin la sediu, în B-dul Traian nr. 8, pe bază de programare. O clasă poate alege una sau mai multe teme ori poate propune alta.</p>
-        <Missing>Tariful de astăzi al unei lecții. Pagina oficială, din 2015, menționează 3 lei de persoană, dar pagina de tarife din 2026 nu îl mai cuprinde.</Missing>
-        <p className="muted source">Sursa: <Ext href={source}>Module educație</Ext></p>
+        <Missing>Tariful de astăzi al unei lecții. În 2015 era de 3 lei de persoană; întrebați la telefon.</Missing>
       </section>
       <section className="section band">
         <div className="wrap split">

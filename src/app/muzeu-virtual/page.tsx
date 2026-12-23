@@ -44,7 +44,7 @@ export default async function Page() {
               </section>
             ))}
           </div>
-          <p className="muted source">Sursa: <Ext href={source}>Muzeu virtual</Ext></p>
+          <p className="muted source"><Ext href={source}>Muzeul virtual, pe site-ul oficial</Ext></p>
         </div>
       </section>
     </>

@@ -13,7 +13,7 @@ export default async function Page() {
         <div>
           <h2>Oamenii muzeului, în ianuarie 2023</h2>
           <dl className="facts team">{items.map(([n, r]) => <div key={n}><dt>{n}</dt><dd>{r}</dd></div>)}</dl>
-          <p className="muted source">Sursa: <Ext href={source}>Echipa</Ext>, pagină actualizată la 10 ianuarie 2023. Anunțurile din 2026 o numesc și pe Teodora Ruskal, muzeograf.</p>
+          <p className="muted source">În 2026 face parte din echipă și Teodora Ruskal, muzeograf.</p>
           <Missing>Lista de astăzi a echipei.</Missing>
         </div>
         <div className="prose">

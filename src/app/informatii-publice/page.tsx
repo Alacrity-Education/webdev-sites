@@ -20,8 +20,8 @@ export default async function Page() {
     { id: 'achizitii', title: 'Plan achiziții publice', body: <Docs docs={d.purchases} /> },
     { id: 'sna', title: 'Strategia Națională Anticorupție 2021–2025', body: <Docs docs={d.integrity} /> },
     { id: 'formulare', title: 'Formulare', body: <Docs docs={d.forms} /> },
-    { id: 'concursuri', title: 'Concursuri pentru posturi vacante', body: <p>Ultimul concurs publicat este din martie 2026, pentru un post de referent de specialitate. Anunțurile și rezultatele sunt pe <Ext href={`${OFFICIAL}/concursuri-posturi-vacante/`}>pagina oficială</Ext>.</p> },
-    { id: 'examene', title: 'Examene de promovare', body: <p>Ultimul examen publicat este din noiembrie 2026, pentru funcția de inginer grad principal. Anunțurile și rezultatele sunt pe <Ext href={`${OFFICIAL}/informatii-2/examen-promovare/`}>pagina oficială</Ext>.</p> },
+    { id: 'concursuri', title: 'Concursuri pentru posturi vacante', body: <p>Ultimul concurs este din martie 2026, pentru un post de referent de specialitate. Anunțurile și rezultatele sunt pe <Ext href={`${OFFICIAL}/concursuri-posturi-vacante/`}>site-ul oficial</Ext>.</p> },
+    { id: 'examene', title: 'Examene de promovare', body: <p>Ultimul examen este din noiembrie 2026, pentru funcția de inginer grad principal. Anunțurile și rezultatele sunt pe <Ext href={`${OFFICIAL}/informatii-2/examen-promovare/`}>site-ul oficial</Ext>.</p> },
   ]
   return (
     <>

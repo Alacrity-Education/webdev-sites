@@ -1,7 +1,7 @@
 import { BarTable, Card, EventRow, Ext, Fees, Hex, Photo, range, SpecimenCard } from '@/components/Parts'
 import { SpecialHours, Today } from '@/components/Today'
 import { getEvents, getPermanent, getPhoto, getSpecimens, getTopics, getVisit } from '@/site/data'
-import { CHECKED, pageMeta } from '@/site/meta'
+import { pageMeta } from '@/site/meta'
 
 export const generateMetadata = () => pageMeta('home')
 
@@ -78,7 +78,7 @@ export default async function Home() {
 
       <section className="section wrap">
         <h2>Evenimente recente</h2>
-        <p className="muted">La {CHECKED}, pe site-ul muzeului nu era anunțat niciun eveniment viitor.</p>
+        <p className="muted">În decembrie 2026 nu este anunțat niciun eveniment viitor.</p>
         <div className="events">{events.slice(0, 4).map((e) => <EventRow key={e.id} e={e} />)}</div>
         <p className="actions"><a className="btn btn-line" href="/evenimente">Mai multe evenimente din 2026</a></p>
       </section>

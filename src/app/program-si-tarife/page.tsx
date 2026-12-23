@@ -34,7 +34,7 @@ export default async function Page() {
           <div className="split">
             <div>
               <Fees fees={v.fees} caption="Bilet de intrare" />
-              <p className="muted source">Sursa: <Ext href={v.feesSource}>Tarife</Ext>, pagină actualizată la {v.feesDate}</p>
+              <p className="muted source">Tarife din {v.feesDate}. <Ext href={v.feesSource}>Tarife, pe site-ul oficial</Ext></p>
             </div>
             <Fees fees={v.extra} caption="Ghidaj, taxe și servicii" />
           </div>

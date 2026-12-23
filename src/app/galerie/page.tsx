@@ -13,7 +13,6 @@ export default async function Page() {
       <section className="section wrap">
         <h2 className="sr">Fotografii</h2>
         <Gallery items={items} />
-        <p className="muted source">Sursa: <Ext href={source}>galeria oficială</Ext></p>
       </section>
     </>
   )

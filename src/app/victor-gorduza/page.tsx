@@ -27,7 +27,6 @@ export default async function Page() {
             <div><dt>2009</dt><dd>Diploma de Excelență a Consiliului Județean Maramureș</dd></div>
             <div><dt>2014</dt><dd>După moartea sa, la 11 august, muzeul îi poartă numele, iar Consiliul Local îl face cetățean de onoare al municipiului Baia Mare</dd></div>
           </dl>
-          <p className="muted source">Sursa: <Ext href="https://www.muzeuminbm.ro/victorgorduza/">pagina oficială</Ext></p>
         </article>
         <aside>
           <figure className="portrait"><Photo img={portrait} /><figcaption>Victor Gorduza (1942–2014)</figcaption></figure>

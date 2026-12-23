@@ -19,7 +19,6 @@ export default async function Page() {
               </li>
             ))}
           </ol>
-          <p className="muted source">Sursa: <Ext href={history.source}>Repere istorice</Ext>, completate cu anunțurile muzeului din 2025 și 2026.</p>
         </article>
         <aside>
           <figure><Photo img={building} /><figcaption>{'Clădirea muzeului'}</figcaption></figure>

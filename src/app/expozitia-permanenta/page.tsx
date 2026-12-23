@@ -50,7 +50,7 @@ export default async function Page() {
         </section>
       ))}
       <section className="section wrap">
-        <p className="muted source">Sursa: <Ext href={source}>pagina oficială</Ext>, unde fiecare vitrină este descrisă pe larg.</p>
+        <p className="muted source">Fiecare vitrină este descrisă pe larg <Ext href={source}>pe site-ul oficial</Ext>.</p>
       </section>
     </>
   )

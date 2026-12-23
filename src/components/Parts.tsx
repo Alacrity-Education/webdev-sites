@@ -169,7 +169,6 @@ export const TopicPage = ({ topic, siblings, base, up, nav, children }: { topic:
         {topic.facts && <dl className="facts">{topic.facts.map(([t, d]) => <div key={t}><dt>{t}</dt><dd>{d}</dd></div>)}</dl>}
         <Blocks blocks={topic.blocks} />
         {children}
-        <p className="muted source">Sursa: <Ext href={topic.source}>pagina oficială</Ext></p>
       </article>
       <aside>
         <figure>

@@ -27,7 +27,7 @@ const Shows = ({ list }: { list: OldShow[] }) => {
     <ol className="years shows">
       {years.map(([y, l], n) => (
         <li key={y + n}>
-          <span className="year">{y || <small>an nepublicat</small>}</span>
+          <span className="year">{y || <small>fără an</small>}</span>
           <ul>{l.map((s) => <li key={s.title + s.place}><strong>{s.title}</strong>{s.place && <span>{s.place[0]!.toUpperCase() + s.place.slice(1)}</span>}{s.when && <span className="muted">{s.when}</span>}</li>)}</ul>
         </li>
       ))}
@@ -49,7 +49,7 @@ export default async function Page({ params }: Props) {
       {slug === 'la-sediu' && (
         <section className="section wrap">
           <h2>Deschise în octombrie 2026</h2>
-          <p>Muzeul le-a numit pe toate patru într-un anunț din 28 octombrie 2026. Sunați înainte de vizită, ca să aflați care sunt încă deschise.</p>
+          <p>Expoziții anunțate la 28 octombrie 2026. Sunați înainte de vizită, ca să aflați care sunt încă deschise.</p>
           <div className="shows-now">
             {t.current.map((s) => (
               <article key={s.title}>
@@ -59,14 +59,14 @@ export default async function Page({ params }: Props) {
               </article>
             ))}
           </div>
-          <Missing>Până când rămâne deschisă fiecare expoziție. Singura dată publicată, 10 august 2026 pentru fluturi, a trecut, iar expoziția era deschisă și în octombrie.</Missing>
+          <Missing>Până când rămâne deschisă fiecare expoziție.</Missing>
         </section>
       )}
       <section className={slug === 'la-sediu' ? 'section band' : 'section'}>
         <div className="wrap">
           <h2>{slug === 'la-sediu' ? 'Expoziții din 1978 până în 2016' : `${t[p.key].length} de expoziții, până în 2015`}</h2>
           <Shows list={t[p.key]} />
-          <p className="muted source">Sursa: <Ext href={t.source[p.key]}>lista oficială</Ext>, care se oprește aici. Expozițiile de după {slug === 'la-sediu' ? '2016' : '2015'} apar în anunțurile muzeului.</p>
+          <p className="muted source">Expozițiile de după {slug === 'la-sediu' ? '2016' : '2015'} apar în anunțurile muzeului.</p>
         </div>
       </section>
     </>

@@ -17,7 +17,7 @@ export default function Page() {
             <li>Pietre șlefuite, pietre brute și eșantioane</li>
             <li>CD-uri și DVD-uri</li>
           </ul>
-          <p className="muted source">Sursa: <Ext href="https://www.muzeuminbm.ro/stand/">Stand</Ext>, cu fotografii ale cărților poștale</p>
+          <p className="muted source"><Ext href="https://www.muzeuminbm.ro/stand/">Fotografii ale cărților poștale, pe site-ul oficial</Ext></p>
         </div>
         <Missing>Prețurile produselor de la stand și dacă se pot comanda prin poștă.</Missing>
       </section>
@@ -42,7 +42,6 @@ export default function Page() {
             </article>
           </div>
           <Missing>Prețurile actuale și lista completă a publicațiilor de după 2013.</Missing>
-          <p className="muted source">Sursa: <Ext href="https://www.muzeuminbm.ro/media/publicatii/">Publicații</Ext></p>
         </div>
       </section>
     </>
