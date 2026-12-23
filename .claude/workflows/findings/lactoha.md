@@ -30,6 +30,7 @@ and no "we have moved" notice. Romanian only.
 - "13 years ago" is only quoted, never turned into a year.
 - Six cheeses are published with the same values, so they stand once above the cards. Mozzarella has a second set of values: shown as a note. Its energy value is left out, because the kJ and kcal figures do not match.
 - Sour cream: the product's own page (1000 ml bucket, 180 g cup) comes first, the other packs of the general list in a note.
+  The home page gives no fat percentage for it, because the general list also has a 14% kind.
 - Left out: general health and nutrition text, and the word "ecologic", which needs a certificate to be shown.
 - Names "Bobalna ®" and "Tarnita" are kept as spelled in the company's list.
 - All photos are linked. They are 78 to 198 px wide, so they are drawn close to their real size in cream boxes.

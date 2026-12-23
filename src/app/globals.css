@@ -86,7 +86,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .tone-pale { background: var(--pale); }
 .stack > * + * { margin-top: 1.75rem; }
 .section-head, .prose { max-width: 45rem; min-width: 0; }
-.section-head > * + *, .prose > * + * { margin-top: .875rem; }
+.section-head > * + *, .prose > * + *, .section-head:has(> h2:only-child) + .prose { margin-top: .875rem; }
 .bullets > li { position: relative; padding-left: 1.25rem; }
 .bullets > li + li { margin-top: .375rem; }
 .bullets > li::before { content: ''; position: absolute; left: 0; top: .6em; width: .5rem; height: .5rem; border-radius: 50%; background: var(--sun); }
