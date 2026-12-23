@@ -12,7 +12,7 @@ export default function Page() {
         <div>
           <h2>Comenzi la</h2>
           <CallButtons />
-          <Gap>adresa, programul și adresa de e-mail. Site-ul oficial nu le publică: întrebați la telefon înainte de a veni.</Gap>
+          <Gap>adresa, programul și adresa de e-mail. Întrebați la telefon înainte de a veni.</Gap>
           <h2 className="after">Mesaj scris</h2>
           <p>Puteți scrie din <a href={OFFICIAL_PAGES.contact}>formularul de contact de pe rianacom.ro</a>.</p>
         </div>

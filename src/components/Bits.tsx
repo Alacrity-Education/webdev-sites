@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 
 import { photo } from '@content/photos'
 import { COFFINS, LININGS, type Product, product } from '@content/products'
-import { PHONES, READ_ON } from '@content/site'
+import { PHONES } from '@content/site'
 
 export const tel = (n: string) => `tel:+4${n.replaceAll(' ', '')}`
 const solid = (n: string) => n.replaceAll(' ', ' ')
@@ -60,16 +60,16 @@ export const PageHead = ({ title, lead, trail }: { title: string; lead?: ReactNo
   </div>
 )
 
-export const Source = ({ href, label = 'Vedeți pagina oficială' }: { href: string; label?: string }) => (
+export const Source = ({ href, label = 'Pagina de pe rianacom.ro' }: { href: string; label?: string }) => (
   <div className="wrap source">
-    <p>Informații de pe site-ul oficial, citite la {READ_ON}. Pentru preț și disponibilitate, sunați. <a href={href}>{label}</a></p>
+    <p>Pentru preț și disponibilitate, sunați. <a href={href}>{label}</a></p>
   </div>
 )
 
 export const CallBand = ({ title = 'Comenzi și prețuri la telefon', children }: { title?: string; children?: ReactNode }) => (
   <section className="call-band lace">
     <div className="wrap">
-      <div><h2>{title}</h2><p>{children ?? 'Prețurile nu sunt publicate pe site. Sunați și spuneți modelul și culoarea care vă interesează.'}</p></div>
+      <div><h2>{title}</h2><p>{children ?? 'Sunați și spuneți modelul și culoarea care vă interesează.'}</p></div>
       <CallButtons />
     </div>
   </section>

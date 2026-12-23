@@ -17,7 +17,7 @@ export default function Page() {
             <li key={slug}><Pic name={name} sizes="(min-width: 700px) 390px, 50vw" /><p><a href={`/${slug}`}>{product(slug).name}</a></p></li>
           ))}
         </ul>
-        <Gap>modelele de mânere, crucifixe, cuie și șilduri vândute separat. Pe site-ul oficial, categoria nu are încă produse.</Gap>
+        <Gap>modelele de mânere, crucifixe, cuie și șilduri vândute separat.</Gap>
       </div>
       <CallBand />
       <Source href={OFFICIAL_PAGES.handles} />

@@ -20,12 +20,12 @@ export default function Page() {
                 <li>la respete, forma sicriului (4 sau 6 colțuri) și piesele de care nu aveți nevoie.</li>
               </ul>
             </li>
-            <li><h2>Întrebați de preț și de livrare</h2><p>Prețurile valabile azi și condițiile de livrare nu sunt publicate. Stabiliți-le la telefon înainte de a confirma comanda.</p></li>
+            <li><h2>Întrebați de preț și de livrare</h2><p>Stabiliți la telefon prețul și condițiile de livrare înainte de a confirma comanda.</p></li>
           </ol>
         </div>
         <div className="prose">
-          <h2>Comanda pe site-ul oficial</h2>
-          <p>Site-ul oficial are și un coș de cumpărături, cu cont de client. Pașii sunt descriși acolo.</p>
+          <h2>Comanda online</h2>
+          <p>Pe rianacom.ro puteți comanda și din coșul de cumpărături, cu cont de client.</p>
           <p><a href={OFFICIAL_PAGES.buy}>Cum cumpăr, pe rianacom.ro</a></p>
           <Gap>prețurile, comanda minimă, zona, costul și termenul de livrare, modalitățile de plată.</Gap>
         </div>

@@ -44,12 +44,12 @@ export const COFFINS: Product[] = [
   },
   {
     slug: 'sicriu-kupola-stejar', name: 'Sicriu Kupola Stejar', source: '/sicriu-kupola-stejar/7.htm', kind: 'sicriu',
-    short: 'Marca Kupola Stejar.', text: [EQUIPPED, 'În catalogul oficial, modelul apare și cu numele „Sicriu Kupola”.'],
+    short: 'Marca Kupola Stejar.', text: [EQUIPPED, 'Modelul se numește și „Sicriu Kupola”.'],
     facts: [['Marcă', 'Kupola Stejar']], photos: ['kupola-stejar-1', 'kupola-stejar-2'], cut: true,
   },
   {
     slug: 'sicriu-stejar-degrade', name: 'Sicriu Stejar Degrade', source: '/sicriu-stejar-degrade/8.htm', kind: 'sicriu',
-    short: 'Lemnul și culorile nu sunt publicate.', text: [EQUIPPED], facts: [], photos: ['stejar-degrade-1'], cut: true,
+    short: 'Lemnul și culorile, la telefon.', text: [EQUIPPED], facts: [], photos: ['stejar-degrade-1'], cut: true,
   },
   {
     slug: 'sicriu-kupola-economica', name: 'Sicriu Kupola economică', source: '/sicriu-kupola-economica/12.htm', kind: 'sicriu',
@@ -74,12 +74,12 @@ export const COFFINS: Product[] = [
   },
   {
     slug: 'sicriu-cu-sculptura-cruce-ondulata', name: 'Sicriu cu Sculptură Cruce Ondulată', source: '/sicriu-cu-sculptura-cruce-ondulata/22.htm', kind: 'sicriu',
-    short: 'Se oferă în trei nuanțe.', text: [EQUIPPED, 'Se oferă în trei nuanțe diferite. Pagina oficială nu le numește: întrebați la telefon.'],
+    short: 'Se oferă în trei nuanțe.', text: [EQUIPPED, 'Se oferă în trei nuanțe diferite. Întrebați la telefon care sunt.'],
     facts: [], photos: ['cruce-ondulata-1'],
   },
   {
     slug: 'sicriu-cu-sculptura-cruce-mare', name: 'Sicriu cu Sculptură Cruce Mare', source: '/sicriu-cu-sculptura-cruce-mare/21.htm', kind: 'sicriu',
-    short: 'Se oferă în trei nuanțe.', text: [EQUIPPED, 'Se oferă în trei nuanțe diferite. Pagina oficială nu le numește: întrebați la telefon.'],
+    short: 'Se oferă în trei nuanțe.', text: [EQUIPPED, 'Se oferă în trei nuanțe diferite. Întrebați la telefon care sunt.'],
     facts: [], photos: ['cruce-mare-1'],
   },
   {
@@ -102,17 +102,17 @@ export const COFFINS: Product[] = [
   },
   {
     slug: 'sicriu-b', name: 'Sicriu B C+I', source: '/poze-2020/32.htm', kind: 'sicriu',
-    short: 'Lemnul și culorile nu sunt publicate.', text: [EQUIPPED], facts: [], photos: ['b-1'],
+    short: 'Lemnul și culorile, la telefon.', text: [EQUIPPED], facts: [], photos: ['b-1'],
     strip: '#9a9b9d',
   },
   {
     slug: 'sicriu-cruce-aplicata', name: 'Sicriu Cruce aplicată', source: '/poze-2020/32.htm', kind: 'sicriu',
-    short: 'Lemnul și culorile nu sunt publicate.', text: [EQUIPPED], facts: [], photos: ['cruce-aplicata-1'],
+    short: 'Lemnul și culorile, la telefon.', text: [EQUIPPED], facts: [], photos: ['cruce-aplicata-1'],
     strip: '#8d8e8b',
   },
   {
     slug: 'sicriu-q', name: 'Sicriu Q', source: '/sicriu-q/31.htm', kind: 'sicriu',
-    short: 'Lemnul și culorile nu sunt publicate.', text: [EQUIPPED], facts: [], photos: ['q-1'],
+    short: 'Lemnul și culorile, la telefon.', text: [EQUIPPED], facts: [], photos: ['q-1'],
     strip: '#5f605d',
   },
 ]

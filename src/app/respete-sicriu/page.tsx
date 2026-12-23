@@ -18,7 +18,7 @@ export default function Page() {
           </article>
         ))}
       </div>
-      <CallBand>Spuneți modelul, forma sicriului (în 4 sau în 6 colțuri) și piesele de care nu aveți nevoie. Prețurile nu sunt publicate pe site.</CallBand>
+      <CallBand>Spuneți modelul, forma sicriului (în 4 sau în 6 colțuri) și piesele de care nu aveți nevoie.</CallBand>
       <Source href={`${OFFICIAL}/respete-sicriu/`} />
     </>
   )

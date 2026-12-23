@@ -18,12 +18,12 @@ export default function Page() {
             <div><dt>CIF</dt><dd>{COMPANY.cif}</dd></div>
             <div><dt>Registrul Comerțului</dt><dd>{COMPANY.reg}</dd></div>
           </dl>
-          <Gap>povestea firmei, adresa și anul de la care se numără cei „20 de ani de experiență” anunțați pe site-ul oficial.</Gap>
+          <Gap>povestea firmei, adresa și anul de la care se numără cei „20 de ani de experiență”.</Gap>
         </div>
         <Pic name="oct-8" sizes="(min-width: 800px) 480px, 100vw" className="tall" />
       </div>
       <CallBand />
-      <Source href={`${OFFICIAL}/`} label="Vedeți site-ul oficial" />
+      <Source href={`${OFFICIAL}/`} label="rianacom.ro" />
     </>
   )
 }

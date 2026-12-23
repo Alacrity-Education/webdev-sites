@@ -31,7 +31,7 @@ export default function Home() {
           <ul className="kinds">
             <li className="kind">
               <Pic name="oct-1" sizes="(min-width: 900px) 860px, 100vw" alt="" />
-              <div><h3><a href="/sicrie-complet-echipate">Sicrie complet echipate</a></h3><p>{COFFINS.length} modele, din lemn și din metal, fiecare cu fotografii și cu datele publicate de firmă.</p></div>
+              <div><h3><a href="/sicrie-complet-echipate">Sicrie complet echipate</a></h3><p>{COFFINS.length} modele, din lemn și din metal, fiecare cu fotografii.</p></div>
             </li>
             <li className="kind">
               <Pic name="ada-1" sizes="(min-width: 900px) 390px, 100vw" alt="" className="whole" />
@@ -48,7 +48,7 @@ export default function Home() {
       <section className="section">
         <div className="wrap">
           <h2>Top vânzări</h2>
-          <p className="intro">Lista publicată de firmă pe site-ul oficial.</p>
+          
           <Cards slugs={TOP_SALES} heading="h3" />
           <p className="more"><a href="/sicrie-complet-echipate">Vedeți toate cele {COFFINS.length} modele de sicrie</a></p>
         </div>
@@ -70,7 +70,7 @@ export default function Home() {
         <div className="wrap two">
           <div>
             <h2><a href="/oferte-speciale">Oferte speciale</a></h2>
-            <p>{OFFERS.length} modele de sicrie sunt trecute de firmă la oferte speciale. Întrebați la telefon ce preț au azi.</p>
+            <p>{OFFERS.length} modele de sicrie sunt la ofertă specială. Întrebați la telefon ce preț au azi.</p>
           </div>
           <div>
             <h2><a href="/lichidari-stoc">Lichidări de stoc</a></h2>
@@ -78,7 +78,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <Source href={`${OFFICIAL}/`} label="Vedeți site-ul oficial" />
+      <Source href={`${OFFICIAL}/`} label="rianacom.ro" />
     </>
   )
 }

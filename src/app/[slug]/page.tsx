@@ -39,8 +39,8 @@ export default async function ProductPage({ params }: Props) {
         <div className="product-info">
           {p.text.map((t) => <p key={t}>{t}</p>)}
           {p.facts.length > 0 && <dl className="facts">{p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
-          {p.kind === 'sicriu' && p.facts.length === 0 && p.text.length === 1 && <p>Lemnul și culorile nu sunt publicate. Întrebați la telefon.</p>}
-          {OFFERS.includes(slug) && <p>Trecut de firmă la <a href="/oferte-speciale">oferte speciale</a>{CLEARANCE.includes(slug) && <> și la <a href="/lichidari-stoc">lichidări de stoc</a></>}.</p>}
+          {p.kind === 'sicriu' && p.facts.length === 0 && p.text.length === 1 && <p>Pentru lemn și culori, întrebați la telefon.</p>}
+          {OFFERS.includes(slug) && <p>La <a href="/oferte-speciale">oferte speciale</a>{CLEARANCE.includes(slug) && <> și la <a href="/lichidari-stoc">lichidări de stoc</a></>}.</p>}
           {p.see && <p>Catalogul are și <a href={`/${p.see}`}>{product(p.see).name}</a>, alt model.</p>}
           <div className="ask">
             <p><strong>Preț și dimensiuni la telefon.</strong> Spuneți numele modelului: {p.name}</p>
@@ -56,7 +56,7 @@ export default async function ProductPage({ params }: Props) {
           {p.kind === 'sicriu' && <p className="more"><a href={cat.href}>Vedeți toate modelele</a></p>}
         </div>
       </section>
-      <Source href={OFFICIAL + p.source} label="Vedeți produsul pe site-ul oficial" />
+      <Source href={OFFICIAL + p.source} label="Produsul pe rianacom.ro" />
     </>
   )
 }
