@@ -85,8 +85,7 @@ export default function Project() {
             ))}
           </dl>
           <p className="source">
-            Sursa: <Out href={pages.projectDetails}>prezentarea proiectului</Out> de pe site-⁠ul firmei, citită la 22 decembrie
-            2026.
+            <Out href={pages.projectDetails}>Prezentarea proiectului, pe site-ul oficial</Out>
           </p>
         </div>
       </section>

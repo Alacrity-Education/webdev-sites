@@ -5,14 +5,14 @@ import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
   'Cere ofertă pentru piese sau service',
-  'Ofertă pentru piese auto sau reparații la AD Paneuro Pitești: piese 0726 196 051, service 0747 054 530, sau formularul firmei.',
+  'Ofertă pentru piese auto sau reparații la AD Paneuro Pitești: piese 0726 196 051, service 0747 054 530, sau formular online.',
 )
 
 export default function Quote() {
   return (
     <>
       <PageHead title="Cere ofertă">
-        <p>Căutați o piesă auto sau un service? Sunați, ori completați formularul și vă contactează firma.</p>
+        <p>Căutați o piesă auto sau un service? Sunați, ori completați formularul și vă contactăm noi.</p>
       </PageHead>
 
       <section className="wrap calls">
@@ -31,7 +31,7 @@ export default function Quote() {
       <section className="wrap block">
         <h2>Prin formular</h2>
         <p>
-          Formularul este pe site-⁠ul firmei. Vă cere numele, telefonul, adresa de e-⁠mail, marca, modelul, submodelul și anul de
+          Formularul este pe site-ul oficial. Vă cere numele, telefonul, adresa de e-⁠mail, marca, modelul, submodelul și anul de
           fabricație, apoi piesa sau lucrarea de care aveți nevoie.
         </p>
         <Out className="button" href={pages.quote}>
@@ -44,15 +44,14 @@ export default function Quote() {
           <div>
             <h2>Magazin online</h2>
             <p>
-              Site-⁠ul firmei trimite la magazinul de piese advira.ro. La <span className="nb">22 decembrie 2026</span> era în mentenanță și
-              afișa numai datele de contact.
+              Magazinul de piese este advira.ro. La <span className="nb">22 decembrie 2026</span> era în mentenanță: pentru piese, sunați.
             </p>
             <Out className="button" href={shop.url}>
               Deschideți advira.ro
             </Out>
           </div>
           <div>
-            <h3>Contactele afișate de magazin</h3>
+            <h3>Contactele magazinului</h3>
             <ul className="lines">
               {shop.phones.map((p) => (
                 <li key={p.show}>

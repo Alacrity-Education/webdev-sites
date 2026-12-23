@@ -5,7 +5,7 @@ import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
   'Programare la service și ITP',
-  'Programări la AD Paneuro Pitești: service 0747 054 530, ITP 0740 222 240, sau prin formularul online al firmei.',
+  'Programări la AD Paneuro Pitești: service 0747 054 530, ITP 0740 222 240, sau prin formularul online.',
 )
 
 export default function Booking() {
@@ -31,7 +31,7 @@ export default function Booking() {
       <section className="wrap split block">
         <div>
           <h2>Prin formular</h2>
-          <p>Formularul este pe site-⁠ul firmei. După ce îl completați, un reprezentant al service-⁠ului vă contactează pentru confirmare.</p>
+          <p>Formularul este pe site-ul oficial. După ce îl completați, un reprezentant al service-⁠ului vă contactează pentru confirmare.</p>
           <p>Pregătiți:</p>
           <ul className="dots">
             <li>numele, telefonul și adresa de e-⁠mail</li>

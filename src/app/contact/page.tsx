@@ -43,7 +43,7 @@ export default function Contact() {
           <h2>Program</h2>
           <Hours />
           <h2>Mesaj scris</h2>
-          <p>Trimiteți un e-⁠mail sau folosiți formularul de pe site-⁠ul firmei.</p>
+          <p>Trimiteți un e-⁠mail sau folosiți formularul de pe site-ul oficial.</p>
           <Out className="button plain" href={pages.contact}>
             Formularul de contact
           </Out>
@@ -57,7 +57,7 @@ export default function Contact() {
             <Address />
             <p>Clădirea are firma albastră AD GARAGE deasupra recepției. Hala de tinichigerie și vopsitorie este în spatele curții.</p>
             <MapLink />
-            <p className="source">Harta se deschide la centrul hărții de pe pagina de contact a firmei. Fotografia este din 2019.</p>
+            <p className="source">Punctul de pe hartă este aproximativ. Fotografia este din 2019.</p>
           </div>
           <Photo name="curte" />
         </div>
@@ -81,7 +81,7 @@ export default function Contact() {
         <div>
           <h2>Datele dvs.</h2>
           <p>
-            Firma spune că folosește datele din formulare numai pentru cererea trimisă și că nu dă altora adresa de e-⁠mail sau
+            Folosim datele din formulare numai pentru cererea trimisă și nu dăm altora adresa de e-⁠mail sau
             numărul de telefon. Puteți cere ștergerea lor.
           </p>
           <Out className="more" href={pages.terms}>

@@ -28,7 +28,7 @@ export default function Home() {
         <div>
           <h2>Cum vă programați</h2>
           <p>
-            La telefon sau prin formularul online al firmei. După formular, un reprezentant al service-⁠ului vă contactează
+            La telefon sau prin formularul online. După formular, un reprezentant al service-⁠ului vă contactează
             pentru confirmare.
           </p>
           <a className="more" href="/programare">

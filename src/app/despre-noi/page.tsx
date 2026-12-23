@@ -1,6 +1,6 @@
 import React from 'react'
-import { Out, PageHead, Photo, Tel } from '@/components/Bits'
-import { company, pages } from '@/site/company'
+import { PageHead, Photo, Tel } from '@/components/Bits'
+import { company } from '@/site/company'
 import { detailed, others } from '@/site/services'
 import { pageMeta } from '@/site/meta'
 
@@ -32,7 +32,7 @@ export default function About() {
             <li>Garanție internațională pentru piese și manoperă</li>
           </ul>
           <p className="source">
-            Lista este cea de pe <Out href={pages.about}>site-⁠ul firmei</Out>, unde nu are dată. Condițiile pentru automobilul
+            Condițiile pentru automobilul
             la schimb și pentru garanție le aflați la telefon.
           </p>
         </div>
