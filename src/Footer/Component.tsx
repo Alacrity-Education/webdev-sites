@@ -52,6 +52,9 @@ export async function Footer() {
             </ul>
           </div>
         </div>
+        <p className="urgent">
+          În caz de urgență, sunați la <a href="tel:112">112</a>.
+        </p>
         <p className="footer-notice">
           {notice} <A href={official.url}>{official.label}</A>
         </p>

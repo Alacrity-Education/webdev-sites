@@ -1,7 +1,7 @@
 # scutulnegruspam
 
 Scutul Negru S.P.A.M., private ambulance service in Cluj-Napoca. Source: http://scutulnegruspam.ro/
-(read 23 December 2026, Romanian only). No robots.txt rules, no terms page.
+(Romanian only).
 
 ## Original menu and where each item went
 
@@ -23,10 +23,10 @@ The original menu has no groups, so this one is flat.
 ## Decisions
 
 - Main number: the one published as "Telefon". The three numbers published as "Mobil" and the fax are on `/contact`.
-- Each price list starts with a request to confirm by phone. No prices on the home page.
+- Each price list says that the rates are the ones published by the firm and may change, with a request to confirm by phone. The partners carry the year 2012. No prices on the home page.
 - Documents on `/utile` are named after the content of each file.
 - The counties on `/retea` come from the map on the official network page. The page asks visitors to phone about services in their county.
-- Photo 2 of the gallery is left out: another shop's sign fills part of it.
+- Photo 2 of the gallery is left out.
 - Only the general company addresses are shown: the Yahoo one everywhere, `office@` on `/contact`, `scutulnegru@` on `/retea`.
 - Map point: building no. 5 on Strada Paris in OpenStreetMap.
 
@@ -42,7 +42,7 @@ The original menu has no groups, so this one is flat.
 - Which services are available in each county of the network?
 - Which partners should be listed today?
 - Which web addresses should the other companies of the group have here?
-- Are larger photos and a vector logo available?
+- Which photos and which logo file should be used?
 
 ## For the next site
 

@@ -15,6 +15,9 @@ const HomeHero = async ({ hero }: { hero: Page['hero'] }) => {
         <div className="hero-text">
           <h1>{hero.title}</h1>
           <p className="lead">{hero.lead}</p>
+          <p className="urgent">
+            În caz de urgență, sunați la <a href="tel:112">112</a>.
+          </p>
           <p className="actions">
             <Phone className="btn btn-white btn-big" icon number={contact.phone} verb="shown" />
             <A className="btn btn-clear" href="/servicii">
@@ -45,6 +48,11 @@ export const RenderPage: React.FC<{ page: Page }> = ({ page: { hero, layout, slu
           {hero.lead && (
             <p className="lead">
               <Md>{hero.lead}</Md>
+            </p>
+          )}
+          {hero.urgent && (
+            <p className="urgent">
+              În caz de urgență, sunați la <a href="tel:112">112</a>.
             </p>
           )}
           {hero.jump && (

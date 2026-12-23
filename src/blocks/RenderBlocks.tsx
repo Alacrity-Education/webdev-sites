@@ -185,6 +185,9 @@ const Contact = async ({ id, title, full }: Of<'contact'>) => {
     <section className={full ? 'band' : 'band brand-band'} id={id}>
       <div className="wrap">
         {title && <h2>{title}</h2>}
+        <p className="urgent contact-urgent">
+          În caz de urgență, sunați la <a href="tel:112">112</a>.
+        </p>
         <dl className="contact">
           <div>
             <dt>Telefon</dt>

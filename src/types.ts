@@ -1,6 +1,6 @@
 export type Media = { id: number; alt: string; url: string; width: number; height: number }
 export type Action = { label: string; href: string }
-export type Hero = { title: string; lead?: string; photos?: Media[]; jump?: Action[] }
+export type Hero = { title: string; lead?: string; photos?: Media[]; jump?: Action[]; /** Shows the 112 line. */ urgent?: boolean }
 
 type Base = { id?: string; title: string; tone?: 'pale' }
 export type Block =

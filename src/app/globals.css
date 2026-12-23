@@ -185,6 +185,12 @@ a[href^="tel:"] { white-space: nowrap; }
 .site-footer li a { text-decoration-color: transparent; }
 .site-footer li a:hover { text-decoration-color: currentColor; }
 .footer-pages { columns: 2; column-gap: 2rem; }
+.urgent { font-weight: 700; }
+.urgent a { color: inherit; white-space: nowrap; }
+.hero .urgent, .page-head .urgent { margin-top: 1.25rem; }
+.contact-urgent { margin-bottom: 1.25rem; }
+.site-footer .urgent { margin-top: 2.25rem; }
+.urgent + .footer-notice { margin-top: 1rem; }
 .footer-notice { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid #4a4a4a; }
 @media (min-width: 62rem) { .footer-grid { grid-template-columns: 1.1fr 1.2fr 1fr; } }
 
