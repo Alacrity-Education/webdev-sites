@@ -18,21 +18,21 @@ The original menu is a flat bar, so this one is flat too, in the same order.
 | Terms page (outside the menu) | Summary on `/contact`, link in the footer |
 | Data-protection law text and cookie policy (outside the menu) | Not copied: they are about the original site's forms and cookies, and its form pages link to them |
 
-## Open placeholders
+## Questions for the firm
 
-- Opening hours of the workshop, the ITP station and parts sales.
-- Prices, including ITP, and the vehicle classes accepted for ITP.
-- Whether the "punct de lucru" at Recea nr. 110 C is the workshop on the A1, and where parts are collected.
+- Opening hours of the workshop, the ITP station and parts sales?
+- Prices, including ITP, and the vehicle classes accepted for ITP?
+- Is the "punct de lucru" at Recea nr. 110 C the workshop on the A1, and where are parts collected?
+- Is there another photo of the ITP station?
 
 ## Choices
 
 - The bank account on the original "Despre noi" page is left out; the other company data are on `/despre-noi#date-firma`.
 - Address on every page: "Pitești, A1, km 107, ieșirea Catanele", as in the firm's own footer. The other two addresses are on `/contact` and `/despre-noi`.
-- The map link opens the point on which the firm's own map is centred. OpenStreetMap has the workshop about 50 m from it.
+- The map link opens the point on which the firm's own map is centred.
 - Phone numbers: the three in the header of every original page. The landline is on the terms page and in the shop's notice.
 - "Automobil la schimb" and the guarantee are in the firm's own words, with a note to ask by phone.
-- The 2014 project page gives another phone and e-mail for the beneficiary; they are left out as contacts.
-- Photos: two are linked from the firm's front page, dated 2019 by their captions. The ITP photo (`banners/%23itppaneuro.jpg`) is a copy, cropped to the hall and lightened: a filter draws white streaks over its edges. A better one is needed from the firm.
+- Photos: two are linked from the firm's front page. The ITP photo (`banners/%23itppaneuro.jpg`) is a copy, cropped to the hall and lightened.
 - The logo is redrawn as SVG from the published PNG. The red dots in lists come from it.
 
 ## For the next site
