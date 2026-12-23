@@ -26,6 +26,8 @@ supply and sewerage, roads and bridges, Bucharest. Source: `https://ebconsult.ro
 - Each language keeps its own list of services and of design software.
 - 27 projects in five groups. The groups are ours, the names, beneficiaries and values are the firm's.
   Six projects of the regional programme 2007-2013 have a title and a beneficiary only: they stand in the list without a page.
+- Lists show the programme with its years after the beneficiary (`PHARE CES 2004-2006`), when the project has one.
+- `src/utilities/glue.ts` keeps street numbers on one line in links and titles.
 - `fields` in `content/projects/` follows the objectives of each project. The page Servicii lists the projects by field.
 - The certificates carry their dates of issue and expiry, in one sentence.
 - First screen: the three squares of the logo on one line, with drawings of the three fields. They are in
@@ -53,5 +55,5 @@ supply and sewerage, roads and bridges, Bucharest. Source: `https://ebconsult.ro
 
 - `container-type: inline-size` on a list item lets its own `::before` use `cqw`. A connecting line then keeps its height
   at every width; a percentage in `top` counts from the height of the item with its label.
-- A line from the edge of the screen to the title reads as a dash on phones. It starts at 768 px.
+- A line from the edge of the screen to the title reads as a dash on phones. It starts at 1280 px, where the margin is wide enough.
 - Pictures embedded in presentation files can be extracted with a short script when they are plain JPEG tags.

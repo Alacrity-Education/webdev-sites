@@ -5,10 +5,12 @@ import { UI } from '@/i18n'
 import type { Lang, Project } from '@/types'
 import { Section, type SectionProps } from './Section'
 
-const Line: React.FC<{ p: Project; lang: Lang}> = ({ p, lang }) => {
+const Line: React.FC<{ p: Project; lang: Lang }> = ({ p, lang }) => {
   const url = projectHref(p, lang)
   const t = UI[lang]
   const side = (p.short ?? p.value)?.[lang] ?? (p.status === 'running' ? t.runningShort : undefined)
+  // The programme with its years, when it has them: "PHARE CES 2004-2006".
+  const years = p.programme?.[lang].match(/^[A-Z ]+ \d{4}(-\d{4})?/)?.[0]
   return (
     <li>
       <div>
@@ -23,7 +25,7 @@ const Line: React.FC<{ p: Project; lang: Lang}> = ({ p, lang }) => {
         </h3>
         <p>
           {p.beneficiary[lang].join(', ')}
-          {!url && p.programme && `, ${p.programme[lang]}`}
+          {years && ` · ${years}`}
         </p>
       </div>
       {side && <p className="side">{side}</p>}

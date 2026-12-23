@@ -2,6 +2,7 @@ import NextLink from 'next/link'
 import React from 'react'
 import { UI } from '@/i18n'
 import type { Action, Lang } from '@/types'
+import { glue } from '@/utilities/glue'
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{
@@ -9,8 +10,9 @@ export const A: React.FC<{
   lang: Lang
   className?: string
   children: React.ReactNode
-}> = ({ href, lang, className, children }) =>
-  href.startsWith('/') ? (
+}> = ({ href, lang, className, children: content }) => {
+  const children = typeof content === 'string' ? glue(content) : content
+  return href.startsWith('/') ? (
     <NextLink className={className} href={href}>
       {children}
     </NextLink>
@@ -27,6 +29,7 @@ export const A: React.FC<{
       )}
     </a>
   )
+}
 
 export const Buttons: React.FC<{ actions?: Action[]; lang: Lang }> = ({ actions, lang }) =>
   actions?.length ? (

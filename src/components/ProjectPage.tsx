@@ -5,6 +5,7 @@ import { Bullets } from '@/blocks/Simple'
 import { getProjects, projectHref } from '@/data/site'
 import { FIELDS, UI } from '@/i18n'
 import type { Lang } from '@/types'
+import { glue } from '@/utilities/glue'
 import { FieldDrawing } from './FieldDrawing'
 import { A } from './Link'
 
@@ -28,7 +29,7 @@ export async function ProjectPage({ lang, slug }: { lang: Lang; slug: string }) 
     <>
       <div className="page-head">
         <div className="wrap">
-          <h1>{p.title[lang]}</h1>
+          <h1>{glue(p.title[lang])}</h1>
           {p.programme && <p className="lead">{p.programme[lang]}</p>}
         </div>
       </div>
