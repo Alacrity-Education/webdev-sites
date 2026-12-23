@@ -1,6 +1,6 @@
 # rollserv
 
-Source: https://www.rollserv.ro/, read on 23 December 2026. Romanian only. Structure borrowed from imaxim (plain pages and one CSS file).
+Source: https://www.rollserv.ro/. Romanian only. Structure borrowed from imaxim (plain pages and one CSS file).
 
 ## Original menu and where each item went
 
@@ -13,32 +13,32 @@ Source: https://www.rollserv.ro/, read on 23 December 2026. Romanian only. Struc
 | Magazin piese: Piese noi | `/piese`, with a link to the firm's shop |
 | Magazin piese: Piese dezmembrări (autorolla.ro) | `/piese#dezmembrari`, with the external link |
 | Magazin piese: Plasează comanda, Coș | `/piese#comanda` ("Cum comandați": phone or e-mail) |
-| Magazin piese: Contul meu | Left out: there are no accounts here |
-| Jurnal service | `/jurnal`; the post "Vopsitorie profesionistă" has only a title and is left out |
+| Magazin piese: Contul meu | Not needed here: no accounts |
+| Jurnal service | `/jurnal` |
 | Contact | `/contact` |
 | Programare (button) | `/contact#programare`, also for "Oferta reparație" |
 | Footer: Facebook | Footer and `/contact` |
 
-## Open placeholders
+## Questions for the firm
 
-- The logo and photos. The name is set as text, and the drawings are ours.
-- Area, hours and prices of the towing service.
-- ITP tariffs, and whether the opening hours also apply to the ITP station.
-- Current stock, prices and delivery terms for parts.
+- Can you send the logo as a file, and photographs?
+- Area, hours and prices of the towing service?
+- ITP tariffs, and do the opening hours also apply to the ITP station?
+- Number and date of the authorisations in force?
+- Until what time are you open on Thursday?
+- Stock, prices and delivery terms for parts?
+- Which works does the firm do on tachographs?
 
 ## Choices
 
-- Thursday: the contact page closes at 16:00, the home page at 16:30. The earlier time is shown, with a request to phone first.
-- The address is in Gura Câlnăului, so the pages say "județul Buzău", not "Buzău".
-- The parts list is from September 2015. It is shown with that date and without prices.
-- The hydrographics text and its phone number are from June 2016 and appear only in the dated journal entry; the services page links to it with its date, and the home page does not mention it.
-- Names of employees and the partner network in the header are not shown: their date is unknown.
-- "camioane și semiremorci" is a separate line in the list of works, so it is not tied to repairs or bodywork.
-- Colours: the blue and orange of the firm's website. The dashed road line under the name is the motif, and it returns as the road under the vehicles.
-
-## Links not opened
-
-- autorolla.ro (its robots.txt refuses us) and Facebook. Check both by hand.
+- Each weekday has its own row, with a request to phone first.
+- The pages say "județul Buzău", because the address is in Gura Câlnăului.
+- The parts list is shown with its date, September 2015, and without prices.
+- The hydrographics text stays in the journal entry of June 2016, with its date.
+- Authorisations are shown with a request for the ones in force.
+- "camioane și semiremorci" is a line of its own in the list of works.
+- Colours: blue and orange. The dashed road line under the name is the motif, and it returns as the road under the vehicles.
+- autorolla.ro and Facebook are linked but were not opened by our tools: check both by hand.
 
 ## For the next site
 
