@@ -103,7 +103,7 @@ const Placeholder: React.FC<{ text: string }> = ({ text }) => (
 
 /** Address, phones and e-mail. `subjects` adds one e-mail link per kind of request, with the questions already in the message. */
 const FIELDS = ['Nume', 'Societate', 'Telefon', 'Oraș', 'Mesaj']
-const Contact = async ({ id, title, text, subjects, write }: Base & { subjects: string[]; write: { title: string; text: string } }) => {
+const Contact = async ({ id, title, text, note, subjects, write }: Base & { note?: string; subjects: string[]; write: { title: string; text: string } }) => {
   const c = await getCompany()
   const body = encodeURIComponent(FIELDS.map((f) => `${f}: `).join('\r\n'))
   return (
@@ -145,6 +145,7 @@ const Contact = async ({ id, title, text, subjects, write }: Base & { subjects: 
               </dd>
             </div>
           </dl>
+          <Note>{note}</Note>
         </div>
         <div className="write" id="mesaj">
           <h2>{write.title}</h2>

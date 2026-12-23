@@ -23,6 +23,7 @@ A flat menu of five items, so it stays flat here.
 ## Choices
 
 - The source carries the year 2010. The photos, the 20-tonne figure and the routes stand beside that year and a request to phone.
+- The contact details stand beside the same year and the date they were read (`note` of the `contact` block).
 - The source gives no addresses for the photographed spaces, so the pages say so. Captions describe only what is visible.
 - Str. Republicii nr. 45 is the contact address, not presented as a space for rent. The map link opens the point that OpenStreetMap has for this number.
 - The subjects and fields of the contact form became three e-mail links that open a message with the subject and the questions already in it (`Contact` in `src/components/Blocks.tsx`).
@@ -35,4 +36,5 @@ A flat menu of five items, so it stays flat here.
 
 - When all photos are small, a drawing fills the first screen better than an enlarged photo.
 - A wide drawing that must keep its height on phones and on very wide screens: give the SVG `width: max(100%, height × ratio)`, centre it in a box with `overflow: hidden`, and draw past both ends of the `viewBox`.
+- Look at the 404 page on a tall screen: with little content the footer needs `min-height: 100vh` on the body to reach the bottom.
 - Check that the preview port is free before starting `serve.mjs`, then check the page title.
