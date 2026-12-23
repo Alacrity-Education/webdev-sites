@@ -5,7 +5,7 @@ import { Routes } from '@/components/Routes'
 
 const services = [
   { id: 'curierat', name: 'Curierat', photo: photos.courier, text: 'Coletărie rapidă și curier express, în țară și în străinătate, cu preluare de la aeroporturi.' },
-  { id: 'marfa', name: 'Marfă', photo: photos.truck, text: 'Transport express până la 3,5 t, complet sau grupaj: mărfuri generale, textile, industria auto, ADR.' },
+  { id: 'marfa', name: 'Marfă', photo: photos.truck, text: 'Transport express până la 3,5 t, complet sau grupaj: mărfuri generale, textile, industria auto, ADR.' },
   { id: 'persoane', name: 'Persoane', photo: photos.minibus, text: 'Autocare și microbuze pentru convenții cu firme, turism, curse ocazionale și transfer de grupuri.' },
 ]
 

@@ -10,8 +10,8 @@ export const metadata: Metadata = {
 
 const fleet = [
   { n: 3, name: 'Autofurgonete', size: '', use: 'Curier rapid' },
-  { n: 12, name: 'Autoutilitare Mercedes Sprinter', size: '13–22 m³, 1–2 t', use: 'Mărfuri generale sau ADR' },
-  { n: 2, name: 'Camionete MAN', size: '40–48 m³, 3,5 t, lungime 7,5 m', use: 'Mărfuri generale' },
+  { n: 12, name: 'Autoutilitare Mercedes Sprinter', size: '13–22 m³, 1–2 t', use: 'Mărfuri generale sau ADR' },
+  { n: 2, name: 'Camionete MAN', size: '40–48 m³, 3,5 t, lungime 7,5 m', use: 'Mărfuri generale' },
   { n: 14, name: 'Autocare turistice Setra', size: '30–54 de locuri', use: 'Transport de persoane' },
   { n: 20, name: 'Microbuze turistice', size: '16–20 de locuri', use: 'Transport de persoane, intern și internațional' },
   { n: 9, name: 'Autoturisme', size: '', use: 'Rent a car, transfer la aeroport, transporturi speciale sau ocazionale' },

@@ -18,7 +18,7 @@ export default function About() {
         <div className="text">
           <p>S.C. Kargo Express S.R.L. este o companie cu capital integral privat. Activăm în transportul rutier de mărfuri din 2004, în paralel cu activități comerciale.</p>
           <p>Căutăm soluții optime de transport și logistică și modelăm oferta după necesarul fiecărui client. Oferim sprijin colegilor transportatori și suport logistic firmelor partenere.</p>
-          <p>Numele nostru se leagă de curieratul rapid, intern și internațional, și de transporturile de mic tonaj, până la 3,5 t.</p>
+          <p>Numele nostru se leagă de curieratul rapid, intern și internațional, și de transporturile de mic tonaj, până la 3,5 t.</p>
           <p>Din 2006 transportăm și persoane, cu microbuze și autocare, pe diferite rute și prin convenții cu firme.</p>
         </div>
         <Picture photo={photos.convoyFront} eager />

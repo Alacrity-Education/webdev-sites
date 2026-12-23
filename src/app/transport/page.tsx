@@ -5,7 +5,7 @@ import { CallButton, Confirm, Gap, PageHead, Picture } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Transport: curierat, marfă și persoane',
-  description: 'Curierat rapid, transport de marfă până la 3,5 t (complet, grupaj, ADR) și transport de persoane cu autocare și microbuze, intern și internațional.',
+  description: 'Curierat rapid, transport de marfă până la 3,5 t (complet, grupaj, ADR) și transport de persoane cu autocare și microbuze, intern și internațional.',
 }
 
 export default function Transport() {
@@ -36,16 +36,16 @@ export default function Transport() {
           <div>
             <h2>Marfă</h2>
             <ul>
-              <li>Transport express până la 3,5 t, intern și internațional</li>
-              <li>Transport în regim complet sau grupaj, de la 0,5 la 3,5 t, pentru mărfuri generale și textile</li>
+              <li>Transport express până la 3,5 t, intern și internațional</li>
+              <li>Transport în regim complet sau grupaj, de la 0,5 la 3,5 t, pentru mărfuri generale și textile</li>
               <li>Bare pentru confecții în toate autoutilitarele (9–35 de bare)</li>
               <li>Transporturi dedicate „express freight” pentru industria auto</li>
               <li>Mărfuri periculoase (ADR), cu autoutilitare și camionete</li>
             </ul>
             <h3>Cât încape</h3>
             <dl className="facts">
-              <div><dt>Mercedes Sprinter</dt><dd>13–22 m³, 1–2 t</dd></div>
-              <div><dt>Camionete MAN</dt><dd>40–48 m³, 3,5 t, lungime 7,5 m</dd></div>
+              <div><dt>Mercedes Sprinter</dt><dd>13–22 m³, 1–2 t</dd></div>
+              <div><dt>Camionete MAN</dt><dd>40–48 m³, 3,5 t, lungime 7,5 m</dd></div>
             </dl>
           </div>
           <Picture photo={photos.truck} />
