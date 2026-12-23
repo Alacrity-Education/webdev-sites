@@ -27,7 +27,7 @@ A flat menu of five items, so there are no dropdowns here either. Same order and
 
 ## Choices to confirm with the company
 
-- Spelling put right in the list of works: "Bussines" to Business, "Creang" to Creangă, "Mercur" to Merkur (the page says so), "residential" to rezidențial. "Casa Mariean" and "Tossto" are kept as published.
+- Spelling put right in the list of works: "Bussines" to Business, "Creang" to Creangă, "Mercur" to Merkur, "residential" to rezidențial. "Casa Mariean" and "Tossto" are kept as published.
 - The filter on `/referinte` sorts works by the installations the list names. "Hidranți" and "detecție incendiu" count as fire protection, "retehnologizare centrală termică" as heating.
 - The account number is shown with a request to confirm it before paying.
 - The logo is redrawn as SVG, with the ring beside the lettering instead of above it.
@@ -39,3 +39,7 @@ A flat menu of five items, so there are no dropdowns here either. Same order and
 - A ground line that runs across the whole screen: draw the ground from -3000 to 3760 in the SVG, `overflow: visible` on the SVG and `overflow: clip` on the section.
 - Leave SVG labels out below about 700 px and name the same parts in a list under the drawing.
 - A button drawn with `inline-flex` pushes the arrow of an external link to the far side when its label wraps at 320 px. `inline-block` keeps it after the last word.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
