@@ -1,6 +1,6 @@
 # airsystems
 
-Source: https://www.airsystems.ro/ (Romanian only, 34 pages, read in December 2026).
+Source: https://www.airsystems.ro/ (Romanian only, 34 pages).
 
 ## Menu
 
@@ -24,7 +24,8 @@ labels, under six headings that follow nearly the same order. The headings are o
 
 - Data sheets are linked where the firm keeps them, about 600 files. The sheets of France Air are from its 2014 catalogue and in
   French, so every page with them says so and asks visitors to confirm important data.
-- Short notes under a model ("Regulator VAV") are copied only where the source page ties them clearly to that model.
+- Short notes under a model ("Regulator VAV") come from the product pages and the data sheets. The sheet decides which kind of coil a model has: SYSTAIR EF is a chilled-water coil.
+- DEFUMAIR XR has no airflow figure; visitors are sent to the data sheet or to the firm.
 - Capacities and uses of the Carel humidifiers are condensed from the firm's own descriptions into one note per model.
 - The "for distributors" text comes from the company presentation on the original Home page.
 - One photo per section, linked. The logo is redrawn as SVG from the firm's own artwork.
@@ -35,12 +36,11 @@ labels, under six headings that follow nearly the same order. The headings are o
 
 - Opening hours of the offices and of the depot?
 - Date, place and price of the next c.suite course?
-- How many people work at the firm now?
+- How many people work at the firm?
 - Is there a price list or a minimum order, and where do you deliver?
-- Are there newer France Air sheets than those of 2014, and a catalogue newer than 2017–2018?
+- Which France Air sheets and which catalogue should the site link to?
 - Which building is in the photo of the contact page? From which years are the references?
-- Which sheet belongs to the Alize bath vents S and C (self-adjusting)? What is the largest airflow of DEFUMAIR XR?
-- Which sheets belong to the flexible ducts for special uses, to Loran units and to the Minib thermostats?
+- Which data sheets should be added, and what is the airflow range of DEFUMAIR XR?
 
 ## For the next site
 
