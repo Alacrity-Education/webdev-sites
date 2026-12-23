@@ -40,6 +40,8 @@ Prototype for Daceli SRL, Brașov: irrigation equipment, tractors and farm machi
 ## Placeholders
 
 - Address in Brașov and opening hours (`/contact`).
+- Engine and maximum power of the hydrostatic tractors (the table asks visitors to phone).
+- Photos of the reversible tractors, and of pumps and motor pumps.
 
 ## Questions for the company
 
@@ -49,9 +51,9 @@ Prototype for Daceli SRL, Brașov: irrigation equipment, tractors and farm machi
 - Who is on the team today?
 - Which hose diameters and boom widths are supplied now?
 - Four photos of machines with a roller, listed with the mowers: which name should they carry?
-- Are there photos of the reversible tractors?
+- Are there photos of the reversible tractors, and of the pumps and motor pumps?
 
 ## For the next site
 
 - `src/components/Photos.tsx`: photo grid with a larger view in a native `<dialog>`, keyboard included.
-- `src/components/DataTable.tsx`: a table whose rows become cards on phones when it has three or more columns.
+- `src/components/DataTable.tsx`: a table that stays a table on phones with up to three columns; with four or more, its rows become cards.

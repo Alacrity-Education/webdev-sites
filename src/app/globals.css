@@ -111,6 +111,8 @@ a[href^='tel:'] { white-space: nowrap; }
 .categories :is(h2, h3) { margin-top: .875rem; font-size: 1.25rem; letter-spacing: 0; color: var(--olive); text-decoration: underline transparent 2px; text-underline-offset: .2em; }
 .categories a:hover :is(h2, h3) { text-decoration-color: currentColor; }
 .categories p { margin-top: .25rem; }
+.categories .shown { position: relative; display: block; }
+.categories .shown > span { position: absolute; left: 0; bottom: 0; padding: .375rem .75rem; background: var(--deep); color: #fff; font-size: .875rem; line-height: 1.4; }
 .photos { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16.5rem), 1fr)); }
 .photos button { display: block; width: 100%; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; overflow: hidden; cursor: zoom-in; }
 .photos button:hover { border-color: var(--olive); }
@@ -152,7 +154,7 @@ a[href^='tel:'] { white-space: nowrap; }
 @media (min-width: 48rem) { .columns { grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); } }
 .split { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem clamp(2rem, 5vw, 4.5rem); align-items: center; }
 .split figure img { border-radius: var(--radius); }
-.split figure { justify-self: start; }
+.split figure { justify-self: start; min-width: 0; max-width: 100%; }
 @media (min-width: 52rem) { .split { grid-template-columns: minmax(0, 1fr) minmax(0, 26rem); } .split figure { justify-self: center; } }
 .index { columns: 18rem; column-gap: 2.5rem; }
 .index > div { break-inside: avoid; padding-bottom: 1.75rem; }
@@ -169,6 +171,12 @@ a[href^='tel:'] { white-space: nowrap; }
 .columns .table, .band > .stack > .table:not(.table-stack) { max-width: 32rem; }
 .folds .table { max-width: none; }
 @media (max-width: 39.98rem) {
+  .table-tight { font-size: 1rem; line-height: 1.45; }
+  .table-tight :is(th, td) { padding: .5rem .375rem; }
+  .table-tight :is(th, td):last-child { padding-right: 0; }
+  .table-tight thead th { font-size: .9375rem; vertical-align: bottom; }
+  .table-tight tbody th { white-space: nowrap; }
+  .folds .table-tight { font-size: .9375rem; }
   .table-stack, .table-stack tbody { display: block; }
   .table-stack thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
   .table-stack tr { display: block; padding-block: .75rem; border-bottom: 1px solid var(--line); }
