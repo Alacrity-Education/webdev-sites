@@ -1,0 +1,86 @@
+{
+  "id": 6,
+  "slug": "laborator",
+  "title": "Despre laborator",
+  "_status": "published",
+  "hero": {
+    "title": "Despre laborator",
+    "lead": "Laborator acreditat SR EN ISO 15189:2013, cu recunoaștere internațională. Pentru certificatul în vigoare și analizele pe care le acoperă, întrebați la laborator."
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "id": "echipament",
+      "title": "Echipament",
+      "text": [
+        "Lista aparatelor din laborator este publicată pe labonerv.ro."
+      ],
+      "actions": [
+        {
+          "label": "Lista echipamentelor",
+          "href": "https://labonerv.ro/echipament.html"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "galerie",
+      "tone": "pale",
+      "title": "Galerie foto",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        }
+      ],
+      "captions": [
+        "Clădirea laboratorului",
+        "Holul și sala de recoltare",
+        "Sala de așteptare",
+        "În sala de recoltare",
+        "Laboratorul",
+        "Compartimentul de microbiologie"
+      ]
+    },
+    {
+      "blockType": "staff",
+      "id": "angajati",
+      "title": "Angajați",
+      "text": [
+        "Dacă doriți să vorbiți cu un anumit medic sau specialist, sunați înainte de a veni."
+      ]
+    },
+    {
+      "blockType": "text",
+      "id": "chestionar",
+      "tone": "pale",
+      "title": "Chestionar de evaluare",
+      "text": [
+        "Opt întrebări despre programare, personal, dotare, claritatea rezultatelor și timpul de așteptare. Puteți lăsa și recomandări."
+      ],
+      "actions": [
+        {
+          "label": "Completați chestionarul",
+          "href": "https://labonerv.ro/chestionar.html"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Laboratorul Labonerv din Târgu Jiu: acreditare, echipament, galerie foto, angajați și chestionarul de evaluare."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": 7,
+  "slug": "rezultate",
+  "title": "Rezultate online",
+  "_status": "published",
+  "hero": {
+    "title": "Rezultate online",
+    "lead": "Rezultatele se deschid pe labonerv.e-analize.ro, serviciul folosit de laborator.",
+    "actions": [
+      {
+        "label": "Deschideți rezultatele",
+        "href": "{{results}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "results",
+      "steps": [
+        {
+          "title": "Pacienți",
+          "text": "Alegeți „Pacient”, apoi scrieți CNP-ul și parola."
+        },
+        {
+          "title": "Medici",
+          "text": "Alegeți „Medic”, apoi scrieți parafa și parola."
+        },
+        {
+          "title": "Ați uitat parola?",
+          "text": "Apăsați „Parola?” în aceeași pagină sau sunați la laborator, [{{contact.mobile}}](tel:{{contact.mobile}})."
+        }
+      ],
+      "missing": "cum primește pacientul parola."
+    },
+    {
+      "blockType": "hours",
+      "tone": "pale",
+      "title": "De la sediu",
+      "text": [
+        "Puteți ridica rezultatele de pe Strada Gheorghe Doja nr. 17. Programul se poate schimba, mai ales în preajma sărbătorilor. Sunați înainte de a veni."
+      ],
+      "only": [
+        "rezultate"
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Rezultatele analizelor făcute la Labonerv Târgu Jiu se văd online, pe labonerv.e-analize.ro. Program de eliberare la sediu."
+  }
+}
