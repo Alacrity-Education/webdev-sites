@@ -4,7 +4,7 @@ Source: https://sosan.ro/ (home page and `product_ro.html`), read on 23 December
 
 ## Original menu and where each item went
 
-The original menu is flat. The order is kept; the labels are in Romanian, like the text.
+The original menu is flat. The order is kept; the labels are in Romanian.
 
 | Original item | Here |
 | --- | --- |
