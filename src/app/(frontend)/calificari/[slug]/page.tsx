@@ -107,7 +107,7 @@ export default async function QualificationPage({ params }: Args) {
             </section>
           </div>
           <p className="wrap meta source">
-            Sursa informațiilor:{' '}
+            Mai multe:{' '}
             <SmartLink label={noBreak('pagina calificărilor de pe site-ul oficial')} href={q.source} />
           </p>
         </div>
