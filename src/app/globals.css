@@ -138,6 +138,8 @@ a[href^='tel:'] { white-space: nowrap; }
 .tone-pale { background: var(--glass); }
 .tone-red { background: var(--red) url('/corner.svg') no-repeat right -2rem top 2rem / auto 130%; color: #fff; }
 .tone-red :is(h2, h3) { color: #fff; }
+/* In one or two columns the text would run over the corner. */
+@media (max-width: 63.99rem) { .tone-red { background-image: none; } }
 .stack > * + * { margin-top: 2rem; }
 .section-head, .prose { max-width: 47rem; min-width: 0; }
 .section-head > * + *, .prose > * + * { margin-top: .875rem; }
@@ -194,8 +196,9 @@ a[href^='tel:'] { white-space: nowrap; }
   .compare :is(th, td), .tone-pale .compare :is(th, td) { padding: 0; border: 0; }
   .compare tbody th { display: flex; align-items: center; margin-bottom: .75rem; }
   .compare tbody th > :is(a, span) { max-width: none; }
-  .compare td { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 1rem; padding-block: .4375rem; border-top: 1px solid var(--line); }
-  .tone-pale .compare td { border-top: 1px solid var(--glass-mid); }
+  .compare td { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 1rem; }
+  .compare td, .tone-pale .compare td { padding-block: .4375rem; border-top: 1px solid var(--line); }
+  .tone-pale .compare td { border-top-color: var(--glass-mid); }
   .compare td::before { content: attr(data-label); color: var(--muted); }
   .compare td > span { font-weight: 600; }
 }
