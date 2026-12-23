@@ -1,0 +1,104 @@
+{
+  "id": 2,
+  "slug": "transport-sanitar-neasistat",
+  "title": "Transport sanitar neasistat",
+  "_status": "published",
+  "hero": {
+    "title": "Transport sanitar neasistat",
+    "lead": "Transport de pacienți, terestru și naval. Se comandă la dispecerat.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.dispatch}}",
+        "href": "tel:{{contact.dispatch}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "rates",
+      "title": "Tarife pe kilometru",
+      "source": "Copiate de pe [pagina de transport a firmei]({{official.transport}}), actualizată în august 2022 și citită la {{checked}}."
+    },
+    {
+      "blockType": "facts",
+      "id": "de-intrebat",
+      "tone": "pale",
+      "title": "De întrebat când sunați",
+      "text": [
+        "Pagina firmei dă doar tariful pe kilometru. Restul costului se află la telefon."
+      ],
+      "items": [
+        {
+          "label": "Prețul",
+          "text": "Tariful valabil azi, dacă include TVA și dacă există o sumă minimă."
+        },
+        {
+          "label": "Kilometrii",
+          "text": "De unde se socotesc și dacă se plătește și drumul de întoarcere."
+        },
+        {
+          "label": "Mașina",
+          "text": "A1, cu targă, sau A2, pentru transport pacienți."
+        },
+        {
+          "label": "Programul",
+          "text": "Dacă transportul se poate face la ora de care aveți nevoie. Orele publicate în 2022 pentru telefoane sunt {{hours}}."
+        }
+      ],
+      "missing": "condițiile de tarifare și programul dispeceratului."
+    },
+    {
+      "blockType": "feature",
+      "id": "dializa",
+      "title": "Transport pentru dializă",
+      "image": {
+        "$ref": "media/11"
+      },
+      "text": [
+        "Din 2010, divizia de transport dializă duce pacienții dializați și materialele necesare pentru dializa peritoneală, pe uscat și pe apă, în mai multe județe ale țării."
+      ],
+      "missing": "lista județelor, condițiile și modul de decontare.",
+      "source": "Din pagina [Despre noi]({{official.about}}) a firmei."
+    },
+    {
+      "blockType": "text",
+      "id": "naval",
+      "title": "Transport naval",
+      "text": [
+        "Firma anunță transport sanitar neasistat și pe apă. Pentru trasee, porturi și preț, sunați la [{{contact.dispatch}}](tel:{{contact.dispatch}})."
+      ],
+      "missing": "ambarcațiunea folosită, zona, tariful și o fotografie."
+    },
+    {
+      "blockType": "gallery",
+      "tone": "pale",
+      "title": "Ambulanțe și mașini ale firmei",
+      "text": [
+        "Fotografii publicate de firmă, cele mai multe din 2014 și 2015. Mașinile de azi pot fi altele, iar numerele de telefon scrise pe ele pot fi vechi: sunați la [{{contact.dispatch}}](tel:{{contact.dispatch}})."
+      ],
+      "items": [
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/21"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/20"
+        },
+        {
+          "$ref": "media/14"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Tarife pentru transport sanitar neasistat la Multi Active Service, Giurgiu: ambulanță A1 cu targă și ambulanță A2 pentru pacienți, transport pentru dializă, terestru și naval."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": 4,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Multi Active Service este un serviciu privat de ambulanță din Giurgiu. Firma lucrează și în construcții."
+  },
+  "layout": [
+    {
+      "blockType": "feature",
+      "title": "Înființată în 2009",
+      "image": {
+        "$ref": "media/1"
+      },
+      "text": [
+        "Multi Active Service a pornit ca firmă de construcții industriale și civile.",
+        "În 2010 a înființat divizia de transport dializă, pentru pacienții dializați și pentru materialele necesare dializei peritoneale, pe uscat și pe apă, în mai multe județe ale țării.",
+        "Pe panoul sediului, fotografiat în august 2022, scrie „Serviciu privat de ambulanță. Consultații de urgență la domiciliu”."
+      ],
+      "source": "Din pagina [Despre noi]({{official.about}}) a firmei, citită la {{checked}}."
+    },
+    {
+      "blockType": "text",
+      "text": [
+        "„Firma noastră se concentrează permanent în a vă pune la dispoziție cele mai bune echipamente și servicii, cât și suport permanent, creând astfel o strânsă legătură între noi și clienții noștri.”"
+      ],
+      "quote": true
+    },
+    {
+      "blockType": "facts",
+      "id": "constructii",
+      "tone": "pale",
+      "title": "Divizia construcții",
+      "items": [
+        {
+          "label": "Construcții",
+          "text": "Construcții-montaj civile și industriale."
+        },
+        {
+          "label": "Reparații",
+          "text": "Amenajări și reparații capitale în construcții."
+        },
+        {
+          "label": "Izolații",
+          "text": "Termoizolații și hidroizolații."
+        },
+        {
+          "label": "Tâmplărie",
+          "text": "Tâmplărie PVC."
+        },
+        {
+          "label": "Oferte",
+          "text": "[{{contact.phone}}](tel:{{contact.phone}}) sau [{{contact.email}}](mailto:{{contact.email}})"
+        }
+      ],
+      "missing": "lucrări executate, fotografii și persoana de contact pentru construcții."
+    },
+    {
+      "blockType": "gallery",
+      "id": "diplome",
+      "title": "Diplome din 2013",
+      "text": [
+        "Trei diplome ListaFirme.ro, „Top Profit România 2013”, pentru domeniul 41, Construcții de clădiri, după bilanțul din 2012. Privesc activitatea de construcții."
+      ],
+      "items": [
+        {
+          "$ref": "media/30"
+        },
+        {
+          "$ref": "media/31"
+        },
+        {
+          "$ref": "media/32"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "id": "autorizatii",
+      "title": "Autorizații pentru ambulanță",
+      "text": "autorizațiile și certificatele serviciului de ambulanță, fiecare cu data și valabilitatea. Site-ul firmei nu le publică."
+    }
+  ],
+  "meta": {
+    "description": "Multi Active Service, Giurgiu: firmă înființată în 2009, transport pentru dializă din 2010, serviciu privat de ambulanță și divizie de construcții."
+  }
+}
