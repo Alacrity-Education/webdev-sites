@@ -1,7 +1,7 @@
 # interexpres
 
 Source: https://inter-expres.ro/ (Romanian only, five pages), read on 23 December 2026. `robots.txt` allows the pages and
-excludes several folders, among them `/images/`; no `Crawl-delay`. No terms page and no copyright notice.
+excludes several folders, among them `/images/`; no `Crawl-delay`.
 
 ## Original menu and where each item went
 
@@ -13,18 +13,11 @@ excludes several folders, among them `/images/`; no `Crawl-delay`. No terms page
 | Servicii oferite > Vanzare piese auto | `/piese-auto`, with `#en-gross` and `#magazin` |
 | Contact | `/contact`, the button in the bar |
 
-## Open placeholders
+## Choices
 
-- Transport: countries served, e-mail for quotes, address and hours of the department, transport licences.
-- Parts: brands sold now, conditions for wholesale orders.
-- Company: e-mail, street of the registered office, tax code.
-- Logo and photos: see below.
-
-## Choices between official pages
-
-- Three starting years: wholesale parts 1991, retail 1998, road transport 2000. The slogan "din 1991" belongs to the company, not to the transport.
-- Wholesale makes: the services page names ARO, Raba and tractor as mainly domestic makes; the parts page adds Saviem. Contact speaks of cars made in Romania.
-- The pages carry no date. Hours always stand beside a request to phone first; no number of suppliers is given.
+- Starting years: wholesale parts 1991, retail 1998, road transport 2000. The slogan "din 1991" belongs to the company as a whole.
+- Wholesale makes: ARO, Raba, Saviem and tractor, from the services and parts pages.
+- Hours always stand beside a request to phone first; no number of suppliers is given.
 
 ## Photos and look
 
@@ -42,4 +35,7 @@ excludes several folders, among them `/images/`; no `Crawl-delay`. No terms page
 
 ## Questions for the company
 
-- Which makes and suppliers does the parts business have today?
+- Which makes and suppliers does the parts business have today, and what are the conditions for wholesale orders?
+- Transport: which countries are served, which e-mail is for quotes, what are the address and hours of the department, and which transport licences apply?
+- What are the company e-mail, the street of the registered office and the tax code?
+- Can the company send its logo and photos?
