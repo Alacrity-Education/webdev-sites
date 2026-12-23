@@ -8,11 +8,11 @@ export function Home({ lang }: { lang: Lang }) {
   const t = tr(lang)
   const cards = [
     { photo: photos.magazin, title: t('Magazin piese auto', 'Auto parts store'), href: paths.shop[lang],
-      text: t('Piese pentru camioane și semiremorci, de la producători cunoscuți din țară și din străinătate. Magazine în Arad și Deva.', 'Truck and trailer parts from well-known Romanian and foreign makers. Stores in Arad and Deva.') },
+      text: t('Piese pentru camioane și semiremorci, de la furnizori cunoscuți din țară și din străinătate. Magazine în Arad și Deva.', 'Truck and trailer parts from well-known suppliers in Romania and abroad. Stores in Arad and Deva.') },
     { photo: photos.camera, title: t('Importator piese auto', 'Auto parts importer'), href: paths.importer[lang],
       text: t('Piese din import pentru punți și suprastructuri de semiremorci, vândute direct sau montate în service.', 'Imported parts for trailer axles and superstructures, sold directly or through our truck service.') },
     { photo: photos.vic2, title: 'Carrocerías Vic', href: paths.vic[lang],
-      text: t('Cisterne pentru furaje și piese pentru ele, importate direct din Spania.', 'Feed tankers and tanker parts, imported directly from Spain.') },
+      text: t('Cisterne pentru furaje și piese pentru ele, importate direct de la producătorul din Spania.', 'Feed tankers and tanker parts, imported directly from the maker in Spain.') },
   ]
   return (
     <>
@@ -59,7 +59,7 @@ export function Home({ lang }: { lang: Lang }) {
 
       <section className="blue">
         <div className="wrap split">
-          <Pic photo={photos.camioane} lang={lang} />
+          <Pic photo={photos.trei} lang={lang} />
           <div>
             <h2>{t('Transport internațional de marfă', 'International road freight')}</h2>
             <p>{t('Transportăm marfa în siguranță și punem preț pe seriozitate și punctualitate. Personalul specializat ține legătura permanent cu partenerii din țară și din străinătate.', 'We carry goods safely and value reliability and punctuality. Our specialised staff keep in constant touch with partners in Romania and abroad.')}</p>

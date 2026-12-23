@@ -11,7 +11,7 @@ export function Vic({ lang }: { lang: Lang }) {
       <Pic photo={photos.vicLat} lang={lang} eager className="wide" />
       <section>
         <h2>{t('Pentru ce sunt', 'What they carry')}</h2>
-        <p>{t('Cisternele transportă furaje și multe alte tipuri de hrană pentru animale, granulate sau pudră. Carrocerías Vic le produce în Spania cu procedee tehnologice moderne, pentru un transport sigur și eficient.', 'The tankers carry feed and many other types of animal food, as granules or powder. Carrocerías Vic, of Spain, builds them with modern technology, for safe and efficient transport.')}</p>
+        <p>{t('Cisternele transportă furaje și multe alte tipuri de hrană pentru animale, granulate sau pudră. Producătorul, Carrocerías Vic din Spania, folosește procedee tehnologice moderne, pentru un transport sigur și eficient.', 'The tankers carry feed and many other types of animal food, as granules or powder. Carrocerías Vic, of Spain, builds them with modern technology, for safe and efficient transport.')}</p>
       </section>
       <section>
         <h2>{t('Ce puteți comanda', 'What you can order')}</h2>

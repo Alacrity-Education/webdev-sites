@@ -8,7 +8,7 @@ export function Transport({ lang }: { lang: Lang }) {
   return (
     <Inner lang={lang} desk="transport" title={t('Transport internațional de marfă', 'International road freight')}
       lead={t('Seriozitatea și punctualitatea stau la baza transporturilor noastre.', 'Our transportation rests on reliability and punctuality.')}
-      side={<p className="side-note">{t('Alt telefon: ', 'Other phone: ')}<Tel n="0257 279 659" lang={lang} /></p>}>
+      side={<p className="side-note">{t('Alt telefon: ', 'Other phone: ')}<Tel n="0257 279 659" lang={lang} /><br />E-mail: <Mail to="ovidiu@manolo.ro" /></p>}>
       <Pic photo={photos.camioane} lang={lang} eager className="wide" />
       <section>
         <h2>{t('Cum lucrăm', 'How we work')}</h2>

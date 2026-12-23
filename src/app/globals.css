@@ -41,8 +41,9 @@ main:focus { outline: none; }
 .lang { display: grid; place-items: center; min-width: 44px; min-height: 44px; font-weight: 700; text-decoration: none; }
 .lang:hover { text-decoration: underline; }
 .sm { --sm-ink: var(--ink); --sm-brand: var(--red); --sm-tint: var(--tint); --sm-line: var(--line); --sm-radius: 3px; }
+.sm-item, .sm-panel li { margin-top: 0; }
 .sm-burger { min-width: 6.6rem; }
-@media (min-width: 1024px) { .sm-cta { margin-left: 0.75rem; } }
+@media (min-width: 1024px) { .sm-cta { margin: 0 0 0 0.75rem; } }
 
 .btn { display: inline-flex; align-items: center; min-height: 46px; padding: 0.55rem 1.2rem; border: 2px solid var(--red); border-radius: 3px; background: var(--red); color: #fff; font-weight: 700; text-decoration: none; }
 .btn:hover { background: var(--red-dark); border-color: var(--red-dark); }
