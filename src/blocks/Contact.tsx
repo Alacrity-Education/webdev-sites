@@ -40,7 +40,7 @@ export const Contact = async () => {
             </div>
           </dl>
           <p>
-            Dacă preferați un formular, îl găsiți pe <A href={source}>pagina oficială de contact</A>.
+            Dacă preferați un formular, îl găsiți pe <A href={source}>pagina de contact a site-ului oficial</A>.
           </p>
         </div>
         <div className="stack">

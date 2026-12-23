@@ -11,7 +11,7 @@ export const directions = (p: Place) => `https://www.google.com/maps/dir/?api=1&
 
 /** Both shops: address, hours, phone, directions. */
 export const Shops = async ({ maps, ...section }: SectionProps & { maps?: boolean }) => {
-  const { shops, checked, source } = await getCompany()
+  const { shops, checked } = await getCompany()
   const H = section.title ? 'h3' : 'h2'
   return (
     <Section {...section}>
@@ -39,7 +39,7 @@ export const Shops = async ({ maps, ...section }: SectionProps & { maps?: boolea
         ))}
       </ul>
       <p className="source">
-        Program de pe <A href={source}>pagina oficială de contact</A>, verificat la {checked}. Pentru sărbători și duminici, sunați înainte.
+        Program actualizat la {checked}. Duminica și de sărbători, sunați înainte de a veni.
       </p>
     </Section>
   )

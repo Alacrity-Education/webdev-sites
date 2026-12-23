@@ -7,13 +7,13 @@ import { useNow } from '@/hours/useNow'
 const ROWS = [
   { label: 'Luni–vineri', text: '09:00–17:00', days: [0, 1, 2, 3, 4] },
   { label: 'Sâmbătă', text: '09:00–14:00', days: [5] },
-  { label: 'Duminică', text: 'nepublicat', days: [6] },
+  { label: 'Duminică', text: 'sunați înainte', days: [6] },
 ]
 
 /** "Deschidem luni" would say that the days before it are closed, which the company does not publish. */
 const published = (s: ReturnType<typeof openStatus>) => ({
   ...s,
-  detail: s.detail.replace(/^deschidem (?!azi|mâine)(.+), la (.+)$/, 'următorul program publicat: $1, de la $2'),
+  detail: s.detail.replace(/^deschidem (?!azi|mâine)(.+), la (.+)$/, 'vă așteptăm $1, de la $2'),
 })
 
 export const ShopHours: React.FC<{ hours: Hours }> = ({ hours }) => {

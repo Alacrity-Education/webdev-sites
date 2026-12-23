@@ -23,7 +23,7 @@ export const Split: React.FC<{ title: string; text: string[]; image: Media; tone
   </Section>
 )
 
-export const Facts: React.FC<SectionProps & { items: { label: string; text: string }[]; source: string }> = ({ items, source, ...section }) => (
+export const Facts: React.FC<SectionProps & { items: { label: string; text: string }[] }> = ({ items, ...section }) => (
   <Section {...section}>
     <dl className="facts">
       {items.map((i) => (
@@ -33,9 +33,6 @@ export const Facts: React.FC<SectionProps & { items: { label: string; text: stri
         </div>
       ))}
     </dl>
-    <p className="source">
-      <Md>{source}</Md>
-    </p>
   </Section>
 )
 
