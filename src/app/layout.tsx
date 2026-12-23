@@ -10,12 +10,17 @@ import './site-menu.css'
 
 const font = Barlow({ subsets: ['latin', 'latin-ext'], weight: ['400', '600', '700'], variable: '--font' })
 
+/** The picture shown when a link to the site is shared (public/og.jpg). */
+const shareImage = { url: '/og.jpg', width: 1200, height: 630, alt: 'Sigla Automobile Viena și titlul „Service de camioane în Gilău”, cu fotografia unui cap tractor în atelier' }
+
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://automobileviena.webdev.alacrity.ro'),
   title: { default: 'Automobile Viena: service camioane și tractări, Gilău', template: '%s | Automobile Viena' },
   description: 'Service de camioane, remorci și autoturisme în Gilău, județul Cluj. Tractări non-stop: 0740 256 484.',
   robots: { index: false, follow: false },
   icons: { icon: '/favicon.svg' },
+  openGraph: { type: 'website', siteName: 'Automobile Viena', locale: 'ro_RO', images: [shareImage] },
+  twitter: { card: 'summary_large_image' },
 }
 export const viewport: Viewport = { themeColor: '#c8002a' }
 
