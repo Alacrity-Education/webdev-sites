@@ -33,7 +33,7 @@ The menu is flat in every language, so this one is too.
 - Length of the cut stone: 10–30 cm on the product pages, 10–50 cm on the Romanian offer poster. The products page uses 10–30; the offer page shows both.
 - The only price (70–90 RON per m²) is from an autumn promotion dated 2017. It is on the offer page only, with its year and a request to phone first.
 - Cobble and kerb sizes are published only on the Hungarian product page, without a unit. They are copied that way.
-- Cobble colours: "brown to greyish green" in Romanian and English, four colours in Hungarian. Each language keeps its own.
+- Cobble colours: "brown to greyish green" in all three languages. The Hungarian source page gives four colours.
 - Retaining walls and the frost-resistant adhesive for cut stone, and reusing cobbles, are not in the Romanian text. They come from the Hungarian and English pages.
 - "SRL" does not appear on the site; the Hungarian pages say "kft", the same legal form.
 
