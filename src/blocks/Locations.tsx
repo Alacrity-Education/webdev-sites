@@ -3,7 +3,7 @@ import { joined, Md } from '@/components/Md'
 import { getGlobal } from '@/data/site'
 import { Section, type SectionProps } from './Section'
 
-type Point = { town: string; address: string[]; phones: string[]; map?: string; missing?: string }
+type Point = { town: string; address: string[]; phones: string[]; map?: string; missing?: string; confirm?: string }
 
 /** The five points of work, from content/globals/locations.json. */
 export async function Locations({ note, ...section }: SectionProps & { note?: string }) {
@@ -23,6 +23,7 @@ export async function Locations({ note, ...section }: SectionProps & { note?: st
                   <strong>De completat:</strong> {p.missing}
                 </p>
               )}
+              {p.confirm && <p>{joined(p.confirm)}</p>}
               {p.map && (
                 <p>
                   <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.map)}`}>

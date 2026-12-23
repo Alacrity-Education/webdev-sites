@@ -152,7 +152,7 @@ figcaption, .note { color: var(--muted); font-size: 1rem; line-height: 1.45; }
 .finder input, .finder select { width: 100%; height: 3rem; padding: 0 .75rem; border: 1px solid #77777b; border-radius: var(--radius); background: #fff; color: var(--ink); font: inherit; font-weight: 400; }
 @media (max-width: 47.98rem) { .btn:disabled { display: none; } .finder label { flex-basis: 8rem; } .finder label:first-child { flex-basis: 100%; } }
 .found { min-height: 1.55em; }
-.use h2 { margin-bottom: .75rem; }
+.use :is(h2, .price-note) { margin-bottom: .75rem; }
 .batteries { width: 100%; border-collapse: collapse; line-height: 1.4; }
 .batteries th { text-align: left; }
 .batteries thead th { padding: .5rem .75rem .5rem 0; border-bottom: 2px solid var(--ink); font-size: 1rem; font-weight: 500; color: var(--muted); vertical-align: bottom; }

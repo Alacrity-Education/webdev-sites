@@ -8,7 +8,7 @@ const COLS = [
   ['b-ah', 'Capacitate'],
   ['b-a', 'Pornire'],
   ['b-size', 'Dimensiuni, borne'],
-  ['b-price', 'Preț'],
+  ['b-price', 'Preț, fără dată'],
 ] as const
 
 /** On phones each row is stacked, so the roles keep it a table for screen readers. */

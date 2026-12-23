@@ -88,14 +88,14 @@ export const FinderClient: React.FC<{ rows: Row[]; priceNote: string }> = ({ row
           {n > 0 && ` între ${Math.max(1, n - NEAR)} și ${n + NEAR} Ah`}
           {found.length === 0 && '. Sunați la 0742 481 877 pentru o ofertă.'}
         </p>
-        <p className="price-note">
-          <Md>{priceNote}</Md>
-        </p>
         {USES.map(([k, label]) => {
           const items = found.filter((r) => r.use === k)
           return items.length ? (
             <section className="use" id={k} key={k}>
               <h2>{label}</h2>
+              <p className="price-note">
+                <Md>{priceNote}</Md>
+              </p>
               <BatteryTable items={items} label={label} />
             </section>
           ) : null
