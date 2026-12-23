@@ -80,18 +80,21 @@ figcaption { margin-top: 0.6rem; color: var(--soft); font-size: 1rem; }
 .roof { position: absolute; inset: 0; width: 100%; height: 100%; }
 .roof path { fill: none; stroke: var(--slate); stroke-width: 11; }
 .roof.wide { display: none; }
-@media (min-width: 720px) and (max-width: 1279.98px) { .hero-text { max-width: none; } .hero-text h1, .hero-text .lead { max-width: 40rem; } .hero-photo { max-width: 1000px; } }
-@media (min-width: 1280px) {
+@media (min-width: 720px) { .hero-text { max-width: none; } .hero-text h1, .hero-text .lead { max-width: 40rem; } }
+@media (min-width: 1000px) {
   .hero { position: relative; max-width: 1920px; margin-inline: auto; }
-  .hero-text { position: absolute; z-index: 1; left: 62.5%; right: max(1.25rem, 50% - 600px); top: 0; width: auto; height: 23.9vw; max-height: 458px; padding: 0; margin: 0; display: flex; flex-direction: column; justify-content: center; }
-  .hero-text h1 { font-size: clamp(2.35rem, 3vw, 3.4rem); }
-  .hero-text .actions { margin-top: 1.5rem; }
-  .hero-photo { aspect-ratio: 2 / 1; margin: 0; }
+  .hero-photo { aspect-ratio: 2 / 1; }
   .hero-photo .frame { clip-path: polygon(0 50.97%, 30.56% 6.94%, 35.56% 14.17%, 35.56% 5.83%, 39.31% 5.83%, 39.31% 19.58%, 60.83% 50.69%, 100% 50.69%, 100% 100%, 0 100%); }
   .hero-photo img { width: 112%; max-width: none; height: auto; translate: -10.7% 0; }
   .roof.wide { display: block; }
   .roof.narrow { display: none; }
   .roof path { stroke-width: 9; }
+}
+@media (min-width: 1280px) {
+  .hero-text { position: absolute; z-index: 1; left: 62.5%; right: max(1.25rem, 50% - 760px); top: 0; width: auto; height: 25vw; max-height: 480px; padding: 0; margin: 0; display: flex; flex-direction: column; justify-content: center; }
+  .hero-text h1 { font-size: clamp(2.35rem, 3vw, 3.2rem); }
+  .hero-text .actions { margin-top: 1.5rem; }
+  .hero-photo { margin: 0; }
 }
 .page-head { background: var(--pale); border-bottom: 5px solid var(--slate); padding: clamp(2.25rem, 5vw, 4rem) 0 clamp(2rem, 4vw, 3.25rem); }
 .page-head .lead { max-width: 46rem; margin-top: 0.9rem; }
