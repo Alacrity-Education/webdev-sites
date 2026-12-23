@@ -1,107 +1,57 @@
 {
-  "id": 21,
+  "id": 19,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Adrese și telefoane Celena: sediul din Alexandru cel Bun, showroom Piatra-Neamț și showroom Buhuși. Cum cereți o ofertă."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, sunați la showroomul cel mai apropiat. La sediu răspundem la 0233 241 979."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
+      "blockType": "places",
+      "title": "Adrese și telefoane"
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Orele de deschidere urmează să fie completate de firmă. Sunați înainte de vizită."
+    },
+    {
+      "blockType": "offer",
+      "title": "Cum cereți o ofertă",
+      "text": "Un preț serios pornește de la lista ferestrelor și ușilor. Pregătiți, pe cât se poate:",
+      "list": [
+        "câte ferestre și uși aveți și dimensiunile lor aproximative",
+        "care se deschid și care rămân fixe: ochiurile mobile costă mai mult",
+        "sistemul de profile dorit, dacă l-ați ales deja ([comparație](/produse))",
+        "ce vreți de la sticlă: izolare termică, liniște, siguranță",
+        "accesorii: rulouri, plase, glafuri, jaluzele",
+        "localitatea lucrării"
+      ],
+      "note": "Pentru execuție contează cotele exacte, luate de personal cu experiență.",
+      "subject": "Cerere de ofertă",
+      "body": [
+        "Bună ziua,",
+        "",
+        "Vă rog să îmi faceți o ofertă pentru:",
+        "Ferestre și uși (câte, dimensiuni aproximative):",
+        "Care se deschid, care sunt fixe:",
+        "Sistem de profile:",
+        "Sticlă:",
+        "Accesorii:",
+        "Localitatea lucrării:",
+        "",
+        "Nume:",
+        "Telefon:"
+      ],
       "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
+        "label": "Formularul de contact de pe celena.ro",
+        "href": "https://celena.ro/contact.php"
       }
     }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  ]
 }

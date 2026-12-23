@@ -1,0 +1,62 @@
+{
+  "id": 18,
+  "_status": "published",
+  "slug": "galerie",
+  "title": "Galerie",
+  "meta": {
+    "title": "Galerie: modele de uși",
+    "description": "Modele de uși de intrare Celena: drepte, cu arcadă, înclinate, colorate și sablate. Fotografiile sunt în galeria Celena."
+  },
+  "hero": {
+    "title": "Modele de uși",
+    "lead": "Uși de intrare în patru grupe. Fotografiile se deschid în galeria Celena.",
+    "actions": [
+      {
+        "label": "Deschideți galeria foto",
+        "href": "https://celena.ro/gallery.php"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "items": [
+        {
+          "title": "Uși drepte",
+          "text": "24 de imagini în galerie.",
+          "art": {
+            "kind": "usa-dreapta"
+          }
+        },
+        {
+          "title": "Uși cu arcadă",
+          "text": "13 imagini în galerie.",
+          "art": {
+            "kind": "usa-arcada"
+          }
+        },
+        {
+          "title": "Uși înclinate",
+          "text": "14 imagini în galerie.",
+          "art": {
+            "kind": "usa-inclinata"
+          }
+        },
+        {
+          "title": "Uși colorate și sablate",
+          "text": "8 imagini în galerie.",
+          "art": {
+            "kind": "usa-colorata"
+          }
+        }
+      ],
+      "note": "Desenele arată grupa, nu un model anume."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "fotografiile modelelor",
+      "text": "Aici vor sta fotografiile ușilor, cu acordul firmei. Până atunci, alegeți din galerie și întrebați de model la [showroom](/contact)."
+    }
+  ],
+  "offer": true
+}
