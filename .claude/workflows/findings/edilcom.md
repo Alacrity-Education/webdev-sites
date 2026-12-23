@@ -1,7 +1,7 @@
 # edilcom (edilcom.ro)
 
 Romanian, 13 pages. Source: the firm's own website, edilcom.ro, read on 23 December 2026. Its robots.txt closes
-`/img/`, `/css/`, `/js/`, `/upl/`, `/captcha/`, `/admin/` and `/useful.php`; scripts did not request these.
+`/img/`, `/css/`, `/js/`, `/upl/`, `/captcha/` and `/useful.php`, among others; scripts did not request these.
 
 ## Original menu and where each item went
 
