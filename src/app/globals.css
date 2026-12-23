@@ -127,12 +127,12 @@ a[href^='tel:'], a[href^='mailto:'] { white-space: nowrap; }
 /* Services */
 .services { display: grid; gap: 2.5rem 4.5rem; grid-template-columns: minmax(0, 1fr); }
 .services > li { min-width: 0; }
-.services img { width: 100%; max-width: 20rem; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); background: var(--pale); }
+.services img { border-radius: var(--radius); background: var(--pale); }
 .services h3 { margin-top: 1.25rem; }
 .services p { margin-top: .5rem; max-width: 34rem; }
 .services .more { margin-top: .75rem; font-weight: 600; color: var(--blue); }
-@media (min-width: 40rem) and (max-width: 55.98rem) {
-  .services > li { display: grid; gap: 1.75rem; grid-template-columns: 16rem minmax(0, 1fr); }
+@media (min-width: 40rem) {
+  .services > li { display: grid; gap: 1.75rem; grid-template-columns: 210px minmax(0, 1fr); }
   .services h3 { margin-top: 0; }
 }
 @media (min-width: 56rem) { .services { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
@@ -140,13 +140,12 @@ a[href^='tel:'], a[href^='mailto:'] { white-space: nowrap; }
 .list li:last-child { border-bottom: 1px solid var(--line); }
 .list li::before { content: ''; position: absolute; left: 0; top: 1.15em; width: .625rem; height: .625rem; background: var(--red); border-radius: 1px; }
 
-/* Photos: the originals are 210 to 280 px wide */
-.photos { display: grid; gap: 1.25rem 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* Photos: never wider than the file */
+.photos { display: grid; gap: 1.25rem 1rem; grid-template-columns: repeat(2, minmax(0, 210px)); }
 .photos > :only-child { grid-column: 1 / -1; }
 @media (min-width: 70rem) { .photos { gap: 1.5rem; } }
-.photo { max-width: 20rem; min-width: 0; }
-.photo img { width: 100%; border-radius: var(--radius); background: var(--pale); }
-.photos img { aspect-ratio: 4 / 3; object-fit: cover; }
+.photo { min-width: 0; }
+.photo img { border-radius: var(--radius); background: var(--pale); }
 .photo figcaption { margin-top: .5rem; font-size: 1rem; line-height: 1.4; color: var(--grey); }
 
 /* Certificate */

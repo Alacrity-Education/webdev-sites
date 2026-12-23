@@ -26,7 +26,7 @@ The original has no groups, so the menu is flat: Acasă, Servicii, Calitate, Con
 
 ## Decisions
 
-- Photos are linked and shown at up to 320 px. The first screen is a drawing of our own:
+- Photos are linked and never shown wider than the file. The first screen is a drawing of our own:
   a junction box taken apart, between the two arcs of the logo. It is an illustration, not a product of the company.
 - The logo is redrawn as vectors (`src/components/Logo.tsx`), from the logo on the company's website.
 - The number of employees always carries its date, January 2023.

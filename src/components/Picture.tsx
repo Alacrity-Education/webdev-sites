@@ -7,7 +7,7 @@ export const Picture: React.FC<{ media: Media }> = ({ media }) => (
   <img alt={media.alt} decoding="async" height={media.height} loading="lazy" src={media.url} width={media.width} />
 )
 
-/** The originals are small, so .photo in globals.css keeps them small. */
+/** Never wider than the file: the image keeps its own width and only shrinks. */
 export const Captioned: React.FC<{ photo: Photo }> = ({ photo }) => (
   <figure className="photo">
     <Picture media={photo.image} />
