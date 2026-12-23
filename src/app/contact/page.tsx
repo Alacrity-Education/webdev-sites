@@ -5,14 +5,14 @@ import { company } from '@/site/company'
 
 export const metadata: Metadata = {
   title: 'Contact',
-  description: 'MSA Motors, Str. Chimiștilor nr. 2, Timișoara. Programări: 0723 618 288 și 0723 260 184. E-mail: msamotors@yahoo.com.',
+  description: 'MSA Motors, Str. Chimiștilor nr. 2, Timișoara. Telefon: 0723 618 288 și 0723 260 184. E-mail: msamotors@yahoo.com.',
 }
 
 export default function Contact() {
   return (
     <>
       <PageHead title="Contact">
-        <p>Sunați pentru programare înainte să veniți.</p>
+        <p>Sunați înainte de a veni.</p>
       </PageHead>
       <section className="wrap block place">
         <dl className="contact">

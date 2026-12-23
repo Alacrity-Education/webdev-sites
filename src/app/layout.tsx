@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://msamotors.webdev.alacrity.ro'),
   title: { default: 'MSA Motors: tahografe în Timișoara', template: '%s | MSA Motors' },
   description:
-    'Verificare, montaj și service pentru tahografe analogice, digitale și inteligente, pe Str. Chimiștilor nr. 2, Timișoara. Programări: 0723 618 288.',
+    'Verificare, montaj și service pentru tahografe analogice, digitale și inteligente, pe Str. Chimiștilor nr. 2, Timișoara. Telefon: 0723 618 288.',
   robots: { index: false, follow: false },
   icons: { icon: '/favicon.svg' },
   openGraph: { locale: 'ro_RO', type: 'website', images: [{ url: '/msamotors-og.png', width: 1200, height: 630 }] },
@@ -41,11 +41,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                   fill="currentColor"
                 />
               </svg>
-              <span className="sr">Sunați pentru programări: </span>
+              <span className="sr">Sunați: </span>
               <span className="number">{company.phones[0].show}</span>
             </a>
             <SiteMenu
-              cta={{ label: `Programări: ${company.phones[0].show}`, href: company.phones[0].href }}
+              cta={{ label: `Sunați: ${company.phones[0].show}`, href: company.phones[0].href }}
               items={menu}
             />
           </div>
@@ -63,7 +63,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               </p>
             </div>
             <div>
-              <h2>Programări</h2>
+              <h2>Telefon și e-mail</h2>
               <ul>
                 {company.phones.map((p) => (
                   <li key={p.show}>

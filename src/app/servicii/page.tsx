@@ -35,7 +35,7 @@ export default function Services() {
           <Smart2 />
         </div>
       </section>
-      <Call>Programați o verificare</Call>
+      <Call>Sunați înainte de a veni</Call>
     </>
   )
 }

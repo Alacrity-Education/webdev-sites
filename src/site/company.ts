@@ -1,4 +1,4 @@
-/** Facts from http://msamotors.ro/ (all five pages), read on 23 December 2026. */
+/** Facts from http://msamotors.ro/. */
 export type Phone = { show: string; href: string }
 const phone = (show: string): Phone => ({ show, href: `tel:+4${show.replace(/\D/g, '')}` })
 

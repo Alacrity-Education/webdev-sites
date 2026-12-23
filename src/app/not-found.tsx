@@ -9,7 +9,7 @@ export default function NotFound() {
   return (
     <PageHead title="Pagina nu există">
       <p>
-        Adresa este greșită sau pagina a fost mutată. Pentru programări, sunați la <Tel to={company.phones[0]} />.
+        Adresa este greșită sau pagina a fost mutată. Pentru întrebări, sunați la <Tel to={company.phones[0]} />.
       </p>
       <a className="button" href="/">
         Prima pagină

@@ -22,7 +22,7 @@ export default function Home() {
               La Timișoara, pe Strada Chimiștilor <span className="nb">nr. 2</span>. Lucrăm și cu limitatoare de viteză și
               încălzitoare de cabină.
             </p>
-            <p className="label">Programări</p>
+            <p className="label">Sunați înainte de a veni</p>
             <div className="buttons">
               {company.phones.map((p) => (
                 <Tel className="button light" key={p.show} to={p} />
@@ -84,7 +84,7 @@ export default function Home() {
         <div>
           <h2>Unde ne găsiți</h2>
           <Address />
-          <p>În fosta autobază de pe Calea Buziașului. Sunați înainte să veniți, ca să stabiliți ora.</p>
+          <p>În fosta autobază de pe Calea Buziașului.</p>
           <a className="more" href="/contact">
             Toate datele de contact
           </a>
