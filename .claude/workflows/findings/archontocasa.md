@@ -40,3 +40,5 @@ The message form stays where it is: the contact page links to it.
 - Two languages with one set of components: `src/site/routes.tsx` makes the three exports of a catch-all route for a language, `src/site/Document.tsx` is the shared `<html>`, and pages share a `key` that the language switch follows.
 - Pictures carry `alt` and `altEn` in one media file; the page reader swaps them.
 - A single building divided into units: a plan with buttons replaces a table and works on phones, if the unit names are short.
+- `object-fit: cover` cuts logos that sit in the corner of a picture. Show such pictures in their own proportions.
+- When a unit is dropped from a drawing on phones, put it in the legend.

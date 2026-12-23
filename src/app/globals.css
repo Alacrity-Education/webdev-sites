@@ -68,7 +68,7 @@ figcaption { margin-top: .75rem; }
   .header-phone { order: 2; }
   .header-phone svg { display: none; }
   .site-header .sm-list { gap: 0; }
-  .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); }
+  .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); padding-top: 3px; }
   .site-header .sm-item[data-current] > a { border-bottom-color: var(--orange); }
   .lang { justify-content: center; min-width: 44px; }
   .lang-long { display: none; }
@@ -142,11 +142,12 @@ figcaption { margin-top: .75rem; }
 .unit-2 .unit-office, .unit-2 .unit-door { top: auto; bottom: 0; }
 .unit[aria-pressed='true'] .unit-door { background: #a54f00; }
 .unit-block { grid-column: 15; grid-row: 1; background: #b9c5d8; }
-@media (max-width: 40rem) { .unit-m { display: none; } }
 .legend { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; margin-top: .875rem; font-size: 1.0625rem; }
 .legend li { display: flex; align-items: center; gap: .5rem; }
 .key { width: 1.25rem; height: 1.25rem; background: #b9c5d8; }
 .key-door { height: .5rem; background: var(--orange); }
+.legend .legend-m { display: none; }
+@media (max-width: 40rem) { .unit-m { display: none; } .legend .legend-m { display: flex; } }
 .choice { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; min-height: 6rem; margin-top: 1.25rem; padding: 1.125rem 0; border-block: 1px solid var(--line); }
 .choice > p:first-child { flex: 1 1 18rem; }
 
@@ -169,6 +170,8 @@ figcaption { margin-top: .75rem; }
 .photos a:hover img { filter: brightness(1.06); }
 @media (min-width: 40rem) { .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 64rem) { .photos:not(.plans, :has(> :last-child:nth-child(-n + 2))) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* Two project pictures: shown whole, they carry the builder's logo in the corner. */
+.photos:not(.plans):has(> :last-child:nth-child(2)) img { aspect-ratio: 8 / 5; }
 .plans a { display: flex; flex-direction: column; height: 100%; padding: 1rem; background: #fff; border: 1px solid var(--line); }
 .plans img { flex: 1; aspect-ratio: 3 / 2; object-fit: contain; background: #fff; }
 .plan-name { display: block; margin-top: .625rem; font-weight: 600; color: var(--navy); }

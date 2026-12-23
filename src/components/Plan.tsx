@@ -65,6 +65,7 @@ export const Plan: React.FC<{ items: Compartment[]; lang: Lang; email: string; p
         <li>
           <span aria-hidden="true" className="key key-door" /> {tight(t.door)}
         </li>
+        <li className="legend-m">{t.unit}</li>
       </ul>
       <div className="choice">
         <p aria-live="polite">
