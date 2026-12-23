@@ -9,7 +9,7 @@ import { PlaceTables } from './Prices'
 
 /** Offers that have not ended yet. When the last one ends, a sentence takes their place. */
 export const OfferCards: React.FC<Common> = async (props) => {
-  const { packages, stays, checked } = await getPrices()
+  const { packages, stays } = await getPrices()
   const last = [stays.to, ...packages.map((p) => p.to)].sort().at(-1)!
   return (
     <Section {...props}>
@@ -18,7 +18,7 @@ export const OfferCards: React.FC<Common> = async (props) => {
         then={
           <p>
             {nb(
-              `La data ultimei verificări, ${formatDate(checked)}, nu era anunțată nicio ofertă după ${formatDate(last)}.`,
+              `Ofertele anunțate s-au încheiat pe ${formatDate(last)}. Pentru oferte noi, sunați la recepție: 0786 720 720.`,
             )}
           </p>
         }

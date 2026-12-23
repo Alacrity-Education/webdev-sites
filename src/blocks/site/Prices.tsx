@@ -119,7 +119,7 @@ export const PoolPrices: React.FC<Common & { body: Piece[]; image?: Img; caption
   links,
   ...rest
 }) => {
-  const { pool, checked } = await getPrices()
+  const { pool } = await getPrices()
   const { reception } = (await getFooter()).contact
   return (
     <Section {...rest}>
@@ -132,7 +132,7 @@ export const PoolPrices: React.FC<Common & { body: Piece[]; image?: Img; caption
           <div className="pool-prices">
             <PriceTable caption="Tarife de intrare la piscine și saune" first="Vizitator" columns={pool.columns} rows={pool.rows} />
             <p className="small">
-              {nb(`Tarife fără dată pe site-ul oficial, citite la ${formatDate(checked)}. Sunați înainte de vizită: `)}
+              {nb('Tarifele se pot schimba. Sunați înainte de vizită: ')}
               <a href={reception.href}>{nb(reception.number)}</a>.
             </p>
           </div>
