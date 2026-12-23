@@ -209,6 +209,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .tone-pale + .placeholder-wrap { padding-top: var(--space); }
 .placeholder { max-width: 60rem; padding: 1rem 1.25rem; border: 2px dashed #9a6700; border-radius: var(--radius); }
 .placeholder strong { color: #7d5300; }
+.missing { color: #7d5300; font-weight: 600; text-decoration: underline dashed #9a6700 2px; text-underline-offset: .3em; }
 
 /* Footer */
 .site-footer { background: var(--ink); color: #fff; padding-block: 3rem 2rem; font-size: 1rem; }

@@ -4,7 +4,7 @@ import { Picture } from '@/components/Picture'
 import type { Media } from '@/types'
 import { Section, type SectionProps } from './Section'
 
-type Item = { title: string; text: string; href: string; size: string; role: string; image: Media }
+type Item = { title: string; text: string; href: string; size: string; role: string; missing?: string; image: Media }
 
 /** Every work on one line: what it is, how large, and what the company did there. Stacked on phones. */
 export const Register: React.FC<SectionProps & { items: Item[]; note?: string }> = ({ items, note, ...section }) => (
@@ -24,7 +24,7 @@ export const Register: React.FC<SectionProps & { items: Item[]; note?: string }>
               <span key={l}>{joined(l)}</span>
             ))}
           </p>
-          <p className="register-role">{i.role}</p>
+          <p className="register-role">{i.missing ? <span className="missing">{joined(i.missing)}</span> : i.role}</p>
         </li>
       ))}
     </ul>

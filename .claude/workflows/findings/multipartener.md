@@ -17,7 +17,7 @@ The original menu is flat, so there are no dropdowns. The highlighted button is 
 ## Open placeholders
 
 - Year of each work; which apartments are still for sale.
-- The company's role at Imobil rezidențial and Parcare subterană: the source does not state it, so the list leaves it blank.
+- The company's role at Imobil rezidențial and Parcare subterană: the source does not state it. Marked "De completat" on the home page and on both project pages.
 - Certificates: only the 2010 numbers are published. Current validity is to be confirmed.
 - Founding year ("peste 15 ani" of experience has no date), tax code, registration number.
 - Fax number, opening hours.
