@@ -1,8 +1,7 @@
 import type { Metadata } from 'next'
 
-import { READ } from '@content/company'
 import { connections, routes } from '@content/routes'
-import { Booking, DaysGap } from '@/components/Bits'
+import { Booking, DaysGap, PhoneFirst } from '@/components/Bits'
 import { Finder } from '@/components/Finder'
 
 export const metadata: Metadata = {
@@ -17,10 +16,11 @@ const board = connections(['Bârlad'], null)
 export default function Page() {
   return (
     <>
-      <Finder title="Informații curse" intro={<p>{routes.length} trasee, citite pe site-ul oficial la {READ}.</p>} note={<DaysGap />} />
+      <Finder title="Informații curse" intro={<p>Orele de plecare pentru {routes.length} trasee.</p>} note={<DaysGap />} />
       <section className="band">
         <div className="wrap section">
           <h2>Plecări din Bârlad, în ordinea orelor</h2>
+          <PhoneFirst />
           <table className="tt board">
             <caption className="sr">Toate plecările din Bârlad</caption>
             <thead><tr><th scope="col">Ora</th><th scope="col">Spre</th></tr></thead>

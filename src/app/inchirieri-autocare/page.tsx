@@ -18,7 +18,6 @@ export default function Page() {
           <h2>Cere o ofertă</h2>
           <p>Sunați la dispecerat sau scrieți un e-mail:</p>
           <p><Tel n={MOBILE} className="big" /><br /><Tel n={HIRE} className="big" /><br /><Mail /></p>
-          <p className="small">Primul număr apare pe afișul de închirieri din august 2025, al doilea pe paginile de închirieri și flotă ale site-ului oficial.</p>
         </div>
       </div>
       <section className="band" id="masini">
@@ -36,7 +35,7 @@ export default function Page() {
         <h2>Grupuri organizate</h2>
         <p>Grupurile organizate de elevi, studenți și pensionari primesc o reducere a tarifelor de transport.</p>
         <p>Grupurile care călătoresc în scop turistic sau de divertisment pot alege traseul și numărul de opriri.</p>
-        <Gap>Tarifele de închiriere și valoarea reducerii nu sunt publicate pe site-ul oficial.</Gap>
+        <Gap>Tarifele de închiriere și valoarea reducerii.</Gap>
         <p className="buttons"><CallButton /></p>
       </section>
     </>

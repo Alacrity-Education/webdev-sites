@@ -1,7 +1,7 @@
 # romdantrans
 
 Source: https://romdantrans.ro/ (Romanian only), read on 22 December 2026. `robots.txt` allows everything.
-The footer has a general "all rights reserved" line and there is no terms page.
+There is no terms page.
 
 ## Original menu and where each item went
 
@@ -22,21 +22,23 @@ Not carried over: the site news of 2013 and the route map page that is not in th
 ## Timetables
 
 - `content/routes.json` holds every stop and time of the 13 official route pages, in the published order. `raw` is the printed stop name.
-  It was made by a script from the pages, and the built tables were compared with the pages time by time.
-- `content/routes.ts` holds the search and the remarks shown under single tables (odd times, one-way timetables, repeated stops).
+  It was made by a script from the pages, and compared with the pages time by time; compared again on 23 December 2026, no difference.
+- `content/routes.ts` holds the search and the remarks shown under single tables (times to confirm, one-way timetables, repeated stops).
 - Tables have up to four trips side by side on a phone; the route with 12 trips is split in three tables there.
-- The yellow mark is the next time in the timetable, not a promise that the service runs: the days are not published.
+- `PhoneFirst` stands above the times on every page that shows them. No mark for the next departure, no reading date.
 
 ## Open placeholders
 
 Ticket prices, days of operation, return times for Galați, Iași and Tulcea–Constanța, the station of the Tulcea–Constanța departure,
 street address, opening hours of the station and dispatch, conditions of carriage (luggage, cancellation, children, pets, delays), hire rates, size of the group discount.
 
-## Choices between official pages
+## Questions for the company
 
-- Coach hire phone: the poster of August 2025 gives 0743 983 449, the hire and fleet pages 0768 120 360. Both are shown, the newer first, with their source.
-- Payment: the company's home page says RezBil bookings are paid on boarding; rezbil.ro also mentions online payment. Both are shown with their source.
-- Bârlad–Vaslui prints one column for each town and no direction. The times are read as departures from that town, and the page says so.
+- Coach hire: is 0743 983 449 or 0768 120 360 the first number to call? Both are shown.
+- Can a booking in RezBil be paid online too, or only on boarding? The page says on boarding.
+- Bârlad–Vaslui: the times are shown as departures from the town in the heading of the column. Is that right? At what time does run 1 leave Vaslui?
+- Bârlad–Banca–Viișoara, return run 2: at what time does it stop at Bârlad IRB?
+- Tulcea–Constanța: from which station does the 14:00 service leave, and when does it return?
 
 ## Photos
 

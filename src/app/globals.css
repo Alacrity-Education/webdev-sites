@@ -41,6 +41,8 @@ main:focus, .results:focus { outline: none; }
 .buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .gap { margin-top: 1.5rem; border: 2px dashed #a88a00; background: #fffde6; padding: 0.9rem 1.1rem; border-radius: 6px; max-width: 48rem; }
 .section-tail > .gap { margin-top: 0; }
+.warn { border-left: 6px solid var(--yellow); background: var(--tint); padding: 0.8rem 1.1rem; margin-block: 1rem 1.5rem; max-width: 48rem; }
+.wrap.section > .warn:first-child { margin-top: 0; }
 .gap ul { margin: 0.4rem 0 0.6rem 1.2rem; }
 
 /* header */
@@ -92,7 +94,6 @@ main:focus, .results:focus { outline: none; }
 .times li { padding: 0.1rem 0.4rem; margin-left: -0.4rem; border-radius: 4px; white-space: nowrap; }
 .times strong { font-weight: 700; }
 .times-pair { grid-template-columns: repeat(auto-fill, 8.7rem); }
-.times li[data-next] { background: var(--yellow); }
 
 /* inner pages */
 .page-head { background: var(--deep); color: #fff; padding-block: clamp(1.75rem, 4vw, 3rem); }

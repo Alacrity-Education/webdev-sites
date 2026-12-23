@@ -1,4 +1,4 @@
-import { LANDLINE, MAP, MOBILE, READ } from '@content/company'
+import { LANDLINE, MAP, MOBILE } from '@content/company'
 import { photos } from '@content/photos'
 import { routes } from '@content/routes'
 import { Booking, CallButton, DaysGap, Mail, Picture, Tel } from '@/components/Bits'
@@ -9,7 +9,7 @@ export default function Home() {
     <>
       <Finder
         title="Autogara Romdantrans, Bârlad"
-        intro={<p>Orarele celor {routes.length} trasee, citite pe site-ul oficial la {READ}.</p>}
+        intro={<p>Orele de plecare pentru {routes.length} trasee.</p>}
         photo={<Picture photo={photos.p1} sizes="(max-width: 900px) 100vw, 60vw" eager />}
         note={<DaysGap />}
       />

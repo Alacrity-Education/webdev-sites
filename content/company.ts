@@ -1,6 +1,5 @@
 /** Contact data as published on romdantrans.ro/contact.php, read on 22 December 2026. */
 export const OFFICIAL = 'https://romdantrans.ro/'
-export const READ = '22 decembrie 2026'
 export const MOBILE = '0743 983 449'
 export const LANDLINE = '0235 413 571' // also the fax number
 export const HIRE = '0768 120 360' // on the coach hire and fleet pages

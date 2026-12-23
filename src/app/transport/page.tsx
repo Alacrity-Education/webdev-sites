@@ -31,7 +31,7 @@ export default function Page() {
       </div>
       <div className="wrap section-tail">
         <div className="gap">
-          <p><strong>De completat de companie.</strong> Un regulament de transport nu este publicat pe site-ul oficial. Lipsesc:</p>
+          <p><strong>De completat de companie.</strong> Regulamentul de transport:</p>
           <ul>
             <li>bagajele: număr, greutate, obiecte interzise;</li>
             <li>anularea rezervării și restituirea banilor;</li>

@@ -28,7 +28,7 @@ export default function Page() {
         </section>
       </div>
       <div className="wrap section-tail">
-        <Gap>Strada și numărul autogării, programul autogării și al dispeceratului nu sunt publicate pe site-ul oficial.</Gap>
+        <Gap>Strada și numărul autogării, programul autogării și al dispeceratului.</Gap>
       </div>
     </>
   )

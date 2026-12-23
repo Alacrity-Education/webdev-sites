@@ -1,17 +1,15 @@
 'use client'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 
-import { connections, matchTowns, minutes, plain, stopKey, towns, type Connection } from '@content/routes'
-import { useNow } from '@/site/useNow'
+import { connections, matchTowns, plain, stopKey, towns, type Connection } from '@content/routes'
+import { PhoneFirst } from './Bits'
 
 const HOME = 'Bârlad'
 /** Two villages have the same name: "Popeni (între Zorleni și Bursuci)". */
 const name = (key: string) => key.replace(/ \(.*/, '')
 const detail = (key: string, place: string) => place || /\((.*)\)/.exec(key)?.[1] || ''
-const clock = (m: number) => `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`
 
-function Row({ c, pair, now }: { c: Connection; pair: boolean; now: number | null }) {
-  const next = now === null ? -1 : c.trips.findIndex((t) => minutes(t.dep) >= now)
+function Row({ c, pair }: { c: Connection; pair: boolean }) {
   const leave = detail(stopKey(c.from), c.from.place)
   const arrive = detail(c.to, c.toPlace)
   const arrivals = pair && c.trips.some((t) => t.arr)
@@ -24,10 +22,9 @@ function Row({ c, pair, now }: { c: Connection; pair: boolean; now: number | nul
       </div>
       <ul className={arrivals ? 'times times-pair' : 'times'}>
         {c.trips.map((t, i) => (
-          <li key={i} data-next={i === next || undefined}>
+          <li key={i}>
             <strong>{t.dep}</strong>
             {arrivals && <span> – {t.arr}</span>}
-            {i === next && <span className="sr"> (următoarea oră din orar)</span>}
           </li>
         ))}
       </ul>
@@ -36,10 +33,9 @@ function Row({ c, pair, now }: { c: Connection; pair: boolean; now: number | nul
 }
 
 /** Search by town over all timetables. Before anything is typed it lists every service, departures from Bârlad first. */
-export function Finder({ title, intro, photo, note }: { title: string; intro: ReactNode; photo?: ReactNode; note: ReactNode }) {
+export function Finder({ title, intro, photo, note }: { title: string; intro?: ReactNode; photo?: ReactNode; note: ReactNode }) {
   const [from, setFrom] = useState(HOME)
   const [to, setTo] = useState('')
-  const now = useNow()?.minutes ?? null
 
   useEffect(() => {
     const p = new URLSearchParams(location.search)
@@ -75,7 +71,7 @@ export function Finder({ title, intro, photo, note }: { title: string; intro: Re
       <section className={photo ? 'hero' : 'hero hero-plain'}>
         <div className="hero-panel">
           <h1>{title}</h1>
-          <div className="hero-intro">{intro}</div>
+          {intro && <div className="hero-intro">{intro}</div>}
           <form
             role="search"
             aria-label="Caută o cursă după localitate"
@@ -107,31 +103,29 @@ export function Finder({ title, intro, photo, note }: { title: string; intro: Re
 
       <section className="wrap section results" id="rezultate" tabIndex={-1}>
         <h2>{heading}</h2>
+        <PhoneFirst />
         <p className="sr" role="status">
           {unknown.length ? 'Localitatea nu apare în orare.' : `${list.length} ${list.length === 1 ? 'traseu direct' : 'trasee directe'}.`}
         </p>
-        {list.length > 0 && (
-          <p className="small">
-            {pair && list.some((c) => c.trips[0]?.arr) && 'Prima oră este plecarea, a doua este ora din orar la destinație. '}
-            {now !== null && <>Marcat cu galben: următoarea oră din orar după {clock(now)}. </>}
-          </p>
+        {pair && list.some((c) => c.trips[0]?.arr) && (
+          <p className="small">Prima oră este plecarea, a doua este ora din orar la destinație.</p>
         )}
         {unknown.length > 0 ? (
-          <p className="empty">Localitatea „{unknown.join('”, „')}” nu apare în orarele publicate. Încercați alt nume sau sunați la autogară.</p>
+          <p className="empty">Localitatea „{unknown.join('”, „')}” nu apare în orare. Încercați alt nume sau sunați la autogară.</p>
         ) : back.length > 0 ? (
           <p className="empty">
-            Pentru {name(back[0]!.from.town)} – {name(back[0]!.to)} este publicat doar{' '}
+            Pentru {name(back[0]!.from.town)} – {name(back[0]!.to)} avem doar{' '}
             <a href={`/curse/${back[0]!.route.slug}`}>orarul într-un sens</a>. Pentru întoarcere, sunați la autogară.
           </p>
         ) : list.length === 0 ? (
-          <p className="empty">Nu este publicată nicio cursă directă între aceste localități. Pentru variante cu schimbare, sunați la autogară.</p>
+          <p className="empty">Nu avem în orar nicio cursă directă între aceste localități. Pentru variante cu schimbare, sunați la autogară.</p>
         ) : (
-          <ul className="runs">{list.map((c) => <Row key={c.id} c={c} pair={pair} now={now} />)}</ul>
+          <ul className="runs">{list.map((c) => <Row key={c.id} c={c} pair={pair} />)}</ul>
         )}
         {elsewhere.length > 0 && (
           <>
             <h3>Fără oprire în Bârlad</h3>
-            <ul className="runs">{elsewhere.map((c) => <Row key={c.id} c={c} pair={false} now={now} />)}</ul>
+            <ul className="runs">{elsewhere.map((c) => <Row key={c.id} c={c} pair={false} />)}</ul>
           </>
         )}
         {note}

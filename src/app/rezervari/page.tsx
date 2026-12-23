@@ -19,9 +19,9 @@ export default function Page() {
         <section>
           <h2>În aplicația RezBil</h2>
           <p>
-            Site-ul oficial indică aplicația pentru cursele{' '}
+            Aplicația se folosește pentru cursele{' '}
             <a href="/curse/berezeni-brasov-sibiu">Berezeni – Brașov – Sibiu</a> și{' '}
-            <a href="/curse/husi-barlad-brasov">Huși – Bârlad – Brașov</a>. Aplicația permite:
+            <a href="/curse/husi-barlad-brasov">Huși – Bârlad – Brașov</a>. Ea permite:
           </p>
           <ul>
             <li>informarea despre trasee și orare;</li>
@@ -34,11 +34,11 @@ export default function Page() {
             <a className="btn" href={REZBIL.ios}>App Store</a>
             <a className="btn btn-line" href={REZBIL.site}>rezbil.ro</a>
           </p>
-          <p className="small">RezBil este un serviciu separat, al firmei SyncSys. Rezervarea se face acolo, nu pe acest site. Potrivit rezbil.ro, aplicația permite și plăți online și arată prețurile pe anumite relații.</p>
+          <p className="small">RezBil este un serviciu separat, al firmei SyncSys. Rezervarea se face acolo, nu pe acest site. Pentru plată și prețuri, întrebați la autogară.</p>
         </section>
       </div>
       <div className="wrap section-tail">
-        <Gap>Prețurile biletelor, anularea rezervărilor și programul telefonic nu sunt publicate pe site-ul oficial.</Gap>
+        <Gap>Prețurile biletelor, anularea rezervărilor și programul telefonic.</Gap>
       </div>
     </>
   )

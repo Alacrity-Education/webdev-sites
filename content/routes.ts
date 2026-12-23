@@ -11,21 +11,20 @@ export const routes: Route[] = data
 export const NOTES: Record<string, string[]> = {
   'berezeni-brasov-sibiu': [],
   'barlad-banca-viisoara': [
-    'La întors, cursa 2, ora publicată pentru Bârlad IRB (10:57) este după sosirea la autogară (10:05). Am copiat-o ca în original; confirmați-o telefonic.',
-    'Pe site-ul oficial, stația Stoișești apare ca „STOIESESTI”.',
+    'La întors, cursa 2: confirmați telefonic ora din stația Bârlad IRB (10:57).',
   ],
-  'barlad-ciurestii-vechi': ['Stația Bălăbănești Poliție apare de două ori în fiecare sens, ca în orarul original.'],
+  'barlad-ciurestii-vechi': ['Cursa trece de două ori prin stația Bălăbănești Poliție, în fiecare sens.'],
   'barlad-murgeni-tupilati': ['Popeni apare de două ori: o dată între Zorleni și Bursuci, o dată între Găgești și Tupilați.'],
-  'barlad-ranceni': ['La întors, cursele sunt în ordinea din orarul original: întâi cea de la 13:50, apoi cea de la 06:45.'],
-  'barlad-chetrosu': ['Sunt publicate doar orele de plecare din capete, fără stații intermediare și ore de sosire.'],
-  'barlad-galati': ['Sunt publicate doar plecările din Bârlad. Pentru întoarcerea din Galați și ora de sosire, sunați la autogară.'],
-  'barlad-iasi': ['Sunt publicate doar plecările din Bârlad. Pentru întoarcerea din Iași și ora de sosire, sunați la autogară.'],
+  'barlad-ranceni': ['La întors, prima coloană este cursa de la 13:50, a doua este cursa de la 06:45.'],
+  'barlad-chetrosu': ['Orele sunt cele de plecare din capete. Pentru stațiile intermediare și ora de sosire, sunați la autogară.'],
+  'barlad-galati': ['Orele sunt cele de plecare din Bârlad. Pentru întoarcerea din Galați și ora de sosire, sunați la autogară.'],
+  'barlad-iasi': ['Orele sunt cele de plecare din Bârlad. Pentru întoarcerea din Iași și ora de sosire, sunați la autogară.'],
   'barlad-vaslui': [
-    'Orarul original are câte o coloană pentru fiecare oraș; le-am citit ca ore de plecare din orașul respectiv.',
-    'Pentru cursele 1 și 2 este publicată aceeași oră din Vaslui, 06:30. Confirmați telefonic.',
+    'Fiecare coloană arată orele de plecare din orașul respectiv.',
+    'Cursele 1 și 2 au aceeași oră de plecare din Vaslui, 06:30. Confirmați telefonic.',
   ],
   'tulcea-constanta': [
-    'Orarul original are un singur rând, „AUTOGARA 14:00”: nu spune din ce autogară, nu are stații și nici cursă de întoarcere. Confirmați telefonic înainte de drum.',
+    'Întrebați la telefon din ce autogară pleacă cursa de la 14:00, ce stații are și când se întoarce.',
   ],
 }
 

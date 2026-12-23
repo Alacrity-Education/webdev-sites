@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-import { EMAIL, LANDLINE, MOBILE, READ, REZBIL } from '@content/company'
+import { EMAIL, LANDLINE, MOBILE, REZBIL } from '@content/company'
 import type { Photo } from '@content/photos'
 
 const tel = (n: string) => `tel:+4${n.replaceAll(' ', '')}`
@@ -13,15 +13,21 @@ export const CallButton = ({ n = MOBILE, children = 'Sună' }: { n?: string; chi
 )
 export const Mail = () => <a className="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
 
-/** Something the official site does not publish. */
+/** Something the company still has to give us. */
 export const Gap = ({ children }: { children: ReactNode }) => (
   <div className="gap"><strong>De completat de companie.</strong> {children}</div>
 )
 
+/** Stands above the times on every page that shows them. */
+export const PhoneFirst = () => (
+  <p className="warn">
+    <strong>Sunați înainte de drum:</strong> <Tel n={MOBILE} /> sau <Tel n={LANDLINE} />. Orele și zilele de circulație se pot schimba.
+  </p>
+)
+
 export const DaysGap = () => (
   <Gap>
-    Zilele de circulație și prețurile biletelor nu sunt publicate pe site-ul oficial. Întrebați înainte de drum la{' '}
-    <Tel n={MOBILE} /> sau <Tel n={LANDLINE} />.
+    Zilele de circulație și prețurile biletelor.
   </Gap>
 )
 
@@ -57,18 +63,12 @@ export const Booking = () => (
   <>
     <p>
       Rezervările se fac cu cel puțin <strong>24 de ore înainte</strong>, telefonic la <Tel n={MOBILE} /> sau{' '}
-      <Tel n={LANDLINE} />. Pentru cursele Berezeni – Brașov – Sibiu și Huși – Bârlad – Brașov, site-ul oficial
-      indică și aplicația mobilă RezBil.
+      <Tel n={LANDLINE} />. Pentru cursele Berezeni – Brașov – Sibiu și Huși – Bârlad – Brașov puteți
+      folosi și aplicația mobilă RezBil.
     </p>
     <p className="buttons">
       <CallButton />
       <a className="btn btn-line" href={REZBIL.site}>Aplicația RezBil</a>
     </p>
   </>
-)
-
-export const ReadOn = ({ source }: { source: string }) => (
-  <p className="small">
-    Orar citit la {READ} pe <a href={source}>{source.replace('https://', '')}</a>. Numele stațiilor sunt scrise aici cu diacritice.
-  </p>
 )

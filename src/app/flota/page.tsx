@@ -24,7 +24,7 @@ export default function Page() {
           <h2>Dotări</h2>
           <p>Wi-Fi gratuit, microfon, frigider, aer condiționat și încălzire auxiliară. Compania mai amintește radio CD și spațiu de bagaje.</p>
           <p className="buttons"><a className="btn" href="/inchirieri-autocare">Închiriază o mașină</a></p>
-          <p className="small">Fotografiile sunt din 2016, 2017 și 2023. Sursa: <a href="https://romdantrans.ro/foto.php">romdantrans.ro/foto.php</a>.</p>
+          <p className="small">Fotografiile sunt din 2016, 2017 și 2023.</p>
         </div>
       </section>
     </>
