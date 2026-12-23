@@ -27,6 +27,7 @@ from the logo, Source Sans 3. First screen: a drawn section through a slope, num
 ## Choices
 
 - Certificates: one past-tense sentence without editions, and a request to ask for the valid ones.
+- Team size, number of studies and the exclusivity contracts: tied to the first 12 years or in the past tense, since their present state is a question above.
 - Percentages that compare the cost of technologies are left out.
 - The price list of GEO5 is linked with its date, not copied.
 - Only the general contacts are shown.

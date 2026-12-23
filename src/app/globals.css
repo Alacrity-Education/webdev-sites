@@ -108,7 +108,7 @@ p {
   margin-inline: auto;
 }
 .last {
-  padding-bottom: var(--space);
+  padding-block: calc(var(--space) / 2) var(--space);
 }
 .sr {
   position: absolute;

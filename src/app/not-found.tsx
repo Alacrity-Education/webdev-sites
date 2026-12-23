@@ -15,7 +15,7 @@ export default function NotFound() {
       <div className="wrap last">
         <Buttons
           actions={[
-            { label: 'Vezi lucrările', href: '/lucrari' },
+            { label: 'Vedeți lucrările', href: '/lucrari' },
             { label: 'Contact', href: '/contact' },
           ]}
         />
