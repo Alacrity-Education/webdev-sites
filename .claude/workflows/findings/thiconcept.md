@@ -28,7 +28,8 @@ A flat bar of six items. "Produse" and "Aplicatii" lead to list pages, so they b
 - Closed cells: "up to 95%" is used; another line says 98%.
 - U values are published in W/(mK); shown in W/(m²·K), the usual unit of U. Heat loss of a wall: "kw" is shown as kWh.
 - Attic floor table: 120 mm and 140 mm both have 0,22, copied as published. The two walls with an air layer have the same description but different values without insulation (1,28 and 1,51).
-- The interior and the plastered exterior wall have no U table.
+- The interior and the plastered exterior wall have no U table; both pages carry a placeholder.
+- Epoxy and polyurethane floors stand only in the cost list; they are named on `/despre-companie` with a link to it.
 - The comparison with other materials leaves out the foam concrete line, whose figures do not match.
 - Left out: the supplier's ISO certificates (no date), "fireproof" and the remark about allergies. They need current documents.
 - The cost list has no date; it is under a heading that says so, with a request to phone.
