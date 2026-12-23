@@ -30,7 +30,8 @@ Official website: https://saviermedical.ro/ (read 23 December 2026, Romanian onl
 - Names are written in their usual form: Allgemeines Krankenhaus, Robert Janker Klinik, INI Hannover, Istanbul, Bologna, Compay Segundo, Massive Attack, Ghost Rider 2.
 - Services, date and price: visitors are asked to phone first, on every page.
 - Not carried over: explanations of forms E 112 and E 126, the city map, the patient protection link, press and newsletter links, the film clip, posters of films and concerts.
-- cnas.ro refuses robots, so that link was not opened.
+- cnas.ro and monitoruloficial.ro refuse robots, so those links were not opened. The link to parlament.ro is left out.
+- News items say "announced": the source texts were written before the events.
 
 ## For the next site
 
