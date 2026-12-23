@@ -4,7 +4,7 @@ Prototype for MIRFO SRL, Comănești (https://www.mirfo.ro/).
 
 ## Original menu and where each item went
 
-The menu is one flat row without groups, so ours is flat too. Labels and order are kept, with diacritics.
+The menu is one flat row without groups, so ours is flat too. Labels and order are kept.
 
 | Original item | Page there | Page here |
 | --- | --- | --- |
@@ -16,19 +16,21 @@ The menu is one flat row without groups, so ours is flat too. Labels and order a
 
 ## Sources and choices
 
-- "Peste 10 ani" is dated 2010. How many years of experience should the page give today?
 - The crusher brands are the firm's "câteva exemple de utilaje". They are shown as a table by brand and type, with a note that they do not show a partnership.
-- Contact persons are named with their roles; the link to the official contact page gives their mobile numbers.
-- The map link opens the industrial area. Where exactly is the entrance?
-- Photo captions say what is visible. Which works, places and clients may be named?
+- Contact persons are named with their roles; the official contact page is linked.
+- The map link opens the industrial area.
+- Photo captions say what is visible.
 - The logo is redrawn as SVG after the published one (letters, stripes, the two red rules). The small crusher picture in it is left out.
 - `public/mirfo-og.jpg` is the only changed photo: the first picture with the logo, for sharing. All others are linked.
 
-## Open placeholders
+## Questions for the company
 
-- Models, capacities, data sheets and the list of second-hand machines.
-- Prices and delivery times of parts.
-- Opening hours.
+- How many years of experience should the page give?
+- Where exactly is the entrance?
+- Which works, places and clients may be named?
+- Which models, capacities, data sheets and second-hand machines should be listed?
+- What are the prices and delivery times of parts?
+- Which opening hours apply?
 
 ## For the next site
 
