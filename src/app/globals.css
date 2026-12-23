@@ -109,7 +109,7 @@ main:has(> :last-child.tone-pale) + .boom { background: var(--pale); }
 .hero-home { padding-bottom: 0; }
 .hero-home h1 { font-size: clamp(2.25rem, 4.6vw, 3.75rem); }
 .hero-home .boom { margin-top: clamp(1.5rem, 3vw, 2.5rem); }
-@media (min-width: 52rem) { .hero-split { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } }
+@media (min-width: 42rem) { .hero-split { column-gap: clamp(2rem, 5vw, 4rem); grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } }
 
 /* Sections */
 .band { padding-block: var(--space); }
