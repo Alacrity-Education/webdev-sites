@@ -26,7 +26,7 @@ The seven services beside the first photo repeat the list at the top of the orig
 ## Facts to know
 
 - Address: Contact, the home page and the footer give Calea Feldioarei 80. "Cine suntem" and the 2018 data notice give Str. Cărămidăriei 6 (in the notice, as registered office). The pages here use Calea Feldioarei 80.
-- Phone: 0730 005 966 everywhere. The 2018 notice also has a landline, not used here.
+- Phone: 0730 005 966 everywhere. The 2018 notice also has a landline, not used here; the trade register number on the contact page comes from it.
 - "Peste 20 de ani de experiență" is undated on the source; the furniture factory dates from 1998.
 - Left out: the ISO 9001:2001 certificate (old edition, no date), the home page video (it is on a private person's channel).
 - The pump: 100 m horizontal, 80 m vertical, 18 m³/h, grain up to 16 mm, 68 bar, from its own page.
@@ -43,7 +43,7 @@ The seven services beside the first photo repeat the list at the top of the orig
 
 ## Notes
 
-- 373 photos are linked, at most 700 px wide, so the first photo takes two thirds of the page.
+- 371 photos are linked, at most 700 px wide, so the first photo takes two thirds of the page.
 - Left out of the portfolio: duplicates, photos of children, and photos where another company's sign is readable. Two photos stood in the wrong set and were moved or dropped by their file names.
 - The logo is redrawn as SVG from the published 200 px picture, with a darker wordmark for white ground.
 - New blocks: `Structure` (drawing of a timber frame with four numbered parts), `Steps`, `Stock`, `Figures`, `Rooms`, `Ask` (three e-mails with the points to fill in). `Works` and `Lightbox` come from `rolandconst`, the base from `buildeco`.
