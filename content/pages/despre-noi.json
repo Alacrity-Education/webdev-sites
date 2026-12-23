@@ -1,0 +1,40 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": { "description": "Cavis Grup, firmă de structuri și confecții metalice din Brașov: cum a pornit, ce oferă și cum puteți intra în echipă." },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Cavis Grup oferă soluții complete în domeniul confecțiilor metalice și execută structuri metalice într-un termen prestabilit.",
+    "image": { "$ref": "media/3" },
+    "focus": "50% 50%",
+    "caption": "Gard din plasă, Grădina Zoologică Brașov"
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Toate lucrările metalice, la o singură firmă",
+      "text": [
+        "Firma a luat naștere din dorința unor întreprinzători cu o experiență vastă în domeniu, care au decis să ofere toate serviciile metalice printr-o singură companie. Astfel, clienții nu mai trebuie să caute alte firme pentru a-și duce lucrarea la capăt.",
+        "Avem personal calificat în domeniul construcțiilor și oferim servicii de consultanță, proiectare, renovare și execuție. Pe toată durata lucrării urmărim să rezolvăm problemele clientului la timp, cu seriozitate și profesionalism.",
+        "Ne dorim un nume care să inspire încredere."
+      ],
+      "actions": [
+        { "label": "Produse și servicii", "href": "/produse-si-servicii" },
+        { "label": "Galerie foto", "href": "/galerie-foto" }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Carieră",
+      "id": "cariera",
+      "tone": "pale",
+      "text": [
+        "Succesul firmei este determinat de succesul angajaților, de aceea le susținem dezvoltarea profesională. Căutăm oameni cu experiență în domeniu, dornici să se afirme.",
+        "Construim relații, caractere, cariere și, nu în ultimul rând, o echipă.",
+        "Dacă doriți să lucrați cu noi, sunați la [0740 714 777](tel:+40740714777) sau scrieți la [office@cavisgrup.ro](mailto:office@cavisgrup.ro)."
+      ]
+    }
+  ]
+}

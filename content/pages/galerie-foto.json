@@ -1,0 +1,53 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "galerie-foto",
+  "title": "Galerie foto și portofoliu",
+  "meta": { "description": "Lucrări Cavis Grup la Brașov: gard din plasă și bancă pe structură metalică la Grădina Zoologică, montaj stație RAT." },
+  "hero": {
+    "title": "Galerie foto și portofoliu",
+    "lead": "Trei lucrări executate la Brașov. Apăsați pe o fotografie pentru a o mări."
+  },
+  "layout": [
+    {
+      "blockType": "photos",
+      "title": "Bancă pe structură metalică",
+      "id": "banca",
+      "intro": ["Grădina Zoologică, Brașov"],
+      "photos": [
+        { "image": { "$ref": "media/1" }, "caption": "Bancă pe structură metalică, Grădina Zoologică, Brașov" },
+        { "image": { "$ref": "media/2" }, "caption": "Bancă pe structură metalică, Grădina Zoologică, Brașov" }
+      ]
+    },
+    {
+      "blockType": "photos",
+      "title": "Gard din plasă",
+      "id": "gard",
+      "intro": ["Grădina Zoologică, Brașov"],
+      "photos": [
+        { "image": { "$ref": "media/3" }, "caption": "Gard din plasă, Grădina Zoologică, Brașov" },
+        { "image": { "$ref": "media/4" }, "caption": "Gard din plasă, Grădina Zoologică, Brașov" }
+      ]
+    },
+    {
+      "blockType": "photos",
+      "title": "Montaj stație RAT",
+      "id": "statie",
+      "intro": ["Brașov"],
+      "photos": [
+        { "image": { "$ref": "media/5" }, "caption": "Montaj stație RAT, Brașov" },
+        { "image": { "$ref": "media/6" }, "caption": "Montaj stație RAT, Brașov" }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "alte lucrări",
+      "text": "Fotografii cu hale, porți, scări, balustrade și fier forjat, plus anul fiecărei lucrări."
+    },
+    {
+      "blockType": "offer",
+      "title": "Aveți o lucrare asemănătoare?",
+      "text": "Sunați sau scrieți-ne pentru o ofertă."
+    }
+  ]
+}
