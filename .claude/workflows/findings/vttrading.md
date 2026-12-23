@@ -38,6 +38,9 @@ Opening hours; delivery (area, cost, terms); the Rheinzink list of parts.
   inner corner 90° in RAL 9002, 6005, 8004; end cap 20 cm in testa di moro, RAL 7016, RAL 7037; M10 screws on the zinc-coated list.
 - Copper expansion joints for rectangular and flat gutters: codes 275406.. and 275407.. from the copper catalogue of June 2017.
   The web page gives the codes of the zinc-coated list.
+- Stainless grade "1.403": written so on the web page and in the catalogue of May 2014, and kept so here.
+- Copper catalogue of June 2017: also lists welded downpipes of 80, 100 and 120 mm and straight and oblique outlets that the web page
+  does not have; the copper page names them and links the catalogue.
 - Prices: only linked, with the date of each list (tools August 2025, Enke April 2023, WUKO February 2021).
 - Colours per thickness: list of December 2019. The colours on screen are the usual RGB values for RAL, marked as approximate.
 - The three hall projects have no date on the page, so none is given.
@@ -49,7 +52,8 @@ Opening hours; delivery (area, cost, terms); the Rheinzink list of parts.
 - `content/globals/parts.json`: the three lists of gutter parts, read from the positions of the text on the original pages
   (the order in the HTML is not the order on screen). A blank in a code, such as `21525( )15`, is filled with the digit the
   list gives for the length, the corner or the colour. Every code has eight digits; check that after any change.
-- `PartFinder.tsx` filters the parts by colour, shape, width and downpipe, and writes the ticked ones into an e-mail.
+- `PartFinder.tsx` filters the parts by colour, shape, width and downpipe, and writes the ticked ones into an e-mail;
+  the bar at the bottom opens to show the ticked parts, also those hidden by a filter, and removes them one by one.
 - `Profile.tsx` draws gutter sections to scale from the DIN EN 612 table.
 - Wordmark traced from the price lists. Changed photos (resized): ids 1 to 8. All others are linked.
 

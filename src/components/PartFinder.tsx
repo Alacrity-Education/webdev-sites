@@ -3,6 +3,7 @@
 import React, { useEffect, useMemo, useState } from 'react'
 import type { Part, PartList, PartRow } from '@/types'
 import { Choice } from './Choice'
+import { joined } from './Md'
 
 type Shape = 'rb' | 'p' | 's'
 const SHAPES: { value: Shape; label: string }[] = [
@@ -137,9 +138,21 @@ export function PartFinder({ list, material, email, store }: { list: PartList; m
       </ul>
       {chosen.length > 0 && (
         <div aria-label="Lista dumneavoastră" className="basket" role="region">
-          <p aria-live="polite">
-            <strong>{chosen.length === 1 ? 'O poziție bifată' : `${chosen.length} ${chosen.length > 19 ? 'de ' : ''}poziții bifate`}</strong>
-          </p>
+          <details>
+            <summary aria-live="polite">
+              {chosen.length === 1 ? 'O poziție bifată' : `${chosen.length} ${chosen.length > 19 ? 'de ' : ''}poziții bifate`}
+            </summary>
+            <ul>
+              {chosen.map((c) => (
+                <li key={c}>
+                  <span>{joined(c)}</span>
+                  <button aria-label={`Scoateți din listă: ${c}`} onClick={() => choose(chosen.filter((x) => x !== c))} type="button">
+                    Scoateți
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </details>
           <p className="actions">
             <a className="btn" href={mail}>
               Trimiteți lista pe e-mail

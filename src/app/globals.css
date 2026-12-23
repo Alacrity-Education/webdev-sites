@@ -171,6 +171,13 @@ figcaption { margin-top: .625rem; color: var(--grey); font-size: .9375rem; line-
 @media (min-width: 48rem) { .parts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 75rem) { .parts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .basket { position: sticky; bottom: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .625rem 2rem; margin-top: 1rem; padding: .875rem 1.125rem; background: #fff; border: 2px solid var(--navy); border-radius: 4px 4px 0 0; }
+.basket details { flex: 1 1 14rem; min-width: 0; }
+.basket details[open] { flex-basis: 100%; }
+.basket summary { padding-block: .375rem; font-weight: 700; cursor: pointer; }
+.basket ul { max-height: 34vh; margin-top: .375rem; overflow-y: auto; border-top: 1px solid var(--line); }
+.basket li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .25rem; border-bottom: 1px solid var(--line); font-size: .9375rem; line-height: 1.35; }
+.basket li span { min-width: 0; }
+.basket li button { flex: none; min-height: 2.5rem; padding: 0 .5rem; border: 0; background: none; color: var(--navy); font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer; }
 @media (max-width: 40rem) { .basket .actions { gap: .5rem; } .basket .btn { min-height: 2.75rem; padding-inline: .75rem; font-size: 1rem; } }
 
 /* RAL colours */
