@@ -82,7 +82,7 @@ export const RiverMap = ({ l }: { l: Lang }) => (
         <span style={at(36.5, 56)}>Austria</span>
         <span style={at(58.5, 39.5)}>{tr(l, 'Slovacia', 'Slovakia')}</span>
         <span style={at(60.5, 58)}>{tr(l, 'Ungaria', 'Hungary')}</span>
-        <span style={at(61.5, 91)}>Serbia</span>
+        <span style={at(60.2, 94)}>Serbia</span>
       </div>
     </div>
   </figure>

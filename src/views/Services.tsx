@@ -6,17 +6,20 @@ export const Services = ({ l }: { l: Lang }) => (
   <>
     <PageHead title={pages.services[l].title} lead={tr(l, 'Cinci moduri de transport și serviciile de care are nevoie marfa pe drum.', 'Five modes of transport and the services your cargo needs on its way.')} />
     <div className="wrap split tail">
-      <ul className="service-list">
-        {services.map((s) => (
-          <li key={s.id}>
-            <Photo name={s.small} l={l} />
-            <div>
-              <h2><a href={url(s.id, l)}>{label(s.id, l)}</a></h2>
-              <p>{s.short[l]}</p>
-            </div>
-          </li>
-        ))}
-      </ul>
+      <div>
+        <ul className="service-list">
+          {services.map((s) => (
+            <li key={s.id}>
+              <Photo name={s.small} l={l} />
+              <div>
+                <h2><a href={url(s.id, l)}>{label(s.id, l)}</a></h2>
+                <p>{s.short[l]}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <p className="after">{tr(l, 'Oferim și servicii de navlosire și agenturare nave. Cereți-⁠ne detalii la telefon sau prin e-mail.', 'We offer chartering and ship agency as well. Please ask us for details by phone or e-mail.')}</p>
+      </div>
       <OfferPanel l={l} />
     </div>
   </>

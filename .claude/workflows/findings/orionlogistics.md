@@ -29,7 +29,7 @@ Five items, same order and labels. The two hub pages open as dropdowns.
 - Which road destinations are served today? Visitors are asked to phone before preparing the cargo.
 - Which wording applies to IMO divisions 4.1 and 4.2? Both languages here describe 4.1 as flammable solids and 4.2 as spontaneous combustion.
 - Should the dictionary move to Incoterms 2020?
-- Is there a description of the chartering and ship agency services? They are listed on the About page only.
+- Is there a description of the chartering and ship agency services? They are named on the home, Services and About pages.
 - Is there a larger logo file, and are there photos of the company's own operations?
 
 ## Choices

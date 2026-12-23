@@ -66,6 +66,7 @@ export const Home = ({ l }: { l: Lang }) => (
         <h2 id="firma">{tr(l, 'Din 2007, în Constanța', 'In Constanța since 2007')}</h2>
         <p>{tr(l, 'Printr-⁠o rețea internațională de agenți corespondenți, marfa dumneavoastră poate fi transportată între mai mult de 300 de porturi din Europa, Orientul Mijlociu, subcontinentul indian, Orientul Îndepărtat, Africa, Australia și Americi.', 'Through an international network of correspondent agents, your cargo can be carried between more than 300 ports in Europe, the Middle East, the Indian subcontinent, the Far East, Africa, Australia and the Americas.')}</p>
         <p>{tr(l, 'Vă informăm regulat despre poziția mărfii și data de sosire la destinație.', 'We regularly inform you of the position of your cargo and its date of arrival.')}</p>
+        <p>{tr(l, 'Oferim și servicii de navlosire și agenturare nave.', 'We offer chartering and ship agency as well.')}</p>
         <p><a className="more" href={url('about', l)}>{label('about', l)}</a></p>
       </div>
     </section>

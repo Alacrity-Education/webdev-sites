@@ -19,8 +19,8 @@ export const About = ({ l }: { l: Lang }) => (
           <ul className="cols">
             {(servicePages.filter((id) => id !== 'services' && id !== 'related') as PageId[]).map((id) => <li key={id}><a href={url(id, l)}>{label(id, l)}</a></li>)}
             {tr(l,
-              ['transport mărfuri periculoase (IMO/ADR)', 'transport mărfuri agabaritice', 'formalități vamale', 'manipulare marfă', 'depozitare marfă', 'inspecție marfă', 'asigurare marfă', 'navlosire și agenturare nave'],
-              ['dangerous goods transport (IMO/ADR)', 'oversized cargo transport', 'customs formalities', 'cargo handling', 'storage', 'survey services', 'insurance services', 'chartering and ship agency'],
+              ['Transport mărfuri periculoase (IMO/ADR)', 'Transport mărfuri agabaritice', 'Formalități vamale', 'Manipulare marfă', 'Depozitare marfă', 'Inspecție marfă', 'Asigurare marfă', 'Navlosire și agenturare nave'],
+              ['Dangerous goods transport (IMO/ADR)', 'Oversized cargo transport', 'Customs formalities', 'Cargo handling', 'Storage', 'Survey services', 'Insurance services', 'Chartering and ship agency'],
             ).map((x) => <li key={x}>{x}</li>)}
           </ul>
         </section>

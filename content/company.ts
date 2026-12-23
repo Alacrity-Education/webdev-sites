@@ -17,6 +17,6 @@ export const OFFICE = {
   en: ['Str. Primăverii 6, building St6, unit 10', '900654 Constanța, Romania'],
 }
 export const REGISTERED = {
-  ro: 'Str. Constantin Brătescu nr. 3 bis, et. I, cam. 1, 900670 Constanța',
-  en: 'Str. Constantin Brătescu 3 bis, floor I, room 1, 900670 Constanța, Romania',
+  ro: 'Str. Constantin Brătescu nr. 3 bis, et. I, cam. 1, 900670 Constanța',
+  en: 'Str. Constantin Brătescu 3 bis, 1st floor, room 1, 900670 Constanța, Romania',
 }

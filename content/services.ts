@@ -39,6 +39,7 @@ export const services: Service[] = [
           p: ['Pentru parcele mici de marfă oferim încărcări parțiale la navă. Pentru loturi mari asigurăm nave dedicate. În funcție de tipul mărfii, acestea pot fi:'],
           rows: [['Cargouri', 'mărfuri generale'], ['Vrachiere', 'mărfuri în vrac'], ['Nave tanc', 'mărfuri lichide'], ['Nave speciale', 'transporturi agabaritice foarte mari: corpuri de nave, platforme marine etc.']],
         },
+        { h: 'Avantaje', list: ['costuri relativ mici în raport cu volumul mare de mărfuri, în transportul convențional', 'mărfuri și parteneri comerciali foarte diverși, mai ales prin transportul containerizat'] },
       ],
       en: [
         { p: ['For small lots of cargo we offer less than container load (LCL) or full container load (FCL). For larger lots we offer part loads or dedicated ships.'] },
@@ -52,6 +53,7 @@ export const services: Service[] = [
           p: ['For small parcels of goods we offer part loads. For larger volumes we fix dedicated vessels. Depending on the type of goods, we use:'],
           rows: [['Cargo ships', 'general cargo'], ['Bulk carriers', 'bulk cargo'], ['Tankers', 'liquid cargo'], ['Special vessels', 'very large oversized transport: ship hulls, offshore platforms etc.']],
         },
+        { h: 'Advantages', list: ['relatively low costs compared with the large volume of goods, in conventional transport', 'a wide variety of goods and trading partners, especially in containerised transport'] },
       ],
     },
   },
@@ -83,8 +85,8 @@ export const services: Service[] = [
     photo: 'road',
     small: 'roadSmall',
     short: {
-      ro: 'Intern și internațional, în grupaj sau cu camion complet: Europa, țările CSI, Turcia și nordul Irakului.',
-      en: 'Domestic and international, groupage or full truck: Europe, the CIS countries, Turkey and northern Iraq.',
+      ro: 'Intern și internațional, în grupaj sau cu camion complet: Europa, țările CSI, Turcia și nordul Irakului. Confirmați destinația la telefon.',
+      en: 'Domestic and international, groupage or full truck: Europe, the CIS countries, Turkey and northern Iraq. Please confirm the destination by phone.',
     },
     lead: {
       ro: 'Asigurăm servicii de transport rutier intern și internațional, în sistem de grupaj sau camion complet.',

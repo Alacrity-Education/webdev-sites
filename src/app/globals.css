@@ -55,7 +55,7 @@ main li + li { margin-top: 0.5rem; }
 .sm { --sm-ink: var(--navy); --sm-brand: var(--navy); --sm-tint: var(--tint); --sm-line: var(--line); --sm-button: var(--navy); --sm-radius: 3px; }
 .sm-burger { min-width: 6.6rem; justify-content: flex-end; }
 .sm .sm-item[data-current] > .sm-top, .sm .sm-item[data-current] > a { border-bottom-color: var(--orange); }
-.sm .lang { display: flex; align-items: center; min-height: 44px; padding: 0 0.6rem; font-weight: 600; }
+.sm .lang { position: relative; top: -1px; display: flex; align-items: center; min-height: 44px; padding: 0 0.6rem; font-weight: 600; }
 .sm .lang:hover { text-decoration: underline; }
 .call { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 3px; background: var(--navy); color: #fff; }
 
@@ -142,9 +142,9 @@ h2 + .modes, h2 + .cargo { margin-top: 1.75rem; }
 .notice { border-left: 6px solid var(--orange); padding: 0.4rem 0 0.4rem 1.1rem; max-width: 50rem; margin-bottom: 2.5rem; }
 table { width: 100%; border-collapse: collapse; margin-top: 1.25rem; }
 thead th { text-align: left; padding: 0.7rem 1rem 0.7rem 0; border-bottom: 3px solid var(--navy); vertical-align: bottom; }
-tbody th { text-align: left; font-weight: 400; }
-tbody th a { display: inline-block; min-width: 3.4rem; font-weight: 800; }
 tbody th, td { padding: 0.65rem 1rem 0.65rem 0; border-bottom: 1px solid var(--line); }
+tbody th { text-align: left; font-weight: 400; padding-left: 3.7rem; text-indent: -3.7rem; }
+tbody th a { display: inline-block; min-width: 3.4rem; text-indent: 0; font-weight: 800; }
 td { color: var(--soft); }
 .seller { color: var(--navy); font-weight: 700; }
 .terms article { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 0.75rem 2rem; padding-block: 1.6rem; border-top: 1px solid var(--line); }
@@ -177,8 +177,8 @@ td { color: var(--soft); }
   .iban { white-space: normal; }
   .two .rows div { grid-template-columns: minmax(0, 1fr); }
   .stage { grid-template-columns: minmax(0, 1fr); }
-  .stage .offer { flex-flow: row wrap; align-items: center; justify-content: space-between; gap: 0.75rem 2rem; padding: 1.25rem 1.5rem; }
-  .stage .offer p { display: flex; flex-wrap: wrap; gap: 0 2rem; }
+  .offer { flex-flow: row wrap; align-items: center; justify-content: space-between; gap: 0.75rem 2rem; padding: 1.25rem 1.5rem; }
+  .offer p { display: grid; }
   .river, .place, .company, .footer-top { grid-template-columns: minmax(0, 1fr); }
   .split { grid-template-columns: minmax(0, 1fr); }
   .cargo li { display: flex; flex-wrap: wrap; gap: 0 1.5rem; padding: 0.9rem 0 0.4rem; }
@@ -193,7 +193,7 @@ td { color: var(--soft); }
   thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   tr, tbody th, td { display: block; }
   tbody tr { padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
-  tbody th, td { border: 0; padding: 0.15rem 0; }
+  tbody th, td { border: 0; padding: 0.15rem 0; text-indent: 0; }
   td { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr); }
   td::before { content: attr(data-head); color: var(--soft); font-weight: 400; }
 }
