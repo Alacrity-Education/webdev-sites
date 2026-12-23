@@ -19,20 +19,20 @@ The original menu is flat and exists in Romanian and English, so this one is fla
 
 ## Sources and choices
 
-- Services: the official services page. Diacritics added; the English text is a translation of the Romanian one, which is newer.
+- Services: the official services page. The English text is a translation of the Romanian one.
 - Registration numbers, turnover, quality inspection, independence and rotation: the 2025 transparency report, dated 15 April 2026.
 - Fiscal code: the one on the firm's contact page, the same as in the public fiscal register.
-- The 2025 report says that no audit of financial statements was provided that year; `/noutati` says so too. Do not write about audit clients.
+- Do not write about audit clients.
 - News: two notices about 2012 and 2019 are listed with their dates and linked, without their figures.
 - Contact persons appear with the qualifications the firm publishes. Only the office number is shown.
-- Photos are linked from the official site. They do not name anyone, so the pages have no captions and never call them the team.
-- Useful links: addresses updated to the current ones of the same institutions. The National House of Public Pensions is listed under its present name and address.
+- Photos are linked from the official site. The pages have no captions and never call them the team.
+- Useful links: the institutions of the official list, each with its own address.
 - First screen: our own drawing, a shelf of binders under the arc of the logo. The logo is redrawn from the published one.
 
-## Open placeholders
+## Questions for the firm
 
-- Opening hours and postal code (marked on the contact page)
-- Photographs of the office or team, fees, map point, privacy page
+- Which opening hours and postal code apply? Both are marked on the contact page.
+- Can the firm send photographs of the office or team, its fees, the map point and a privacy page?
 
 ## For the next site
 
