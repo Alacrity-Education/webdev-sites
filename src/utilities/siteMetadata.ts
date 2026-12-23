@@ -1,34 +1,69 @@
-/**
- * Site-wide metadata defaults.
- *
- * Kept in one module because the same name previously appeared as a literal in
- * six places — the SEO plugin, the OG defaults, generateMeta and three page
- * titles — which is how they drifted out of sync in the first place.
- */
+import type { Metadata } from 'next'
+import { getProjects, href, projectHref } from '@/data/site'
+import { UI } from '@/i18n'
+import type { Lang, Page } from '@/types'
 
-export const SITE_NAME = 'Alacrity Education'
+export const SITE_NAME = 'EBC European Business Consult'
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(
+  /\/+$/,
+  '',
+)
+/** The firm's own site, linked from the footer of every page. */
+export const OFFICIAL_URL = 'https://ebconsult.ro/'
 
-export const SITE_TAGLINE = 'Chaotic curiosity, rigorous engineering'
+const images = [{ url: '/og-ebconsult.png', width: 1200, height: 630 }]
 
-/** Used where there is no document of its own to name. */
-export const SITE_TITLE = `${SITE_NAME} | ${SITE_TAGLINE}`
+export const siteMetadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: SITE_NAME,
+  // An unofficial prototype under a real company's name: never indexed.
+  robots: { index: false, follow: false },
+  icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }] },
+  openGraph: { images },
+  twitter: { card: 'summary_large_image' },
+}
 
-/**
- * Social card image, relative to the site root. The navbar mark doubles as the
- * social image; it is square rather than the 1200x630 the platforms prefer, so
- * cards render it small rather than full-bleed.
- */
-export const SITE_OG_IMAGE = '/logo.png'
+const metadataFor = (
+  lang: Lang,
+  url: string,
+  other: string,
+  title: string,
+  description: string,
+): Metadata => ({
+  title,
+  description,
+  alternates: {
+    canonical: url,
+    languages: lang === 'ro' ? { ro: url, en: other } : { ro: other, en: url },
+  },
+  openGraph: {
+    type: 'website',
+    siteName: SITE_NAME,
+    locale: lang === 'ro' ? 'ro_RO' : 'en_GB',
+    title,
+    description,
+    url,
+    images,
+  },
+})
 
-/**
- * Titles a page. A document gets `Its Title | Alacrity Education` rather than
- * the full tagline appended, which would run past what search results show.
- */
-export const titleFor = (docTitle?: string | null): string => {
-  if (!docTitle) return SITE_TITLE
-  // SEO titles written in the CMS often carry the brand already
-  // ("About Us | Alacrity Education"); appending it again doubles it.
-  return docTitle.toLowerCase().includes(SITE_NAME.toLowerCase())
-    ? docTitle
-    : `${docTitle} | ${SITE_NAME}`
+export const pageMetadata = (page: Page): Metadata =>
+  metadataFor(
+    page.lang,
+    href(page),
+    page.other,
+    page.meta.title ?? `${page.title} | ${SITE_NAME}`,
+    page.meta.description,
+  )
+
+export const projectMetadata = async (lang: Lang, slug: string): Promise<Metadata> => {
+  const p = (await getProjects()).find((x) => x.slug?.[lang] === slug)
+  if (!p) return {}
+  return metadataFor(
+    lang,
+    projectHref(p, lang)!,
+    projectHref(p, lang === 'ro' ? 'en' : 'ro')!,
+    `${p.title[lang]} | ${SITE_NAME}`,
+    `${p.title[lang]}. ${UI[lang].beneficiary}: ${p.beneficiary[lang].join(', ')}.`,
+  )
 }
