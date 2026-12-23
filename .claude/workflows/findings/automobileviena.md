@@ -18,18 +18,18 @@ Source: https://www.automobileviena.ro/, read on 22 December 2026. Romanian only
 | Contact | `/contact` |
 | Cariere | `/contact#cariere` |
 
-## Open placeholders
+## Questions for the firm
 
-- Opening hours of the workshop and of parts sales. Only towing is stated as non-stop.
-- The exact point on a map, and directions for trucks from the motorway exit. The map link is an address search.
-- The date of the job notice.
+- Opening hours of the workshop and of parts sales? Towing is stated as non-stop.
+- The exact point on a map, and directions for trucks from the motorway exit? The map link is an address search.
+- The date of the job notice?
 
 ## Choices
 
-- Towing number: the one on the website's contact and towing pages. A photo of the building shows another; captions say which to use.
+- Which towing number applies? The one of the contact and towing pages is used; captions say which to use.
 - Photos are resized WebP copies of the gallery photos (originals 0.5 to 1.9 MB), since drivers open the site on mobile data. Two of the 15 are left out: the office photo with staff and a close-up of a socket panel.
-- The part lists are copied as published in May 2012 (120 and 79 rows), checked by counting codes against the PDFs. Rows without a code say so.
-- The insurers' names from 2012 are left out.
+- The part lists are copied as published (120 and 79 rows), checked by counting codes against the PDFs. Rows without a code say so.
+- The insurers' names are left out.
 
 ## For the next site
 
