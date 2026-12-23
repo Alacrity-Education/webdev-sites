@@ -19,7 +19,7 @@ const Sectiune: React.FC<Baza & { className?: string; children?: React.ReactNode
       {titlu && <h2>{tipo(titlu)}</h2>}
       {intro && <p className="intro"><T>{intro}</T></p>}
       {children}
-      {sursa && <p className="sursa">Sursa: <T>{sursa}</T></p>}
+      {sursa && <p className="sursa">Document: <T>{sursa}</T></p>}
     </div>
   </section>
 )
@@ -174,7 +174,7 @@ export const Tarife = (p: Baza) => (
             ['Firme, instituții, piețe', ...[l.firme.reciclabile, l.firme.rezidual, l.firme.incorect].map((x) => `${x} lei/tonă`)],
           ]}
         />
-        <p className="sursa">Sursa: <A href={l.hotarare.url}>{tipo(`Hotărârea nr. ${l.hotarare.nr} din 19 februarie 2026`)}</A></p>
+        <p className="sursa">Document: <A href={l.hotarare.url}>{tipo(`Hotărârea nr. ${l.hotarare.nr} din 19 februarie 2026`)}</A></p>
       </div>
     ))}
   </Sectiune>

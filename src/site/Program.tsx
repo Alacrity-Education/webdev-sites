@@ -70,7 +70,7 @@ export const Audiente: React.FC = () => {
           </ul>
         </>
       )}
-      <p className="mic">Asociația nu publică un calendar. Confirmă data când te programezi.</p>
+      <p className="mic">Confirmă data când te programezi.</p>
     </div>
   )
 }
