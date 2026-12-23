@@ -32,7 +32,7 @@ Prototype for Daceli SRL, Brașov: irrigation equipment, tractors and farm machi
 
 - Prices are linked, not copied, with a request to confirm by phone.
 - Reel sizes are grouped by hose diameter, which keeps the tables short.
-- Colours: olive and mustard from the company's pages. Motif: hose wound on a reel, only in the title bar of inner pages.
+- Colours: olive and mustard from the company's pages; mustard only as lines and in the contact band. Home opens with the photo at its own size on the left. Motif: hose wound on a reel, only in the title bar of inner pages.
 - The company's name is set as text. The share picture and the tab icon are ours.
 - Photos are linked. Three hay-tool photos are resized copies in `public/images/`.
 - "Consultanță" and "Finanțare" ask visitors to phone for the programmes open now.

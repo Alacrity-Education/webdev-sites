@@ -4,7 +4,7 @@ import { Buttons, joined, Md } from './Md'
 import { Picture } from './Picture'
 import { Reel } from './Reel'
 
-/** First screen. The home page has the title on mustard beside a photo; the other pages a plain title bar. */
+/** First screen. The home page has the title beside a photo; the other pages a plain title bar. */
 export const Hero: React.FC<{ hero: HeroData; home?: boolean }> = ({ hero, home }) => (
   <section className={`hero ${home ? 'hero-home' : 'hero-bar'}`}>
     <div className={home ? 'hero-text' : 'wrap hero-text'}>
