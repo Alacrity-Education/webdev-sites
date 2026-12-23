@@ -17,7 +17,7 @@ Romanian only, four pages. Plain CSS and a few own blocks; the page skeleton was
 | Entertainment | `/servicii#entertainment` |
 | Food & drinks | `/servicii#food-and-drinks` |
 | Pază | `/servicii#paza` |
-| Galerie | `/galerie`, the same 20 photos in the same order |
+| Galerie | `/galerie`, 18 of the 20 photos, in the same order |
 | Contact | `/contact`; the form is a link to the official page |
 | Facebook (top right) | Contact page and footer |
 
@@ -25,14 +25,15 @@ Each service text is about 80 words, so one page is easier to read than eight.
 
 ## Open placeholders
 
-- Postal address and opening hours (the site publishes neither).
-- Large photos for sound and lights, photo and video, entertainment, security. The published ones are 182 x 81 px and are shown at that size.
-- Not on the site, so left out: prices, packages, capacities, legal data, team, customer reviews.
+- Postal address and opening hours.
+- Large photos for sound and lights, photo and video, entertainment, security. Until then small ones are shown at their own size.
+- To be supplied by the company if it wants them shown: prices, packages, capacities, legal data, team, customer reviews.
 
 ## Decisions
 
 - Texts are the company's own, written with ș, ț, ă, â and î throughout.
-- Grădina Floreasca is named only as a venue the company works with. No photo is captioned with a place or a client, because the site has no captions.
+- Grădina Floreasca is named only as a venue the company works with. Question: where were the photos taken? They have no captions here.
+- Two gallery photos are left out: a crowd with recognisable faces and a cake with a name on it.
 - Photographers' marks stay visible in the photos.
 - Colours: black from the wordmark, yellow from the lemons in the company's own first photo. Font: Outfit, near the geometric lettering of the site.
 - The logo is redrawn as shapes from the 250 px picture (`src/components/Logo.tsx`).
