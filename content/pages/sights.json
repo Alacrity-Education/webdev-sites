@@ -1,0 +1,128 @@
+{
+  "id": "sights",
+  "_status": "published",
+  "lang": "hu",
+  "slug": "erdekessegek",
+  "key": "sights",
+  "title": "Érdekességek",
+  "description": "Látnivalók Csíkrákoson és környékén: a napsugaras kapuk, a Bogáti kápolna, a Pogányvár romjai, a Cserei kúria, Csíksomlyó, a Szent Anna-tó és a sípályák.",
+  "lead": "Nevezetességek Csíkrákoson és kirándulóhelyek a környéken.",
+  "layout": [
+    {
+      "blockType": "cards",
+      "title": "A faluban",
+      "items": [
+        {
+          "title": "Napsugaras kapuk",
+          "image": {
+            "$ref": "media/kapu"
+          },
+          "text": "Csíkrákos a napsugaras kapuk faluja."
+        },
+        {
+          "title": "Bogáti kápolna",
+          "image": {
+            "$ref": "media/kapolna"
+          },
+          "text": "Szent Fülöp és Jakab tiszteletére szentelt kápolna a Bogát-hegyen."
+        },
+        {
+          "title": "A csíkrákosi templom",
+          "image": {
+            "$ref": "media/templom"
+          },
+          "text": "Erődtemplom Kisboldogasszony tiszteletére, tornyán különleges külső ábrákkal."
+        },
+        {
+          "title": "Pogányvár",
+          "image": {
+            "$ref": "media/osz"
+          },
+          "text": "Várrom a Hargita oldalában, a hagyomány szerint a rabonbánok tartózkodási helye volt. A kép a környékbeli túraútvonalon készült."
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "cserei",
+      "tone": "tint",
+      "flip": true,
+      "title": "A Cserei kúria",
+      "image": {
+        "$ref": "media/kuria-kapu"
+      },
+      "body": [
+        "Műemlék épület, Cserei Mihály erdélyi történetíró szülőháza. Az ebédlő mestergerendájába ezt vésték: HOC OPUS CURAVIT DEI IOANNES CZEREI, ANNO DOMINI 1672.",
+        "Cserei Mihály 1668-ban született Csíkrákoson (más feljegyzések szerint 1667-ben), és 1756. április 22-én halt meg. Legjelentősebb műve a História, amelyben Erdély nemesi világát örökítette meg.",
+        "A kúria udvara és termei ma a fogadó programjainak helyszínei."
+      ],
+      "actions": [
+        {
+          "label": "Rendezvény a kúriában",
+          "href": "page:konferencia"
+        },
+        {
+          "label": "Cserei Mihály élete",
+          "href": "https://www.cserekert.ro/csereirol.html"
+        }
+      ]
+    },
+    {
+      "blockType": "lists",
+      "title": "A környéken",
+      "groups": [
+        {
+          "title": "Épületek és múzeumok",
+          "items": [
+            "madéfalvi veszedelem emlékműve (Siculicidium)",
+            "csíksomlyói kegytemplom és kolostor",
+            "Mikó-vár, a Csíki Székely Múzeum otthona, Csíkszereda",
+            "csíkszépvízi örmény templom (1785)",
+            "Székely Nemzeti Múzeum, Sepsiszentgyörgy"
+          ]
+        },
+        {
+          "title": "Természet",
+          "items": [
+            "Csíkrákos határában: lápok jégkori maradványnövényekkel",
+            "csíksomlyói borvízforrás, a „Barátok feredője”",
+            "Tusnádfürdő: Csukás-tó és Sólyom-kő",
+            "Szent Anna-tó",
+            "Gyilkos-tó és Békás-szoros",
+            "Medve-tó, Szováta"
+          ]
+        },
+        {
+          "title": "Síelés",
+          "items": [
+            "Madarasi-Hargita",
+            "Hargitafürdő, Csíkszeredától 22 km-re",
+            "Homoródfürdő",
+            "Maroshévíz",
+            "Gyergyócsomafalva",
+            "Tusnádfürdő"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "tint",
+      "title": "Rendezvények Csíkszeredában",
+      "list": [
+        "Csíksomlyói búcsú, pünkösdszombaton",
+        "Ezer Székely Leány Napja, Csíksomlyó",
+        "Régizene Fesztivál, július",
+        "Csíkszeredai Városnapok, augusztus eleje",
+        "Hargitai Megyenapok"
+      ],
+      "source": "Forrás: [cserekert.ro/hirek.htm](https://www.cserekert.ro/hirek.htm), az oldal utolsó módosítása: 2023. január 12. Az időpontokat, a nyitvatartást és a pályák állapotát indulás előtt ellenőrizze.",
+      "actions": [
+        {
+          "label": "Egynapos csillagtúrák",
+          "href": "page:csillagturak"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "en-contact",
+  "_status": "published",
+  "lang": "en",
+  "slug": "contact",
+  "key": "contact",
+  "title": "Contact",
+  "description": "Cserekert Inn: 537298 Racu nr. 185, Harghita county, Romania. Phone +40 745 180 649, e-mail office@cserekert.ro.",
+  "lead": "Racu (Csíkrákos) is 13 km north of Miercurea Ciuc (Csíkszereda).",
+  "layout": [
+    {
+      "blockType": "contact",
+      "image": {
+        "$ref": "media/fogado-oldal"
+      },
+      "links": [
+        {
+          "label": "Map (picture, 0.5 MB)",
+          "href": "https://www.cserekert.ro/pictures/terkep.jpg"
+        },
+        {
+          "label": "The inn on Facebook",
+          "href": "https://www.facebook.com/cserekertfogado"
+        }
+      ]
+    },
+    {
+      "blockType": "booking",
+      "id": "booking",
+      "tone": "tint",
+      "title": "Booking",
+      "phoneText": "From abroad dial +40 and leave out the first zero.",
+      "emailText": "Give your dates, the number of adults and children, and half board or full board. The inn’s online forms are in Hungarian and Romanian only."
+    },
+    {
+      "blockType": "gap",
+      "text": "the restaurant’s opening hours are not given on the inn’s pages. Please phone before you set out."
+    }
+  ]
+}

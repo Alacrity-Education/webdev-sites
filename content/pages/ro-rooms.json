@@ -1,0 +1,131 @@
+{
+  "id": "ro-rooms",
+  "_status": "published",
+  "lang": "ro",
+  "slug": "cazare",
+  "key": "rooms",
+  "title": "Cazare",
+  "description": "Cazare la Racu, lângă Miercurea Ciuc: trei case cu 33 de locuri, demipensiune 40 euro/persoană, copii sub 3 ani gratuit.",
+  "lead": "Casa de oaspeți a Hanului Cserekert: trei case într-o curte liniștită cu pomi fructiferi și flori.",
+  "layout": [
+    {
+      "blockType": "split",
+      "image": {
+        "$ref": "media/porta"
+      },
+      "title": "Casa de oaspeți",
+      "body": [
+        "33 de locuri, 46 cu paturi suplimentare. Fiecare cameră are masă, scaun și dulap."
+      ],
+      "actions": [
+        {
+          "label": "Rezervare",
+          "href": "page:ro-booking"
+        },
+        {
+          "label": "Telefon: 0745 180 649",
+          "href": "tel:+40745180649"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "preturi",
+      "tone": "tint",
+      "title": "Prețuri cu demipensiune",
+      "text": "Demipensiunea înseamnă o noapte de cazare, mic dejun și cină.",
+      "items": [
+        {
+          "term": "Demipensiune",
+          "text": "40 euro/persoană"
+        },
+        {
+          "term": "De Revelion",
+          "text": "70 euro/persoană/noapte"
+        },
+        {
+          "term": "De Rusalii",
+          "text": "50 euro/persoană/noapte în 20–26 mai 2026; prețul pentru 2027 nu este publicat"
+        },
+        {
+          "term": "Copii",
+          "text": "gratuit până la 3 ani"
+        }
+      ],
+      "source": "Sursa: [cserekert.ro/szallas.htm](https://www.cserekert.ro/szallas.htm) (în maghiară), 26 ianuarie 2026. Pagina în română, din ianuarie 2025, indică 200 RON/persoană/zi. Vă rugăm să confirmați prețul prin telefon."
+    },
+    {
+      "blockType": "lists",
+      "title": "Cele trei case",
+      "groups": [
+        {
+          "title": "Casa Mare (Nagy Ház)",
+          "text": "20 de locuri, cu baie proprie la fiecare cameră.",
+          "items": [
+            "parter: 3 camere cu două paturi și una cu patru",
+            "etaj: 2 camere cu trei paturi și 2 cu două",
+            "câte o cameră comună la fiecare nivel, cu posibilitate de ceai și cafea"
+          ]
+        },
+        {
+          "title": "Casa de lemn (Gerenda Ház)",
+          "text": "5 camere, fiecare cu baie și duș.",
+          "items": [
+            "camerele 1, 2 și 5: două paturi și un pat suprapus pentru copii",
+            "camera 3: un pat",
+            "camera 4: două paturi"
+          ]
+        },
+        {
+          "title": "Casa Mézeskalács",
+          "text": "Căsuță separată cu două paturi și baie.",
+          "items": [
+            "recomandată cuplurilor și tinerilor căsătoriți"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "images": [
+        {
+          "$ref": "media/porta-kert"
+        },
+        {
+          "$ref": "media/porta-gyep"
+        },
+        {
+          "$ref": "media/szoba-ket"
+        },
+        {
+          "$ref": "media/szoba-franciaagy"
+        },
+        {
+          "$ref": "media/szoba-emeletes"
+        },
+        {
+          "$ref": "media/tarsalgo"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "tint",
+      "title": "Case agroturistice în sat",
+      "body": [
+        "Alte 100 de persoane pot fi cazate în casele agroturistice cu două sau trei margarete din sat, în apropierea hanului. Pentru locuri libere, sunați la 0745 180 649."
+      ],
+      "source": "Sursa: [cserekert.ro/cazare.htm](https://www.cserekert.ro/cazare.htm), 25 ianuarie 2025.",
+      "actions": [
+        {
+          "label": "Lista caselor (în maghiară)",
+          "href": "page:rooms#csaladi"
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "text": "orele de check-in și check-out, parcarea, wifi, animalele de companie și modalitățile de plată nu apar pe paginile hanului."
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "id": "rooms",
+  "_status": "published",
+  "lang": "hu",
+  "slug": "szallas",
+  "key": "rooms",
+  "title": "Elszállásolás",
+  "description": "Szállás Csíkrákoson: az Alszegi Porta három vendégháza 33 férőhellyel, félpanzió 40 euró/fő, valamint családi vendégházak a faluban.",
+  "lead": "A Cserekert Fogadó vendégházai az Alszegi Portán, és családi vendégházak a faluban.",
+  "layout": [
+    {
+      "blockType": "split",
+      "image": {
+        "$ref": "media/porta"
+      },
+      "title": "Az Alszegi Porta",
+      "body": [
+        "26 áron fekvő udvar gyümölcsfákkal és virágokkal, három vendégházzal, csendes környezetben. Összesen 33 férőhely van, pótágyakkal 46.",
+        "Minden szobában asztal, szék és szekrény van."
+      ],
+      "actions": [
+        {
+          "label": "Foglalás",
+          "href": "page:booking"
+        },
+        {
+          "label": "Telefon: 0745 180 649",
+          "href": "tel:+40745180649"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "arak",
+      "tone": "tint",
+      "title": "Árak félpanzióval",
+      "text": "A félpanzió egy éjszakai szállást, bőséges reggelit és estebédet tartalmaz.",
+      "items": [
+        {
+          "term": "Félpanzió",
+          "text": "40 euró/fő"
+        },
+        {
+          "term": "Szilveszterkor",
+          "text": "70 euró/fő/éj"
+        },
+        {
+          "term": "Pünkösdkor",
+          "text": "50 euró/fő/éj volt 2026. május 20–26. között; a 2027-es ár még nem ismert"
+        },
+        {
+          "term": "Gyermekek",
+          "text": "3 éves korig ingyenes"
+        }
+      ],
+      "source": "Forrás: [cserekert.ro/szallas.htm](https://www.cserekert.ro/szallas.htm), az oldal utolsó módosítása: 2026. január 26. Kérjük, foglalás előtt telefonon erősíttesse meg az árat."
+    },
+    {
+      "blockType": "lists",
+      "id": "hazak",
+      "title": "A három ház",
+      "groups": [
+        {
+          "title": "Nagy Ház",
+          "text": "Egyemeletes ház, 20 férőhely, minden szobához saját fürdőszoba.",
+          "items": [
+            "földszint: 3 kétágyas és 1 négyágyas szoba",
+            "emelet: 2 háromágyas és 2 kétágyas szoba",
+            "földszinti társalkodó 8–10 személynek",
+            "emeleti társalkodó 15–16 személynek",
+            "tea- és kávéfőzési lehetőség mindkét szinten"
+          ]
+        },
+        {
+          "title": "Gerenda Ház",
+          "text": "5 szoba, mindegyikhez zuhanyzós fürdőszoba.",
+          "items": [
+            "1., 2. és 5. szoba: 2 ágy és egy emeletes ágy gyerekeknek",
+            "3. szoba: egyágyas",
+            "4. szoba: 2 ágy",
+            "az emeletes ágyas szobák kétágyasként is foglalhatók"
+          ]
+        },
+        {
+          "title": "Mézeskalács Ház",
+          "text": "Különálló, kétágyas kis ház fürdőszobával.",
+          "items": [
+            "fiatal házasoknak és pároknak ajánlják"
+          ]
+        }
+      ],
+      "source": "Forrás: [cserekert.ro/szallas.htm](https://www.cserekert.ro/szallas.htm), 2026. január 26."
+    },
+    {
+      "blockType": "gallery",
+      "id": "kepek",
+      "images": [
+        {
+          "$ref": "media/porta-kert"
+        },
+        {
+          "$ref": "media/porta-gyep"
+        },
+        {
+          "$ref": "media/porta-kishaz"
+        },
+        {
+          "$ref": "media/szoba-ket"
+        },
+        {
+          "$ref": "media/szoba-franciaagy"
+        },
+        {
+          "$ref": "media/szoba-emeletes"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Képgaléria",
+          "href": "page:gallery"
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "text": "a fogadó oldalai nem közlik a be- és kijelentkezés idejét, a parkolást, a wifit, a háziállatokra vonatkozó szabályt és a fizetési módokat."
+    },
+    {
+      "blockType": "houses",
+      "id": "csaladi",
+      "tone": "tint",
+      "title": "Családi vendégházak a faluban",
+      "text": "A fogadó összefogja Csíkrákos 2–3 margarétás családi vendégházait. A szabad helyekről a fogadó ad tájékoztatást.",
+      "rows": [
+        [
+          "Dánér József",
+          "7",
+          "2",
+          "masszőr"
+        ],
+        [
+          "Fodor K. Zoltán",
+          "14",
+          "7",
+          ""
+        ],
+        [
+          "Császár Tibor",
+          "8",
+          "4",
+          ""
+        ],
+        [
+          "Császár Szilárd",
+          "11",
+          "5",
+          ""
+        ],
+        [
+          "Fodor Mihály",
+          "8",
+          "3",
+          ""
+        ],
+        [
+          "Császár Julianna",
+          "8",
+          "3",
+          "apartmanként is"
+        ],
+        [
+          "Olti Mária",
+          "8",
+          "3",
+          "apartmanként is"
+        ],
+        [
+          "Balázs Dénes",
+          "3",
+          "1",
+          ""
+        ],
+        [
+          "Nagy Imre",
+          "5",
+          "2",
+          ""
+        ],
+        [
+          "Csutak István",
+          "6",
+          "3",
+          "sétakocsikázás"
+        ],
+        [
+          "Orbán András",
+          "6",
+          "4",
+          ""
+        ],
+        [
+          "Dobos Árpád",
+          "5–6",
+          "3",
+          ""
+        ],
+        [
+          "Szabó Ilona",
+          "5",
+          "3",
+          "kürtőskalács-sütés"
+        ],
+        [
+          "Császár Vilmos",
+          "6",
+          "3",
+          "apartmanként is"
+        ],
+        [
+          "Bíró Margit",
+          "5",
+          "2",
+          ""
+        ],
+        [
+          "Ferencz József",
+          "4",
+          "2",
+          ""
+        ],
+        [
+          "Fodor Erzsébet",
+          "4",
+          "2",
+          "sétakocsikázás"
+        ],
+        [
+          "Péter Attila (Bogát utca)",
+          "5",
+          "2",
+          ""
+        ],
+        [
+          "Péter Attila (Köves utca)",
+          "4",
+          "2",
+          ""
+        ],
+        [
+          "Tamás Benjámin",
+          "4",
+          "2",
+          ""
+        ],
+        [
+          "Silló János",
+          "7",
+          "3",
+          ""
+        ],
+        [
+          "Csutak Dénes",
+          "5",
+          "2",
+          "kulcsos ház"
+        ],
+        [
+          "Both Csaba",
+          "5",
+          "3",
+          ""
+        ],
+        [
+          "Császár Rozália",
+          "4",
+          "2",
+          ""
+        ],
+        [
+          "Péter Emese",
+          "4",
+          "2",
+          ""
+        ],
+        [
+          "Ráduly Béla",
+          "4",
+          "2",
+          ""
+        ],
+        [
+          "Szabó Emilia",
+          "6",
+          "3",
+          ""
+        ],
+        [
+          "Panni Ház",
+          "9",
+          "3",
+          "1 db 2 ágyas, 1 db 3 ágyas, 1 db 4 ágyas szoba"
+        ]
+      ],
+      "source": "Forrás: [cserekert.ro/szallas.htm](https://www.cserekert.ro/szallas.htm), 2026. január 26. A lista dátum nélküli, ezért kérjük, telefonon érdeklődjön: 0745 180 649.",
+      "actions": [
+        {
+          "label": "Képek és leírások a házakról",
+          "href": "https://www.cserekert.ro/szallas1.htm"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "varpatak",
+      "title": "Várpataki Erdei Ház",
+      "image": {
+        "$ref": "media/erdeihaz"
+      },
+      "body": [
+        "Kétszintes gerendaház 20–30 személynek, Csíkrákostól 7 km-re, kikövezett erdei út végén. Villanyáram nincs.",
+        "A földszinten nagy terem van asztalokkal, padokkal, 4 ággyal és főzőfülkével, a tetőtérben három szoba matracokkal. Sátor is bérelhető.",
+        "Hogy a ház jelenleg kiadó-e és mennyiért, azt kérjük, kérdezze meg telefonon: 0740 587 017."
+      ],
+      "source": "Forrás: [cserekert.ro/varpatak.html](https://www.cserekert.ro/varpatak.html), 2023. január 12."
+    }
+  ]
+}

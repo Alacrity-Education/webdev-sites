@@ -1,0 +1,152 @@
+{
+  "id": "gallery",
+  "_status": "published",
+  "lang": "hu",
+  "slug": "kepgaleria",
+  "key": "gallery",
+  "title": "Képgaléria",
+  "description": "Képek a Cserekert Fogadóról, az Alszegi Portáról, a Cserei kúriáról, a Veronika teremről és a csíkrákosi programokról.",
+  "lead": "Képek a fogadóról, a szállásról, a Cserei kúriáról és a programokról.",
+  "layout": [
+    {
+      "blockType": "gallery",
+      "id": "fogado",
+      "title": "A Cserekert Fogadó",
+      "images": [
+        {
+          "$ref": "media/fogado-oldal"
+        },
+        {
+          "$ref": "media/fogado-este"
+        },
+        {
+          "$ref": "media/lepcso"
+        },
+        {
+          "$ref": "media/ebedlo"
+        },
+        {
+          "$ref": "media/fogadas"
+        },
+        {
+          "$ref": "media/par"
+        },
+        {
+          "$ref": "media/fasirt"
+        },
+        {
+          "$ref": "media/hidegtal"
+        },
+        {
+          "$ref": "media/tel"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "terem",
+      "tone": "tint",
+      "title": "Veronika terem",
+      "images": [
+        {
+          "$ref": "media/terem-lakodalom"
+        },
+        {
+          "$ref": "media/terem-zold"
+        },
+        {
+          "$ref": "media/terem-kivul"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Több kép a teremről",
+          "href": "page:hall"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "porta",
+      "title": "Az Alszegi Porta",
+      "images": [
+        {
+          "$ref": "media/porta"
+        },
+        {
+          "$ref": "media/porta-gyep"
+        },
+        {
+          "$ref": "media/porta-kert"
+        },
+        {
+          "$ref": "media/szoba-franciaagy"
+        },
+        {
+          "$ref": "media/szoba-egyes"
+        },
+        {
+          "$ref": "media/tarsalgo"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "kuria",
+      "tone": "tint",
+      "title": "Cserei kúria",
+      "images": [
+        {
+          "$ref": "media/kuria"
+        },
+        {
+          "$ref": "media/kuria-kapu"
+        },
+        {
+          "$ref": "media/kuria-ust"
+        },
+        {
+          "$ref": "media/kuria-tanc"
+        },
+        {
+          "$ref": "media/kuria-nagyhaz"
+        },
+        {
+          "$ref": "media/kurtos"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "programok",
+      "title": "Programjainkról",
+      "images": [
+        {
+          "$ref": "media/disznovagas"
+        },
+        {
+          "$ref": "media/szan"
+        },
+        {
+          "$ref": "media/szeker"
+        },
+        {
+          "$ref": "media/lakodalom"
+        },
+        {
+          "$ref": "media/vacsora"
+        },
+        {
+          "$ref": "media/tojas"
+        }
+      ],
+      "note": "A képek a fogadó saját oldaláról származnak. A teljes albumok ott nézhetők meg.",
+      "actions": [
+        {
+          "label": "Az összes album",
+          "href": "https://www.cserekert.ro/kepgaleria.htm"
+        }
+      ]
+    }
+  ]
+}

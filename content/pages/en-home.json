@@ -1,0 +1,126 @@
+{
+  "id": "en-home",
+  "_status": "published",
+  "lang": "en",
+  "slug": "",
+  "key": "home",
+  "title": "Cserekert Inn, Racu: rooms, restaurant and event hall",
+  "description": "Cserekert Inn in Racu (Csíkrákos), 13 km from Miercurea Ciuc: Szekler restaurant, half-board rooms, event hall for 100–140 guests, programmes for groups.",
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Cserekert Inn, Racu (Csíkrákos)",
+      "lead": "Szekler cooking, rooms and an event hall 13 km from Miercurea Ciuc, at the foot of the Harghita Mountains.",
+      "label": "What are you looking for?",
+      "image": {
+        "$ref": "media/utcafront"
+      },
+      "boards": [
+        {
+          "label": "Rooms",
+          "href": "page:en-rooms"
+        },
+        {
+          "label": "Event hall",
+          "href": "page:en-programs#hall"
+        },
+        {
+          "label": "Programmes",
+          "href": "page:en-programs"
+        },
+        {
+          "label": "Group lunch",
+          "href": "page:en-programs#lunch"
+        }
+      ]
+    },
+    {
+      "blockType": "event",
+      "title": "New Year in Szeklerland",
+      "when": "29 December 2026 – 2 January 2027 · 495 euro per person",
+      "from": "2026-12-29",
+      "to": "2027-01-02",
+      "image": {
+        "$ref": "media/lovasszanok"
+      },
+      "body": [
+        "Four nights: traditional pig slaughter, horse-drawn sleigh ride, New Year’s Eve party with live music. Please phone to ask about free places."
+      ],
+      "actions": [
+        {
+          "label": "Details",
+          "href": "page:en-programs#new-year"
+        },
+        {
+          "label": "Phone: +40 745 180 649",
+          "href": "tel:+40745180649"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "About us",
+      "image": {
+        "$ref": "media/etterem"
+      },
+      "body": [
+        "Kovács Anna-Mária hosts the inn together with her family. The rustic restaurant in the centre of the village seats 100 and serves traditional Szekler food.",
+        "The village lies in the heart of the Ciuc basin, north of Miercurea Ciuc, and is a good starting point for tours in Szeklerland."
+      ],
+      "source": "Source: [cserekert.ro](https://www.cserekert.ro/index.htm), Hungarian page last changed on 20 March 2025. The older English page gives 120 seats."
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "title": "Rooms, hall, meals",
+      "items": [
+        {
+          "title": "Guest house",
+          "href": "page:en-rooms",
+          "image": {
+            "$ref": "media/porta"
+          },
+          "text": "Three houses with 33 places, 46 with extra beds. Half board 40 euro per person."
+        },
+        {
+          "title": "Veronika hall",
+          "href": "page:en-programs#hall",
+          "image": {
+            "$ref": "media/terem-lakodalom"
+          },
+          "text": "For 100–140 guests: smaller weddings, celebrations, any gathering."
+        },
+        {
+          "title": "Lunch for groups",
+          "href": "page:en-programs#lunch",
+          "image": {
+            "$ref": "media/ebed"
+          },
+          "text": "For groups passing through, three hours’ notice. 18 euro per person."
+        },
+        {
+          "title": "Buffet delivery",
+          "href": "page:en-programs#buffet",
+          "image": {
+            "$ref": "media/svedasztal"
+          },
+          "text": "Traditional food delivered to receptions, conferences and events."
+        }
+      ],
+      "source": "Prices come from the inn’s Hungarian pages, which are newer than the English ones. Please confirm them by phone."
+    },
+    {
+      "blockType": "contact",
+      "title": "Where to find us",
+      "image": {
+        "$ref": "media/udvar"
+      },
+      "links": [
+        {
+          "label": "Contact and booking",
+          "href": "page:en-contact"
+        }
+      ]
+    }
+  ]
+}

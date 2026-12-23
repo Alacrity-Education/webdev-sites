@@ -1,0 +1,28 @@
+{
+  "id": "ro-booking",
+  "_status": "published",
+  "lang": "ro",
+  "slug": "rezervare",
+  "key": "booking",
+  "parent": "contact",
+  "title": "Rezervare online",
+  "description": "Rezervare la Hanul Cserekert: formularul de pe site-ul oficial, telefon și e-mail.",
+  "lead": "Pe formularul hanului, prin telefon sau prin e-mail.",
+  "layout": [
+    {
+      "blockType": "booking",
+      "form": {
+        "title": "Formular online",
+        "body": [
+          "Formularul se deschide pe site-ul oficial al hanului. Cere numele, e-mailul, telefonul, datele sosirii și plecării, numărul de adulți și copii și tipul ofertei (demipensiune sau pensiune completă)."
+        ],
+        "action": {
+          "label": "Deschideți formularul",
+          "href": "https://www.cserekert.ro/rezervare.htm"
+        }
+      },
+      "phoneText": "Pentru sejururi apropiate, vă recomandăm să sunați.",
+      "emailText": "Scrieți perioada, numărul de persoane și ce doriți să rezervați."
+    }
+  ]
+}

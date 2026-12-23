@@ -1,0 +1,82 @@
+{
+  "id": "en-gallery",
+  "_status": "published",
+  "lang": "en",
+  "slug": "photo-gallery",
+  "key": "gallery",
+  "title": "Photo gallery",
+  "description": "Photos of the Cserekert Inn in Racu: restaurant, rooms, the Cserei manor and programmes.",
+  "lead": "The inn, the guest house, the Cserei manor and the programmes.",
+  "layout": [
+    {
+      "blockType": "gallery",
+      "title": "The inn",
+      "images": [
+        {
+          "$ref": "media/fogado-oldal"
+        },
+        {
+          "$ref": "media/fogado-este"
+        },
+        {
+          "$ref": "media/lepcso"
+        },
+        {
+          "$ref": "media/ebedlo"
+        },
+        {
+          "$ref": "media/par"
+        },
+        {
+          "$ref": "media/hidegtal"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "tone": "tint",
+      "title": "The Cserei manor",
+      "images": [
+        {
+          "$ref": "media/kuria"
+        },
+        {
+          "$ref": "media/kuria-kapu"
+        },
+        {
+          "$ref": "media/kuria-tanc"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "Programmes",
+      "images": [
+        {
+          "$ref": "media/disznovagas"
+        },
+        {
+          "$ref": "media/szan"
+        },
+        {
+          "$ref": "media/szeker"
+        },
+        {
+          "$ref": "media/lakodalom"
+        },
+        {
+          "$ref": "media/vacsora"
+        },
+        {
+          "$ref": "media/kurtos"
+        }
+      ],
+      "actions": [
+        {
+          "label": "All albums",
+          "href": "https://www.cserekert.ro/en/photos.htm"
+        }
+      ]
+    }
+  ]
+}

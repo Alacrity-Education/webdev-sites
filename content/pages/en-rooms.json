@@ -1,0 +1,131 @@
+{
+  "id": "en-rooms",
+  "_status": "published",
+  "lang": "en",
+  "slug": "accommodation",
+  "key": "rooms",
+  "title": "Accommodation",
+  "description": "Rooms in Racu near Miercurea Ciuc: three houses with 33 places, half board 40 euro per person, children under 3 free.",
+  "lead": "The guest house of the Cserekert Inn: three houses in a quiet yard with fruit trees and flowers.",
+  "layout": [
+    {
+      "blockType": "split",
+      "image": {
+        "$ref": "media/porta"
+      },
+      "title": "The guest house",
+      "body": [
+        "33 places, 46 with extra beds. Every room has a table, a chair and a wardrobe."
+      ],
+      "actions": [
+        {
+          "label": "How to book",
+          "href": "page:en-contact#booking"
+        },
+        {
+          "label": "Phone: +40 745 180 649",
+          "href": "tel:+40745180649"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "prices",
+      "tone": "tint",
+      "title": "Half-board prices",
+      "text": "Half board means one night, breakfast and dinner.",
+      "items": [
+        {
+          "term": "Half board",
+          "text": "40 euro per person"
+        },
+        {
+          "term": "New Year",
+          "text": "70 euro per person per night"
+        },
+        {
+          "term": "Pentecost",
+          "text": "50 euro per person per night on 20–26 May 2026; the price for 2027 is not published"
+        },
+        {
+          "term": "Children",
+          "text": "free up to the age of 3"
+        }
+      ],
+      "source": "Source: [cserekert.ro/szallas.htm](https://www.cserekert.ro/szallas.htm) (in Hungarian), 26 January 2026. Please confirm the price by phone."
+    },
+    {
+      "blockType": "lists",
+      "title": "The three houses",
+      "groups": [
+        {
+          "title": "Large House (Nagy Ház)",
+          "text": "20 places, each room with its own bathroom.",
+          "items": [
+            "ground floor: 3 twin rooms and one with four beds",
+            "upstairs: 2 rooms with three beds and 2 twin rooms",
+            "a lounge on each floor, with tea and coffee facilities"
+          ]
+        },
+        {
+          "title": "Wooden House (Gerenda Ház)",
+          "text": "5 rooms, each with a shower bathroom.",
+          "items": [
+            "rooms 1, 2 and 5: two beds and a bunk bed for children",
+            "room 3: one bed",
+            "room 4: two beds"
+          ]
+        },
+        {
+          "title": "Honeymoon House (Mézeskalács Ház)",
+          "text": "A small separate house with two beds and a bathroom.",
+          "items": [
+            "recommended for couples and newlyweds"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "images": [
+        {
+          "$ref": "media/porta-kert"
+        },
+        {
+          "$ref": "media/porta-gyep"
+        },
+        {
+          "$ref": "media/szoba-ket"
+        },
+        {
+          "$ref": "media/szoba-franciaagy"
+        },
+        {
+          "$ref": "media/szoba-emeletes"
+        },
+        {
+          "$ref": "media/tarsalgo"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "tint",
+      "title": "Family guest houses in the village",
+      "body": [
+        "Another 100 people can stay in village guest houses rated two or three daisies, near the inn. For free places phone 0745 180 649."
+      ],
+      "source": "Source: [cserekert.ro/accomodation.htm](https://www.cserekert.ro/accomodation.htm), 25 January 2025.",
+      "actions": [
+        {
+          "label": "List of houses (in Hungarian)",
+          "href": "page:rooms#csaladi"
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "text": "check-in and check-out times, parking, wifi, pets and means of payment are not given on the inn’s pages."
+    }
+  ]
+}

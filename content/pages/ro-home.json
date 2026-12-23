@@ -1,0 +1,126 @@
+{
+  "id": "ro-home",
+  "_status": "published",
+  "lang": "ro",
+  "slug": "",
+  "key": "home",
+  "title": "Hanul Cserekert, Racu: cazare, restaurant și sală de evenimente",
+  "description": "Hanul Cserekert din Racu, la 13 km de Miercurea Ciuc: restaurant cu specific secuiesc, cazare cu demipensiune, sală de 100–140 de persoane, programe pentru grupuri.",
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Hanul Cserekert, Racu",
+      "lead": "Gusturi secuiești, cazare și sală de evenimente la 13 km de Miercurea Ciuc, la poalele munților Harghita.",
+      "label": "Ce căutați?",
+      "image": {
+        "$ref": "media/utcafront"
+      },
+      "boards": [
+        {
+          "label": "Cazare",
+          "href": "page:ro-rooms"
+        },
+        {
+          "label": "Sală de evenimente",
+          "href": "page:ro-programs#sala"
+        },
+        {
+          "label": "Programe",
+          "href": "page:ro-programs"
+        },
+        {
+          "label": "Prânz pentru grupuri",
+          "href": "page:ro-programs#pranz"
+        }
+      ]
+    },
+    {
+      "blockType": "event",
+      "title": "Revelion în Ținutul Secuiesc",
+      "when": "29 decembrie 2026 – 2 ianuarie 2027 · 495 euro/persoană",
+      "from": "2026-12-29",
+      "to": "2027-01-02",
+      "image": {
+        "$ref": "media/lovasszanok"
+      },
+      "body": [
+        "Patru nopți: tăiere tradițională de porc, plimbare cu sania trasă de cai, petrecere de Revelion cu muzică live. Pentru locuri libere, vă rugăm să sunați."
+      ],
+      "actions": [
+        {
+          "label": "Detalii",
+          "href": "page:ro-programs#revelion"
+        },
+        {
+          "label": "Telefon: 0745 180 649",
+          "href": "tel:+40745180649"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Despre noi",
+      "image": {
+        "$ref": "media/etterem"
+      },
+      "body": [
+        "Hanul este condus de Kovács Anna-Mária, „Pannika” pentru prieteni, împreună cu familia. Restaurantul rustic din centrul satului are 100 de locuri și o bucătărie tipic secuiască.",
+        "Satul se află în inima Depresiunii Ciucului, la nord de Miercurea Ciuc, și este un bun punct de plecare pentru excursii în zonă."
+      ],
+      "source": "Sursa: [cserekert.ro](https://www.cserekert.ro/index.htm), pagina în maghiară modificată la 20 martie 2025. Pagina mai veche în română menționează 120 de locuri în restaurant."
+    },
+    {
+      "blockType": "cards",
+      "tone": "tint",
+      "title": "Cazare, sală, masă",
+      "items": [
+        {
+          "title": "Casa de oaspeți",
+          "href": "page:ro-rooms",
+          "image": {
+            "$ref": "media/porta"
+          },
+          "text": "Trei case cu 33 de locuri, 46 cu paturi suplimentare. Demipensiune 40 euro/persoană."
+        },
+        {
+          "title": "Sala Veronika",
+          "href": "page:ro-programs#sala",
+          "image": {
+            "$ref": "media/terem-lakodalom"
+          },
+          "text": "Pentru 100–140 de invitați: nunți mai mici, mese festive, orice petrecere."
+        },
+        {
+          "title": "Prânz pentru grupuri",
+          "href": "page:ro-programs#pranz",
+          "image": {
+            "$ref": "media/ebed"
+          },
+          "text": "Pentru turiști în tranzit, anunțați cu trei ore înainte. 18 euro/persoană."
+        },
+        {
+          "title": "Bufet la domiciliu",
+          "href": "page:ro-programs#bufet",
+          "image": {
+            "$ref": "media/svedasztal"
+          },
+          "text": "Mâncăruri tradiționale livrate pentru recepții, conferințe și evenimente."
+        }
+      ],
+      "source": "Prețurile sunt cele de pe paginile în maghiară ale hanului, mai noi decât cele în română. Vă rugăm să le confirmați prin telefon."
+    },
+    {
+      "blockType": "contact",
+      "title": "Unde ne găsiți",
+      "image": {
+        "$ref": "media/udvar"
+      },
+      "links": [
+        {
+          "label": "Contact",
+          "href": "page:ro-contact"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "hall",
+  "_status": "published",
+  "lang": "hu",
+  "slug": "veronika-terem",
+  "key": "hall",
+  "parent": "programs",
+  "title": "Veronika terem",
+  "description": "Veronika terem, Csíkrákos: rendezvényterem 100–140 főnek lakodalomra, kicsengetési ebédre, összejövetelre, a Cserekert Fogadó főztjével.",
+  "lead": "Rendezvényterem Csíkrákoson 100–140 fős vendégseregnek, a Cserekert Fogadó konyhájával.",
+  "layout": [
+    {
+      "blockType": "split",
+      "image": {
+        "$ref": "media/terem-lakodalom"
+      },
+      "title": "Mire ajánlják?",
+      "list": [
+        "kisebbfajta lakodalmak",
+        "kicsengetési ebédek",
+        "radinák",
+        "bármilyen mulatság vagy összejövetel"
+      ],
+      "actions": [
+        {
+          "label": "Telefon: 0745 180 649",
+          "href": "tel:+40745180649"
+        },
+        {
+          "label": "E-mail írása",
+          "href": "mailto:office@cserekert.ro"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "tint",
+      "title": "Ami a teremhez tartozik",
+      "items": [
+        {
+          "term": "Befogadóképesség",
+          "text": "100–140 fő"
+        },
+        {
+          "term": "Étkezés",
+          "text": "a Cserekert Fogadó főztjét szolgálják fel"
+        },
+        {
+          "term": "Helyiségek",
+          "text": "két vendégszoba, társalkodó, tálalókonyha, férfi és női mosdó"
+        },
+        {
+          "term": "Udvar",
+          "text": "parkosított, fenyőkkel és gyümölcsfákkal"
+        },
+        {
+          "term": "Ár",
+          "text": "a fogadó oldala nem közli; kérjen ajánlatot telefonon vagy e-mailben"
+        }
+      ],
+      "source": "Forrás: [cserekert.ro/veronika.html](https://www.cserekert.ro/veronika.html), az oldal utolsó módosítása: 2023. január 12."
+    },
+    {
+      "blockType": "gallery",
+      "title": "Képek a teremről",
+      "images": [
+        {
+          "$ref": "media/terem-kivul"
+        },
+        {
+          "$ref": "media/terem-foasztal"
+        },
+        {
+          "$ref": "media/terem-disz"
+        },
+        {
+          "$ref": "media/terem-zold"
+        },
+        {
+          "$ref": "media/terem-tanc"
+        },
+        {
+          "$ref": "media/terem-este"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "tint",
+      "title": "Más helyszínt keres?",
+      "body": [
+        "Kisebb társaságot a fogadó 100 férőhelyes étterme is fogad. Bemutatóhoz, képzéshez a [Cserei kúria termei](page:konferencia) is rendelhetők, a svédasztalt pedig [kiszállítják](page:svedasztal)."
+      ]
+    }
+  ]
+}

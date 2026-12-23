@@ -1,0 +1,53 @@
+{
+  "id": "booking",
+  "_status": "published",
+  "lang": "hu",
+  "slug": "foglalas",
+  "key": "booking",
+  "parent": "contact",
+  "title": "Foglalás",
+  "description": "Foglalás a Cserekert Fogadóban: online űrlap a fogadó hivatalos oldalán, telefon és e-mail.",
+  "lead": "Szállást és programot a fogadó saját űrlapján, telefonon vagy e-mailben lehet foglalni.",
+  "layout": [
+    {
+      "blockType": "booking",
+      "form": {
+        "title": "Online űrlap",
+        "body": [
+          "Az űrlap a fogadó hivatalos oldalán nyílik meg. Ezeket kéri: név, e-mail, telefonszám, érkezés és távozás napja, a felnőttek és gyerekek száma, az ellátás típusa (félpanzió vagy teljes ellátás).",
+          "A megjegyzésbe írja be, milyen programon szeretne részt venni, és van-e különleges igénye."
+        ],
+        "action": {
+          "label": "Foglalási űrlap megnyitása",
+          "href": "https://www.cserekert.ro/foglalas.htm"
+        }
+      },
+      "phoneText": "Szilveszterre és közeli időpontra a telefon a legbiztosabb.",
+      "emailText": "Írja meg az időpontot, a létszámot és hogy mit szeretne rendelni."
+    },
+    {
+      "blockType": "facts",
+      "tone": "tint",
+      "title": "Mielőtt foglal",
+      "items": [
+        {
+          "term": "Félpanzió",
+          "text": "szállás, reggeli és vacsora; 40 euró/fő (2026. január)"
+        },
+        {
+          "term": "Szilveszterkor",
+          "text": "70 euró/fő/éj félpanzióval; a négy éjszakás [szilveszteri program](page:szilveszter) 495 euró/fő"
+        },
+        {
+          "term": "Gyermekek",
+          "text": "3 éves korig ingyenes"
+        },
+        {
+          "term": "Csoportos programok",
+          "text": "létszám és ár az egyes [programoknál](page:programs)"
+        }
+      ],
+      "source": "Forrás: [cserekert.ro/szallas.htm](https://www.cserekert.ro/szallas.htm), az oldal utolsó módosítása: 2026. január 26. Kérjük, foglalás előtt telefonon erősíttesse meg az árat."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "ro-gallery",
+  "_status": "published",
+  "lang": "ro",
+  "slug": "galerie-foto",
+  "key": "gallery",
+  "title": "Galerie foto",
+  "description": "Fotografii de la Hanul Cserekert din Racu: restaurantul, camerele, conacul Cserei și programele.",
+  "lead": "Hanul, casa de oaspeți, conacul Cserei și programele.",
+  "layout": [
+    {
+      "blockType": "gallery",
+      "title": "Hanul",
+      "images": [
+        {
+          "$ref": "media/fogado-oldal"
+        },
+        {
+          "$ref": "media/fogado-este"
+        },
+        {
+          "$ref": "media/lepcso"
+        },
+        {
+          "$ref": "media/ebedlo"
+        },
+        {
+          "$ref": "media/par"
+        },
+        {
+          "$ref": "media/hidegtal"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "tone": "tint",
+      "title": "Conacul Cserei",
+      "images": [
+        {
+          "$ref": "media/kuria"
+        },
+        {
+          "$ref": "media/kuria-kapu"
+        },
+        {
+          "$ref": "media/kuria-tanc"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "Programe",
+      "images": [
+        {
+          "$ref": "media/disznovagas"
+        },
+        {
+          "$ref": "media/szan"
+        },
+        {
+          "$ref": "media/szeker"
+        },
+        {
+          "$ref": "media/lakodalom"
+        },
+        {
+          "$ref": "media/vacsora"
+        },
+        {
+          "$ref": "media/kurtos"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate albumele",
+          "href": "https://www.cserekert.ro/ro/galeriefoto.htm"
+        }
+      ]
+    }
+  ]
+}
