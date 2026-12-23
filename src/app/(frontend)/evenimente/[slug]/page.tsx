@@ -48,7 +48,7 @@ export default async function EventPage({ params }: Args) {
           </dl>
           {e.openEnded ? (
             <div className="after-facts">
-              <Missing body="data de închidere a expoziției nu era publicată la 22 decembrie 2026." />
+              <Missing body="data de închidere a expoziției." />
             </div>
           ) : (
             <Past until={e.end ?? e.start} />
@@ -59,7 +59,7 @@ export default async function EventPage({ params }: Args) {
           </div>
           <Actions links={e.links} />
           <p className="note after-facts">
-            Text prescurtat după <A href={e.source}>{keep('pagina evenimentului pe site-ul oficial')}</A>
+            <A href={e.source}>{keep('Prezentarea întreagă, pe site-ul oficial')}</A>
           </p>
         </div>
         {e.image && (

@@ -63,7 +63,7 @@ async function Visit() {
             <dd>{keep('1,50 lei')}</dd>
           </div>
         </dl>
-        <p className="note">Tarife publicate pentru 2025, cele mai recente.</p>
+        <p className="note">Tarife din 2025, cele mai recente.</p>
         <p>
           <A href="/vizitare#taxe">Toate taxele și scutirile</A>
         </p>
@@ -92,8 +92,7 @@ async function Holidays() {
         <div>
           <h2>{keep(h.title)}</h2>
           <p>
-            Orele pentru zilele deschise nu sunt precizate. Sursa: <A href={h.source}>anunțul muzeului</A>, văzut la{' '}
-            {keep('22 decembrie 2026')}.
+            Pentru orele din zilele deschise, întrebați muzeul. <A href={h.source}>Anunțul muzeului</A>
           </p>
         </div>
         <ul>
@@ -115,8 +114,7 @@ async function HoursBlock() {
       <OpenNow hours={m.hours} />
       <Week hours={m.hours} />
       <p className="note">
-        Sursa: <A href={m.hoursSource}>pagina „Program”</A> a muzeului. Afișul expoziției Ianchelevici din vara anului 2026
-        indica ora de închidere 17.00; aici este folosită pagina de program.
+        Confirmați ora de închidere la telefon. <A href={m.hoursSource}>Programul, pe site-ul oficial</A>
       </p>
     </div>
   )
@@ -127,7 +125,7 @@ async function Fees() {
   return (
     <>
       <p className="intro">
-        {keep(fees.act)} <A href={fees.source}>Tabelul publicat de muzeu</A>
+        {keep(fees.act)} <A href={fees.source}>Tabelul cu taxe, pe site-ul oficial</A>
       </p>
       {fees.groups.map((g) => (
         <div key={g.title} className="fee-group">
@@ -189,7 +187,7 @@ async function Places() {
         <p>
           <a href={`mailto:${m.email}`}>{m.email}</a>
         </p>
-        <p className="note">Telefonul {m.suspendedPhone} este suspendat temporar, după pagina de contact a muzeului.</p>
+        <p className="note">Telefonul {m.suspendedPhone} este suspendat temporar.</p>
       </div>
       <div>
         <h3>Sediul muzeografilor</h3>

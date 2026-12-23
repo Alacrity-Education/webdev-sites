@@ -21,8 +21,8 @@ export const OpenNow: React.FC<{ hours: Hours }> = ({ hours }) => {
 /** Today's row follows the holiday list, so it never shows ordinary hours on a day that differs. */
 const EXCEPTION = {
   closed: 'închis',
-  'open-unsaid': 'deschis, ore neprecizate',
-  unknown: 'sărbătoare legală, program nepublicat',
+  'open-unsaid': 'deschis, întrebați de ore',
+  unknown: 'sărbătoare legală, întrebați muzeul',
 }
 
 export const Week: React.FC<{ hours: Hours }> = ({ hours }) => {

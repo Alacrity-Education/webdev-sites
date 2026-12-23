@@ -85,9 +85,9 @@ export type Status = { open: boolean; label: string; detail: string }
 export const openStatus = (now: Now, hours: Hours): Status => {
   const today = dayOn(now.ymd, hours)
   if (today.is === 'open-unsaid')
-    return { open: true, label: 'Deschis azi', detail: 'după programul de sărbători; orele nu sunt precizate' }
+    return { open: true, label: 'Deschis azi', detail: 'după programul de sărbători; întrebați de ore' }
   if (today.is === 'unknown')
-    return { open: false, label: 'Sărbătoare legală', detail: 'programul de azi nu este publicat; întrebați muzeul' }
+    return { open: false, label: 'Sărbătoare legală', detail: 'întrebați muzeul de programul de azi' }
   if (today.is === 'open') {
     if (now.minutes < minutes(today.hours[0]))
       return { open: false, label: 'Închis acum', detail: `se deschide azi, la ${clock(today.hours[0])}` }
@@ -104,7 +104,7 @@ export const openStatus = (now: Now, hours: Hours): Status => {
     return {
       open: false,
       label: today.is === 'closed' ? 'Închis azi' : 'Închis acum',
-      detail: `${gap ? 'următoarea zi cu program publicat:' : 'se deschide'} ${day}${next.is === 'open' ? `, la ${clock(next.hours[0])}` : ''}`,
+      detail: `${gap ? 'următoarea zi cu program stabilit:' : 'se deschide'} ${day}${next.is === 'open' ? `, la ${clock(next.hours[0])}` : ''}`,
     }
   }
   return { open: false, label: 'Închis acum', detail: '' }
