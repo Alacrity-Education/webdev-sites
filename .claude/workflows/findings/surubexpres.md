@@ -39,3 +39,8 @@ The original menu has no groups, so there are no dropdowns.
 - A photo on a grey gradient: divide it by one empty column of the same picture (`magick a.jpg column.png -compose Divide_Src -composite`), then use `mix-blend-mode: multiply`. It then sits on any light background.
 - A strip of logos in one file: a box with `overflow: hidden` and the picture placed in per cent shows one logo, scales on phones and needs no copy. If the strip does not load, `BrandLogo.tsx` shows the names in plain type; test with `PHOTOS=off`.
 - The bottom margin of the last child leaves the coloured band around it: use padding on the band.
+
+## Questions for the company
+
+- Is Sacoșu Turcesc nr. 68 (from the certificate of 20 October 2014) still the registered office?
+- Which partners are current? The text names four; Elektrozubehör appears with its logo only.

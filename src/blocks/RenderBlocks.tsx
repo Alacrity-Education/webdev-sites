@@ -70,7 +70,7 @@ const Render: React.FC<Props> = ({ block: b, c, offer, home }) => {
             <p>
               <a href={`mailto:${c.email}`}>{c.email}</a>
             </p>
-            <p className="muted">Programul de lucru nu este publicat. Sunați înainte de a veni.</p>
+            <p className="muted">Sunați înainte de a veni.</p>
           </section>
         </div>
       )

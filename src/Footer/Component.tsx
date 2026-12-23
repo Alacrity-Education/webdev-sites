@@ -39,7 +39,7 @@ export async function Footer() {
             </p>
             <p>Fax: {c.fax}</p>
             <p className="muted">
-              Sediu (după certificatul din 2014): {joined(c.address.join(', '))}
+              Sediu (2014): {joined(c.address.join(', '))}
             </p>
           </section>
           <Links links={nav.items as Action[]} title="Pagini" />
