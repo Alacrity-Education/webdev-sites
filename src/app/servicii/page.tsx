@@ -32,7 +32,6 @@ export default function Services() {
       </div>
       <section className="tint" id="smart-2">
         <div className="wrap block">
-          <h2>Tahografele smart 2: termene</h2>
           <Smart2 />
         </div>
       </section>

@@ -64,7 +64,6 @@ export default function Home() {
 
       <section className="tint">
         <div className="wrap block">
-          <h2>Tahografele smart 2: termene</h2>
           <Smart2 />
         </div>
       </section>

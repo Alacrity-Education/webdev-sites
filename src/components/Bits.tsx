@@ -51,6 +51,8 @@ export const Call = ({ children }: { children: React.ReactNode }) => (
 
 export const Smart2 = () => (
   <>
+    <h2>Tahografele smart 2: termene publicate în iunie 2024</h2>
+    <p className="source">Sunați pentru a afla ce se aplică azi vehiculului dumneavoastră.</p>
     <ol className="dates">
       {smart2.map((d) => (
         <li key={d.iso}>
@@ -59,9 +61,6 @@ export const Smart2 = () => (
         </li>
       ))}
     </ol>
-    <p className="source">
-      Termene publicate de MSA Motors în iunie 2024. Sunați pentru a afla ce se aplică vehiculului dumneavoastră.
-    </p>
   </>
 )
 

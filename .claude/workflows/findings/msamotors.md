@@ -25,7 +25,7 @@ The original menu is flat, so this one is too.
 ## Choices
 
 - Speed limiters are named only in the text of the home page, with "montaj, verificare și service". They are listed as a service with exactly these words.
-- The four dates for smart 2 tachographs come from a notice that the firm published on 18 June 2024. They are shown as published, with that date and a request to phone.
+- The four dates for smart 2 tachographs come from a notice that the firm published on 18 June 2024. They are shown as published, with that date in the heading and a request to phone above the list.
 - The county named in the original presentation text is left out; the address is in Timișoara.
 - One of the four videos is no longer available and is not linked. The other three were made by other people, whose channels are named.
 - "Calea Buziașului" is today Calea Stan Vidrighin in OpenStreetMap. The map shows both names.

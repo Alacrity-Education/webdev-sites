@@ -61,7 +61,6 @@ main p { max-width: 60ch; }
 .button.light:hover { background: var(--dark); color: #fff; }
 .buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .more { display: inline-block; font-weight: 700; padding-block: 0.25rem; }
-.source { font-size: 1rem; color: var(--soft); }
 .missing { border: 2px dashed #8a8788; border-radius: 6px; background: #fff; padding: 0.7rem 0.9rem; font-size: 1.0625rem; }
 .dots { list-style: disc; padding-left: 1.2rem; }
 .dots li + li { margin-top: 0.35rem; }
@@ -84,6 +83,9 @@ main p { max-width: 60ch; }
 .tint .rows > div { border-color: #cbc8c9; }
 .side .more { margin-top: 1.25rem; }
 
+.block > h2:has(+ .source) { margin-bottom: 0.75rem; }
+.source { margin-bottom: 2rem; }
+
 /* four dates on one line, read left to right; on a phone from top to bottom */
 .dates { display: grid; grid-template-columns: minmax(0, 1fr); }
 .dates li { position: relative; border-left: 3px solid var(--red); padding: 0 0 1.75rem 1.5rem; }
@@ -91,7 +93,6 @@ main p { max-width: 60ch; }
 .dates li:last-child { padding-bottom: 0.25rem; }
 .dates time { font-weight: 800; font-size: 1.25rem; color: var(--dark); }
 .dates p { margin-top: 0.25rem; max-width: 34ch; }
-.dates + .source { margin-top: 1.75rem; }
 
 .others { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 3rem; }
 .others li, .films li { border-top: 1px solid var(--line); padding-block: 0.95rem; }
