@@ -20,6 +20,8 @@ export type Place = {
   phones: string[]
   /** Monday first; null is closed or not published. */
   week: DayHours[]
+  /** Shown instead of open or closed during the holiday closures. */
+  ask?: string
   rows: { days: string; time: string; from: number; to: number }[]
   map: string
 }
@@ -28,5 +30,6 @@ export type Company = {
   legalName: string
   emails: string[]
   holidays: Hours['special']['periods']
+  holidayNotice: string
   places: Record<PlaceId, Place>
 }

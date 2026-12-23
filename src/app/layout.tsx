@@ -13,7 +13,7 @@ import './globals.css'
 const sans = Archivo({ subsets: ['latin', 'latin-ext'], variable: '--f-sans', display: 'swap' })
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const { holidays } = await getCompany()
+  const { holidays, holidayNotice } = await getCompany()
   return (
     <html className={sans.variable} lang="ro">
       <body>
@@ -21,7 +21,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           Sari la conținut
         </a>
         <Header />
-        <HolidayNotice periods={holidays} />
+        <HolidayNotice periods={holidays} text={holidayNotice} />
         <main id="continut">{children}</main>
         <Footer />
       </body>

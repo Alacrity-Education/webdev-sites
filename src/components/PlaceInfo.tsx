@@ -19,7 +19,7 @@ export async function PlaceInfo({ id }: { id: PlaceId }) {
   const p = await getPlace(id)
   return (
     <div className="place-info">
-      <Status hours={p.hours} />
+      <Status ask={p.ask} hours={p.hours} />
       <p className="address">
         {p.street}, {p.city}
         <br />
