@@ -1,107 +1,56 @@
 {
-  "id": 21,
+  "id": 4,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Aviotrade Service, 31 Gheorghe Manu Street, Sector 1, Bucharest, Romania. Tel: +40 21 745 0099, fax: +40 21 745 0098."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "We welcome all aviation companies to contact us with any request.",
+    "actions": [
+      {
+        "label": "Call +40 21 745 0099",
+        "href": "tel:+40217450099"
+      },
+      {
+        "label": "Open the message form",
+        "href": "https://aviotrade.ro/index.php?action=view&param=contact&id=60"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "How to reach us",
+      "items": [
+        {
+          "label": "Telephone",
+          "value": "[+40 21 745 0099](tel:+40217450099)"
+        },
+        {
+          "label": "Fax",
+          "value": "+40 21 745 0098"
+        },
+        {
+          "label": "Message form",
+          "value": "[Contact form on aviotrade.ro](https://aviotrade.ro/index.php?action=view&param=contact&id=60)\nIt asks for your name, company name, e-mail address and message."
+        },
+        {
+          "label": "Registered office",
+          "value": "31 Gheorghe Manu Street, Building C, 1st floor\nSector 1, 010444 Bucharest, Romania\n[Search for the address on Google Maps](https://www.google.com/maps/search/?api=1&query=Strada+General+Gheorghe+Manu+31%2C+Bucharest)"
+        },
+        {
+          "label": "NCAGE code",
+          "value": "1JVLL"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "e-mail, office hours and AOG contact",
+      "text": "The company’s e-mail address, its office hours and the number to call for AOG requests."
+    }
+  ]
 }
