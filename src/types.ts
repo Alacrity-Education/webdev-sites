@@ -11,7 +11,7 @@ export type Hero = {
   note?: string
   actions?: Action[]
 }
-/** A finished work. It has its own page and appears in the lists of works, always with the same data. */
+/** One work. It has its own page and appears in the lists of works, always with the same data. */
 export type Project = {
   /** Short name, for cards and lists. */
   name: string

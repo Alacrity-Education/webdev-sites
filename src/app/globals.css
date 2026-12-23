@@ -129,7 +129,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .cards .card > div { flex: 1; display: flex; flex-direction: column; padding-top: .875rem; }
 .cards .card dl { margin-top: auto; padding-top: .75rem; }
 @media (min-width: 60rem) { .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (min-width: 40rem) and (max-width: 59.98rem) { .cards .card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; } .cards .card > div { padding-top: 0; } }
+@media (min-width: 40rem) and (max-width: 59.98rem) { .cards .card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; } .cards .card > div { padding-top: 0; justify-content: center; } .cards .card dl { margin-top: 0; } }
 .rows > li + li { margin-top: 2.25rem; }
 .rows .card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
 .rows h3 { font-size: clamp(1.25rem, 1.8vw, 1.5rem); }

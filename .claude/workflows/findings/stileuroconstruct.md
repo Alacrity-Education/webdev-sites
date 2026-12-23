@@ -16,12 +16,12 @@ Redesign prototype for STIL EURO CONSTRUCT SRL, construction company, Arad. Sour
 ## Open placeholders
 
 - Office hours.
-- Year of each work.
+- Start and end year of each work. No page gives them; one photo of the sorting station (`7_2.JPG`) carries the camera date 19 October 2006.
 - Current number of employees (the site gives 32, with no date) and the list of equipment with models and capacity.
 
 ## Notes
 
-- Left off the pages: the number of employees, the activity code (CAEN 4521, from an older classification) and "lucrare in curs de derulare" for the winery, all undated.
+- Left off the pages: the number of employees, the activity code (CAEN 4521, from an older classification) and "lucrare in curs de derulare" for the winery, all undated. Because of the last one, no page calls the works finished.
 - The site is dated 2010 in its footer. Phones and address should be confirmed with the firm.
 - Spelling follows the official names: Pâncota, Sânnicolau Mare, str. Ilarie Chendi (the contact page writes "Chandi").
 - The three warehouse areas for Manitoba Tex are separate: stage II 4.400 mp, stage III 5.100 mp, an annex of 800 mp.
