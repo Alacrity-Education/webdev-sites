@@ -93,6 +93,8 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-heigh
 .section-head > * + *, .prose > * + * { margin-top: .875rem; }
 .prose .actions { margin-top: 1.5rem; }
 .pair { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem clamp(2rem, 5vw, 4.5rem); }
+/* These headings have no section padding above them: keep links to them clear of the sticky header. */
+.pair > [id] { scroll-margin-top: 2rem; }
 @media (min-width: 52rem) { .pair { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* Lists marked with one paver */

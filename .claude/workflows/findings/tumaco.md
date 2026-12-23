@@ -32,3 +32,4 @@ No page carries a date, so everything that changes with time is shown with a req
   company's name; the same shape marks the lists, the logo and the edge of the footer. Coral is never used for text (contrast).
 - The drawing was generated: Z-shaped pavers over two columns, with every second row moved by one column and mirrored, always interlock.
 - Code started from the `arnold` branch. New blocks: `Beside` (list with small photos), `Works`, `Pair`, `Source`. Menu breakpoint 1100 px.
+- Anchors on headings without section padding above them (`.pair > [id]`) need their own `scroll-margin-top`; otherwise the heading touches the sticky header.
