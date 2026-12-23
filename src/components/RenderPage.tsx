@@ -5,7 +5,7 @@ import { Header } from './Header'
 import { Buttons, joined, Md } from './Md'
 import { Picture } from './Picture'
 
-/** Header, first screen, blocks. On the home page the building fills one half and the title stands on the logo's blue. */
+/** Header, first screen, blocks. On the home page the title stands on a pale ground and the building fills the right half. */
 export const RenderPage: React.FC<{ page: Page }> = ({ page: { hero, layout } }) => (
   <>
     <Header />

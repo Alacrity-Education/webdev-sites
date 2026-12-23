@@ -75,22 +75,17 @@ figcaption { margin-top: .75rem; }
 @media (max-width: 22rem) { .brand img { width: 7.5rem; } }
 
 /* First screen */
-.hero { display: grid; grid-template-columns: minmax(0, 1fr); background: var(--blue); color: #fff; }
-.hero figure { position: relative; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr); background: var(--pale); }
+.hero figure { position: relative; order: 2; }
 .hero img { width: 100%; height: min(105vw, 62svh); min-height: 20rem; object-fit: cover; object-position: 40% 8%; }
 .hero figcaption { position: absolute; right: 0; bottom: 0; margin: 0; padding: .25rem .75rem; background: #fff; color: var(--ink); font-size: .9375rem; }
-.hero-text { padding: 2.25rem var(--gutter) 2.75rem; }
-.hero h1 { color: #fff; }
+.hero-text { padding: 2.25rem var(--gutter) 2.5rem; }
 .hero .lead { margin-top: 1.25rem; max-width: 32rem; }
 .hero .actions { margin-top: 2rem; }
-.hero .btn { background: #fff; border-color: #fff; color: var(--deep); }
-.hero .btn-line { background: transparent; color: #fff; }
-.hero .btn:hover { background: var(--deep); border-color: #fff; color: #fff; }
-.hero :focus-visible { outline-color: #fff; }
 @media (min-width: 60rem) {
   .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); height: clamp(34rem, calc(100svh - var(--header)), 56rem); }
   .hero img { height: 100%; position: absolute; inset: 0; }
-  .hero-text { align-self: center; padding: 3rem max(var(--gutter), calc(50vw - 39rem)) 3rem clamp(2.5rem, 5vw, 5rem); }
+  .hero-text { align-self: center; padding: 3rem clamp(2.5rem, 5vw, 5rem) 3rem max(var(--gutter), calc(50vw - 39rem)); }
 }
 .head { padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(2rem, 4vw, 3.25rem); }
 .head .lead { margin-top: 1rem; max-width: 44rem; }
