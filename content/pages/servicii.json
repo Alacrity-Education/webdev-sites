@@ -1,0 +1,80 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Transport de agregate de balastieră și de carieră, cereale și mărfuri generale, pe tot teritoriul României."
+  },
+  "hero": {
+    "title": "Servicii de transport",
+    "lead": "Transport intern de marfă pentru persoane fizice, firme și instituții publice, pe tot teritoriul României.",
+    "actions": [
+      {
+        "label": "Sunați: 0238 710 610",
+        "href": "tel:+40238710610"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "lines",
+      "items": [
+        {
+          "id": "agregate",
+          "title": "Agregate de balastieră și de carieră",
+          "text": "Transportăm nisip, pietriș, balast și piatră până la locul pe care îl indicați. Agregatele pot fi [din producția noastră](/produse)."
+        },
+        {
+          "id": "cereale",
+          "title": "Cereale",
+          "text": "Flota este pregătită să livreze în timp util cerealele dumneavoastră, oriunde în țară."
+        },
+        {
+          "id": "marfuri-generale",
+          "title": "Mărfuri generale",
+          "text": "Odată cu mărirea parcului auto ne-am extins și la transportul mărfurilor generale, pe tot teritoriul României."
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți un transport",
+      "kind": "transport",
+      "text": "Spuneți-ne ce marfă aveți, ce cantitate, de unde pleacă și unde ajunge. Vă răspundem cu detalii despre condițiile de transport."
+    },
+    {
+      "blockType": "album",
+      "id": "camioane",
+      "title": "Galerie: camioane",
+      "intro": [
+        "Imagini ilustrative. Întrebați la telefon ce camioane sunt disponibile pentru marfa dumneavoastră."
+      ],
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Basculantă pe teren stâncos"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Încărcarea agregatelor"
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Basculantă pe drum neasfaltat"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "flota",
+      "text": "Numărul și tipul camioanelor, capacitatea de încărcare și tarifele de transport."
+    }
+  ]
+}

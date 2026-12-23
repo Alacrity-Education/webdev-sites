@@ -1,107 +1,67 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "ABC Transerv, Șoseaua Spătarului nr. 13, Buzău. Telefon 0238 710 610, mobil 0723 385 609 și 0730 199 845, comenzi@abctranserv.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru comenzi și oferte, cel mai simplu este să sunați. Sunați și înainte de a veni la sediu.",
+    "actions": [
+      {
+        "label": "Sunați: 0238 710 610",
+        "href": "tel:+40238710610"
+      },
+      {
+        "label": "Scrieți la comenzi",
+        "href": "mailto:comenzi@abctranserv.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Adresă",
+          "value": "Șoseaua Spătarului nr. 13, Buzău\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Soseaua+Spatarului+13+Buzau)"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0238 710 610](tel:+40238710610)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0723 385 609](tel:+40723385609)\n[0730 199 845](tel:+40730199845)"
+        },
+        {
+          "label": "Comenzi",
+          "value": "[comenzi@abctranserv.ro](mailto:comenzi@abctranserv.ro)"
+        },
+        {
+          "label": "E-mail general",
+          "value": "[office@abctranserv.ro](mailto:office@abctranserv.ro)"
+        },
+        {
+          "label": "Marketing",
+          "value": "[marketing@abctranserv.ro](mailto:marketing@abctranserv.ro)"
+        },
+        {
+          "label": "Contabilitate",
+          "value": "[contabilitate@abctranserv.ro](mailto:contabilitate@abctranserv.ro)"
+        },
+        {
+          "label": "Firma",
+          "value": "SC ABC TRANSERV SRL"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "program și date de facturare",
+      "text": "Programul de lucru, codul fiscal și numărul de la Registrul Comerțului."
+    }
+  ]
 }

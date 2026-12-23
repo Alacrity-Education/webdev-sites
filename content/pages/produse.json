@@ -1,0 +1,61 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Sorturi de nisip, mărgăritar, pietriș, balast și piatră concasată, cu dimensiunile în milimetri. Confirmați disponibilitatea la 0238 710 610."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Agregate de râu și agregate concasate, în stare naturală sau pe sorturi. Le puteți comanda cu transport.",
+    "image": {
+      "$ref": "media/2"
+    },
+    "caption": "Imagine ilustrativă",
+    "actions": [
+      {
+        "label": "Sunați: 0238 710 610",
+        "href": "tel:+40238710610"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "sorts",
+      "id": "sorturi",
+      "title": "Sorturi, după lista din 2012",
+      "intro": [
+        "Sunați înainte de comandă ca să confirmați ce sorturi sunt disponibile. Boabele sunt desenate toate la aceeași scară."
+      ]
+    },
+    {
+      "blockType": "lines",
+      "tone": "pale",
+      "title": "Alte produse",
+      "intro": [
+        "Întrebați la telefon dacă sunt disponibile."
+      ],
+      "items": [
+        {
+          "id": "piatra-sparta",
+          "title": "Piatră spartă, 0–63 mm"
+        },
+        {
+          "id": "criblura",
+          "title": "Criblură",
+          "text": "Dimensiunile se confirmă la telefon."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "prețuri și încărcare",
+      "text": "Prețul pe tonă sau pe metru cub, cantitatea minimă și locul de unde se pot încărca agregatele."
+    },
+    {
+      "blockType": "offer",
+      "title": "Comandați agregate"
+    }
+  ]
+}
