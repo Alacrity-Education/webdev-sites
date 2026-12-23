@@ -7,7 +7,7 @@ import { Section, type SectionProps } from './Section'
 type Row = { title: string; text: string; image: Media; focus?: string; links: Action[] }
 
 /** The way of an order through the workshop, in its real sequence. */
-export const Stages: React.FC<SectionProps & { rows: Row[] }> = ({ rows, ...section }) => (
+export const Stages: React.FC<SectionProps & { rows: Row[]; note?: string }> = ({ rows, note, ...section }) => (
   <Section {...section}>
     <ol className="stages">
       {rows.map((r) => (
@@ -29,5 +29,6 @@ export const Stages: React.FC<SectionProps & { rows: Row[] }> = ({ rows, ...sect
         </li>
       ))}
     </ol>
+    {note && <p className="note">{note}</p>}
   </Section>
 )

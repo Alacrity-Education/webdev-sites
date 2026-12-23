@@ -21,19 +21,17 @@ The original is flat, in two languages, with English as the default. Both langua
 
 ## Open placeholders
 
-- Opening hours: the official site says only "three shifts".
+- Opening hours (work is in three shifts).
 - Full company name, CUI, trade register number.
-- Large photos of finished orders. The official site does not say which photos show its own work.
+- Large photos of finished orders. 
 
-## Where the official pages differ
+## Choices and questions for the company
 
-- "Top three in the industry" (English home page) against "a top company" (Romanian). Neither is used.
-- Reserve printers: "three more" (English), "more than three" (Romanian). Here: "other printers are kept in reserve".
-- Blueback paper is written two ways. Here: BlueBack, as on the Romanian page.
-- "In the past seven years" has no date, so no founding year is given.
-- Capacity figures and machine models have no date; both carry a request to phone first.
-  The 3.2 m on the first screen links to the machine's description, where that note stands.
-- Address: "Sos. Odai nr. 235B, Bucuresti 1". The map point is the one from the official contact page.
+- Position in the industry and founding year: left out. Capacity figures and machine models carry a request to phone; which are current?
+- Reserve printers: "other printers are kept in reserve". How many?
+- Paper name: BlueBack. Address: "Sos. Odai nr. 235B, Bucuresti 1", map point from the contact page.
+- Photos carry names of other companies, so both languages caption them as examples. Which show the company's own work?
+- The textile frame picture is a cropped copy.
 
 ## For the next site
 
@@ -47,4 +45,4 @@ The original is flat, in two languages, with English as the default. Both langua
 
 ## Final check
 
-- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
+- Working notes were taken off the pages.
