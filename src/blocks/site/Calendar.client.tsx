@@ -42,7 +42,7 @@ export const CalendarFilter: React.FC<{ events: Event[] }> = ({ events }) => {
           {count(shown.length, 'O competiție', 'competiții')}
         </p>
       </div>
-      {shown.length === 0 && <p>Nicio competiție publicată pentru alegerea făcută.</p>}
+      {shown.length === 0 && <p>Nicio competiție pentru alegerea făcută.</p>}
       {uniq(shown.map((e) => e.year)).map((y) => (
         <div key={y} className="year">
           <h3>{y}</h3>
