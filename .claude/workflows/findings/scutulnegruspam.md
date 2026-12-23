@@ -23,11 +23,11 @@ The original menu has no groups, so this one is flat.
 ## Decisions
 
 - Main number: the one published as "Telefon". The three numbers published as "Mobil" and the fax are on `/contact`.
-- Prices have no date, so each price list starts with a request to confirm by phone. None are on the home page.
+- Each price list starts with a request to confirm by phone. No prices on the home page.
 - Documents on `/utile` are named after the content of each file.
-- The counties on `/retea` come from the map on the official network page ("Timișoara" there is Timiș here). The page asks visitors to phone about services in their county.
+- The counties on `/retea` come from the map on the official network page. The page asks visitors to phone about services in their county.
 - Photo 2 of the gallery is left out: another shop's sign fills part of it.
-- Only the general company addresses are shown.
+- Only the general company addresses are shown: the Yahoo one everywhere, `office@` on `/contact`, `scutulnegru@` on `/retea`.
 - Map point: building no. 5 on Strada Paris in OpenStreetMap.
 
 ## Placeholders
@@ -36,11 +36,12 @@ The original menu has no groups, so this one is flat.
 
 ## Questions for the owner
 
-- Which number should be called for dispatch, and during which hours?
+- Which number should be called for dispatch, and during which hours? Does 0264 450 795 take calls, or only faxes?
 - Which prices apply now, and from which date?
 - How many visits does the subscription for partners of the security company include, and in what period?
 - Which services are available in each county of the network?
 - Which partners should be listed today?
+- Which web addresses should the other companies of the group have here?
 - Are larger photos and a vector logo available?
 
 ## For the next site

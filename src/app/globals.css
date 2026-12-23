@@ -68,13 +68,18 @@ a[href^="tel:"] { white-space: nowrap; }
 .sm-burger { min-width: 6.25rem; justify-content: flex-end; }
 .header-phone { padding-inline: 1rem; }
 @media (min-width: 1250px) {
-  .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); padding-inline: .5rem; }
+  .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); padding-inline: .5rem; border-top: 3px solid transparent; }
   .brand small { display: none; }
 }
 @media (min-width: 48rem) {
   .brand { height: var(--header); }
   .brand img { align-self: flex-start; width: 7.25rem; height: 7.25rem; margin-top: .5rem; padding: 2px; }
 }
+@media (max-width: 1249.98px) {
+  .site-header .sm-list { padding-inline: var(--gutter) !important; }
+}
+/* The open list starts at the bar's lower edge: keep the whole mark inside the bar. */
+@media (min-width: 48rem) and (max-width: 1249.98px) { .site-header:has([aria-expanded='true']) .brand img { width: 4.5rem; height: 4.5rem; } }
 @media (max-width: 47.99rem) { .header-phone { display: none; } }
 @media (max-width: 26rem) { .brand small { display: none; } .brand strong { font-size: 1.125rem; } .brand img { width: 3.5rem; height: 3.5rem; } .brand { gap: .5rem; } }
 @media (max-width: 21.5rem) { .brand strong { white-space: normal; } }

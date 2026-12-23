@@ -209,6 +209,13 @@ const Contact = async ({ id, title, full }: Of<'contact'>) => {
                 {contact.email}
               </a>
             </dd>
+            {full && (
+              <dd>
+                <a className="tap" href={`mailto:${contact.office}`}>
+                  {contact.office}
+                </a>
+              </dd>
+            )}
           </div>
           {full && (
             <div>

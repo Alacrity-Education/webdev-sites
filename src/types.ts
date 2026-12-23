@@ -30,7 +30,7 @@ export type Company = {
   legalName: string
   kind: string
   official: { url: string; label: string }
-  contact: { phone: string; mobiles: string[]; fax: string; email: string }
+  contact: { phone: string; mobiles: string[]; fax: string; email: string; office: string }
   address: string
   map: { lat: number; lng: number }
 }
