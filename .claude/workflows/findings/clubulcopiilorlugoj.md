@@ -2,8 +2,6 @@
 
 Official website: http://clubulcopiilorlugoj.ro, which leads to https://clubulcopiilorlugo.wixsite.com/cclugoj (Romanian only). Read on 22 December 2026. Its `robots.txt` allows everyone, with no crawl delay.
 
-Activity: the club's own SmartLab page describes a project that ran from December 2023 to January 2025.
-
 ## Original menu and where each item went
 
 | Original item | Here |
@@ -19,21 +17,21 @@ Activity: the club's own SmartLab page describes a project that ran from Decembe
 | CONTACT | `/contact`; the form is shown but switched off; the map is a link |
 | SmartLab | `/smartlab`, typed in from the poster |
 
-## Open placeholders
+## Questions for the club
 
-- Description, teacher and timetable of ten circles; teacher and timetable for Meteorologie și ecoturism.
-- Enrolment period and steps, ages, cost if any.
-- Opening hours for the public.
-- Names of the director and teachers; the number of staff (16) has no date on the official site.
-- News for 2026-2027; dates and rules of the three national contests.
-- Results and photos of the SmartLab.
+- Description, teacher and timetable of ten circles; teacher and timetable for Meteorologie și ecoturism?
+- Enrolment period and steps, ages, cost if any?
+- Opening hours for the public?
+- Names of the director and teachers; number of staff?
+- News for 2026-2027; dates and rules of the three national contests?
+- Results and photos of the SmartLab?
 - Photos: see below.
+- Did the club get its second name in 1980? 1980 is used.
+- Is volei one of the circles? The menu is followed.
 
 ## Choices
 
 - Address: nr. 5 is the current one. Nr. 7 is the historical building and appears only in the timeline.
-- 1980 as the year of the second name comes from the current Istoric page; an older version of the club's website gives 1975. The current page is followed.
-- The official text about circles also names volei, which is not in the menu. The menu is followed.
 - Each circle without a description carries one line from the club's own history, when there is one.
 - The European Youth Portal lists the club with a hosting quality label valid until 31 December 2027. It is not on the club's own pages, so it is not on the site.
 
@@ -62,5 +60,5 @@ If linking is approved, the photo of the building, without people, is `https://s
 
 ## Fixes after the independent check, 22 December 2026
 
-- `/istoric` names the current Istoric page as the source of 1980 and asks the club to confirm the year. The older version of the website that gives 1975 could not be found again (the domain redirects to the current site, the Internet Archive was offline), so 1975 is not printed on the page.
+- `/istoric` names the current Istoric page as the source of 1980 and asks the club to confirm the year.
 - The home page says that the 1953 figures come from the club's published history.
