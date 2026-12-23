@@ -40,5 +40,9 @@ and the side list is kept on the page. Each had one paragraph, so they are secti
 - The largest photo is 461 px wide. The first screen is a drawing (`public/rola-etichete.svg`), 2600 px wide with
   `object-fit: cover; object-position: right`: the roll stays in place and wider screens show more of the strip.
 - The logo (175 px) was redrawn by hand from an enlarged copy: for square letters that gives cleaner edges than tracing.
-- The list in "Cereți o ofertă" and the headings in the e-mail are ours, and the page says so.
+- The list in "Cereți o ofertă" and the headings in the e-mail are ours.
 - The map shows the street from OpenStreetMap; the house number is not in its data.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.

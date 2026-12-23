@@ -27,7 +27,7 @@ export async function ContactBlock() {
       </dl>
       <aside className="placeholder">
         <strong>De completat: programul de lucru</strong>
-        <p>Nu apare pe site-ul oficial. Sunați înainte de a veni.</p>
+        <p>Sunați înainte de a veni.</p>
       </aside>
     </section>
   )
