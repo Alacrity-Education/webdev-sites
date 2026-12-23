@@ -130,7 +130,6 @@ a[href^='tel:'] { white-space: nowrap; }
 .facts dt { color: var(--muted); }
 .facts dd { font-weight: 700; }
 .band h2 + .facts { margin-top: 1rem; max-width: 46rem; }
-.band h2 + .project { margin-top: 1.25rem; }
 @media (min-width: 40rem) { .facts > div { grid-template-columns: 13.5rem minmax(0, 1fr); } }
 
 /* Mission: the logo's arrow above each statement */

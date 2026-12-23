@@ -8,7 +8,7 @@ export type Block = { id?: string; title?: string; tone?: 'pale' | 'dark' } & (
   | { blockType: 'partners'; groups: Group[] }
   | { blockType: 'order'; text: string; placeholder: string }
   | { blockType: 'columns'; columns: { title: string; text: string[]; link?: Action }[] }
-  | { blockType: 'project'; text: string[]; items: Fact[]; link: Action; small: string }
+  | { blockType: 'document'; link: Action }
   | { blockType: 'statements'; items: { title: string; text: string }[] }
   | { blockType: 'departments'; items: string[] }
   | { blockType: 'text'; text: string[]; placeholder?: string }

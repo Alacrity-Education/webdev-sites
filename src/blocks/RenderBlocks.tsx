@@ -105,16 +105,11 @@ const body = (b: Block, c: Contact) => {
           ))}
         </div>
       )
-    case 'project':
+    case 'document':
       return (
-        <div className="columns project">
-          <div>
-            <Paragraphs text={b.text} />
-            <More link={b.link} />
-            <p className="small">{b.small}</p>
-          </div>
-          <Facts items={b.items} />
-        </div>
+        <p>
+          <A href={b.link.href}>{b.link.label}</A>
+        </p>
       )
     case 'statements':
       return (
