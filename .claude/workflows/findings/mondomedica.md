@@ -36,7 +36,7 @@ The original has no groups, so the menu is flat.
 ## Choices to check
 
 - Test names: Romanian diacritics added, spelling and spacing made uniform, repeated rows with the same price merged. The search also finds the published spellings.
-- Internal rows and expired promotions are left out of the list.
+- Three packages are shown: Cardio, Nutriție and post-covid 19. Which other packages should be listed?
 - The six prices on the front page are taken from the list by name (`shown` in `tests.json`), so they cannot differ from it. The choice of tests is ours.
 - The logo is redrawn as SVG from the largest published copy (in `images/slide-mondomedica1.jpg`). The drawing on the front page uses its ring and stripes.
 - The map has no marker: it shows the area of the laboratory's own map.

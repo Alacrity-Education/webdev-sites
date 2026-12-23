@@ -67,7 +67,7 @@ a[href^="tel:"], .time { white-space: nowrap; }
 
 /* First screen: title and drawing on white */
 .hero { padding-block: clamp(2rem, 5vw, 4.5rem); }
-.hero > .wrap { display: grid; gap: 2rem clamp(2rem, 5vw, 5rem); align-items: center; }
+.hero > .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(2rem, 5vw, 5rem); align-items: center; }
 .hero > .wrap > * { min-width: 0; }
 .hero .lead { max-width: 33rem; margin-top: 1.25rem; }
 .hero .actions { margin-top: 2rem; }
@@ -87,12 +87,12 @@ a[href^="tel:"], .time { white-space: nowrap; }
 .stack > * + h2 { margin-top: 2.5rem; }
 .stack > .actions { margin-top: 1.5rem; }
 
-.split { display: grid; gap: 2.5rem clamp(2rem, 6vw, 5rem); align-items: center; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem clamp(2rem, 6vw, 5rem); align-items: center; }
 .split > * { min-width: 0; }
 .split-top { align-items: start; }
 @media (min-width: 56rem) { .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 
-.with-photo { display: grid; gap: 2rem clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.with-photo { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(2rem, 5vw, 4.5rem); align-items: center; }
 .with-photo > * { min-width: 0; }
 .with-photo .stack { max-width: 34rem; }
 @media (min-width: 52rem) { .with-photo { grid-template-columns: minmax(0, 389px) minmax(0, 1fr); } }
