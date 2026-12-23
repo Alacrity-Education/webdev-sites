@@ -26,16 +26,16 @@ The original has two flat menus: six pages at the left and four picture buttons 
 - Certificates: the end of validity is in the heading (TÜV 30.08.2010, ISCIR 11.10.2011). The ISCIR document is given as text only.
 - "Climatizare (termice)" at Peugeot is listed under both kinds of systems, with the VRV units.
 - Partners are a list of names. The six that also appear in the portfolio come first, with the equipment installed.
-- Staff numbers and quantities are left out: they carry no date.
+- Staff numbers and quantities are not shown.
 - Photos with recognisable people are not used.
 
 ## Technical
 
-- The logo is 338 x 139 px. `potrace` gave wobbly rings at large size. Better: take contours at sub-pixel precision (`contourpy`), split them at the
+- Logo: `potrace` gives wobbly rings at large size. Better: take contours at sub-pixel precision (`contourpy`), split them at the
   corners, fit one cubic per arc and an ellipse per hole. Error under 0.5 px, 3 KB, sharp at any size. The rings are scaled copies of each other,
   so the one that touches the lettering was made from its neighbour. Lettering: Nimbus Sans Bold as paths.
 - `src/components/Viewer.tsx`: photos of one work with a `<dialog>`; arrows, Escape and a click outside work.
-- Photos are 630 to 640 px wide, so nothing is shown larger. All are linked.
+- Photos are linked and not enlarged.
 - Menu breakpoint: 1120 px (`site-menu.css` and `globals.css`).
 
 ## Questions for the company
