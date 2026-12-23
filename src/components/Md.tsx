@@ -12,7 +12,7 @@ export const joined = (s: string) =>
     .replace(/ × /g, '\u00a0×\u00a0')
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
-    .replace(/(\d) (?=(?:l|cm|mm|ml|g|kg|°C|buc)(?![\p{L}\d]))/gu, '$1\u00a0')
+    .replace(/(\d) (?=(?:l|cm|mm|ml|g|kg|°C|buc|găleți|găleată|suporturi|tăvi|compartimente|rafturi)(?![\p{L}\d]))/gu, '$1\u00a0')
     .replace(/((?:nr\.|max\.|cod)) (?=\d)/g, '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */

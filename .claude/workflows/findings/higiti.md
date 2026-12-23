@@ -43,6 +43,7 @@ Source: http://higiti.ro/ (read on 23 December 2026). Ten static pages in Romani
 ## For the next site
 
 - Long catalogues: read name, description and size from the separate lines of the cell, replace colours, volumes and sizes with marks, and group the rows whose text is then equal. The differing values become the columns of a small table.
+- Look at every product photo once beside its text, on contact sheets. Articles 000261 to 000264 and 5063 have no photo of their own here.
 - Rows that would look the same after grouping but have different photos must stay apart.
 - Decode by the charset the page states (here ISO-8859-2, with a Romanian alphabet of ş and ţ).
 - A heavy italic logo of straight letters is quicker and cleaner to redraw by coordinates over a sixfold enlargement than to trace with `potrace`.

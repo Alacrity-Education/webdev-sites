@@ -9,8 +9,8 @@ export type Contact = {
   map: string
 }
 export type Column = { title: string; text?: string[]; list?: string[]; link?: Action }
-/** A range of products the company names without a catalogue. `item` is what goes into the visitor's request. */
-export type Line = { id?: string; label: string; brands?: string[] }
+/** A range of products the company names without a catalogue. `find` holds more words for the search. */
+export type Line = { id?: string; label: string; brands?: string[]; find?: string }
 export type Block = { title?: string; tone?: 'pale' | 'brand' } & (
   | { blockType: 'categories'; text?: string }
   | { blockType: 'lines'; text?: string; photo?: Media; items: Line[]; pick?: boolean }

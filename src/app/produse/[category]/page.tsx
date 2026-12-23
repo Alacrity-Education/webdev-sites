@@ -46,7 +46,7 @@ const Card: React.FC<{ p: Product }> = ({ p }) => (
         {p.text && <p>{joined(p.text)}</p>}
       </div>
     </div>
-    <table>
+    <table data-cols={p.cols.length}>
       <thead>
         <tr>
           <th scope="col">Cod</th>

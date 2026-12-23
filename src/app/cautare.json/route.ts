@@ -18,7 +18,7 @@ export async function GET() {
   )
   const lines: Entry[] = ((await getPage('produse'))?.layout ?? []).flatMap((b) =>
     b.blockType === 'lines'
-      ? b.items.map((l) => ({ t: l.label, k: (l.brands ?? []).join(', '), c: b.title ?? '', h: `/produse#${l.id}`, w: '' }))
+      ? b.items.map((l) => ({ t: l.label, k: (l.brands ?? []).join(', '), c: b.title ?? '', h: `/produse#${l.id}`, w: l.find ?? '' }))
       : [],
   )
   return Response.json([...lines, ...cards])
