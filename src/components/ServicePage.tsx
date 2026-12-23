@@ -1,14 +1,13 @@
 import Link from 'next/link'
 import React from 'react'
 import { Source } from '@/blocks/Section'
-import { getClinic, serviceHref } from '@/data/site'
+import { serviceHref } from '@/data/site'
 import type { Group, Service } from '@/types'
 import { Hero } from './Hero'
 import { A, joined, Paragraphs } from './Md'
 import { Phones } from './Phones'
 
 export const ServicePage: React.FC<{ group: Group; service: Service }> = async ({ group, service }) => {
-  const { checked } = await getClinic()
   const others = group.services.filter((s) => s !== service)
   return (
     <>
@@ -53,7 +52,7 @@ export const ServicePage: React.FC<{ group: Group; service: Service }> = async (
               </section>
             ))}
             <Source>
-              Text de pe <A href={service.source}>pagina oficială</A>, prescurtat, citit la {checked}. Sunt informații generale; ce vi se
+              Sunt informații generale; ce vi se
               potrivește stabiliți cu medicul, la consultație.
             </Source>
           </div>

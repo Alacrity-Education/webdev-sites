@@ -38,7 +38,7 @@ export const Doctors: React.FC<SectionProps> = (section) => (
 
 /** Everything from the official contact page. Its form stays there. */
 export const Contact: React.FC = async () => {
-  const { address, email, hours, kind, map, official, checked } = await getClinic()
+  const { address, email, hours, kind, map, official } = await getClinic()
   return (
     <Section>
       <div className="split">
@@ -74,8 +74,7 @@ export const Contact: React.FC = async () => {
             <MapFrame lat={map.lat} lng={map.lng} title="Calea Dumbrăvii nr. 149, Sibiu" />
           </p>
           <p className="source">
-            Pe hartă este marcat nr. 149, după OpenStreetMap. Datele sunt de pe <A href={official.contact}>pagina oficială de contact</A>, citită la{' '}
-            {checked}.
+            Pe hartă este marcat nr. 149, după OpenStreetMap.
           </p>
         </div>
       </div>
