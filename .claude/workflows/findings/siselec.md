@@ -1,6 +1,6 @@
 # siselec
 
-Source: https://siselec.ro/ (Romanian only, footer dated 2008, read in December 2026).
+Source: https://siselec.ro/ (Romanian only, read in December 2026).
 
 ## Menu
 
@@ -16,23 +16,23 @@ Source: https://siselec.ro/ (Romanian only, footer dated 2008, read in December 
 
 The four service pages were a side menu inside "Servicii si expertiza"; here they are its dropdown.
 
-The "Parteneri" sections of the electrical and automation pages each name two companies; the lists differ.
+The "Parteneri" sections of the electrical and automation pages each name two companies.
 
-## Open placeholders
+## Questions for the company
 
-- ANRE attestation and quality certificate: type or edition, number, validity (`/despre-noi`).
-- Reference projects and the company's own photos (`/despre-noi`).
-- Working hours, area served, legal name, CUI and trade register number (`/contact`).
+- ANRE attestation and quality certificate: which type or edition, number and validity (`/despre-noi`)?
+- Which reference projects may be shown, and can the company send its own photos (`/despre-noi`)?
+- What are the working hours, area served, legal name, CUI and trade register number (`/contact`)?
 
 ## Choices
 
-- "SRL" is not on the company's site, so the pages say "Siselec".
-- siselec.ro names ISO 9001:2000, without a certificate number. The pages do not repeat it; the certificate is a placeholder.
-- The pages say "operatorul de distribuție", with an invitation to ask which one applies. siselec.ro names ARCE for energy balances; the page says only that they are regulated and that the company can be asked about today's duties.
-- Suppliers and partners are plain text, as named there, with a request to phone for the current list. Klockner Moeller and LG Industrial Systems are left out: they no longer trade under those names.
-- The information box about European Union programmes concerned the original website itself and is not carried over.
+- The pages say "Siselec".
+- The ISO certificate is a placeholder.
+- The pages say "operatorul de distribuție", with an invitation to ask which one applies. For energy balances they say that they are regulated and that the company can be asked about today's duties.
+- Suppliers and partners are plain text, with a request to phone for the current list. Klockner Moeller and LG Industrial Systems are not listed.
+- The information box about European Union programmes is not carried over.
 - Urgent repairs are listed for medium voltage only, as on the original. No 24-hour service is claimed.
-- No photo is linked: the first screen is a drawing. Photos of the company's own work are a placeholder.
+- The first screen is a drawing.
 
 ## For the next site
 
