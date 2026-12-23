@@ -29,12 +29,14 @@ English has no text of its own for entrance locks, internal locks and shutter ha
 - whether the 5-year (Euro-Elzett Multisoft) and 10-year (Maco Rustico finish) guarantees and the MABISZ recommendation still apply
 - meaning of the asterisk beside some backset sizes
 
-## Differences between the official pages, and what is shown
+## To ask the firm
 
-- TB100 hinge: four colours in Hungarian and English, three in Romanian, which also names greenteQ. Four are shown, with a note.
-- Cylinders: brass in Hungarian and English, "bronz-nichel" in Romanian. Brass is shown, with a note in Romanian.
-- Z-TS lock, backset 55: asterisk only in Romanian. Each language keeps its own page, with a note in Romanian.
-- SKB-Z: the page and the fitting instructions give a height up to 2700 mm, the 2014 catalogue 2400 mm. Noted on the page.
+The pages show one value and ask visitors to confirm it; the sources are here.
+
+- TB100 hinge: four colours in Hungarian and English, three in Romanian, which also names greenteQ. Four are shown.
+- Cylinders: brass in Hungarian and English, "bronz-nichel" in Romanian. Brass is shown.
+- Z-TS lock, backset 55: asterisk only in Romanian. Each language keeps its own page. What does the asterisk mean?
+- SKB-Z: the page and the fitting instructions give a height up to 2700 mm, the 2014 catalogue 2400 mm. The page asks visitors to check above 2400 mm.
 - SKB-S and SKB-SE: 1000 to 2350 mm on the page and in the catalogues, 840 to 2450 mm in the fitting instructions. The page is followed.
 - The PAS ventilation gap of 6 mm stands only on the English page, so it is left out.
 - The Rustico catalogue is dated 2015 inside, though its file name says 2014.
