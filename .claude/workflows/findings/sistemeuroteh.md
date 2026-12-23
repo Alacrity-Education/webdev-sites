@@ -22,18 +22,18 @@ The footer links to the official Products, Quality and Contact pages and to the 
 - The logo and product photos are to be supplied by the company (`robots.txt` closes `/images/`).
   The drawings in `public/drawings/` were made for this site; every page that shows them says that they are not products of the company.
 - The name is plain text in place of the logo. Maroon is the heading colour of the official pages.
-- Should linear motors be on the product list? The Products page names them in a section of their own.
 - Transformers appear only as part of the certificate scope, quoted on the Quality page.
-- Certificates: expiry date 21.07.2027, stamps valid until April 2026. Is there a newer copy, with the next stamp?
+- Certificates: expiry date 21.07.2027.
 - Only the Mărăcineni address from the contact page is shown.
 - The front page names the ISO standards and links to the Quality page, which has the numbers and dates.
 
-## Open placeholders
+## Questions for the company
 
-- Logo and product photographs
-- Technical data and data sheets
-- Opening hours and company registration data
-- Current copy of the certificates, with the stamp after April 2026
+- Should linear motors be on the product list? The Products page names them in a section of their own.
+- Can the company send its logo and product photographs?
+- What are the technical data and data sheets?
+- What are the opening hours and company registration data?
+- Can the company send the current copy of the certificates?
 
 ## For the next site
 
