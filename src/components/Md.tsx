@@ -10,6 +10,7 @@ export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-⁠')
     .replace(/(\d) (?=(?:mm|m|t|tf|kg|kW|CP|HP|rpm|daNm|km|bar|m³|rot|A|%)(?![\p{L}\d]))/gu, '$1 ')
+    .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
     .replace(/(Ø) (?=\d)/g, '$1 ')
     .replace(/((?:sector|nr\.)) (?=\d)/g, '$1 ')
 
@@ -55,8 +56,8 @@ export const Md: React.FC<{ children: string }> = ({ children }) => {
 
 export const Paragraphs: React.FC<{ text?: string[] }> = ({ text }) => (
   <>
-    {text?.map((p) => (
-      <p key={p}>
+    {text?.map((p, n) => (
+      <p key={n}>
         <Md>{p}</Md>
       </p>
     ))}

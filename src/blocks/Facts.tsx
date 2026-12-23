@@ -9,8 +9,8 @@ export const Facts: React.FC<SectionProps & { items: { label: string; value: str
         <div key={i.label}>
           <dt>{joined(i.label)}</dt>
           <dd>
-            {i.value.split('\n').map((line) => (
-              <p key={line}>
+            {i.value.split('\n').map((line, n) => (
+              <p key={n}>
                 <Md>{line}</Md>
               </p>
             ))}
