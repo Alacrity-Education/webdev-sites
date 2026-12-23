@@ -40,3 +40,8 @@ The menu is flat because the original is flat.
 - `SiteMenu` marks an item that points at a section of the home page as current on the home page when no item
   links to the home page itself. This copy never marks such items.
 - A drawing that is wider than its column needs a check at 768 px: the nozzle touched the lead text only between 700 and 1100 px.
+
+## Questions for the company
+
+- Are the lists of cards and batteries current? The only year on the source pages is 2007.
+- Is the legal name Germoil Impex SRL or Germoil SRL? Both appear.
