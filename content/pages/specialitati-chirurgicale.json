@@ -16,15 +16,10 @@
   "layout": [
     {
       "blockType": "specialties",
-      "group": "chirurgicale"
-    },
-    {
-      "blockType": "text",
-      "tone": "pale",
-      "title": "Înainte de a veni",
       "text": [
-        "Programul se poate modifica din cauza gărzilor, cursurilor, congreselor, concediilor sau urgențelor. Sunați înainte de a veni: [{{contact.phone}}](tel:{{contact.tel}})."
-      ]
+        "Sunați înainte de a veni, ca să confirmați medicul, ziua și ora: [{{contact.phone}}](tel:{{contact.tel}}). Programul se poate modifica din cauza gărzilor, cursurilor, congreselor, concediilor sau urgențelor."
+      ],
+      "group": "chirurgicale"
     }
   ],
   "meta": {

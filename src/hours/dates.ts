@@ -15,7 +15,7 @@ const MONTHS = [
 ]
 /** Monday first, like Hours.week. */
 export const DAYS = ['luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă', 'duminică']
-/** The week with equal days together. `unknown`: days for which nothing is published. */
+/** The week with equal days together. `unknown`: days without hours. */
 export const weekRows = (hours: Hours, unknown: number[] = []) => {
   const rows: { from: number; to: number; text: string; open: boolean }[] = []
   hours.week.forEach((d, i) => {

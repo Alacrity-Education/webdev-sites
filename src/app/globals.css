@@ -1,4 +1,4 @@
-/* The colours --brand, --action (hover), --deep, --heart (the drawing), --red (today), --ink, --muted,
+/* The colours --brand, --action (hover), --deep, --heart (the drawing), --ink, --muted,
    --pale and --line come from content/globals/clinic.json (theme) and are set on <html>. */
 :root {
   --header: 5.5rem;
@@ -96,6 +96,7 @@ a[href^="tel:"] { white-space: nowrap; }
 .pale { background: var(--pale); }
 .section-head { max-width: 46rem; }
 .section-head + * { margin-top: 1.5rem; }
+.section-head + :is(.directory, .specialties) { margin-top: 2.25rem; }
 .stack > * + * { margin-top: 1rem; }
 .stack > .actions { margin-top: 1.5rem; }
 
@@ -149,9 +150,6 @@ a[href^="tel:"] { white-space: nowrap; }
 .strip { display: flex; gap: 3px; }
 .strip span { display: grid; place-items: center; width: 1.75rem; height: 1.625rem; border-radius: 5px; background: var(--pale); color: var(--muted); font-size: .8125rem; font-weight: 600; line-height: 1; }
 .strip [data-on] { background: var(--brand); color: #fff; }
-.strip [data-today] { background: var(--red); }
-.strip-key { display: flex; align-items: center; gap: .625rem; min-height: 1.75rem; }
-.strip-key + * { margin-top: 1.5rem; }
 .hours b { white-space: nowrap; font-weight: 600; }
 
 /* Doctors and the timetable */
@@ -184,7 +182,7 @@ a[href^="tel:"] { white-space: nowrap; }
 .chip:has(:focus-visible) { outline: 3px solid var(--brand); outline-offset: 3px; }
 .result-count { margin-block: 1.5rem .75rem; }
 
-/* Photos at their own, small size */
+/* Photos at their own size */
 .photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.25rem), 1fr)); gap: 1.25rem; }
 .photos li { min-width: 0; }
 .photos img { width: min(100%, 17.375rem); aspect-ratio: 4 / 3; object-fit: cover; background: var(--pale); }
@@ -199,7 +197,6 @@ a[href^="tel:"] { white-space: nowrap; }
 .week dl { margin-top: .625rem; border-top: 1px solid var(--line); }
 .week dl > div { display: flex; justify-content: space-between; gap: 1rem; padding: .625rem .25rem; border-bottom: 1px solid var(--line); }
 .week dd { white-space: nowrap; }
-.week [data-today] { font-weight: 700; color: var(--red); }
 .week-note { margin-top: .75rem; font-weight: 600; }
 
 .placeholder { max-width: 52rem; padding: .875rem 1.125rem; border: 2px dashed var(--muted); border-radius: var(--radius); }

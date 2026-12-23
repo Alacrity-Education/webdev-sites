@@ -3,7 +3,7 @@ import React from 'react'
 import { DoctorHours } from '@/components/DoctorHours'
 import { joined } from '@/components/Md'
 import { type Row, Schedule } from '@/components/Schedule'
-import { StripKey, WeekStrip } from '@/components/WeekStrip'
+import { WeekStrip } from '@/components/WeekStrip'
 import { getSpecialties, specialtyHref } from '@/data/site'
 import type { Doctor } from '@/types'
 import { Missing, Section, type SectionProps } from './Section'
@@ -27,7 +27,6 @@ export const Directory: React.FC<SectionProps> = async (section) => {
   const { groups } = await getSpecialties()
   return (
     <Section {...section}>
-      <StripKey />
       <div className="directory">
         {groups.map((g) => (
           <div key={g.id}>

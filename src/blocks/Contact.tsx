@@ -20,7 +20,7 @@ export const Phones: React.FC<{ clinic: Clinic }> = ({ clinic }) =>
     </a>
   ))
 
-/** A search for the street address: the clinic publishes no coordinates. */
+/** A search for the street address. */
 const mapLink = (c: Clinic) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(c.address.join(', '))}`
 
 type Which = keyof Clinic['hours']

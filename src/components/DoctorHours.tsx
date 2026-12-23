@@ -20,7 +20,7 @@ export const DoctorHours: React.FC<{ doctor: Doctor; day?: number | null }> = ({
           ))}
         </span>
       ))}
-      {d.status === 'confirm' && <span className="line muted">Confirmați ziua la telefon</span>}
+      {(d.status === 'confirm' || d.check) && <span className="line muted">Confirmați ziua la telefon</span>}
     </span>
   )
 }

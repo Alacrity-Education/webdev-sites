@@ -68,7 +68,7 @@ export const Facts: React.FC<SectionProps & { items: { label: string; text: stri
   </Section>
 )
 
-/** Photos at their own size: the published ones are small. */
+/** Photos at their own size. */
 export const Photos: React.FC<SectionProps & { items: { image: Media; caption: string }[] }> = ({ items, ...section }) => (
   <Section {...section}>
     <ul className="photos">

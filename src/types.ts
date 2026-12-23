@@ -21,7 +21,7 @@ export type Page = {
   meta: { title?: string; description: string }
 }
 
-/** One week of opening hours. `unknown`: rows (0 is Monday) for which nothing is published. */
+/** One week of opening hours. `unknown`: rows (0 is Monday) without hours. */
 export type NamedHours = Hours & { title: string; unknown?: number[] }
 
 /** content/globals/clinic.json: every fact that belongs to the medical centre as a whole. */
@@ -41,8 +41,8 @@ export type Clinic = {
 
 /** `days`: 0 is Monday. */
 export type Slot = { days: number[]; from: string; to: string }
-/** `status`: "appointment" = only by appointment; "confirm" = the published hours need a phone call first. No hours: visitors are asked to call. */
-export type Doctor = { name: string; title?: string; skills?: string; status?: 'appointment' | 'confirm'; hours: Slot[] }
+/** `status`: "appointment" = only by appointment; "confirm" = the published hours need a phone call first. `check`: the hours are shown with a request to confirm the day. No hours: visitors are asked to call. */
+export type Doctor = { name: string; title?: string; skills?: string; status?: 'appointment' | 'confirm'; check?: boolean; hours: Slot[] }
 /** content/globals/specialties.json. `href`: the speciality has its own page; otherwise it is a section of its group's page. */
 export type Specialty = { id: string; name: string; href?: string; text?: string; list?: string[]; missing?: string; /** Everyday words for the search. */ words?: string; doctors: Doctor[] }
 export type SpecialtyGroup = { id: string; title: string; href: string; items: Specialty[] }

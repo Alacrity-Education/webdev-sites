@@ -13,11 +13,11 @@
           "href": "/obstetrica-ginecologie",
           "text": "Consultații, ecografie 2D, 3D și 4D, colposcopie, depistarea cancerului de col și de sân.",
           "doctors": [
-            { "name": "Dr. Neculai Popârlan", "title": "medic primar obstetrică-ginecologie", "skills": "Competență în ecografie, colposcopie, histeroscopie și chirurgie laparoscopică", "hours": [{ "days": [0, 2], "from": "11:00", "to": "19:00" }, { "days": [1, 3], "from": "9:00", "to": "14:00" }] },
-            { "name": "Dr. Tiberiu Popârlan", "title": "medic primar obstetrică-ginecologie, doctor în medicină", "skills": "Competență în ecografie și morfologie fetală, colposcopie, histeroscopie și chirurgie laparoscopică, uroginecologie; medic la Spitalul Clinic de Obstetrică-Ginecologie „Elena Doamna” din Iași", "hours": [{ "days": [4], "from": "16:00", "to": "19:00" }, { "days": [5], "from": "9:00", "to": "13:00" }] }
+            { "name": "Dr. Neculai Popârlan", "title": "medic primar obstetrică-ginecologie", "skills": "Competență în ecografie, colposcopie, histeroscopie și chirurgie laparoscopică", "check": true, "hours": [{ "days": [0, 2], "from": "11:00", "to": "19:00" }, { "days": [1, 3], "from": "9:00", "to": "14:00" }] },
+            { "name": "Dr. Tiberiu Popârlan", "title": "medic primar obstetrică-ginecologie, doctor în medicină", "skills": "Competență în ecografie și morfologie fetală, colposcopie, histeroscopie și chirurgie laparoscopică, uroginecologie; medic la Spitalul Clinic de Obstetrică-Ginecologie „Elena Doamna” din Iași", "check": true, "hours": [{ "days": [4], "from": "16:00", "to": "19:00" }, { "days": [5], "from": "9:00", "to": "13:00" }] }
           ]
         },
-        { "id": "orl", "name": "ORL", "words": "ureche nas gât otorinolaringologie", "text": "Consultații, audiometrie și timpanogramă.", "doctors": [{ "name": "Dr. Cornelia Tomescu", "title": "medic primar ORL", "hours": [{ "days": [1, 3], "from": "14:00", "to": "16:30" }] }] },
+        { "id": "orl", "name": "ORL", "words": "ureche nas gât otorinolaringologie", "text": "Consultații, audiometrie și timpanogramă.", "doctors": [{ "name": "Dr. Cornelia Tomescu", "title": "medic primar ORL", "check": true, "hours": [{ "days": [1, 3], "from": "14:00", "to": "16:30" }] }] },
         { "id": "ortopedie", "name": "Ortopedie", "doctors": [{ "name": "Dr. Grigore Berea", "title": "medic primar", "status": "appointment", "hours": [] }] },
         {
           "id": "stomatologie",
@@ -26,8 +26,8 @@
           "href": "/stomatologie",
           "text": "Tratamente și extracții, lucrări din compozit și porțelan, detartraj cu ultrasunete, proteze.",
           "doctors": [
-            { "name": "Dr. Elena Filip", "hours": [{ "days": [0, 1, 2, 3, 4], "from": "8:00", "to": "12:00" }, { "days": [0, 1, 2, 3, 4], "from": "15:00", "to": "19:00" }] },
-            { "name": "Dr. Daniela Liliana Caprioara", "hours": [{ "days": [0, 1, 2, 3, 4], "from": "8:00", "to": "12:00" }, { "days": [0, 1, 2, 3, 4], "from": "15:00", "to": "19:00" }] }
+            { "name": "Dr. Elena Filip", "check": true, "hours": [{ "days": [0, 1, 2, 3, 4], "from": "8:00", "to": "12:00" }, { "days": [0, 1, 2, 3, 4], "from": "15:00", "to": "19:00" }] },
+            { "name": "Dr. Daniela Liliana Caprioara", "check": true, "hours": [{ "days": [0, 1, 2, 3, 4], "from": "8:00", "to": "12:00" }, { "days": [0, 1, 2, 3, 4], "from": "15:00", "to": "19:00" }] }
           ]
         },
         { "id": "urologie", "name": "Urologie", "doctors": [{ "name": "Dr. Stefan Gheorghinca", "title": "medic primar", "hours": [{ "days": [0, 3], "from": "16:00", "to": "19:00" }] }] }
@@ -43,18 +43,18 @@
           "id": "cardiologie",
           "name": "Cardiologie",
           "list": ["EKG", "Holter EKG pe 24 de ore, în 12 derivații", "Măsurarea tensiunii pe 24 de ore (ABPM)", "Ecocardiografie", "Ecografie vasculară: artere carotide și vertebrale, artere și vene ale membrelor", "Test de efort la cicloergometru", "Ecocardiografie transesofagiană și de stres", "Măsurarea Doppler a presiunii arteriale periferice"],
-          "doctors": [{ "name": "Dr. Georgiana Popârlan", "title": "medic primar cardiolog", "skills": "Competență în ecocardiografie, ecografie vasculară, ecografie transesofagiană și cardiologie pediatrică; medic la Clinica de Cardiologie, Spitalul „Sf. Spiridon” din Iași", "hours": [{ "days": [4], "from": "15:00", "to": "19:00" }, { "days": [5], "from": "9:00", "to": "13:00" }] }]
+          "doctors": [{ "name": "Dr. Georgiana Popârlan", "title": "medic primar cardiolog", "skills": "Competență în ecocardiografie, ecografie vasculară, ecografie transesofagiană și cardiologie pediatrică; medic la Clinica de Cardiologie, Spitalul „Sf. Spiridon” din Iași", "check": true, "hours": [{ "days": [4], "from": "15:00", "to": "19:00" }, { "days": [5], "from": "9:00", "to": "13:00" }] }]
         },
         { "id": "dermatologie", "name": "Dermatologie", "doctors": [{ "name": "Dr. Viorel Anton", "status": "confirm", "hours": [{ "days": [3], "from": "16:00", "to": "18:30" }] }] },
         { "id": "diabet", "name": "Diabet", "doctors": [{ "name": "Dr. Vianora Climescu", "title": "medic specialist", "hours": [{ "days": [2], "from": "9:00", "to": "11:00" }] }] },
-        { "id": "endocrinologie", "name": "Endocrinologie", "text": "Consultații și ecografie tiroidiană.", "doctors": [{ "name": "Dr. Marinela Mateiuc", "title": "medic primar", "hours": [{ "days": [3], "from": "14:00", "to": "18:00" }] }] },
+        { "id": "endocrinologie", "name": "Endocrinologie", "text": "Consultații și ecografie tiroidiană.", "doctors": [{ "name": "Dr. Marinela Mateiuc", "title": "medic primar", "check": true, "hours": [{ "days": [3], "from": "14:00", "to": "18:00" }] }] },
         { "id": "medicina-muncii", "name": "Medicina muncii", "doctors": [{ "name": "Dr. Alina Cocea", "title": "medic specialist", "hours": [{ "days": [1], "from": "15:00", "to": "17:00" }] }, { "name": "Dr. Oana Albu", "title": "medic specialist", "hours": [{ "days": [1], "from": "15:00", "to": "17:00" }] }] },
         { "id": "medicina-interna", "name": "Medicină internă", "doctors": [{ "name": "Dr. Stelian Ghita", "status": "confirm", "hours": [{ "days": [0], "from": "14:00", "to": "16:00" }, { "days": [3], "from": "18:00", "to": "20:00" }] }] },
         { "id": "nefrologie", "name": "Nefrologie", "doctors": [{ "name": "Dr. Mihaela Ghioc", "title": "medic primar", "hours": [{ "days": [2], "from": "8:30", "to": "10:00" }] }] },
         { "id": "neurologie", "name": "Neurologie", "doctors": [{ "name": "Dr. Anca Anton", "title": "medic primar", "hours": [{ "days": [0, 2], "from": "12:00", "to": "14:00" }] }] },
         { "id": "nutritie", "name": "Nutriție și homeopatie", "text": "Nutriție, homeopatie, apifitoterapie, medicină ayurvedică și mezoterapie.", "doctors": [{ "name": "Dr. Manuela Olteanu", "hours": [{ "days": [0, 2, 4], "from": "18:00", "to": "19:00" }, { "days": [5], "from": "10:00", "to": "12:00" }] }] },
         { "id": "pediatrie", "name": "Pediatrie", "missing": "medicul și programul cabinetului de pediatrie.", "doctors": [] },
-        { "id": "recuperare", "name": "Recuperare medicală și reumatologie", "text": "Medicină fizică, balneologie, reumatologie și ecografie de șold la nou-născut și sugar.", "doctors": [{ "name": "Dr. Simona Berea", "title": "medic primar, doctor în medicină", "hours": [{ "days": [0, 1, 2], "from": "15:00", "to": "18:00" }] }] }
+        { "id": "recuperare", "name": "Recuperare medicală și reumatologie", "text": "Medicină fizică, balneologie, reumatologie și ecografie de șold la nou-născut și sugar.", "doctors": [{ "name": "Dr. Simona Berea", "title": "medic primar, doctor în medicină", "check": true, "hours": [{ "days": [0, 1, 2], "from": "15:00", "to": "18:00" }] }] }
       ]
     },
     {
