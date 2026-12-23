@@ -116,7 +116,7 @@ Run these from a checkout that has `node_modules`:
 | Command | What it does |
 | --- | --- |
 | `node .claude/workflows/tools/serve.mjs out <port>` | Serves a build like the live host, including the 404 page |
-| `node .claude/workflows/tools/crawl.mjs <origin>` | Every page, link, `#section` and image; linked photos one per second and site; whether linked photos load on our pages and are under 1 MB; title, language, noindex and the unofficial-site notice |
+| `node .claude/workflows/tools/crawl.mjs <origin>` | Every page, link, `#section` and image; linked photos one every two seconds and site; whether linked photos load on our pages and are under 1 MB; title, language, noindex and the unofficial-site notice |
 | `node .claude/workflows/tools/menu-test.mjs <url> <outdir>` | Every dropdown by mouse, touch and keyboard from 1920 to 320 px, and whether a panel covers a button in the bar. Without dropdowns, the bar and the phone list. Screenshots start with the site's name, or with a third argument. Only for `SiteMenu` |
 | `node .claude/workflows/tools/contrast.mjs <origin>` | Text contrast on plain backgrounds |
 | `node .claude/workflows/tools/shot.mjs <outdir> <name> <url>` | Screenshots at 1440 and 375 px |

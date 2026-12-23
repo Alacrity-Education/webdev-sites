@@ -12,10 +12,11 @@ export const launch = () => {
   return pw.chromium.launch(executablePath ? { executablePath } : {})
 }
 
-// ── Other people's websites: at most one request a second per site, or the site's Crawl-delay ──
+// ── Other people's websites: at most one request every two seconds per site, or the site's Crawl-delay ──
 // The last request to each site is noted in a folder that all runs of this user share, so tools
 // that run at the same time keep to it together.
 const CACHE = `${tmpdir()}/webdev-photos-${userInfo().uid}`, DAY = 864e5
+const GAP = 2000 // milliseconds
 const sleep = (ms) => new Promise((r) => setTimeout(r, Math.max(0, ms)))
 const fresh = async (f) => { try { return Date.now() - (await stat(f)).mtimeMs < DAY } catch { return false } }
 export const own = (url) => /(^|\.)alacrity\.(ro|education)$|^(localhost|127\.0\.0\.1|\[::1\])$/.test(new URL(url).hostname)
@@ -44,9 +45,13 @@ export const gapOf = (url) => {
 }
 const readGap = async (url) => {
   const f = `${CACHE}/${siteOf(url)}/robots.txt`
-  if (!(await fresh(f))) { await turn(url, 1000)
-    try { const r = await fetch(new URL('/robots.txt', url), { signal: AbortSignal.timeout(20000) }); await writeFile(f, r.ok ? await r.text() : '') } catch { return 1000 } }
-  let mine = false, rules = false, gap = 1000
+  if (!(await fresh(f))) { await turn(url, GAP)
+    try {
+      const r = await fetch(new URL('/robots.txt', url), { signal: AbortSignal.timeout(20000) })
+      if (r.status >= 500) console.log(`STOP: ${siteOf(url)}/robots.txt answers ${r.status}, so its rules are unknown. Treat this as a refusal and report it.`)
+      await writeFile(f, r.ok ? await r.text() : '')
+    } catch { return GAP } }
+  let mine = false, rules = false, gap = GAP
   for (const line of (await readFile(f, 'utf8')).split('\n')) {
     const [, key, value] = line.match(/^\s*([\w-]+)\s*:\s*([^#]*)/) ?? []; if (!key) continue
     if (/^user-agent$/i.test(key)) { mine = (mine && !rules) || value.trim() === '*'; rules = false; continue }
@@ -55,10 +60,15 @@ const readGap = async (url) => {
   return gap
 }
 
+const refused = new Map() // requests in a row that a site refused or did not answer
 /** fetch() that waits for its turn on other people's sites. Our own addresses go straight through. */
 export const politeFetch = async (url, { timeout = 30000, ...options } = {}) => {
-  const gap = await gapOf(url); if (gap) await turn(url, gap)
-  const r = await fetch(url, { ...options, signal: AbortSignal.timeout(timeout) })
+  const gap = await gapOf(url), site = siteOf(url), bad = refused.get(site) ?? 0
+  if (gap && bad >= 3) throw new Error(`${site} refused or did not answer 3 times in a row: no more requests to it in this run`)
+  if (gap) await turn(url, gap)
+  let r
+  try { r = await fetch(url, { ...options, signal: AbortSignal.timeout(timeout) }) } catch (e) { if (gap) refused.set(site, bad + 1); throw e }
+  if (gap) refused.set(site, [403, 429, 503].includes(r.status) ? bad + 1 : 0)
   if (gap && r.redirected) await turn(url, gap) // a redirect was a second request
   return r
 }
@@ -84,7 +94,7 @@ const photo = async (url, headers, gone) => {
 
 /**
  * Call on a page or context before goto(): pictures from other websites come from a local copy, kept
- * for a day, and are asked for one per second the first time. Give goto() a timeout of minutes.
+ * for a day, and are asked for one every two seconds the first time. Give goto() a timeout of minutes.
  * `off`, or PHOTOS=off in the environment, blocks them, as when the other website is down.
  * Returns a function that waits until every picture asked for so far has arrived.
  */

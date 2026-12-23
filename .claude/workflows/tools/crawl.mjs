@@ -25,7 +25,7 @@ while (q.length) {
 for (const [u, k, f] of frag) { const ids = seen.get(k); if (ids?.has && !ids.has(f)) say(`${u} -> ${k}#${f} missing`) }
 const a = [...assets]; while (a.length) await Promise.all(a.splice(0, 12).map(async ([k, u]) => { const r = await politeFetch(origin + k, { method: 'HEAD' }); if (!r.ok) say(`${r.status} ${k} on ${u}`) }))
 // Photos linked from other websites: ask as a browser on our page would, one after the other per site,
-// at most one request a second (see lib.mjs). HEAD is enough where it gives type and size.
+// at most one request every two seconds (see lib.mjs). HEAD is enough where it gives type and size.
 const sites = new Map(); for (const [k, u] of linked) {
   if (k.startsWith('http:')) say(`${u} photo over http, browsers block it: ${k}`)
   else sites.set(siteOf(k), [...(sites.get(siteOf(k)) || []), [k, u]]) }
