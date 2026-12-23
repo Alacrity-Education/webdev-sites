@@ -18,7 +18,7 @@ Source: https://www.romservice.ro/ (Romanian, read on 23 December 2026).
 | Contact, county map | `/contact`, choice of county |
 | Contact: Filiale, Formular contact | `/contact/filiale`; the form is an external link |
 | Top strip: Departamentul industrial | `/contact/departamentul-industrial` |
-| Top strip: Termeni și condiții | Placeholder, see below |
+| Top strip: Termeni și condiții | Left out until the company supplies the text |
 | Acces membri | External link in the Magazin menu, on the home page and on every catalogue page |
 | Search | `/magazin/cautare`, over all products, by name, code and brand |
 
@@ -49,4 +49,4 @@ Source: https://www.romservice.ro/ (Romanian, read on 23 December 2026).
 - `src/data/catalog.ts` and `src/components/CatalogPage.tsx` build all catalogue pages from one JSON file. `src/app/cautare.json/route.ts` exports the search list as a static file, loaded only on the search page.
 - `SiteMenu.tsx` got an optional `href` for a heading inside a panel, for groups with a page of their own.
 - `colorexplorer.rmpaint.com` and `color-explorer.rmpaint.com` ask robots not to read them, so those links are unchecked.
-- `crawl.mjs` asks for about 420 linked photos, one every two seconds: about 15 minutes.
+- `crawl.mjs` asks for about 430 linked photos, one every two seconds: about 15 minutes.
