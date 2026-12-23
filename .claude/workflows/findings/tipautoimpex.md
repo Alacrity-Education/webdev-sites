@@ -25,10 +25,10 @@ The original top menu is flat; its side lists on the section pages became the dr
 ## Dates of the published facts
 
 - Product lists: 5 February 2015. Transport: 24 August 2015. Works: 4 November 2015. Takeuchi: 31 January 2017.
-- Used Mercedes-Benz Atego: 2 February 2017. Its price stands only on its own page, with that date.
+- Used Mercedes-Benz Atego: 2 February 2017. The price is not shown.
 - Block type A: the list says 160x80x40, the drawing shows a height of 800 mm. The page shows both.
 - Concrete table: the rows "CIFA" and "POMPA" have no column title in the list; here they are read as the way of delivery.
-  Class C6/7,5 has no such rows, so its delivery is marked "neprecizat".
+  Class C6/7,5 has no such rows, so its delivery is marked "întrebați".
 - EU project: planned for 19.12.2024 – 19.12.2026, from the launch communiqué. No page says the new unit is finished.
 
 ## Open placeholders
@@ -57,8 +57,12 @@ The pages now speak only to visitors. The earlier wording, with the source and d
 - * Pentru C6/7,5 lista dă numai Dmax 31,5 mm. Nu spune consistența și nici dacă betonul se livrează cu cifa sau cu pompa: întrebați la telefon.
 - Comunicatul anunță începerea proiectului. Un comunicat despre finalizare nu era publicat pe site-ul oficial la 22 decembrie 2026.
 - Din comunicatul de lansare publicat de firmă.
-- Preț publicat la 2 februarie 2017: **13.500 €, fără TVA**. Întrebați la telefon dacă vehiculul mai este de vânzare și la ce preț.
 - Un singur anunț este publicat, din 2 februarie 2017. Sunați pentru disponibilitate înainte de a veni.
 - Vindem și excavatoare compacte și miniexcavatoare Takeuchi second hand. Pe site-ul oficial nu este publicat acum niciun astfel de utilaj (verificat la 22 decembrie 2026), așa că întrebați la telefon ce este disponibil.
 - [Formularul de pe site-ul oficial](https://tipautoimpex.ro/contact/)
-- În desen: 1600 × 800 × 800 mm, cu partea de sus în două ape. Denumirea din listă spune 40 la înălțime: confirmați la telefon.
+
+## Questions for the company
+
+- Is the new concrete unit finished?
+- C6/7,5: which consistency, and is it delivered by mixer or by pump?
+- Block type A 160x80x40: what is its height?
