@@ -1,6 +1,6 @@
 # animadok
 
-Official website: http://animadok.ro/ (read 22 December 2026, Romanian only; robots.txt allows reading; a plain copyright line in the footer, no terms page).
+Official website: http://animadok.ro/ (Romanian).
 Veterinary clinic and pet shop in Făgăraș.
 
 ## Original menu and where each item went
@@ -27,13 +27,12 @@ The original menu is flat, so this one is too, in the same order.
 
 ## Choices to check
 
-- Phones and hours come from the header of the official pages, which carries no date. Every page asks visitors to phone first, and there is no "open now".
-- Street number 59 is from the official footer. The map embedded in the official contact page shows 49; `/contact` says both, and the map link is a search by name.
-- X-rays come from the post of 29 December 2015 only, so they are shown with that date. The comparison with other practices in that post was left out.
-- From the 2012 post on anaesthesia, the advantage worded as "without risks" was left out.
-- Left out as expired: the 2013 job notice, the 2013 offer of space for a groomer, the 2011 appeal for two shelter dogs. The official category page is linked.
+- Every page with phones and hours asks visitors to phone first, and there is no "open now". Question for the clinic: are the hours current?
+- Question for the clinic: is Str. Nicolae Bălcescu nr. 59 the right address for visitors? `/contact` shows it with a request to confirm by phone; the map link searches for the clinic by name.
+- X-rays are shown with the date of the announcement, 29 December 2015. Question for the clinic: are they still done?
+- Three announcements with a fixed term (2011 and 2013) are not repeated; `/informatii-practice` links to all announcements.
 - The tick article (2011) is a short version of the clinic's own text, with its date.
-- "Modified" dates of the official pages (22 August 2012) come from the public WordPress data.
+- Lists of services and products are dated August 2012, with a request to phone.
 
 ## For the next site
 

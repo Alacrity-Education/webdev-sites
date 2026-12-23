@@ -31,7 +31,7 @@ export const WeekHours: React.FC<{ hours: Hours }> = ({ hours }) => {
           <strong>Azi este sărbătoare legală.</strong> Programul de mai sus poate să nu fie valabil.
         </p>
       )}
-      <p className="call-first">Programul nu are dată pe site-ul oficial. Sunați înainte de a veni.</p>
+      <p className="call-first">Sunați înainte de a veni.</p>
     </>
   )
 }

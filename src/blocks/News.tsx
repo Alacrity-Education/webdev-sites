@@ -1,9 +1,9 @@
 import React from 'react'
-import { A, Md, Paragraphs } from '@/components/Md'
+import { Md, Paragraphs } from '@/components/Md'
 import { formatDate } from '@/hours/dates'
 import { Section, type SectionProps } from './Section'
 
-type Item = { id: string; date: string; title: string; text: string[]; items?: string[]; after?: string[]; url: string; by?: string }
+type Item = { id: string; date: string; title: string; text: string[]; items?: string[]; after?: string[]; by?: string }
 
 /** The clinic's own announcements, always with their full date. */
 export const News: React.FC<SectionProps & { items: Item[] }> = ({ items, ...section }) => (
@@ -27,10 +27,7 @@ export const News: React.FC<SectionProps & { items: Item[] }> = ({ items, ...sec
               </ul>
             )}
             <Paragraphs text={n.after} />
-            <p className="source">
-              {n.by && `Semnat de ${n.by}. `}
-              <A href={n.url}>Anunțul pe site-ul oficial</A>
-            </p>
+            {n.by && <p className="source">Semnat de {n.by}.</p>}
           </div>
         </article>
       ))}

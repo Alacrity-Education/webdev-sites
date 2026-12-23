@@ -18,8 +18,6 @@ export type Clinic = {
   legalName: string
   slogan: string
   official: { url: string; label: string }
-  /** When the official pages were last read. */
-  checked: string
   /** One number in each field, as people read it. {{contact.tel}} and {{contact.tel2}} are worked out in src/data/site.ts. */
   contact: { phone: string; phone2: string; email: string }
   map: string

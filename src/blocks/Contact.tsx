@@ -1,14 +1,14 @@
 import React from 'react'
-import { A, joined } from '@/components/Md'
+import { A } from '@/components/Md'
 import { Phones } from '@/components/Phone'
 import { Address } from '@/components/Place'
 import { WeekHours } from '@/components/WeekHours'
 import { getClinic } from '@/data/site'
-import { Section, Source } from './Section'
+import { Section } from './Section'
 
 /** Phones, hours, address. */
 export const Contact: React.FC = async () => {
-  const { contact, address, hours, map, official, checked, legalName } = await getClinic()
+  const { contact, address, hours, map, legalName } = await getClinic()
   return (
     <Section>
       <div className="split">
@@ -24,7 +24,7 @@ export const Contact: React.FC = async () => {
             <dd>
               <Address lines={address} />
               <A href={map}>Caută AnimaDok pe hartă</A>
-              <p className="note">Numărul 59 este cel de pe site-ul oficial. Harta Google de pe pagina oficială de contact arată numărul 49. Dacă nu găsiți clinica, sunați.</p>
+              <p className="note">Confirmați adresa la telefon.</p>
             </dd>
           </div>
           <div>
@@ -43,9 +43,6 @@ export const Contact: React.FC = async () => {
           <WeekHours hours={hours} />
         </div>
       </div>
-      <Source>
-        Date de pe <A href={official.url}>site-ul oficial</A>, citit la {joined(checked)}.
-      </Source>
     </Section>
   )
 }
