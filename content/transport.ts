@@ -12,6 +12,6 @@ export const TRUCKS = [
 export const PROMISES = [
   'Viteză de răspuns la cererile de ofertă',
   'Profesionalism în soluționarea problemelor',
-  'Atenta monitorizare a încărcărilor',
+  'Atentă monitorizare a încărcărilor',
   'Asigurări de risc pentru mărfurile transportate',
 ]

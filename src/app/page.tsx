@@ -34,8 +34,8 @@ export default function Home() {
       </section>
 
       <section className="wrap section narrow stack">
-        <h2>Negociem în numele dumneavoastră</h2>
-        <p className="lead">Cunoaștem piața transporturilor feroviare de mărfuri, internă și internațională. Putem fi interfața dumneavoastră cu furnizorii de transport și de manevră, cu transparență totală.</p>
+        <h2>Experiență în transportul feroviar</h2>
+        <p className="lead">Cunoaștem piața internă și internațională a transporturilor feroviare de mărfuri. Putem fi interfața dumneavoastră cu furnizorii de transport și de manevră și putem negocia în numele dumneavoastră, cu transparență totală.</p>
         <p><a className="go" href="/prezentare">Cum lucrăm</a></p>
       </section>
 

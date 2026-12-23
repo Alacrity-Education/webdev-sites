@@ -20,7 +20,7 @@ The original menu is flat, with three items. All are kept, in the same order.
 - The logo is redrawn as SVG: the mark by hand over the enlarged original, the letters with `potrace`.
 - Photos are linked from ferest.ro. The truck photo is a wide banner; CSS shows only its left part (`object-position`), so no copy is needed.
 - Daily departures carry a request to phone first, on both pages where they appear.
-- Rail appears only as the company describes it: knowledge of the rail freight market, relations with transport and shunting suppliers. Wagons and rail services on ferest-logistics.ro belong to another company and are not used here.
+- Rail has its own section on the home page, only as the company describes it: knowledge of the rail freight market, relations with transport and shunting suppliers. Wagons and rail services on ferest-logistics.ro belong to another company and are not used here.
 
 ## Placeholder on the site
 
