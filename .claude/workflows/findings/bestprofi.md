@@ -19,6 +19,7 @@ The menu stays flat because the original has no groups.
 - "Ordinul 1955/11995" is written 1955/1995. The other acts keep the company's descriptions, with diacritics; the description of Order 976/1998 should be checked by the company.
 - The 2011 fines appear only on `/legislatie`, with the year in the heading and a request to check today's amounts.
 - Partners: only names that a visitor can see or read on the page today. The logos are on third-party hosts, so none is linked or copied.
+- The centre's full name, "Centrul Național de Instruire pentru Noțiuni Fundamentale de Igienă", stands in the banner of every original page; the home page gives it beside the approvals.
 - Approvals: the two ministries as the company names them; no number or date is published.
 
 ## Open placeholders
