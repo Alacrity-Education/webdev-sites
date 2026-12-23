@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
-import { PHONE, PHONE2, official } from '@content/company'
+import { PHONE, PHONE2 } from '@content/company'
 import { boarding, NOTES, routes } from '@content/routes'
-import { Booking, PageHead, Source, Tel, TimesGap } from '@/components/Bits'
+import { Booking, PageHead, Tel, TimesGap } from '@/components/Bits'
 
 type Props = { params: Promise<{ slug: string }> }
 export const dynamicParams = false
@@ -33,7 +33,7 @@ export default async function Page(props: Props) {
               const p = boarding(d.stops[0]!)
               return <div key={d.from}><dt>Din {d.from}</dt><dd>{p.text}{p.dated && <small> ({p.dated})</small>}</dd></div>
             })}
-            <div><dt>Ora</dt><dd>nu este publicată; sunați la <Tel n={PHONE} /> sau <Tel n={PHONE2} /></dd></div>
+            <div><dt>Ora</dt><dd>sunați la <Tel n={PHONE} /> sau <Tel n={PHONE2} /></dd></div>
           </dl>
           <TimesGap />
         </section>
@@ -54,7 +54,6 @@ export default async function Page(props: Props) {
           </ol>
           <p>{same ? `La întors, de la ${back.from} la ${back.to}, lista cuprinde aceleași opriri, în ordine inversă.` : `La întors, de la ${back.from} la ${back.to}, sunt trecute ${back.stops.length} de opriri, în ordine inversă.`}</p>
           {NOTES[r.slug] && <ul className="notes">{NOTES[r.slug]!.map((t) => <li key={t}>{t}</li>)}</ul>}
-          <Source url={official.routes} />
           <p className="small">Numele opririlor sunt scrise aici cu diacritice.</p>
         </div>
       </section>

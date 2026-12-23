@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
-import { FAX, MAIL, MAP, PHONE, PHONE2, official } from '@content/company'
-import { Gap, Mail, PageHead, Source, Tel } from '@/components/Bits'
+import { FAX, MAIL, MAP, PHONE, PHONE2 } from '@content/company'
+import { Gap, Mail, PageHead, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = { title: 'Contact', description: 'Telefoanele, adresele de e-mail și sediul Obadă Trans și Transmontana din Horezu, județul Vâlcea.' }
 
@@ -13,8 +13,8 @@ export default function Page() {
         <section>
           <h2>Telefoane</h2>
           <p><Tel n={PHONE} className="big" /><br /><Tel n={PHONE2} className="big" /><br /><Tel n={FAX} className="big" /> (tel./fax)</p>
-          <p><a href={MAP}>Punctul de pe harta oficială, în Google Maps</a></p>
-          <Gap>Programul telefonic și numărul dedicat rezervărilor nu sunt publicate pe site-ul oficial.</Gap>
+          <p><a href={MAP}>Vedeți harta, în Google Maps</a></p>
+          <Gap>Programul telefonic și numărul dedicat rezervărilor.</Gap>
         </section>
         <section>
           <h2>E-mail</h2>
@@ -37,7 +37,6 @@ export default function Page() {
             <div><dt>Restaurant Mioritza</dt><dd>Horezu, str. Tudor Vladimirescu nr. 65</dd></div>
             <div><dt>Sediu social</dt><dd>SC OBADĂ TRANS SRL, Oteșani, județul Vâlcea</dd></div>
           </dl>
-          <Source url={official.contact} also={[official.service, official.restaurant]} />
         </div>
       </section>
     </>

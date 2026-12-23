@@ -1,11 +1,10 @@
 import type { ReactNode } from 'react'
 
-import { FAX, MAIL, PHONE, PHONE2, PORTAL, READ } from '@content/company'
+import { FAX, MAIL, PHONE, PHONE2, PORTAL } from '@content/company'
 import type { Photo } from '@content/photos'
 import { stations } from '@content/stations'
 
 const tel = (n: string) => `tel:+4${n.replaceAll(' ', '')}`
-const short = (url: string) => url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')
 
 export const Tel = ({ n, className = '' }: { n: string; className?: string }) => (
   <a className={`tel ${className}`} href={tel(n)}>{n.replaceAll(' ', ' ')}</a>
@@ -22,7 +21,7 @@ export const Gap = ({ children }: { children: ReactNode }) => (
 )
 export const TimesGap = () => (
   <Gap>
-    Orele de plecare și de sosire, zilele de circulație și prețurile biletelor nu sunt publicate pe site-ul oficial.
+    Orele de plecare și de sosire, zilele de circulație și prețurile biletelor.
     Întrebați înainte de drum la <Phones />.
   </Gap>
 )
@@ -54,16 +53,6 @@ export const PageHead = ({ title, lead, trail }: { title: string; lead?: ReactNo
   </div>
 )
 
-/** The page a fact comes from, with the date it carries. `also` holds further undated pages. */
-export const Source = ({ url, dated = 'pagină nedatată', also }: { url: string; dated?: string; also?: string[] }) =>
-  also ? (
-    <p className="small">
-      Surse: {[url, ...also].map((u) => <span key={u}><a href={u}>{short(u)}</a>, </span>)}pagini nedatate, citite la {READ}.
-    </p>
-  ) : (
-    <p className="small">Sursa: <a href={url}>{short(url)}</a>, {dated}, citită la {READ}.</p>
-  )
-
 export const Booking = () => (
   <>
     <p>Sunați la <Phones /> sau scrieți la <Mail to={MAIL.booking} />.</p>
@@ -86,7 +75,7 @@ export const Places = () => (
         <p><strong>{s.name}</strong><br />{s.address}</p>
         {s.more && <p>{s.more}</p>}
         <p>Confirmați la <Tel n={PHONE} />.</p>
-        <p className="small"><a href={s.source}>{short(s.source)}</a>, {s.dated}</p>
+        {s.dated && <p className="small">({s.dated})</p>}
       </li>
     ))}
   </ul>

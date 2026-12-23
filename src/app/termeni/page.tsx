@@ -1,14 +1,14 @@
 import type { Metadata } from 'next'
 
 import { official } from '@content/company'
-import { PageHead, Phones, Source } from '@/components/Bits'
+import { PageHead, Phones } from '@/components/Bits'
 
-export const metadata: Metadata = { title: 'Termeni și condiții', description: 'Rezumatul condițiilor de transport publicate de Obadă Trans: bilete, bagaje, copii, animale, întârzieri.' }
+export const metadata: Metadata = { title: 'Termeni și condiții', description: 'Rezumatul condițiilor de transport Obadă Trans: bilete, bagaje, copii, animale, întârzieri.' }
 
 export default function Page() {
   return (
     <>
-      <PageHead title="Termeni și condiții" lead="Pe scurt, condițiile generale de transport publicate de SC OBADĂ TRANS SRL." />
+      <PageHead title="Termeni și condiții" lead="Pe scurt, condițiile generale de transport ale SC OBADĂ TRANS SRL." />
       <div className="wrap section two">
         <section>
           <h2>Bilete</h2>
@@ -51,8 +51,7 @@ export default function Page() {
       <div className="band">
         <div className="wrap section prose">
           <h2>Textul complet</h2>
-          <p>Acesta este un rezumat. Condițiile întregi și politica de confidențialitate se află pe <a href={official.terms}>site-ul oficial</a>. Textul nu are dată, așa că verificați la <Phones /> ce este important pentru dumneavoastră.</p>
-          <Source url={official.terms} />
+          <p>Acesta este un rezumat. Condițiile întregi și politica de confidențialitate se află pe <a href={official.terms}>site-ul oficial</a>. Condițiile se pot schimba: verificați la <Phones /> ce este important pentru dumneavoastră.</p>
         </div>
       </div>
     </>

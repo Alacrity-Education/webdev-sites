@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
-import { MAIL, official } from '@content/company'
-import { Booking, Mail, PageHead, Source, TimesGap } from '@/components/Bits'
+import { MAIL } from '@content/company'
+import { Booking, Mail, PageHead, TimesGap } from '@/components/Bits'
 
 export const metadata: Metadata = { title: 'Rezervări și reduceri', description: 'Cum rezervați un loc la cursele Obadă Trans: telefon, e-mail sau portalul companiei. Reduceri pentru copii, elevi, studenți și pensionari.' }
 
@@ -23,7 +23,6 @@ export default function Page() {
             <li>Un bilet se returnează doar la agenția care l-a emis.</li>
           </ul>
           <p><a href="/termeni">Termeni și condiții</a></p>
-          <Source url={official.terms} />
         </section>
       </div>
       <section className="band" id="reduceri">
@@ -34,8 +33,7 @@ export default function Page() {
             <div><dt>50%</dt><dd>pensionari, pe baza cuponului, arătat la îmbarcare împreună cu cartea de identitate</dd></div>
             <div><dt>10%</dt><dd>elevi și studenți, pe baza carnetului vizat pe anul în curs</dd></div>
           </dl>
-          <p>Pagina oficială nu are dată. Confirmați reducerea când sunați pentru rezervare.</p>
-          <Source url={official.contact} />
+          <p>Confirmați reducerea când sunați pentru rezervare.</p>
           <TimesGap />
         </div>
       </section>

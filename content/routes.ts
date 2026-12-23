@@ -10,7 +10,7 @@ export const routes: Route[] = data
 
 /** Remarks about single routes, shown under the stops. */
 export const NOTES: Record<string, string[]> = {
-  'craiova-timisoara': ['La întors, lista oficială nu cuprinde Motel Balota, Ghelmegioaia și Prunișor.'],
+  'craiova-timisoara': ['La întors, lista de opriri nu cuprinde Motel Balota, Ghelmegioaia și Prunișor. Întrebați la telefon.'],
 }
 
 /** Lower case, without diacritics. */
@@ -42,8 +42,8 @@ export const boarding = (s: Stop): Place => {
   const st = stationOf(s.town)
   if (st) return { text: `${st.name}, ${st.address}`, dated: st.dated }
   return s.place
-    ? { text: s.place, dated: 'pagină nedatată' }
-    : { text: 'locul opririi nu este precizat', dated: '' }
+    ? { text: s.place, dated: '' }
+    : { text: 'întrebați la telefon locul opririi', dated: '' }
 }
 
 export type Connection = { id: string; route: Route; from: Stop; to: Stop }

@@ -1,8 +1,7 @@
 import type { Metadata } from 'next'
 
-import { official } from '@content/company'
 import { photos } from '@content/photos'
-import { CallButton, Gap, PageHead, Picture, Source } from '@/components/Bits'
+import { CallButton, Gap, PageHead, Picture } from '@/components/Bits'
 
 export const metadata: Metadata = { title: 'Despre noi', description: 'SC OBADĂ TRANS SRL, firmă de transport de persoane din județul Vâlcea, înființată în 1998, parteneră cu SC TRANSMONTANA SA din Horezu.' }
 
@@ -23,13 +22,13 @@ export default function Page() {
         </section>
         <section>
           <h2>Transport</h2>
-          <p>Pagina de prezentare, nedatată, numără 30 de trasee județene și 12 interjudețene, împreună cu Transmontana. <a href="/trasee">Lista cu opriri</a> cuprinde șase dintre ele.</p>
+          <p>Împreună cu Transmontana, compania are 30 de trasee județene și 12 interjudețene. Sunați ca să aflați care circulă acum. <a href="/trasee">Lista cu opriri</a> cuprinde șase dintre ele.</p>
           <p>Compania face și:</p>
           <ul>
-            <li>curse regulate speciale, pe bază de contract; pagina amintește E.C. Berbești și E.C. Alunu din Complexul Energetic Oltenia, SC BOROMIR SA și SC HARDWOOD SRL;</li>
+            <li>curse regulate speciale, pe bază de contract, de exemplu pentru E.C. Berbești și E.C. Alunu din Complexul Energetic Oltenia, SC BOROMIR SA și SC HARDWOOD SRL;</li>
             <li>curse ocazionale în țară și în străinătate, care au trecut prin Belgia, Franța, Germania, Austria, Ungaria, Cehia, Slovacia, Spania, Italia, Bulgaria, Albania, Marea Britanie, Grecia și Turcia.</li>
           </ul>
-          <Gap>Mărimea actuală a flotei și tarifele curselor ocazionale nu sunt publicate.</Gap>
+          <Gap>Mărimea actuală a flotei și tarifele curselor ocazionale.</Gap>
           <p className="buttons"><CallButton /></p>
         </section>
       </div>
@@ -52,7 +51,6 @@ export default function Page() {
           <div><dt>Cod unic</dt><dd>RO 11153328</dd></div>
           <div><dt>Sediu social</dt><dd>Oteșani, județul Vâlcea</dd></div>
         </dl>
-        <Source url={official.about} />
       </section>
     </>
   )

@@ -13,14 +13,14 @@ function Row({ href, name, about, places }: { href: string; name: ReactNode; abo
       <div className="run-name">
         <a href={href}>{name}</a>
         <span>{about}</span>
-        <span>Opriri: pagină nedatată, citită la 22.12.2026</span>
+        <span>Confirmați opririle la telefon</span>
       </div>
       <ul className="run-places">
         {places.map((p) => (
           <li key={p.town}><b>{p.town}:</b> {p.text}{p.dated.startsWith('anunț') && <small> ({p.dated})</small>}</li>
         ))}
       </ul>
-      <p className="run-time">Ora nu este publicată. <span>Sunați la <Tel n={PHONE} />.</span></p>
+      <p className="run-time">Pentru oră, <span>sunați la <Tel n={PHONE} />.</span></p>
     </li>
   )
 }
@@ -110,13 +110,13 @@ export function Finder({ children }: { children?: ReactNode }) {
             ))}
           </ul>
         ) : unknown.length > 0 ? (
-          <p className="empty">Localitatea „{unknown.join('”, „')}” nu apare în listele publicate. Încercați alt nume sau sunați la <Tel n={PHONE} />.</p>
+          <p className="empty">Localitatea „{unknown.join('”, „')}” nu apare în listele de opriri. Încercați alt nume sau sunați la <Tel n={PHONE} />.</p>
         ) : listed ? (
           <p className="empty">
-            {listed.town} apare între destinațiile din {listed.at.join(' și ')}, dar traseul și opririle nu sunt publicate. Sunați la <Tel n={PHONE} />.
+            {listed.town} apare între destinațiile din {listed.at.join(' și ')}. Pentru traseu și opriri, sunați la <Tel n={PHONE} />.
           </p>
         ) : list.length === 0 ? (
-          <p className="empty">Nu este publicat niciun traseu direct între aceste localități. Pentru variante cu schimbare, sunați la <Tel n={PHONE} />.</p>
+          <p className="empty">Nu am găsit niciun traseu direct între aceste localități. Pentru variante cu schimbare, sunați la <Tel n={PHONE} />.</p>
         ) : (
           <ul className="runs">
             {list.map((c) => (

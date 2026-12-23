@@ -8,7 +8,7 @@ export const stations: Station[] = [
     town: 'Horezu',
     name: 'Autogara Transmontana',
     address: 'str. General Magheru nr. 9',
-    dated: 'pagină nedatată',
+    dated: '',
     source: official.service,
   },
   {
@@ -16,7 +16,7 @@ export const stations: Station[] = [
     name: 'Autogara Obadă Trans',
     address: 'str. Crișan nr. 5, Complex M',
     more: 'Lângă Kaufland, la 100 de metri de gară.',
-    dated: 'pagină nedatată',
+    dated: '',
     source: official.service,
   },
   {

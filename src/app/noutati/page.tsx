@@ -1,21 +1,21 @@
 import type { Metadata } from 'next'
 
-import { PHONE, READ, official } from '@content/company'
+import { PHONE, official } from '@content/company'
 import { PageHead, Tel } from '@/components/Bits'
 
-export const metadata: Metadata = { title: 'Noutăți', description: 'Anunțurile publicate de Obadă Trans: locurile de plecare din Craiova și Timișoara, Pensiunea Mioritza, cursa spre Mangalia din 2020.' }
+export const metadata: Metadata = { title: 'Noutăți', description: 'Anunțurile Obadă Trans: locurile de plecare din Craiova și Timișoara, Pensiunea Mioritza, cursa spre Mangalia din 2020.' }
 
 export default function Page() {
   return (
     <>
-      <PageHead title="Noutăți" lead={<>Cel mai nou anunț de pe site-ul oficial este din iunie 2020. Pentru situația de azi, sunați la <Tel n={PHONE} />.</>} />
+      <PageHead title="Noutăți" lead={<>Cel mai nou anunț este din iunie 2020. Pentru situația de azi, sunați la <Tel n={PHONE} />.</>} />
       <div className="wrap section">
         <ul className="news">
           <li>
             <time dateTime="2020-06-18">18 iunie 2020</time>
             <div>
               <h2>Râmnicu Vâlcea – Mangalia</h2>
-              <p>Anunțul are doar titlul și o legătură spre o postare de pe Facebook. Întrebați telefonic dacă această cursă mai circulă și când.</p>
+              <p>Întrebați telefonic dacă această cursă mai circulă și când.</p>
             </div>
           </li>
           <li>
@@ -43,12 +43,12 @@ export default function Page() {
             <time dateTime="2013-05-02">2 mai 2013</time>
             <div>
               <h2>Autogara Horezu</h2>
-              <p>Orele la care treceau prin Horezu cursele București – Târgu Jiu ale altei firme, CDI Transport. Fiind din 2013 și ale altui operator, nu le repetăm aici.</p>
+              <p>Orele la care treceau prin Horezu cursele București – Târgu Jiu ale altei firme, CDI Transport, în 2013. Pentru orele de azi, sunați la autogară.</p>
             </div>
           </li>
         </ul>
         <p className="small news-note">
-          Sursa: <a href={official.news}>obada-transmontana.ro/news</a>, citită la {READ}. Acolo se află și o notificare din 15 august 2013 despre datele cu caracter personal.
+          <a href={official.news}>Toate anunțurile, pe site-ul oficial</a>, inclusiv notificarea din 15 august 2013 despre datele cu caracter personal.
         </p>
       </div>
     </>

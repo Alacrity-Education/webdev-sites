@@ -1,10 +1,10 @@
 import type { Metadata } from 'next'
 
-import { MAIL, MAP, PHONE, official } from '@content/company'
+import { MAIL, MAP, PHONE } from '@content/company'
 import { photos } from '@content/photos'
-import { CallButton, Mail, PageHead, Picture, Source, Tel } from '@/components/Bits'
+import { CallButton, Mail, PageHead, Picture, Tel } from '@/components/Bits'
 
-export const metadata: Metadata = { title: 'Autogări, stație ITP și service auto', description: 'Autogările din Horezu și Râmnicu Vâlcea, stația ITP din Horezu cu program, acte și prețuri publicate, și service-ul auto.' }
+export const metadata: Metadata = { title: 'Autogări, stație ITP și service auto', description: 'Autogările din Horezu și Râmnicu Vâlcea, stația ITP din Horezu cu program, acte și prețuri, și service-ul auto.' }
 
 export default function Page() {
   return (
@@ -21,7 +21,7 @@ export default function Page() {
             <div><dt>Programare</dt><dd>nu este necesară</dd></div>
             <div><dt>E-mail</dt><dd><Mail to={MAIL.service} /></dd></div>
           </dl>
-          <p>Programul și prețurile sunt de pe o pagină nedatată. Sunați înainte de a veni.</p>
+          <p>Programul și prețurile se pot schimba. Sunați înainte de a veni.</p>
           <p className="buttons"><CallButton /> <a className="btn btn-line" href={MAP}>Vezi harta</a></p>
         </div>
         <div>
@@ -34,14 +34,14 @@ export default function Page() {
           <h3>Vehicule verificate</h3>
           <p>Turisme, camioane, semiremorci, autocare, microbuze și tractoare rutiere. Stația este autorizată de Registrul Auto Român (RAR).</p>
           <h3>Dacă vehiculul este respins</h3>
-          <p>Potrivit companiei, aveți 30 de zile să reveniți la aceeași stație, după reparații, pentru verificarea sistemelor reparate, fără programare.</p>
+          <p>Aveți 30 de zile să reveniți la aceeași stație, după reparații, pentru verificarea sistemelor reparate, fără programare.</p>
         </div>
       </section>
       <section className="band" id="service">
         <div className="wrap section prose">
           <h2>Service auto</h2>
           <p>Reparații pentru Audi, Ford, Mercedes, Setra, Volkswagen și alte mărci: turisme, microbuze și autoutilitare. La aceeași adresă, un partener agreat de RAR verifică tahografe.</p>
-          <div className="gap"><strong>De completat de companie.</strong> Programul și tarifele service-ului nu sunt publicate. Sunați la <Tel n={PHONE} />.</div>
+          <div className="gap"><strong>De completat de companie.</strong> Programul și tarifele service-ului. Sunați la <Tel n={PHONE} />.</div>
         </div>
       </section>
       <section className="wrap section hire" id="autogari">
@@ -52,7 +52,6 @@ export default function Page() {
           <h3>Râmnicu Vâlcea</h3>
           <p>Autogara SC OBADĂ TRANS SRL, str. Crișan nr. 5, Complex M, lângă Kaufland, la 100 de metri de gară.</p>
           <p><a href="/trasee">Trasee și destinații</a></p>
-          <Source url={official.service} />
         </div>
         <div className="shots"><Picture photo={photos.station} /></div>
       </section>
