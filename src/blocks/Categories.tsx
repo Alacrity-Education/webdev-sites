@@ -14,7 +14,7 @@ export async function Categories({ full, search, ...section }: SectionProps & { 
         <form action="/produse" className="search" role="search">
           <label htmlFor="cauta-acasa">Căutați un produs</label>
           <div>
-            <input autoComplete="off" id="cauta-acasa" name="q" placeholder="de exemplu: autonivelantă" type="search" />
+            <input autoComplete="off" id="cauta-acasa" name="q" placeholder="de exemplu: țiglă" type="search" />
             <button className="btn" type="submit">
               Căutați
             </button>

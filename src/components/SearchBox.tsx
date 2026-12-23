@@ -24,7 +24,7 @@ export function SearchBox({ list }: { list: Found[] }) {
     <form action="/produse" className="search" onSubmit={(e) => e.preventDefault()} role="search">
       <label htmlFor="cauta-produs">Căutați un produs</label>
       <div>
-        <input autoComplete="off" id="cauta-produs" name="q" onChange={(e) => setQ(e.target.value)} placeholder="de exemplu: autonivelantă" type="search" value={q} />
+        <input autoComplete="off" id="cauta-produs" name="q" onChange={(e) => setQ(e.target.value)} placeholder="de exemplu: țiglă" type="search" value={q} />
       </div>
       <p aria-live="polite" className="search-count">
         {words.length > 0 &&
