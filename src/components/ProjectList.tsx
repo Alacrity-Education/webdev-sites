@@ -20,7 +20,7 @@ export const ProjectList: React.FC<{ items: Item[]; filters?: Filter[]; level: '
             </button>
           ))}
           <p aria-live="polite" className="sr">
-            {shown.length} proiecte afișate
+            {shown.length} {shown.length >= 20 ? 'de ' : ''}proiecte afișate
           </p>
         </div>
       )}

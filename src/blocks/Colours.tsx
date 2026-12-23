@@ -28,7 +28,7 @@ export const Swatch: React.FC<{ colour: Colour; href?: string; note?: string; sm
   )
 }
 
-const works = (n: number) => (n === 1 ? 'o lucrare' : `${n} lucrări`)
+const inWorks = (n: number) => (n === 1 ? 'într-o lucrare' : `în ${n} lucrări`)
 const usedIn = (c: Colour, projects: Project[]) => projects.filter((p) => p.colours.includes(c.id))
 
 /** Home: the colours that appear in finished works. */
@@ -44,7 +44,7 @@ export const ColourRow = async ({ actions, ...section }: SectionProps & { action
       <ul className="swatches swatches-row">
         {used.map(({ c, n }) => (
           <li key={c.id}>
-            <Swatch colour={c} href={`/materiale/culori#${c.id}`} note={`în ${works(n)}`} />
+            <Swatch colour={c} href={`/materiale/culori#${c.id}`} note={inWorks(n)} />
           </li>
         ))}
       </ul>

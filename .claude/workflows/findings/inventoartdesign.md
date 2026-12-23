@@ -41,3 +41,6 @@ Source: https://www.inventoartdesign.ro/ (read 23 December 2026). No robots.txt 
 - `src/blocks/Specs.tsx`: a six-column table that becomes a stacked list on phones. In a cell with `display: grid`,
   wrap text that contains `<sup>` in one element, or each part becomes its own grid cell.
 - A header icon next to a long menu needs `flex: none`, or it shrinks to a dot.
+- Upright photos that take two grid rows leave holes unless the cells add up. `src/components/Photos.tsx` counts the
+  cells first and keeps the grid even when they do not.
+- "în" before "o" becomes "într-o": check labels put together from a count ("într-o lucrare", "în 3 lucrări", "23 de proiecte").

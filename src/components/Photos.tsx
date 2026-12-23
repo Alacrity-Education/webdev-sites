@@ -3,7 +3,16 @@ import React, { useEffect, useRef, useState } from 'react'
 import type { Media } from '@/types'
 import { Picture } from './Picture'
 
-/** A grid of photos; upright ones take two rows. Each opens large in a dialog, with previous, next and
+const upright = (m: Media) => m.height > m.width * 1.15
+
+/** Upright photos take two rows only where the desktop grid (3 or 4 columns, see .photos) still ends without a gap. */
+const twoRows = (images: Media[]) => {
+  const n = images.length
+  const tall = images.filter(upright).length
+  return tall === n || (n + tall) % ([3, 5, 6].includes(n) ? 3 : 4) === 0
+}
+
+/** A grid of photos. Each opens large in a dialog, with previous, next and
  * an e-mail link that names the photo. Without JavaScript a photo is a plain link. */
 export const Photos: React.FC<{ images: Media[]; email: string }> = ({ images, email }) => {
   const [at, setAt] = useState<number | null>(null)
@@ -13,13 +22,14 @@ export const Photos: React.FC<{ images: Media[]; email: string }> = ({ images, e
     if (open) dialog.current?.showModal()
   }, [open])
   const step = (n: number) => setAt((i) => (i === null ? i : (i + n + images.length) % images.length))
+  const rows = twoRows(images)
   const m = at === null ? null : images[at]!
 
   return (
     <div className="photos-box">
       <ul className="photos">
         {images.map((p, i) => (
-          <li data-tall={p.height > p.width * 1.15 || undefined} key={p.id}>
+          <li data-tall={(rows && upright(p)) || undefined} key={p.id}>
             <a
               href={p.url}
               onClick={(e) => {
@@ -57,7 +67,7 @@ export const Photos: React.FC<{ images: Media[]; email: string }> = ({ images, e
                 </span>
               </p>
               <a
-                href={`mailto:${email}?subject=${encodeURIComponent('Întrebare despre o fotografie')}&body=${encodeURIComponent(`Mă interesează lucrarea din această fotografie: ${m.url}`)}`}
+                href={`mailto:${email}?subject=${encodeURIComponent('Întrebare despre o fotografie')}&body=${encodeURIComponent(`Mă interesează ce apare în această fotografie: ${m.url}`)}`}
               >
                 Întrebați despre această fotografie
               </a>
