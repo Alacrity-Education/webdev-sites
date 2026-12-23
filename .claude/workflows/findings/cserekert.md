@@ -42,7 +42,7 @@ Restaurant opening hours; check-in and check-out; parking, wifi, pets, payment; 
 ## For the next site
 
 - Old static sites: `Last-Modified` dates every page, and shows which language version is newest.
-- Strip HTML comments before extracting text: removed prices and events were still in them.
+- Strip HTML comments before extracting text, so that only what visitors see is copied.
 - Three languages: one flat `content/pages/` with `lang`, `key` (same page in another language) and `parent` (nearest one) is
   simpler than `{hu, ro, en}` objects when the languages have different pages. See `src/data/site.ts`.
 - `src/components/EventTime.tsx`: "starts in n days", "running", "ended", in Romanian time, in three languages.
