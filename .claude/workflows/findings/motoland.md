@@ -24,6 +24,8 @@ and French, like the original. Pages read on 22 December 2026. `/robots.txt` giv
 - The official text about "10 years in off-road, over 5 in enduro tours" and "over 7 years in ATV" was
   left out: it would be wrong today. The pages say "since 2003" and "since 2007" instead.
 - Romeo Duicu's years as a mechanic at the Dakar (2010-2012) are only in the French original. The page says so.
+- The French ATV page names only chalets for lunch; the Romanian and English ones also name guest houses, so all three
+  languages do. The home page says that the texts are undated and asks visitors to phone before booking.
 - Booking stays by phone and e-mail. The e-mail links open a message with the questions a tour needs answered.
 - Photos and films are linked from moto-land.ro. The two film posters, the logo and the icon are ours (frames
   taken from the films, logo and icon traced). The map is drawn from OpenStreetMap data, which has numbers 3
