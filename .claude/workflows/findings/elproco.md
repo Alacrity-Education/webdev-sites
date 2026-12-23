@@ -18,8 +18,8 @@ Source: https://elproco.ro/ (Romanian only: home, six product pages, references,
 - Working hours, CUI and trade register number (`/despre-noi`)?
 - ANRE attestation and ISO certificates in force: type, number, edition, validity (`/despre-noi`)?
 - Works after May 2016 (`/referinte`)?
-- Which of the products are supplied today, and which standards do the controllers meet now (the product pages show those of 2013)?
-- Is there a logo to use instead of the name set in type?
+- Which of the products are supplied today, and which standards do the controllers meet?
+- Which logo should be used?
 - May the two mobile numbers of the staff be shown too?
 
 ## Choices
@@ -27,9 +27,9 @@ Source: https://elproco.ro/ (Romanian only: home, six product pages, references,
 - Product data carry "mai 2013" and the lists of works "mai 2016" in their headings, with a request to phone first.
 - Certificates are shown only by the year in which they were obtained.
 - The number of localities on the home page is counted from the list on `/referinte` when the site is built.
-- Colours: the green of a signal head's housing, with amber as the accent. There is no logo, so the name is set in Overpass, a typeface drawn after road signs.
-- Photos are linked. `public/images/vtc-06-mini.webp` is a smaller copy of a photo over 1 MB.
-- Left out: photos with an advertisement or with recognisable people, and near duplicates.
+- Colours: the green of a signal head's housing, with amber as the accent. The name is set in Overpass, a typeface drawn after road signs.
+- Photos are linked. `public/images/vtc-06-mini.webp` is a smaller copy of one photo.
+- Left out: photos with an advertisement or with recognisable people.
 
 ## For the next site
 
