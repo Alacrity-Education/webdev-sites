@@ -25,7 +25,7 @@ const fondPage = (f: Fond): PageDoc => ({
   title: f.name,
   meta: {
     title: `Fondul cinegetic nr. ${f.nr} ${f.name}`,
-    description: `Fondul cinegetic nr. ${f.nr} ${f.name}, repartizat clubului ${f.club}: descrierea limitelor și harta, așa cum le publică A.J.V.P.S. Bacău.`,
+    description: `Fondul cinegetic nr. ${f.nr} ${f.name}, repartizat clubului ${f.club}: descrierea limitelor și harta, de la A.J.V.P.S. Bacău.`,
   },
   hero: {
     title: `Fondul nr. ${f.nr} ${f.name}`,
@@ -36,7 +36,7 @@ const fondPage = (f: Fond): PageDoc => ({
       blockType: 'facts',
       heading: 'Descrierea limitelor',
       items: f.limits,
-      note: `${f.limits.some(([, t]) => /\bOS\b/.test(t)) ? 'În text, „OS” înseamnă ocol silvic. ' : ''}Sursa: [pagina fondului](${f.official}) de pe site-ul asociației.`,
+      note: `${f.limits.some(([, t]) => /\bOS\b/.test(t)) ? 'În text, „OS” înseamnă ocol silvic. ' : ''}Mai multe pe [pagina fondului](${f.official}), pe site-ul asociației.`,
     },
     {
       blockType: 'map',
@@ -45,10 +45,10 @@ const fondPage = (f: Fond): PageDoc => ({
         src: f.map,
         width: f.mapWidth,
         height: 1024,
-        alt: `Harta fondului cinegetic nr. ${f.nr} ${f.name}, publicată de asociație`,
+        alt: `Harta fondului cinegetic nr. ${f.nr} ${f.name}`,
       },
       full: f.mapFull,
-      note: /Poloboc/.test(f.map) ? 'Harta este cea publicată de asociație, scanată.' : 'Linia portocalie arată limitele fondurilor. Harta este cea publicată de asociație.',
+      note: /Poloboc/.test(f.map) ? 'Hartă scanată.' : 'Linia portocalie arată limitele fondurilor.',
     },
     { blockType: 'fonds', heading: `Fondurile clubului ${f.club}`, club: f.club, tint: true },
   ],
