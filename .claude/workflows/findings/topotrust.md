@@ -11,10 +11,10 @@ A flat bar of eight items. The service pages have a side list of all eight field
 | Home | `/` |
 | Despre noi | `/despre-noi` |
 | Domenii de activitate, with eight pages | `/domenii-de-activitate`, one section per field, same order and titles |
-| Producție proprie (no content yet) | placeholder at `/despre-noi#productie-proprie` |
+| Producție proprie | not shown until there are products (see the questions) |
 | Clienți | `/clienti` |
 | Resurse umane | `/resurse-umane` |
-| Certificări (no content yet) | `/despre-noi#certificari`, with the list from the original "Despre noi" |
+| Certificări | `/despre-noi#certificari`, with the list from the original "Despre noi" |
 | Contact | `/contact` |
 
 The newsletter form is not carried over.
@@ -22,9 +22,12 @@ The newsletter form is not carried over.
 ## Open placeholders
 
 - Number, issuer and validity of the authorisations and certifications (`/despre-noi`).
-- Own products (`/despre-noi`).
 - Works for clients: what, when, photos (`/clienti`).
 - Opening hours, tax code, trade register number, area served, privacy information (`/contact`).
+
+## Questions for the firm
+
+- Which own products can be shown, with photos and technical data? They would bring back the menu item "Producție proprie".
 
 ## Choices to confirm with the company
 
