@@ -21,18 +21,18 @@ Built from own components and plain CSS, JSON content.
 | Achiziții | `/achizitii` |
 | Limbă | English link in the menu |
 
-## Placeholders
+## Questions for the federation
 
-Amounts of the membership and joining fees, office hours, annual reports after 2019, catalogue records of the other organisations,
-period of the Industria Binelui project.
+Amounts of the membership and joining fees, office hours, latest annual reports, catalogue records of the organisations,
+period of the Industria Binelui project?
 
 ## Facts and choices
 
-- 47 members (Despre noi, April and July 2026 news). Older pages give 46 and 44.
-- August 2014 and 32 members: news of 23 November 2017 (fonss.ro/5-noi-ong-uri-fonss). An older post says the founding papers were signed on 28 April 2014.
-- General assembly of 14 December 2023: the date is on the slide in the photo itself. The official catalogue (fonss.ro/business-directory) counts one record.
+- 47 members (Despre noi, April and July 2026 news).
+- August 2014 and 32 members: news of 23 November 2017 (fonss.ro/5-noi-ong-uri-fonss). Were the founding papers signed on 28 April 2014?
+- General assembly of 14 December 2023: the date is on the slide in the photo itself.
 - The board was elected at the end of 2023 for three years. Check it again after January 2027.
-- The county filter is derived from the published addresses: 15 counties and Bucharest. The federation reports services in 26.
+- In how many counties are services offered? The county filter is derived from the published addresses (15 counties and Bucharest); the federation reports 26.
 - News items are short summaries that link to the full text on the official site. News, press and procurement notices share `content/news/`, told apart by `tags`.
 - The catalogue filters use the official categories. Add a record as a file in `content/services/`.
 - Joining conditions and the fee deadline come from the 2021 procedures manual (PDF, sections I.3 and I.4) and the scanned statute (art. 10-13).
