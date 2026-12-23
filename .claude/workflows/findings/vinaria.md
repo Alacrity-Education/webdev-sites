@@ -5,7 +5,7 @@ Languages: Romanian and English, as on the original.
 
 ## Original menu and where each item went
 
-The original menu is flat, with seven items. It is kept flat, in the same order.
+The original menu is flat, with seven items. It is kept flat, in the same order; the partners item becomes a section until there is a list.
 
 | Original (RO / EN) | Here |
 | --- | --- |
@@ -13,7 +13,7 @@ The original menu is flat, with seven items. It is kept flat, in the same order.
 | despre noi / about us | `/despre-noi`, `/en/about-us` |
 | produse / products | `/produse`, `/en/products`, grouped in wines and aperitifs |
 | parteneri / partners | section `/despre-noi#parteneri`, `/en/about-us#partners`, linked from the footer; a placeholder for now |
-| date financiare / financial data | `/date-financiare`, `/en/financial-data`: summary by year, link to the official list |
+| date financiare / financial data | `/date-financiare`, `/en/financial-data`: summary by year, how to ask for a document, link to the official list |
 | AGA din 25.05.2015 | `/aga-25-05-2015`, `/en/aga-25-05-2015`, with both PDFs linked |
 | contact | `/contact`, `/en/contact`; the form is linked, not copied |
 
