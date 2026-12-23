@@ -1,0 +1,75 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "echipamente",
+  "title": "Echipamente",
+  "meta": {
+    "description": "Echipamentele SANCO Brăila: turnuri de sablare cu alice metalice, hidrosablare, metalizare, pompe pentru vopsit, U.H.P. 2500 bar, echipament CHARTEK."
+  },
+  "hero": {
+    "title": "Echipamente",
+    "lead": "Utilaje pentru operațiuni uzuale și pentru lucrări deosebit de complexe, cum sunt cele în recipiente și spații închise sau vopsirea specială pentru zonele arctice.",
+    "image": {
+      "$ref": "media/5"
+    },
+    "focus": "50% 40%"
+  },
+  "layout": [
+    {
+      "blockType": "trades",
+      "title": "Echipamentele companiei",
+      "rows": [
+        {
+          "id": "sablare",
+          "title": "Sablare",
+          "list": [
+            "Turnuri de sablare cu alice metalice",
+            "Instalații standard de sablare",
+            "Sablatoare cu grit",
+            "Instalații de hidrosablare",
+            "Colectoare industriale pentru grit"
+          ]
+        },
+        {
+          "id": "metalizare",
+          "title": "Metalizare",
+          "list": [
+            "Echipamente de metalizare"
+          ]
+        },
+        {
+          "id": "vopsire",
+          "title": "Vopsire",
+          "list": [
+            "Pompe pentru vopsit",
+            "Echipament calificat de aplicare CHARTEK"
+          ]
+        },
+        {
+          "id": "alte",
+          "title": "Alte echipamente",
+          "list": [
+            "Compresoare",
+            "Pompe de spălat de înaltă presiune, U.H.P. 2500 bar",
+            "Pompe DUOMIX",
+            "Dezumidificatoare",
+            "Generatoare de încălzire"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Service propriu",
+      "text": [
+        "SANCO are propriul departament de service pentru întreținerea și repararea echipamentelor."
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": "Spuneți ce navă sau ce suprafață metalică aveți de sablat, de metalizat ori de vopsit și unde se află."
+    }
+  ]
+}
