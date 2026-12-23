@@ -14,20 +14,20 @@ Redesign prototype for BuildEco, wooden houses, Mureș county. Source: http://ww
 
 The original menu is flat, so there are no dropdowns. The highlighted button is the phone number.
 
-## Open placeholders
+## Questions for the company
 
-- Street address, opening hours, legal name and tax code. The company's pages give only "Târgu Mureș".
-- Date of the prices, VAT, what is paid separately, payment stages, warranty.
-- How an offer is made: reply time, documents, contract.
-- Size, place, year and plan of each house.
+- Street address, opening hours, legal name and tax code?
+- Date of the prices, VAT, what is paid separately, payment stages, warranty?
+- How is an offer made: reply time, documents, contract?
+- Size, place, year and plan of each house?
 
 ## Notes
 
-- Prices (150 and 340 euro/mp) carry no date on the source page. Every place that shows them says so, with the date we read them.
-- Left out: the share of wooden buildings worldwide and the ten-year energy price comparison, which have no source or date. The other advantages are attributed to the company.
+- Every place that shows the prices (150 and 340 euro/mp) gives the date they were read.
+- Left out: the share of wooden buildings worldwide and the ten-year energy price comparison. The other advantages are attributed to the company.
 - The gallery groups several photos behind each cover picture. The three house sequences follow those groups.
-- Photos are at most 625 px wide: they stand beside the text or four in a row, never across the page. All are linked over https.
-- The office building's site photos have a printed date (March and April 2006), repeated in the captions.
+- Photos stand beside the text or four in a row, never across the page. All are linked over https.
+- The office building's site photos have a printed date, repeated in the captions.
 - The e-mail button opens a message with questions already written (what, project, stage, area, place). The list is ours, based on the choices the company describes.
 - The logo is redrawn as SVG from the published pictures. The band above the footer repeats its roof truss.
 - The Facebook link was not opened.
