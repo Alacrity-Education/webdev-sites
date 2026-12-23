@@ -1,6 +1,6 @@
 # carrierthermoservice (Carrier Thermoservice, Florești, Cluj)
 
-Source: https://carrierthermoservice.ro/, read on 23 December 2026. Romanian only.
+Source: https://carrierthermoservice.ro/. Romanian only.
 
 ## Original menu and where it went
 
@@ -10,7 +10,7 @@ Source: https://carrierthermoservice.ro/, read on 23 December 2026. Romanian onl
 | Servicii | `/servicii` |
 | Cerere oferta | `/cerere-oferta`, which links to the company's own form |
 | Contact | `/contact` |
-| International | section `/despre-noi#carrier-transicold`, address still to be supplied |
+| International | section `/despre-noi#carrier-transicold`, with a link to the maker's European site |
 | Galerie foto (Frigorifice auto, Reparatii semiremorci) | dropdown "Galerie foto", external links to the two albums |
 | Produse, second menu: five groups | dropdown "Produse": `/produse/direct-drive`, `/camion`, `/semiremorca`, `/multitemperatura`, `/inregistrator` |
 | Service, Service mobil (from the front page) | `/servicii#agregate`, `/servicii#atelier-mobil` |
@@ -36,12 +36,11 @@ Source: https://carrierthermoservice.ro/, read on 23 December 2026. Romanian onl
 
 - Opening hours; exact entrance on DN 1; tax code and trade register number.
 - Warranty terms.
-- Current international Carrier Transicold address.
 
 ## Questions for the company
 
-- Which models and which technical data are current?
-- Are the 24 h assistance through Volvo Action Service, the Schmitz Cargobull authorisation and the ATP extension offered now?
+- Which models and which technical data should be shown?
+- Are the 24 h assistance through Volvo Action Service, the Schmitz Cargobull authorisation and the ATP extension part of the offer?
 - Which area does the mobile workshop cover, and on which terms?
-- How should the relationship with Carrier Transicold be described today?
+- How should the relationship with Carrier Transicold be described?
 - May photos of the workshop, repairs and mounted units be used, and can originals be sent?
