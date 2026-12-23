@@ -13,12 +13,12 @@ export default function Page() {
         <section>
           <h2>10 februarie 2021</h2>
           <p>Comunicatul PDF anunță încheierea proiectului nr. <span className="nowrap">RUE M2-1629</span> din 16 decembrie 2020, din măsura „Granturi pentru capital de lucru” (OUG 130/2020).</p>
-          <p><a href={PRESS_END}>Comunicatul din 10 februarie 2021 (PDF, pe site-ul oficial)</a></p>
+          <p><a href={PRESS_END}>Comunicatul din 10 februarie 2021 (PDF, pe exclusiv-lv.ro)</a></p>
         </section>
         <section>
           <h2>22 decembrie 2020</h2>
           <p>Comunicatul anunță începerea proiectului. Contractul de finanțare a fost semnat cu Agenția pentru IMM, Atragere de Investiții și Promovarea Exportului Cluj-Napoca.</p>
-          <p><a href={PRESS_START}>Comunicatul din 22 decembrie 2020 (pe site-ul oficial)</a></p>
+          <p><a href={PRESS_START}>Comunicatul din 22 decembrie 2020 (pe exclusiv-lv.ro)</a></p>
         </section>
       </div>
       <section className="tint">

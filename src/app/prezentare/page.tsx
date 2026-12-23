@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 
-import { ADDRESS, COACH, PRESS_START } from '@content/company'
+import { ADDRESS, COACH } from '@content/company'
 import { PageHead } from '@/components/Bits'
 
 export const metadata: Metadata = { title: 'Prezentare', description: 'Exclusiv LV, companie de transport de persoane din Satu Mare, înființată în 1998: ce face, ce transportă și datele firmei.' }
@@ -23,7 +23,7 @@ export default function Page() {
         </div>
         <figure>
           <img src={COACH.url} width={COACH.width} height={COACH.height} alt={COACH.alt} />
-          <figcaption>Autocar din parcul auto. Fotografia poartă data de 2 ianuarie 2009.</figcaption>
+          <figcaption>Autocar din parcul auto, 2 ianuarie 2009.</figcaption>
         </figure>
       </div>
       <section className="tint">
@@ -35,7 +35,7 @@ export default function Page() {
             <div><dt>Registrul Comerțului</dt><dd>J30/263/1998</dd></div>
             <div><dt>CUI</dt><dd>10580150</dd></div>
           </dl>
-          <p className="small">Numerele de înregistrare sunt din <a href={PRESS_START}>comunicatul din 22 decembrie 2020</a>. Compania publică două <a href="/comunicate">comunicate de presă</a> despre un grant pentru capital de lucru.</p>
+          <p className="small">Vedeți și <a href="/comunicate">comunicatele de presă</a> despre grantul pentru capital de lucru.</p>
         </div>
       </section>
     </>

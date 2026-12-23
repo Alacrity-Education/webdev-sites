@@ -1,6 +1,5 @@
 /** Contact data as published on exclusiv-lv.ro (contact.php and the route pages), read on 23 December 2026. */
 export const OFFICIAL = 'https://www.exclusiv-lv.ro/'
-export const READ = '23 decembrie 2026'
 export const PHONE = '0361 429 229' // also the fax number
 export const PHONE_ROUTES = '0361 429 049' // on the route pages
 export const EMAIL = 'contactexclusiv.lv@gmail.com'
@@ -25,7 +24,7 @@ export const VEHICLES: { name: string; seats: string; facts: string; note?: stri
     name: 'Volkswagen Crafter',
     seats: '12 sau 16',
     facts: 'Aer condiționat, perne de aer, 3\u00a0stele',
-    note: 'Pagina oficială scrie și 16, și 12 locuri. Întrebați la telefon.',
+    note: 'Confirmați la telefon numărul de locuri.',
   },
   { name: 'Autocar MAN', seats: '44', facts: 'DVD, frigider, bar, aer condiționat, 3\u00a0stele, an de fabricație 2008' },
   { name: 'Autobuz categoria I', seats: '44–46', facts: 'Aer forțat, scaune rabatabile, ABS, retarder' },

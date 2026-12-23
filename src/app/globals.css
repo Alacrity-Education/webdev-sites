@@ -84,10 +84,7 @@ main:focus { outline: none; }
 .line-name > span:not(.sr) { display: block; font-size: 0.975rem; }
 .times { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, 4rem); gap: 0.2rem 0.5rem; font-variant-numeric: tabular-nums; font-size: 1.2rem; }
 .times li { position: relative; justify-self: start; padding: 0.1rem 0.4rem; margin-left: -0.4rem; border-radius: 3px; white-space: nowrap; }
-.times li[data-next] { background: #fff; color: var(--red); font-weight: 700; }
 .legend { margin-top: 0.9rem; font-size: 0.975rem; }
-.legend span { display: inline-block; width: 1.6em; height: 1em; background: #fff; border-radius: 3px; vertical-align: -0.12em; margin-right: 0.3em; }
-
 /* inner pages */
 .page-head { background: var(--tint); border-bottom: 3px solid var(--red); padding-block: clamp(1.75rem, 4vw, 3rem); }
 .trail a { display: inline-block; padding-block: 0.5rem; }
@@ -121,17 +118,16 @@ main:focus { outline: none; }
 .confirm-tel { display: flex; flex-wrap: wrap; gap: 0 1.75rem; }
 .days { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.25rem 3rem; align-items: start; margin-top: 2.5rem; }
 .days h2 { font-size: 1.4rem; }
-.now { display: inline-block; vertical-align: 0.12em; font-size: 0.95rem; letter-spacing: 0; line-height: 1.3; font-weight: 600; background: var(--red); color: #fff; border-radius: 3px; padding: 0.1rem 0.5rem; }
+.year { display: block; margin-top: 0.2rem; font-size: 1.0625rem; font-weight: 600; letter-spacing: 0; color: var(--ink); }
 .none { color: inherit; }
 .days .none { margin-top: 0.75rem; color: var(--soft); }
 .tt { width: 100%; table-layout: fixed; border-collapse: collapse; margin-top: 0.75rem; font-variant-numeric: tabular-nums; }
 .tt th { text-align: left; font-size: 1rem; font-weight: 600; padding: 0.4rem 0.25rem 0.4rem 0; border-bottom: 2px solid var(--red); vertical-align: bottom; }
 .tt td { padding: 0.3rem 0; font-size: 1.15rem; border-bottom: 1px solid var(--line); }
-.tt td > span { position: relative; display: inline-block; padding: 0 0.4rem; margin-left: -0.4rem; border-radius: 3px; }
-.tt td > [data-next] { background: var(--red); color: #fff; font-weight: 700; }
 .blank { color: var(--soft); }
 .notes { margin: 2rem 0 1rem; padding-left: 1.2rem; max-width: 46rem; }
 .notes li + li { margin-top: 0.4rem; }
+.after-times { margin-top: 1.5rem; }
 .notes li::marker { color: var(--red); }
 .others { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; margin-top: 0.75rem; }
 .others a { display: inline-block; padding-block: 0.5rem; font-weight: 600; }
@@ -177,6 +173,8 @@ main:focus { outline: none; }
   .footer-group li a { padding-block: 0.55rem; }
 }
 @media (max-width: 520px) {
+  /* the whole height of the coach, wheels included; the right side of the photograph is left out */
+  .hero-photo img { aspect-ratio: 14 / 15; object-position: left; }
   .header-row { gap: 0.6rem; }
   .fleet { grid-template-columns: minmax(0, 1fr); }
   .facts div { grid-template-columns: minmax(0, 1fr); }

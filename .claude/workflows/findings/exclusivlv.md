@@ -18,30 +18,29 @@ and no notice about a new website; the footer has a plain copyright line. Model:
 ## Timetables
 
 - The official timetables are pictures without a date. `content/routes.ts` copies them line by line, with empty cells as `null`.
-- The tables name a town over each column and do not say departure or arrival. The site reads them as departures and says so.
-- The next time today is marked in Romanian time. It is not marked on legal holidays, nor for Apateu, which runs in school time only.
-- For Tarna Mare, Apateu and Gherța Mică only Monday to Friday is published. The site says "orar nepublicat", not "no service".
-- The lists of all routes say above the times when the official pages were last changed (2013 for two routes, 2022 for three), show the
-  official route name for Culciu Mare and say that fewer times are published in Porumbești.
-- Each route page gives the date of the last change of the official page (HTTP `last-modified`) and asks to phone first.
+- The tables name a town over each column. The site lists the times by town and asks visitors to confirm the departure time by phone.
+- No "next departure" and no "today" badge: the timetables are from 2013 and 2022. The page only opens on the current kind of day.
+- For Tarna Mare, Apateu and Gherța Mică there is a table for Monday to Friday; for the weekend the site asks visitors to phone.
+- The year stands beside every route in the lists and in the heading of every table. It comes from the HTTP `last-modified` of the route
+  pages: 4 October 2013 for Tarna Mare and Gherța Mică, 22 November 2022 for the other three.
 
 ## Open placeholders
 
 Ticket prices, stops, journey times, holiday timetable, weekend timetable of three routes, hire rates, office hours, date of the vehicle list,
 times in Turț, and in Apateu and Corod on the Culciu Mare route.
 
-## Choices between official pages
+## Questions for the company
 
-- Address: contact page "nr. 1/3", press release "nr. 1". The contact page is used; Contact says so.
-- Phones: 0361-429229 on the main pages, also 0361-429049 on route pages (alone on the Gherța Mică page). Both are shown with their use.
-- E-mail: the Gmail address on the main pages, office@ on the route pages. Both are shown on Contact.
-- Volkswagen Crafter: 16 and 12 seats in the same line. Both are shown.
-- Satu Mare – Halmeu: "16 curse pe zi", 5:00–21:00 on Servicii; the table has 16 times on weekdays only, the last at 20:50. The table is used.
-- The press release of February 2021 announces the end of the project and also gives a duration of up to 12 months.
+- Are the timetables of 2013 and 2022 still valid? Are the times departures from the town above them?
+- Do the Culciu Mare buses stop in Apateu, also at weekends? At what times do they pass through Apateu and Corod?
+- Between Satu Mare and Halmeu, how many buses run each day? The site follows the table.
+- Is the address str. Horia nr. 1/3 or nr. 1? The site uses the contact page, nr. 1/3.
+- Which phone and e-mail address are for which service? The site shows both numbers and both addresses.
+- Does the Volkswagen Crafter have 12 or 16 seats? Both are shown, with a request to phone.
 
 ## Photo and logo
 
-- One photograph of a vehicle exists (800 x 600). It is linked. On the home page CSS shows its upper part; Prezentare shows all of it, with its date.
+- One photograph of a vehicle exists (800 x 600). It is linked. On the home page CSS shows its upper part, and on phones its left part at full height; Prezentare shows all of it, with its date.
 - The name was traced from the banner with `potrace` (`public/brand/exclusiv-lv.svg`).
 
 - `public/brand/share.png`, the picture shown when the address is shared, is the traced name on red.
@@ -49,4 +48,4 @@ times in Turț, and in Apateu and Corod on the Culciu Mare route.
 ## For the next site
 
 - `Board.tsx` (all routes by day, both ways) and `Timetable.tsx` (tables by day) suit firms that publish times by town and by kind of day.
-- Do not mark a "next departure" on a route that runs in school time only: school holidays are not in `dates.ts`.
+- Do not mark a "next departure" from an old or undated timetable: it looks like live information.

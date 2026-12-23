@@ -13,15 +13,12 @@ export const CallButton = ({ n = PHONE, line }: { n?: string; line?: boolean }) 
 )
 export const Mail = ({ to = EMAIL }: { to?: string }) => <a className="mail" href={`mailto:${to}`}>{to}</a>
 
-/** How old the published times are, above every list of departures. */
-export const Age = () => (
-  <p className="sub">
-    Tabelele oficiale nu au dată. Paginile lor au fost modificate ultima oară în 2022, iar pentru Tarna Mare și Gherța Mică în 2013.
-    Confirmați ora înainte de drum: <Tel n={PHONE} /> sau <Tel n={PHONE_ROUTES} />.
-  </p>
+/** The request to phone, above every list of departures. The year stands beside each route. */
+export const Confirm = () => (
+  <p className="sub">Orare din 2013 și 2022. Confirmați ora de plecare înainte de drum: <Tel n={PHONE} /> sau <Tel n={PHONE_ROUTES} />.</p>
 )
 
-/** Something the official site does not publish. */
+/** Something the company still has to supply. */
 export const Gap = ({ children }: { children: ReactNode }) => (
   <p className="gap"><strong>De completat de companie.</strong> {children}</p>
 )

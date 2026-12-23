@@ -19,7 +19,7 @@ export default function Page() {
           <h2>Informații despre curse</h2>
           <p><Tel n={PHONE_ROUTES} className="big" /></p>
           <p><Mail to={EMAIL_ROUTES} /></p>
-          <p className="small">Numărul și adresa de e-mail de pe paginile rutelor. Pentru toate rutele, în afară de Gherța Mică, este dat și <Tel n={PHONE} />.</p>
+          <p className="small">Pentru toate rutele, în afară de Gherța Mică, puteți suna și la <Tel n={PHONE} />.</p>
         </section>
       </div>
       <section className="tint">
@@ -31,8 +31,7 @@ export default function Page() {
             <div><dt>Fax</dt><dd className="nowrap">{PHONE}</dd></div>
             <div><dt>Hartă</dt><dd><a href={MAP}>Caută strada Horia pe Google Maps</a></dd></div>
           </dl>
-          <p className="small">Adresa este cea de pe pagina de contact oficială. Comunicatul de presă din 22 decembrie 2020 scrie str. Horia nr. 1.</p>
-          <Gap>Programul de lucru al biroului nu este publicat pe site-ul oficial.</Gap>
+          <Gap>Programul de lucru al biroului.</Gap>
         </div>
       </section>
     </>

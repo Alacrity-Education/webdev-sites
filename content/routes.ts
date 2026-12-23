@@ -15,8 +15,8 @@ export type Route = {
   days: Partial<Record<DayKey, Row[]>>
   school?: boolean
   source: string
-  /** When the official page was last changed. The tables themselves have no date. */
-  changed: string
+  /** The year of the timetable, shown in the heading of its table. */
+  year: number
   phones: string[]
   notes: string[]
   /** Shown under the name in the lists of departures from Satu Mare. */
@@ -41,7 +41,7 @@ export const routes: Route[] = [
       15:00 16:15
       17:30 -`) },
     source: `${OFFICIAL}hrip.html`,
-    changed: '4 octombrie 2013',
+    year: 2013,
     phones: BOTH,
     notes: [],
   },
@@ -78,9 +78,9 @@ export const routes: Route[] = [
         18:20 -`),
     },
     source: `${OFFICIAL}culciu.html`,
-    changed: '22 noiembrie 2022',
+    year: 2022,
     phones: BOTH,
-    notes: ['Titlul paginii oficiale este „Satu Mare – Apateu – Corod – Culciu Mare”. Orele din Apateu și din Corod nu sunt publicate pentru această rută.'],
+    notes: ['Ruta este Satu Mare – Apateu – Corod – Culciu Mare. Pentru orele din Apateu și din Corod, întrebați la telefon.'],
   },
   {
     slug: 'satu-mare-apateu',
@@ -95,13 +95,13 @@ export const routes: Route[] = [
       15:45 -`) },
     school: true,
     source: `${OFFICIAL}apateu.html`,
-    changed: '22 noiembrie 2022',
+    year: 2022,
     phones: BOTH,
-    notes: ['Apateu apare și în titlul rutei Satu Mare – Culciu Mare, care are ore și sâmbăta și duminica. Întrebați la telefon dacă acele curse opresc în Apateu.'],
+    notes: ['Întrebați la telefon dacă și cursele Satu Mare – Culciu Mare, care au ore și sâmbăta și duminica, opresc în Apateu.'],
   },
   {
     slug: 'satu-mare-porumbesti',
-    short: 'la Porumbești sunt publicate mai puține ore',
+    short: 'mai puține ore la Porumbești',
     name: 'Satu Mare – Halmeu – Porumbești',
     to: 'Halmeu, Porumbești',
     towns: ['Satu Mare', 'Halmeu', 'Porumbești'],
@@ -141,11 +141,10 @@ export const routes: Route[] = [
         19:00 19:50 -`),
     },
     source: `${OFFICIAL}porumb.html`,
-    changed: '22 noiembrie 2022',
+    year: 2022,
     phones: BOTH,
     notes: [
       'La Porumbești sunt mai puține ore decât la Halmeu. Întrebați la telefon care curse ajung până acolo.',
-      'Pagina Servicii a site-ului oficial scrie „16 curse pe zi” între Satu Mare și Halmeu, între 5:00 și 21:00. În acest tabel, 16 ore apar numai de luni până vineri, ultima la 20:50.',
     ],
   },
   {
@@ -161,9 +160,9 @@ export const routes: Route[] = [
       14:30 15:00
       17:30 16:00`) },
     source: `${OFFICIAL}gherta.html`,
-    changed: '4 octombrie 2013',
+    year: 2013,
     phones: [PHONE_ROUTES],
-    notes: ['Orele din Turț nu sunt publicate.'],
+    notes: ['Pentru orele din Turț, întrebați la telefon.'],
   },
 ]
 

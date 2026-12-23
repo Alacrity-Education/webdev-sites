@@ -1,6 +1,6 @@
 import { ADDRESS, COACH, MAP, PHONE } from '@content/company'
 import { Board } from '@/components/Board'
-import { Age, CallButton, Mail, Tel } from '@/components/Bits'
+import { CallButton, Confirm, Mail, Tel } from '@/components/Bits'
 import { Vehicles } from '@/components/Vehicles'
 
 export default function Home() {
@@ -22,7 +22,7 @@ export default function Home() {
       <section className="red" id="program">
         <div className="wrap section">
           <h2>Plecări din Satu Mare</h2>
-          <Age />
+          <Confirm />
           <Board />
           <p className="after"><a href="/program-transport">Orele spre Satu Mare și toate rutele</a></p>
         </div>
@@ -31,7 +31,7 @@ export default function Home() {
         <h2>Închirieri de microbuze și autocare</h2>
         <p className="intro">Tururi de oraș, tururi ale României și ale Europei, conferințe, transportul angajaților la serviciu pe bază de contract.</p>
         <Vehicles />
-        <p className="small">Lista de pe site-ul oficial nu are dată. Tarifele nu sunt publicate: întrebați ce mașini sunt disponibile și la ce preț.</p>
+        <p className="small">Întrebați la telefon ce mașini sunt disponibile și la ce preț.</p>
         <p className="buttons"><CallButton /> <a className="btn btn-line" href="/servicii#oferta">Cum cereți o ofertă</a></p>
       </section>
       <section className="tint">
