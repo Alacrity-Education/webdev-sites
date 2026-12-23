@@ -1,6 +1,6 @@
 # eurotag
 
-Read on 23 December 2026. No `robots.txt` (404), no terms page and no copyright notice. Romanian only, six pages.
+Read on 23 December 2026. Romanian only, six pages.
 Components started from `megaflex` (same trade); layout, colours, font, pictures and order of the pages are different.
 
 ## Original menu and where each item went
@@ -17,18 +17,18 @@ The original menu is flat, so this one is too.
 | contact | `/contact` |
 | Design (front page) | `/tipografia#design`, linked from "Despre noi" |
 
-## Open placeholders
+## Questions for the company
 
-- Opening hours; contact person.
-- Minimum quantity, delivery time, file formats for printing.
-- Printer models and prices.
-- Today's team and machines; CUI and trade register number.
+- Opening hours; contact person?
+- Minimum quantity, delivery time, file formats for printing?
+- Printer models and prices?
+- Today's team and machines; CUI and trade register number?
 
 ## Facts and dates
 
-- Staff (about 50) and the machine list are from 2016 and always carry the year. The digital lines followed in 2021 and 2023.
-- "Transport gratuit" and "suport tehnic" are only for contract customers: that footnote stands only in the picture of the sleeve page. They are rows of the table, not steps of the work.
-- The list of materials stands only in the company history, under 2006, so both tables say so.
+- Staff (about 50) and the machine list always carry their year (2016). The digital lines followed in 2021 and 2023.
+- "Transport gratuit" and "suport tehnic" are only for contract customers. They are rows of the table, not steps of the work.
+- The list of materials is dated 2006 in both tables.
 - Left out: the comparison with other Romanian printers and "among the best presses in the world".
 - The printers in the picture on "Etichete" are captioned "Imagine ilustrativă".
 - The bottles carry brands of other companies, so the pictures are captioned "Exemple de ambalaje cu folie sleeve" and the share picture shows the company's own press.
