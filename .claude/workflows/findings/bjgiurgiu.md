@@ -1,6 +1,6 @@
 # bjgiurgiu: Biblioteca Județeană „I.A. Bassarabescu” Giurgiu
 
-Official site: https://www.bjgiurgiu.ro. Checked on 22 December 2026. `robots.txt` refuses only `/wp-admin/`. Romanian only.
+Official site: https://www.bjgiurgiu.ro. Checked on 22 December 2026. `robots.txt` allows the pages used. Romanian only.
 
 ## Original menu and where each item went
 
@@ -37,22 +37,22 @@ Official site: https://www.bjgiurgiu.ro. Checked on 22 December 2026. `robots.tx
 
 Added by us: `/inscriere`, from the front page and the users' regulation (PDF, February 2025).
 
-## Open placeholders
+## Questions for the library
 
-- Hours on public holidays, step-free access and parking.
-- Calendar for 2027; list of subscriptions for 2025 and 2026.
-- Hours of ten commune libraries and a phone for eleven libraries in the county. Where the library's page gives only a mobile number, the table points to that page and does not repeat it.
-- Full text of „Jurnal de literatură”.
+- Hours on public holidays, step-free access and parking?
+- Calendar for 2027; list of subscriptions for 2025 and 2026?
+- Hours of ten commune libraries and a phone for eleven libraries in the county? Where the library's page gives only a mobile number, the table points to that page and does not repeat it.
+- Full text of „Jurnal de literatură”?
+- Which closing time applies? 8:00–17:00 is used, from the contact page.
+- How many items can a reader borrow: 3 volumes or 4 documents? Both are shown.
+- How many records does the catalogue have?
+- Is „Ziua Autorilor Europeni” on 25 or 26 March 2026? It is not in the table.
 
 ## Which source was used
 
-- Hours 8:00–17:00 from the contact page (updated in November 2026); the February 2025 regulation says 8:00–18:00.
 - Four sections at three addresses: both loan sections are at Str. Ștefan cel Mare nr. 14. Write „patru secții”, not „patru locuri”.
 - „Biblioteca vine la tine!” is offered in periods of extreme weather (2026 calendar), so say that wherever it is mentioned.
-- Loans: 3 volumes in the pages of the sections, 4 documents in total in the regulation. Both are shown.
-- Number of catalogue records: two different figures are published, so none is shown.
 - Author houses: four, from the 2026 calendar.
-- „Ziua Autorilor Europeni”: 25 or 26 March 2026 depending on the source, so it is not in the table.
 
 ## For the next site
 
@@ -67,4 +67,4 @@ Added by us: `/inscriere`, from the front page and the users' regulation (PDF, F
 
 ## Fixes after the independent check, 22 December 2026
 
-- Hours 8:00–17:00 come from the contact page (last changed on 27 November 2026, from the WordPress API); the users' regulation of February 2025 says 8:00–18:00. `OpenNow` in `src/bjg/live.tsx` prints both under the hours, so the home page and all four sections show it; `/contact` has it in its first paragraph.
+- `OpenNow` in `src/bjg/live.tsx` prints under the hours both 8:00–17:00 (contact page) and 8:00–18:00 (users' regulation of February 2025), so the home page and all four sections show them; `/contact` has them in its first paragraph.
