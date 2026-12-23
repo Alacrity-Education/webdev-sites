@@ -27,7 +27,7 @@ The original menu is flat, so this one is too, in the same order.
 
 - The drawings, and the logo without its shadow (redrawn by hand from a 16 times enlarged copy; the trace was only a guide).
 - The WhatsApp link: the number is the one on the official contact page.
-- The list of what to write when asking for an offer. The contact page says so.
+- The list of what to write when asking for an offer.
 - The link for directions. The company's own map link is kept as "Vedere din satelit".
 
 ## For the next site
@@ -38,3 +38,7 @@ The original menu is flat, so this one is too, in the same order.
   it stands on the thick line under the top section, and every page has that line.
 - The ISO statement on the official site is about the products, not about the company. Quote it that way.
 - "Cartușe originale (OEM) și compatibile pentru imprimante și multifuncționale" stands in the page description (meta tag) of every official page, and the slogan in the header picture.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
