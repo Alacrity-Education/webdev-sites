@@ -19,6 +19,7 @@ Ariontec SRL, Mediaș: assembly of electrical and electromechanical parts. Pages
 | "Servicii": Achiziționare componente | `/servicii#achizitionare` |
 | "Calitate" | `/calitate` |
 | "Download Certificate" (Romana, English, Deutsch) | `/calitate`, links to the PDFs |
+| Three small charts under "Calitate", and the photos of the office, the forklift, the wooden crates and one more work hall | not carried over; five photos of halls, storage and assembly, one of the staff and the TÜV mark are used |
 | Address, phone, e-mail, fax | `/contact` and the footer |
 
 The original has no groups, so the menu is flat: Acasă, Servicii, Calitate, Contact, and the phone number as the button.

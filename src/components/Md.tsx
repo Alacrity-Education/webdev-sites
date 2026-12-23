@@ -6,11 +6,12 @@ import type { Action } from '@/types'
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" after the hyphen; a word joiner keeps short pairs together.
- *  Dates ("30 septembrie"), phone numbers and "ISO 9001" stay on one line. */
+ *  Dates ("30 septembrie 2029"), phone numbers and "ISO 9001" stay on one line. */
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
+    .replace(/(?<!\p{L})(ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie) (?=\d{4})/gu, '$1\u00a0')
     .replace(/\+40 (\d{3}) (\d{3}) (\d{3})/g, '+40\u00a0$1\u00a0$2\u00a0$3')
     .replace(/(ISO|TÜV) (?=9001|SÜD)/g, '$1\u00a0')
     .replace(/Maniu (?=2A)/g, 'Maniu\u00a0')
