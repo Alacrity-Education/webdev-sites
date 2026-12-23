@@ -1,6 +1,6 @@
 # biomedicanova
 
-Official website: https://biomedica-nova.ro/ (read 23 December 2026, Romanian only, no diacritics there; added here).
+Official website: https://biomedica-nova.ro/ (read 23 December 2026, Romanian only).
 
 ## Original menu and where each item went
 
@@ -30,14 +30,14 @@ The eight top items became six: Aparatură and Certificări moved under Despre n
 ## Choices to check
 
 - Logo redrawn as SVG from the small original: the four triangles are geometric, the name is set in EB Garamond.
-- Test names keep the published wording; "form." and "ant." are written out, and "Clearence" is "Clearance".
+- Test names keep the published wording; the abbreviations "form." and "ant." are written out.
 - `also` in `tests.json` holds other names people search for ("glicemie", "PCR"). They are not shown.
-- No "open now" and no "today" mark: the hours carry no date, so visitors are asked to phone.
-- Map links search for the address; no confirmed point is published.
+- No "open now" and no "today" mark; visitors are asked to phone first.
+- Map links search for the address.
 
 ## For the next site
 
 - Code started from armedica, with fewer blocks. New: `Diamond`, `Profiles`, `Schedule`, `Certificates`, `Equipment` with photos.
 - `TestSearch` clears its filter when a menu link points to a group that is filtered out.
 - The menu is a bar from 1200 px. Footer groups with more than 12 links show only the first.
-- The official photos of the laboratory are 643 px wide strips, so they are shown at most at that size and the first screen is a drawing.
+- The official photos of the laboratory are 643 px wide strips, shown at most at that size; the first screen is a drawing.
