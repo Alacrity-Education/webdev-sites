@@ -21,12 +21,12 @@ Source: http://veerall.ro/, read on 23 December 2026. Romanian only, as the orig
 
 ## Questions for the firm
 
-- Which brands and models are on offer now, and for which of them is VeerAll the importer?
+- Which brands and models should the site show, and for which of them is VeerAll the importer?
 - Which hardware does it sell, and which products from Delta Aluminium, Roto and VBH?
-- What does each Erik & Krauss machine do? Is the last model called A-550 or AT-550?
-- Do the published figures of each machine, A-410 included, still apply?
-- In which unit are the sizes of the Sinax accessories (17x25, 10x20, 17x42)?
-- Does the photo of the 60 mm profile show ECOLINE60 or LINE60?
+- What does each Erik & Krauss machine do?
+- Which figures should the site show for each machine?
+- What do the sizes of the Sinax accessories refer to?
+- Which photos belong to which profile?
 - Opening hours, prices, minimum order, payment, delivery area and terms, open positions?
 - Can it send the logo as a drawing file, and photos of the store and of the products at full size?
 
@@ -36,7 +36,6 @@ Source: http://veerall.ro/, read on 23 December 2026. Romanian only, as the orig
 - Pictures are shown at their published size and not enlarged. The first screen is our own drawing of a window cut through (`WindowSection.tsx`): the title stands on the sill, and each label leads to that product's page.
 - The name is set in Andada Pro, close to the lettering of the wordmark. Colours are those of the wordmark: orange `#ff3300` and dark brown.
 - Sill depths are drawn to scale (`SillDrawing.tsx`). The choice of depth and colour writes both codes into an e-mail; nothing is sent from the page.
-- "Importer" is stated without "sole". The number of years on the market is left out.
 - Map: OpenStreetMap, building with number 22 (way 110971386), the place marked on the firm's own map.
 
 ## For the next site
