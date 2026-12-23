@@ -65,7 +65,7 @@ export default async function ProductPage(args: Args) {
             </p>
           </div>
           {p.specialOrder && <p className="special">Se aduce numai la comandă specială. Cereți termenul și condițiile înainte de a comanda.</p>}
-          {!p.text.length && <p>Detaliile tehnice se trimit la cerere.</p>}
+          {!p.text.length && <p>Întrebați la telefon despre datele tehnice.</p>}
           {p.text.length > 0 && (
             <section>
               <h2>Descriere{!p.own && ' (în engleză)'}</h2>

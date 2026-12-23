@@ -16,7 +16,7 @@ export default async function Parachutes() {
   const [all] = await getSubs('parasute')
   return (
     <>
-      <PageHead hero={{ title: 'Parașute', lead: 'Pentru personal, echipaje, avioane, încărcături și proiectile de iluminat. Reparația, mentenanța și proiectarea sunt la [Consultanță](/consultanta).' }} />
+      <PageHead hero={{ title: 'Parașute', lead: 'Pentru personal, echipaje, avioane, încărcături și proiectile de iluminat. Consultanța pentru reparație, mentenanță și proiectare este la [Consultanță](/consultanta).' }} />
       <div className="band">
         <div className="wrap">
           <ul className="cards cards-wide">
