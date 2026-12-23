@@ -1,11 +1,25 @@
-import { HeaderClient } from './Component.client'
-import { getCachedGlobal } from '@/utilities/getGlobals'
+import Link from 'next/link'
 import React from 'react'
+import { Mark } from '@/components/Mark'
+import { getCompany, getGlobal } from '@/data/site'
+import { type MenuItem, SiteMenu } from './SiteMenu'
+import './site-menu.css'
 
-import type { Header } from '@/payload-types'
+export type Nav = { items: MenuItem[] }
 
 export async function Header() {
-  const headerData: Header = await getCachedGlobal('header', 1)()
-
-  return <HeaderClient data={headerData} />
+  const [{ items }, c] = await Promise.all([getGlobal<Nav>('header'), getCompany()])
+  return (
+    <header className="site-header">
+      <div className="wrap header-row">
+        <Link aria-label={`${c.name}, prima pagină`} className="brand" href="/">
+          <Mark />
+          <span>
+            Mărăcine <span>Nicomar</span>
+          </span>
+        </Link>
+        <SiteMenu cta={{ label: c.phone, href: `tel:${c.phoneHref}` }} items={items} />
+      </div>
+    </header>
+  )
 }
