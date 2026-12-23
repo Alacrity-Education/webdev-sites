@@ -70,7 +70,7 @@ export const OrderList: React.FC<{ email: string; company: string[]; person: str
       <p aria-live="polite" className="muted">
         {copied
           ? `Textul este copiat. Trimiteți-l la ${email}.`
-          : 'E-mailul cuprinde lista de mai sus și rubricile de completat. Pleacă din programul dumneavoastră de e-mail; lista rămâne numai în acest browser.'}
+          : 'E-mailul cuprinde lista de mai sus și rubricile de completat. Pleacă din programul dumneavoastră de e-mail; dacă acesta nu se deschide, copiați textul. Lista rămâne numai în acest browser.'}
       </p>
     </div>
   )
