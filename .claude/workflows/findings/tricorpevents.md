@@ -1,6 +1,6 @@
 # tricorpevents
 
-Redesign prototype for Tricorp Events, sound, lighting, stage, video and power equipment for events, Iași. Official site: https://tricorp-events.ro/ (Romanian only, read on 23 December 2026). No robots.txt, no terms page.
+Redesign prototype for Tricorp Events, sound, lighting, stage, video and power equipment for events, Iași. Official site: https://tricorp-events.ro/ (Romanian only, read on 23 December 2026). No robots.txt, no terms page; the footer has only the usual copyright line.
 
 ## Original menu and where each item went
 

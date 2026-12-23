@@ -13,7 +13,7 @@ export type Hero = {
 }
 export type Photo = { image: Media; caption?: string }
 export type EventDoc = { id: number; slug: string; date: string; title: string; text?: string; video?: string; cover?: Media; photos: Media[] }
-export type EquipmentItem = { id: number; name: string; type: string; quantity: number; image: Media; specs: string[]; note?: string }
+export type EquipmentItem = { id: number; name: string; type: string; quantity: number; image: Media; specs: string[]; note?: string; missing?: string }
 export type Category = { slug: string; label: string; short: string; text: string; groups: { title?: string; items: EquipmentItem[] }[] }
 export type Block = { blockType: string } & Record<string, unknown>
 export type Page = {

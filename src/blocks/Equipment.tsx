@@ -38,6 +38,11 @@ export async function Equipment({ category, note }: { category: string; note: st
                       </ul>
                     )}
                     {i.note && <p className="small">{i.note}</p>}
+                    {i.missing && (
+                      <p className="placeholder">
+                        <strong>De completat:</strong> {i.missing}
+                      </p>
+                    )}
                   </li>
                 ))}
               </ul>
