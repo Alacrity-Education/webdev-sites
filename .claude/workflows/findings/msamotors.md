@@ -1,6 +1,6 @@
 # msamotors
 
-Source: http://msamotors.ro/, read on 23 December 2026. Romanian only. Code structure taken from imaxim.
+Source: http://msamotors.ro/. Romanian only. Code structure taken from imaxim.
 
 ## Original menu and where each item went
 
@@ -12,23 +12,23 @@ The original menu is flat, so this one is too.
 | Produse | `/produse` |
 | Servicii | `/servicii`, one section per service |
 | Download (videos) | `/download`, with links to YouTube |
-| Contact | `/contact`; phone and e-mail links instead of the form |
+| Contact | `/contact`: phone and e-mail links |
 
-## Open placeholders
+## Questions for the firm
 
-- Opening hours.
-- Prices, duration of a tachograph check, documents to bring.
-- Tax number, trade register number, address of the registered office.
-- Authorisations of the workshop. The site mentions none, so no page says "authorised".
-- Photos of the workshop.
+- Opening hours?
+- Prices, duration of a tachograph check, documents to bring?
+- Tax number, trade register number, registered office?
+- Which authorisations does the workshop have? The pages claim none until then.
+- Can you send photographs of the workshop?
 
 ## Choices
 
-- Speed limiters are named only in the text of the home page, with "montaj, verificare și service". They are listed as a service with exactly these words.
-- The four dates for smart 2 tachographs come from a notice that the firm published on 18 June 2024. They are shown as published, with that date in the heading and a request to phone above the list.
-- The county named in the original presentation text is left out; the address is in Timișoara.
-- One of the four videos is no longer available and is not linked. The other three were made by other people, whose channels are named.
-- "Calea Buziașului" is today Calea Stan Vidrighin in OpenStreetMap. The map shows both names.
+- Speed limiters are listed with the firm's words: "montaj, verificare și service".
+- The four smart 2 dates are shown with their publication month, June 2024, and a request to phone.
+- The pages ask visitors to phone before coming and do not mention appointments.
+- The three linked videos were made by other people, whose channels are named.
+- The map shows both street names, Calea Buziașului and Calea Stan Vidrighin.
 - The photos are WebP copies made for this site, at their own size or smaller.
 
 ## For the next site
