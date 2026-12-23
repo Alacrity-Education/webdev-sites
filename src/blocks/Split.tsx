@@ -35,7 +35,8 @@ export const Split: React.FC<Props> = ({ title, id, tone, text, list, after, act
         <Paragraphs text={after} />
         <Buttons actions={actions} />
       </div>
-      <Picture media={photo} sizes="(min-width: 56rem) 40rem, 100vw" />
+      {/* The wide photo is cropped to 3:2, so it is drawn about 1.7 times wider than its box. */}
+      <Picture media={photo} sizes="(min-width: 56rem) 69rem, 172vw" />
     </div>
   </section>
 )

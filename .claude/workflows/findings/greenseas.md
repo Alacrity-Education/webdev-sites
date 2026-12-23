@@ -28,6 +28,9 @@ The original menu is flat, so this one is flat too, in the same order.
 - Obvious misspellings in the client list are corrected (Fleet Management, Mediterranean, Tallinn, Bremen, Šibenik). All 42 + 4 names are kept.
 - The contact persons in the Romanian leaflet of 2011 and the Bureau Veritas logo are left out.
 
+- The slider photo with silos is not used: it does not show the repair base or a ship. "Our base in the port" shows the building
+  with the company's name, from the leaflet.
+
 ## Placeholders for the company
 
 - Quality certificate in force: number, issuer, validity. The policy names ISO 9001:2008.
