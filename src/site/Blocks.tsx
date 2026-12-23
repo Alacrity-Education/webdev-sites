@@ -278,7 +278,7 @@ async function Render(b: Block) {
                 <p>
                   <Inline text={a.details} />
                 </p>
-                <p className="note">{a.source}</p>
+                {a.source && <p className="note">{a.source}</p>}
                 <CopyIban iban={a.iban} />
               </li>
             ))}
