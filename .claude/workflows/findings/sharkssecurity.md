@@ -1,6 +1,6 @@
 # sharkssecurity
 
-Source: https://www.sharkssecurity.ro/ (Romanian only; use the address with www), read on 23 December 2026.
+Source: https://www.sharkssecurity.ro/ (Romanian only), read on 23 December 2026.
 `robots.txt` allows every page. No terms page; the footer has a plain copyright line from 2013.
 The dated pages are from 2013, so visitors are asked to phone first.
 
@@ -15,7 +15,7 @@ The original is a flat list. "Produse și servicii" leads to 16 categories, whic
 | Produse și servicii, 16 categories | `/servicii` and one page each under `/servicii/`; the dropdown sorts them into four groups |
 | Control acces hotelier, online and offline subpages | one page, compared in a table |
 | Portofoliu, 7 pages | `/portofoliu`, all 65 clients in the original order, with a filter |
-| Promoții | left out: it has no real promotion |
+| Promoții | left out: no current promotion |
 | Support tehnic și articole | `/articole`: three articles in short, all five linked |
 | Contact | `/contact`; the offer form is linked, not copied |
 

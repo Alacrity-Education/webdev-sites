@@ -95,6 +95,7 @@ a[href^='tel:'] { white-space: nowrap; }
 /* First screen: the plan of a house */
 .hero-home { padding-block: clamp(2rem, 4vw, 3.25rem); }
 .hero-home .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem 3.5rem; }
+@media (min-width: 40rem) and (max-width: 63.99rem) { .plan { max-width: 36rem; } }
 .plan svg { display: block; width: 100%; height: auto; }
 .plan ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.25rem; margin-top: .75rem; }
 .plan li { display: flex; align-items: center; gap: .5rem; font-size: 1rem; line-height: 1.25; }
