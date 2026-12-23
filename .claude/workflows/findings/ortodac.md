@@ -1,6 +1,6 @@
 # ortodac
 
-Source: https://ortodac.ro/ (robots.txt allows everything; no terms page and no reuse notice). Read on 22 December 2026.
+Source: https://ortodac.ro/ (robots.txt allows everything). Read on 22 December 2026.
 
 ## Original menu and where each item went
 
@@ -8,7 +8,7 @@ Source: https://ortodac.ro/ (robots.txt allows everything; no terms page and no 
 | --- | --- |
 | Categorii produse: Damen, Herren | same group, `/damen`, `/herren` |
 | Informații: Livrarea produselor, Documente, Cum Cumpar?, Garantii | same group and order: `/livrarea-produselor`, `/documente`, `/cum-cumpar`, `/garantii` |
-| Linkuri utile: Ortopedia pediatrica, Ministerul Sanatatii, Top sanatate, Boli si tratamente Ortopedice | same group, external links; the last one opens the front page of Info-Sănătate, so it has that name |
+| Linkuri utile: Ortopedia pediatrica, Ministerul Sanatatii, Top sanatate, Boli si tratamente Ortopedice | same group, external links; the last one is named after the site it opens, Info-Sănătate |
 | Linkuri utile: Sanatate.org, Ortopedie TV | not carried over |
 | Contact | `/contact`; the message form is linked, not copied |
 | Formular de comanda, Bestellformular (home page) | highlighted button, `/formular-de-comanda`, and the home page; the three PDFs are linked |
@@ -16,20 +16,15 @@ Source: https://ortodac.ro/ (robots.txt allows everything; no terms page and no 
 | Monedă, Produse noi, Top vanzari, Reduceri, Cauta, Hartă site | shop functions without content of their own, not carried over |
 | Language flags | the firm's own German text is the order paragraph and its PDF; both are here as a `lang="de"` section |
 
-## Open placeholders
-
-- Opening hours for Satu Mare and Halmeu.
-- Price of the women's models. The men's price (500,00 €, with tax) is shown with a request to phone.
-- Delivery time, delivery cost, delivery outside Romania.
-- Length of the warranty and the warranty form.
-- Explanation in words of the six measurements.
-- Own photos of F0012 and B0010.
-- Text about the company's history, team and workshop, for an "about" page.
-
 ## Questions for the firm
 
-- Is 500,00 € still the price of every men's model?
-- Which rule applies today to signing and stamping invoices, and which payment documents does a customer receive?
+- What are the opening hours for Satu Mare and Halmeu?
+- What are the prices of the women's and men's models? The men's price (500,00 €, with tax) is shown with a request to phone.
+- What are the delivery time and cost, and is there delivery outside Romania?
+- How long is the warranty, and is there a warranty form?
+- How should the six measurements be explained in words?
+- Can the firm send its own photos of F0012 and B0010, and a text about its history, team and workshop for an "about" page?
+- Which payment documents does a customer receive, and must invoices be signed and stamped?
 
 ## Images
 
