@@ -1,0 +1,77 @@
+{
+  "list": [
+    {
+      "id": "dublu-24-float",
+      "name": "Geam dublu 24 mm",
+      "build": "Float 4 + Float 4",
+      "total": 24,
+      "panes": [
+        false,
+        false
+      ],
+      "argon": false,
+      "light": "82,8 %",
+      "ug": "2,7 W/m²K",
+      "uv": "60,2"
+    },
+    {
+      "id": "dublu-24-low-e",
+      "name": "Geam dublu 24 mm",
+      "build": "Float 4 + Low-e + Argon",
+      "total": 24,
+      "panes": [
+        false,
+        true
+      ],
+      "argon": true,
+      "light": "80,1 %",
+      "ug": "1,2 W/m²K",
+      "uv": "34,8"
+    },
+    {
+      "id": "triplu-32",
+      "name": "Geam triplu 32 mm",
+      "build": "Low-e + Float 4 + Low-e + Argon",
+      "total": 32,
+      "panes": [
+        true,
+        false,
+        true
+      ],
+      "argon": true,
+      "light": "70,9 %",
+      "ug": "0,8 W/m²K",
+      "uv": "18,3"
+    },
+    {
+      "id": "triplu-44",
+      "name": "Geam triplu 44 mm",
+      "build": "Low-e + Float 4 + Float 4 + Argon",
+      "total": 44,
+      "panes": [
+        true,
+        false,
+        false
+      ],
+      "argon": true,
+      "light": "73,4 %",
+      "ug": "0,9 W/m²K",
+      "uv": "29,9"
+    },
+    {
+      "id": "triplu-44-low-e",
+      "name": "Geam triplu 44 mm",
+      "build": "Low-e + Float 4 + Low-e + Argon",
+      "total": 44,
+      "panes": [
+        true,
+        false,
+        true
+      ],
+      "argon": true,
+      "light": "70,9 %",
+      "ug": "0,6 W/m²K",
+      "uv": "18,3"
+    }
+  ]
+}
