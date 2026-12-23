@@ -1,12 +1,12 @@
 import React from 'react'
 import { Logo } from '@/components/Logo'
 import { A, joined } from '@/components/Md'
-import { getGlobal } from '@/data/site'
+import { getContact, getGlobal } from '@/data/site'
 import type { Nav } from '@/Header/Component'
-import type { Action, Contact, Lang } from '@/types'
+import type { Action, Lang } from '@/types'
 import { OFFICIAL_URL } from '@/utilities/siteMetadata'
 
-type FooterData = Record<Lang, { pages: string; official: { label: string; links: Action[] }; notice: string; tel: string; country: string }>
+type FooterData = Record<Lang, { pages: string; official: { label: string; links: Action[] }; notice: string; tel: string }>
 
 const Links: React.FC<{ title: string; links: Action[]; lang: Lang }> = ({ title, links, lang }) => (
   <nav aria-label={title}>
@@ -25,7 +25,7 @@ const Links: React.FC<{ title: string; links: Action[]; lang: Lang }> = ({ title
 
 /** Contact, the same groups as the menu, the company's own sites and the notice that this site is unofficial. */
 export async function Footer({ lang }: { lang: Lang }) {
-  const [all, nav, c] = await Promise.all([getGlobal<FooterData>('footer'), getGlobal<Nav>('header'), getGlobal<Contact>('contact')])
+  const [all, nav, c] = await Promise.all([getGlobal<FooterData>('footer'), getGlobal<Nav>('header'), getContact(lang)])
   const f = all[lang]
   return (
     <footer className="site-footer">
@@ -37,7 +37,6 @@ export async function Footer({ lang }: { lang: Lang }) {
             {c.address.map((l) => (
               <p key={l}>{joined(l)}</p>
             ))}
-            {lang === 'en' && <p>{f.country}</p>}
             <p>
               {f.tel} <a href={c.phone.href}>{c.phone.label}</a>
             </p>

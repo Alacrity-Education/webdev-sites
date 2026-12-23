@@ -1,5 +1,5 @@
 /** Typed shortcuts over the JSON reader, for the pages of this site. */
-import type { Lang, Page, Project } from '@/types'
+import type { Action, Contact, Lang, Page, Project } from '@/types'
 import { data } from '.'
 
 const all = async <T extends { id: number }>(collection: string) =>
@@ -17,4 +17,19 @@ export const getTwins = async () => {
   return Object.fromEntries(
     pages.map((p) => [pathOf(p), pathOf(pages.find((q) => q.key === p.key && q.lang !== p.lang)!)]),
   )
+}
+
+type Number = Action & { labelEn: string }
+type ContactFile = Contact & { phone: Number; technical: Number; faxEn: string; addressEn: string[] }
+/** English pages show the numbers with the country code. */
+export const getContact = async (lang: Lang): Promise<Contact> => {
+  const c = await getGlobal<ContactFile>('contact')
+  if (lang === 'ro') return c
+  return {
+    ...c,
+    phone: { ...c.phone, label: c.phone.labelEn },
+    technical: { ...c.technical, label: c.technical.labelEn },
+    fax: c.faxEn,
+    address: c.addressEn,
+  }
 }

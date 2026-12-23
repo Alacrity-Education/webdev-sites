@@ -1,7 +1,7 @@
 import React from 'react'
 import { Logo } from '@/components/Logo'
-import { getGlobal, getTwins } from '@/data/site'
-import type { Contact, Lang } from '@/types'
+import { getContact, getGlobal, getTwins } from '@/data/site'
+import type { Lang } from '@/types'
 import { LangSwitch } from './LangSwitch'
 import { type MenuItem, SiteMenu } from './SiteMenu'
 import './site-menu.css'
@@ -14,7 +14,7 @@ const T = {
 }
 
 export async function Header({ lang }: { lang: Lang }) {
-  const [nav, c, twins] = await Promise.all([getGlobal<Nav>('header'), getGlobal<Contact>('contact'), getTwins()])
+  const [nav, c, twins] = await Promise.all([getGlobal<Nav>('header'), getContact(lang), getTwins()])
   const t = T[lang]
   return (
     <header className="site-header">

@@ -1,7 +1,7 @@
 import React from 'react'
 import { A, joined, List, Md, More, Paragraphs } from '@/components/Md'
 import { Picture } from '@/components/Picture'
-import { getGlobal, getProjects } from '@/data/site'
+import { getContact, getProjects } from '@/data/site'
 import type { Block, Contact, Lang, Project } from '@/types'
 
 const T = {
@@ -24,7 +24,6 @@ const Address: React.FC<{ c: Contact; lang: Lang }> = ({ c, lang }) => (
     {c.address.map((l) => (
       <p key={l}>{joined(l)}</p>
     ))}
-    {lang === 'en' && <p>Romania</p>}
     <p>
       <A className="more" href={c.map} lang={lang}>
         {T[lang].map}
@@ -220,7 +219,7 @@ const Body: React.FC<Props> = ({ block: b, lang, c, projects }) => {
 }
 
 export const RenderBlocks: React.FC<{ blocks: Block[]; lang: Lang }> = async ({ blocks, lang }) => {
-  const [c, projects] = await Promise.all([getGlobal<Contact>('contact'), getProjects()])
+  const [c, projects] = await Promise.all([getContact(lang), getProjects()])
   return blocks.map((b, i) => (
     <div className={`band band-${b.blockType}`} data-tone={'tone' in b ? b.tone : undefined} id={b.id} key={i}>
       {b.blockType === 'feature' ? (

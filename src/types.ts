@@ -1,6 +1,7 @@
 export type Lang = 'ro' | 'en'
 export type Media = { id: number; alt: string; altEn: string; url: string; width: number; height: number; focus?: string }
 export type Action = { label: string; href: string; external?: boolean }
+/** Contact data in one language; the file holds the English form beside the Romanian one. */
 export type Contact = {
   name: string
   phone: Action
