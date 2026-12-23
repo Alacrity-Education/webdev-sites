@@ -13,7 +13,7 @@ export function Gallery({ photos, numbered }: { photos: Photo[]; numbered?: bool
 
   return (
     <>
-      <List className="gallery">
+      <List className={photos.length % 3 === 0 ? 'gallery gallery-3' : 'gallery'}>
         {photos.map((p, n) => (
           <li key={p.image.id}>
             <button
@@ -25,7 +25,7 @@ export function Gallery({ photos, numbered }: { photos: Photo[]; numbered?: bool
             >
               <span className="sr">Măriți fotografia: </span>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img alt={p.image.alt} decoding="async" height={p.image.height} loading="lazy" src={p.image.url} width={p.image.width} />
+              <img alt={p.image.alt} decoding="async" height={p.image.height} loading="lazy" sizes="(min-width: 60rem) 38rem, 50vw" src={p.image.url} srcSet={p.image.variants?.map((v) => `${v.url} ${v.width}w`).join(', ')} width={p.image.width} />
             </button>
             <p>
               {numbered && <strong>{n + 1}. </strong>}

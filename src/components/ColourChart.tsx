@@ -22,7 +22,7 @@ export function ColourChart({ thickness, colours }: Colours) {
       </p>
       <ul className="swatches">
         {shown.map((c) => (
-          <li key={c.ral} style={{ background: c.hex, color: dark(c.hex) ? '#fff' : '#111' }}>
+          <li key={c.ral} style={{ background: c.hex, color: dark(c.hex) ? '#fff' : '#000' }}>
             RAL {c.ral}
           </li>
         ))}

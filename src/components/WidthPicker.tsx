@@ -5,8 +5,8 @@ import React, { useState } from 'react'
 import { Choice } from './Choice'
 import { HALF_ROUND, Profile } from './Profile'
 
-/** `codes`: for each width, the half-round gutter's codes and how many kinds of parts have a code. */
-export type Material = { id: string; label: string; href: string; codes: Record<number, { gutter: { l: string; code: string }[]; parts: number }> }
+/** `codes`: for each width, the codes of the half-round gutter. */
+export type Material = { id: string; label: string; href: string; codes: Record<number, { l: string; code: string }[]> }
 
 /** Home page: gutter profiles at one scale. The visitor picks the one on the roof and the material, then goes to the parts. */
 export function WidthPicker({ materials }: { materials: Material[] }) {
@@ -39,7 +39,7 @@ export function WidthPicker({ materials }: { materials: Material[] }) {
           <>
             <p>
               <span>Jgheab semirotund, {m.label.toLowerCase()}, {width} cm</span>
-              {pick.gutter.map((g) => (
+              {pick.map((g) => (
                 <span className="picker-code" key={g.code}>
                   {g.l && `${g.l}: `}
                   <b>cod {g.code}</b>
@@ -47,7 +47,7 @@ export function WidthPicker({ materials }: { materials: Material[] }) {
               ))}
             </p>
             <Link className="btn" href={`${m.href}?latime=${width}#piese`}>
-              {pick.parts} {pick.parts > 19 ? 'de ' : ''}piese pentru {width} cm
+              Piesele pentru {width} cm
             </Link>
           </>
         ) : (
