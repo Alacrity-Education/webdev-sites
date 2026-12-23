@@ -30,8 +30,12 @@ export const FinderClient: React.FC<{ rows: Row[]; priceNote: string }> = ({ row
     const q = new URLSearchParams(location.search).get('ah')
     if (q && /^\d{1,3}$/.test(q)) setAh(q)
     // The menu links to #auto, #camion…: show the whole list again, so the section is there.
-    window.addEventListener('hashchange', reset)
-    return () => window.removeEventListener('hashchange', reset)
+    const jump = () => {
+      reset()
+      requestAnimationFrame(() => document.getElementById(location.hash.slice(1))?.scrollIntoView())
+    }
+    window.addEventListener('hashchange', jump)
+    return () => window.removeEventListener('hashchange', jump)
   }, [])
 
   const brands = useMemo(() => [...new Set(rows.map((r) => r.brand))], [rows])
@@ -77,7 +81,7 @@ export const FinderClient: React.FC<{ rows: Row[]; priceNote: string }> = ({ row
         <p aria-live="polite" className="found">
           <strong>{found.length === 1 ? 'Un tip' : found.length === 0 ? 'Niciun tip' : `${found.length}${found.length % 100 > 19 || (found.length % 100 === 0) ? ' de' : ''} tipuri`}</strong>
           {n > 0 && ` între ${Math.max(1, n - NEAR)} și ${n + NEAR} Ah`}
-          {found.length === 0 && '. Sunați la 0742 481 877: putem căuta și alte tipuri decât cele din listă.'}
+          {found.length === 0 && '. Sunați la 0742 481 877 pentru o ofertă.'}
         </p>
         <p className="price-note">
           <Md>{priceNote}</Md>
