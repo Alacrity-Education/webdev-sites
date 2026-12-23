@@ -80,6 +80,7 @@ main:focus { outline: none; }
 /* Sections */
 .section { padding: clamp(2.75rem, 5vw, 4.5rem) 0; }
 .section.pale { background: var(--pale); }
+.pale + .pale { border-top: 1px solid var(--line); }
 .section:not(.pale) + .section:not(.pale) { padding-top: 0; }
 .page-head + .section:not(.pale) { padding-top: clamp(2rem, 4vw, 3rem) !important; }
 .split { display: grid; gap: 1.75rem 4rem; grid-template-columns: minmax(0, 1fr); align-items: start; }

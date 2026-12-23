@@ -221,7 +221,7 @@ const Details = ({ lang, image, missing }: Of<'details'>) => {
             <dt>{t.web}</dt>
             <dd><SmartLink lang={lang} href={company.official[lang]}>www.stoneharghita.ro</SmartLink></dd>
             <dt>Facebook</dt>
-            <dd><SmartLink lang={lang} href={company.facebook}>facebook.com/stoneharghita</SmartLink></dd>
+            <dd><SmartLink lang={lang} href={company.facebook}>Stone Harghita</SmartLink></dd>
           </dl>
           <Contacts lang={lang} />
           <p className="note">{t.mapNote} <SmartLink lang={lang} href={company.map}>{t.openMap}</SmartLink></p>
