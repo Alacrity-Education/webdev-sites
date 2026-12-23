@@ -23,7 +23,8 @@ export type Lab = {
   photo?: Media
   covers?: { title: string; items: string[] }
   docs: Doc[]
-  list?: { title: string; from: string; sections: Section[] }
+  /** `partial`: the document holds more articles than the list. */
+  list?: { title: string; from: string; partial?: boolean; sections: Section[] }
   /** Pages of the makers, on their own sites. */
   links?: Doc[]
   note?: string

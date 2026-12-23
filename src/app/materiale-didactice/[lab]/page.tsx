@@ -64,7 +64,7 @@ export default async function LabPage({ params }: Args) {
         {l.list && (
           <section>
             <h2>{joined(l.list.title)}</h2>
-            <Products from={l.list.from} sections={l.list.sections} />
+            <Products from={l.list.from} partial={l.list.partial} sections={l.list.sections} />
           </section>
         )}
         {l.links && (

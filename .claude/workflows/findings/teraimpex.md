@@ -56,5 +56,8 @@ A supplier of school laboratories and workshops: the offer is in the PDFs, one o
 
 - PDFs with two columns: `pdftotext -layout` puts two products on one line. Check code and price against the `-raw` order too.
 - A catalogue page built from the PDF text can be verified by script: every code and price must be in the source file.
+- Such a script does not catch a price left out as "on request". For each of those, look at the rendered PDF page: a price in its own text box lands elsewhere in the extracted text.
+- Copy the conditions of a licence (schools only, signed agreement, upgrade of an earlier package) beside its price.
+- Lists with `partial: true` hold a selection of the PDF; the page says so.
 - A long dropdown reads better with the longest group last, across the whole panel, in three columns.
 - The three links to conatex.com were not opened by a script. Open them once by hand.
