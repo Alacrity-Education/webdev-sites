@@ -21,9 +21,9 @@ const ro = {
   toConfirm: 'de confirmat de firmă',
   price: 'Preț și disponibilitate',
   priceText:
-    'Firma nu publică prețuri pe site. Sunați la [0261 768 920](tel:+40261768920) sau scrieți la [office@primalact.ro](mailto:office@primalact.ro).',
+    'Pentru preț și stoc, sunați la [0261 768 920](tel:+40261768920) sau scrieți la [office@primalact.ro](mailto:office@primalact.ro).',
   source: (url: string) =>
-    `Datele sunt cele de pe [pagina produsului](${url}), care nu are dată; le-am citit la 22 decembrie 2026. Pentru compoziția de azi, citiți eticheta.`,
+    `Pentru compoziția de azi, citiți eticheta. [Pagina produsului pe primalact.ro](${url})`,
 }
 const en: typeof ro = {
   skip: 'Skip to content',
@@ -45,9 +45,9 @@ const en: typeof ro = {
   toConfirm: 'to be confirmed by the company',
   price: 'Price and availability',
   priceText:
-    'The company publishes no prices on its website. Call [+40 261 768 920](tel:+40261768920) or write to [office@primalact.ro](mailto:office@primalact.ro).',
+    'For prices and stock, call [+40 261 768 920](tel:+40261768920) or write to [office@primalact.ro](mailto:office@primalact.ro).',
   source: (url: string) =>
-    `The data come from the [product’s page](${url}), which has no date; we read it on 22 December 2026. For today’s composition, read the label.`,
+    `For today’s composition, read the label. [The product’s page on primalact.ro](${url})`,
 }
 export const T = { ro, en }
 export const t = (lang: Lang) => T[lang]

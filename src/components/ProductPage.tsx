@@ -36,7 +36,7 @@ export async function ProductPage({ product, lang }: { product: Product; lang: L
               [s.packs, v.packs[lang]],
               [s.salt, v.salt],
               [s.ingredients, v.ingredients[lang]],
-              [s.energy, v.energy ?? s.toConfirm],
+              [s.energy, (lang === 'en' ? v.energy?.replace(/(\d),(\d)/g, '$1.$2') : v.energy) ?? s.toConfirm],
               [s.nutrition, v.nutrition?.[lang]],
             ]
             return (

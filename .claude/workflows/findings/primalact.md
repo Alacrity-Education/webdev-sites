@@ -26,25 +26,25 @@ translated from the Romanian one. The contact form is linked, not copied.
 
 - Opening hours of the shops, and whether both are open.
 - Prices, minimum order, delivery areas.
-- Photos of iaurt, sana, chefir and lapte bătut.
-- Energy value of the 25% sour cream; the type of milk in the ingredients of the 3.5% milk; the nutrition values of the other products, to check against today's labels.
+- Photo of sana.
 - Which address is the registered office and which the factory; registration number.
 - Whether the factory extension is finished, and today's capacity.
 - Jobs open now; today's list of clients.
 
-## Where the pages differ
+## Questions for the firm
 
-- Romanian pages: str. Pasteur nr. 73. English pages: str. Șoimoșeni nr. 7/B. The Romanian address is used, the other
-  is shown on Contact as the second published address. Noutăți gives a shop at Piața Libertății nr. 6.
-- Careers: five areas in Romanian, three jobs in English. The English page shows both.
-- No page has a date, so news, jobs, clients and the investment project carry a request to phone first.
+- Energy and nutrition per 100 g for cașcaval, smoked cașcaval, rolled cașcaval, mozzarella, telemea and brânză de burduf, and the energy of the 25% sour cream, from today's labels.
+- The type of milk in the ingredients of the 3.5% milk.
+- Which address should visitors use: str. Pasteur nr. 73 or str. Șoimoșeni nr. 7/B? Is the shop at Piața Libertății nr. 6 open?
+- Which jobs are open? Both languages show the five areas for sales agents.
+- Which clients may be named today?
 
 ## How it is built
 
 - `content/products/*.json`: one file per product, both languages, with every published version. The menu, the shelf on
   the home page, `/produse` and the product pages all read them.
 - Pages of the two languages are paired by `key`; the language switch uses that.
-- Photos are linked from `https://primalact.ro/en/imagini/`. They fade into `#fdf9f0`, so the page background has
+- Photos are linked from `https://primalact.ro/en/imagini/`; those of iaurt, chefir and lapte bătut from `https://primalact.ro/imagini_big/`. They fade into `#fdf9f0`, so the page background has
   exactly that colour and the photos need no frame. Their size is about 1000 x 250 or 600 x 456: the page is 70rem wide so
   they are hardly enlarged.
 - Changed copies in `public/images/`: the logo, traced from the site's header; the engraved pasture from its footer,
