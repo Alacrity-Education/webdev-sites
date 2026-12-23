@@ -16,23 +16,22 @@ with a slanted top.
 | Our Projects > Projects by Categories > 9 categories | `/projects#health` and so on, same names and order |
 | Contact | `/contact` |
 
-The tree comes from the trail ("Home / Who we are / ...") on the inner pages and from the site's older menu.
+The tree comes from the trail ("Home / Who we are / ...") on the inner pages and from another menu of the site.
 Six projects with several pictures have a page under `/projects/`. The others open large on `/projects`.
 
-## Placeholders
+## Questions for the office
 
 - Year, area and client of each project; project names for the pictures under Residential, Education,
-  Office buildings, Monuments Restoration and Urbanism.
-- Names and current members of the team; opening hours; certificates in force.
+  Office buildings, Monuments Restoration and Urbanism?
+- Names and current members of the team; opening hours; certificates in force?
+- Are there project figures to add?
 
 ## Choices
 
-- Only what the official site shows today is used. Older copies of its pages hold a dated project list and
-  figures per project: ask the office before adding them.
 - "Propunere" in the captions of the official home page is kept as "proposal"; feasibility studies are named as such.
-- Fax: the complete form is used. Ask the office to confirm it.
+- Question for the office: is the fax number right?
 - The address is shown with the postal code and without the sector. Question for the office: which sector?
-- The team block carries the year 2014 in its heading.
+- The team block carries its year in its heading.
 - A mobile number on the company data page is left out; the landline is on every page.
 - One residential rendering with another company's mark is left out.
 - The Romanian Academy stands on the official home page and in no category, so it opens `/projects`.
