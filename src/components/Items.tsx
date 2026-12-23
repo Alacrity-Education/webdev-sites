@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react'
 import type { Item } from '@/types'
+import { articles } from '@/utilities/count'
 import { Lightbox, type Slide } from './Lightbox'
 import { Shot, shotURL } from './Shot'
 
@@ -53,7 +54,7 @@ export function Items({ items, priced, tint }: { items: Item[]; priced: boolean;
               ))}
             </select>
           </label>
-          <span aria-live="polite">{shown.length === 1 ? 'Un articol' : `${shown.length} ${shown.length % 100 > 19 || (shown.length > 100 && shown.length % 100 === 0) ? 'de ' : ''}articole`}</span>
+          <span aria-live="polite">{articles(shown.length)}</span>
         </p>
       )}
       <ul className={tint ? 'items tint' : 'items'}>
@@ -66,7 +67,7 @@ export function Items({ items, priced, tint }: { items: Item[]; priced: boolean;
             {priced && <p className="price">{i.price ? lei(i.price) : 'Preț la cerere'}</p>}
             {i.sheets && (
               <button className="link" onClick={() => setOpen(i)} type="button">
-                Schițe și date tehnice<span className="sr"> pentru {i.name}</span>
+                {i.sheets.some((s) => s.label === 'Date tehnice') ? 'Schițe și date tehnice' : i.sheets[0]!.label}<span className="sr"> pentru {i.name}</span>
               </button>
             )}
           </li>

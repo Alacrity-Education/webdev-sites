@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState } from 'react'
+import { articles } from '@/utilities/count'
 import { lei } from './Items'
 
 /** code, address, category, section, size, price */
@@ -23,10 +24,8 @@ export function CodeSearch({ rows, example }: { rows: Row[]; example: string }) 
           : found.length === 0
             ? 'Niciun articol cu acest cod. Verificați codul sau sunați-ne.'
             : found.length > MAX
-              ? `${found.length} de articole. Se văd primele ${MAX}; scrieți mai mult din cod.`
-              : found.length === 1
-                ? 'Un articol.'
-                : `${found.length} articole.`}
+              ? `${articles(found.length)}. Se văd primele ${MAX}; scrieți mai mult din cod.`
+              : `${articles(found.length)}.`}
       </p>
       {found.length > 0 && (
         <ul>

@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import { CategoryPage } from '@/components/CategoryPage'
 import { RenderPage } from '@/components/RenderPage'
 import { getCategories, getPage, getPages, hrefOf, itemsOf } from '@/data/site'
+import { articles } from '@/utilities/count'
 import { pageMetadata } from '@/utilities/siteMetadata'
 
 type Args = { params: Promise<{ slug: string[] }> }
@@ -35,5 +36,5 @@ export const generateMetadata = async ({ params }: Args): Promise<Metadata> => {
   if (!c) return {}
   const n = itemsOf(c).length
   const group = c.group === 'elemente' ? 'elemente din fier forjat' : 'echipamente de ridicare'
-  return pageMetadata({ slug, title: c.title, meta: { description: `${c.title}: ${n} ${n > 19 ? 'de ' : ''}articole din catalogul Oțel Hidraulic Marghita, ${group}. Comenzi la 0722 226 012.` } })
+  return pageMetadata({ slug, title: c.title, meta: { description: `${c.title}: ${articles(n).toLowerCase()} din catalogul Oțel Hidraulic Marghita, ${group}. Comenzi la 0722 226 012.` } })
 }

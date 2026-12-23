@@ -16,7 +16,7 @@ The original has a bar of six items and a column "Produse" with five groups, thr
 | Contact | `/contact`, the button |
 | Porți din fier forjat (24 models) | `/porti-din-fier-forjat` |
 | Uși de garaj (19 models) | `/usi-de-garaj`, sectional and roller doors apart |
-| Elemente din fier forjat (19 categories, 681 articles) | `/elemente-din-fier-forjat` with search by code, and a page per category |
+| Elemente din fier forjat (19 categories, 674 articles; seven that the list repeats are shown once) | `/elemente-din-fier-forjat` with search by code, and a page per category |
 | Echipamente de ridicare (8 categories, 112 articles) | `/echipamente-de-ridicare`, and a page per category |
 | Automatizări (9 categories, 17 models) | `/automatizari`, one section per category |
 
