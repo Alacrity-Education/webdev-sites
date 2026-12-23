@@ -82,10 +82,10 @@ export default async function English() {
         <div className="wrap split">
           <div className="stack">
             <h2>Computed tomography (CT)</h2>
-            <p>The centre announces a new Philips CT-{'\u2060'}5300 scanner.</p>
-            <p>Examinations may be performed with or without contrast agents, depending on medical indications. The start date and prices are not published: please call first.</p>
+            <p>The centre has announced a new Philips CT-{'\u2060'}5300 scanner.</p>
+            <p>Examinations may be performed with or without contrast agents, depending on medical indications. Please call first to ask about the start date and prices.</p>
             <p>
-              <Ext href={`${OFFICIAL}/services/computed-tomography`}>Official page</Ext>
+              <Ext href={`${OFFICIAL}/services/computed-tomography`}>More on the official website</Ext>
             </p>
           </div>
           <ul className="rows rows-one">
@@ -107,13 +107,13 @@ export default async function English() {
               <dt>Ultrasound</dt>
               <dd>
                 2D, 3D and 4D: abdominal, cardiac with colour Doppler, vascular, endocrine, breast, ocular, genital; elastography.{' '}
-                <Ext href={`${OFFICIAL}/services/echography`}>Official page</Ext>
+                <Ext href={`${OFFICIAL}/services/echography`}>More on the official website</Ext>
               </dd>
             </div>
             <div>
               <dt>Dental radiology</dt>
               <dd>
-                Panoramic X-{'\u2060'}ray, maxillary sinus, temporomandibular joint, CBCT. <Ext href={`${OFFICIAL}/services/dental-radiology`}>Official page</Ext>
+                Panoramic X-{'\u2060'}ray, maxillary sinus, temporomandibular joint, CBCT. <Ext href={`${OFFICIAL}/services/dental-radiology`}>More on the official website</Ext>
               </dd>
             </div>
             <div>
@@ -149,7 +149,7 @@ export default async function English() {
           <dl className="facts">
             <div>
               <dt>Opening hours</dt>
-              <dd>Monday to Friday 8:00–20:00, by appointment. Weekend and holiday hours are not published: please call first.</dd>
+              <dd>Monday to Friday 8:00–20:00, by appointment. For weekends and holidays, please call first.</dd>
             </div>
             <div>
               <dt>Telephone</dt>
@@ -176,9 +176,6 @@ export default async function English() {
               </dd>
             </div>
           </dl>
-          <p className="source">
-            From the official <Ext href={`${OFFICIAL}/servicii`}>English pages</Ext> and the more recent Romanian ones, read on 22 December 2026.
-          </p>
         </div>
       </section>
     </>

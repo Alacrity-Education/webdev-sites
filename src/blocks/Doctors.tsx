@@ -1,13 +1,12 @@
 import React from 'react'
 import { DoctorRow } from '@/components/DoctorRow'
 import { DoctorSearch } from '@/components/DoctorSearch'
-import { A } from '@/components/Md'
-import { getDoctors, getLab, getServices } from '@/data/site'
+import { getDoctors, getServices } from '@/data/site'
 import { Section, type SectionProps, Source } from './Section'
 
 /** Doctors from doctors.json. `of`: only those of these services (ids in services.json); without it, the whole searchable list. */
 export const DoctorsBlock: React.FC<SectionProps & { of?: string[] }> = async ({ of, ...section }) => {
-  const [{ items, source }, { groups }, { checked }] = await Promise.all([getDoctors(), getServices(), getLab()])
+  const [{ items }, { groups }] = await Promise.all([getDoctors(), getServices()])
   const services = groups.flatMap((g) => g.items)
   const ids = of?.flatMap((s) => services.find((x) => x.id === s)!.doctors)
   return (
@@ -27,7 +26,7 @@ export const DoctorsBlock: React.FC<SectionProps & { of?: string[] }> = async ({
         />
       )}
       <Source>
-        Program de pe <A href={source}>pagina oficială „Medici”</A>, citită la {checked}. Pagina nu are dată: sunați înainte de a veni.
+        Programul se poate schimba. Sunați înainte de a veni.
       </Source>
     </Section>
   )

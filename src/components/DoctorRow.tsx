@@ -30,7 +30,7 @@ export const DoctorRow: React.FC<{ doctor: Doctor; day?: number | null }> = ({ d
             </span>
           ))
         ) : (
-          <span className="role">Program nepublicat, sunați</span>
+          <span className="role">Sunați pentru program</span>
         )}
       </div>
     </li>

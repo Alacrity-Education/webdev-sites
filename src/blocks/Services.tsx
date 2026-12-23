@@ -2,7 +2,7 @@ import Link from 'next/link'
 import React from 'react'
 import { DoctorRow } from '@/components/DoctorRow'
 import { A, joined } from '@/components/Md'
-import { cards, getDoctors, getLab, getServices } from '@/data/site'
+import { cards, getDoctors, getServices } from '@/data/site'
 import type { Service } from '@/types'
 import { daysText } from '@/utilities/days'
 import { tel } from '@/utilities/phone'
@@ -12,7 +12,7 @@ const to = (s: Service) => s.href ?? `/specialitati#${s.id}`
 
 /** Every service of the official list, in groups, each with a link to its place here. */
 export const ServicesBlock: React.FC<SectionProps> = async (section) => {
-  const [{ groups, source }, { checked }] = await Promise.all([getServices(), getLab()])
+  const { groups } = await getServices()
   return (
     <Section {...section}>
       {groups.map((g) => (
@@ -28,16 +28,13 @@ export const ServicesBlock: React.FC<SectionProps> = async (section) => {
           </ul>
         </div>
       ))}
-      <Source>
-        Lista de pe <A href={source}>pagina oficială „Servicii”</A>, citită la {checked}.
-      </Source>
     </Section>
   )
 }
 
 /** Services without a page of their own: what is done there, who consults and when. `short`: only names and days, for the front page. */
 export const SpecialtiesBlock: React.FC<SectionProps & { short?: boolean }> = async ({ short, ...section }) => {
-  const [services, { items: doctors, source }, { checked }] = await Promise.all([getServices(), getDoctors(), getLab()])
+  const [services, { items: doctors }] = await Promise.all([getServices(), getDoctors()])
   const items = cards(services)
   // A doctor with two specialities has hours marked with the one they are for.
   const of = (s: Service) =>
@@ -59,7 +56,7 @@ export const SpecialtiesBlock: React.FC<SectionProps & { short?: boolean }> = as
           </Link>
         </p>
         <Source>
-          Zilele sunt cele de pe <A href={source}>pagina oficială „Medici”</A>, citită la {checked}. Pagina nu are dată: sunați înainte de a veni.
+          Programul se poate schimba. Sunați înainte de a veni.
         </Source>
       </Section>
     )
@@ -85,7 +82,7 @@ export const SpecialtiesBlock: React.FC<SectionProps & { short?: boolean }> = as
               )}
               <p>
                 <A href={s.official}>
-                  Pagina oficială<span className="sr">: {s.name}</span>
+                  Detalii pe site-ul{'\u00a0'}oficial<span className="sr">: {s.name}</span>
                 </A>
               </p>
             </div>
@@ -98,7 +95,7 @@ export const SpecialtiesBlock: React.FC<SectionProps & { short?: boolean }> = as
         ))}
       </ul>
       <Source>
-        Medicii și orele sunt de pe <A href={source}>pagina oficială „Medici”</A>, citită la {checked}. Pagina nu are dată: sunați înainte de a veni.
+        Programul se poate schimba. Sunați înainte de a veni.
       </Source>
     </Section>
   )

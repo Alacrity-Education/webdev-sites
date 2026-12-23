@@ -4,21 +4,15 @@ import { MapFrame } from '@/components/MapFrame'
 import { WeekHours } from '@/components/WeekHours'
 import { getLab } from '@/data/site'
 import { tel } from '@/utilities/phone'
-import { Section, Source } from './Section'
+import { Section } from './Section'
 import { Address, directions, Phones } from './Visit'
 
 /** Every published number, with what it is for. */
-export const PhonesBlock: React.FC<{ title?: string; text?: string[] }> = async (section) => {
-  const lab = await getLab()
-  return (
-    <Section {...section}>
-      <PhoneList />
-      <Source>
-        Numerele sunt cele de pe <A href={lab.official.contact}>pagina oficială de contact</A>, citită la {lab.checked}.
-      </Source>
-    </Section>
-  )
-}
+export const PhonesBlock: React.FC<{ title?: string; text?: string[] }> = (section) => (
+  <Section {...section}>
+    <PhoneList />
+  </Section>
+)
 
 const PhoneList: React.FC = async () => {
   const lab = await getLab()
@@ -73,7 +67,7 @@ export const Contact: React.FC<{ hoursNote: string }> = async ({ hoursNote }) =>
               Pentru mesaje scrise, folosiți <A href={lab.official.form}>formularul de pe site-ul{'\u00a0'}oficial</A>.
             </p>
             <p>
-              Societatea: {lab.legalName}. La aceeași adresă, pagina oficială trece și {lab.alsoListed.join(' și ')}.
+              Societatea: {lab.legalName}. La aceeași adresă funcționează și {lab.alsoListed.join(' și ')}.
             </p>
           </div>
         </div>
@@ -85,10 +79,6 @@ export const Contact: React.FC<{ hoursNote: string }> = async ({ hoursNote }) =>
           </div>
           <p>{hoursNote}</p>
         </div>
-        <Source>
-          Date de pe paginile oficiale <A href={lab.official.contact}>Date de contact</A>, <A href={lab.official.hours}>Program de lucru</A> și{' '}
-          <A href={lab.official.map}>Localizare pe hartă</A>, citite la {lab.checked}.
-        </Source>
       </Section>
     </>
   )
