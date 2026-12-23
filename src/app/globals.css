@@ -92,7 +92,8 @@ p {
   outline: 3px solid var(--wine);
   outline-offset: 3px;
 }
-.contact-band :focus-visible {
+.contact-band :focus-visible,
+.opening-band :focus-visible {
   outline-color: #fff;
 }
 @media (prefers-reduced-motion: reduce) {
@@ -276,49 +277,55 @@ figcaption strong {
   }
 }
 
-/* Home, first screen. The drawing ends at the edge of the window, so its axes run off the page. */
+/* Home, first screen: the section stands on the band. */
 .opening {
-  padding-block: clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 2.5rem);
-}
-.opening .lead {
-  max-width: 34rem;
-  margin-top: 1.25rem;
+  background: var(--pale);
 }
 .opening figure {
-  margin-top: 1.5rem;
-  margin-right: calc(-1 * var(--gutter));
+  padding-top: clamp(1rem, 2vw, 1.75rem);
 }
 .opening .drawing {
   width: 100%;
 }
 .opening figcaption {
-  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.opening-band {
+  padding-block: clamp(2rem, 3.5vw, 3rem);
+  background: var(--wine);
+  color: #fff;
+}
+.opening-band .wrap {
+  display: grid;
+  gap: 1.25rem clamp(2rem, 5vw, 5rem);
+}
+.opening-band .wrap > * {
+  min-width: 0;
+}
+.opening-band h1 {
+  color: #fff;
+  font-size: clamp(2.125rem, 1.3rem + 2.6vw, 3.5rem);
+}
+.opening-band .actions {
+  margin-top: 1.5rem;
+}
+.opening-band .btn {
+  border-color: #fff;
+  background: #fff;
+  color: var(--wine);
+}
+.opening-band .btn-line {
+  background: transparent;
+  color: #fff;
+}
+.opening-band .btn:hover {
+  background: var(--deep);
+  color: #fff;
 }
 @media (min-width: 60rem) {
-  .opening-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  .opening-band .wrap {
+    grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
     align-items: center;
-  }
-  .opening-text {
-    position: relative;
-    z-index: 1;
-  }
-  .opening h1 {
-    font-size: clamp(2.75rem, 4.3vw, 4.25rem);
-  }
-  .opening figure {
-    margin-top: 0;
-    margin-left: -2rem;
-    margin-right: calc(-1 * max(var(--gutter), (100vw - var(--wrap)) / 2));
-  }
-  .opening figure .drawing {
-    max-width: 66rem;
-    margin-left: auto;
-  }
-  .opening figcaption {
-    padding-right: max(var(--gutter), (100vw - var(--wrap)) / 2);
-    text-align: right;
   }
 }
 
