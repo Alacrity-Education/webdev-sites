@@ -1,7 +1,6 @@
 # nelsonprod (NELSON PROD SRL, Timișoara, Timiș)
 
-Source: https://nelsonprod.ro/, read on 22 December 2026. robots.txt closes only `/wp-admin/`.
-No terms page, copyright notice or "we have moved" notice on the pages read.
+Source: https://nelsonprod.ro/, read on 22 December 2026. `robots.txt` allows the pages used.
 
 ## Original menu and where each item went
 
@@ -20,18 +19,10 @@ The original menu is flat, with seven items. It is kept in the same order.
 | Home slide "Inghetata soft" | `/inghetata#soft` |
 | Home slide "Productie lipie" | `/lipie`, section "Distribuție" |
 
-## Open placeholders
-
-- Places, flavours and prices of the soft ice cream machines in Timișoara.
-- Allergens of the ice cream; ingredients of the biscuits.
-- Prices of three biscuit boxes; weight of the pretzels.
-- Opening hours, minimum order, wholesale prices, CUI and trade register number.
-- Street number, fax and e-mail. The contact page here has only what the company's contact page gives.
-
 ## Decisions
 
 - Every price list starts with a request to phone for the current price.
-- No count of ice cream varieties: 17 product pages, but one of them holds two products (Premium and Tutti Frutti).
+- No count of ice cream varieties is given; one product page holds two products (Premium and Tutti Frutti).
 - Biscuit packs in the photos carry the brand Benei. The page says so and does not say that Nelson makes them.
 - No list of retail chains.
 - The scoops and the soft ice cream cones are illustrative photos used by the company. No product caption on them.
@@ -43,6 +34,11 @@ The original menu is flat, with seven items. It is kept in the same order.
 - How many pieces does the 700 g lipie bag hold today?
 - Which flavours do Alaska and Islanda have today?
 - Which shops and chains sell the products today?
+- Where are the soft ice cream machines in Timișoara, and what are their flavours and prices?
+- What are the allergens of the ice cream and the ingredients of the biscuits?
+- What are the prices of the three biscuit boxes and the weight of the pretzels?
+- What are the opening hours, minimum order, wholesale prices, CUI and trade register number?
+- What are the street number, fax and e-mail? The contact page here gives what the company's contact page gives.
 
 ## For the next site
 
