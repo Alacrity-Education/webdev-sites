@@ -1,0 +1,49 @@
+{
+  "id": 3,
+  "key": "beds",
+  "title": {
+    "ro": "Paturi",
+    "en": "Beds"
+  },
+  "lead": {
+    "ro": "Pat dublu și pat etajat, din lemn.",
+    "en": "A double bed and a bunk bed, made of wood."
+  },
+  "groups": [
+    {
+      "items": [
+        {
+          "name": {
+            "ro": "Pat dublu",
+            "en": "Double bed"
+          },
+          "text": {
+            "ro": "din lemn, cu somieră din șipci",
+            "en": "wooden frame with a slatted base"
+          },
+          "sizes": [
+            {
+              "size": "L 1900, B 1500, H 700"
+            }
+          ],
+          "photo": {
+            "$ref": "media/23"
+          }
+        },
+        {
+          "name": {
+            "ro": "Pat etajat",
+            "en": "Bunk bed"
+          },
+          "text": {
+            "ro": "două locuri suprapuse, cu scară",
+            "en": "two bunks, with a ladder"
+          },
+          "photo": {
+            "$ref": "media/24"
+          }
+        }
+      ]
+    }
+  ]
+}
