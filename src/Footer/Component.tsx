@@ -4,7 +4,6 @@ import { A, Paragraphs } from '@/components/Md'
 import { getGlobal } from '@/data/site'
 import type { Nav } from '@/Header/Component'
 import type { MenuLink } from '@/Header/SiteMenu'
-import { OFFICIAL_URL } from '@/utilities/siteMetadata'
 
 type FooterData = { name: string; motto: string; address: string[]; notice: string }
 
@@ -42,7 +41,7 @@ export async function Footer() {
             ))}
         </div>
         <p className="footer-notice">
-          {f.notice} <A href={OFFICIAL_URL}>{OFFICIAL_URL.replace(/^https?:\/\/|\/$/g, '')}</A>
+          {f.notice} gtm-expres.ro
         </p>
       </div>
     </footer>

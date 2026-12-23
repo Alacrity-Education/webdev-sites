@@ -15,7 +15,7 @@ Based on the pages Servicii, Despre noi, Carieră and Contact, and on the two fi
 | Carieră | `/cariera` |
 | Contact | `/contact` |
 
-Sources are named as text. The footer links to the home page of the company.
+The footer names the domain of the company as plain text.
 
 ## Open placeholders
 
@@ -28,7 +28,7 @@ Sources are named as text. The footer links to the home page of the company.
 ## Decisions
 
 - Is the street number written 876Ț2 or 876T2? The site uses the first.
-- The figures (2 chippers, 50 m³/h, 15 trucks, CMR up to 500,000 euro) come from the page Servicii. Source and a request to phone stand beside them.
+- The figures (2 chippers, 50 m³/h, 15 trucks, CMR up to 500,000 euro) come from the page Servicii. A request to phone stands beside them.
 - "Eschlböck" is spelled as on the machine.
 - Offers and job applications go by phone.
 - Films play from the official address with `preload="none"`. Four stills from them are in `public/images/`: they show the chippers.

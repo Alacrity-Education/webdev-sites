@@ -2,8 +2,6 @@ import type { Metadata } from 'next'
 
 export const SITE_NAME = 'GTM Expres'
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
-/** The company's own site, linked from the footer of every page. */
-export const OFFICIAL_URL = 'https://gtm-expres.ro/'
 
 /** Defaults for every page. */
 export const baseMetadata: Metadata = {
