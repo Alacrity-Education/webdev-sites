@@ -1,107 +1,80 @@
 {
-  "id": 21,
+  "id": 7,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "description": "Contact Valvery COM: str. Rampei nr. 9, Oradea, județul Bihor. Telefon 0770 204 079, e-mail office@valvery.ro. Cereri de ofertă."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Ne găsiți în Oradea, pe strada Rampei nr. 9, în zilele lucrătoare între orele 8 și 16. Sunați înainte de a veni."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "id": "date",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Punct de lucru",
+          "value": "Str. Rampei nr. 9, Oradea, județul Bihor"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0770 204 079](tel:+40770204079)\n[0721 126 677](tel:+40721126677)\n[0771 776 954](tel:+40771776954)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@valvery.ro](mailto:office@valvery.ro)"
+        },
+        {
+          "label": "Program",
+          "value": "Zile lucrătoare, 8–16 (sunați înainte)"
+        },
+        {
+          "label": "Sediul firmei",
+          "value": "VALVERY COM S.R.L., str. Constanței nr. 11, 410110 Oradea"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Sunați-ne sau trimiteți un e-mail cu datele cutiei. Mesajul se deschide gata pregătit, cu lista de completat."
+      ],
+      "subject": "Cerere de ofertă: ambalaje din carton",
+      "fields": [
+        "Dimensiunile: lungime, lățime, înălțime",
+        "Tipul cutiei sau codul FEFCO, dacă îl știți",
+        "Numărul de straturi și ondula",
+        "Cantitatea",
+        "Tipărirea: fără, o culoare sau două",
+        "Localitatea de livrare"
+      ],
+      "id": "oferta",
+      "note": "Puteți folosi și [formularul de contact de pe valvery.ro](https://valvery.ro/contact.html)."
+    },
+    {
+      "blockType": "place",
+      "id": "harta",
+      "title": "Cum ajungeți",
+      "intro": [
+        "Strada Rampei începe din strada Căii Ferate, lângă liniile de tren."
+      ],
+      "alt": "Hartă: fabrica Valvery pe strada Rampei nr. 9, între strada Căii Ferate și strada Seleușului",
+      "actions": [
+        {
+          "label": "Deschideți în Google Maps",
+          "href": "https://goo.gl/maps/DhLiu7iCics"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "date de facturare",
+      "text": "Codul fiscal, numărul de la Registrul Comerțului și contul bancar."
+    }
+  ]
 }

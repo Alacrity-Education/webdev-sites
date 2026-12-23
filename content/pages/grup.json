@@ -1,0 +1,54 @@
+{
+  "id": 2,
+  "slug": "grup",
+  "title": "Grup",
+  "_status": "published",
+  "meta": {
+    "title": "Grupul de firme Valvery",
+    "description": "Grupul de firme Valvery: Valvery Fabrica de Ambalaje, în parteneriat cu ArBoRa Group și Fractalis Pack."
+  },
+  "hero": {
+    "title": "Grupul de firme Valvery",
+    "lead": "Grupul de firme Valvery este alcătuit din Valvery Fabrica de Ambalaje, în parteneriat cu ArBoRa Group și Fractalis Pack."
+  },
+  "layout": [
+    {
+      "blockType": "firms",
+      "items": [
+        {
+          "name": "Valvery Fabrica de Ambalaje",
+          "text": "VALVERY COM S.R.L. are, începând cu 2014, ca obiect principal de activitate fabricarea ambalajelor din carton.",
+          "logo": {
+            "$ref": "media/1"
+          },
+          "link": {
+            "label": "Despre fabrică",
+            "href": "/despre-noi"
+          }
+        },
+        {
+          "name": "Fractalis Pack",
+          "text": "Fractalis Pack S.R.L. are ca obiect principal de activitate prelucrarea cartonului ondulat și a cartonului de tip fagure (honeycomb).",
+          "logo": {
+            "$ref": "media/2"
+          },
+          "link": {
+            "label": "fractalis.ro",
+            "href": "https://www.fractalis.ro/"
+          }
+        },
+        {
+          "name": "ArBoRa Group",
+          "text": "ArBoRa Group este format din firmele ArBoRa Labels și ArBoRa Transpack.",
+          "logo": {
+            "$ref": "media/3"
+          },
+          "link": {
+            "label": "arbora.ro",
+            "href": "https://www.arbora.ro/"
+          }
+        }
+      ]
+    }
+  ]
+}

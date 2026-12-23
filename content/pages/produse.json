@@ -1,0 +1,81 @@
+{
+  "id": 5,
+  "slug": "produse",
+  "title": "Produse",
+  "_status": "published",
+  "meta": {
+    "description": "Cutii și accesorii din carton în 2, 3, 5 sau 7 straturi, cu ondule B, C, E, B+C și B+E, la orice dimensiuni, cu tipar în două culori."
+  },
+  "hero": {
+    "title": "Cutii de carton",
+    "lead": "O gamă largă de ambalaje din carton, de diverse dimensiuni și forme. Dacă aveți nevoie de altă mărime, alt model sau alt material, spuneți-ne.",
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact#oferta"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "boards",
+      "id": "straturi",
+      "title": "Straturi și ondule",
+      "layers": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "text": [
+        "Cartonul poate avea 2, 3, 5 sau chiar 7 straturi, cu ondule **B, C, E, B+C** sau **B+E**."
+      ]
+    },
+    {
+      "blockType": "print",
+      "id": "tipar",
+      "title": "Tipar în două culori",
+      "text": [
+        "Putem tipări logo-ul dumneavoastră pe cutii. Exemplul de mai jos este chiar sigla noastră."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "dimensiuni",
+      "title": "Orice dimensiuni, orice serie",
+      "text": [
+        "Atât cutiile, cât și accesoriile din carton care protejează obiectele în timpul transportului pot fi realizate la orice dimensiuni, în serii mici, mijlocii sau mari."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "fefco",
+      "title": "Tipuri standard de cutii",
+      "text": [
+        "Codurile FEFCO sunt lista internațională a tipurilor standardizate de ambalaj. Dacă găsiți acolo modelul dorit, scrieți-ne codul lui.",
+        "[Lista codurilor FEFCO (PDF, 31 MB)](https://www.fefco.org/sites/default/files/documents/FEFCO%20Code_WEBprotected.pdf)"
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "fotografii și condiții de comandă",
+      "text": "Fotografii cu produsele, dimensiunile maxime, comanda minimă și termenul de execuție. Până atunci, le aflați la [0770 204 079](tel:+40770204079)."
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Sunați-ne sau trimiteți un e-mail cu datele cutiei. Mesajul se deschide gata pregătit, cu lista de completat."
+      ],
+      "subject": "Cerere de ofertă: ambalaje din carton",
+      "fields": [
+        "Dimensiunile: lungime, lățime, înălțime",
+        "Tipul cutiei sau codul FEFCO, dacă îl știți",
+        "Numărul de straturi și ondula",
+        "Cantitatea",
+        "Tipărirea: fără, o culoare sau două",
+        "Localitatea de livrare"
+      ]
+    }
+  ]
+}
