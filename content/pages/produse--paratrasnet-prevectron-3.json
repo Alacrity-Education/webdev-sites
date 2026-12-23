@@ -1,0 +1,148 @@
+{
+  "id": 6,
+  "_status": "published",
+  "slug": "produse/paratrasnet-prevectron-3",
+  "title": "Paratrăsnet Prevectron 3",
+  "meta": {
+    "description": "Prevectron 3: cinci modele, avans de amorsare de la 10 la 60 µs, date tehnice și raze de protecție pentru nivelurile I–IV."
+  },
+  "hero": {
+    "title": "Paratrăsnet Prevectron 3",
+    "parent": {
+      "label": "Produse",
+      "href": "/produse"
+    },
+    "lead": "Paratrăsnet cu dispozitiv de amorsare (PDA), produs de Indelec, Franța. Cinci modele, cu avans de amorsare de la 10 la 60 µs.",
+    "actions": [
+      {
+        "label": "Raze de protecție",
+        "href": "/produse/paratrasnet-prevectron-3#raze"
+      },
+      {
+        "label": "Fișe tehnice",
+        "href": "/proiectanti#documente"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "models",
+      "title": "Modele",
+      "intro": [
+        "Date din fișele tehnice, februarie 2015."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Comune tuturor modelelor",
+      "items": [
+        {
+          "label": "Curent de impuls Iimp",
+          "value": "100 kA (10/350 µs)"
+        },
+        {
+          "label": "Curent maxim Imax",
+          "value": "207 kA"
+        },
+        {
+          "label": "Carcasă",
+          "value": "Oțel inoxidabil AISI 316"
+        },
+        {
+          "label": "Tijă centrală",
+          "value": "Continuă, din cupru cromat"
+        },
+        {
+          "label": "Fixare pe catarg",
+          "value": "Filet M20"
+        },
+        {
+          "label": "Alimentare",
+          "value": "Nu necesită"
+        },
+        {
+          "label": "Garanție",
+          "value": "5 ani, conform fișelor tehnice din februarie 2015. Confirmați termenul la comandă."
+        }
+      ]
+    },
+    {
+      "blockType": "radius",
+      "id": "raze",
+      "tone": "pale",
+      "title": "Raza de protecție",
+      "intro": [
+        "Alegeți nivelul de protecție, modelul și înălțimea. Desenul arată zona văzută de sus; cercurile subțiri sunt celelalte modele."
+      ],
+      "note": "Raza în metri, conform pliantului Prevectron 3 din 2015. Soluția pentru clădirea dumneavoastră se stabilește prin proiect."
+    },
+    {
+      "blockType": "radiusTables",
+      "tone": "pale",
+      "title": "Tabelele complete",
+      "intro": [
+        "Raza de protecție Rp, în metri, în funcție de înălțimea h. Valori din pliantul din 2015."
+      ],
+      "note": "Pentru alte înălțimi, peste 5 m, fișa tehnică folosește relația Rp = √(h(2D − h) + ΔL(2D + ΔL)), unde D este raza sferei fictive, iar ΔL (în metri) este egal numeric cu ΔT (în µs)."
+    },
+    {
+      "blockType": "steps",
+      "title": "Funcționare în patru trepte",
+      "items": [
+        {
+          "name": "Încărcarea sistemului de ionizare și a modulului OptiMax",
+          "text": "Dispozitivul se încarcă prin electrozii inferiori, din câmpul electric atmosferic. De aceea nu necesită alimentare exterioară."
+        },
+        {
+          "name": "Activarea tehnologiei OptiMax",
+          "text": "Prevectron 3 evaluează dinamic câmpul electric și detectează apariția liderilor descendenți. OptiMax neutralizează sarcinile spațiale din jurul captatorului."
+        },
+        {
+          "name": "Controlul procesului de ionizare",
+          "text": "Câmpul electric crește rapid când descărcarea este iminentă. Între electrozii superiori și tija centrală se generează scântei."
+        },
+        {
+          "name": "Amorsarea anticipată a liderului ascendent",
+          "text": "Liderul ascendent pornește înaintea oricărui alt punct proeminent din zona protejată."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "OptiMax și întreținere",
+      "photo": {
+        "image": {
+          "$ref": "media/11"
+        },
+        "caption": "Electrozii din vârful captatorului"
+      },
+      "text": [
+        "Tehnologia patentată OptiMax a fost dezvoltată de inginerii LIRi (Lightning Innovation and Research institute). Potrivit producătorului, reduce cu până la 40% deviația standard măsurată în laboratorul de înaltă tensiune.",
+        "Fiecare circuit este creat și asamblat separat, așa că modulul defect se poate schimba.",
+        "Starea paratrăsnetului se poate verifica periodic cu High Voltage Tester, pe tot parcursul perioadei de funcționare. Proenerg are testere în dotare."
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Alegem împreună modelul",
+      "phone": {
+        "label": "0259 447 163",
+        "href": "tel:+40259447163"
+      },
+      "text": [
+        "Trimiteți-ne locația și dimensiunile clădirii, iar noi întocmim soluția tehnică și lista de cantități."
+      ],
+      "actions": [
+        {
+          "label": "Scrieți-ne un e-mail",
+          "href": "mailto:office@proenerg.ro"
+        },
+        {
+          "label": "Toate datele de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}

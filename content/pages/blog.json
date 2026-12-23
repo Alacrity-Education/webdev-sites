@@ -1,0 +1,67 @@
+{
+  "id": 10,
+  "_status": "published",
+  "slug": "blog",
+  "title": "Blog",
+  "meta": {
+    "description": "Articole Proenerg: Detaliile mărunte fac mare diferență, 17 martie 2015."
+  },
+  "hero": {
+    "title": "Blog",
+    "lead": "Despre felul în care lucrăm."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "id": "detaliile-marunte",
+      "title": "Detaliile mărunte fac mare diferență",
+      "intro": [
+        "Un articol de Dénes István, 17 martie 2015"
+      ],
+      "text": [
+        "Credem că diferența dintre un produs sau serviciu mediocru și excelent se găsește în detalii.",
+        "Pentru ca dumneavoastră, partenerii noștri, să vă puteți desfășura activitatea rapid și eficient, am gândit și implementat un sistem de etichetare și ambalare care să asigure:",
+        "**Identificarea ușoară** a fiecărui reper;",
+        "**Verificarea cantitativă** dintr-o singură privire;",
+        "**Transportul** în condiții cât mai sigure.",
+        "P.S. Pentru a realiza împreună cele mai sigure instalații de paratrăsnet din România, luați legătura cu [colegii noștri consultanți](/contact), specialiști în sisteme de paratrăsnet cu PDA."
+      ]
+    },
+    {
+      "blockType": "photos",
+      "columns": 3,
+      "items": [
+        {
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/8"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/10"
+          }
+        }
+      ]
+    }
+  ]
+}

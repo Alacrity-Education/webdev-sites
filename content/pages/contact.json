@@ -1,107 +1,91 @@
 {
-  "id": 21,
+  "id": 12,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Proenerg: Oradea, str. Beöthy Ödön nr. 8, Parc Industrial III, telefon 0259 447 163, office@proenerg.ro. București, telefon 0742 053 674."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Scrieți-ne sau contactați-ne telefonic pentru informații despre produse și servicii.",
+    "actions": [
+      {
+        "label": "Sunați: 0259 447 163",
+        "href": "tel:+40259447163"
+      },
+      {
+        "label": "Formular de contact",
+        "href": "https://www.proenerg.ro/paratrasnet/contact.html"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Oradea",
+      "items": [
+        {
+          "label": "Adresă",
+          "value": "Str. Beöthy Ödön nr. 8, Parc Industrial III\n410604 Oradea, județul Bihor\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+Be%C3%B6thy+%C3%96d%C3%B6n+8+Oradea)"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0259 447 163](tel:+40259447163)\n[0359 402 711](tel:+40359402711)"
+        },
+        {
+          "label": "Fax",
+          "value": "0259 413 869"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@proenerg.ro](mailto:office@proenerg.ro)"
+        }
+      ],
+      "note": "Sunați înainte de a veni."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "title": "București",
+      "items": [
+        {
+          "label": "Adresă",
+          "value": "Bd. Timișoara nr. 26, Bl. Regus Anchor Plaza, et. I\n061331 București"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0742 053 674](tel:+40742053674)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[officebuc@proenerg.ro](mailto:officebuc@proenerg.ro)"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele în care vă răspundem la telefon și vă primim la sediu."
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "id": "date-firma",
+      "title": "Date firmă",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "S.C. PROENERG S.R.L."
+        },
+        {
+          "label": "Registrul comerțului",
+          "value": "J05/349/1997"
+        },
+        {
+          "label": "Cod fiscal",
+          "value": "RO 9262854"
+        }
+      ]
+    }
+  ]
 }
