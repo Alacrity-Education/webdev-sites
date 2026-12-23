@@ -149,8 +149,8 @@ a[href^='tel:'] { white-space: nowrap; }
 @media (min-width: 60rem) {
   .services { grid-template-columns: 14rem minmax(0, 1fr); }
   .services-nav ul { grid-template-columns: minmax(0, 1fr); position: sticky; top: calc(var(--header) + 1.5rem); }
-  .service-photo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; }
 }
+@media (min-width: 72rem) { .service-photo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } }
 
 /* Gallery */
 .gallery { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); }
