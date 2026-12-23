@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import { DISPATCH, EASYAWB } from '@content/company'
-import { Branches, Ext, Gap, Head, Mail, Source, telHref, TrackButton } from '@/components/Bits'
+import { Branches, Ext, Gap, Head, Mail, telHref, TrackButton } from '@/components/Bits'
 import { HolidaySchedule } from '@/components/HolidaySchedule'
 
 export const metadata: Metadata = {
@@ -20,7 +20,6 @@ export default function Page() {
       </Head>
       <section className="wrap section">
         <Branches level={2} />
-        <Source page="pagini/contact.html">Orarul obișnuit.</Source>
         <Gap>Ora până la care se poate comanda o ridicare în aceeași zi; dacă se lucrează sâmbăta; adresa din Sibiu, oraș pentru care firma anunță angajări.</Gap>
       </section>
       <div className="tint"><HolidaySchedule /></div>

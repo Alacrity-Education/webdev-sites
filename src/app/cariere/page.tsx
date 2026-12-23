@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import { docs, OFFICE } from '@content/company'
-import { Ext, Head, Mail, Source, Tel } from '@/components/Bits'
+import { Ext, Head, Mail, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Cariere',
@@ -22,9 +22,8 @@ export default function Page() {
         <div className="prose">
           <p>Experiența în domeniu este un avantaj. Cerem seriozitate, responsabilitate și cazier curat.</p>
           <p>Trimiteți CV-ul la <Mail to={OFFICE} />.</p>
-          <p>Anunțul nu este datat. Întrebați la <Tel /> dacă posturile mai sunt libere.</p>
+          <p>Întrebați la <Tel /> dacă posturile mai sunt libere.</p>
           <p><Ext href={docs.recruit}>Notă de informare recrutare (PDF)</Ext></p>
-          <Source page="pagini/cariere.html" />
         </div>
       </section>
     </>

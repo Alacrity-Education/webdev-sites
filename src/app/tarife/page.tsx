@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 
-import { Head, Source, Tel } from '@/components/Bits'
+import { Head, Tel } from '@/components/Bits'
 import { Prices } from '@/components/Prices'
 
 export const metadata: Metadata = {
@@ -15,14 +15,13 @@ export default function Page() {
       <section className="wrap section two">
         <Prices />
         <div className="prose">
-          <p>Pagina oficială nu arată de când sunt valabile tarifele. Confirmați prețul la <Tel /> înainte de a trimite.</p>
+          <p>Confirmați prețul la <Tel /> înainte de a trimite.</p>
           <p>Pentru clienții cu contract, indexul de combustibil este afișat în contul de client.</p>
           <p>Coletele mai lungi de 2 m se tarifează suplimentar cu 15 kg pentru fiecare metru liniar.</p>
           <p>
             Condițiile generale din 2024 limitează coletele la <span className="nowrap">50 × 70 × 120 cm</span> și{' '}
             <span className="nowrap">31,5 kg</span>. Pentru orice depășește aceste limite, sunați înainte.
           </p>
-          <Source page="pagini/tarife.html" />
         </div>
       </section>
       <section className="tint">

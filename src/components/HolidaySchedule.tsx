@@ -5,7 +5,7 @@ import { holidays, kinds, LAST_DAY } from '@content/holidays'
 import { DAYS, dayNumber, monthName, weekday } from '@/site/dates'
 import { useNow } from '@/site/useNow'
 
-import { Source, Tel } from './Bits'
+import { Tel } from './Bits'
 
 /** Disappears by itself after its last day. */
 export function HolidaySchedule({ picture }: { picture?: boolean }) {
@@ -26,9 +26,8 @@ export function HolidaySchedule({ picture }: { picture?: boolean }) {
             ))}
           </ul>
           <p className="source">
-            1, 6 și 7 ianuarie, sărbători legale, nu apar în programul publicat. Pentru zilele care lipsesc, sunați la <Tel />.
+            Pentru 1, 6 și 7 ianuarie, sărbători legale, sunați la <Tel />.
           </p>
-          <Source page="" name="pagina principală transilvaniapost.ro" />
         </div>
         {picture && <img src={card.url} width={card.width} height={card.height} alt={card.alt} loading="lazy" />}
       </div>

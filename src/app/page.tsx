@@ -1,6 +1,6 @@
 import { EASYAWB } from '@content/company'
 import { speeds } from '@content/services'
-import { Branches, Ext, Source, TrackButton } from '@/components/Bits'
+import { Branches, Ext, TrackButton } from '@/components/Bits'
 import { CoverageMap } from '@/components/CoverageMap'
 import { HolidaySchedule } from '@/components/HolidaySchedule'
 import { Prices } from '@/components/Prices'
@@ -41,16 +41,14 @@ export default function Home() {
             ))}
           </ul>
           <p className="buttons"><a className="btn btn-yellow" href="/acoperire">Localitățile de pe hartă</a></p>
-          <Source page="pagini/acoperire.html">Cele 15 județe sunt enumerate în condițiile generale din 30 octombrie 2024.</Source>
         </div>
       </section>
 
       <section className="wrap section two">
         <div>
           <h2>Cât costă</h2>
-          <p className="intro">Tarife fără TVA, așa cum le publică firma. Pagina oficială nu este datată: confirmați prețul la telefon.</p>
+          <p className="intro">Tarife fără TVA. Confirmați prețul la telefon.</p>
           <p className="buttons"><a className="btn" href="/tarife">Cum se calculează greutatea</a></p>
-          <Source page="pagini/tarife.html" />
         </div>
         <Prices />
       </section>
@@ -60,7 +58,6 @@ export default function Home() {
           <h2>Contact</h2>
           <Branches />
           <p className="source">Orarul obișnuit. De sărbători, programul este diferit: sunați înainte de a veni.</p>
-          <Source page="pagini/contact.html" />
         </div>
       </section>
     </>

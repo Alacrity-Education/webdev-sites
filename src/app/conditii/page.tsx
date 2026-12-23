@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 
 import { DISPATCH, docs } from '@content/company'
-import { Ext, Head, Mail, Source, Tel } from '@/components/Bits'
+import { Ext, Head, Mail, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Condiții de expediere',
@@ -48,7 +48,7 @@ export default function Page() {
             <div><dt>Celelalte servicii</dt><dd>2 zile lucrătoare de la preluare</dd></div>
           </dl>
           <p>Dacă termenul Express este depășit, firma restituie tariful serviciului. La celelalte servicii, restituie 5% din tarif.</p>
-          <p>Paginile firmei folosesc și denumirile <a href="/acoperire">Prima Oră, 24 și 48</a>. Întrebați la comandă ce termen se aplică expediției.</p>
+          <p>Pentru serviciile <a href="/acoperire">Prima Oră, 24 și 48</a>, întrebați la comandă ce termen se aplică expediției.</p>
         </Row>
         <Row title="Ramburs și valoare declarată">
           <ul>
@@ -71,7 +71,6 @@ export default function Page() {
             nu există niciuna, de 5 ori tariful. Se restituie și tarifele încasate.
           </p>
         </Row>
-        <Source page="Conditii_generale_TRP-1.pdf" name="Termeni și condiții generale Transilvania Post" />
       </div>
     </>
   )

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import { CUI, LEGAL, OFFICIAL, REG, SEAT } from '@content/company'
-import { Ext, Head, Source } from '@/components/Bits'
+import { Ext, Head } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Despre noi',
@@ -34,7 +34,6 @@ export default function Page() {
             O companie precum Transilvania Post este necesară deoarece se concentrează pe un anumit segment de piață,
             oferindu-i încredere și profesionalism.
           </p>
-          <Source page="pagini/despre.html">Textul companiei.</Source>
         </div>
         <div className="prose">
           <h2>Date de identificare</h2>
@@ -45,7 +44,6 @@ export default function Page() {
             <div><dt>Sediu social</dt><dd>{SEAT}</dd></div>
             <div><dt>Punct de lucru</dt><dd>Str. Calea Baciului nr. 1-3, Cluj-Napoca</dd></div>
           </dl>
-          <Source page="pagini/gdpr.html" />
         </div>
       </section>
       <section className="tint">
@@ -54,7 +52,6 @@ export default function Page() {
           <ul className="grid">
             {events.map((e) => <li key={e.year}><h3><Ext href={e.href}>{e.name}</Ext></h3><p>{e.what}</p></li>)}
           </ul>
-          <Source page="pagini/acoperire.html" />
         </div>
       </section>
     </>

@@ -1,9 +1,8 @@
 import type { Metadata } from 'next'
 
 import { counties } from '@content/coverage'
-import { docs } from '@content/company'
 import { speeds } from '@content/services'
-import { Head, Source, Tel } from '@/components/Bits'
+import { Head, Tel } from '@/components/Bits'
 import { CoverageMap } from '@/components/CoverageMap'
 
 export const metadata: Metadata = {
@@ -29,10 +28,8 @@ export default function Page() {
           </dl>
           <div className="prose">
             <p>
-              <strong>București.</strong> <a href={docs.terms}>Condițiile generale</a> din 30 octombrie 2024 cuprind și Bucureștiul,
-              care nu apare pe hartă. Pentru expediții spre sau din București, sunați înainte la <Tel />.
+              <strong>București.</strong> Pentru expediții spre sau din București, sunați înainte la <Tel />.
             </p>
-            <Source page="pagini/acoperire.html">Localitățile sunt cele de pe harta oficială, iar județele sunt cele din condițiile generale.</Source>
           </div>
         </div>
       </section>

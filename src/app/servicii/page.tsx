@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import { EASYAWB } from '@content/company'
-import { Ext, Head, Source, Tel, TrackButton } from '@/components/Bits'
+import { Ext, Head, Tel, TrackButton } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Servicii',
@@ -35,8 +35,8 @@ export default function Page() {
           {included.map(([t, d]) => <li key={t}><h3>{t}</h3><p>{d}</p></li>)}
         </ul>
         <p className="after">
-          Pagina de acoperire anunță și <a href="/acoperire">Serviciul Prima Oră</a>, cu livrare în intervalul <span className="nowrap">8-11 a.m.</span>{' '}
-          Tariful lui nu este publicat separat: întrebați la <Tel />.
+          Avem și <a href="/acoperire">Serviciul Prima Oră</a>, cu livrare în intervalul <span className="nowrap">8-11 a.m.</span>{' '}
+          Pentru tarif, întrebați la <Tel />.
         </p>
       </section>
       <section className="tint">
@@ -47,14 +47,13 @@ export default function Page() {
               <li key={t}>
                 <h3>{t}</h3>
                 <p>{d}</p>
-                <p>{p ? <><strong>{p}</strong>, fără TVA</> : <>Tariful nu este publicat: sunați la <Tel />.</>}</p>
+                <p>{p ? <><strong>{p}</strong>, fără TVA</> : <>Pentru tarif, sunați la <Tel />.</>}</p>
               </li>
             ))}
           </ul>
           <p className="after">
             <a href="/tarife">Toate tarifele</a>. <a href="/conditii">Cum ambalați coletul, ce nu se poate trimite și până la ce sumă merge rambursul</a>.
           </p>
-          <Source page="pagini/servicii.html">Prețurile sunt de pe pagina de tarife.</Source>
         </div>
       </section>
     </>

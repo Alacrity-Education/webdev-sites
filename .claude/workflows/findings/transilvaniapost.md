@@ -43,3 +43,10 @@ The original menu is one flat column of six items, without groups. Same labels a
 - On a map, check that each name is nearest to its own dot. "Odorheiu Secuiesc" first sat beside the dot of Sighișoara. Long names can go on two lines (`lines` in `content/coverage.ts`).
 - The example on `/tarife` is our own calculation from the published rule, and says so.
 - Structure borrowed from alitrans (Shell, Bits); no text, facts or colours.
+
+## Questions for the company
+
+- Which delivery times apply: Prima Oră, 24 and 48, or Express 12, 24 and 36 of the general terms of 30 October 2024?
+- Is București served? The terms include it, the map does not.
+- What is the schedule on 1, 6 and 7 January 2027?
+- From which date do the tariffs apply? They were read on 23 December 2026.

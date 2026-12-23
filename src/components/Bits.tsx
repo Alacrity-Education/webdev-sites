@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-import { branches, DISPATCH, OFFICIAL, PHONE, READ, TRACK } from '@content/company'
+import { branches, DISPATCH, PHONE, TRACK } from '@content/company'
 
 const hard = (s: string) => s.replaceAll(' ', '\u00a0')
 export const telHref = (n: string) => `tel:+4${n.replaceAll(' ', '')}`
@@ -17,17 +17,9 @@ export const TrackButton = ({ className = 'btn' }: { className?: string }) => (
   <Ext className={className} href={TRACK}>Urmărește expediția</Ext>
 )
 
-/** Something the official site does not publish. */
+/** Something the company still has to supply. */
 export const Gap = ({ children }: { children: ReactNode }) => (
   <div className="gap"><strong>De completat de companie.</strong> {children}</div>
-)
-
-/** Where prices, times and figures come from. */
-export const Source = ({ page, name, children }: { page: string; name?: string; children?: ReactNode }) => (
-  <p className="source">
-    {children}{children ? ' ' : ''}Sursa: <a href={OFFICIAL + page}>{name ?? `transilvaniapost.ro/${page}`}</a>, citită la{' '}
-    <span className="nowrap">{READ}</span>.
-  </p>
 )
 
 /** Title band of the inner pages. */
