@@ -33,3 +33,15 @@ The original menu is flat, so there are no dropdowns. The highlighted button is 
 - The logo is redrawn as SVG from the published PNG. The first screen repeats its M and P: a lime block with round top corners and a photo with round right corners.
 - Lime (#bcd105) only carries dark text; on white it is used for marks and lines, never for letters.
 - Code started from the `buildeco` branch. New blocks: `Register` (one line per work: size and role, stacked on phones), `Pair` (during and after), `Services`, `Areas`, `Columns`, `Figure` (a picture at its own size beside the same facts as text), `Pager`.
+
+## Source notes taken off the pages
+
+The pages now speak only to visitors. The earlier wording, with the source and date of each fact:
+
+- Aceleași date se pot trimite și prin [formularul de pe site-ul oficial](https://multipartener.ro/contact.php). Le folosim numai ca să vă comunicăm oferta.
+- Cifrele sunt cele publicate pe pagina Portofoliu a site-ului oficial, citită la 23 decembrie 2026.
+- De completat: nu este precizat în portofoliul de pe site-ul oficial
+- Listele sunt cele publicate pe site-ul oficial, fără dată, citite la 23 decembrie 2026.
+- Pagina de început a site-ului oficial descrie pe scurt imobilul drept P + 5. Aici este folosită descrierea mai detaliată din portofoliu.
+- Trei certificate emise de CERTIND pentru SC MULTIPARTENER SRL, valabile doar cu viză anuală. Site-ul oficial descrie sistemul de calitate ISO 9001:2008 pentru lucrări de construcții-montaj civile, industriale și edilitare, drumuri și poduri, confecții metalice, instalații sanitare și electrice, zugrăveli și montări de geamuri.
+- Valabilitatea actuală a certificatelor, anul înființării (textul despre „peste 15 ani” de experiență nu are dată), codul fiscal și numărul de la Registrul Comerțului.
