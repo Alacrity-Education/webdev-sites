@@ -24,6 +24,8 @@ Flat, so this one is flat too. Same labels and order.
 - When were the Balotești baths and the Foișor hospital completed? Shown as "din 2011" and "din 2012".
 - Is the reading right that the firm's part at the Lia Manoliu stadium was the reinforced concrete, without the
   suspended roof? Both the project page and the list are written that way here.
+- Should the direct numbers of the two coordinating engineers be shown on `/contact`? Only the office line is shown now.
+- Romfelt Plaza: is the underground parking 10.000 m² in all? Shown that way.
 - Which name should be used for the baths? The title of the project page is used: "Băi termale Balotești".
 
 ## Choices

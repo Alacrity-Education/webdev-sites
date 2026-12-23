@@ -66,5 +66,7 @@ export default async function ProjectPage({ params }: Args) {
 export const generateMetadata = async ({ params }: Args): Promise<Metadata> => {
   const { slug } = await params
   const p = (await getProjects()).find((x) => x.slug === slug)
-  return p ? metadataFor(`/proiecte/${slug}`, `${p.title}, ${p.place} | ${SITE_NAME}`, p.desc) : {}
+  if (!p) return {}
+  const name = p.title.includes(p.place) ? p.title : `${p.title}, ${p.place}`
+  return metadataFor(`/proiecte/${slug}`, `${name} | ${SITE_NAME}`, p.desc)
 }

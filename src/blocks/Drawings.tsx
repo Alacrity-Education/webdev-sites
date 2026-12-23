@@ -84,8 +84,8 @@ export const Storeys: React.FC = () => (
     </svg>
     <figcaption>
       <ul className="legend">
-        <li>4 blocuri P+4, 4 blocuri P+16 și 1 bloc P+24</li>
-        <li className="legend-first">Parcaje subterane pe două niveluri, peste 10.000 m²</li>
+        <li>{'4\u00a0blocuri P+4, 4\u00a0blocuri P+16 și 1\u00a0bloc\u00a0P+24'}</li>
+        <li className="legend-first">Parcaje subterane pe două niveluri, 10.000&nbsp;m²</li>
       </ul>
       Schemă a numărului de niveluri, nu plan de situație.
     </figcaption>

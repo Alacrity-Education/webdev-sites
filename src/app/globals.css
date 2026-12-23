@@ -684,6 +684,10 @@ p {
 .gallery-one img {
   aspect-ratio: auto;
 }
+/* Five photographs or more: two columns on phones too, so the text below is not far away. */
+.gallery-many {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
 @media (min-width: 36rem) {
   .gallery:not(.gallery-one) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -719,8 +723,13 @@ p {
   align-items: center;
   gap: 0.75rem;
 }
+.viewer-count {
+  margin-left: 0.75rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
 .viewer-bar .btn {
-  padding-inline: 1.125rem;
+  padding-inline: clamp(0.625rem, 3vw, 1.125rem);
 }
 .viewer-bar .btn:last-child {
   margin-left: auto;

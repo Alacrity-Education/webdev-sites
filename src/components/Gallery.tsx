@@ -13,7 +13,7 @@ export const Gallery: React.FC<{ photos: Media[] }> = ({ photos }) => {
     <>
       {/* A single small photograph is not enlarged past its own size. */}
       <ul
-        className={many ? 'gallery' : 'gallery gallery-one'}
+        className={many ? (photos.length > 4 ? 'gallery gallery-many' : 'gallery') : 'gallery gallery-one'}
         style={many ? undefined : { maxWidth: Math.min(photos[0]!.width, 768) }}
       >
         {photos.map((m, i) => (
@@ -46,7 +46,14 @@ export const Gallery: React.FC<{ photos: Media[] }> = ({ photos }) => {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img alt="" height={big.height} loading="lazy" src={big.url} width={big.width} />
-        <p aria-live="polite">{big.alt}</p>
+        <p aria-live="polite">
+          {big.alt}
+          {many && (
+            <span className="viewer-count">
+              {at + 1} din {photos.length}
+            </span>
+          )}
+        </p>
         <div className="viewer-bar">
           {many && (
             <>
@@ -56,9 +63,6 @@ export const Gallery: React.FC<{ photos: Media[] }> = ({ photos }) => {
               <button className="btn btn-line" onClick={() => go(1)} type="button">
                 Înainte
               </button>
-              <span className="nowrap">
-                {at + 1} din {photos.length}
-              </span>
             </>
           )}
           <button className="btn" onClick={() => dialog.current?.close()} type="button">
