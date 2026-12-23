@@ -9,10 +9,14 @@ export const PHONE = '0744 607 212'
 export const FAX = '0249 435 590'
 export const EMAIL = 'office@nordikgroup.ro'
 export const REGISTER = 'J28/221/2001'
-/** Searches the address: the company publishes no exact point. */
+/** Searches the address. */
 export const MAP = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Strada Cireașov 35, Slatina, Olt')}`
-/** The company's own page with phone numbers for forwarding, courier work and Intrastat. */
-export const DEPARTMENTS = 'https://nordikgroup.ro/contact.html'
+/** Phone numbers by department. */
+export const DEPARTMENTS: [name: string, phones: string[]][] = [
+  ['Casă de expediții', ['0749 164 990', '0749 164 995', '0758 060 961', '0748 306 800', '0758 060 962']],
+  ['Curierat rapid', ['0743 205 081', '0749 164 994', '0760 616 109']],
+  ['Agent P.D.T. Intrastat', ['0749 164 995']],
+]
 
 const request = [
   'Bună ziua,',

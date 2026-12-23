@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import { DEPARTMENTS, LEGAL, MAP, STREET, TOWN } from '@content/company'
-import { Gap, Head, Offer, Phones } from '@/components/Bits'
+import { Gap, Head, Offer, Phones, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Contact',
@@ -24,7 +24,13 @@ export default function Contact() {
       <section className="section wrap split" aria-label="Date de contact">
         <div>
           <Phones />
-          <p><a href={DEPARTMENTS}>Telefoane pentru expediții, curierat și Intrastat</a>, pe nordikgroup.ro</p>
+          <h2>Telefoane pe departamente</h2>
+          <dl className="facts">
+            {DEPARTMENTS.map(([name, phones]) => (
+              <div key={name}><dt>{name}</dt><dd>{phones.map((n) => <span className="line" key={n}><Tel n={n} /></span>)}</dd></div>
+            ))}
+          </dl>
+          <p>Pentru vamă, sunați la numărul de sus.</p>
         </div>
         <div>
           <h2>Adresa</h2>

@@ -49,7 +49,7 @@ export default function About() {
           <h2>Certificări</h2>
           <img className="cert" src="https://nordikgroup.ro/images/certificat.png" width={160} height={40} alt="Siglele AEO, IQNet și SRAC ISO 9001" loading="lazy" />
           <p>Cereți certificatele în vigoare la <Tel n={PHONE} />.</p>
-          <Gap>numerele și valabilitatea certificatelor, codul fiscal (CUI).</Gap>
+          <Gap>numărul și valabilitatea autorizației de comisionar în vamă, numerele și valabilitatea certificatelor, codul fiscal (CUI).</Gap>
         </div>
       </section>
 

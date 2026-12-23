@@ -1,5 +1,5 @@
 :root {
-  --blue: #1d2b8c; /* the office walls and the staff's vests; darker in the official header */
+  --blue: #1d2b8c; /* the office walls and the staff's vests */
   --deep: #141e66;
   --amber: #ffc04d; /* only for the button that calls */
   --tint: #eef0f9;
@@ -119,6 +119,7 @@ main:focus { outline: none; }
 .facts > div:first-child { border-top: 4px solid var(--blue); }
 .facts dt { color: var(--soft); }
 .facts dd { font-weight: 600; }
+.facts .line { display: block; }
 
 /* the seven customs steps */
 .steps { margin-top: 2.75rem; }
@@ -129,6 +130,7 @@ main:focus { outline: none; }
 .gallery { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
 .gallery img { width: 100%; }
 
+.phones + h2 { margin-top: 2.5rem; }
 .phones > div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); align-items: baseline; gap: 0 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
 .phones .first { border-top: 4px solid var(--blue); }
 .phones dt { color: var(--soft); }
