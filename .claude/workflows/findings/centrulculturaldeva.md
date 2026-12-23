@@ -28,25 +28,21 @@ Source: https://www.centrulculturaldeva.ro/ , read on 22 December 2026. robots.t
 
 New: the group label „Festivaluri” (nine items in the bar became seven), its overview page, and `/formatii-si-cursuri`, made from the official event notices.
 
-## Open placeholders (yellow „De completat” on the pages)
+## Questions for the centre (yellow „De completat” on the pages)
 
-- Opening hours of the office and the box office
-- Dates of the 2027 festival editions
-- Where a hall request is handed in and how long the answer takes
-- Photographs of the halls, stage dimensions, sound and light equipment, wheelchair access
-- Schedule for ProScenium, for the Roma music and dance group, for „Florile dorului” and the folk dance circle
+- Opening hours of the office and the box office? The Violoncellissimo notice (invitations Monday to Friday, 09:00–16:00) is shown on that event only.
+- Dates of the 2027 festival editions?
+- Where is a hall request handed in and how long does the answer take?
+- Photographs of the halls, stage dimensions, sound and light equipment, wheelchair access?
+- Schedule for ProScenium, for the Roma music and dance group, for „Florile dorului” and the folk dance circle?
+- Stelele Cetății: are the dates 24–25 October 2026 right? 2026 is used.
+- Which edition of Epigramissima is it? The edition number is left out.
+- Is Liviu Oros „Național” or „Internațional”? „Național” is used.
+- How many seats has the large hall? 550 is shown, the figure of the official management specification (`uploads/2018/01/caiet-obiective.pdf`), which also gives 115 for the small hall.
 
-## Differences between official pages, and what was used
+## Choices
 
-- Stelele Cetății: the page heading says 2025, the text and rules say 24–25 October 2026. 2026 used.
-- Epigramissima: edition V on the page, VI in the rules. The edition number is left out.
-- Liviu Oros: „Internațional” on Despre Noi, „Național” on the 2026 page and in the rules. „Național” used.
-- The agenda table has 71 events; six more from the event notices were added, without „Organizat”/„Găzduit”.
-- The downloadable file under „Agenda culturală 2026” is the 2024 agenda, so it is not linked.
-- The large hall is given as 550 seats; the published seating plan has 576 places when the boxes are counted (535 without). 550 is shown: it is the figure in the official management specification (`uploads/2018/01/caiet-obiective.pdf`), which also gives 115 for the small hall.
-- Office hours are not published. The only hint is the Violoncellissimo notice: invitations could be collected Monday to Friday, 09:00–16:00. It is shown on that event only.
-- Useful links: the county library link goes to its home page, and Palatul Copiilor uses its `http://` address, because those are the ones that open.
-- „Falutul Fermecat” corrected to „Flautul Fermecat”.
+- Six events from the event notices were added to the agenda table of 71, without „Organizat”/„Găzduit”.
 
 ## How this branch is built
 
@@ -71,6 +67,6 @@ The template's CMS layer and blocks were deleted; plain React and one stylesheet
 - Event notices are written before the event. For past events write „au fost anunțați”, not that it happened that way.
 - The phone menu button is wider when it says „Închide” than „Meniu”. Give it a fixed width, or the name beside it can wrap when the menu opens.
 - `crawl.mjs` does not open links to other websites. Request each once, slowly.
-- Posters carry facts missing from the text (place, how to get in), but also mobile numbers and children. Posters with either are not used: Paula Seling, Regal Vienez, Riff, the Roma dance preselection, „Îmbucură-te, om bun”.
+- Posters carry facts (place, how to get in), but also mobile numbers and children. Posters with either are not used: Paula Seling, Regal Vienez, Riff, the Roma dance preselection, „Îmbucură-te, om bun”.
 - `crawl.mjs` asks for linked photos three at a time. For a limit of one request per second, run a copy that takes one at a time and waits.
 - Overpass answered 406, so there is no drawn map; the address links to a map service.
