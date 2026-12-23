@@ -1,0 +1,81 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Plăci ceramice, obiecte sanitare, mobilier de baie, parchet masiv, placaje și vopsele Caparol la Prim Decor, Baia Mare, pe încăperi."
+  },
+  "hero": {
+    "title": "Produse, pe încăperi",
+    "lead": "Alegeți încăperea și răsfoiți modelele. Fotografiile arată modele din galeria magazinului. Pentru disponibilitate și preț, sunați sau treceți pe la magazin."
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "items": [
+        {
+          "title": "Bucătărie",
+          "href": "/produse/bucatarie",
+          "image": {
+            "$ref": "media/26"
+          },
+          "text": "Plăci ceramice în stil clasic, rustic și modern, vopsele Caparol"
+        },
+        {
+          "title": "Baie",
+          "href": "/produse/baie",
+          "image": {
+            "$ref": "media/40"
+          },
+          "text": "Plăci ceramice, căzi, cabine și panele de duș, baterii, lavoare, mobilier, wellness"
+        },
+        {
+          "title": "Living, hol",
+          "href": "/produse/living-hol",
+          "image": {
+            "$ref": "media/196"
+          },
+          "text": "Plăci ceramice, parchet masiv, placaje, vopsele Caparol"
+        },
+        {
+          "title": "Scări",
+          "href": "/produse/scari",
+          "image": {
+            "$ref": "media/229"
+          },
+          "text": "Trepte exterioare și interioare din ceramică, piatră și lemn"
+        },
+        {
+          "title": "Terase",
+          "href": "/produse/terase",
+          "image": {
+            "$ref": "media/248"
+          },
+          "text": "Ceramică și lemn pentru exterior"
+        },
+        {
+          "title": "Exterioare",
+          "href": "/produse/exterioare",
+          "image": {
+            "$ref": "media/259"
+          },
+          "text": "Placaje pentru fațade și garduri"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "prețuri și produse pe stoc",
+      "text": "Lista de prețuri și produsele aflate pe stoc. Până la completare, aflați prețul la telefon sau în magazin."
+    },
+    {
+      "blockType": "ask",
+      "title": "Căutați un anumit model?",
+      "text": [
+        "Spuneți-ne marca și colecția sau descrieți ce vă trebuie. Vă spunem ce se poate comanda și cât costă."
+      ],
+      "subject": "Întrebare despre produse"
+    }
+  ]
+}
