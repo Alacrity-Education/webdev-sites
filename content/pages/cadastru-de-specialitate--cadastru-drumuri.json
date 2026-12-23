@@ -1,0 +1,74 @@
+{
+  "id": 10,
+  "slug": "cadastru-de-specialitate/cadastru-drumuri",
+  "title": "Cadastru drumuri",
+  "_status": "published",
+  "hero": {
+    "title": "Cadastru drumuri",
+    "lead": "Evidența și inventarierea tehnică și economică a drumurilor, pentru administratorii lor: compania națională, consilii județene, consilii locale.",
+    "image": {
+      "$ref": "media/2"
+    }
+  },
+  "parents": [
+    {
+      "label": "Servicii",
+      "href": "/servicii"
+    },
+    {
+      "label": "Cadastru de specialitate",
+      "href": "/cadastru-de-specialitate"
+    }
+  ],
+  "layout": [
+    {
+      "blockType": "text",
+      "title": "Ce se predă",
+      "list": [
+        "planul topografic al terenului: ampriza, zonele de siguranță și toate amenajările drumului",
+        "planurile topografice ale amplasamentelor administrate",
+        "procesele-verbale de delimitare față de vecini",
+        "documentația cadastrală pentru terenuri"
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Ce apare pe planul topografic",
+      "list": [
+        "axul drumului, cu profil longitudinal și profile transversale",
+        "partea carosabilă și platforma: acostamente, trotuare, parcări, spații verzi, benzi rezervate",
+        "limitele de proprietate",
+        "bornele kilometrice și hectometrice, cu kilometrajul înscris și cel măsurat",
+        "poduri, podețe, viaducte, tuneluri, ziduri de sprijin, rigole",
+        "intersecții, treceri la calea ferată, stații de carburant, împrejmuiri",
+        "construcțiile"
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Cerințe tehnice",
+      "rows": [
+        [
+          "Sistem de coordonate",
+          "Stereografic 1970"
+        ],
+        [
+          "Scara de referință",
+          "1:500"
+        ],
+        [
+          "Precizia ridicării",
+          "±5 cm"
+        ],
+        [
+          "Puncte bornate",
+          "la circa 2 km de-a lungul drumului; până la 1 km în zone de deal și de munte"
+        ]
+      ],
+      "source": "Sursa: [geotopo.ro/cadastru-de-specialitate/cadastru-drumuri/](https://geotopo.ro/cadastru-de-specialitate/cadastru-drumuri/), pagină actualizată în februarie 2013."
+    }
+  ],
+  "meta": {
+    "description": "Cadastrul drumurilor: ce se predă, elementele planului topografic, precizia și rețeaua geodezică de sprijin."
+  }
+}

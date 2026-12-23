@@ -1,0 +1,204 @@
+{
+  "id": 7,
+  "slug": "cadastru-general/cadastru-terenuri",
+  "title": "Cadastru terenuri",
+  "_status": "published",
+  "hero": {
+    "title": "Cadastru terenuri",
+    "lead": "Liste de acte pentru cinci situații, de la prima înscriere a terenului la avizul tehnic pentru construire.",
+    "image": {
+      "$ref": "media/4"
+    }
+  },
+  "parents": [
+    {
+      "label": "Servicii",
+      "href": "/servicii"
+    },
+    {
+      "label": "Cadastru general",
+      "href": "/cadastru-general"
+    }
+  ],
+  "layout": [
+    {
+      "blockType": "documents",
+      "note": "Lista este publicată de firmă și actualizată în februarie 2013. Cerințele și taxele oficiului de cadastru se pot schimba: sună la [0240 531 880](tel:+40240531880) (Tulcea) sau [021 255 39 49](tel:+40212553949) (București) înainte să aduni actele.",
+      "lists": [
+        {
+          "id": "fara-constructie",
+          "title": "Teren fără construcție",
+          "docs": [
+            {
+              "doc": "Certificat fiscal pentru cadastru și intabulare, de la primărie (Direcția Taxe și Impozite)",
+              "form": "original",
+              "when": "Valabil în luna în care se depune dosarul."
+            },
+            {
+              "doc": "Actele de proprietate ale terenului: titlu de proprietate, contract de vânzare-cumpărare, certificat de moștenitor, cu actele la care se referă",
+              "form": "copie legalizată"
+            },
+            {
+              "doc": "Actele de identitate ale proprietarilor",
+              "form": "copie"
+            },
+            {
+              "doc": "Extras de plan parcelar avizat de primărie",
+              "form": "original",
+              "when": "Numai pentru terenuri extravilane sau din „intravilanul nou”."
+            }
+          ]
+        },
+        {
+          "id": "cu-constructie",
+          "title": "Teren cu construcție",
+          "docs": [
+            {
+              "doc": "Certificat fiscal pentru cadastru și intabulare, de la primărie (Direcția Taxe și Impozite)",
+              "form": "original",
+              "when": "Valabil în luna în care se depune dosarul."
+            },
+            {
+              "doc": "Actele de proprietate ale terenului: titlu de proprietate, contract de vânzare-cumpărare, certificat de moștenitor, cu actele la care se referă",
+              "form": "copie legalizată"
+            },
+            {
+              "doc": "Autorizația de construire și procesul-verbal de recepție la terminarea lucrărilor",
+              "form": "copie legalizată",
+              "when": "Dacă există."
+            },
+            {
+              "doc": "Autorizația de demolare și procesul-verbal de recepție la terminarea demolării",
+              "form": "copie legalizată",
+              "when": "Numai dacă în actele de proprietate apare o construcție demolată între timp."
+            },
+            {
+              "doc": "Actele de identitate ale proprietarilor",
+              "form": "copie"
+            }
+          ]
+        },
+        {
+          "id": "dezmembrare-alipire",
+          "title": "Dezmembrare sau alipire",
+          "docs": [
+            {
+              "doc": "Extras de carte funciară pentru informare, din anul în curs",
+              "form": "original"
+            },
+            {
+              "doc": "Documentația cadastrală existentă",
+              "form": "copie"
+            },
+            {
+              "doc": "Actele de proprietate",
+              "form": "copie"
+            },
+            {
+              "doc": "Actele de identitate ale proprietarilor sau, pentru firme, certificatul de înregistrare",
+              "form": "copie"
+            },
+            {
+              "doc": "Acordul băncii pentru dezmembrare sau alipire",
+              "form": "original",
+              "when": "Numai dacă terenul este ipotecat."
+            },
+            {
+              "doc": "Certificat de urbanism",
+              "form": "original",
+              "when": "La orice alipire; la dezmembrare, de la 3 loturi în sus."
+            }
+          ]
+        },
+        {
+          "id": "rectificare",
+          "title": "Actualizare sau rectificare, modificarea limitei ori a suprafeței",
+          "docs": [
+            {
+              "doc": "Extras de carte funciară pentru informare, din anul în curs",
+              "form": "original"
+            },
+            {
+              "doc": "Documentația cadastrală existentă",
+              "form": "copie"
+            },
+            {
+              "doc": "Actele de proprietate",
+              "form": "copie"
+            },
+            {
+              "doc": "Actele de identitate ale proprietarilor sau, pentru firme, certificatul de înregistrare",
+              "form": "copie"
+            },
+            {
+              "doc": "Acordul băncii pentru actualizare sau rectificare",
+              "form": "original",
+              "when": "Numai dacă terenul este ipotecat."
+            },
+            {
+              "doc": "Adeverința de număr poștal",
+              "form": "copie legalizată",
+              "when": "Unde este cazul."
+            },
+            {
+              "doc": "Dovada scoaterii terenului din circuitul agricol",
+              "form": "copie legalizată",
+              "when": "Unde este cazul."
+            },
+            {
+              "doc": "Declarație notarială că proprietarii sunt de acord cu modificarea limitelor și a suprafeței",
+              "form": "original"
+            }
+          ]
+        },
+        {
+          "id": "aviz-tehnic",
+          "title": "Aviz tehnic OCPI, pentru PAC, PUG, PUZ, PUD, certificat de urbanism sau număr poștal",
+          "docs": [
+            {
+              "doc": "Documentația cadastrală existentă",
+              "form": "copie"
+            },
+            {
+              "doc": "Actele de proprietate",
+              "form": "copie"
+            },
+            {
+              "doc": "Actele de identitate ale proprietarilor sau, pentru firme, certificatul de înregistrare",
+              "form": "copie"
+            },
+            {
+              "doc": "Certificat de urbanism",
+              "form": "copie legalizată",
+              "when": "Numai pentru PUZ, PUD și PAC."
+            },
+            {
+              "doc": "Extras de carte funciară pentru informare, din anul în curs",
+              "form": "original",
+              "when": "Numai pentru PAC."
+            },
+            {
+              "doc": "Extras de plan parcelar actualizat, eliberat de primărie",
+              "form": "original",
+              "when": "Numai pentru PAC."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Bine de știut",
+      "list": [
+        "Documentația cadastrală se înscrie automat și în cartea funciară.",
+        "În locul copiilor legalizate se pot folosi acte în original, dacă există mai multe exemplare și proprietarul se poate lipsi de unul. Originalele rămân la dosarul depus la Oficiul de Cadastru și Publicitate Imobiliară.",
+        "Firma poate obține ea extrasul de carte funciară pentru informare.",
+        "Pentru certificatele de moștenitor și sentințele civile de după 16 aprilie 2009, pagina firmei menționează o taxă suplimentară la oficiul de cadastru. Întreabă la telefon cât este acum."
+      ],
+      "source": "Sursa: [geotopo.ro/cadastru-general/cadastru-terenuri/](https://geotopo.ro/cadastru-general/cadastru-terenuri/), pagină actualizată în februarie 2013."
+    }
+  ],
+  "meta": {
+    "description": "Actele necesare pentru cadastrul și intabularea unui teren, dezmembrare, alipire, rectificarea limitelor și aviz tehnic OCPI."
+  }
+}

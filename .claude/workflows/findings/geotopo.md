@@ -1,0 +1,40 @@
+# geotopo (Geo Topo S.R.L., cadastre, topography and geodesy, Tulcea and Bucharest)
+
+Official site: https://geotopo.ro/, read on 23 December 2026. Romanian, no second language. Green and
+blue from the logo, Sofia Sans. First screen: a street plan of Tulcea with the head office marked.
+
+## Original menu and where each item went
+
+| Original | Here |
+| --- | --- |
+| Home, Companie, Clienti, Cariere, Parteneri, Contact | same names and order: `/`, `/compania`, `/clienti`, `/cariere`, `/parteneri`, `/contact` |
+| Servicii | "Servicii" dropdown, first link `/servicii` |
+| Side list: Cadastru general + 3 | first column of the dropdown, `/cadastru-general` and pages under it |
+| Side list: Cadastru de specialitate + 7 | second column; roads, railways, forests and waters have pages, the other three are sections of `/cadastru-de-specialitate` |
+| Side list: Topografie, Geodezie, Intabulare, Certificat energetic, Evaluari, Baze de date GIS, Consultanta | third column, "Măsurători, acte, evaluări", one page each |
+| Politica de confidentialitate, cookies | footer, external links to the official pages |
+
+Addresses are the original ones. The always-open side list is kept beside every service page on wide screens.
+
+## Placeholders
+
+- Opening hours of both offices; number and date of the authorisation; dates and validity of the ISO certificates.
+- Year of each work; current vacancies.
+
+## Choices
+
+- Each block names its source page and the month in which that page was last changed.
+- Lists of documents (2013 and 2014) carry a request to phone first. Fees and terms of the cadastre office are left out for the same reason.
+- Indicative prices of the energy certificate are shown with their year.
+- Client names as published; Therme Nord București stands only on the Companie page.
+- Turnover is left out: it has no date.
+- Photos are linked. All are at most 755 px wide, so none is shown wider than that.
+
+## For the next site
+
+- Street plans: `public/images/harta-*.svg`, drawn from OpenStreetMap (one Overpass query with a generic
+  client name) in the Stereo 70 projection, with grid crosses at 200 m. 20 to 55 KB each. Good first screen
+  when the firm's own photos are small. Keep the credit.
+- `Documents` in `src/blocks/Simple.tsx`: a list of papers with the form each needs (original, certified copy).
+- `src/Header/ServiceTree.tsx`: side list built from the same `header.json` as the menu.
+- Three columns in the dropdown: see `.sm-panel[data-long]` in `globals.css`.

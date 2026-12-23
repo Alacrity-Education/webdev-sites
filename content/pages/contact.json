@@ -1,107 +1,44 @@
 {
-  "id": 21,
+  "id": 23,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, sună la biroul cel mai apropiat sau scrie la [office@geotopo.ro](mailto:office@geotopo.ro)."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
+      "blockType": "offices",
+      "credit": "Triunghiul marchează biroul. Date: © contribuitorii OpenStreetMap.",
+      "source": "Sursa: [pagina Contact](https://geotopo.ro/contact/), citită pe 23 decembrie 2026."
+    },
+    {
+      "blockType": "photoText",
+      "tone": "pale",
+      "title": "Cere o ofertă",
+      "image": {
+        "$ref": "media/9"
       },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "body": [
+        "Spune ce lucrare îți trebuie și unde este imobilul. Lasă numele, telefonul și adresa de e-mail.",
+        "Pe paginile de servicii din 2013–2014, firma scrie că trimite oferta în cel mult 12 ore.",
+        "**Program:** sună înainte de vizită."
+      ],
+      "actions": [
+        {
+          "label": "Scrie un e-mail",
+          "href": "mailto:office@geotopo.ro"
+        },
+        {
+          "label": "Formularul de pe site-ul oficial",
+          "href": "https://geotopo.ro/contact/"
+        }
+      ],
+      "missing": "De completat de firmă: programul de lucru al celor două birouri."
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "Geo Topo Tulcea: Str. Gavrilov Corneliu nr. 176, tel. 0240 531 880. Geo Topo București: Str. Soldat Savu Marin nr. 4, tel. 021 255 39 49."
+  }
 }

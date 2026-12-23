@@ -1,0 +1,35 @@
+{
+  "id": 15,
+  "slug": "geodezie",
+  "title": "Geodezie",
+  "_status": "published",
+  "hero": {
+    "title": "Geodezie",
+    "lead": "Geodezia măsoară și reprezintă suprafețe mari de teren, la care contează curbura Pământului. Rezultatul este poziția unor puncte, dată prin coordonate.",
+    "image": {
+      "$ref": "media/1"
+    }
+  },
+  "parents": [
+    {
+      "label": "Servicii",
+      "href": "/servicii"
+    }
+  ],
+  "layout": [
+    {
+      "blockType": "text",
+      "title": "Ce face Geo Topo",
+      "list": [
+        "creează rețele geodezice locale cu ajutorul sistemului GPS",
+        "îndesește sau extinde rețele geodezice locale",
+        "transcalculează coordonate din ETRS89 în Stereo 70 (Krasovski 42)",
+        "poziționează imobile în Google Earth"
+      ],
+      "source": "Sursa: [geotopo.ro/geodezie/](https://geotopo.ro/geodezie/), pagină actualizată în februarie 2013."
+    }
+  ],
+  "meta": {
+    "description": "Rețele geodezice locale cu GPS, îndesirea și extinderea rețelelor, transcalcul de coordonate ETRS89 – Stereo 70."
+  }
+}

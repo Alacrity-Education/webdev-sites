@@ -1,0 +1,82 @@
+{
+  "id": 5,
+  "slug": "cadastru-general",
+  "title": "Cadastru general",
+  "_status": "published",
+  "hero": {
+    "title": "Cadastru general",
+    "lead": "Cadastrul este evidența tehnică, economică și juridică a tuturor imobilelor dintr-⁠un teritoriu administrativ. La final, imobilul se înscrie în cartea funciară.",
+    "image": {
+      "$ref": "media/5"
+    }
+  },
+  "parents": [
+    {
+      "label": "Servicii",
+      "href": "/servicii"
+    }
+  ],
+  "layout": [
+    {
+      "blockType": "text",
+      "title": "Când ai nevoie de documentație cadastrală",
+      "list": [
+        "când înstrăinezi imobilul: vânzare, donație, moștenire",
+        "când vrei să îl ipotechezi",
+        "când vrei o garanție sigură a dreptului de proprietate"
+      ],
+      "after": [
+        "Documentația și înscrierea se fac o singură dată pentru un imobil. Când se schimbă proprietarul, documentația trece la noul proprietar, la semnarea actelor."
+      ]
+    },
+    {
+      "blockType": "cards",
+      "title": "Acte necesare",
+      "items": [
+        {
+          "title": "Apartament",
+          "text": "Șase situații: cumpărat de la stat sau de la un particular, primit prin schimb, moștenit, obținut în instanță.",
+          "href": "/cadastru-general/cadastru-apartamente"
+        },
+        {
+          "title": "Teren",
+          "text": "Cadastru și intabulare, cu sau fără construcție, dezmembrare, alipire, rectificare, aviz tehnic.",
+          "href": "/cadastru-general/cadastru-terenuri"
+        },
+        {
+          "title": "Construcție nouă",
+          "text": "Înscrierea unei clădiri terminate în cadastru și în cartea funciară.",
+          "href": "/cadastru-general/cadastru-constructii"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "title": "Ce cuprinde",
+      "items": [
+        {
+          "title": "Partea tehnică",
+          "text": [
+            "Poziția, forma și mărimea parcelelor și construcțiilor, stabilite prin măsurători, pe destinații, categorii de folosință și proprietari."
+          ]
+        },
+        {
+          "title": "Partea economică",
+          "text": [
+            "Datele tehnice pentru valoarea de impozitare a imobilelor și pentru impozitul pe tranzacții."
+          ]
+        },
+        {
+          "title": "Partea juridică",
+          "text": [
+            "Identificarea proprietarului după actele de proprietate și înscrierea în cartea funciară."
+          ]
+        }
+      ],
+      "source": "Sursa: [geotopo.ro/cadastru-general/](https://geotopo.ro/cadastru-general/), pagină actualizată în februarie 2013."
+    }
+  ],
+  "meta": {
+    "description": "Ce este cadastrul general, când ai nevoie de documentație cadastrală și ce acte îți trebuie pentru apartament, teren sau construcție."
+  }
+}

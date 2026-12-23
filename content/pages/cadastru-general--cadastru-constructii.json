@@ -1,0 +1,107 @@
+{
+  "id": 8,
+  "slug": "cadastru-general/cadastru-constructii",
+  "title": "Cadastru construcții",
+  "_status": "published",
+  "hero": {
+    "title": "Cadastru construcții",
+    "lead": "Actele pentru înscrierea unei construcții noi în cadastru și în cartea funciară.",
+    "image": {
+      "$ref": "media/7"
+    }
+  },
+  "parents": [
+    {
+      "label": "Servicii",
+      "href": "/servicii"
+    },
+    {
+      "label": "Cadastru general",
+      "href": "/cadastru-general"
+    }
+  ],
+  "layout": [
+    {
+      "blockType": "documents",
+      "note": "Lista este publicată de firmă și actualizată în martie 2014. Cerințele și taxele oficiului de cadastru se pot schimba: sună la [0240 531 880](tel:+40240531880) (Tulcea) sau [021 255 39 49](tel:+40212553949) (București) înainte să aduni actele.",
+      "lists": [
+        {
+          "id": "constructie-noua",
+          "title": "Intabularea unei construcții noi",
+          "docs": [
+            {
+              "doc": "Certificat fiscal pentru cadastru și intabulare, de la primărie (Direcția Taxe și Impozite)",
+              "form": "original",
+              "when": "Valabil în luna în care se depune dosarul."
+            },
+            {
+              "doc": "Extras de carte funciară pentru informare, din anul în curs",
+              "form": "original"
+            },
+            {
+              "doc": "Documentația cadastrală existentă",
+              "form": "copie"
+            },
+            {
+              "doc": "Autorizația de construire și procesul-verbal de recepție la terminarea lucrărilor",
+              "form": "copie legalizată"
+            },
+            {
+              "doc": "Autorizația de demolare și procesul-verbal de recepție la terminarea demolării",
+              "form": "copie legalizată",
+              "when": "Numai dacă în vechea documentație și în extrasul de carte funciară apare o construcție demolată între timp."
+            },
+            {
+              "doc": "Releveele imobilului, întocmite de arhitect",
+              "form": "copie"
+            },
+            {
+              "doc": "Actele de proprietate ale terenului",
+              "form": "copie"
+            },
+            {
+              "doc": "Actele de identitate ale proprietarilor sau, pentru firme, certificatul de înregistrare",
+              "form": "copie"
+            },
+            {
+              "doc": "Acordul băncii pentru intabulare",
+              "form": "original",
+              "when": "Numai dacă terenul este ipotecat."
+            },
+            {
+              "doc": "Adeverința de număr poștal",
+              "form": "copie legalizată",
+              "when": "Unde este cazul."
+            },
+            {
+              "doc": "Dovada scoaterii terenului din circuitul agricol",
+              "form": "copie legalizată",
+              "when": "Unde este cazul."
+            },
+            {
+              "doc": "Certificatul energetic",
+              "when": "Pagina firmei îl cere dacă procesul-verbal de recepție este emis după 1 iulie 2013."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Certificatul energetic",
+      "body": [
+        "Geo Topo îl poate întocmi prin colaboratori atestați."
+      ],
+      "actions": [
+        {
+          "label": "Despre certificatul energetic",
+          "href": "/certificat-energetic"
+        }
+      ],
+      "source": "Sursa: [geotopo.ro/cadastru-general/cadastru-constructii/](https://geotopo.ro/cadastru-general/cadastru-constructii/), pagină actualizată în martie 2014."
+    }
+  ],
+  "meta": {
+    "description": "Actele necesare pentru intabularea unei construcții noi: certificat fiscal, extras de carte funciară, autorizație, recepție, relevee."
+  }
+}

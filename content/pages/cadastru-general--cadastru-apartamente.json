@@ -1,0 +1,143 @@
+{
+  "id": 6,
+  "slug": "cadastru-general/cadastru-apartamente",
+  "title": "Cadastru apartamente",
+  "_status": "published",
+  "hero": {
+    "title": "Cadastru apartamente",
+    "lead": "Actele diferă după felul în care ai obținut apartamentul. Alege cazul tău, apoi adaugă actele cerute în toate cazurile.",
+    "image": {
+      "$ref": "media/6"
+    }
+  },
+  "parents": [
+    {
+      "label": "Servicii",
+      "href": "/servicii"
+    },
+    {
+      "label": "Cadastru general",
+      "href": "/cadastru-general"
+    }
+  ],
+  "layout": [
+    {
+      "blockType": "documents",
+      "note": "Lista este publicată de firmă și actualizată în februarie 2013. Cerințele și taxele oficiului de cadastru se pot schimba: sună la [0240 531 880](tel:+40240531880) (Tulcea) sau [021 255 39 49](tel:+40212553949) (București) înainte să aduni actele.",
+      "lists": [
+        {
+          "id": "caz-1",
+          "title": "Cumpărat de la stat, cu plata integrală",
+          "docs": [
+            {
+              "doc": "Contractul de vânzare-cumpărare",
+              "form": "copie legalizată"
+            },
+            {
+              "doc": "Procesul-verbal de predare-primire a apartamentului",
+              "form": "copie legalizată"
+            }
+          ]
+        },
+        {
+          "id": "caz-2",
+          "title": "Cumpărat de la stat, în rate",
+          "docs": [
+            {
+              "doc": "Contractul de vânzare-cumpărare",
+              "form": "copie legalizată"
+            },
+            {
+              "doc": "Contractul cu plata în rate",
+              "form": "copie legalizată"
+            },
+            {
+              "doc": "Procesul-verbal de predare-primire a apartamentului",
+              "form": "copie legalizată"
+            },
+            {
+              "doc": "Adeverința de achitare integrală",
+              "form": "copie legalizată"
+            }
+          ]
+        },
+        {
+          "id": "caz-3",
+          "title": "Cumpărat de la un particular",
+          "docs": [
+            {
+              "doc": "Contractul de vânzare-cumpărare",
+              "form": "copie legalizată"
+            }
+          ]
+        },
+        {
+          "id": "caz-4",
+          "title": "Primit prin schimb",
+          "docs": [
+            {
+              "doc": "Contractul de schimb",
+              "form": "copie legalizată"
+            }
+          ]
+        },
+        {
+          "id": "caz-5",
+          "title": "Moștenit",
+          "docs": [
+            {
+              "doc": "Certificatul de moștenitor",
+              "form": "copie legalizată"
+            },
+            {
+              "doc": "Toate actele care au stat la baza certificatului de moștenitor",
+              "form": "copie legalizată"
+            }
+          ]
+        },
+        {
+          "id": "caz-6",
+          "title": "Obținut prin sentință judecătorească",
+          "docs": [
+            {
+              "doc": "Sentința judecătorească, luată de la judecătorie",
+              "form": "original",
+              "when": "Pe ultima pagină trebuie să aibă ștampila „definitivă și irevocabilă”."
+            }
+          ]
+        },
+        {
+          "id": "toate-cazurile",
+          "title": "În toate cazurile",
+          "docs": [
+            {
+              "doc": "Actele de identitate ale proprietarilor",
+              "form": "copie"
+            },
+            {
+              "doc": "Certificat fiscal de la Direcția de Taxe și Impozite",
+              "when": "Arată că apartamentul nu are datorii."
+            },
+            {
+              "doc": "Declarație notarială",
+              "when": "Numai dacă actele de achiziție nu au ștampila Registrului de Transcripțiuni și Inscripțiuni. Declari că apartamentul nu a fost înregistrat acolo și nu a fost donat, vândut sau ipotecat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Bine de știut",
+      "list": [
+        "Documentația cadastrală se înscrie automat și în cartea funciară.",
+        "În locul copiilor legalizate se pot folosi acte în original, dacă există mai multe exemplare și proprietarul se poate lipsi de unul. Originalele rămân la dosarul depus la Oficiul de Cadastru și Publicitate Imobiliară.",
+        "Întreabă la telefon taxa și termenul de avizare valabile acum."
+      ],
+      "source": "Sursa: [geotopo.ro/cadastru-general/cadastru-apartamente/](https://geotopo.ro/cadastru-general/cadastru-apartamente/), pagină actualizată în februarie 2013."
+    }
+  ],
+  "meta": {
+    "description": "Actele necesare pentru cadastrul unui apartament: cumpărat, primit prin schimb, moștenit sau obținut prin hotărâre judecătorească."
+  }
+}
