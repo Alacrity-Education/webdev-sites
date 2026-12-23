@@ -1,0 +1,66 @@
+{
+  "id": 17,
+  "_status": "published",
+  "slug": "stock-info",
+  "lang": "en",
+  "title": "Stock Info",
+  "meta": {
+    "description": "Check whether a product is in stock at General Industry by product code and quantity, or ask by phone."
+  },
+  "hero": {
+    "title": "Stock Info",
+    "lead": "Check whether a product is in stock, by code and quantity.",
+    "actions": [
+      {
+        "label": "Check stock",
+        "href": "https://www.general-industry.ro/infostoc.php?lang=en"
+      },
+      {
+        "label": "Call: +40 248 223 249",
+        "href": "tel:+40248223249"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "title": "How to check",
+      "items": [
+        "Find the product code. You can look it up below.",
+        "Open [the company’s stock page](https://www.general-industry.ro/infostoc.php?lang=en).",
+        "Enter the code and the quantity you need, then press “Check Stock”."
+      ],
+      "note": "Stocks are updated periodically, but they may not be 100% accurate and are for information only. For the availability of a product at a certain time, please call."
+    },
+    {
+      "blockType": "catalogSearch",
+      "title": "Look up a product code",
+      "tone": "pale"
+    },
+    {
+      "blockType": "contactBand",
+      "title": "Call us or visit",
+      "phone": {
+        "label": "+40 248 223 249",
+        "href": "tel:+40248223249"
+      },
+      "text": [
+        "DN 7C, no. 19B, Bascov, Argeș county, Romania. Please call before you come.",
+        "[office@general-industry.ro](mailto:office@general-industry.ro)"
+      ],
+      "actions": [
+        {
+          "label": "Offer request",
+          "href": "/en/offer-request"
+        },
+        {
+          "label": "Contact and map",
+          "href": "/en/contact"
+        }
+      ],
+      "photo": {
+        "$ref": "media/15"
+      }
+    }
+  ]
+}

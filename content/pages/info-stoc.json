@@ -1,0 +1,66 @@
+{
+  "id": 11,
+  "_status": "published",
+  "slug": "info-stoc",
+  "lang": "ro",
+  "title": "Info Stoc",
+  "meta": {
+    "description": "Verificați dacă un produs este în stocul General Industry după cod și cantitate, sau întrebați la telefon."
+  },
+  "hero": {
+    "title": "Info Stoc",
+    "lead": "Verificați dacă un produs este în stoc, după cod și cantitate.",
+    "actions": [
+      {
+        "label": "Verificați stocul",
+        "href": "https://www.general-industry.ro/infostoc.php?lang=ro"
+      },
+      {
+        "label": "Sunați: 0248 223 249",
+        "href": "tel:+40248223249"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "title": "Cum verificați",
+      "items": [
+        "Aflați codul produsului. Îl găsiți mai jos, în lista de produse.",
+        "Deschideți [pagina de stoc a firmei](https://www.general-industry.ro/infostoc.php?lang=ro).",
+        "Scrieți codul și cantitatea dorită și apăsați „Verifică Stoc”."
+      ],
+      "note": "Stocurile sunt actualizate periodic, dar pot să nu fie 100% exacte și au doar titlu informativ. Pentru disponibilitatea unui produs la un moment dat, sunați."
+    },
+    {
+      "blockType": "catalogSearch",
+      "title": "Căutați codul unui produs",
+      "tone": "pale"
+    },
+    {
+      "blockType": "contactBand",
+      "title": "Sunați-ne sau treceți pe la sediu",
+      "phone": {
+        "label": "0248 223 249",
+        "href": "tel:+40248223249"
+      },
+      "text": [
+        "DN 7C, nr. 19B, Bascov, județul Argeș. Sunați înainte să veniți.",
+        "[office@general-industry.ro](mailto:office@general-industry.ro)"
+      ],
+      "actions": [
+        {
+          "label": "Cerere de ofertă",
+          "href": "/cerere-de-oferta"
+        },
+        {
+          "label": "Contact și hartă",
+          "href": "/contact"
+        }
+      ],
+      "photo": {
+        "$ref": "media/15"
+      }
+    }
+  ]
+}

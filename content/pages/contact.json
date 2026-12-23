@@ -1,107 +1,150 @@
 {
-  "id": 21,
+  "id": 14,
+  "_status": "published",
+  "slug": "contact",
+  "lang": "ro",
   "title": "Contact",
+  "meta": {
+    "description": "Contact General Industry SRL: DN 7C nr. 19B, Bascov, județul Argeș. Telefon 0248 223 249, e-mail office@general-industry.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "DN 7C, nr. 19B, Bascov, județul Argeș.",
+    "actions": [
+      {
+        "label": "Sunați: 0248 223 249",
+        "href": "tel:+40248223249"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@general-industry.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Telefon și e-mail",
+      "items": [
+        {
+          "label": "Telefon și fax",
+          "value": "[0248 223 249](tel:+40248223249)\n[0248 210 861](tel:+40248210861)"
+        },
+        {
+          "label": "Telefon (RDS)",
+          "value": "[0348 401 362](tel:+40348401362)\n[0348 401 363](tel:+40348401363)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0722 502 078](tel:+40722502078)\n[0723 185 879](tel:+40723185879)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@general-industry.ro](mailto:office@general-industry.ro)"
+        },
+        {
+          "label": "Formular",
+          "value": "[formularul de contact al firmei](https://www.general-industry.ro/contact.php?lang=ro)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "zilele și orele de la birou și de la depozit. Până atunci, sunați la [0248 223 249](tel:+40248223249) înainte să veniți."
+    },
+    {
+      "blockType": "photoText",
+      "title": "Cum ajungeți",
+      "tone": "pale",
+      "text": [
+        "Sediul este în Bascov, pe DN7C, drumul spre Curtea de Argeș, lângă sensul giratoriu cu E81 dinspre Pitești.",
+        "DN 7C, nr. 19B, Bascov, județul Argeș."
+      ],
+      "actions": [
+        {
+          "label": "Căutați pe Google Maps",
+          "href": "https://www.google.com/maps/search/?api=1&query=General+Industry+Bascov+Arge%C8%99"
+        }
+      ],
+      "photos": [
+        {
+          "$ref": "media/16"
+        },
+        {
+          "$ref": "media/15"
+        }
+      ]
+    },
+    {
+      "blockType": "people",
+      "title": "Mereu la dispoziția dumneavoastră",
+      "intro": [
+        "Pentru a vorbi cu unul dintre colegi, sunați la [0248 223 249](tel:+40248223249)."
+      ],
+      "people": [
+        {
+          "name": "Ramona Stancu",
+          "role": "Secretară",
+          "photo": {
+            "$ref": "media/17"
+          }
+        },
+        {
+          "name": "Cristina Dicu",
+          "role": "Operator facturare",
+          "photo": {
+            "$ref": "media/18"
+          }
+        },
+        {
+          "name": "Laurențiu Boloajă",
+          "role": "Director tehnic",
+          "photo": {
+            "$ref": "media/19"
+          }
+        },
+        {
+          "name": "Cristian Magraon",
+          "role": "Inginer ofertare",
+          "photo": {
+            "$ref": "media/20"
+          }
+        },
+        {
+          "name": "Bogdan Constantinescu",
+          "role": "Inginer automatizări",
+          "photo": {
+            "$ref": "media/21"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Date de facturare",
+      "tone": "pale",
+      "intro": [
+        "General Industry SRL"
+      ],
+      "items": [
+        {
+          "label": "Cod fiscal",
+          "value": "R8773400"
+        },
+        {
+          "label": "Registrul comerțului",
+          "value": "J03/812/1996"
+        },
+        {
+          "label": "Capital social",
+          "value": "1.500.000 lei, subscris și vărsat"
+        },
+        {
+          "label": "Cont bancar",
+          "value": "RO97 RZBR 0000 0600 0001 3973\nRaiffeisen Pitești"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,110 @@
+{
+  "id": 9,
+  "_status": "published",
+  "slug": "servicii",
+  "lang": "ro",
+  "title": "Servicii",
+  "meta": {
+    "description": "Servicii General Industry: consultanță tehnică, proiectare, execuție de tablouri electrice, instalații electrice și automatizări, seminarii și prezentări tehnice."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "De la alegerea aparatajului până la tabloul montat: consultanță, proiectare, execuție și instruire.",
+    "actions": [
+      {
+        "label": "Cerere de ofertă",
+        "href": "/cerere-de-oferta"
+      },
+      {
+        "label": "Sunați: 0248 223 249",
+        "href": "tel:+40248223249"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "points",
+      "title": "Ce facem",
+      "lists": [
+        {
+          "items": [
+            "consultanță tehnică de specialitate",
+            "proiectare și configurare computerizată",
+            "tablouri electrice",
+            "instalații de automatizare",
+            "organizare de seminarii și prezentări tehnice"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "photoText",
+      "title": "Execuție de tablouri electrice",
+      "id": "tablouri",
+      "tone": "pale",
+      "text": [
+        "General Industry Prod Construct a trecut auditul Schneider Electric România și a primit statutul de constructor agreat de tablouri electrice. Statutul impune un anumit standard de execuție a tablourilor.",
+        "Au fost executate tablouri de forță, de automatizare, de proces și de distribuție pentru industrie și pentru o clinică."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți lucrările",
+          "href": "/portofoliu"
+        }
+      ],
+      "photos": [
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        }
+      ]
+    },
+    {
+      "blockType": "photoText",
+      "title": "Aplicații",
+      "id": "aplicatii",
+      "flip": true,
+      "text": [
+        "Automatizarea alimentării neîntrerupte cu energie electrică atunci când se întrerupe furnizarea de la rețea, folosind un generator Honda."
+      ],
+      "actions": [
+        {
+          "label": "Întrebați despre o aplicație",
+          "href": "/contact"
+        }
+      ],
+      "photos": [
+        {
+          "$ref": "media/10"
+        }
+      ]
+    },
+    {
+      "blockType": "contactBand",
+      "title": "Sunați-ne sau treceți pe la sediu",
+      "phone": {
+        "label": "0248 223 249",
+        "href": "tel:+40248223249"
+      },
+      "text": [
+        "DN 7C, nr. 19B, Bascov, județul Argeș. Sunați înainte să veniți.",
+        "[office@general-industry.ro](mailto:office@general-industry.ro)"
+      ],
+      "actions": [
+        {
+          "label": "Cerere de ofertă",
+          "href": "/cerere-de-oferta"
+        },
+        {
+          "label": "Contact și hartă",
+          "href": "/contact"
+        }
+      ],
+      "photo": {
+        "$ref": "media/15"
+      }
+    }
+  ]
+}

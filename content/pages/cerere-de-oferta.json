@@ -1,0 +1,74 @@
+{
+  "id": 12,
+  "_status": "published",
+  "slug": "cerere-de-oferta",
+  "lang": "ro",
+  "title": "Cerere de ofertă",
+  "meta": {
+    "description": "Cum cereți o ofertă de la General Industry: la telefon, prin e-mail sau cu lista de produse din catalogul online."
+  },
+  "hero": {
+    "title": "Cerere de ofertă",
+    "lead": "Trimiteți codurile și cantitățile. Dacă nu știți codul, sunați și descrieți ce vă trebuie.",
+    "actions": [
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@general-industry.ro?subject=Cerere%20de%20ofert%C4%83&body=Produse%20%28cod%20%C8%99i%20cantitate%29%3A%0A%0ANume%20%C8%99i%20firm%C4%83%3A%0ATelefon%3A"
+      },
+      {
+        "label": "Sunați: 0248 223 249",
+        "href": "tel:+40248223249"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "title": "Din catalogul online",
+      "intro": [
+        "Adunați produsele într-o listă și o trimiteți o singură dată."
+      ],
+      "items": [
+        "Găsiți produsul în [catalog](/distributie#catalog) și deschideți-i pagina.",
+        "Completați câmpul „Cantitate” cu un număr între 1 și 9998 și apăsați „Adaugă la cerere”. Apare mesajul „Produs adăugat în listă!”.",
+        "Repetați pentru fiecare produs.",
+        "Deschideți [lista cererii de ofertă](https://www.general-industry.ro/cerere_de_oferta.php?lang=ro). Aici puteți schimba cantitățile sau șterge produse.",
+        "Completați formularul de sub listă. Numele, prenumele, e-mailul sau telefonul și codul din imagine sunt obligatorii.",
+        "Trimiteți cererea. Primiți imediat un mesaj de confirmare."
+      ],
+      "actions": [
+        {
+          "label": "Căutați produse",
+          "href": "/distributie#catalog"
+        },
+        {
+          "label": "Lista cererii de ofertă",
+          "href": "https://www.general-industry.ro/cerere_de_oferta.php?lang=ro"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Prin e-mail sau telefon",
+      "tone": "pale",
+      "items": [
+        {
+          "label": "E-mail",
+          "value": "[office@general-industry.ro](mailto:office@general-industry.ro?subject=Cerere%20de%20ofert%C4%83&body=Produse%20%28cod%20%C8%99i%20cantitate%29%3A%0A%0ANume%20%C8%99i%20firm%C4%83%3A%0ATelefon%3A)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0248 223 249](tel:+40248223249)\n[0248 210 861](tel:+40248210861)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0722 502 078](tel:+40722502078)\n[0723 185 879](tel:+40723185879)"
+        },
+        {
+          "label": "Ce să scrieți",
+          "value": "codul sau denumirea produselor, cantitatea, numele și telefonul dumneavoastră"
+        }
+      ]
+    }
+  ]
+}

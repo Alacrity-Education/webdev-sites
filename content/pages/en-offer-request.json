@@ -1,0 +1,73 @@
+{
+  "id": 18,
+  "_status": "published",
+  "slug": "offer-request",
+  "lang": "en",
+  "title": "Offer request",
+  "meta": {
+    "description": "How to request an offer from General Industry: by phone, by e-mail or with a product list from the online catalogue."
+  },
+  "hero": {
+    "title": "Offer request",
+    "lead": "Send the codes and quantities. If you do not know the code, call and describe what you need.",
+    "actions": [
+      {
+        "label": "Write an e-mail",
+        "href": "mailto:office@general-industry.ro?subject=Offer%20request&body=Products%2C%20codes%20and%20quantities%3A%0A%0AName%20and%20company%3A%0APhone%3A"
+      },
+      {
+        "label": "Call: +40 248 223 249",
+        "href": "tel:+40248223249"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "title": "From the online catalogue",
+      "items": [
+        "Find the product in the [catalogue](/en/distribution#catalogue) and open its page.",
+        "Fill in “Quantity” with a number from 1 to 9998 and press “Add to request”. The message “Product added to the list!” appears.",
+        "Repeat for each product.",
+        "Open the [offer request list](https://www.general-industry.ro/cerere_de_oferta.php?lang=en). You can change quantities or remove products there.",
+        "Fill in the form below the list. Last name, first name, e-mail or telephone, and the code in the picture are mandatory.",
+        "Send the request. A confirmation message appears at once."
+      ],
+      "actions": [
+        {
+          "label": "Search products",
+          "href": "/en/distribution#catalogue"
+        },
+        {
+          "label": "Offer request list",
+          "href": "https://www.general-industry.ro/cerere_de_oferta.php?lang=en"
+        }
+      ]
+    },
+    {
+      "blockType": "contactBand",
+      "title": "Call us or visit",
+      "phone": {
+        "label": "+40 248 223 249",
+        "href": "tel:+40248223249"
+      },
+      "text": [
+        "DN 7C, no. 19B, Bascov, Argeș county, Romania. Please call before you come.",
+        "[office@general-industry.ro](mailto:office@general-industry.ro)"
+      ],
+      "actions": [
+        {
+          "label": "Offer request",
+          "href": "/en/offer-request"
+        },
+        {
+          "label": "Contact and map",
+          "href": "/en/contact"
+        }
+      ],
+      "photo": {
+        "$ref": "media/15"
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": 16,
+  "_status": "published",
+  "slug": "distribution",
+  "lang": "en",
+  "title": "Distribution",
+  "meta": {
+    "description": "Brands distributed by General Industry: Schneider Electric, Himel, Phoenix Contact, Hensel, 3M, Siemens, Haupa, Osram and Courbi. Search by product name or code."
+  },
+  "hero": {
+    "title": "Distribution",
+    "lead": "Nine brands of electrical equipment, automation, lighting and installation accessories."
+  },
+  "layout": [
+    {
+      "blockType": "catalogSearch",
+      "title": "Search by name or code",
+      "id": "catalogue"
+    },
+    {
+      "blockType": "brands",
+      "title": "Brands",
+      "note": "The catalogue has no prices. Send an [offer request](/en/offer-request) or call +40 248 223 249."
+    },
+    {
+      "blockType": "contactBand",
+      "title": "Call us or visit",
+      "phone": {
+        "label": "+40 248 223 249",
+        "href": "tel:+40248223249"
+      },
+      "text": [
+        "DN 7C, no. 19B, Bascov, Argeș county, Romania. Please call before you come.",
+        "[office@general-industry.ro](mailto:office@general-industry.ro)"
+      ],
+      "actions": [
+        {
+          "label": "Offer request",
+          "href": "/en/offer-request"
+        },
+        {
+          "label": "Contact and map",
+          "href": "/en/contact"
+        }
+      ],
+      "photo": {
+        "$ref": "media/15"
+      }
+    }
+  ]
+}

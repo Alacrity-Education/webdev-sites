@@ -1,0 +1,78 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "distributie",
+  "lang": "ro",
+  "title": "Distribuție",
+  "meta": {
+    "description": "Mărcile distribuite de General Industry: Schneider Electric, Himel, Phoenix Contact, Hensel, 3M, Siemens, Haupa, Osram și Courbi. Căutare după nume sau cod de produs."
+  },
+  "hero": {
+    "title": "Distribuție",
+    "lead": "Nouă mărci de aparataj electric, automatizări, iluminat și accesorii pentru instalații."
+  },
+  "layout": [
+    {
+      "blockType": "catalogSearch",
+      "title": "Căutați după nume sau cod",
+      "id": "catalog"
+    },
+    {
+      "blockType": "brands",
+      "title": "Mărci",
+      "id": "marci"
+    },
+    {
+      "blockType": "prose",
+      "title": "Preț și disponibilitate",
+      "tone": "pale",
+      "text": [
+        "Catalogul nu are prețuri. Alegeți produsele și trimiteți lista: primiți oferta de la firmă.",
+        "Puteți verifica și dacă un cod este în stoc, pe pagina [Info Stoc](/info-stoc). Pentru un răspuns sigur, sunați la [0248 223 249](tel:+40248223249)."
+      ],
+      "actions": [
+        {
+          "label": "Cum cer o ofertă",
+          "href": "/cerere-de-oferta"
+        },
+        {
+          "label": "Catalogul complet",
+          "href": "https://www.general-industry.ro/distributie.php?lang=ro"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Noutăți despre produse, 2007–2011",
+      "id": "noutati",
+      "text": [
+        "Prezentări de produse Osram și Schneider din acei ani, printre care LEDstixx, Luminestra LED și Dulux Solar. Se pot citi în [arhiva de noutăți](https://www.general-industry.ro/noutati.php?lang=ro)."
+      ]
+    },
+    {
+      "blockType": "contactBand",
+      "title": "Sunați-ne sau treceți pe la sediu",
+      "phone": {
+        "label": "0248 223 249",
+        "href": "tel:+40248223249"
+      },
+      "text": [
+        "DN 7C, nr. 19B, Bascov, județul Argeș. Sunați înainte să veniți.",
+        "[office@general-industry.ro](mailto:office@general-industry.ro)"
+      ],
+      "actions": [
+        {
+          "label": "Cerere de ofertă",
+          "href": "/cerere-de-oferta"
+        },
+        {
+          "label": "Contact și hartă",
+          "href": "/contact"
+        }
+      ],
+      "photo": {
+        "$ref": "media/15"
+      }
+    }
+  ]
+}
