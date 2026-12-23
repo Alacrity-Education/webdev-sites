@@ -69,29 +69,29 @@
 What a crawl and an overflow test do not find; each was found by reading the pages against the saved sources.
 
 - **Tidied names against an instruction to copy names.** The site told parents to write the circle's exact name on the form, but 13 display names were rewritten ("Pictură și desen" for "Pictură / Desen"). Now each circle page has a "Denumirea din ofertă" row from `oferta`. When a source says a name must be copied exactly, keep the original string as its own field.
-- **A placeholder the source could fill.** The contact page gives the Facebook page only by name, but the project pages link to its posts, so the address was in the saved HTML. Search all downloaded pages for `facebook.com/`, `instagram.com/` and `maps` before reporting a contact detail as missing.
+- **A placeholder the source could fill.** The project pages link to posts of the Facebook page, so its address was in the saved HTML. Search all downloaded pages for `facebook.com/`, `instagram.com/` and `maps` before reporting a contact detail as missing.
 - **An unsupported detail.** "În centrul orașului" had no source and was removed. For each adjective or place detail in the copy, search the saved sources for it.
-- **A caveat shown on one page only.** The unconfirmed Moinești address had its note on Contact and Despre, not on the home list or circle pages. `nota` in `content/locuri.json` is now used in all four places.
+- **A caveat shown on one page only.** The note on the Moinești address was on Contact and Despre, not on the home list or circle pages. `nota` in `content/locuri.json` is now used in all four places.
 - **"Same circle" was matched by drawing**, so Pictură and Pictură de șevalet were called the same. The heading now says "Cercuri asemănătoare".
 - Year and hour ranges broke after the dash on phones ("2026–" / "2027"). `tipo()` now keeps them together, also inside `Lipsa`.
-- The eTwinning School 2024-2025 title is stated only in the header image of the official site, not in any text. Look at the header image, not only the HTML.
+- The eTwinning School 2024-2025 title is in the header image of the official site. Look at the header image, not only the HTML.
 - Useful order: crawl the live sitemap, screenshot, then compare `content/*.json` with the sources. The third step found nearly everything.
 
-## Open placeholders
+## Questions for the palace
 
-- Timetable for 2026-2027 (the last one published is for 2021-2022).
-- Addresses of the clubs in Onești and Târgu Ocna; confirmation of the one in Moinești, found only in an older text.
-- Friday hours of the secretariat: the official page gives two different closing times.
-- Photographs of the buildings and rooms, without recognisable children.
-- Age limits for most circles.
-- Descriptions for 13 circles: Dans modern, Educație rutieră, Handbal 1, Judo, Muzică folk, Pictură de șevalet and Teatru (Bacău); Atelierul fanteziei and Sculptură (Buhuși); Muzică și dansuri populare and Protecția mediului (Moinești); Muzică vocal-instrumentală (Onești); Pictură (Târgu Ocna).
-- To confirm: Informatică and Canto are in the official menu but not in the 2026-2027 offer. Some descriptions were written by earlier coordinators.
+- What is the timetable for 2026-2027?
+- What are the addresses of the clubs in Onești and Târgu Ocna, and which is the address in Moinești?
+- What are the Friday hours of the secretariat?
+- Can the palace send photographs of the buildings and rooms, without recognisable children?
+- What are the age limits of the circles?
+- How should these circles be described: Dans modern, Educație rutieră, Handbal 1, Judo, Muzică folk, Pictură de șevalet and Teatru (Bacău); Atelierul fanteziei and Sculptură (Buhuși); Muzică și dansuri populare and Protecția mediului (Moinești); Muzică vocal-instrumentală (Onești); Pictură (Târgu Ocna)?
+- Are Informatică and Canto offered in 2026-2027?
 
 ## Second pass: menu
 
 ### Original menu (22 December 2026)
 
-25 items on six lines of the bar, the first nine in alphabetical order. Items after a colon are in that item's dropdown.
+25 items. Items after a colon are in that item's dropdown.
 
 1. Blog
 2. Cercurile Palatului Copiilor Bacau
@@ -147,26 +147,26 @@ The order follows the original's. The footer has the same groups as columns, rea
 | Every circle in the 2026-2027 offer | `/cercuri/<circle>`, from its town's page and from the finder |
 | Judo 1, Muzică ușoară și folk, Educație plastică/pictură, Educație rutieră/Karting (Bacău) | merged into the circle of the current offer: Judo, Muzică folk, Pictură de șevalet, Educație rutieră |
 | Informatică (Bacău), Muzică vocal-instrumentală (Comănești), Dans modern (Onești) | not in the offer; linked to the official page from the town's page |
-| Judo 2, Canto, Chitară / pian (twice) | not in the offer and their official pages are empty; named without a link on `/cercuri/bacau` |
+| Judo 2, Canto, Chitară / pian (twice) | not in the offer; named without a link on `/cercuri/bacau` |
 | Move on a new green planet! Robotics and STEAM | a project under Sanitarii pricepuți; now in `/proiecte#etwinning`, with a link to the official page |
 | Cerere de înscriere 2026 – 2027 | `/inscriere` |
 | Home | the logo, and "Prima pagină" in the footer |
 | Hotărâri ale CA, Presa despre noi, Calitate > Proceduri/documente, Posturi vacante | links to the official pages, marked with an arrow |
-| Calitate | its page only links two documents (Viziune, Misiune); linked from `/documente` |
+| Calitate (Viziune, Misiune) | linked from `/documente` |
 | Informații de interes public | `/documente` |
 | Politica "Cookies" | official page, from the footer and `/confidentialitate` |
 | Politica de confidențialitate | `/confidentialitate`, which links to the official text |
-| Profesori <town> (six items) | `/profesori#<town>`: the teachers in the offer, their circles, and a link to the official page where that page has content |
-| Teachers in the official menu but not in the offer | named under their town on `/profesori`; linked only when the page has content |
+| Profesori <town> (six items) | `/profesori#<town>`: the teachers in the offer, their circles, and links to official pages |
+| Teachers in the official menu but not in the offer | named under their town on `/profesori` |
 | The project groups and every project | `/proiecte#caeri`, `#europene`, `#etwinning`, `#nationale`, `#red`, `#alte`, each with a link to its official page |
-| În armonie cu natura, Universul literar în creația plastică a copiilor, Așchiuță | listed with a "De completat" note; their official pages are empty |
+| În armonie cu natura, Universul literar în creația plastică a copiilor, Așchiuță | listed with a "De completat" note |
 | Contact | `/contact` |
 | Orar | `/cercuri#orar`, with a link to the official page |
 
 ### What cost time
 
-- **A menu item is not proof of a page.** Many official pages behind the menu load normally and have no text: about half of the teachers, several circles, three projects, and all parent pages. Fetch each one and measure the text inside `entry-content` before linking to it, and look for embedded films: two project pages have only those.
-- A page address may not match its title (a teacher's page can carry a predecessor's name in the address, "Moineșteanca" is at `parada-costumelor-de-halloween`). Take addresses from the menu's links, never from the title.
+- Fetch each page behind the menu and check the text inside `entry-content` before linking to it, and look for embedded films: two project pages consist of films.
+- Take page addresses from the menu's links, never from the title.
 - The saved menu can be read offline: load the saved HTML in Playwright with scripts removed and walk `ul > li > a`.
 
 ## Second pass: style
