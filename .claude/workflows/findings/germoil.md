@@ -1,7 +1,6 @@
 # germoil
 
-Source: https://germoil.ro/ (read on 23 December 2026). Very small site in Romanian: a contact page, which also
-opens first, and one page with all activities, reached from three menu items. No robots.txt, no terms page.
+Source: https://germoil.ro/ (read on 23 December 2026), in Romanian. Three menu items lead to one page of activities; the contact page also opens first.
 
 ## Original menu and where each item went
 
@@ -9,7 +8,7 @@ opens first, and one page with all activities, reached from three menu items. No
 | --- | --- |
 | Cartele | `/cartele` |
 | Baterii şi stocare | `/baterii-si-stocare` |
-| Construcţii | `/#constructii`: the original has only the heading, so it is a section and not an empty page |
+| Construcţii | `/#constructii` |
 | Webmail | external link, same place in the menu |
 | Contact | `/contact`; phone and e-mail are also in the first screen, in the band and in the footer |
 | (text block "Produse petroliere", no menu item) | `/produse-petroliere`, added first in the menu; it is also the subject of the home page |
@@ -19,17 +18,16 @@ The menu is flat because the original is flat.
 ## Content choices
 
 - Only the general phone/fax and the general e-mail are shown.
-- Operator and brand names are dated 2007 (footer year), with a request to phone first.
+- Operator and brand names carry their year (2007) and a request to phone first.
 - "Un partener inteligent!" is the firm's own slogan, from its page header.
-- Names used: "Germoil Impex" (text) and "Germoil SRL" (footer), both as published.
-- No photos: those on the original are general pictures, none shows the firm. The drawings are our own.
+- The drawings are our own.
 - The logo is redrawn as vector shapes from the published one.
 
-## Placeholders
+## Questions on the pages still to be filled
 
-- Address, opening hours, full legal name and registration data.
-- Point of sale for fuel, its hours, and whether the firm delivers.
-- What construction work the firm does.
+- Address, opening hours, full legal name and registration data?
+- Point of sale for fuel, its hours, and does the firm deliver?
+- What construction work does the firm do?
 
 ## For the next site
 
@@ -42,7 +40,7 @@ The menu is flat because the original is flat.
 
 ## Questions for the company
 
-- Are the lists of cards and batteries current? The only year on the source pages is 2007.
-- Is the legal name Germoil Impex SRL or Germoil SRL? Both appear.
-- Which card operators are distributed today? The pages name Vodafone, Orange and international cards, dated 2007.
+- Are the lists of cards and batteries current?
+- Is the legal name Germoil Impex SRL or Germoil SRL?
+- Which card operators are distributed today?
 - Which phone numbers should the contact page show, besides the general one?
