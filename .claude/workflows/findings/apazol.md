@@ -30,7 +30,7 @@ The original menu is flat, so this one is too. Same order and labels.
 
 | Subject | Values | Used here |
 | --- | --- | --- |
-| Goods transport | home 0-70 t; services 0-30 t general and up to 80 t oversize; transport page 3.5-14 t and 8-19 europallets | the services page, plus makes and europallets |
+| Goods transport | home 0-70 t; services 0-30 t general and up to 80 t oversize; transport page 3.5-14 t and 8-19 europallets | the services page; makes, 3.5-14 t and europallets stand under palletised goods |
 | Aggregates | home 0-24 m³; services 18-20-24 m³; aggregates page 0-40 t | the services page |
 | Tracked excavators | services 3.5-50 t; excavations page 14 t | the services page |
 | Cranes | services 10, 18, 35 t; excavations page 10 t with a 15 m boom | both, they agree |

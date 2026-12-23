@@ -39,7 +39,7 @@ export const services: Service[] = [
       },
       {
         title: 'Pentru marfă paletizată',
-        items: [{ what: 'Autovehicule MAN, Renault și Mercedes', how: 'între 8 și 19 europaleți' }],
+        items: [{ what: 'Autovehicule MAN, Renault și Mercedes', how: 'tonaje între 3,5 și 14 tone, capacitate între 8 și 19 europaleți' }],
       },
     ],
   },
@@ -68,7 +68,7 @@ export const services: Service[] = [
       },
       {
         title: 'Autovehicule de intervenție',
-        items: [{ what: 'Pentru avarii și conducte', how: 'cu generatoare electrice, aparate de sudură, pickamere, plăci compactoare, mașini de tăiat asfalt, dispozitive și chei speciale' }],
+        items: [{ what: 'Pentru avarii și conducte', how: 'cu generatoare electrice, aparate de sudură, picamere, plăci compactoare, mașini de tăiat asfalt, dispozitive și chei speciale' }],
       },
     ],
   },
