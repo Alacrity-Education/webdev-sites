@@ -4,14 +4,14 @@ Site: https://complexulmuzealbn.webdev.alacrity.ro, branch `site/complexulmuzeal
 
 ## Read this first
 
-- The institution moved to a new official site, https://cmbn.ro, on 2 June 2026 (announced on the old site's agenda). The brief names only complexulmuzealbn.ro, which is no longer updated.
-- `https://cmbn.ro/robots.txt` disallows Claude agents. Nothing from it is used here: the site only links to its front page, https://cmbn.ro/. The first version also linked to `/tarife/`, `/events/` and `/informatii-de-interes-public/`; no page of the old site gives those addresses and an agent may not test them, so they were removed. Current ticket prices, 2026 events and any location added since are therefore missing. Get them from the institution, not from an agent.
+- The institution has a new official site, https://cmbn.ro, since 2 June 2026. The pages used here come from complexulmuzealbn.ro.
+- `https://cmbn.ro/robots.txt` disallows Claude agents. Nothing from it is used here: the site only links to its front page, https://cmbn.ro/. Current ticket prices, 2026 events and any new location are to be got from the institution, not from an agent.
 - Read `robots.txt` of **every** source site before opening it, in its own request before the home page. complexulmuzealbn.ro asks for 10 seconds between requests; cmbn.ro refuses Claude agents. Fetching both in one command means the page is already fetched when you see the rule.
 - Do not set a browser User-Agent (`Mozilla/5.0`) on curl or scripts for sites that are not our own prototypes. Keep the tool's default, so that a site that refuses automated clients can do so, and treat a 403 as final. (Not needed for our own webdev.alacrity.ro addresses.)
 - complexulmuzealbn.ro allows access with `Crawl-delay: 10`. Around 45 pages and 120 images take over 25 minutes at that pace. Start the image downloads in the background as soon as you know the URLs, then write content while they run.
-- **Read each source page to the end.** On the old site every museum page ends with a "Locație" block (street, number, phone) and every page has a "Programul de vizitare" block in the sidebar. The first build missed both, so it published "address not available" for nine places and "closing day to be confirmed" for the village museums. The sidebar says: village museums are closed on Monday and Tuesday. Before writing "the site does not say", search all saved pages, e.g. `grep -rn -A8 'Locație' <folder>` and `grep -rhn 'luni' <folder> | sort | uniq -c`.
-- The same source contradicts itself. Reteag: "Locație" says Strada Principală 36, the introduction says number 24. Posmuș: the contact page says closed on Monday, the sidebar rule for villages adds Tuesday. The site shows one value and says what to confirm.
-- Two addresses on the old contact page, `pesteratausoare.ro` and `centrulgermanbistrita.ro`, no longer carry museum content. Do not link them.
+- **Read each source page to the end.** On that site every museum page ends with a "Locație" block (street, number, phone) and every page has a "Programul de vizitare" block in the sidebar. The first build missed both, so it published "address not available" for nine places and "closing day to be confirmed" for the village museums. The sidebar says: village museums are closed on Monday and Tuesday. Before writing "the site does not say", search all saved pages, e.g. `grep -rn -A8 'Locație' <folder>` and `grep -rhn 'luni' <folder> | sort | uniq -c`.
+- Questions for the institution: is Reteag at Strada Principală 36 or number 24? Is Posmuș closed on Monday only, or on Monday and Tuesday? The site shows one value and says what to confirm.
+- Do not link `pesteratausoare.ro` and `centrulgermanbistrita.ro`.
 
 ## Where things are
 
@@ -44,7 +44,7 @@ The CMS blocks (`src/blocks`) are not used for drawing. `src/site/data.ts` reads
 ## Traps
 
 - `scripts/webdev ship "message"` commits with only that message, without the `Co-Authored-By` line. Commit yourself first (`git commit -m "..." -m "Co-Authored-By: ..."`), then run `scripts/webdev ship` with nothing left to commit. The first commit on this branch lacks the line for this reason.
-- The old site's slides are fixed at 980x500 or 1960x1000 and pad narrower photos with black. Look at each one and crop before `node scripts/add-image.mjs`, or half the frame is black. Some have a watermark in the bottom 40 px, or fade to black at the edge (`5` was cropped a second time for this).
+- The previous site's slides are fixed at 980x500 or 1960x1000 and pad narrower photos with black. Look at each one and crop before `node scripts/add-image.mjs`, or half the frame is black. Some have a watermark in the bottom 40 px, or fade to black at the edge (`5` was cropped a second time for this).
 - For under a minute after `ship` reports the site live, some requests still get the old HTML, whose CSS, JS and images were just removed: pages without styles, a dead menu, broken images. Wait and check again before looking for a bug.
 - When serving `out/` locally, pick a free port and check the page `<title>`. Several sites are built on this machine at once, and a taken port shows you another site.
 - When you replace a picture, give the file a new name in `public/images/` and update `filename`, `url`, `width` and `height` in `content/media/`, so no cache serves the old one.
@@ -80,22 +80,22 @@ The CMS blocks (`src/blocks`) are not used for drawing. `src/site/data.ts` reads
 | --- | --- |
 | 13 Romanian museum pages | `/muzee/<slug>`, one page each |
 | 10 English duplicates | left out: there is no English version here |
-| 4 departments | sections of `/muzee/muzeul-bistrita`; their collection cards stay on the old site, linked from each section |
-| Agenda, 5 latest events | `/agenda`; the move notice is the link to cmbn.ro. The `/ro/nide/<n>` thumbnail links are dead and were dropped |
-| Articole, Video | `/agenda#articole`, links to the two lists. "Anunt - concurs" has no text; it is only reachable through the list |
-| Istoric and its panel entries | `/istoric` (the entries all opened the same page) |
+| 4 departments | sections of `/muzee/muzeul-bistrita`; their collection cards stay on the previous site, linked from each section |
+| Agenda, 5 latest events | `/agenda`; the move notice is the link to cmbn.ro. The `/ro/nide/<n>` thumbnail links are not carried over |
+| Articole, Video | `/agenda#articole`, links to the two lists. "Anunt - concurs" is reachable through the list |
+| Istoric and its panel entries | `/istoric` |
 | Vasile Tolan, Suspendare, Porțile Transilvaniei | `/publicatii#albume`, each linked to its document |
-| Toate publicațiile | button on `/publicatii`, to the old archive |
+| Toate publicațiile | button on `/publicatii`, to the previous archive |
 | Contact, the two e-mail addresses | `/contact` |
 | Program de vizitare, Tur virtual (home page only) | `/vizita`, `/vizita#tururi-virtuale` |
-| Informații de interes public, Regulament, Organigrama, Carieră, Programe, Rapoarte | `/informatii-publice`, 14 links to the old pages, marked external |
-| Buletin informativ, Buget, Bilanțuri contabile, Rapoarte și studii | empty on the old site: named in the placeholder on `/informatii-publice` |
-| Laborator de restaurare | `/publicatii#laborator`, with a link to the old page |
+| Informații de interes public, Regulament, Organigrama, Carieră, Programe, Rapoarte | `/informatii-publice`, 14 links to the previous pages, marked external |
+| Buletin informativ, Buget, Bilanțuri contabile, Rapoarte și studii | named in the placeholder on `/informatii-publice` |
+| Laborator de restaurare | `/publicatii#laborator`, with a link to the previous page |
 | Grădinița de lilieci din Lușca | link in `/agenda#articole` |
-| Suveniruri; YouTube and Pinterest icons | dropped: an empty page and links to the services' own front pages |
+| Suveniruri; YouTube and Pinterest icons | not carried over |
 | Twitter | dropped, not checked |
 
-"Vizitare" is the one group the original menu does not have: hours, addresses and schools had no menu entry there. `/despre` and `/cercetare` of the first version became `/istoric` and `/publicatii`; `public/_redirects` sends the old addresses on.
+"Vizitare" is a new group: hours, addresses and schools. `/despre` and `/cercetare` of the first version became `/istoric` and `/publicatii`; `public/_redirects` sends the former addresses on.
 
 ### What was learned
 
@@ -103,32 +103,32 @@ The CMS blocks (`src/blocks`) are not used for drawing. `src/site/data.ts` reads
 - A group made only of sections of one page works as a dropdown if every section has an `id`. `menucheck.mjs` tests those anchors.
 - One grouping for menu, home page, `/muzee` and footer. The first version had zones on two pages, themes in a filter and none in the menu.
 - A menu bar with seven items and a logo fits at 1024 px only with short gaps (`clamp(0.9rem, 1.9vw, 1.75rem)`). At 320 px the phone button fell under the logo until logo and name got smaller.
-- The old site's exterior photos are 980x500 at source, without a larger original. The home photo is therefore held to the page width (1216 px), not to the full screen.
+- The exterior photos are 980x500, so the home photo is held to the page width (1216 px), not to the full screen.
 - White title over a white church: axe does not measure text on photographs. Hide the text, screenshot its box and compute the contrast from the pixels. The first gradient failed at the end of the first line.
 - A label repeated in every block needs its own component, or its wording drifts.
 
 ### Simplified
 
-One photograph instead of map, lead and two buttons on the first screen, map below it, joined with the list of places; one font family (Grenze removed); white pages with one pale band (hours) and a navy header and footer; yellow as the only accent, crimson removed; one card, two buttons, one corner radius; quiet placeholders. Removed: theme filter on `/muzee`, map on every museum page (three nearest museums stay, as cards), preview on hovering a pin, river animation. The facts from the old `/muzee` rows are on `/vizita` and on each museum page.
+One photograph instead of map, lead and two buttons on the first screen, map below it, joined with the list of places; one font family (Grenze removed); white pages with one pale band (hours) and a navy header and footer; yellow as the only accent, crimson removed; one card, two buttons, one corner radius; quiet placeholders. Removed: theme filter on `/muzee`, map on every museum page (three nearest museums stay, as cards), preview on hovering a pin, river animation. The facts from the earlier `/muzee` rows are on `/vizita` and on each museum page.
 
 ## What the brief or AGENTS.md should have said
 
 - To check whether the organisation has moved, and to read its latest news item first.
 - That `ship` does not add the commit trailer.
 - That the 404 page has to be checked on the published site, not on the dev server.
-- Which contact details to skip: the old contact page lists staff mobiles and personal e-mails. Only landlines and the two institutional addresses are used; the other museums show the central number, which `CENTRAL` in `src/site/blocks.tsx` labels "sediul central".
+- Which contact details to use: only landlines and the two institutional addresses are used; the other museums show the central number, which `CENTRAL` in `src/site/blocks.tsx` labels "sediul central".
 
-## Open placeholders
+## Questions for the institution
 
-- Ticket prices, reductions, free days (the old home page still shows prices from 2019; they are not repeated here); accessibility, parking, toilets.
-- Upcoming events; current school offer (the last one found is from 2020 and is dated on the page); school contact.
-- Own phone number: Casa Argintarului, Herina, Teleki castle, Monor, Rodna, Spermezeu, Tăușoare cave (the old site gives only staff mobiles). Reteag shows the landline from its own page, which the newer contact page no longer lists.
-- Reteag house number: 36 or 24. Tăușoare cave: address and hours. Whether Teleki castle and the Rebreanu house also close on Tuesdays.
-- Descriptions of Reverie and ROD #6 (2024): the source has only posters.
-- Sângeorz-Băi hours: the network says 10-18 and 9-17, the museum's own site says 9-17 and 8-16. Both are shown.
-- Tăușoare cave: description, access, photos. Teleki castle and Casa Argintarului: photos.
-- Text for the natural sciences section; status of the history section in Năsăud, announced for 2011.
-- Access rules for storage, archive and library; current management and organisation chart.
+- Ticket prices, reductions, free days; accessibility, parking, toilets?
+- Upcoming events; current school offer (the one on the page carries its date); school contact?
+- Own phone number: Casa Argintarului, Herina, Teleki castle, Monor, Rodna, Spermezeu, Tăușoare cave? Which landline is right for Reteag?
+- Reteag house number: 36 or 24? Tăușoare cave: address and hours? Do Teleki castle and the Rebreanu house also close on Tuesdays?
+- Descriptions of Reverie and ROD #6 (2024)?
+- Sângeorz-Băi hours: 10-18 and 9-17, or 9-17 and 8-16? Both are shown.
+- Tăușoare cave: description, access, photos? Teleki castle and Casa Argintarului: photos?
+- Text for the natural sciences section; status of the history section in Năsăud?
+- Access rules for storage, archive and library; current management and organisation chart?
 
 ## Image sources
 
