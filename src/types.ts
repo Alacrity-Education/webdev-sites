@@ -32,7 +32,7 @@ export type Product = {
   /** Olives carry a mark in their colour, as in the company's catalogue. */
   olive?: 'black' | 'green'
   pack: Text
-  /** Missing when the company does not print the quantity. */
+  /** Left out when the quantity is confirmed by phone. */
   size?: Text
   text?: Text
   calibres?: Calibre[]

@@ -134,13 +134,16 @@ const Body: React.FC<{ block: Block; lang: Lang }> = async ({ block: b, lang }) 
       )
     case 'missing':
       return (
-        <ul className="missing">
-          {b.items.map((i) => (
-            <li key={i}>
-              <strong>{t.missing}:</strong> <Md lang={lang}>{i}</Md>
-            </li>
-          ))}
-        </ul>
+        <div className="missing">
+          <strong>{t.missing}:</strong>
+          <ul>
+            {b.items.map((i) => (
+              <li key={i}>
+                <Md lang={lang}>{i}</Md>
+              </li>
+            ))}
+          </ul>
+        </div>
       )
     default:
       throw new Error(`Unknown blockType "${(b as { blockType: string }).blockType}"`)
