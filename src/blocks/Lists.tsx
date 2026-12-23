@@ -1,5 +1,5 @@
 import React from 'react'
-import { A, Md, Paragraphs } from '@/components/Md'
+import { A, joined, Md, Paragraphs } from '@/components/Md'
 import { Photo } from '@/components/Photo'
 import type { Media } from '@/types'
 import { Section, type SectionProps } from './Section'
@@ -55,7 +55,7 @@ export const Services: React.FC<SectionProps & { items: (Item & { href: string }
           <h3>
             <A href={i.href}>{i.label}</A>
           </h3>
-          <p>{i.text}</p>
+          <p>{joined(i.text)}</p>
         </li>
       ))}
     </ul>

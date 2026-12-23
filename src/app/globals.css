@@ -95,6 +95,9 @@ p { text-wrap: pretty; }
 .page-head .lead { max-width: 46rem; margin-top: 1rem; }
 .page-head .actions { margin-top: 1.625rem; }
 
+/* One column until a wider rule says otherwise; without this the alt text of a missing photo widens the page. */
+.steps, .services, .people, .people.large > li, .split, .details > section, .portrait, .offer { grid-template-columns: minmax(0, 1fr); }
+
 /* Sections. The line over each item is the one under the name in the logo. */
 .band { padding-block: var(--space); }
 .band:not(.pale, .peach) + .band:not(.pale, .peach) { padding-top: 0; }

@@ -59,7 +59,7 @@ export const Offer: React.FC<SectionProps & { items: string[]; full?: boolean }>
               </li>
             )}
             <li>
-              <A href={firm.meeting}>Programează o discuție telefonică gratuită de 15 minute</A>
+              <A href={firm.meeting}>Programează o discuție telefonică gratuită de {joined('15 minute')}</A>
             </li>
             <li>
               <A href={firm.form}>Formular pentru ofertă</A>
