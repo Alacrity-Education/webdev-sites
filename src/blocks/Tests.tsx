@@ -6,14 +6,14 @@ import { getGlobal, getLab } from '@/data/site'
 import type { TestGroup, Tests } from '@/types'
 import { tel } from '@/utilities/phone'
 import { count } from '@/utilities/text'
-import { Missing, Section, type SectionProps, Source } from './Section'
+import { Missing, Section, type SectionProps } from './Section'
 
 const filled = (t: Partial<Tests>) => (t.groups ?? []).filter((g) => g.tests.length)
 const total = (groups: TestGroup[]) => groups.reduce((n, g) => n + g.tests.length, 0)
 
 /** The whole list, with search and groups. */
 export const TestsBlock: React.FC<SectionProps> = async (section) => {
-  const [t, { checked, contact }] = await Promise.all([getGlobal<Tests>('tests'), getLab()])
+  const [t, { contact }] = await Promise.all([getGlobal<Tests>('tests'), getLab()])
   const groups = filled(t)
   const call = <a href={tel(contact.phone)}>{contact.phone}</a>
   if (!groups.length)
@@ -27,18 +27,13 @@ export const TestsBlock: React.FC<SectionProps> = async (section) => {
       <TestSearch example={t.example} groups={groups} phone={contact.phone} />
       {t.footnote && <p className="after">{t.footnote}</p>}
       {t.pricesFrom || t.noPrices ? (
-        <p className="after">{t.pricesFrom ? `Prețuri publicate la ${t.pricesFrom}.` : <Md>{t.noPrices ?? ''}</Md>}</p>
+        <p className="after">{t.pricesFrom ? `Prețuri din ${t.pricesFrom}. Confirmați la telefon.` : <Md>{t.noPrices ?? ''}</Md>}</p>
       ) : (
         !groups.some((g) => g.tests.some((x) => x.price)) && (
           <div className="after">
             <Missing>prețurile. Întrebați la telefon, {call}.</Missing>
           </div>
         )
-      )}
-      {t.source && (
-        <Source>
-          Lista de pe <A href={t.source}>pagina oficială</A>, citită la {checked}.
-        </Source>
       )}
     </Section>
   )
