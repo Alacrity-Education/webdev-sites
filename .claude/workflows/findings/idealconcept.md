@@ -26,17 +26,17 @@ Source: https://idealconcept.ro/.
 - Contact: `/contact`, the highlighted button
 - Footer, Politică de confidențialitate: link to the official page
 
-## Open placeholders
+## Questions for the company
 
-- Contact: Sunday hours, company registration data.
-- Mobilă la comandă: amount of the advance, usual lead time, delivery outside Constanța.
-- Colecția Business and Hol: a description from the company.
+- Which Sunday hours apply, and what are the company registration data?
+- Mobilă la comandă: what is the amount of the advance, the usual lead time, and is there delivery outside Constanța?
+- How should Colecția Business and Hol be described?
+- Which hours and conditions apply now?
 
 ## Choices
 
 - Question for the company: is Strada Ștefan cel Mare nr. 44-46 the full address of the showroom? The site uses it.
-- Hours are dated July 2019, conditions (transport, assembly, 24 months) and appliances October 2019.
-  They are shown with the date and a request to phone first, so there is no "open now".
+- Hours, conditions and appliances are shown with their date and a request to phone first; there is no "open now".
 - The footer names the domain of the company as plain text.
 - The alt texts describe only what is visible. No photo is said to be a client's project.
 
