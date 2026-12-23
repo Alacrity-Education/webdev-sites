@@ -51,7 +51,7 @@ export default async function PaginaLoc({ params }: Args) {
             {formulareOnlineDeschise && <A href={l.formular} className="buton">Formular online</A>}
             <A href={l.fisa} className={formulareOnlineDeschise ? 'buton buton-simplu' : 'buton'}>Fișa de înscriere</A>
           </p>
-          {!formulareOnlineDeschise && <p>Formularul online nu mai primea răspunsuri la 22 decembrie 2026.</p>}
+          {!formulareOnlineDeschise && <p>Formularul online este închis acum.</p>}
           <p><A href="/inscrieri">Cum te înscrii</A></p>
         </aside>
       </div>

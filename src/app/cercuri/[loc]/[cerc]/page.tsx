@@ -44,7 +44,7 @@ export default async function PaginaCerc({ params }: Args) {
         <div className="proza">
           {c.motto && <blockquote>{tipo(c.motto)}</blockquote>}
           {c.text.map((p) => <p key={p}><T>{p}</T></p>)}
-          {c.text.length === 0 && <p><Lipsa>descrierea cercului. Pe site-ul oficial nu este publicată încă.</Lipsa></p>}
+          {c.text.length === 0 && <p><Lipsa>descrierea cercului.</Lipsa></p>}
           {c.liste?.map((x) => (
             <React.Fragment key={x.titlu}>
               <h2>{tipo(x.titlu)}</h2>
@@ -63,15 +63,15 @@ export default async function PaginaCerc({ params }: Args) {
             <div><dt>Coordonator</dt><dd>{c.prof ? tipo(c.prof) : <Lipsa>numele profesorului</Lipsa>}</dd></div>
             <div><dt>Vârsta</dt><dd>{c.varsta ? tipo(c.varsta) : 'În general 5–19 ani. Vârsta minimă depinde de cerc.'}</dd></div>
             <div><dt>Unde</dt><dd><A href={`/cercuri/${l.id}`}>{l.nume}</A>, {tipo(l.adresa)}</dd></div>
-            <div><dt>Orar</dt><dd><Lipsa>orarul 2026–2027, anunțat ca „în lucru”</Lipsa></dd></div>
+            <div><dt>Orar</dt><dd><Lipsa>orarul 2026–2027, în lucru</Lipsa></dd></div>
           </dl>
           <p className="actiuni">
             {formulareOnlineDeschise && <A href={l.formular} className="buton">Formular online</A>}
             <A href={l.fisa} className={formulareOnlineDeschise ? 'buton buton-simplu' : 'buton'}>Fișa de înscriere</A>
           </p>
-          {!formulareOnlineDeschise && <p>Formularul online nu mai primea răspunsuri la 22 decembrie 2026.</p>}
+          {!formulareOnlineDeschise && <p>Formularul online este închis acum.</p>}
           <p><A href="/inscrieri">Cum te înscrii</A></p>
-          {c.oficial && <p><A href={SITE_OFICIAL + c.oficial}>Pagina cercului pe site-ul oficial</A></p>}
+          {c.oficial && <p><A href={SITE_OFICIAL + c.oficial}>Cercul, pe site-ul oficial</A></p>}
         </aside>
       </div>
       <div className="pal">
