@@ -81,7 +81,7 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-heigh
 .hero-home figcaption { padding-inline: var(--gutter); }
 @media (min-width: 60rem) {
   .hero-home { grid-template-columns: minmax(0, 41fr) minmax(0, 59fr); }
-  .hero-home .hero-text { align-self: center; padding: 3rem clamp(2rem, 4vw, 4.5rem) 3rem var(--edge); }
+  .hero-home .hero-text { align-self: center; padding: 3rem clamp(2rem, 3vw, 3rem) 3rem var(--edge); }
   .hero-home figure { position: relative; }
   .hero-home img { aspect-ratio: auto; height: clamp(28rem, 100svh - 9rem, 44rem); }
   .hero-home figcaption { position: absolute; left: 0; bottom: 0; margin: 0; padding: .5rem 1rem; background: #fff; }
@@ -96,7 +96,7 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-heigh
 @media (min-width: 64rem) { .hero-bar .ring { display: block; position: absolute; right: -9rem; top: 50%; width: 32rem; translate: 0 -50%; opacity: .4; } }
 .crumbs { margin-bottom: 1rem; font-size: 1rem; }
 .crumbs ol { display: flex; flex-wrap: wrap; }
-.crumbs li + li::before { content: '/'; margin-inline: .5rem; color: var(--muted); }
+.crumbs li:not(:last-child)::after { content: '/'; margin-inline: .5rem; color: var(--muted); }
 .crumbs a { display: inline-block; padding-block: .25rem; }
 
 /* Sections */
@@ -155,8 +155,8 @@ img.packshot { object-fit: contain; background: #fff; }
 .brands, .columns { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(1.5rem, 3vw, 3rem); }
 .brands > li, .columns > li { min-width: 0; }
 .brands h3, .columns h3 { padding-top: .875rem; border-top: 4px solid var(--olive); }
-.brands h3 a { text-decoration: none; }
-.brands h3 a:hover { text-decoration: underline; }
+.brands h3 a { text-decoration-color: var(--olive); text-decoration-thickness: 2px; }
+.brands h3 a:hover { text-decoration-color: currentColor; }
 .brands h3 + * { margin-top: .625rem; }
 .brands ul a { display: inline-block; padding-block: .25rem; text-decoration-color: var(--olive); }
 .columns p { margin-top: .5rem; }
