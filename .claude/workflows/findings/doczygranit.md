@@ -25,7 +25,7 @@ Stone workshop in Miercurea Ciuc: gravestones, countertops, stairs, plaques, mon
 
 ## For the next site
 
-- Rows of uncropped photos need no script: `flex: ratio 1 calc(ratio * height)` on each item, `aspect-ratio` on the frame, and `::after { flex: 1000 }` for the last row.
+- Rows of uncropped photos need no script: `flex: ratio 1 calc(ratio * height)` on each item, `aspect-ratio` on the frame, and `::after { flex: 1000 }` for the last row. Below 700 px two columns of squares work better.
 - `pgrep -f name` in a waiting loop finds the loop's own shell and never ends. Wait for a "done" line in the log instead.
 
 ## Questions for the owner

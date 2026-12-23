@@ -118,7 +118,13 @@ h2 + .tiles { margin-top: 2rem; }
 .photos a, .swatches a { display: block; color: var(--ink); text-decoration: none; }
 .photos a:hover .caption, .swatches a:hover .caption { text-decoration: underline; }
 .caption { display: block; margin-top: 0.45rem; font-size: 1.0625rem; line-height: 1.3; color: var(--soft); }
-@media (max-width: 700px) { .photos { --h: 10.5rem; gap: 1.25rem 0.75rem; } .caption { font-size: 1rem; } }
+@media (max-width: 700px) {
+  .photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 0.75rem; }
+  .photos::after { content: none; }
+  .photos li { max-width: none; }
+  .photos .frame { aspect-ratio: 1; }
+  .caption { font-size: 1rem; }
+}
 .measure + .photos, .measure + .swatches, h2 + .photos, h2 + .swatches { margin-top: 1.75rem; }
 
 /* Stone samples */
@@ -198,3 +204,4 @@ h2 + .tiles { margin-top: 2rem; }
 .site-footer .disclaimer { margin-top: 2.25rem; padding-top: 1.1rem; border-top: 1px solid var(--line); font-size: 1.0625rem; color: var(--soft); }
 .site-footer .disclaimer a { color: var(--red-dark); }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media (max-width: 359.98px) { .site-header > .wrap { gap: 0.5rem; } .logo-word { width: 108px; } .lang { font-size: 1.0625rem; } }
