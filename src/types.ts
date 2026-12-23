@@ -5,7 +5,7 @@ export type Hero = {
   title: string
   lead?: string
   actions?: Action[]
-  /** Home page only: the wide photo under the title. */
+  /** Home page only: the wide picture under the title. */
   photo?: Media
 }
 

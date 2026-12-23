@@ -2,7 +2,7 @@ import React from 'react'
 import type { Hero as HeroData } from '@/types'
 import { Buttons, joined, Md } from './Md'
 
-/** First screen. Home: title and buttons above a wide photo. Other pages: the title on pale blue. */
+/** First screen. Home: title and buttons above a wide drawing. Other pages: the title on pale blue. */
 export const Hero: React.FC<{ hero: HeroData }> = ({ hero }) => (
   <section className={hero.photo ? 'hero hero-home' : 'hero hero-page'}>
     <div className="wrap">

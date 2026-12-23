@@ -1,6 +1,6 @@
 /* Colours from the company's logo: its blue for headings, buttons and the contact band, navy for text and the footer.
    Amber, the menu highlight of the company's website, stands only on the button that calls the company.
-   Motif: the plug and cable of the logo, drawn once per page, in the contact band. */
+   Motif: the plug and cable of the logo, in the contact band and in the drawing of the home page. */
 :root {
   --blue: #0d66ab;
   --blue-dark: #0a4f86;
@@ -92,7 +92,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .hero-home { padding-block: clamp(1.75rem, 3.5vw, 3rem) 0; }
 .hero-home .wrap { display: grid; gap: 1.25rem 4rem; grid-template-columns: minmax(0, 1fr); }
 .hero-home img { width: 100%; margin-top: .75rem; border-radius: var(--radius); object-fit: cover; }
-@media (max-width: 47.98rem) { .hero-home img { aspect-ratio: 4 / 3; } }
+@media (max-width: 47.98rem) { .hero-home img { aspect-ratio: 4 / 3; object-position: 43%; } }
 @media (min-width: 60rem) {
   .hero-home .wrap { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: end; }
   .hero-home img { grid-column: 1 / -1; margin-top: 1rem; }

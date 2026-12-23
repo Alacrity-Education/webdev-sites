@@ -25,21 +25,22 @@ The original menu is flat, so this one is too. Same labels and order.
 - Which ANRE attestations and which ISO 9001 certificate are in force now?
 - For which network operators do you obtain permits?
 - In which area do you work?
-- Which clients and works should stand first in the portfolio? Is "Fondul de Garantare a Creditului Rural I.F.N. SA" one client, as shown here?
-- Are there own photos of works?
+- Which clients and works should stand first in the portfolio?
+- Which photos of works can be shown?
+- Does the firm also execute power lines of 0,4–20 kV?
 
 ## Choices
 
-- The table "La ce tensiune lucrăm" is built only from the texts of the three attestations: B (0,4 kV, design and execution), C1A (design) and C2A (execution), 0,4–20 kV and substations up to 20 kV.
-- `/servicii` adds two lines to the original list, both from the texts of the attestations: design of 0,4 kV installations and connections (B) and execution of 0,4–20 kV lines (C2A). The home page names both.
+- The table "Ce acoperă atestatele ANRE" is built only from the texts of the three attestations: B (0,4 kV, design and execution), C1A (design) and C2A (execution), 0,4–20 kV and substations up to 20 kV.
+- The list on `/servicii` and the home page follow the firm's own list of services. What comes from the attestations stands only in the table and on `/despre-noi`.
 - "Verificări și reparații" is our heading for three services that fit none of the four original boxes.
-- Names in the portfolio are written in lower case with diacritics where the word is certain. No count of clients.
-- Photo: the pylons from the home page, linked, with a neutral alt text and no caption. The pictures of solar collectors and wind turbines are left out, because no service matches them.
-- `public/og.jpg` is a capture of the home page.
+- Names in the portfolio are written in lower case, with diacritics. The list is marked "listă fără an". No count of clients.
+- No photos. The first screen is our own drawing (`public/cablu.svg`): the logo's cable runs through the buildings and ends in the plug.
+- `public/og-cablu.jpg` is a capture of the home page.
 
 ## For the next site
 
 - Logo: a drawing made of one line can be redrawn by hand as SVG strokes from the enlarged picture; cleaner than a trace. The cable of the logo returns in the contact band (`src/blocks/Call.tsx`).
-- A photo only 960 px wide works as a wide picture inside the text column (1216 px), not across the whole screen.
+- A photo can stand inside the text column instead of across the screen.
 - Asap has a width axis (`axes: ['wdth']`, then `font-stretch`), so one family gives both text and narrow headings.
 - Four short menu items and a button fit from 960 px.

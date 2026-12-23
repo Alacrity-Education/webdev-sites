@@ -6,7 +6,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3
 export const OFFICIAL_URL = 'https://www.alliancepower.ro/'
 
 /** The picture shown when a link to the site is shared (public/og.jpg). */
-const shareImage = { url: '/og.jpg', width: 1200, height: 630, alt: 'Sigla Alliance Power și titlul „Instalații electrice de joasă și medie tensiune”, deasupra unei fotografii cu stâlpi electrici la apus' }
+const shareImage = { url: '/og-cablu.jpg', width: 1200, height: 630, alt: 'Sigla Alliance Power și titlul „Instalații electrice de joasă și medie tensiune”, deasupra unui desen cu un cablu care leagă clădiri' }
 
 /** Defaults for every page. */
 export const baseMetadata: Metadata = {
