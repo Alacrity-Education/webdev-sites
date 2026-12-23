@@ -20,20 +20,25 @@ The original menu is flat, so this one is too.
 
 ## Open placeholders
 
-- Working hours: the side column says 7:30–12:30 and 13:00–16:30, the contact page 7:30–11:30 and 12:00–16:00. Both are shown, none is dated.
-- Date, validity and scope of the accreditation certificate (RENAR LM159, SR EN ISO 15189:2013).
-- Microbiology tests: the presentation names the field, the list has no group for it.
+- Microbiology tests.
 - Prices, preparation for sampling, when results are ready, where the user name and password come from.
 - Which tests are covered by the health insurance house, and the papers needed.
-- Photographs: the official site has none.
+- Photographs.
+
+## Questions for the laboratory
+
+- Which working hours are right: 7:30–12:30 and 13:00–16:30, or 7:30–11:30 and 12:00–16:00? The page first gives the hours that are safe in both cases.
+- The public RENAR register has Str. Obor nr. 1 for LM 159; the site shows Str. Bicaz nr. 11. Has the new location been announced to RENAR?
+- Under which conditions are the 16 tests with an asterisk done?
 
 ## Choices to check
 
-- The official list has two columns with no explanation; the second holds everything in the first and 16 more. Those 16 carry an asterisk and a note.
+- Accreditation: the site says "Laborator acreditat RENAR, nr. LM 159" and links to the entry in the public register (opened on 23 December 2026, status "Acreditat"). Standard and validity are left to the register.
+
+- 16 tests carry an asterisk and a request to ask by phone.
 - "Bilirubina totala, directa" is one row in the first column and two in the second; here it is two tests.
 - Spelling was corrected ("Guthrie", "reumatoid") and diacritics were added.
 - The PDF is a national annex with settled tariffs, scanned in April 2024. The tariffs are not copied: they are not the laboratory's prices.
-- The new location is announced on the official front page without a date.
 - The logo (185 px) was redrawn as SVG. The microscope of the first screen is the one in the logo.
 
 ## For the next site

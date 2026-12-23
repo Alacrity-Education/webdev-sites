@@ -4,11 +4,17 @@ import { A } from '@/components/Md'
 import { Address } from '@/blocks/Visit'
 import { getGlobal, getLab, getNav } from '@/data/site'
 import { weekInShort } from '@/hours/dates'
+import type { Accreditation } from '@/types'
 import { tel } from '@/utilities/phone'
 
 /** Contact details, hours and accreditation, then the menu. */
 export async function Footer() {
-  const [{ notice }, nav, lab] = await Promise.all([getGlobal<{ notice: string }>('footer'), getNav(), getLab()])
+  const [{ notice }, nav, lab, accreditation] = await Promise.all([
+    getGlobal<{ notice: string }>('footer'),
+    getNav(),
+    getLab(),
+    getGlobal<Accreditation>('accreditation'),
+  ])
   const links = [...nav.items, nav.cta] as MenuLink[]
   return (
     <footer className="site-footer">
@@ -34,8 +40,10 @@ export async function Footer() {
             <h2>Recoltare probe biologice</h2>
             <p>{weekInShort(lab.collection)}</p>
             <p>Sâmbătă, duminică și de sărbătorile legale: închis</p>
-            <h2>Certificat de acreditare</h2>
-            <p>{lab.accreditation}. Valabilitatea nu este publicată.</p>
+            <h2>Acreditare</h2>
+            <p>
+              <A href={accreditation.link.href}>{accreditation.text}</A>
+            </p>
           </div>
           <nav aria-label="Pagini">
             <h2>Pagini</h2>

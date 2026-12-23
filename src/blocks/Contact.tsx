@@ -1,15 +1,15 @@
 import React from 'react'
-import { A, Md } from '@/components/Md'
+import { A } from '@/components/Md'
 import { MapFrame } from '@/components/MapFrame'
 import { WeekHours } from '@/components/WeekHours'
 import { getLab } from '@/data/site'
 import { tel } from '@/utilities/phone'
-import { Missing, Section, Source } from './Section'
+import { Section } from './Section'
 import { Address } from './Visit'
 
-/** Phone, e-mail, address, map; hours for samples; the two published versions of the working hours. */
-export const Contact: React.FC<{ place: string; schedules: { where: string; text: string; note?: string }[] }> = async ({ place, schedules }) => {
-  const { contact, address, mapQuery, collection, official, checked } = await getLab()
+/** Phone, e-mail, address, map; hours for samples; the working hours, with the hours common to both versions first. */
+export const Contact: React.FC<{ place: string; safe: string; schedules: { where: string; text: string; note?: string }[] }> = async ({ place, safe, schedules }) => {
+  const { contact, address, mapQuery, collection } = await getLab()
   return (
     <Section>
       <div className="split split-top">
@@ -46,19 +46,17 @@ export const Contact: React.FC<{ place: string; schedules: { where: string; text
           <div>
             <h2>Recoltare probe biologice</h2>
             <WeekHours hours={collection} />
-            <p className="open-now">Programul nu are dată pe site-ul oficial. Sunați înainte de a veni.</p>
+            <p className="open-now">Sunați înainte de a veni.</p>
           </div>
           <div className="stack">
             <h2>Program de lucru, luni–vineri</h2>
-            <Missing>
-              programul corect. Site-ul oficial arată două variante, fără dată. Sunați înainte de a veni.
-            </Missing>
+            <p>
+              <strong>{safe}</strong>
+            </p>
             <dl className="schedules">
               {schedules.map((s) => (
                 <div key={s.text}>
-                  <dt>
-                    <Md>{s.where}</Md>
-                  </dt>
+                  <dt>{s.where}</dt>
                   <dd>
                     <strong>{s.text}</strong>
                     {s.note && `, ${s.note}`}
@@ -70,9 +68,6 @@ export const Contact: React.FC<{ place: string; schedules: { where: string; text
           </div>
         </div>
       </div>
-      <Source>
-        Date de pe <A href={official.contact}>pagina oficială de contact</A> și din coloana ei din stânga, citite la {checked}.
-      </Source>
-    </Section>
+      </Section>
   )
 }

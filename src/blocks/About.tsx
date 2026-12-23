@@ -1,13 +1,13 @@
 import React from 'react'
-import { Md } from '@/components/Md'
+import { A } from '@/components/Md'
 import { getGlobal } from '@/data/site'
 import type { Accreditation } from '@/types'
-import { Missing, Section, type SectionProps, Source } from './Section'
+import { Section, type SectionProps } from './Section'
 
-type Props = SectionProps & { staffTitle: string; staff: string[]; accreditationTitle: string; source: string }
+type Props = SectionProps & { staffTitle: string; staff: string[]; accreditationTitle: string }
 
-/** Front page: who works in the laboratory, and its accreditation as published. */
-export const About: React.FC<Props> = async ({ staffTitle, staff, accreditationTitle, source, ...section }) => {
+/** Front page: who works in the laboratory, and its accreditation, with the public register. */
+export const About: React.FC<Props> = async ({ staffTitle, staff, accreditationTitle, ...section }) => {
   const a = await getGlobal<Accreditation>('accreditation')
   return (
     <Section {...section}>
@@ -22,24 +22,14 @@ export const About: React.FC<Props> = async ({ staffTitle, staff, accreditationT
         </div>
         <div>
           <h3>{accreditationTitle}</h3>
-          <dl className="facts after-title">
-            {a.facts.map((f) => (
-              <div key={f.label}>
-                <dt>{f.label}</dt>
-                <dd>{f.text}</dd>
-              </div>
-            ))}
-          </dl>
-          <div className="after">
-            <Missing>
-              <Md>{a.missing}</Md>
-            </Missing>
-          </div>
+          <p className="after-title">
+            <strong>{a.text}</strong>
+          </p>
+          <p className="after">
+            <A href={a.link.href}>{a.link.label}</A>
+          </p>
         </div>
       </div>
-      <Source>
-        <Md>{source}</Md>
-      </Source>
-    </Section>
+      </Section>
   )
 }

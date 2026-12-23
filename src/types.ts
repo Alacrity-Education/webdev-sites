@@ -20,8 +20,6 @@ export type Lab = {
   kind: string
   city: string
   official: { url: string; label: string; contact: string }
-  /** When the official pages were last read. */
-  checked: string
   /** `phone` as published. The dial form, {{contact.tel}}, is worked out from it in src/data/site.ts. */
   contact: { phone: string; email: string }
   /** The laboratory's own service with the results. This site only links to it. */
@@ -34,8 +32,7 @@ export type Lab = {
   mapQuery: string
   /** Hours for taking samples. The working hours are on the contact page: two versions are published. */
   collection: Hours
-  accreditation: string
-}
+  }
 
 /** content/globals/tests.json */
 export type Test = { name: string; note?: string; price?: string }
@@ -43,4 +40,4 @@ export type TestGroup = { id: string; name: string; tests: Test[] }
 export type Tests = { source: string; example: string; footnote: string; noPrices: string; groups: TestGroup[] }
 
 /** content/globals/accreditation.json */
-export type Accreditation = { source: string; facts: { label: string; text: string }[]; missing: string }
+export type Accreditation = { text: string; link: { label: string; href: string } }

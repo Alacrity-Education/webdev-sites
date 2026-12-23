@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import React from 'react'
-import { A, Md } from '@/components/Md'
+import { Md } from '@/components/Md'
 import { TestSearch } from '@/components/TestSearch'
 import { getGlobal, getLab } from '@/data/site'
 import type { TestGroup, Tests } from '@/types'
@@ -11,7 +11,7 @@ const total = (groups: TestGroup[]) => groups.reduce((n, g) => n + g.tests.lengt
 
 /** The whole list, with search and groups. */
 export const TestsBlock: React.FC<SectionProps> = async (section) => {
-  const [t, { checked, contact }] = await Promise.all([getGlobal<Tests>('tests'), getLab()])
+  const [t, { contact }] = await Promise.all([getGlobal<Tests>('tests'), getLab()])
   return (
     <Section {...section}>
       <TestSearch example={t.example} groups={t.groups} phone={contact.phone} />
@@ -19,16 +19,13 @@ export const TestsBlock: React.FC<SectionProps> = async (section) => {
       <p className="after">
         <Md>{t.noPrices}</Md>
       </p>
-      <Source>
-        Lista de pe <A href={t.source}>pagina oficială</A>, citită la {checked}. Lista nu are dată.
-      </Source>
-    </Section>
+      </Section>
   )
 }
 
 /** Front page: the search box, which opens the list, and the groups. */
 export const TestsTeaser: React.FC<SectionProps & { href: string }> = async ({ href, ...section }) => {
-  const [t, { checked }] = await Promise.all([getGlobal<Tests>('tests'), getLab()])
+  const t = await getGlobal<Tests>('tests')
   const { groups } = t
   const unsure = groups.flatMap((g) => g.tests).filter((x) => x.name.endsWith('*')).length
   return (
@@ -55,7 +52,7 @@ export const TestsTeaser: React.FC<SectionProps & { href: string }> = async ({ h
         </li>
       </ul>
       <Source>
-        Numărate în lista de pe <A href={t.source}>pagina oficială</A>, citită la {checked}. {count(unsure, 'analiză are', 'analize au')} asterisc în listă: întrebați la telefon dacă se fac.
+        {count(unsure, 'analiză are', 'analize au')} asterisc în listă: întrebați la telefon dacă se fac.
       </Source>
     </Section>
   )
