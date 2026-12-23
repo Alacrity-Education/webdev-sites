@@ -38,6 +38,10 @@ export const formatRange = (start: string, end?: string) => {
 
 export type Now = { ymd: string; minutes: number }
 
+/** "2027-01-01T08:00", to compare as text with a day ("2027-01-01") or another moment. */
+export const moment = ({ ymd, minutes }: Now) =>
+  `${ymd}T${String(Math.floor(minutes / 60)).padStart(2, '0')}:${String(minutes % 60).padStart(2, '0')}`
+
 /** The current day and minute in Romania, whatever the visitor's time zone. */
 export const nowInRomania = (date = new Date()): Now => {
   const p = Object.fromEntries(

@@ -47,7 +47,7 @@ Each original menu is flat, but the company's home page leads to four businesses
 
 ## Where official pages differ
 
-- Company phone: 021 255 77 14 in the page header, 021 255 00 44 on the contact page. The contact page is used for the company, the other number for the car wash.
+- Fixed phones: the page headers of the company, the dry cleaner and the car wash show 021 255 77 14; the contact pages show 021 255 00 44 (company, car wash) and 021 255 01 68 (dry cleaner). Both kinds are listed on `/contact`, the contact page's number first for the company and the dry cleaner.
 - The hotel is at Șos. Pantelimon 23, everything else at Șos. Morarilor 1, more than 2 km away. The home page says so.
 - Rooms are counted as matrimoniale, king-sized, twin and apartments, and priced as single, double, twin and apartment. Both are shown as published, without linking one to the other.
 - Bottled wine costs +20–35 lei a person in three menus and +8–12 lei in the events menu. The page says it costs extra.
@@ -67,12 +67,13 @@ Each original menu is flat, but the company's home page leads to four businesses
 - Black and white come from the sheep mark, orange from the hotel's logo. The half-black disc is the only motif: bullets, years, and the two halves under the first photo.
 - The mark is traced from the published 145 px logo, without the text around it.
 - Rates and menu prices stand once, in `content/globals/offer.json`; the home page and the inner pages read them.
-- `from` and `until` on any block, and `until` on a menu link, show or hide it by date in Romanian time (`src/components/Show.tsx`). Revelion 2027 goes from the home page, menu and footer on 1 January 2027, and its page then says the party has ended.
+- `from` and `until` on any block, and `until` on a menu link, show or hide it by day or by day and hour in Romanian time (`src/components/Show.tsx`). Revelion 2027 goes from the home page, menu and footer on 1 January 2027 at 08:00, because the programme runs past midnight until after 05:00; its page then says the party has ended.
 - The number in the header is that of the business whose pages are open.
-- Five hotel photos in `public/images/` are cropped copies: the published files have a coloured frame or black bars.
+- Four hotel photos in `public/images/` are cropped copies: the published files have a coloured frame or black bars.
 - The menu becomes a list below 1360 px, because the header has six items, a button and a phone number.
 
 ## For the next site
 
+- An event that runs past midnight needs an end hour, not only an end day.
 - A company page can be old while each business has its own current website. Follow the links of the home page before calling prices or menus missing.
 - A header with seven entries and a phone number did not fit at 1280 px although `menu-test.mjs` passed. Compare `scrollWidth` with the window at 320 px and just above the menu breakpoint.

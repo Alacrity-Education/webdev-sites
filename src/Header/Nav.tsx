@@ -3,15 +3,17 @@ import React from 'react'
 import { usePathname } from 'next/navigation'
 import type { Action, Unit } from '@/types'
 import { tel } from '@/utilities/site'
+import { moment } from '@/utilities/dates'
 import { useNow } from '@/utilities/useNow'
 import { SiteMenu, type MenuItem } from './SiteMenu'
 
 type Strings = React.ComponentProps<typeof SiteMenu>['strings']
 
-/** The menu without the links whose day has passed (`until` in content/globals/header.json). */
+/** The menu without the links whose time has passed (`until` in content/globals/header.json). */
 export const Nav: React.FC<{ items: MenuItem[]; cta: Action; strings: Strings; built: string }> = ({ items, cta, strings, built }) => {
-  const day = useNow()?.ymd ?? built
-  const current = items.map((i) => ({ ...i, children: i.children?.filter((c) => !('until' in c) || day < String(c.until)) }))
+  const now = useNow()
+  const at = now ? moment(now) : built
+  const current = items.map((i) => ({ ...i, children: i.children?.filter((c) => !('until' in c) || at < String(c.until)) }))
   return <SiteMenu cta={cta} items={current} strings={strings} />
 }
 

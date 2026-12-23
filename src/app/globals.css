@@ -221,7 +221,8 @@ a[href^='tel:'], .nowrap { white-space: nowrap; font-variant-numeric: tabular-nu
 .site-footer { padding-block: 3rem 2rem; background: var(--ink); color: #fff; font-size: 1rem; }
 .reach + .site-footer, main:has(> .reach:last-child) + .site-footer { border-top: 1px solid #4b4b4b; }
 .site-footer h2 { margin-bottom: 0.5rem; font-size: 1.125rem; letter-spacing: 0; }
-.site-footer address { min-height: 3.2em; }
+/* Two lines, so that the phone numbers of neighbouring columns stand level. */
+@media (min-width: 34rem) { .site-footer address { min-height: 3.2em; } }
 .site-footer .phones { margin-top: 0.5rem; }
 .site-footer .phones span { font-size: 0.9375rem; color: #cfcdc8; }
 .footer-links { margin-top: 1rem; }

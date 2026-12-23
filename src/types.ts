@@ -13,7 +13,7 @@ export type Media = {
   variants?: { url: string; width: number }[]
 }
 export type Action = { label: string; href: string }
-/** `from` and `until` are days in Romania ("2027-01-01"): the block shows from the first, and is gone on the second. */
+/** `from` and `until` are days in Romania ("2027-01-01") or moments ("2027-01-01T08:00"): the block shows from the first, and is gone at the second. */
 export type Dated = { from?: string; until?: string }
 export type Block = { blockType: string } & Dated & Record<string, unknown>
 export type Page = {
