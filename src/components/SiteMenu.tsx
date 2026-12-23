@@ -99,10 +99,10 @@ export function SiteMenu({
     if (over > 0) panel.style.translate = `${-over}px 0`
   }, [open])
 
-  const link = (l: MenuLink) => (
+  const link = (l: MenuLink, shown = false) => (
     <a
       href={l.href}
-      aria-current={!l.external && clean(l.href) === path && !l.href.includes('#') ? 'page' : undefined}
+      aria-current={!l.external && clean(l.href) === path && !l.href.includes('#') ? 'page' : shown ? 'location' : undefined}
       onClick={() => {
         close()
         setSheet(false)
@@ -211,7 +211,7 @@ export function SiteMenu({
             </li>
           ) : (
             <li key={item.label} className="sm-item sm-plain" data-current={inside(item) || undefined}>
-              {link(item as MenuLink)}
+              {link(item as MenuLink, inside(item) && !!item.href?.includes('#'))}
             </li>
           ),
         )}

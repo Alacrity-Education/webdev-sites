@@ -1,7 +1,7 @@
 /** Smaller or converted copies of the photos shown on http://mancarmotors.ro/ : alt text, width, height. */
 export const photos = {
   'hale-deschise': ['Trei uși deschise ale atelierului, pe un perete albastru: în prima, un microbuz alb Volkswagen', 1051, 500],
-  fatada: ['Fațada albastră a atelierului, cu două porți deschise și două porți albe închise, pe una scrie Direcție', 921, 500],
+  'fatada-hale': ['Fațada albastră a atelierului, cu două porți deschise și două porți albe închise, pe una scrie Direcție', 921, 500],
   terasa: ['Terasă acoperită, cu flori la ghivece, în curtea atelierului', 894, 500],
   curte: ['Curtea pavată, cu terasa cu flori și clădirea albastră în spate', 600, 307],
   totem: ['Panoul firmei de la drum: Mancar Motors, electrică, mecanică, vopsitorie, tinichigerie, tester', 450, 600],
@@ -12,7 +12,7 @@ export const photos = {
   diagnoza: ['Mecanic cu un laptop, așezat în ușa deschisă a unei mașini argintii', 667, 500],
   'mecanic-motor': ['Mecanic aplecat peste motorul unei mașini negre', 667, 500],
   'mecanic-duba': ['Mecanic la motorul unei utilitare albe Volkswagen LT 46', 600, 407],
-  'duba-rampa': ['Utilitară argintie pe elevatorul cu patru coloane, cu capota ridicată', 667, 500],
+  'duba-elevator': ['Utilitară argintie pe elevatorul cu patru coloane, cu capota ridicată', 667, 500],
   'itp-masina': ['Mașină argintie cu capota ridicată în hala ITP, lângă un tehnician', 667, 500],
   'itp-calculator': ['Dulapul cu calculator și monitor din hala ITP', 667, 500],
   'itp-tester': ['Tehnician la calculatorul din hala ITP; în față, un aparat pe cărucior', 667, 500],

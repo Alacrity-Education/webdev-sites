@@ -16,6 +16,12 @@ export const metadata: Metadata = {
   description:
     'Service auto și stație ITP în Constanța, pentru VW, Audi, Seat și Skoda de până la 3,5 tone. Telefon 0241 619 126.',
   robots: { index: false, follow: false },
+  openGraph: {
+    type: 'website',
+    locale: 'ro_RO',
+    siteName: 'Mancar Motors',
+    images: [{ url: '/foto/partajare.jpg', width: 1200, height: 630, alt: 'Hala albastră Mancar Motors, cu trei porți deschise' }],
+  },
   icons: { icon: '/favicon.svg' },
 }
 export const viewport: Viewport = { themeColor: '#1150a8' }

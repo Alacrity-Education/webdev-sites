@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const shots: PhotoName[] = [
   'hale-deschise', 'curte', 'sala-asteptare-2',
   'golf-elevator', 'microbuz-elevator', 'mecanic-duba',
-  'duba-rampa', 'fata-demontata-2', 'vopsitor-capota',
+  'duba-elevator', 'fata-demontata-2', 'vopsitor-capota',
   'vopsire-piese', 'usi-vopsitorie', 'sala-asteptare',
 ]
 
@@ -24,7 +24,7 @@ export default function About() {
         </p>
       </PageHead>
       <section className="wrap split block">
-        <Photo eager name="fatada" sizes="(min-width: 900px) 580px, 100vw" />
+        <Photo eager name="fatada-hale" sizes="(min-width: 900px) 580px, 100vw" />
         <div>
           <h2>Ce avem în atelier</h2>
           <ul className="dots">

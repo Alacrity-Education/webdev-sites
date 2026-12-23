@@ -33,6 +33,7 @@ The original menu is a flat list of eight items plus a Contact button. It stays 
 - The second number under Fax (0241 619 338) stays a fax number.
 - The firm's statement about its size compared with other workshops is left out.
 - Photos are WebP copies, since our pages load over https. Two number plates that could still be read are covered, as the firm did on the others. Photos that show another company's name and phone, the office staff, or that the firm no longer displays are left out.
+- "EDPF off" from the original electrics list is not shown; "regenerare filtre particule", on the same line, is.
 - Logo: the emblem is redrawn as polygons over an enlarged copy; the lettering is set in Archivo Expanded, close to the original.
 - The home page shows the seven services as white doors on a blue wall, after the building, where "DIRECTIE" and "ITP" are painted on the doors.
 
