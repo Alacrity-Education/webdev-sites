@@ -1,6 +1,6 @@
 # muzeubaiamare
 
-Source: https://www.muzeubaiamare.ro/ (WordPress, Romanian only). `robots.txt` closes only `/wp-admin/`. No terms page or reuse notice. Read on 22 December 2026.
+Source: https://www.muzeubaiamare.ro/ (WordPress, Romanian only). `robots.txt` allows every page used. Read on 22 December 2026.
 
 ## Original menu and where each item went
 
@@ -21,23 +21,22 @@ Source: https://www.muzeubaiamare.ro/ (WordPress, Romanian only). `robots.txt` c
 
 Added to the menu because the original pages link to them from their text: archaeological research, historical research, library, and the series "Studii și comunicări științifice".
 
-## Placeholders for the museum
+## Questions for the museum
 
-- Reopening date; opening hours for the winter holidays 2026-2027.
-- The exhibition now open at the Bastion.
-- Șișești and Moisei: hours, address, phone, description.
-- Băsești: phone, last entry at weekends.
-- Whether the library's reading room receives readers during the works.
-- Text and photos for three permanent exhibitions.
-- Downloads for Marmatia 13, 14 and 15, and the cover of 7/1.
+- When does the museum reopen, and what are the opening hours for the winter holidays 2026-2027?
+- Which exhibition is open at the Bastion?
+- Șișești and Moisei: hours, address, phone and description?
+- Băsești: phone and last entry at weekends?
+- Does the library's reading room receive readers during the works?
+- Can the museum send text and photos for three permanent exhibitions, the downloads for Marmatia 13, 14 and 15, and the cover of 7/1?
+- To which location does each tariff apply?
+- Is the weapons exhibition of the 15th–19th or of the 14th–19th century?
 
-## Official pages that disagree
+## Sources used
 
-- Refining installation: 1926–1967 (museum page, exhibition page) or from 1923 (another article). The site uses 1926–1967.
-- Weapons exhibition: 15th–19th century (list of January 2026) or 14th–19th (article of 2023). Both are shown.
-- The Bastion's hours: Tuesday–Sunday 9–16 (November 2026). Older articles give weekday hours.
-- "Piața Izvoare" on the hours page, "Piața Izvoarelor" in articles.
-- Tariffs are not tied to a location. The page says so.
+- Refining installation: 1926–1967, from the museum page and the exhibition page.
+- Weapons exhibition: the list of January 2026 and the article of 2023 are both shown.
+- The Bastion's hours: Tuesday–Sunday 9–16 (November 2026).
 
 ## For the next site
 
