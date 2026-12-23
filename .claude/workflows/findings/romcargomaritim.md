@@ -30,11 +30,10 @@ Phone, Facebook link and languages of the original top bar: phone button and lan
 
 ## Questions for the company
 
-- Which berth has the quay height of 2.20 m, lowered to 1.80 m by the ramp? It has its own heading, without a berth.
 - Are depth (7 m), maximum draft (6.5 m), storage area (105,000 m²) and capacity (7,500 vehicles) still current? How many vehicles a year?
 - Which certificates are valid after 30 May 2026?
 - Are washing, waxing, plastic protection and minor repairs available now?
-- Which car makers, logistics companies and transit destinations are served today? The page speaks of them in the past tense.
+- Which car makers, logistics companies and transit destinations are served today?
 - How many people work in the terminal?
 - Should the company be named SA or SRL? The footer and the contact page use the name on the certificates of 2023.
 - Which number should customers call first: +40 31 6200 600 or +40 241 602 121? Both are shown.

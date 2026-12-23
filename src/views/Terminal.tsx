@@ -29,8 +29,7 @@ export function Terminal({ l }: { l: Lang }) {
         <section>
           <h2>{ro ? 'Dana 120, terminalul secundar' : 'Berth 120, the second terminal'}</h2>
           <p>{ro ? <>Primește nave cu pescaj mare, de {nb('7–10 m')}.</> : <>It takes ships with a deeper draft, of {nb('7–10 m')}.</>}</p>
-          <h2 className="next">{ro ? 'Înălțimea cheului' : 'Quay height'}</h2>
-          <p>{ro ? <>{nb('2,20 m')}. O rampă de acces o coboară la {nb('1,80 m')}, ca navele de orice tip să fie încărcate și descărcate mai ușor.</> : <>{nb('2.20 m')}. An access ramp lowers it to {nb('1.80 m')}, which makes loading and unloading easier for any type of ship.</>}</p>
+          <p>{ro ? <>Înălțimea cheului este de {nb('2,20 m')}. O rampă de acces o coboară la {nb('1,80 m')}, ca navele de orice tip să fie încărcate și descărcate mai ușor.</> : <>The quay height is {nb('2.20 m')}. An access ramp lowers it to {nb('1.80 m')}, which makes loading and unloading easier for any type of ship.</>}</p>
         </section>
       </div>
       <section className="band">
