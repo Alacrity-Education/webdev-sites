@@ -15,7 +15,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 1rem); -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: #fff; color: var(--ink); font: 400 1.125rem/1.55 var(--f-sans), Arial, sans-serif; }
+body { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; margin: 0; background: #fff; color: var(--ink); font: 400 1.125rem/1.55 var(--f-sans), Arial, sans-serif; }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 address { font-style: normal; }
@@ -140,6 +140,8 @@ figcaption { margin-top: .5rem; font-size: 1rem; line-height: 1.35; color: var(-
 .entries > li { display: grid; gap: 1rem 2.5rem; grid-template-columns: minmax(0, 1fr); padding-block: 1.25rem; border-top: 1px solid var(--line); }
 .entries > li:first-child { border-top: 2px solid var(--ink); }
 .entries > li:last-child { border-bottom: 1px solid var(--line); }
+/* The row a link from the front page leads to */
+.entries > li:target h2 { color: var(--red-deep); }
 .entries h2 { font-size: clamp(1.375rem, 2vw, 1.75rem); }
 .entries div > * + * { margin-top: .75rem; }
 .entries img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
@@ -189,7 +191,8 @@ figcaption { margin-top: .5rem; font-size: 1rem; line-height: 1.35; color: var(-
 
 .band:has(+ .source), .band:has(+ .placeholder-wrap) { padding-bottom: 2rem; }
 
-/* Footer */
+/* Footer: at the bottom of the window on short pages */
+#continut { flex: 1 0 auto; min-width: 0; }
 .site-footer { padding-block: clamp(2.5rem, 4vw, 3.5rem) 1.75rem; background: var(--ink); color: #eef0f1; }
 .site-footer .logo { display: block; margin-bottom: .75rem; }
 .site-footer .logo b { color: inherit; }
@@ -199,5 +202,6 @@ figcaption { margin-top: .5rem; font-size: 1rem; line-height: 1.35; color: var(-
 .site-footer nav { grid-column: 1 / -1; }
 .site-footer nav ul { display: flex; flex-wrap: wrap; gap: 0 1.75rem; }
 .site-footer nav a, .footer-contact a { display: inline-block; padding-block: .3rem; }
+@media (min-width: 48rem) { .footer-contact { margin-top: -.3rem; } }
 .footer-notice { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid #56616a; font-size: 1rem; }
 @media (min-width: 48rem) { .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
