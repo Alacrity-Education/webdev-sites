@@ -140,12 +140,16 @@ a[href^='tel:'] { white-space: nowrap; }
 .product-facts li { padding-block: .4375rem; border-top: 1px solid var(--line); font-weight: 600; line-height: 1.4; }
 @media (min-width: 60rem) { .products-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 60rem) { .products:is(.products-2, .products-4) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-/* Photo beside the text; smaller for the four fabrics */
+/* The four fabrics: a small photo beside the text at every width, because their close-ups are coarse */
+.products-4 .product { flex-direction: row; align-items: flex-start; }
+.products.products-4 .product-photo { width: 5.5rem; aspect-ratio: 1; margin: 1.25rem 0 1.25rem 1rem; border-radius: var(--radius); }
+.products-4 .product-text { padding-inline: 1rem; }
+/* Photo beside the text */
 @media (min-width: 34rem) {
   .products:is(.products-2, .products-4) .product { flex-direction: row; }
   .products:is(.products-2, .products-4) .product-photo { width: 40%; min-height: 13rem; aspect-ratio: auto; }
-  .products-4 .product { align-items: flex-start; }
-  .products.products-4 .product-photo { width: 9.5rem; min-height: 0; aspect-ratio: 1; margin: 1.375rem 0 1.375rem 1.375rem; border-radius: var(--radius); }
+  .products.products-4 .product-photo { width: 9.5rem; min-height: 0; aspect-ratio: 1; margin: 1.375rem 0 1.375rem 1.375rem; }
+  .products-4 .product-text { padding-inline: 1.375rem; }
   .products:is(.products-2, .products-4) .product-drawing { border-bottom: 0; }
 }
 @media (min-width: 34rem) and (max-width: 59.98rem) { .products-3 .product { flex-direction: row; } .products-3 .product-photo { width: 40%; aspect-ratio: auto; border: 0; } }

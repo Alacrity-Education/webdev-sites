@@ -6,8 +6,11 @@ import { joined } from '@/components/Md'
 const KG_PER_M3 = 1
 const TOLERANCE = 0.1
 
+/** Reads "12,5", "12.5" and, as Romanians write thousands, "1.200" and "1 200". */
 const read = (s: string) => {
-  const n = Number(s.trim().replace(',', '.'))
+  let t = s.trim()
+  if (/^[1-9]\d{0,2}([. \u00a0]\d{3})+(,\d+)?$/.test(t)) t = t.replace(/[. \u00a0]/g, '')
+  const n = Number(t.replace(',', '.'))
   return Number.isFinite(n) && n > 0 ? n : 0
 }
 const kg = (n: number) => n.toLocaleString('ro-RO', { maximumFractionDigits: n < 10 ? 2 : n < 100 ? 1 : 0 })

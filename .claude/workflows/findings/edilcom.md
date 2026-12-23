@@ -42,13 +42,14 @@ Romanian, 13 pages. Source: the firm's own website, edilcom.ro, read on 23 Decem
 ## Decisions
 
 - Photos: all linked; a selection is used. Captions say only what a photo shows, never a place or an owner.
-- The geotextile close-ups are shown at 150 px. The big bag page opens with one of the firm's drawings.
+- The geotextile close-ups are shown at 150 px, and at 88 px on phones. The big bag page opens with one of the firm's drawings.
 - Documentation buttons lead to the firm's product page, because robots.txt closes `/useful.php`.
 - The logo is an SVG: plate drawn by hand, lettering and strands traced.
 - Colours: the logo's teal, darker for text and buttons, black for the first screen, light grey for quiet areas.
 
 ## For the next site
 
+- A number field must read "1.200" as twelve hundred: Romanians write thousands with a dot.
 - `Table.tsx` with its CSS: a comparison table whose rows become small blocks on phones, using `data-label`.
 - `Dose.tsx`: a small calculator from one published figure, with the tolerance shown.
 - In `SiteMenu` with three groups of links, set three columns and let the first link span them all.

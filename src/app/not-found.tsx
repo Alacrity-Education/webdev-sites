@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { Hero } from '@/components/Hero'
 
-export const metadata: Metadata = { title: 'Pagina nu a fost găsită | EdilCom', description: 'Adresa căutată nu există pe acest site.' }
+export const metadata: Metadata = { title: 'Pagina nu a fost găsită | EdilCom', description: 'Adresa căutată nu există pe acest site.', openGraph: { images: ['/edilcom-og.png'] } }
 
 export default function NotFound() {
   return (
