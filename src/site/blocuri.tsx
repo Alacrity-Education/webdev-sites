@@ -18,7 +18,7 @@ const Sectiune: React.FC<Baza & { className?: string; children?: React.ReactNode
       {titlu && <h2>{tipo(titlu)}</h2>}
       {intro && <p className="intro"><T>{intro}</T></p>}
       {children}
-      {sursa && <p className="sursa">Sursa: <T>{sursa}</T></p>}
+      {sursa && <p className="sursa">Document: <T>{sursa}</T></p>}
     </div>
   </section>
 )
