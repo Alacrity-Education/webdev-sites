@@ -24,7 +24,7 @@ export const Products: React.FC<SectionProps & { items: Item[] }> = ({ items, ..
                   <strong>{joined(i.price)}</strong> {i.unit}
                 </>
               ) : (
-                'Preț nepublicat'
+                'Preț la cerere'
               )}
             </p>
           </div>
