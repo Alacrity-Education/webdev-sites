@@ -7,7 +7,7 @@ const COLUMNS: { key: keyof Model; label: string; show?: (s: string) => string }
   { key: 'load', label: 'Sarcină (kg)', show: nb },
   { key: 'weight', label: 'Greutate (kg)' },
   { key: 'wheel', label: 'Roți Ø (mm)' },
-  { key: 'plate', label: 'Placă de bază (mm)', show: size },
+  { key: 'plate', label: 'Placă de bază L × l (mm)', show: size },
   { key: 'height', label: 'Înălțime (mm)' },
   { key: 'axle', label: 'Distanță între axe (mm)' },
   { key: 'width', label: 'Lățime (mm)' },
@@ -42,7 +42,7 @@ export const ModelTable: React.FC<{ models: Model[]; caption: string; /** Domain
               const v = m[c.key] as string | undefined
               return (
                 <td data-empty={!v || undefined} data-label={c.label} key={c.key}>
-                  {v ? (c.show ? c.show(v) : v) : <span className="sr">nespecificat</span>}
+                  {v ? (c.show ? c.show(v) : v) : <><span aria-hidden="true">-</span><span className="sr">nespecificat</span></>}
                   {c.key === 'wheel' && m.type && ` ${m.type}`}
                 </td>
               )

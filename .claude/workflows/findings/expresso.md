@@ -22,6 +22,7 @@ https://expresso.ro/res/catalog-expresso.pdf, and https://cablero.ro/contact/ (a
   `/produse` read from it, so they cannot disagree.
 - Model names follow the labels on the product photos. Codes and figures come from the tables.
 - Tables say "catalog 2007" in their heading and ask visitors to confirm before ordering.
+- Base plates are written length × width everywhere, as in the catalogue tables. Models with two plates state the load of each plate.
 - Photos are linked, none is copied. The logo and the favicon are vector shapes drawn from the logo in the catalogue.
 - The footer credits EXPRESSO Deutschland GmbH for product texts and photos.
 - Photos that mainly show another company's name on a vehicle or crate are left out.
@@ -39,6 +40,7 @@ https://expresso.ro/res/catalog-expresso.pdf, and https://cablero.ro/contact/ (a
 
 - Which models are sold today, and is there a newer catalogue?
 - Which code belongs to each of these: Lider, Lider PBR, Favorit-Doggie, Universal, and the G.P.D. and F.M.D. trolleys for couriers?
+- Are Flexi and Lider with code 2 015 25 the same trolley?
 - Weight of model 243 814 21?
 - Which ramps are on offer, with what lengths and loads?
 - Prices, delivery times, warranty, minimum order?
