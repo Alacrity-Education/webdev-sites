@@ -1,107 +1,66 @@
 {
-  "id": 21,
+  "id": 6,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Profrigo: telefon 0740 169 129, office@profrigo.ro, Str. Dealul Fânațelor nr. 5, Cluj-Napoca."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă sau o reparație, cel mai simplu este să sunați.",
+    "actions": [
+      {
+        "label": "Sunați: 0740 169 129",
+        "href": "tel:+40740169129"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@profrigo.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "S.C. Profrigo S.R.L.",
+      "items": [
+        {
+          "label": "Mobil",
+          "value": "[0740 169 129](tel:+40740169129)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@profrigo.ro](mailto:office@profrigo.ro)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Dealul Fânațelor nr. 5, 400643 Cluj-Napoca\n[Căutați adresa pe Google Maps](https://www.google.com/maps/search/?api=1&query=Strada+Dealul+F%C3%A2na%C8%9Belor+5%2C+Cluj-Napoca)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact de pe profrigo.ro](https://profrigo.ro/page.php?id=14)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "list",
+      "title": "Ce ne ajută să știm când sunați",
+      "items": [
+        "Ce echipament aveți sau doriți",
+        "Marca și modelul, dacă este o reparație",
+        "Unde se află imobilul sau echipamentul"
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul",
+      "text": "Zilele și orele de lucru. Sunați înainte să veniți la sediu."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "datele firmei",
+      "text": "CUI și numărul de la Registrul Comerțului."
+    }
+  ]
 }
