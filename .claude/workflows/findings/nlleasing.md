@@ -21,7 +21,7 @@ The application forms are requested by e-mail with a prepared subject and fields
 ## Sources and choices
 
 - All texts come from the twelve official pages, both languages. History is told with years (1977, August 2006).
-- Address and phone of the firm also appear on the parent company's contact page. The parent's, Hochstaffl's and Tschann's phone numbers were compared with their own websites.
+- Address and phone of the firm also appear on the parent company's contact page. The partners' addresses and phone numbers were compared with their own websites; ASKO's street number is the one on its own page.
 - Contact persons appear with their role and the office's phone and e-mail.
 - First screen: our own drawing. The trailer of a truck carries the title; every wheel is the ring motif of the logo. On narrow screens the truck runs off the right edge.
 - The logo is redrawn as shapes over the enlarged original. The contract photo and the partner logos are linked from the official site.
