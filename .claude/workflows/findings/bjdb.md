@@ -40,21 +40,21 @@ Added from the user regulation and the 2026 tariffs, which are scanned PDFs: `/p
 - "Vacanță la bibliotecă": the 2026 edition ran from 29 June to 31 July.
 
 - "Cu permisul de utilizator" on `/servicii`: the official page lists these services as given with the card; only the ones the user regulation (article 11 A) calls free are described as free.
-- Photos of the rooms carry no captions on the official site. Use one for a section only when it can be recognised; Depozit legal and Carte Tehnico-Științifică have none.
+- Use a room photo for a section only when it can be recognised; Depozit legal and Carte Tehnico-Științifică have none.
 
-## Open placeholders
+## Questions for the library
 
-- Hours on public holidays without their own notice; hours of the reading room, multimedia and special collections after 3 January 2027, to be confirmed.
-- Where and when library cards are issued at the main building.
-- New books and subscriptions for 2026.
-- Salary list for September 2024.
-- Documents of the four collections listed at `/biblioteca-digitala#fara-documente`.
-- Press list for 2025 and 2026.
-- Captions and years of the three old photos on `/istoric`.
-- Institutional contacts of the libraries in the county.
-- Who can join the learning platform, and how.
-- PDF files for "Curier" 1998 no. 2, 2005 no. 1 and 2, 2009 no. 1, 2014 no. 2, and for "Graiul Dâmboviței" 1938 no. 3–4.
-- Map of the main building, step-free access, parking.
+- Hours on public holidays without their own notice; hours of the reading room, multimedia and special collections after 3 January 2027?
+- Where and when are library cards issued at the main building?
+- New books and subscriptions for 2026?
+- Salary list for September 2024?
+- Documents of the four collections listed at `/biblioteca-digitala#fara-documente`?
+- Press list for 2025 and 2026?
+- Captions and years of the three old photos on `/istoric`?
+- Institutional contacts of the libraries in the county?
+- Who can join the learning platform, and how?
+- PDF files for "Curier" 1998 no. 2, 2005 no. 1 and 2, 2009 no. 1, 2014 no. 2, and for "Graiul Dâmboviței" 1938 no. 3–4?
+- Map of the main building, step-free access, parking?
 
 ## What to edit for what
 
