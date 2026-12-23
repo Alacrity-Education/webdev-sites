@@ -143,6 +143,8 @@ ol.bullets > li { padding-left: .25rem; }
 .gallery-small img { max-width: 100px; }
 
 /* Models by name only */
+.samples { margin-top: 2.5rem; }
+.samples > * + * { margin-top: 1rem; }
 .names-box > * + * { margin-top: 1rem; }
 .names { display: grid; column-gap: 1.75rem; grid-template-columns: minmax(0, 1fr); }
 .names > li { min-width: 0; padding-block: .75rem; border-top: 1px solid var(--line); font-size: 1rem; line-height: 1.45; }

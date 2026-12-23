@@ -3,7 +3,7 @@
 import React, { useRef, useState } from 'react'
 import type { Media } from '@/types'
 
-export type Shot = { id: string; label: string; text?: string; image: Media; mail: string }
+export type Shot = { id: string; label: string; text?: string; sample?: boolean; image: Media; mail: string }
 
 /** Models with a photo. A click enlarges it in a <dialog>, with buttons, arrow keys, Escape and a request for an offer. */
 export function Gallery({ shots, phone, phoneHref, small }: { shots: Shot[]; phone: string; phoneHref: string; small?: boolean }) {
@@ -29,7 +29,7 @@ export function Gallery({ shots, phone, phoneHref, small }: { shots: Shot[]; pho
               <img alt={p.image.alt} decoding="async" height={p.image.height} loading="lazy" src={p.image.url} width={p.image.width} />
             </button>
             <p>
-              <strong>{p.label}</strong>
+              {p.sample ? <span>{p.label}</span> : <strong>{p.label}</strong>}
               {p.text && <span>{p.text}</span>}
             </p>
           </li>
@@ -52,7 +52,7 @@ export function Gallery({ shots, phone, phoneHref, small }: { shots: Shot[]; pho
               <img alt={current.image.alt} height={current.image.height} key={current.id} src={current.image.url} width={current.image.width} />
             </div>
             <figcaption aria-live="polite">
-              <strong>{current.label}</strong>
+              {current.sample ? <span>{current.label}, mostră fără nume de model</span> : <strong>{current.label}</strong>}
               {current.text && <span>{current.text}</span>}
               <span className="muted">
                 {at! + 1} din {shots.length}

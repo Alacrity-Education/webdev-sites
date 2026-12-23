@@ -9,7 +9,7 @@ export type Contact = {
 }
 
 /** One model from the company's galleries. `photo` is missing where the company shows none today. */
-export type Model = { name: string; code?: string; text?: string; photo?: Media }
+export type Model = { name: string; code?: string; text?: string; photo?: Media; /** Shown for its look: the text describes the photo and is no model name. */ sample?: boolean }
 /** content/globals/catalog.json */
 export type Category = { id: string; dept: Dept; title: string; href: string; models: Model[] }
 export type Catalog = { categories: Category[] }

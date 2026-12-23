@@ -13,11 +13,23 @@ export async function Models({ category, small, restTitle = 'Alte modele din gam
   if (!c) throw new Error(`content/globals/catalog.json: no category "${category}"`)
   const dept = departments[c.dept]
   const rest = c.models.filter((m) => !m.photo)
-  const shots = c.models.flatMap((m) =>
-    m.photo
-      ? [{ id: modelId(c, m), label: modelName(m), text: m.text, image: m.photo, mail: offerMail(dept.emails[0]!, `${c.title}, ${modelName(m)}`) }]
-      : [],
-  )
+  const shotsOf = (sample: boolean) =>
+    c.models.flatMap((m) =>
+      m.photo && !!m.sample === sample
+        ? [
+            {
+              id: modelId(c, m),
+              label: modelName(m),
+              sample,
+              text: m.text,
+              image: m.photo,
+              mail: offerMail(dept.emails[0]!, sample ? `${c.title}, mostra din fotografia ${m.photo.url}` : `${c.title}, ${modelName(m)}`),
+            },
+          ]
+        : [],
+    )
+  const shots = shotsOf(false)
+  const samples = shotsOf(true)
   return (
     <Section {...section}>
       {shots.length > 0 && <Gallery phone={dept.phone} phoneHref={dept.phoneHref} shots={shots} small={small} />}
@@ -32,6 +44,13 @@ export async function Models({ category, small, restTitle = 'Alte modele din gam
               </li>
             ))}
           </ul>
+        </div>
+      )}
+      {samples.length > 0 && (
+        <div className="samples">
+          <h3>Alte mostre, fără nume de model: trimiteți fotografia</h3>
+          <p>Sub fiecare mostră este doar o descriere a desenului. Deschideți fotografia și cereți oferta de acolo: mesajul conține adresa ei.</p>
+          <Gallery phone={dept.phone} phoneHref={dept.phoneHref} shots={samples} small={small} />
         </div>
       )}
     </Section>

@@ -17,6 +17,9 @@ export const modelId = (c: Category, m: Model) => {
   return before ? `${slug(c, m)}-${before + 1}` : slug(c, m)
 }
 
+/** How a model is called in a list of all models and in a request. A sample has no model name, so it says so. */
+export const listName = (m: Model) => (m.sample ? `Mostră fără nume de model: ${m.name}` : modelName(m))
+
 /** An e-mail with the questions already written. */
 export const offerMail = (email: string, product = '') =>
   `mailto:${email}?subject=${encodeURIComponent(product ? `Cerere de ofertă: ${product}` : 'Cerere de ofertă')}&body=${encodeURIComponent(
