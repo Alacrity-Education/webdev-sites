@@ -23,7 +23,7 @@ The original menu is flat, so this one is too. Same labels and order.
 
 ## Choices
 
-- Three pages, because the published facts fill no more. The activities are given in the firm's words only.
+- Three pages. The activities are given in the firm's words only.
 - Both addresses are shown: the company's and the "Munkapont". Map links are address searches and are labelled so.
 - The opening hours always stand with the request to phone first.
 - Colours and the one large round corner come from the firm's website. The name is set in bold serif outlines.
