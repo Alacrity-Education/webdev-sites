@@ -18,7 +18,7 @@ export async function Finder() {
   const entry = (p: Product, name = p.name) => ({
     name,
     href: productHref(p),
-    sizes: p.sizes.map((s) => `${`${s.qty} – ${s.promo ?? s.price} lei`.replaceAll(' ', '\u00a0')}${s.promo ? ' (promoție)' : ''}${s.out ? ' (indisponibil momentan)' : ''}`),
+    sizes: p.sizes.map((s) => `${`${s.qty} – ${s.promo ?? s.price} lei`.replaceAll(' ', '\u00a0').replace('–', '–\u2060')}${s.promo ? ' (promoție)' : ''}${s.out ? ' (indisponibil momentan)' : ''}`),
   })
   const rows: Row[] = [
     ...plants.map((p) => ({

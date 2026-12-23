@@ -34,7 +34,7 @@ notice and no "we have moved" notice. `www.uleivegetalpur.ro` is the firm's seco
 - 86 packs are grouped in 59 products. Each pack keeps its own price and its own link to the firm's shop.
 - Prices, promotions and delivery charges are dated 23 December 2026, with a request to phone first.
 - Only composition, making, use and storage are shown. Health effects are left out; the firm's warnings
-  (parsley, poppy, clove and thyme oil, apricot kernel powder) are all kept, also on the promotions page.
+  (parsley, poppy, mustard, clove and thyme oil, poppy seed and apricot kernel powder) are all kept, also on the promotions page.
 - The street address comes from product labels, not from the contact page, so it is shown as such.
 - Products without a photo of their own get a drawn label with their name. The plain unlabelled bottle is not used.
 - Colours: the dark green and lime of the seal. The arch is the frame of the firm's labels, in the colour each label has.
@@ -53,6 +53,6 @@ notice and no "we have moved" notice. `www.uleivegetalpur.ro` is the firm's seco
 - Data in one file: `content/globals/catalog.json` feeds the shelves, the plant index, the search, the recommended
   products and the promotions, so a price is written once.
 - A shop with many packs reads better grouped by product, with one row per pack.
-- Food shops often mix warnings into long health texts. Search every product text for "contraindic", "nu este indicat"
-  and "nu se consumă" before you shorten it.
+- Food shops often mix warnings into long health texts. Search every product text for "contraindic", "nu este indicat",
+  "nu se consumă", "prudență" and "cantități mari" before you shorten it.
 - Enlarge the labels before choosing a big photo: small print on them can carry health claims.
