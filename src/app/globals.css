@@ -49,7 +49,7 @@ a:hover { text-decoration-thickness: 3px; }
 .brand .logo { width: clamp(9.5rem, 46vw, 11.5rem); }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--accent); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: 0; }
 .sm-burger { min-width: 6.8rem; justify-content: flex-end; }
-@media (min-width: 1180px) { .sm-cta { margin-left: .75rem; } }
+@media (min-width: 1240px) { .sm-cta { margin-left: .75rem; } }
 
 /* First screen: the four squares of the logo, at their places in the logo, one per service */
 .hero .wrap { display: grid; gap: 2.5rem 4rem; grid-template-columns: minmax(0, 1fr); align-items: center; padding-block: clamp(2.25rem, 5vw, 4.5rem) clamp(3rem, 6vw, 5rem); }
