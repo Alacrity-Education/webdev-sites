@@ -39,3 +39,7 @@ A flat menu of six items, so there are no dropdowns here either. Same order and 
 - A logo with a strong shape can give the first screen its structure: here a photo takes the place of the red field, over the logo's own wave and indigo field. The wave is a separate SVG with `preserveAspectRatio="none"`, laid over the lower edge of the photo.
 - Photos of only 930 px: keep the first screen inside the page width (1216 px) instead of stretching it across the screen.
 - Outline lettering from a small logo traces badly. Fit the letters of a similar open font to the measured box of each letter and draw them as a stroke.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
