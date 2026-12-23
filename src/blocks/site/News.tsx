@@ -121,7 +121,7 @@ export const Article: React.FC<{ item: NewsDoc; newer?: NewsDoc; older?: NewsDoc
         <div className="prose article__body">
           <Body text={item.text} />
           <p className="article__source">
-            <A href={item.source}>Pagina originală de pe site-ul oficial</A>
+            <A href={item.source}>Textul pe site-ul oficial</A>
           </p>
         </div>
         {item.image && (
