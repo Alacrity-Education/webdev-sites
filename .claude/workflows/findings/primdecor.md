@@ -23,13 +23,13 @@ Bara de sus: Servicii → `/servicii`; Contact → `/contact`; Despre noi → `/
 
 ## Decizii
 
-- Kaufland apare în portofoliul original la 2004, 2005 și 2009, cu aceleași două fotografii: aici e o singură lucrare, cu trimitere din fiecare an. De aici cele 12 lucrări.
-- Greșelile de scriere din legende au fost corectate (Transilvania, parchet, Ideal Standard, Kohler, Lastricato, minipiscină). Dimensiunile sunt cele publicate, fără unitate, fiindcă originalul nu o scrie.
+- Kaufland apare în portofoliul original la 2004, 2005 și 2009, cu aceleași două fotografii: aici fotografiile stau la 2004, cu trimitere din 2005 și 2009. Pagina nu dă un număr total de lucrări.
+- Legendele au o scriere unitară. Dimensiunile sunt cele publicate, fără unitate, fiindcă originalul nu o scrie.
 - „Terre Toscane” din living are în legendă Tagina, dar în fotografie și în galeria de bucătărie apare Ragno. Folosit: Ragno.
 - Parchetul din nuc american: grosimea publicată (145 mm) nu a fost preluată; celelalte au 14 mm.
 - Fotografiile fără legendă au primit o descriere a ceea ce se vede.
 - Două fotografii cu persoane în prim-plan nu au fost preluate (`htz017`, `te11`).
-- Mărcile au legătură doar acolo unde site-ul producătorului s-a deschis la 23 decembrie 2026; restul sunt doar text.
+- Mărcile au legătură doar acolo unde site-ul producătorului s-a deschis la 23 decembrie 2026; restul sunt doar text. Rocas este doar text: adresa din lista originală duce acum la o altă firmă (TN Stones).
 - `public/images/magazin.jpg` este un decupaj mărit din anunțul mutării. De înlocuit cu o fotografie actuală a magazinului.
 
 ## De completat de firmă

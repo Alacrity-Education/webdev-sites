@@ -157,11 +157,12 @@ figcaption { margin-top: .625rem; color: var(--grey); font-size: 1rem; line-heig
 .gallery p span { color: var(--grey); }
 @media (min-width: 48rem) { .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); } .gallery-square { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 64rem) { .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); } .gallery-square { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
-.gallery-row { --h: 8.5rem; display: flex; flex-wrap: wrap; gap: var(--grout); }
-.gallery-row li { width: calc(var(--h) * var(--r)); max-width: 100%; }
+.gallery-row { --h: 7.5rem; --most: 2; display: flex; flex-wrap: wrap; gap: var(--grout); }
+/* Photos of a row grow together, so they keep one height and fill the width. */
+.gallery-row li { flex: var(--r) 1 calc(var(--h) * var(--r)); max-width: min(100%, var(--h) * var(--r) * var(--most)); }
 .gallery-row img { aspect-ratio: var(--r); }
-@media (min-width: 40rem) { .gallery-row { --h: 12.5rem; } }
-.lightbox { width: min(100vw - 1.5rem, 44rem); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 1rem; border: 0; color: var(--ink); }
+@media (min-width: 40rem) { .gallery-row { --h: 12.5rem; --most: 1.2; } }
+.lightbox { width: min(100vw - 1.5rem, 44rem); max-width: none; margin: auto; max-height: calc(100dvh - 1.5rem); padding: 1rem; border: 0; color: var(--ink); }
 .lightbox::backdrop { background: rgb(10 8 8 / .88); }
 .lightbox img { width: auto; max-height: calc(100dvh - 13rem); margin-inline: auto; object-fit: contain; }
 .lightbox figcaption { text-align: center; color: var(--ink); }
