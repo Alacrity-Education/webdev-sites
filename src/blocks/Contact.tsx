@@ -4,11 +4,11 @@ import { Address, directions } from '@/components/Place'
 import { WeekHours } from '@/components/WeekHours'
 import { getLab } from '@/data/site'
 import { tel } from '@/utilities/phone'
-import { Section, Source } from './Section'
+import { Section } from './Section'
 
 /** Phone, address, hours. The message form stays on the official website. */
 export const Contact: React.FC<{ note?: string }> = async ({ note }) => {
-  const { contact, address, hours, unknown, official, checked, legalName } = await getLab()
+  const { contact, address, hours, unknown, official, legalName } = await getLab()
   return (
     <Section>
       <div className="split">
@@ -44,7 +44,7 @@ export const Contact: React.FC<{ note?: string }> = async ({ note }) => {
         <div>
           <h2>Program</h2>
           <WeekHours hours={hours} unknown={unknown} />
-          <p className="after">Pentru duminică și sărbători legale clinica nu publică un program: sunați înainte.</p>
+          <p className="after">Pentru duminică și sărbători legale sunați înainte.</p>
           {note && (
             <p className="after">
               <Md>{note}</Md>
@@ -52,9 +52,9 @@ export const Contact: React.FC<{ note?: string }> = async ({ note }) => {
           )}
         </div>
       </div>
-      <Source>
-        Date de pe <A href={official.contact}>pagina oficială de contact</A>, citită la {checked}. Acolo este și un formular pentru mesaje.
-      </Source>
+      <p className="after">
+        Pentru un mesaj scris folosiți <A href={official.contact}>formularul de pe site-ul oficial</A>.
+      </p>
     </Section>
   )
 }
