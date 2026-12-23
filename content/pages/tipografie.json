@@ -1,0 +1,53 @@
+{
+  "id": 7,
+  "_status": "published",
+  "slug": "tipografie",
+  "title": "Tipografie",
+  "meta": {
+    "description": "Tipografie în Mediaș: facturi, chitanțe, avize, registre, foi de parcurs, formulare medicale, cărți de vizită și pliante. Alegeți din listă și cereți ofertă."
+  },
+  "hero": {
+    "tone": "print",
+    "title": "Tipografie și legătorie",
+    "lead": "Facturi, chitanțe, registre, formulare medicale și școlare, cărți de vizită, pliante. Tipărim în atelierele proprii, în tiraj mic sau mare.",
+    "actions": [
+      {
+        "label": "Alegeți din listă",
+        "href": "#lista"
+      },
+      {
+        "label": "Sunați: 0269 448 276",
+        "href": "tel:+40269448276"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "order",
+      "list": {
+        "$ref": "products/1"
+      },
+      "example": "chitanță",
+      "subject": "Cerere de ofertă: tipografie",
+      "email": "office@crisserv.ro"
+    },
+    {
+      "blockType": "prose",
+      "title": "Ridicare și livrare",
+      "tone": "pale",
+      "text": [
+        "Produsele se cumpără din magazinul de la sediu, Str. Aurel Vlaicu nr. 88, Mediaș, sau se livrează cu mijloacele noastre. Întrebați la telefon ce este disponibil, prețul și termenul."
+      ],
+      "actions": [
+        {
+          "label": "Papetărie și birotică",
+          "href": "/papetarie"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}

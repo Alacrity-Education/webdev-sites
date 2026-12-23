@@ -1,0 +1,53 @@
+{
+  "id": 8,
+  "_status": "published",
+  "slug": "papetarie",
+  "title": "Papetărie",
+  "meta": {
+    "description": "Papetărie, birotică și rechizite în Mediaș: hârtie, bibliorafturi, dosare, plicuri, instrumente de scris. Alegeți din listă și cereți ofertă la Crisserv."
+  },
+  "hero": {
+    "tone": "print",
+    "title": "Papetărie, birotică și rechizite",
+    "lead": "Hârtie, bibliorafturi, dosare, plicuri, instrumente de scris, rechizite școlare. Le găsiți în magazinul de la sediu; sunați înainte ca să aflați ce este pe stoc.",
+    "actions": [
+      {
+        "label": "Alegeți din listă",
+        "href": "#lista"
+      },
+      {
+        "label": "Sunați: 0269 448 276",
+        "href": "tel:+40269448276"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "order",
+      "list": {
+        "$ref": "products/2"
+      },
+      "example": "dosar",
+      "subject": "Cerere de ofertă: papetărie",
+      "email": "office@crisserv.ro"
+    },
+    {
+      "blockType": "prose",
+      "title": "Produse personalizate",
+      "tone": "pale",
+      "text": [
+        "Tricouri, căni, pixuri și altele. Întrebați la telefon ce modele sunt disponibile."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0269 448 276",
+          "href": "tel:+40269448276"
+        },
+        {
+          "label": "Vedeți produsele de tipografie",
+          "href": "/tipografie"
+        }
+      ]
+    }
+  ]
+}

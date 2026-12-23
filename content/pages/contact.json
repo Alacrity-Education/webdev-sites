@@ -1,107 +1,81 @@
 {
-  "id": 21,
+  "id": 9,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Crisserv: Str. Aurel Vlaicu nr. 88, 551041 Mediaș, telefon 0269 448 276, mobil 0740 066 656, e-mail office@crisserv.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați înainte de a veni, ca să aflați programul.",
+    "actions": [
+      {
+        "label": "Sunați: 0269 448 276",
+        "href": "tel:+40269448276"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@crisserv.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "SC CRISSERV SRL",
+      "items": [
+        {
+          "label": "Adresă",
+          "value": "Str. Aurel Vlaicu nr. 88\n551041 Mediaș, județul Sibiu\n[Căutați adresa în Google Maps](https://www.google.com/maps/search/?api=1&query=Strada+Aurel+Vlaicu+88+Media%C8%99)"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0269 448 276](tel:+40269448276)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0740 066 656](tel:+40740066656)\n[0730 002 580](tel:+40730002580)"
+        },
+        {
+          "label": "Fax",
+          "value": "0269 832 777"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@crisserv.ro](mailto:office@crisserv.ro)\n[crisserv@yahoo.com](mailto:crisserv@yahoo.com)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "title": "Înscrieri la cursuri",
+      "tone": "pale",
+      "items": [
+        {
+          "label": "Mobil",
+          "value": "[0785 158 134](tel:+40785158134)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0269 832 777](tel:+40269832777)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[cursuri@crisserv.ro](mailto:cursuri@crisserv.ro)"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Vedeți cursurile",
+          "href": "/cursuri"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "program",
+      "text": "Orele de lucru ale biroului, atelierului și magazinului."
+    }
+  ]
 }
