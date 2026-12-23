@@ -37,7 +37,7 @@ export type Lab = {
 }
 
 /** content/globals/tests.json. `href`: the explanation on the official website. `also`: other words that find it. */
-export type Test = { name: string; href: string; also?: string }
+export type Test = { name: string; href?: string; also?: string }
 export type TestGroup = { id: string; name: string; tests: Test[] }
 export type Tests = { example: string; groups: TestGroup[] }
 

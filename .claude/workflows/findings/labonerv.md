@@ -1,6 +1,6 @@
 # labonerv
 
-Official website: https://labonerv.ro/ (read 23 December 2026, Romanian only). Medical laboratory and neurology practice, Târgu Jiu.
+Official website: https://labonerv.ro/ (Romanian only). Medical laboratory and neurology practice, Târgu Jiu.
 
 ## Original menu and where each item went
 
@@ -17,7 +17,7 @@ Official website: https://labonerv.ro/ (read 23 December 2026, Romanian only). M
 | Contact | `/contact` |
 | Rezultate online | `/rezultate`, the highlighted button; opens the laboratory's results service |
 | Altele: Manual de recoltare | `/pregatire` (rules from the page "Pregătirea pacientului"); the 2008 presentation is linked at `/pregatire#manual` |
-| Altele: Despre analizele medicale | `/despre-analize`: 63 names, each linked to its explanation on the official site |
+| Altele: Despre analizele medicale | `/despre-analize`: 63 names, 62 of them linked to an explanation on the official site |
 | Altele: Laboratoare subcontractate | `/analize#subcontractate` |
 
 New in the menu: `/neurologie`, from the front page and the contact page.
@@ -25,19 +25,18 @@ New in the menu: `/neurologie`, from the front page and the contact page.
 ## Questions for the owner
 
 - Which price list applies now?
-- Is the thyroid hormone offer still valid, and at which price?
+- Which offers are valid now, and at which prices?
 - Accreditation certificate: number, issuing body, standard edition, validity and the tests it covers?
 - Neurology: how are appointments made, on which number, what do consultations cost, is there a contract with CASJ Gorj?
 - Which opening hours apply during holidays?
 - How do patients receive their password for online results?
 - An e-mail address for the public?
-- Is the staff list up to date, and how is Dr. Enoiu's first name spelled?
-- Is there an explanation for Transferină that we can link? It is not in our list yet.
+- Is the staff list up to date?
+- Which explanations should be linked for Hemoleucogramă and Transferină?
 - Which sampling instructions should patients follow at home?
 
 ## Choices
 
-- Names of doctors are written as on the front page of the official site.
 - The hours carry a request to phone first. There is no "open now" mark.
 - The laboratory's mobile number stands with the laboratory; the general number stands with neurology, labelled only "Telefon".
 - Six gallery photos are linked. The share image is a changed copy of one of them.

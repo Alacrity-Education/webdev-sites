@@ -73,7 +73,7 @@ export const TestSearch: React.FC<{ groups: TestGroup[]; example: string; phone:
           <ul className="rows">
             {g.tests.map((t) => (
               <li key={t.name}>
-                <A href={t.href}>{t.name}</A>
+                {t.href ? <A href={t.href}>{t.name}</A> : t.name}
               </li>
             ))}
           </ul>
