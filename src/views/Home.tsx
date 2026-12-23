@@ -14,7 +14,7 @@ export const Home = ({ l }: { l: Lang }) => (
   <>
     <Opening
       l={l}
-      photo="river"
+      photo="sea"
       title={tr(l, 'De la fabrica furnizorului până la depozitul clientului', 'From the supplier’s factory to the client’s warehouse')}
       lead={tr(l, 'Orion Logistics este o casă de expediții din Constanța. Organizăm transport de marfă pe mare, pe fluviu, pe șosea, pe calea ferată și prin aer, intern și internațional.', 'Orion Logistics is a freight forwarder in Constanța, Romania. We arrange cargo transport by sea, river, road, rail and air, domestic and international.')}
     />

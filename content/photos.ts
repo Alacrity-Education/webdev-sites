@@ -7,7 +7,6 @@ const small = (file: string, ro: string, en: string): Photo => ({ url: `https://
 
 export const photos = {
   sea: wide('transport-maritim.jpg', '56% 50%', 'Navă portcontainer văzută din față, pe apă liniștită', 'Container ship seen from the front on calm water'),
-  river: wide('transport-fluvial.jpg', '51% 50%', 'Două barje alăturate, una cu vehicule și una cu containere', 'Two barges side by side, one with vehicles and one with containers'),
   road: wide('transport-auto.jpg', '20% 50%', 'Șir de camioane albastre', 'Row of blue trucks'),
   rail: wide('transport-feroviar.jpg', '78% 50%', 'Gară de marfă cu vagoane, seara', 'Freight rail yard with wagons at dusk'),
   air: wide('transport-aerian.jpg', '51% 50%', 'Avion de marfă cu botul ridicat, în timpul încărcării', 'Cargo aircraft with its nose open during loading'),

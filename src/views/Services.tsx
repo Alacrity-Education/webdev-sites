@@ -48,7 +48,7 @@ export function ServicePage({ id, l }: { id: Service['id']; l: Lang }) {
       <ul>{others.map((x) => <li key={x}><a href={url(x, l)}>{label(x, l)}</a></li>)}</ul>
     </nav>
   )
-  if (!s.photo)
+  if (!s.photo && id !== 'river')
     return (
       <>
         <PageHead title={label(id, l)} lead={s.lead[l]} />
@@ -60,7 +60,7 @@ export function ServicePage({ id, l }: { id: Service['id']; l: Lang }) {
     )
   return (
     <>
-      <Opening l={l} title={label(id, l)} lead={s.lead[l]} photo={s.photo} />
+      {s.photo ? <Opening l={l} title={label(id, l)} lead={s.lead[l]} photo={s.photo} /> : <PageHead title={label(id, l)} lead={s.lead[l]} />}
       {id === 'river' && (
         <section className="wrap river river-page" aria-labelledby="harta">
           <div>
@@ -72,7 +72,7 @@ export function ServicePage({ id, l }: { id: Service['id']; l: Lang }) {
       )}
       <div className="wrap split tail">
         <div className="text"><Blocks s={s} l={l} /></div>
-        {more}
+        {s.photo ? more : <div><OfferPanel l={l} />{more}</div>}
       </div>
     </>
   )

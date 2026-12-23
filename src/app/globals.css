@@ -63,7 +63,7 @@ main li + li { margin-top: 0.5rem; }
 .opening { padding-block: clamp(2.25rem, 5vw, 4.25rem) clamp(2rem, 4vw, 3.25rem); }
 .stage { display: grid; grid-template-columns: minmax(0, 976fr) minmax(0, 264fr); margin-top: clamp(1.75rem, 3.5vw, 2.75rem); }
 .photo { overflow: hidden; background: var(--tint); }
-.photo img { width: 100%; height: 100%; object-fit: cover; scale: 1.045; }
+.photo img { width: 100%; height: 100%; object-fit: cover; scale: 1.045; text-align: center; line-height: 2.5; } /* the last two place the description while a photo is missing */
 .stage .photo { height: 296px; }
 .offer { background: var(--navy); color: #fff; padding: 1.75rem 1.5rem; display: flex; flex-direction: column; justify-content: center; gap: 1.1rem; }
 .offer h2 { font-size: 1.4rem; }

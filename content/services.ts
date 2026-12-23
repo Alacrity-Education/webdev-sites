@@ -59,7 +59,6 @@ export const services: Service[] = [
   },
   {
     id: 'river',
-    photo: 'river',
     small: 'riverSmall',
     short: {
       ro: 'Pe Dunăre, Main și Rin, de la Constanța până la Rotterdam: vrac, mărfuri generale, containere și mărfuri agabaritice.',
@@ -96,13 +95,13 @@ export const services: Service[] = [
       ro: [
         { h: 'Unde transportăm', rows: [['Europa', 'toate țările'], ['CSI', 'Armenia, Azerbaidjan, Belarus, Kazahstan, Kârgâzstan, Moldova, Rusia, Tadjikistan, Turkmenistan, Ucraina și Uzbekistan'], ['Alte destinații', 'Turcia și nordul Irakului']], after: 'Sunați-⁠ne pentru a confirma destinația înainte de a pregăti marfa.' },
         { h: 'Cu ce transportăm', p: ['Folosim mijloace de transport diferite, în funcție de tipul și caracteristicile mărfii și de destinația finală:'], list: ['de la van-uri de 1,5 tone până la camioane de 24 de tone', 'camioane pentru transportul containerelor maritime', 'cisterne pentru mărfuri lichide', 'camioane agreate pentru mărfuri periculoase (ADR)', 'trailere pentru mărfuri agabaritice'] },
-        { h: 'Transporturi agabaritice', p: ['Asigurăm servicii de escortă omologate și autorizate de către CNADNR (Compania Națională de Autostrăzi și Drumuri Naționale din România) și ARR (Autoritatea Rutieră Română), cu personal calificat. Ne ocupăm de obținerea autorizațiilor de transport.'] },
+        { h: 'Transporturi agabaritice', p: ['Asigurăm servicii de escortă omologate și autorizate de către CNADNR (Compania Națională de Autostrăzi și Drumuri Naționale din România) și ARR (Autoritatea Rutieră Română), cu personal calificat. Ne ocupăm de obținerea autorizațiilor de transport.', 'Cereți autorizațiile valabile împreună cu oferta.'] },
         { h: 'Avantaje', list: ['mobilitate: poate fi folosit, în funcție de vreme, pe orice fel de drum', 'livrare rapidă, fără manipulările speciale necesare la vagoanele de marfă', 'pregătire ușoară pentru încărcare, fără costuri suplimentare'] },
       ],
       en: [
         { h: 'Where we deliver', rows: [['Europe', 'all countries'], ['CIS', 'Armenia, Azerbaijan, Belarus, Kazakhstan, Kyrgyzstan, Moldova, Russia, Tajikistan, Turkmenistan, Ukraine and Uzbekistan'], ['Other destinations', 'Turkey and northern Iraq']], after: 'Please call us to confirm the destination before you prepare the cargo.' },
         { h: 'Vehicles', p: ['We use a wide range of vehicles, based on the type of commodity, its volume and the final destination:'], list: ['from 1.5-tonne vans up to 24-tonne trucks', 'container chassis trucks', 'tankers for liquid cargo', 'approved trucks for dangerous goods (ADR)', 'trailers for oversized cargo'] },
-        { h: 'Oversized cargo', p: ['We provide escort services approved and authorised by CNADNR (the National Company of Motorways and National Roads of Romania) and ARR (the Romanian Road Authority), with qualified personnel. We also handle the transport permits.'] },
+        { h: 'Oversized cargo', p: ['We provide escort services approved and authorised by CNADNR (the National Company of Motorways and National Roads of Romania) and ARR (the Romanian Road Authority), with qualified personnel. We also handle the transport permits.', 'Ask for the authorisations valid now together with your quote.'] },
         { h: 'Advantages', list: ['mobility: depending on the weather, it can be used on any kind of road', 'fast delivery, without the special handling that railcars need', 'easy preparation for loading, without additional cost'] },
       ],
     },
