@@ -1,6 +1,6 @@
 # laborex
 
-Private testing laboratory: office in Bucharest, Sector 1, laboratory in Săftica, Ilfov county. Official site: https://laborex.ro/, read on 23 December 2026.
+Private testing laboratory: office in Bucharest, Sector 1, laboratory in Săftica, Ilfov county. Official site: https://laborex.ro/.
 Romanian at `/`, English at `/en`, 13 pages each. Plain CSS and typed JSON.
 
 ## Original menu and where each item went
@@ -31,7 +31,7 @@ Romanian at `/`, English at `/en`, 13 pages each. Plain CSS and typed JSON.
 - Brands: the list on the Romanian references page, in both languages, in the past tense, with the usual spelling of each brand.
 - Free transport in Bucharest, the discount scale and the 10% rate are shown with a request to confirm by phone.
 - First screen: our own drawing of a semi-anechoic chamber with its 3 m measuring distance. Logo redrawn as SVG; its lattice returns as nodes and rods in the product table and the order steps.
-- The published photos are about 185 px wide: linked, shown near their own size, captioned only by what they show.
+- The published photos are linked, captioned only by what they show.
 
 ## Questions for the firm
 
@@ -43,7 +43,6 @@ Romanian at `/`, English at `/en`, 13 pages each. Plain CSS and typed JSON.
 - Which phone numbers, e-mail addresses and contact people should be shown?
 - Which clients may be named today?
 - Which health and safety standard does the consulting service cover?
-- Can the firm send larger photographs of its laboratories and a privacy page?
 
 ## For the next site
 
