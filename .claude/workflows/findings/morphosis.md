@@ -11,36 +11,35 @@ urbanism + consultanță = servicii integrate", on navy beside one drawing.
 | acasă | `/` |
 | contact | `/contact`, last in the menu |
 | profil | `/profil` |
-| preocupări | Left out: nothing is published under it |
+| preocupări | Not carried over |
 | competențe | `/competente`, in the "Profil" group |
 | echipa, colaboratori, clienți | `/profil#echipa`, `#colaboratori`, `#clienti` |
 | proiecte > arhitectură > clădiri civile, clădiri industriale | `/proiecte#cladiri-civile`, `#cladiri-industriale`; each project has its own page |
-| proiecte > arhitectură > amenajări interioare | `/proiecte#amenajari-interioare`, with the one interior the office shows and a placeholder |
+| proiecte > arhitectură > amenajări interioare | `/proiecte#amenajari-interioare` |
 | proiecte > urbanism > p.u.g., p.u.z., p.u.d. și amenajări urbane | `/proiecte/urbanism#pug`, `#puz`, `#pud` |
 | legislație | `/legislatie` |
 
 The contact form stays on the official site and is linked from `/contact`.
 
-## Placeholders
+## Questions for the office
 
-- Year and stage of each architecture project; more interior design projects.
-- Opening hours; legal name and registration data of the company.
+- What are the year and stage of each architecture project, and which other interior design projects can be shown?
+- What are the opening hours, legal name and registration data?
+- What are the area and height of the Marub plan?
+- Which acts should be listed under legislație?
 
 ## Choices
 
 - The planning sheets (P.U.Z., P.U.D.) carry a copyright notice about copying and use for other purposes.
   They are not shown: the plans are described in text and the sheets are linked. The three overview maps
   and the architecture drawings carry no such notice and are linked as pictures.
-- The texts for P.U.Z. Poiana Brașov and Modificare P.U.Z. Marub are placed by their content (the
-  certificate numbers, "Poiana de Jos", "Marub"). The area and height of the Marub plan are left out until
-  the office confirms them.
-- The team list has no date. The colleagues are shown; the three students in practice are left out.
-- Mobile numbers that belong to named persons are left out; the office number is on every page.
-- An older address on drawings from 2012 is not used; the contact page wins.
-- Order 1071/2009 is left out of the list: a newer methodology, Mc 001-2022, exists. Question for the office: which acts should be listed?
+- The texts for P.U.Z. Poiana Brașov and Modificare P.U.Z. Marub stand with their plans.
+- The colleagues of the team list are shown, without the students in practice.
+- Only the office number is shown, on every page.
+- The address of the contact page is used.
 - The laws are listed without links; the reader is sent to the legislative portal for the form in force
   (its `robots.txt` refuses ClaudeBot, so that link was not opened).
-- The renderings are 693 px wide and there are no larger files, so nothing is shown much wider than that.
+- The renderings are 693 px wide; nothing is shown much wider than that.
 
 ## For the next site
 
