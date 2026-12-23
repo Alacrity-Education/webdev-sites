@@ -10,7 +10,7 @@ Flat, three items, no groups. The logo leads to the first page.
 - Magazin: `/magazin` (list of fittings, 21 photos in four groups: `#manere`, `#sertare`, `#blaturi`, `#cadre`)
 - Atelier producție: `/atelier` ("Proiectare" and "Portofoliu lucrări" are sections there; `#oferta` is new)
 - Contact: `/contact`
-- Top bar with phones and e-mail: phone in the header, everything in the footer
+- Top bar with phones and e-mail: the first phone in the header, marked "Atelier" because the shop has its own numbers; everything in the footer
 - Footer columns Magazin and Atelier producție: kept in the footer. The column "Utile" had only links to other sites and was left out.
 
 ## Open placeholders

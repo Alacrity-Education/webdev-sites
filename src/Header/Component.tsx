@@ -24,6 +24,7 @@ export async function Header() {
           </svg>
           <span className="header-phone-text">
             <span className="sr">Sună la </span>
+            <span className="header-phone-place">Atelier </span>
             {phone}
           </span>
         </a>

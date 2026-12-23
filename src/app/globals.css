@@ -51,8 +51,11 @@ p { text-wrap: pretty; }
 .brand img { width: 14rem; margin-left: -6%; } /* the picture has a white margin */
 .header-phone { display: flex; align-items: center; justify-content: center; gap: .5rem; min-width: 44px; min-height: 44px; color: var(--red); font-weight: 700; text-decoration: none; white-space: nowrap; }
 .header-phone:hover { text-decoration: underline; }
+/* The number is the workshop's: the shop has its own. Hidden from sight where the bar is narrow, still read aloud. */
+.header-phone-place { margin-right: .25rem; color: var(--ink); font-weight: 600; }
+@media (max-width: 59.99rem) { .header-phone-place { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--red); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: 0; font-size: 1.0625rem; }
-@media (min-width: 768px) { .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); } }
+@media (min-width: 768px) { .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); border-top: 3px solid transparent; } }
 @media (max-width: 63.99rem) { .brand img { width: 11.5rem; } }
 @media (max-width: 47.99rem) { .header-phone { order: 1; } .site-header .sm { order: 2; } .sm-burger { width: 6.25rem; } }
 @media (max-width: 40rem) { :root { --header: 4.5rem; } .header-phone-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
