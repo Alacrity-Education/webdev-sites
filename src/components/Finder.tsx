@@ -1,6 +1,5 @@
 'use client'
 
-import Link from 'next/link'
 import React, { useEffect, useMemo, useState } from 'react'
 
 export type Row = { name: string; text?: string; category: string; href: string }
@@ -42,7 +41,8 @@ export function Finder({ rows }: { rows: Row[] }) {
           <ul>
             {list.map((r) => (
               <li key={r.href}>
-                <Link href={r.href}>{r.name}</Link>
+                {/* A plain link: only a full page load marks the model with :target. */}
+                <a href={r.href}>{r.name}</a>
                 {r.text && <span> {r.text}</span>}
               </li>
             ))}
