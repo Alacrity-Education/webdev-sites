@@ -9,6 +9,8 @@ export const OFFICIAL_URL = 'https://nervia.ro/'
 export const addressOf = (slug: string) => (slug === 'home' ? '/' : `/${slug}`)
 /** "0264 46 26 64" → "tel:+40264462664" */
 export const tel = (phone: string) => `tel:+4${phone.replace(/\D/g, '')}`
+/** The number as shown: with the country code on the Spanish page. */
+export const shown = (phone: string, lang: Lang) => (lang === 'es' ? `+4${phone[0]} ${phone.slice(1)}` : phone)
 /** Keeps a phone number, "nr. 15" and "14 m²" on one line. */
 export const tight = (s: string) =>
   s

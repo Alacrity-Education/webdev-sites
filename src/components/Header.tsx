@@ -2,7 +2,7 @@ import Link from 'next/link'
 import React from 'react'
 
 import { getCompany, getHeader } from '@/data/site'
-import { T, tel, tight } from '@/site/strings'
+import { shown, T, tel, tight } from '@/site/strings'
 import type { Lang } from '@/types'
 import { SiteMenu } from './SiteMenu'
 import '@/app/site-menu.css'
@@ -23,7 +23,7 @@ export async function Header({ lang = 'ro' }: { lang?: Lang }) {
           </svg>
           <span className="header-phone-text">
             <span className="sr">{t.call}</span>
-            {tight(phone)}
+            {tight(shown(phone, lang))}
           </span>
         </a>
         <SiteMenu

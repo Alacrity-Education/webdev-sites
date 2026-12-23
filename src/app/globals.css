@@ -103,7 +103,7 @@ figcaption { margin-top: .75rem; }
 .map-county:focus-visible { outline: none; }
 .map-county:focus-visible use { stroke: var(--ink); stroke-width: 4; }
 .map-county:hover text { text-decoration: underline; }
-@media (max-width: 40rem) { .map-county text { font-size: 25px; } .map-county .map-count { display: none; } .map-county:not(.map-out) text { translate: 0 8px; } .map-out text { translate: 0 14px; } }
+@media (max-width: 40rem) { .map-county text { font-size: 25px; } .map-county .map-count { display: none; } .map-county:not(.map-out) text { translate: 0 12px; } .map-out text { translate: 0 14px; } }
 
 /* Sections */
 .band { padding-block: var(--space); }

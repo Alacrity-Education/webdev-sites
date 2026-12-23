@@ -101,7 +101,7 @@ export const RenderPlot = async ({ plot: p }: { plot: Plot }) => {
                       </li>
                     ))}
                   </ul>
-                  <p className="source">Prețul din fișă poate fi mai vechi decât cel de pe această pagină.</p>
+                  <p className="source">Prețul din fișă poate fi diferit. Confirmați-l la telefon.</p>
                 </>
               )}
             </div>

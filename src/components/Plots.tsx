@@ -97,8 +97,8 @@ const PlotCard: React.FC<{ plot: Plot }> = ({ plot: p }) => (
   </li>
 )
 
-/** Where each county's name stands on public/harta.svg (640 × 454). */
-const AT: Record<County, [number, number]> = { Cluj: [223, 145], Bihor: [127, 128], Arad: [104, 194], Ilfov: [446, 366] }
+/** Where each county's name stands on public/harta.svg (640 × 454), and how far to its left the count is. */
+const AT: Record<County, [number, number, number]> = { Cluj: [230, 146, 8], Bihor: [133, 130, 3], Arad: [105, 191, 0], Ilfov: [446, 366, 0] }
 
 /** The company's county map: each red county leads to its plots. */
 export const CountyMap = async ({ lang = 'ro' }: { lang?: Lang }) => {
@@ -110,7 +110,7 @@ export const CountyMap = async ({ lang = 'ro' }: { lang?: Lang }) => {
         <use className="map-rest" href="/harta.svg#rest" />
         {COUNTIES.map((c) => {
           const n = t.plots(plots.filter((p) => p.county === c).length)
-          const [x, y] = AT[c]
+          const [x, y, left] = AT[c]
           return (
             <a aria-label={`${c}: ${n}`} className={c === 'Ilfov' ? 'map-county map-out' : 'map-county'} href={lang === 'es' ? '#terrenos' : `/terenuri#${c.toLowerCase()}`} key={c}>
               <use href={`/harta.svg#${c.toLowerCase()}`} />
@@ -118,7 +118,7 @@ export const CountyMap = async ({ lang = 'ro' }: { lang?: Lang }) => {
               <text x={x} y={y}>
                 {c}
               </text>
-              <text className="map-count" x={x} y={y + 19}>
+              <text className="map-count" x={x - left} y={y + 19}>
                 {n}
               </text>
             </a>

@@ -1,6 +1,6 @@
 import React from 'react'
 import { getCompany } from '@/data/site'
-import { num, T, tel, tight } from '@/site/strings'
+import { num, shown, T, tel, tight } from '@/site/strings'
 import type { Action, Block, Fact, Lang, Media } from '@/types'
 import { A, Buttons, joined, Md, Paragraphs } from './Md'
 import { Photos } from './Photos'
@@ -205,7 +205,7 @@ const Ask = async ({ id, title, text, lang = 'ro' }: { id?: string; title: strin
         </div>
         <Buttons
           actions={[
-            { label: c.phone, href: tel(c.phone) },
+            { label: shown(c.phone, lang), href: tel(c.phone) },
             { label: c.email, href: `mailto:${c.email}` },
           ]}
         />

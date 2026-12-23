@@ -1,6 +1,6 @@
 import React from 'react'
 import { getCompany, getHeader } from '@/data/site'
-import { OFFICIAL_URL, T, tel, tight } from '@/site/strings'
+import { OFFICIAL_URL, shown, T, tel, tight } from '@/site/strings'
 import type { Lang } from '@/types'
 import { A } from './Md'
 import type { MenuGroup, MenuLink } from './SiteMenu'
@@ -28,7 +28,7 @@ export async function Footer({ lang = 'ro' }: { lang?: Lang }) {
             </address>
             <p>
               <a className="phone" href={tel(c.phone)}>
-                {tight(c.phone)}
+                {tight(shown(c.phone, lang))}
               </a>
               <a className="phone" href={`mailto:${c.email}`}>
                 {c.email}
