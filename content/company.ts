@@ -1,7 +1,6 @@
 /** Contact data from libertrans.ro, read on 23 December 2026. */
 export const OFFICIAL = 'https://www.libertrans.ro/'
 export const page = (name: string) => `${OFFICIAL}index.php?pagina=${name}`
-export const READ = '23 decembrie 2026'
 /** "Telefon Dispecerat" on the Contact page. */
 export const PHONE = '0761 947 847'
 export const PHONE2 = '0762 268 796'
@@ -11,5 +10,5 @@ export const EMAIL = 'office@libertrans.ro'
 const map = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`
 export const STATION = { street: 'Str. Gloriei nr. 5', map: map('Strada Gloriei 5, Giurgiu') }
 export const TYRES = { street: 'Str. Gloriei nr. 7', map: map('Strada Gloriei 7, Giurgiu') }
-/** The only picture of the buses on the official site (page "Despre Noi"). */
-export const BUSES = { url: `${OFFICIAL}images/liber_trans_com1.gif`, width: 488, height: 350 }
+/** Upper part of one bus in images/liber_trans_com1.gif (page "Despre Noi"), twice its size. */
+export const BUSES = { url: '/images/autobuz.webp', width: 660, height: 204 }

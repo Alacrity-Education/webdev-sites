@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 
-import { page, READ } from '@content/company'
+import { page } from '@content/company'
 import { CallButton, Gap, Mail, PageHead } from '@/components/Bits'
 
 export const metadata: Metadata = {
@@ -15,7 +15,7 @@ export default function Jobs() {
       <div className="wrap section two">
         <section>
           <h2>Solicitare de angajare</h2>
-          <p>Formularul se completează pe site-ul oficial. Pregătiți:</p>
+          <p>Formularul se completează pe libertrans.ro. Pregătiți:</p>
           <ul>
             <li>numele, adresa, telefonul și e-⁠mailul</li>
             <li>studiile</li>
@@ -27,7 +27,7 @@ export default function Jobs() {
         </section>
         <section>
           <h2>Posturi libere</h2>
-          <Gap>La {READ}, pagina oficială avea numai formularul, fără o listă de posturi sau condiții.</Gap>
+          <Gap>Lista de posturi și condițiile.</Gap>
         </section>
       </div>
     </>

@@ -11,7 +11,7 @@ The original menu is flat, in Romanian only. Order and labels are kept (with dia
 | --- | --- |
 | Acasa | `/` (addresses also in `/contact` and the footer) |
 | Despre Noi | `/despre-noi` |
-| Program | `/program`, and today's timetable on the home page |
+| Program | `/program`, and one timetable at a time on the home page |
 | Propuneri Colaborare | `/propuneri-colaborare`, with a link to the official form |
 | Pentru Angajare | `/pentru-angajare`, with a link to the official form |
 | Contact | `/contact` |
@@ -19,27 +19,29 @@ The original menu is flat, in Romanian only. Order and labels are kept (with dia
 ## Timetables
 
 - `content/timetable.ts` holds every pair of times from the three pictures. 211 entries, compared with a second reading by script and once more with enlarged pictures: no difference.
-- The pictures have no date. The site shows the date of the files (21 March 2024) and asks visitors to phone.
-- A pair can mean two departures or a departure and an arrival: the picture does not say, and the site says so. "DAS" after a time is kept as printed.
+- The site gives the date of the picture files (21 March 2024) directly under each heading and asks visitors to phone.
+- Pairs of times and "DAS" are kept as printed, without an explanation. No "next time" is marked.
 - From Monday to Friday, legal holidays use the Saturday timetable, as the picture says. The home page picks the day in Romanian time (`src/site/today.ts`).
 
-## Where official pages differ
+## Questions for the company
 
-- Registered office: Str. Gloriei nr. 7 in the timetable pictures (2024), Str. Plevnei nr. 2 on the page "Acasa" (no date). The newer one is shown first, both on `/contact`.
-- Phones: the Contact page gives 0761 947 847 and 0762 268 796 (used everywhere); 0246 216 736 is from the timetable pictures. A further mobile number appears only in old pictures and is left out.
+- Are the two times of a pair departures from both ends, or a departure and an arrival? What does "DAS" after a time mean?
+- Is the timetable of March 2024 still valid?
+- Is the registered office Str. Gloriei nr. 7 or Str. Plevnei nr. 2? Both are on `/contact`.
+- Is 0246 216 736 still in use? It comes from the timetable pictures.
+- Does the company offer car hire? It is not on the site until the company confirms it.
 
-## Shown with their source
+## Other choices
 
-- Tourist transport ("linie intern și internațional") stands only in the picture on "Acasa"; it is on `/despre-noi` with that source.
-- "Zeci de mii de persoane" is the firm's own figure, quoted on `/propuneri-colaborare` with a link.
-- "DAS" is also one end of line T4 in the title of its column; the meaning after a time stays unexplained.
+- "Zeci de mii de persoane" is the firm's own figure, attributed to it on `/propuneri-colaborare`.
+- The bus on `/despre-noi` is the upper part of one of the four views in the firm's picture, without the contacts painted on it.
 
 ## Open placeholders
 
 - stops, fares and passes, validity date of the timetables
 - hours of the county and Bucharest lines
 - opening hours of the bus station, the tyre service and the dispatcher
-- list of vehicles; car hire: the official site only names it ("rent a car")
+- list of vehicles
 - open jobs
 - prices, sizes and duration of advertising on the buses
 - a large photograph: the first screen uses a drawing of the bus from the logo

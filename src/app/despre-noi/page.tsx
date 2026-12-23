@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 
-import { BUSES, LANDLINE, page, READ, STATION, TYRES } from '@content/company'
-import { FILE_DATE } from '@content/timetable'
+import { BUSES, LANDLINE, STATION, TYRES } from '@content/company'
 import { CallButton, Gap, Mail, nb, PageHead, Phones, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = {
@@ -20,7 +19,7 @@ export default function About() {
           <h3>Transport ocazional</h3>
           <p>Cu autoturism, microbuz, autobuz sau autocar. Remorca se atașează gratuit.</p>
           <h3>Transport turistic</h3>
-          <p>Imaginea de pe <a href={page('home')}>pagina oficială „Acasa”</a>, fără dată, anunță transporturi turistice, „linie intern și internațional”. Destinațiile nu sunt publicate.</p>
+          <p>Transporturi turistice, intern și internațional. Pentru destinații, sunați la dispecerat.</p>
           <h3>Transport de linie</h3>
           <table className="routes">
             <caption className="sr">Traseele de linie, în afara municipiului</caption>
@@ -32,14 +31,13 @@ export default function About() {
               </tr>
             </tbody>
           </table>
-          <p>Lista traseelor nu are dată, iar orele nu sunt publicate. Întrebați la <Phones /> dacă o cursă circulă și când.</p>
+          <p>Întrebați la <Phones /> dacă o cursă circulă și la ce oră.</p>
           <p>Pentru municipiu: <a href="/program">programul liniilor T1–T5</a>.</p>
           <h3>Curse speciale</h3>
           <p>Facem și curse speciale de transport persoane.</p>
         </div>
         <figure>
-          <img src={BUSES.url} width={BUSES.width} height={BUSES.height} alt="Patru imagini cu autobuze Isuzu albe, inscripționate Liber Trans Com: din față, din spate și din ambele părți" />
-          <figcaption className="small">Imagine de pe <a href={page('despre_noi')}>pagina oficială „Despre Noi”</a>, fără dată. Pentru legătura cu firma, folosiți datele din <a href="/contact">Contact</a>.</figcaption>
+          <img src={BUSES.url} width={BUSES.width} height={BUSES.height} alt="Autobuz alb văzut din lateral, inscripționat Liber Trans Com, transport intern și internațional" />
         </figure>
       </section>
 
@@ -80,13 +78,9 @@ export default function About() {
         </section>
         <section id="bilete-de-avion">
           <h2>Bilete de avion</h2>
-          <p>Serviciul este pe lista de activități a firmei, fără dată. Pentru detalii, sunați la <Phones />.</p>
+          <p>Pentru detalii, sunați la <Phones />.</p>
         </section>
-        <section id="inchirieri-auto">
-          <h2>Închirieri auto</h2>
-          <p>Site-ul oficial amintește „rent a car” în prezentarea firmei, fără mașini, condiții sau tarife. Întrebați la <Phones /> dacă serviciul este disponibil.</p>
-        </section>
-      </div>
+        </div>
 
       <div className="wrap section-tail two">
         <section>
@@ -98,11 +92,10 @@ export default function About() {
             <div><dt>Tel./fax</dt><dd><Tel n={LANDLINE} /></dd></div>
             <div><dt>E-mail</dt><dd><Mail /></dd></div>
           </dl>
-          <p className="small">Din antetul programelor de transport, fișiere din {FILE_DATE}.</p>
-        </section>
+          </section>
         <section>
           <h2>Cereți detalii</h2>
-          <Gap>Tarifele, programul de lucru al autogării și al vulcanizării și lista mașinilor nu erau pe site-ul oficial la {READ}.</Gap>
+          <Gap>Tarifele, programul de lucru al autogării și al vulcanizării și lista mașinilor.</Gap>
           <p className="buttons"><CallButton /></p>
         </section>
       </div>

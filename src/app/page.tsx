@@ -1,5 +1,6 @@
 import { STATION, TYRES } from '@content/company'
 import { CallButton, nb, Phones } from '@/components/Bits'
+import { Published } from '@/components/DayTable'
 import { Today } from '@/components/Today'
 
 export default function Home() {
@@ -9,17 +10,17 @@ export default function Home() {
         <div className="wrap hero-text">
           <h1>Autobuzele din Giurgiu</h1>
           <p className="lead">Liber Trans Com: transport în comun în municipiu, autogară, transport ocazional și vulcanizare.</p>
-          <p className="buttons"><a className="btn" href="#program">Programul de azi</a><CallButton line /></p>
+          <p className="buttons"><a className="btn" href="#program">Programul autobuzelor</a><CallButton line /></p>
         </div>
         <div className="hero-art"><img src="/brand/bus-white.svg" width={1400} height={716} alt="" /></div>
       </div>
 
       <section className="wrap section" id="program">
         <h2>Programul autobuzelor</h2>
+        <Published call />
         <Today />
         <p className="more"><a href="/program">Toate cele trei programe, pe o singură pagină</a></p>
-        <p><a href="/program#lamuriri">Cum se citesc perechile de ore și mențiunea „DAS”</a></p>
-      </section>
+        </section>
 
       <section className="band">
         <div className="wrap section">
@@ -46,8 +47,8 @@ export default function Home() {
               <a href="/despre-noi#excursii">Ce organizăm</a>
             </div>
           </div>
-          <p className="services-note">Firma mai anunță <a href="/despre-noi#bilete-de-avion">bilete de avion</a>, <a href="/despre-noi#consultanta">consultanță gratuită în transporturi de persoane</a> și <a href="/despre-noi#inchirieri-auto">închirieri auto</a>.</p>
-          <p className="small services-date">Lista activităților este de pe site-ul oficial, unde nu are dată. Pentru preț, program de lucru și disponibilitate, sunați la <Phones />.</p>
+          <p className="services-note">Oferim și <a href="/despre-noi#bilete-de-avion">bilete de avion</a> și <a href="/despre-noi#consultanta">consultanță gratuită în transporturi de persoane</a>.</p>
+          <p className="small services-date">Pentru preț, program de lucru și disponibilitate, sunați la <Phones />.</p>
         </div>
       </section>
     </>

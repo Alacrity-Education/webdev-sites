@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 
-import { LANDLINE, page, PHONE, PHONE2, READ, STATION, TYRES } from '@content/company'
-import { FILE_DATE } from '@content/timetable'
+import { LANDLINE, PHONE, PHONE2, STATION, TYRES } from '@content/company'
 import { Gap, Mail, nb, PageHead, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = {
@@ -18,8 +17,7 @@ export default function Contact() {
           <h2>Dispecerat</h2>
           <p className="big"><Tel n={PHONE} /><br /><Tel n={PHONE2} /></p>
           <p>Tel./fax: <Tel n={LANDLINE} /><br />E-mail: <Mail /></p>
-          <p className="small">Dispeceratul și e-⁠mailul: <a href={page('contact')}>pagina oficială de contact</a>, citită la {READ}. Tel./fax: antetul programelor, fișiere din {FILE_DATE}.</p>
-        </section>
+          </section>
         <section>
           <h2>Adrese în Giurgiu</h2>
           <dl className="facts">
@@ -27,14 +25,11 @@ export default function Contact() {
             <div><dt>Vulcanizare</dt><dd>{nb(TYRES.street)}<br /><a href={TYRES.map}>Căutați pe Google Maps</a></dd></div>
             <div><dt>Sediul firmei</dt><dd>{nb(TYRES.street)}</dd></div>
           </dl>
-          <p className="small">
-            Sediul este cel din antetul programelor ({FILE_DATE}). <a href={page('home')}>Pagina oficială „Acasa”</a>, fără dată, indică
-            alt sediu: {nb('Str. Plevnei nr. 2')}, cod poștal 080413. Pentru corespondență, întrebați înainte la dispecerat.
-          </p>
+          <p className="small">Sediul apare și ca {nb('Str. Plevnei nr. 2')}. Pentru corespondență, întrebați la dispecerat.</p>
         </section>
       </div>
       <div className="wrap section-tail">
-        <Gap>Programul de lucru al dispeceratului, al autogării și al vulcanizării nu este publicat.</Gap>
+        <Gap>Programul de lucru al dispeceratului, al autogării și al vulcanizării.</Gap>
       </div>
     </>
   )
