@@ -25,11 +25,11 @@ nothing was added to them.
 - Doctors: names, specialties, photos.
 - Opening hours and e-mail address.
 - Prices, stages of treatment and materials; list of cosmetic treatments; advice before and after surgery.
-- Photos of the clinic. The front page has a drawing.
+- Photos of the clinic: the site uses drawings; marked under "Echipa medici".
 
 ## Decisions
 
-- Phone: the official page gives two area codes for the same number. 0234 is used: it is the code for Bacău and the code of the fax. The clinic should confirm it.
+- Phone: 0234 is used. The clinic writes 0234-542212 in the banner of its page, and it is the code for Bacău and of the fax; the contact lines of the same page have 0231. "Contact" asks the clinic to confirm the number.
 - The information is from 2010. This stands beside the services and the contact details, with a request to phone first.
 - The sentences about results in the text on cosmetic dentistry were left out.
 - The map link searches for the address, and its label says so.
