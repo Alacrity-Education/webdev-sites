@@ -26,7 +26,7 @@ const Section: React.FC<Base & { children?: React.ReactNode }> = ({ title, text,
 const Rows: React.FC<{ items: Fact[] }> = ({ items }) => (
   <dl className="rows">
     {items.map((i) => (
-      <div key={i.label}>
+      <div key={i.label + i.text}>
         <dt>{joined(i.label)}</dt>
         <dd>
           <Md>{i.text}</Md>
@@ -195,6 +195,8 @@ const Contact = async () => {
               { label: 'Persoană de contact', text: c.rental.name },
               { label: 'Mobil', text: phone(c.rental.phone) },
               { label: 'E-mail', text: mail(c.rental.email) },
+              { label: 'A doua persoană de contact', text: c.rental.second.name },
+              { label: 'E-mail', text: mail(c.rental.second.email) },
             ]}
           />
         </div>

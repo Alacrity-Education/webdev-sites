@@ -29,7 +29,7 @@ export type Company = {
   city: string
   phones: string[]
   /** The person the company names for lettings. */
-  rental: { name: string; phone: string; email: string }
+  rental: { name: string; phone: string; email: string; second: { name: string; email: string } }
   fax: string
   email: string
   map: string
