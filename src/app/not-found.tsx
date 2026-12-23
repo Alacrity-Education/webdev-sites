@@ -6,6 +6,7 @@ import { SITE_NAME } from '@/utilities/siteMetadata'
 export const metadata: Metadata = {
   title: `Pagina nu a fost găsită | ${SITE_NAME}`,
   description: 'Adresa nu există sau a fost schimbată.',
+  openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title: `Pagina nu a fost găsită | ${SITE_NAME}`, images: ['/og-roof-architecture.png'] },
 }
 
 export default function NotFound() {

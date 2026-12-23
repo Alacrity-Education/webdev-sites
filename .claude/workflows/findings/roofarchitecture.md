@@ -38,6 +38,7 @@ All 42 works are listed. The 32 with pictures have a page; the other 10 stand un
 - Colours and first screen come from the mark: a black corner over a red square. On the home page a photo of the house in Jilava takes the place of the square. The mark is redrawn as SVG in `src/components/Mark.tsx`.
 - Texts are the office's, with diacritics added and shortened. The permits are named by type of utility instead of by supplier.
 - Each card and project page says whether its pictures are renders, photographs or a plan, because most works are shown as renders.
+- The panel with the nine categories runs down its columns, like the footer.
 - "Regim de înălțime" spells out the abbreviation in the title (P+1+M: parter, etaj și mansardă).
 - Left out: one street picture with advertising on a bus and one salon picture with people at a table.
 - All photos are linked; the only pictures in git are the icon and the share image, both drawn here.
