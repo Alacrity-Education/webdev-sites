@@ -2,7 +2,7 @@
 import React from 'react'
 import { A, joined, Md } from '@/components/Md'
 import type { Event } from '@/types'
-import { formatDate, formatRange } from '@/utilities/dates'
+import { formatRange } from '@/utilities/dates'
 import { useNow } from '@/utilities/useNow'
 
 /** Sorted in the browser, so an event moves to the past ones on the day after it ends.
@@ -23,7 +23,7 @@ export const EventList: React.FC<{ events: Event[]; show: 'next' | 'past'; limit
         : b.start.localeCompare(a.start),
     )
     .slice(0, limit)
-  if (!list.length) return <p>Nicio manifestare anunțată. Verificat la {formatDate(checked)}.</p>
+  if (!list.length) return <p>Nicio manifestare anunțată.</p>
   return (
     <ol className="entries events">
       {list.map((e) => (
