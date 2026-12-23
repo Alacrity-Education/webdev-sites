@@ -1,7 +1,7 @@
 # galcampiabrailei
 
 Asociația Grupul de Acțiune Locală Câmpia Brăilei, Unirea, județul Brăila. Official site: `www.galcampiabrailei.ro`,
-Romanian only. There is no robots.txt (404) and no notice of a move. Read on 22.12.2026.
+Romanian only. Read on 22.12.2026.
 
 ## Menu: original → here
 
@@ -25,27 +25,23 @@ Finanțări comes first because visitors look for calls; the other groups keep t
 | Contact | `/contact` |
 | Depune proiect | the yellow button, `gal.afir.ro` |
 
-## Open placeholders ("De completat")
+## Questions for the association ("De completat")
 
-- results of the two social services calls and of the first energy call
-- final report for the September 2026 call on non-agricultural businesses
-- guide, launch notice and forms for FSE1; FSE+ calendar for 2027
-- guide and forms for inter-territorial cooperation (L708)
-- financing plan of the 2023-2027 strategy
-- meeting programme for 2027
-- current members of the board, founding year, Facebook address
-- results of the social economy project
-
-## Where official documents differ
-
-- Partnership: the home page has the shares of the earlier period. The strategy's table says 70% private and 10% civil society,
-  its text 60% and 20%. The difference is the three irrigation organisations. `/parteneri` says so.
-- Selected projects: the 2026 activity report says 8 projects and 407.373 euro; the selection reports add up to 7 and 407.282. `/rezultate` shows both.
-- Area: 679,21 km² is the total in the strategy's table; 466,51 km² is for the communes only.
-- FSE+: 295.059 euro in the strategy, 575.233 euro in the 2026 calendar. The calendar is newer.
-- Territory: the 2023 consultation page lists five communes; the strategy and the 2026 report add Însurăței.
-- Interventions carry different numbers in different documents, so pages use names and L-codes.
-- Hours: 7:30-15:30 on the contact page, 11:30-15:30 for call information in the notices. Both are shown, labelled.
+- results of the two social services calls and of the first energy call?
+- final report for the September 2026 call on non-agricultural businesses?
+- guide, launch notice and forms for FSE1; FSE+ calendar for 2027?
+- guide and forms for inter-territorial cooperation (L708)?
+- financing plan of the 2023-2027 strategy?
+- meeting programme for 2027?
+- current members of the board, founding year, Facebook address?
+- results of the social economy project?
+- Partnership: 70% private and 10% civil society, or 60% and 20%? `/parteneri` says what the strategy gives.
+- Selected projects: 8 projects and 407.373 euro, or 7 and 407.282? `/rezultate` shows both.
+- Area: 679,21 km² is the total in the strategy's table; is 466,51 km² for the communes only?
+- FSE+: 295.059 euro or 575.233 euro? The calendar is newer.
+- Territory: does it include Însurăței?
+- Which numbers do the interventions carry? Pages use names and L-codes.
+- Hours: 7:30-15:30 on the contact page and 11:30-15:30 for call information are both shown, labelled. Right?
 
 ## Updating
 
@@ -58,10 +54,10 @@ Finanțări comes first because visitors look for calls; the other groups keep t
 
 - A table with four or more columns hides its last figures on a phone, even with a shadow at the edge. `.table--stack`
   shows each row as a label and value list; the ARIA roles keep it a table for screen readers.
-- Say on the home page which calls have no published result, or the results table looks complete when it is not.
+- Say on the home page which calls are not in the results table yet.
 - A menu item can lead to pages that its parent page does not link: the six changes to the 2018 calendar are linked one by one.
 - A grid column that holds a linked photo needs `minmax(0, 1fr)`: if the photo does not load, its alt text and size push the page wide.
 - Seven menu items and a button need about 1200 px. Below that this site uses the phone list (breakpoint changed in `site-menu.css`).
 - Do not name applicants whose projects were rejected; give the numbers and link the report.
-- Figures in a report may not match the sum of the individual reports. Add them up.
+- Add up the individual reports to check the figures of a summary report.
 - Selector `.list li` also hits lists nested inside; use `.list > li`.
