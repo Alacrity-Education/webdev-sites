@@ -207,7 +207,7 @@ export const MaterialList: React.FC = async () => (
   </>
 )
 
-export const Album: React.FC<{ groups: { title: string; text?: string[]; even?: boolean; photos: string[] }[] }> = ({ groups }) => (
+export const Album: React.FC<{ groups: { title: string; text?: string[]; even?: boolean; large?: boolean; photos: string[] }[] }> = ({ groups }) => (
   <>
     {groups.map((g, i) => (
       <section className={i % 2 ? 'band pale' : 'band'} key={g.title}>
@@ -218,7 +218,7 @@ export const Album: React.FC<{ groups: { title: string; text?: string[]; even?: 
               <Paragraphs text={g.text} />
             </div>
           )}
-          <Figures even={g.even} photos={g.photos} />
+          <Figures even={g.even} large={g.large} photos={g.photos} />
         </div>
       </section>
     ))}

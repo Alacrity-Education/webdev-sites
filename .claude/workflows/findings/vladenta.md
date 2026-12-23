@@ -37,3 +37,4 @@ The line of works and the line of values beside every page are on the home page 
 - `src/components/Days.tsx`: a term drawn as one cell for each working day, with its phases, and a list of stages.
 - `src/components/Figure.tsx` with `photos.json`: every linked photo in one file, never shown larger than it is. `crop` cuts white margins inside a file without a copy in git.
 - Small photos (180 px wide) work as thumbnails in a list of services; as cards they would be enlarged.
+- `large` on an album group sets four small photos beside a large one; on phones small photos stand two in a row.

@@ -9,10 +9,10 @@ export const Figure: React.FC<{ photo: string; caption?: boolean; eager?: boolea
   const shown = p.crop ?? p
   const aspectRatio = `${shown.width} / ${shown.height}`
   return (
-    <figure style={{ maxWidth: shown.width }}>
+    <figure className={shown.width < 240 ? 'small' : undefined} style={{ maxWidth: shown.width }}>
       <Photo eager={eager} photo={p}>
         <span className="photo-gone" style={{ aspectRatio }}>
-          Fotografia nu s-a încărcat
+          {joined('Fotografia nu s-a încărcat')}
         </span>
       </Photo>
       {caption && p.caption && <figcaption>{joined(p.caption)}</figcaption>}
@@ -20,9 +20,9 @@ export const Figure: React.FC<{ photo: string; caption?: boolean; eager?: boolea
   )
 }
 
-/** `even`: columns of one width, for photos of about the same size. */
-export const Figures: React.FC<{ photos: string[]; caption?: boolean; even?: boolean }> = ({ photos, caption, even }) => (
-  <div className={even ? 'figures even' : 'figures'}>
+/** `even`: columns of one width, for photos of about the same size. `large`: the first photo with four small ones beside it, then the rest. */
+export const Figures: React.FC<{ photos: string[]; caption?: boolean; even?: boolean; large?: boolean }> = ({ photos, caption, even, large }) => (
+  <div className={`figures${even ? ' even' : ''}${large ? ' large' : ''}`}>
     {photos.map((p) => (
       <Figure caption={caption} key={p} photo={p} />
     ))}

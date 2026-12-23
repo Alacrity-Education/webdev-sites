@@ -75,6 +75,8 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-heigh
 .even .photo:has(img[style]) { aspect-ratio: 4 / 3; border-radius: 0; background: none; }
 .even .photo img[style] { width: auto; height: 100%; aspect-ratio: 276 / 270 !important; clip-path: inset(1.5% round var(--radius)); }
 @media (min-width: 44rem) { .figures.even { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 36rem) { .figures:not(.even) { gap: 1.25rem 1rem; } .figures:not(.even) .small { width: calc(50% - .5rem); } }
+@media (min-width: 72rem) { .figures.large { display: grid; grid-template-columns: minmax(0, 639px) 11.25rem 11.25rem; } .large figure:first-child { grid-row: span 2; } }
 @media (min-width: 62rem) { .figures.even { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* First screen */
@@ -164,6 +166,7 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-heigh
 .footer-top > * { min-width: 0; }
 .footer-name { font: 900 1.75rem/1 var(--f-head), sans-serif; letter-spacing: -.02em; }
 .site-footer li a { display: inline-block; padding-block: .3125rem; text-decoration-color: transparent; }
+.footer-top nav { margin-top: -.3125rem; }
 .site-footer li a:hover { text-decoration-color: currentColor; }
 .footer-notice { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / .28); }
 @media (min-width: 44rem) { .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
