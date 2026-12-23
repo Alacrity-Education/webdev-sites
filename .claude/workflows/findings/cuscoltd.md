@@ -63,3 +63,7 @@ Pages speak to visitors, so these notes on sources, dates and open points stand 
   - Our quality management system was certified by CertRom. The latest published certificate, ISO 9001:2015 and ISO 14001:2015, was valid until 29 August 2021; please ask us for the current one.
 - `content/pages/home.json`
   - Sistemul de management al calității a fost certificat de CertRom. Ultimul certificat publicat, ISO 9001:2015 și ISO 14001:2015, a fost valabil până la 29 august 2021; cereți-ne certificatul în vigoare.
+
+## Questions for the company
+
+- Which certificate is in force, and until when? Are orders for die design and resin parts still taken?
