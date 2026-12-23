@@ -32,8 +32,8 @@ export const Photo: React.FC<SectionProps & { image: Media; flip?: boolean; crop
 
 const Dots: React.FC<{ items: string[] }> = ({ items }) => (
   <ul className="dots">
-    {items.map((i) => (
-      <li key={i}>
+    {items.map((i, n) => (
+      <li key={n}>
         <Md>{i}</Md>
       </li>
     ))}
