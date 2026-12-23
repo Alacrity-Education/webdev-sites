@@ -1,7 +1,7 @@
 # electroexim
 
 Source: https://electroexim.ro/ (read on 23 December 2026) and the company's own generator sites linked from it.
-Small static site: four pages, menu in English, body text in Romanian and in English on the same page.
+Static site: four pages, menu in English, body text in Romanian and English.
 
 ## Original menu and where each item went
 
@@ -19,21 +19,20 @@ Small static site: four pages, menu in English, body text in Romanian and in Eng
 | Contacts | `/contact` |
 
 The links of cards 2 to 6 to the company's generator sites stay as external links, on the same subject's page and in the footer.
-A page about generators that is only in the sitemap, not in the menu (last changed in 2018), is not used.
 
 ## Content choices
 
-- Rental range 22–550 kVA from the main site. The rental site has a table of 12–500 kVA (2021): linked, not copied.
-- Second-hand range and models from the second-hand site (July 2025), shown with that month and a request to phone.
-- Rental conditions and options come from the rental site (2021).
-- Opening hours, telephone assistance (24 hours a day, contact page only) and the technical service number come from the generator site's contact page (2021); the hours are shown with "phone first".
-- The voltage of the ten exported transformers is left out: the unit in the published title needs confirmation.
-- "Photovoltaic modules", as in the project's own equipment list, not "cells" as in its title.
-- The place names of the refineries are spelled as published. The site does not describe the company's part in the Aba substation, so the page gives only its name.
+- Rental range 22–550 kVA, from the main site. The table of the rental site is linked.
+- Second-hand range and models come from the second-hand site, with a request to phone for what is in stock.
+- Rental conditions and options come from the rental site.
+- Opening hours, telephone assistance and the technical service number come from the contact page of the generator site; the hours are shown with "phone first".
+- The ten exported transformers are shown with their power; the voltage is a question for the company.
+- "Photovoltaic modules" is the term of the project's equipment list.
+- Refineries keep the place names the company uses. The Aba substation is shown by name.
 
 ## Photos
 
-- Project photos are cut out of the company's posters (`public/foto/`), without the text printed on them. They are small, so they are shown in four columns.
+- Project photos are crops of the company's posters (`public/foto/`), without the printed text, shown in four columns so that they stay sharp.
 - Three camera files of 2 to 3 MB were resized. All other photos are linked.
 - The logo is redrawn from its published 264 px picture, without the line about generators.
 
@@ -42,6 +41,15 @@ A page about generators that is only in the sitemap, not in the menu (last chang
 - Prices of new and second-hand generators, warranty terms, rental prices, minimum rental period.
 - Year of each project.
 - Current quality management certificate (number, issuer, validity); tax number (CUI).
+
+## Questions for the company
+
+- What is the voltage of the ten transformers exported to Iraq?
+- What was the company's part in the Aba substation?
+- Which rental range and conditions apply now: 22–550 kVA?
+- Which second-hand generators are in stock?
+- In which year was each project done?
+- Which quality management certificate is in force?
 
 ## For the next site
 
