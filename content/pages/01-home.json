@@ -1,0 +1,110 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "title": "Prima pagină",
+  "meta": {
+    "title": "Tipografia Tipocar | Carei, județul Satu Mare",
+    "description": "Tipografia Tipocar din Carei, județul Satu Mare: pliante, cărți, meniuri, calendare, formulare tipizate, etichete, coperți de licență. Telefon 0261 861 250."
+  },
+  "hero": {
+    "title": "Tipărituri pentru firme, școli și evenimente",
+    "lead": "Tipografia Tipocar din Carei, județul Satu Mare, tipărește la comandă, de la cărți de vizită și formulare la cărți și cataloage.",
+    "media": {
+      "$ref": "media/1"
+    },
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact#comenzi"
+      },
+      {
+        "label": "Vedeți produsele",
+        "href": "/produse"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "index",
+      "tone": "olive",
+      "title": "Ce tipărim"
+    },
+    {
+      "blockType": "columns",
+      "title": "Cum comandați",
+      "items": [
+        {
+          "title": "Sunați sau scrieți",
+          "text": "Comenzile se fac [prin telefon](/contact), la una dintre persoanele de contact, sau prin e-mail."
+        },
+        {
+          "title": "Stabilim macheta",
+          "text": "La cele mai multe produse, macheta o aduceți dumneavoastră sau o fac designerii noștri. Sfaturile sunt gratuite."
+        },
+        {
+          "title": "Transport în Satu Mare și Carei",
+          "text": "Este gratuit, numai în aceste două localități, la comenzi de peste 80 de lei. Confirmați condiția la telefon."
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Coperți pentru licență și disertație",
+      "text": [
+        "Le îmbrăcăm în imitație de piele, în culoarea pe care o alegeți, și le poleim cu text auriu sau argintiu.",
+        "Manuscrisul ni-l trimiteți prin e-mail sau îl aduceți pe un stick ori pe CD."
+      ],
+      "media": {
+        "$ref": "media/13"
+      },
+      "actions": [
+        {
+          "label": "Detalii despre lucrări de licență",
+          "href": "/produse#licenta"
+        }
+      ]
+    },
+    {
+      "blockType": "formats",
+      "title": "Cât de mare putem lucra",
+      "items": [
+        {
+          "title": "Infoliere",
+          "w": 50,
+          "text": "folie lată de cel mult 50 cm, pe orice lungime"
+        },
+        {
+          "title": "Listare",
+          "w": 33,
+          "h": 48,
+          "text": "33 × 48 cm, alb-negru și color"
+        },
+        {
+          "title": "Biguire",
+          "w": 42,
+          "h": 30,
+          "text": "30 × 42 cm"
+        },
+        {
+          "title": "Serigrafiere",
+          "w": 21,
+          "h": 30,
+          "text": "21 × 30 cm, argintiu și auriu"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate serviciile",
+          "href": "/servicii"
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "title": "Cereți o ofertă",
+      "text": "Spuneți-ne ce vreți să tipăriți. Materialele, termenul de execuție și prețul vi le comunicăm în ofertă."
+    }
+  ]
+}

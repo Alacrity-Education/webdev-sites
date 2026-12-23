@@ -1,0 +1,51 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
+  "title": "Contact",
+  "meta": {
+    "description": "Tipografia Tipocar, Str. Doina nr. 1, Carei, județul Satu Mare. Telefon și fax 0261 861 250, e-mail tipocarsm@gmail.com. Persoane de contact pentru comenzi și hartă."
+  },
+  "hero": {
+    "title": "Contact",
+    "lead": "Comenzile se pot face prin telefon, la una dintre persoanele noastre de contact, sau prin e-mail."
+  },
+  "layout": [
+    {
+      "blockType": "contact"
+    },
+    {
+      "blockType": "offer",
+      "id": "comenzi",
+      "tone": "pale",
+      "title": "Comenzi și oferte",
+      "intro": "Pentru o ofertă, ajută să ne spuneți:",
+      "items": [
+        "Ce produs doriți",
+        "Câte bucăți",
+        "Dimensiunea și hârtia",
+        "Dacă aveți deja macheta",
+        "Până când vă trebuie",
+        "Un număr de telefon"
+      ],
+      "note": "Dacă nu știți încă toate detaliile, le stabilim împreună. La comenzi de peste 80 de lei, transportul este gratuit, numai în Satu Mare și Carei; confirmați condiția la telefon."
+    },
+    {
+      "blockType": "map",
+      "title": "Unde suntem"
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        {
+          "title": "prețuri și termene",
+          "text": "Se stabilesc prin ofertă, pentru fiecare comandă. Întrebați la telefon sau prin e-mail."
+        },
+        {
+          "title": "datele firmei",
+          "text": "Codul unic de înregistrare și numărul din registrul comerțului."
+        }
+      ]
+    }
+  ]
+}
