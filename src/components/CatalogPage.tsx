@@ -71,11 +71,12 @@ const GroupPage: React.FC<{ group: Group }> = ({ group }) => (
   </section>
 )
 
-const Tiles: React.FC<{ subs: Sub[]; base: string }> = ({ subs, base }) => (
+/** A category without photos in the shop shows the logo of its brand. */
+const Tiles: React.FC<{ subs: Sub[]; base: string; logo: Brand['logo'] }> = ({ subs, base, logo }) => (
   <ul className="cards">
     {subs.map((s) => (
       <li className="tile" key={s.slug}>
-        <Thumb file={s.tile} />
+        {s.tile || !logo ? <Thumb file={s.tile} /> : <span className="thumb thumb-logo"><Picture media={logo} /></span>}
         <h3>
           <A href={`${base}/${s.slug}`}>{joined(s.title)}</A>
         </h3>
@@ -122,7 +123,7 @@ export const CatalogPage = async ({ place, slug }: { place: Place; slug: string 
       {!brand && <GroupPage group={group} />}
       {brand && !sub && brand.sections?.map((s, i) => (
         <Section key={i} title={s.title ?? 'Categorii'}>
-          <Tiles base={base} subs={s.subs} />
+          <Tiles base={base} logo={brand.logo} subs={s.subs} />
         </Section>
       ))}
       {(sub?.products ?? (brand && !sub ? brand.products : undefined)) && (

@@ -56,7 +56,7 @@ export const ProductSearch: React.FC<{ phone: string; phoneHref: string }> = ({ 
       <form className="search" onSubmit={(e) => e.preventDefault()} role="search">
         <label htmlFor="q">Denumire, cod sau marcă</label>
         <div className="search-row">
-          <input autoComplete="off" id="q" name="q" onChange={(e) => change(e.target.value)} placeholder="de exemplu HB600 sau degresant" type="search" value={q} />
+          <input autoComplete="off" id="q" name="q" onChange={(e) => change(e.target.value)} placeholder="de ex. HB600" type="search" value={q} />
         </div>
       </form>
       <p aria-live="polite" className="search-count">
