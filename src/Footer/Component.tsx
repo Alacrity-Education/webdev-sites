@@ -46,7 +46,7 @@ export async function Footer({ lang }: { lang: Lang }) {
           <Links links={[...single, t.other]} title={t.pages} />
         </div>
         <p className="footer-notice">
-          {t.notice} <a href={firm.official.url}>{firm.official.label}</a>
+          {t.notice} {firm.official}
         </p>
       </div>
     </footer>

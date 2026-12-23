@@ -1,7 +1,7 @@
 import React from 'react'
 import type { Lang } from '@/i18n'
 import type { Block } from '@/types'
-import { Cards, Checks, Contact, Courses, Links, List, Photos, Quote, Split, Workshop } from './Blocks'
+import { Cards, Checks, Contact, Courses, Links, List, Quote, Workshop } from './Blocks'
 import { Section } from './Section'
 
 /** `blockType` in content/pages/*.json → component. The other fields are the component's props. */
@@ -12,9 +12,7 @@ const BLOCKS: Record<string, unknown> = {
   courses: Courses,
   links: Links,
   list: List,
-  photos: Photos,
   quote: Quote,
-  split: Split,
   text: Section,
   workshop: Workshop,
 }

@@ -9,8 +9,8 @@
     "lead": "Intact Serv este o firmă de servicii din Brăila, înființată în ianuarie 2003.",
     "actions": [
       {
-        "label": "Galerie foto",
-        "href": "#galerie"
+        "label": "Sediul nostru",
+        "href": "#sediu"
       }
     ]
   },
@@ -60,98 +60,21 @@
       ]
     },
     {
-      "blockType": "photos",
-      "id": "galerie",
-      "title": "Galerie foto: atelierul de stingătoare",
+      "blockType": "list",
+      "id": "sediu",
+      "title": "Sediul nostru",
       "items": [
-        {
-          "photo": {
-            "$ref": "media/1"
-          }
-        },
-        {
-          "photo": {
-            "$ref": "media/2"
-          }
-        },
-        {
-          "photo": {
-            "$ref": "media/3"
-          }
-        },
-        {
-          "photo": {
-            "$ref": "media/4"
-          }
-        },
-        {
-          "photo": {
-            "$ref": "media/5"
-          }
-        },
-        {
-          "photo": {
-            "$ref": "media/6"
-          }
-        }
-      ]
-    },
-    {
-      "blockType": "photos",
-      "title": "Galerie foto: sediul",
-      "items": [
-        {
-          "photo": {
-            "$ref": "media/7"
-          },
-          "caption": "Sala de conferințe, maximum 80 de persoane"
-        },
-        {
-          "photo": {
-            "$ref": "media/8"
-          },
-          "caption": "Sala de conferințe, maximum 80 de persoane"
-        },
-        {
-          "photo": {
-            "$ref": "media/9"
-          },
-          "caption": "Intrarea în sediu"
-        },
-        {
-          "photo": {
-            "$ref": "media/13"
-          },
-          "caption": "Sala de curs, maximum 25 de persoane"
-        },
-        {
-          "photo": {
-            "$ref": "media/14"
-          },
-          "caption": "Sala de curs, maximum 25 de persoane"
-        },
-        {
-          "photo": {
-            "$ref": "media/10"
-          },
-          "caption": "Cabinetul psihologic"
-        },
-        {
-          "photo": {
-            "$ref": "media/11"
-          },
-          "caption": "Biroul inspectorilor"
-        },
-        {
-          "photo": {
-            "$ref": "media/12"
-          },
-          "caption": "Cabinetul de medicina muncii"
-        }
-      ]
+        "Sală de conferințe, maximum 80 de persoane",
+        "Sală de curs, maximum 25 de persoane",
+        "Cabinet psihologic",
+        "Cabinet de medicina muncii",
+        "Biroul inspectorilor",
+        "Atelier de service pentru stingătoare"
+      ],
+      "missing": "fotografii cu atelierul și cu sediul."
     }
   ],
   "meta": {
-    "description": "Intact Serv, firmă de servicii din Brăila înființată în 2003: scop, valori, zona în care lucrăm și galeria foto."
+    "description": "Intact Serv, firmă de servicii din Brăila înființată în 2003: scop, valori, zona în care lucrăm și sediul."
   }
 }

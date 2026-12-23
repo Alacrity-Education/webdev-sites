@@ -17,7 +17,8 @@ export type Page = {
 export type Firm = {
   name: string
   legal: string
-  official: { url: string; label: string }
+  /** Address of the official site, shown as plain text. */
+  official: string
   /** General numbers. The first one is also shown in the header. */
   phones: string[]
   /** The four numbers published for the extinguisher workshop. */
@@ -26,6 +27,3 @@ export type Firm = {
   email: string
   address: { street: string; town: string }
 }
-
-/** content/media/*.json */
-export type Media = { id: number; alt: string; url: string; width: number; height: number }

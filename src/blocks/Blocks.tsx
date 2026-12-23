@@ -5,7 +5,6 @@ import { Phones } from '@/components/Phones'
 import { getFirm } from '@/data/site'
 import { T } from '@/i18n'
 import { written } from '@/utilities/phone'
-import type { Media } from '@/types'
 import { Section, type SectionProps } from './Section'
 
 type Items<T> = SectionProps & { items: T[] }
@@ -56,30 +55,6 @@ export const Cards: React.FC<Items<{ label: string; text: string; href?: string 
       ))}
     </ul>
   </Section>
-)
-
-/** The firm's photos are small, so they are never shown wider than they are. */
-export const Photos: React.FC<Items<{ photo: Media; caption?: string }>> = ({ items, ...section }) => (
-  <Section {...section} wide>
-    <ul className="photos">
-      {items.map(({ photo, caption }) => (
-        <li key={photo.id}>
-          <figure>
-            <img alt={photo.alt} height={photo.height} loading="lazy" src={photo.url} width={photo.width} />
-            {caption && <figcaption>{caption}</figcaption>}
-          </figure>
-        </li>
-      ))}
-    </ul>
-  </Section>
-)
-
-/** One photo beside a short text. */
-export const Split: React.FC<SectionProps & { photo: Media }> = ({ photo, title, ...section }) => (
-  <div className="split">
-    <Section {...section} title={title} wide />
-    <img alt={photo.alt} height={photo.height} loading="lazy" src={photo.url} width={photo.width} />
-  </div>
 )
 
 type Course = { label: string; hours: string; need: string; who: string }

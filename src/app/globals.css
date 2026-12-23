@@ -128,21 +128,6 @@ p { text-wrap: pretty; }
 .ext-drawing text { font-family: var(--f-sans), Arial, sans-serif; }
 @media (min-width: 52rem) { .checks { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }
 
-/* Never wider than the published files, which are 390 to 450 px. */
-.photos { display: grid; gap: 1.25rem; }
-.photos li { min-width: 0; max-width: 25rem; }
-.photos img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; border-radius: var(--radius); background: var(--line); }
-.photos figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; }
-@media (min-width: 40rem) { .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 62rem) { .photos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-
-.split { width: min(100% - 2 * var(--gutter), var(--page)); margin: var(--space) auto; display: grid; gap: 1.75rem 4rem; align-items: center; }
-.split > * { min-width: 0; }
-.split .band { padding: 0; }
-.split .wrap { width: 100%; }
-.split > img { width: 100%; max-width: 800px; border-radius: var(--radius); background: var(--pale); }
-@media (min-width: 56rem) { .split { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-
 .quote { max-width: 44rem; padding-left: 1.5rem; border-left: 4px solid var(--brand); }
 .quote blockquote { color: var(--black); font-size: clamp(1.1875rem, 1.8vw, 1.4375rem); line-height: 1.45; }
 .quote figcaption { margin-top: .75rem; color: var(--muted); }
