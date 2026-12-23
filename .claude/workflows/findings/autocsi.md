@@ -16,6 +16,7 @@ Flat, four items; the same four are in the footer. The order and labels are kept
 ## Open placeholders
 
 - Opening hours (`/contact`).
+- Full legal name of the firm (`/contact`).
 - Prices, how long repairs take, guarantee terms (`/servicii`).
 - Photographs of the garage and the team: the first screen is a drawing until the firm supplies some.
 - For inspections (ITP): which vehicles are checked and how to book. The page asks visitors to phone.

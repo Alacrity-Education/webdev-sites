@@ -18,7 +18,7 @@ export default function Home() {
             <p>Sunați înainte de a veni la garaj.</p>
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img alt="" className="wheel" fetchPriority="high" height={200} src="/roata.svg" width={200} />
+          <img alt="" className="wheel" fetchPriority="high" height={200} src="/roata-auto.svg" width={200} />
         </div>
       </section>
 
@@ -37,12 +37,12 @@ export default function Home() {
             <p>Service auto multimarcă, de la diagnoză la vulcanizare.</p>
             <p>
               <a className="more" href="/servicii">
-                Serviciile și cum ajungeți la noi
+                Vedeți serviciile
               </a>
             </p>
           </div>
           <ul className="lines two">
-            {services.flatMap((g) => g.items).map((s) => (
+            {[...services.flatMap((g) => g.items), 'Asistență online'].map((s) => (
               <li key={s}>{s}</li>
             ))}
           </ul>

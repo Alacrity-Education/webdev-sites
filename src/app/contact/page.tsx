@@ -51,16 +51,19 @@ export default function Contact() {
         </section>
         <section className="split">
           <h2>Datele firmei</h2>
-          <dl>
-            <div>
-              <dt>Cod de înregistrare fiscală</dt>
-              <dd>{company.taxId}</dd>
-            </div>
-            <div>
-              <dt>Registrul comerțului</dt>
-              <dd>{company.register}</dd>
-            </div>
-          </dl>
+          <div>
+            <dl>
+              <div>
+                <dt>Cod de înregistrare fiscală</dt>
+                <dd>{company.taxId}</dd>
+              </div>
+              <div>
+                <dt>Registrul comerțului</dt>
+                <dd>{company.register}</dd>
+              </div>
+            </dl>
+            <Missing>denumirea juridică completă.</Missing>
+          </div>
         </section>
       </div>
     </>
