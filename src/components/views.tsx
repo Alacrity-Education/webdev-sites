@@ -76,7 +76,7 @@ const Calls = async () => {
   return (
     <>
       <p className="checked">
-        În decembrie 2026 nu este deschis niciun apel. Următoarele sunt estimate pentru <a href="/calendar-apeluri">trimestrul I 2027</a>.
+        Următoarele apeluri sunt estimate pentru <a href="/calendar-apeluri">trimestrul I 2027</a>, după calendarul din 14 decembrie 2026.
       </p>
       <ul className="cards">
         {all.map(({ i, s }) => (

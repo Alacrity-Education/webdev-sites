@@ -32,7 +32,7 @@ export default async function Home() {
               <OpenCalls calls={calls}>
                 <p className="plate__title">Niciun apel deschis</p>
                 <p>
-                  În decembrie 2026, următoarele cinci apeluri sunt estimate pentru <b>trimestrul I 2027</b>.
+                  Următoarele cinci apeluri sunt estimate pentru <b>trimestrul I 2027</b>, după calendarul din 14 decembrie 2026.
                 </p>
               </OpenCalls>
               <p className="buttons">
