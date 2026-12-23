@@ -110,6 +110,8 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-heigh
 .photos { display: grid; gap: 1.25rem 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); background: var(--pale); }
 @media (min-width: 44rem) { .photos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* Four photos: one row, never three and one. */
+@media (min-width: 44rem) { .photos:has(> :nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 60rem) { .photos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem 1.25rem; } }
 
 /* Catalogue products */
@@ -181,4 +183,6 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-heigh
 .site-footer nav a:hover { text-decoration-color: currentColor; }
 .footer-notice { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / .4); }
 @media (min-width: 30rem) { .footer-grid { grid-template-columns: 1fr 1fr; } .footer-grid address { grid-column: 1 / -1; } }
-@media (min-width: 64rem) { .footer-grid { grid-template-columns: 1.4fr auto auto auto auto; gap: 2rem 3rem; } .footer-grid address { grid-column: auto; } }
+/* Below 80rem the address keeps its own row: beside four columns its phone numbers would wrap. */
+@media (min-width: 52rem) { .footer-grid { grid-template-columns: repeat(4, auto); } }
+@media (min-width: 80rem) { .footer-grid { grid-template-columns: 1.4fr auto auto auto auto; gap: 2rem 3rem; } .footer-grid address { grid-column: auto; } }

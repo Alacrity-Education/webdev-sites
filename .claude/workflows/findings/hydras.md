@@ -14,12 +14,13 @@ The original home page opens two sections, each with its own menu.
 | Construcții: Servicii, Clienti | dropdown "Construcții": `/constructii`, `/constructii/clienti` |
 | Transport: Servicii, Clienti | dropdown "Transport": `/transport`, `/transport/clienti` |
 | Contact (one in each section) | `/contact` |
-| Project pages: Date generale, Obiective, Indicatori, Rezultate | one page, `/proiect`, with a section for each; the results are an open question |
+| Project pages: Date generale, Obiective, Indicatori, Rezultate | one page, `/proiect`, with a section for each; the results are a marked placeholder |
 
 ## Placeholders
 
 - Opening hours (contact page).
 - Photos of the company's vehicles (transport page).
+- Results of the project (project page).
 
 ## Questions for the firm
 
