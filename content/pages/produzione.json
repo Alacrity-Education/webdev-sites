@@ -1,0 +1,43 @@
+{
+  "id": 3,
+  "slug": "produzione",
+  "title": "Produzione",
+  "_status": "published",
+  "meta": { "description": "La produzione di borse di AVB Leather: macchinari Dürkopp Adler, Juki, Omac e Camoga e capacità produttiva indicata nel 2017." },
+  "hero": {
+    "title": "Produzione",
+    "lead": "I macchinari, insieme all’esperienza e alla professionalità del team, ci permettono di realizzare prodotti di alta qualità per i nostri clienti.",
+    "drawing": "pieces"
+  },
+  "layout": [
+    {
+      "blockType": "topics",
+      "items": [
+        {
+          "id": "macchinari",
+          "title": "I macchinari nel 2017",
+          "text": ["Macchinari tra i migliori del settore, come:"],
+          "names": ["Dürkopp Adler", "Juki", "Omac", "Camoga"]
+        },
+        {
+          "id": "capacita",
+          "title": "La capacità nel 2017",
+          "names": ["Circa 200 borse al giorno"],
+          "after": ["L’azienda prevedeva di iniziare ad ampliare la capacità produttiva da ottobre 2017. Contattateci per la capacità attuale."]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "tipi di borse, materiali, quantità minime, tempi di consegna, foto del laboratorio",
+      "text": "Chiedete queste informazioni per telefono o per e-mail."
+    },
+    {
+      "blockType": "request",
+      "title": "Parlateci della vostra borsa",
+      "text": ["Scriveteci che cosa vi serve e in quale quantità, oppure telefonate."],
+      "subject": "Richiesta di informazioni",
+      "fields": ["Azienda", "Tipo di borsa", "Quantità", "Telefono"]
+    }
+  ]
+}

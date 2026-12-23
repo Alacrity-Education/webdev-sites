@@ -1,0 +1,27 @@
+{
+  "id": 4,
+  "slug": "contatti",
+  "title": "Contatti",
+  "_status": "published",
+  "meta": { "description": "Telefono, e-mail e indirizzo di AVB Leather: Str. Principală 957, Daia Română, Alba, Romania." },
+  "hero": { "title": "Contatti", "lead": "Telefonate o scriveteci. Prima di venire in azienda, chiamate." },
+  "layout": [
+    {
+      "blockType": "facts",
+      "items": [
+        { "label": "Telefono", "value": "[+40 726 066 601](tel:+40726066601)" },
+        { "label": "E-mail", "value": "[andreea.purcherea@avbleather.ro](mailto:andreea.purcherea@avbleather.ro)" },
+        { "label": "Indirizzo", "value": "Str. Principală 957, Daia Română\nAlba, Romania\n[Cercate l’indirizzo su Google Maps](https://www.google.com/maps/search/?api=1&query=Str.%20Principal%C4%83%20957%2C%20Daia%20Rom%C3%A2n%C4%83%2C%20Alba%2C%20Romania)" }
+      ]
+    },
+    { "blockType": "placeholder", "title": "orari", "text": "Chiamate per sapere quando trovarci." },
+    {
+      "blockType": "request",
+      "id": "richiesta",
+      "title": "Per una richiesta di produzione",
+      "text": ["Indicate la vostra azienda, il tipo di borsa e la quantità. L’e-mail si apre con queste voci già pronte da compilare."],
+      "subject": "Richiesta di informazioni",
+      "fields": ["Azienda", "Tipo di borsa", "Quantità", "Telefono"]
+    }
+  ]
+}
