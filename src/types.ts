@@ -30,5 +30,4 @@ export type Company = {
   hours: { days: string; time: string }[]
   hoursNote: string
   map: string
-  contactPage: string
 }

@@ -3,8 +3,6 @@ import type { Page } from '@/types'
 
 export const SITE_NAME = 'Ideal Concept'
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
-/** The company's own site, linked from the footer of every page. */
-export const OFFICIAL_URL = 'https://idealconcept.ro/'
 
 /** "0769 250 706" → "tel:+40769250706" */
 export const tel = (phone: string) => `tel:+4${phone.replace(/\D/g, '')}`

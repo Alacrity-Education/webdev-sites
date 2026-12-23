@@ -55,7 +55,7 @@ export const Showroom = async ({ image, title, note, tone }: SectionProps & { im
                 ))}
                 <strong className="line">Sunați înainte de vizită.</strong>
                 <span className="line source">
-                  <Md>{c.hoursNote}</Md> (<A href={c.contactPage}>pagina de contact</A>)
+                  <Md>{c.hoursNote}</Md>
                 </span>
               </dd>
             </div>

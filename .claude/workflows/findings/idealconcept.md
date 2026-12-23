@@ -1,7 +1,7 @@
 # idealconcept
 
 Ideal Concept SRL, Constanța: furniture and upholstery made to order, with a showroom.
-Source: https://idealconcept.ro/ (read 22 December 2026). robots.txt allows reading; no terms page.
+Source: https://idealconcept.ro/.
 
 ## Original menu and where each item went
 
@@ -34,12 +34,11 @@ Source: https://idealconcept.ro/ (read 22 December 2026). robots.txt allows read
 
 ## Choices
 
-- Address: the contact page says nr. 44-46, the ordering page nr. 44. The site uses the contact page and says so.
-- Hours are from a page last edited in July 2019, conditions (transport, assembly, 24 months) from October 2019.
-  Both are shown with the date and a request to phone first, so there is no "open now".
-- Office text comes from the home page of the official site.
-- Mattress claims about health are left out.
-- Photos carry no captions on the source. The alt texts describe only what is visible. No photo is said to be a client's project.
+- Question for the company: is Strada Ștefan cel Mare nr. 44-46 the full address of the showroom? The site uses it.
+- Hours are dated July 2019, conditions (transport, assembly, 24 months) and appliances October 2019.
+  They are shown with the date and a request to phone first, so there is no "open now".
+- The footer names the domain of the company as plain text.
+- The alt texts describe only what is visible. No photo is said to be a client's project.
 
 ## For the next site
 

@@ -3,7 +3,7 @@ import type { Nav } from '@/Header/Component'
 import type { MenuGroup, MenuLink } from '@/Header/SiteMenu'
 import { A } from '@/components/Md'
 import { getCompany, getGlobal } from '@/data/site'
-import { OFFICIAL_URL, tel } from '@/utilities/siteMetadata'
+import { tel } from '@/utilities/siteMetadata'
 
 type FooterData = { legal: MenuLink[]; notice: string }
 
@@ -74,7 +74,7 @@ export async function Footer() {
         </div>
         <div className="footer-notice">
           <p>
-            {f.notice} <a href={OFFICIAL_URL}>idealconcept.ro</a>
+            {f.notice} idealconcept.ro
           </p>
         </div>
       </div>
