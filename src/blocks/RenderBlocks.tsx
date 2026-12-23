@@ -1,7 +1,6 @@
 import React from 'react'
 import type { Block } from '@/types'
 import { Facts } from './Facts'
-import { Offer } from './Offer'
 import { Photos } from './Photos'
 import { Placeholder } from './Placeholder'
 import { Prose } from './Prose'
@@ -14,7 +13,6 @@ import { Works } from './Works'
 /** `blockType` in content/pages/*.json → component. The other fields are the component's props. */
 const BLOCKS = {
   facts: Facts,
-  offer: Offer,
   photos: Photos,
   placeholder: Placeholder,
   prose: Prose,

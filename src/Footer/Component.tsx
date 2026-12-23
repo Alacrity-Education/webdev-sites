@@ -1,19 +1,33 @@
 import React from 'react'
 import { Logo } from '@/components/Logo'
-import { A, joined } from '@/components/Md'
+import { A, Buttons, joined, Md } from '@/components/Md'
 import { Roof } from '@/components/Roof'
 import { getGlobal } from '@/data/site'
 import type { Nav } from '@/Header/Component'
 import type { Action, Contact } from '@/types'
 import { OFFICIAL_URL } from '@/utilities/siteMetadata'
 
-/** Contact, the same pages as the menu, the company's registration and the notice that this site is unofficial. */
+type FooterData = { offer: { title: string; text: string }; notice: string }
+
+/** How to ask for an offer (by phone, or with the form on the company's own site), contact, the same pages as the menu, the company's registration and the notice that this site is unofficial. */
 export async function Footer() {
-  const [f, nav, c] = await Promise.all([getGlobal<{ notice: string }>('footer'), getGlobal<Nav>('header'), getGlobal<Contact>('contact')])
+  const [f, nav, c] = await Promise.all([getGlobal<FooterData>('footer'), getGlobal<Nav>('header'), getGlobal<Contact>('contact')])
   return (
     <footer className="site-footer">
       <Roof />
       <div className="wrap">
+        <section className="offer" id="oferta">
+          <h2>{f.offer.title}</h2>
+          <p>
+            <Md>{f.offer.text}</Md>
+          </p>
+          <Buttons
+            actions={[
+              { label: `Sunați: ${c.phone.label}`, href: c.phone.href },
+              { label: 'Formularul de contact', href: `${OFFICIAL_URL}contact.html` },
+            ]}
+          />
+        </section>
         <div className="footer-grid">
           <div>
             <Logo light />

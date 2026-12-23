@@ -100,7 +100,7 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
 
 /* Sections */
 .band { padding-block: var(--space); }
-.band:not(.tone-pale):not(.offer) + .band:not(.tone-pale):not(.offer), .placeholder-wrap + .band:not(.tone-pale):not(.offer) { padding-top: 0; }
+.band:not(.tone-pale) + .band:not(.tone-pale), .placeholder-wrap + .band:not(.tone-pale) { padding-top: 0; }
 .tone-pale { background: var(--pale); }
 .stack > * + * { margin-top: 1.75rem; }
 .section-head, .prose { max-width: 42rem; min-width: 0; }
@@ -137,13 +137,6 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
 .quantities dd { font-weight: 700; color: var(--navy); font-variant-numeric: tabular-nums; }
 @media (min-width: 48rem) { .quantities { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-/* How to order */
-.offer { background: var(--pale); }
-.tone-pale + .offer { padding-top: 0; }
-.offer .wrap { display: grid; gap: 1.5rem 3rem; align-items: center; }
-.offer p:not(.actions) { max-width: 42rem; margin-top: .75rem; }
-@media (min-width: 56rem) { .offer .wrap { grid-template-columns: minmax(0, 1fr) auto; } .offer .actions { flex-direction: column; } }
-
 .placeholder-wrap { padding-bottom: var(--space); }
 .placeholder-wrap:has(+ .placeholder-wrap) { padding-bottom: 1rem; }
 .tone-pale + .placeholder-wrap { padding-top: var(--space); }
@@ -156,8 +149,15 @@ main > .hero:last-child { padding-bottom: var(--space); }
 /* Footer */
 .site-footer { margin-top: auto; color: #fff; background: #fff; }
 .site-footer .roof { height: clamp(1.75rem, 5vw, 4rem); margin-bottom: -1px; }
-.offer + .roof, main:has(> :is(.offer, .tone-pale):last-child) + .site-footer { background: var(--pale); }
+main:has(> .tone-pale:last-child) + .site-footer { background: var(--pale); }
 .site-footer > .wrap { width: 100%; padding: 2rem max(var(--gutter), (100% - 72rem) / 2) 2rem; background: var(--navy); }
+/* How to order, under the roof line */
+.site-footer .offer { padding-bottom: 2.5rem; margin-bottom: 2.5rem; border-bottom: 1px solid rgb(255 255 255 / .35); }
+.site-footer .offer h2 { margin: 0; font-size: clamp(1.625rem, 2.6vw, 2.125rem); }
+.offer p:not(.actions) { max-width: 42rem; margin-top: .75rem; }
+.offer .actions { margin-top: 1.5rem; }
+.offer .btn-line { color: #fff; }
+.offer .btn-line:hover { background: #fff; border-color: #fff; color: var(--navy); }
 .footer-grid { display: grid; gap: 2rem 3rem; grid-template-columns: minmax(0, 1fr); }
 .site-footer .logo { width: 13rem; margin-bottom: 1.25rem; }
 .site-footer h2 { margin-bottom: .5rem; font-size: 1.1875rem; color: #fff; }
