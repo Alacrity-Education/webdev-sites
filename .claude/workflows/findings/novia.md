@@ -1,6 +1,6 @@
 # novia (S.C. NOVIA EVENTS S.R.L., Pantelimon, Ilfov)
 
-Source: https://novia.ro/, read on 23 December 2026. `robots.txt` allows the pages used.
+Source: https://novia.ro/.
 
 ## Original menu and where each item went
 
@@ -25,9 +25,8 @@ starts with the tiles and then keeps the header items in their order. All eight 
 - Built on the plain-CSS skeleton of nelsonprod, with its own first screen, cards, footer, fonts and colours.
 - Colours: charcoal of the wordmark, peach of the menu bar as flat areas, and a darker shade of that peach for text.
   Motif: the large round corners of the front-page tiles.
-- The logo is published at 182 px. The word NOVIA is traced from it (enlarged 16 times, blurred, `potrace`); the small line under it is left out.
-- Prices come from the shop's product list; the products date from October 2019, so the heading says 2019.
-- Dish photos are 225 to 300 px wide, so no box shows them much larger.
+- Logo: the word NOVIA is traced from it (enlarged 16 times, blurred, `potrace`); the small line under it is left out.
+- Prices and the Business Lunch menus are shown with the year 2019.
 - `PriceList` (new): categories with links, photo, dishes in two columns, one column on phones.
 - The online cart asks for products of at least 30 lei, so the order pages say it next to the free delivery.
 - Bold text in the content files cannot contain a link: `Md` prints the brackets.
@@ -42,8 +41,7 @@ starts with the tiles and then keeps the header items in their order. All eight 
 
 ## Questions for the company
 
-- Which prices and which delivery hours apply now, and on which days?
+- Which prices, delivery hours and delivery days should be shown?
 - Can orders under 30 lei be placed by phone, and is there a delivery fee for them?
-- Which Facebook page should be linked?
 - May the wordmark be used without the line under it?
 - Which photos of your own events, dishes, equipment and room can be used?
