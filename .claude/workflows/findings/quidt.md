@@ -1,6 +1,6 @@
 # quidt
 
-Source: https://quidt.ro/ (read on 23 December 2026). Site in Romanian: 4 items in the top bar, a product
+Source: https://quidt.ro/. Site in Romanian: 4 items in the top bar, a product
 list on the left with 24 categories, and a second left list inside "Curele speciale" with 10 pages.
 
 ## Original menu and where each item went
@@ -21,11 +21,11 @@ category pages: rubber timing belts, plastic timing belts, ribbed and V-belts, o
 
 ## Content choices
 
-- Tables: 683 published lines, 680 here; identical lines are shown once (H 300, T5 270, DS8M 2600).
+- Tables: 680 lines. For 2M, T20 and Polychain Carbon the pages ask visitors to phone for sizes.
 - Decimal comma everywhere, no separator for thousands. The length in mm is shown when it differs from the length in the list (inch profiles).
-- "RMA" and "Obs." hold codes, widths, materials or remarks, depending on the category; each value stands under the heading it belongs to.
+- Codes, widths, materials and remarks each have their own column.
 - Codes of makers (MBL, DEL, NN, BAN...) are shown as published.
-- Names of the 129 special belts: underscores became spaces and Romanian words got diacritics. No properties were added.
+- Names of the 129 special belts: written with spaces and diacritics. No properties were added.
 - Colours from the logo: black and red. The logo and the icon were redrawn as SVG from the published picture.
 - Photos are linked. The only copy is the share picture, made from three photos and the logo.
 
