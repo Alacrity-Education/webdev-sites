@@ -1,107 +1,64 @@
 {
-  "id": 21,
+  "id": 18,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact VT Trading: telefon 0721 434 971 și 0747 863 745, office@vt-trading.ro, birou în Ghiroda, str. Cimbrului, județul Timiș."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați sau scrieți. Pentru jgheaburi, pregătiți codul piesei sau lățimea jgheabului.",
+    "actions": [
+      {
+        "label": "Sunați: 0721 434 971",
+        "href": "tel:+40721434971"
+      },
+      {
+        "label": "office@vt-trading.ro",
+        "href": "mailto:office@vt-trading.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0721 434 971](tel:+40721434971)\n[0747 863 745](tel:+40747863745)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@vt-trading.ro](mailto:office@vt-trading.ro)\n[office@jgheaburidincupru.ro](mailto:office@jgheaburidincupru.ro)"
+        },
+        {
+          "label": "Punct de lucru (birou)",
+          "value": "Ghiroda, str. Cimbrului nr. 31, jud. Timiș, 307200\nSunați înainte să veniți.\n[Căutați strada pe hartă](https://www.openstreetmap.org/search?query=Strada%20Cimbrului%2C%20Ghiroda)"
+        },
+        {
+          "label": "Sediu social, pentru corespondență",
+          "value": "Timișoara, str. Martir Ioan Stanciu nr. 11, sc. C, ap. 16, jud. Timiș, 300741"
+        },
+        {
+          "label": "Firma",
+          "value": "VT Trading SRL\nRO 20764258\nJ35/284/2007"
+        },
+        {
+          "label": "Date personale",
+          "value": "[Politica de protecție a datelor (PDF, ianuarie 2020)](https://vt-trading.ro/files/GDPR_VT_TRADING.pdf)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele în care biroul din Ghiroda primește clienți."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "livrarea",
+      "text": "Zona în care livrați, costul transportului și termenele obișnuite. În listele de prețuri, prețurile sunt cu ridicare din Timișoara (EXW)."
+    }
+  ]
 }
