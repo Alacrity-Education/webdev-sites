@@ -6,9 +6,11 @@ import type { Action } from '@/types'
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" after the hyphen; a word joiner keeps short pairs together.
- *  "nr. 6", "clasa 3" and numbers with their unit stay on one line. */
+ *  Phone numbers, "nr. 6", "clasa 3" and numbers with their unit stay on one line. */
 export const joined = (s: string) =>
   s
+    .replace(/(?<!\d)(0\d{3}) (\d{3}) (\d{3})(?!\d)/g, '$1\u00A0$2\u00A0$3')
+    .replace(/(^|\s)-(?=\d)/g, '$1\u2212')
     .replace(/Piatra-(?=N)/g, 'Piatra-\u2060')
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-⁠')
     .replace(/(\d|(?<!\p{L})e)-(?=\p{L})/gu, '$1-\u2060')

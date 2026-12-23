@@ -23,7 +23,7 @@ Only the logo and the three partner logos come from `/image/`, which is open. Th
 
 - photos: door models, showrooms, works, production
 - opening hours of the head office and both showrooms
-- aluminium systems, sliding doors, facades, winter gardens: models and technical data
+- aluminium systems, sliding doors, facades, winter gardens, terraces, shutters (obloane): models and technical data
 - number and validity of the passive house certificate (Geneo PHZ) and of the CE and ISO certificates mentioned on the dealer page
 - conditions of the free transport, delivery times, conditions of the 5-year guarantee
 - company registration data
@@ -43,3 +43,4 @@ Only the logo and the three partner logos come from `/image/`, which is open. Th
 - Profile systems can be drawn from their figures: depth to one scale and the number of chambers (`Profile` in `Art.tsx`). Say that the shape is simplified.
 - The first screen repeats the arched window of the firm's logo.
 - Read `robots.txt` for closed folders before the first page is opened in a browser: a page load also requests its pictures.
+- Join phone numbers written inside a sentence too, not only those in lists: they broke over two lines at 320 and 375 px.

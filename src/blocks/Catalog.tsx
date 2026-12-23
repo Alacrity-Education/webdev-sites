@@ -8,7 +8,7 @@ type Item = { title: string; href?: string; text: string; art: ArtProps }
 /** Products, each with its drawing; the card leads to its page. */
 export const Catalog: React.FC<SectionProps & { items: Item[] }> = ({ items, ...section }) => (
   <Section {...section}>
-    <ul className={`cards cards-${items.length % 3 ? 4 : 3}`}>
+    <ul className={`cards cards-${items.length === 4 ? 4 : 3}`}>
       {items.map((i) => {
         const inside = (
           <>
