@@ -42,3 +42,6 @@ The menu is flat, so it stays flat, in the same order.
 - `src/components/Md.tsx` does not read a link inside bold text: `**[a](b)**` is shown as written. Search the built pages for `](`.
 - `Joined.ts` holds the hyphen rules apart from `Md.tsx`, so client components can use them.
 - A page changed by a script for a share image is restored by React: open it with `javaScriptEnabled: false`.
+- In a gallery with before and after photos, do not label the "next" button "Înainte": it reads as "before". Use "Precedenta" and "Următoarea".
+- Small numbers under a drawing collide first in cards between 700 and 1100 px. A container query on the drawing sizes them better than a screen width does.
+- A text column with a fixed maximum beside `minmax(0, 1fr)` leaves the photo as a thumbnail near 1000 px: give the photo column its own minimum.

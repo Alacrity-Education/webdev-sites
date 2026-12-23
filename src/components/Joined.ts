@@ -4,4 +4,5 @@ export const joined = (s: string) =>
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,4}(?!\p{L}))/gu, '$1-⁠')
     .replace(/(\p{N})-(?=\p{N})/gu, '$1-⁠')
     .replace(/\b(nr\.|SW) (?=\p{N})/gu, '$1 ')
+    .replace(/(?<!\p{L})(la|și) (?=\p{N}{1,2}:\p{N}{2})/gu, '$1 ')
     .replace(/(\p{N}) (?=(?:or[eă]|zile|ani?|mai|ianuarie|februarie|martie|aprilie|iunie|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1 ')
