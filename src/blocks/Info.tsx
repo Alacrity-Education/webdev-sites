@@ -13,7 +13,7 @@ export const Todo: React.FC<{ children: string }> = ({ children }) => (
 )
 
 /** A page of text, with links to the other pages of its group. */
-export const Article: React.FC<{ parts: Part[]; source: string; aside: { title: string; links: Action[] } }> = ({ parts, source, aside }) => (
+export const Article: React.FC<{ parts: Part[]; aside: { title: string; links: Action[] } }> = ({ parts, aside }) => (
   <Section>
     <div className="article">
       <div className="article-text">
@@ -34,9 +34,6 @@ export const Article: React.FC<{ parts: Part[]; source: string; aside: { title: 
             {p.todo && <Todo>{p.todo}</Todo>}
           </div>
         ))}
-        <p className="source">
-          <Md>{source}</Md>
-        </p>
       </div>
       <nav aria-label={aside.title} className="aside">
         <h2>{aside.title}</h2>
