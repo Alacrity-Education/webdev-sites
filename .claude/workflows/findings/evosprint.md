@@ -26,14 +26,15 @@ The original menu is flat, so this one is too, in the same order.
 ## What is ours, not the company's
 
 - The drawings, and the logo without its shadow (redrawn by hand from a 16 times enlarged copy; the trace was only a guide).
-- The WhatsApp link: the official site gives the number as text.
+- The WhatsApp link: the number is the one on the official contact page.
 - The list of what to write when asking for an offer. The contact page says so.
-- The link for directions. The company's own map link opens a satellite view without a pin and is kept as "Vedere din satelit".
+- The link for directions. The company's own map link is kept as "Vedere din satelit".
 
 ## For the next site
 
 - Overpass answered 406. The main OpenStreetMap API (`/api/0.6/map?bbox=…`) gave the same data for an area of about 1 km. The building with
   this house number is in it, so the map marks the building. Labels are HTML over `public/harta-torontalului-72.svg`.
-- The largest useful picture is 400 px wide. The first screen is a drawing in the even, rounded stroke of the logo's monogram;
+- The first screen is a drawing in the even, rounded stroke of the logo's monogram;
   it stands on the thick line under the top section, and every page has that line.
 - The ISO statement on the official site is about the products, not about the company. Quote it that way.
+- "Cartușe originale (OEM) și compatibile pentru imprimante și multifuncționale" stands in the page description (meta tag) of every official page, and the slogan in the header picture.
