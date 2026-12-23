@@ -69,7 +69,9 @@ a[href^='tel:'] { white-space: nowrap; }
 .sm-burger { min-width: 6.25rem; }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius); background: var(--blue); color: #fff; }
 .call:hover { background: var(--blue-dark); }
-@media (min-width: 1280px) { .call { display: none; } .sm-cta { margin-left: .5rem; } .site-header .sm-list { gap: 0; } }
+@media (min-width: 1280px) { .call { display: none; } .sm-cta { margin-left: .5rem; } .site-header .sm-list { gap: 0; }
+  /* Three groups: one column each. */
+  .site-header .sm-panel[data-long]:not([hidden]):has(> .sm-group:nth-child(3)) { grid-template-columns: repeat(3, auto); max-width: 48rem; } }
 @media (max-width: 29.98rem) { .site-header .logo { width: 150px; height: 36px; } }
 @media (max-width: 374.98px) { .header-row { gap: .375rem; } .site-header .logo { width: 118px; height: 28px; } }
 
