@@ -1,0 +1,85 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "title": "Despre noi",
+    "description": "SC CLIMATEC SRL, înființată în 1999: compartimentele ofertare, comercial și montaj-service, vânzare en-gros de materiale de instalații termice, ISO 9001 din 2006."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "SC CLIMATEC SRL este o societate înființată în anul 1999, având capital privat, specializată în elaborarea și punerea în practică a soluțiilor optime în instalații HVAC."
+  },
+  "layout": [
+    {
+      "blockType": "points",
+      "title": "Trei compartimente",
+      "id": "compartimente",
+      "items": [
+        {
+          "name": "Ofertare",
+          "items": [
+            "Personal calificat pentru dimensionarea și optimizarea echipamentelor pentru instalații HVAC."
+          ]
+        },
+        {
+          "name": "Comercial",
+          "items": [
+            "Elaborarea și urmărirea ofertelor tehnico-economice."
+          ]
+        },
+        {
+          "name": "Montaj-service",
+          "items": [
+            "Personal calificat pentru activitățile de montaj și service post-vânzare."
+          ]
+        }
+      ],
+      "photo": {
+        "image": {
+          "$ref": "media/9"
+        },
+        "caption": "Hotel Amzei, București"
+      }
+    },
+    {
+      "blockType": "prose",
+      "title": "Dotări și oameni",
+      "tone": "pale",
+      "text": [
+        "Toate compartimentele societății beneficiază de dotări moderne și de o bază materială solidă, pornind de la softuri specializate.",
+        "Resursele umane sunt un capitol special, căruia managementul societății i-a acordat o atenție sporită."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Vânzare en-gros",
+      "id": "en-gros",
+      "text": [
+        "Desfășurăm în paralel și comercializarea en-gros a materialelor de instalații termice."
+      ],
+      "actions": [
+        {
+          "label": "Furnizorii noștri",
+          "href": "/furnizori"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "ISO 9001 din 2006",
+      "id": "calitate",
+      "tone": "pale",
+      "text": [
+        "Din 2006 am implementat standardul de calitate ISO 9001 (I-QNET), care certifică conformitatea activităților noastre.",
+        "Cereți odată cu oferta certificatul în vigoare și autorizațiile pentru lucrarea dumneavoastră, de exemplu ISCIR."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "certificate și autorizații în vigoare",
+      "text": "Tipul, numărul și valabilitatea fiecărui document."
+    }
+  ]
+}
