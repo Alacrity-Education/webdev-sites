@@ -1,5 +1,5 @@
-import { OFFICIAL, READ, WORK } from '@content/company'
-import { Ask, Mail, Source, Tel } from '@/components/Bits'
+import { WORK } from '@content/company'
+import { Ask, Mail, Tel } from '@/components/Bits'
 import { Road, Vehicle } from '@/components/Drawings'
 
 export default function Home() {
@@ -36,7 +36,7 @@ export default function Home() {
           </ul>
           <p className="buttons"><a className="btn btn-white" href="/servicii#parc-auto">Dimensiuni și capacități</a></p>
           <p className="source">Desene orientative, nu mașinile companiei.</p>
-          <Source page="servicii-transport.html">Pagina oficială nu este datată: confirmați cifrele la telefon.</Source>
+          <p className="source">Confirmați cifrele la telefon înainte de comandă.</p>
         </div>
       </section>
 
@@ -68,10 +68,6 @@ export default function Home() {
                 <dd>Avem experiență în transportul de marfă și suntem atenți la cerințele dumneavoastră.</dd>
               </div>
             </dl>
-            <p className="source sources">
-              Surse: <a href={`${OFFICIAL}valorile-in-care-credem.html`}>pagina oficială despre valori</a>; pentru anul 2009,{' '}
-              <a href={`${OFFICIAL}despre-noi.html`}>pagina oficială „Despre noi”</a>. Citite la <span className="nowrap">{READ}</span>.
-            </p>
           </div>
         </div>
       </section>
@@ -82,7 +78,7 @@ export default function Home() {
           <p className="big"><Tel /></p>
           <p><Mail /></p>
           <p><strong>Punct de lucru:</strong> {WORK[0]}, {WORK[1]}</p>
-          <p>Programul nu este publicat: sunați înainte de a veni. <a href="/contact">Toate datele de contact</a></p>
+          <p>Sunați înainte de a veni. <a href="/contact">Toate datele de contact</a></p>
         </div>
       </section>
     </>

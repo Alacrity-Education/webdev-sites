@@ -29,10 +29,10 @@ opening hours of the office and of the dispatch; tax number.
 
 - Address: the title of the contact page names Bd. Theodor Pallady 44 D and its map picture marks the same boulevard;
   the text and every footer name Șos. Olteniței 181.
-  The second is used, and the contact page says so.
+  The second is used.
 - Vans and curtain-siders: "up to 3.5 tonnes" and "goods up to 1,500 kg" stand side by side. The home page gives the lower figure,
   the services page both, with a request to ask by phone.
-- The published dimensions give more than the published 20–25 m³. Both are shown, with a note.
+- The published dimensions give more than the published 20–25 m³. The page shows 20–25 m³ and asks for confirmation.
 - Sector 3 of the registered office comes from the privacy notice.
 - A third e-mail address, on a general mail service, is left out until the company confirms it.
 
@@ -47,3 +47,8 @@ opening hours of the office and of the dispatch; tax number.
 - An SVG with `preserveAspectRatio="… slice"` and a width in percent crops its side between phone and desktop, and slid under the title.
   Give it the height and an `aspect-ratio` instead, and look at 768 and 1024 px.
 - Dashed lines in neighbouring columns meet cleanly with `background-repeat: round`.
+
+## Questions for the company
+
+- Which work location is right: Șos. Olteniței nr. 181 (used here) or Bd. Theodor Pallady nr. 44 D?
+- What is the limit for vans and curtain-siders: 3.5 tonnes or 1,500 kg? What is the inner volume?

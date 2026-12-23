@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 
-import { Gap, Head, Source } from '@/components/Bits'
+import { Gap, Head } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Despre noi',
@@ -25,7 +25,6 @@ export default function About() {
           </p>
           <p>Soluțiile pe care le oferim țin cont de calitatea transportului, de timp, de nevoile clientului și de costuri.</p>
           <p><a href="/servicii">Serviciile noastre și parcul auto</a></p>
-          <Source page="despre-noi.html" />
         </div>
       </section>
 
@@ -44,13 +43,12 @@ export default function About() {
               24 de ore din 24, astfel încât bunurile să ajungă în siguranță, la locul și la momentul potrivit.
             </p>
             <p>Transportul se execută în baza convențiilor internaționale CMR. Marfa este asigurată.</p>
-            <Gap>Numele asiguratorului și limita de despăgubire nu sunt publicate pe site-ul oficial.</Gap>
+            <Gap>Numele asiguratorului și limita de despăgubire.</Gap>
             <h3 id="suport">Suport profesionist</h3>
             <p>
               Suntem aici pentru a vă oferi soluții de transport în București și în țară. Ne bazăm pe experiența noastră
               în transportul de marfă și pe atenția acordată cerințelor dumneavoastră.
             </p>
-            <Source page="valorile-in-care-credem.html" />
           </div>
         </div>
       </section>

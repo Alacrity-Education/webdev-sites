@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-import { EMAIL, OFFICIAL, PHONE, READ } from '@content/company'
+import { EMAIL, PHONE } from '@content/company'
 
 const phone = PHONE.replaceAll(' ', '\u00a0')
 export const TEL = `tel:+4${PHONE.replaceAll(' ', '')}`
@@ -17,16 +17,9 @@ export const Ask = () => (
   </p>
 )
 
-/** Something the official site does not publish or does not say clearly. */
+/** Something the company still has to supply. */
 export const Gap = ({ children }: { children: ReactNode }) => (
   <p className="gap"><strong>De completat de companie.</strong> {children}</p>
-)
-
-export const Source = ({ page, children }: { page: string; children?: ReactNode }) => (
-  <p className="source">
-    {children}{children ? ' ' : ''}Sursa: <a href={OFFICIAL + page}>transexpresprompt.ro/{page}</a>, citită la{' '}
-    <span className="nowrap">{READ}</span>.
-  </p>
 )
 
 export const Specs = ({ rows }: { rows: [string, string][] }) => (

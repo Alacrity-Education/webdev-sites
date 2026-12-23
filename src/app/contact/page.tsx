@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
-import { DISPATCH, LEGAL, MAP, OFFICIAL, SEAT, WORK } from '@content/company'
-import { Ask, Gap, Head, Mail, Source, Tel } from '@/components/Bits'
+import { DISPATCH, LEGAL, MAP, SEAT, WORK } from '@content/company'
+import { Ask, Gap, Head, Mail, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Contact',
@@ -26,15 +26,8 @@ export default function Contact() {
             </div>
             <div><dt>Sediu social</dt><dd>{LEGAL}<br />{SEAT[0]}<br />{SEAT[1]}</dd></div>
           </dl>
-          <p>
-            Sunați înainte de a veni la punctul de lucru. Pagina oficială de contact dă două locuri: titlul scrie
-            Bulevardul Theodor Pallady nr. 44 D, iar harta arată tot acel bulevard. Aici este adresa din textul paginii și din
-            subsolul site-ului oficial.
-          </p>
-          <Gap>Programul de lucru al biroului și al dispeceratului și codul fiscal nu sunt publicate pe site-ul oficial.</Gap>
-          <Source page="contact.html">
-            Sectorul sediului social apare în <a href={`${OFFICIAL}termeni.html`}>informarea privind datele personale</a>.
-          </Source>
+          <p>Sunați înainte de a veni la punctul de lucru.</p>
+          <Gap>Programul de lucru al biroului și al dispeceratului, codul fiscal.</Gap>
         </div>
       </section>
     </>

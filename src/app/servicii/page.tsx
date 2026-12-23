@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import { cold, vans } from '@content/company'
-import { Ask, Gap, Head, Source, Specs } from '@/components/Bits'
+import { Ask, Gap, Head, Specs } from '@/components/Bits'
 import { Vehicle } from '@/components/Drawings'
 
 export const metadata: Metadata = {
@@ -60,7 +60,7 @@ export default function Services() {
             </div>
           </div>
           <p className="source">Desene orientative, nu mașinile companiei.</p>
-          <Source page="servicii-transport.html">Pagina oficială nu este datată: confirmați cifrele la telefon.</Source>
+          <p className="source">Confirmați cifrele la telefon înainte de comandă.</p>
         </div>
       </section>
 
@@ -68,14 +68,12 @@ export default function Services() {
         <h2>De confirmat înainte de comandă</h2>
         <div className="prose">
           <p>
-            <strong>Greutatea.</strong> Pagina oficială dă două cifre pentru dube și prelate: capacitate până la 3,5 tone și
-            greutatea mărfii până la 1.500 kg. Pentru o marfă mai grea de 1.500 kg, întrebați la telefon.
+            <strong>Greutatea.</strong> Pentru o marfă mai grea de 1.500 kg, întrebați la telefon.
           </p>
           <p>
-            <strong>Volumul.</strong> Dimensiunile publicate dau un volum mai mare decât cei 20–⁠25 m³ indicați.
-            Pentru o marfă voluminoasă, cereți dimensiunile interioare ale mașinii.
+            <strong>Volumul.</strong> Pentru o marfă voluminoasă, cereți dimensiunile interioare ale mașinii.
           </p>
-          <Gap>Tarifele, numărul de mașini și fotografii ale flotei nu sunt publicate pe site-ul oficial.</Gap>
+          <Gap>Tarifele, numărul de mașini și fotografii ale flotei.</Gap>
         </div>
       </section>
     </>

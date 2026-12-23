@@ -38,7 +38,7 @@ export function Shell({ children }: { children: ReactNode }) {
           <nav aria-label="Meniul din subsol">
             <ul>
               {menu.map((m) => <li key={m.label}><a href={m.href}>{m.label}</a></li>)}
-              <li><a href={`${OFFICIAL}termeni.html`}>Politica de confidențialitate (pe site-ul oficial)</a></li>
+              <li><a href={`${OFFICIAL}termeni.html`}>Politica de confidențialitate (transexpresprompt.ro)</a></li>
             </ul>
           </nav>
         </div>

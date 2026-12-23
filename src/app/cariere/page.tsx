@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import { EMAIL } from '@content/company'
-import { Gap, Head, Mail, Source } from '@/components/Bits'
+import { Gap, Head, Mail } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Cariere',
@@ -22,8 +22,7 @@ export default function Careers() {
             Sperăm că vei considera compania noastră o posibilă oportunitate de dezvoltare a carierei tale. Ai tot sprijinul
             necesar pentru a obține rezultate foarte bune.
           </p>
-          <Gap>Posturile deschise și cerințele pentru fiecare nu sunt publicate pe site-ul oficial.</Gap>
-          <Source page="cariere.html" />
+          <Gap>Posturile deschise și cerințele pentru fiecare.</Gap>
         </div>
       </section>
     </>
