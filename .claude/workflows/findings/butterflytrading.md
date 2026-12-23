@@ -28,7 +28,7 @@ The original menu is flat, so there are no dropdowns here.
 - The company's site does not mention exhibitions, so the pages do not either.
 - The address is a registered office, labelled "Sediu social", without a map.
 - Seven gallery photos are left out: three carry a newspaper's or news site's mark, four show another company's brand (a venue). One more (PIC026) is nearly the same as PIC035.
-- Photographers' marks stay visible. No photo is captioned with a person or a place.
+- Photographers' marks stay visible, so marked photos (PIC025, PIC034, PIC035) are shown uncropped. No photo is captioned with a person or a place.
 - Colours: charcoal and sand from the logo. The logo's double frame is used once, around the contact card. Font: Ysabeau Office (lining figures, has ș and ț).
 - The price table draws the butterflies of each package, 25 on a line (`src/blocks/PriceList.tsx`, `public/fluture.svg`).
 - Changed copies in git: `public/foto/` (two photos over 1 MB, made smaller), the logo traced as shapes, and the share image made from it. All other photos are linked.
@@ -36,4 +36,5 @@ The original menu is flat, so there are no dropdowns here.
 ## For the next site
 
 - A logo of 300 px traces well with `potrace` when each tone is traced separately: enlarge 10 times, one threshold for the outline, one for the lighter pattern.
+- A table with a drawing in it can grow past its column and into the gap without widening the page, so an overflow test passes. Look at it between 960 and 1280 px.
 - A gallery in CSS columns ends unevenly. Add up height / width per column and order the photos so that the sums are close.

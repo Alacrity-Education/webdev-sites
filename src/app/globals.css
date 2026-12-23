@@ -145,12 +145,13 @@ a[href^='tel:'] { white-space: nowrap; }
 .species figcaption { margin-top: .5rem; font-size: 1.125rem; }
 @media (min-width: 40rem) { .flock { margin-top: 0; } .prices tbody th { display: grid; grid-template-columns: 5rem auto; align-items: start; } .flock { margin-top: .3125rem; } }
 @media (min-width: 60rem) { .prices { grid-template-columns: minmax(0, 1fr) 21rem; } }
+@media (min-width: 60rem) and (max-width: 79.99rem) { .prices { column-gap: 4rem; } .flock { --t: .75rem; } }
 
 /* Contact page */
 .group + .group { margin-top: 2.75rem; }
 .group h2 { margin-bottom: 1rem; }
 .contact { align-items: start; }
-.contact > img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.contact > img { width: 100%; }
 
 /* Gallery */
 .gallery { columns: 3 19rem; column-gap: .75rem; }
