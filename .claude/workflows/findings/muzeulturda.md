@@ -65,14 +65,14 @@ The original has a top bar (Program, Bilete și tarife, Facebook) and eight grou
 | --- | --- |
 | Top bar: Program, Bilete și tarife | One button, "Program și bilete" → `/vizita`; the bar is gone |
 | Top bar: Facebook | Footer and `/contact` |
-| Despre noi, Descriere MIT (same address twice) | Despre noi > Descriere MIT → `/despre`, once |
+| Despre noi, Descriere MIT | Despre noi > Descriere MIT → `/despre` |
 | Scurt istoric al Turzii | Despre noi > `/istoria-turzii` |
 | Evenimente | Plain link → `/evenimente` (no group in the original either) |
 | Expoziții: Permanente and Temporare inside the page | Expoziții, with the same two headings: `/expozitia-permanenta`, its five themes, and `/expozitia-permanenta#temporare` |
 | Colecții and its five children | Same labels and order, plus "Toate colecțiile" for the parent page |
 | Educație: tabs Copii and Adulți, offer PDF | Educație: `/scoli`, `/scoli#programare`, `/scoli#alte-ateliere`, PDF on the official site |
 | Arheologie: tabs Colocviu, Castru, Descărcări arheologice | Arheologie: `/castrul-roman`, `/cercetare`, `/cercetare#descarcare`, `/cercetare#colocviu` |
-| Proiecte > Proiecte culturale 2024 | Merged into Arheologie as a small heading: its only project is about urban archaeology, and eight groups do not fit at 1024 px → `/evenimente/de-la-potaissa-la-turda` |
+| Proiecte > Proiecte culturale 2024 | Merged into Arheologie as a small heading: its project is about urban archaeology, and eight groups do not fit at 1024 px → `/evenimente/de-la-potaissa-la-turda` |
 | Anunțuri | Anunțuri → new page `/anunturi`, with links to the official lists |
 | Anunțuri > Formulare online | `/anunturi#formulare`, all five Word files on the official site |
 | Footer: Date de interes public | Anunțuri, external link |
@@ -80,7 +80,7 @@ The original has a top bar (Program, Bilete și tarife, Facebook) and eight grou
 
 Added pages: Secția Etnografică is under Expoziții, Castrul roman and Cercetare under Arheologie, Echipa and Contact under Despre noi. Contact is also linked from the hours section on the front page.
 
-Not carried over: the older `/expozitii/permanente/...` pages linked from the original's front page, because `/expozitii/` has fuller pages on the permanent themes. "Industria ceramică", one of them, announces a temporary exhibition from 2014.
+Not carried over: the `/expozitii/permanente/...` pages linked from the original's front page; the permanent themes come from `/expozitii/`.
 
 At 1024 px the bar needs a smaller logo, 15 px labels and tighter padding: see the 1024–1239 px rule in `globals.css`.
 
@@ -106,10 +106,10 @@ At 1024 px the bar needs a smaller logo, 15 px labels and tighter padding: see t
 
 ## Source-site notes
 
-- The official contact page still lists older museum prices (14, 7 and 3 lei). The tariffs page (16, 8 and 4 lei) is the one used.
-- The education page also shows felting, painting and wood-painting workshops without prices or details; only the eleven in the 2026–2027 brochure are listed as workshops here; the others are external links under `/scoli#alte-ateliere`.
-- The official pages disagree on workshop fees: individual workshop pages show 11 and 17 lei, while the 2026–2027 brochure and the education page show 20 and 25 lei. The brochure values are used.
-- The book launch was on 10 November 2026; its post is dated 11 November.
+- Museum prices: the tariffs page (16, 8 and 4 lei) is used.
+- Only the eleven workshops of the 2026–2027 brochure are listed as workshops; the others are external links under `/scoli#alte-ateliere`.
+- Workshop fees: the values of the 2026–2027 brochure are used.
+- The book launch is dated 10 November 2026.
 - Some titles on the source use mathematical bold Unicode letters. Normalise with `unicodedata.normalize('NFKC', text)` before searching or copying, or a search misses them.
 - The logo is a transparent PNG. `public/logo.svg` and `public/logo-alb.svg` were traced from its alpha channel with potrace.
 
@@ -147,15 +147,13 @@ All images are from the museum's own site.
 
 Logo: https://muzeulturda.com/wp-content/uploads/2019/06/mit.png
 
-Left out: book-launch photos with a third-party watermark, photos with recognisable children or visitors, staff portraits, the workshop poster with a personal phone number, and stock pictures of other sites.
+Left out: book-launch photos with a third-party watermark, photos with recognisable children or visitors, staff portraits, and stock pictures of other sites.
 
-## Open placeholders
+## Questions for the museum
 
-- Opening hours of the Castrul roman and of the Secția Etnografică (not published separately).
-- Hours on public holidays.
-- Step-free access, parking, cloakroom, card payment.
-- Photographs of the Secția Etnografică; those shown are from the collection and captioned so.
-- A larger photograph of the building (the published one is 500 × 375).
-- Colloquium themes for 2017, 2018 and after 2019.
-- Upcoming events: none was announced on 22 December 2026.
-- Prices are those set by H.C.L. 153/22.12.2025 for 2026; check them in January 2027.
+- What are the opening hours of the Castrul roman and of the Secția Etnografică, and the hours on public holidays?
+- Is there step-free access, parking, a cloakroom and card payment?
+- Can the museum send photographs of the Secția Etnografică (those shown are from the collection and captioned so) and a larger photograph of the building?
+- Which were the colloquium themes for 2017, 2018 and after 2019?
+- Which events are coming up?
+- Do the prices set by H.C.L. 153/22.12.2025 for 2026 apply in January 2027?
