@@ -1,0 +1,360 @@
+{
+  "systems": [
+    {
+      "id": "climatizare",
+      "label": "Climatizare",
+      "photo": {
+        "image": {
+          "$ref": "media/37"
+        },
+        "caption": "Chiller Trane, sediu de birouri, str. Nicolae Iorga"
+      },
+      "text": "Ventiloconvectoare și chillere, unități de tip duct, VRV și Roof-Top."
+    },
+    {
+      "id": "sanitare",
+      "label": "Sanitare",
+      "photo": {
+        "image": {
+          "$ref": "media/43"
+        },
+        "caption": "Conducte și pompe, clinica Euromaterna"
+      },
+      "text": "Instalații sanitare și hidrofoare."
+    },
+    {
+      "id": "termice",
+      "label": "Termice",
+      "photo": {
+        "image": {
+          "$ref": "media/2"
+        },
+        "caption": "Cazane Viessmann, Pavilion Expozițional Constanța"
+      },
+      "text": "Instalații de încălzire cu centrale termice."
+    },
+    {
+      "id": "ventilatie",
+      "label": "Ventilație",
+      "photo": {
+        "image": {
+          "$ref": "media/26"
+        },
+        "caption": "Tubulatură rotundă, reprezentanța auto Renault"
+      },
+      "text": "Centrale de tratare a aerului, ventilatoare și tubulaturi confecționate de noi."
+    }
+  ],
+  "works": [
+    {
+      "id": "pavilion-expozitional",
+      "name": "Pavilion Expozițional Constanța",
+      "place": "Faleza Nord, Constanța",
+      "cover": {
+        "$ref": "media/1"
+      },
+      "photos": [
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        }
+      ],
+      "systems": {
+        "climatizare": "Ventiloconvectoare și chillere Trane",
+        "sanitare": "Hidrofoare Wilo",
+        "termice": "Centrale termice Viessmann",
+        "ventilatie": "Centrale de tratare a aerului Trane, ventilatoare Systemair"
+      }
+    },
+    {
+      "id": "birouri-galati",
+      "name": "Sediu de birouri, Galați",
+      "place": "Centru, Galați",
+      "cover": {
+        "$ref": "media/7"
+      },
+      "photos": [
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/11"
+        }
+      ],
+      "systems": {
+        "climatizare": "Ventiloconvectoare și chillere Trane",
+        "termice": "Centrale termice Viessmann",
+        "ventilatie": "Ventilatoare Systemair"
+      }
+    },
+    {
+      "id": "camera-de-comert",
+      "name": "Camera de Comerț, Industrie și Navigație Constanța",
+      "place": "Tomis Nord, Constanța",
+      "cover": {
+        "$ref": "media/12"
+      },
+      "photos": [
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/14"
+        },
+        {
+          "$ref": "media/15"
+        },
+        {
+          "$ref": "media/16"
+        }
+      ],
+      "systems": {
+        "climatizare": "Ventiloconvectoare și chillere Daikin"
+      }
+    },
+    {
+      "id": "birouri-delfinariu",
+      "name": "Sediu de birouri, zona Delfinariu",
+      "place": "Delfinariu, Constanța",
+      "cover": {
+        "$ref": "media/17"
+      },
+      "photos": [
+        {
+          "$ref": "media/18"
+        },
+        {
+          "$ref": "media/19"
+        },
+        {
+          "$ref": "media/20"
+        }
+      ],
+      "systems": {
+        "climatizare": "Unități split de tip duct Midea",
+        "ventilatie": "Ventilatoare Systemair"
+      }
+    },
+    {
+      "id": "peugeot",
+      "name": "Reprezentanța auto Peugeot",
+      "place": "Lazu, Constanța",
+      "cover": {
+        "$ref": "media/21"
+      },
+      "photos": [
+        {
+          "$ref": "media/22"
+        },
+        {
+          "$ref": "media/23"
+        },
+        {
+          "$ref": "media/24"
+        }
+      ],
+      "systems": {
+        "climatizare": "Unități VRV Midea",
+        "ventilatie": "Ventilatoare Systemair"
+      }
+    },
+    {
+      "id": "renault",
+      "name": "Reprezentanța auto Renault",
+      "place": "Ieșirea spre Ovidiu, Constanța",
+      "cover": {
+        "$ref": "media/25"
+      },
+      "photos": [
+        {
+          "$ref": "media/26"
+        },
+        {
+          "$ref": "media/27"
+        },
+        {
+          "$ref": "media/28"
+        },
+        {
+          "$ref": "media/29"
+        }
+      ],
+      "systems": {
+        "climatizare": "Unități Roof-Top Trane",
+        "sanitare": "Hidrofor Wilo",
+        "termice": "Centrale termice Viessmann",
+        "ventilatie": "Unități Roof-Top Trane, ventilatoare Systemair"
+      }
+    },
+    {
+      "id": "cardinal-motors",
+      "name": "Reprezentanța auto Cardinal Motors",
+      "place": "Ieșirea spre Ovidiu, Constanța",
+      "cover": {
+        "$ref": "media/30"
+      },
+      "photos": [
+        {
+          "$ref": "media/31"
+        },
+        {
+          "$ref": "media/32"
+        },
+        {
+          "$ref": "media/33"
+        },
+        {
+          "$ref": "media/34"
+        }
+      ],
+      "systems": {
+        "climatizare": "Ventiloconvectoare și chiller Rhoss",
+        "termice": "Centrale termice Viessmann",
+        "ventilatie": "Ventilatoare Systemair"
+      }
+    },
+    {
+      "id": "birouri-iorga",
+      "name": "Sediu de birouri, str. Nicolae Iorga",
+      "place": "Str. Nicolae Iorga, Constanța",
+      "cover": {
+        "$ref": "media/35"
+      },
+      "photos": [
+        {
+          "$ref": "media/36"
+        },
+        {
+          "$ref": "media/37"
+        },
+        {
+          "$ref": "media/38"
+        },
+        {
+          "$ref": "media/39"
+        }
+      ],
+      "systems": {
+        "climatizare": "Ventiloconvectoare și chiller Trane",
+        "termice": "Centrale termice Viessmann"
+      }
+    },
+    {
+      "id": "euromaterna",
+      "name": "Clinica de Obstetrică-Ginecologie Euromaterna",
+      "place": "Str. Ștefăniță Vodă, Constanța",
+      "cover": {
+        "$ref": "media/40"
+      },
+      "photos": [
+        {
+          "$ref": "media/41"
+        },
+        {
+          "$ref": "media/42"
+        },
+        {
+          "$ref": "media/43"
+        },
+        {
+          "$ref": "media/44"
+        }
+      ],
+      "systems": {
+        "climatizare": "Chiller Trane, aparate de aer condiționat Vortex",
+        "sanitare": "Hidrofor Wilo",
+        "termice": "Centrale termice Viessmann",
+        "ventilatie": "Centrale Trane de tratare a aerului pentru camere curate"
+      }
+    },
+    {
+      "id": "complex-tomis",
+      "name": "Complex Sportiv Tomis Constanța",
+      "place": "Str. Flămânda, Constanța",
+      "cover": {
+        "$ref": "media/45"
+      },
+      "photos": [
+        {
+          "$ref": "media/46"
+        },
+        {
+          "$ref": "media/47"
+        }
+      ],
+      "systems": {
+        "climatizare": "Aparate de aer condiționat de tip duct Midea",
+        "ventilatie": "Ventilatoare Systemair"
+      }
+    },
+    {
+      "id": "sala-otopeni",
+      "name": "Sala de Sport Otopeni",
+      "place": "Otopeni",
+      "cover": {
+        "$ref": "media/48"
+      },
+      "photos": [
+        {
+          "$ref": "media/49"
+        },
+        {
+          "$ref": "media/50"
+        },
+        {
+          "$ref": "media/51"
+        },
+        {
+          "$ref": "media/52"
+        }
+      ],
+      "systems": {
+        "climatizare": "Aparate de aer condiționat de tip duct Midea",
+        "ventilatie": "Ventilatoare Systemair"
+      }
+    },
+    {
+      "id": "terasa-by-tony",
+      "name": "Terasa By Tony",
+      "place": "Stațiunea Mamaia",
+      "cover": {
+        "$ref": "media/53"
+      },
+      "photos": [
+        {
+          "$ref": "media/54"
+        },
+        {
+          "$ref": "media/55"
+        },
+        {
+          "$ref": "media/56"
+        },
+        {
+          "$ref": "media/57"
+        }
+      ],
+      "systems": {
+        "climatizare": "Ventiloconvectoare și chiller Acson",
+        "ventilatie": "Ventilatoare Systemair"
+      }
+    }
+  ]
+}
