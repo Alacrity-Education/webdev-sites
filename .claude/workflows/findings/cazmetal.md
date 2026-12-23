@@ -27,18 +27,17 @@ The button "Cereți ofertă" leads to `/contact#oferta`: phone and both e-mail a
 
 - When is the workshop open for visits and deliveries?
 - Which quality certificate is in force, for which activities and until when?
-- Are the working sizes still right (cutting, milling, grinding, bending, rolling, pressing)?
+- Which working sizes apply (cutting, milling, grinding, bending, rolling, pressing)?
 - Which sizes can be turned?
 - Are the thickness and length for bending (5 × 2000 mm) and rolling (15 × 2500 mm) meant for steel sheet?
-- Which clients may be named today, and how should their names be written?
+- Which clients may be named today?
 - Which of the two e-mail addresses should receive requests for offers?
-- Which newer photos of your own work may be shown?
+- Which photos of your own work may be shown?
 - Is the map point (45.124740, 25.742459) the entrance visitors should use?
 
 ## Choices to confirm with the company
 
-- The text says "din anul 2000" instead of a number of years.
-- Romanian letters added; client names written in their usual form.
+- Romanian letters added.
 - The wordmark is redrawn as SVG from its typeface, Bebas Neue, which is also the heading font.
 - Service pictures are not used; the photos show products and installation work.
 - Cropped copies in `public/images/`: the building, one handwheel, one chute, the share picture. All other photos are linked.
