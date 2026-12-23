@@ -1,6 +1,6 @@
 # palatulcopiilorcraiova
 
-Source: https://palatulcopiilorcraiova.ro, read December 2026. `/robots.txt` answers 404, so there are no restrictions.
+Source: https://palatulcopiilorcraiova.ro, read December 2026.
 Romanian only.
 
 ## Original menu and where each item went
@@ -22,28 +22,27 @@ Romanian only.
 | Informații de interes public | `/informatii-publice`: newest documents, then the official archive page |
 | Contact | `/contact` |
 
-Circles in the old menu that are not in the 2026–2027 offer have no page. The offer PDF decides. `/cercuri` names the two at
+Circles of the original menu that are not in the 2026–2027 offer have no page. The offer PDF decides. `/cercuri` names the two at
 Craiova (Fizică aplicată – robotică, Machete) and links to the official page of the second one and to the 2024–2025 descriptions.
 Not carried over: Harta parteneriatelor, Elevi, Perfecționare, Navomodele, and the clubs'
-former circles (Judo, Radioclub, Karting and others).
+circles that are not in the offer (Judo, Radioclub, Karting and others).
 
-## Open placeholders (marked "De completat" on the pages)
+## Questions for the palace (marked "De completat" on the pages)
 
-- secretariat hours
-- enrolment calendar for 2026–2027, and whether enrolment is possible during the year
-- addresses and phone numbers of the six clubs
-- a photograph of the building
-- timetables: Karting and Etnografie (Craiova), Matematică (Segarcea), Informatică (Poiana Mare), both circles at Băilești, Jocuri logice, Electrotehnică and Etnografie (Filiași)
-- descriptions: English (Segarcea), European studies (Filiași), folk music (Băilești); minimum age: folk music (Băilești), logic games (Filiași)
-- current organisation chart
-- holiday programme, 2027 calendar of the contest "Basmele Reginei Maria"
+- What are the secretariat hours?
+- What is the enrolment calendar for 2026–2027, and can children enrol during the year?
+- What are the addresses and phone numbers of the six clubs?
+- Can the palace send a photograph of the building?
+- What are the timetables of Karting and Etnografie (Craiova), Matematică (Segarcea), Informatică (Poiana Mare), both circles at Băilești, Jocuri logice, Electrotehnică and Etnografie (Filiași)?
+- How should English (Segarcea), European studies (Filiași) and folk music (Băilești) be described, and what is the minimum age for folk music (Băilești) and logic games (Filiași)?
+- What is the organisation chart, the holiday programme and the 2027 calendar of the contest "Basmele Reginei Maria"?
 
-## Where official pages differ, and what is used
+## Sources used
 
-- Minimum ages: the youngest group in the 2026–2027 timetable, when it differs from the 2024–2025 description; the page shows both.
-- Secretariat hours and enrolment periods are known only for 2024–2025, and are shown with that year next to the placeholder.
+- Minimum ages: the youngest group in the 2026–2027 timetable, shown beside the age of the 2024–2025 description.
+- Secretariat hours and enrolment periods: 2024–2025, shown with that year next to the placeholder.
 - E-mail: the address on the contact page.
-- Third school module: printed with the year 2026 in the regulation, read as January 2027.
+- Third school module: January 2027.
 - Izmir mobility 2024: 10–14 June, from the project text.
 
 ## For the next site
@@ -59,4 +58,4 @@ former circles (Judo, Radioclub, Karting and others).
 ## Source of the attendance rules
 
 The first 10 days and the three absences in a row are in the notes at the end of the 2026–2027 application form
-(`cerere-inscriere-Palat-si-structuri-2026-2027.pdf`), not in the ROF or ROI. The 2025–2026 form had a different absence rule.
+(`cerere-inscriere-Palat-si-structuri-2026-2027.pdf`).
