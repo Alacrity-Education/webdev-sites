@@ -12,21 +12,21 @@ The photos and the logo are to be supplied by the company (`robots.txt` closes `
 | Produse, with the side list Candele, Catui, Iconite | `/produse`, a dropdown to `#candele`, `#catui`, `#iconite`; the photos are linked on the official pages |
 | Contact, with a form | `/contact`; the form stays on the official page, linked from here |
 
-"Catalog produse" is a placeholder on `/produse`. The front page repeats the text of "Despre noi".
+"Catalog produse" is a placeholder on `/produse`. The front page uses the text of "Despre noi".
 
-## Open placeholders
+## Questions for the company
 
-- Logo (the name is set in type) and product photos (drawings are used).
-- Catalogue as a document; materials, sizes, minimum quantity, delivery (`/produse`).
-- Metallising: largest part, minimum quantity, times, rate; tax and trade register numbers (`/despre-noi`).
-- Opening hours and e-mail address (`/contact`).
+- Can the company send its logo (the name is set in type) and product photos (drawings are used)?
+- Is there a catalogue as a document, and what are the materials, sizes, minimum quantity and delivery (`/produse`)?
+- Metallising: what are the largest part, minimum quantity, times and rate, and what are the tax and trade register numbers (`/despre-noi`)?
+- What are the opening hours and e-mail address (`/contact`)?
 
 ## Choices to confirm with the company
 
 - How are the names of the three managers written with diacritics?
 - The street is written Intrarea Dușului, as on OpenStreetMap.
 - Are the sizes of 310 "Icoane 10/13" and 324 "Icoane 20/24" in centimetres?
-- "Over 12 years of experience": how many years should the page give today? It is not on the front page.
+- How many years of experience should the page give?
 - Colours: dark green, beige and orange, as on the company's pages.
 
 ## For the next site
