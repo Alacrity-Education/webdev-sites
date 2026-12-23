@@ -1,13 +1,12 @@
 import React from 'react'
 import type { Block } from '@/types'
 import { Entries } from './Entries'
-import { Certificates, Contact } from './Firm'
+import { Contact } from './Firm'
 import { Section } from './Section'
 import { List } from './Simple'
 
 /** `blockType` in content/pages/*.json → component. The other fields are the component's props. */
 const BLOCKS: Record<string, unknown> = {
-  certificates: Certificates,
   contact: Contact,
   entries: Entries,
   list: List,

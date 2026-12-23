@@ -139,11 +139,6 @@ p { text-wrap: pretty; }
 .facts dd { overflow-wrap: anywhere; }
 @media (min-width: 36rem) { .facts > div { grid-template-columns: 11.5rem minmax(0, 1fr); align-items: baseline; } }
 
-.badges { display: grid; gap: 2.25rem 2rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); }
-.badges > li { min-width: 0; }
-.badges img { width: auto; height: 14rem; object-fit: contain; object-position: left bottom; }
-.badges h3 { margin-top: 1rem; }
-.badges p { margin-top: .25rem; }
 .numbers span { display: block; color: var(--muted); }
 
 /* Footer */

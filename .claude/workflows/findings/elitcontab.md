@@ -20,21 +20,20 @@ The original menu is flat, so this one is flat too, in the same order.
 
 ## Choices
 
-- The accounting details (evidență financiară și de gestiune, evidență de personal, INTRASTAT, documentație pentru credite) come from the description of the official site, not from its visible text. The page says so.
-- E-mail: the contact page gives office@elitcontab.com, the side column of every page office@elitcontab.ro. The second is used. Ask the firm which one is right.
+- The accounting details (evidență financiară și de gestiune, evidență de personal, INTRASTAT, documentație pentru credite) come from the description of the official site, not from its visible text.
+- E-mail: office@elitcontab.ro is used.
 - The sentence about funding programmes "running now" is left out, because it has no date.
-- Certificates are the firm's own published emblems, linked, with a note that they carry no date.
+- Certificates: one past-tense sentence with the year of the official site (2009), no emblems. OHSAS 18001 ended in 2021.
 - The address opens a map search, not a confirmed point.
-- The home page names the source of each list, because its services and questions come from inner pages of the official site.
 - No photographs are published, so the first screen is our own drawing of an account book. The double line under a final total is the one motif.
 
 ## Open placeholders
 
 - Opening hours, floor or office number, postal code
-- E-mail address to be confirmed
+- To confirm: the e-mail address, and the street number of the office (93 or 271)
 - Prices
 - Team and professional membership of the accountants
-- Issue date and validity of the certificates
+- Certificates in force, with date and validity
 - Funding programmes the firm works with now
 - Photographs of the office or team
 
@@ -45,4 +44,4 @@ The original menu is flat, so this one is flat too, in the same order.
 
 ## Final check
 
-- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
+- Working notes were taken off the pages.
