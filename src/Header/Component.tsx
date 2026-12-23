@@ -2,14 +2,19 @@ import Link from 'next/link'
 import React from 'react'
 
 import { Logo } from '@/components/Logo'
-import { getGlobal } from '@/data/site'
+import { getGlobal, getMachines } from '@/data/site'
 import { type MenuItem, type MenuLink, SiteMenu } from './SiteMenu'
 import './site-menu.css'
 
 export type Nav = { items: MenuItem[]; cta: MenuLink; phone: MenuLink }
 
 export async function Header() {
-  const { items, cta, phone } = await getGlobal<Nav>('header')
+  const [{ items, cta, phone }, machines] = await Promise.all([getGlobal<Nav>('header'), getMachines()])
+  // Machine pages have no menu link of their own: they mark the items they are offered under.
+  const marked = items.map((item) => {
+    const own = [item.href, ...(item.children ?? []).map((c) => ('href' in c ? c.href : undefined))]
+    return { ...item, pages: machines.filter((m) => m.where.some((w) => own.includes(`/pentru-${w}`))).map((m) => `/espresoare/${m.slug}`) }
+  })
   return (
     <header className="site-header">
       <div className="wrap header-row">
@@ -25,7 +30,7 @@ export async function Header() {
           </svg>
           <span>{phone.label}</span>
         </a>
-        <SiteMenu cta={cta} items={items} />
+        <SiteMenu cta={cta} items={marked} />
       </div>
     </header>
   )

@@ -23,6 +23,7 @@ export const MachinePage: React.FC<{ machine: Machine; group: MachineGroup }> = 
             <p className="terms">
               <strong>În comodat {minimum(m.min)}</strong>
               {m.people && <span>Recomandat pentru birouri de {joined(m.people)}</span>}
+              <span>Confirmați condițiile la telefon.</span>
               <A href="/servicii#comodat">Ce înseamnă comodat</A>
             </p>
           ) : (

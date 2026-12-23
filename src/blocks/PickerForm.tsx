@@ -79,6 +79,7 @@ export const PickerForm: React.FC<{ machines: CardMachine[]; id?: string }> = ({
             )}
             <Link href="/espresoare#lista">Toate modelele</Link>
           </p>
+          <p className="note">Confirmați consumul minim și condițiile de comodat la telefon.</p>
         </div>
       </div>
     </section>

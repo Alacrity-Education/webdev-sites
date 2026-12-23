@@ -17,7 +17,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + .5rem); -webkit-text-size-adjust: 100%; }
-body { margin: 0; overflow-x: clip; background: #fff; color: var(--ink); font: 400 1.0625rem/1.55 var(--f-sans), Arial, sans-serif; }
+body { display: flex; flex-direction: column; min-height: 100svh; margin: 0; overflow-x: clip; background: #fff; color: var(--ink); font: 400 1.0625rem/1.55 var(--f-sans), Arial, sans-serif; }
 h1, h2, h3, p, ul, ol, dl, dd, figure, fieldset { margin: 0; padding: 0; border: 0; }
 ul, ol { list-style: none; }
 img { display: block; max-width: 100%; height: auto; }
@@ -216,7 +216,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .placeholder strong { color: #7d5300; }
 
 /* Footer */
-.site-footer { padding-block: 3rem 2rem; background: var(--blue-deep); color: #fff; font-size: 1rem; }
+.site-footer { margin-top: auto; padding-block: 3rem 2rem; background: var(--blue-deep); color: #fff; font-size: 1rem; }
 .footer-grid { display: grid; gap: 2.25rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.5rem), 1fr)); }
 .site-footer address { font-style: normal; }
 .footer-name { display: block; margin-bottom: .5rem; font-size: 1.375rem; font-weight: 800; }

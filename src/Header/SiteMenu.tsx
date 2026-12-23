@@ -10,7 +10,7 @@ import { usePathname } from 'next/navigation'
  */
 export type MenuLink = { label: string; href: string; external?: boolean }
 export type MenuGroup = { label: string; children: MenuLink[] }
-export type MenuItem = { label: string; href?: string; external?: boolean; children?: (MenuLink | MenuGroup)[] }
+export type MenuItem = { label: string; href?: string; external?: boolean; children?: (MenuLink | MenuGroup)[]; /** Pages without a menu link that belong to this item. */ pages?: string[] }
 type Strings = { nav: string; open: string; close: string; external: string }
 
 const clean = (p: string) => p.replace(/[?#].*$/, '').replace(/\/$/, '') || '/'
@@ -106,15 +106,13 @@ export function SiteMenu({
   // A link to a #section counts only when no item, and not the header button, links to the
   // page itself, so /colectii marks "Colecții" and not the group that points at one part of it.
   const at = (l: MenuLink) => {
-    const h = clean(l.href)
-    // A home page (/ or /hu) starts every address, so only the exact address counts.
-    const home = /^\/([a-z]{2})?$/.test(h)
-    return !l.external && (path === h || (!home && path.startsWith(h + '/')))
+    // Exact address only: /espresoare is in one group, but the pages below it belong to several.
+    return !l.external && path === clean(l.href)
   }
   const all = (item: MenuItem) => [...links(item), ...(item.href ? [item as MenuLink] : [])]
   const page = (l: MenuLink) => at(l) && !l.href.includes('#')
   const whole = (!!cta && page(cta)) || items.some((i) => all(i).some(page))
-  const inside = (item: MenuItem) => all(item).some((l) => at(l) && !(whole && l.href.includes('#')))
+  const inside = (item: MenuItem) => !!item.pages?.includes(path) || all(item).some((l) => at(l) && !(whole && l.href.includes('#')))
 
   return (
     <nav

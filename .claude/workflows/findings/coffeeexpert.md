@@ -32,6 +32,8 @@ The coffees have no page each: the text of every item is on the page of its rang
 
 - Data: `content/machines` (22), `content/machine-groups` (5), `content/ranges` (8), drawn by `MachinePage`, `GroupPage`, `RangePage`.
 - `src/utilities/cups.ts` writes the Romanian plural ("15 cafele", "25 de cafele", "105 cafele").
+- `SiteMenu` marks an item by exact address here, plus `pages`, filled in `src/Header/Component.tsx` from each machine's `where`:
+  by prefix, `/espresoare` in one group also marked machines that belong only to another group.
 - `cards` sets its columns from the number of items (`data-n`), so three cards fill the row.
 
 ## Placeholder
@@ -46,3 +48,5 @@ The coffees have no page each: the text of every item is on the page of its rang
 - In which towns do you deliver directly, and in which by courier?
 - How is Lavazza Gold Selection beans packed now?
 - Which opening hours and which service hours apply?
+- Is the exact model name Kaffit X580?
+- Is there an online shop that the site should link to?
