@@ -1,7 +1,7 @@
 # aviotrade (Aviotrade Service, Bucharest)
 
-Source: https://aviotrade.ro/, read on 23 December 2026. Small site in English, no second language.
-There is no robots.txt. The Copyright page allows copying and distributing the information without permission.
+Source: https://aviotrade.ro/. Small site in English, no second language.
+The Copyright page allows copying and distributing the information without permission.
 
 ## Original menu (flat, no groups) and where it went
 
@@ -20,9 +20,9 @@ There is no robots.txt. The Copyright page allows copying and distributing the i
 - The labels on the drawing are families of parts from the Capabilities page. Phones show the drawing without them.
 - Certificate facts come from the certificate: No. DPA – 30 / 2007, issue 6 of 8 December 2026, valid until 28 November 2028.
   It covers civil products, so it is not mentioned beside military parts.
-- The Part 145 sentence belongs to the maintenance work done with local organizations and is kept in the company's words.
+- Maintenance work is done with local organizations, so the page asks visitors which organization holds the approvals.
 - The address with building and floor is the one on the certificate; the postal code is from the Contact page.
-- Photos and certificate pages are linked from the official site. They are 612 px wide, so they are never enlarged.
+- The certificate pages are linked from the official site and are never enlarged.
 
 ## Placeholders
 
@@ -38,5 +38,6 @@ There is no robots.txt. The Copyright page allows copying and distributing the i
 - Which e-mail address, office hours and AOG contact should be shown?
 - Which form of the name should be used, "Aviotrade Service" or "Aviotrade Services"?
 - Should an ISO 9001 certificate be shown beside the RCAA approval?
-- Are the aircraft types, the maintenance offer and the "more than 20 years" of experience current?
+- Which aircraft types and which maintenance offer should be shown?
+- Which organizations do the maintenance work, and which approvals do they hold?
 - Are there photos of the office, the stock or the team?
