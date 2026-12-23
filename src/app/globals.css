@@ -210,6 +210,7 @@ a[href^='tel:'] { white-space: nowrap; }
 
 /* Something the company still has to supply */
 .placeholder-wrap { padding-block: var(--space); }
+.band + .placeholder-wrap { padding-top: 0; }
 .placeholder { max-width: 48rem; padding: 1rem 1.25rem; border: 2px dashed var(--green-mid); border-radius: var(--radius); }
 
 /* Phones, at the end of the pages */

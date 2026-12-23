@@ -5,7 +5,7 @@ import { clear, type Line, remove, setQty, useRequest } from './request'
 
 const EMAIL = 'contact@tunef.ro'
 const text = (lines: Line[], photos: boolean) =>
-  ['Bună ziua,', '', 'Vă rog să îmi trimiteți oferta pentru:', ...lines.map((l) => `- ${l.label}: ${l.qty} buc.${photos ? ` (${l.photo})` : ''}`), '', 'Firma:', 'Localitatea:', 'Telefon:', ''].join('\n')
+  ['Bună ziua,', '', 'Vă rog să îmi trimiteți oferta pentru:', ...lines.map((l) => `- ${l.label}: ${l.qty} buc.${photos ? ` (${l.photo})` : ''}`), '', 'Culori și dimensiuni dorite:', 'Firma:', 'Localitatea:', 'Telefon:', ''].join('\n')
 // Some mail programs cut addresses longer than about 2000 characters: long lists go without the photo links.
 const mailto = (lines: Line[]) => {
   const url = (photos: boolean) => `mailto:${EMAIL}?subject=${encodeURIComponent('Cerere de ofertă')}&body=${encodeURIComponent(text(lines, photos).replace(/\n/g, '\r\n'))}`
