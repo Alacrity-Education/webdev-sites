@@ -132,7 +132,7 @@ export const Locuri: React.FC<{ titlu: string }> = (p) => (
         )
       })}
     </ul>
-    <p className="mic">{tipo('Numărătoarea cuprinde lista oficială a cercurilor și orarul pentru 2026–2027.')}</p>
+    <p className="mic">{tipo('Cercurile din anul școlar 2026–2027.')}</p>
   </section>
 )
 

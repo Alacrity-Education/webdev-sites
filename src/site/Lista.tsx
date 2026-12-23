@@ -54,7 +54,7 @@ export const Lista: React.FC<{ cercuri: Rezumat[] }> = ({ cercuri }) => {
                     <dl>
                       <div>
                         <dt>Grupe</dt>
-                        <dd>{c.grupe ? tipo(c.grupe) : 'vârsta nu este publicată'}</dd>
+                        <dd>{c.grupe ? tipo(c.grupe) : 'întreabă la Palat pentru ce vârstă este'}</dd>
                       </div>
                       <div>
                         <dt>Zile</dt>
@@ -63,7 +63,7 @@ export const Lista: React.FC<{ cercuri: Rezumat[] }> = ({ cercuri }) => {
                             ? ZILE.filter((z) => c.orar![z])
                                 .map((z) => NUME_ZI[z].toLowerCase())
                                 .join(', ')
-                            : 'orarul nu este publicat'}
+                            : 'întreabă la Palat când are loc'}
                         </dd>
                       </div>
                     </dl>
