@@ -33,7 +33,7 @@ Source: http://www.weglandalpin.ro/ (five languages, read on 23 December 2026).
 - Firewood: is it sold to households, and at what price per tonne?
 - Is there also a yard in Păuliș that customers can visit?
 - Is there a presentation film to show?
-- Can we get larger photos? The published ones are up to 550 px wide.
+- Can we get larger photos?
 
 ## Placeholders on the pages
 
@@ -44,7 +44,7 @@ Source: http://www.weglandalpin.ro/ (five languages, read on 23 December 2026).
 - "Panouri asamblate" are mats for excavators and cranes, not fence panels.
 - Mat prices stand under the heading "Prețuri orientative pe panou: sunați înainte".
 - Certificates and railway documents are captioned with their validity date; visitors are asked to request the current ones. The 2009 sleeper sizes carry their year in the heading.
-- Species names follow the Romanian page in every language.
+- Species names are the same in every language.
 - Photos are linked over https from the `www` host; none is copied. `public/og.jpg` is a composition of three of them.
 - The logo is traced from the published picture with `potrace` (16 times enlarged, one shape for all ink, the yellow on top).
 
