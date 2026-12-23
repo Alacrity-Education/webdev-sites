@@ -134,7 +134,8 @@ export default async function CategoryPage(args: Args) {
             </section>
           ))}
           <p className="note">
-            Datele sunt cele publicate pe site-ul oficial{!pdf && <>, la <A href={c.official}>{c.title}</A></>}. Confirmați disponibilitatea și caracteristicile înainte de comandă.
+            Datele sunt cele publicate pe site-ul oficial{!pdf && <>, la <A href={c.official}>{c.title}</A></>}. Confirmați disponibilitatea și caracteristicile înainte de comandă.{' '}
+            Fișele și aprobările sunt cele publicate de firmă (site din 2011); cereți certificatul în vigoare.
           </p>
           <p className="next">
             Categoria următoare: <Link href={`/produse/${next.slug}`}>{next.title}</Link>

@@ -143,9 +143,6 @@ const Render: React.FC<{ block: Block; c: Contact }> = ({ block: b, c }) => {
           <section>
             <h2>Telefon</h2>
             <Phones c={c} />
-            <p className="muted">
-              În antetul site-ului oficial apar și numerele <a href="tel:+40214441435">021 444 14 35</a> și <a href="tel:+40217775953">021 777 59 53</a> (de confirmat).
-            </p>
             <h2>E-mail</h2>
             <p>
               <a className="big" href={`mailto:${c.email}`}>

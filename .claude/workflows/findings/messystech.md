@@ -39,7 +39,8 @@ The numbered list at the top of each category page is kept, in the same order, b
 
 - Description of each service, warranty terms.
 - Opening hours.
-- Current quality certificate (number, issuer, validity).
+- Current quality certificate (number, issuer, validity) and current approvals of the catalogue products.
+- Which phone numbers are in use: the site shows the two of the contact page only.
 
 ## For the next site
 
