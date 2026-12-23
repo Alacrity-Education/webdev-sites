@@ -1,107 +1,78 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "SFERA ID, strada Silvestru nr. 11, et. 1, birou 2, Iași. Mobil 0744 527 767, telefon și fax 0332 803 095, office@sferaid.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați înainte de a veni la birou.",
+    "actions": [
+      {
+        "label": "Sunați: 0744 527 767",
+        "href": "tel:+40744527767"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@sferaid.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "S.C. SFERA ID S.R.L.",
+      "items": [
+        {
+          "label": "Adresa",
+          "value": "Strada Silvestru nr. 11, et. 1, birou 2, Iași\n[Deschideți harta](https://www.google.com/maps?q=47.1653849,27.5714849)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0744 527 767](tel:+40744527767)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0332 803 095](tel:+40332803095)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@sferaid.ro](mailto:office@sferaid.ro)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul biroului și datele firmei",
+      "text": "Zilele și orele de lucru, codul unic de înregistrare și numărul de la registrul comerțului."
+    },
+    {
+      "blockType": "lists",
+      "id": "oferta",
+      "tone": "pale",
+      "title": "Cereți o ofertă personalizată",
+      "intro": [
+        "Formularul de ofertă se completează pe site-ul firmei. Sunt obligatorii:"
+      ],
+      "lists": [
+        {
+          "items": [
+            "numele",
+            "adresa de e-mail",
+            "telefonul",
+            "comentariile: descrieți pe scurt lucrarea"
+          ]
+        }
+      ],
+      "note": "Puteți cere oferta și la telefon: [0744 527 767](tel:+40744527767).",
+      "actions": [
+        {
+          "label": "Deschideți formularul",
+          "href": "https://sferaid.ro/oferta-personalizata/"
+        }
+      ]
+    }
+  ]
 }
