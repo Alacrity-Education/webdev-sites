@@ -1,107 +1,54 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Telefon 0770 720 300, office@vogprotectionsistem.ro, Strada Educației nr. 25, Sector 2, București."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Răspundem rapid, în orice zi a săptămânii.",
+    "actions": [
+      {
+        "label": "Sunați: 0770 720 300",
+        "href": "tel:+40770720300"
+      },
+      {
+        "label": "Scrieți pentru o ofertă",
+        "href": "mailto:office@vogprotectionsistem.ro?subject=Cerere%20de%20ofert%C4%83"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0770 720 300](tel:+40770720300)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@vogprotectionsistem.ro](mailto:office@vogprotectionsistem.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Strada Educației nr. 25, Sector 2, București\n[Căutați adresa pe hartă](https://www.google.com/maps/?q=Strada+Educa%C8%9Biei+25,+Sector+2,+Bucure%C8%99ti)"
+        },
+        {
+          "label": "Program",
+          "value": "Luni – duminică, non-stop\nSunați înainte de a veni la sediu."
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "prose",
+      "title": "Sugestii și reclamații",
+      "tone": "pale",
+      "text": [
+        "Scrieți la [sugestiisireclamatii@vogprotectionsistem.ro](mailto:sugestiisireclamatii@vogprotectionsistem.ro) sau sunați la [0770 720 300](tel:+40770720300)."
+      ]
+    }
+  ]
 }
