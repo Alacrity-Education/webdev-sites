@@ -3,14 +3,19 @@ import type { Category, Model } from '@/types'
 /** "Stejar" + "F5056" -> "Stejar, cod F5056" */
 export const modelName = (m: Model) => (m.code ? `${m.name}, cod ${m.code}` : m.name)
 
-/** Address of a model inside its page: #granit-g-154 */
-export const modelId = (category: Pick<Category, 'id'>, m: Model) =>
-  `${category.id}-${modelName(m)}`
+const slug = (c: Pick<Category, 'id'>, m: Model) =>
+  `${c.id}-${modelName(m)}`
     .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
+    .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '')
+
+/** Address of a model inside its page: #granit-g-154. The second model with the same name gets "-2". */
+export const modelId = (c: Category, m: Model) => {
+  const before = c.models.slice(0, c.models.indexOf(m)).filter((x) => slug(c, x) === slug(c, m)).length
+  return before ? `${slug(c, m)}-${before + 1}` : slug(c, m)
+}
 
 /** An e-mail with the questions already written. */
 export const offerMail = (email: string, product = '') =>

@@ -45,7 +45,9 @@ export const Product: React.FC<Omit<SectionProps, 'intro'> & { parts: Part[]; sp
               <div key={s.label}>
                 <dt>{s.label}</dt>
                 {s.value.split('\n').map((v) => (
-                  <dd key={v}>{joined(v)}</dd>
+                  <dd key={v}>
+                    <Md>{v}</Md>
+                  </dd>
                 ))}
               </div>
             ))}

@@ -131,6 +131,8 @@ ol.bullets > li { padding-left: .25rem; }
 .gallery > li { min-width: 0; }
 .gallery button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+/* These photos have the code printed along the top edge; the caption gives it. */
+#laminat .gallery img { object-position: bottom; }
 .gallery button:hover img { opacity: .88; }
 .gallery p { margin-top: .5rem; font-size: 1rem; line-height: 1.4; overflow-wrap: anywhere; }
 .gallery strong, .names strong { display: block; color: var(--indigo); }

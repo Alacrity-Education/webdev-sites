@@ -8,7 +8,7 @@ Source: https://blaustern.ro/ (Romanian, read on 23 December 2026).
 | Original | Here |
 | --- | --- |
 | Home | `/` (company text under "Despre Blaustern Impex", other materials under "Tot de la noi") |
-| Geamuri: Decorativ, Gravurat cu acid, Bloc de sticlă, Sticlă serigrafiată, Geam armat | One page each under `/geamuri/` |
+| Geamuri: Decorativ, Gravat cu acid, Bloc de sticlă, Sticlă serigrafiată, Geam armat | One page each under `/geamuri/` |
 | Geamuri: Laminat, Float, Reflexiv, Low-E (one sentence and one picture each) | Complete on `/geamuri`, each with its own address (`#laminat`, `#float`, ...) |
 | Text about silvered and aluminium mirrors on the Geamuri page | `/geamuri/oglinzi`, added to the menu |
 | Parchet: Bambus, Laminat | `/parchet#bambus`, `/parchet#laminat` |
@@ -32,6 +32,7 @@ Source: https://blaustern.ro/ (Romanian, read on 23 December 2026).
 - Are insulation, tiles and wall tiles still sold, and by which department?
 - Are the partner countries, the markets and the "over 10 years" of team experience still right?
 - Fire resistance class of the wired glass?
+- Is duplex glass a product of its own or another name for laminated glass? The glass page only mentions it.
 - Can larger photos and the original logo file be sent?
 - Which jobs are open now?
 
@@ -47,4 +48,6 @@ Source: https://blaustern.ro/ (Romanian, read on 23 December 2026).
 
 - A catalogue with codes gains from one search page; "g154", "G 154" and "g-154" must find the same model.
 - Give every model its own `id`, so a search result opens the page at the model.
+- Two models can share a name ("Răsărit", "Flori de gheață"): the second address gets "-2", so ids stay unique.
+- A code printed along the edge of a photo is cut in half by a centred crop: set `object-position`.
 - `serve.mjs` on a fixed port can meet another site: take a free one from the system and check the title.
