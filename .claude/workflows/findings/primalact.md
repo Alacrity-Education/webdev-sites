@@ -22,22 +22,18 @@ Flat, nine items, the same in the footer; an RO / EN switch above it.
 English has the same structure. Four products (yogurt, sana, kefir, lapte bătut) have an English page here
 translated from the Romanian one. The contact form is linked, not copied.
 
-## Open placeholders (from the company)
-
-- Opening hours of the shops, and whether both are open.
-- Prices, minimum order, delivery areas.
-- Photo of sana.
-- Which address is the registered office and which the factory; registration number.
-- Whether the factory extension is finished, and today's capacity.
-- Jobs open now; today's list of clients.
-
 ## Questions for the firm
 
 - Energy and nutrition per 100 g for cașcaval, smoked cașcaval, rolled cașcaval, mozzarella, telemea and brânză de burduf, and the energy of the 25% sour cream, from today's labels.
-- The type of milk in the ingredients of the 3.5% milk.
+- Which type of milk is in the ingredients of the 3.5% milk?
 - Which address should visitors use: str. Pasteur nr. 73 or str. Șoimoșeni nr. 7/B? Is the shop at Piața Libertății nr. 6 open?
 - Which jobs are open? Both languages show the five areas for sales agents.
 - Which clients may be named today?
+- What are the opening hours of the shops?
+- What are the prices, minimum order and delivery areas?
+- Can the firm send a photo of sana?
+- Which address is the registered office and which the factory, and what is the registration number?
+- What is the state of the factory extension and today's capacity?
 
 ## How it is built
 
