@@ -1,6 +1,6 @@
 # apoteca
 
-Official website: https://apoteca.ro/ (read 23 December 2026, Romanian only).
+Official website: https://apoteca.ro/ (Romanian only).
 
 ## Original menu and where each item went
 
@@ -23,7 +23,7 @@ Official website: https://apoteca.ro/ (read 23 December 2026, Romanian only).
 - Is the Dumbrava point open? Its address, hours and phone?
 - Are the skin test and the two scales available now, and at which prices?
 - Are the two posts still open, and how does one apply?
-- Is there a larger photo of the pharmacy, and photos of the inside?
+- Which photos of the pharmacy, outside and inside, may be shown?
 
 ## Choices to check
 
