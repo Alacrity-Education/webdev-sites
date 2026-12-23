@@ -1,107 +1,78 @@
 {
-  "id": 21,
+  "id": 15,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Romservice, str. Nucului 28-32, Brașov. Telefon 0268 474 474, office@romservice.ro. Reprezentantul de vânzări din fiecare județ."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sediul central este în Brașov. În teritoriu vă răspund reprezentanții de vânzări și filialele.",
+    "actions": [
+      {
+        "label": "Sunați: 0268 474 474",
+        "href": "tel:+40268474474"
+      },
+      {
+        "label": "Formular de contact",
+        "href": "https://www.romservice.ro/formular-contact.html"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Sediul central",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "SC ROMSERVICE SRL"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Nucului 28-32, 500306 Brașov\n[Căutați pe hartă](https://www.google.com/maps/search/?api=1&query=Str.%20Nucului%2028-32%2C%20500306%20Bra%C8%99ov)"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0268 474 474](tel:+40268474474)"
+        },
+        {
+          "label": "Fax",
+          "value": "0268 420 709"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@romservice.ro](mailto:office@romservice.ro)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Orele de deschidere ale sediului și ale filialelor. Până atunci, sunați înainte să veniți."
+    },
+    {
+      "blockType": "ordering",
+      "id": "reprezentanti",
+      "title": "Reprezentantul din județul dumneavoastră",
+      "tone": "pale",
+      "table": true
+    },
+    {
+      "blockType": "links",
+      "items": [
+        {
+          "title": "Filiale",
+          "href": "/contact/filiale",
+          "text": "Adresele și telefoanele din Arad, Brașov, București, Cluj-Napoca, Constanța, Oradea, Sibiu și Târgu Mureș."
+        },
+        {
+          "title": "Departamentul industrial",
+          "href": "/contact/departamentul-industrial",
+          "text": "Oferta pentru vopsire industrială."
+        }
+      ]
+    }
+  ]
 }
