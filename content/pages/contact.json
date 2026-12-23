@@ -1,107 +1,66 @@
 {
-  "id": 21,
+  "id": 16,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Khasm Group, Str. Jean Steriadi nr. 20, Sector 3, București. Mobil 0766 486 489 și 0737 123 169, tel./fax 031 817 2001, office@khasmgroup.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru oferte, service sau întrebări tehnice, sunați ori scrieți.",
+    "actions": [
+      {
+        "label": "Sunați: 0766 486 489",
+        "href": "tel:+40766486489"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@khasmgroup.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "SC KHASM GROUP SRL"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0766 486 489](tel:+40766486489)\n[0737 123 169](tel:+40737123169)"
+        },
+        {
+          "label": "Tel./fax",
+          "value": "[031 817 2001](tel:+40318172001)"
+        },
+        {
+          "label": "Departament ofertare",
+          "value": "[office@khasmgroup.ro](mailto:office@khasmgroup.ro)\n[technic@khasmgroup.ro](mailto:technic@khasmgroup.ro)\n[khasm.group@gmail.com](mailto:khasm.group@gmail.com)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Jean Steriadi nr. 20, Sector 3, București\n[Vedeți locul pe hartă](https://www.openstreetmap.org/?mlat=44.4120619&mlon=26.1798051#map=17/44.41206/26.17981)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact al firmei](https://khasmgroup.ro/contact.php)"
+        }
+      ],
+      "note": "Sunați înainte de a veni la sediu."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul",
+      "text": "Zilele și orele în care se poate suna sau veni la sediu."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "datele firmei",
+      "text": "Codul unic de înregistrare (CUI) și numărul din registrul comerțului."
+    }
+  ]
 }
