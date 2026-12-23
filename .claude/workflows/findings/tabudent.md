@@ -1,6 +1,6 @@
 # tabudent (Tabu Dent, dental laboratory, Constanța)
 
-Source: https://www.tabu-dent.ro/, read on 23 December 2026. Romanian only.
+Source: https://www.tabu-dent.ro/. Romanian only.
 
 ## Original menu and where each item went
 
@@ -13,27 +13,29 @@ The menu is flat, so it stays flat, in the same order.
 | Cazuistica (15 case pages) | `/cazuistica`, all 15 on one page: `#caz-1` to `#caz-15` |
 | Diplome si certificari | `/diplome-si-certificari` |
 | Cariere | `/cariere` |
-| Centru de sintetizare/frezare | `/centru-sinterizare-frezare`; the label uses "sinterizare", as the official page title does |
+| Centru de sintetizare/frezare | `/centru-sinterizare-frezare` |
 | Contact | `/contact`; the message form is linked, not copied |
 | Price list and order sheet (PDF) | prices as a table on the centre's page; both PDFs linked |
 
-## Content decisions
+## Questions for the firm
 
-- Texts are the laboratory's own, with diacritics added.
-- Prices and delivery times come from the price list of 6 May 2018 (file date). Every place that shows them says so and asks to phone first.
-- Leading phone: 0766.267.966. The number 0760.351.237 stands only in the header of the 2018 price list: named in the source line, not offered as contact.
-- Certificates carry the date written on them; two have no year.
-- "Peste 10 ani" is undated in the source: quoted, with a note, never turned into a founding year.
-- Photo 1 of case 4 is the same as its last photo, so it is left out.
-- "Înainte" / "După" only where the file or the picture itself says so.
-- Logo: traced from the published 160 px file; the small word "DENT" is redrawn.
+- Prices and delivery times in force, and do the prices include VAT?
+- Opening hours?
+- How does a model reach the laboratory, and how is the work delivered?
+- Year of foundation, size of the team, photograph of the laboratory?
+- Open positions?
+- May the portraits of case 3 be shown?
 
-## Placeholders
+## Choices
 
-- Opening hours.
-- How a model reaches the laboratory and how the work is delivered (courier, pick-up, area).
-- Year of foundation, size of the team, photo of the laboratory.
-- Open positions.
+- Texts are the laboratory's own, with diacritics.
+- Prices and delivery times carry their date, May 2018, above the figures, with a request to phone.
+- Leading phone: 0766.267.966.
+- The home page shows a close-up of case 3; the portraits stay inside the case.
+- Certificates carry the date written on them, where they have one.
+- "Peste 10 ani" is quoted and not turned into a founding year.
+- "Înainte" / "După" only where the file or the picture says so.
+- Logo: traced; the small word "DENT" is redrawn.
 
 ## For the next site
 
