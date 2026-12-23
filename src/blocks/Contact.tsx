@@ -5,11 +5,11 @@ import { getLab } from '@/data/site'
 import { tel } from '@/utilities/phone'
 import { directions } from './Points'
 import { Address, Time } from './Visit'
-import { Section, Source } from './Section'
+import { Section } from './Section'
 
 /** Phone, e-mail, address, hours in short. The form stays on the official website. */
 export const Contact: React.FC<{ emailSource?: string; more: { label: string; href: string } }> = async ({ emailSource, more }) => {
-  const { contact, points, official, checked } = await getLab()
+  const { contact, points, official } = await getLab()
   const several = points.length > 1
   const p = points[0]!
   return (
@@ -95,15 +95,6 @@ export const Contact: React.FC<{ emailSource?: string; more: { label: string; hr
           ))}
         </ul>
       )}
-      <Source>
-        Date de pe <A href={official.contact}>pagina oficială de contact</A>
-        {contact.email && emailSource && (
-          <>
-            ; adresa de e-mail este cea din <A href={emailSource}>nota despre datele personale</A>
-          </>
-        )}
-        . Citite la {checked}.
-      </Source>
     </Section>
   )
 }
