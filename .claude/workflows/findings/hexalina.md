@@ -1,7 +1,6 @@
 # hexalina
 
 Hexalina Com SRL, Baia Mare: adult training. Romanian only. Source: https://hexalina.ro/, read on 22 December 2026.
-No `robots.txt` rules, terms page or copyright notice were found.
 
 ## Original menu and where each item went
 
@@ -11,7 +10,7 @@ The original is one flat column of ten buttons, in this order.
 | --- | --- |
 | Proiecte POSDRU (links to Proiecte POCU) | Proiecte: `/proiecte-posdru`, `/proiecte-pocu` |
 | Index | Acasă |
-| Servicii | left out, it has no page |
+| Servicii | not carried over |
 | Cursuri | Cursuri > Cursuri de calificare, `/cursuri` |
 | Cursuri Gratuite | Cursuri > Cursuri gratuite, `/cursuri-gratuite` |
 | Galerie foto | `/galerie-foto` |
@@ -22,30 +21,26 @@ The original is one flat column of ten buttons, in this order.
 | "Cursuri calificare" link above the text | Cursuri > Cursuri programate, `/cursuri-programate` |
 | "Arhiva Evenimente" link on the home page | Proiecte > Arhiva evenimente, `/evenimente` |
 
-The newest project had no menu item of its own; it is now Proiecte > ProfesioNex, `/proiect-profesionex`.
+The newest project is at Proiecte > ProfesioNex, `/proiect-profesionex`.
 
 ## Choices to confirm with the company
 
-- The 38 courses are grouped in seven fields. The fields are ours; the names are the company's, with diacritics added.
+- The 38 courses are grouped in seven fields. The fields are ours; the names are the company's.
 - The logo is the "H" mark from the company's 2024 to 2026 project documents, taken from the vector poster. The mark and the name are placed side by side.
 - Photos: cropped from two PDF documents on the company's website (closing conference, study visit). The cut corners repeat the shape of the H.
 - The two partner associations and the clients are shown as text, without links.
-- Phone 0726 752 446 and the project's e-mail address appear only in ProfesioNex documents. They are not shown as company contacts, because the project has ended.
+- Contacts from the ProfesioNex documents are not shown as company contacts.
 
 ## Questions for the firm
 
 - Which postal form of the Baia Mare address should be used: B-dul Regele Ferdinand or str. Grănicerilor?
-- Are the work points in Cluj-Napoca, Târgu Lăpuș and Sighetu Marmației open, and at which addresses?
+- Are the work points in Cluj-Napoca, Târgu Lăpuș and Sighetu Marmației open, and at which addresses and phones?
 - What is the full address of the registered office? The one on the contact page is used.
 - Was the group of 26 October 2020 the second series? It is listed as the second.
-
-## Open placeholders
-
-- Start dates, duration, price, conditions and documents for each course; authorisation number.
-- Addresses and phones in Cluj-Napoca, Târgu Lăpuș and Sighetu Marmației.
-- Opening hours.
-- Photos from courses and exams.
-- Documents for the course series announced on 1 October 2020, 26 October 2020 and 18 January 2021. A marker below the list names them.
+- Which start dates, duration, price, conditions, documents and authorisation number apply to each course?
+- Which opening hours apply?
+- Can the firm send photos from courses and exams?
+- Can the firm send the documents for the course series announced on 1 October 2020, 26 October 2020 and 18 January 2021? A marker below the list names them.
 
 ## For the next site
 
