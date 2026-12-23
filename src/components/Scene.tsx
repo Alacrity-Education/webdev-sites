@@ -67,8 +67,8 @@ const ART: Record<string, React.ReactNode> = {
   // The camera on the corner of the building
   cctv: (
     <>
-      <path className="s-wall" d="M-2 70H124V206H-2z" />
-      <path className="s-roof" d="M-2 60H132V70H-2z" />
+      <path className="s-wall" d="M-5 70H124V206H-5z" />
+      <path className="s-roof" d="M-5 60H132V70H-5z" />
       <path className="s-sky" d="M14 104h82v52H14z" />
       <path className="s-glass" d="M20 110h33v18H20zM57 110h33v18H57zM20 132h33v18H20zM57 132h33v18H57z" />
       <path className="s-cone" d="M181 102L198 206H146Z" />
@@ -107,8 +107,8 @@ const ART: Record<string, React.ReactNode> = {
 
 /** `edge` lets the ground and the line run on to that side of the screen. */
 export const Cell: React.FC<{ art: string; edge?: 'left' | 'right' }> = ({ art, edge }) => {
-  const from = edge === 'left' ? -2000 : -1
-  const to = edge === 'right' ? 2200 : 201
+  const from = edge === 'left' ? -2000 : -5
+  const to = edge === 'right' ? 2200 : 205
   return (
     <svg aria-hidden="true" className="cell" preserveAspectRatio="xMidYMax meet" viewBox="0 0 200 260">
       <path className="s-ground" d={`M${from} ${GROUND}H${to}V261H${from}z`} />

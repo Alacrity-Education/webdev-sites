@@ -161,6 +161,8 @@ a[href^='tel:'] { white-space: nowrap; }
 @media (min-width: 48rem) { .facts > div { grid-template-columns: 10rem minmax(0, 1fr); align-items: baseline; } }
 
 .placeholder-wrap { padding-bottom: var(--space); }
+/* In line with the facts above it */
+@media (min-width: 60rem) { .placeholder-wrap .placeholder { margin-left: 22rem; } }
 .band:has(+ .placeholder-wrap) { padding-bottom: 2rem; }
 .placeholder { max-width: 42rem; padding: 1rem 1.25rem; border: 2px dashed var(--muted); border-radius: var(--radius); }
 
