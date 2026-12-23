@@ -10,11 +10,10 @@ import {
   type Img,
   type LinkItem,
 } from '@/components/gal/content'
-import { formatDate } from '@/components/gal/dates'
 import { TerritoryMap } from '@/components/gal/TerritoryMap'
 import { A, Buttons, Photo, Rich } from '@/components/gal/ui'
 
-import { callId, CHECKED } from './Calls'
+import { callId } from './Calls'
 import { FundList } from './Data'
 import { NewsItem } from './News'
 
@@ -83,7 +82,7 @@ export const HomeStatus: React.FC<{
               </p>
             }
           />
-          <p className="small">Situația la {formatDate(CHECKED)}.</p>
+          <p className="small">Apelurile se pot schimba. Întreabă la GAL înainte de a pregăti proiectul.</p>
           <p>
             <A href="/calendar-sesiuni">Calendarul sesiunilor</A>
           </p>

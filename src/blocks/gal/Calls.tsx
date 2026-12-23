@@ -7,9 +7,6 @@ import { A, DocList, Missing, Part, Rich, tie } from '@/components/gal/ui'
 
 export const callId = (c: Call) => `apel-${c.number.replaceAll('/', '-')}`
 
-/** The day the official pages were last compared with this site. */
-export const CHECKED = '2026-12-22'
-
 /** One call: period, money, documents, result. */
 export const CallItem: React.FC<{ call: Call; title?: boolean }> = ({ call: c, title }) => (
   <article id={callId(c)} className="call">
@@ -69,7 +66,7 @@ export const CallList: React.FC<{ heading?: string; id?: string; none: string }>
               </p>
             }
           />
-          <p className="small">Situația la {formatDate(CHECKED)}.</p>
+          <p className="small">Apelurile se pot schimba. Întreabă la GAL înainte de a pregăti proiectul.</p>
         </div>
       </Part>
       <Part heading={heading} id={id}>
