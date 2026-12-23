@@ -117,7 +117,8 @@ a[href^='mailto:'] { overflow-wrap: anywhere; }
 .finder select { width: 100%; min-height: 3.25rem; padding: .5rem .75rem; border: 2px solid var(--blue); border-radius: var(--radius); background: #fff; color: inherit; font: inherit; font-weight: 600; }
 .found { padding: clamp(1.25rem, 3vw, 2rem); }
 .found .count { font-size: 1.25rem; font-weight: 700; }
-.found ul { margin-block: .75rem 1.5rem; }
+.found ul { margin-block: .75rem 0; }
+.found ul + p { margin-block: .5rem 1.25rem; }
 .found li { display: grid; grid-template-columns: minmax(0, 1fr); padding-block: .625rem; border-top: 1px solid var(--line); }
 .found li a { color: var(--blue); font-weight: 600; }
 .found li span { color: var(--muted); }
@@ -149,6 +150,7 @@ img[data-fit='contain'] { object-fit: contain !important; }
 
 /* Offer */
 .order { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2.5rem; }
+@media (max-width: 47.98rem) { .order { flex-direction: column; align-items: flex-start; gap: .75rem; } }
 .band-order:not([data-tone]) .order { padding-top: var(--space); border-top: 1px solid var(--line); }
 
 .prose { display: grid; gap: 2.5rem; }

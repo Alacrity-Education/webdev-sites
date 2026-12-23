@@ -39,6 +39,9 @@ The side list of categories is kept on every product page, in the same order.
   `2015_07_16_Romvalves_0001`, `0014`, `0016`, `0017`, `0020`). The company names two makers itself: AUMA and Biffi.
 - Photos are linked. The photographer's mark stays in the full picture, which every gallery photo opens.
 
+- The card for the small ball valves (DN 10 to DN 40) shows the crate with small valves: the yellow valve of the gallery is much larger.
+- One gallery photo (`IMG_1293`, the only one under "Facilitati") shows the maker's name on the test bench. The company shows it as its own equipment.
+
 ## Placeholders
 
 - Opening hours.

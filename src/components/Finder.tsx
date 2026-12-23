@@ -19,7 +19,8 @@ export const Finder: React.FC<Props> = ({ rows, phone, email }) => {
   const sizes = [...new Set(rows.flatMap((r) => r.sizes))].sort((a, b) => a - b)
   const [system, value] = press.split('|') as [string, string]
   const found = rows.filter((r) => r.system === system && r.p === +value && r.sizes.includes(dn))
-  const asked = `DN ${dn}, ${pressure(system, +value).replace('\u00a0', ' ')}`
+  const shown = `DN\u00a0${dn}, ${pressure(system, +value)}`
+  const asked = shown.replaceAll('\u00a0', ' ')
   const mail = `mailto:${email}?subject=${encodeURIComponent(`Cerere de ofertă: ${asked}`)}&body=${encodeURIComponent(`Bună ziua,\n\nVă rog o ofertă pentru:\n\nTip robinet: \nDimensiune și presiune: ${asked}\nMaterial: \nAcționare: \nCantitate: \n\nNume, firmă, telefon: \n`)}`
   return (
     <div className="finder">
@@ -54,17 +55,20 @@ export const Finder: React.FC<Props> = ({ rows, phone, email }) => {
       </form>
       <div className="found">
         <p aria-live="polite" className="count">
-          {found.length === 0 ? `Niciun robinet în tabelele noastre pentru ${asked}.` : found.length === 1 ? `Un tip de robinet pentru ${asked}` : `${found.length} tipuri de robineți pentru ${asked}`}
+          {found.length === 0 ? `Niciun robinet în tabelele noastre pentru ${shown}.` : found.length === 1 ? `Un tip de robinet pentru ${shown}` : `${found.length} tipuri de robineți pentru ${shown}`}
         </p>
         {found.length > 0 ? (
-          <ul>
-            {found.map((r) => (
-              <li key={r.type + r.norm + r.at}>
-                <Link href={r.at}>{r.type}</Link>
-                <span>{r.norm}</span>
-              </li>
-            ))}
-          </ul>
+          <>
+            <ul>
+              {found.map((r) => (
+                <li key={r.type + r.norm + r.at}>
+                  <Link href={r.at}>{r.type}</Link>
+                  <span>{r.norm}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="muted small">Confirmați disponibilitatea înainte de comandă.</p>
+          </>
         ) : (
           <p>
             Sunați la <a href={phone.href}>{phone.label}</a> și întrebați de dimensiunea dorită.

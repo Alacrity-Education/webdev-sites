@@ -9,7 +9,11 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
  *  Dates ("22 decembrie") and short references ("DN 50", "nr. 4B") stay on one line. */
 export const joined = (s: string) =>
   s
-    .replace(/(\d) – /g, '$1\u00a0– ')
+    .replace(/((?:DN|PN) \d+) – (?=(?:DN|PN) \d)/g, '$1\u00a0–\u00a0')
+    .replace(/ – /g, '\u00a0– ')
+    .replace(/(\d)-(?=\d)/g, '$1-\u2060')
+    .replace(/…(?=\+)/g, '…\u2060')
+    .replace(/ (?=°C)/g, '\u00a0')
     .replace(/SR EN/g, 'SR\u00a0EN')
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
