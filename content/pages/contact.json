@@ -1,107 +1,84 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact New Era Termo-Instal: B-dul Petrolului nr. 1, Ploiești. Mobil 0734 400 390 și 0726 715 387, telefon și fax 0344 118 897."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați înainte să veniți, ca să ne găsiți la birou.",
+    "actions": [
+      {
+        "label": "Sunați: 0734 400 390",
+        "href": "tel:+40734400390"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@neweratermoinstal.ro?subject=Comand%C4%83&body=Nume%3A%0D%0ATelefon%3A%0D%0AComanda%3A%0D%0A"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Adresă și telefoane",
+      "items": [
+        {
+          "label": "Punct de lucru",
+          "value": "B-dul Petrolului nr. 1, corp C, etaj 2, camera 4, Ploiești\n[Căutați adresa în Google Maps](https://www.google.com/maps/search/?api=1&query=Bulevardul+Petrolului+1%2C+Ploie%C8%99ti)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0734 400 390](tel:+40734400390)\n[0726 715 387](tel:+40726715387)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0344 118 897](tel:+40344118897)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@neweratermoinstal.ro](mailto:office@neweratermoinstal.ro)"
+        },
+        {
+          "label": "Sediu social",
+          "value": "Str. Sipote nr. 6, Ploiești"
+        },
+        {
+          "label": "Date de identificare",
+          "value": "CUI RO 8112379\nRegistrul Comerțului J29/198/1996"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Firma va adăuga orele de lucru. Până atunci, sunați înainte."
+    },
+    {
+      "blockType": "facts",
+      "id": "cariere",
+      "tone": "pale",
+      "title": "Cariere",
+      "intro": [
+        "Vreți să lucrați cu noi? Întrebați-ne la telefon sau pe e-mail dacă există posturi libere."
+      ],
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0734 400 390](tel:+40734400390)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@neweratermoinstal.ro](mailto:office@neweratermoinstal.ro)"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "posturile disponibile",
+      "text": "Lista posturilor și cerințele vor fi adăugate de firmă."
+    }
+  ]
 }
