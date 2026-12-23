@@ -21,25 +21,22 @@ Source: https://muzeu-vaslui.ro (Romanian only). Read on 22 December 2026.
 | Button „Taxe și tarife” on the home page | highlighted button „Program și tarife”, `/program-si-tarife` |
 
 Added: `/muzeul-in-judet` (Casa Memorială „Emil Racoviță” and the exhibition at Mănăstirea Florești), under Secții.
-Left out: login, sign-up, newsletter, search, the undated home page figures and the partner logos.
+Left out: login, sign-up, newsletter, search, the home page figures and the partner logos.
 
-## Open placeholders
+## Questions for the museum
 
-- Holiday hours; ticket office hours for 2026.
-- Any tariff newer than the annex to Hotărârea nr. 83/2023; accessibility, parking, group booking.
-- Audience hours.
-- Casa „Emil Racoviță”: reopening date, hours, price. Mănăstirea Florești: hours, price, phone.
-- A photo for the section Tezaur, numismatică, medalistică.
-- Yearbooks after 2013, prices, where to buy or download.
-- Upcoming events: none published.
+- What are the holiday hours and the ticket office hours?
+- Which tariffs apply now (source used: the annex to Hotărârea nr. 83/2023), and what about accessibility, parking and group booking?
+- What are the audience hours?
+- Casa „Emil Racoviță”: when does it reopen, with which hours and price? Mănăstirea Florești: hours, price and phone?
+- Can the museum send a photo for the section Tezaur, numismatică, medalistică, and the yearbooks after 2013 with prices and where to get them?
+- Which events are coming up?
+- In which year was the exhibition renewed, and how many works came from donations?
 
-## Official pages that disagree
+## Sources used
 
-- Audience hours: contact page 10:00–12:00, site header 11:00–15:00, both Tuesday and Thursday. Both are on `/contact`.
-- E-mail: the contact page and the December 2026 notice give contact@muzeu-vaslui.ro, used here; the header gives a Yahoo address.
-- Logo: the site uses the equestrian emblem, used here; the December 2026 letterhead has another mark, drawn from the façade.
-- Exhibition renewed „din anul 2018”, while the 2019 activity list dates the reopening to 10 January 2019.
-- Art collection: 170 works credited to donations from 1996–2007, with 70 works given in 1987 on the same page.
+- E-mail: contact@muzeu-vaslui.ro, from the contact page and the December 2026 notice.
+- Logo: the equestrian emblem of the site.
 
 ## For the next site
 
