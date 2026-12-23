@@ -24,23 +24,22 @@ catalogue with 8 groups and 105 products.
 ## Content choices
 
 - Texts are the company's own, with diacritics added. The four Hitachi texts are translated from English.
-- Topex products have a name and a photo, so they have no page of their own.
+- Topex products have a name and sizes, so they stand in a list and have no page of their own.
 - Units: speeds are "rot./min", strokes and blows "/min".
 - Left out until confirmed: the frequency row of the two screeds, the working depth of the rammers, the packed
   dimensions of the HX 6000-2, the normal duty current of the VX 170/4I, the electrode note of the VX 180/4 DE
   (its table gives the types).
-- A linked photo that does not load leaves an empty frame with its name (`src/components/Photo.tsx`).
+- The site has no photos and the company's name is set in type. Lists and key figures carry the pages; the drill, bolt and nut are our own drawings.
 - The search also reads the engine and the fuel, so "Honda" and "diesel" give results.
-- Photos and the logo are linked at their own size.
-- Test this site with linked photos off (`PHOTOS=off`, and `crawl.mjs` without its photo step): the folders that hold
-  them are closed to automated tools in robots.txt.
 
 ## Open placeholders and questions for the company
 
+- The logo and product photos are to be supplied by the firm.
 - What are the opening hours?
 - Which address should customers use, and is there a map point for it?
 - Is 0722 245 815 a fax number, or also a mobile number?
 - Which models are still on sale, and which newer ones should be added?
+- What is the difference between "Clește radio" and "Clește radio (2)"?
 - What does the asterisk after HR3000C, HR5001C and JS3200 mean?
 - What are the vibration frequencies of QZGH, QZE, QXGH and QXE, and the working depths of XH 670, 730 and 840?
 - What is the normal duty current of the VX 170/4I, and which electrodes suit the VX 180/4 DE?
@@ -54,4 +53,3 @@ catalogue with 8 groups and 105 products.
 - Check by script that every figure of the new catalogue stands in the text of the same product, and count the sizes.
 - CSS classes beat SVG attributes: a drawing with its own scale needs `style={{ strokeWidth, fontSize }}`.
 - `font-variant-numeric: tabular-nums` widens commas and points in Schibsted Grotesk; leave it off.
-- Layout tests without the real photos: answer image requests with an SVG of the published size.

@@ -1,4 +1,3 @@
-export type Media = { id: number; alt: string; url: string; width: number; height: number }
 export type Action = { label: string; href: string }
 export type Hero = { title: string; lead?: string; actions?: Action[] }
 export type Contact = {
@@ -9,7 +8,7 @@ export type Contact = {
   address: string[]
   person: string
 }
-export type Task = { title: string; image: Media; links: Action[] }
+export type Task = { title: string; links: Action[] }
 export type Block = { title?: string } & (
   | { blockType: 'tasks'; items: Task[] }
   | { blockType: 'groups' | 'picker' | 'callus'; text: string }
@@ -34,7 +33,6 @@ export type Product = {
   kind: string
   model: string
   maker: string
-  image: Media
   official: string
   /** The three or four figures shown in lists. */
   key: [string, string][]
@@ -53,7 +51,7 @@ export type Product = {
   draw?: 'full' | 'part'
 }
 /** A hand tool sold in several sizes, without a page of its own. */
-export type Item = { id: number; slug: string; title: string; image: Media; variants: string[] }
+export type Item = { id: number; slug: string; title: string; variants: string[] }
 export type Sub = { slug: string; title: string; text?: string; products?: Product[]; items?: Item[] }
 export type Group = {
   id: number

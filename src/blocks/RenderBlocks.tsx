@@ -1,7 +1,6 @@
 import React from 'react'
 import { Groups } from '@/components/Groups'
 import { A, joined } from '@/components/Md'
-import { Picture } from '@/components/Picture'
 import { RequestList } from '@/components/RequestList'
 import { type Fastener, SizePicker } from '@/components/SizePicker'
 import { getCatalog, getGlobal } from '@/data/site'
@@ -23,17 +22,14 @@ const One: React.FC<{ block: Block }> = async ({ block: b }) => {
         <ul className="tasks">
           {b.items.map((t) => (
             <li key={t.title}>
-              <Picture decorative media={t.image} />
-              <div>
-                <h3>{t.title}</h3>
-                <ul>
-                  {t.links.map((l) => (
-                    <li key={l.href}>
-                      <A href={l.href}>{joined(l.label)}</A>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <h3>{t.title}</h3>
+              <ul>
+                {t.links.map((l) => (
+                  <li key={l.href}>
+                    <A href={l.href}>{joined(l.label)}</A>
+                  </li>
+                ))}
+              </ul>
             </li>
           ))}
         </ul>

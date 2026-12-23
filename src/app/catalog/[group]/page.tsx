@@ -3,7 +3,6 @@ import { notFound } from 'next/navigation'
 import { Picker } from '@/blocks/RenderBlocks'
 import { Confirm } from '@/components/Confirm'
 import { joined } from '@/components/Md'
-import { Picture } from '@/components/Picture'
 import { ProductRows } from '@/components/ProductRows'
 import { PageHead } from '@/components/RenderPage'
 import { Variants } from '@/components/Variants'
@@ -60,7 +59,6 @@ export default async function GroupPage(args: Args) {
               <ul className="tools">
                 {s.items.map((i) => (
                   <li id={i.slug} key={i.slug}>
-                    <Picture decorative media={i.image} />
                     <h3>{joined(i.title)}</h3>
                     <Variants title={`${g.title}: ${i.title}`} variants={i.variants} />
                   </li>

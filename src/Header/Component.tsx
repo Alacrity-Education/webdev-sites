@@ -1,6 +1,5 @@
 import Link from 'next/link'
 import React from 'react'
-import { Logo } from '@/components/Logo'
 import { getGlobal } from '@/data/site'
 import { type MenuItem, type MenuLink, SiteMenu } from './SiteMenu'
 import './site-menu.css'
@@ -13,7 +12,7 @@ export async function Header() {
     <header className="site-header">
       <div className="wrap header-row">
         <Link className="brand" href="/">
-          <Logo alt="Ebac Tehnic, pagina de început" />
+          Ebac Tehnic<span className="sr">, pagina de început</span>
         </Link>
         {/* Narrow screens only: the bar has this button in the menu itself. */}
         <a aria-label={`Sunați la ${cta.label}`} className="call" href={cta.href}>

@@ -3,7 +3,6 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { Confirm } from '@/components/Confirm'
 import { joined } from '@/components/Md'
-import { Picture } from '@/components/Picture'
 import { Crumbs } from '@/components/RenderPage'
 import { RequestButton } from '@/components/RequestButton'
 import { SizeTable } from '@/components/SizeTable'
@@ -59,26 +58,21 @@ export default async function ProductPage(args: Args) {
           { label: s.title, href: `/catalog/${g.slug}#${s.slug}` },
         ]}
       />
-      <div className="product-top">
-        <Picture media={p.image} priority />
-        <div>
-          <h1>{joined(p.title)}</h1>
-          <dl className="key">
-            {p.key.map(([k, v]) => (
-              <div key={k}>
-                <dt>{k}</dt>
-                <dd>{joined(v)}</dd>
-              </div>
-            ))}
-          </dl>
-          <p className="actions">
-            {!p.sizes && <RequestButton item={p.title} main />}
-            <a className={p.sizes ? 'btn' : 'btn btn-line'} href={c.phone.href}>
-              Sunați: {c.phone.label}
-            </a>
-          </p>
-        </div>
-      </div>
+      <h1>{joined(p.title)}</h1>
+      <dl className="key">
+        {p.key.map(([k, v]) => (
+          <div key={k}>
+            <dt>{k}</dt>
+            <dd>{joined(v)}</dd>
+          </div>
+        ))}
+      </dl>
+      <p className="actions">
+        {!p.sizes && <RequestButton item={p.title} main />}
+        <a className={p.sizes ? 'btn' : 'btn btn-line'} href={c.phone.href}>
+          Sunați: {c.phone.label}
+        </a>
+      </p>
 
       {(p.text || p.points || p.groups) && (
         <section>

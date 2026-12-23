@@ -2,7 +2,6 @@ import Link from 'next/link'
 import React from 'react'
 import type { Product } from '@/types'
 import { joined } from './Md'
-import { Picture } from './Picture'
 import { RequestButton } from './RequestButton'
 
 /** Products under each other, so that the same figure stands in the same column. */
@@ -10,7 +9,6 @@ export const ProductRows: React.FC<{ group: string; products: Product[] }> = ({ 
   <ul className="rows">
     {products.map((p) => (
       <li key={p.slug}>
-        <Picture decorative media={p.image} />
         <h3>
           <Link href={`/catalog/${group}/${p.slug}`}>{joined(p.title)}</Link>
         </h3>
