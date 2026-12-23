@@ -201,13 +201,13 @@ a[href^='tel:'] { white-space: nowrap; }
 .gallery img { width: 100%; background: var(--pale); border-radius: var(--leaf); }
 .gallery a:hover img { opacity: .9; }
 .gallery p { margin-top: .5rem; font-size: 1.0625rem; line-height: 1.35; }
-@media (max-width: 39.99rem) { .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 1.25rem 1rem; } .gallery li { max-width: var(--w); } .gallery li:only-child { grid-column: 1 / -1; } }
+@media (max-width: 39.99rem) { .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 1.25rem 1rem; } .gallery li { max-width: var(--w); } .gallery :is(li:only-child, [data-wide]) { grid-column: 1 / -1; } }
 /* Only the door on the published sheet: its upper left part. */
 .crop-door li { max-width: none; }
 .crop-door { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(9rem, 40vw), 1fr)); }
 .crop-door a { position: relative; overflow: hidden; aspect-ratio: 290 / 400; background: var(--pale); border-radius: var(--leaf); }
 .crop-door img { position: absolute; left: 0; top: 0; width: 293%; max-width: none; border-radius: 0; }
-.lightbox { width: min(100vw - 1.5rem, 58rem); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 1rem; border: 0; color: var(--ink); }
+.lightbox { width: min(100vw - 1.5rem, 58rem); max-width: none; max-height: calc(100dvh - 1.5rem); margin: auto !important; padding: 1rem; border: 0; color: var(--ink); }
 .lightbox::backdrop { background: rgb(20 32 25 / .92); }
 .lightbox img { width: auto; max-height: calc(100dvh - 12rem); margin-inline: auto; object-fit: contain; }
 .lightbox figcaption { margin-top: .625rem; text-align: center; }
@@ -234,7 +234,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .palette-door strong { display: block; font-size: 1.1875rem; }
 .palette-list { display: grid; gap: 2rem; min-width: 0; }
 .palette legend { margin-bottom: .75rem; font-size: 1.1875rem; font-weight: 700; }
-.palette fieldset > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(8rem, 28vw), 1fr)); gap: 1rem; }
+.palette fieldset > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(7rem, 28vw), 1fr)); gap: 1rem; }
 .palette label { position: relative; display: block; font-size: 1rem; line-height: 1.3; overflow-wrap: anywhere; }
 .palette label > span:last-child { display: block; margin-top: .375rem; }
 .palette label .muted { display: block; }

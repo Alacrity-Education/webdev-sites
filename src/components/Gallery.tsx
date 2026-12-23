@@ -16,7 +16,7 @@ export function Gallery({ photos, crop }: { photos: Photo[]; crop?: 'door' }) {
     <>
       <ul className={crop ? `gallery crop-${crop}` : 'gallery'}>
         {photos.map((p, n) => (
-          <li key={p.image.id} style={{ '--r': p.image.width / p.image.height, '--w': `${p.image.width}px` } as React.CSSProperties}>
+          <li data-wide={p.image.width / p.image.height > 1.4 && !crop ? '' : undefined} key={p.image.id} style={{ '--r': p.image.width / p.image.height, '--w': `${p.image.width}px` } as React.CSSProperties}>
             <a
               href={p.image.url}
               onClick={(e) => {
