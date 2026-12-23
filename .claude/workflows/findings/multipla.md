@@ -36,7 +36,8 @@ The search box and the exchange-rate box are not carried over.
 - Technical data are dated 2010, the year of the annexes they come from.
 - The scope of the railway works is worded as in the authorisation of 2009 and the agreement of 2011, in the past tense.
 - Only the general e-mail address is shown.
-- No photos of works are published by the firm, so the first screen is a drawing.
+- The first screen is a drawing, made from the firm's own technical drawing of a signal.
+- Conditions written on a document (yearly visa, one approval per product) stand beside its dates.
 
 ## For the next site
 

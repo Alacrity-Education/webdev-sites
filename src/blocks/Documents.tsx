@@ -26,7 +26,7 @@ export const Documents: React.FC<SectionProps & { items: Doc[]; actions?: Action
               </p>
             ))}
             <p className="doc-dates">
-              <span>Emis: {d.issued}</span>
+              <span>Data emiterii: {d.issued}</span>
               <span>{joined(d.valid)}</span>
             </p>
           </div>
