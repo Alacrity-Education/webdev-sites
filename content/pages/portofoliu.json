@@ -1,0 +1,255 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "portofoliu",
+  "title": "Portofoliu",
+  "meta": {
+    "title": "Portofoliu",
+    "description": "Lista lucrărilor Consrep Construct: depozite de carburanți, alimentări cu apă, locuințe sociale, construcții agricole, stații Rompetrol și Petrom."
+  },
+  "hero": {
+    "title": "Portofoliu",
+    "lead": "Lucrări în curs de execuție și lucrări finalizate, așa cum le publică firma. Lista nu arată anul și stadiul fiecăreia."
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "title": "Fotografii pe domenii",
+      "items": [
+        {
+          "title": "Construcții industriale",
+          "href": "/portofoliu/constructii-industriale",
+          "text": "Construcții și platforme industriale, hale industriale",
+          "image": {
+            "$ref": "media/20"
+          }
+        },
+        {
+          "title": "Construcții civile",
+          "href": "/portofoliu/constructii-civile",
+          "text": "Construcții civile și rezidențiale, consolidări",
+          "image": {
+            "$ref": "media/46"
+          }
+        },
+        {
+          "title": "Construcții agricole",
+          "href": "/portofoliu/constructii-agricole",
+          "text": "Construcții și platforme agricole, ferme zootehnice, spații de depozitare",
+          "image": {
+            "$ref": "media/57"
+          }
+        },
+        {
+          "title": "Demolări",
+          "href": "/portofoliu/demolari",
+          "text": "Lucrări de demolare a construcțiilor",
+          "image": {
+            "$ref": "media/54"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "register",
+      "title": "Lista lucrărilor",
+      "id": "lista",
+      "groups": [
+        {
+          "id": "depozite",
+          "title": "Depozite de carburanți, petrol și gaze",
+          "rows": [
+            [
+              "Depozit de carburanți Bacău",
+              "Bacău",
+              "Lucrări de construcții civile. Titlul lucrării: „Main construction works for Bacău Storage Depot”"
+            ],
+            [
+              "Depozit de carburanți Ișalnița",
+              "Ișalnița",
+              "Lucrări de construcții civile. Titlul lucrării: „Main construction works for Ișalnița Storage Depot”"
+            ],
+            [
+              "Rezervor nou în Parc Mare Țicleni",
+              "Țicleni",
+              "Canalizare, fundație de rezervor, bașă și dig de pământ, lucrări provizorii, demontări și demolări"
+            ],
+            [
+              "Petromidia Năvodari",
+              "Năvodari",
+              "RIS brichetare: drumuri, platforme betonate, conductă de alimentare cu apă, conductă pentru rețeaua interioară de gaze"
+            ]
+          ]
+        },
+        {
+          "id": "apa",
+          "title": "Apă, canalizare și cursuri de apă",
+          "rows": [
+            [
+              "Alimentare cu apă, comuna Studina",
+              "Studina, jud. Olt",
+              "Sursă de alimentare (3 foraje), aducțiune, înmagazinare (rezervor de 450 mc), stație de pompare, stație de clorinare, alimentare cu energie electrică"
+            ],
+            [
+              "Alimentare cu apă, Bechet",
+              "Bechet, jud. Dolj",
+              "Sursă de alimentare (6 foraje), aducțiune, înmagazinare (2 rezervoare de 300 mc), stație de pompare, stație de clorinare, alimentare cu energie electrică"
+            ],
+            [
+              "Alimentare cu apă și canalizare menajeră în localitățile periurbane ale orașului Corabia",
+              "Celei, Vârtop, Tudor Vladimirescu și Siliștioara, jud. Olt",
+              "Sistem centralizat"
+            ],
+            [
+              "Reabilitarea infrastructurii turistice a stațiunii balneare Băile Govora",
+              "Băile Govora, jud. Vâlcea",
+              "Regularizarea cursurilor de apă și a viiturilor"
+            ]
+          ]
+        },
+        {
+          "id": "locuinte",
+          "title": "Locuințe și construcții agricole",
+          "rows": [
+            [
+              "Locuințe sociale, 25 de unități locative, pentru chiriașii din imobile retrocedate",
+              "Str. Făgului nr. 1, Băile Govora, jud. Vâlcea",
+              "Elaborare proiect și construire"
+            ],
+            [
+              "Adăpost pentru îngrășarea suinelor și împrejmuirea acestuia",
+              "Radomirești, jud. Olt",
+              "Construcție agricolă; [vedeți fotografiile](/portofoliu/constructii-agricole)"
+            ]
+          ]
+        },
+        {
+          "id": "rompetrol",
+          "title": "Stații Rompetrol",
+          "rows": [
+            [
+              "Stație Rompetrol Miercurea Sibiului",
+              "Miercurea Sibiului",
+              ""
+            ],
+            [
+              "Stație Rompetrol Tecuci",
+              "Tecuci",
+              ""
+            ],
+            [
+              "Stație Rompetrol Giurgiu",
+              "Giurgiu",
+              ""
+            ],
+            [
+              "Stație Rompetrol A2, km 139",
+              "Autostrada A2, km 139",
+              ""
+            ],
+            [
+              "Stație Rompetrol A2, km 88",
+              "Autostrada A2, km 88",
+              ""
+            ]
+          ]
+        },
+        {
+          "id": "petrom",
+          "title": "Stații Petrom",
+          "rows": [
+            [
+              "Stație Petrom Craiova 1, tip VA",
+              "Craiova",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Caracal 7, tip LB",
+              "Caracal",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Peștiș, tip LA",
+              "Peștiș, Hunedoara",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Alexandria 1, tip VB",
+              "Alexandria",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Dobra, tip LA",
+              "Dobra, Hunedoara",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Turnu Măgurele 5, tip VA",
+              "Turnu Măgurele",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Șimian, tip VA",
+              "Șimian, Mehedinți",
+              "Construire"
+            ],
+            [
+              "Stație Petrom Târgu Jiu 5, tip LA",
+              "Târgu Jiu",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Topologu 4, tip VB",
+              "Topologu",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Tătărăști, tip LA",
+              "Tătărăști, Teleorman",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Calafat 10, tip LA",
+              "Calafat",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Craiova 7, tip LB",
+              "Craiova",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Craiova 30, tip VB",
+              "Craiova",
+              "Demolare și construire"
+            ],
+            [
+              "Stație Petrom Tia Mare, tip LB",
+              "Tia Mare, Olt",
+              "Construire"
+            ],
+            [
+              "Stație Petrom Vâlcea, Calea lui Traian 25, tip VA",
+              "Vâlcea, Calea lui Traian",
+              "Construire"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "anul și stadiul lucrărilor",
+      "text": "Anul, beneficiarul, valoarea și stadiul (în curs sau finalizată) pentru fiecare lucrare."
+    },
+    {
+      "blockType": "source",
+      "text": "Sursa: [consrep.ro, pagina „Portofoliu”](https://consrep.ro/portofoliu.html), citită la 23 decembrie 2026. Gruparea lucrărilor ne aparține."
+    },
+    {
+      "blockType": "offer",
+      "title": "Pentru o lucrare nouă",
+      "text": "Sunați sau scrieți la Consrep Construct, în Caracal. Întrebați și de lucrările de același fel cu a dumneavoastră."
+    }
+  ]
+}

@@ -1,107 +1,69 @@
 {
-  "id": 21,
+  "id": 10,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Consrep Construct, str. General Gheorghe Magheru nr. 63A, Caracal, județul Olt. Telefon 0349 108 005, e-mail consrepconstruct@consrep.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru oferte și întrebări, sunați sau scrieți.",
+    "actions": [
+      {
+        "label": "Sunați: 0349 108 005",
+        "href": "tel:+40349108005"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:consrepconstruct@consrep.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "SC CONSREP CONSTRUCT SRL"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. General Gheorghe Magheru nr. 63A\n235200 Caracal, județul Olt\n[Vedeți strada pe hartă, fără număr](https://www.openstreetmap.org/search?query=Strada%20General%20Magheru%2C%20Caracal)"
+        },
+        {
+          "label": "Telefon fix",
+          "value": "[0349 108 005](tel:+40349108005)"
+        },
+        {
+          "label": "Fax",
+          "value": "0372 873 560"
+        },
+        {
+          "label": "E-mail",
+          "value": "[consrepconstruct@consrep.ro](mailto:consrepconstruct@consrep.ro)"
+        },
+        {
+          "label": "Site oficial",
+          "value": "[consrep.ro](https://consrep.ro/)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul și persoana de contact",
+      "text": "Orele la care se poate suna sau trece pe la sediu, un număr de mobil, persoana pentru oferte. Sunați înainte de a merge la sediu."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "adresa sediului social",
+      "text": "Pagina de contact dă nr. 63A. Certificatele din 2007–2010 numesc nr. 63A sediu operativ și nr. 82, pe aceeași stradă, sediu social."
+    },
+    {
+      "blockType": "source",
+      "text": "Sursa: [consrep.ro, pagina „Contact”](https://consrep.ro/contact.html), citită la 23 decembrie 2026."
+    }
+  ]
 }
