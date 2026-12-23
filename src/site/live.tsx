@@ -68,8 +68,7 @@ export const EventList: React.FC<{ events: Ev[]; checked: string }> = ({ events,
             </ul>
           ) : (
             <p>
-              Niciun eveniment viitor nu era anunțat la {formatDate(checked)}, când am verificat
-              site-ul oficial. Noutățile apar pe pagina de{' '}
+              Momentan nu este anunțat niciun eveniment viitor. Noutățile sunt pe pagina de{' '}
               <a href="https://web.facebook.com/ParculNaturalComana/" rel="noopener">
                 Facebook a parcului
               </a>
