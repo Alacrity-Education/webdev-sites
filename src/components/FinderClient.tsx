@@ -40,9 +40,14 @@ export const FinderClient: React.FC<{ rows: Row[]; priceNote: string }> = ({ row
 
   const brands = useMemo(() => [...new Set(rows.map((r) => r.brand))], [rows])
   const n = Number(ah) || 0
-  const near = (r: Row) => !n || (r.ah !== null && Math.abs(r.ah - n) <= NEAR)
+  const near = (r: Row) => {
+    if (!n) return true
+    // A range such as "4–40 Ah" counts for every capacity inside it.
+    const [from, to] = r.ahText?.match(/\d+/g)?.map(Number) ?? [r.ah, r.ah]
+    return from != null && to != null && n >= from - NEAR && n <= to + NEAR
+  }
   const found = rows
-    .filter((r) => near(r) && (!brand || r.brand === brand) && (!use || r.use === use))
+    .filter((r) => near(r) && (!brand || r.brand === brand || r.name.includes(brand)) && (!use || r.use === use))
     .sort((a, b) => (a.ah ?? 999) - (b.ah ?? 999) || a.name.localeCompare(b.name))
   const active = ah || brand || use
 

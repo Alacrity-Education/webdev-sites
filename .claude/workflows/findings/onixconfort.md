@@ -8,7 +8,7 @@ Source: http://www.onixconfort.ro/, read on 23 December 2026: menu pages, all 15
 | --- | --- |
 | Acasa | `/` |
 | Despre noi | `/despre-noi` |
-| Instructiuni | `/instructiuni` |
+| Instructiuni | `/instructiuni`; the drawings for fixing, terminals and mounting are linked |
 | F.A.Q., with "Ce este o baterie AGM VRLA" | `/intrebari-frecvente`, section `#agm-vrla` |
 | Deseuri; Oferte (PDF about used batteries) | `/deseuri` |
 | Contact | `/contact`, with a link to the existing contact form |
@@ -23,7 +23,7 @@ Source: http://www.onixconfort.ro/, read on 23 December 2026: menu pages, all 15
 - Code skeleton from `site/agrimex`; menu from `parts/`. Own parts: `Arc`, `Finder`, `Catalog`, `BatteryTable`, `Brands`, `Locations`, `Equipment`, `Grid`.
 - The logo was traced to curves from the published picture. Its two arcs, drawn again by formula in `Arc.tsx`, stand between the terminals of a battery whose case holds the search.
 - The battery list is data: one file per brand in `content/catalog/`. Tudor rows come from the published price tables, which hold nine types without a product page.
-- Prices carry a request to phone first. No price means "la cerere".
+- Prices carry a request to phone first. Tudor prices for cars, gel and AGM are published as depot prices, and the pages say so. No price means "la cerere".
 - Product photos are 124 to 344 px wide, linked and never shown larger. One photo per range, captioned with the model in the picture.
 - The five points are in one file, `content/globals/locations.json`, for the home and contact pages.
 
@@ -42,7 +42,8 @@ Source: http://www.onixconfort.ro/, read on 23 December 2026: menu pages, all 15
 
 ## Questions for the company
 
-- Which prices apply today, and do they include VAT?
+- Which prices apply today, and do they include VAT? What does "preț depozit" mean for a customer?
+- For which brands are you an authorised distributor today?
 - Opening hours? Full address in Valea Lupului and of the registered office?
 - Are the five points and their phone numbers current?
 - How large is the discount for used batteries, and at how many?

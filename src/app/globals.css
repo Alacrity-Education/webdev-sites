@@ -180,7 +180,7 @@ figcaption, .note { color: var(--muted); font-size: 1rem; line-height: 1.45; }
 .range-head { min-width: 0; }
 .range-head > * + * { margin-top: .625rem; }
 .range-head figcaption { margin-top: .375rem; }
-@media (min-width: 64rem) { .range { grid-template-columns: 17rem minmax(0, 1fr); align-items: start; } }
+@media (min-width: 75rem) { .range { grid-template-columns: 17rem minmax(0, 1fr); align-items: start; } }
 @media (min-width: 48rem) {
   /* Fixed widths, so the columns stand under each other from one list to the next; the price takes the rest. */
   .batteries { table-layout: fixed; }
@@ -189,6 +189,7 @@ figcaption, .note { color: var(--muted); font-size: 1rem; line-height: 1.45; }
   .batteries .b-a { width: 12%; }
   .batteries .b-size { width: 26%; }
 }
+@media (min-width: 64rem) { .batteries .b-ah { width: 13%; } .batteries .b-a { width: 11%; } .batteries .b-size { width: 28%; } }
 
 .equipment { display: grid; gap: 1.25rem 3rem; }
 .stack > .equipment + .equipment { padding-top: 1.75rem; border-top: 1px solid var(--line); }
@@ -197,6 +198,7 @@ figcaption, .note { color: var(--muted); font-size: 1rem; line-height: 1.45; }
 @media (min-width: 48rem) { .equipment { grid-template-columns: minmax(0, 44rem) 1fr; align-items: center; } .equipment figure { justify-self: center; } }
 
 .grid { border-collapse: collapse; width: min(100%, 45rem); line-height: 1.4; }
+.grid td { white-space: nowrap; }
 .grid :is(th, td) { padding: .625rem 1rem .625rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .grid thead th { border-bottom: 2px solid var(--ink); font-weight: 500; color: var(--muted); }
 .grid tbody th { font-weight: 600; }
