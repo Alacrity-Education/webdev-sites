@@ -39,7 +39,7 @@ The original has no menu: the pages follow each other in a catalogue. The menu h
 
 - Which of the seven rims are made now?
 - What are the current yearly capacity and the years of experience?
-- What are the number, issuer and validity of the ISO 9001 certificate?
+- What are the number and validity of the current ISO 9001 certificate, and is SRAC still the issuer?
 - What are the opening hours?
 - Which partners should be named?
 - Are there larger product photos, and photos of the factory? May wheels with customers' decals be shown?

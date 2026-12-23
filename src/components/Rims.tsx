@@ -24,7 +24,11 @@ export const Profiles: React.FC<{ rims: Rim[] }> = ({ rims }) => (
           <span>{range(r).replace(/ /g, NB)}</span>
           <span>
             {r.brake}
-            {r.ebike && ', e-bike ready'}
+            {r.ebike && (
+              <>
+                , <span className="keep">e-bike ready</span>
+              </>
+            )}
           </span>
         </Link>
       </li>

@@ -40,6 +40,7 @@ strong { font-weight: 600; }
 .ext { font-size: .85em; }
 .big { font-size: 1.4375rem; font-weight: 600; color: var(--blue-text); }
 .code { font-weight: 400; }
+.keep { white-space: nowrap; }
 a[href^='tel:'] { white-space: nowrap; }
 a[href^='mailto:'] { overflow-wrap: anywhere; }
 
@@ -113,6 +114,7 @@ a[href^='mailto:'] { overflow-wrap: anywhere; }
 .profiles a:hover strong { text-decoration: underline; }
 @media (min-width: 40rem) { .profiles { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (min-width: 64rem) { .profiles { grid-template-columns: repeat(7, minmax(0, 1fr)); } .profiles .profile { padding-inline: 4%; } }
+@media (min-width: 64rem) and (max-width: 74.98rem) { .profiles strong { font-size: 1rem; } }
 
 /* Picture beside text */
 .split { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem clamp(2rem, 6vw, 6rem); align-items: center; }
