@@ -62,9 +62,9 @@ a[href^='tel:'] { white-space: nowrap; }
 .sm-cta a { white-space: nowrap; }
 .sm-cta a:hover { background: var(--deeper); text-decoration: none !important; }
 .sm-burger { min-width: 6.25rem; }
-.call { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 4px; background: var(--deep); color: #fff; }
+.call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 4px; background: var(--deep); color: #fff; }
 @media (min-width: 1280px) { .call { display: none; } }
-@media (max-width: 24rem) { .brand .logo { width: 8.75rem; } .header-row { gap: .625rem; } }
+@media (max-width: 24rem) { .brand .logo { width: 7.5rem; } .header-row { gap: .625rem; } .sm-burger { min-width: 5.75rem; } }
 
 /* First screen: a flat orange area and one photo */
 .hero { background: var(--deep); color: #fff; }
