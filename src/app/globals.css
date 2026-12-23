@@ -1,4 +1,4 @@
-/* Colours from the company's logo: red for first screens, headings and buttons; black and grey for the
+/* Colours from the company's logo: red for inner first screens, headings and buttons; black and grey for the first screen at home, the
    control panel, its name plates and the footer. One accent, green, only for "Colțul verde".
    Motif: the engraved name plate of a control panel. */
 :root {
@@ -77,6 +77,11 @@ a[href^='tel:'] { white-space: nowrap; }
 /* First screens */
 .hero { background: var(--red); color: #fff; }
 .hero-green { background: var(--green); }
+/* The front page: the footer's near-black, so that red stands on the phone button alone. */
+.hero-home { background: var(--ink); }
+.hero-home .btn:not(.btn-line) { background: var(--red); border-color: var(--red); color: #fff; }
+.hero-home .btn:not(.btn-line):hover { background: var(--red-dark); border-color: var(--red-dark); }
+.hero-home .btn-line:hover { background: #fff; border-color: #fff; color: var(--ink); }
 .hero .lead { margin-top: 1.125rem; }
 .hero .actions { margin-top: 2rem; }
 .hero-page { padding: clamp(2.25rem, 5vw, 4rem) var(--edge); }

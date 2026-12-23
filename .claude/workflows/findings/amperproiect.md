@@ -32,6 +32,12 @@ The original menu is flat, so this one is too. Same labels and order.
 - Press: only dates, titles and own one-sentence summaries. No photos, quotes or payback figures from the articles. The dates of two articles stand in the screenshots on the posts; the third says only August 2015.
 - "Coltul verde" keeps its link to www.afm.ro, which has to be opened by hand: it does not answer automated requests.
 
+- The home page opens on near-black, with red only on the phone button; `public/og.jpg` is a capture of it.
+
+## Questions for the firm
+
+- Are photovoltaic works like the one of 2015 still taken on?
+
 ## For the next site
 
 - First screen: `src/components/ControlPanel.tsx`, a control panel with three ammeters whose needles rise once. Its name plates return as row headings (`src/blocks/Plates.tsx`).
