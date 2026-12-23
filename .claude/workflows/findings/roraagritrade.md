@@ -1,6 +1,6 @@
 # roraagritrade
 
-Redesign prototype for RORA AGRI TRADE S.R.L., pallet repair and wood recycling, Dumbrava, Prahova county. Source: http://www.roraagritrade.ro/ (one page, Romanian, read on 23 December 2026).
+Redesign prototype for RORA AGRI TRADE S.R.L., pallet repair and wood recycling, Dumbrava, Prahova county. Source: http://www.roraagritrade.ro/ (one page, Romanian).
 
 ## Original content and where each part went
 
@@ -24,11 +24,11 @@ The original is one page without a menu. The menu here is flat and follows the o
 - Which kinds of wood waste are accepted, from what quantity, and which documents does the customer receive?
 - Opening hours? Village and street for number 456A, and where are pallets handed over?
 - Who answers each of the two phone numbers?
-- Do the free replacement of badly damaged pallets and the nationwide collection of waste still apply? The pages ask visitors to confirm conditions by phone.
+- Which conditions should be shown for the replacement of badly damaged pallets and for the nationwide collection of waste?
 
 ## Notes
 
-- Texts are the firm's own, with diacritics, shortened. The three groups on the home page are ours; every entry in them is the firm's.
+- Texts are the firm's own, shortened. The three groups on the home page are ours; every entry in them is the firm's.
 - `public/sigla.svg`, `sigla-alb.svg` and `favicon.svg` are traced from the published logo: each pixel assigned to one of its five colours, enlarged ten times, one `potrace` run per colour.
 - `public/desene/` holds our drawings: boxes in an isometric projection, written by a small script, painted from the lowest layer up. Brown is old wood, green the new parts, the two colours of the logo's ring. They show no pallet standard, because the firm names none.
 - On wide screens the drawing on the home page has a negative top margin in percent, so the stack rises beside the title at every width without overlapping it.
