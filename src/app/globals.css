@@ -110,7 +110,8 @@ a[href^='tel:'] { white-space: nowrap; }
 .cards img { width: 100%; aspect-ratio: 250 / 161; object-fit: cover; }
 .cards h3 { margin-top: .75rem; font-size: 1.0625rem; }
 .cards a::after { content: ''; position: absolute; inset: 0; }
-@media (min-width: 60rem) { .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* Photos are 250 px wide: four across as early as possible, so they are not enlarged. */
+@media (min-width: 44rem) { .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* What the company builds */
 .kinds { display: grid; gap: 2.25rem 2.5rem; grid-template-columns: minmax(0, 1fr); }

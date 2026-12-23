@@ -32,9 +32,11 @@ A flat menu of four items in both languages, so this site has no dropdowns eithe
 - "str. Aricescu nr. 33" (list) and "Str. Avicescu Nr. 36" (photo caption) are both copied as published.
 - "Biserica Armeană" in the list is "Biserica Armenească" in the photo captions; the first form is used.
 - Client names are copied as published, including "Ysselbachsecurity Sistems Austria" and "AEGEF ROM".
-- ISO 9001:2000: no issue or expiry date is published, so the page asks the reader to request the certificate in force.
+- ISO 9001:2000: the enlarged mark (`images/iso9001_mare.gif`) gives the number 75.100.20033, but no issue or expiry date is published, so the page asks the reader to request the certificate in force.
 - U.E.P.C.: its mark is on the English front page only and no text mentions it. Left out.
 - The English text is rewritten in plain English; "turnkey" stands for "la cheie".
+- "Hale metalice" is "metal halls" in English, as on the company's own English pages.
+- Texts and works date from July 2004, so headings say so and avoid "until now".
 - Logo: the published one is an animation. The broken ring is redrawn from it, the name beside it is set in the site's font.
 - Two photos of people that belong to no named work (Despre noi, Oferta) are left out.
 
