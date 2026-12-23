@@ -1,6 +1,6 @@
 'use client'
 import React from 'react'
-import { formatDate, formatRange } from './dates'
+import { formatRange } from './dates'
 import type { EventDoc } from './types'
 import { A, Inline, keep } from './ui'
 import { useNow } from './useNow'
@@ -15,7 +15,7 @@ const Row: React.FC<{ e: EventDoc }> = ({ e }) => (
         <Inline text={e.summary} />
       </p>
       <p className="source">
-        <A href={e.source}>Sursa</A>
+        <A href={e.source}>Detalii pe site-ul oficial</A>
       </p>
     </div>
   </li>
@@ -45,8 +45,7 @@ export const EventList: React.FC<{ events: EventDoc[]; checked: string; limit?: 
       ) : (
         upcoming && (
           <p className="todo">
-            <strong>De completat de instituție:</strong> evenimentele viitoare. Niciunul nu era publicat pe{' '}
-            {formatDate(checked)}.
+            <strong>De completat de instituție:</strong> evenimentele viitoare.
           </p>
         )
       )}
