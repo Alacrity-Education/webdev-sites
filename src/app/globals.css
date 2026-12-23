@@ -179,5 +179,5 @@ main { flex: 1 0 auto; }
 @media (min-width: 70rem) { .footer-top { grid-template-columns: 1.1fr .9fr 1.4fr 1fr; } }
 
 @media (max-width: 30rem) { :root { --header: 4.25rem; } .logo-mark { width: 3.25rem; } .brand { gap: .625rem; } .brand b { font-size: 1.0625rem; } }
-@media (max-width: 21.99rem) { .brand b { white-space: normal; max-width: 5.5rem; } }
+@media (max-width: 21.99rem) { .header-row { gap: .5rem; } .logo-mark { width: 2.5rem; } .brand { gap: .5rem; } .brand b { font-size: .9375rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .programmes li::before { transition: none; } }

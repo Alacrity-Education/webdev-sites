@@ -22,6 +22,7 @@ The original is one list of 13 entries. The two groups of courses are the ones i
 | Externalizarea Instruirilor | same group, `/externalizarea-instruirilor` |
 | Legaturi Importante | group "Legături importante", first entry `/legaturi-importante` |
 | Its pages Asamblarea in electronica, Circuite Imprimate, Design PCB | same group, one page each |
+| Filme și fișiere Gerber (an entry without a page on Legături Importante) | short section on `/legaturi-importante` |
 | Contact | header button `/contact` |
 | Politica Cookies (footer) | external link in the footer |
 
@@ -32,7 +33,7 @@ The original is one list of 13 entries. The two groups of courses are the ones i
 - Four still pictures are taken from the firm's animated microscope pictures (`images/Solder joints 1, 3, 5.gif`), converted to WebP, about 20 KB each.
 - The logo is redrawn as shapes, with the name as text.
 - Course schedules and contents of standards are linked as PDF, with their year or revision beside the link.
-- The lists of standards carry the year of their page in the heading and ask visitors to check the revision in force.
+- The lists of standards say in the heading that they are from 2013 or hold older revisions, and ask visitors to check the revision in force. The course pages ask visitors to confirm the revision when they enrol.
 - Titles of standards are in English, marked `lang="en"`. Two titles (IPC-2223A, IPC-7525B) follow the cover of the document.
 - No instructor is named. Only the general phone number and e-mail are shown.
 - "Cereți o ofertă" opens an e-mail with the fields to fill in. There is no form.
