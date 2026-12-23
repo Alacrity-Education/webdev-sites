@@ -23,9 +23,11 @@ const number = (w: string) => (/^\d{2,}(,\d+)?$/.test(w) ? Number(w.replace(',',
 
 const has = (e: Indexed, w: string) => {
   // A length is found only as itself; while it is being typed, two figures are enough.
-  if (/^\d{3,}(,\d+)?$/.test(w)) return e.words.includes(w)
+  if (/^\d{3,}(,\d+)?$/.test(w)) return e.words.some((x) => x === w || x.startsWith(`${w},`))
   return e.words.some((x) => x.startsWith(w)) || (/\d/.test(w) && /[a-z]/.test(w) && w.length > 3 && e.glued.includes(w))
 }
+/** Families that hold several profiles; every other short name in the lists is a profile of its own. */
+const FAMILIES = new Set(['htd', 'std', 'rpp', 'pu'])
 const rank = (e: Indexed, words: string[]) => words.reduce((r, w) => r + (e.first.includes(w) ? 0 : e.first.some((x) => x.startsWith(w)) ? 1 : 2), 0)
 
 export const Search: React.FC = () => {
@@ -43,12 +45,16 @@ export const Search: React.FC = () => {
   }, [])
 
   const { words, found, near } = useMemo(() => {
-    const typed = split(q)
+    // "HTD8M" is the family and the profile.
+    const typed = split(q).flatMap((w) => /^(htd|std|rpp|plm)(\d+m)$/.exec(w)?.slice(1) ?? [w])
     const useful = typed.filter((w) => !COMMON.has(w))
     const words = (useful.length ? useful : typed).map(stem)
     if (!words.length || !index) return { words, found: [], near: false }
+    // "8M 1200" means profile 8M, not a 5M belt from a category that also names 8M.
+    const profiles = new Set(words.filter((w) => number(w) === null && !FAMILIES.has(w) && (/\d/.test(w) || w.length < 4) && index.some((e) => e.n && e.first.includes(w))))
+    const fits = (e: Indexed, w: string) => (profiles.has(w) ? e.first.includes(w) : has(e, w))
     const found = index
-      .filter((e) => words.every((w) => has(e, w)))
+      .filter((e) => words.every((w) => fits(e, w)))
       .map((e) => ({ e, r: rank(e, words) }))
       .sort((a, b) => a.r - b.r)
       .map(({ e }) => e)
@@ -58,7 +64,7 @@ export const Search: React.FC = () => {
     const rest = words.filter((w) => number(w) !== wanted)
     if (!wanted || !rest.length) return { words, found, near: false }
     const close = index
-      .filter((e) => e.n && rest.every((w) => e.first.includes(w)))
+      .filter((e) => e.n && rest.every((w) => fits(e, w)))
       .sort((a, b) => Math.abs(a.n! - wanted) - Math.abs(b.n! - wanted))
       .slice(0, 8)
       .sort((a, b) => a.n! - b.n!)
