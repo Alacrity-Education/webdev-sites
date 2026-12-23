@@ -1,12 +1,12 @@
 import React from 'react'
 import { A } from '@/components/Md'
-import { getGlobal, getLab } from '@/data/site'
+import { getGlobal } from '@/data/site'
 import type { Accreditation } from '@/types'
-import { Section, type SectionProps, Source } from './Section'
+import { Section, type SectionProps } from './Section'
 
 /** Certificate number, standard and dates, then links to the documents. */
 export const AccreditationBlock: React.FC<SectionProps> = async (section) => {
-  const [{ facts = [], documents = [], source }, { checked }] = await Promise.all([getGlobal<Accreditation>('accreditation'), getLab()])
+  const { facts = [], documents = [] } = await getGlobal<Accreditation>('accreditation')
   return (
     <Section {...section}>
       {facts.length > 0 && <dl className="facts">
@@ -24,9 +24,6 @@ export const AccreditationBlock: React.FC<SectionProps> = async (section) => {
           </li>
         ))}
       </ul>}
-      {source && <Source>
-        Documente de pe <A href={source}>pagina oficială de acreditări</A>, citită la {checked}.
-      </Source>}
     </Section>
   )
 }

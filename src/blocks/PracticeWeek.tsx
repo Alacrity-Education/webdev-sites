@@ -1,11 +1,10 @@
 import React from 'react'
-import { A } from '@/components/Md'
 import { getLab } from '@/data/site'
-import { Section, type SectionProps, Source } from './Section'
+import { Section, type SectionProps } from './Section'
 
 /** The family practice's week: hours at the practice and on home visits. */
 export const PracticeWeek: React.FC<SectionProps> = async (section) => {
-  const { practice, checked } = await getLab()
+  const { practice } = await getLab()
   return (
     <Section {...section}>
       <table className="practice-week">
@@ -26,9 +25,6 @@ export const PracticeWeek: React.FC<SectionProps> = async (section) => {
           ))}
         </tbody>
       </table>
-      <Source>
-        Programul, adresa și numărul {practice.phone} sunt de pe <A href={practice.source}>pagina oficială de contact a cabinetului</A>, citită la {checked}.
-      </Source>
     </Section>
   )
 }

@@ -1,13 +1,12 @@
 import React from 'react'
-import { A } from '@/components/Md'
-import { getGlobal, getLab, hasEquipment } from '@/data/site'
+import { getGlobal, hasEquipment } from '@/data/site'
 import type { Equipment } from '@/types'
-import { Missing, Section, type SectionProps, Source } from './Section'
+import { Missing, Section, type SectionProps } from './Section'
 
 /** `of` names the department in equipment.json. */
 export const EquipmentBlock: React.FC<SectionProps & { of: string }> = async ({ of, ...section }) => {
-  const [all, { checked }] = await Promise.all([getGlobal<Equipment>('equipment'), getLab()])
-  const { groups = [], source } = all[of] ?? {}
+  const all = await getGlobal<Equipment>('equipment')
+  const { groups = [] } = all[of] ?? {}
   if (!hasEquipment(all, of))
     return (
       <Section {...section}>
@@ -32,11 +31,6 @@ export const EquipmentBlock: React.FC<SectionProps & { of: string }> = async ({ 
             </div>
           ))}
       </div>
-      {source && (
-        <Source>
-          Lista de pe <A href={source}>pagina oficială</A>, citită la {checked}.
-        </Source>
-      )}
     </Section>
   )
 }
