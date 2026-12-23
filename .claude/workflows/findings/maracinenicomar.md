@@ -1,6 +1,6 @@
 # maracinenicomar (Mărăcine Nicomar, Buzău county)
 
-Official site: http://maracine-nicomar.ro/, read on 23 December 2026. Romanian. Tan, dark brown and a
+Official site: http://maracine-nicomar.ro/. Romanian. Tan, dark brown and a
 little red from the firm's sign, Archivo. First screen: a drawing compass on a flat tan field, drawn as SVG.
 
 ## Original menu and where each item went
@@ -36,7 +36,7 @@ Services, works, equipment, history and team, certificates in force, opening hou
 
 ## Choices
 
-- Three menu items lead to sections of the home page, not to pages of their own.
+- Three menu items lead to the lines of one "De completat de firmă" box on the home page, not to pages of their own.
 - Certificates are listed by number and standard, with a request to phone for those in force.
 - The certification body's logo is left out. The firm's sign is redrawn in `src/components/Mark.tsx` and `public/favicon.svg`.
 - Structure of components from geotopo; first screen, order and colours are different.

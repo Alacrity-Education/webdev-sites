@@ -142,6 +142,18 @@ a[href^='tel'] {
   font-size: 1rem;
   line-height: 1.45;
 }
+.gaps {
+  padding: 1rem 1.25rem;
+  font-size: 1.125rem;
+}
+.gaps li {
+  margin-top: 0.5rem;
+  scroll-margin-top: 12rem;
+}
+.gaps li:target strong {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
 .facts + .todo,
 .contact + .todo {
   margin-top: 1.75rem;
@@ -317,24 +329,6 @@ a[href^='tel'] {
 }
 .section-head p {
   margin-top: 0.625rem;
-}
-
-.rows > div {
-  display: grid;
-  gap: 0.5rem clamp(1.5rem, 4vw, 4rem);
-  padding-block: 1.625rem;
-  border-top: 1px solid var(--rule);
-}
-.rows > div:last-child {
-  border-bottom: 1px solid var(--rule);
-}
-.rows > div > * {
-  min-width: 0;
-}
-@media (min-width: 48rem) {
-  .rows > div {
-    grid-template-columns: minmax(0, 5fr) minmax(0, 8fr);
-  }
 }
 
 .cards {

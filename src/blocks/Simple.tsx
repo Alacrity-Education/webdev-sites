@@ -1,6 +1,6 @@
 import React from 'react'
-import { A, Md, Paragraphs } from '@/components/Md'
-import { Missing, Section, type SectionProps } from './Section'
+import { A, Md } from '@/components/Md'
+import { Section, type SectionProps } from './Section'
 
 /** Cards that lead to other pages. */
 export const Cards: React.FC<
@@ -22,21 +22,20 @@ export const Cards: React.FC<
   </Section>
 )
 
-/** Titles on the left, text on the right. The menu links to the rows. */
-export const Rows: React.FC<
-  SectionProps & { items: { id: string; title: string; text: string[]; missing?: string }[] }
-> = ({ items, ...section }) => (
+/** One marked box for everything the firm still has to supply. The menu links to its lines. */
+export const Gaps: React.FC<
+  SectionProps & { label: string; items: { id: string; title: string; text: string }[] }
+> = ({ label, items, ...section }) => (
   <Section {...section}>
-    <div className="rows">
-      {items.map((i) => (
-        <div id={i.id} key={i.id}>
-          <h3>{i.title}</h3>
-          <div>
-            <Paragraphs text={i.text} />
-            {i.missing && <Missing>{i.missing}</Missing>}
-          </div>
-        </div>
-      ))}
+    <div className="todo gaps">
+      <p>{label}:</p>
+      <ul>
+        {items.map((i) => (
+          <li id={i.id} key={i.id}>
+            <strong>{i.title}:</strong> {i.text}
+          </li>
+        ))}
+      </ul>
     </div>
   </Section>
 )
