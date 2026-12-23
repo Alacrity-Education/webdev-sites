@@ -1,0 +1,54 @@
+{
+  "id": 8,
+  "slug": "echipa",
+  "title": "Echipa Ophta Top",
+  "_status": "published",
+  "hero": {
+    "title": "Echipa Ophta Top",
+    "lead": "Medicii și asistentele clinicii.",
+    "actions": [
+      {
+        "label": "Sunați: 0340 103 119",
+        "href": "tel:0340 103 119"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "people",
+      "title": "Medici și asistente",
+      "text": [
+        "Întrebați la telefon la ce medic și în ce zi vă puteți programa."
+      ],
+      "image": {
+        "$ref": "media/3"
+      },
+      "items": [
+        {
+          "name": "Dr. Panait Gabriel",
+          "role": "Medic primar oftalmologie"
+        },
+        {
+          "name": "Dr. Panait Cătălina",
+          "role": "Medic specialist oftalmologie"
+        },
+        {
+          "name": "Ghinea Mirela",
+          "role": "Asistentă principală"
+        },
+        {
+          "name": "Leostean Andreea",
+          "role": "Asistentă"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "zilele și orele de consultație ale fiecărui medic."
+    }
+  ],
+  "meta": {
+    "title": "Echipa Ophta Top",
+    "description": "Echipa clinicii Ophta Top Tulcea: dr. Panait Gabriel, dr. Panait Cătălina și asistentele. Programări la {{contact.phone}}."
+  }
+}
