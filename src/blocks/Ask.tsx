@@ -10,7 +10,7 @@ export const Ask = async () => {
       <div className="wrap">
         <div>
           <h2>V-ați ales modelul?</h2>
-          <p>Sunați sau scrieți pe WhatsApp pentru preț, dimensiuni și disponibilitate. În județul Sălaj transportul este gratuit.</p>
+          <p>Sunați sau scrieți pe WhatsApp pentru preț, dimensiuni și disponibilitate. În județul Sălaj transportul este gratuit; confirmați când sunați.</p>
         </div>
         <p className="actions">
           <a className="btn" href={tel(c.phone)}>

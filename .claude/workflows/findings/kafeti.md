@@ -13,7 +13,7 @@ Code structure taken from `site/idealconcept`; the look, home page order, text a
   - Mic mobilier, Bucătării, Dormitoare, Colțare, Mese și măsuțe, Living și biblioteci, Canapele, Scaune, Camera copilului: `/produse/<name>`
 - Livrare: `/livrare`
 - Contact: `/contact`
-- Depozit legume fructe (a separate site of the firm; its content is still to be supplied): `/despre-noi#legume-fructe`
+- Depozit legume fructe: `/despre-noi#legume-fructe`, with a request to phone
 - Header icons: WhatsApp and Facebook, in the footer and on Contact
 
 ## Open placeholders
@@ -25,9 +25,9 @@ Code structure taken from `site/idealconcept`; the look, home page order, text a
 ## Choices
 
 - The brief mentions an order form; the shop has none. Each photo opens large, with a WhatsApp message that names the model and its page.
-- Prices exist only on ten product pages from February 2019. They have their own page with the date in its headings; the home page shows no prices.
-- Free delivery: the Livrare page gives no area, the 2019 product pages say within Sălaj county. The site uses Sălaj and asks others to phone.
-- The number of employees is undated, so it is left out.
+- Ten products have prices from February 2019. They have their own page with the date in its headings; the home page shows no prices.
+- Free delivery: within Sălaj county, with a request to confirm by phone. Question: in which area is delivery free now?
+- Question: how many people work in the company today?
 - 225 catalogue photos of 1285 products; each category links to its full list. Grouping inside a category follows the model names.
 - Model names are the shop's, with accents, spaces and sizes tidied. Alt texts describe only what is visible. No photo is called the shop's showroom or own work.
 - Children's rooms with cartoon characters on the rugs are left out.
