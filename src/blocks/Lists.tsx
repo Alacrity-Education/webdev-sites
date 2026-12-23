@@ -6,7 +6,7 @@ import { Section, type SectionProps } from './Section'
 /** One or more plain lists, side by side when there is room. */
 export const Lists: React.FC<SectionProps & { lists: { title?: string; items: string[] }[]; note?: string; actions?: Action[] }> = ({ lists, note, actions, ...section }) => (
   <Section {...section}>
-    <div className={`lists lists-${lists.length}`}>
+    <div className={`lists lists-${lists.length}${lists.some((l) => l.title) ? '' : ' lists-run'}`}>
       {lists.map((l) => (
         <div key={l.title ?? l.items[0]}>
           {l.title && <h3>{joined(l.title)}</h3>}

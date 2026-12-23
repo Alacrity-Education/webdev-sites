@@ -1,5 +1,5 @@
 import React from 'react'
-import { Buttons, Md } from '@/components/Md'
+import { Buttons, joined, Md } from '@/components/Md'
 import type { Action } from '@/types'
 import { Section, type SectionProps } from './Section'
 
@@ -28,7 +28,7 @@ export const Table: React.FC<SectionProps & { caption: string; columns: string[]
                   <td data-label={columns[i]} key={i}>
                     <span className="cell">
                       {cell.split('\n').map((line) => (
-                        <span key={line}>{line}</span>
+                        <span key={line}>{joined(line)}</span>
                       ))}
                     </span>
                   </td>
@@ -36,7 +36,7 @@ export const Table: React.FC<SectionProps & { caption: string; columns: string[]
                   <th data-label={columns[i]} key={i} scope="row">
                     <span className="cell">
                       {cell.split('\n').map((line) => (
-                        <span key={line}>{line}</span>
+                        <span key={line}>{joined(line)}</span>
                       ))}
                     </span>
                   </th>

@@ -25,7 +25,7 @@ Source: https://khasmgroup.ro/ and its technical documentation (PDF, 2008), read
 ## Decisions
 
 - First screen: a section through a treatment plant, drawn in CSS from the company's own three steps. Used water is orange and clean water teal, the two colours of the logo. The same colours number the steps on the page for small communities.
-- Home page order: what water you have and what fits it, service, tanks, what to prepare for an offer.
+- Home page order: what water you have and what fits it, service, tanks, about the company, what to prepare for an offer.
 - The logo is redrawn as SVG: the star from its geometry, the letters from an open typeface fitted to the original.
 - Photos are linked from the company's website. One is a resized copy (`public/images/1-rezervor-ksm-6.webp`), made for faster loading on phones. No picture is shown at more than 1.25 times its size.
 - The table of station types and the discharge limits carry their year in the heading and a request to confirm.

@@ -151,6 +151,8 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .bullets li::before { content: ''; position: absolute; left: 0; top: .625em; width: .875rem; height: .75rem; background: var(--orange); clip-path: var(--facet); }
 .lists { display: grid; gap: 2rem clamp(2rem, 5vw, 4.5rem); grid-template-columns: minmax(0, 1fr); }
 .lists > * { min-width: 0; }
+/* One list split over two columns: no gap where the halves meet on phones. */
+.lists-run { row-gap: 0; }
 .lists-1 { max-width: 48rem; }
 .lists h3 { margin-bottom: .5rem; }
 @media (min-width: 48rem) { .lists-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -214,6 +216,7 @@ th, td { padding: .625rem .75rem; text-align: left; vertical-align: top; border-
 th:first-child, td:first-child { padding-left: 0; }
 thead th { vertical-align: bottom; border-bottom: 2px solid var(--deep); color: var(--deep); }
 .cell > span { display: block; }
+@media (min-width: 44rem) { td .cell > span { white-space: nowrap; } }
 .table-group th { padding-top: 1.5rem; color: var(--deep); font-size: 1.1875rem; }
 .fold summary { width: max-content; max-width: 100%; padding: .75rem 0; color: var(--link); font-weight: 600; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 .fold[open] summary { margin-bottom: .75rem; }

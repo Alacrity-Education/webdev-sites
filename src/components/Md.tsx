@@ -12,7 +12,7 @@ export const joined = (s: string) =>
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:m³|mm|cm|kg|l|l\.e\.|zile|ani|de locuitori|locuitori|minute|bazine|MB)(?![\p{L}]))/gu, '$1\u00a0')
     .replace(/NTPA (?=\d)/g, 'NTPA\u00a0')
-    .replace(/((?:Sector|nr\.|Nr\.|OUG|Legea|Legii|HGR)) (?=\d)/g, '$1\u00a0')
+    .replace(/((?:Sector|nr\.|Nr\.|OUG|OUGR|ISO\/CEI|Legea|Legii|HGR)) (?=\d)/g, '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>
