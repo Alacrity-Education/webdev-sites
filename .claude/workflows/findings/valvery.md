@@ -47,3 +47,5 @@ The order of the factory menu is kept.
 - The Overpass server answers 406 to the default name of `curl`. A plain tool name in `-A` works.
 - `git checkout <branch> -- src` leaves the template's files in place: `git rm -r` the folders first.
 - With a phone number, seven menu items and a button, the bar fits from 1200 px.
+- Text along a street near the edge of an SVG map gets cut by `object-fit: cover`. Show the whole map from 768 px and crop it only on phones.
+- Numbers inside a drawing need their own, larger size on phones (`r` and `font-size` in a media query).

@@ -82,7 +82,7 @@ export const Blank: React.FC<{ mode: 'print' | 'work' }> = ({ mode }) => {
           ].map(([x, y], i) => (
             <g key={i} transform={`translate(${x} ${Math.max(y!, 24)})`}>
               <circle r="21" />
-              <text dy="9" textAnchor="middle">
+              <text dy=".35em" textAnchor="middle">
                 {i + 1}
               </text>
             </g>

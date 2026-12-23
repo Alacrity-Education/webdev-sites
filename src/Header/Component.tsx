@@ -15,7 +15,7 @@ export async function Header() {
     <header className="site-header">
       <div className="wrap header-row">
         <Link className="brand" href="/">
-          <Logo alt="Valvery, fabrica de ambalaje: pagina de început" />
+          <Logo alt="Valvery, pagina de început" />
         </Link>
         <a className="header-phone" href={PHONES[0].href}>
           <svg aria-hidden="true" height="20" viewBox="0 0 24 24" width="20">
