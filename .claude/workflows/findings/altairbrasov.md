@@ -43,8 +43,13 @@ The seven services beside the first photo repeat the list at the top of the orig
 
 ## Notes
 
-- 371 photos are linked, at most 700 px wide, so the first photo takes two thirds of the page.
-- Left out of the portfolio: duplicates, photos of children, and photos where another company's sign is readable. Two photos stood in the wrong set and were moved or dropped by their file names.
+- 361 photos are linked, at most 700 px wide, so the first photo takes two thirds of the page.
+- Left out of the portfolio: duplicates, photos of children, close views of people, and photos where another company's name is readable. All photos were looked at on 23 December 2026. Two photos stood in the wrong set and were moved or dropped by their file names.
 - The logo is redrawn as SVG from the published 200 px picture, with a darker wordmark for white ground.
 - New blocks: `Structure` (drawing of a timber frame with four numbered parts), `Steps`, `Stock`, `Figures`, `Rooms`, `Ask` (three e-mails with the points to fill in). `Works` and `Lightbox` come from `rolandconst`, the base from `buildeco`.
 - The content files of the portfolio were generated: one media file per photo, alt text by hand for products and covers, numbered for the rest.
+
+## Questions for the company
+
+- Is there a current offer for the Finnish model house, with a price and a period?
+- Which address is right for the timber yard: Calea Feldioarei 80 (used here) or Str. Cărămidăriei 6?
