@@ -28,13 +28,14 @@ Addresses are the original ones. The always-open side list is kept beside every 
 - Indicative prices of the energy certificate are shown with their year.
 - Client names as published; Therme Nord București stands only on the Companie page.
 - Turnover is left out: it has no date.
-- Photos are linked. All are at most 755 px wide, so none is shown wider than that.
+- Photos are linked and shown at their own size, up to 755 px.
+- Office positions on the plans are the GPS coordinates on the Contact page; OpenStreetMap has block A10 at the Tulcea one.
+- One partner is named without a link.
 
 ## For the next site
 
 - Street plans: `public/images/harta-*.svg`, drawn from OpenStreetMap (one Overpass query with a generic
-  client name) in the Stereo 70 projection, with grid crosses at 200 m. 20 to 55 KB each. Good first screen
-  when the firm's own photos are small. Keep the credit.
+  client name) in the Stereo 70 projection, with grid crosses at 200 m. 20 to 55 KB each. Keep the credit.
 - `Documents` in `src/blocks/Simple.tsx`: a list of papers with the form each needs (original, certified copy).
 - `src/Header/ServiceTree.tsx`: side list built from the same `header.json` as the menu.
 - Three columns in the dropdown: see `.sm-panel[data-long]` in `globals.css`.
