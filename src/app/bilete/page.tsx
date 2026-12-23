@@ -32,7 +32,7 @@ export default async function Page() {
           <div>
             <AgencyStatus />
             <AgencyHours />
-            <p className="note">Program din decembrie 2026. Sună înainte de a veni.</p>
+            <p className="note">Programul se poate schimba. Sună înainte de a veni.</p>
             <Todo>programul agenției de sărbători.</Todo>
           </div>
           <div>

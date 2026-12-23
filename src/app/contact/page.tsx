@@ -24,7 +24,7 @@ export default function Page() {
             <h2>Agenția de bilete</h2>
             <AgencyStatus />
             <AgencyHours />
-            <p className="note">Program din decembrie 2026. Sună înainte de a veni.</p>
+            <p className="note">Programul se poate schimba. Sună înainte de a veni.</p>
           </div>
           <div>
             <h2>Secretariat</h2>
@@ -70,7 +70,7 @@ export default function Page() {
               <a href="/informatii-publice#solicitare">Cum faci o solicitare</a>
             </p>
             <p className="soft">
-              E-mailul de pe pagina despre solicitări. Pagina de contact a teatrului indică pr.teatruldavila@gmail.com.
+              Alt e-mail: pr.teatruldavila@gmail.com. Confirmă adresa la telefon.
             </p>
           </div>
           <div>

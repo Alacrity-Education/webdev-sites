@@ -51,7 +51,7 @@ export default async function Home() {
           <div>
             <AgencyStatus />
             <AgencyHours />
-            <p className="note">Program din decembrie 2026. Sună înainte de a veni.</p>
+            <p className="note">Programul se poate schimba. Sună înainte de a veni.</p>
           </div>
           <div>
             <p>
