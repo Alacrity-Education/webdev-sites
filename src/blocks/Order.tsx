@@ -11,7 +11,7 @@ export async function Order(head: Head) {
         email={email}
         groups={categories.map((c) => ({
           name: c.name,
-          items: products.filter((p) => p.category === c.id).map(({ id, name, price }) => ({ id, name, price })),
+          items: products.filter((p) => p.category === c.id).map(({ id, name }) => ({ id, name })),
         }))}
       />
     </Section>

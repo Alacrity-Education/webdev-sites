@@ -15,9 +15,9 @@ export type Product = {
   order: number
   name: string
   category: string
-  /** Lei, as published by the company. */
-  price: number
-  image: Media
+  image?: Media
+  /** Our own simple drawing, where there is no photo. */
+  drawing?: 'curte' | 'coada'
   /** The place the company recommends it for. */
   use?: string
   text?: string

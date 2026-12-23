@@ -1,10 +1,9 @@
 'use client'
 import React, { useState } from 'react'
-import { lei } from '@/utilities/lei'
 
-type Item = { id: number; name: string; price: number }
+type Item = { id: number; name: string }
 
-/** The price list. The quantities become an e-mail that the visitor sends from their own program. */
+/** The models. The quantities become an e-mail that the visitor sends from their own program. */
 export const OrderList: React.FC<{ email: string; groups: { name: string; items: Item[] }[] }> = ({ email, groups }) => {
   const [wanted, setWanted] = useState<Record<number, number>>({})
   const [copied, setCopied] = useState(false)
@@ -15,7 +14,7 @@ export const OrderList: React.FC<{ email: string; groups: { name: string; items:
     chosen.length ? 'Doresc o ofertă pentru:' : 'Doresc o ofertă pentru mături.',
     ...chosen.map((i) => `- ${i.name}: ${wanted[i.id]} buc.`),
     '',
-    'Vă rog să confirmați prețul, stocul și livrarea.',
+    'Vă rog să îmi comunicați prețul, stocul și livrarea.',
     '',
     'Nume:',
     'Telefon:',
@@ -32,7 +31,6 @@ export const OrderList: React.FC<{ email: string; groups: { name: string; items:
             <thead className="sr">
               <tr>
                 <th scope="col">Model</th>
-                <th scope="col">Preț</th>
                 <th scope="col">Bucăți</th>
               </tr>
             </thead>
@@ -40,7 +38,6 @@ export const OrderList: React.FC<{ email: string; groups: { name: string; items:
               {g.items.map((i) => (
                 <tr key={i.id}>
                   <th scope="row">{i.name}</th>
-                  <td className="price">{lei(i.price)}</td>
                   <td>
                     <label>
                       <span className="sr">{i.name}, </span>buc.

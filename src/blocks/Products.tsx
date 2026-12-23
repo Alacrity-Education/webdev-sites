@@ -2,7 +2,6 @@ import Link from 'next/link'
 import React from 'react'
 import { Photo } from '@/components/Photo'
 import { getCategories, getProducts } from '@/data/site'
-import { lei } from '@/utilities/lei'
 import { type Head, Section } from './Section'
 
 /** Every product, one section per category of the menu. */
@@ -20,7 +19,6 @@ export async function Products() {
                 <li id={`p${p.id}`} key={p.id}>
                   <Photo product={p} />
                   <h3>{p.name}</h3>
-                  <p className="price">{lei(p.price)}</p>
                   {p.text && <p>{p.text}</p>}
                   {p.note && <p>{p.note}</p>}
                 </li>
@@ -49,9 +47,7 @@ export async function Uses(head: Head) {
             <h3>
               <Link href={`/produse#p${p.id}`}>{p.use}</Link>
             </h3>
-            <p className="price">
-              {p.name}, {lei(p.price)}
-            </p>
+            <p className="model">{p.name}</p>
             <p>{p.text}</p>
           </li>
         ))}
