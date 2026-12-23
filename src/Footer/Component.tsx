@@ -52,7 +52,7 @@ export async function Footer() {
           </nav>
         </div>
         <p className="footer-notice">
-          {f.notice} <A href={OFFICIAL_URL}>{OFFICIAL_URL}</A>
+          {f.notice} <A href={OFFICIAL_URL}>evosprint.ro</A>
         </p>
       </div>
     </footer>

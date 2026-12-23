@@ -19,7 +19,7 @@ The original menu is flat, so this one is too, in the same order.
 - Opening hours.
 - Printer brands and models, product list, prices.
 - Names and dates of the ISO certificates, warranty terms.
-- Whether the company repairs or maintains printers: the official site does not say so, and this site does not offer it.
+- Does the company repair or maintain printers? This site does not offer it.
 - Current promotions, their conditions and period.
 - Team, photos of the premises, start year, clients. "2013-2026" in the footer is not a stated founding year.
 
@@ -41,4 +41,4 @@ The original menu is flat, so this one is too, in the same order.
 
 ## Final check
 
-- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
+- Working notes were taken off the pages.
