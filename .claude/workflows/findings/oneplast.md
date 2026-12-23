@@ -17,7 +17,7 @@ Source: https://oneplast.ro/ and https://calculator.oneplast.ro/, read on 23 Dec
 | Cariere | `/cariere`; the CV form is linked, not copied |
 | Contact | `/contact`; the form is linked, not copied |
 | Calculator Prețuri | the highlighted button, linked and not copied |
-| Politica de confidentialitate | footer link |
+| Politica de confidentialitate | no form here collects data, so there is no link |
 | Blog | left out |
 
 ## Questions for the firm
