@@ -22,7 +22,7 @@ The original has no groups, so the menu has no dropdowns.
 
 ## Questions for the company
 
-- What are the packing quantities of type 8 / 10 per pallet and of type 8 / 11 per carton?
+- Please confirm the packing quantities per roll, carton and pallet for every type.
 - Is Ø in the size table the diameter of the clamp's own wire, and are the disperser and reinforcer dimensions in millimetres?
 - Is there a minimum order, a usual delivery time or a catalogue to download?
 - Are there photos of the workshop, the carton strips or the clamp in use?
