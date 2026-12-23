@@ -27,7 +27,10 @@ catalogue with 8 groups and 105 products.
 - Topex products have a name and a photo, so they have no page of their own.
 - Units: speeds are "rot./min", strokes and blows "/min".
 - Left out until confirmed: the frequency row of the two screeds, the working depth of the rammers, the packed
-  dimensions of the HX 6000-2.
+  dimensions of the HX 6000-2, the normal duty current of the VX 170/4I, the electrode note of the VX 180/4 DE
+  (its table gives the types).
+- A linked photo that does not load leaves an empty frame with its name (`src/components/Photo.tsx`).
+- The search also reads the engine and the fuel, so "Honda" and "diesel" give results.
 - Photos and the logo are linked at their own size.
 - Test this site with linked photos off (`PHOTOS=off`, and `crawl.mjs` without its photo step): the folders that hold
   them are closed to automated tools in robots.txt.
@@ -40,10 +43,12 @@ catalogue with 8 groups and 105 products.
 - Which models are still on sale, and which newer ones should be added?
 - What does the asterisk after HR3000C, HR5001C and JS3200 mean?
 - What are the vibration frequencies of QZGH, QZE, QXGH and QXE, and the working depths of XH 670, 730 and 840?
+- What is the normal duty current of the VX 170/4I, and which electrodes suit the VX 180/4 DE?
 - Which delivery, service and warranty terms apply?
 
 ## For the next site
 
+- `serve.mjs` does not say when its port is taken: ask the system for a free port and compare the page title before testing.
 - Old catalogues without diacritics: a word list plus a short list of phrases corrected 100 products in one run;
   read every distinct line once afterwards.
 - Check by script that every figure of the new catalogue stands in the text of the same product, and count the sizes.

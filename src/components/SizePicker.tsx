@@ -5,7 +5,7 @@ import type { Size } from '@/types'
 import { bolt, threadLength } from './bolt'
 import { toggle, useRequest } from './request'
 
-export type Fastener = { title: string; kind: string; din: string; href: string; sizes: Size[]; draw?: 'full' | 'part' }
+export type Fastener = { title: string; kind: string; din: string; href: string; sizes: Size[]; draw?: 'full' | 'part'; note?: string }
 
 const Chips: React.FC<{ legend: string; children: React.ReactNode }> = ({ legend, children }) => (
   <fieldset>
@@ -78,6 +78,7 @@ export const SizePicker: React.FC<{ items: Fastener[]; start?: { din: string; d:
             ))}
           </Chips>
         )}
+        {item.note && <p className="muted">{item.note}</p>}
       </div>
       <div className="picker-out">
         {item.draw && length ? (
@@ -89,7 +90,7 @@ export const SizePicker: React.FC<{ items: Fastener[]; start?: { din: string; d:
         </p>
         <p className="actions">
           <button aria-pressed={on} className="btn" onClick={() => toggle(line)} type="button">
-            {on ? 'Scoateți din cerere' : 'Adăugați în cerere'}
+            {on ? 'Scoate din cerere' : 'Adaugă în cerere'}
           </button>
           <Link className="btn btn-line" href={item.href}>
             Toate dimensiunile

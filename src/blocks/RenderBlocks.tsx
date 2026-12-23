@@ -10,7 +10,7 @@ import type { Block, Contact } from '@/types'
 export const Picker: React.FC = async () => {
   const group = (await getCatalog()).find((g) => g.slug === 'organe-de-asamblare')!
   const items: Fastener[] = group.subs.flatMap((s) =>
-    (s.products ?? []).map((p) => ({ title: p.title, kind: p.kind, din: p.model, href: `/catalog/${group.slug}/${p.slug}`, sizes: p.sizes!, draw: p.draw })),
+    (s.products ?? []).map((p) => ({ title: p.title, kind: p.kind, din: p.model, href: `/catalog/${group.slug}/${p.slug}`, sizes: p.sizes!, draw: p.draw, note: p.sizesNote })),
   )
   return <SizePicker items={items} start={{ din: 'DIN 931', d: 'M16', l: 90 }} />
 }

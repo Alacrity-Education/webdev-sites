@@ -109,6 +109,8 @@ a[href^='tel:'] { white-space: nowrap; }
 .marks a { display: inline-block; padding-block: .25rem; font-weight: 700; }
 .marks a:hover { color: var(--red); }
 .assembly { width: 100%; height: clamp(12.5rem, 24vw, 24rem); background: var(--pale); }
+/* On a phone the whole bolt and its dimension line stay in the picture. */
+@media (max-width: 479.98px) { .assembly { height: 42vw; } .assembly .dim text { font-size: 38px; } }
 @media (min-width: 62rem) { .hero .wrap { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; } }
 @media (prefers-reduced-motion: no-preference) {
   .as-bit, .as-bolt, .as-nut { animation: apart 1s .15s cubic-bezier(.2, .8, .2, 1) backwards; }
@@ -148,6 +150,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .photo { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; place-items: center; background: #fff; }
 .photo img { object-fit: scale-down; }
 :is(.tasks, .rows, .tools) .photo img { width: 100%; height: 100%; }
+.no-photo { padding: 1rem; color: var(--muted); font-size: .9375rem; text-align: center; }
 :is(.tasks, .rows, .tools) .photo { grid-template-rows: minmax(0, 1fr); }
 
 .band-tasks { padding-bottom: 0; }
