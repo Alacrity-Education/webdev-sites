@@ -30,7 +30,7 @@ The original menu is flat, so this one is too. Same labels, same order.
 
 - `robots.txt` excludes `/images/` and `/templates/`, so no photo or logo was opened, copied or linked. All drawings are our own (`src/components/Drawings.tsx`).
 - The answer in 4 hours and the repair in 24 hours are shown as part of the subscription, as on the page about it. The front page states them without that condition. 24/7 is shown in general.
-- The 100 lei call-out fee is shown with a request to confirm it by phone.
+- The 100 lei call-out fee is shown with a request to confirm it by phone. The subscription includes free call-outs, so the pages that show both say so next to the fee.
 - "Partner of ROMSTAL since 2001" is not a founding year; the site gives none.
 - The street is written "Polonă", as on OpenStreetMap; the company writes "Polona".
 

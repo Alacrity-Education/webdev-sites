@@ -74,9 +74,9 @@ const AirCon: React.FC = () => (
 
 const Tap: React.FC = () => (
   <>
-    <path className="d-steel" d="M0 98H150V142H0Z" />
-    <path className="d-light" d="M0 106H150V114H0Z" />
-    <path className="d-dark" d="M58 86H78V154H58ZM130 84H230C282 84 300 112 300 164H252C252 144 246 138 226 138H130Z" />
+    <path className="d-steel" d="M0 90H134V132H0Z" />
+    <path className="d-light" d="M0 98H134V106H0Z" />
+    <path className="d-dark" d="M58 77H78V145H58ZM130 84H230C282 84 300 112 300 164H252C252 144 246 138 226 138H130Z" />
     <path className="d-dark" d="M244 164H308V180H244ZM170 52H190V84H170Z" />
     <path className="d-red" d="M116 34H244A9 9 0 0 1 244 54H116A9 9 0 0 1 116 34ZM162 24H198V62H162Z" />
     <path className="d-shade" d="M276 198C284 214 292 222 292 234A16 16 0 0 1 260 234C260 222 268 214 276 198Z" />

@@ -6,13 +6,13 @@ import type { Action } from '@/types'
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" after the hyphen; a word joiner keeps short pairs together.
- *  Short references ("nr. 5"), "100 de lei" and "4 ore" stay on one line. */
+ *  Short references ("nr. 5"), "100 de lei" and "24 de ore" stay on one line. */
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(nr\.) (?=\d)/g, '$1\u00a0')
     .replace(/(\d) (?=(?:de )?(?:lei|ore)(?!\p{L}))/gu, '$1\u00a0')
-    .replace(/(de) (?=lei(?!\p{L}))/gu, '$1\u00a0')
+    .replace(/(de) (?=(?:lei|ore)(?!\p{L}))/gu, '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>
