@@ -1,7 +1,7 @@
 # ceahlaupark: Parcul Național Ceahlău
 
 Official website: https://www.ceahlaupark.ro (Romanian and English). Read on 22 December 2026.
-robots.txt closes only `/wp-admin/`.
+robots.txt allows the pages used.
 
 ## Original menu and where each item went
 
@@ -22,38 +22,37 @@ robots.txt closes only `/wp-admin/`.
 | Top bar: GeoPortal | Not linked |
 | Top bar: English | Language link in the bar, to the same page |
 
-## Open placeholders
+## Questions for the administration
 
-- Fees for 2027. The page shows those for 2026.
-- Public hours of the office; holiday hours and last entry of the Visitor Centre.
-- Current state of the trails and any closures; which three trails were approved in January 2026.
-- Contact and booking for the huts Dochia and Fântânele.
-- Whether DJ 155F is open to cars between Izvorul Muntelui and Durău.
-- Current area of the park.
-- Bus timetable to Durău.
-- Institutions of two members of the Scientific Council.
+- Fees for 2027?
+- Public hours of the office; holiday hours and last entry of the Visitor Centre?
+- Current state of the trails and any closures; which three trails were approved in January 2026?
+- Contact and booking for the huts Dochia and Fântânele?
+- Is DJ 155F open to cars between Izvorul Muntelui and Durău?
+- Current area of the park: 7742.5 ha or 8396 ha? Both are shown.
+- Bus timetable to Durău?
+- Institutions of two members of the Scientific Council?
+- Which address applies: strada Afinului nr. 9 or strada Principală nr. 295? Both are shown on `/contact`.
+- Duruitoarea waterfall: 1247 m is used. Is that right?
+- Cabana Dochia: 1760 m is used. Is that right?
+- Are the two peaks named on the front page panorama right? They were identified from the park's map and other photographs.
 
 ## Choices between official sources
 
-- Address: strada Afinului nr. 9 (notice of 24 September 2026), not strada Principală nr. 295 (2025 report). Both are shown on `/contact`.
-- The seat is in Durău, not in Piatra Neamț.
-- Park area: 7742.5 ha (park pages); the 2025 report says 8396 ha. Both are shown.
-- Duruitoarea waterfall: 1247 m (page of the monument, 2020), not 1218 m (trail page, 2017).
-- Cabana Dochia: 1760 m (trail pages), not 1750 m (map) or 1800 m (booklets).
-- Fees and team: the Romanian page. The English one is from 2020.
-- Trail times and difficulty: the trail pages. The 2014 certificates differ for some trails; `/omologari` shows theirs.
+- The seat is in Durău.
+- Fees and team: from the Romanian page.
+- Trail times and difficulty: from the trail pages. `/omologari` shows those of the 2014 certificates.
 - Road numbers are given only where the contact page and the access map agree.
-- The two peaks named on the front page panorama were identified from the park's map and other photographs. The administration should confirm them.
 - News lists every notice of 2025 and 2026 in the official archive, read month by month.
-- POIM project: period and value from the closing notices of February 2025, not from the 2020 project page. Both are shown on `/proiecte`.
+- POIM project: period and value from the closing notices of February 2025. Both are shown on `/proiecte`.
 
 ## Useful for other sites
 
 - Look at map labels at 1024 and 1440 px as well as on a phone: a trail number covered a place name only on the wider maps, where the smaller names are shown.
 - `TrailMap.tsx` is a sketch traced by hand over the official map image, in the units of that image. A coloured grid drawn over enlarged crops made reading the coordinates quick. Names are HTML over the SVG.
 - The list and the map highlight each other with CSS `:has()`, without any script.
-- The logo was put together from the separate layers of the official slider; the breve on "Ă" was added.
-- The official trail map prints a staff mobile number. The copy in `public/images/` has it covered.
+- The logo was put together from the separate layers of the official slider.
+- In the copy of the trail map in `public/images/` a mobile number is covered.
 - Two of the published visitor centre photographs show children and are not used.
 - Content for two languages: `content/pages` and `content/pages-en`, paired by `id`. The build stops if a twin is missing.
-- The Visitor Centre line does not claim "open now" from 20 December to 7 January, because no holiday hours are published.
+- The Visitor Centre line does not claim "open now" from 20 December to 7 January.
