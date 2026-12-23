@@ -114,9 +114,9 @@ export const T: Record<Lang, Texts> = {
     address: ['Str. Livezii nr.\u00a048', 'Sibiu', 'Sibiu County, Romania'],
     home: {
       title: 'MG TRANS Sibiu: express freight in Romania and Europe',
-      description: 'Express and exclusive freight transport with 3.5-tonne minibuses, from Sibiu across Romania and Europe. Phone +40 741 514 141.',
+      description: 'Express and exclusive freight transport with 3.5-\u2060tonne minibuses, from Sibiu across Romania and Europe. Phone +40 741 514 141.',
       h1: 'We keep your goods moving',
-      lead: 'Express or exclusive transport, national and international, with 3.5-tonne minibuses. Based in Sibiu, Romania, on the market since 2006.',
+      lead: 'Express or exclusive transport, national and international, with 3.5-\u2060tonne minibuses. Based in Sibiu, Romania, on the market since 2006.',
       valuesTitle: 'Promptness, speed, safety',
       values: 'We form a dynamic team, able to respond promptly to any requirement of our customers.',
       aboutLink: 'About us',
@@ -145,16 +145,16 @@ export const T: Record<Lang, Texts> = {
     },
     services: {
       title: 'Services', description: 'The MG TRANS fleet: minibuses for 6–8 Euro pallets and 1,350 kg, vans for 2 Euro pallets and 700 kg. Partial and full loads throughout Europe.',
-      lead: 'Partial and full loads with 3.5-tonne minibuses, in Romania and throughout Europe.',
+      lead: 'Partial and full loads with 3.5-\u2060tonne minibuses, in Romania and throughout Europe.',
       insuredTitle: 'Insured freight', insured: 'Your freight is insured throughout the transport.',
       partnersTitle: 'Partners in Europe', partners: 'We have an extensive network of partners at European level, so that we can arrange the transport of your goods in optimal conditions.',
     },
     about: {
-      title: 'About us', description: 'MG TRANS has provided express and exclusive transport, international and national, since 2006, with 3.5-tonne minibuses.',
+      title: 'About us', description: 'MG TRANS has provided express and exclusive transport, international and national, since 2006, with 3.5-\u2060tonne minibuses.',
       lead: 'MG TRANS offers express or exclusive transport, international and national, with the lowest transit time.',
       paras: [
         'We have been on the transport market since 2006.',
-        'At present we are able to carry out transports throughout Europe within the shortest time. We provide 3.5-tonne minibuses for full and partial loads.',
+        'At present we are able to carry out transports throughout Europe within the shortest time. We provide 3.5-\u2060tonne minibuses for full and partial loads.',
         'The solutions offered by our company are made in accordance with customer requirements and comply with international standards in the field.',
       ],
       teamTitle: 'Our team',

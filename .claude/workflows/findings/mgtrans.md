@@ -18,7 +18,7 @@ Romanian and "Startseite" in German).
 ## Decisions
 
 - Company texts are in `content/texts.ts`, contact data in `content/company.ts`. The Romanian text is the company's own;
-  the English and German are its own versions with small language corrections.
+  the English and German follow its own versions, lightly edited.
 - No photos: the first screen is a drawing of the road from the logo with the three vehicle types. The drawings are
   schematic; dimensions are not to scale.
 - The header shows the logo without its handwritten line, which is too small there. The line is the title of the home page.
@@ -45,6 +45,7 @@ Romanian and "Startseite" in German).
 
 - A three-language site needs only one table of addresses (`src/site/addresses.ts`), one `Document.tsx` and three two-line
   root layouts. Pages take the language as a property.
+- Items side by side whose titles can wrap: `subgrid` keeps the figures below them on one line in every language.
 - CSS `offset-path` works on groups inside an SVG, in the units of the drawing. Vehicles drive in once and stop; with reduced
   motion they are already in place.
 - Dashes that must continue across grid columns: give the background a width that divides the column, for example `calc(100% / 9)`.

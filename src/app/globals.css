@@ -31,7 +31,8 @@ main:focus { outline: none; }
 .mail { overflow-wrap: anywhere; }
 .lead { font-size: clamp(1.2rem, 1.1rem + 0.4vw, 1.4rem); line-height: 1.45; max-width: 40rem; margin-top: 1rem; }
 .intro { margin-top: 0.75rem; max-width: 40rem; }
-.more { margin-top: 1.5rem; font-weight: 600; }
+.more { margin-top: 1.25rem; font-weight: 600; }
+.more a { display: inline-block; padding-block: 0.35rem; }
 .buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
 .btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0.55rem 1.35rem; background: var(--deep); color: #fff; border: 2px solid var(--deep); border-radius: 5px; font-weight: 600; text-decoration: none; }
 .btn:hover { text-decoration: underline; }
@@ -63,7 +64,7 @@ main:focus { outline: none; }
 .hero :focus-visible, .offer :focus-visible { outline-color: #fff; }
 .go { offset-path: path('M800 780C800 600 1160 600 1160 430S900 330 900 190 1240 90 1300-120'); offset-rotate: auto; }
 .go-1 { offset-distance: 38%; }
-.go-2 { offset-distance: 77%; }
+.go-2 { offset-distance: 80%; }
 .go-3 { offset-distance: 52%; }
 @media (prefers-reduced-motion: no-preference) {
   .go { animation: drive 3.2s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
@@ -77,6 +78,8 @@ main:focus { outline: none; }
 /* vehicles on one road */
 .fleet { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 2.5rem; }
 .side { width: min(88%, 340px); height: auto; position: relative; z-index: 1; margin-bottom: -7px; }
+.fleet li { display: grid; grid-template-rows: subgrid; grid-row: span 5; }
+.side { align-self: end; }
 .ground { height: 30px; background: linear-gradient(90deg, #fff 60%, transparent 0) 0 60% / calc(100% / 9) 3px repeat-x, var(--ink); }
 .fleet h3 { margin-top: 1.5rem; }
 .fleet h3, .figure { padding-right: 1.5rem; }
@@ -106,6 +109,7 @@ main:focus { outline: none; }
 .contact .phones dd { font-size: clamp(1.8rem, 1.4rem + 1.2vw, 2.3rem); font-stretch: 88%; line-height: 1.35; }
 .missing > section + section { margin-top: 2.5rem; }
 .missing h1 { font-size: clamp(2.4rem, 1.6rem + 2.4vw, 3.5rem); }
+.missing p { margin-top: 0.6rem; }
 .missing ul { display: flex; flex-wrap: wrap; gap: 0 1.75rem; }
 .missing li a { display: inline-block; padding-block: 0.6rem; font-weight: 600; }
 
@@ -124,12 +128,9 @@ main:focus { outline: none; }
   .call { display: none; }
 }
 @media (max-width: 1023.98px) {
-  .hero { flex-direction: column; align-items: stretch; min-height: 0; }
-  .hero-text { padding-block: 2.5rem 1.5rem; }
-  .hero .road-art { position: static; order: 2; height: 18rem; }
-  .hero .wrap { flex: none; }
-  .hero-text > * { max-width: 100%; }
-  .hero .lead { max-width: 40rem; }
+  .hero { min-height: 27rem; }
+  .hero .road-art { left: auto; right: -12vw; width: 60vw; overflow: visible; }
+  .hero h1 { font-size: 2.75rem; }
   .sm-extra .langs { gap: 0.5rem; margin-left: -0.6rem; }
   .contact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -139,11 +140,19 @@ main:focus { outline: none; }
   body { font-size: 1.0625rem; }
   .brand img { width: 140px; }
   .header-row { gap: 0.6rem; }
-  .page-head h1, .page-head .lead { max-width: 100%; }
+  .hero { flex-direction: column; align-items: stretch; min-height: 0; }
+  .hero-text { padding-block: 2.5rem 1.5rem; }
+  .hero .road-art { position: static; order: 2; width: 100%; height: 18rem; overflow: hidden; }
+  .hero h1 { font-size: 2.6rem; }
+  .hero .wrap { flex: none; }
+  .hero-text > *, .page-head h1, .page-head .lead { max-width: 100%; }
   .page-head .road-art { position: absolute; inset: auto 0 0; height: 7rem; }
   .page-head .wrap { padding-bottom: 8.5rem; }
   .fleet, .two, .aside-grid { grid-template-columns: minmax(0, 1fr); }
   .fleet { gap: 2.75rem; }
+  .fleet li { grid-template: none / minmax(0, 2fr) minmax(0, 3fr); grid-row: auto; }
+  .figure { padding-right: 0; }
+  .fleet li > :not(.figure) { grid-column: 1 / -1; }
   .side { width: min(76%, 300px); }
   .btn { flex: 1 1 100%; justify-content: center; }
 }

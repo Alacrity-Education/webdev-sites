@@ -19,7 +19,7 @@ export const Road = ({ vans = false }: { vans?: boolean }) => (
   </svg>
 )
 
-const Mirrors = ({ x }: { x: number }) => <path d={`M${x}-30l-5-8h7l5 8zM${x} 30l-5 8h7l5-8z`} fill="#fff" />
+const Mirrors = ({ x }: { x: number }) => <path d={`M${x}-26l-7-12h9l7 12zM${x} 26l-7 12h9l7-12z`} fill="#fff" />
 
 /** From above, front to the right. */
 const TopVan = ({ small }: { small?: boolean }) => {
