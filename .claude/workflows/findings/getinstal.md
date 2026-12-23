@@ -1,6 +1,6 @@
 # getinstal
 
-Source: https://getinstal.ro/ (Romanian only, small; read on 23 December 2026). No reuse restrictions found. The footer and the product list are dated 2017.
+Source: https://getinstal.ro/ (Romanian only; read on 23 December 2026).
 
 ## Menu
 
@@ -11,23 +11,23 @@ The original menu is flat, so this one is flat too.
 | home | `/` |
 | servicii | `/servicii`, one section per service |
 | produse | `/produse`, sections `#centrale` and `#alte-produse` |
-| promotii (in the menu of two pages only) | `/produse#promotii`, linked from the footer |
+| promotii | `/produse#promotii`, linked from the footer |
 | clienti | `/clienti`: recommendations and complaints |
 | Footer: "Verificari centrale termice si instalatii gaz in targu mures" | `/servicii#verificare-centrala`, `#verificare-gaz`, and `#zona` for the area served |
 | Footer blocks "Recomandari", "Locatie", "Contact" | `/clienti#recomandari`, `/contact` |
 
-## Open placeholders
+## Questions for the company
 
-- Number, grade and validity of the ISCIR and ANRE authorisations (`/servicii`).
-- Opening hours, work outside hours, tax code and trade register number (`/contact`).
-- Photos of own work and references from clients (`/clienti`).
+- Number, grade and validity of the ISCIR and ANRE authorisations (`/servicii`)?
+- Opening hours, work outside hours, tax code and trade register number (`/contact`)?
+- Photos of own work and references from clients (`/clienti`)?
+- Are the products, partnerships and promotions current? The pages ask visitors to phone.
+- Is the note that gas detectors are mandatory valid? It is left out until confirmed.
+- Is Vaillant a partner?
 
-## To confirm with the company
+## Choices
 
-- Products, partnerships and promotions: the product list is from 2017, the promotions have no date. The pages say so and ask visitors to phone.
 - "Începând cu anul 2008" is given as the company writes it. It is not called the founding year.
-- The company's note that gas detectors are mandatory cites an order from 2009. It is left out until confirmed.
-- Vaillant is in the product list but not in the list of partnerships.
 
 ## Questions for the firm
 
@@ -48,4 +48,4 @@ The original menu is flat, so this one is flat too.
 
 ## Final check
 
-- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
+- Source lines and reading dates were taken off the pages. The sources and open questions are in this file.
