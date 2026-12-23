@@ -73,11 +73,12 @@ a:is([href^='tel:'], [href^='mailto:']) { white-space: nowrap; }
 .shop { width: 100%; height: clamp(15rem, 27vw, 24.375rem); object-fit: cover; object-position: 50% 100%; }
 @media (min-width: 90rem) { .shop { object-fit: contain; } }
 .hero-row { display: flex; flex-direction: column; }
-.hero-row > img { align-self: flex-end; width: auto; max-height: 11rem; }
+/* The width is set before the picture arrives, so links to a section land in the right place. */
+.hero-row > img { align-self: flex-end; width: min(100%, var(--w), 11rem * var(--ratio)); }
 @media (min-width: 48rem) {
   .hero-row { flex-direction: row; align-items: flex-end; justify-content: space-between; gap: 3rem; min-height: 21rem; }
   .hero-row > .hero-text { flex: 1 1 0; min-width: 0; align-self: center; }
-  .hero-row > img { flex: 0 1 auto; min-width: 0; max-width: 40%; max-height: 18rem; }
+  .hero-row > img { flex: none; width: min(40%, var(--w), 18rem * var(--ratio)); }
 }
 
 /* Sections */

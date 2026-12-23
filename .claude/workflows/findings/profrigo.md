@@ -36,3 +36,4 @@ Source: https://profrigo.ro/ (Romanian only), read on 23 December 2026. No terms
 - Without usable photos, a flat drawing of the equipment the company installs does the work of one. One wide SVG (`object-fit: cover`, anchored to the floor line) shows the whole wall on a desktop and its middle piece on a phone; the same pieces stand at the top of the inner pages.
 - With few pages of text, use one page per menu group and link the dropdown entries to its sections.
 - The tests need a port that is really free, and `serve.mjs` can take over ten seconds to start when many sites are built at once. Wait for the page title before testing.
+- A picture above a section needs its size before it loads. With `width: auto` in the CSS the `width` and `height` attributes do nothing, and links to a section landed 176 px too low on a phone. Test section links from another page, at phone width.

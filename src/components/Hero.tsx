@@ -39,7 +39,15 @@ export const Hero: React.FC<{ hero: HeroData; home?: boolean }> = ({ hero, home 
       <div className="wrap hero-row">
         {text}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        {hero.drawing && <img alt="" height={height} src={`/${hero.drawing}.svg`} width={width} />}
+        {hero.drawing && (
+          <img
+            alt=""
+            height={height}
+            src={`/${hero.drawing}.svg`}
+            style={{ '--w': `${width}px`, '--ratio': width / height } as React.CSSProperties}
+            width={width}
+          />
+        )}
       </div>
     </section>
   )
