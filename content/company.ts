@@ -16,9 +16,7 @@ export const MAP = 'https://www.google.com/maps/search/?api=1&query=%C8%98oseaua
 export const vans: [string, string][] = [
   ['Capacitate de încărcare', 'până la 3,5 tone'],
   ['Greutatea mărfii', 'până la 1.500 kg'],
-  ['Volum interior', 'aprox. 20–⁠25 m³'],
-  ['Lungime × lățime × înălțime', 'aprox. 6,2 × 2,4 × 2,6 m'],
-  ['Încărcare', 'doar prin spate'],
+  ['Volum interior', 'aprox. 20–⁠25 m³'],  ['Încărcare', 'doar prin spate'],
 ]
 export const cold: [string, string][] = [
   ['Temperatura interioară', 'între −20 °C și +12 °C, după tipul camionului'],

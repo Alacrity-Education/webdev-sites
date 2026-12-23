@@ -50,5 +50,6 @@ opening hours of the office and of the dispatch; tax number.
 
 ## Questions for the company
 
+- What are the inner dimensions of the vans? The page shows the volume of 20–25 m³ only.
 - Which work location is right: Șos. Olteniței nr. 181 (used here) or Bd. Theodor Pallady nr. 44 D?
 - What is the limit for vans and curtain-siders: 3.5 tonnes or 1,500 kg? What is the inner volume?
