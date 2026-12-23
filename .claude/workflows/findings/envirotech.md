@@ -18,7 +18,7 @@ Sources, in Romanian: https://envirotech.ro/ (`index.html`, `produse.html`, `ser
 
 - Each phone number stands beside what the firm uses it for. Services without a number of their own lead to the secretariat.
 - The table "Unde este poluarea?" on `/produse` sorts the products by the uses in their own descriptions.
-- The environmental permit is shown with its number and dates, and visitors can ask for the current documents.
+- The environmental permit is shown with its number and dates, and visitors are asked to phone for the documents in force.
 - Photos are linked. The largest are 480x360, so the first screen is split and no photo is shown much larger than its file.
 - Motif: the floating boom from the firm's photos, drawn as an SVG line under the first screen and on top of the footer (`src/components/Boom.tsx`). `vector-effect: non-scaling-stroke` keeps its floats the same size at every width.
 - The logo is redrawn flat as an SVG from the drop in the green disc.
