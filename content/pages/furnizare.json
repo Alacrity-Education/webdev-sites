@@ -24,7 +24,7 @@
         "href": "#contracte"
       },
       {
-        "label": "Prețuri din 2022",
+        "label": "Prețuri",
         "href": "#preturi"
       },
       {
@@ -40,7 +40,7 @@
       "id": "oferta",
       "tone": "pale",
       "intro": [
-        "Trimiteți cererea de ofertă prin e-mail sau fax. Pentru prețul actual, sunați-ne.",
+        "Trimiteți cererea de ofertă prin e-mail sau fax. Pentru preț, sunați-ne.",
         "Oferta-tip din 2022 a fost valabilă doar în rețeaua de distribuție Gaz Est SA. Întrebați-ne dacă putem furniza gaze la adresa dumneavoastră."
       ],
       "items": [
@@ -54,7 +54,7 @@
         },
         {
           "label": "Fax",
-          "value": "0235 306 034"
+          "value": "De completat de firmă. Întrebați numărul la [0235 306 233](tel:+40235306233)"
         }
       ]
     },
@@ -131,53 +131,17 @@
       ]
     },
     {
-      "blockType": "table",
-      "title": "Prețuri valabile 1 iunie – 30 septembrie 2022",
+      "blockType": "text",
+      "title": "Prețul gazelor naturale",
       "id": "preturi",
       "intro": [
-        "Oferta a expirat și rămâne aici pentru informare. Pentru prețul de azi, sunați la [0235 306 233](tel:+40235306233)."
-      ],
-      "tables": [
-        {
-          "caption": "Clienți casnici",
-          "head": [
-            "Consum anual",
-            "Preț, lei/MWh"
-          ],
-          "rows": [
-            [
-              "C.1: sub 280 MWh",
-              "620,55"
-            ],
-            [
-              "C.2: între 280 și 2.800 MWh",
-              "617,62"
-            ]
-          ]
-        },
-        {
-          "caption": "Clienți noncasnici",
-          "head": [
-            "Consum anual",
-            "Preț, lei/MWh"
-          ],
-          "rows": [
-            [
-              "C.1: sub 280 MWh",
-              "976,06"
-            ],
-            [
-              "C.2: între 280 și 2.800 MWh",
-              "854,42"
-            ],
-            [
-              "C.3: între 2.800 și 28.000 MWh",
-              "852,04"
-            ]
-          ]
-        }
-      ],
-      "note": "Prețurile includeau serviciile reglementate de transport, distribuție și înmagazinare subterană și erau valabile doar în sistemul de distribuție al Gaz Est SA. [Oferta-tip din 2022, PDF](https://safistar.ro/files/Oferta%20Consumatori%20Casnici%20si%20Noncasnici.pdf)"
+        "Cereți oferta de preț în vigoare la [0235 306 233](tel:+40235306233) sau la [safistar@safir.ro](mailto:safistar@safir.ro). Întrebați și dacă prețul include TVA."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "oferta de preț în vigoare",
+      "text": "Prețurile pe categorii de clienți, perioada, rețelele de distribuție și precizarea dacă includ TVA."
     },
     {
       "blockType": "documents",
