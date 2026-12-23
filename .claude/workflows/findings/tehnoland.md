@@ -29,8 +29,8 @@ The sitemap gives a "last modified" date for every page (2014, 2015, privacy pag
 - Machines are a collection, `content/machines/`; `src/data/catalog.ts` holds brands and kinds. `/utilaje` can be filtered by brand.
 - Logo redrawn as a vector: the ring from circle arcs, the letters traced with `potrace`. Its ring is the only motif.
 - Machine photos and leaflets are linked. The company's own camera photos (3 to 5 thousand pixels wide) are smaller copies.
-- Promotion prices stand on their own page, with their date and a request to phone; they are not on the home page.
-- Staff names and jobs as listed; only the general phone and e-mail. Names keep the source's spelling, without diacritics.
+- Promotions: no prices, only a request to phone.
+- Staff lists and finance partners are not named; only the two contact people of the contact page and the general phone and e-mail.
 - The map link is a search for the address; the exact point is to be confirmed by the company.
 - Attila: working depth given as "45 cm", as in the list of features and in the leaflet.
 - Links to manufacturers lead to their present home pages.
@@ -38,7 +38,7 @@ The sitemap gives a "last modified" date for every page (2014, 2015, privacy pag
 ## Open placeholders
 
 Opening hours, area served, postal code, tax and registry numbers, service rates, emergency number, CLAAS models on offer,
-second-hand list, current promotions. To confirm by the company: team, finance partners, winter inspections, 48-hour delivery by air.
+second-hand list, current promotions. To confirm by the company: winter inspections, 48-hour delivery by air.
 
 ## For the next site
 
@@ -50,5 +50,9 @@ second-hand list, current promotions. To confirm by the company: team, finance p
 
 ## Questions for the company
 
-- Are the team, the finance partners, the machines (February 2014) and the service conditions (December 2014 and February 2015) still current?
+- Who is in the service, parts and sales teams today, and which finance partners do you work with?
+- What is the hopper volume of the Solitair 8? No figure is shown.
+- Is there a leaflet for the EuroDiamant? None is linked.
+- Which CLAAS and LEMKEN models are on offer, and under which agreement today?
+- Are the machines (February 2014) and the service conditions (December 2014 and February 2015) still current?
 - Which events are planned?

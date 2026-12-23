@@ -101,7 +101,7 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-heigh
 
 /* Sections */
 .band { padding-block: var(--space); }
-.band:not(.tone-pale) + .band:not(.tone-pale), .placeholder-wrap + .band:not(.tone-pale), .notice-wrap + .band:not(.tone-pale) { padding-top: 0; }
+.band:not(.tone-pale) + .band:not(.tone-pale), .placeholder-wrap + .band:not(.tone-pale) { padding-top: 0; }
 .tone-pale { background: var(--pale); }
 .hero-bar + .band.tone-pale { background: #fff; }
 .stack > * + * { margin-top: 1.75rem; }
@@ -187,23 +187,8 @@ img.packshot { object-fit: contain; background: #fff; }
 .facts dd a, .placeholder a { padding-block: .25rem; }
 @media (min-width: 40rem) { .facts > div { grid-template-columns: 13rem minmax(0, 1fr); } }
 
-.team { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 2.5rem; }
-.team li { padding-block: .75rem; border-top: 1px solid var(--line); }
-.team strong, .team span { display: block; }
-.team strong { font-size: 1.1875rem; }
-.team span { color: var(--muted); }
-@media (min-width: 40rem) { .team { grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); } }
 
-.prices { width: 100%; max-width: 46rem; border-collapse: collapse; }
-.prices th, .prices td { padding: .75rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
-.prices th:last-child, .prices td { padding-left: 1rem; text-align: right; }
-.prices td { font-weight: 700; white-space: nowrap; }
-.prices thead th { color: var(--muted); font-weight: 400; font-size: 1rem; vertical-align: bottom; }
-.prices tbody span { display: block; font-weight: 400; color: var(--muted); }
 
-.notice-wrap { padding-block: clamp(2rem, 4vw, 3rem); }
-.notice { max-width: 56rem; padding: 1.25rem 1.5rem; border-left: 6px solid var(--olive); background: var(--pale); }
-.notice h2 { font-size: 1.3125rem; margin-bottom: .375rem; }
 
 /* Something the company still has to supply */
 .placeholder-wrap { padding-bottom: var(--space); }

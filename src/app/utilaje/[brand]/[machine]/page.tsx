@@ -73,7 +73,7 @@ export default async function MachinePage(args: Args) {
           )}
         </div>
         <p className="note">
-          <Md>{`Pentru modelele disponibile acum și pentru prețuri, sunați la firmă. Pe site-ul firmei: [pagina utilajului](${m.source}).`}</Md>
+          <Md>{`Pentru modelele disponibile acum și pentru prețuri, sunați-ne. Vedeți și [pagina utilajului pe tehnoland.ro](${m.source}).`}</Md>
         </p>
         {more.length > 0 && (
           <ul aria-label={`Fotografii ${m.name}`} className="gallery">
