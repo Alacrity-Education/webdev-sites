@@ -21,7 +21,7 @@ const Map: React.FC<{ shop: Shop }> = ({ shop: { map, mapNote } }) => (
       </span>
     </div>
     <figcaption>
-      {mapNote} Date de hartă: <A href="https://www.openstreetmap.org/copyright">© contribuitorii OpenStreetMap</A>
+      {mapNote} Date de hartă: <A href="https://www.openstreetmap.org/copyright">©&nbsp;contribuitorii OpenStreetMap</A>
     </figcaption>
   </figure>
 )

@@ -16,7 +16,7 @@ const PriceTable: React.FC<Table & { label?: string }> = ({ caption, cols, rows,
         <tr>
           {cols.map((c) => (
             <th key={c} scope="col">
-              {c}
+              {joined(c)}
             </th>
           ))}
         </tr>

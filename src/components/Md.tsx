@@ -7,7 +7,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" after the hyphen; a word joiner keeps short pairs together. Numbers stay with their unit. */
 export const joined = (s: string) =>
-  s.replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060').replace(/(\d) (?=(?:lei|leu|g\/mp|cm|°C|ml|de )(?![\p{L}]))/gu, '$1\u00a0')
+  s.replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060').replace(/(față)-(?=verso)/giu, '$1-\u2060').replace(/(\d) (?=(?:lei|leu|g\/mp|cm|°C|ml|de )(?![\p{L}]))/gu, '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>
