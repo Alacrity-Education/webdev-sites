@@ -94,6 +94,7 @@ figcaption { margin-top: .5rem; color: var(--grey); font-size: 1rem; line-height
 .shot img { width: 100%; height: 100%; object-fit: cover; }
 .shot-whole { aspect-ratio: 4 / 3; border: 1px solid var(--line); padding: .75rem; }
 .shot-whole img { object-fit: contain; }
+img[src*='mirlon_total'] { clip-path: inset(1% 0 0); } /* a black line runs along the top edge of the picture */
 
 .tiles-row { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); }
 .tiles { display: grid; gap: 1.75rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); min-width: 0; }
@@ -111,7 +112,9 @@ figcaption { margin-top: .5rem; color: var(--grey); font-size: 1rem; line-height
 .pair { display: grid; gap: 2rem clamp(2rem, 6vw, 5rem); grid-template-columns: minmax(0, 1fr); align-items: center; }
 .pair-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 15rem)); gap: 1rem; }
 .pair-photos img { width: 100%; aspect-ratio: 10 / 9; object-fit: cover; border-radius: 6px; }
-@media (min-width: 56rem) { .pair { grid-template-columns: minmax(0, 1fr) minmax(0, 31rem); } }
+.pair-photos:has(figure:only-child) { grid-template-columns: minmax(0, 15rem); }
+@media (min-width: 40rem) { .pair:has(figure:only-child) { grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); } }
+@media (min-width: 56rem) { .pair:not(:has(figure:only-child)) { grid-template-columns: minmax(0, 1fr) minmax(0, 31rem); } }
 
 /* One product */
 .product { display: grid; gap: 1.5rem clamp(2rem, 5vw, 4rem); grid-template-columns: minmax(0, 1fr); }
@@ -164,6 +167,7 @@ figcaption { margin-top: .5rem; color: var(--grey); font-size: 1rem; line-height
 .facts > div:last-child { border-bottom: 1px solid var(--line); }
 .facts dt { font-weight: 600; }
 .facts dd { grid-column: -2 / -1; overflow-wrap: anywhere; }
+.facts dd a { display: inline-block; padding-block: .1875rem; }
 @media (min-width: 40rem) { .facts > div { grid-template-columns: 13rem minmax(0, 1fr); } }
 
 /* Something the company still has to supply */
