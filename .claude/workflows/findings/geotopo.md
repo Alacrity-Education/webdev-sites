@@ -1,6 +1,6 @@
 # geotopo (Geo Topo S.R.L., cadastre, topography and geodesy, Tulcea and Bucharest)
 
-Official site: https://geotopo.ro/, read on 23 December 2026. Romanian, no second language. Green and
+Official site: https://geotopo.ro/, read on 23 December 2026. Romanian. Green and
 blue from the logo, Sofia Sans. First screen: a street plan of Tulcea with the head office marked.
 
 ## Original menu and where each item went
@@ -16,20 +16,20 @@ blue from the logo, Sofia Sans. First screen: a street plan of Tulcea with the h
 
 Addresses are the original ones. The always-open side list is kept beside every service page on wide screens.
 
-## Placeholders
+## Questions for the firm
 
-- Opening hours of both offices; number and date of the authorisation; dates and validity of the ISO certificates.
-- Year of each work; current vacancies.
-- Current staff and equipment; whether the class I authorisation is still held.
+- Opening hours of both offices; number and date of the authorisation; dates and validity of the ISO certificates?
+- Year of each work; current vacancies?
+- Current staff and equipment; is the class I authorisation still held?
 
 ## Choices
 
-- Staff, equipment and works figures: published by the firm by January 2016, the last change of its Companie page (`modified` of the front page is only a later save). The pages say "până în 2016".
-- ISO certificates: editions of the 2000s, since replaced, so the page gives one past-tense sentence without editions.
-- Lists of documents (2013 and 2014) carry a request to phone first. Fees and terms of the cadastre office are left out for the same reason.
+- Staff, equipment and works figures: the pages say "până în 2016".
+- ISO certificates: one past-tense sentence without editions.
+- Lists of documents carry a request to phone first. Fees and terms of the cadastre office are left out.
 - Indicative prices of the energy certificate are shown with their year.
 - Client names as published; Therme Nord București stands only on the Companie page.
-- Turnover is left out: it has no date.
+- Turnover is left out.
 - Photos are linked and shown at their own size, up to 755 px.
 - Office positions on the plans are the GPS coordinates on the Contact page; OpenStreetMap has block A10 at the Tulcea one.
 - One partner is named without a link.
@@ -44,4 +44,4 @@ Addresses are the original ones. The always-open side list is kept beside every 
 
 ## Final check
 
-- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
+- Source lines and reading dates were taken off the pages. The sources and open questions are in this file.
