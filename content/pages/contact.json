@@ -1,107 +1,64 @@
 {
-  "id": 21,
+  "id": 13,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact: telefon, e-mail, adresă",
+    "description": "Beninstal, Str. Macilor nr. 9, Apahida, județul Cluj. Mobil 0756 052 200, tel./fax 0264 415 220, e-mail beninstal.foraj@yahoo.com."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, sunați sau scrieți. Ajută să aveți la îndemână diametrul țevii, lungimea subtraversării și ce știți despre teren.",
+    "actions": [
+      {
+        "label": "Sunați: 0756 052 200",
+        "href": "tel:+40756052200"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:beninstal.foraj@yahoo.com"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Mobil",
+          "value": "[0756 052 200](tel:+40756052200)"
+        },
+        {
+          "label": "Tel./fax",
+          "value": "[0264 415 220](tel:+40264415220)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[beninstal.foraj@yahoo.com](mailto:beninstal.foraj@yahoo.com)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Macilor nr. 9, Apahida, jud. Cluj\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+Macilor+9%2C+Apahida%2C+Cluj)"
+        },
+        {
+          "label": "Firma",
+          "value": "S.C. BENINSTAL S.R.L."
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J12/563/2003"
+        },
+        {
+          "label": "Cod fiscal",
+          "value": "RO15273009"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Firma completează zilele și orele în care răspunde la telefon și primește vizite. Până atunci, sunați înainte să veniți."
+    }
+  ]
 }

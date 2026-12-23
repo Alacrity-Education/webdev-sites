@@ -1,0 +1,60 @@
+{
+  "id": 11,
+  "_status": "published",
+  "slug": "articole/foraj-pneumatic",
+  "title": "Foraj pneumatic",
+  "meta": {
+    "description": "Subtraversări cu ciocan pneumatic: ce conducte se pot instala, ce teren este potrivit și cum funcționează forezele dirijate."
+  },
+  "hero": {
+    "title": "Foraj pneumatic",
+    "lead": "Forajul pneumatic, prin percuție, introduce conducte sau cabluri subterane cu ajutorul unui ciocan pneumatic.",
+    "back": {
+      "label": "Articole",
+      "href": "/articole"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Conducte și lungimi",
+      "image": {
+        "$ref": "media/340"
+      },
+      "caption": "Foraj orizontal pneumatic, județul Vâlcea",
+      "text": [
+        "Conductele pot fi din PE, PVC, PE-X sau metal, de preferat fără mansoane, cu diametrul nominal până la DN 200.",
+        "În funcție de natura terenului, lucrările se realizează în general pe lungimi de până la 70 m.",
+        "Metoda este folosită pentru subtraversarea căilor ferate sau a drumurilor, fără demolări ale sistemului rutier și fără întreruperea traficului."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Terenul",
+      "text": [
+        "Terenul trebuie să fie suficient de compactabil. Contează gradul de compactare, forma și distribuția granulelor și gradul de umiditate.",
+        "Echipamentul nu poate fi folosit în teren umed, cu nămol sau care nu se poate compacta."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Cum se execută",
+      "text": [
+        "Lucrarea se face prin două puțuri tehnologice: un puț de lansare, prin care se introduce foreza, și un puț de ieșire, unde ajunge aceasta.",
+        "Foreza este împinsă de un piston interior, acționat cu aer comprimat furnizat de un motocompresor. Pentru înaintare este necesară o rezistență externă."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Tipuri de foreze",
+      "list": [
+        "**Cu cap fix:** pistonul aplică impactul asupra întregului corp al forezei, într-o singură lovitură.",
+        "**Cu dublă acțiune (sistem Grundomat):** pistonul lovește întâi un con în trepte, apoi trage foreza și conducta.",
+        "**Dirijate:** permit corectarea traiectoriei dacă întâlnesc un obstacol sau dacă trebuie schimbată direcția."
+      ],
+      "after": [
+        "La forezele dirijate, un sistem de detecție din capul forezei transmite poziția, orientarea și înclinarea. Direcția se corectează prin rotirea furtunului de aer comprimat, până când capul indică direcția corectă."
+      ]
+    }
+  ]
+}

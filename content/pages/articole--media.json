@@ -1,0 +1,128 @@
+{
+  "id": 7,
+  "_status": "published",
+  "slug": "articole/media",
+  "title": "Media",
+  "meta": {
+    "title": "Media: fotografii și filmare de la lucrări",
+    "description": "Fotografii de la lucrări de foraj Beninstal din județele Olt, Vâlcea și Bihor și filmarea aeriană a subtraversării râului Olt la Călimănești, iunie 2015."
+  },
+  "hero": {
+    "title": "Lucrări în imagini",
+    "lead": "Fotografii de la lucrări din județele Olt, Vâlcea și Bihor și o filmare aeriană. Apăsați pe o fotografie ca să o măriți.",
+    "back": {
+      "label": "Articole",
+      "href": "/articole"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "id": "olt",
+      "title": "Lucrări de foraj, județul Olt",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/343"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/342"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/344"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "valcea",
+      "title": "Subtraversare de râu, județul Vâlcea",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/339"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/336"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/337"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/338"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "pneumatic",
+      "title": "Foraj orizontal pneumatic, județul Vâlcea",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/340"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/341"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "bihor",
+      "title": "Foraje orizontale dirijate, județul Bihor",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/347"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/345"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/348"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "video",
+      "tone": "pale",
+      "title": "Filmare: subtraversarea râului Olt",
+      "text": [
+        "Filmare aeriană a lucrării de subtraversare a râului Olt, realizată la Călimănești, județul Vâlcea, în iunie 2015."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți filmarea pe YouTube",
+          "href": "https://www.youtube.com/watch?v=WbQa89Vi7o4"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "anul și localitatea lucrărilor",
+      "text": "Firma completează anul, localitatea, diametrul și lungimea pentru lucrările din fotografii."
+    }
+  ]
+}
