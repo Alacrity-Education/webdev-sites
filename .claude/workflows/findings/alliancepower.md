@@ -31,6 +31,7 @@ The original menu is flat, so this one is too. Same labels and order.
 ## Choices
 
 - The table "La ce tensiune lucrăm" is built only from the texts of the three attestations: B (0,4 kV, design and execution), C1A (design) and C2A (execution), 0,4–20 kV and substations up to 20 kV.
+- `/servicii` adds two lines to the original list, both from the texts of the attestations: design of 0,4 kV installations and connections (B) and execution of 0,4–20 kV lines (C2A). The home page names both.
 - "Verificări și reparații" is our heading for three services that fit none of the four original boxes.
 - Names in the portfolio are written in lower case with diacritics where the word is certain. No count of clients.
 - Photo: the pylons from the home page, linked, with a neutral alt text and no caption. The pictures of solar collectors and wind turbines are left out, because no service matches them.
