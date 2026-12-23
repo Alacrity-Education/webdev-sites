@@ -1,0 +1,74 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "contact",
+  "title": "Contact",
+  "meta": {
+    "description": "Butterfly Trading: telefon 0723 193 066, e-mail irina@butterflytrading.ro, luni–sâmbătă 09:00–18:00."
+  },
+  "hero": {
+    "title": "Contact",
+    "lead": "Sunați sau scrieți pentru comenzi și informații. Fluturii se livrează la adresa evenimentului.",
+    "actions": [
+      {
+        "label": "Sunați: 0723 193 066",
+        "href": "tel:+40723193066"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:irina@butterflytrading.ro"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "contactData",
+      "photo": {
+        "image": {
+          "$ref": "media/35"
+        },
+        "focus": "50% 40%"
+      },
+      "groups": [
+        {
+          "title": "Date de contact",
+          "items": [
+            {
+              "label": "Telefon",
+              "value": "[0723 193 066](tel:+40723193066)"
+            },
+            {
+              "label": "E-mail",
+              "value": "[irina@butterflytrading.ro](mailto:irina@butterflytrading.ro)"
+            },
+            {
+              "label": "Program",
+              "value": "Luni–sâmbătă: 09:00–18:00\nÎn restul timpului ne puteți contacta pe e-mail."
+            }
+          ]
+        },
+        {
+          "title": "Date de facturare",
+          "items": [
+            {
+              "label": "Firma",
+              "value": "SC Butterfly Trading SRL"
+            },
+            {
+              "label": "Sediu social",
+              "value": "Str. Ion Brezoianu nr. 53A, ap. 14, sector 1, București\nSunați înainte de a veni."
+            },
+            {
+              "label": "CUI",
+              "value": "RO24233577"
+            },
+            {
+              "label": "Nr. reg. com.",
+              "value": "J40/12808/2008"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

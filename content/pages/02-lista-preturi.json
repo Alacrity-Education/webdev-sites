@@ -1,0 +1,67 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "lista-preturi",
+  "title": "Listă prețuri",
+  "meta": {
+    "title": "Prețuri sezonul 2025",
+    "description": "Prețurile pachetelor cu mix de fluturi în sezonul 2025, de la 50 la 300 de fluturi. Pentru prețurile actuale, sunați la 0723 193 066."
+  },
+  "hero": {
+    "title": "Prețuri sezonul 2025",
+    "lead": "Pentru prețurile actuale și pachetele disponibile, sunați înainte de a comanda.",
+    "actions": [
+      {
+        "label": "Sunați: 0723 193 066",
+        "href": "tel:+40723193066"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "priceList",
+      "rows": [
+        [
+          50,
+          1250
+        ],
+        [
+          100,
+          2250
+        ],
+        [
+          150,
+          3150
+        ],
+        [
+          200,
+          4000
+        ],
+        [
+          250,
+          4800
+        ],
+        [
+          300,
+          5500
+        ]
+      ],
+      "note": "* Prețurile din sezonul 2025 nu includ TVA.",
+      "missing": "moneda în care sunt exprimate prețurile.",
+      "speciesTitle": "Pachete cu mix de fluturi",
+      "speciesText": "Pachetele din această listă includ următoarele specii:",
+      "species": [
+        "Vanessa atalanta",
+        "Vanessa cardui",
+        "Inachis io",
+        "Argynnis paphia"
+      ],
+      "photo": {
+        "image": {
+          "$ref": "media/4"
+        }
+      },
+      "caption": "Specia: ochi de păun"
+    }
+  ]
+}
