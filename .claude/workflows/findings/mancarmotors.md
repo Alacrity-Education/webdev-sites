@@ -20,11 +20,11 @@ The original menu is a flat list of eight items plus a Contact button. It stays 
 | CONTACT (button) | `/contact`; the message form is a link to the official page |
 | Photo grid under "despre noi" and "service roti" | `/despre-noi`, Fotografii |
 
-## Open placeholders
+## Questions for the firm
 
-- Opening hours of the workshop and of the inspection station.
-- Inspection: prices, vehicle categories, documents to bring.
-- The exact point on a map. The map link is an address search.
+- What are the opening hours of the workshop and of the inspection station?
+- Inspection: what are the prices and vehicle categories, and which documents must be brought?
+- What is the exact point on the map? The map link is an address search.
 
 ## Choices
 
@@ -32,8 +32,7 @@ The original menu is a flat list of eight items plus a Contact button. It stays 
 - Paint brand written "MaxMeyer", as on the signs in the firm's photos.
 - The second number under Fax (0241 619 338) stays a fax number.
 - The firm's statement about its size compared with other workshops is left out.
-- Photos are WebP copies, since our pages load over https. Two number plates that could still be read are covered, as the firm did on the others. Photos that show another company's name and phone, the office staff, or that the firm no longer displays are left out.
-- "EDPF off" from the original electrics list is not shown; "regenerare filtre particule", on the same line, is.
+- Photos are WebP copies, since our pages load over https. Number plates in the copies are covered. Not used: photos with another company's name and phone, and of the office staff.
 - Logo: the emblem is redrawn as polygons over an enlarged copy; the lettering is set in Archivo Expanded, close to the original.
 - The home page shows the seven services as white doors on a blue wall, after the building, where "DIRECTIE" and "ITP" are painted on the doors.
 
