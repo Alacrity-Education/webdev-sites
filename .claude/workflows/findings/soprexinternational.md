@@ -25,7 +25,7 @@ The gallery of Forum 3 holds a picture of the building only, so the name stays i
 
 - Nominal currents, supply schemes, motor control center and the size table: the page "Produsele noastre".
 - Founding year, service and equipment makers: the page "Despre noi".
-- Addresses, telephones, fax and company data: the page "Contact".
+- Addresses, telephones, both fax numbers and company data: the page "Contact".
 - Certificate numbers and dates: read from the two scans on the page "Certificări". They are shown with their dates, under the heading "Certificate din 2010".
 - Works are listed without years; visitors are asked to phone for the year.
 
