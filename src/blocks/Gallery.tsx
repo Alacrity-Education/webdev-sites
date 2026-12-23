@@ -1,12 +1,12 @@
 import React from 'react'
-import { joined } from '@/components/Md'
+import { joined, Md } from '@/components/Md'
 import { Photos } from '@/components/Photos'
 import type { Media } from '@/types'
 import { Bullets } from './Bullets'
 
-type Group = { name: string; id: string; list?: string[]; images: Media[] }
+type Group = { name: string; id: string; list?: string[]; text?: string; images: Media[] }
 
-/** One section per kind of machine: name, facts if there are any, photos. */
+/** One section per kind of machine: name, facts or a line of text if there are any, photos. */
 export const Gallery: React.FC<{ items: Group[] }> = ({ items }) => (
   <div className="band wrap gallery">
     {items.map((g) => (
@@ -14,6 +14,11 @@ export const Gallery: React.FC<{ items: Group[] }> = ({ items }) => (
         <h2>{joined(g.name)}</h2>
         <div>
           {g.list && <Bullets items={g.list} />}
+          {g.text && (
+            <p>
+              <Md>{g.text}</Md>
+            </p>
+          )}
           {g.images.length > 0 && <Photos photos={g.images.map((image) => ({ image }))} />}
         </div>
       </section>

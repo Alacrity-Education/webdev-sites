@@ -2,12 +2,12 @@
 
 Prototype for Daceli SRL, Brașov: irrigation equipment, tractors and farm machinery.
 
-## Sources (read 23 December 2026)
+## Sources
 
 - `https://daceli.ro/`: all pages of the menu and the six product pages.
 - `https://tamburdeirigat.ro/`: Daceli's pages for hose reels, booms, sprinklers, pipes and fittings.
 - `http://motopompa-electropompa.ro/`: Daceli's pages for motor pumps, electric pumps, PTO pumps and generators.
-- robots.txt allows reading; no terms page and no notice against reuse.
+- robots.txt allows reading.
 
 ## Original menu and where it went
 
@@ -30,28 +30,26 @@ Prototype for Daceli SRL, Brașov: irrigation equipment, tractors and farm machi
 
 ## Decisions
 
-- Prices are linked, not copied, with a request to confirm by phone.
+- Prices are given on request, by phone.
 - Reel sizes are grouped by hose diameter, which keeps the tables short.
 - Colours: olive and mustard from the company's pages; mustard only as lines and in the contact band. Home opens with the photo at its own size on the left. Motif: hose wound on a reel, only in the title bar of inner pages.
 - The company's name is set as text. The share picture and the tab icon are ours.
-- Photos are linked. Three hay-tool photos are resized copies in `public/images/`.
-- "Consultanță" and "Finanțare" ask visitors to phone for the programmes open now.
+- Photos are linked; those shown carry no name of a maker outside the three brands. Three hay-tool photos are resized copies in `public/images/`.
+- "Consultanță" and "Finanțare" ask visitors to phone for the open programmes.
 
 ## Placeholders
 
 - Address in Brașov and opening hours (`/contact`).
 - Engine and maximum power of the hydrostatic tractors (the table asks visitors to phone).
-- Photos of the reversible tractors, and of pumps and motor pumps.
+- Photos of the reversible tractors, of the cultivator and the seeder, and of pumps and motor pumps.
 
 ## Questions for the company
 
 - Which address and opening hours should be shown?
-- Which brands and models are distributed now, and which price list applies?
-- Which consultancy and financing services are offered now, and for which programmes?
-- Who is on the team today?
-- Which hose diameters and boom widths are supplied now?
-- Four photos of machines with a roller, listed with the mowers: which name should they carry?
-- Are there photos of the reversible tractors, and of the pumps and motor pumps?
+- Which brands and models are distributed, and at what prices?
+- Which consultancy and financing services are offered, and for which programmes?
+- Who should be shown as the team?
+- Are there photos of the reversible tractors, the cultivator and the seeder, and of the pumps and motor pumps?
 
 ## For the next site
 
