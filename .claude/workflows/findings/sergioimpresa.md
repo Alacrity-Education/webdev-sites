@@ -26,7 +26,7 @@ The original menu is flat, so this one is too.
 
 ## Choices
 
-- The machine list and the conditions date from May 2016. Every page that shows them says so and asks for a phone call.
+- The machine list, the conditions and the contact page date from May 2016. Every page that shows them says so and asks for a phone call.
 - The four groups on `/utilaje` are ours; the page says so. Model codes visible in the photos are not repeated as facts.
 - "Mică mecanizare" keeps the firm's name; its photo shows a pump, and the card says that.
 - Photos are linked in the two published sizes, 300 and 700 px. Nothing is copied.
@@ -38,3 +38,4 @@ The original menu is flat, so this one is too.
 - A firm without its own photos: the pictogram of its logo, redrawn large, can carry the first screen.
 - With a grid of links to `/page#item`, use plain `<a>`: after Next's client navigation `:target` does not match.
 - 14 cards leave gaps in 3 and 4 columns. One "who to call" cell, two columns wide on large screens, fills both.
+- Outfit almost closes the space before "î" ("Condiții închiriere") and between groups of digits: set `word-spacing` on `body`, and on `button`, which does not inherit it.

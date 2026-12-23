@@ -4,8 +4,11 @@ import React, { useState } from 'react'
 import { Picture } from '@/components/Picture'
 import type { Item, Range } from '@/types'
 
+/** Mail programs expect CRLF between the lines of a mailto body. */
+const lines = (s: string) => encodeURIComponent(s.replace(/\n/g, '\r\n'))
+
 const mail = (email: string, i: Item) =>
-  `mailto:${email}?subject=${encodeURIComponent(`Închiriere: ${i.name}`)}&body=${encodeURIComponent(
+  `mailto:${email}?subject=${encodeURIComponent(`Închiriere: ${i.name}`)}&body=${lines(
     `Bună ziua,\n\nVreau să închiriez: ${i.name} (${i.brand}).\nPerioada: \nTelefonul meu: \n\nVă rog să îmi spuneți prețul și dacă este disponibil.\n`,
   )}`
 

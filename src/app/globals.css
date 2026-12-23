@@ -15,12 +15,14 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 1rem); -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: #fff; color: var(--ink); font: 400 1.125rem/1.55 var(--f-sans), Arial, sans-serif; }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 1.125rem/1.55 var(--f-sans), Arial, sans-serif; word-spacing: .08em; }
 h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
 ul { list-style: none; }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
-h1, h2, h3, .sm { word-spacing: .08em; }
+/* Outfit kerns the space before î and between digits almost shut; body's word-spacing opens it again. */
+button { word-spacing: inherit; }
+.numbers a { word-spacing: .14em; }
 h1, h2 { color: var(--red); }
 h1 { font-size: clamp(2.25rem, 4.6vw, 4rem); font-weight: 700; line-height: 1.08; letter-spacing: -.015em; }
 h2 { font-size: clamp(1.625rem, 2.5vw, 2.25rem); font-weight: 700; letter-spacing: -.01em; }
