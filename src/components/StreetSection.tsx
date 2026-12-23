@@ -65,7 +65,7 @@ const Wide = () => {
       <path className="st-line" d="M1119 336h22M1119 346h22M1119 356h22" />
       <g className="st-label">
         <text textAnchor="middle" x="340" y="152">Rețea aeriană pe stâlpi</text>
-        <text textAnchor="middle" x="905" y="164">Dulap stradal</text>
+        <text textAnchor="middle" x="905" y="164">Echipament stradal</text>
         <text textAnchor="end" x="1062" y="64">Cablare structurată</text>
       </g>
       <g className="st-label st-below">

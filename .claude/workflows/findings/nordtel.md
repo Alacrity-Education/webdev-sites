@@ -47,4 +47,4 @@ The map on the contact page became a link to a map search for the address.
 - First screen: `src/components/StreetSection.tsx`, two SVG drawings (from 960 px and below it) with `overflow: visible` and ground drawn far past the edges, so nothing is cropped at any width. The inner pages keep only the strip `.ground`.
 - The cable is animated once for 2.5 s: wait three seconds before a screenshot.
 - Overpass sits high in its line box; buttons and bars need extra space above the text.
-- `public/og.jpg` is a capture of the first screen.
+- `public/share.jpg` is a capture of the first screen.

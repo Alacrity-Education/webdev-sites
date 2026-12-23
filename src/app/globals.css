@@ -126,9 +126,9 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .photo-text { display: grid; gap: 2rem clamp(2rem, 5vw, 4.5rem); grid-template-columns: minmax(0, 1fr); align-items: start; }
 .photo-text > * { min-width: 0; }
 .photo-text-body > * + * { margin-top: 1rem; }
-.photo-text figure { max-width: 22rem; }
+.photo-text figure { max-width: 285px; }
 .photo-text figure img { width: 100%; border-radius: var(--radius); background: var(--line); }
-@media (min-width: 56rem) { .photo-text { grid-template-columns: minmax(0, 1fr) minmax(0, 22rem); } }
+@media (min-width: 56rem) { .photo-text { grid-template-columns: minmax(0, 1fr) 285px; } }
 
 /* Lists */
 .lists { display: grid; gap: 2rem clamp(2rem, 5vw, 4.5rem); grid-template-columns: minmax(0, 1fr); }
