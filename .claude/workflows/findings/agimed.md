@@ -27,15 +27,21 @@ The original has five items, and a second row that depends on the open page. Tho
 
 ## Choices to check
 
-- Fântânele: number 168 A in Romanian and Hungarian, 168 in English. 168 A is used. The contact page says so in its source line.
-- Street: "Câmpu Sărat" on the page about the laboratory, "Câmpul Sărat" on the certificate's annex and the English contact page. The first is used.
-- Insurance marks: 70 tests in the Romanian list, 73 in the other two (rows 17, 59 and 103 differ). The Romanian list is used in all languages.
-- Standard: the opinion page cites SR EN ISO 15189:2013, the certificate 15189:2023. The certificate is used.
+- Insurance marks: 70 tests, from the Romanian list, in all languages.
+
 - Test names: only spelling and missing diacritics were corrected, also in Hungarian and English. Five English names were set right after the Romanian ones: Lipase, Lead, ASLO quantitative, CRP semi-quantitative and quantitative.
-- CA 19-9 is "tub digestiv" in Romanian and "pancreas" in the other two; both are kept as published.
+
 - No "open now": the hours carry no date.
 - Under "Contacte utile", RENAR, the Mureș insurance house and the insurance check lead to their current addresses. The consumer protection site could not be checked by a script.
-- The certificate names a registered seat different from the laboratory's address. It is not shown.
+
+## Questions for the laboratory
+
+- Is there a RENAR certificate in force after 19 June 2026? The page says that LM 565 was valid until then.
+- Is Sângeorgiu de Pădure closed for good or only for a time? Its hours are not shown.
+- Is the Fântânele point at no. 168 A or 168? The site uses 168 A.
+- Is the street "Câmpu Sărat" or "Câmpul Sărat"? The site uses the first.
+- Are tests 17, 59 and 103 covered by CJAS Mureș? Is CA 19-9 listed for the digestive tract or the pancreas?
+- Which address is the registered office? Only the laboratory's address is shown.
 
 ## For other sisters: several languages
 

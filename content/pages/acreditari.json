@@ -15,9 +15,9 @@
       "en": "Accreditations"
     },
     "lead": {
-      "ro": "Certificatul RENAR publicat de laborator avea valabilitatea până la 19 iunie 2026.",
-      "hu": "A laboratórium által közzétett RENAR-tanúsítvány 2026. június 19-ig volt érvényes.",
-      "en": "The RENAR certificate published by the laboratory was valid until 19 June 2026."
+      "ro": "Certificatul RENAR de mai jos a fost valabil până la 19 iunie 2026.",
+      "hu": "Az alábbi RENAR-tanúsítvány 2026. június 19-ig volt érvényes.",
+      "en": "The RENAR certificate below was valid until 19 June 2026."
     }
   },
   "layout": [
@@ -94,9 +94,9 @@
         },
         {
           "label": {
-            "ro": "Data expirării",
-            "hu": "Lejárat",
-            "en": "Expiry date"
+            "ro": "Expirat la",
+            "hu": "Lejárt",
+            "en": "Expired on"
           },
           "text": {
             "ro": "19 iunie 2026",
@@ -134,27 +134,22 @@
           },
           "href": "https://agimed.ro/downloads/LM_565_A.pdf"
         }
-      ],
-      "source": {
-        "ro": "Sursa: [pagina oficială „Acreditări”](https://agimed.ro/?lang=ro&menu=acreditations), citită la {{checked}}.",
-        "hu": "Forrás: [a hivatalos „Tanúsítványok” oldal](https://agimed.ro/?lang=hu&menu=acreditations), megtekintve {{checked}}.",
-        "en": "Source: [the official page “Accreditations”](https://agimed.ro/?lang=en&menu=acreditations), read on {{checked}}."
-      }
+      ]
     },
     {
       "blockType": "placeholder",
       "missing": {
-        "ro": "certificatul în vigoare. La {{checked}} pagina oficială nu arăta unul mai nou. Întrebați laboratorul, [{{contact.phone}}](tel:{{contact.tel}}). Pe certificat scrie că versiunea cea mai recentă este pe site-ul [RENAR](https://www.renar.ro/).",
-        "hu": "az érvényes tanúsítvány. {{checked}} a hivatalos oldalon nem volt újabb. Érdeklődjön a laboratóriumban: [{{contact.phone}}](tel:{{contact.tel}}). A tanúsítvány szerint a legfrissebb változat a [RENAR](https://www.renar.ro/) oldalán található.",
-        "en": "the certificate in force. On {{checked}} the official page did not show a newer one. Ask the laboratory, [{{contact.phone}}](tel:{{contact.tel}}). The certificate says that its latest version is on the [RENAR](https://www.renar.ro/) website."
+        "ro": "certificatul în vigoare. Întrebați laboratorul, [{{contact.phone}}](tel:{{contact.tel}}), sau căutați-l pe site-ul [RENAR](https://www.renar.ro/).",
+        "hu": "az érvényes tanúsítvány. Érdeklődjön a laboratóriumban: [{{contact.phone}}](tel:{{contact.tel}}), vagy keresse a [RENAR](https://www.renar.ro/) oldalán.",
+        "en": "the certificate in force. Ask the laboratory, [{{contact.phone}}](tel:{{contact.tel}}), or look for it on the [RENAR](https://www.renar.ro/) website."
       }
     }
   ],
   "meta": {
     "description": {
-      "ro": "Certificatul RENAR nr. LM 565 publicat de laboratorul Agimed Sovata: standard, date și anexa cu analizele acreditate.",
-      "hu": "A szovátai Agimed laboratórium által közzétett RENAR LM 565 tanúsítvány: szabvány, dátumok és az akkreditált vizsgálatok melléklete.",
-      "en": "RENAR certificate no. LM 565 published by the Agimed laboratory in Sovata: standard, dates and the annex of accredited tests."
+      "ro": "Certificatul RENAR nr. LM 565 al laboratorului Agimed Sovata, valabil până la 19 iunie 2026: standard, date și anexa cu analizele.",
+      "hu": "A szovátai Agimed laboratórium RENAR LM 565 tanúsítványa, amely 2026. június 19-ig volt érvényes: szabvány, dátumok és melléklet.",
+      "en": "RENAR certificate no. LM 565 of the Agimed laboratory in Sovata, valid until 19 June 2026: standard, dates and annex."
     }
   }
 }
