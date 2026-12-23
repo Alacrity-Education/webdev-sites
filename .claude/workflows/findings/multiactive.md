@@ -22,7 +22,7 @@ Not carried over: the empty pages "Noutati" and "Harta Giurgiu", the Twitter ico
 - Home consultations: area, hours, price.
 - Hours of the dispatch number outside Monday to Friday, 08:00-16:00.
 - Transport: what the price per kilometre covers, VAT, minimum charge; dialysis: counties, conditions, who pays.
-- Transport by water: boat, routes, price, a photo.
+- Transport by water: details of the boat, routes, price, a larger photo. The banner of 2022 shows a boat with its crew, too small to use.
 - Sanamed clinic: address, appointments, current prices, currency.
 - Construction: finished work, photos, contact person.
 - Authorisations and certificates of the ambulance service, with dates; company identifiers.
@@ -35,6 +35,7 @@ Not carried over: the empty pages "Noutati" and "Harta Giurgiu", the Twitter ico
 - `officetulcea@` and `officealexandria@` are in the banner. No postal address is published for those towns today, so no branches are shown.
 - The price list has 71 rows. "RMN cerebral cu angiografie RM pentru flux venos" has 50 in the column with transport, while similar rows have 950. The published figure is kept and marked "de confirmat".
 - The price with transport is lower than the one without, and the column heading also gives the prices per kilometre. The official page does not explain this, so the site says so.
+- "gat" in the price list is written "gât"; the figures of all 71 rows were compared with the official table by script.
 - The diplomas concern construction (domain 41, balance sheet of 2012), so they stand beside that division.
 - The line about 112 is written on one of the company's own ambulances.
 - Dates of the vehicle photos come from the photo data or the file names.

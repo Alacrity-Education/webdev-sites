@@ -165,7 +165,7 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1.0625rem; line-
 @media (min-width: 40rem) {
   .prices :is(th, td) { padding: .625rem .75rem .625rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
   .prices thead th { position: sticky; top: var(--header); background: #fff; border-bottom: 2px solid var(--brand); font-weight: 700; color: var(--brand); vertical-align: bottom; }
-  .prices :is(td, thead th:not(:first-child)) { width: 9.5rem; padding-right: 0; text-align: right; }
+  .prices :is(td, thead th:not(:first-child)) { width: 10.5rem; padding-right: 0; padding-left: 1.5rem; text-align: right; }
   .prices tr:not(.kind):hover > * { background: var(--pale); }
 }
 @media (max-width: 39.99rem) {

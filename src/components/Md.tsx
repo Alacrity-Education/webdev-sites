@@ -12,7 +12,7 @@ const UNITS = 'ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembr
     A number stays on one line with its month or unit,
     and so does an interval of hours. */
 export const joined = (s: string) =>
-  s.replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060').replace(new RegExp(`(\\d) (?=(?:${UNITS})(?!\\p{L}))`, 'gu'), '$1\u00a0').replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
+  s.replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060').replace(new RegExp(`(\\d) (?=(?:${UNITS})(?!\\p{L}))`, 'gu'), '$1\u00a0').replace(/(\d|luni)–(?=\d|vineri)/g, '$1\u2060–\u2060')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>

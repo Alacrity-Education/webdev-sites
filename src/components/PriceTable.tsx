@@ -30,7 +30,7 @@ export const PriceTable: React.FC<{ groups: PriceGroup[] }> = ({ groups }) => {
           ))}
         </div>
         <p aria-live="polite">
-          {count === 0 ? 'Nicio investigație nu se potrivește. Ștergeți un cuvânt sau alegeți „Toate”.' : count === 1 ? 'O investigație' : `${count}${count % 100 >= 20 || count % 100 === 0 ? ' de' : ''} investigații`}
+          {count === 0 ? 'Niciun tarif nu se potrivește. Ștergeți un cuvânt sau alegeți „Toate”.' : count === 1 ? 'Un tarif' : `${count}${count % 100 >= 20 || count % 100 === 0 ? ' de' : ''} tarife`}
         </p>
       </div>
       {count > 0 && (

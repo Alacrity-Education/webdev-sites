@@ -5,7 +5,7 @@
   "_status": "published",
   "hero": {
     "title": "Transport sanitar neasistat",
-    "lead": "Transport de pacienți, terestru și naval. Sunați la dispecerat sau la {{contact.phone}}.",
+    "lead": "Transport de pacienți, terestru și naval. Sunați la dispecerat sau la [{{contact.phone}}](tel:{{contact.phone}}).",
     "actions": [
       {
         "label": "Sunați {{contact.dispatch}}",
@@ -65,9 +65,9 @@
       "id": "naval",
       "title": "Transport naval",
       "text": [
-        "Firma anunță transport sanitar neasistat și pe apă. Pentru trasee, porturi și preț, sunați la [{{contact.dispatch}}](tel:{{contact.dispatch}})."
+        "Firma anunță transport sanitar neasistat și pe apă. În antetul din 2022 al site-ului ei se vede, într-o fotografie mică, o ambarcațiune cu echipaj. Pentru trasee, porturi și preț, sunați la [{{contact.dispatch}}](tel:{{contact.dispatch}})."
       ],
-      "missing": "ambarcațiunea folosită, zona, tariful și o fotografie."
+      "missing": "datele ambarcațiunii, zona, tariful și o fotografie mai mare."
     },
     {
       "blockType": "gallery",

@@ -1,7 +1,7 @@
 import React from 'react'
 import type { Hero as HeroData } from '@/types'
 import { CallPanel } from './Call'
-import { Buttons, joined } from './Md'
+import { Buttons, joined, Md } from './Md'
 import { Picture } from './Picture'
 
 /** With `call`: the sign of the headquarters, a red line over a blue band with the number. Otherwise a plain page heading. */
@@ -11,7 +11,7 @@ export const Hero: React.FC<{ hero: HeroData }> = ({ hero }) => (
       <div className="wrap">
         <div>
           <h1>{joined(hero.title)}</h1>
-          {hero.lead && <p className="lead">{joined(hero.lead)}</p>}
+          {hero.lead && <p className="lead"><Md>{hero.lead}</Md></p>}
           <Buttons actions={hero.actions} />
         </div>
         {hero.call && <CallPanel />}

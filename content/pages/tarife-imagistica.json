@@ -10,6 +10,10 @@
       {
         "label": "Sunați {{contact.dispatch}}",
         "href": "tel:{{contact.dispatch}}"
+      },
+      {
+        "label": "Cum se citesc prețurile",
+        "href": "#citire"
       }
     ]
   },
@@ -19,6 +23,7 @@
     },
     {
       "blockType": "facts",
+      "id": "citire",
       "tone": "pale",
       "title": "Cum se citesc prețurile",
       "items": [
