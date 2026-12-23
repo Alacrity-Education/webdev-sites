@@ -1,6 +1,6 @@
 import React from 'react'
 import { pageMeta } from '@/site/meta'
-import { doc, EMAIL, OFFICIAL, PHONE, READ } from '@/site/nav'
+import { doc, EMAIL, OFFICIAL, PHONE } from '@/site/nav'
 import { Docs, Ext, PageHead, Section, Todo } from '@/site/parts'
 
 export const metadata = pageMeta(
@@ -15,7 +15,7 @@ export default function Page() {
   return (
     <>
       <PageHead title="Transparență">
-        <p>Informații de interes public. Fișierele se deschid de pe site-{'\u2060'}ul oficial, citit la {READ}.</p>
+        <p>Informații de interes public. Fișierele se deschid de pe site-{'\u2060'}ul oficial.</p>
         <p className="jump">
           <a href="#organizare">Organizare</a>
           <a href="#buget">Buget și rapoarte</a>
@@ -45,7 +45,7 @@ export default function Page() {
             />
             <h2 id="achizitii">Achiziții publice</h2>
             <Docs items={d([['Programul anual al achizițiilor publice, 2026', '4c36bb6c2bf748a1a66626138aaa9f7b']])} />
-            <Todo>centralizatorul achizițiilor și contractele de peste 5.000 de euro. Pagina oficială are titlurile, fără fișiere.</Todo>
+            <Todo>centralizatorul achizițiilor și contractele de peste 5.000 de euro.</Todo>
           </div>
           <div>
             <h2 id="buget">Buget și rapoarte</h2>
@@ -133,8 +133,7 @@ export default function Page() {
           ]}
         />
         <Todo>
-          proiectele de acte normative în consultare, actele adoptate și registrul propunerilor. Pagina oficială are doar
-          titlurile.
+          proiectele de acte normative în consultare, actele adoptate și registrul propunerilor.
         </Todo>
       </Section>
     </>

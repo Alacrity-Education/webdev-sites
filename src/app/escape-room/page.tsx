@@ -1,6 +1,6 @@
 import React from 'react'
 import { pageMeta } from '@/site/meta'
-import { ESCAPE, OFFICIAL, READ } from '@/site/nav'
+import { ESCAPE, OFFICIAL } from '@/site/nav'
 import { Ext, Facts, PageHead, Section, Todo } from '@/site/parts'
 
 export const metadata = pageMeta(
@@ -20,7 +20,7 @@ export default function Page() {
           </a>
         </p>
         <p>
-          Prin WhatsApp sau SMS. La {READ}, pe site-{'\u2060'}ul oficial nu era niciun interval deschis pentru rezervare online.
+          Prin WhatsApp sau SMS. Pentru zile și ore libere, întreabă la același număr.
         </p>
       </PageHead>
       <Section>
@@ -44,8 +44,8 @@ export default function Page() {
                 ['Preț', '50 lei de persoană'],
                 ['Durata', '60 de minute în cameră'],
                 ['Dificultate', '3 din 5'],
-                ['Echipa', '2–5 persoane pe pagina jocului; 2–4 în termeni'],
-                ['Vârsta minimă', '6 ani sau 7 ani: pagina jocului scrie ambele variante'],
+                ['Echipa', '2–5 persoane; confirmă numărul la rezervare'],
+                ['Vârsta minimă', '6 sau 7 ani; confirmă la rezervare'],
               ]}
             />
             <Todo>vârsta minimă și numărul maxim de jucători, confirmate de teatru.</Todo>

@@ -2,7 +2,7 @@ import React from 'react'
 import { getPhotos } from '@/site/content'
 import { Desk } from '@/site/Desk'
 import { pageMeta } from '@/site/meta'
-import { ADDRESS, doc, READ, RESERVATIONS, TICKETS } from '@/site/nav'
+import { ADDRESS, doc, RESERVATIONS, TICKETS } from '@/site/nav'
 import { Ext, PageHead, Section } from '@/site/parts'
 import { PHOTO } from '@/site/photos'
 import { Pic } from '@/site/Pic'
@@ -58,10 +58,10 @@ export default async function Page() {
               lor intră gratuit, cu bilet onorific, în limita locurilor.
             </p>
             <p className="soft">
-              Prețuri de pe pagina „Bilete” a teatrului, citită la {READ}. Unele evenimente au preț propriu, scris în program.
+              Prețuri din decembrie 2026. Unele evenimente au preț propriu, scris în program.
             </p>
             <p>
-              <Ext href={doc('9c8cad8f12db42a2b4b0179bf3f26776')}>Lista oficială de prețuri (PDF)</Ext>
+              <Ext href={doc('9c8cad8f12db42a2b4b0179bf3f26776')}>Lista de prețuri (PDF)</Ext>
             </p>
           </div>
         </div>
@@ -112,7 +112,7 @@ export default async function Page() {
           </div>
         </div>
         <p style={{ marginTop: '1.5rem' }}>
-          Teatrul mai are Sala Atelier, cu 80 de locuri. Schema ei nu este publicată.
+          Teatrul mai are Sala Atelier, cu 80 de locuri.
         </p>
       </Section>
     </>

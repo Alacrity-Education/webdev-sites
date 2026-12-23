@@ -28,7 +28,7 @@ export default async function Page() {
                 ['Rezervări bilete', <><a href={RESERVATIONS.href}>{RESERVATIONS.label}</a>, luni–vineri, 08:00–16:30</>],
                 ['Telefon și fax', <a key="t" href={PHONE.href}>{PHONE.label}</a>],
                 ['E-mail', <a key="e" href={`mailto:${EMAIL}`}>{EMAIL}</a>],
-                ['Escape Room', <><a href={ESCAPE.href}>{ESCAPE.label}</a>, WhatsApp sau SMS. În subsolul site-{'\u2060'}ului oficial, numărul este trecut și pentru rezervări și organizări.</>],
+                ['Escape Room', <><a href={ESCAPE.href}>{ESCAPE.label}</a>, WhatsApp sau SMS. La același număr puteți suna și pentru rezervări și organizări.</>],
               ]}
             />
             <p className="buttons">

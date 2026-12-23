@@ -55,17 +55,17 @@ export default async function Page(props: Props) {
           </p>
           <Facts
             items={[
-              ['Pentru cine', s.audience ?? 'Vârsta nu este publicată'],
+              ['Pentru cine', s.audience ?? 'Întreabă la rezervări'],
               [
                 'Durata',
                 s.duration ??
                   (s.slot ? (
                     <>
-                      Nu este publicată <br />
-                      <span className="soft">În calendarul teatrului: {s.slot}</span>
+                      {s.slot} <br />
+                      <span className="soft">Confirmă la rezervări.</span>
                     </>
                   ) : (
-                    'Nu este publicată'
+                    'Întreabă la rezervări'
                   )),
               ],
               ['Premiera', s.premiere],

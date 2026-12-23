@@ -34,11 +34,11 @@ export default async function Page() {
       </Section>
       <Section title="Spectacole în deplasare" id="deplasare">
         <p>
-          Teatru la tine în școală. Teatrul nu a publicat date pentru ele. Pentru detalii, sună la <a href={RESERVATIONS.href}>{RESERVATIONS.label}</a>.
+          Teatru la tine în școală. Pentru date și detalii, sună la <a href={RESERVATIONS.href}>{RESERVATIONS.label}</a>.
         </p>
         <ShowCards shows={of((s) => !!s.school)} />
         <Todo>
-          vârsta recomandată pentru fiecare spectacol și durata. Teatrul publică durata doar pentru „Cifre” (65 de minute).
+          vârsta recomandată pentru fiecare spectacol și durata.
         </Todo>
       </Section>
     </>

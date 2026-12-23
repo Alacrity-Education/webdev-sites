@@ -1,6 +1,6 @@
 import React from 'react'
 import { pageMeta } from '@/site/meta'
-import { OFFICIAL, READ } from '@/site/nav'
+import { OFFICIAL } from '@/site/nav'
 import { Ext, PageHead, Section } from '@/site/parts'
 import { ACTORS, COLLABORATORS, DIRECTORS, STAFF, type Person } from './data'
 
@@ -60,9 +60,6 @@ export default function Page() {
       </PageHead>
       <Section title="Actori" id="actori">
         <People items={ACTORS} />
-        <p className="soft" style={{ marginTop: '1.5rem' }}>
-          Pagina echipei o prezintă pe Ana Sivu-Daponte ca manager. Afișele din toamna anului 2026 scriu „Manager interimar”.
-        </p>
       </Section>
       <Section title="Regizori" id="regizori" tint>
         <People items={DIRECTORS} />
@@ -85,7 +82,7 @@ export default function Page() {
           </React.Fragment>
         ))}
         <p className="soft">
-          Lista de pe site-{'\u2060'}ul oficial, citită la {READ}. Teatrul avea atunci concurs în desfășurare pentru postul de
+          Echipa din decembrie 2026, când era în desfășurare concursul pentru postul de
           contabil-{'\u2060'}șef.
         </p>
       </Section>

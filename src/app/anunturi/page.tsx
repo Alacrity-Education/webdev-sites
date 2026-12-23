@@ -1,7 +1,7 @@
 import React from 'react'
 import { getPhoto } from '@/site/content'
 import { pageMeta } from '@/site/meta'
-import { OFFICIAL, READ } from '@/site/nav'
+import { OFFICIAL } from '@/site/nav'
 import { Docs, Ext, Facts, PageHead, Section, Todo } from '@/site/parts'
 import { PHOTO } from '@/site/photos'
 import { Pic } from '@/site/Pic'
@@ -18,7 +18,7 @@ export default async function Page() {
   return (
     <>
       <PageHead title="Anunțuri">
-        <p>Cele mai noi anunțuri ale teatrului, citite la {READ}.</p>
+        <p>Cele mai noi anunțuri ale teatrului.</p>
         <p className="jump">
           <a href="#curat-murdar">Concursul „Curat murdar, coane Fănică!”</a>
           <a href="#posturi">Posturi vacante</a>
@@ -46,15 +46,11 @@ export default async function Page() {
                 ['Premierea', 'programată pentru 9 decembrie 2026'],
               ]}
             />
-            <p className="soft" style={{ marginTop: '1rem' }}>
-              Calendarul este cel de pe prima pagină a teatrului; afișul are același termen. Articolul din 30 octombrie avea
-              termene mai scurte, cu limita la 10 noiembrie.
-            </p>
             <p>
               Organizatori: Consiliul Județean Giurgiu, Direcția Generală Anticorupție prin serviciul județean, Teatrul „Tudor
               Vianu” și Inspectoratul Școlar Județean Giurgiu.
             </p>
-            <Todo>rezultatele concursului. Nu apăreau pe site-{'\u2060'}ul teatrului la {READ}.</Todo>
+            <Todo>rezultatele concursului.</Todo>
             <p className="more">
               <Ext href={`${OFFICIAL}/post/curat-murdar-coane-fănică`}>Articolul despre concurs</Ext>
             </p>
@@ -62,7 +58,7 @@ export default async function Page() {
         </div>
       </Section>
       <Section title="Posturi vacante" id="posturi" tint>
-        <p>Ultimele rezultate publicate, din 22 decembrie 2026: contabil-{'\u2060'}șef (interviul) și economist (rezultatul final).</p>
+        <p>Ultimele rezultate, din 22 decembrie 2026: contabil-{'\u2060'}șef (interviul) și economist (rezultatul final).</p>
         <p className="more">
           <a href="/posturi-vacante">Toate concursurile din 2026</a>
           <a href="/transparenta">Documente publice</a>

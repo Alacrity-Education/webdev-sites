@@ -1,6 +1,6 @@
 import React from 'react'
 import { pageMeta } from '@/site/meta'
-import { doc, OFFICIAL, PHONE, READ } from '@/site/nav'
+import { doc, OFFICIAL, PHONE } from '@/site/nav'
 import { Docs, Ext, PageHead, Section } from '@/site/parts'
 
 export const metadata = pageMeta(
@@ -11,7 +11,7 @@ export const metadata = pageMeta(
 
 /** Newest first, as published. */
 const JOBS: [string, string, [string, string][]][] = [
-  ['Contabil-șef', 'Fără rezultat final publicat la data citirii', [
+  ['Contabil-șef', 'Rezultatul final urmează', [
     ['Rezultatul interviului din 21 decembrie 2026', 'fee25624346a48f3aa337166018d4cdb'],
     ['Rezultatul probei scrise, 16 decembrie 2026', '149cc9055a664e128ac6dac8a8d227b5'],
     ['Selecția dosarelor, 9 decembrie 2026', '4ad6685f52464792bb388a790b8f0958'],
@@ -63,7 +63,7 @@ export default function Page() {
     <>
       <PageHead title="Posturi vacante">
         <p>
-          Concursurile din toamna anului 2026, cu documentele de pe site-{'\u2060'}ul oficial, citit la {READ}. Întrebări la
+          Concursurile din toamna anului 2026, cu documentele lor. Întrebări la
           secretariat: <a href={PHONE.href}>{PHONE.label}</a>.
         </p>
       </PageHead>

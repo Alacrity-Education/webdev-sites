@@ -1,7 +1,7 @@
 import React from 'react'
 import { getPhotos } from '@/site/content'
 import { pageMeta } from '@/site/meta'
-import { OFFICIAL, READ } from '@/site/nav'
+import { OFFICIAL } from '@/site/nav'
 import { Ext, Facts, PageHead, Section, Todo } from '@/site/parts'
 import { PHOTO } from '@/site/photos'
 import { Gallery, Pic } from '@/site/Pic'
@@ -50,7 +50,7 @@ export default async function Page() {
           Finanțat de Centrul Național al Cinematografiei, sponsor principal Groupama, sprijinit de Consiliul Județean Giurgiu și
           Primăria Giurgiu.
         </p>
-        <Todo>programul ediției din 2026 și un bilanț. La {READ}, pagina teatrului avea doar anunțul dinainte de festival.</Todo>
+        <Todo>programul ediției din 2026 și un bilanț.</Todo>
       </Section>
       <Section title="Play Giurgiu 2025, ediția a doua" id="editia-2025" tint>
         <p>
@@ -62,7 +62,7 @@ export default async function Page() {
         </p>
         <Gallery photos={photos} />
         <p className="more">
-          <Ext href={`${OFFICIAL}/play-giurgiu-2025`}>Pagina ediției, cu toate fotografiile</Ext>
+          <Ext href={`${OFFICIAL}/play-giurgiu-2025`}>Ediția pe site-ul oficial, cu toate fotografiile</Ext>
         </p>
       </Section>
       <Section title="Play Giurgiu 2024, prima ediție" id="editia-2024">
@@ -77,7 +77,7 @@ export default async function Page() {
         </ul>
         <p className="more">
           <Ext href={`${OFFICIAL}/post/program-play-giurgiu`}>Programul ediției din 2024</Ext>
-          <Ext href={`${OFFICIAL}/play-giurgiu`}>Pagina ediției</Ext>
+          <Ext href={`${OFFICIAL}/play-giurgiu`}>Ediția pe site-ul oficial</Ext>
         </p>
       </Section>
     </>

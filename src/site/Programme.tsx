@@ -2,7 +2,7 @@
 import React from 'react'
 import type { Kind, Performance, Session } from './content'
 import { DAYS, dayNumber, formatDate, monthName, weekday, type Now } from './dates'
-import { READ, READ_YMD } from './nav'
+import { READ_YMD } from './nav'
 import { useNow } from './useNow'
 
 export const KIND: Record<Kind | 'eveniment', string> = {
@@ -17,7 +17,7 @@ const useToday = (): Now => useNow() ?? { ymd: READ_YMD, minutes: 0 }
 const isPast = (s: Session, now: Now) =>
   s.date < now.ymd || (s.date === now.ymd && minutes(s.until ?? s.time ?? '23:59') <= now.minutes)
 const hour = (s: Session) =>
-  !s.time ? 'ora nu este publicată' : s.until ? `${s.time}–${s.until}` : `ora ${s.time}`
+  !s.time ? 'ora la rezervări' : s.until ? `${s.time}–${s.until}` : `ora ${s.time}`
 export const monthId = (ym: string) => `${monthName(`${ym}-01`)}-${ym.slice(0, 4)}`
 
 const Tags = ({ s, past }: { s: Session; past: boolean }) => (
@@ -53,7 +53,7 @@ const Rows = ({ items, now }: { items: Performance[]; now: Now }) => (
               <a href={p.href}>{p.title}</a>
             </h3>
             <p>
-              {capital(hour(p))} · {p.hall ?? 'sala nu este publicată'}
+              {capital(hour(p))} · {p.hall ?? 'sala la rezervări'}
               {p.price && ` · ${p.price}`}
             </p>
             <p className="soft">{[KIND[p.kind], p.by].filter(Boolean).join(' · ')}</p>
@@ -69,8 +69,7 @@ const Rows = ({ items, now }: { items: Performance[]; now: Now }) => (
 const Empty = () => (
   <div className="empty">
     <p>
-      <strong>Nicio dată viitoare publicată.</strong> La {READ}, ultima dată anunțată de teatru era 18 decembrie 2026.
-      Programul din ianuarie 2027 nu apăruse.
+      <strong>Programul din ianuarie 2027 urmează.</strong> Ultimul spectacol anunțat a fost pe 18 decembrie 2026.
     </p>
     <p>
       Pentru date noi, vezi <a href="https://www.teatrultudorvianu.ro/evenimente-viitoare">site-{'\u2060'}ul oficial</a>{' '}
@@ -101,7 +100,7 @@ export function NextLine({ items }: { items: Performance[] }) {
     )
   return (
     <p className="next">
-      Programul din decembrie s-{'\u2060'}a încheiat. Datele din ianuarie nu erau publicate la {READ}.
+      Programul din decembrie s-{'\u2060'}a încheiat. Datele din ianuarie urmează.
     </p>
   )
 }
@@ -109,13 +108,13 @@ export function NextLine({ items }: { items: Performance[] }) {
 /** Dates on a show's own page. */
 export function ShowDates({ items }: { items: Session[] }) {
   const now = useToday()
-  if (!items.length) return <p>Nicio dată în programul publicat.</p>
+  if (!items.length) return <p>Pentru date, sună la rezervări: 0760 262 906.</p>
   const none = items.every((i) => i.cancelled || isPast(i, now))
   return (
     <>
       {none && (
         <p>
-          Nicio dată viitoare publicată la {READ}. Datele de mai jos au trecut.
+          Datele de mai jos au trecut. Pentru date noi, sună la rezervări: 0760 262 906.
         </p>
       )}
       <ul className="dates">
@@ -126,7 +125,7 @@ export function ShowDates({ items }: { items: Session[] }) {
                 {capital(DAYS[weekday(s.date)]!)}, {formatDate(s.date)}
               </strong>
               <br />
-              {capital(hour(s))} · {s.hall ?? 'sala nu este publicată'}
+              {capital(hour(s))} · {s.hall ?? 'sala la rezervări'}
               {s.note && <p className="soft">{s.note}</p>}
             </div>
             <Tags s={s} past={isPast(s, now)} />

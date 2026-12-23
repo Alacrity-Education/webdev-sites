@@ -46,7 +46,7 @@ export default async function Home() {
       <Section title="Programul lunii decembrie 2026">
         <Month items={items.filter((i) => i.date.startsWith('2026-12'))} />
         <p className="soft" style={{ marginTop: '1rem' }}>
-          După afișul lunii și calendarul de evenimente de pe site-{'\u2060'}ul oficial, citite la {READ}.
+          Programul se poate schimba. Sună înainte la rezervări.
         </p>
         <p className="more">
           <a href="/program">Toate datele din toamnă</a>
@@ -95,7 +95,6 @@ export default async function Home() {
                 </tr>
               </tbody>
             </table>
-            <p className="soft">Sursa: pagina „Bilete” a teatrului, citită la {READ}.</p>
             <p className="more">
               <a href="/bilete">Cum cumperi bilete</a>
               <a href="/regulament">Regulament pentru spectatori</a>

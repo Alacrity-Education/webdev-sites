@@ -20,7 +20,7 @@ export function Desk() {
     <>
       {off && (
         <p>
-          <strong>Programul casieriei între Crăciun și Bobotează nu este publicat.</strong> Sună înainte de a veni.
+          <strong>Casieria poate avea alt program între Crăciun și Bobotează.</strong> Sună înainte de a veni.
         </p>
       )}
       {status && (
