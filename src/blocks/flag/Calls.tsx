@@ -90,7 +90,7 @@ export const CallList: React.FC<{ none: string; heading: string; intro?: string 
               </p>
             }
           />
-          <p className="small">Verificat pe site-ul oficial la {tie(formatDate(CHECKED))}.</p>
+          <p className="small">Actualizat la {tie(formatDate(CHECKED))}.</p>
         </div>
       </Part>
       <Part heading={heading} id="inchise">

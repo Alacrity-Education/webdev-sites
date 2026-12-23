@@ -66,7 +66,7 @@ export const HomeStatus: React.FC<{ none: string; guides: LinkItem[]; guidesNote
               </p>
             }
           />
-          <p className="small">Verificat la {tie(formatDate(CHECKED))}.</p>
+          <p className="small">Actualizat la {tie(formatDate(CHECKED))}.</p>
           <p>
             <A href="/apeluri">Toate apelurile, cu termene</A>
           </p>
