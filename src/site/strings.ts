@@ -60,7 +60,7 @@ export const T = {
     email: 'E-mail',
     pages: 'Pages',
     contact: '/en/contact',
-    address: ['31 București-Urziceni Road', 'Afumați, Ilfov county, Romania'],
+    address: ['Șos. București-Urziceni nr. 31', 'Afumați, Ilfov county, Romania'],
     stand: ['Expo Market Doraly', 'Fruit and vegetable hall, stand 5-24'],
     map: 'See it on a map',
     bandTitle: 'Ask for an offer',

@@ -30,7 +30,7 @@ The original has English text on About Us and Contact only. The other English pa
 
 - The site's files date from March and May 2013, so the pages call the range "our 2013 catalogue" and ask visitors to call for what is available.
 - The Romanian text says the main activity is selling food products. Pack labels name a producer in Turkey for some products. The pages therefore say "we sell", never "we make".
-- The own-brand partners and the Romanian shop chains appear only in the English text; both languages show them here, dated 2013.
+- The own-brand partners and the Romanian shop chains appear only in the English text; both languages show them here, dated 2013. The customers abroad (AldiGross, Italy, Spain) come from the same pages and carry the same date.
 - "Import Grecia" is shown only for the 12 kg Kalamata tin, where the firm prints it.
 - Catalogue spellings corrected: "Giantts" to Giants, "Jalapena" to Jalapeño, and Romanian letters added.
 - The photo of the firm's trucks is not used: the lettering shows phone numbers and an address form that differ from the contact page. The label of the 5 kg barrel also shows a second phone number. The contact page wins.
@@ -43,6 +43,8 @@ The original has English text on About Us and Contact only. The other English pa
 - Tax number and trade register number
 - Net quantity of dried tomatoes in oil and mixed pickles
 - Prices (none are published), and the current range
+- The shops and own-brand partners of today
+- A large, current photograph of the firm, its warehouse or its stand
 
 ## For the next site
 
