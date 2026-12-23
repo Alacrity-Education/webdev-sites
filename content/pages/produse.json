@@ -1,0 +1,85 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Produse Stahlpres din tablă și metal: rame de fier pentru canapele, oțel laminat la rece, piese din bandă OL și OLC."
+  },
+  "hero": {
+    "title": "Produsele noastre",
+    "lead": "Vă punem la dispoziție produse din tablă sau metal."
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "image": {
+        "$ref": "media/4"
+      },
+      "caption": "Piese din bandă OLC",
+      "items": [
+        "Rame de fier pentru canapele",
+        "Oțel laminat la rece",
+        "Piese din bandă OLC",
+        "Piese din bandă OL"
+      ],
+      "text": [
+        "Lucrăm orice reper din bandă OL de toate tipurile sau din bandă OLC."
+      ],
+      "actions": [
+        {
+          "label": "Cereți ofertă",
+          "href": "/oferta"
+        }
+      ]
+    },
+    {
+      "blockType": "wall",
+      "title": "Piese din portofoliu",
+      "link": true,
+      "photos": [
+        {
+          "code": "AB9",
+          "image": {
+            "$ref": "media/109"
+          },
+          "caption": "Cornier cu opt găuri"
+        },
+        {
+          "code": "AB35",
+          "image": {
+            "$ref": "media/135"
+          },
+          "caption": "Balamale de mai multe mărimi și un mecanism articulat"
+        },
+        {
+          "code": "AB28",
+          "image": {
+            "$ref": "media/128"
+          },
+          "caption": "Placă triunghiulară cu gaură"
+        },
+        {
+          "code": "AB20",
+          "image": {
+            "$ref": "media/120"
+          },
+          "caption": "Suport cu găuri de agățare"
+        },
+        {
+          "code": "AB37",
+          "image": {
+            "$ref": "media/137"
+          },
+          "caption": "Picioare metalice pliabile, montate sub blatul unei mese"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Tot portofoliul",
+          "href": "/portofoliu"
+        }
+      ]
+    }
+  ]
+}

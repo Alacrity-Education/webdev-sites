@@ -1,0 +1,60 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "oferta",
+  "title": "Ofertă",
+  "meta": {
+    "description": "Cum cereți o ofertă de la Stahlpres: prin formular sau la telefon, cu o idee sau un desen. Condiții de execuție și termen de livrare."
+  },
+  "hero": {
+    "title": "Cerere de ofertă",
+    "lead": "Pentru informații despre prețuri sau servicii, completați formularul sau sunați-ne. Revenim cu un răspuns în cel mai scurt timp posibil."
+  },
+  "layout": [
+    {
+      "blockType": "routes",
+      "routes": [
+        {
+          "title": "În scris",
+          "text": [
+            "Formularul cere numele, prenumele, telefonul, adresa de e-mail și mesajul dumneavoastră."
+          ],
+          "actions": [
+            {
+              "label": "Formularul de ofertă",
+              "href": "https://stahlpres.ro/oferta.php"
+            }
+          ]
+        },
+        {
+          "title": "La telefon",
+          "text": [
+            "Sunați-ne și spuneți ce piesă vă trebuie."
+          ],
+          "phones": true
+        },
+        {
+          "title": "Cu o idee sau un desen",
+          "text": [
+            "Transpunem ideea sau desenul într-un produs finit, creat în deplină conformitate cu acestea. Dacă piesa seamănă cu una din portofoliu, spuneți-ne codul fotografiei."
+          ],
+          "actions": [
+            {
+              "label": "Vedeți portofoliul",
+              "href": "/portofoliu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Condiții de execuție și termen de livrare",
+      "tone": "pale",
+      "text": [
+        "Tratăm cu maximă seriozitate termenele de livrare și de execuție scrise în confirmarea comenzii.",
+        "Ne respectăm colaboratorii: asigurăm livrarea la termenul stabilit."
+      ]
+    }
+  ]
+}

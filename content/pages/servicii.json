@@ -1,0 +1,68 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Debitare prin presare la rece pe 12 prese, sudură AVI, MIG-MAG și TIG, finisare prin vibrofinisare, zincare sau vopsire în câmp electrostatic."
+  },
+  "hero": {
+    "title": "Serviciile noastre",
+    "lead": "Debitare prin presare la rece și sudură."
+  },
+  "layout": [
+    {
+      "blockType": "services",
+      "items": [
+        {
+          "id": "presare",
+          "title": "Debitare prin presare la rece",
+          "image": {
+            "$ref": "media/2"
+          },
+          "intro": [
+            "Stahlpres poate produce pentru dumneavoastră orice reper din bandă OL de toate tipurile sau din bandă OLC.",
+            "Toate piesele sunt vibrofinisate, zincate sau vopsite în câmp electrostatic."
+          ],
+          "facts": [
+            {
+              "label": "Prese",
+              "value": "12"
+            },
+            {
+              "label": "Forță de presare",
+              "value": "între 3,5 și 50 tf"
+            },
+            {
+              "label": "Material",
+              "value": "bandă OL de toate tipurile, bandă OLC"
+            },
+            {
+              "label": "Finisare",
+              "value": "vibrofinisare, zincare sau vopsire în câmp electrostatic"
+            }
+          ],
+          "text": [
+            "Confirmați la telefon datele tehnice pentru comanda dumneavoastră."
+          ]
+        },
+        {
+          "id": "sudura",
+          "title": "Sudură AVI, MIG-MAG, TIG",
+          "image": {
+            "$ref": "media/1"
+          },
+          "text": [
+            "**MIG și MAG** vin de la Metal Inert Gas și Metal Active Gas. Ambele introduc în mediul de sudură un gaz protector, care nu permite oxidarea metalului.",
+            "**TIG** permite operatorului un control mai mare asupra procedeului, pentru suduri mai puternice și de calitate superioară."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Aveți o piesă de executat?",
+      "text": "Trimiteți-ne ideea sau desenul și revenim cu un răspuns în cel mai scurt timp posibil."
+    }
+  ]
+}
