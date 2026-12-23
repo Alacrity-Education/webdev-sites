@@ -36,3 +36,7 @@ A flat menu of ten items. The seven services are grouped under "Servicii", in th
 - No photos to use: a cable that feeds one drawn device for each service fills the first screen and is also the list of services. It runs across on wide screens and down on phones (`src/components/Circuit.tsx`, `Device.tsx`).
 - A list of services known only by name: one row each, with an e-mail link whose subject names the service, and one placeholder for all of them. No empty pages.
 - `white-space: nowrap` on every `mailto:` link also catches links with a sentence as label; they left the screen at 320 px while all tests passed.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
