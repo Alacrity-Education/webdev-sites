@@ -21,28 +21,24 @@ Official site: https://culturatraditionalabacau.ro/ (Romanian only). Facts check
 
 The order of the bar is unchanged, so there is no highlighted button.
 
-## Open placeholders
+## Questions for the centre
 
-- Dates of the 2027 festival, fair, salon and Conexiuni Culturale; the December 2026 programme of the winter parade
-- How groups, craftspeople and town halls apply; the current salon rules (the last published ones are from 2021)
-- Closing time from Monday to Thursday
-- Specialists by department; deadline and state of each announcement
-- The organisation rules approved in 2023; the 2026 budget and purchasing plan
-- Where to read or buy the books; authors of the paintings; photographers and years of the photos
-
-## Where official pages disagree
-
-- Closing time Monday to Thursday: 16:00 (internal rules, October 2025) or 16:30 (bulletin, January 2025). The newer one is shown, with a note.
-- Festival gala: July (web page, reports) or August (leaflet). July is shown.
-- 2024 festival: 13–14 July (article) or 22–23 July (activity report). The article is used, as the more specific one.
-- Salon opening: end of March (web page) or April (leaflet).
-- Founding decision: no. 39/2004 (rules, bulletin) or no. 40/2004 (leaflet). No. 39 is used.
-- Conexiuni Culturale, October 2025: the post says Asău; the project page and the film's own title say Berești-Tazlău. Berești-Tazlău is used.
-- Dragobete 2024: 23 or 24 February in the same report. Only the month is shown.
+- Dates of the 2027 festival, fair, salon and Conexiuni Culturale; the December 2026 programme of the winter parade?
+- How do groups, craftspeople and town halls apply; which salon rules apply now?
+- Closing time from Monday to Thursday: 16:00 or 16:30? 16:00 is shown, with a note.
+- Specialists by department; deadline and state of each announcement?
+- The organisation rules approved in 2023; the 2026 budget and purchasing plan?
+- Where to read or buy the books; authors of the paintings; photographers and years of the photos?
+- Festival gala: July or August? July is shown.
+- 2024 festival: was it on 13–14 July? It is used.
+- Salon opening: end of March or April?
+- Founding decision: no. 39/2004 or no. 40/2004? No. 39 is used.
+- Conexiuni Culturale, October 2025: Asău or Berești-Tazlău? Berești-Tazlău is used.
+- Dragobete 2024: 23 or 24 February? Only the month is shown.
 
 ## Notes for the next site
 
-- The film titles hold facts missing from the pages (the 2026 festival dates, names of places). Read them one by one with
+- The film titles hold facts (the 2026 festival dates, names of places). Read them one by one with
   `https://www.youtube.com/oembed?format=json&url=<film address>`.
 - `src/site/Embed.tsx` shows a film or map as a plain row and loads YouTube or Google Maps only after a click. Without JavaScript it is a normal link.
 - Film stills are not used, because many show pupils. The rows need no picture.
