@@ -54,7 +54,7 @@ a[href^='mailto:'] { overflow-wrap: anywhere; }
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
 .header-row { display: flex; align-items: center; gap: 1rem; min-height: var(--header); }
-.brand { display: flex; align-items: center; gap: .625rem; color: inherit; text-decoration: none; }
+.brand { display: flex; align-items: center; min-height: 2.75rem; gap: .625rem; color: inherit; text-decoration: none; }
 .brand .logo { width: 2.75rem; flex: none; }
 .wordmark { font-weight: 800; font-size: 1.1875rem; line-height: 1.05; letter-spacing: -.005em; }
 .site-header .brand { flex: none; margin-right: auto; color: var(--blue); }
