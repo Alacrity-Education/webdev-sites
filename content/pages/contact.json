@@ -1,107 +1,65 @@
 {
-  "id": 21,
+  "id": 11,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact M&K System: str. Lucian Blaga nr. 246/i, Satu Mare. Telefon/fax 0261 713 878, e-mail office@mksystem.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, sunați sau scrieți ce clădire aveți și ce acoperiș doriți.",
+    "actions": [
+      {
+        "label": "Sunați: 0261 713 878",
+        "href": "tel:+40261713878"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@mksystem.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "MK SYSTEM SRL"
+        },
+        {
+          "label": "Telefon/fax",
+          "value": "[0261 713 878](tel:+40261713878)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@mksystem.ro](mailto:office@mksystem.ro)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Lucian Blaga nr. 246/i, Satu Mare\nLa 500 m după benzinăria OMV, spre aeroport, pe partea stângă\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+Lucian+Blaga+246%2Fi+Satu+Mare)"
+        },
+        {
+          "label": "Program",
+          "value": "Sunați înainte de a veni la depozit"
+        },
+        {
+          "label": "Persoane de contact",
+          "value": "[Telefoane mobile și formular de contact](https://mksystem.ro/index.php/contact)"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul depozitului",
+      "text": "Zilele și orele în care depozitul este deschis."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "datele firmei",
+      "text": "Codul fiscal și numărul de la registrul comerțului."
     }
   ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  "noContactBand": true
 }
