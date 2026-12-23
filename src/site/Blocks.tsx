@@ -91,7 +91,7 @@ async function Contact() {
       </div>
       <div>
         <dt>Program</dt>
-        <dd className="gap">De completat de Cameră: programul cu publicul și cel de audiențe nu sunt publicate.</dd>
+        <dd className="gap">De completat de Cameră: programul cu publicul și cel de audiențe.</dd>
       </div>
     </dl>
   )
@@ -114,7 +114,7 @@ async function Counties() {
               </li>
             ))}
           </ul>
-          <p className="note">Pagina oficială a fost actualizată la {formatDate(c.updated)}.</p>
+          <p className="note">Tablou actualizat la {formatDate(c.updated)}.</p>
         </li>
       ))}
     </ul>
@@ -188,7 +188,7 @@ const render = (b: Block) => {
                 <h3>{keep(x.source)}</h3>
                 <blockquote>{keep(x.text)}</blockquote>
                 <p className="note">
-                  <A href={x.href}>Sursa</A>, {x.version}
+                  <A href={x.href}>Textul</A>, {x.version}
                 </p>
               </li>
             ))}

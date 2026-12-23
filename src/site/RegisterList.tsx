@@ -165,8 +165,7 @@ export const RegisterList: React.FC<{ people: Person[]; counties: County[]; coun
         <section className="court" id="mentiuni">
           <h2>Înscrieri cu mențiuni</h2>
           <p className="intro">
-            Aceste persoane apar în tabloul publicat cu o mențiune: suspendare, încetarea calității, deces sau asociere la altă Cameră. Datele lor de contact
-            nu sunt preluate aici.
+            Persoane din tablou cu o mențiune: suspendare, încetarea calității, deces sau asociere la altă Cameră.
           </p>
           <ul className="mentions">
             {mentions.map((p) => (
@@ -185,7 +184,7 @@ export const RegisterList: React.FC<{ people: Person[]; counties: County[]; coun
 
       <section className="court" id="sursa">
         <h2>De când este tabloul</h2>
-        <p className="intro">Camera nu tipărește o dată pe tablou. Datele de mai jos arată când a fost modificată ultima oară fiecare pagină oficială.</p>
+        <p className="intro">Data ultimei actualizări a tabloului, pe județe.</p>
         <ul className="plain-list">
           {counties
             .filter((c) => !fixed || c.name === fixed)
