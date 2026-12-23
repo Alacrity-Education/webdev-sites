@@ -122,13 +122,15 @@ a[href^='tel:'] { white-space: nowrap; word-spacing: .12em; }
 
 /* A photo beside text */
 .split { display: grid; gap: 1.75rem 4rem; grid-template-columns: minmax(0, 1fr); }
-.split .photo { aspect-ratio: 960 / 371; object-fit: cover; }
-@media (min-width: 60rem) { .split { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: center; } .split .photo { aspect-ratio: 16 / 9; } }
+.split .photo { aspect-ratio: 16 / 9; object-fit: cover; }
+@media (min-width: 60rem) { .split { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: center; } }
 
 /* Services page */
 .services > section { display: grid; gap: .75rem 4rem; grid-template-columns: minmax(0, 1fr); padding-block: 1.875rem; border-bottom: 1px solid var(--line); }
 .services > section:first-child { border-top: 2px solid var(--ink); }
-.services > section:target { background: linear-gradient(var(--orange) 0 0) left / .375rem 100% no-repeat; padding-left: 1.5rem; }
+/* The bar stands in the margin, so the text keeps its column */
+.services > section:target { position: relative; }
+.services > section:target::before { content: ''; position: absolute; inset: 0 auto 0 -.875rem; width: .375rem; background: var(--orange); }
 .services h2 { font-size: 1.5rem; }
 .basis { margin-top: .375rem; color: var(--muted); font-size: 1rem; }
 .services .photo { margin-left: -.75rem; }
@@ -157,6 +159,8 @@ a[href^='tel:'] { white-space: nowrap; word-spacing: .12em; }
 .facts dt { font-weight: 650; }
 .facts dd { grid-column: -2 / -1; overflow-wrap: anywhere; }
 .facts dd a { display: inline-block; padding-block: .125rem; }
+.facts dd a[href^='tel:'] { font-size: 1.625rem; font-weight: 700; line-height: 1.2; text-decoration: none; }
+.facts dd a[href^='tel:']:hover { text-decoration: underline; }
 @media (min-width: 48rem) { .facts > div { grid-template-columns: 14rem minmax(0, 1fr); align-items: baseline; } }
 
 .placeholder-wrap { padding-bottom: var(--space); }
