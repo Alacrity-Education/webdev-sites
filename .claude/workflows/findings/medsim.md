@@ -1,6 +1,6 @@
 # medsim (sister of bioanaliza)
 
-Official website: https://medsim-center.ro/ (read 22 December 2026, Romanian only, no robots.txt, a general copyright line in the footer).
+Official website: https://medsim-center.ro/ (read 22 December 2026, Romanian only).
 
 ## Original menu and where each item went
 
@@ -17,21 +17,21 @@ Official website: https://medsim-center.ro/ (read 22 December 2026, Romanian onl
 | Cabinete medicale: Drepturi, Linkuri utile, Contact, Laborator | the same pages as the laboratory's, same text |
 | Footer: Politica Cookies, Politica de confidentialitate | links in the footer |
 
-## Open placeholders
+## Questions for the centre
 
-- The accreditation certificate in force. The published one has the expiry date 26 February 2020.
-- An e-mail address for patients, sample collection hours, holiday hours.
-- Hours for family medicine and geriatrics; prices of tests and consultations.
-- Date of the doctors' timetable, and of the contracts with the health insurance houses.
+- Which accreditation certificate is in force?
+- What are the e-mail address for patients, the sample collection hours and the holiday hours?
+- What are the hours for family medicine and geriatrics, and the prices of tests and consultations?
+- Which doctors' timetable and which contracts with the health insurance houses are in force?
+- Until what time is orthopaedics open?
+- Does the centre have a psychological testing laboratory for drivers?
 
-## Choices to check
+## Choices
 
-- "Despre noi" gives SR EN ISO 15189:2007, nr. LM 052/2012; the certificate of 7 May 2019 gives 15189:2013. The certificate is used, and `/acreditari` says so.
-- Orthopaedics is published until 20:00, the centre until 19:30. Both are shown as published.
-- The building sign also names a psychological testing laboratory for drivers. No page describes it, so it is not listed.
-- Tests: 192 of the 194 numbered rows; row 143 is empty and row 194, "Puncție venoasă", is the blood draw, named in the note under the list. "Diverse" (row 157) and the heading "Spermograma" after it are read as swapped: the test is Spermogramă, the group Diverse. The first rows have no heading; "Hematologie și coagulare" is ours. Spelling was corrected, and the word "stabilitate" at the end of row 88 was left out.
-- Names of people are as published, without added diacritics.
-- Three addresses in "Linkuri utile" were replaced with the ones that open now: RENAR, CJAS Constanța, checking the insured status. The consumer protection site could not be checked by a script.
+- Accreditation: the certificate of 7 May 2019 (15189:2013) is used.
+- Tests: 192 entries; "Puncție venoasă", the blood draw, is named in the note under the list. Spermogramă is listed in the group Diverse; the heading "Hematologie și coagulare" of the first rows is ours.
+- Names of people are as published.
+- Check the link to the consumer protection site by hand.
 
 ## New parts, for other sisters
 
