@@ -5,8 +5,7 @@ Dealer of sheet-metal machines. Romanian only. 16 pages, plain CSS skeleton take
 ## Sources
 
 - https://data-consult.ro/ : home page, contact, site map, 31 product pages, 16 PDF brochures (2008 and 2012).
-- https://www.langsin.ro/solutii/masini-prima-power : the affiliated company Lang & Sin, for one fact: Data Consult represents Prima Power in Romania.
-- Both `robots.txt` files allow reading. No terms page on data-consult.ro.
+- `robots.txt` allows reading.
 
 ## Original menu and where each item went
 
@@ -26,15 +25,16 @@ Dealer of sheet-metal machines. Romanian only. 16 pages, plain CSS skeleton take
 | Scule și consumabile (banner) | external link to langsin.ro in the menu |
 | contact | `/contact`; the form fields are the lines of a prepared e-mail |
 | harta site | the footer repeats the groups |
-| link-uri | not carried over: a list of web directories |
+| link-uri | no page here |
 | "Documentație" boxes | on each machine and together in `/documentatie` |
 
 ## Decisions
 
 - Colours and motif from the logo: red and near-black. The first screen is a flat sheet with notched corners; the company's mark is punched through it. Its four labels (notching, punching, bending, shearing) lead to the machines.
 - The logo was redrawn as plain shapes from a 210 px copy. Straight strokes and circles gave a cleaner result than `potrace`.
+- Lang & Sin, the supplier of tools and consumables, is linked from the menu and the text.
 - Every table of technical data carries its year and a request to confirm.
-- Texts available only in English were translated. Slogans and comparisons with other makers were left out; energy and speed gains are attributed to the manufacturer.
+- Texts available only in English were translated. Energy and speed gains are attributed to the manufacturer.
 
 ## Technical notes
 
@@ -50,9 +50,9 @@ Dealer of sheet-metal machines. Romanian only. 16 pages, plain CSS skeleton take
 
 ## Questions for the company
 
-- Which makers and models does Data Consult offer today: Euromac, SafanDarley, Prima Power?
+- Which makers and models does Data Consult offer?
 - Should Prima Power have its own pages here?
 - What are the opening hours, and can customers visit the office?
-- Is the fax number still used?
-- Which control system do the punching machines come with now?
+- Which numbers should be shown?
+- Which control system do the punching machines come with?
 - Is there a large photograph of a machine installed at a customer?
