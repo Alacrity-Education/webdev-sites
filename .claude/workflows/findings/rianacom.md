@@ -25,7 +25,7 @@ The bar has seven entries without dropdowns; a product list stands beside every 
 
 ## Catalogue
 
-- 17 coffins and 2 linings, one page each. No prices: the official site publishes none.
+- 17 coffins and 2 linings, one page each. No prices are shown: the current ones are given by phone.
 - One official listing shows two coffins whose names stand only in the photos: `sicriu-b` and `sicriu-cruce-aplicata`.
 - "Sicriu Kupola" and "Sicriu Kupola Stejar" have the same photos and brand, so they are one page, which names both.
 - Two different models are both called "Sicriu Kupola economică". The one from listing 19 has "în trei nuanțe" added, and each page links to the other.
@@ -46,4 +46,5 @@ The bar has seven entries without dropdowns; a product list stands beside every 
 - First screen: one product photo on white, wider than the text. On phones it is cut at the right edge instead of shrinking to a strip.
 - Product photos of very different proportions fit one card size: photos on white are shown whole, and long low photos stand on the colour of the ground in the picture (`strip`).
 - A category without products can still show something true: `/manere-sicriu` has close-ups cut from the product photos, each linked to its coffin.
+- A photo with the product low in the frame needs `low` in `content/products.ts`, or the card cuts it off.
 - The lace edge is two CSS gradients (`.lace`).

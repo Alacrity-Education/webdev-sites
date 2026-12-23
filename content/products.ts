@@ -1,6 +1,6 @@
 /**
  * The catalogue as published on http://rianacom.ro/, photos on white first, unnamed colours last.
- * No prices: the official site publishes none. Names keep the firm's spelling.
+ * No prices: the current ones are given by phone. Names keep the firm's spelling.
  */
 export type Product = {
   slug: string
@@ -21,6 +21,8 @@ export type Product = {
   card?: string
   /** Long, low photos are shown whole too, on the colour of the ground in the picture. */
   strip?: string
+  /** The coffin stands at the bottom of the photo: cut the card from the top only. */
+  low?: boolean
 }
 
 const EQUIPPED = 'Sicriu complet echipat.'
@@ -47,7 +49,7 @@ export const COFFINS: Product[] = [
   },
   {
     slug: 'sicriu-stejar-degrade', name: 'Sicriu Stejar Degrade', source: '/sicriu-stejar-degrade/8.htm', kind: 'sicriu',
-    short: 'Culorile nu sunt publicate.', text: [EQUIPPED], facts: [], photos: ['stejar-degrade-1'], cut: true,
+    short: 'Lemnul și culorile nu sunt publicate.', text: [EQUIPPED], facts: [], photos: ['stejar-degrade-1'], cut: true,
   },
   {
     slug: 'sicriu-kupola-economica', name: 'Sicriu Kupola economică', source: '/sicriu-kupola-economica/12.htm', kind: 'sicriu',
@@ -58,7 +60,7 @@ export const COFFINS: Product[] = [
     slug: 'sicriu-kupola-economica-trei-nuante', name: 'Sicriu Kupola economică în trei nuanțe', source: '/sicriu-kupola-economica/19.htm', kind: 'sicriu',
     short: 'Stejar deschis, stejar închis, vișiniu.', text: [EQUIPPED],
     facts: [['Nuanțe', 'stejar deschis, stejar închis, vișiniu']], photos: ['kupola-nuante-1', 'kupola-nuante-2', 'kupola-nuante-3'],
-    see: 'sicriu-kupola-economica',
+    see: 'sicriu-kupola-economica', low: true,
   },
   {
     slug: 'sicriu-hexagonal-ci', name: 'Sicriu Hexagonal C+I', source: '/sicriu-hexagonal-ci/25.htm', kind: 'sicriu',

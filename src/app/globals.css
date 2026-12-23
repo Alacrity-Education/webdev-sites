@@ -82,6 +82,7 @@ h2 + .cards, .intro + .cards { margin-top: 1.5rem; }
 .card > img { width: 100%; aspect-ratio: 5 / 2; object-fit: cover; background: #fff; }
 .card > img.whole { object-fit: contain; padding: 0.6rem 0.75rem; }
 .card > img.strip { object-fit: contain; }
+.card > img.low { object-position: 50% 100%; }
 .card > div { border-top: 1px solid var(--line); }
 .card h2, .card h3 { font-size: 1.25rem; }
 .card h2 a, .card h3 a, .kind h3 a, .two h2 a, .linings h2 a, .product-info h2 a { text-decoration: none; }

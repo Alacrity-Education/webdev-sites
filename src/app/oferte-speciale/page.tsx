@@ -8,7 +8,7 @@ export const metadata = meta('Oferte speciale', `${OFFERS.length} modele de sicr
 export default function Page() {
   return (
     <>
-      <PageHead title="Oferte speciale" lead={`${OFFERS.length} modele de sicrie. Lista oficială nu are prețuri și nici termen: întrebați la telefon ce ofertă este valabilă azi.`} />
+      <PageHead title="Oferte speciale" lead={`${OFFERS.length} modele de sicrie. Prețul de ofertă și termenul nu sunt publicate: întrebați la telefon ce ofertă este valabilă azi.`} />
       <div className="wrap section"><Cards slugs={OFFERS} /></div>
       <CallBand />
       <Source href={`${OFFICIAL}/oferte-speciale/`} />

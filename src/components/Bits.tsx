@@ -42,7 +42,7 @@ export function Cards({ slugs, heading: H = 'h2' }: { slugs: string[]; heading?:
     <ul className="cards">
       {slugs.map(product).map((p) => (
         <li key={p.slug} className="card">
-          <Pic name={p.card ?? p.photos[0]} sizes="(min-width: 900px) 390px, 50vw" className={p.cut ? 'whole' : p.strip ? 'strip' : undefined} ground={p.strip} alt="" />
+          <Pic name={p.card ?? p.photos[0]} sizes="(min-width: 900px) 390px, 50vw" className={p.cut ? 'whole' : p.strip ? 'strip' : p.low ? 'low' : undefined} ground={p.strip} alt="" />
           <div><H><a href={`/${p.slug}`}>{p.name}</a></H><p>{p.short}</p></div>
         </li>
       ))}

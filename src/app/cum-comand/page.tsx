@@ -20,7 +20,7 @@ export default function Page() {
                 <li>la respete, forma sicriului (4 sau 6 colțuri) și piesele de care nu aveți nevoie.</li>
               </ul>
             </li>
-            <li><h2>Întrebați de preț și de livrare</h2><p>Prețurile și condițiile de livrare nu sunt publicate. Stabiliți-le la telefon înainte de a confirma comanda.</p></li>
+            <li><h2>Întrebați de preț și de livrare</h2><p>Prețurile valabile azi și condițiile de livrare nu sunt publicate. Stabiliți-le la telefon înainte de a confirma comanda.</p></li>
           </ol>
         </div>
         <div className="prose">

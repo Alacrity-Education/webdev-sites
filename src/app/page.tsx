@@ -31,7 +31,7 @@ export default function Home() {
           <ul className="kinds">
             <li className="kind">
               <Pic name="oct-1" sizes="(min-width: 900px) 860px, 100vw" alt="" />
-              <div><h3><a href="/sicrie-complet-echipate">Sicrie complet echipate</a></h3><p>{COFFINS.length} modele, din lemn și din metal, cu numele, lemnul și culorile publicate de firmă.</p></div>
+              <div><h3><a href="/sicrie-complet-echipate">Sicrie complet echipate</a></h3><p>{COFFINS.length} modele, din lemn și din metal, fiecare cu fotografii și cu datele publicate de firmă.</p></div>
             </li>
             <li className="kind">
               <Pic name="ada-1" sizes="(min-width: 900px) 390px, 100vw" alt="" className="whole" />
