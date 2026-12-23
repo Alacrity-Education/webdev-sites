@@ -1,107 +1,80 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Telefon 0740 842 416, e-mail office@biofreshbanat.ro. S.C. BIOFRESH BANAT S.R.L., Timișoara, județul Timiș."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sună sau scrie pentru disponibilitate, prețuri și livrare.",
+    "plant": "p-rasad",
+    "actions": [
+      {
+        "label": "Sună: 0740 842 416",
+        "href": "tel:+40740842416"
+      },
+      {
+        "label": "Scrie un e-mail",
+        "href": "mailto:office@biofreshbanat.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0740 842 416](tel:+40740842416)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@biofreshbanat.ro](mailto:office@biofreshbanat.ro)"
+        },
+        {
+          "label": "Facebook",
+          "value": "[Pagina BioFresh Banat](https://www.facebook.com/Biofreshbanat-2026499707393751/)"
+        },
+        {
+          "label": "Localitate",
+          "value": "Timișoara, județul Timiș"
+        },
+        {
+          "label": "Unde cultivăm",
+          "value": "Zona localității Satchinez, județul Timiș\n[Vezi zona pe hartă](https://www.openstreetmap.org/#map=14/45.92942/20.96722)\nSună înainte de a veni."
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "S.C. BIOFRESH BANAT S.R.L., Timișoara"
+        },
+        {
+          "label": "Cod fiscal",
+          "value": "RO37029707"
+        },
+        {
+          "label": "Registrul comerțului",
+          "value": "J35/343/2017"
+        },
+        {
+          "label": "Cereri date personale",
+          "value": "În scris, la Timișoara, Bdul Take Ionescu nr. 29, ap. 81, județul Timiș\n[office@biofreshbanat.ro](mailto:office@biofreshbanat.ro)"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "program și ridicare",
+      "text": "Orele la care se răspunde la telefon și, dacă există, locul de unde se pot ridica produsele."
+    }
+  ]
 }
