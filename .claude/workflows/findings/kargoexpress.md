@@ -19,7 +19,7 @@ The original menu is flat. Order and labels are kept.
 
 ## Decisions
 
-- Services, vehicles, routes and rental cars are dated 2011, the year of the newest photo album, with a request to phone first.
+- Services, vehicles, routes and rental cars are dated 2011, with a request to phone first.
 - "Peste 200 de clienți activi" is the firm's figure for the end of 2010 and stands beside that year.
 - Only general phone numbers and the office e-mail address are shown.
 - Dated rental promotions are left out.
@@ -32,7 +32,7 @@ The original menu is flat. Order and labels are kept.
 - What are the opening hours of the head office and of the Timișoara centre?
 - What are the address and the phone number of the Cluj centre?
 - What are the rates and conditions for transport and car rental?
-- Can the company send recent photographs, at least 1800 px wide, and the logo as a vector file?
+- Can the company send photographs, at least 1800 px wide, and the logo as a vector file?
 
 ## For the next site
 

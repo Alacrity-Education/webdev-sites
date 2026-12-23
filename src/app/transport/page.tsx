@@ -25,8 +25,6 @@ export default function Transport() {
               <li>Coletărie rapidă, intern și internațional</li>
               <li>Pick-up de la aeroporturi</li>
               <li>Servicii de curier express</li>
-              <li>Transport exclusiv, în regim special, pentru persoane și grupuri</li>
-              <li>Transporturi ocazionale și servicii express</li>
             </ul>
           </div>
           <Picture photo={photos.courier} eager />
@@ -56,8 +54,10 @@ export default function Transport() {
             <h2>Persoane</h2>
             <ul>
               <li>Transport intern și internațional cu autocare și microbuze clasificate la <span className="nb">1*, 2* și 3*</span></li>
+              <li>Transport exclusiv, în regim special, pentru persoane și grupuri</li>
+              <li>Transporturi ocazionale și servicii express</li>
               <li>Transport în regim de convenție</li>
-              <li>Transporturi turistice și ocazionale</li>
+              <li>Transporturi turistice</li>
               <li>Transfer de grupuri</li>
             </ul>
             <h3>Câte locuri</h3>
