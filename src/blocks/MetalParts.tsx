@@ -6,7 +6,7 @@ export const MetalParts: React.FC<{ id?: string }> = ({ id }) => (
   <section className="band tone-straw" id={id}>
     <div className="wrap parts">
       <Cutaway />
-      <CutawayLegend />
+      <CutawayLegend source="Desen schematic." />
     </div>
   </section>
 )

@@ -84,11 +84,21 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .hero-text .lead { margin-top: 1rem; max-width: 38rem; }
 .hero-text .actions { margin-top: 1.5rem; }
 .cutaway { position: relative; width: min(100%, 30rem); margin-inline: auto; }
-.cutaway img { width: 100%; }
-.cutaway svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cutaway svg { display: block; width: 100%; height: auto; }
+.mc-frame, .mc-face { fill: var(--red); stroke: var(--ink); stroke-width: 3; }
+.mc-frame { fill: var(--red-deep); }
+.mc-steel { fill: #c3c6cf; stroke: var(--ink); stroke-width: 3; }
+.mc-wool { fill: #fff6dc; stroke: var(--ink); stroke-width: 2; }
+.mc-wave { fill: none; stroke: #b99a55; stroke-width: 4; }
+.mc-joint, .mc-groove { fill: none; stroke: var(--ink); stroke-width: 2; opacity: .6; }
+.mc-groove { stroke: #fff; stroke-width: 4; opacity: .55; stroke-linejoin: round; }
+.mc-rod { fill: none; stroke: #5c5866; stroke-width: 9; }
+.mc-lock { fill: #ececf0; stroke: var(--ink); stroke-width: 3; }
+.mc-bolt { fill: #5c5866; stroke: var(--ink); stroke-width: 2; }
+.mc-edge { fill: #ececf0; stroke: var(--ink); stroke-width: 3; }
 .cut-line { fill: none; stroke: #14121a; stroke-width: 3.5; }
 .cut-halo { fill: none; stroke: var(--straw); stroke-width: 7; opacity: .55; }
-:is(.cutaway, .inner-cut) circle:not(.ic-key) { fill: #fff; stroke: #14121a; stroke-width: 2.5; }
+:is(.mc-num, .inner-cut circle:not(.ic-key)) { fill: #fff; stroke: #14121a; stroke-width: 2.5; }
 :is(.cutaway, .inner-cut) text { fill: #14121a; font: 700 38px var(--f-sans), Arial, sans-serif; text-anchor: middle; }
 .legend h2 { font-size: 1.25rem; letter-spacing: 0; }
 .legend ol { counter-reset: part; display: grid; gap: .5rem 1.5rem; margin-top: 1rem; line-height: 1.3; }
