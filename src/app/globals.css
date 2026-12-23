@@ -178,6 +178,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .unit { padding-top: 1.25rem; border-top: 4px solid var(--lime); }
 .unit strong { font-size: 1.125rem; }
 .unit dl { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: .75rem 1rem; margin-top: 1rem; }
+.unit .placeholder { margin-top: 1.25rem; }
 .unit dt { padding-block: .25rem; color: var(--muted); }
 .unit dd a { display: block; width: fit-content; padding-block: .25rem; font-weight: 600; color: var(--green); }
 

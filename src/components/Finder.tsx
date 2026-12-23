@@ -12,22 +12,35 @@ const plain = (s: string) =>
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
-/** The last vowels go, so "etuva" also finds "etuve" and "balanta" finds "balanțe". */
-const stem = (w: string) => (w.length > 4 ? w.replace(/[aeiu]+$/, '') : w)
+/** Words without their endings, so "etuvă" finds "etuve", "cuptor" finds "cuptoare", "balon" finds "baloane" and "apă" finds "apei". */
+const split = (s: string) =>
+  plain(s)
+    .split(/[^a-z0-9]+/)
+    .filter((w) => w && !/^(de|din|cu|pentru|si)$/.test(w))
+    .map((w) => {
+      if (/^ap(a|e|ei)$/.test(w)) return '=apa' // not the start of "aparat"
+      const x = w.replace(/oa(r|n)e(le|lor)?$/, 'o$1').replace(/^baie$/, 'bai')
+      const y = x.replace(/[aeiu]+$/, '')
+      return y.length > 2 ? y : x
+    })
+const finds = (words: string[], text: string) => {
+  const t = split(text)
+  return words.every((w) => t.some((x) => x.startsWith(w)))
+}
 
 /** The whole range on one page, with a filter. */
 export const Finder: React.FC<{ groups: Group[] }> = ({ groups }) => {
   const [q, setQ] = useState('')
-  const words = plain(q).split(/\s+/).filter(Boolean).map(stem)
+  const words = split(q)
   const shown = words.length
     ? groups
         .map((g) => ({
           ...g,
           sections: g.sections
-            .map((s) => ({ ...s, items: s.items.filter((i) => words.every((w) => plain(`${i.name} ${i.ask} ${s.title} ${g.title}`).includes(w))) }))
+            .map((s) => ({ ...s, items: s.items.filter((i) => finds(words, `${i.name} ${i.ask} ${s.title} ${g.title}`)) }))
             .filter((s) => s.items.length),
         }))
-        .filter((g) => g.sections.length || (g.empty && words.every((w) => plain(g.title).includes(w))))
+        .filter((g) => g.sections.length || (g.empty && finds(words, g.title)))
     : groups
   const n = shown.reduce((a, g) => a + g.sections.reduce((b, s) => b + s.items.length, 0), 0)
   return (

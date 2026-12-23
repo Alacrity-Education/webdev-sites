@@ -42,6 +42,7 @@ New page: `/cerere-oferta`, the ticked products as an e-mail from the visitor's 
 
 - Opening hours (`/contact`).
 - List of reagents (`/produse/reactivi`).
+- Equipment covered by the service (`/contact#service`).
 
 ## Questions for the firm
 
@@ -55,5 +56,6 @@ New page: `/cerere-oferta`, the ticked products as an e-mail from the visitor's 
 ## For the next site
 
 - With a range of about 90 names and no prices, one page of tick boxes with a filter replaces many clicks. `PickList.tsx`, `Finder.tsx` and `request.ts` work without a server.
+- A Romanian product filter needs more than cut endings: "-tor" and "-toare" ("cuptor", "cuptoare") share no simple stem, and the words "de", "din" and "cu" are better left out.
 - Small published photos (under 200 px) fit rows with a picture on the left; a drawing from the logo carries the first screen.
 - For a panel with 14 links in two columns, add `grid-auto-flow: column` and `grid-template-rows: repeat(7, auto)`, so the original order reads downwards.

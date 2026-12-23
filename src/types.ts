@@ -5,7 +5,7 @@ export type Page = { id: number; slug: string; title: string; lead: string; meta
 export type Section = { title: string; prefix?: string; photo?: Media; items: (string | { name: string })[] }
 export type Category = { id: number; slug: string; title: string; lead: string; photo: Media; sections: Section[]; placeholder?: string }
 export type Contact = {
-  units: { id: string; title: string; name: string }[]
+  units: { id: string; title: string; name: string; placeholder?: string }[]
   address: string[]
   phones: Action[]
   emails: string[]

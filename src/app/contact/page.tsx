@@ -39,6 +39,7 @@ export default async function ContactPage() {
                   ))}
                 </dd>
               </dl>
+              {u.placeholder && <p className="placeholder">{u.placeholder}</p>}
             </section>
           ))}
         </div>

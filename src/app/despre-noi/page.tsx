@@ -17,6 +17,7 @@ export default async function About() {
       <section className="band">
         <div className="wrap">
           <h2>Cum a crescut firma</h2>
+          <p>EMSAR: Echipamente, Materiale, Servicii, Analize Rapide.</p>
           <ol className="years">
             {YEARS.map((y) => (
               <li key={y.when}>
