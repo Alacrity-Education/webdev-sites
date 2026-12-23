@@ -77,7 +77,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
   .sm-panel[data-long] > li:not(.sm-group) { grid-column: 1 / -1; }
 }
 @media (min-width: 1280px) and (max-width: 1379.98px) { .sm-extra { display: none; } }
-@media (max-width: 1279.98px) { .sm .bar-phone { padding-inline: 0; } }
+@media (max-width: 1279.98px) { .sm .bar-phone { padding-inline: 0; } .site-header .sm-list { padding-inline: var(--gutter) !important; } }
 @media (max-width: 29.98rem) { .header-row { gap: .5rem; } .logo { gap: .5rem; } .logo svg { width: 38px; height: 38px; } .logo-text strong { font-size: 1.125rem; } .site-header .logo-text > span { display: none; } .sm-burger { min-width: 5.75rem; } }
 @media (max-width: 22.49rem) { .logo-text strong { font-size: 1rem; line-height: 1.05; width: min-content; } }
 
@@ -194,7 +194,7 @@ img.contain { clip-path: inset(3.5%); mix-blend-mode: multiply; }
 .el-open { stroke: var(--blue); stroke-width: 1.5; }
 .el-dim { stroke: var(--muted); stroke-width: 1; }
 .elevation text { fill: var(--ink); font: 700 16px var(--f-sans), Arial, sans-serif; }
-@media (max-width: 51.98rem) { .elevation text { font-size: 19px; } }
+@media (max-width: 51.98rem) { .elevation text { font-size: 22px; } }
 
 /* Questions */
 .faq { max-width: 52rem; border-bottom: 1px solid var(--line); }
