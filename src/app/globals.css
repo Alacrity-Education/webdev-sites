@@ -60,7 +60,8 @@ a[href^="tel:"] { white-space: nowrap; }
 .header-phone:hover { text-decoration: underline; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--brand); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); font-size: 1rem; }
 .sm-burger { min-width: 6.25rem; }
-@media (min-width: 1280px) {
+.sm-cta a { white-space: nowrap; }
+@media (min-width: 1340px) {
   .header-phone { order: 2; }
   .site-header .sm-top, .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); }
 }
