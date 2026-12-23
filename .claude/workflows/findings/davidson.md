@@ -35,7 +35,7 @@ Source: https://davidson.ro/, read on 23 December 2026: the Romanian and English
 ## Technical notes for the next site
 
 - Two root layouts, `src/app/(ro)` and `src/app/(en)/en`, with `global-not-found.tsx`; the language switch reads a table of pairs.
-- `parse` brochure tables with `pdftotext -layout`, then check that every row has as many values as the first row, and look at
+- Read brochure tables with `pdftotext -layout`, then check that every row has as many values as the first row, and look at
   the page picture where a row is short: an empty cell shifts the values.
 - Tables with 5 to 8 versions: a real table from 1024 px, one expandable list per version below that.
 

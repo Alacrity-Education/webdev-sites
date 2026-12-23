@@ -205,6 +205,7 @@ export const Models: React.FC<SectionProps & { brand: string }> = async ({ brand
                       <dd>{joined(t.unit[m.unit])}</dd>
                     </div>
                   </dl>
+                  {m.unit === 'cabin' && <p>{joined(t.farma)}</p>}
                   {m.brand === 'iveco' && <p>{joined(t.daily)}</p>}
                   <p>
                     <A href={`https://davidson.ro/incinte-izoterme-${m.brand}-${m.slug}.pdf`} lang={lang}>

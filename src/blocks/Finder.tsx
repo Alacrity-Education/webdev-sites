@@ -16,6 +16,7 @@ export const Finder: React.FC<{ rows: Row[]; lang: Lang }> = ({ rows, lang }) =>
   const [min, setMin] = useState({ volume: 0, length: 0, payload: 0 })
   const [all, setAll] = useState(false)
   const found = rows.filter((r) => r.useful >= min.volume && r.l >= min.length && (!min.payload || (r.payload ?? 0) >= min.payload))
+  const active = min.volume + min.length + min.payload > 0
   const shown = all ? found : found.slice(0, FIRST)
   const field = (key: keyof typeof min, values: number[], unit: string) => (
     <p>
@@ -45,8 +46,8 @@ export const Finder: React.FC<{ rows: Row[]; lang: Lang }> = ({ rows, lang }) =>
         {field('payload', PAYLOAD, 'kg')}
       </div>
       <p aria-live="polite" className="finder-count">
-        <strong>{t.count(found.length)}</strong>
-        {(min.volume || min.length || min.payload) > 0 && (
+        <strong>{active ? t.count(found.length) : t.total(rows.length)}</strong>
+        {active && (
           <button onClick={() => setMin({ volume: 0, length: 0, payload: 0 })} type="button">
             {t.reset}
           </button>

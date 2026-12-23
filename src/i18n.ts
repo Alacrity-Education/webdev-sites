@@ -45,9 +45,9 @@ const ro = {
   },
   table: (name: string, year: number) => `${name}: dimensiuni și mase după modificare (broșură din ${year})`,
   brochure: (name: string) => `Broșura ${name} (PDF)`,
-  version: 'Varianta',
   notGiven: 'nespecificat',
   daily: 'Broșura cuprinde și furgoane Daily de 7,3–12 m³ volum inițial. Pentru acestea, cereți dimensiunile la ofertă.',
+  farma: 'Podea acoperită cu covor din PVC antiderapant și cu găuri de scurgere; ușă laterală izolată. Opțional: înregistrator de temperatură cu imprimantă încorporată.',
   rows: {
     initial: 'Volum inițial (m³)',
     useful: 'Volum util, după izolare (m³)',
@@ -61,15 +61,16 @@ const ro = {
     gvw: 'Masa totală maximă autorizată (kg)',
     wheelbase: 'Ampatament (mm)',
     length: 'Lungimea totală a vehiculului (mm)',
-    height: 'Înălțimea vehiculului fără agregat; cu agregat, +235 mm (mm)',
+    height: 'Înălțimea vehiculului fără agregat (mm); agregatul adaugă 235 mm',
   },
   axle: { single: 'punte simplă', twin: 'punte dublă' },
   finder: {
     volume: 'Volum util, minimum',
-    length: 'Lungimea mărfii, minimum',
+    length: 'Lungimea spațiului de marfă, minimum',
     payload: 'Sarcină utilă, minimum',
     any: 'oricât',
     count: (n: number) => (n === 1 ? 'O variantă potrivită' : n === 0 ? 'Nicio variantă potrivită' : `${n} ${n % 100 === 0 || n % 100 > 19 ? 'de ' : ''}variante potrivite`),
+    total: (n: number) => `${n} de variante, de la cel mai mic volum`,
     none: 'Nicio variantă din broșuri nu îndeplinește toate condițiile. Reduceți o valoare sau sunați la vânzări: 0745 349 888.',
     all: (n: number) => `Arată toate variantele (${n})`,
     model: 'Model',
@@ -87,7 +88,6 @@ const ro = {
   otherBrands: 'Alte mărci',
   otherMake: 'Altă marcă sau alt model?',
   otherMakeText: 'Sunați la vânzări: [0745 349 888](tel:+40745349888).',
-  insulated: 'Vehicul izolat',
 }
 
 const en: typeof ro = {
@@ -134,9 +134,9 @@ const en: typeof ro = {
   },
   table: (name, year) => `${name}: dimensions and weights after conversion (${year} brochure)`,
   brochure: (name) => `${name} brochure (PDF, in Romanian)`,
-  version: 'Version',
   notGiven: 'not given',
   daily: 'The brochure also covers Daily vans with an initial volume of 7.3–12 m³. Ask for their dimensions with your quote.',
+  farma: 'Floor covered with anti-slip PVC and fitted with drain holes; insulated side door. Optional: temperature recorder with a built-in printer.',
   rows: {
     initial: 'Initial volume (m³)',
     useful: 'Usable volume after insulation (m³)',
@@ -150,7 +150,7 @@ const en: typeof ro = {
     gvw: 'Maximum authorised mass (kg)',
     wheelbase: 'Wheelbase (mm)',
     length: 'Overall vehicle length (mm)',
-    height: 'Vehicle height without the unit; with it, +235 mm (mm)',
+    height: 'Vehicle height without the unit (mm); the unit adds 235 mm',
   },
   axle: { single: 'single rear wheels', twin: 'twin rear wheels' },
   finder: {
@@ -159,6 +159,7 @@ const en: typeof ro = {
     payload: 'Payload, at least',
     any: 'any',
     count: (n) => (n === 1 ? 'One matching version' : n === 0 ? 'No matching version' : `${n} matching versions`),
+    total: (n) => `${n} versions, smallest volume first`,
     none: 'No version in the brochures meets all the conditions. Lower one value or call sales: +40 745 349 888.',
     all: (n) => `Show all versions (${n})`,
     model: 'Model',
@@ -176,7 +177,6 @@ const en: typeof ro = {
   otherBrands: 'Other makes',
   otherMake: 'Another make or model?',
   otherMakeText: 'Call sales: [+40 745 349 888](tel:+40745349888).',
-  insulated: 'Insulated vehicle',
 }
 
 export const T = { ro, en }

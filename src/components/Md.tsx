@@ -13,6 +13,8 @@ export const joined = (s: string) =>
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/(\d) (?=(?:kg|mm|m³|m²|m|A|W|°C|ani|TVA)(?!\p{L}))/gu, '$1\u00a0')
+    .replace(/1 Decembrie/g, '1\u00a0Decembrie')
+    .replace(/ = (?=\d)/g, '\u00a0=\u00a0')
     .replace(/((?:Sector|[Nn]r\.|et\.|ap\.|floor|No\.|DN|Km)) (?=\d)/g, '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
