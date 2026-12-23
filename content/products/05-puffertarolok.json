@@ -1,0 +1,272 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": {
+    "hu": "puffertarolok",
+    "ro": "rezervoare-de-acumulare"
+  },
+  "name": {
+    "hu": "Puffertárolók",
+    "ro": "Rezervoare de acumulare"
+  },
+  "image": {
+    "$ref": "media/25"
+  },
+  "groups": [
+    {
+      "id": "ures",
+      "name": {
+        "hu": "Üres puffertárolók",
+        "ro": "Rezervoare fără serpentină"
+      },
+      "products": [
+        {
+          "id": "woody-p",
+          "name": "Woody P",
+          "image": {
+            "$ref": "media/108"
+          },
+          "text": {
+            "hu": "Fűtési rendszerbe való hőtároló acélból. A kazán egyenletesebben dolgozik mellette. Biztonsági szelepet és tágulási tartályt kell hozzá szerelni.",
+            "ro": "Rezervor din oțel care acumulează căldura din sistemul de încălzire și protejează cazanul. Se montează obligatoriu cu supapă de siguranță și vas de expansiune."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": "500–2000 l"
+            },
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": "3 bar"
+            }
+          ],
+          "note": {
+            "hu": "Nem használati melegvízhez való.",
+            "ro": "Nu se folosește pentru apă caldă menajeră."
+          }
+        },
+        {
+          "id": "austria-email-psm",
+          "name": "Austria Email PSM",
+          "image": {
+            "$ref": "media/109"
+          },
+          "text": {
+            "hu": "Puffertároló szilárd tüzelésű vagy olajkazánhoz, hőszivattyúhoz és szolárrendszerhez. Több tartály össze is kapcsolható.",
+            "ro": "Rezervor de acumulare pentru cazane pe lemne, peleți sau biomasă. Se recomandă 25 l pentru fiecare kW: la un cazan de 40 kW, un rezervor de 1000 l."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": "500–5000 l"
+            },
+            {
+              "label": {
+                "hu": "Legnagyobb hőmérséklet",
+                "ro": "Temperatura maximă"
+              },
+              "value": "95 °C"
+            }
+          ],
+          "note": {
+            "hu": "Nem használati melegvízhez való.",
+            "ro": "Nu se folosește pentru apă caldă menajeră."
+          }
+        }
+      ]
+    },
+    {
+      "id": "1-spiralos",
+      "name": {
+        "hu": "1 spirálos puffertárolók",
+        "ro": "Rezervoare cu 1 serpentină"
+      },
+      "products": [
+        {
+          "id": "woody-pr",
+          "name": "Woody PR",
+          "image": {
+            "$ref": "media/110"
+          },
+          "text": {
+            "hu": "Puffertároló egy nagy felületű csőkígyóval, kazánhoz és szolárrendszerhez. Elektromos fűtőbetét is csatlakoztatható hozzá.",
+            "ro": "Rezervor cu o serpentină cu suprafață mare, pentru cazan și sistem solar. Are racord pentru element electric."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": "500–2000 l"
+            },
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": "3 bar"
+            },
+            {
+              "label": {
+                "hu": "Szigetelés",
+                "ro": "Izolație"
+              },
+              "value": "100 mm"
+            }
+          ],
+          "note": {
+            "hu": "Nem használati melegvízhez való.",
+            "ro": "Nu se folosește pentru apă caldă menajeră."
+          }
+        },
+        {
+          "id": "austria-email-psr",
+          "name": "Austria Email PSR",
+          "image": {
+            "$ref": "media/111"
+          },
+          "text": {
+            "hu": "Padlón álló acél puffertároló egy csőkígyóval és levehető szigeteléssel.",
+            "ro": "Rezervor din oțel, de pardoseală, cu o serpentină și izolație detașabilă."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": "500–5000 l"
+            },
+            {
+              "label": {
+                "hu": "Csőkígyó üzemi nyomása",
+                "ro": "Presiune de lucru în serpentină"
+              },
+              "value": "8 bar"
+            },
+            {
+              "label": {
+                "hu": "Legnagyobb hőmérséklet",
+                "ro": "Temperatura maximă"
+              },
+              "value": "95 °C"
+            }
+          ],
+          "note": {
+            "hu": "Nem használati melegvízhez való.",
+            "ro": "Nu se folosește pentru apă caldă menajeră."
+          }
+        }
+      ]
+    },
+    {
+      "id": "2-spiralos",
+      "name": {
+        "hu": "2 spirálos puffertárolók",
+        "ro": "Rezervoare cu 2 serpentine"
+      },
+      "products": [
+        {
+          "id": "woody-pr2",
+          "name": "Woody PR2",
+          "image": {
+            "$ref": "media/112"
+          },
+          "text": {
+            "hu": "Puffertároló két csőkígyóval, így kazán és szolárrendszer egyszerre csatlakoztatható hozzá.",
+            "ro": "Rezervor cu două serpentine, la care se pot lega împreună cazanul și sistemul solar."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": "500–2000 l"
+            },
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": "3 bar"
+            },
+            {
+              "label": {
+                "hu": "Szigetelés",
+                "ro": "Izolație"
+              },
+              "value": "100 mm"
+            }
+          ],
+          "note": {
+            "hu": "Nem használati melegvízhez való.",
+            "ro": "Nu se folosește pentru apă caldă menajeră."
+          }
+        },
+        {
+          "id": "austria-email-psrr",
+          "name": "Austria Email PSRR",
+          "image": {
+            "$ref": "media/113"
+          },
+          "text": {
+            "hu": "Padlón álló puffertároló két csőkígyóval. A tárolt melegvíz néhány órán át akkor is fűt, amikor a kazán nem ég.",
+            "ro": "Rezervor de pardoseală cu două serpentine. Apa caldă acumulată asigură câteva ore de încălzire și cu cazanul oprit."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": "500–5000 l"
+            },
+            {
+              "label": {
+                "hu": "Legnagyobb hőmérséklet",
+                "ro": "Temperatura maximă"
+              },
+              "value": "95 °C"
+            }
+          ],
+          "note": {
+            "hu": "Nem használati melegvízhez való.",
+            "ro": "Nu se folosește pentru apă caldă menajeră."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tank-in-tank",
+      "name": {
+        "hu": "Tank in tank puffertárolók",
+        "ro": "Rezervoare tank in tank"
+      },
+      "image": {
+        "$ref": "media/54"
+      }
+    },
+    {
+      "id": "inox-spiralos",
+      "name": {
+        "hu": "Inox spirálos puffertárolók",
+        "ro": "Rezervoare cu serpentină din inox"
+      }
+    }
+  ],
+  "keywords": {
+    "hu": "puffer",
+    "ro": "puffer"
+  }
+}

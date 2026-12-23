@@ -1,0 +1,66 @@
+{
+  "id": 9,
+  "_status": "published",
+  "slug": {
+    "hu": "padlofutes",
+    "ro": "incalzire-in-pardoseala"
+  },
+  "name": {
+    "hu": "Padlófűtés",
+    "ro": "Încălzire în pardoseală"
+  },
+  "image": {
+    "$ref": "media/29"
+  },
+  "groups": [
+    {
+      "id": "elektromos",
+      "name": {
+        "hu": "Elektromos padlófűtés",
+        "ro": "Încălzire electrică în pardoseală"
+      },
+      "products": [
+        {
+          "id": "ecofloor-lsdts",
+          "name": "Ecofloor LSDTS",
+          "image": {
+            "$ref": "media/124"
+          },
+          "text": {
+            "hu": "Üvegszálas hálóra rögzített, öntapadó, vékony fűtőkábel. Ragasztó nélkül a meglévő burkolatra fektethető, nedves helyiségben is használható.",
+            "ro": "Covoraș încălzitor autoadeziv, cu cablu subțire pe plasă din fibră de sticlă. Se așază direct sub gresie, într-un strat subțire și flexibil de ciment, și este potrivit la renovarea băilor și bucătăriilor."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Szélesség",
+                "ro": "Lățime"
+              },
+              "value": "50 cm"
+            },
+            {
+              "label": {
+                "hu": "Felmelegedés",
+                "ro": "Timp de încălzire"
+              },
+              "value": {
+                "hu": "kb. 20 perc",
+                "ro": "circa 20 de minute"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vizes",
+      "name": {
+        "hu": "Vizes padlófűtés",
+        "ro": "Încălzire în pardoseală cu apă"
+      },
+      "image": {
+        "$ref": "media/65"
+      }
+    }
+  ]
+}

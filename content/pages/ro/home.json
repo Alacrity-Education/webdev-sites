@@ -1,0 +1,81 @@
+{
+  "id": 1,
+  "key": "home",
+  "slug": "home",
+  "_status": "published",
+  "label": "Prima pagină",
+  "meta": {
+    "title": "Încălzire, apă, gaz: magazin de instalații în Miercurea Ciuc",
+    "description": "Cazane, panouri solare, radiatoare, pompe, țevi și armături în Miercurea Ciuc, str. Márton Áron nr. 6. Consultanță, livrare și service pentru centrale."
+  },
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Încălzire, apă, gaz",
+      "lead": "Magazin de specialitate în Miercurea Ciuc: de la cazan la fiting, cu consultanță, livrare și service.",
+      "image": {
+        "$ref": "media/200"
+      },
+      "actions": [
+        {
+          "label": "Cereți ofertă: 0366 566 870",
+          "href": "tel:+40366566870"
+        },
+        {
+          "label": "Produse",
+          "href": "/ro/produse"
+        }
+      ]
+    },
+    {
+      "blockType": "desks"
+    },
+    {
+      "blockType": "range",
+      "title": "Produsele noastre",
+      "search": {
+        "title": "Căutați în ofertă",
+        "text": "După marcă, model sau tip de produs",
+        "href": "/ro/produse#cautare"
+      }
+    },
+    {
+      "blockType": "services",
+      "title": "Servicii",
+      "items": [
+        {
+          "title": "Consultanță",
+          "text": "Asistență tehnică la alegerea echipamentului și a armăturilor potrivite."
+        },
+        {
+          "title": "Livrare",
+          "text": "Gratuită în oraș și în împrejurimi."
+        },
+        {
+          "title": "Punere în funcțiune și service",
+          "text": "Service în garanție și după garanție, întreținere și verificare tehnică periodică."
+        }
+      ],
+      "action": {
+        "label": "Serviciile noastre",
+        "href": "/ro/servicii"
+      }
+    },
+    {
+      "blockType": "brands",
+      "title": "Mărci comercializate"
+    },
+    {
+      "blockType": "about",
+      "title": "Despre noi",
+      "text": [
+        "Termoplus Ind și-a început activitatea în 2002 și a devenit pe parcurs unul dintre cele mai cunoscute magazine de instalații din Miercurea Ciuc.",
+        "Ne ocupăm în mod deosebit de energia verde: realizăm sisteme cu panouri solare și cu pompe de căldură, pentru încălzire și apă caldă."
+      ],
+      "action": {
+        "label": "Mai mult despre noi",
+        "href": "/ro/despre-noi"
+      }
+    }
+  ]
+}

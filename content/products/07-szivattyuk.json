@@ -1,0 +1,71 @@
+{
+  "id": 7,
+  "_status": "published",
+  "slug": {
+    "hu": "szivattyuk",
+    "ro": "pompe"
+  },
+  "name": {
+    "hu": "Szivattyúk",
+    "ro": "Pompe"
+  },
+  "image": {
+    "$ref": "media/27"
+  },
+  "groups": [
+    {
+      "id": "keringeto",
+      "name": {
+        "hu": "Keringetőszivattyúk",
+        "ro": "Pompe de circulație"
+      },
+      "products": [
+        {
+          "id": "yonos-pico",
+          "name": "Wilo Yonos Pico",
+          "image": {
+            "$ref": "media/121"
+          },
+          "list": {
+            "hu": [
+              "Yonos Pico 25/1-4",
+              "Yonos Pico 25/1-6",
+              "Yonos Pico 30/1-4",
+              "Yonos Pico 30/1-6"
+            ],
+            "ro": [
+              "Yonos Pico 25/1-4",
+              "Yonos Pico 25/1-6",
+              "Yonos Pico 30/1-4",
+              "Yonos Pico 30/1-6"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "buvar",
+      "name": {
+        "hu": "Búvárszivattyúk",
+        "ro": "Pompe submersibile"
+      },
+      "image": {
+        "$ref": "media/60"
+      }
+    },
+    {
+      "id": "hazi-vizellato",
+      "name": {
+        "hu": "Házi vízellátó szivattyúk",
+        "ro": "Hidrofoare"
+      },
+      "image": {
+        "$ref": "media/61"
+      }
+    }
+  ],
+  "keywords": {
+    "hu": "hidrofor",
+    "ro": "pompă"
+  }
+}

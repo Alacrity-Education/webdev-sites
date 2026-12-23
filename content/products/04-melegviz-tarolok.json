@@ -1,0 +1,349 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": {
+    "hu": "melegviz-tarolok",
+    "ro": "boilere"
+  },
+  "name": {
+    "hu": "Melegvíz-tárolók",
+    "ro": "Boilere"
+  },
+  "image": {
+    "$ref": "media/24"
+  },
+  "groups": [
+    {
+      "id": "elektromos",
+      "name": {
+        "hu": "Elektromos melegvíz-tárolók",
+        "ro": "Boilere electrice"
+      },
+      "products": [
+        {
+          "id": "tesy-elektromos",
+          "name": "Tesy",
+          "image": {
+            "$ref": "media/100"
+          },
+          "text": {
+            "hu": "Elektromos bojler üvegkerámia bevonatú tartállyal, magnézium anóddal, biztonsági szeleppel és fokozatmentes hőfokszabályozóval. Mosdó alá és fölé is szerelhető.",
+            "ro": "Boiler electric cu rezervor protejat de un strat de sticlă-ceramică, anod de magneziu, supapă de siguranță și termostat reglabil cu protecție antiîngheț."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": {
+                "hu": "10, 15, 30, 50, 80, 100, 120 vagy 150 l",
+                "ro": "10–150 l"
+              }
+            },
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": "0,8 MPa"
+            },
+            {
+              "label": {
+                "hu": "Hálózati feszültség",
+                "ro": "Tensiune"
+              },
+              "value": "230 V"
+            }
+          ]
+        },
+        {
+          "id": "drazice-okce",
+          "name": "Dražice OKCE",
+          "image": {
+            "$ref": "media/101"
+          },
+          "text": {
+            "hu": "Falra szerelhető, függőleges elektromos vízmelegítő zománcozott acéltartállyal, száraz kerámia fűtőtesttel és 42 mm-es szigeteléssel.",
+            "ro": "Boiler electric vertical, cu rezervor din oțel smălțuit, element ceramic de încălzire și izolație de 42 mm."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Fűtőteljesítmény",
+                "ro": "Putere electrică"
+              },
+              "value": "2 kW"
+            },
+            {
+              "label": {
+                "hu": "Névleges nyomás",
+                "ro": "Presiune nominală"
+              },
+              "value": "6 bar"
+            },
+            {
+              "label": {
+                "hu": "Védettség",
+                "ro": "Grad de protecție"
+              },
+              "value": "IP 45"
+            }
+          ],
+          "table": {
+            "caption": {
+              "hu": "Dražice OKCE: méretek",
+              "ro": "Dražice OKCE: dimensiuni"
+            },
+            "columns": [
+              "OKCE 50",
+              "OKCE 80",
+              "OKCE 100",
+              "OKCE 125",
+              "OKCE 160"
+            ],
+            "rows": [
+              {
+                "label": {
+                  "hu": "Űrtartalom (l)",
+                  "ro": "Volum (l)"
+                },
+                "cells": [
+                  "51",
+                  "80",
+                  "100",
+                  "125",
+                  "152"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Magasság × átmérő (mm)",
+                  "ro": "Înălțime × diametru (mm)"
+                },
+                "cells": [
+                  "561 × 524",
+                  "736 × 524",
+                  "881 × 524",
+                  "1046 × 524",
+                  "1235 × 524"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Felfűtés 10-ről 60 °C-ra (óra)",
+                  "ro": "Încălzire de la 10 la 60 °C (ore)"
+                },
+                "cells": [
+                  "1,5",
+                  "2,5",
+                  "3",
+                  "3,8",
+                  "5"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Tömeg víz nélkül (kg)",
+                  "ro": "Greutate fără apă (kg)"
+                },
+                "cells": [
+                  "36",
+                  "44",
+                  "50",
+                  "58",
+                  "67"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "1-spiralos",
+      "name": {
+        "hu": "1 spirálos melegvíz-tárolók",
+        "ro": "Boilere cu 1 serpentină"
+      },
+      "products": [
+        {
+          "id": "tesy-1-spiralos",
+          "name": "Tesy",
+          "image": {
+            "$ref": "media/102"
+          },
+          "text": {
+            "hu": "Falra szerelhető, függőleges tároló egy hőcserélővel: kazánról és árammal is fűthető. Hőmérője, nedvességálló kapcsolója és cserélhető magnézium anódja van.",
+            "ro": "Boiler termoelectric cu serpentină: se încălzește de la centrală sau cu rezistență electrică. Are anod de magneziu ușor de înlocuit și termostat cu protecție antiîngheț."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": {
+                "hu": "80, 100 vagy 120 l",
+                "ro": "80, 100 sau 120 l"
+              }
+            }
+          ]
+        },
+        {
+          "id": "drazice-okc",
+          "name": "Dražice OKC",
+          "image": {
+            "$ref": "media/103"
+          },
+          "text": {
+            "hu": "Kombinált vízmelegítő függőleges szereléshez, csőkígyóval és száraz kerámia fűtőtesttel. Az NTR/Z típusokban nincs elektromos fűtőtest.",
+            "ro": "Boiler mixt cu montare verticală, cu serpentină și element ceramic de încălzire. Modelele NTR/Z nu au element electric."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": {
+                "hu": "80, 100, 125 vagy 160 l",
+                "ro": "80, 100, 125 sau 160 l"
+              }
+            },
+            {
+              "label": {
+                "hu": "Szigetelés",
+                "ro": "Izolație"
+              },
+              "value": "42 mm"
+            }
+          ]
+        },
+        {
+          "id": "woody-sn",
+          "name": "Woody SN",
+          "image": {
+            "$ref": "media/104"
+          },
+          "text": {
+            "hu": "Padlóra állítható tároló egy hőcserélővel, kazánhoz vagy szolárrendszerhez. Álló és fekvő kivitelben kapható, elektromos fűtőegység külön kérhető hozzá.",
+            "ro": "Boiler de pardoseală cu o serpentină, pentru cazan sau sistem solar. Există modele verticale și orizontale; kitul electric este opțional."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": "150–1500 l"
+            },
+            {
+              "label": {
+                "hu": "Elektromos fűtőegység",
+                "ro": "Kit electric"
+              },
+              "value": {
+                "hu": "3; 4,5; 6 vagy 7,5 kW",
+                "ro": "3; 4,5; 6 sau 7,5 kW"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2-spiralos",
+      "name": {
+        "hu": "2 spirálos melegvíz-tárolók",
+        "ro": "Boilere cu 2 serpentine"
+      },
+      "products": [
+        {
+          "id": "drazice-okc-ntrr",
+          "name": "Dražice OKC NTRR",
+          "image": {
+            "$ref": "media/105"
+          },
+          "text": {
+            "hu": "Tároló szolárrendszerekhez, zománcozott acéltartállyal, magnézium anóddal, hőmérővel és cirkulációs csatlakozással.",
+            "ro": "Boiler pentru sisteme solare, cu rezervor din oțel smălțuit, anod de magneziu, termometru și racord de recirculare. La unele modele se poate monta element electric cu flanșă."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": "200–2000 l"
+            }
+          ]
+        },
+        {
+          "id": "tesy-2-spiralos",
+          "name": "Tesy",
+          "image": {
+            "$ref": "media/106"
+          },
+          "text": {
+            "hu": "Álló tároló két hőcserélővel: az alsó a szolárrendszerhez, a felső a kazánhoz csatlakozik. Tisztítónyílása van, elektromos fűtőbetét utólag is beépíthető.",
+            "ro": "Boiler cu două serpentine: cea de jos pentru sistemul solar, cea de sus pentru cazan. Are flanșă de acces, racord de recirculare și loc pentru rezistență electrică."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": "200–2000 l"
+            },
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": {
+                "hu": "legfeljebb 8 bar",
+                "ro": "cel mult 8 bar"
+              }
+            },
+            {
+              "label": {
+                "hu": "Legnagyobb hőmérséklet",
+                "ro": "Temperatura maximă"
+              },
+              "value": "95 °C"
+            }
+          ]
+        },
+        {
+          "id": "woody-son",
+          "name": "Woody SON",
+          "image": {
+            "$ref": "media/107"
+          },
+          "text": {
+            "hu": "Padlóra állítható tároló két hőcserélővel, hogy két egymástól független hőforrás, például kazán és napkollektor is fűthesse.",
+            "ro": "Boiler de pardoseală cu două serpentine, pentru două surse independente de căldură, de exemplu cazan și panouri solare."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Űrtartalom",
+                "ro": "Capacitate"
+              },
+              "value": {
+                "hu": "álló: 150–1500 l, fekvő: 300–1500 l",
+                "ro": "vertical 150–1500 l, orizontal 300–1500 l"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keywords": {
+    "hu": "bojler villanybojler vízmelegítő",
+    "ro": "boiler apă caldă"
+  }
+}

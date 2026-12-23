@@ -1,0 +1,246 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": {
+    "hu": "gazkazanok",
+    "ro": "centrale-pe-gaz"
+  },
+  "name": {
+    "hu": "Gázkazánok",
+    "ro": "Centrale pe gaz"
+  },
+  "image": {
+    "$ref": "media/21"
+  },
+  "groups": [
+    {
+      "id": "viessmann",
+      "name": {
+        "hu": "Viessmann",
+        "ro": "Viessmann"
+      },
+      "products": [
+        {
+          "id": "vitodens",
+          "name": "Vitodens 100-W, 200-W",
+          "image": {
+            "$ref": "media/79"
+          },
+          "text": {
+            "hu": "Fali kondenzációs gázkazán, fűtő- és kombi kivitelben. Radiátoros fűtéshez és alacsony hőmérsékletű padlófűtéshez egyaránt való. Hőcserélője saválló nemesacél, szabályozása külső hőmérséklet-érzékelővel időjáráskövetővé bővíthető.",
+            "ro": "Centrală murală în condensare, pentru încălzire și apă caldă menajeră. Schimbătorul de căldură și arzătorul sunt din oțel inoxidabil. Toate componentele sunt accesibile din față, deci nu are nevoie de spațiu lateral. Funcționează la temperatură constantă sau cu senzor de temperatură exterioară."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": {
+                "hu": "19, 26 és 35 kW (kombi: 26 és 35 kW)",
+                "ro": "19, 26 și 35 kW"
+              }
+            },
+            {
+              "label": {
+                "hu": "Méret (ma × szé × mé)",
+                "ro": "Dimensiuni (î × l × a)"
+              },
+              "value": "700 × 400 × 350 mm"
+            }
+          ],
+          "note": {
+            "hu": "Az adatok a Vitodens 100-W típusra vonatkoznak.",
+            "ro": "Datele sunt pentru modelul Vitodens 100-W."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vaillant",
+      "name": {
+        "hu": "Vaillant",
+        "ro": "Vaillant"
+      },
+      "products": [
+        {
+          "id": "ecotec-pro",
+          "name": "ecoTEC pro 23 kW",
+          "image": {
+            "$ref": "media/80"
+          },
+          "text": {
+            "hu": "Kis helyigényű fali kondenzációs gázkészülék. Az égést automatikusan szabályozza, kétfokozatú szivattyúja és háttérvilágított kijelzője van.",
+            "ro": "Centrală murală în condensare, compactă. Are control automat al arderii, pompă în două trepte, afișaj iluminat și schimbător de căldură din oțel inoxidabil."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Méret (ma × szé × mé)",
+                "ro": "Dimensiuni (î × l × a)"
+              },
+              "value": "720 × 440 × 335 mm"
+            },
+            {
+              "label": {
+                "hu": "Tömeg",
+                "ro": "Greutate"
+              },
+              "value": "33,4 kg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "termet",
+      "name": {
+        "hu": "Termet",
+        "ro": "Termet"
+      },
+      "products": [
+        {
+          "id": "termaster",
+          "name": "Termaster",
+          "image": {
+            "$ref": "media/81"
+          },
+          "text": {
+            "hu": "Kis méretű, konyhába is elhelyezhető kazán. Réz bitermikus hőcserélője van, a hibákat kóddal jelzi.",
+            "ro": "Centrală de dimensiuni reduse, potrivită pentru bucătărie. Schimbător de căldură bitermic din cupru și autodiagnosticare cu coduri de eroare."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": "8–23 kW"
+            },
+            {
+              "label": {
+                "hu": "Méret (ma × szé × mé)",
+                "ro": "Dimensiuni (î × l × a)"
+              },
+              "value": "700 × 360 × 300 mm"
+            },
+            {
+              "label": {
+                "hu": "Melegvíz (Δt 30 K)",
+                "ro": "Apă caldă (Δt 30 K)"
+              },
+              "value": {
+                "hu": "11 l/perc",
+                "ro": "11 l/min"
+              }
+            }
+          ]
+        },
+        {
+          "id": "minimax-elegance",
+          "name": "Minimax Elegance",
+          "image": {
+            "$ref": "media/82"
+          },
+          "text": {
+            "hu": "Zárt égésterű turbós kazán. Kijelzőjén leolvasható a hőmérséklet, a nyomás és a hibakód; szobatermosztáttal is vezérelhető.",
+            "ro": "Centrală cu tiraj forțat și cameră de ardere etanșă. Afișajul arată temperatura, presiunea și codurile de avarie; poate fi comandată de un termostat de cameră."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": "7–35 kW"
+            },
+            {
+              "label": {
+                "hu": "Méret (ma × szé × mé)",
+                "ro": "Dimensiuni (î × l × a)"
+              },
+              "value": "750 × 485 × 330 mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "protherm",
+      "name": {
+        "hu": "Protherm",
+        "ro": "Protherm"
+      },
+      "products": [
+        {
+          "id": "lynx",
+          "name": "Lynx",
+          "image": {
+            "$ref": "media/83"
+          },
+          "text": {
+            "hu": "Zárt égésterű gázkazán tömbházlakások és kisebb házak fűtésére. Elektronikus gyújtása, automatikus hibaelemzése és fagyvédelme van. A fűtővíz padlófűtéshez 30–50 °C-ra is beállítható.",
+            "ro": "Centrală cu cameră de ardere etanșă, pentru apartamente și case mai mici. Modulare continuă a flăcării, pompă cu trei trepte și două domenii de temperatură: 38–85 °C pentru radiatoare, 30–50 °C pentru încălzire în pardoseală."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény (Lynx 24)",
+                "ro": "Putere (Lynx 24)"
+              },
+              "value": "9,2–23,5 kW"
+            },
+            {
+              "label": {
+                "hu": "Melegvíz (Δt 30 °C)",
+                "ro": "Apă caldă (Δt 30 °C)"
+              },
+              "value": {
+                "hu": "10,7 l/perc",
+                "ro": "10,7 l/min"
+              }
+            },
+            {
+              "label": {
+                "hu": "Tágulási tartály",
+                "ro": "Vas de expansiune"
+              },
+              "value": "7 l"
+            },
+            {
+              "label": {
+                "hu": "Égéstermék-elvezetés",
+                "ro": "Tubulatură de evacuare"
+              },
+              "value": "60/100 mm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saunier-duval",
+      "name": {
+        "hu": "Saunier Duval",
+        "ro": "Saunier Duval"
+      },
+      "image": {
+        "$ref": "media/38"
+      }
+    },
+    {
+      "id": "ferroli",
+      "name": {
+        "hu": "Ferroli",
+        "ro": "Ferroli"
+      },
+      "image": {
+        "$ref": "media/39"
+      }
+    }
+  ],
+  "keywords": {
+    "hu": "kondenzációs falikazán",
+    "ro": "centrală termică"
+  }
+}

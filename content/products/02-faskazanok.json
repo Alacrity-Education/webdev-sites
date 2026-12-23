@@ -1,0 +1,616 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": {
+    "hu": "faskazanok",
+    "ro": "cazane-pe-lemne"
+  },
+  "name": {
+    "hu": "Fáskazánok",
+    "ro": "Cazane pe lemne"
+  },
+  "image": {
+    "$ref": "media/41"
+  },
+  "groups": [
+    {
+      "id": "ontveny",
+      "name": {
+        "hu": "Öntvény fáskazánok",
+        "ro": "Cazane pe lemne din fontă"
+      },
+      "products": [
+        {
+          "id": "viadrus",
+          "name": "Viadrus",
+          "image": {
+            "$ref": "media/84"
+          },
+          "text": {
+            "hu": "Az U 26 típus öntöttvas tagos kazán szilárd tüzelőanyaghoz, családi házak és üzletek fűtésére. Gravitációs és szivattyús rendszerben is használható, tűzterébe 280 mm átmérőjű fa is befér.",
+            "ro": "Modelul U 26 este un cazan din elemente de fontă, pe combustibil solid, pentru case și magazine. Merge în circuit gravitațional sau cu pompă și primește lemne cu diametrul de până la 280 mm."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": "20–50 kW"
+            },
+            {
+              "label": {
+                "hu": "Tagok száma",
+                "ro": "Număr de elemente"
+              },
+              "value": "4–10"
+            },
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": {
+                "hu": "legfeljebb 4 bar",
+                "ro": "cel mult 4 bar"
+              }
+            }
+          ],
+          "table": {
+            "caption": {
+              "hu": "Viadrus U 26: méretek tagszám szerint",
+              "ro": "Viadrus U 26: dimensiuni după numărul de elemente"
+            },
+            "columns": [
+              {
+                "hu": "4 tag",
+                "ro": "4 elem."
+              },
+              {
+                "hu": "5 tag",
+                "ro": "5 elem."
+              },
+              {
+                "hu": "6 tag",
+                "ro": "6 elem."
+              },
+              {
+                "hu": "7 tag",
+                "ro": "7 elem."
+              },
+              {
+                "hu": "8 tag",
+                "ro": "8 elem."
+              },
+              {
+                "hu": "9 tag",
+                "ro": "9 elem."
+              },
+              {
+                "hu": "10 tag",
+                "ro": "10 elem."
+              }
+            ],
+            "rows": [
+              {
+                "label": {
+                  "hu": "Mélység (mm)",
+                  "ro": "Adâncime (mm)"
+                },
+                "cells": [
+                  "750",
+                  "845",
+                  "940",
+                  "1035",
+                  "1130",
+                  "1225",
+                  "1320"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Fa hossza (mm)",
+                  "ro": "Lungimea lemnelor (mm)"
+                },
+                "cells": [
+                  "339",
+                  "434",
+                  "529",
+                  "624",
+                  "719",
+                  "814",
+                  "909"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Víztartalom (l)",
+                  "ro": "Volum de apă (l)"
+                },
+                "cells": [
+                  "47",
+                  "60",
+                  "73",
+                  "86",
+                  "99",
+                  "112",
+                  "125"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Tömeg (kg)",
+                  "ro": "Greutate (kg)"
+                },
+                "cells": [
+                  "252",
+                  "282",
+                  "312",
+                  "347",
+                  "377",
+                  "417",
+                  "448"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "ferroli-sfl",
+          "name": "Ferroli SFL",
+          "image": {
+            "$ref": "media/85"
+          },
+          "text": {
+            "hu": "Vegyes tüzelésű öntöttvas kazán családi házak, üvegházak, kisebb csarnokok és műhelyek fűtésére. A biztonsági hűtőkígyó külön rendelhető.",
+            "ro": "Cazan din fontă pentru lemne, cărbune, brichete, peleți și resturi vegetale. Camera de ardere este complet înconjurată de apă. Serpentina de răcire de siguranță se comandă separat."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": {
+                "hu": "fával 19–50 kW, szénnel 22,5–62,5 kW",
+                "ro": "19–50 kW cu lemn, 22,5–62,5 kW cu cărbune"
+              }
+            },
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": {
+                "hu": "legfeljebb 3 bar",
+                "ro": "cel mult 3 bar"
+              }
+            }
+          ],
+          "table": {
+            "caption": {
+              "hu": "Ferroli SFL: teljesítmény és méretek",
+              "ro": "Ferroli SFL: putere și dimensiuni"
+            },
+            "columns": [
+              "SFL 3",
+              "SFL 4",
+              "SFL 5",
+              "SFL 6",
+              "SFL 7"
+            ],
+            "rows": [
+              {
+                "label": {
+                  "hu": "Teljesítmény fával (kW)",
+                  "ro": "Putere cu lemn (kW)"
+                },
+                "cells": [
+                  "19",
+                  "27",
+                  "36",
+                  "43",
+                  "50"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Teljesítmény szénnel (kW)",
+                  "ro": "Putere cu cărbune (kW)"
+                },
+                "cells": [
+                  "22,5",
+                  "32,5",
+                  "42,5",
+                  "52,5",
+                  "62,5"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Víztartalom (l)",
+                  "ro": "Conținut de apă (l)"
+                },
+                "cells": [
+                  "26",
+                  "30",
+                  "34",
+                  "38",
+                  "42"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Mélység (mm)",
+                  "ro": "Adâncime (mm)"
+                },
+                "cells": [
+                  "510",
+                  "620",
+                  "730",
+                  "840",
+                  "950"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Tömeg (kg)",
+                  "ro": "Greutate (kg)"
+                },
+                "cells": [
+                  "193",
+                  "241",
+                  "289",
+                  "337",
+                  "385"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "faelgazosito",
+      "name": {
+        "hu": "Faelgázosító kazánok",
+        "ro": "Cazane cu gazeificare"
+      },
+      "products": [
+        {
+          "id": "ferroli-dp",
+          "name": "Ferroli DP",
+          "image": {
+            "$ref": "media/86"
+          },
+          "text": {
+            "hu": "Acél faelgázosító kazán, kizárólag száraz fához (legfeljebb 20% nedvesség). A lángja felülről lefelé ég. Egyenletes működéséhez puffertároló szükséges.",
+            "ro": "Cazan din oțel cu gazeificare, numai pentru lemn uscat (umiditate de cel mult 20%). Flacăra arde de sus în jos. Pentru o funcționare constantă are nevoie de un rezervor de acumulare (puffer)."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": {
+                "hu": "25, 35, 45, 75 és 95 kW",
+                "ro": "25, 35, 45, 75 și 95 kW"
+              }
+            },
+            {
+              "label": {
+                "hu": "Lemezvastagság",
+                "ro": "Grosimea tablei"
+              },
+              "value": "3–6 mm"
+            }
+          ]
+        },
+        {
+          "id": "atmos",
+          "name": "Atmos",
+          "image": {
+            "$ref": "media/87"
+          },
+          "text": {
+            "hu": "Faelgázosító kazán kerámia tűztérrel, előmelegített levegővel és elszívó ventilátorral. Puffertároló beépítése javasolt. Csak különálló, jól szellőző helyiségbe szerelhető.",
+            "ro": "Cazan cu gazeificare, cu cameră de ardere ceramică, aer preîncălzit și ventilator. Se recomandă montarea unui rezervor de acumulare. Se instalează numai într-o încăpere bine ventilată."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Üzemi hőmérséklet",
+                "ro": "Temperatura de lucru"
+              },
+              "value": "80–90 °C"
+            },
+            {
+              "label": {
+                "hu": "Visszatérő víz",
+                "ro": "Apa de retur"
+              },
+              "value": {
+                "hu": "legalább 65 °C",
+                "ro": "cel puțin 65 °C"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pellet",
+      "name": {
+        "hu": "Pelletkazánok",
+        "ro": "Cazane pe peleți"
+      },
+      "products": [
+        {
+          "id": "termofarc-fi-nsp",
+          "name": "Termofarc FI-NSP",
+          "image": {
+            "$ref": "media/15"
+          },
+          "text": {
+            "hu": "Automata pelletégővel szerelt acélkazán, kézi adagolással fával, szénnel és brikettel is fűthető. Kapcsolótábla, pellettartály és adagolócsiga jár hozzá.",
+            "ro": "Cazan din oțel cu arzător automat pe peleți; cu alimentare manuală arde și lemne, cărbune sau brichete. Vine cu panou de comandă, rezervor de peleți și șnec."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Pellettartály",
+                "ro": "Rezervor de peleți"
+              },
+              "value": "0,5–1 m³"
+            },
+            {
+              "label": {
+                "hu": "Belső falvastagság",
+                "ro": "Perete interior"
+              },
+              "value": "5–6 mm"
+            },
+            {
+              "label": {
+                "hu": "Használati melegvíz",
+                "ro": "Apă caldă menajeră"
+              },
+              "value": {
+                "hu": "beépített csőkígyóval, FI-NSP 15–50",
+                "ro": "cu serpentină, la FI-NSP 15–50"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kandallok",
+      "name": {
+        "hu": "Kandallók",
+        "ro": "Șeminee"
+      },
+      "image": {
+        "$ref": "media/43"
+      }
+    },
+    {
+      "id": "acel",
+      "name": {
+        "hu": "Acél fáskazánok",
+        "ro": "Cazane pe lemne din oțel"
+      },
+      "products": [
+        {
+          "id": "sarkany",
+          "name": "Sárkány",
+          "image": {
+            "$ref": "media/89"
+          },
+          "text": {
+            "hu": "Vegyes tüzelésű kazán családi házak, műhelyek és üvegházak fűtésére, gravitációs vagy szivattyús, zárt vagy nyitott rendszerben. Vízhűtéses rostélya, biztonsági víztere és nagy tűztérajtaja van.",
+            "ro": "Cazan pe lemne și cărbune pentru locuințe, ateliere și sere, în sisteme gravitaționale sau cu pompă, închise sau deschise. Are grătar răcit cu apă, vas de apă de siguranță și ușă mare."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": "17–80 kW"
+            },
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": {
+                "hu": "legfeljebb 2,5 bar",
+                "ro": "cel mult 2,5 bar"
+              }
+            },
+            {
+              "label": {
+                "hu": "Tűztér fala",
+                "ro": "Peretele focarului"
+              },
+              "value": "5 mm"
+            }
+          ],
+          "table": {
+            "caption": {
+              "hu": "Sárkány SVTK: méretek",
+              "ro": "Sárkány SVTK: dimensiuni"
+            },
+            "columns": [
+              "SVTK 17",
+              "SVTK 20",
+              "SVTK 30",
+              "SVTK 40",
+              "SVTK 50",
+              "SVTK 60",
+              "SVTK 80"
+            ],
+            "rows": [
+              {
+                "label": {
+                  "hu": "Szélesség, legfeljebb (mm)",
+                  "ro": "Lățime maximă (mm)"
+                },
+                "cells": [
+                  "465",
+                  "426",
+                  "526",
+                  "526",
+                  "546",
+                  "546",
+                  "659"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Mélység, legfeljebb (mm)",
+                  "ro": "Adâncime maximă (mm)"
+                },
+                "cells": [
+                  "610",
+                  "578",
+                  "578",
+                  "578",
+                  "728",
+                  "728",
+                  "759"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Víztérfogat (l)",
+                  "ro": "Volum de apă (l)"
+                },
+                "cells": [
+                  "35",
+                  "37",
+                  "55",
+                  "61",
+                  "89",
+                  "105",
+                  "219"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Tömeg, legfeljebb (kg)",
+                  "ro": "Masă maximă (kg)"
+                },
+                "cells": [
+                  "175",
+                  "189",
+                  "214",
+                  "246",
+                  "278",
+                  "289",
+                  "319"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "ferroli-fsb",
+          "name": "Ferroli FSB",
+          "image": {
+            "$ref": "media/90"
+          },
+          "text": {
+            "hu": "Acélkazán fához, szénhez, briketthez, pellethez és növényi hulladékhoz. Nagy adagolóajtaja és hamutálcája van. A termosztatikus huzatszabályozó kötelező, külön rendelendő.",
+            "ro": "Cazan din oțel pentru lemne, cărbune, brichete, peleți și deșeuri vegetale, cu uși mari de alimentare și tavă de cenușă. Regulatorul termostatic de tiraj este obligatoriu și se comandă separat."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": "12–83 kW"
+            }
+          ]
+        },
+        {
+          "id": "woody-kazan",
+          "name": "Woody",
+          "image": {
+            "$ref": "media/91"
+          },
+          "text": {
+            "hu": "Szilárd tüzelésű acélkazán melegvizes központi fűtéshez, gravitációs vagy szivattyús körben. Fát, brikettet, faaprítékot és barnaszenet éget; kokszot nem szabad használni benne.",
+            "ro": "Cazan din oțel pentru încălzire centrală cu apă caldă, în circuit gravitațional sau forțat. Arde lemne, brichete, tocătură lemnoasă și cărbune brun; cocsul este interzis."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Lemezvastagság",
+                "ro": "Grosimea tablei"
+              },
+              "value": "5 mm"
+            }
+          ]
+        },
+        {
+          "id": "termofarc-fi-ns",
+          "name": "Termofarc FI-NS",
+          "image": {
+            "$ref": "media/92"
+          },
+          "text": {
+            "hu": "Szilárd tüzelésű kazán fűtésre és melegvíz-készítésre, túlmelegedés elleni hűtőkígyóval. Hőmérő, nyomásmérő, huzatszabályozó és biztonsági szelep jár hozzá.",
+            "ro": "Cazan pe combustibil solid pentru încălzire și apă caldă, cu serpentină de răcire împotriva supraîncălzirii. Vine cu termometru, manometru, regulator de tiraj și supapă de siguranță."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": "17,4–174 kW"
+            },
+            {
+              "label": {
+                "hu": "Belső falvastagság",
+                "ro": "Perete interior"
+              },
+              "value": "5–6 mm"
+            }
+          ]
+        },
+        {
+          "id": "str",
+          "name": "STR",
+          "image": {
+            "$ref": "media/93"
+          },
+          "text": {
+            "hu": "Vegyes tüzelésű acélkazán három kezelőajtóval és automatikus huzatszabályozóval. Radiátoros, padló- és falfűtéshez is csatlakoztatható.",
+            "ro": "Cazan din oțel pe lemne sau cărbune, cu trei uși, termostat mecanic și termometru. Corpul este izolat cu vată de sticlă."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Legnagyobb teljesítmény",
+                "ro": "Putere maximă"
+              },
+              "value": {
+                "hu": "25, 35 vagy 45 kW, típustól függően",
+                "ro": "25, 35 sau 45 kW, după model"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keywords": {
+    "hu": "vegyes tüzelésű kazán",
+    "ro": "centrală pe lemne combustibil solid"
+  }
+}

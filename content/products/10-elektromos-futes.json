@@ -1,0 +1,183 @@
+{
+  "id": 10,
+  "_status": "published",
+  "slug": {
+    "hu": "elektromos-futes",
+    "ro": "incalzire-electrica"
+  },
+  "name": {
+    "hu": "Elektromos fűtés",
+    "ro": "Încălzire electrică"
+  },
+  "image": {
+    "$ref": "media/30"
+  },
+  "groups": [
+    {
+      "id": "konvektorok",
+      "name": {
+        "hu": "Konvektorok",
+        "ro": "Convectoare"
+      },
+      "products": [
+        {
+          "id": "atlantic-f117",
+          "name": "Atlantic F117",
+          "image": {
+            "$ref": "media/125"
+          },
+          "text": {
+            "hu": "Falra szerelhető elektromos konvektor lekerekített élekkel, elektronikus termosztáttal és túlmelegedés elleni védelemmel. Öt üzemmódja van: komfort, csökkentett, fagyvédelem, időzítő, ki.",
+            "ro": "Convector electric de perete, cu panou frontal metalic și termostat electronic. Are cinci moduri: confort, eco, antiîngheț, programat, oprit."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": "500–2500 W"
+            },
+            {
+              "label": {
+                "hu": "Hőmérséklet-beállítás",
+                "ro": "Reglaj de temperatură"
+              },
+              "value": "12–30 °C"
+            }
+          ],
+          "table": {
+            "caption": {
+              "hu": "Atlantic F117: tájékoztató üzleti árak, áfával",
+              "ro": "Atlantic F117: prețuri orientative de magazin, cu TVA"
+            },
+            "columns": [
+              "500 W",
+              "1000 W",
+              "1500 W",
+              "2000 W",
+              "2500 W"
+            ],
+            "rows": [
+              {
+                "label": {
+                  "hu": "Ár (RON)",
+                  "ro": "Preț (RON)"
+                },
+                "cells": [
+                  "329",
+                  "363",
+                  "402",
+                  "448",
+                  "501"
+                ]
+              }
+            ]
+          },
+          "note": {
+            "hu": "Az aktuális árért hívja az üzletet: 0366 566 870.",
+            "ro": "Pentru prețul actual sunați la 0366 566 870."
+          }
+        }
+      ]
+    },
+    {
+      "id": "infrapanelek",
+      "name": {
+        "hu": "Infrapanelek",
+        "ro": "Panouri infraroșu"
+      },
+      "products": [
+        {
+          "id": "ecosun",
+          "name": "Ecosun",
+          "image": {
+            "$ref": "media/126"
+          },
+          "text": {
+            "hu": "Hősugárzó panel lakások, irodák és munkahelyek fűtésére. Falra és mennyezetre szerelhető, álmennyezetbe is építhető, egyedi színben is rendelhető.",
+            "ro": "Panou radiant pentru birouri, magazine, apartamente și case. Suprafața granulată mărește partea activă a panoului. Există în mai multe mărimi și culori."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": "300–1000 W"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "szonyegek",
+      "name": {
+        "hu": "Elektromos szőnyegek és fóliák",
+        "ro": "Covoare și folii electrice"
+      },
+      "products": [
+        {
+          "id": "ecofloor-lsdts",
+          "name": "Ecofloor LSDTS",
+          "image": {
+            "$ref": "media/124"
+          },
+          "text": {
+            "hu": "Üvegszálas hálóra rögzített, öntapadó, vékony fűtőkábel. Ragasztó nélkül a meglévő burkolatra fektethető, nedves helyiségben is használható.",
+            "ro": "Covoraș încălzitor autoadeziv, cu cablu subțire pe plasă din fibră de sticlă. Se așază direct sub gresie, într-un strat subțire și flexibil de ciment, și este potrivit la renovarea băilor și bucătăriilor."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Szélesség",
+                "ro": "Lățime"
+              },
+              "value": "50 cm"
+            },
+            {
+              "label": {
+                "hu": "Felmelegedés",
+                "ro": "Timp de încălzire"
+              },
+              "value": {
+                "hu": "kb. 20 perc",
+                "ro": "circa 20 de minute"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ecofilm-f",
+          "name": "Ecofilm F",
+          "image": {
+            "$ref": "media/127"
+          },
+          "text": {
+            "hu": "Fűtőfólia olyan padló alá, amely nincs leragasztva, például laminált parketta alá. PVC és padlószőnyeg alá védőalátéttel tehető, csempe alá nem való.",
+            "ro": "Folie încălzitoare pentru pardoseli flotante, de exemplu parchet laminat sau stratificat. Sub PVC sau mochetă se montează cu un strat protector."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Vastagság",
+                "ro": "Grosime"
+              },
+              "value": "0,4 mm"
+            },
+            {
+              "label": {
+                "hu": "Szélesség",
+                "ro": "Lățime"
+              },
+              "value": {
+                "hu": "600 vagy 1000 mm",
+                "ro": "600 sau 1000 mm"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

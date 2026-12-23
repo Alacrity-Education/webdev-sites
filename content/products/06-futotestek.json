@@ -1,0 +1,327 @@
+{
+  "id": 6,
+  "_status": "published",
+  "slug": {
+    "hu": "futotestek",
+    "ro": "radiatoare"
+  },
+  "name": {
+    "hu": "Fűtőtestek",
+    "ro": "Radiatoare"
+  },
+  "image": {
+    "$ref": "media/26"
+  },
+  "groups": [
+    {
+      "id": "ontveny",
+      "name": {
+        "hu": "Öntvény fűtőtestek",
+        "ro": "Radiatoare din fontă"
+      },
+      "products": [
+        {
+          "id": "thermo",
+          "name": "Thermo",
+          "image": {
+            "$ref": "media/114"
+          },
+          "text": {
+            "hu": "Tagos öntöttvas radiátor, amelynek eleje lapradiátorra emlékeztet. Kis víztartalma miatt az új építésű rendszerekhez is illik.",
+            "ro": "Radiator din elemente de fontă, pentru apă caldă sau abur de joasă presiune, finisat cu un strat de grund. Pachetul are 10 elemente asamblate; accesoriile se cumpără separat."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Tag építési hossza",
+                "ro": "Lungimea unui element"
+              },
+              "value": "60 mm"
+            },
+            {
+              "label": {
+                "hu": "Csatlakozás",
+                "ro": "Racord"
+              },
+              "value": "1\""
+            }
+          ],
+          "table": {
+            "caption": {
+              "hu": "Thermo: méretek és teljesítmény tagonként",
+              "ro": "Thermo: dimensiuni și putere pe element"
+            },
+            "columns": [
+              "500/95",
+              "500/130",
+              "623/95",
+              "623/130",
+              "813/95",
+              "813/130"
+            ],
+            "rows": [
+              {
+                "label": {
+                  "hu": "Magasság (mm)",
+                  "ro": "Înălțime (mm)"
+                },
+                "cells": [
+                  "560",
+                  "560",
+                  "683",
+                  "683",
+                  "873",
+                  "873"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Szélesség (mm)",
+                  "ro": "Lățime (mm)"
+                },
+                "cells": [
+                  "95",
+                  "130",
+                  "95",
+                  "130",
+                  "95",
+                  "130"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Víztérfogat (l)",
+                  "ro": "Volum de apă (l)"
+                },
+                "cells": [
+                  "0,6",
+                  "0,8",
+                  "0,8",
+                  "1",
+                  "1",
+                  "1,3"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Teljesítmény (W)",
+                  "ro": "Putere (W)"
+                },
+                "cells": [
+                  "73,4",
+                  "91",
+                  "88,7",
+                  "108,8",
+                  "109,3",
+                  "136,1"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Tömeg (kg)",
+                  "ro": "Greutate (kg)"
+                },
+                "cells": [
+                  "4,35",
+                  "5,36",
+                  "5,08",
+                  "6,46",
+                  "6,7",
+                  "8,8"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "furdoszobai",
+      "name": {
+        "hu": "Fürdőszobai fűtőtestek",
+        "ro": "Radiatoare de baie"
+      },
+      "image": {
+        "$ref": "media/56"
+      },
+      "text": {
+        "hu": "Thermal Trend K és KDO típusok.",
+        "ro": "Modele Thermal Trend K și KDO."
+      }
+    },
+    {
+      "id": "acel",
+      "name": {
+        "hu": "Acél fűtőtestek",
+        "ro": "Radiatoare din oțel"
+      },
+      "products": [
+        {
+          "id": "kermi-therm-x2",
+          "name": "Kermi Therm X2",
+          "image": {
+            "$ref": "media/116"
+          },
+          "text": {
+            "hu": "Lapradiátor, amelyben a fűtővíz először az első lapon folyik át, ezért az hamarabb melegszik fel. Egy oldalról vagy átlósan köthető be, felújításhoz és új építéshez is való.",
+            "ro": "Radiator din oțel la care apa trece întâi prin placa din față, care se încălzește astfel mai repede. Se potrivește la toate sistemele de încălzire, inclusiv la pompe de căldură și panouri solare."
+          }
+        },
+        {
+          "id": "purmo-compact",
+          "name": "Purmo Compact",
+          "image": {
+            "$ref": "media/117"
+          },
+          "text": {
+            "hu": "Lapradiátor konvekciós elemekkel, burkolt oldalakkal és felső ráccsal, négy oldalsó bekötési nyílással. Alapszíne fehér (RAL 9016), más szín rendelhető.",
+            "ro": "Radiator cu plăci și elemente de convecție, cu laterale acoperite și grilă sus, cu patru racorduri laterale. Alb (RAL 9016), alte culori la comandă."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Magasság",
+                "ro": "Înălțime"
+              },
+              "value": "300, 450, 500, 550, 600, 900 mm"
+            },
+            {
+              "label": {
+                "hu": "Hossz",
+                "ro": "Lungime"
+              },
+              "value": "400–3000 mm"
+            },
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": {
+                "hu": "legfeljebb 10 bar",
+                "ro": "cel mult 10 bar"
+              }
+            },
+            {
+              "label": {
+                "hu": "Legnagyobb hőmérséklet",
+                "ro": "Temperatura maximă"
+              },
+              "value": "110 °C"
+            }
+          ]
+        },
+        {
+          "id": "kingrad",
+          "name": "Kingrad",
+          "image": {
+            "$ref": "media/118"
+          },
+          "text": {
+            "hu": "A cseh Korado acéllemez radiátora, jobbról és balról is beköthető. Zárt rendszerbe való, tágulási tartállyal.",
+            "ro": "Radiator din tablă de oțel, fabricat de Korado în Cehia, cu racordare pe stânga sau pe dreapta. Pentru sisteme închise, cu vas de expansiune."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": {
+                "hu": "legfeljebb 10 bar",
+                "ro": "cel mult 10 bar"
+              }
+            },
+            {
+              "label": {
+                "hu": "Legnagyobb hőmérséklet",
+                "ro": "Temperatura maximă"
+              },
+              "value": "110 °C"
+            },
+            {
+              "label": {
+                "hu": "Csatlakozás",
+                "ro": "Racord"
+              },
+              "value": "G 1/2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aluminium",
+      "name": {
+        "hu": "Alumínium fűtőtestek",
+        "ro": "Radiatoare din aluminiu"
+      },
+      "products": [
+        {
+          "id": "ferroli-clan-n",
+          "name": "Ferroli Clan N",
+          "image": {
+            "$ref": "media/119"
+          },
+          "text": {
+            "hu": "Tagos alumínium radiátor: kevés vízzel, gyorsan melegszik fel, és utólag is bővíthető. Egy- és kétcsöves rendszerbe is való.",
+            "ro": "Radiator din elemente de aluminiu: are volum mic de apă, se încălzește repede și i se pot adăuga elemente. Este ușor de transportat și de montat."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Kötéstávolság",
+                "ro": "Distanța între axe"
+              },
+              "value": "350, 500, 600, 800 mm"
+            },
+            {
+              "label": {
+                "hu": "Csatlakozás",
+                "ro": "Racord"
+              },
+              "value": "1\""
+            },
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": {
+                "hu": "legfeljebb 6 bar",
+                "ro": "cel mult 6 bar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lipovica-orion",
+          "name": "Lipovica Orion",
+          "image": {
+            "$ref": "media/120"
+          },
+          "text": {
+            "hu": "Horvát gyártmányú, nyomás alatt öntött alumínium radiátor. Rézcsöves rendszerbe is beszerelhető.",
+            "ro": "Radiator din aluminiu turnat sub presiune, fabricat în Croația. Se poate monta și în instalații cu țeavă de cupru."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Teljesítmény",
+                "ro": "Putere"
+              },
+              "value": {
+                "hu": "185 W elemenként",
+                "ro": "185 W pe element"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "keywords": {
+    "hu": "radiátor törölközőszárítós",
+    "ro": "calorifer calorifere"
+  }
+}

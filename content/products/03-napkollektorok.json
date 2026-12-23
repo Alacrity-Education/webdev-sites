@@ -1,0 +1,292 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": {
+    "hu": "napkollektorok",
+    "ro": "panouri-solare"
+  },
+  "name": {
+    "hu": "Napkollektorok",
+    "ro": "Panouri solare"
+  },
+  "image": {
+    "$ref": "media/46"
+  },
+  "groups": [
+    {
+      "id": "sik",
+      "name": {
+        "hu": "Síkkollektorok",
+        "ro": "Panouri solare plane"
+      },
+      "products": [
+        {
+          "id": "vitosol-100-f",
+          "name": "Vitosol 100-F",
+          "image": {
+            "$ref": "media/94"
+          },
+          "text": {
+            "hu": "A Viessmann síkkollektora szelektív bevonatú alumínium elnyelőfelülettel és natúr alumíniumkerettel. Álló és fekvő kivitelben kapható, tetőre, tetőbe vagy állványra szerelhető.",
+            "ro": "Panou solar plan Viessmann, cu suprafață absorbantă din aluminiu cu strat selectiv și ramă din aluminiu natur. Există în variantă verticală și orizontală și se montează pe acoperiș, în acoperiș sau pe suport."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Felület",
+                "ro": "Suprafață"
+              },
+              "value": "2,3 m²"
+            },
+            {
+              "label": {
+                "hu": "Tömeg",
+                "ro": "Greutate"
+              },
+              "value": "42 kg"
+            },
+            {
+              "label": {
+                "hu": "Egybeépíthető",
+                "ro": "Se pot lega"
+              },
+              "value": {
+                "hu": "legfeljebb 12 kollektor",
+                "ro": "cel mult 12 panouri"
+              }
+            }
+          ]
+        },
+        {
+          "id": "calpak",
+          "name": "Calpak",
+          "image": {
+            "$ref": "media/95"
+          },
+          "text": {
+            "hu": "Síkkollektor eloxált alumíniumkerettel, edzett szolárüveggel, lézerrel hegesztett rézcsővel. Alacsony súlya és a többféle tartószerkezet miatt minden tetőtípusra felszerelhető.",
+            "ro": "Panou solar plan cu ramă din aluminiu anodizat, sticlă securizată și tuburi de cupru sudate cu laser pe spatele plăcii absorbante."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Legnagyobb nyomás",
+                "ro": "Presiune maximă"
+              },
+              "value": "13 bar"
+            },
+            {
+              "label": {
+                "hu": "Legnagyobb hőmérséklet",
+                "ro": "Temperatura maximă"
+              },
+              "value": "175 °C"
+            }
+          ],
+          "table": {
+            "caption": {
+              "hu": "Calpak: méretek",
+              "ro": "Calpak: dimensiuni"
+            },
+            "columns": [
+              "200GA",
+              "240GA"
+            ],
+            "rows": [
+              {
+                "label": {
+                  "hu": "Hossz × szélesség × mélység (mm)",
+                  "ro": "Lungime × lățime × adâncime (mm)"
+                },
+                "cells": [
+                  "2070 × 1070 × 95",
+                  "2350 × 1070 × 95"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Teljes felület (m²)",
+                  "ro": "Suprafață totală (m²)"
+                },
+                "cells": [
+                  "2,21",
+                  "2,51"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Abszorberfelület (m²)",
+                  "ro": "Suprafață absorbantă (m²)"
+                },
+                "cells": [
+                  "2,03",
+                  "2,32"
+                ]
+              },
+              {
+                "label": {
+                  "hu": "Tömeg (kg)",
+                  "ro": "Greutate (kg)"
+                },
+                "cells": [
+                  "33,5",
+                  "38"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "csoves",
+      "name": {
+        "hu": "Vákuumcsöves kollektorok",
+        "ro": "Panouri cu tuburi vidate"
+      },
+      "products": [
+        {
+          "id": "westech-wt-b",
+          "name": "Westech WT-B",
+          "image": {
+            "$ref": "media/96"
+          },
+          "text": {
+            "hu": "Vákuumcsöves kollektor: a csövekben lévő folyadék már 30 °C körül elpárolog, és a hőt a gyűjtőcsőben keringő szolárfolyadéknak adja át. Hatásfoka hideg időben kevésbé csökken, mint a síkkollektoré.",
+            "ro": "Panou cu tuburi vidate și conductă termică (heat pipe). Produce căldură și primăvara devreme sau toamna târziu și poate ajuta la încălzirea încăperilor, pe lângă apa caldă."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Felület",
+                "ro": "Suprafață"
+              },
+              "value": {
+                "hu": "1,5–5 m², összeállítástól függően",
+                "ro": "1,5–5 m², după model"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tartozekok",
+      "name": {
+        "hu": "Napkollektor-tartozékok",
+        "ro": "Accesorii pentru panouri solare"
+      },
+      "products": [
+        {
+          "id": "steca-tr-301",
+          "name": {
+            "hu": "Steca TR 301 szabályozó",
+            "ro": "Automatizare Steca TR 301"
+          },
+          "image": {
+            "$ref": "media/97"
+          },
+          "text": {
+            "hu": "Digitális szabályozó egy kollektormezőhöz és egy tárolóhoz, kijelzővel. Fagyvédelmi és szabadságfunkciója van.",
+            "ro": "Automatizare digitală pentru un câmp de panouri și un boiler, cu afișaj. Are funcție antiîngheț și funcție de vacanță."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Bemenet, kimenet",
+                "ro": "Intrări, ieșiri"
+              },
+              "value": {
+                "hu": "3 érzékelő, 1 kimenet",
+                "ro": "3 senzori, 1 ieșire"
+              }
+            },
+            {
+              "label": {
+                "hu": "Méret",
+                "ro": "Dimensiuni"
+              },
+              "value": "137 × 134 × 38 mm"
+            },
+            {
+              "label": {
+                "hu": "Saját fogyasztás",
+                "ro": "Consum propriu"
+              },
+              "value": "1 W"
+            }
+          ]
+        },
+        {
+          "id": "tacosol-zr",
+          "name": {
+            "hu": "Tacosol ZR szivattyúegység",
+            "ro": "Grup de pompare Tacosol ZR"
+          },
+          "image": {
+            "$ref": "media/98"
+          },
+          "text": {
+            "hu": "Előre összeszerelt kétkörös szolárállomás: szivattyú, áramlásmérő, elzárócsapok, hőmérők, nyomásmérő, légtelenítő és biztonsági szelep egy egységben.",
+            "ro": "Stație solară premontată, cu două circuite: pompă, debitmetru, robineți, termometre, manometru, dezaerisitor și supapă de siguranță."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Térfogatáram",
+                "ro": "Debit"
+              },
+              "value": {
+                "hu": "1,5–6, 4–16 vagy 8–28 l/perc",
+                "ro": "1,5–6, 4–16 sau 8–28 l/min"
+              }
+            },
+            {
+              "label": {
+                "hu": "Üzemi nyomás",
+                "ro": "Presiune de lucru"
+              },
+              "value": {
+                "hu": "legfeljebb 8 bar",
+                "ro": "cel mult 8 bar"
+              }
+            },
+            {
+              "label": {
+                "hu": "Biztonsági szelep",
+                "ro": "Supapă de siguranță"
+              },
+              "value": "6 bar"
+            }
+          ]
+        },
+        {
+          "id": "szolar-tagulasi-tartaly",
+          "name": {
+            "hu": "Szolár tágulási tartály",
+            "ro": "Vas de expansiune solar"
+          },
+          "image": {
+            "$ref": "media/99"
+          },
+          "text": {
+            "hu": "A zárt szolárkör térfogatváltozását egyenlíti ki. Csak olyan tartály való ide, amelyet a hő és a fagyálló folyadék nem károsít.",
+            "ro": "Preia dilatarea agentului termic solar. Membrana trebuie să reziste la temperaturi ridicate și la glicol, iar volumul se alege după instalație."
+          },
+          "facts": [
+            {
+              "label": {
+                "hu": "Megengedett nyomás",
+                "ro": "Presiune admisă"
+              },
+              "value": {
+                "hu": "legalább 6 bar",
+                "ro": "cel puțin 6 bar"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

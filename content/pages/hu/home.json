@@ -1,0 +1,81 @@
+{
+  "id": 1,
+  "key": "home",
+  "slug": "home",
+  "_status": "published",
+  "label": "Kezdőlap",
+  "meta": {
+    "title": "Fűtés, víz, gáz: szakirányú szerelvénybolt Csíkszeredában",
+    "description": "Kazánok, napkollektorok, fűtőtestek, szivattyúk, csövek és szerelvények Csíkszeredában, a Márton Áron utca 6. szám alatt. Tanácsadás, kiszállítás, kazánszerviz."
+  },
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Fűtés, víz, gáz",
+      "lead": "Szakirányú szerelvénybolt Csíkszeredában: kazántól a csőidomig, tanácsadással, kiszállítással és kazánszervizzel.",
+      "image": {
+        "$ref": "media/200"
+      },
+      "actions": [
+        {
+          "label": "Ajánlatkérés: 0366 566 870",
+          "href": "tel:+40366566870"
+        },
+        {
+          "label": "Termékek",
+          "href": "/termekek"
+        }
+      ]
+    },
+    {
+      "blockType": "desks"
+    },
+    {
+      "blockType": "range",
+      "title": "Termékeink",
+      "search": {
+        "title": "Keresés a kínálatban",
+        "text": "Márka, típus vagy termékfajta szerint",
+        "href": "/termekek#kereses"
+      }
+    },
+    {
+      "blockType": "services",
+      "title": "Szolgáltatások",
+      "items": [
+        {
+          "title": "Tanácsadás",
+          "text": "Technikai segítség a megfelelő készülék és szerelvény kiválasztásához."
+        },
+        {
+          "title": "Kiszállítás",
+          "text": "A városban és környékén ingyenes."
+        },
+        {
+          "title": "Beüzemelés és szerviz",
+          "text": "Kazánok beüzemelése, javítása és időszakos ellenőrzése."
+        }
+      ],
+      "action": {
+        "label": "Szolgáltatásaink",
+        "href": "/szolgaltatasok"
+      }
+    },
+    {
+      "blockType": "brands",
+      "title": "Forgalmazott márkák"
+    },
+    {
+      "blockType": "about",
+      "title": "Rólunk",
+      "text": [
+        "A Termoplus Ind 2002-ben kezdte tevékenységét Csíkszeredában. Kiváló minőségű, európai gyártású eszközöket és szerelvényeket forgalmaz, üzembe helyezi és szervizeli is őket.",
+        "Kiemelten foglalkozunk a zöld energiával: napkollektoros és hőszivattyús rendszereket építünk ki fűtésre és melegvíz-előállításra."
+      ],
+      "action": {
+        "label": "Bővebben rólunk",
+        "href": "/rolunk"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": 4,
+  "key": "services",
+  "slug": "szolgaltatasok",
+  "_status": "published",
+  "label": "Szolgáltatások",
+  "meta": {
+    "title": "Szolgáltatások",
+    "description": "Tanácsadás, ingyenes kiszállítás Csíkszeredában és környékén, kazánok beüzemelése, szervize és időszakos ellenőrzése."
+  },
+  "layout": [
+    {
+      "blockType": "head",
+      "title": "Szolgáltatások",
+      "lead": "A szükséges berendezéseket egy helyen megveheti, műszaki csapatunk pedig üzembe helyezi őket."
+    },
+    {
+      "blockType": "services",
+      "items": [
+        {
+          "title": "Tanácsadás, technikai segítségnyújtás",
+          "text": "Segítünk kiválasztani a házhoz, a rendszerhez és a tüzelőanyaghoz illő készüléket.",
+          "link": {
+            "label": "Termékek",
+            "href": "/termekek"
+          }
+        },
+        {
+          "title": "Kiszállítás",
+          "text": "A városban és környékén ingyenes. Hogy az Ön címére is érvényes-e, és mikorra érkezik az áru, telefonon kérdezze meg."
+        },
+        {
+          "title": "Kazánbeüzemelés, szerviz, időszakos ellenőrzés",
+          "text": "Beüzemeljük a kazánt, kérésre karbantartjuk és időszakonként ellenőrizzük az általunk szerelt berendezéseket, javítunk és alkatrészt cserélünk a garanciaidő alatt és után is.",
+          "link": {
+            "label": "Gázkazánok",
+            "href": "/termekek/gazkazanok"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "desks",
+      "title": "Kérdés, ajánlat, szerviz"
+    }
+  ]
+}
