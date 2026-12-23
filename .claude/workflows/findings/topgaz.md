@@ -1,6 +1,6 @@
 # topgaz
 
-Source: https://topgaz.ro/ (Romanian only, 7 small pages; read in December 2026; the footer is dated 2013, the pages have no date).
+Source: https://topgaz.ro/ (Romanian only, 7 pages; read in December 2026).
 
 ## Menu
 
@@ -10,22 +10,18 @@ Original, in order: Prima pagină, Servicii, Instalații, Documente, Proiectare,
 | --- | --- |
 | Prima pagină | `/` |
 | Servicii | group "Servicii", page `/servicii` |
-| Instalații | `/servicii#instalatii` (one sentence and the document list on the original) |
-| Proiectare | `/servicii#proiectare` (same) |
-| Documente | `/documente`. The list stood on three pages; it is here once, with a section for each kind of applicant |
+| Instalații | `/servicii#instalatii` |
+| Proiectare | `/servicii#proiectare` |
+| Documente | `/documente`. The list is here once, with a section for each kind of applicant |
 | Contact | `/contact`. Messages go by phone and e-mail; there is no form |
 | Photo strip "Proiecte realizate" (on every page, not in the menu) | `/proiecte`, added to the menu |
 
-## Open placeholders
-
-- Authorisations (number, validity), service area, boiler brands serviced (`/servicii`).
-- Place, year and client of each photographed project (`/proiecte`).
-- Opening hours (`/contact`).
-- The document list is headed as the one published in 2013, with one sentence that asks visitors to phone first.
-
 ## Questions for the firm
 
-- Which documents are needed today for each kind of applicant?
+- What are the numbers and validity of the authorisations, the service area and the boiler brands serviced (`/servicii`)?
+- What are the place, year and client of each photographed project (`/proiecte`)?
+- What are the opening hours (`/contact`)?
+- Which documents are needed today for each kind of applicant? The list carries a request to phone first.
 
 ## Choices
 
