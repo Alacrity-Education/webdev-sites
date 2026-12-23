@@ -43,11 +43,8 @@ const HomeHero: React.FC<{ hero: Hero }> = ({ hero }) => (
         {hero.areas!.map((a) => (
           <li key={a.href}>
             <Link href={a.href}>
-              <Picture media={a.image} priority />
-              <div>
-                <h2>{a.label}</h2>
-                <p>{a.text}</p>
-              </div>
+              <h2>{a.label}</h2>
+              <p>{a.text}</p>
             </Link>
           </li>
         ))}

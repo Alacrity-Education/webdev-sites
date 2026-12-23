@@ -1,7 +1,7 @@
 import React from 'react'
 import type { Media } from '@/types'
 
-/** The originals are small, so the CSS shows none much larger than it is. */
+/** A picture from content/media; the CSS sets its size. */
 export const Picture: React.FC<{ media: Media; priority?: boolean }> = ({ media, priority }) => (
   // eslint-disable-next-line @next/next/no-img-element
   <img

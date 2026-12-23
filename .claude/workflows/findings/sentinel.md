@@ -1,6 +1,6 @@
 # sentinel
 
-Source: https://sentinel.ro/ (read on 23 December 2026). Small static site in Romanian: a home page with three
+Source: https://sentinel.ro/. Small static site in Romanian: a home page with three
 fields of work, and a laboratory section with its own menu and a left column.
 
 ## Original menu and where each item went
@@ -25,7 +25,8 @@ fields of work, and a laboratory section with its own menu and a left column.
 - The home page keeps the choice between three fields of work. Colours: the logo's slate blue and one yellow from the
   security section. Motif: the logo's three beams, each ending on one field.
 - Main phone: 0743 390 248, the number given for every field. The other numbers stand under their own field.
-- Laboratory data is from 2010 and says so; visitors are asked to phone for the present offer.
+- Laboratory data is shown with the year 2010, with a request to phone. The list of serviced analyzers is marked "listă fără an", the LightWalker brochure with 2011.
+- The three fields of work are text cards under the beams, without photos.
 - Both packaging lists (2010) are shown as tables and linked as PDF.
 - Documents are named after what each file holds, with the date in the file.
 - Two fax numbers: 0264 450 733 for the laboratory, 0372 895 281 for dental equipment and security.
@@ -36,12 +37,14 @@ fields of work, and a laboratory section with its own menu and a left column.
 
 - CUI and trade register number.
 - Opening hours.
-- List of dental equipment on offer now.
+- List of dental equipment.
 
 ## Questions for the firm
 
-- Which phone and fax numbers are in use, and for which field?
-- Which analyzers, reagents and brands are on offer now? Is LightWalker still offered?
+- Which phone and fax numbers should visitors use, and for which field?
+- Which analyzers, reagents, dental equipment and brands should the site show?
+- Which photos of the company, its work or its equipment may be used?
+- Which analyzers does the service cover?
 - Which warranty applies to new equipment?
 - Which documents and authorisations are in force? Should documents for Coulter Onyx training and M-50 reagents be added?
 - Which brands of alarm, video and access control systems are installed, and is there a licence to mention?

@@ -11,7 +11,7 @@ export type Hero = {
   /** The picture is a product on white, not a scene. */
   product?: boolean
   /** Home only: the three fields of work. */
-  areas?: Area[]
+  areas?: Omit<Area, 'image'>[]
 }
 export type Contact = {
   name: string
