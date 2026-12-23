@@ -1,0 +1,112 @@
+{
+  "id": 2,
+  "slug": "servicii",
+  "title": "Servicii",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii",
+    "lead": "Transport medical pentru pacienți și asistență medicală pentru filmări, competiții sportive și evenimente."
+  },
+  "layout": [
+    {
+      "blockType": "photo",
+      "id": "transport",
+      "title": "Transport medical",
+      "image": {
+        "$ref": "media/4"
+      },
+      "text": [
+        "Facem transport medical pe teritoriul țării și în alte locații din Europa.",
+        "Transportul se poate face cu ambulanțele proprii sau cu avionul, după caz sau la solicitarea clientului.",
+        "Mijloacele de transport sunt echipate după standarde europene, pentru ca pacienții să călătorească în condiții bune de siguranță și confort."
+      ],
+      "actions": [
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.phone}}"
+        },
+        {
+          "label": "Spitale din străinătate",
+          "href": "/referinte#spitale"
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "id": "dotare",
+      "tone": "pale",
+      "title": "Ce au ambulanțele la bord",
+      "columns": [
+        {
+          "title": "Pentru transportul pacientului",
+          "items": [
+            "targă cu tren escamotabil",
+            "scaun pentru transportul pacientului",
+            "targă rigidă pentru politraumatizați",
+            "trusă de atele",
+            "sisteme de climatizare în spațiul de transport"
+          ]
+        },
+        {
+          "title": "Aparatură medicală",
+          "items": [
+            "truse medicale",
+            "truse de resuscitare",
+            "sisteme de oxigen",
+            "aparate de monitorizare"
+          ]
+        },
+        {
+          "title": "Personal",
+          "text": [
+            "Personal medical specializat în supraveghere medicală și intervenții de urgență."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "id": "evenimente",
+      "title": "Asistență medicală colectivă",
+      "text": [
+        "Pentru organizatori de filmări, competiții și evenimente cu public."
+      ],
+      "columns": [
+        {
+          "title": "Filmări",
+          "items": [
+            "producții cinematografice",
+            "emisiuni televizate",
+            "spoturi publicitare"
+          ]
+        },
+        {
+          "title": "Activități sportive",
+          "items": [
+            "gimnastică",
+            "fotbal",
+            "lupte",
+            "crosuri"
+          ]
+        },
+        {
+          "title": "Manifestări culturale",
+          "items": [
+            "spectacole",
+            "concerte",
+            "evenimente sociale"
+          ]
+        }
+      ],
+      "note": "Vedeți [filmele](/referinte#film), [competițiile](/referinte#sport) și [concertele](/referinte#concerte) la care am fost prezenți."
+    },
+    {
+      "blockType": "call",
+      "title": "Cereți o ofertă la telefon",
+      "text": "Sunați înainte pentru a confirma serviciul, data și prețul."
+    }
+  ],
+  "meta": {
+    "description": "Transport medical cu ambulanța sau cu avionul, în țară și în Europa, dotarea ambulanțelor și asistență medicală la filmări, sport și concerte."
+  }
+}
