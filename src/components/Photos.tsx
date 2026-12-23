@@ -5,6 +5,9 @@ import { T, type Lang } from '@/lib/i18n'
 import type { Media } from '@/lib/types'
 import { Photo } from './Photo'
 
+/** Romanian puts "de" after 20 and above: 8 fotografii, 24 de fotografii. */
+const count = (lang: Lang, n: number) => (lang === 'ro' && (n % 100 === 0 || n % 100 > 19) ? `${n} de` : String(n))
+
 /** A grid of photos that open in a viewer; without JavaScript each is a plain link. With `first`, a button shows the rest. */
 export const Photos = ({ images, lang, first = images.length }: { images: Media[]; lang: Lang; first?: number }) => {
   const t = T[lang]
@@ -46,7 +49,7 @@ export const Photos = ({ images, lang, first = images.length }: { images: Media[
       </ul>
       {!all && first < images.length && (
         <p className="actions">
-          <button type="button" className="button" onClick={() => setAll(true)}>{t.showAll.replace('{n}', String(images.length))}</button>
+          <button type="button" className="button" onClick={() => setAll(true)}>{t.showAll.replace('{n}', count(lang, images.length))}</button>
         </p>
       )}
       {m && (

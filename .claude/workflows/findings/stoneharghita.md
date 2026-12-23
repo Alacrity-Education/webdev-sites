@@ -41,10 +41,12 @@ The menu is flat in every language, so this one is too.
 
 - Large photos and the viewer link to the company's files. Grids use our 720 px WebP copies in `public/images/`, named after the photo, because the originals are 400 to 800 KB each.
 - Some photos carry the company's logo or a frame. Clean versions were used where they exist.
+- The references page shows every different view from the official gallery, plus product photos. Colour variants, near-duplicates and one collage are left out.
 - Photos have no captions on the official site, so the alt texts describe only what is seen.
 - The four stones on the home page are drawn, not samples; the text says so.
 
 ## For the next site
 
 - Three languages: a list instead of a switch, `alt` as an object per language, and one content script that writes all languages from one layout keep the pages equal.
-- The official pages answer on `http://`; photos and the logo also load over `https://`.
+- Link the official pages with `http://` and the photos and logo with `https://`.
+- Romanian counts from 20 up take "de": "8 fotografii", "24 de fotografii". Text with a number filled in by code needs this rule.
