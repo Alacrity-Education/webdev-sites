@@ -1,6 +1,6 @@
 # omnitestlaborator
 
-Accredited testing laboratory in Bucharest, Sector 6. Official site: https://omnitestlaborator.ro/, read on 23 December 2026.
+Accredited testing laboratory in Bucharest, Sector 6. Official site: https://omnitestlaborator.ro/.
 Romanian at `/`, English at `/en`, four pages each. Plain CSS and typed JSON; the structure comes from `site/interaudit`.
 
 ## Original menu and where each item went
@@ -26,7 +26,7 @@ The original menu is flat and exists in Romanian and English, so this one is fla
 - Contact by role, without names, as published.
 - The certificate may not be reproduced in part, so scans are shown whole and linked.
 - First screen: our own drawing, a laboratory bench with the five tests; each leads to its row in the table. The headline is the slogan from the logo.
-- Logo redrawn from the published one. Photos are linked and shown near their own size; CSS hides the frame that is part of each picture. Photos that show another brand or a label are left out.
+- Logo redrawn from the published one. Photos are linked and shown near their own size; CSS hides the frame that is part of each picture.
 
 ## Questions for the firm
 
@@ -34,7 +34,7 @@ The original menu is flat and exists in Romanian and English, so this one is fla
 - How are samples delivered, in what quantity, and what are the turnaround times and prices?
 - Which landline number is in use besides the fax?
 - Which tests are offered outside the accredited scope?
-- Can the firm send larger photographs of the laboratory and a privacy page?
+- Which photographs of the laboratory may be shown?
 
 ## For the next site
 
