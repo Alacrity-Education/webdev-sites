@@ -1,107 +1,64 @@
 {
-  "id": 21,
+  "id": 24,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Sharks Security, București, sector 3, Intrarea Aniversării nr. 39A. Mobil 0727 300 070, tel/fax 021 327 00 70, sharkssecurity@gmail.com."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, sunați sau scrieți-ne ce fel de clădire aveți și ce doriți să protejați.",
+    "actions": [
+      {
+        "label": "Sunați: 0727 300 070",
+        "href": "tel:+40727300070"
+      },
+      {
+        "label": "Cereți o ofertă pe e-mail",
+        "href": "mailto:sharkssecurity@gmail.com?subject=Cerere%20de%20ofert%C4%83%3A%20sistem%20de%20securitate"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Mobil",
+          "value": "[0727 300 070](tel:+40727300070)"
+        },
+        {
+          "label": "Tel/Fax",
+          "value": "[021 327 00 70](tel:+40213270070)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[sharkssecurity@gmail.com](mailto:sharkssecurity@gmail.com)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Cere o ofertă](https://www.sharkssecurity.ro/contact/new)"
+        },
+        {
+          "label": "Punct de lucru",
+          "value": "București, sector 3\nIntrarea Aniversării nr. 39A"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Până la completare, sunați înainte să veniți."
+    },
+    {
+      "blockType": "where",
+      "title": "Cum ajungeți",
+      "tone": "pale",
+      "address": "Intrarea Aniversării nr. 39A",
+      "map": "https://www.openstreetmap.org/?mlat=44.41878&mlon=26.13437#map=17/44.41878/26.13437"
+    }
+  ]
 }

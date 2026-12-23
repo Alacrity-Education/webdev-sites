@@ -1,0 +1,575 @@
+{
+  "kinds": [
+    {
+      "key": "video",
+      "label": "Supraveghere video"
+    },
+    {
+      "key": "alarma",
+      "label": "Alarmă antiefracție"
+    },
+    {
+      "key": "incendiu",
+      "label": "Incendiu"
+    },
+    {
+      "key": "desfumare",
+      "label": "Desfumare"
+    },
+    {
+      "key": "acces",
+      "label": "Control acces"
+    },
+    {
+      "key": "hotelier",
+      "label": "Acces hotelier"
+    },
+    {
+      "key": "bariere",
+      "label": "Bariere și parcări"
+    },
+    {
+      "key": "porti",
+      "label": "Automatizări de porți"
+    },
+    {
+      "key": "interfonie",
+      "label": "Interfonie"
+    },
+    {
+      "key": "antifurt",
+      "label": "Porți antifurt"
+    },
+    {
+      "key": "sonorizare",
+      "label": "Sonorizare"
+    },
+    {
+      "key": "retele",
+      "label": "Rețele"
+    },
+    {
+      "key": "seifuri",
+      "label": "Seifuri și securitate mecanică"
+    }
+  ],
+  "clients": [
+    {
+      "name": "BRD",
+      "systems": "Sisteme supraveghere video, sisteme alarmare efracție, sisteme detecție incendiu, rețele voce-date",
+      "kinds": [
+        "video",
+        "alarma",
+        "incendiu",
+        "retele"
+      ]
+    },
+    {
+      "name": "Kaufland",
+      "systems": "Sisteme supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Ego Men's Fashion",
+      "systems": "Sistem sonorizare ambientală, sistem supraveghere video, sistem porți antifurt magazine, sistem alarmare și avertizare efracție, sistem alarmare și avertizare incendiu, sistem control acces",
+      "kinds": [
+        "video",
+        "alarma",
+        "incendiu",
+        "acces",
+        "antifurt",
+        "sonorizare"
+      ]
+    },
+    {
+      "name": "Media Galaxy",
+      "systems": "Sisteme supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Ministerul Educației Naționale",
+      "systems": "Proiectare sisteme de securitate, proiectare sisteme antiincendiu, sistem control acces parcare cu barieră auto, dulapuri metalice ignifuge pentru documente",
+      "kinds": [
+        "incendiu",
+        "bariere",
+        "seifuri"
+      ]
+    },
+    {
+      "name": "Editura RAO",
+      "systems": "Sistem porți antifurt magazin, sistem supraveghere video",
+      "kinds": [
+        "video",
+        "antifurt"
+      ]
+    },
+    {
+      "name": "Romtelecom",
+      "systems": "Proiectare sisteme de securitate, proiectare sisteme detecție și avertizare incendiu",
+      "kinds": [
+        "incendiu"
+      ]
+    },
+    {
+      "name": "Carpisa România",
+      "systems": "Sistem supraveghere video, sistem poartă antifurt, sistem sonorizare ambientală magazine, sistem people counter",
+      "kinds": [
+        "video",
+        "antifurt",
+        "sonorizare"
+      ]
+    },
+    {
+      "name": "Magazin Diverta",
+      "systems": "Proiectare și instalare sistem detecție și avertizare incendiu",
+      "kinds": [
+        "incendiu"
+      ]
+    },
+    {
+      "name": "Antena 3",
+      "systems": "Sisteme video reporter",
+      "kinds": []
+    },
+    {
+      "name": "Primăria Comunei Ștefăneștii de Jos",
+      "systems": "Proiectare sisteme de securitate, proiectare sisteme curenți slabi, service și mentenanță sisteme de securitate",
+      "kinds": []
+    },
+    {
+      "name": "Stadionul CS Ștefănești",
+      "systems": "Sistem supraveghere video, sistem sonorizare stadion, sistem conferință și adresare publică, control acces parcare stadion cu bariere auto",
+      "kinds": [
+        "video",
+        "bariere",
+        "sonorizare"
+      ]
+    },
+    {
+      "name": "Restaurant La Cocoșatu",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Magazinul Cocor",
+      "systems": "Sisteme supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Magazine Fiorangelo",
+      "systems": "Sistem supraveghere video, sistem poartă antifurt magazine, sistem sonorizare ambientală magazin",
+      "kinds": [
+        "video",
+        "antifurt",
+        "sonorizare"
+      ]
+    },
+    {
+      "name": "Puma Sports România",
+      "systems": "Sistem poartă antifurt",
+      "kinds": [
+        "antifurt"
+      ]
+    },
+    {
+      "name": "Saint Gobain Călărași",
+      "systems": "Sistem supraveghere video, sistem control acces cu bariere auto",
+      "kinds": [
+        "video",
+        "bariere"
+      ]
+    },
+    {
+      "name": "City Mall",
+      "systems": "Sistem control acces, sistem supraveghere video, sistem alarmare antiefracție, sistem sonorizare",
+      "kinds": [
+        "video",
+        "alarma",
+        "acces",
+        "sonorizare"
+      ]
+    },
+    {
+      "name": "Romanian International Bank",
+      "systems": "Sisteme securitate mecanică – seifuri și case de bani",
+      "kinds": [
+        "seifuri"
+      ]
+    },
+    {
+      "name": "Inspectoratul Școlar al Mun. București",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "GS Bet",
+      "systems": "Sisteme alarmă antiefracție, sisteme supraveghere video, sisteme control acces, proiectare sisteme securitate",
+      "kinds": [
+        "video",
+        "alarma",
+        "acces"
+      ]
+    },
+    {
+      "name": "Nuclearelectrica",
+      "systems": "Sistem supraveghere video, sistem detecție și avertizare efracție, sistem detecție și avertizare incendiu",
+      "kinds": [
+        "video",
+        "alarma",
+        "incendiu"
+      ]
+    },
+    {
+      "name": "Unitatea Militară 02512C",
+      "systems": "Sistem supraveghere video, sistem detecție incendiu antiexplozie, sistem control acces, sistem avertizare optică și sonoră pentru pericole",
+      "kinds": [
+        "video",
+        "incendiu",
+        "acces"
+      ]
+    },
+    {
+      "name": "Rock&Roll Bowling",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Salomon România",
+      "systems": "Sistem poartă antifurt magazine, sistem supraveghere video",
+      "kinds": [
+        "video",
+        "antifurt"
+      ]
+    },
+    {
+      "name": "Ecco Shoes",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Hotel Hornet",
+      "systems": "Sistem control acces hotelier, sistem detecție și avertizare incendiu, sistem supraveghere video, sistem sonorizare ambientală",
+      "kinds": [
+        "video",
+        "incendiu",
+        "hotelier",
+        "sonorizare"
+      ]
+    },
+    {
+      "name": "Hotel Cumpătu Sinaia",
+      "systems": "Sistem control acces hotelier, proiectare și instalare sistem detecție și avertizare incendiu, sistem supraveghere video",
+      "kinds": [
+        "video",
+        "incendiu",
+        "hotelier"
+      ]
+    },
+    {
+      "name": "Pensiunea Izvorul cu Păstrăvi Bușteni",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Phoenicia Grand Hotel",
+      "systems": "Cutii de valori",
+      "kinds": [
+        "seifuri"
+      ]
+    },
+    {
+      "name": "NH Hotel",
+      "systems": "Trape de fum",
+      "kinds": [
+        "desfumare"
+      ]
+    },
+    {
+      "name": "America House",
+      "systems": "Sistem avertizare efracție, sistem supraveghere video, sistem antiincendiu, sistem control acces parcare cu bariere auto, sistem control acces",
+      "kinds": [
+        "video",
+        "alarma",
+        "incendiu",
+        "acces",
+        "bariere"
+      ]
+    },
+    {
+      "name": "Magazinul Titan",
+      "systems": "Sistem desfumare",
+      "kinds": [
+        "desfumare"
+      ]
+    },
+    {
+      "name": "Altius",
+      "systems": "Sistem supraveghere video, sistem alarmare și avertizare efracție, sistem detecție și avertizare incendiu, sistem deschidere poartă auto prin telecomandă și GSM, rețea voce-date, sistem control acces, sistem interfon",
+      "kinds": [
+        "video",
+        "alarma",
+        "incendiu",
+        "acces",
+        "porti",
+        "interfonie",
+        "retele"
+      ]
+    },
+    {
+      "name": "Energi-Co Holding",
+      "systems": "Sistem supraveghere video, sistem alarmare și avertizare efracție, sistem detecție și avertizare incendiu, sistem deschidere poartă auto prin telecomandă și GSM, rețea voce-date, sistem control acces, sistem interfon",
+      "kinds": [
+        "video",
+        "alarma",
+        "incendiu",
+        "acces",
+        "porti",
+        "interfonie",
+        "retele"
+      ]
+    },
+    {
+      "name": "Smart Organization",
+      "systems": "Sistem alarmare și avertizare efracție, sistem supraveghere video, sistem videointerfonie, rețea voce-date, rețea televiziune",
+      "kinds": [
+        "video",
+        "alarma",
+        "interfonie",
+        "retele"
+      ]
+    },
+    {
+      "name": "Profi Print",
+      "systems": "Sistem detecție și avertizare incendiu, sistem trape de fum, sistem automatizare poartă, proiectare sistem antiincendiu",
+      "kinds": [
+        "incendiu",
+        "desfumare",
+        "porti"
+      ]
+    },
+    {
+      "name": "Zitec Com",
+      "systems": "Sistem control acces și pontaj, sistem supraveghere video",
+      "kinds": [
+        "video",
+        "acces"
+      ]
+    },
+    {
+      "name": "Grădinița Hermann Oberth",
+      "systems": "Sistem alarmă și avertizare efracție, sistem interfonie și control acces, sistem automatizare poartă",
+      "kinds": [
+        "alarma",
+        "acces",
+        "porti",
+        "interfonie"
+      ]
+    },
+    {
+      "name": "Grădinița Luca",
+      "systems": "Sistem supraveghere video, sistem alarmare și avertizare efracție",
+      "kinds": [
+        "video",
+        "alarma"
+      ]
+    },
+    {
+      "name": "ANCPI Caraș-Severin",
+      "systems": "Interfoane de ghișeu",
+      "kinds": [
+        "interfonie"
+      ]
+    },
+    {
+      "name": "Restaurant Casa Oltenească",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Clock's Pub",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Taverna Maria",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Glass Rom Impex",
+      "systems": "Sistem supraveghere video, sistem alarmare antiefracție, sistem videointerfon",
+      "kinds": [
+        "video",
+        "alarma",
+        "interfonie"
+      ]
+    },
+    {
+      "name": "Bilga Prest",
+      "systems": "Sisteme alarmare efracție, sisteme supraveghere video, sisteme automatizări porți auto și pietonale",
+      "kinds": [
+        "video",
+        "alarma",
+        "porti"
+      ]
+    },
+    {
+      "name": "Magyar Suzuki Zrt, reprezentanța",
+      "systems": "Sistem deschidere poartă auto cu telecomandă",
+      "kinds": [
+        "porti"
+      ]
+    },
+    {
+      "name": "Muzeul Național al Literaturii Române",
+      "systems": "Sistem poartă antifurt",
+      "kinds": [
+        "antifurt"
+      ]
+    },
+    {
+      "name": "Meteorast Prod",
+      "systems": "Sistem supraveghere video, sistem alarmare și avertizare efracție",
+      "kinds": [
+        "video",
+        "alarma"
+      ]
+    },
+    {
+      "name": "Energoice",
+      "systems": "Sistem desfumare",
+      "kinds": [
+        "desfumare"
+      ]
+    },
+    {
+      "name": "Pavone Profumi",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Techem Energy Services",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Toymania",
+      "systems": "Sistem deschidere poartă auto prin GSM",
+      "kinds": [
+        "porti"
+      ]
+    },
+    {
+      "name": "Maxotech Control",
+      "systems": "Sistem alarmă antiefracție",
+      "kinds": [
+        "alarma"
+      ]
+    },
+    {
+      "name": "Inorogul Impex",
+      "systems": "Sistem alarmare și avertizare efracție",
+      "kinds": [
+        "alarma"
+      ]
+    },
+    {
+      "name": "Ambasada Republicii Arabe Egipt",
+      "systems": "Sisteme de securitate mecanică",
+      "kinds": [
+        "seifuri"
+      ]
+    },
+    {
+      "name": "Regus Rosetti International",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Kern Communications System România",
+      "systems": "Sistem alarmare antiefracție",
+      "kinds": [
+        "alarma"
+      ]
+    },
+    {
+      "name": "Rokura System",
+      "systems": "Sistem alarmare antiefracție",
+      "kinds": [
+        "alarma"
+      ]
+    },
+    {
+      "name": "Andrada Servexim",
+      "systems": "Sistem supraveghere video",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Booster Shop",
+      "systems": "Sistem supraveghere video, sistem alarmă antiefracție",
+      "kinds": [
+        "video",
+        "alarma"
+      ]
+    },
+    {
+      "name": "Episcopia Giurgiului",
+      "systems": "Sistem supraveghere video wireless",
+      "kinds": [
+        "video"
+      ]
+    },
+    {
+      "name": "Compania Hai-Hui",
+      "systems": "Sistem alarmă antiefracție",
+      "kinds": [
+        "alarma"
+      ]
+    },
+    {
+      "name": "Geodis Calberson România",
+      "systems": "Rețea voce-date",
+      "kinds": [
+        "retele"
+      ]
+    },
+    {
+      "name": "Honeywell Garrett",
+      "systems": "Rețea voce-date, sistem control acces",
+      "kinds": [
+        "acces",
+        "retele"
+      ]
+    }
+  ]
+}
