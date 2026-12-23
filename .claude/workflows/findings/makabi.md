@@ -26,9 +26,10 @@ The sidebar's "Noutati" and "Contact" boxes became the announcement on the front
 
 ## Choices to confirm with the company
 
-- Address: Calea Baciului 179 B, from the contact page. The 2012 announcement plans another registered office; the pages do not mention it.
+- Address: Calea Baciului nr. 179 B, as on every page of the website. The 2012 announcement plans another registered office
+  after the division, so the pages label this one "Adresă", not "Sediu", and ask visitors to phone before they come.
 - The register number is from 2008, but no page gives a founding year, so none is shown.
-- The announcement's document holds details of private persons: only its title and date are shown, with a link to the official announcements page.
+- The announcement: only its title and date are shown, with a link to the official announcements page.
 
 ## Pictures
 

@@ -40,7 +40,7 @@ async function HomeHero({ hero }: { hero: HeroData }) {
             <a href={`mailto:${c.email}`}>{c.email}</a>
           </p>
           <p>
-            <span>Sediu</span>
+            <span>Adresă</span>
             {joined(c.address.join(', '))}
           </p>
         </div>
