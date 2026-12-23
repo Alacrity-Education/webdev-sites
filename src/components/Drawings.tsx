@@ -1,6 +1,6 @@
 /** The largest piece the workshop can take, to scale: 2500 × 1300 × 300 mm (5 mm to a unit, depth at half scale). */
 export const Plate = () => (
-  <svg className="plate" viewBox="0 0 690 262" role="img" aria-label="Desen la scară: placă de 2500 pe 1300 de milimetri, cu grosimea de 300 de milimetri">
+  <svg className="plate" viewBox="14 40 690 222" role="img" aria-label="Desen la scară: placă de 2500 pe 1300 de milimetri, cu grosimea de 300 de milimetri">
     <path d="M20 146L112 54H612L520 146Z" fill="#fff" />
     <path d="M20 146H520V206H20Z" fill="#d8d8d6" />
     <path d="M520 146L612 54V114L520 206Z" fill="#fda600" />
@@ -24,7 +24,7 @@ export const StreetMap = () => (
     <circle cx="268" cy="385" r="8" fill="#ececea" />
     <g className="map-names">
       <text x="246" y="200">Str. Craiovei (DN65)</text>
-      <text x="482" y="299">Str. Basarabiei</text>
+      <text x="618" y="299" textAnchor="end">Str. Basarabiei</text>
       <text x="82" y="350">Str. V. Pârvan</text>
       <text x="548" y="150" textAnchor="end">Str. Gh. Doja</text>
     </g>

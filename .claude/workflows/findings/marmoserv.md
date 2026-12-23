@@ -37,3 +37,4 @@ The menu is flat and has three items. They keep their labels and order. The serv
 
 - A collage on a small website can be cut into separate photos. Show them no larger than they are.
 - `src/components/Drawings.tsx` has a simple street sketch: enough to find a place, without a map service.
+- Labels in an SVG that grow on phones can be cut off at its edge, and an overflow test does not see it. Compare each `text` box with its `svg` at 320 and 375 px, and anchor labels near the right edge with `textAnchor="end"`.
