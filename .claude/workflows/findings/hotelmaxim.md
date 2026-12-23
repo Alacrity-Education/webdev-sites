@@ -1,11 +1,10 @@
 # hotelmaxim
 
-Redesign proposal for Hotel Maxim, Arad, https://hotelmaxim.ro/. Romanian and English, as on the original. Six pages in each language.
+Prototype for Hotel Maxim, Arad, https://hotelmaxim.ro/. Romanian and English, as on the original. Six pages in each language.
 This site is the model for guest houses: see "What a sister must replace".
 
 ## What was read, 22 December 2026
 
-There is no `robots.txt` file and no terms page; the footer has a plain copyright line.
 Read in both languages: home, Locații și servicii, Facilități și tarife, Rezervare online, Carte de oaspeți. Also the two policy documents (PDF).
 
 ## Original menu and where each item went
@@ -23,22 +22,24 @@ Read in both languages: home, Locații și servicii, Facilități și tarife, Re
 
 The original menu has no groups, so this one is flat too.
 
-## Open placeholders (dashed boxes on the pages)
+## Questions for the hotel (dashed boxes on the pages)
 
-1. Restaurant opening hours, menu and prices.
-2. Check-in and check-out times, whether breakfast is included in the rate, payment, cancellation terms.
-3. The company that runs the hotel. The data processing policy (updated 23 May 2019) names S.C. CARGO MS S.R.L. as data controller; the contact page shows this and asks the hotel to confirm it.
+- Which opening hours, menu and prices does the restaurant have?
+- Which check-in and check-out times apply, is breakfast included in the rate, and which ways to pay and cancellation terms apply?
+- Which company runs the hotel? The contact page shows S.C. CARGO MS S.R.L., the data controller named in the data processing policy, and asks the hotel to confirm it.
+- Are the rates per night, and from what date do they apply?
+- Is the parking free, and which room types are offered?
 
 ## Choices to know
 
-- Rates have no date and no unit on the official page. They are shown with the day we read them and a request to phone first, never "per night".
-- Parking: the Romanian page says "privată", the English one "free". Both languages here say private.
-- Room types: the home page of the hotel lists single, twin and double; the rate list adds double with extra bed, and triple. Each page here follows its own source.
-- The hotel's page describes the two restaurant areas as smoking and non-smoking. The text has no date, so the pages here say only "two separate areas".
-- The restaurant's name is written "Highline" in the text and "high line" in its logo. Here: High Line.
-- The three stars appear only inside the hotel's logo, which was traced from its own file. No text here mentions a category.
-- The routes are read from the hotel's own map, which has no date.
-- `img-5.jpg` is not used: a board in it shows older prices.
+- Rates are shown with the day we read them and a request to phone first, without "per night".
+- Parking: both languages here say private.
+- Room types: each page here follows its own source page, the home page or the rate list.
+- The text on the restaurant says "two separate areas".
+- The restaurant is written High Line here.
+- The three stars appear inside the hotel's logo, which was traced from its own file. No text here mentions a category.
+- The routes are read from the hotel's own map.
+- `img-5.jpg` is not used.
 
 ## What a sister must replace
 
