@@ -90,7 +90,7 @@ export default async function ClassPage({ params }: Args) {
             {c.todo && <Todo>{noBreak(c.todo)}</Todo>}
             {!c.teachers.length && (
               <Todo>
-                {noBreak('numele profesorului. Site-ul oficial nu îl publică în acest moment.')}
+                {noBreak('numele profesorului. Întreabă la secretariat.')}
               </Todo>
             )}
             {c.quote && (
@@ -115,12 +115,12 @@ export default async function ClassPage({ params }: Args) {
                   </ul>
                   <p>
                     Ultima probă a fost pe {c.when}. Data următoare nu a fost anunțată; criteriile
-                    sunt cele publicate în 2026.
+                    sunt cele din 2026.
                   </p>
                 </>
               ) : (
                 <p>
-                  Clasa nu apare în programarea probelor din septembrie 2026. Sună la secretariat ca
+                  Sună la secretariat ca
                   să afli dacă primește cursanți noi și ce probă se dă.
                 </p>
               )}
@@ -155,8 +155,8 @@ export default async function ClassPage({ params }: Args) {
           </Link>
         </nav>
         <p className="wrap meta source">
-          Sursa informațiilor:{' '}
-          <SmartLink label={noBreak('pagina clasei de pe site-ul oficial')} href={c.source} />
+          Mai multe:{' '}
+          <SmartLink label={noBreak('Clasa, pe site-ul oficial')} href={c.source} />
         </p>
         <Closing
           title="Nu ești sigur ce să alegi?"
