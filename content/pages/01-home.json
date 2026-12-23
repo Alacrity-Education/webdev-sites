@@ -1,0 +1,183 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Gama Travel & Events | Turism, congrese și cadouri, București",
+    "description": "Agenție de turism și organizator de congrese și evenimente în București. Călătorii în țară și în străinătate, conferințe, team building și cadouri gourmet."
+  },
+  "hero": {
+    "title": "Agenție de turism și organizator de evenimente, în București",
+    "lead": "Lăsați în seama noastră călătoria, vacanța sau conferința.",
+    "doors": [
+      {
+        "label": "Turism",
+        "href": "/turism",
+        "text": "Cazări, bilete de avion, asigurări și transport, în țară și în străinătate.",
+        "photo": {
+          "image": {
+            "$ref": "media/1"
+          },
+          "ring": "orange",
+          "focus": "58% 50%"
+        }
+      },
+      {
+        "label": "Congrese și evenimente",
+        "href": "/p-c-o",
+        "text": "Congrese, conferințe, team building, conferințe de presă și petreceri.",
+        "photo": {
+          "image": {
+            "$ref": "media/2"
+          },
+          "ready": true
+        }
+      },
+      {
+        "label": "Cadouri",
+        "href": "/cadouri",
+        "text": "Cadouri gourmet de Paște și de Crăciun, pentru zile onomastice și aniversări.",
+        "photo": {
+          "image": {
+            "$ref": "media/4"
+          },
+          "ready": true
+        }
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "eventsTeaser",
+      "title": "Evenimente organizate",
+      "text": [
+        "Câteva dintre evenimentele din portofoliul 2007–2014."
+      ],
+      "photo": {
+        "image": {
+          "$ref": "media/3"
+        },
+        "ready": true
+      },
+      "rows": [
+        {
+          "year": "2007",
+          "what": "Congresul aniversar al Asociației Medicale Române, 150 de ani",
+          "where": "București"
+        },
+        {
+          "year": "2008",
+          "what": "Petrecere de Crăciun la Ateneul Român, client Siveco România",
+          "where": "București"
+        },
+        {
+          "year": "2010",
+          "what": "Team building, client Nycomed",
+          "where": "Păstrăvăria Albota, Sibiu"
+        },
+        {
+          "year": "2011",
+          "what": "Congresul Central European de Urologie",
+          "where": "Timișoara"
+        },
+        {
+          "year": "2013",
+          "what": "Congresul Național de Dermatologie",
+          "where": "Târgu Mureș"
+        },
+        {
+          "year": "2014",
+          "what": "Conferință de presă de Ziua Mondială a Psoriazisului",
+          "where": "București"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Tot portofoliul",
+          "href": "/p-c-o/portofoliu"
+        }
+      ]
+    },
+    {
+      "blockType": "placesTeaser",
+      "title": "Am fost, am văzut, recomandăm",
+      "text": [
+        "Pensiuni, conace și hoteluri din România, din lista noastră din 2019. La cerere vă oferim tarife."
+      ],
+      "actions": [
+        {
+          "label": "Toate recomandările",
+          "href": "/turism/recomandam"
+        }
+      ],
+      "items": [
+        {
+          "label": "Valea Prahovei",
+          "href": "/turism/recomandam#valea-prahovei",
+          "text": "Atra Doftana, Satul Prunilor, Ferma Club"
+        },
+        {
+          "label": "Transilvania",
+          "href": "/turism/recomandam#transilvania",
+          "text": "Casa de Oaspeți, Pastel Chalet, Vama 54"
+        },
+        {
+          "label": "Oltenia și Muntenia",
+          "href": "/turism/recomandam#oltenia-muntenia",
+          "text": "Conacul Bunicilor, Conacul Maldăr, Casa cu pomi"
+        },
+        {
+          "label": "Moldova",
+          "href": "/turism/recomandam#moldova",
+          "text": "Cerdac Cotești, Chalet Hovel, Pensiunea Manoir Mignon"
+        },
+        {
+          "label": "Delta Dunării",
+          "href": "/turism/recomandam#delta-dunarii",
+          "text": "Pensiunea Delta Dreams, Casa Teo, Pensiunea Egreta Uzlina"
+        },
+        {
+          "label": "Banat",
+          "href": "/turism/recomandam#banat",
+          "text": "Hotel Restaurant Stejarul, Pensiunea Schwabenhaus, Pensiunea Gasthof Tirol"
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Pregătim oferte personalizate, după nevoile, preferințele și bugetul dumneavoastră."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 021 315 40 12",
+          "href": "tel:+40213154012"
+        },
+        {
+          "label": "Scrieți un e-mail",
+          "href": "mailto:office@gamatravelevents.ro"
+        }
+      ],
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[021 315 40 12](tel:+40213154012)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0730 103 477](tel:+40730103477)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@gamatravelevents.ro](mailto:office@gamatravelevents.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Puțul lui Crăciun nr. 34, et. 1, ap. 2, sector 1, București"
+        }
+      ]
+    }
+  ]
+}
