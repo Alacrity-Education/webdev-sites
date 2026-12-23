@@ -1,6 +1,6 @@
 # casadetraduceri
 
-Redesign prototype for Casa de Traduceri, translation and interpreting company in Bucharest, sector 3. Source: https://casadetraduceri.ro/ (Romanian, with a real English version under `/en/`), read on 22 December 2026.
+Redesign prototype for Casa de Traduceri, translation and interpreting company in Bucharest, sector 3. Source: https://casadetraduceri.ro/ (Romanian and English under `/en/`), read on 22 December 2026.
 
 ## Original menu and where each item went
 
@@ -21,23 +21,21 @@ Redesign prototype for Casa de Traduceri, translation and interpreting company i
 
 The playful names of the rooms are kept; each menu item has a short plain note under it (`note` in `header.json`).
 
-## Open placeholders
+## Questions for the company
 
-- Price list: rates come only in a quotation for each project.
-- Opening hours.
-- Projects and case studies for the library page, with the clients' consent.
-- Team: no names or photos on the site today.
-- Offices in other cities, where notarized translations are picked up.
+- Is there a price list? Rates come in a quotation for each project.
+- Opening hours?
+- Projects and case studies for the library page, with the clients' consent?
+- Names and photos of the team?
+- Offices in other cities, where notarized translations are picked up?
+- How old is the company? "din 2001" is used.
+- What is the rush charge? The site says only that a charge may apply.
+- What is the smallest unit for simultaneous and consecutive interpreting? The site says "in general, per day or half-day".
+- How many interpreters work at an event: 2 per event, or two for each language pair? Both are shown.
+- Are the company details of the Romanian page right for `/en/company-details`? They are used.
+- Which jobs are open? Both languages ask visitors to write or call first.
 
-## Differences between official pages
-
-- Age of the company: "10 years" and "21 de ani" on undated pages. Only "din 2001" is used.
-- Rush charge: 50% or 75% in one part of the terms, up to 200% in another. The site says only that a charge may apply.
-- Smallest unit for simultaneous and consecutive interpreting: one day in one part of the terms, half a day in another. The site says "in general, per day or half-day".
-- Interpreters: "in general 2 per event" in one part of the terms, two for each language pair at simultaneous and consecutive interpreting in another. Both are shown.
-- The English identification page of the original is from 2011 and has another address, capital and accounts. `/en/company-details` uses the Romanian page, changed on 18 February 2026.
-- The Romanian page lists four jobs, the English one two. The page was last changed on 9 July 2020 (`wp-json/wp/v2/pages`), so both languages say so and ask visitors to write or call first.
-- The terms define a working day as at most 8 hours between 9:30 and 18:00. This is a definition in a contract, not opening hours, so it is not shown.
+The terms define a working day as at most 8 hours between 9:30 and 18:00. This is a definition in a contract, not opening hours, so it is not shown.
 
 ## Notes
 
