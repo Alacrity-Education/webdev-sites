@@ -1,7 +1,6 @@
 import { Docs } from '@/site/components/Docs'
 import { Ext, PageHead } from '@/site/components/ui'
-import { CHECKED, NOTICES, OFFICIAL } from '@/site/facts'
-import { formatDate } from '@/site/lib/dates'
+import { NOTICES, OFFICIAL } from '@/site/facts'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -14,7 +13,7 @@ export default function Notices() {
   return (
     <>
       <PageHead
-        lead={`Cele mai noi anunțuri publicate până la ${formatDate(CHECKED)}. Termenele sunt în fiecare document.`}
+        lead="Cele mai noi anunțuri, până în decembrie 2026. Termenele sunt în fiecare document."
         title="Anunțuri"
       />
       <div className="wrap band docs">
@@ -29,7 +28,7 @@ export default function Notices() {
               <Ext href={`${OFFICIAL}/noutati/`}>Concursuri de angajare 2024–2025</Ext>
             </li>
             <li>
-              <Ext href={`${OFFICIAL}/informatii-de-interes-public/`}>Noutăți publicate în 2024</Ext>
+              <Ext href={`${OFFICIAL}/informatii-de-interes-public/`}>Noutăți din 2024</Ext>
             </li>
           </ul>
         </section>

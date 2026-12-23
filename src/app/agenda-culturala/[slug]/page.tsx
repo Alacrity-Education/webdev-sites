@@ -51,7 +51,7 @@ export default async function EventPage({ params }: Props) {
             </p>
           )}
           <p>
-            <Ext href={e.source}>{e.sourceLabel ?? 'Anunțul oficial'}</Ext>
+            <Ext href={e.source}>{e.sourceLabel ?? 'Anunțul, pe site-ul oficial'}</Ext>
           </p>
           <p className="more">
             <a href="/agenda-culturala">Toate evenimentele</a>

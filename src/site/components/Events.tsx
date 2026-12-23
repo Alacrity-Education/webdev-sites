@@ -1,7 +1,7 @@
 'use client'
 import React from 'react'
 import type { EventDoc, Photo } from '../content'
-import { dayNumber, formatDate, formatRange, monthName, type Now } from '../lib/dates'
+import { dayNumber, formatRange, monthName, type Now } from '../lib/dates'
 import { useNow } from '../lib/useNow'
 import { Pic, Star } from './ui'
 
@@ -63,7 +63,7 @@ export function EventGroups({
   const past = events.filter((e) => over(e, now)).slice(0, limit)
   const seen = (
     <>
-      Am verificat site-ul oficial pe {formatDate(checked)}. Vezi și{' '}
+      Pentru noutăți, vezi și{' '}
       <a href={facebook}>
         pagina de Facebook<span aria-hidden="true">{'\u00a0'}↗</span>
       </a>

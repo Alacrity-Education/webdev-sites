@@ -159,7 +159,7 @@ export const FESTIVALS = [
   },
   {
     name: 'Întâlnirea epigramiștilor',
-    kind: 'Festival-\u2060concurs național. La ultima ediție publicată, 84 de epigramiști au trimis 336 de epigrame.',
+    kind: 'Festival-\u2060concurs național. În 2025, 84 de epigramiști au trimis 336 de epigrame.',
     last: 'Ediția a XXXVIII-\u2060a',
     date: '4 octombrie 2025',
     href: '/agenda-culturala/intalnirea-epigramistilor-2025',
