@@ -36,7 +36,7 @@ The menu is flat, but the services page groups its own pages. That group is the 
 
 ## Notes
 
-- The pages have no dates. Prices and hours are shown with a request to phone first, on the home page too.
+- The pages have no dates. Prices are dated around 2010 (footer year), with a request to phone first. The home page has none.
 - Prices are in one file, `content/globals/tariffs.json`; pages pick rows by `ids`, so they cannot disagree.
 - The recommendation letters are scans. Dates, areas and headcounts are read from them; each area belongs to one client and they are not
   added up. Signatories are not named on the pages. Dated letters are from February 2009, May 2010 and October 2010; the others have no date.
@@ -48,3 +48,8 @@ The menu is flat, but the services page groups its own pages. That group is the 
 - `public/nufar.svg`: the water lily of the firm's pages, generated as petals projected from 3D.
 - Code started from the `corpsolclean` branch. New blocks: `Places`, `Tariffs`, `Letters`, `Jobs`.
 - Five short items and a phone button fit in one bar from 1024 px.
+
+## Questions for the company
+
+- Which prices apply now? The ones shown are dated around 2010 and are not on the home page.
+- Which certificates are in force?
