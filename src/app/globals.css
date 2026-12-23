@@ -82,7 +82,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .hero .lead { margin-top: 1.25rem; max-width: 34rem; }
 .hero .actions { margin-top: 1.75rem; }
 /* The photo has wide white margins; the negative ones let the applicator fill its half. */
-.hero-main img { width: min(100%, 27rem); margin: -1.75rem auto -3rem; mix-blend-mode: multiply; pointer-events: none; }
+.hero-main img { width: min(100%, 27rem); margin: 0 auto -3rem; pointer-events: none; }
 @media (min-width: 56rem) {
   .hero-main { grid-template-columns: minmax(0, 11fr) minmax(0, 10fr); align-items: center; }
   .hero-text { position: relative; z-index: 1; padding-block: 3rem 4rem; }
