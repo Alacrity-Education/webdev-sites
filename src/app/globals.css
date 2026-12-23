@@ -161,7 +161,7 @@ main:focus { outline: none; }
   .footer-top { grid-template-columns: minmax(0, 1fr); }
   .site-footer nav a { padding-block: 0.5rem; }
   .facts div { grid-template-columns: minmax(0, 8rem) minmax(0, 1fr); }
-  .map img { aspect-ratio: 1; object-fit: cover; }
+  .map img { aspect-ratio: 5 / 4; object-fit: cover; }
   .truck text { font-size: 0.95px; }
 }
 @media (max-width: 420px) {

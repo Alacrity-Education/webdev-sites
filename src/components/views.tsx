@@ -19,11 +19,19 @@ const range = (lang: Lang, g: Group, key: 'kg' | 'm3') => {
   const [lo, hi] = [all[0], all.at(-1)!]
   return lo === hi ? num(lang, lo) : `${num(lang, lo)}${DASH}${num(lang, hi)}`
 }
-const dims = (lang: Lang, x: Vehicle) => `${x.l.map((n) => metres(lang, n)).join(' + ')} × ${metres(lang, x.w)} × ${metres(lang, x.h)} m`
+const dims = (lang: Lang, x: Vehicle) => {
+  const l = x.l.map((n) => metres(lang, n)).join(' + ')
+  return `${x.l.length > 1 ? `(${l})` : l} × ${metres(lang, x.w)} × ${metres(lang, x.h)} m`
+}
+
+/** Tractor and trailer numbers; a line breaks only between them. */
+const Plate = ({ plate }: { plate: string }) => (
+  <span>{plate.split(' / ').map((n, i) => <span key={n}>{i > 0 && ' / '}<span className="nowrap">{n}</span></span>)}</span>
+)
 
 const Map = ({ lang }: P) => (
   <figure className="map">
-    <img src="/brand/harta.svg" width={1000} height={640} alt={T[lang].contact.mapAlt} loading="lazy" />
+    <img src="/brand/harta-lemnarilor.svg" width={1000} height={640} alt={T[lang].contact.mapAlt} loading="lazy" />
     <figcaption>{T[lang].contact.mapCredit}</figcaption>
   </figure>
 )
@@ -237,7 +245,7 @@ function Fleet({ lang }: P) {
             <h2>{t.groups[g.id].plural}</h2>
             <figure className="drawn">
               <Truck group={g} lang={lang} />
-              <figcaption>{drawnVehicle(g).type}, {drawnVehicle(g).plate}</figcaption>
+              <figcaption>{drawnVehicle(g).type}, <Plate plate={drawnVehicle(g).plate} /></figcaption>
             </figure>
             <table className="fleet">
               <thead><tr><th scope="col">{f.vehicle}</th><th scope="col">{f.plate}</th><th scope="col">{f.kg}</th><th scope="col">{f.m3}</th><th scope="col">{f.dims}</th></tr></thead>
@@ -245,8 +253,8 @@ function Fleet({ lang }: P) {
                 {g.vehicles.map((x) => (
                   <tr key={x.plate}>
                     <th scope="row">{x.type}</th>
-                    <td data-label={f.plateShort}><span>{x.plate.split(' / ').map((n, i) => <span key={n}>{i > 0 && ' / '}<span className="nowrap">{n}</span></span>)}</span></td>
-                    <td data-label={f.kg}><span><b>{num(lang, x.kg)}&nbsp;kg</b>{x.parts && <> ({x.parts.map((n) => num(lang, n)).join(' + ')})</>}</span></td>
+                    <td data-label={f.plateShort}><Plate plate={x.plate} /></td>
+                    <td data-label={f.kg}><span><b>{num(lang, x.kg)}&nbsp;kg</b></span></td>
                     <td data-label={f.m3}><b>{num(lang, x.m3)}&nbsp;m³</b></td>
                     <td data-label={f.dimsShort}>{dims(lang, x)}</td>
                   </tr>

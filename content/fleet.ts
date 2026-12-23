@@ -1,10 +1,10 @@
 /** The vehicle list of minden-s.ro (Romanian page, 2024). Payload in kg, volume in m³, load space in metres. */
-export type Vehicle = { type: string; plate: string; kg: number; parts?: [number, number]; m3: number; l: [number] | [number, number]; w: number; h: number }
+export type Vehicle = { type: string; plate: string; kg: number; m3: number; l: [number] | [number, number]; w: number; h: number }
 export type GroupId = 'semiremorca' | 'tandem' | 'camion-mare' | 'camion' | 'utilitara'
 export type Group = { id: GroupId; shape: 'semi' | 'tandem' | 'truck' | 'van'; drawn: string; vehicles: Vehicle[] }
 
-const v = (type: string, plate: string, kg: number, m3: number, l: Vehicle['l'], w: number, h: number, parts?: [number, number]): Vehicle =>
-  ({ type, plate, kg, m3, l, w, h, parts })
+const v = (type: string, plate: string, kg: number, m3: number, l: Vehicle['l'], w: number, h: number): Vehicle =>
+  ({ type, plate, kg, m3, l, w, h })
 
 export const fleet: Group[] = [
   {
@@ -21,7 +21,7 @@ export const fleet: Group[] = [
   },
   {
     id: 'tandem', shape: 'tandem', drawn: 'HR-11-MON',
-    vehicles: [v('MAN Tandem', 'HR-11-MON / HR-34-DEN', 9000, 117, [6.43, 9.05], 2.48, 3.05, [5700, 7500])],
+    vehicles: [v('MAN Tandem', 'HR-11-MON / HR-34-DEN', 9000, 117, [6.43, 9.05], 2.48, 3.05)],
   },
   {
     id: 'camion-mare', shape: 'truck', drawn: 'HR-56-MON',

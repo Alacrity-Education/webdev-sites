@@ -21,7 +21,7 @@ export function pageMetadata(lang: Lang, page: Page): Metadata {
     alternates: { canonical: PATHS[lang][page], languages },
     openGraph: {
       title, description, type: 'website', siteName: NAME, locale: LOCALE[lang], url: PATHS[lang][page],
-      images: [{ url: '/images/volvo-hr54min-og.jpg', width: 1200, height: 630, alt: T[lang].photoAlt('Volvo FH 460', T[lang].colours.green, 'HR-54-MIN') }],
+      images: [{ url: '/images/volvo-hr54min-og.jpg', width: 1200, height: 630, alt: T[lang].photoAlt('Volvo EEV', T[lang].colours.green, 'HR-54-MIN') }],
     },
   }
 }
