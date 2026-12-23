@@ -253,8 +253,12 @@ const Render: React.FC<{ block: Block; c: Contact }> = ({ block: b, c }) => {
                 ))}
               </React.Fragment>
             ))}
-            <h3>Fax</h3>
-            <p className="big">{c.fax}</p>
+            {c.fax.map((f) => (
+              <React.Fragment key={f.label}>
+                <h3>Fax {f.area}</h3>
+                <p className="big">{f.label}</p>
+              </React.Fragment>
+            ))}
           </section>
           <section>
             <h2>E-mail</h2>

@@ -12,6 +12,8 @@ export const joined = (s: string) =>
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     // Model codes ("BC-5500", "M-30") stay whole.
     .replace(/([A-Z]{1,4})-(?=\d)/g, '$1-\u2060')
+    // So do catalogue numbers ("B7538-CAL").
+    .replace(/\b([A-Z]\d{4})-(?=[A-Z\d])/g, '$1-\u2060')
     // Quantities and dates stay on one line.
     .replace(/(\d) (?=(?:ml|L|KB|MB|cm|kg|nm)(?![\p{L}]))/gu, '$1\u00a0')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')

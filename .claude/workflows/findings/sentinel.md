@@ -26,8 +26,10 @@ fields of work, and a laboratory section with its own menu and a left column.
   security section. Motif: the logo's three beams, each ending on one field.
 - Main phone: 0743 390 248, the number given for every field. The other numbers stand under their own field.
 - Laboratory data is from 2010 and says so; visitors are asked to phone for the present offer.
-- Both packaging lists (July 2010) are shown as tables and linked as PDF.
+- Both packaging lists (2010) are shown as tables and linked as PDF.
 - Documents are named after what each file holds, with the date in the file.
+- Two fax numbers: 0264 450 733 for the laboratory, 0372 895 281 for dental equipment and security.
+- The 12-month warranty is shown only on the BC3200 page, with the 2010 data it belongs to.
 - Bank accounts are left out: not needed to ask for an offer.
 
 ## Open placeholders
@@ -41,7 +43,7 @@ fields of work, and a laboratory section with its own menu and a left column.
 - Which phone and fax numbers are in use, and for which field?
 - Which analyzers, reagents and brands are on offer now? Is LightWalker still offered?
 - Which warranty applies to new equipment?
-- Which documents and authorisations are in force? Are there files for Coulter Onyx training and the M-50 safety sheet?
+- Which documents and authorisations are in force? Should documents for Coulter Onyx training and M-50 reagents be added?
 - Which brands of alarm, video and access control systems are installed, and is there a licence to mention?
 - Should bank details appear on the contact page?
 
@@ -50,4 +52,5 @@ fields of work, and a laboratory section with its own menu and a left column.
 - Zilla Slab has old-style figures by default: "BC5500" looked like "BCssoo". Set `font-variant-numeric: lining-nums`.
 - Source Sans 3 from Google Fonts has ¹ ² ³ but not ⁹: write powers with `<sup>`.
 - Tables from a PDF: `pdftotext -layout`, then split at two or more spaces and assert the number of columns.
+- Column widths set for wide tables also apply to stacked cells: reset them to `width: auto` on phones.
 - `data-label` on each cell lets three- and four-column tables stack on phones without a second markup.

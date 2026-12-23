@@ -19,7 +19,7 @@ export type Contact = {
   email: string
   main: Action
   phones: { area: string; items: Action[] }[]
-  fax: string
+  fax: { area: string; label: string }[]
 }
 export type Table = {
   id: string
