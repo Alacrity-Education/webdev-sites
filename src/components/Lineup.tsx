@@ -20,7 +20,7 @@ export async function Lineup() {
           </li>
         ))}
       </ul>
-      <p className="wrap">Sunați ca să aflați ce este disponibil.</p>
+      <p className="wrap">Utilaje fabricate între 2006 și 2017. Sunați ca să aflați ce este disponibil.</p>
     </nav>
   )
 }

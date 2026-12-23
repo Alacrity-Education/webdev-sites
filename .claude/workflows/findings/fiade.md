@@ -60,3 +60,7 @@ The pages now speak only to visitors. The earlier wording, with the source and d
 - Site-ul oficial nu publică programul, prețurile, costul transportului, garanția sau perioada minimă de închiriere. Până le comunică firma, întrebați la telefon.
 - Societăți naționale și internaționale, așa cum apar în prezentarea firmei de pe site-ul oficial. Lista nu are dată.
 - inclus; lista menționează „20 tone”, fără alte precizări
+
+## Questions for the company
+
+- From which years are the rental contracts with the listed companies?
