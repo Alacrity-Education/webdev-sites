@@ -35,7 +35,7 @@ export default function Page() {
           {included.map(([t, d]) => <li key={t}><h3>{t}</h3><p>{d}</p></li>)}
         </ul>
         <p className="after">
-          Pagina de acoperire anunță și <a href="/acoperire">Serviciul Prima Oră</a>, cu livrare în intervalul 8-11 a.m.
+          Pagina de acoperire anunță și <a href="/acoperire">Serviciul Prima Oră</a>, cu livrare în intervalul <span className="nowrap">8-11 a.m.</span>{' '}
           Tariful lui nu este publicat separat: întrebați la <Tel />.
         </p>
       </section>

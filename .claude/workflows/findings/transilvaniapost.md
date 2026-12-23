@@ -40,5 +40,6 @@ The original menu is one flat column of six items, without groups. Same labels a
 - The bat was traced from the letterhead of a PDF (`pdfimages`), much larger there than in the web logo. The missing wing tip came from the small logo.
 - County outlines: Nominatim, `county=<name>&polygon_geojson=1&polygon_threshold=0.004`, one request every 1.5 s. The outlines are in `public/brand/judete.svg`, drawn with `<use>` so CSS sets the colours. A town with a common name needs the county too: "Sfântu Gheorghe" alone returned a village in another county.
 - A label drawn across a county border stays readable with `paint-order: stroke` in the colour of the land.
+- On a map, check that each name is nearest to its own dot. "Odorheiu Secuiesc" first sat beside the dot of Sighișoara. Long names can go on two lines (`lines` in `content/coverage.ts`).
 - The example on `/tarife` is our own calculation from the published rule, and says so.
 - Structure borrowed from alitrans (Shell, Bits); no text, facts or colours.

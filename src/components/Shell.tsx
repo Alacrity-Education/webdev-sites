@@ -53,7 +53,7 @@ export function Shell({ children }: { children: ReactNode }) {
           </nav>
         </div>
         <div className="wrap footer-end">
-          <p>{LEGAL}, CUI {CUI}, <span className="nowrap">{REG}</span>. Sediu social: {SEAT}.</p>
+          <p>{LEGAL}, CUI {CUI}, <span className="nowrap">{REG}</span>. Sediu social: {SEAT.replace(/Cluj-Napoca$/, '')}<span className="nowrap">Cluj-Napoca</span>.</p>
           <p>Propunere de redesign realizată de Alacrity. Site neoficial; site-ul oficial: <a href={OFFICIAL}>transilvaniapost.ro</a></p>
         </div>
       </footer>

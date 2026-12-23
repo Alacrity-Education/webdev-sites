@@ -30,7 +30,7 @@ export default function Page() {
           <div className="prose">
             <h2>Care greutate contează</h2>
             <p>Tariful se calculează la cea mai mare dintre greutatea reală și cea volumetrică.</p>
-            <p className="formula">lungime × lățime × înălțime : 6000</p>
+            <p className="formula">lungime × lățime × înălțime{' '}<span className="nowrap">: 6000</span></p>
           </div>
           <div className="prose">
             <h3>Exemplu calculat de noi</h3>

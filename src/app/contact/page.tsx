@@ -21,7 +21,7 @@ export default function Page() {
       <section className="wrap section">
         <Branches level={2} />
         <Source page="pagini/contact.html">Orarul obișnuit.</Source>
-        <Gap>Până la ce oră se poate comanda o ridicare în aceeași zi, dacă se lucrează sâmbăta și adresa din Sibiu, oraș pentru care firma anunță angajări.</Gap>
+        <Gap>Ora până la care se poate comanda o ridicare în aceeași zi; dacă se lucrează sâmbăta; adresa din Sibiu, oraș pentru care firma anunță angajări.</Gap>
       </section>
       <div className="tint"><HolidaySchedule /></div>
       <section className="wrap section two">
@@ -32,7 +32,7 @@ export default function Page() {
         </div>
         <div className="prose">
           <h2>Aveți cont?</h2>
-          <p>Scrisorile de transport se fac în aplicația firmei, cu utilizatorul primit de la ea.</p>
+          <p>Scrisorile de transport se fac în aplicația firmei. Accesul este permis doar utilizatorilor autorizați.</p>
           <p className="buttons"><Ext className="btn" href={EASYAWB}>Deschide EasyAWB</Ext></p>
         </div>
       </section>

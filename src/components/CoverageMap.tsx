@@ -14,12 +14,12 @@ export const CoverageMap = ({ className = '' }: { className?: string }) => (
       {counties.flatMap((c) => c.towns).map((t) => (
         <g key={t.name} className={`${t.big ? '' : 'map-small'} ${t.branch ? 'map-branch' : ''} ${t.at === 'below' ? 'map-below' : ''}`}>
           <circle cx={t.x} cy={t.y} r={t.branch ? 9 : 5.5} />
-          <text {...place(t)}>{t.name}</text>
+          <text {...place(t)}>{t.lines ? t.lines.map((l, i) => <tspan key={l} x={place(t).x} dy={i ? 21 : 0}>{l}</tspan>) : t.name}</text>
         </g>
       ))}
     </svg>
     <figcaption>
-      <span className="key" aria-hidden="true" /> Punctele Transilvania Post din Cluj-Napoca și Timișoara.{' '}
+      <span className="key" aria-hidden="true" /> Punctele Transilvania Post din <span className="nowrap">Cluj-Napoca</span> și Timișoara.{' '}
       Date de hartă © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>
     </figcaption>
   </figure>

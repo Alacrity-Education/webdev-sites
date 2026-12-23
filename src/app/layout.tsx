@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   icons: { icon: '/brand/favicon.svg' },
   openGraph: {
     locale: 'ro_RO', type: 'website', siteName: 'Transilvania Post',
-    images: [{ url: '/brand/distribuire.png', width: 1200, height: 630, alt: 'Transilvania Post, curier rapid în Transilvania' }],
+    images: [{ url: '/brand/distribuire-2.png', width: 1200, height: 630, alt: 'Transilvania Post, curier rapid în Transilvania' }],
   },
 }
 export const viewport: Viewport = { themeColor: '#fdbe0f' }
