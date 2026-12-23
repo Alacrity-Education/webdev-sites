@@ -13,7 +13,6 @@ export default function Page() {
       <section className="wrap section">
         <h2>Orarul curselor</h2>
         <Timetable />
-        <p className="more">„Dus” și „Întors” sunt denumirile din orarul oficial, care nu precizează localitatea de plecare pentru fiecare coloană.</p>
         <Gap>Data orarului, zilele de circulație, stațiile, prețul biletelor, programul autogării și cursele altor firme nu sunt publicate pe site-ul oficial.</Gap>
         <Source pages={[official.station]} />
       </section>

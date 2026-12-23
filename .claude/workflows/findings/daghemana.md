@@ -41,6 +41,7 @@ Years come from the photo data; the 2021 ones are the date of the published file
 
 ## For the next site
 
+- Test 360 px too: `menu-test.mjs` passed at 320 and 375, yet the logo, call button and menu button together were 10 px too wide at 360. Let the logo shrink first (`flex: 0 1`, `min-width: 0`).
 - Read the date a photo was taken (`identify -format '%[EXIF:DateTimeOriginal]'`): the file date can be a later edit.
 - `src/components/Gallery.tsx` is a small photo viewer on the native `<dialog>`: arrow keys, Escape, no library.
 - With no form allowed, an e-mail link with a prepared subject and list of questions still helps a customer ask for an offer.

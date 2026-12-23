@@ -74,6 +74,7 @@ export function Timetable() {
           ))}
         </tbody>
       </table>
+      <p>„Dus” și „Întors” sunt denumirile din orarul oficial, care nu precizează localitatea de plecare pentru fiecare coloană.</p>
     </>
   )
 }
