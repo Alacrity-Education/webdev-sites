@@ -1,7 +1,6 @@
 # izolvest
 
-Source: https://izolvest.ro/ (Romanian only), read on 23 December 2026. `robots.txt` has only comments and closes nothing.
-No terms page. Footer: "Copyright © 2015 Izolvest. Toate drepturile rezervate."
+Source: https://izolvest.ro/ (Romanian only), read on 23 December 2026. `robots.txt` closes nothing.
 
 ## Original menu and where each item went
 
@@ -19,23 +18,19 @@ Flat menu, five items, kept in the same order. Contact was an icon in the header
 | `/proiect04`, `/proiect02`, `/dudesti` | `/proiecte#terasa-timisoara`, `#spatiu-comercial`, `#dudestii-noi` |
 | Partner link in the footer | Footer and `/prezentare` |
 
-## Open placeholders
-
-- Opening hours and the area served (`/contact`).
-- Recent works (`/proiecte`).
-- Photos of intermediate insulation (`/izolatii`).
-
 ## Questions for the company
 
-- Is the address still Câmpina nr. 34, ap. 3, Timișoara, or does the company work from Becicherecu Mic? The site shows the first.
+- Which address should the site show, in Timișoara or in Becicherecu Mic?
 - Is the third group called "izolații termice-frigorifice"? This name is used here.
-- Are consultations still free? The site says so with a request to confirm by phone.
-- Heat-loss and saving figures: is there a source for them? They are left out until then.
-- Are the names "BUILINDING ADCONS", "DUO DESIGN" and "DOUA DESIGN" written correctly?
-- Is the shop on `/proiecte` the work of April 2006 for S.C. DOUA DESIGN S.R.L.? The date on the site comes from the photo they share.
-- The administrator's name, given on the official presentation page, is not shown: customers use the general contacts.
-- Which landline is current? Photos of the company van are left out until this is confirmed. So is a photo of a restaurant entrance with a blue cast.
-- The photo for the Dudeștii Noi works on `/prezentare` is another one of the same building, from `/proiecte`.
+- Are consultations free? The site says so with a request to confirm by phone.
+- Which heat-loss and saving figures should the site show?
+- Can the company confirm the spelling of the firms named in the projects?
+- Is the shop on `/proiecte` the work of April 2006 for S.C. DOUA DESIGN S.R.L.?
+- Which landline should the site show? Photos of the company van and of a restaurant entrance are not used.
+- Which opening hours and area served apply?
+- Which recent works and photos of intermediate insulation should the site show?
+
+Customers use the general contacts; no person is named. The Dudeștii Noi works on `/prezentare` have a photo from `/proiecte`.
 
 ## For the next site
 
