@@ -158,6 +158,12 @@ figcaption { margin-top: .5rem; font-size: 1rem; line-height: 1.4; }
 .site-footer h2 { margin-bottom: .375rem; font-size: 1.125rem; letter-spacing: 0; }
 .site-footer li a { display: inline-block; padding-block: .3125rem; text-decoration-color: transparent; }
 .site-footer li a:hover { text-decoration-color: currentColor; }
+.urgent { font-weight: 700; }
+.urgent a { color: inherit; white-space: nowrap; }
+.hero .urgent { margin-top: 1.25rem; }
+.hero .urgent + .actions { margin-top: 1rem; }
+.site-footer .urgent { margin-top: 2.25rem; }
+.urgent + .footer-notice { margin-top: 1rem; }
 .footer-notice { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
 @media (min-width: 26rem) { .footer-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 62rem) { .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }

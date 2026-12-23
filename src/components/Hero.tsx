@@ -9,6 +9,11 @@ export const Hero: React.FC<{ hero: HeroData }> = ({ hero }) => {
     <>
       <h1>{joined(hero.title)}</h1>
       {hero.lead && <p className="lead">{joined(hero.lead)}</p>}
+      {hero.drawing && (
+        <p className="urgent">
+          În caz de urgență, sunați la <a href="tel:112">112</a>.
+        </p>
+      )}
       <Buttons actions={hero.actions} />
     </>
   )

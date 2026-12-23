@@ -13,6 +13,9 @@ export const Contact: React.FC<SectionProps> = async ({ id, title, text, tone })
         <div className="stack">
           {title ? <h2>{title}</h2> : <h2 className="sr">Telefoane</h2>}
           <Paragraphs text={text} />
+          <p className="urgent">
+            În caz de urgență, sunați la <a href="tel:112">112</a>.
+          </p>
           <ul className="numbers">
             {contact.phones.map((p) => (
               <li key={p}>

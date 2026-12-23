@@ -1,6 +1,6 @@
 # umanserv
 
-Official website: https://umanserv.ro/ (read 23 December 2026, Romanian only).
+Official website: https://umanserv.ro/ (Romanian only).
 
 ## Original menu and where each item went
 
@@ -23,18 +23,18 @@ Official website: https://umanserv.ro/ (read 23 December 2026, Romanian only).
 - Which laboratory analyses the samples taken at home?
 - Is the dispatch service with medical advice by phone available, and at which hours?
 - What should "Despre noi" say about the firm and the team?
-- Which first aid guide, reviewed by the firm's doctors, should be shown?
-- Are there newer and larger photos of the ambulances?
+- Which first aid guide should be shown?
+- Which other photos of the ambulances may be shown?
 
 ## Sources
 
 - Phones and fax: `index-5.html`. Services: `index-3.html` and the detailed list linked there. What to prepare for a call: the fields of the request form.
 - Team, equipment and "decența pacienților": the home page. Equipment names: the captions of the slideshow.
-- Photos carry the server date 29 May 2008, so the pages say "publicate în 2008".
+- Photos are captioned "publicate în 2008".
 
 ## For the next site
 
-- The photos are 350 px wide. They are linked as they are and never enlarged; the first screen uses a drawing of the van instead (`src/components/Van.tsx`), made after `5.jpg`. Its lettering uses the page font, so the SVG must stay inline.
+- The photos are linked and never enlarged; the first screen uses a drawing of the van instead (`src/components/Van.tsx`), made after `5.jpg`. Its lettering uses the page font, so the SVG must stay inline.
 - The logo was traced from a 174 px GIF: enlarged 16 times, thresholded, `potrace`; the star is drawn as three rectangles.
 - `contact.phones` is a list; `contact.phone` is the one shown in the header.
 - The menu breakpoint is 1024 px for five short items.
