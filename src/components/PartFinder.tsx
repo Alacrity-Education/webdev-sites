@@ -123,7 +123,7 @@ export function PartFinder({ list, material, email, store }: { list: PartList; m
                         type="checkbox"
                       />
                       <span className="part-size">
-                        {r.s.replace(/(?<!·) (?!·)/g, '\u00a0')}
+                        {r.s.replace(/(?<!·) (?=[×+\d]|c?mm?(?!\p{L}))/gu, '\u00a0').replace('/', '/\u200b')}
                         {r.l && <small>{r.l}</small>}
                       </span>
                       <span className="part-code">{code === '?' ? ASK : code}</span>
