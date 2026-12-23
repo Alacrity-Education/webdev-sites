@@ -72,6 +72,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
   .sm-panel[data-long] > li:last-child { border-top: 1px solid var(--line); padding-top: .375rem; margin-top: .375rem; }
 }
 @media (max-width: 479.98px) { .header-row { gap: .5rem; } .logo { width: 9.5rem; } .sm-burger { min-width: 5.75rem; } }
+@media (max-width: 359.98px) { .site-header .logo { width: 7.75rem; } .call { width: 2.5rem; } }
 
 /* First screens */
 .hero .lead { margin-top: 1.125rem; }
