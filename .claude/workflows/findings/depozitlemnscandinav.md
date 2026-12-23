@@ -23,7 +23,7 @@ Redesign prototype for Depozit Lemn Scandinav SRL, sauna builder and timber depo
 - How many saunas have been built up to now? The site shows the figure for the first nine years.
 - Company registration data for the contact page?
 - Is the showroom with the three modular models open, and at the same address?
-- Volume range of the Narvi 22 NM stove; sizes of the larch and ash decking?
+- Volume range of the Narvi 22 NM stove; sizes of the ash decking; which larch sizes are in stock?
 - Larger photos and a vector logo?
 
 ## Notes
@@ -34,4 +34,5 @@ Redesign prototype for Depozit Lemn Scandinav SRL, sauna builder and timber depo
 - The slats beside the first photo come from a sauna bench; they are used once.
 - Code started from the `arnold` branch. New blocks: `Specs` (name, size, note; stacks on phones), `Projects` (index and one gallery for each work, the rest of a long set behind a button), `Steps`, `Map`.
 - `joined()` in `Md.tsx` also keeps sizes and units on one line ("45 × 90 mm").
+- Photos beside a brand name show that brand: the SAWO card uses the modular sauna with the SAWO stove; most reference photos show Harvia stoves.
 - When `overpass-api.de` does not answer, `maps.mail.ru/osm/tools/overpass` serves the same OpenStreetMap data.
