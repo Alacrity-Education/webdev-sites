@@ -1,6 +1,6 @@
 # mgtrans: MG TRANS SRL, Sibiu
 
-Source: https://mgtrans.ro/ (Romanian, English and German), read on 23 December 2026. No other website was used.
+Source: https://mgtrans.ro/ (Romanian, English and German).
 
 ## Original menu and where it went
 
@@ -35,7 +35,7 @@ Romanian and "Startseite" in German).
 
 - Which vehicles are in use now, and are the capacities (6–7 pallets and 1,350 kg; 8 pallets and 1,350 kg; 2 pallets and 700 kg) current?
 - At what hours do you answer the phone, and which of the two mobile numbers should come first?
-- Can you send photos of your own vehicles and a larger file of the logo?
+- Can you send photos of your own vehicles and a vector file of the logo?
 - Is the fax number still in use?
 - What does the insurance of the goods cover?
 - Which details do you need to prepare an offer?

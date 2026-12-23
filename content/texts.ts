@@ -75,7 +75,7 @@ export const T: Record<Lang, Texts> = {
     services: {
       title: 'Servicii', description: 'Flota MG TRANS: microbuze pentru 6–8 europaleți și 1.350 kg, dube pentru 2 europaleți și 700 kg. Încărcări parțiale și complete în toată Europa.',
       lead: 'Încărcări parțiale și complete, cu microbuze de 3,5\u00a0tone, în România și în toată Europa.',
-      insuredTitle: 'Marfă asigurată', insured: 'Marfa dumneavoastră este asigurată pe întreg parcursul transportului.',
+      insuredTitle: 'Marfă asigurată', insured: 'Marfa dumneavoastră este asigurată pe întreg parcursul transportului. Cereți condițiile asigurării odată cu oferta.',
       partnersTitle: 'Parteneri în Europa', partners: 'Avem o rețea extinsă de parteneri pe plan european, astfel încât putem organiza transportul mărfii dumneavoastră în condiții optime.',
     },
     about: {
@@ -146,7 +146,7 @@ export const T: Record<Lang, Texts> = {
     services: {
       title: 'Services', description: 'The MG TRANS fleet: minibuses for 6–8 Euro pallets and 1,350 kg, vans for 2 Euro pallets and 700 kg. Partial and full loads throughout Europe.',
       lead: 'Partial and full loads with 3.5-\u2060tonne minibuses, in Romania and throughout Europe.',
-      insuredTitle: 'Insured freight', insured: 'Your freight is insured throughout the transport.',
+      insuredTitle: 'Insured freight', insured: 'Your freight is insured throughout the transport. Ask for the insurance terms together with your quote.',
       partnersTitle: 'Partners in Europe', partners: 'We have an extensive network of partners at European level, so that we can arrange the transport of your goods in optimal conditions.',
     },
     about: {
@@ -217,7 +217,7 @@ export const T: Record<Lang, Texts> = {
     services: {
       title: 'Leistungen', description: 'Der Fahrzeugpark von MG TRANS: Kleinbusse für 6–8 Europaletten und 1.350 kg, Vans für 2 Europaletten und 700 kg. Teil- und Vollladungen in ganz Europa.',
       lead: 'Teil- und Vollladungen mit Kleinbussen von 3,5\u00a0Tonnen, in Rumänien und in ganz Europa.',
-      insuredTitle: 'Versicherte Ware', insured: 'Ihre Ware ist während des gesamten Transports versichert.',
+      insuredTitle: 'Versicherte Ware', insured: 'Ihre Ware ist während des gesamten Transports versichert. Fragen Sie zusammen mit dem Angebot nach den Versicherungsbedingungen.',
       partnersTitle: 'Partner in Europa', partners: 'Wir besitzen ein umfangreiches Netzwerk von Partnern auf europäischer Ebene, sodass wir den Transport Ihrer Ware ordnungsgemäß arrangieren können.',
     },
     about: {
