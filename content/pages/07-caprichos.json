@@ -1,0 +1,79 @@
+{
+  "id": 7,
+  "_status": "published",
+  "slug": "caprichos",
+  "title": "Caprichos",
+  "meta": {
+    "title": "Caprichos",
+    "description": "Chistes de cabras y recetas de cocina caprina reunidos por La Cabra."
+  },
+  "hero": {
+    "title": "Caprichos",
+    "lead": "La palabra capricho tiene su origen en «capra». Aquí nos permitimos dos: los chistes y la cocina."
+  },
+  "layout": [
+    {
+      "blockType": "sections",
+      "items": [
+        {
+          "id": "origen",
+          "title": "¿Por qué caprichos?",
+          "text": [
+            "¿Quién no ha sacado a pastar las cabras y a una se le antoja una flor que se encuentra alejada de los pastos, y no para hasta salirse del rebaño, ir hasta la flor en cuestión, comérsela y volver con el rebaño?"
+          ]
+        },
+        {
+          "id": "recetas",
+          "title": "Recetas de cocina",
+          "text": [
+            "Platos elaborados con carne de cabrito, queso, yogur o leche de cabra."
+          ],
+          "actions": [
+            {
+              "label": "Recetas de autor",
+              "href": "/recetas"
+            },
+            {
+              "label": "Colección de 125 recetas",
+              "href": "/recetas/coleccion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "title": "Chistes de cabras",
+      "id": "chistes",
+      "tone": "pale",
+      "text": "Chistes y anécdotas de cabras, quesos, pastores y veterinarios, enviados por los lectores.",
+      "items": [
+        {
+          "label": "Del 1 al 10",
+          "href": "http://lacabra.org/Chistes.html"
+        },
+        {
+          "label": "Del 11 al 20",
+          "href": "http://lacabra.org/Chistes2.html"
+        },
+        {
+          "label": "Del 21 al 30",
+          "href": "http://lacabra.org/Chistes3.html"
+        },
+        {
+          "label": "Del 31 al 40",
+          "href": "http://lacabra.org/Chistes4.html"
+        },
+        {
+          "label": "Del 41 al 50",
+          "href": "http://lacabra.org/Chistes5.html"
+        },
+        {
+          "label": "Del 51 al 60",
+          "href": "http://lacabra.org/Chistes6.html"
+        }
+      ],
+      "after": "También en PDF: [55 chistes de cabras](http://lacabra.org/imatges/Public/propis/55chistescaprinos.pdf) (13 páginas, 384 KB)."
+    }
+  ]
+}

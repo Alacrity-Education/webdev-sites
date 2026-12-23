@@ -1,0 +1,90 @@
+{
+  "id": 8,
+  "_status": "published",
+  "slug": "recetas",
+  "title": "Recetas de autor",
+  "meta": {
+    "title": "Recetas de autor",
+    "description": "Siete recetas de cabrito de cocineros como Joan Roca y Santi Santamaría, publicadas en la revista La Cabra."
+  },
+  "hero": {
+    "title": "Recetas de autor",
+    "lead": "Siete platos de cabrito que cocineros y restaurantes prepararon para la revista La Cabra."
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/22"
+          },
+          "title": "Paletilla a la murciana",
+          "text": "Juan Antonio Herraiz Herraiz, Hotel Silken 7 Coronas",
+          "href": "/recetas/paletilla-a-la-murciana"
+        },
+        {
+          "image": {
+            "$ref": "media/23"
+          },
+          "title": "Cabrito al aroma del Ampurdán",
+          "text": "Francesc Xambó, El Trull d’en Francesc, Boadella d’Empordà (Girona)",
+          "href": "/recetas/cabrito-al-aroma-del-ampurdan"
+        },
+        {
+          "image": {
+            "$ref": "media/24"
+          },
+          "title": "Chivo lechal al estilo de Comares",
+          "text": "Parador de Gibralfaro, Málaga",
+          "href": "/recetas/chivo-lechal-malagueno"
+        },
+        {
+          "image": {
+            "$ref": "media/25"
+          },
+          "title": "Paletilla en costra de pistacho",
+          "text": "Jesús Moya Barroso, Diputación de Granada",
+          "href": "/recetas/paletilla-en-costra-de-pistacho"
+        },
+        {
+          "image": {
+            "$ref": "media/26"
+          },
+          "title": "Paletilla confitada con ciruelas",
+          "text": "Joan Roca, El Celler de Can Roca (Girona)",
+          "href": "/recetas/paletilla-confitada-con-ciruelas"
+        },
+        {
+          "image": {
+            "$ref": "media/28"
+          },
+          "title": "Riñones de cabrito a la pimienta",
+          "text": "Santi Santamaría, El Racó de Can Fabes, Sant Celoni (Barcelona)",
+          "href": "/recetas/rinones-a-la-pimienta"
+        },
+        {
+          "image": {
+            "$ref": "media/27"
+          },
+          "title": "Gigot de cabrito caramelizado",
+          "text": "Santi Santamaría, El Racó de Can Fabes, Sant Celoni (Barcelona)",
+          "href": "/recetas/gigot-caramelizado"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "title": "Más recetas",
+      "tone": "pale",
+      "items": [
+        {
+          "label": "Colección de recetas caprinas",
+          "href": "/recetas/coleccion",
+          "meta": "125 recetas",
+          "text": "De Europa, América, África y Asia, en un PDF"
+        }
+      ]
+    }
+  ]
+}

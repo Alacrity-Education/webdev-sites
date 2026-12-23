@@ -1,0 +1,257 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "title": "Inicio",
+  "meta": {
+    "title": "La Cabra y CabraWorld Promotion | Sector caprino",
+    "description": "La Cabra: revista, artículos técnicos y recetas sobre cabras y leche de cabra, gratis y en PDF. CabraWorld Promotion: granjas, queserías y proyectos en Rumanía."
+  },
+  "hero": {
+    "title": "Espacio de divulgación del sector caprino",
+    "lead": "La revista La Cabra, artículos técnicos y recetas, gratis y en PDF. Y con CabraWorld Promotion, granjas, queserías y proyectos en Rumanía.",
+    "actions": [
+      {
+        "label": "Descargar la revista",
+        "href": "/revista"
+      },
+      {
+        "label": "Pedir información",
+        "href": "/contacto"
+      }
+    ],
+    "shelf": [
+      {
+        "n": 9,
+        "cover": {
+          "$ref": "media/9"
+        },
+        "href": "/revista#numero-9"
+      },
+      {
+        "n": 8,
+        "cover": {
+          "$ref": "media/8"
+        },
+        "href": "/revista#numero-8"
+      },
+      {
+        "n": 7,
+        "cover": {
+          "$ref": "media/7"
+        },
+        "href": "/revista#numero-7"
+      },
+      {
+        "n": 6,
+        "cover": {
+          "$ref": "media/6"
+        },
+        "href": "/revista#numero-6"
+      },
+      {
+        "n": 5,
+        "cover": {
+          "$ref": "media/5"
+        },
+        "href": "/revista#numero-5"
+      },
+      {
+        "n": 4,
+        "cover": {
+          "$ref": "media/4"
+        },
+        "href": "/revista#numero-4"
+      },
+      {
+        "n": 3,
+        "cover": {
+          "$ref": "media/3"
+        },
+        "href": "/revista#numero-3"
+      },
+      {
+        "n": 2,
+        "cover": {
+          "$ref": "media/2"
+        },
+        "href": "/revista#numero-2"
+      },
+      {
+        "n": 1,
+        "cover": {
+          "$ref": "media/1"
+        },
+        "href": "/revista#numero-1"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "title": "Instalaciones para caprino",
+      "text": "Del primer croquis a la puesta en marcha. Llame antes para confirmar los servicios actuales.",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/11"
+          },
+          "title": "Granjas de cabras",
+          "text": "Granjas llaves en mano: proyecto, naves, sala de ordeño, tanques de frío y orientación en el manejo.",
+          "href": "/instalaciones#granjas"
+        },
+        {
+          "image": {
+            "$ref": "media/15"
+          },
+          "title": "Queserías",
+          "text": "Plantas para queso fresco y curado, yogur, jabón o licor, artesanales o industriales.",
+          "href": "/instalaciones#queserias"
+        },
+        {
+          "image": {
+            "$ref": "media/17"
+          },
+          "title": "Plantas de envasado",
+          "text": "Leche pasteurizada o esterilizada en bolsa, botella o cartón.",
+          "href": "/instalaciones#envasado"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "CabraWorld Promotion",
+      "image": {
+        "$ref": "media/20"
+      },
+      "caption": "Foto: revista La Cabra n.º 1",
+      "text": [
+        "CabraWorld Promotion SRL se creó para difundir el asociacionismo en el sector caprino de Rumanía. En 2006 había colaborado en la constitución de doce asociaciones de criadores.",
+        "También organizó misiones comerciales entre España y Rumanía y representó a ferias de los dos países. Confirme por teléfono los servicios actuales."
+      ],
+      "rows": [
+        {
+          "label": "Consultoría",
+          "href": "/cabraworld/consultoria",
+          "text": "Sector caprino, agrícola y ganadera, empresarial"
+        },
+        {
+          "label": "Misiones comerciales",
+          "href": "/cabraworld/misiones-comerciales",
+          "text": "Visitas a Rumanía y a España"
+        },
+        {
+          "label": "Proyectos",
+          "href": "/cabraworld/proyectos",
+          "text": "Granjas, investigación, industria"
+        },
+        {
+          "label": "Ferias",
+          "href": "/cabraworld/ferias",
+          "text": "Indagra y Alimentaria, en 2006"
+        },
+        {
+          "label": "Representaciones",
+          "href": "/cabraworld/representaciones",
+          "text": "Empresas españolas y rumanas"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "title": "Recetas de autor",
+      "text": "Siete platos de cabrito, publicados en la revista entre 2002 y 2003.",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/22"
+          },
+          "title": "Paletilla a la murciana",
+          "text": "Juan Antonio Herraiz Herraiz, Hotel Silken 7 Coronas",
+          "href": "/recetas/paletilla-a-la-murciana"
+        },
+        {
+          "image": {
+            "$ref": "media/26"
+          },
+          "title": "Paletilla confitada con ciruelas",
+          "text": "Joan Roca, El Celler de Can Roca (Girona)",
+          "href": "/recetas/paletilla-confitada-con-ciruelas"
+        },
+        {
+          "image": {
+            "$ref": "media/25"
+          },
+          "title": "Paletilla en costra de pistacho",
+          "text": "Jesús Moya Barroso, Diputación de Granada",
+          "href": "/recetas/paletilla-en-costra-de-pistacho"
+        },
+        {
+          "image": {
+            "$ref": "media/28"
+          },
+          "title": "Riñones de cabrito a la pimienta",
+          "text": "Santi Santamaría, El Racó de Can Fabes, Sant Celoni (Barcelona)",
+          "href": "/recetas/rinones-a-la-pimienta"
+        }
+      ],
+      "more": {
+        "label": "Ver las siete recetas",
+        "href": "/recetas"
+      },
+      "tone": "pale"
+    },
+    {
+      "blockType": "rows",
+      "title": "Artículos técnicos",
+      "text": "Treinta artículos en PDF para ganaderos, veterinarios y estudiantes.",
+      "items": [
+        {
+          "label": "Producción animal",
+          "href": "/articulos-tecnicos#produccion-animal",
+          "meta": "9 artículos",
+          "text": "Ordeño, reproducción, lactancia artificial"
+        },
+        {
+          "label": "Sanidad animal",
+          "href": "/articulos-tecnicos#sanidad-animal",
+          "meta": "12 artículos",
+          "text": "Agalaxia, lengua azul, abortos, fiebre aftosa"
+        },
+        {
+          "label": "Salud y sanidad humana",
+          "href": "/articulos-tecnicos#salud-y-sanidad-humana",
+          "meta": "3 artículos",
+          "text": "La leche de cabra en la alimentación, brucelosis"
+        },
+        {
+          "label": "Manuales",
+          "href": "/articulos-tecnicos#manuales",
+          "meta": "3 manuales",
+          "text": "Buenas prácticas, yogur y jabón de leche de cabra"
+        },
+        {
+          "label": "Explotaciones",
+          "href": "/articulos-tecnicos#explotaciones",
+          "meta": "3 artículos",
+          "text": "Granjas de España y Perú"
+        }
+      ]
+    },
+    {
+      "blockType": "contactBand",
+      "title": "¿Tiene un proyecto?",
+      "text": "Cuéntelo por teléfono o por correo electrónico. Confirme al llamar qué servicios se ofrecen en este momento.",
+      "actions": [
+        {
+          "label": "Llamar al +40 727 60 11 65",
+          "href": "tel:+40727601165"
+        },
+        {
+          "label": "Escribir a CabraWorld",
+          "href": "mailto:cabraworld@yahoo.es"
+        }
+      ]
+    }
+  ]
+}
