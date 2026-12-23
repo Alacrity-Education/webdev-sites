@@ -11,27 +11,27 @@ Romanian only, 7 pages. Started from the code of `site/picoral`; text, drawings,
 | Group site: Fractalis, Arbora | same dropdown, external links |
 | Factory: Acasă | `/` |
 | Factory: Group | dropdown "Grup" |
-| Factory: Noutăți | `/noutati`: both notices word for word, then the extension plan |
+| Factory: Noutăți | `/noutati`: both notices word for word with their logos, then the extension plan of 2019 |
 | Factory: Certificate | `/certificate`: data as rows, links to the PDFs |
 | Factory: Produse | `/produse` |
 | Factory: Despre noi | `/despre-noi` |
 | Factory: Contact | `/contact` |
 | Message form on Contact | not copied: `/contact#oferta` offers phone, a prepared e-mail and a link to the form |
-| Social networks (footer) | footer, not requested by us, so unchecked |
+| Social networks (footer) | footer |
 | Cookie policy | not needed: this site sets no cookies |
 
 The order of the factory menu is kept.
 
 ## Questions for the firm
 
-- Which ISO 9001 certificate is current?
-- Are the hours 8–16 on working days still right?
+- Can the firm send the latest ISO 9001 certificate?
+- Are the hours 8–16 on working days right?
 - Which of the three phones should be used for offers?
 - Can the firm send photos of the factory, the lines, the vehicles and the products?
 - What are the maximum dimensions, the minimum order, the lead time and the delivery area?
-- What is the current state of the extension plan?
+- What is the state of the extension plan?
 - Which tax code, trade register number and bank account may be shown?
-- Is Str. Constanței nr. 11 still the registered office? It comes from the certificates.
+- Is Str. Constanței nr. 11 the registered office? It comes from the certificates.
 
 ## Choices
 
@@ -42,7 +42,7 @@ The order of the factory menu is kept.
 
 ## For the next site
 
-- No photos were available. The first screen is a box laid flat (`src/drawings/Blank.tsx`), drawn from length, width and height. On a phone it keeps its size and runs off the edge.
+- The first screen is a box laid flat (`src/drawings/Blank.tsx`), drawn from length, width and height. On a phone it keeps its size and runs off the edge.
 - A two-colour logo can be separated by colour (`magick -fx`, then `potrace`) into two SVG files. They show what two-colour print means (`src/blocks/Print.tsx`).
 - The Overpass server answers 406 to the default name of `curl`. A plain tool name in `-A` works.
 - `git checkout <branch> -- src` leaves the template's files in place: `git rm -r` the folders first.
