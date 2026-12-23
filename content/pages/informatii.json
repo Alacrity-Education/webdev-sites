@@ -1,0 +1,254 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "informatii",
+  "title": "Informații",
+  "meta": {
+    "title": "Factură, schimbarea furnizorului, plângeri",
+    "description": "Cum se citește contorul, când și cum plătiți factura de gaze, cum schimbați furnizorul și cum depuneți o plângere la SAFI-STAR Vaslui."
+  },
+  "hero": {
+    "title": "Informații pentru clienți",
+    "lead": "Factura, schimbarea furnizorului și plângerile. Pentru orice nelămurire, sunați la [0235 306 233](tel:+40235306233).",
+    "jump": [
+      {
+        "label": "Factura",
+        "href": "#factura"
+      },
+      {
+        "label": "Plata",
+        "href": "#plata"
+      },
+      {
+        "label": "Întârzierea plății",
+        "href": "#intarziere"
+      },
+      {
+        "label": "Schimbarea furnizorului",
+        "href": "#schimbare"
+      },
+      {
+        "label": "Plângeri",
+        "href": "#plangeri"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "lists",
+      "title": "Informații despre factură",
+      "id": "factura",
+      "tone": "pale",
+      "intro": [
+        "Emitem factura lunar, în primele zile ale lunii, pentru consumul din luna anterioară."
+      ],
+      "lists": [
+        {
+          "title": "Citirea contorului",
+          "items": [
+            "Contorul se citește în ultima zi a fiecărei luni, pentru luna care se încheie.",
+            "Dacă cititorul nu are acces la contor sau contorul s-a defectat, consumul se estimează după volumul din aceeași lună a anului anterior.",
+            "Dacă nu există consum în anul anterior, estimarea se face după lunile precedente.",
+            "Dacă prețul se schimbă între două citiri, consumul se calculează pe baza mediei zilnice: media se înmulțește cu numărul de zile din fiecare perioadă și cu prețul aferent."
+          ]
+        },
+        {
+          "title": "Ce scrie pe factură",
+          "items": [
+            "**Consum și perioadă:** metrii cubi consumați și puterea calorifică superioară (PCS), pe baza căreia se calculează factura",
+            "**Cantitate:** gazele facturate, în MWh",
+            "**Preț unitar:** prețul final în lei/MWh, fără TVA",
+            "**Valoare și TVA:** suma facturată, în lei, și TVA",
+            "**Total de plată:** suma de plătit la data facturării"
+          ]
+        }
+      ],
+      "note": "[Factura explicată pe un model din 2022, PDF](https://safistar.ro/files/INFORMATII%20DESPRE%20FACTURA.pdf)"
+    },
+    {
+      "blockType": "facts",
+      "title": "Cum plătiți",
+      "id": "plata",
+      "intro": [
+        "Factura se plătește în 30 de zile calendaristice de la data emiterii."
+      ],
+      "items": [
+        {
+          "label": "La casierie",
+          "value": "La sediul nostru, Str. Podul Înalt nr. 2, Vaslui. Sunați înainte pentru program."
+        },
+        {
+          "label": "Prin virament bancar",
+          "value": "RO56 BACX 0000 0004 5136 0000\nUnicredit Bank Vaslui"
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "title": "Dacă plata întârzie: regulile din 2022",
+      "id": "intarziere",
+      "intro": [
+        "Termenele se pot schimba. Dacă aveți o factură restantă, sunați-ne la [0235 306 233](tel:+40235306233)."
+      ],
+      "tables": [
+        {
+          "caption": "Termene socotite de la data emiterii facturii",
+          "head": [
+            "Ce se întâmplă",
+            "Clienți casnici",
+            "Clienți noncasnici"
+          ],
+          "rows": [
+            [
+              "Penalități de întârziere",
+              "Pentru fiecare zi calendaristică, până la plata integrală. În primele 15 zile de la scadență (termenul de grație) nu se percep penalități",
+              "Pentru fiecare zi calendaristică, din a 31-a zi până la plata integrală"
+            ],
+            [
+              "Întreruperea furnizării",
+              "Din a 46-a zi, cu preaviz de 15 zile calendaristice",
+              "Din a 31-a zi, cu preaviz de 5 zile calendaristice"
+            ],
+            [
+              "Rezilierea contractului",
+              "După 181 de zile, cu preaviz de 15 zile",
+              "După 61 de zile, cu preaviz de 15 zile"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "lists",
+      "lists": [
+        {
+          "items": [
+            "Cota majorărilor de întârziere este egală cu cea pentru neplata la termen a obligațiilor față de bugetul de stat.",
+            "Furnizarea se reia în 24 de ore de la achitarea integrală a consumului și a majorărilor de întârziere. Repunerea în funcțiune se face după plata tarifului de racordare perceput de furnizor.",
+            "După reziliere, un contract nou se încheie numai după plata facturilor restante, a majorărilor și a tarifului de reconectare și după constituirea unei garanții de bună plată.",
+            "Răspundem cererilor despre încheierea sau modificarea contractului, conținutul și calculul facturilor și condițiile minime de calitate a gazelor.",
+            "Costul notificărilor trimise prin poștă recomandată, cu confirmare de primire, pentru neplată este suportat de consumator."
+          ],
+          "title": "Majorări, reluarea furnizării și alte condiții"
+        }
+      ]
+    },
+    {
+      "blockType": "steps",
+      "title": "Schimbarea furnizorului",
+      "id": "schimbare",
+      "tone": "pale",
+      "intro": [
+        "Pașii de mai jos sunt din 2021, conform Legii nr. 123/2012. Sunați înainte, ca să confirmați actele și termenele."
+      ],
+      "groups": [
+        {
+          "title": "Clienți casnici",
+          "steps": [
+            {
+              "title": "Alegeți noul furnizor și trimiteți actele",
+              "list": [
+                "Copie a actului de identitate",
+                "Copie a actului de proprietate (contract de vânzare-cumpărare, de donație, de închiriere etc.)",
+                "Copie a ultimei facturi de la vechiul furnizor (opțional)",
+                "Cerere de reziliere a contractului cu vechiul furnizor",
+                "Cerere de încheiere a unui contract de furnizare, adresată noului furnizor"
+              ]
+            },
+            {
+              "title": "Încheiați contractul nou și îl reziliați pe cel vechi",
+              "text": [
+                "După ce stabilim împreună prețul și clauzele, încheiați contractul. Țineți cont de preavizul de 21 de zile pentru denunțarea unilaterală a contractului cu actualul furnizor.",
+                "Anunțați-l în scris pe actualul furnizor că vreți să reziliați contractul."
+              ]
+            },
+            {
+              "title": "Plătiți toate facturile vechiului furnizor"
+            },
+            {
+              "title": "Se citește contorul",
+              "text": [
+                "Noul furnizor și distribuitorul notează indexul contorului într-un proces-verbal, în ziua stabilită ca dată a schimbării, adică ziua în care începe noua furnizare."
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Clienți noncasnici",
+          "steps": [
+            {
+              "title": "Trimiteți actele",
+              "list": [
+                "Copie a certificatului de înmatriculare",
+                "Copie a actului de deținere a spațiului",
+                "Copie a ultimei facturi de la vechiul furnizor (opțional)",
+                "Cerere de reziliere a contractului cu vechiul furnizor",
+                "Cerere de încheiere a unui contract de furnizare, adresată noului furnizor"
+              ]
+            },
+            {
+              "title": "Încheiați contractul nou și îl reziliați pe cel vechi",
+              "text": [
+                "**Cu servicii incluse:** prețul final cuprinde, pe lângă prețul de furnizare negociat, tarifele reglementate, după caz, de transport, de distribuție (pentru consumatorii conectați în sistemul de distribuție) și de înmagazinare subterană.",
+                "**Fără servicii incluse:** numai cantitatea de gaze contractată, la prețul de furnizare negociat."
+              ]
+            },
+            {
+              "title": "Noi anunțăm distribuitorul, dumneavoastră plătiți datoriile",
+              "text": [
+                "Anunțăm distribuitorul că devenim furnizorul dumneavoastră, de la data convenită împreună, și îi comunicăm capacitatea predată și preluată. Dumneavoastră achitați sumele datorate vechiului furnizor."
+              ]
+            },
+            {
+              "title": "Se citește contorul",
+              "text": [
+                "Noul furnizor și distribuitorul notează indexul contorului într-un proces-verbal, în ziua stabilită ca dată a schimbării, adică ziua în care începe noua furnizare."
+              ]
+            }
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Schimbarea furnizorului (PDF)",
+          "href": "https://safistar.ro/files/Schimbarea%20furnizorului%20conform%20prevederilor%20Legii%20gazelor.pdf"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Soluționarea plângerilor",
+      "id": "plangeri",
+      "intro": [
+        "Puteți face o plângere despre contract, factură, prețuri, continuitatea alimentării, calitatea gazelor, măsurare, schimbarea furnizorului sau informarea clienților."
+      ],
+      "items": [
+        {
+          "label": "Unde o depuneți",
+          "value": "La sediu sau prin poștă: Str. Podul Înalt nr. 2, Vaslui\nE-mail: [safistar@safir.ro](mailto:safistar@safir.ro)\nFax: 0235 306 034"
+        },
+        {
+          "label": "Ce trebuie să conțină",
+          "value": "Datele dumneavoastră de identificare, problema reclamată și, dacă este cazul, documentele doveditoare, ca anexe"
+        },
+        {
+          "label": "Cine o poate face",
+          "value": "Dumneavoastră sau o persoană împuternicită. În acest caz, anexați împuternicirea."
+        },
+        {
+          "label": "Limba",
+          "value": "Română. Documentele în altă limbă au nevoie de traducere legalizată; altfel nu sunt luate în considerare."
+        },
+        {
+          "label": "Ce primiți",
+          "value": "Numărul și data înregistrării, apoi un răspuns scris, în termenul legal, cu concluzia analizei, modul de soluționare și temeiul legal"
+        },
+        {
+          "label": "Dacă plângerea este întemeiată",
+          "value": "Vă repunem în drepturi, conform legii, inclusiv prin rambursarea sau compensarea sumelor datorate, acolo unde este cazul"
+        }
+      ],
+      "note": "Datele dumneavoastră de identitate rămân confidențiale. [Procedura completă, PDF](https://safistar.ro/files/SOLUTIONAREA%20PLANGERILOR%20CONSUMATORILOR%20FINALI.pdf)"
+    }
+  ]
+}
