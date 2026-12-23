@@ -1,10 +1,10 @@
 # autovariant
 
-Source: https://autovariant.ro/, read on 23 December 2026. Romanian only. One page; https://www.anvelopenoi.ro/ shows the same page.
+Source: https://autovariant.ro/. Romanian only.
 
 ## Original menu and where each item went
 
-The original is one long page without a menu, so the menu here is flat. It follows the order of the text.
+The original is one page, so the menu here is flat.
 
 | Original section | Here |
 | --- | --- |
@@ -14,23 +14,25 @@ The original is one long page without a menu, so the menu here is flat. It follo
 | The two work points | `/contact#ion-mihalache`, `/contact#petricani`; also on `/`, in the header and in the footer |
 | Manoperă mecanică | `/preturi#manopera`, all 28 rows, grouped by kind of work |
 
-## Open placeholders
+## Questions for the firm
 
-- Tyre and rim makes, prices and delivery time.
-- Prices for balancing, straightening rims, fitting, nitrogen, freon.
-- Tax number, registered office, ways to pay.
-- The date of the prices and hours. Until the firm gives one, every list asks the visitor to phone first.
-- Photographs: the firm shows none, so the first screen is a drawing.
+- Which tyre and rim makes are sold, at what prices, and how long does an order take?
+- What do balancing, straightening rims, fitting, nitrogen and freon cost?
+- Tax number, registered office and ways to pay?
+- From what date do the prices and hours apply?
+- Can you send photographs of the two work points?
+- How should the number of the Petricani address be written?
 
 ## Choices
 
-- Petricani is "nr. 24" in the contact block and "nr. 24 B" in the introduction. The contact block is used; `/contact` mentions the other form.
-- Each work point keeps the e-mail address the firm lists under it; the two are on different domains.
-- "Geometrie 3D" is listed only for Ion Mihalache and "Geometrie direcție" only for Petricani, so they have separate rows in the services table. Freon is listed only for Ion Mihalache.
-- The three-year guarantee is quoted in the firm's words. "Cei mai cunoscuți" and "fără concurență" are left out.
-- "Prețurile conțin TVA" stands under the geometry and workshop list; the labour table has no such line, and none was added.
-- The logo is traced from the published GIF, without the slogan and the ® sign, which cannot be read at header size.
-- The six diagrams are replaced by our own drawings of the same three angles (`src/components/Drawings.tsx`), with Romanian captions.
+- The menu follows the order of the text.
+- The Petricani address follows the contact block.
+- Each work point keeps the e-mail address listed under it.
+- "Geometrie 3D" and freon are listed for Ion Mihalache, "Geometrie direcție" for Petricani, so they have separate rows in the services table.
+- The three-year guarantee is quoted in the firm's words.
+- "Prețurile conțin TVA" stands under the geometry and workshop list, as published.
+- Hours and prices are shown with a request to phone first.
+- The logo is traced, without the slogan. The angle drawings are ours (`src/components/Drawings.tsx`).
 
 ## For the next site
 
