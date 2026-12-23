@@ -26,27 +26,25 @@ The original is a blog: one column of posts and a sidebar, whose headings are us
 Sidebar entries not carried over: Casa de cultură Jibou, Curiozități sălăjene, Grupul școlar „Octavian Goga”,
 Școala „Lucian Blaga”, wordsandphoto. The Petri Mór monograph is linked at mek.oszk.hu.
 
-## Where sources differ
+## Questions for the library
 
-- Hours: older posts give 8–18 (2016) and split hours (2014). The 2025 regulations give Monday to Friday 8–16, used here.
-- Address: an older text places the library in the Casa de Cultură. The 2025 letterhead gives Str. Firizei 4, building C1, Centrul Cultural și Educațional, used here.
-- The figures 48,430 volumes and 25,000 loans a year appear in a 2009 post, but that text was printed in a book from 2005, so they are dated 2005.
-- The blog describes itself as an archive of the library's activities for 1996-2024. Its posts from 2025 and 2026 are the author's own (books, a local anniversary), so "Activități" ends in April 2024.
-- Lost books: article 95 of the public services regulations mentions only the value, article 109 adds 1 to 5 times that price. The more specific article 109 is used.
+- Which hours apply? Monday to Friday 8–16, from the 2025 regulations, is used.
+- Which address applies? Str. Firizei 4, building C1, Centrul Cultural și Educațional, is used.
+- The figures 48,430 volumes and 25,000 loans a year are dated 2005. What are today's figures?
+- The blog describes itself as an archive of the library's activities. "Activități" goes up to April 2024.
+- What is charged for a lost book? Article 109 of the public services regulations (the value plus 1 to 5 times the price) is used.
 
-## Open placeholders
-
-- The library's own phone, e-mail and Facebook page (the town hall's registry is shown, labelled as such). A 2020 post mentions contact through Facebook, without an address.
-- Upcoming activities.
-- Current number of volumes, online catalogue.
-- Current team.
-- Floor, entrance, step-free access, a photo of the entrance.
-- Special hours for holidays. Legal holidays are counted as closed in "Deschis acum".
+- The library's own phone, e-mail and Facebook page? The town hall's registry is shown, labelled as such.
+- Upcoming activities?
+- Current number of volumes, online catalogue?
+- Current team?
+- Floor, entrance, step-free access, a photo of the entrance?
+- Special hours for holidays? Legal holidays are counted as closed in "Deschis acum".
 
 ## For the next site
 
 - Blogger photos: replace the size part of the address (`/s320/`) with `/s0/` for the original or `/w640/` for any width, so a linked photo can have a full `srcset` without a copy. See `src/components/Img.tsx`.
 - Check whether a reposted text gives its original source at the end before dating its figures.
 - Many posts show pupils. Photos of displays, shelves and book tables were enough.
-- The logo exists only in the scanned letterhead, at about 180 px. It was redrawn as SVG (`public/logo.svg`).
+- The logo was redrawn from the scanned letterhead as SVG (`public/logo.svg`).
 - `openStatus` in `parts/dates.ts` ignores legal holidays. `src/lib/dates.ts` here handles them inside `hoursOn`.
