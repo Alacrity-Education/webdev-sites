@@ -53,7 +53,7 @@ export const Search: React.FC<{ phone: string }> = ({ phone }) => {
     <div className="search-box">
       <form className="search" onSubmit={(e) => e.preventDefault()} role="search">
         <label htmlFor="q">Căutați un produs</label>
-        <input autoComplete="off" id="q" name="q" onChange={(e) => setQ(e.target.value)} placeholder="de exemplu: bocanci S3 sau 331-1" type="search" value={q} />
+        <input autoComplete="off" id="q" name="q" onChange={(e) => setQ(e.target.value)} placeholder="ex.: bocanci S3 sau 331-1" type="search" value={q} />
       </form>
       <p aria-live="polite" className="status">
         {status}
