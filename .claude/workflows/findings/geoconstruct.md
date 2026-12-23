@@ -45,4 +45,6 @@ Redesign prototype for S.C. GEO CONSTRUCT S.R.L. (GeoConstruct), Lindab roofing 
 - The tile gallery shows 34 of the 58 original photos; near duplicates are left out.
 - Code started from the `arnold` branch. New blocks: `Groups`, `Models`, `Documents`, `Partners`; `Split` takes several pictures and a fact list. In `SiteMenu`, a first link followed by two groups needs `grid-column: 1 / -1` on the first item to give two clean columns.
 
+Five photos are cropped copies in `public/images/`, because their edges showed another company's board, a shop sign, scaffolding nets, a camper van or a taxi with a name on it (`image001`, `image003`, `casino`, `image042`, `image071`). Every linked photo was looked at enlarged.
+
 Two reference photos with other companies' signs in the foreground or background (`image004`, `image038`) are not used. The home page shows the plain hall (`image039`) for light structures.
