@@ -15,6 +15,7 @@ The footer has a plain copyright line. Romanian and English exist in full.
 | Persoana de contact / Contact person | section on `/contact`, own menu item as before |
 | Contact | `/contact`, `/en/contact` |
 | Picture buttons for the six forms above the logo | the row of six products on the home and products pages |
+| Two pictures marked "nou!" on the home page: Bricco apricot-yoghurt, whisky 4750 ml | one line with both links under the premium flavours on the home page, said to be undated |
 | Poll on the favourite ice cream | left out (a form) |
 
 Six product entries of the Romanian menu lead to pages without content: Snowy, Mini Lady, Rewita, Tini, Jessica,
@@ -50,3 +51,5 @@ Premiamo Comore Mini. They are left out. 25 products remain.
 - `site-menu.css` sets the `--sm-*` colours on `.sm`; change them in that file, because a second `.sm` rule in `globals.css`
   can lose by loading order.
 - Wordmark on a photo: enlarge 16 times, blur by 6 px, threshold against the local background, then `potrace -O 5`. Simple shapes are quicker to redraw as curves.
+- Pictures on the source's home page can carry content that the menu does not show, such as products marked as new. List the
+  pictures of every page, not only the text, before calling the menu table complete.

@@ -70,6 +70,14 @@ const Home = ({ lang }: PageProps) => {
               </li>
             ))}
           </ul>
+          <p className="featured">
+            {ro ? 'Marcate „nou” pe prima pagină a firmei, fără dată: ' : 'Marked “new” on the company’s home page, undated: '}
+            <a href={`${href('premium', lang)}#${premiumTub.slug}`}>
+              {ro ? 'whisky cu topping de whisky-cream, la 4750 ml' : 'whisky with whisky-cream topping, 4750 ml'}
+            </a>{' '}
+            {ro ? 'și' : 'and'}{' '}
+            <a href={`${href('bat', lang)}#bricco`}>{ro ? 'Bricco cu caise și iaurt' : 'Bricco with apricot and yoghurt'}</a>.
+          </p>
           <a className="btn line" href={href('premium', lang)}>
             {ro ? 'Toată gama premium' : 'The whole premium range'}
           </a>
