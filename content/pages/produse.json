@@ -1,0 +1,119 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Piese de schimb, curele, rulmenți, anvelope, filtre și sfoară de balotat pentru utilaje agricole, din stoc sau la comandă, la Presint, Brăila."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Mărcile și stocul se schimbă. Sunați înainte să veniți, ca să aflați ce este pe stoc și ce se aduce la comandă.",
+    "actions": [
+      {
+        "label": "Sunați: 0239 675 146",
+        "href": "tel:+40239675146"
+      },
+      {
+        "label": "Cereți o ofertă prin e-mail",
+        "href": "mailto:office@presint.ro?subject=Cerere%20de%20ofert%C4%83&body=Numele%3A%0D%0AFirma%3A%0D%0ATelefon%3A%0D%0AUtilajul%20%28marca%20%C8%99i%20modelul%29%3A%0D%0APiesa%20c%C4%83utat%C4%83%3A%0D%0A"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "groups",
+      "items": [
+        {
+          "id": "piese",
+          "title": "Piese",
+          "drawing": "piese",
+          "text": [
+            "Piese de schimb originale. Avem un stoc consistent pentru **John Deere, Case și Steyr**, împrospătat în toată perioada de campanie."
+          ],
+          "list": [
+            "Piese de schimb pentru motoare termice Mercedes, Perkins, IFA și altele",
+            "Cuțite pentru combine, din stoc sau la comandă",
+            "Piese de uzură Rasspe (Solingen, Germania) pentru mașini de recoltat și de prelucrat solul: grad scăzut de uzură, economice"
+          ]
+        },
+        {
+          "id": "curele",
+          "title": "Curele",
+          "drawing": "curele",
+          "list": [
+            "Curele de transmisie pentru industrie și agricultură",
+            "Curele late și profilate pentru industrie"
+          ],
+          "brands": "SAVA, Roulunds, Optibelt",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "id": "rulmenti",
+          "title": "Rulmenți",
+          "drawing": "rulmenti",
+          "list": [
+            "Rulmenți FAG și INA pentru utilaje performante",
+            "Rulmenți pentru utilaje autohtone"
+          ],
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "id": "anvelope",
+          "title": "Anvelope",
+          "drawing": "anvelope",
+          "text": [
+            "Anvelope și camere de aer pentru utilaje agricole, camioane și autoturisme, din stoc sau la comandă."
+          ],
+          "brands": "Michelin, Nokian, Kleber"
+        },
+        {
+          "id": "filtre",
+          "title": "Filtre",
+          "drawing": "filtre",
+          "text": [
+            "Filtre pentru utilaje agricole și industriale."
+          ],
+          "brands": "Fleetguard, Mann Filter",
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "id": "sfoara",
+          "title": "Sfoară de balotat, lanțuri, lubrifianți",
+          "drawing": "sfoara",
+          "text": [
+            "Sfoară de balotat originală. Tot la noi găsiți lanțuri și lubrifianți."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "brands",
+      "tone": "pale",
+      "title": "Piese pentru aceste mărci",
+      "items": [
+        "John Deere",
+        "Case IH",
+        "New Holland",
+        "Fendt",
+        "Massey Ferguson",
+        "Valtra",
+        "Steyr",
+        "Laverda",
+        "Krone",
+        "Geringhoff",
+        "Lemken",
+        "Horsch",
+        "Kverneland",
+        "Ziegler"
+      ],
+      "note": "Aveți un utilaj de altă marcă sau autohton? Sunați și întrebați."
+    }
+  ]
+}

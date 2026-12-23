@@ -1,107 +1,56 @@
 {
-  "id": 21,
+  "id": 4,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Presint Com SRL: Șoseaua Baldovinești nr. 71, Brăila, cod poștal 810182. Telefoane 0239 675 146, 0729 153 917, 0726 324 787; office@presint.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru piese, oferte sau service, sunați ori scrieți-ne. Spuneți marca și modelul utilajului și piesa căutată.",
+    "actions": [
+      {
+        "label": "Sunați: 0239 675 146",
+        "href": "tel:+40239675146"
+      },
+      {
+        "label": "Cereți o ofertă prin e-mail",
+        "href": "mailto:office@presint.ro?subject=Cerere%20de%20ofert%C4%83&body=Numele%3A%0D%0AFirma%3A%0D%0ATelefon%3A%0D%0AUtilajul%20%28marca%20%C8%99i%20modelul%29%3A%0D%0APiesa%20c%C4%83utat%C4%83%3A%0D%0A"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0239 675 146](tel:+40239675146)\n[0729 153 917](tel:+40729153917)\n[0726 324 787](tel:+40726324787)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@presint.ro](mailto:office@presint.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Șoseaua Baldovinești nr. 71, Brăila, cod poștal 810182\n[Deschideți harta](https://www.google.com/maps/search/?api=1&query=45.2957484%2C27.9449754)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact al firmei](https://presint.ro/contact.html)"
+        },
+        {
+          "label": "Program",
+          "value": "**De completat.** Sunați înainte să veniți."
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "alte date utile",
+      "text": "Programul de lucru, codul fiscal și numărul de la Registrul Comerțului, condițiile de livrare și unde se face service-ul (la atelier sau la client)."
+    }
+  ]
 }
