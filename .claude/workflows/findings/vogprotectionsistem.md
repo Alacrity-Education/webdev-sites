@@ -41,3 +41,4 @@ The footer repeats the menu and lists the four services.
 - The code comes from `scorpionsecurity`, with its own first screen, order, colours and font. No text or picture was taken over.
 - A small crest: draw the outline, bars and dots by hand, and trace only the figures and letters, each with its own threshold.
 - A coloured strip behind grid items that reaches both screen edges: `border-image: linear-gradient(c, c) fill 0 / 0 / 0 100vw` on the first item of the row only. On a later item it covers the text of the earlier ones.
+- The phone menu's side padding in `site-menu.css` has `!important`. To line the list up with the page, set `padding-inline: var(--gutter) !important` on `.site-header .sm-list`.
