@@ -1,0 +1,84 @@
+{
+  "id": 13,
+  "slug": "personal",
+  "title": "Personal",
+  "_status": "published",
+  "hero": {
+    "title": "Personal",
+    "lead": "Conducerea, medicii și cum vă puteți alătura echipei."
+  },
+  "layout": [
+    {
+      "blockType": "people",
+      "title": "Conducere",
+      "text": [
+        "Sunați înainte, ca să confirmați programul de audiențe."
+      ],
+      "people": [
+        {
+          "name": "Todirel Florin",
+          "role": "Administrator",
+          "lines": [
+            "Audiențe: luni, 8:00–10:00",
+            "[0233 660 610](tel:0233660610)",
+            "[{{contact.email}}](mailto:{{contact.email}})"
+          ]
+        },
+        {
+          "name": "Todirel Constanța",
+          "role": "Director medical, purtător de cuvânt",
+          "lines": [
+            "Audiențe: luni, 10:00–12:00",
+            "[0233 660 610](tel:0233660610)",
+            "[{{contact.email}}](mailto:{{contact.email}})"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "people",
+      "title": "Medici",
+      "tone": "pale",
+      "text": [
+        "Pentru consultații, programați-vă la [{{contact.office}}](tel:0233660610) sau la [{{contact.onCall}}](tel:0752448819)."
+      ],
+      "people": [
+        {
+          "name": "Petrariu Ioana",
+          "role": "Medic nefrolog"
+        },
+        {
+          "name": "Dr. Sergiu Costin",
+          "role": "Cabinet de nefrologie",
+          "lines": [
+            "Luni, marți, miercuri: 11:20–12:20 și 15:15–18:15"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Vreți să faceți parte din echipa noastră?",
+      "text": [
+        "Trimiteți sau depuneți un CV:"
+      ],
+      "items": [
+        {
+          "label": "Prin e-mail",
+          "text": "[{{contact.email}}](mailto:{{contact.email}})"
+        },
+        {
+          "label": "Prin fax",
+          "text": "{{contact.office}}"
+        },
+        {
+          "label": "La sediu",
+          "text": "B-dul Mihai Eminescu nr. 23A, Târgu Neamț"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Conducerea și medicii centrului de dializă Mediss Center din Târgu Neamț, programul de audiențe și cum trimiteți un CV."
+  }
+}
