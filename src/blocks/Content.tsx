@@ -104,8 +104,8 @@ export const Gallery: React.FC<SectionProps & { photos: Media[] }> = ({ photos, 
 )
 
 type Person = { name: string; role: string; photo?: Media }
-export const Team: React.FC<{ groups: { title: string; people: Person[] }[] }> = ({ groups }) => (
-  <Section>
+export const Team: React.FC<SectionProps & { groups: { title: string; people: Person[] }[] }> = ({ groups, ...section }) => (
+  <Section {...section}>
     {groups.map((g) => (
       <div className="team-group" key={g.title}>
         <h2>{g.title}</h2>

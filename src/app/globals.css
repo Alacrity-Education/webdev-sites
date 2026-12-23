@@ -104,7 +104,7 @@ p { text-wrap: pretty; }
 .section-head + * { margin-top: 1.5rem; }
 .band .actions { margin-top: 1.75rem; }
 .frame { overflow: hidden; border-radius: var(--radius); background: var(--pale); }
-/* The photos of the clinic's website have a thin border inside the file. */
+/* Photos: the edge of the file is left out. */
 .frame img { width: 100%; height: 100%; object-fit: cover; scale: 1.015; }
 
 .locations { display: grid; gap: 2.75rem clamp(2.5rem, 6vw, 6rem); }
@@ -125,16 +125,14 @@ p { text-wrap: pretty; }
 }
 
 .hours { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.hours + .hours { margin-top: 1.25rem; }
 .hours th, .hours td { padding: .4375rem .75rem .4375rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: bottom; font-weight: 400; }
 .hours thead th { font-weight: 600; line-height: 1.2; }
 .hours td { white-space: nowrap; font-weight: 500; }
-.hours :is(th, td):last-child { padding-right: 0; }
+.hours :is(th, td):last-child { width: 45%; padding-right: 0; }
 .hours [data-today] :is(th, td) { background: var(--pale); font-weight: 600; }
 .day { margin-right: .5rem; white-space: nowrap; }
 .today { display: inline-block; padding: .0625rem .5rem .125rem; border-radius: 1rem; background: var(--brand); color: #fff; font-size: .9375rem; font-weight: 500; }
-/* Two services beside the days: the day column gives its spare width to the hours. */
-@media (max-width: 30rem), (min-width: 60rem) and (max-width: 74.99rem) { .hours:has(thead th:nth-child(3)) tr > :first-child { width: 1%; } .hours:has(thead th:nth-child(3)) .day { margin-right: .25rem; } .hours th:nth-child(2):nth-last-child(2) { width: 31%; } }
-@media (max-width: 30rem) { .hours th:nth-child(2):nth-last-child(2) { width: 37%; } }
 @media (max-width: 30rem) { .hours { font-size: 1.0625rem; } .hours th, .hours td { padding-right: .5rem; } }
 @media (max-width: 22rem) { .hours { font-size: .9375rem; } .hours th, .hours td { padding-right: .375rem; } }
 .caution { margin-top: .625rem; }
