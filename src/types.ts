@@ -21,8 +21,8 @@ export type Machine = {
   kind: string
   image?: Media
   specs: { label: string; value: string }[]
-  /** Lowest published value of each, for sorting: kg, daNm, HP. */
-  sort?: { kg: number; kgMax: number; torque: number; hp?: number }
+  /** Lowest published value of each, for sorting: kg, daNm, HP. Without torque the model comes last. */
+  sort?: { kg: number; kgMax: number; torque?: number; hp?: number }
   /** Standard rotary head, in content/globals/heads.json. */
   head?: string
   note?: string

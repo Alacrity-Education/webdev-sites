@@ -1,6 +1,6 @@
 # justconsulting
 
-Source: https://justconsulting.ro/ (read on 23 December 2026), Romanian only. Dealer of drilling rigs and
+Source: https://justconsulting.ro/, Romanian only. Dealer of drilling rigs and
 geotechnical equipment in Măgura, Mihăești, Vâlcea county.
 
 ## Original menu and where each item went
@@ -32,7 +32,7 @@ The right-hand product menu became the dropdown, in the same order.
 - The two Pagani accessories are described from their brochures.
 - Pictures are linked. Two are crops from the firm's brochures (`public/images/t44-gt.webp`, `t55.webp`).
 - The logo is traced from the published picture, without the anniversary number on the globe.
-- The ISO 9001 certificate is given with its published validity (27 October 2019).
+- Torque depends on the rotary head, so six models of series 5 and 15 say so beside the figure. For the T57 GEO, torque and stroke are given on request.
 - Exhibitions show at most four photos each.
 
 ## Placeholders
@@ -41,13 +41,13 @@ The right-hand product menu became the dropdown, in the same order.
 
 ## Questions for the firm
 
-- Which brands are represented today? Are American Augers, KAESER, Tecso and ENI Austria still in the offer?
-- Which of the listed models can be ordered now?
-- Is there a current quality certificate, and until when is it valid?
+- Which brands should be listed?
+- Which models can be ordered?
+- Which torque, speed and stroke should be shown for the T57 GEO, and with which rotary head?
+- Which quality certificate should be shown?
 - What are the opening hours?
 - What are the technical data of the Beretta 150-2V and 55-2V rotary heads, and the diameters the PRT 168 chuck takes?
 - Which e-mail address should receive offer requests? The site uses office@ for the button and shows both on `/contact`.
-- Which T57 version was supplied to Terra Tehno Foraj and to Rustrans?
 - Is there a version of the logo in vector format?
 
 ## For the next site

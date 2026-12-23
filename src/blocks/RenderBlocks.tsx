@@ -32,7 +32,7 @@ const Range = async () => {
       {seriesOf(all).map((s) => {
         const list = all.filter((m) => m.series === s)
         const w = list.map((m) => m.sort!.kg)
-        const t = list.map((m) => m.sort!.torque)
+        const t = list.flatMap((m) => m.sort!.torque ?? [])
         const span = (a: string, b: string) => (a === b ? a : `${a} – ${b}`)
         return (
           <li key={s}>
@@ -51,6 +51,11 @@ const Range = async () => {
   )
 }
 
+const torqueOf = (m: Machine) => {
+  const byHead = spec(m, 'Cuplu maxim (în funcție de capul rotativ)')
+  return !byHead ? spec(m, 'Cuplu maxim / rotații maxime')! : m.sort!.torque ? `${byHead}, în funcție de capul rotativ` : byHead
+}
+
 const FinderBlock = async () => {
   const all = await getMachines('beretta')
   return (
@@ -61,10 +66,10 @@ const FinderBlock = async () => {
         series: m.series!,
         engine: joined(spec(m, 'Motor')!),
         push: joined(spec(m, 'Apăsare / ridicare')!),
-        torque: joined(spec(m, 'Cuplu maxim / rotații maxime')!),
+        torque: joined(torqueOf(m)),
         weight: joined(spec(m, 'Greutate utilaj')!),
         kg: m.sort!.kg,
-        nm: m.sort!.torque,
+        nm: m.sort!.torque ?? 0,
         img: m.image?.url,
       }))}
       series={seriesOf(all)}

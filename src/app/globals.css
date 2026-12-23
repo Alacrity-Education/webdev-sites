@@ -170,7 +170,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .models a { display: block; text-decoration: none; color: var(--ink); }
 .models a:hover .model-name { color: var(--deep); text-decoration: underline; }
 .model-pic { display: grid; place-items: center; height: 15rem; background: var(--pale); color: var(--muted); }
-.model-pic img { width: 100%; height: 15rem; object-fit: contain; }
+.model-pic img { width: 100%; height: 15rem; object-fit: scale-down; }
 .model-name { display: block; padding: 1rem 1.125rem .5rem; font-size: 1.375rem; font-weight: 700; }
 .models dl { display: grid; gap: .25rem; padding: 0 1.125rem 1.125rem; font-size: 1.0625rem; line-height: 1.35; }
 .models dl div { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: .5rem; }
