@@ -35,7 +35,7 @@ const Card: React.FC<{ office: NotaryOffice; town: string; leave?: Leave }> = ({
           ))}
         </p>
       ) : (
-        <p className="small">Telefon nepublicat</p>
+        <p className="small">Telefon: de completat</p>
       )}
       {leave && <OnLeave leave={leave} />}
     </li>
