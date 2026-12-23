@@ -29,7 +29,7 @@ A flat menu of five items, kept in order, with "Servicii" added for what the hom
 - Address and postcode as on the contact page (Str. Unirii nr. 7, 610064). The ISO certificate of 2013 adds "Bl. F4, Sc. C, Ap. 41"; the map link points to that building. OpenStreetMap has postcode 610072 there.
 - The logo says "integrator de servicii de securitate", the text "integrator de sisteme de securitate". The title of the home page follows the text.
 - Tax code and trade register number come from the operating licence shown on the site.
-- The price of the Magellan 6250 (850 lei without VAT) has no date. It is only on `/servicii`, with a request to phone first.
+- Magellan 6250: visitors are asked to phone for the price. Question: today's price?
 - Diacritics added; "Avetizare" set to "avertizare", "multifunctiona" to "multifuncțională". "Lodif® Fresnel" is kept as published.
 - The grouping of the services under "Sisteme" and "Consultanță, întreținere, instruire" is ours.
 - The logo is redrawn as text with two triangles.
