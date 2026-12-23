@@ -22,6 +22,6 @@ export const pageMetadata = (page: { slug: string; title: string; meta: { title?
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path, images: [{ url: '/general-servexim.png', width: 1200, height: 630, alt: 'General Servexim, producător de raticide și insecticide' }] },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path, images: [{ url: '/general-servexim-2.png', width: 1200, height: 630, alt: 'General Servexim, producător de raticide și insecticide' }] },
   }
 }
