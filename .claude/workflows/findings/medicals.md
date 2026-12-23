@@ -1,6 +1,6 @@
 # medicals (sister of bioanaliza)
 
-Official website: https://medical-s.ro/ (read 22 December 2026, Romanian only, no robots.txt, a general copyright line in the footer, no terms page).
+Official website: https://medical-s.ro/ (read 22 December 2026, Romanian only).
 
 ## Original menu and where each item went
 
@@ -19,25 +19,19 @@ The original has seven boxes in two side columns.
 | Utile: Chestionar, Rezultate chestionar | cards on `/utile`, open on the official site |
 | Consum medicamente | card on `/utile`, opens on the official site |
 | Certificări | `/certificari` |
-| Utilizatori: Autentificare | left out: nothing says it is meant for patients |
+| Utilizatori: Autentificare | left out |
 
-## Dates of the published information
+## Questions for the centre
 
-Contact, presentation, structure, certifications: 23 August 2021. Staff: 8 September 2014. Tests: 4 June 2014. Fees and internal medicine: 12 December 2014.
-Neurology and psychiatry: 11 July 2012. Endocrinology: 25 June 2011. Questionnaire results: first half of 2024.
+- What are the Saturday and Sunday hours and the sampling hours, how are results collected, and which preparation rules apply?
+- Which fees, consultation days and hours apply, including cardiology, radiology and functional tests?
+- Who is on the staff, which accreditation certificate is in force, and which tests does the biotoxicology department do?
+- What are the test prices, and is there an online results service?
+- Does the centre offer internal medicine and oncology consultations?
 
-## Open placeholders
+## Choices
 
-- Saturday and Sunday hours, sampling hours, how results are collected, preparation rules.
-- Current fees and consultation days; cardiology, radiology and functional tests have no hours or fees.
-- Current staff list; accreditation certificate in force; tests of the biotoxicology department.
-- Test prices are not published; the page says so. No online results service is published, so there is no results page.
-
-## Choices to check
-
-- Internal medicine has a page and fees but is not in the official structure; oncology appears only in the staff list.
-- Diacritics were added to test names and to "Lupșe" (written so on the internal medicine page). Other names are as published. "Rheumatoid" became "reumatoid".
-- The two group photos are linked from the official header, 715 px wide, shown at their own size, without names or date.
+- The two group photos are linked from the official header, 715 px wide, shown at their own size, without names.
 - The logo was redrawn: S traced by hand, letters from Noto Serif. The front drawing "dishes" is new.
 
 ## For the next site
