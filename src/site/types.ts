@@ -75,7 +75,7 @@ export type Branch = {
   hours: Hours
   avizHours: Hours
   closure: { text: string; source: string }
-  accounts: { use: string; iban: string; details: string; source: string }[]
+  accounts: { use: string; iban: string; details: string; source?: string }[]
   aviz: {
     year: number
     facts: [string, string][]
