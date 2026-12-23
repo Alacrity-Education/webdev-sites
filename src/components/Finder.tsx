@@ -8,36 +8,43 @@ export type Index = {
   m: { n: string; k: string; h: string; s: [string, Model[]][] }[]
   x: { n: string; k: string; h: string }[]
 }
-type Entry = { t: string; k: string; h: string; name: string[]; rest: string; id: string }
+type Entry = { t: string; k: string; h: string; name: string[]; rest: string[]; id: string }
 type Hit = Pick<Entry, 't' | 'k' | 'h'>
 
 const LIMIT = 30
 const NOISE = new Set(['piese', 'piesa', 'pentru', 'seria', 'model', 'modelul', 'marca', 'de', 'la'])
-const split = (s: string) => plain(s).split(/[^a-z0-9]+/).filter(Boolean)
+// "excavatoare" and "excavator" are the same word here.
+const split = (s: string) =>
+  plain(s)
+    .split(/[^a-z0-9]+/)
+    .filter(Boolean)
+    .map((w) => w.replace(/oare$/, 'or'))
+/** The last vowel of a longer word goes, so "combine" also finds "combină" and "filtru" finds "filtre". */
+const stem = (w: string) => (w.length > 4 && !/\d/.test(w) ? w.replace(/[aeu]$/, '') : w)
 const flat = (s: string) => plain(s).replace(/[^a-z0-9]/g, '')
 
 const read = (i: Index): Entry[] => [
   ...i.m.flatMap((m) => [
-    { t: m.n, k: m.k, h: m.h, name: split(m.n), rest: plain(`${m.n} ${m.k}`), id: flat(m.n) },
+    { t: m.n, k: m.k, h: m.h, name: split(m.n), rest: split(`${m.n} ${m.k}`), id: flat(m.n) },
     ...m.s.flatMap(([series, models]) =>
       models.map((x) => ({
         t: `${m.n} ${x[0].replace(new RegExp(`^${m.n} `, 'i'), '')}`,
         k: `${m.k}, ${series[0]!.toLowerCase()}${series.slice(1)}`,
         h: modelHref(x),
         name: split(x[0]),
-        rest: plain(`${m.n} ${m.k} ${series}`),
+        rest: split(`${m.n} ${m.k} ${series}`),
         id: flat(x[0]),
       })),
     ),
   ]),
-  ...i.x.map((x) => ({ ...x, t: x.n, name: split(x.n), rest: plain(x.k), id: flat(x.n) })),
+  ...i.x.map((x) => ({ ...x, t: x.n, name: split(x.n), rest: split(x.k), id: flat(x.n) })),
 ]
 
 /** Every word must be found. Whole words in the model's name count most, then beginnings, then parts. */
 const score = (e: Entry, words: string[]) => {
   let sum = 0
   for (const w of words) {
-    const p = e.name.includes(w) || e.id === w ? 8 : e.name.some((n) => n.startsWith(w)) ? 5 : e.rest.split(/[^a-z0-9]+/).some((r) => r.startsWith(w)) ? 4 : e.id.includes(w) ? 2 : e.rest.includes(w) ? 1 : 0
+    const p = e.name.includes(w) || e.id === w ? 8 : e.name.some((n) => n.startsWith(w)) ? 5 : e.rest.some((r) => r.startsWith(w)) ? 4 : e.id.includes(w) ? 2 : 0
     if (!p) return 0
     sum += p
   }
@@ -84,7 +91,9 @@ export const Finder: React.FC<{ inline?: boolean }> = ({ inline }) => {
     }
   }, [inline, open])
 
-  const words = useMemo(() => split(q).filter((w) => !NOISE.has(w)), [q])
+  const words = useMemo(() => split(q)
+        .filter((w) => !NOISE.has(w))
+        .map(stem), [q])
   const found = useMemo<Hit[]>(() => {
     if (!words.length || !list) return []
     return list
@@ -138,7 +147,12 @@ export const Finder: React.FC<{ inline?: boolean }> = ({ inline }) => {
       }}
       ref={box}
     >
-      <form action="/produse" onSubmit={(e) => inline && e.preventDefault()} role="search">
+      <form action="/produse" onSubmit={(e) => {
+          // Not a model: a part number or a part's name goes to the catalogue's own search.
+          const code = words.length > 0 && list && !found.length
+          if (inline || code) e.preventDefault()
+          if (code) location.href = searchHref(q)
+        }} role="search">
         <label htmlFor="q">Modelul utilajului sau codul piesei</label>
         <div>
           <input

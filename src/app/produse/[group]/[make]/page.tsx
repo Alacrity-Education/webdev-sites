@@ -48,7 +48,7 @@ export default async function MakePage(args: Args) {
           <Models make={{ name: m.name, series: m.series }} />
         </div>
       </div>
-      <Ask about={title} official={m.official} />
+      <Ask about={title} models official={m.official} />
       <div className="band">
         <div className="wrap">
           <h2>

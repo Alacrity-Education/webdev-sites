@@ -81,7 +81,7 @@ export default async function GroupPage(args: Args) {
           )}
         </div>
       </div>
-      <Ask about={g.title} official={g.official} />
+      <Ask about={g.title} models={makes.length > 0} official={g.official} />
     </>
   )
 }
