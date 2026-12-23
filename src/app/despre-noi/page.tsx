@@ -32,7 +32,7 @@ export default async function About() {
         <div className="wrap cols">
           <div>
             <h2>Analiza apei</h2>
-            <p>EMSAR își concentrează atenția pe comercializarea aparaturii și consumabilelor pentru analiza apei potabile și a apei uzate, conform normelor Uniunii Europene.</p>
+            <p>Din prezentarea firmei: EMSAR își concentrează atenția pe comercializarea aparaturii și consumabilelor pentru analiza apei potabile și a apei uzate, conform normelor Uniunii Europene.</p>
             <p>
               <A href="/produse/analiza-apei">Sisteme pentru analiza apei</A>
             </p>

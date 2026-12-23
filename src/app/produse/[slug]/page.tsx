@@ -20,10 +20,12 @@ export default async function CategoryPage({ params }: Args) {
   return (
     <>
       <PageHead crumbs={[{ label: 'Produse', href: '/produse' }]} lead={cat.lead} title={cat.title}>
-        <div className="head-photos">
-          <Picture eager media={cat.photo} />
-          {extra && <Picture eager media={extra} />}
-        </div>
+        {cat.photo && (
+          <div className="head-photos">
+            <Picture eager media={cat.photo} />
+            {extra && <Picture eager media={extra} />}
+          </div>
+        )}
       </PageHead>
       <div className="band">
         <div className="wrap category">

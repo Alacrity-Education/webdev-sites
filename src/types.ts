@@ -3,7 +3,7 @@ export type Action = { label: string; href: string }
 export type Page = { id: number; slug: string; title: string; lead: string; meta: { title?: string; description: string } }
 /** An item is shown under its section's title; `prefix` completes its name where it stands alone. */
 export type Section = { title: string; prefix?: string; photo?: Media; items: (string | { name: string })[] }
-export type Category = { id: number; slug: string; title: string; lead: string; photo: Media; sections: Section[]; placeholder?: string }
+export type Category = { id: number; slug: string; title: string; lead: string; photo?: Media; sections: Section[]; placeholder?: string }
 export type Contact = {
   units: { id: string; title: string; name: string; placeholder?: string }[]
   address: string[]

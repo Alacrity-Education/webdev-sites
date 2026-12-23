@@ -11,7 +11,7 @@ import { pageMetadata } from '@/utilities/siteMetadata'
 const media = async (id: number) => (await data.findByID({ collection: 'media', id })) as unknown as Media
 
 export default async function Home() {
-  const [page, catalog, c, photo, cytiva] = await Promise.all([getPage('home'), getCatalog(), getGlobal<Contact>('contact'), media(20), media(21)])
+  const [page, catalog, c, cytiva] = await Promise.all([getPage('home'), getCatalog(), getGlobal<Contact>('contact'), media(21)])
   const phone = c.phones[0]!
   return (
     <>
@@ -40,7 +40,12 @@ export default async function Home() {
             {catalog.map((k) => (
               <li key={k.slug}>
                 <Link href={`/produse/${k.slug}`}>
-                  <Picture alt="" media={k.photo} />
+                  {k.photo ? (
+                    <Picture alt="" media={k.photo} />
+                  ) : (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img alt="" height={64} loading="lazy" src="/icon.svg" width={64} />
+                  )}
                   <span>
                     <strong>{k.title}</strong>
                     <span>{k.lead}</span>
@@ -80,7 +85,6 @@ export default async function Home() {
 
       <section className="band">
         <div className="wrap split">
-          <Picture media={photo} />
           <div>
             <h2>Materiale de referință, din 1991</h2>
             <p>Firma EMSAR a fost înființată în anul 1991, pentru comercializarea de materiale de referință standardizate. Din 1993 a adăugat materiale de laborator, iar după 1994 și aparatură.</p>
