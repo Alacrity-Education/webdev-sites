@@ -57,3 +57,51 @@ lists the notices on its home page), and Servicii starts with an overview page.
 - One share image per language (`terraform-og.png`, `terraform-og-en.png`).
 - The EMCO catalogue gives one traffic rating for CONSUL, MARSCHALL, RADIAL and PLAZA together; do not split it.
 - Skeleton for two languages taken from axaintlconstruct.
+
+## Source notes taken off the pages
+
+The pages now speak only to visitors. The earlier wording, with the source and date of each fact:
+
+- Aproximativ 200.000 m² de placări ceramice. Firma se prezintă drept principalul furnizor de servicii de finisaje pentru Carrefour.
+- As the company publishes them. The text is undated.
+- Autoitalia și Citroën. Despre Citroën, firma scrie: showroom de 900 m² și service de 2.500 m².
+- Așa cum le publică firma. Textul nu are dată.
+- Cifrele și lucrările sunt cele publicate pe [site-ul firmei](https://terraform.ro/), citit la 23 decembrie 2026. Textele de acolo nu au dată; recomandările sunt din 2008–2011.
+- De completat: tipuri și grosimi. Firma le numește printre specializările ei; întrebați la [021 326 11 06](tel:+40213261106).
+- Figures and projects are those published on [the company’s site](https://terraform.ro/en/en.html), read on 23 December 2026. The texts there are undated; the reference letters are from 2008–2011.
+- Hypermarkets, supermarkets, showrooms and halls. The company’s list gives no years; the reference letters are from 2008–2011.
+- Hypermarketuri, supermarketuri, showroomuri și hale. Lista firmei nu are ani; recomandările scrise sunt din 2008–2011.
+- Mall-uri și galerii comerciale. Lista firmei nu are ani; recomandările scrise sunt din 2008–2011.
+- Malls and shopping galleries. The company’s list gives no years; the reference letters are from 2008–2011.
+- PDF, 0,3 MB. Fără dată; observațiile s-au primit până la 30 octombrie 2017.
+- PDF, 0.3 MB. Undated; comments were accepted until 30 October 2017.
+- Producătorii de materiale pe care firma îi prezintă ca parteneri.
+- Source: [About us](https://terraform.ro/en/desprenoi.html), read on 23 December 2026.
+- Source: [Ceramic assembly vibrating bed](https://terraform.ro/en/montaj-in-pat-vibrat.html), read on 23 December 2026. The page is undated; confirm the standards in force when you ask for an offer.
+- Source: [Certifications](https://terraform.ro/en/certificari.html), read on 23 December 2026.
+- Source: [Contact](https://terraform.ro/en/contact.html), read on 23 December 2026.
+- Source: [Emco dust barrier assembly](https://terraform.ro/en/montaj-bariere-antipraf-emco.html), read on 23 December 2026. The technical data come from the maker’s catalogue.
+- Source: [Installation of MIGUA structural profiles](https://terraform.ro/en/montaj-profile-structurale.html), read on 23 December 2026. The technical data come from the maker’s catalogues.
+- Source: [Partners](https://terraform.ro/en/parteneri.html), read on 23 December 2026.
+- Source: [Portfolio, commercial projects](https://terraform.ro/en/portofoliu.html), read on 23 December 2026.
+- Source: [Portfolio, industrial projects](https://terraform.ro/en/industriale.html), read on 23 December 2026.
+- Source: [Portfolio, residential projects](https://terraform.ro/en/rezidentiale.html), read on 23 December 2026. The list is undated.
+- Source: [References](https://terraform.ro/en/referinte.html), read on 23 December 2026.
+- Source: [the company’s site](https://terraform.ro/en/en.html), read on 23 December 2026.
+- Source: the Romanian page [Turnări șape și beton elicopterizat](https://terraform.ro/ro/turnari-sape-si-beton-elicopterizat.html), translated here, read on 23 December 2026. The areas come from the company’s portfolio and are undated.
+- Sursa: [Bariere antipraf EMCO](https://terraform.ro/ro/montaj-bariere-antipraf-emco.html), citit la 23 decembrie 2026. Datele tehnice sunt din catalogul producătorului.
+- Sursa: [Certificări](https://terraform.ro/ro/certificari.html), citit la 23 decembrie 2026.
+- Sursa: [Contact](https://terraform.ro/ro/contact.html), citit la 23 decembrie 2026.
+- Sursa: [Despre noi](https://terraform.ro/ro/desprenoi.html), citit la 23 decembrie 2026.
+- Sursa: [Montaj ceramică în pat vibrat](https://terraform.ro/ro/montaj-in-pat-vibrat.html), citit la 23 decembrie 2026. Pagina nu are dată; confirmați standardele în vigoare la cererea ofertei.
+- Sursa: [Parteneri](https://terraform.ro/ro/parteneri.html), citit la 23 decembrie 2026.
+- Sursa: [Portofoliu, proiecte comerciale](https://terraform.ro/ro/portofoliu.html), citit la 23 decembrie 2026.
+- Sursa: [Portofoliu, proiecte industriale](https://terraform.ro/ro/industriale.html), citit la 23 decembrie 2026.
+- Sursa: [Portofoliu, proiecte rezidențiale](https://terraform.ro/ro/rezidentiale.html), citit la 23 decembrie 2026. Lista nu are dată.
+- Sursa: [Profile structurale MIGUA](https://terraform.ro/ro/montaj-profile-structurale.html), citit la 23 decembrie 2026. Datele tehnice sunt din cataloagele producătorului.
+- Sursa: [Referințe](https://terraform.ro/ro/referinte.html), citit la 23 decembrie 2026.
+- Sursa: [Turnări șape și beton elicopterizat](https://terraform.ro/ro/turnari-sape-si-beton-elicopterizat.html), citit la 23 decembrie 2026. Suprafețele sunt din portofoliul firmei și nu au dată.
+- Sursa: [site-ul firmei](https://terraform.ro/), citit la 23 decembrie 2026.
+- Termenele din anunțuri au trecut. Sursa: [pagina de început a site-ului firmei](https://terraform.ro/), citit la 23 decembrie 2026.
+- The deadlines in these notices have passed. Source: [front page of the company’s site](https://terraform.ro/), read on 23 December 2026.
+- În total, firma scrie că a contractat peste 100 de proiecte, cu aproximativ 500.000 m² de gresie și 700.000 m² de șapă.
