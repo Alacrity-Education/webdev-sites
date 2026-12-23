@@ -99,7 +99,7 @@ export const Makes: React.FC<{ title: string; items: string[]; photo: ShownPhoto
   </section>
 )
 
-export const Story: React.FC<{ photo: ShownPhoto; text: string[]; missing: string; source: string }> = ({ photo, text, missing, source }) => (
+export const Story: React.FC<{ photo: ShownPhoto; text: string[]; missing: string; source?: string }> = ({ photo, text, missing, source }) => (
   <section className="band">
     <div className="wrap story">
       <Photo eager photo={photo} />
@@ -110,9 +110,7 @@ export const Story: React.FC<{ photo: ShownPhoto; text: string[]; missing: strin
         <p className="placeholder">
           <strong>De completat:</strong> {missing}
         </p>
-        <p className="source">
-          <Md>{source}</Md>
-        </p>
+        {source && (<p className="source"><Md>{source}</Md></p>)}
       </div>
     </div>
   </section>
@@ -148,9 +146,7 @@ export const Cases: React.FC = async () => {
     <section className="band">
       <div className="wrap">
         <CaseList base={base} cases={cases} />
-        <p className="source">
-          Titlurile și fotografiile sunt de pe <A href={`${base}cazuri.html`}>pagina oficială „Cazuistică”</A>, citită la 23 decembrie 2026.
-        </p>
+        
       </div>
     </section>
   )
@@ -165,11 +161,7 @@ export const DiplomaGroups: React.FC = async () => {
           <div className="wrap flow">
             <h2>{g.title}</h2>
             <DiplomaGrid base={base} items={g.items} />
-            {i === groups.length - 1 && (
-              <p className="source">
-                Documentele sunt de pe <A href={`${base}diplome.html`}>pagina oficială „Diplome și certificări”</A>, citită la 23 decembrie 2026. Datele sunt cele scrise pe ele.
-              </p>
-            )}
+            
           </div>
         </section>
       ))}
@@ -250,23 +242,23 @@ export const Reach: React.FC<{ title: string }> = ({ title }) => (
 
 /** Everything from the official contact page. Its form stays there. */
 export const Contact: React.FC = async () => {
-  const { official, checked } = await getCompany()
+  const { official } = await getCompany()
   return (
     <section className="band">
       <div className="wrap split">
         <div className="flow">
           <Details />
           <p>
-            Formularul de mesaje este pe <A href={official.contact}>pagina oficială de contact</A>.
+            Ne puteți scrie și prin <A href={official.contact}>formularul de pe tabu-dent.ro</A>.
           </p>
           <p className="placeholder">
-            <strong>De completat:</strong> programul de lucru. Site-ul oficial nu îl publică; sunați înainte să veniți.
+            <strong>De completat:</strong> programul de lucru. Sunați înainte să veniți.
           </p>
         </div>
         <div className="stack">
           <h2>Adresă</h2>
           <Place />
-          <p className="source">Harta marchează clădirea cu nr.&nbsp;68, după OpenStreetMap. Datele de contact sunt cele de pe site-ul oficial la {joined(checked)}.</p>
+          <p className="source">Harta marchează clădirea cu nr.&nbsp;68, după OpenStreetMap.</p>
         </div>
       </div>
     </section>
