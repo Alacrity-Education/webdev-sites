@@ -36,7 +36,7 @@ export default async function GroupPage(args: Args) {
           <h2>Categorii</h2>
           <CategoryTiles items={items} />
           <p className="source">
-            Aceeași grupă pe site-ul oficial: <A href={g.official}>{g.title}</A>
+            Pe site-ul firmei: <A href={g.official}>{g.title}</A>
           </p>
         </div>
       </section>

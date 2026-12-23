@@ -46,7 +46,7 @@ export const ContactLines: React.FC<{ c: Contact }> = ({ c }) => (
           </React.Fragment>
         ))}
         <A href={c.map}>Căutați adresa pe hartă</A>
-        <small>Programul de lucru nu este publicat. Sunați înainte de a veni.</small>
+        <small>Sunați înainte de a veni.</small>
       </dd>
     </div>
   </dl>

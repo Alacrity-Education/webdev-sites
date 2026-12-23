@@ -25,7 +25,7 @@ const find = async ({ params }: Args) => {
 export const generateMetadata = async (args: Args): Promise<Metadata> => {
   const { c } = await find(args)
   if (!c) return {}
-  const what = c.products.length ? `${counted(c.products.length, 'produs', 'produse')} din catalogul Euro Safety Invest, Constanța, cu pozele și datele publicate de firmă.` : 'Tipuri și accesorii din catalogul Euro Safety Invest, Constanța.'
+  const what = c.products.length ? `${counted(c.products.length, 'produs', 'produse')} din catalogul Euro Safety Invest, Constanța, cu poze și date tehnice.` : 'Tipuri și accesorii din catalogul Euro Safety Invest, Constanța.'
   return pageMetadata({ slug: categoryHref(c).slice(1), title: c.title, meta: { description: `${c.title}: ${what}` } })
 }
 
@@ -115,7 +115,7 @@ export default async function CategoryPage(args: Args) {
             </section>
           )}
           <p className="source">
-            Datele și standardele sunt cele publicate de firmă pe pagina <A href={c.official}>{c.title}</A>, citită la 23 decembrie 2026. Confirmați-le telefonic înainte de comandă.
+            Confirmați telefonic datele și standardele înainte de comandă. Pe site-ul firmei: <A href={c.official}>{c.title}</A>
           </p>
           <p className="next">
             Categoria următoare: <Link href={categoryHref(next)}>{next.title}</Link>
