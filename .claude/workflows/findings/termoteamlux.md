@@ -40,3 +40,26 @@ The three boxes above the original pages (products, services, works) are the lis
 - When all photos are small (640 px), a drawing on the first screen looks better than an enlarged photo. `src/components/hall.ts` draws a steel hall from its parts, in metres; the parts light up when chosen.
 - Full-page screenshots showed grey boxes for photos that had loaded: call `img.decode()` on each before capturing.
 - A photo with a distracting edge can be hidden with `object-fit: cover` and a focal point, without a copy in git.
+
+## Source notes moved off the pages
+
+Pages speak to visitors, so these notes on sources, dates and open points stand here only (official pages read on 23 December 2026).
+
+- `content/pages/certificari.json`
+  - Certificările TermoTeam Lux SRL, Hunedoara: ce declară firma despre managementul calității și unde sunt publicate documentele.
+  - Ce declară firma despre managementul calității și unde găsiți documentele publicate.
+  - Pe prima pagină a site-ului oficial, firma scrie că satisfacerea cerințelor clienților este demonstrată „de implementarea sistemului de management al calității conform standardului SR EN 9001:2001”.
+  - Textul nu are dată. Pentru un proiect sau o licitație, cereți firmei certificatul valabil azi.
+  - Sursa: [prima pagină](https://termoteamlux.ro/index.php) și [pagina Certificări](https://termoteamlux.ro/index.php?act=certificari) de pe site-ul oficial, citite la 23 decembrie 2026.
+- `content/pages/contact.json`
+  - Str. Zambilelor, nr. 5 3, 331103 Hunedoara, județul Hunedoara / Numărul este scris așa cum apare pe site-ul oficial. Confirmați-l la telefon înainte de vizită. / [Strada Zambilelor pe hartă, fără număr](https://www.openstreetmap.org/way/24414918)
+  - Sursa: [pagina Contact](https://termoteamlux.ro/index.php?act=contact) de pe site-ul oficial, citită la 23 decembrie 2026. Pagina nu are dată; sunați înainte de a veni la sediu.
+- `content/pages/home.json`
+  - O selecție din portofoliul publicat de firmă. Anul lucrărilor nu este trecut acolo.
+  - Sursa: [prima pagină a site-ului oficial](https://termoteamlux.ro/index.php), fără dată, citită la 23 decembrie 2026.
+- `content/pages/portofoliu.json`
+  - Sursa: [pagina Portofoliu](https://termoteamlux.ro/index.php?act=portofoliu) de pe site-ul oficial, citită la 23 decembrie 2026. Pagina nu are dată; pentru situația de azi, sunați la [0724 003 470](tel:+40724003470).
+- `content/pages/produse.json`
+  - Sursa: [pagina Produse](https://termoteamlux.ro/index.php?act=produse) de pe site-ul oficial, citită la 23 decembrie 2026. Pagina nu are dată; pentru situația de azi, sunați la [0724 003 470](tel:+40724003470).
+- `content/pages/servicii.json`
+  - Sursa: [pagina Servicii](https://termoteamlux.ro/index.php?act=sevicii) de pe site-ul oficial, citită la 23 decembrie 2026. Pagina nu are dată; pentru situația de azi, sunați la [0724 003 470](tel:+40724003470).
