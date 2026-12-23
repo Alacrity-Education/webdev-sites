@@ -48,7 +48,7 @@ export default async function EventPage({ params }: Args) {
         <div className="wrap prose">
           <Paragraphs body={e.body} />
           <p className="source">
-            Sursa: <A href={e.source}>anunțul de pe site-ul oficial</A>
+            <A href={e.source}>Anunțul de pe site-ul oficial</A>
           </p>
         </div>
       </section>

@@ -41,9 +41,8 @@ export default async function SectionPage({ params }: Args) {
           <div className="prose">
             <Paragraphs body={s.body} />
             <p className="source">
-              Sursa: <A href={s.source}>pagina secției</A> și{' '}
-              <A href={`${m.official}/index.php/acasa/istoria-muzeului`}>istoria muzeului</A>, pe site-ul oficial.
-              {s.sourceNote && ` ${s.sourceNote}`}
+              {s.sourceNote && `${s.sourceNote} `}
+              <A href={s.source}>Secția, pe site-ul oficial</A>
             </p>
           </div>
           <div>

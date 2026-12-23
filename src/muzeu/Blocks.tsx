@@ -99,12 +99,11 @@ async function Hours() {
           {keep('9:00–16:20, cu ultima intrare la 16:20.')}
         </p>
         <p className="source">
-          Programul de vizitare este afișat pe site-ul oficial, verificat la {m.checked}. Orarul casei de bilete vine
-          din{' '}
+          Orarul casei de bilete este din{' '}
           <A href={`${m.official}/index.php/evenimente/anunturi-importante-comunicate-de-presa/192-anunt-important`}>
             anunțul din 17 martie 2025
           </A>
-          , valabil până la 31 decembrie 2025; un anunț mai nou nu este publicat.
+          , valabil până la 31 decembrie 2025. Pentru 2026, sunați înainte de a veni.
         </p>
         <Missing text="programul de sărbători și confirmarea orarului casei de bilete pentru 2026." />
       </div>
@@ -124,7 +123,7 @@ async function Tickets() {
           </div>
         ))}
       </dl>
-      <p className="source">Prețuri din lista publicată la 10 ianuarie 2024, cea mai nouă de pe site-ul oficial.</p>
+      <p className="source">Prețuri din 10 ianuarie 2024. Confirmați-le la telefon.</p>
     </>
   )
 }
