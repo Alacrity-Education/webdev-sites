@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react'
 
-import { CHECKED } from '@content/performances'
 import { older, romanian, shows, type Show } from '@content/shows'
 import { contact } from '@content/info'
 import { Past, Upcoming } from '@/components/Dates'
@@ -28,8 +27,8 @@ export const ShowCard = ({ show, lang, as }: { show: Show; lang: Lang; as?: 'h2'
 )
 
 export const noneText = (lang: Lang) => (lang === 'ro'
-  ? `Pe paginile oficiale nu este anunțată nicio reprezentație viitoare (verificat pe ${longDate('ro', CHECKED)}).`
-  : `A hivatalos oldalakon jelenleg nincs meghirdetett előadás (utolsó ellenőrzés: ${longDate('hu', CHECKED)}).`)
+  ? 'Momentan nu este anunțată nicio reprezentație viitoare.'
+  : 'Jelenleg nincs meghirdetett előadás.')
 
 export function Shows({ lang }: { lang: Lang }) {
   const ro = lang === 'ro'

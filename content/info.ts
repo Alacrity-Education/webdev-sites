@@ -12,8 +12,8 @@ export const contact = {
   booking: { label: '0757 059 594', tel: '+40757059594' },
   /** The contact page in Romanian gives these hours without a date; the ones by telephone come from the Hungarian site. */
   desk: {
-    ro: 'Casa de bilete: zilnic 13:00⁠–⁠14:00 și 17:00⁠–⁠18:00, după pagina oficială de contact în română. Sunați înainte să veniți.',
-    hu: 'Jegypénztár: naponta 13–14 és 17–18 óra között, a hivatalos román kapcsolati oldal szerint. Indulás előtt érdemes telefonálni.',
+    ro: 'Casa de bilete: zilnic 13:00⁠–⁠14:00 și 17:00⁠–⁠18:00. Sunați înainte să veniți.',
+    hu: 'Jegypénztár: naponta 13–14 és 17–18 óra között. Indulás előtt érdemes telefonálni.',
   } as Text,
   email: 'ans@ansamblulmuresul.ro',
   facebook: 'https://www.facebook.com/marosmuveszegyuttes.marosmuveszegyuttes/',

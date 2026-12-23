@@ -84,7 +84,7 @@ export function Press({ lang }: { lang: Lang }) {
   const ro = lang === 'ro'
   return (
     <>
-      <PageHead lang={lang} title={t(lang).nav.press} lead={ro ? 'Articole din presa de limbă maghiară, adunate pe site-ul secției maghiare.' : 'Cikkek az együttesről, a hivatalos oldal sajtógyűjteményéből.'} />
+      <PageHead lang={lang} title={t(lang).nav.press} lead={ro ? 'Articole din presa de limbă maghiară.' : 'Cikkek az együttesről.'} />
       <div className="wrap section">
         <LinkRows lang={lang} rows={pressItems.map((p) => ({ ...p, note: p.outlet }))} />
         <p className="after"><Ext to={pressAll} lang={lang}>{ro ? 'Toate articolele' : 'Minden cikk'}</Ext></p>

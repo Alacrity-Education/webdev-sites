@@ -71,7 +71,7 @@ export function History({ lang }: { lang: Lang }) {
       </section>
       <section className="wrap section">
         <h2>{ro ? 'Premiere importante' : 'Fontosabb bemutatók'}</h2>
-        <p className="intro">{ro ? 'Lista publicată de secția maghiară, din 1957 până în 2023.' : 'Időrendben, 1957-től 2023-ig.'}</p>
+        <p className="intro">{ro ? 'Lista premierelor, din 1957 până în 2023.' : 'Időrendben, 1957-től 2023-ig.'}</p>
         <details className="more">
           <summary>{ro ? 'Arată lista completă' : 'A teljes lista'}</summary>
           <dl className="years">{premieres.map(([y, titles]) => <div key={y}><dt>{y}</dt><dd lang="hu">{titles.join('; ')}</dd></div>)}</dl>
@@ -113,7 +113,7 @@ export function Team({ lang }: { lang: Lang }) {
       <h2>{ro ? 'Secția română' : 'Román tagozat'}</h2>
       <p className="intro">{ro ? 'Coregraf: Florin Cerghedi.' : 'Koreográfus: Florin Cerghedi.'}</p>
       {romanianSection.map((g) => <Faces key={g.name.ro} group={g} lang={lang} names="ro" />)}
-      <Placeholder>{ro ? 'De confirmat de ansamblu: componența actuală a secției române. Lista și portretele sunt cele de pe site-ul oficial, care nu au dată.' : 'Az együttes megerősítésére vár: a román tagozat jelenlegi névsora. A lista és az arcképek a hivatalos román honlapról valók, keltezés nélkül.'}</Placeholder>
+      <Placeholder>{ro ? 'De confirmat de ansamblu: componența actuală a secției române.' : 'Az együttes megerősítésére vár: a román tagozat jelenlegi névsora.'}</Placeholder>
     </section>
   )
   const magyar = (

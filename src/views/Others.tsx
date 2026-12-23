@@ -188,7 +188,7 @@ export function Contact({ lang }: { lang: Lang }) {
       <section className="wrap section" id="informatii-publice">
         <h2>{ro ? 'Informații de interes public' : 'Közérdekű információk'}</h2>
         {docs(documents)}
-        <p className="after"><Ext to={ro ? `${OFFICIAL.ro}/kapcs.htm` : `${OFFICIAL.hu}/kapcs.php`} lang={lang}>{ro ? 'Pagina oficială de contact' : 'A hivatalos kapcsolati oldal'}</Ext></p>
+        <p className="after"><Ext to={ro ? `${OFFICIAL.ro}/kapcs.htm` : `${OFFICIAL.hu}/kapcs.php`} lang={lang}>{ro ? 'Contact, pe site-ul oficial' : 'A hivatalos kapcsolati oldal'}</Ext></p>
       </section>
     </>
   )
