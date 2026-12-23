@@ -1,6 +1,6 @@
 # energodrobeta
 
-Source: https://energo-drobeta.ro/ (Romanian only), read on 23 December 2026.
+Source: https://energo-drobeta.ro/ (Romanian only).
 
 ## Original menu and where each item went
 
@@ -21,10 +21,9 @@ Source: https://energo-drobeta.ro/ (Romanian only), read on 23 December 2026.
 
 - What does each of the five services include, and in which area do you work (`/servicii`)?
 - Year, client, work done and photos for each of the five works (`/lucrari-reprezentative`)?
-- Which certificates and personal attestations are in force today (`/certificari`)?
+- Which certificates and personal attestations should be shown (`/certificari`)?
 - Which positions are open (`/cariere`)?
 - What are the opening hours, and who answers requests for offers (`/contact`)?
-- Where exactly is the entrance on Strada Padeș? The map link shows the street.
 - Is there a vector file of the logo?
 
 ## Choices to confirm with the company
@@ -32,11 +31,12 @@ Source: https://energo-drobeta.ro/ (Romanian only), read on 23 December 2026.
 - First screen and works: our own drawings, one for each kind of work named, marked as symbolic. They are not images of the works.
 - Logo triangle redrawn as SVG from the published logo; the name is set beside it.
 - Romanian spelling with diacritics: Halânga, Șimian, Padeș.
+- The map link opens the marker of the company's own map.
 - Certificates are shown with their period, 10.10.2013 to 10.10.2016.
 
 ## For the next site
 
-- Without photos of a builder's works, the names of the works are enough for a first screen: one drawing for each kind,
+- The names of the works are enough for a first screen: one drawing for each kind,
   all 300 units high, in a flex row with `flex: <width> 1 0`. They keep one scale and one ground line at any width.
   On a phone the same list becomes rows with the drawing on the left.
 - Take the shading of the drawings from the logo (here: white face, black side), so they need no other colours.
