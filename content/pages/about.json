@@ -1,0 +1,89 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "about",
+  "title": "About us",
+  "meta": {
+    "title": "About us",
+    "description": "Technosys, established in 1999 in the field of integrated security systems. Member of ARTS. Services, certifications, training and events."
+  },
+  "hero": {
+    "title": "About us",
+    "lead": "Established in 1999, Technosys offers sales and distribution support, design assistance, technical support and system commissioning, so that each product meets the customer’s needs."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "The company",
+      "items": [
+        {
+          "label": "Established",
+          "value": "1999"
+        },
+        {
+          "label": "Member of",
+          "value": "[ARTS](https://arts.org.ro/)"
+        },
+        {
+          "label": "Certifications",
+          "value": "ISO 9001, ISO 14001, OHSAS 18000, SA8000\nPlease ask us for the certificates currently in force."
+        },
+        {
+          "label": "Products",
+          "value": "[Six product groups](/products), from perimeter security to power supplies"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "training",
+      "title": "Training",
+      "tone": "pale",
+      "text": [
+        "To ask about training, call [+40 244 591 812](tel:+40244591812) or write to [office@technosys.ro](mailto:office@technosys.ro?subject=Training)."
+      ],
+      "placeholder": {
+        "title": "training topics, dates and who can attend",
+        "text": "Until then, please ask us directly."
+      }
+    },
+    {
+      "blockType": "events",
+      "id": "events",
+      "title": "Events",
+      "items": [
+        {
+          "id": "bsda",
+          "name": "BSDA"
+        },
+        {
+          "id": "expomil",
+          "name": "EXPOMIL"
+        },
+        {
+          "id": "rsf",
+          "name": "RSF",
+          "link": {
+            "label": "Romanian Security Fair",
+            "href": "https://www.romaniansecurityfair.eu/ro/"
+          }
+        },
+        {
+          "id": "tib-eee-expo",
+          "name": "TIB-EEE EXPO"
+        }
+      ],
+      "placeholder": {
+        "title": "dates and stand numbers",
+        "text": "Call us to ask about upcoming events."
+      }
+    },
+    {
+      "blockType": "contact",
+      "title": "Talk to us",
+      "text": [
+        "For products, design assistance or support for a system, call or write to us."
+      ]
+    }
+  ]
+}
