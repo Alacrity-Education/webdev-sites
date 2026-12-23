@@ -25,22 +25,19 @@ Sursa: https://www.castelulcorvinilor.ro, citită la 22 decembrie 2026. O singur
 | Contact | `/contact` |
 | Bilete online | buton în antet, link extern |
 
-Adresele paginilor sunt cele de pe site-ul oficial. Nu au fost preluate: căutarea, coșul, linkul Twitter fără cont.
+Adresele paginilor sunt cele de pe site-ul oficial. Nu au fost preluate: căutarea, coșul, linkul Twitter.
 
-## De completat de muzeu
+## Întrebări pentru muzeu
 
-- Tarifele pentru 2027 (cele publicate sunt pentru 2026) și programul de după 31 martie 2027.
-- Ora ultimei intrări, durata vizitei, plata la casă, parcarea, transportul public, accesul cu scaun rulant sau cărucior.
-- Evenimente viitoare.
-- Filmele pentru legenda corbului și legenda fântânii: nu sunt publice pe YouTube, deci nu apar.
-- Fotografii mari cu sălile și turnurile. Cele publicate au 250–300 px.
-
-## Diferențe între paginile oficiale (textele au rămas ca în sursă, cu o notă „De confirmat” la fântână și la turnul Neboisa)
-
-- Fântâna: 30 m în Turul castelului, 28 m în legendă.
-- Turnul Neboisa: 5 niveluri și galerie de peste 33 m în Scurtă istorie; 4 niveluri și 35,50 m în Tur.
-- Inscripția fântânii este tradusă diferit în Tur și în Legende.
-- Adresa poștală este Strada Castelului; drumul descris se termină pe strada Constantin Bursan.
+- Care sunt tarifele pentru 2027 și programul de după 31 martie 2027?
+- Care sunt ora ultimei intrări, durata vizitei, plata la casă, parcarea, transportul public și accesul cu scaun rulant sau cărucior?
+- Ce evenimente urmează?
+- Sunt disponibile filmele pentru legenda corbului și legenda fântânii?
+- Există fotografii mari cu sălile și turnurile?
+- Ce adâncime are fântâna: 30 m sau 28 m? Textele au rămas ca în sursă, cu nota „De confirmat”.
+- Câte niveluri și ce înălțime are turnul Neboisa? Textele au rămas ca în sursă, cu nota „De confirmat”.
+- Care este traducerea inscripției de la fântână?
+- Care este adresa pentru vizitatori: Strada Castelului sau strada Constantin Bursan?
 
 ## De știut pentru site-ul următor
 
