@@ -1,5 +1,5 @@
 /* Colours from the company's own material: the navy of its logo tile for text, buttons and flat areas,
-   and one accent, the yellow of gas pipes. Motif: one pipe, thin lines while it is a plan, yellow once built. */
+   and one accent, the yellow of gas pipes. Motif: one pipe, thin lines while it is a plan, yellow once built. At home the text stands on the right. */
 :root {
   --navy: #000378;
   --navy-2: #2a2fa8;
@@ -96,17 +96,18 @@ a[href^='tel:'] { white-space: nowrap; }
 @media (max-width: 1023.98px) {
   .hero-home { padding-top: 2.25rem; }
   /* --w: width of the whole drawing; --c: the point of it that stands in the middle of the screen. */
-  .pipe-drawing { --w: max(56rem, 118vw); --c: .7; width: var(--w); margin: calc(2rem - var(--w) * .041) 0 0 calc(50% - var(--w) * var(--c)); }
+  .pipe-drawing { --w: max(56rem, 118vw); --c: .3; width: var(--w); margin: calc(2rem - var(--w) * .041) 0 0 calc(50% - var(--w) * var(--c)); }
   /* The drawing may run past the sides of the screen, but not up behind the text. Its empty top is cut off. */
   .pipe-drawing { clip-path: inset(9% -200vw 0); }
 }
-@media (max-width: 559.98px) { .pipe-drawing { --w: 200vw; --c: .72; } .pipe-drawing text { font-size: 34px; } }
+@media (max-width: 559.98px) { .pipe-drawing { --w: 160vw; } .pipe-drawing text { font-size: 38px; } }
 @media (min-width: 1024px) {
-  .hero-home { height: 41.25rem; padding-top: 4rem; }
-  .hero-home .hero-text { width: 53%; max-width: 38rem; }
+  .hero-home { height: 41.25rem; padding-top: 3rem; }
+  .hero-home .hero-text { width: 53%; max-width: 38rem; margin-left: auto; }
   .pipe-drawing { position: absolute; bottom: 0; left: calc(50% - 45rem); width: 90rem; height: 41.25rem; }
 }
-@media (min-width: 1024px) and (max-width: 1279.98px) { .hero-home .hero-text { width: 50%; } .pipe-drawing { width: 75.6rem; height: 34.65rem; left: calc(50% - 41.625rem); } h1 { font-size: 3rem; } }
+@media (min-width: 1280px) and (max-width: 1439.98px) { .pipe-drawing { left: calc(50% - 43rem); } }
+@media (min-width: 1024px) and (max-width: 1279.98px) { .hero-home .hero-text { width: 50%; } .pipe-drawing { width: 75.6rem; height: 34.65rem; left: calc(50% - 33.975rem); } h1 { font-size: 3rem; } }
 
 /* Sections */
 .band { padding-block: var(--space); }

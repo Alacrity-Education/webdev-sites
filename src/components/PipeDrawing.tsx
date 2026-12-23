@@ -7,15 +7,16 @@ const Flange: React.FC<{ x: number; y: number; v?: boolean }> = ({ x, y, v }) =>
   <path d={v ? `M${x - 36} ${y - 14}h72v11h-72zM${x - 36} ${y + 3}h72v11h-72z` : `M${x - 14} ${y - 36}h11v72h-11zM${x + 3} ${y - 36}h11v72h-11z`} />
 )
 
-/** One gas pipe: thin lines on paper on the left (design), built and painted yellow on the right.
+/** One gas pipe: built and painted yellow on the left, thin lines on paper on the right (design).
+ *  The shapes are drawn the other way round and mirrored as one group; the two words stay outside it.
  *  Lines and ground run past the drawing to the edges of the screen. */
 export const PipeDrawing: React.FC = () => (
   <svg
-    aria-label="Desen: o conductă de gaze este schițată pe plan în stânga și apare montată, vopsită în galben, în dreapta, până la un dulap de gaze."
+    aria-label="Desen: o conductă de gaze este schițată pe plan în dreapta și apare montată, vopsită în galben, în stânga, până la un dulap de gaze."
     className="pipe-drawing"
     role="img"
     viewBox="0 0 1440 660"
-  >
+  >    <g transform="matrix(-1 0 0 1 1440 0)">
     {/* Built */}
     <path className="pd-navy" d="M860-400h3000v1400H860z" />
     <path className="pd-ground" d={`M860 ${GROUND}h3000v440H860z`} />
@@ -41,15 +42,16 @@ export const PipeDrawing: React.FC = () => (
       <path className="pd-axis" d="M-2400 470H860" />
       {/* valve and flanges, as thin lines */}
       <path className="pd-paper" d="M584 434h11v72h-11zM601 434h11v72h-11zM708 434h11v72h-11zM725 434h11v72h-11zM612 444l48 10 48-10v52l-48-10-48 10z" />
-      <path className="pd-paper" d="M654 380h12v74h-12zM612 366h96v14h-96z" />
+      <path className="pd-paper" d="M654 410h12v44h-12zM612 396h96v14h-96z" />
       <path className="pd-paper" d="M226 434h11v72h-11zM243 434h11v72h-11z" />
       {/* dimension lines */}
       <path d="M240 516v58M660 516v58M860 516v58M240 560H860M233 567l14-14M653 567l14-14M853 567l14-14" />
     </g>
-    <text className="pd-t1" textAnchor="middle" x="760" y="604">
+    </g>
+    <text className="pd-t1" textAnchor="middle" x="680" y="604">
       Proiect
     </text>
-    <text className="pd-t2" textAnchor="middle" x="1000" y="604">
+    <text className="pd-t2" textAnchor="middle" x="440" y="604">
       Execuție
     </text>
   </svg>

@@ -8,9 +8,9 @@ Source: https://instal5f.ro/ (Romanian only, small; read in December 2026; its f
 | --- | --- |
 | Home | `/` |
 | Despre noi (dropdown) | "Despre noi": `/despre-noi`, with sections for company data, partners and clients, projects and references |
-| Despre noi > Parteneri, Clienti | `/despre-noi#parteneri-clienti`, a placeholder: the company publishes no list |
+| Despre noi > Parteneri, Clienti | `/despre-noi#parteneri-clienti`, a placeholder |
 | Servicii | `/servicii`, sections `#instalatii`, `#dirigentie`, `#consultanta`, `#autorizatii` |
-| Proiecte, Referințe | `/despre-noi#proiecte-referinte`, a placeholder: the company publishes no project list or references |
+| Proiecte, Referințe | `/despre-noi#proiecte-referinte`, a placeholder |
 | Contact | `/contact`. Messages go by phone and e-mail; there is no form |
 | "Clip de prezentare" (on every page) | link to the company's video on YouTube, on `/despre-noi` |
 
@@ -19,15 +19,21 @@ Source: https://instal5f.ro/ (Romanian only, small; read in December 2026; its f
 - Partners and clients (`/despre-noi`).
 - Projects and references (`/despre-noi`).
 - Number, grade and validity of the ANRE, IGSU and ISCIR authorisations (`/servicii`).
-- To confirm: the address. The text says Str. Mircea cel Bătrân nr. 5, the map picture Str. Ioan Plavișin nr. 7A. Not said on the page; ask the firm.
-- To confirm: the contact for offers. The front page gives smq@ and 0728 326 682, the other pages office@ and 0722 645 128. The site uses the front page version.
+
+## Questions for the firm
+
+- Which address should visitors use: Str. Mircea cel Bătrân nr. 5 or Str. Ioan Plavișin nr. 7A?
+- Which contact is for offers: smq@ and 0728 326 682, or office@ and 0722 645 128?
+- How soon after a call can measurements be made?
 
 ## Choices
 
 - Fire and electrical distribution work is shown as design only, because the authorisations are listed that way.
-- No founding year or years of experience: the site states none.
-- The three reasons are the company's own words.
+- No founding year or years of experience.
+- The three reasons follow the company's own words, without a promised day.
 - The two photos in the slider that do not show its trade are left out.
+
+- First screen: drawing on the left, text on the right, so it differs from infraplan and hvacintertrade.
 
 ## For the next site
 
@@ -37,6 +43,10 @@ Source: https://instal5f.ro/ (Romanian only, small; read in December 2026; its f
 - Structure borrowed from `site/gialextronic` (reader, blocks, plain CSS). The menu fits from 1024 px.
 - In an `inline-flex` button, label and arrow are two items: when the label wraps at 320 px the arrow moves away from it. Put both in one `<span>`.
 - A drawing placed from the middle of the screen was cut at 1024 px although 1280 px was right. Give the range 1024 to 1279 px its own, smaller size.
+
+## Share picture
+
+`public/og.jpg` (1200 x 630) is a capture of the first screen, named in `src/utilities/siteMetadata.ts` for every page.
 
 ## Final check
 
