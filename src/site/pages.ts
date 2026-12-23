@@ -46,6 +46,15 @@ export const url = (id: PageId, l: Lang) => pages[id][l].path
 export const menu = (l: Lang): MenuItem[] =>
   (Object.keys(pages) as PageId[]).filter((id) => id !== 'home').map((id) => ({ label: pages[id][l].label, href: url(id, l) }))
 
+/** The footer also lists the two items of the original menu that are sections here. */
+export const footerMenu = (l: Lang) => {
+  const ro = l === 'ro'
+  const all = menu(l).map((m) => ({ label: m.label, href: m.href ?? '/' }))
+  all.splice(2, 0, { label: 'Ferryboat', href: `${url('services', l)}#ferryboat` })
+  all.splice(4, 0, ro ? { label: 'Plan de dezvoltare', href: `${url('terminal', l)}#plan-de-dezvoltare` } : { label: 'Future development', href: `${url('terminal', l)}#future-development` })
+  return all
+}
+
 export const meta = (id: PageId, l: Lang): Metadata => ({
   title: id === 'home' ? { absolute: pages[id][l].title } : pages[id][l].title,
   description: pages[id][l].description,

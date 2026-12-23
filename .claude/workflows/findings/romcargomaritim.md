@@ -6,7 +6,7 @@ Here Romanian is at `/` and English at `/en`. The switch leads to the same page.
 
 ## Original menu and where it went
 
-The original menu is flat in both languages, so there are no dropdowns. Seven items keep their order and labels.
+The original menu is flat in both languages, so there are no dropdowns. Seven items keep their order and labels; the footer lists all nine.
 
 | Original (RO / EN) | Here |
 | --- | --- |
@@ -14,7 +14,7 @@ The original menu is flat in both languages, so there are no dropdowns. Seven it
 | Facilitati portuare / Port Facilities | `/facilitati-portuare`, `/en/port-facilities` |
 | Ferryboat | section on `/servicii#ferryboat`, `/en/services#ferryboat`, with a placeholder |
 | Servicii / Services | `/servicii`, `/en/services` |
-| Plan de Dezvoltare / Future development | section on the port facilities page, with a placeholder |
+| Plan de Dezvoltare / Future development | section on `/facilitati-portuare#plan-de-dezvoltare`, `/en/port-facilities#future-development`, with a placeholder |
 | Harti si Planuri / Maps & Plans | `/harti-si-planuri`, `/en/maps-and-plans` |
 | Certificate / Certificates | `/certificate`, `/en/certificates` |
 | Stiri / News | `/stiri`, `/en/news` (the CNN item is Romanian only, as in the original) |

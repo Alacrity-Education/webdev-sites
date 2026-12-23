@@ -8,7 +8,7 @@ export function About({ l }: { l: Lang }) {
   const ro = l === 'ro'
   return (
     <>
-      <PageHead title={ro ? 'Despre companie' : 'Company profile'} lead={ro ? `Romcargo Maritim este operator portuar din 2006. Avem în portul Constanța Sud-⁠Agigea un terminal de ${nb('71.000 m²')} și un cheu de ${nb('200 m')}.` : `Romcargo Maritim has been a port operator since 2006. We have a terminal of ${nb('71,000 m²')} and a quay of ${nb('200 m')} in Constanța Sud-⁠Agigea port.`} />
+      <PageHead title={ro ? 'Despre companie' : 'Company profile'} lead={ro ? `Romcargo Maritim este un operator portuar înființat în 2006. Avem în portul Constanța Sud-⁠Agigea un terminal de ${nb('71.000 m²')} și un cheu de ${nb('200 m')}.` : `Romcargo Maritim is a port operator founded in 2006. We have a terminal of ${nb('71,000 m²')} and a quay of ${nb('200 m')} in Constanța Sud-⁠Agigea port.`} />
       <div className="wrap tail split">
         <section>
           <h2>{ro ? 'Scurt istoric' : 'Brief history'}</h2>

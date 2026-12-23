@@ -65,7 +65,7 @@ export function Terminal({ l }: { l: Lang }) {
             {(ro ? ['Terminalul este la 200 m de Poarta 10 a portului.', 'Intră camioane de transport autoturisme și trenuri.', 'O linie de cale ferată dublă și una simplă deservesc numai dana companiei.', 'Se pot primi în același timp două garnituri de câte 20 de vagoane.'] : ['The terminal is 200 m from Gate 10 of the port.', 'It is open to car-transporter trucks and trains.', 'One double and one single railway line serve our berth only.', 'Two trains of 20 wagons each can be received at the same time.']).map((x) => <li key={x}>{x}</li>)}
           </ul>
         </div>
-        <div>
+        <div id={ro ? 'plan-de-dezvoltare' : 'future-development'}>
           <h2>{ro ? 'Plan de dezvoltare' : 'Future development'}</h2>
           <Gap l={l}>{ro ? 'Lucrările și investițiile planificate în terminal.' : 'Works and investments planned in the terminal.'}</Gap>
         </div>

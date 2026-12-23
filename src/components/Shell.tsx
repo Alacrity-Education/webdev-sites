@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 
 import { FACEBOOK, FAX, OFFICIAL, PHONE, PHONE_TERMINAL } from '@content/company'
-import { type Lang, menu, url } from '@/site/pages'
+import { footerMenu, type Lang, menu, url } from '@/site/pages'
 
 import { Mail, nb, Tel, telHref } from './Bits'
 import { LangSwitch } from './LangSwitch'
@@ -10,12 +10,12 @@ import { SiteMenu } from './SiteMenu'
 const T = {
   ro: {
     skip: 'Direct la conținut', home: 'Romcargo Maritim, prima pagină', call: `Sunați la ${PHONE}`, foot: 'Meniul din subsol',
-    address: ['Port Constanța, Sector Sud', 'Poarta 10, Dana PL6', 'Constanța, jud. Constanța, România'], phone: 'Telefon', terminal: 'Tel.', fax: 'Fax',
+    address: ['Port Constanța, Sector Sud', 'Poarta 10, Dana PL6', 'Constanța, jud. Constanța, România'], phone: 'Telefon', fax: 'Fax',
     note: 'Propunere de redesign realizată de Alacrity. Site neoficial; site-ul oficial:', menu: undefined,
   },
   en: {
     skip: 'Skip to content', home: 'Romcargo Maritim, home page', call: `Call ${PHONE}`, foot: 'Footer menu',
-    address: ['Constanța port, Southern Sector', 'Gate 10, berth PL6', 'Constanța, Constanța county, Romania'], phone: 'Phone', terminal: 'Tel.', fax: 'Fax',
+    address: ['Constanța port, Southern Sector', 'Gate 10, berth PL6', 'Constanța, Constanța county, Romania'], phone: 'Phone', fax: 'Fax',
     note: 'Redesign proposal by Alacrity. Unofficial website; the official website:', menu: { nav: 'Main menu', open: 'Menu', close: 'Close', external: 'on another website' },
   },
 }
@@ -43,13 +43,13 @@ export function Shell({ l, children }: { l: Lang; children: ReactNode }) {
           </address>
           <p>
             <span>{t.phone}: <Tel n={PHONE} /></span>
-            <span>{t.terminal}: <Tel n={PHONE_TERMINAL} /></span>
+            <span>{t.phone}: <Tel n={PHONE_TERMINAL} /></span>
             <span>{t.fax}: {nb(FAX)}</span>
             <span>E-mail: <Mail /></span>
           </p>
           <nav aria-label={t.foot}>
             <ul>
-              {menu(l).map((m) => <li key={m.label}><a href={m.href}>{m.label}</a></li>)}
+              {footerMenu(l).map((m) => <li key={m.label}><a href={m.href}>{m.label}</a></li>)}
               <li><a href={FACEBOOK}>Facebook</a></li>
             </ul>
           </nav>

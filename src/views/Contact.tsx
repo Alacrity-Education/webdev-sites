@@ -26,7 +26,7 @@ export function Contact({ l }: { l: Lang }) {
       <section className="band" id={ro ? 'oferta' : 'quote'}>
         <div className="wrap section narrow">
           <h2>{ro ? 'Cereți o ofertă' : 'Request a quote'}</h2>
-          <p>{ro ? <>Sunați la <Tel n={PHONE} /> sau scrieți la <Mail />. Vă ajută să ne spuneți:</> : <>Call <Tel n={PHONE} /> or write to <Mail />. It helps if you tell us:</>}</p>
+          <p>{ro ? <>Sunați la <Tel n={PHONE} /> sau scrieți la <Mail />. Ne ajută să știm:</> : <>Call <Tel n={PHONE} /> or write to <Mail />. It helps us to know:</>}</p>
           <ul>
             {(ro ? ['ce vehicule aveți și câte sunt', 'dacă vin sau pleacă pe mare, cu trenul sau cu camionul', 'pentru nave: pescajul și data sosirii', 'cât timp vor sta în terminal'] : ['which vehicles you have, and how many', 'whether they arrive or leave by sea, train or truck', 'for ships: the draft and the arrival date', 'how long they will stay in the terminal']).map((x) => <li key={x}>{x}</li>)}
           </ul>
