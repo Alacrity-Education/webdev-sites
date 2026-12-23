@@ -39,3 +39,4 @@ The original menu is flat; order and labels are kept, with diacritics. There is 
 - `public/judete.svg`: Natural Earth 10m counties (public domain), simplified together with shapely's `coverage_simplify` so borders stay shared (16 KB).
 - Code started from the `corpsolclean` branch. New blocks: `Rows`, `Coverage`, `Operations`, `Contact`.
 - Five short items, a phone button and a small logo fit in one bar from 1024 px.
+- The handle in `pardoseala.svg` reaches up to the buttons of the first screen. After changing the title, the lead or the buttons, look at 500, 600, 700, 900 and 1024 px.
