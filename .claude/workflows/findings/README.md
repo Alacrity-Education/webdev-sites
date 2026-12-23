@@ -24,7 +24,7 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 - The home page said something that an inner page contradicted: an age range, a free course whose fee is unknown, a status that had ended. Read the home page last, against every inner page.
 - Figures without a date. Prices, hours, staff numbers and quantities on the home page need their validity ("from 1 June 2025") or a short request to phone first; leave out figures too old to help a visitor.
 - Research notes as page text. Pages speak to visitors, in the organisation's voice. "The official page does not say", "page read on 22 December", file names, comparisons between two official pages and remarks on their errors or gaps belong in the findings file. On the page write one short line, such as "Confirm by phone before you come", and at most one source link per page. Before the last commit, search the built pages for "site-ul oficial", "pagina oficială", "nu precizează", "nedatat" and "citit" and keep only the footer notice and what a visitor needs.
-- An old timetable or price list with its date only in small print. Put the date in the heading and the request to phone above the table.
+- An old timetable or price list with its date only in small print. Put the date in the heading and the request to phone above the table, and mark no "next departure" or "today" in it.
 - Events that end while the prototype is online. Every page and language that lists the event must change after the end date, not only the home page. Test with the clock moved past it.
 - Certificates shown as valid after they expired, or for a withdrawn standard (OHSAS 18001 ended in 2021). Give the validity in one neutral sentence, or ask visitors to request the current one.
 - Another company's brand in a photo. Look at every photo you link, enlarged.
@@ -50,7 +50,7 @@ Git history keeps what a later commit removes, so check before the first commit.
 | Trap | Fix |
 | --- | --- |
 | `src/app/(frontend)/not-found.tsx` is not exported: `out/404.html` is Next's English page | One language: move `layout.tsx`, `not-found.tsx`, `globals.css` and `css.d.ts` to `src/app/`. Several root layouts: `src/app/global-not-found.tsx`, with its own `<html>`, and `experimental.globalNotFound: true`. Check with `grep -o '<title>[^<]*' out/404.html` |
-| `public/_redirects` sends `/ro/*` and `/en/*` to the home page | Delete it |
+| `public/_redirects` sends `/ro/*` and `/en/*` to the home page | Delete it, and add no rules of your own: our server does not read them and the publisher refuses the site |
 | Alacrity data outside `content/` | Check `docs/`, `src/utilities/structuredData.ts`, `src/utilities/siteMetadata.ts`, `src/Footer/`, `src/Header/`, `src/components/Logo`, `src/components/PageLoader`, the favicon, the share image, and `lang="en"` in the layout |
 | `posts` route publishes placeholder pages | Delete it if there are no posts |
 | Deleting blocks, heros or collections adds type errors | `src/payload.config.ts` imports them. Remove it and the CMS wrapper in `next.config.js` too, or leave the files unused |
