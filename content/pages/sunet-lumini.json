@@ -1,0 +1,83 @@
+{
+  "id": 6,
+  "_status": "published",
+  "slug": "sunet-lumini",
+  "title": "Sunet & Lumini",
+  "meta": {
+    "title": "Sunet & Lumini",
+    "description": "Sunet și lumini pentru evenimente, de la NOVIA, Pantelimon, Ilfov. Cereți ofertă la 0734 353 637."
+  },
+  "hero": {
+    "title": "Sunet & Lumini",
+    "lead": "Cereți ofertă pentru sunet, pentru lumini sau pentru amândouă.",
+    "actions": [
+      {
+        "label": "Sunați: 0734 353 637",
+        "href": "tel:+40734353637"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Sunet",
+      "id": "sunet",
+      "text": [
+        "Spuneți-ne data evenimentului și ce aveți nevoie, iar noi vă trimitem oferta."
+      ],
+      "image": {
+        "$ref": "media/7"
+      },
+      "actions": [
+        {
+          "label": "Cereți ofertă pentru sunet",
+          "href": "https://novia.ro/sunet/"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Lumini",
+      "id": "lumini",
+      "tone": "pale",
+      "text": [
+        "Spuneți-ne data evenimentului și ce atmosferă vă doriți, iar noi vă trimitem oferta."
+      ],
+      "image": {
+        "$ref": "media/9"
+      },
+      "actions": [
+        {
+          "label": "Cereți ofertă pentru lumini",
+          "href": "https://novia.ro/lumini/"
+        }
+      ]
+    },
+    {
+      "blockType": "photos",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/10"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/8"
+          }
+        }
+      ],
+      "note": "Imagini cu titlu de prezentare."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "echipamente și prețuri",
+      "text": "Lista echipamentelor, serviciile incluse și prețurile. Până atunci, sunați la [0734 353 637](tel:+40734353637)."
+    }
+  ]
+}

@@ -1,107 +1,110 @@
 {
-  "id": 21,
+  "id": 9,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Contact NOVIA Events, Pantelimon, Ilfov: telefon 0734 353 637, e-mail contact@novia.ro, program delivery 8:00–16:00."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru livrări, catering, sunet și lumini sau comenzi speciale.",
+    "actions": [
+      {
+        "label": "Sunați: 0734 353 637",
+        "href": "tel:+40734353637"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:contact@novia.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0734 353 637](tel:+40734353637) (comenzi delivery)\n[0728 807 208](tel:+40728807208)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[contact@novia.ro](mailto:contact@novia.ro)"
+        },
+        {
+          "label": "Program delivery",
+          "value": "8:00–16:00. Întrebați la telefon în ce zile livrăm."
+        },
+        {
+          "label": "Localitate",
+          "value": "Oraș Pantelimon, județul Ilfov"
+        },
+        {
+          "label": "Formular și hartă",
+          "value": "[Pagina de contact NOVIA](https://novia.ro/contact/)"
+        },
+        {
+          "label": "Facebook",
+          "value": "[NOVIA Events](https://www.facebook.com/NOVIA-Events-300155764070160/)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "adresa și zilele de program",
+      "text": "Strada și numărul, zilele în care se livrează și programul pentru catering. Sunați înainte de a veni."
+    },
+    {
+      "blockType": "facts",
+      "title": "Cereți direct ce aveți nevoie",
+      "tone": "pale",
+      "items": [
+        {
+          "label": "Catering",
+          "value": "[Formular de catering](https://novia.ro/catering/)"
+        },
+        {
+          "label": "Sunet",
+          "value": "[Cerere de ofertă pentru sunet](https://novia.ro/sunet/)"
+        },
+        {
+          "label": "Lumini",
+          "value": "[Cerere de ofertă pentru lumini](https://novia.ro/lumini/)"
+        },
+        {
+          "label": "Comenzi speciale",
+          "value": "[Formular pentru comenzi speciale](https://novia.ro/comenzi-speciale/)"
+        },
+        {
+          "label": "La Oală",
+          "value": "[Formular pentru mâncare la oală](https://novia.ro/mancare-la-oala/)"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "S.C. NOVIA EVENTS S.R.L."
+        },
+        {
+          "label": "CUI",
+          "value": "37872777"
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J23/3393/2017"
+        },
+        {
+          "label": "Sediu",
+          "value": "Oraș Pantelimon, județul Ilfov"
+        }
+      ]
+    }
+  ]
 }

@@ -1,0 +1,48 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "ballroom",
+  "title": "Ballroom",
+  "meta": {
+    "title": "Ballroom",
+    "description": "Ballroom NOVIA, în curând. Până la deschidere vă ajutăm să găsiți un spațiu pentru eveniment. Telefon 0734 353 637."
+  },
+  "hero": {
+    "title": "Ballroom, în curând",
+    "lead": "Pregătim sala NOVIA. Pentru detalii, sunați-ne.",
+    "image": {
+      "$ref": "media/3"
+    },
+    "focus": "35% 50%",
+    "actions": [
+      {
+        "label": "Sunați: 0734 353 637",
+        "href": "tel:+40734353637"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Pregătiți un eveniment chiar acum?",
+      "text": [
+        "Vă putem recomanda un spațiu potrivit, putem vedea împreună câteva dintre locațiile noastre preferate sau putem căuta una după preferințele dumneavoastră. Lucrăm în București și nu numai."
+      ],
+      "actions": [
+        {
+          "label": "Catering",
+          "href": "/catering"
+        },
+        {
+          "label": "Sunet & Lumini",
+          "href": "/sunet-lumini"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "detalii despre sală",
+      "text": "Adresa, capacitatea, data deschiderii și fotografii din sală. Imaginea de mai sus este cu titlu de prezentare."
+    }
+  ]
+}

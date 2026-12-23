@@ -1,0 +1,70 @@
+{
+  "id": 7,
+  "_status": "published",
+  "slug": "comenzi-speciale",
+  "title": "Comenzi speciale",
+  "meta": {
+    "title": "Comenzi speciale",
+    "description": "Cozonaci, prăjituri și candy bar la comandă, de la NOVIA, Pantelimon, Ilfov. Telefon 0734 353 637."
+  },
+  "hero": {
+    "title": "Comenzi speciale",
+    "lead": "Cozonaci, prăjituri și candy bar. Descrieți cât mai detaliat ce doriți.",
+    "actions": [
+      {
+        "label": "Sunați: 0734 353 637",
+        "href": "tel:+40734353637"
+      },
+      {
+        "label": "Formular de comandă",
+        "href": "https://novia.ro/comenzi-speciale/"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "items": [
+        {
+          "name": "Cozonaci",
+          "text": "Preț la cerere.",
+          "image": {
+            "$ref": "media/15"
+          }
+        },
+        {
+          "name": "Prăjituri și candy bar",
+          "text": "Preț la cerere.",
+          "image": {
+            "$ref": "media/16"
+          }
+        }
+      ],
+      "note": "Imagini cu titlu de prezentare."
+    },
+    {
+      "blockType": "facts",
+      "title": "Cum comandați",
+      "tone": "pale",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0734 353 637](tel:+40734353637)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[contact@novia.ro](mailto:contact@novia.ro)"
+        },
+        {
+          "label": "În scris",
+          "value": "[Formularul pentru comenzi speciale](https://novia.ro/comenzi-speciale/)"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "sortimente, prețuri și termen",
+      "text": "Sortimentele de cozonaci și prăjituri, ce cuprinde un candy bar, prețurile și cu cât timp înainte se comandă. Până atunci, întrebați la [0734 353 637](tel:+40734353637)."
+    }
+  ]
+}

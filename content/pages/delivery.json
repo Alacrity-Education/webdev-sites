@@ -1,0 +1,752 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "delivery",
+  "title": "Delivery",
+  "meta": {
+    "title": "Delivery: meniu și prețuri",
+    "description": "Meniul de livrare NOVIA în Pantelimon și împrejurimi: ciorbe, paste, pui, porc, grătar, pește, salate și desert, cu prețurile din 2019."
+  },
+  "hero": {
+    "title": "Delivery",
+    "lead": "Mâncare gătită, livrată în Pantelimon și împrejurimi. Comandați la telefon sau din magazinul online NOVIA.",
+    "actions": [
+      {
+        "label": "Sunați: 0734 353 637",
+        "href": "tel:+40734353637"
+      },
+      {
+        "label": "Comandați online",
+        "href": "https://novia.ro/delivery/"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Cum comandați",
+      "id": "comanda",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0734 353 637](tel:+40734353637)"
+        },
+        {
+          "label": "Online",
+          "value": "[Magazinul online](https://novia.ro/delivery/): adăugați produsele în coș.\n[Coșul meu](https://novia.ro/cos/)\n[Contul meu](https://novia.ro/contul-meu/)"
+        },
+        {
+          "label": "Program delivery",
+          "value": "8:00–16:00. Întrebați la telefon în ce zile livrăm."
+        },
+        {
+          "label": "Livrare gratuită",
+          "value": "În Pantelimon și împrejurimi, la comenzi de minimum 30 lei. Pentru comenzi mai mici, sunați."
+        }
+      ]
+    },
+    {
+      "blockType": "priceList",
+      "title": "Meniu și prețuri din 2019",
+      "intro": [
+        "**Prețurile se pot schimba: confirmați-le la telefon înainte de a comanda.** [0734 353 637](tel:+40734353637)",
+        "Prețurile sunt în lei și conțin TVA. Imagini cu titlu de prezentare. Dacă aveți alergii, întrebați ce conține fiecare fel."
+      ],
+      "groups": [
+        {
+          "id": "ciorbe",
+          "title": "Ciorbe",
+          "image": {
+            "$ref": "media/20"
+          },
+          "text": [
+            "Ciorba zilei se servește cum doar mama o gătește. Întrebați la telefon ce ciorbă avem azi: [0734 353 637](tel:+40734353637)."
+          ],
+          "items": [
+            {
+              "name": "Ciorbă de legume",
+              "qty": "350 g",
+              "price": "7,00 lei"
+            },
+            {
+              "name": "Ciorbă de pui",
+              "qty": "350 g",
+              "price": "9,00 lei"
+            },
+            {
+              "name": "Ciorba zilei",
+              "qty": "350 g",
+              "price": "10,00 lei"
+            }
+          ]
+        },
+        {
+          "id": "gustari-calde",
+          "title": "Gustări calde",
+          "image": {
+            "$ref": "media/21"
+          },
+          "items": [
+            {
+              "name": "Bulete de cașcaval",
+              "qty": "200 g",
+              "price": "10,00 lei"
+            },
+            {
+              "name": "Cașcaval pane",
+              "qty": "200 g",
+              "price": "10,00 lei"
+            },
+            {
+              "name": "Mămăligă cu brânză, smântână și ou",
+              "qty": "150 g / 150 g / 100 g",
+              "price": "10,00 lei"
+            }
+          ]
+        },
+        {
+          "id": "salate-aperitiv",
+          "title": "Salate aperitiv",
+          "image": {
+            "$ref": "media/22"
+          },
+          "items": [
+            {
+              "name": "Salată bulgărească",
+              "qty": "400 g",
+              "text": "Mix de salată, castraveți, roșii, șuncă de Praga, ou, brânză, dressing",
+              "price": "16,00 lei"
+            },
+            {
+              "name": "Salată Caesar cu anșoa",
+              "qty": "400 g",
+              "text": "Anșoa, salată iceberg, roșii, crutoane, parmezan, sos anșoa",
+              "price": "20,00 lei"
+            },
+            {
+              "name": "Salată Caesar cu piept de pui",
+              "qty": "400 g",
+              "text": "Piept de pui, salată iceberg, roșii, crutoane, parmezan, sos anșoa",
+              "price": "20,00 lei"
+            },
+            {
+              "name": "Salată de boeuf",
+              "qty": "300 g",
+              "text": "Cartof, morcov, castraveți, gogoșari acri, piept de pui, maioneză",
+              "price": "16,00 lei"
+            },
+            {
+              "name": "Salată grecească",
+              "qty": "400 g",
+              "text": "Mix de salată, roșii, castraveți, ardei gras, brânză feta, măsline, oregano, ulei de măsline",
+              "price": "16,00 lei"
+            },
+            {
+              "name": "Salata Novia",
+              "qty": "400 g",
+              "text": "Baby spanac, ciuperci, ceapă roșie, ardei copt, sparanghel, dovlecel, sos vinegretă",
+              "price": "20,00 lei"
+            }
+          ]
+        },
+        {
+          "id": "paste",
+          "title": "Paste",
+          "image": {
+            "$ref": "media/23"
+          },
+          "items": [
+            {
+              "name": "Paste carbonara",
+              "qty": "350 g",
+              "text": "Penne, bacon, smântână, parmezan",
+              "price": "16,50 lei"
+            },
+            {
+              "name": "Penne primavera",
+              "qty": "350 g",
+              "text": "Sos tomat, ardei gras, ceapă, fasole verde, mazăre, porumb, măsline, fasole roșie",
+              "price": "13,50 lei"
+            },
+            {
+              "name": "Quattro formaggi",
+              "qty": "350 g",
+              "text": "Penne, mozzarella, cașcaval, gorgonzola, parmezan, smântână",
+              "price": "23,00 lei"
+            },
+            {
+              "name": "Spaghete bolognese",
+              "qty": "350 g",
+              "text": "Carne tocată, ceapă, sos ragù, parmezan",
+              "price": "16,00 lei"
+            },
+            {
+              "name": "Spaghete cu fructe de mare",
+              "qty": "300 g",
+              "text": "Sos alb, fructe de mare, vin, usturoi, pătrunjel",
+              "price": "24,00 lei"
+            },
+            {
+              "name": "Spaghete milaneze",
+              "qty": "350 g",
+              "text": "Bacon, ciuperci, sos tomat",
+              "price": "16,00 lei"
+            }
+          ]
+        },
+        {
+          "id": "pui",
+          "title": "Preparate din pui",
+          "image": {
+            "$ref": "media/24"
+          },
+          "items": [
+            {
+              "name": "Ciulama de pui cu ciuperci și mămăligă",
+              "qty": "300 g / 150 g",
+              "price": "17,00 lei"
+            },
+            {
+              "name": "Ficăței lionezi",
+              "qty": "250 g",
+              "price": "14,00 lei"
+            },
+            {
+              "name": "Ostropel de pui cu ciuperci și mămăliguță",
+              "qty": "300 g / 150 g",
+              "price": "17,00 lei"
+            },
+            {
+              "name": "Pui caprese",
+              "qty": "300 g",
+              "text": "Piept de pui, mozzarella, roșii, smântână, vin",
+              "price": "21,00 lei"
+            },
+            {
+              "name": "Pui cu curry",
+              "qty": "300 g",
+              "text": "Piept de pui, ceapă, ardei, smântână, curry",
+              "price": "19,00 lei"
+            },
+            {
+              "name": "Pui cu smântână, ciuperci și mămăligă",
+              "qty": "300 g / 150 g",
+              "text": "Piept de pui, ciuperci, smântână, vin",
+              "price": "17,00 lei"
+            },
+            {
+              "name": "Pui cu sos gorgonzola",
+              "qty": "300 g",
+              "text": "Piept de pui, gorgonzola, smântână",
+              "price": "19,00 lei"
+            },
+            {
+              "name": "Pui la ceaun cu mămăliguță și mujdei",
+              "qty": "250 g / 150 g",
+              "text": "Sferturi de pui",
+              "price": "19,00 lei"
+            },
+            {
+              "name": "Pui Shanghai",
+              "qty": "200 g",
+              "price": "13,00 lei"
+            },
+            {
+              "name": "Saramură de pui cu mămăliguță",
+              "qty": "300 g / 150 g",
+              "price": "17,00 lei"
+            },
+            {
+              "name": "Șnițel de pui parizian",
+              "qty": "200 g",
+              "text": "Piept de pui, făină, ou, cașcaval",
+              "price": "14,00 lei"
+            },
+            {
+              "name": "Șnițel de pui pane",
+              "qty": "200 g",
+              "price": "13,00 lei"
+            },
+            {
+              "name": "Șnițel la lipie",
+              "qty": "400 g",
+              "text": "Șnițel, cartofi prăjiți, salată de varză, castraveți murați, ketchup dulce sau picant, maioneză, lipie libaneză",
+              "price": "12,00 lei"
+            },
+            {
+              "name": "Șnițel pollo parmegiano",
+              "qty": "200 g",
+              "text": "Piept de pui, făină, ou, sos pomodoro, mozzarella",
+              "price": "15,00 lei"
+            },
+            {
+              "name": "Tigaie ardelenească de pui cu mămăligă și ardei iute",
+              "qty": "300 g / 150 g",
+              "text": "Piept de pui, ardei gras, ceapă, smântână, roșii, ardei iute",
+              "price": "19,00 lei"
+            },
+            {
+              "name": "Tigaie chinezească cu pui",
+              "qty": "300 g",
+              "text": "Piept de pui, ceapă, ardei roșu, ardei iute, morcov, ardei verde, dovlecel, urechi de lemn, sos de stridii",
+              "price": "21,00 lei"
+            }
+          ]
+        },
+        {
+          "id": "porc",
+          "title": "Preparate din porc",
+          "image": {
+            "$ref": "media/25"
+          },
+          "items": [
+            {
+              "name": "Cârnați boierești cu varză călită",
+              "qty": "200 g / 200 g",
+              "price": "13,50 lei"
+            },
+            {
+              "name": "Ciolan afumat cu varză călită",
+              "qty": "200 g / 200 g",
+              "price": "13,50 lei"
+            },
+            {
+              "name": "Ostropel de porc cu ciuperci și mămăliguță",
+              "qty": "300 g / 150 g",
+              "price": "19,00 lei"
+            },
+            {
+              "name": "Pomana porcului cu mămăliguță și mujdei",
+              "qty": "300 g / 150 g",
+              "price": "19,00 lei"
+            },
+            {
+              "name": "Porc thailandez cu alune",
+              "qty": "300 g",
+              "text": "Carne de porc, ardei roșu, ceapă, morcov, ardei verde, alune, sos de soia și sos de stridii",
+              "price": "20,00 lei"
+            },
+            {
+              "name": "Șnițel de porc pane",
+              "qty": "200 g",
+              "price": "15,00 lei"
+            },
+            {
+              "name": "Tigaie picantă de porc",
+              "qty": "300 g",
+              "text": "Carne de porc, ceapă, ciuperci, ardei gras, ardei roșu, ardei iute",
+              "price": "19,00 lei"
+            },
+            {
+              "name": "Tochitură cu mămăliguță și ou",
+              "qty": "300 g / 150 g",
+              "text": "Carne de porc, cârnați, bacon, ceapă, ardei roșu, ardei gras, ou, brânză, sos tomat",
+              "price": "20,00 lei"
+            }
+          ]
+        },
+        {
+          "id": "gratar",
+          "title": "Grătar",
+          "image": {
+            "$ref": "media/26"
+          },
+          "items": [
+            {
+              "name": "Ceafă de porc",
+              "qty": "200 g",
+              "price": "15,00 lei"
+            },
+            {
+              "name": "Cotlet de porc",
+              "qty": "200 g",
+              "price": "15,00 lei"
+            },
+            {
+              "name": "Piept de pui",
+              "qty": "200 g",
+              "price": "14,00 lei"
+            },
+            {
+              "name": "Pulpe de pui dezosate",
+              "qty": "200 g",
+              "price": "14,00 lei"
+            },
+            {
+              "name": "Mici",
+              "qty": "50 g",
+              "price": "3,50 lei"
+            },
+            {
+              "name": "Platoul gurmandului, 2 persoane",
+              "qty": "850 g",
+              "text": "Pui Shanghai, chifteluțe, ficăței, fâșii de cotlet sau ceafă la grătar, ciuperci sote, cartofi prăjiți, murături",
+              "price": "40,00 lei"
+            },
+            {
+              "name": "Platoul gurmandului, 4 persoane",
+              "qty": "1700 g",
+              "text": "Pui Shanghai, chifteluțe, ficăței, fâșii de cotlet sau ceafă la grătar, ciuperci sote, cartofi prăjiți, murături",
+              "price": "80,00 lei"
+            }
+          ]
+        },
+        {
+          "id": "peste",
+          "title": "Pește și fructe de mare",
+          "image": {
+            "$ref": "media/27"
+          },
+          "items": [
+            {
+              "name": "Crap saramură cu mămăligă și mujdei",
+              "qty": "200 g / 150 g",
+              "text": "Crap, ardei copt, usturoi, ceapă, roșii, cimbru, ardei iute",
+              "price": "25,00 lei"
+            },
+            {
+              "name": "File de somon în crustă de mix de semințe cu parmezan",
+              "qty": "200 g",
+              "price": "32,00 lei"
+            },
+            {
+              "name": "Inele de calamari crocante cu sos aioli",
+              "qty": "200 g",
+              "price": "29,00 lei"
+            },
+            {
+              "name": "Macrou la grătar cu mămăliguță și mujdei",
+              "qty": "200 g / 150 g",
+              "price": "20,00 lei"
+            },
+            {
+              "name": "Păstrăv la grătar cu mămăliguță și mujdei",
+              "qty": "200 g / 150 g",
+              "price": "24,00 lei"
+            }
+          ]
+        },
+        {
+          "id": "steak-house",
+          "title": "Steak House",
+          "image": {
+            "$ref": "media/28"
+          },
+          "text": [
+            "Meniurile cu hamburger includ cartofi prăjiți, un sos la alegere (maioneză, maioneză cu usturoi, ketchup dulce sau picant) și o doză de Cola, Cola Zero, Fanta sau Sprite."
+          ],
+          "items": [
+            {
+              "name": "Coaste de porc la cuptor cu sos BBQ",
+              "qty": "350 g",
+              "price": "19,00 lei"
+            },
+            {
+              "name": "Meniu hamburger",
+              "qty": "400 g",
+              "text": "Hamburger de vită, castraveți acri, salată verde, ceapă",
+              "price": "26,00 lei"
+            },
+            {
+              "name": "Meniu cheeseburger",
+              "qty": "400 g",
+              "text": "Hamburger de vită, emmentaler, castraveți acri, salată verde, ceapă",
+              "price": "28,00 lei"
+            },
+            {
+              "name": "Meniu bacon cheeseburger",
+              "qty": "400 g",
+              "text": "Hamburger de vită, emmentaler, bacon, castraveți acri, salată verde, ceapă",
+              "price": "30,00 lei"
+            },
+            {
+              "name": "Meniu hamburger de pui cu brânză și tarhon",
+              "qty": "400 g",
+              "text": "Hamburger de pui, castraveți acri, salată verde, ceapă",
+              "price": "25,00 lei"
+            }
+          ]
+        },
+        {
+          "id": "garnituri",
+          "title": "Garnituri",
+          "image": {
+            "$ref": "media/29"
+          },
+          "items": [
+            {
+              "name": "Cartofi cu rozmarin",
+              "qty": "200 g",
+              "price": "6,00 lei"
+            },
+            {
+              "name": "Cartofi natur",
+              "qty": "200 g",
+              "price": "6,00 lei"
+            },
+            {
+              "name": "Cartofi prăjiți proaspeți",
+              "qty": "200 g",
+              "price": "5,00 lei"
+            },
+            {
+              "name": "Cartofi țărănești",
+              "qty": "200 g",
+              "price": "8,00 lei"
+            },
+            {
+              "name": "Cartofi wedges",
+              "qty": "200 g",
+              "price": "6,00 lei"
+            },
+            {
+              "name": "Piure de cartofi",
+              "qty": "200 g",
+              "price": "5,00 lei"
+            },
+            {
+              "name": "Legume mexicane",
+              "qty": "200 g",
+              "price": "10,00 lei"
+            },
+            {
+              "name": "Mămăligă",
+              "qty": "150 g",
+              "price": "3,00 lei"
+            },
+            {
+              "name": "Orez cu ciuperci",
+              "qty": "200 g",
+              "price": "6,50 lei"
+            },
+            {
+              "name": "Orez cu legume",
+              "qty": "200 g",
+              "price": "5,00 lei"
+            },
+            {
+              "name": "Risotto cu curry",
+              "qty": "200 g",
+              "price": "10,00 lei"
+            },
+            {
+              "name": "Risotto cu parmezan",
+              "qty": "200 g",
+              "price": "10,00 lei"
+            },
+            {
+              "name": "Sote de ciuperci",
+              "qty": "200 g",
+              "text": "Ciuperci, ceapă, mărar",
+              "price": "9,00 lei"
+            },
+            {
+              "name": "Sote de legume",
+              "qty": "200 g",
+              "price": "10,00 lei"
+            },
+            {
+              "name": "Varză călită",
+              "qty": "200 g",
+              "price": "6,50 lei"
+            }
+          ]
+        },
+        {
+          "id": "salate",
+          "title": "Salate",
+          "image": {
+            "$ref": "media/30"
+          },
+          "items": [
+            {
+              "name": "Salată de ardei copt",
+              "qty": "200 g",
+              "price": "7,00 lei"
+            },
+            {
+              "name": "Salată de murături asortate",
+              "qty": "200 g",
+              "price": "6,00 lei"
+            },
+            {
+              "name": "Salată de roșii cu brânză",
+              "qty": "200 g",
+              "price": "7,00 lei"
+            },
+            {
+              "name": "Salată de sfeclă cu hrean",
+              "qty": "200 g",
+              "price": "6,50 lei"
+            },
+            {
+              "name": "Salată de varză albă",
+              "qty": "200 g",
+              "price": "5,00 lei"
+            },
+            {
+              "name": "Salată verde",
+              "qty": "200 g",
+              "price": "6,00 lei"
+            },
+            {
+              "name": "Salată mixtă",
+              "qty": "250 g",
+              "text": "Salată, roșii, castraveți, ardei gras, ceapă roșie, dressing",
+              "price": "7,00 lei"
+            }
+          ]
+        },
+        {
+          "id": "business-lunch",
+          "title": "Business Lunch",
+          "image": {
+            "$ref": "media/32"
+          },
+          "text": [
+            "Șapte meniuri de prânz cu garnitură, salată de varză și chiflă, la 16,90 sau 17,90 lei. [Vedeți meniurile Business Lunch](/business-lunch)"
+          ]
+        },
+        {
+          "id": "desert",
+          "title": "Desert",
+          "image": {
+            "$ref": "media/31"
+          },
+          "items": [
+            {
+              "name": "Cheesecake cu căpșuni",
+              "qty": "100 g",
+              "price": "10,00 lei"
+            },
+            {
+              "name": "Cheesecake cu fructe de pădure",
+              "qty": "100 g",
+              "price": "10,00 lei"
+            },
+            {
+              "name": "Mousse au chocolat cu vișine",
+              "qty": "100 g",
+              "price": "10,00 lei"
+            },
+            {
+              "name": "Papanași cu dulceață și smântână",
+              "qty": "300 g",
+              "price": "15,00 lei"
+            },
+            {
+              "name": "Prăjitura Novia",
+              "qty": "100 g",
+              "price": "preț la cerere"
+            }
+          ]
+        },
+        {
+          "id": "diverse",
+          "title": "Diverse",
+          "items": [
+            {
+              "name": "Sos aioli",
+              "qty": "50 g",
+              "price": "3,00 lei"
+            },
+            {
+              "name": "Mujdei de usturoi",
+              "qty": "50 g",
+              "price": "2,00 lei"
+            },
+            {
+              "name": "Maioneză",
+              "qty": "50 g",
+              "price": "2,00 lei"
+            },
+            {
+              "name": "Ketchup",
+              "qty": "50 g",
+              "price": "2,00 lei"
+            },
+            {
+              "name": "Muștar",
+              "qty": "50 g",
+              "price": "2,00 lei"
+            },
+            {
+              "name": "Smântână",
+              "qty": "50 g",
+              "price": "2,00 lei"
+            },
+            {
+              "name": "Brânză",
+              "qty": "50 g",
+              "price": "2,50 lei"
+            },
+            {
+              "name": "Ardei iute",
+              "price": "2,00 lei"
+            },
+            {
+              "name": "Chiflă",
+              "price": "1,00 lei"
+            }
+          ]
+        },
+        {
+          "id": "bauturi",
+          "title": "Băuturi",
+          "items": [
+            {
+              "name": "Apă minerală Dorna",
+              "qty": "500 ml",
+              "price": "4,00 lei"
+            },
+            {
+              "name": "Apă plată Dorna",
+              "qty": "500 ml",
+              "price": "4,00 lei"
+            },
+            {
+              "name": "Coca-Cola",
+              "qty": "500 ml",
+              "price": "5,50 lei"
+            },
+            {
+              "name": "Coca-Cola Zero",
+              "qty": "500 ml",
+              "price": "5,50 lei"
+            },
+            {
+              "name": "Fanta portocale",
+              "qty": "500 ml",
+              "price": "5,50 lei"
+            },
+            {
+              "name": "Sprite",
+              "qty": "500 ml",
+              "price": "5,50 lei"
+            },
+            {
+              "name": "Granini portocale",
+              "qty": "500 ml",
+              "price": "6,00 lei"
+            },
+            {
+              "name": "Granini piersică",
+              "qty": "500 ml",
+              "price": "6,00 lei"
+            },
+            {
+              "name": "Bere Tuborg",
+              "qty": "500 ml",
+              "price": "5,50 lei"
+            },
+            {
+              "name": "Bere Tuborg fără alcool",
+              "qty": "500 ml",
+              "price": "5,50 lei"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

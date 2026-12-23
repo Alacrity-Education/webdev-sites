@@ -1,0 +1,66 @@
+{
+  "id": 8,
+  "_status": "published",
+  "slug": "la-oala",
+  "title": "La Oală",
+  "meta": {
+    "title": "La Oală",
+    "description": "Mâncare la oală, la comandă, de la NOVIA, Pantelimon, Ilfov. Telefon 0734 353 637."
+  },
+  "hero": {
+    "title": "La Oală",
+    "lead": "Mâncare la oală, la comandă. Sunați sau scrieți-ne ce doriți și pentru câte persoane.",
+    "actions": [
+      {
+        "label": "Sunați: 0734 353 637",
+        "href": "tel:+40734353637"
+      },
+      {
+        "label": "Formular de comandă",
+        "href": "https://novia.ro/mancare-la-oala/"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "photos",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/17"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/18"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/19"
+          }
+        }
+      ],
+      "note": "Imagini cu titlu de prezentare."
+    },
+    {
+      "blockType": "prose",
+      "title": "Vreți doar o porție?",
+      "tone": "pale",
+      "text": [
+        "În meniul delivery găsiți ciorbe, tochitură, ostropel și pui la ceaun, la porție."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți meniul delivery",
+          "href": "/delivery"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "felurile de mâncare la oală",
+      "text": "Lista felurilor, cantitățile, prețurile și cu cât timp înainte se comandă. Până atunci, întrebați la [0734 353 637](tel:+40734353637)."
+    }
+  ]
+}
