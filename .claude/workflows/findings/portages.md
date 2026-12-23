@@ -27,11 +27,10 @@ Same order. The product groups inside the "Produse" pages are the columns of the
 
 ## Choices
 
-- Phone numbers and hours come from the contact page.
+- One landline, one mobile and one set of hours, from the contact page, with a request to confirm by phone.
 - Ges Residence is a separate company and has its own page; its pictures are marked as project images.
-- Brick and joinery brands are written Cemacon, Kömmerling and KÖM.
 - The front page and the galleries use the photos of the two door pages; pictures with readable number plates are left out.
-- All photos are linked. The logo is redrawn: letters traced, teal mark drawn by hand (`public/portages.svg`).
+- All photos are linked, except the Hoppkit picture, which is a cropped copy (`public/images/nice-hoppkit.webp`). The logo is redrawn: letters traced, teal mark drawn by hand (`public/portages.svg`).
 - The bar is dark because the logo is made of white letters.
 
 ## For the next site
@@ -43,7 +42,7 @@ Same order. The product groups inside the "Produse" pages are the columns of the
 
 ## Questions for the firm
 
-- Which phone numbers and opening hours apply now?
+- Which mobile number and which closing time apply now?
 - What warranty applies to industrial doors and to automation?
 - Does free transport cover every order and area?
 - What is the smallest lintel for residential doors?

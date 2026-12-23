@@ -34,7 +34,7 @@ export async function Places({ full, ...section }: SectionProps & { full?: boole
         <div>
           <H className="as-h3">Program de lucru</H>
           <p>{c.hours}</p>
-          <p className="muted">Sunați înainte de a veni.</p>
+          <p className="muted">Confirmați la telefon înainte de a veni.</p>
           {full && (
             <>
               <H className="as-h3 next">Online</H>
