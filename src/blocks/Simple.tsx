@@ -2,7 +2,7 @@ import React from 'react'
 import { Drawing } from '@/components/Drawing'
 import { getMedia } from '@/data/site'
 import { UI } from '@/i18n'
-import type { Work } from '@/types'
+import type { Lang, Work } from '@/types'
 import { Section, type SectionProps } from './Section'
 
 /** The stages of a project, in order. */
@@ -67,14 +67,14 @@ export const Drawings: React.FC<SectionProps & { work: Work }> = ({ work: w, ...
 }
 
 /** The logos of the funds, in the order the firm shows them. */
-const Logos: React.FC = async () => {
+const Logos: React.FC<{ lang: Lang }> = async ({ lang }) => {
   const logos = await Promise.all([41, 42, 43, 44].map(getMedia))
   return (
     <ul className="logos">
       {logos.map((m) => (
         <li key={m.id}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img alt={m.alt} height={m.height} loading="lazy" src={m.url} width={m.width} />
+          <img alt={(lang === 'en' && m.altEn) || m.alt} height={m.height} loading="lazy" src={m.url} width={m.width} />
         </li>
       ))}
     </ul>
@@ -84,7 +84,7 @@ const Logos: React.FC = async () => {
 export const Funding: React.FC<SectionProps> = (section) => (
   <div className="funding">
     <Section {...section}>
-      <Logos />
+      <Logos lang={section.lang} />
     </Section>
   </div>
 )
@@ -93,7 +93,7 @@ export const Notice: React.FC<
   SectionProps & { body: string[]; list: string[]; after: string[] }
 > = ({ title, body, list, after, ...section }) => (
   <Section {...section}>
-    <Logos />
+    <Logos lang={section.lang} />
     <div className="stack prose notice">
       <h2>{title}</h2>
       {body.map((p) => (

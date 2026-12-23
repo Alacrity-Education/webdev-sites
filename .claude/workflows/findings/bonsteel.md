@@ -37,3 +37,5 @@ The menu is flat, as in the original. RO and EN lead to the same page in the oth
 - Line drawings on near-white paper: `filter: brightness(1.03)` and `mix-blend-mode: multiply` hide the edge of the picture on any light background. Linking the original looked better than tracing it with `potrace`.
 - Two root layouts, `(ro)` and `(en)`, and `global-not-found.tsx` for the 404 page.
 - Menu breakpoint: 1024 px, for five short items, the language switch and the phone button.
+- The official site keeps the language in the address: link its form with `?lang=ro` or `?lang=en`.
+- Alt texts of shared logos need a version per language (`altEn` in `content/media/`).

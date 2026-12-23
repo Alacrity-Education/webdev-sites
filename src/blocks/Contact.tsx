@@ -48,7 +48,7 @@ export async function ContactCard({ lang }: { lang: Lang }) {
           <div>
             <dt>{t.form}</dt>
             <dd>
-              <A href={c.form} lang={lang}>
+              <A href={c.form[lang]} lang={lang}>
                 {t.formLink}
               </A>
             </dd>

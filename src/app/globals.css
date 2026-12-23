@@ -258,6 +258,19 @@ figcaption strong {
     justify-content: flex-end;
     padding-right: 0;
   }
+  /* In the open list there is room for the whole word, in line with the pages above it. */
+  .sm-extra .lang {
+    justify-content: flex-start;
+  }
+  .sm-extra .lang [aria-hidden] {
+    display: none;
+  }
+  .sm-extra .lang .sr {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+  }
   .brand img {
     height: 3.25rem;
   }
@@ -715,7 +728,16 @@ html:has(dialog[open]) {
   width: auto;
   height: 5.5rem;
 }
-@media (max-width: 40rem) {
+@media (min-width: 44.01rem) and (max-width: 60rem) {
+  /* All four on one line */
+  .logos {
+    gap: 1.25rem;
+  }
+  .logos img {
+    height: 4.5rem;
+  }
+}
+@media (max-width: 44rem) {
   .logos {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -1,6 +1,6 @@
 export type Lang = 'ro' | 'en'
 export type Text = Record<Lang, string>
-export type Media = { id: number; alt: string; url: string; width: number; height: number }
+export type Media = { id: number; alt: string; altEn?: string; url: string; width: number; height: number }
 export type Action = { label: string; href: string }
 /** One project of the portfolio, in content/works/. */
 export type Work = {
@@ -33,6 +33,6 @@ export type Company = {
   address: Record<Lang, string[]>
   /** The point the firm marks on its own map. */
   map: string
-  /** The contact form on the firm's own site. */
-  form: string
+  /** The contact form on the firm's own site, in each language. */
+  form: Text
 }
