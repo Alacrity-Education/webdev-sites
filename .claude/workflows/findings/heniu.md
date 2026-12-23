@@ -1,7 +1,7 @@
 # heniu
 
 Școala de șoferi HENIU, Bistrița. Romanian only. Official site: https://www.heniu.ro/
-Read on 22 December 2026. `/robots.txt` allows everything. No terms page; the footer has a copyright line only.
+Read on 22 December 2026. `/robots.txt` allows everything.
 
 ## Menu
 
@@ -19,21 +19,21 @@ The original is one page without a menu, so the menu here is flat and follows it
 
 ## Choices
 
-- The official heading says "analize medicale gratuite", the text "vizite medicale gratuite" for learners. The pages use the second; the first appears only in the quoted list of arguments.
-- Vehicles are listed together officially. Assigning them to B, C, CE and D is ours, by vehicle type, and `/categorii` says so.
-- The official page carries the year 2011; the vehicle list and the list of documents say so beside the date we read it.
+- The pages say "vizite medicale gratuite" for learners; "analize medicale gratuite" appears only in the quoted list of arguments.
+- Assigning the vehicles to B, C, CE and D is ours, by vehicle type, and `/categorii` says so.
+- The vehicle list and the list of documents are dated on the pages.
 - "Cea mai longevivă școală", "mii de cursanți" and the pass rate are the school's claims and are attributed to it.
-- The official banner pictures carry text and do not show the school's own building, rooms or vehicles, so they are not used. The vehicles are our own drawing (`src/heniu/Vehicle.tsx`), all at one scale.
+- The vehicles are our own drawing (`src/heniu/Vehicle.tsx`), all at one scale. The official banner pictures are not used.
 
-## Open placeholders
+## Questions for the school
 
-- Course prices per category, exam fee, licence fee; number of instalments.
-- Hours of theory and driving, what the price includes, minimum age, next start date, enrolment steps.
-- Current vehicles; pass rate with year and source; instructors' names.
-- Photos of the classrooms, vehicles and instructors.
-- Clinic: hours, phone, booking, fees for others. Where to get the psychological assessment.
-- Meaning of the asterisk in the list of documents; photo size (published as 3,5 x 3,85, no unit).
-- Holiday hours.
+- What are the course prices per category, the exam fee and the licence fee? How many instalments?
+- How many hours of theory and driving, what does the price include, what is the minimum age, when does the next course start and how does one enrol?
+- Which vehicles are used now? What is the pass rate, with year and source? Who are the instructors?
+- Can the school send photos of the classrooms, vehicles and instructors?
+- Clinic: which hours, phone, booking and fees for others? Where is the psychological assessment done?
+- What does the asterisk in the list of documents mean, and in which unit is the photo size 3,5 x 3,85?
+- Which holiday hours apply?
 
 ## What to edit for what
 
