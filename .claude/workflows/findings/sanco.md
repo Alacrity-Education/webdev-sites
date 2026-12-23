@@ -38,6 +38,8 @@ The red button in the bar is the phone number.
 - The equipment list is grouped by operation. Anything whose use is not stated (compressors, DUOMIX pumps, high-pressure pumps, dehumidifiers, heaters) stands under "Alte echipamente".
 - Blasting work is described only by the equipment the company lists.
 - Photos have no captions; their alt texts say only what is visible.
+- Bureau Veritas is named as the ISO 9001 certifier because the company shows that mark on every page.
+- The map marker is the point the company marks on its own contact map.
 - Logo redrawn as SVG from the published one.
 
 ## For the next site
