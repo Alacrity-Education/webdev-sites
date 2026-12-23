@@ -77,3 +77,7 @@ Pages speak to visitors, so these notes on sources, dates and open points stand 
   - Dotări standard, așa cum le publică firma. Pragul de aluminiu este ales pentru rezistență în timp și la trafic intens.
   - Dotări standard, așa cum le publică firma. Garnitura este descrisă ca rezistentă la uzură și îmbătrânire.
   - Datele tehnice sunt preluate de pe pagina [Uși lemn stratificat](https://compactgrup.ro/usi-lemn-stratificat.htm), fără dată, citită la 23 decembrie 2026. Site-ul firmei dă secțiunile fără unitate de măsură; aici sunt notate în milimetri. Cereți confirmarea lor în ofertă.
+
+## Questions for the company
+
+- What is the thermal coefficient of the triple glazing?
