@@ -30,7 +30,7 @@ Original, in order: Prima pagină, Servicii, Instalații, Documente, Proiectare,
 - Logo redrawn from the shop sign in the company's photo; blue, white line and red come from there and are the only motif.
 - Left out: product pictures, and three office portraits.
 - The area plan is redrawn from the plan on the contact page, without the other organisation shown there. The Google Maps link searches the address.
-- Two project photos show the boiler maker's name. The text claims no partnership.
+- Two project photos show the boiler maker's name, so they appear only on `/proiecte`. The text claims no partnership.
 
 ## For the next site
 
