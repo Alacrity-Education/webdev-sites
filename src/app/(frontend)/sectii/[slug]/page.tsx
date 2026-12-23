@@ -41,7 +41,6 @@ export default async function SectionPage({ params }: Args) {
           <div className="prose">
             <Paragraphs body={s.body} />
             <p className="source">
-              {s.sourceNote && `${s.sourceNote} `}
               <A href={s.source}>Secția, pe site-ul oficial</A>
             </p>
           </div>
@@ -82,5 +81,5 @@ export default async function SectionPage({ params }: Args) {
 export async function generateMetadata({ params }: Args): Promise<Metadata> {
   const s = await find(params)
   if (!s) return {}
-  return pageMeta({ title: s.name, description: s.lead }, `/sectii/${s.slug}`, s.image)
+  return pageMeta({ title: s.name, description: s.lead }, `/sectii/${s.slug}`)
 }

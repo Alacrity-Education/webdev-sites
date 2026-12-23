@@ -72,6 +72,5 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   return pageMeta(
     { title: e.title, description: `${formatRange(e.start, e.end)}, ${e.place}. ${e.summary}` },
     `/evenimente/${e.slug}`,
-    e.image,
   )
 }

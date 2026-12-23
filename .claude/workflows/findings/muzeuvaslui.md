@@ -43,6 +43,7 @@ Left out: login, sign-up, newsletter, search, the home page figures and the part
 - The one motif is the façade's vertical fins, in CSS only (`.fins`).
 - The emblem was traced from the 255 px logo at a 72% threshold, with the ring redrawn as a true circle.
 - One photo is a resized copy (`public/images/20-*`); the others are linked.
+- The share picture (`public/og.jpg`, 1200 x 630) is typographic: emblem, name, fins. Every page uses it.
 - To look at pages without asking the source server for its photos each time, answer those addresses from local copies with Playwright's `page.route`.
 - Check the `<title>` before trusting a screenshot: on a shared machine the port may already serve another site.
 - `menu-test.mjs` waits for every photo to load; run it on a page without linked photos.

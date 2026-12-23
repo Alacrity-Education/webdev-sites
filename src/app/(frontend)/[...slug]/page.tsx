@@ -29,5 +29,5 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   const slug = await slugOf(params)
   const page = await getPage(slug)
   if (!page) return {}
-  return pageMeta(page.meta, slug === 'home' ? '/' : `/${slug}`, page.hero.image)
+  return pageMeta(page.meta, slug === 'home' ? '/' : `/${slug}`)
 }

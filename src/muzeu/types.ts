@@ -31,7 +31,6 @@ export type Section = {
   body: string[]
   highlights: { title: string; text: string }[]
   source: string
-  sourceNote?: string
 }
 
 export type EventDoc = {

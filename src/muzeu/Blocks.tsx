@@ -39,7 +39,7 @@ async function Visit() {
           <span>
             <Tel n={m.phone} />
           </span>
-          <A href={m.map}>Vezi pe hartă</A>
+          <A href={m.map}>Vedeți pe hartă</A>
         </dd>
       </div>
     </dl>
@@ -103,9 +103,9 @@ async function Hours() {
           <A href={`${m.official}/index.php/evenimente/anunturi-importante-comunicate-de-presa/192-anunt-important`}>
             anunțul din 17 martie 2025
           </A>
-          , valabil până la 31 decembrie 2025. Pentru 2026, sunați înainte de a veni.
+          , valabil până la 31 decembrie 2025. Pentru anul în curs, sunați.
         </p>
-        <Missing text="programul de sărbători și confirmarea orarului casei de bilete pentru 2026." />
+        <Missing text="programul de sărbători și orarul casei de bilete pentru anul în curs." />
       </div>
     </div>
   )
@@ -139,7 +139,7 @@ async function Contact() {
           <br />
           {m.postcode}
         </p>
-        <Actions links={[{ label: 'Vezi pe hartă', href: m.map }]} />
+        <Actions links={[{ label: 'Vedeți pe hartă', href: m.map }]} />
       </div>
       <div>
         <h2>Telefon și e-mail</h2>

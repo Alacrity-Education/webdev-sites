@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 import { SITE_NAME, SITE_OG_IMAGE, SITE_TITLE, titleFor } from '@/utilities/siteMetadata'
-import type { Img, Meta } from './types'
+import type { Meta } from './types'
 
-export const pageMeta = (meta: Meta, path: string, image?: Img | null): Metadata => {
+export const pageMeta = (meta: Meta, path: string): Metadata => {
   const title = path === '/' ? SITE_TITLE : titleFor(meta.title)
   return {
     title,
@@ -15,7 +15,7 @@ export const pageMeta = (meta: Meta, path: string, image?: Img | null): Metadata
       title,
       description: meta.description,
       url: path,
-      images: [{ url: path === '/' ? SITE_OG_IMAGE : (image?.url ?? SITE_OG_IMAGE) }],
+      images: [{ url: SITE_OG_IMAGE, width: 1200, height: 630 }],
     },
   }
 }
