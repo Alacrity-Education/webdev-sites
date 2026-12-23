@@ -1,6 +1,6 @@
 # pitabaza
 
-Redesign prototype for S.C. PIT Abaza S.R.L., cleaning and pest control firm in Bacău county. Source: https://pitabaza.ro/ (five pages, Romanian, read on 23 December 2026).
+Redesign prototype for S.C. PIT Abaza S.R.L., cleaning and pest control firm in Bacău county. Source: https://pitabaza.ro/ (five pages, Romanian).
 
 ## Original menu and where each item went
 
@@ -25,15 +25,15 @@ The original menu is flat; order and labels are kept, with diacritics. There is 
 
 ## Questions for the firm
 
-- Are both phone numbers and the e-mail address in use?
-- Which certificates and authorisations are in force today?
-- In which counties does the firm have clients today?
-- Is there a larger file of the logo?
+- Which phone numbers and e-mail address should be shown?
+- Which certificates and authorisations should be shown?
+- Which counties should the map show?
+- Is there a vector file of the logo?
 
 ## Notes
 
 - The texts are the firm's own, shortened. The 14 cleaning operations are complete; the four groups are ours.
-- Experience is given as "din 1992" everywhere.
+- Staff, products, certificates and clients carry the year 2009 and a request for the current documents.
 - `public/sigla.svg`: the initials and name of the logo, redrawn with Z003 (close to the original letters) and DejaVu Sans Bold outlines. The cleaner beside them is left out; the machine in the home picture stands for him.
 - `public/pardoseala.svg`: a tiled floor in true perspective, computed by a script: the cleaned path is the same tiles in other colours behind a clip path (16 KB). Its top 42% is empty, and the title stands there through a negative margin, so one file serves every width with `object-position`.
 - `public/judete.svg`: Natural Earth 10m counties (public domain), simplified together with shapely's `coverage_simplify` so borders stay shared (16 KB).
