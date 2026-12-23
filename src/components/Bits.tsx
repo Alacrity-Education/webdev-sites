@@ -46,7 +46,7 @@ export const PageHead = ({ title, lead }: { title: string; lead?: ReactNode }) =
 
 export const PhoneFirst = () => (
   <p className="warn">
-    <strong>Orar publicat în 2022.</strong> Se poate schimba. Confirmați ora înainte de drum la <Tel />{' '}
+    <strong>Orar din 2022.</strong> Se poate schimba. Confirmați ora înainte de drum la <Tel />{' '}
     <span className="nowrap">({PHONE_HOURS})</span> sau pe <Facebook />.
   </p>
 )
