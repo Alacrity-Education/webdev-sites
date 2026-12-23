@@ -1,78 +1,143 @@
-import React, { Fragment } from 'react'
+import React from 'react'
+import { Buttons, joined, T } from '@/components/Text'
+import type { Action, Block, Lang } from '@/types'
 
-import type { Page } from '@/payload-types'
+type Common = { lang: Lang; id?: string; title?: string; intro?: string; actions?: Action[]; tone?: 'pale' }
+type Fact = [label: string, value: string]
 
-import { ArchiveBlock } from '@/blocks/ArchiveBlock/Component'
-import { CallToActionBlock } from '@/blocks/CallToAction/Component'
-import { ContentBlock } from '@/blocks/Content/Component'
-import { FormBlock } from '@/blocks/Form/Component'
-import { MediaBlock } from '@/blocks/MediaBlock/Component'
-import { CarouselLogoBlock } from '@/blocks/CarouselLogoBlock/Component'
-import { GalleryBlock } from '@/blocks/GalleryBlock/Component'
-import { CardBlock } from './CardBlock/Component'
-import { Timeline } from '@/blocks/Timeline/Component'
-import { StatsBlock } from '@/blocks/StatsBlock/Component'
-import { PersonCardBlock } from '@/blocks/PersonCardBlock/Component'
-import ContactMap from '@/blocks/Form/Map'
-import { MapBlockComponent } from '@/blocks/Map/Component'
-import { ContactBlockComponent } from '@/blocks/Contact/Component'
+const Section: React.FC<Common & { className?: string; children?: React.ReactNode }> = ({ lang, id, title, intro, actions, tone, className, children }) => (
+  <section className={`band${tone ? ` tone-${tone}` : ''}`} id={id}>
+    <div className={`wrap ${className ?? ''}`}>
+      {title && (
+        <div className="section-head">
+          <h2>{joined(title)}</h2>
+          {intro && (
+            <p>
+              <T lang={lang}>{intro}</T>
+            </p>
+          )}
+          <Buttons actions={actions} lang={lang} />
+        </div>
+      )}
+      {children}
+    </div>
+  </section>
+)
 
-const blockComponents = {
-  archive: ArchiveBlock,
-  content: ContentBlock,
-  cta: CallToActionBlock,
-  formBlock: FormBlock,
-  mediaBlock: MediaBlock,
-  carouselLogoBlock: CarouselLogoBlock,
-  galleryBlock: GalleryBlock,
-  cardBlock: CardBlock,
-  timeline: Timeline,
-  statsBlock: StatsBlock,
-  personCardBlock: PersonCardBlock,
-  mapBlock: MapBlockComponent,
-  contactBlock: ContactBlockComponent,
-}
+/** Short lists side by side, in large type: what the company does and for which water. */
+const Lists: React.FC<Common & { lists: { title: string; items: string[] }[] }> = ({ lists, ...section }) => (
+  <Section {...section} className="lists">
+    {lists.map((l) => (
+      <div key={l.title}>
+        <h3>{l.title}</h3>
+        <ul>
+          {l.items.map((i) => (
+            <li key={i}>{i}</li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </Section>
+)
 
-export const RenderBlocks: React.FC<{
-  blocks: Page['layout'][0][]
-}> = (props) => {
-  const { blocks } = props
+/** Telephone numbers and e-mail in large type, with a line about each. */
+const Call: React.FC<Common & { links: (Action & { note: string })[] }> = ({ links, ...section }) => (
+  <Section {...section} className="split">
+    <ul className="call">
+      {links.map((l) => (
+        <li key={l.href}>
+          <span>{l.note}</span>
+          <a href={l.href}>{joined(l.label)}</a>
+        </li>
+      ))}
+    </ul>
+  </Section>
+)
 
-  const hasBlocks = blocks && Array.isArray(blocks) && blocks.length > 0
+/** A plain list beside its heading. */
+const Points: React.FC<Common & { items: string[] }> = ({ items, actions, ...section }) => (
+  <Section {...section} className="split">
+    <div>
+      <ul className="points">
+        {items.map((i) => (
+          <li key={i}>{joined(i)}</li>
+        ))}
+      </ul>
+      <Buttons actions={actions} lang={section.lang} />
+    </div>
+  </Section>
+)
 
-  if (hasBlocks) {
-    return (
-      <Fragment>
-        {blocks.map((block, index) => {
-          const { blockType } = block
+/** The company's details, and the streets around the address (public/harta.svg, 1 px = 1 m, the address in the middle). */
+const Contact: React.FC<Common & { facts: Fact[]; map: { alt: string; pin: string; link: Action; labels: { text: string; x: number; y: number; turn?: number }[] } }> = ({ facts, map, lang, ...section }) => (
+  <Section {...section} className="contact" lang={lang}>
+    <dl className="facts">
+      {facts.map(([label, value]) => (
+        <div key={label}>
+          <dt>{label}</dt>
+          <dd>
+            {value.split('\n').map((line) => (
+              <p key={line}>
+                <T lang={lang}>{line}</T>
+              </p>
+            ))}
+          </dd>
+        </div>
+      ))}
+    </dl>
+    <figure className="map">
+      <div className="map-view">
+        <div className="map-sheet">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img alt={map.alt} height="800" src="/harta.svg" width="1600" />
+          {map.labels.map((l) => (
+            <span aria-hidden="true" className="map-label" key={l.text} style={{ left: 800 + l.x, top: 400 + l.y, rotate: `${l.turn ?? 0}deg` }}>
+              {l.text}
+            </span>
+          ))}
+          <span aria-hidden="true" className="map-pin" />
+          <span aria-hidden="true" className="map-name">
+            {joined(map.pin)}
+          </span>
+        </div>
+      </div>
+      <figcaption>
+        <a className="map-link" href={map.link.href}>
+          {joined(map.link.label)}
+          <span aria-hidden="true">{'\u2060\u00a0↗'}</span>
+          <span className="sr">{lang === 'ro' ? ' (pe alt site)' : ' (on another website)'}</span>
+        </a>
+        <span>
+          © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>
+        </span>
+      </figcaption>
+    </figure>
+  </Section>
+)
 
-          if (blockType && blockType in blockComponents) {
-            const Block = blockComponents[blockType]
+/** Something the company still has to supply. Marked so nobody takes it for content. */
+const Placeholder: React.FC<{ lang: Lang; items: string[] }> = ({ lang, items }) => (
+  <div className="wrap">
+    <aside className="placeholder">
+      <strong>{lang === 'ro' ? 'De completat' : 'To be completed'}</strong>
+      <ul>
+        {items.map((i) => (
+          <li key={i}>{i}</li>
+        ))}
+      </ul>
+    </aside>
+  </div>
+)
 
-            if (Block) {
-              // Special handling for FormBlock to include map component
-              if (blockType === 'formBlock') {
-                return (
-                  <div className="my-16" key={index}>
-                    {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                    <FormBlock {...block} disableInnerContainer mapComponent={ContactMap} />
-                  </div>
-                )
-              }
+/** `blockType` in content/pages/*.json → component. The other fields are the component's props. */
+const BLOCKS = { lists: Lists, call: Call, points: Points, contact: Contact, placeholder: Placeholder } as unknown as Record<string, React.ComponentType<Record<string, unknown>>>
 
-              return (
-                <div className="my-16" key={index}>
-                  {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                  <Block {...block} disableInnerContainer />
-                </div>
-              )
-            }
-          }
-          return null
-        })}
-      </Fragment>
-    )
-  }
-
-  return null
-}
+export const RenderBlocks: React.FC<{ blocks: Block[]; lang: Lang }> = ({ blocks, lang }) => (
+  <>
+    {blocks.map(({ blockType, ...props }, i) => {
+      const Component = BLOCKS[blockType]
+      if (!Component) throw new Error(`content/pages: unknown blockType "${blockType}"`)
+      return <Component key={i} {...props} lang={lang} />
+    })}
+  </>
+)

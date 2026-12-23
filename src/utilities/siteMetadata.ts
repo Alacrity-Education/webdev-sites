@@ -1,34 +1,33 @@
-/**
- * Site-wide metadata defaults.
- *
- * Kept in one module because the same name previously appeared as a literal in
- * six places — the SEO plugin, the OG defaults, generateMeta and three page
- * titles — which is how they drifted out of sync in the first place.
- */
+import type { Metadata } from 'next'
+import type { Page } from '@/types'
 
-export const SITE_NAME = 'Alacrity Education'
+export const SITE_NAME = 'Water Health'
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
+/** The company's own site, linked from the footer of every page. */
+export const OFFICIAL_URL = 'https://waterhealth.ro/'
 
-export const SITE_TAGLINE = 'Chaotic curiosity, rigorous engineering'
+const share = {
+  ro: { url: '/og.jpg', width: 1200, height: 630, alt: 'Sigla Water Health și un pârâu de munte' },
+  en: { url: '/og.jpg', width: 1200, height: 630, alt: 'The Water Health logo and a mountain stream' },
+}
 
-/** Used where there is no document of its own to name. */
-export const SITE_TITLE = `${SITE_NAME} | ${SITE_TAGLINE}`
+export const baseMetadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: SITE_NAME,
+  // An unofficial prototype under a real company's name: never indexed.
+  robots: { index: false, follow: false },
+  icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }] },
+  openGraph: { type: 'website', siteName: SITE_NAME, images: [share.ro] },
+  twitter: { card: 'summary_large_image' },
+}
 
-/**
- * Social card image, relative to the site root. The navbar mark doubles as the
- * social image; it is square rather than the 1200x630 the platforms prefer, so
- * cards render it small rather than full-bleed.
- */
-export const SITE_OG_IMAGE = '/logo.png'
-
-/**
- * Titles a page. A document gets `Its Title | Alacrity Education` rather than
- * the full tagline appended, which would run past what search results show.
- */
-export const titleFor = (docTitle?: string | null): string => {
-  if (!docTitle) return SITE_TITLE
-  // SEO titles written in the CMS often carry the brand already
-  // ("About Us | Alacrity Education"); appending it again doubles it.
-  return docTitle.toLowerCase().includes(SITE_NAME.toLowerCase())
-    ? docTitle
-    : `${docTitle} | ${SITE_NAME}`
+export const pageMetadata = (page: Page): Metadata => {
+  const { lang, slug, other, meta } = page
+  const title = meta.title ?? `${page.title} | ${SITE_NAME}`
+  return {
+    title,
+    description: meta.description,
+    alternates: { canonical: slug, languages: { [lang]: slug, [lang === 'ro' ? 'en' : 'ro']: other } },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: lang === 'ro' ? 'ro_RO' : 'en_GB', title, description: meta.description, url: slug, images: [share[lang]] },
+  }
 }

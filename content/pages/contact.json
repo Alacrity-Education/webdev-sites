@@ -1,107 +1,80 @@
 {
-  "id": 21,
+  "id": 3,
+  "_status": "published",
+  "slug": "/contact",
+  "lang": "ro",
+  "other": "/en/contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact | Water Health",
+    "description": "Telefon, e-mail și adresă: Water Health, str. Fabricii nr. 125A, Cluj-Napoca."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Sunați înainte de a veni."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
+      "blockType": "contact",
+      "facts": [
+        [
+          "Mobil",
+          "[0740 995 990](tel:+40740995990)\n[0742 298 008](tel:+40742298008)"
+        ],
+        [
+          "Telefon și fax",
+          "[0364 568 121](tel:+40364568121)"
+        ],
+        [
+          "E-mail",
+          "[office@waterhealth.ro](mailto:office@waterhealth.ro)"
+        ],
+        [
+          "Mesaj",
+          "[Formularul de contact](https://waterhealth.ro/ro/contact.html)"
+        ],
+        [
+          "Adresa",
+          "Str. Fabricii nr. 125A\nCluj-Napoca, județul Cluj"
+        ],
+        [
+          "Director general",
+          "Nasca Ovidiu"
+        ],
+        [
+          "Firma",
+          "S.C. WATER HEALTH S.R.L."
+        ]
+      ],
       "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
+        "alt": "Hartă: Strada Fabricii din Cluj-Napoca, la nord de Someșul Mic",
+        "pin": "Str. Fabricii 125",
+        "link": {
+          "label": "Deschideți harta la str. Fabricii 125",
+          "href": "https://maps.google.com/?cid=9386519471453763583"
+        },
+        "labels": [
+          {
+            "text": "Strada Fabricii",
+            "x": -52,
+            "y": -95,
+            "turn": 65
+          },
+          {
+            "text": "Someșul Mic",
+            "x": 210,
+            "y": 155,
+            "turn": -20
+          }
+        ]
       }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "items": [
+        "Programul de lucru",
+        "Codul fiscal și numărul de la registrul comerțului"
+      ]
+    }
+  ]
 }
