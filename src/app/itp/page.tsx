@@ -18,7 +18,7 @@ export default function Itp() {
         <h2>Tarife</h2>
         <Prices />
         <PricesNote />
-        <p className="source">Coloanele „Rev.” sunt prescurtate ca pe site-ul firmei. Întrebați la telefon ce cuprinde fiecare.</p>
+        <p className="source">Întrebați la telefon ce cuprinde fiecare coloană „Rev.”.</p>
       </section>
       <section className="wrap block">
         <h2>Dacă mașina este respinsă</h2>

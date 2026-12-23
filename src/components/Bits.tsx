@@ -31,7 +31,7 @@ const Times = ({ title, rows }: { title: string; rows: readonly (readonly [strin
 export const ServiceHours = () => <Times rows={serviceHours} title="Service" />
 export const ItpHours = () => <Times rows={itpHours} title="Stația ITP" />
 export const HoursNote = () => (
-  <p className="source">Program preluat de pe site-ul firmei, unde apare fără dată. Sunați înainte să veniți.</p>
+  <p className="source">Programul se poate schimba. Sunați înainte să veniți.</p>
 )
 
 export const Address = () => (
@@ -89,6 +89,6 @@ export const Prices = ({ short }: { short?: boolean }) => {
 }
 export const PricesNote = () => (
   <p className="source">
-    Tarife preluate de pe site-ul firmei la {readOn}; pagina nu are dată. Confirmați tariful la telefon.
+    Tarife afișate în {readOn}. Confirmați tariful la telefon.
   </p>
 )

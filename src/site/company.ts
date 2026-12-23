@@ -3,7 +3,7 @@ export type Phone = { show: string; href: string }
 const phone = (show: string): Phone => ({ show, href: `tel:+4${show.replace(/\D/g, '')}` })
 
 export const official = 'http://www.imaxim.ro/'
-export const readOn = '22 decembrie 2026'
+export const readOn = 'decembrie 2026'
 export const company = {
   name: 'Imaxim',
   slogan: 'Maxim de seriozitate',
