@@ -17,17 +17,17 @@ Based on the pages Servicii, Despre noi, Carieră and Contact, and on the two fi
 
 The footer names the domain of the company as plain text.
 
-## Open placeholders
+## Questions for the company
 
-- Opening hours.
-- Which timber and building materials are sold, besides wood chips "de diferite calități".
-- Vacancies.
-- CUI and trade register number.
-- Is the e-mail address from the presentation film (2017) still in use? It is shown with a request to confirm it.
+- Which opening hours apply?
+- Which timber and building materials are sold, besides wood chips "de diferite calități"?
+- Are there vacancies?
+- What are the CUI and the trade register number?
+- Is the e-mail address from the presentation film still in use? It is shown with a request to confirm it.
+- Is the street number written 876Ț2 or 876T2? The site uses the first.
 
 ## Decisions
 
-- Is the street number written 876Ț2 or 876T2? The site uses the first.
 - The figures (2 chippers, 50 m³/h, 15 trucks, CMR up to 500,000 euro) come from the page Servicii. A request to phone stands beside them.
 - "Eschlböck" is spelled as on the machine.
 - Offers and job applications go by phone.
