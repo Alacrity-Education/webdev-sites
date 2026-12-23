@@ -1,13 +1,12 @@
 import React from 'react'
 import { A, joined, Paragraphs } from '@/components/Md'
-import { Picture } from '@/components/Picture'
 import { getGlobal } from '@/data/site'
 import { OpenNow, WeekTable } from '@/hours/OpenNow'
-import type { Contact, Media } from '@/types'
+import type { Contact } from '@/types'
 import { Section, type SectionProps } from './Section'
 
 /** Where the shop is, when it is open, how to reach it. From content/globals/contact.json. */
-export const Visit: React.FC<SectionProps & { image: Media; caption: string; note?: string[] }> = async ({ image, caption, note, ...section }) => {
+export const Visit: React.FC<SectionProps & { note?: string[] }> = async ({ note, ...section }) => {
   const c = await getGlobal<Contact>('contact')
   return (
     <Section {...section}>
@@ -22,10 +21,6 @@ export const Visit: React.FC<SectionProps & { image: Media; caption: string; not
           <p>
             <A href={c.map}>Căutați adresa pe hartă</A>
           </p>
-          <figure>
-            <Picture media={image} />
-            <figcaption>{joined(caption)}</figcaption>
-          </figure>
         </div>
         <div>
           <h3>Program</h3>

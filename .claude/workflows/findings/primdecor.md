@@ -1,7 +1,7 @@
 # primdecor
 
-Sursa: https://primdecor.ro/ (prima pagină și pagina de contact modificate la 27 martie 2026; fotografiile de produse din 2013). Citit la 23 decembrie 2026.
-`robots.txt`: nu există, deci nicio restricție. Nu există pagină de termeni și nici notă de copyright.
+Sursa: https://primdecor.ro/ . Citit la 23 decembrie 2026.
+`robots.txt`: nu există, deci nicio restricție. Nu există pagină de termeni.
 
 ## Meniul original și unde a ajuns fiecare element
 
@@ -19,18 +19,18 @@ Dalele cu imagini de pe prima pagină (navigarea principală) sunt și aici prim
 - Exterioare → `/produse/exterioare`: Fațade, Garduri
 - Portofoliu, pe ani → `/portofoliu`, cu ancorele `#lucrari-2004` … `#lucrari-2009`
 
-Bara de sus: Servicii → `/servicii`; Contact → `/contact`; Despre noi → `/despre-noi`; Linkuri (mărcile promovate) → `/marci`. „Specialisti” nu are conținut publicat, deci nu a fost preluat. Formularul de contact rămâne cel de pe site-ul oficial, cu legătură.
+Bara de sus: Servicii → `/servicii`; Contact → `/contact`; Despre noi → `/despre-noi`; Linkuri (mărcile promovate) → `/marci`. „Specialisti” nu a fost preluat. Întrebare: ce ar trebui să cuprindă? Formularul de contact rămâne cel de pe site-ul oficial, cu legătură.
 
 ## Decizii
 
 - Kaufland apare în portofoliul original la 2004, 2005 și 2009, cu aceleași două fotografii: aici fotografiile stau la 2004, cu trimitere din 2005 și 2009. Pagina nu dă un număr total de lucrări.
-- Legendele au o scriere unitară. Dimensiunile sunt cele publicate, fără unitate, fiindcă originalul nu o scrie.
-- „Terre Toscane” din living are în legendă Tagina, dar în fotografie și în galeria de bucătărie apare Ragno. Folosit: Ragno.
-- Parchetul din nuc american: grosimea publicată (145 mm) nu a fost preluată; celelalte au 14 mm.
-- Fotografiile fără legendă au primit o descriere a ceea ce se vede.
-- Două fotografii cu persoane în prim-plan nu au fost preluate (`htz017`, `te11`).
-- Mărcile au legătură doar acolo unde site-ul producătorului s-a deschis la 23 decembrie 2026; restul sunt doar text. Rocas este doar text: adresa din lista originală duce acum la o altă firmă (TN Stones).
-- `public/images/magazin.jpg` este un decupaj mărit din anunțul mutării. De înlocuit cu o fotografie actuală a magazinului.
+- Legendele au o scriere unitară. Întrebare: dimensiunile sunt în centimetri?
+- „Terre Toscane” din living: folosit Ragno. Întrebare: este marca potrivită?
+- Întrebare: ce grosime are parchetul din nuc american? Celelalte au 14 mm.
+- Descrierile fotografiilor spun ce se vede.
+- Două fotografii cu persoane în prim-plan nu au fost preluate (`htz017`, `te11`) și nici două cu data aparatului în imagine (`ppm2`, `te7`).
+- Mărcile au legătură doar acolo unde site-ul producătorului s-a deschis la 23 decembrie 2026; restul sunt doar text. Întrebare: care este adresa web de azi pentru Rocas?
+- Nu există încă o fotografie a magazinului din Bd. Traian pe pagini.
 
 ## De completat de firmă
 
