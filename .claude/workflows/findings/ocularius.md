@@ -46,6 +46,6 @@ Strabism and Lentile de contact are filled from what Oftalmologie and Home say a
 ## For the next site
 
 - `src/components/Glasses.tsx` is a first screen without photos: the firm's slogan drawn twice in one SVG, blurred behind and sharp inside a `clipPath`. `textLength` fixes the width of each word, so it holds while the font loads.
-- Lexend is wide: seven items and a phone number need a breakpoint of 1340 px.
+- Lexend is wide: seven items and a phone number need a breakpoint of 1340 px. The phone number needs `flex: none`: without it the box shrinks and the number sticks out past the page edge, with no horizontal scroll to show it.
 - Code base taken from `oculusmed`; the footer now repeats dropdown groups under their own headings.
 - `contrast.mjs` reports the words in the drawing, because it does not see the white lens behind them.
