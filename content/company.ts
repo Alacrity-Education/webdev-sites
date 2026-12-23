@@ -1,6 +1,5 @@
 /** Facts from daghemana.ro. None of its pages carries a date. */
 export const OFFICIAL = 'https://daghemana.ro/'
-export const READ = '23 decembrie 2026'
 export const NAME = 'SC DAGHEMANA COM SRL'
 export const STREET = 'str. Laminoriștilor 90'
 export const TOWN = 'Câmpia Turzii, jud. Cluj'

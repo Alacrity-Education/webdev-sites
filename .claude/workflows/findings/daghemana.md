@@ -45,3 +45,7 @@ Years come from the photo data; the 2021 ones are the date of the published file
 - Read the date a photo was taken (`identify -format '%[EXIF:DateTimeOriginal]'`): the file date can be a later edit.
 - `src/components/Gallery.tsx` is a small photo viewer on the native `<dialog>`: arrow keys, Escape, no library.
 - With no form allowed, an e-mail link with a prepared subject and list of questions still helps a customer ask for an offer.
+
+## Photos left out
+
+- Two photos of a coach with the livery of another coach company ("Madrazo"). Ask for photos of coaches in the company's own colours.

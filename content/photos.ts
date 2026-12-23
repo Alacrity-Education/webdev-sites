@@ -1,6 +1,4 @@
 import p1 from './media/1-autocar-fata.json'
-import p3 from './media/3-autocar-lateral.json'
-import p4 from './media/4-autocar-curte.json'
 import p5 from './media/5-autocar-interior-verde.json'
 import p6 from './media/6-autocar-scaune-rosii.json'
 import p7 from './media/7-autocar-interior-perdele.json'
@@ -26,8 +24,8 @@ export type Photo = { id: number; alt: string; url: string; width: number; heigh
 
 export const hero: Photo = p1
 export const station: Photo = p40
-export const coachCard: Photo = p4
+export const coachCard: Photo = p11
 export const minibusCard: Photo = p21
 export const old: Photo = p11
-export const coaches: Photo[] = [p1, p3, p4, p5, p6, p7, p8, p9, p10, p11, p12, p13]
+export const coaches: Photo[] = [p1, p5, p6, p7, p8, p9, p10, p11, p12, p13]
 export const minibuses: Photo[] = [p21, p22, p23, p24, p25, p26, p28, p29, p30]

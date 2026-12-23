@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
-import { COACH_SEATS, MINIBUS_SEATS, NAME, STREET, official } from '@content/company'
+import { COACH_SEATS, MINIBUS_SEATS, NAME, STREET } from '@content/company'
 import { old } from '@content/photos'
-import { Gap, PageHead, Picture, Source } from '@/components/Bits'
+import { Gap, PageHead, Picture } from '@/components/Bits'
 
 export const metadata: Metadata = { title: 'Despre noi', description: 'Daghemana transportă persoane din anul 2000 și administrează Autogara din Câmpia Turzii.' }
 
@@ -21,8 +21,7 @@ export default function Page() {
           </dl>
           <p>Parcul s-a mărit în timp, pe măsura creșterii veniturilor, prin investirea profitului în autovehicule.</p>
           <p><a href="/parc-auto">Fotografii din parcul auto</a></p>
-          <Gap>Numărul de autocare și de microbuze de astăzi nu este publicat pe site-ul oficial.</Gap>
-          <Source pages={[official.about]} />
+          <Gap>Numărul de autocare și de microbuze de astăzi.</Gap>
         </div>
         <figure>
           <Picture photo={old} />

@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
-import { MAP, NAME, STREET, TOWN, official } from '@content/company'
+import { MAP, NAME, STREET, TOWN } from '@content/company'
 import { station } from '@content/photos'
-import { Gap, PageHead, PhoneList, Picture, Source, Timetable } from '@/components/Bits'
+import { Gap, PageHead, PhoneList, Picture, Timetable } from '@/components/Bits'
 
 export const metadata: Metadata = { title: 'Autogara Câmpia Turzii: orar', description: 'Orarul curselor Daghemana din Câmpia Turzii spre Pădureni, Urca și Ceanu Mare, adresa și telefoanele autogării.' }
 
@@ -13,8 +13,7 @@ export default function Page() {
       <section className="wrap section">
         <h2>Orarul curselor</h2>
         <Timetable />
-        <Gap>Data orarului, zilele de circulație, stațiile, prețul biletelor, programul autogării și cursele altor firme nu sunt publicate pe site-ul oficial.</Gap>
-        <Source pages={[official.station]} />
+        <Gap>Data orarului, zilele de circulație, stațiile, prețul biletelor, programul autogării și cursele altor firme.</Gap>
       </section>
       <section className="band">
         <div className="wrap section about">

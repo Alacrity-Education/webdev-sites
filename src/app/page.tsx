@@ -1,6 +1,6 @@
-import { COACH_SEATS, MINIBUS_SEATS, official } from '@content/company'
+import { COACH_SEATS, MINIBUS_SEATS } from '@content/company'
 import { coachCard, hero, minibusCard, station } from '@content/photos'
-import { CallButton, OfferMail, Picture, Source, Timetable } from '@/components/Bits'
+import { CallButton, OfferMail, Picture, Timetable } from '@/components/Bits'
 
 export default function Home() {
   return (
@@ -31,7 +31,6 @@ export default function Home() {
             <p><a href="/parc-auto#autocare">Fotografii cu autocarele</a></p>
           </li>
         </ul>
-        <Source pages={[official.fleet]} />
       </section>
 
       <section className="band" id="autogara">
@@ -39,7 +38,6 @@ export default function Home() {
           <h2>Orarul curselor Daghemana</h2>
           <Timetable />
           <p className="more"><a href="/autogara">Autogara: adresă și detalii despre orar</a></p>
-          <Source pages={[official.station]} />
         </div>
       </section>
 
@@ -48,7 +46,6 @@ export default function Home() {
           <h2>Transport de persoane din anul 2000</h2>
           <p>Daghemana a început cu 5 autobuze și și-a reînnoit parcul în 2007–2008. Firma administrează Autogara din Câmpia Turzii și deservește comunele din jurul orașului.</p>
           <p><a href="/despre-noi">Despre noi</a></p>
-          <Source pages={[official.about]} />
         </div>
         <Picture photo={station} className="own-size" />
       </section>

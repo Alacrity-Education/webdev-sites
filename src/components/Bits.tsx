@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-import { MAIL, PHONES, READ, timetable } from '@content/company'
+import { MAIL, PHONES, timetable } from '@content/company'
 import type { Photo } from '@content/photos'
 
 export const tel = (n: string) => `tel:+4${n.replaceAll(' ', '')}`
@@ -43,21 +43,13 @@ export const PageHead = ({ title, lead }: { title: string; lead?: ReactNode }) =
   </div>
 )
 
-type Page = { label: string; url: string }
-export const Source = ({ pages }: { pages: Page[] }) => (
-  <p className="small">
-    {pages.length > 1 ? 'Surse' : 'Sursa'}: daghemana.ro,{' '}
-    {pages.map((p, i) => <span key={p.url}>{i > 0 && ' și '}<a href={p.url}>{p.label}</a></span>)}
-    {pages.length > 1 ? ', pagini nedatate, citite' : ', pagină nedatată, citită'} la {READ}.
-  </p>
-)
 
 export function Timetable() {
   return (
     <>
-      <p className="warn"><strong>Sunați înainte de a pleca:</strong> orarul publicat nu are dată și nu arată zilele de circulație. <AllPhones />.</p>
+      <p className="warn"><strong>Sunați înainte de a pleca:</strong> orele și zilele de circulație se pot schimba. <AllPhones />.</p>
       <table className="times">
-        <caption className="sr">Orarul curselor Daghemana, așa cum este publicat pe site-ul oficial</caption>
+        <caption className="sr">Orarul curselor Daghemana</caption>
         <thead>
           <tr><th scope="col">Ruta</th><th scope="col">Dus</th><th scope="col">Întors</th></tr>
         </thead>
@@ -74,7 +66,7 @@ export function Timetable() {
           ))}
         </tbody>
       </table>
-      <p>„Dus” și „Întors” sunt denumirile din orarul oficial, care nu precizează localitatea de plecare pentru fiecare coloană.</p>
+      <p>Întrebați la telefon din ce localitate pleacă fiecare cursă.</p>
     </>
   )
 }
