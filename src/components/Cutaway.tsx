@@ -27,8 +27,8 @@ export const Cutaway: React.FC<{ priority?: boolean }> = ({ priority }) => (
       fetchPriority={priority ? 'high' : undefined}
       height={1350}
       sizes="(min-width: 60rem) 30rem, 90vw"
-      src="/images/usa-metalica-sectiune.webp"
-      srcSet="/images/usa-metalica-sectiune-560.webp 560w, /images/usa-metalica-sectiune.webp 920w"
+      src="/images/usa-metalica-in-sectiune.webp"
+      srcSet="/images/usa-metalica-in-sectiune-560.webp 560w, /images/usa-metalica-in-sectiune.webp 920w"
       width={920}
     />
     <svg aria-hidden="true" viewBox="0 0 920 1350">

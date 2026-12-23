@@ -50,3 +50,46 @@ Source: https://selectdoorscastilio.ro/, read on 23 December 2026. Romanian only
 - Compare every cropped drawing with the scan it comes from: a crop had lost the bottom line and one label's leader line.
 - A numbered legend in two columns: use CSS `columns`, not a grid with fixed rows, or one long line opens a gap in the other column.
 - Two drawings beside a short text leave the text column empty. Give the wrapper `display: contents` and put the second drawing under the text.
+
+## Source notes moved off the pages
+
+Pages speak to visitors, so these notes on sources, dates and open points stand here only (official pages read on 23 December 2026).
+
+- `content/globals/ranges.json`
+  - Modelul publicat are o yală.
+  - Aici sunt 9 dintre cele 14 modele; pe celelalte le găsiți pe site-ul oficial.
+  - Firma are această categorie, dar nu a publicat încă modele. Întrebați la departamentul Vânzări, la [0733 988 311](tel:+40733988311).
+  - Aici sunt 9 dintre cele 12 modele; pe celelalte le găsiți pe site-ul oficial.
+- `content/pages/01-home.json`
+  - Desenul și lista: din [instrucțiunile de montaj](/informatii-utile/instructiuni-de-montaj) publicate de firmă.
+  - Desene schematice. Modelele se văd în fotografiile de pe site-ul oficial.
+  - Kastilio are distribuitori în București și în 28 de județe. Alegeți județul și sunați înainte de drum: lista publicată de firmă nu are dată.
+  - Imagini scanate din agrementul tehnic din 2011 publicat de firmă. Nuanțele reale diferă.
+- `content/pages/02-despre-noi.json`
+  - Descrierea generală a gamei, așa cum o publică firma. Pentru un anumit model, întrebați la Vânzări.
+  - Sursa: [Despre noi](https://www.selectdoorscastilio.ro/pagini/despre-noi) și [prima pagină](https://www.selectdoorscastilio.ro/) a site-ului oficial, citit la 23 decembrie 2026. Textul nu are dată.
+- `content/pages/03-produse.json`
+  - Două familii de uși, împărțite ca pe site-ul firmei. Modelele au coduri; spuneți codul când cereți un preț.
+  - La „Produse noi”, site-ul oficial arată două uși metalice: **K-514**, din categoria [cu 2 yale](/produse/usi-metalice#2-yale), și **K-504**, din categoria [cu 1 yală](/produse/usi-metalice#1-yala). Anunțul nu are dată.
+  - Firma are și o categorie de accesorii, dar nu a publicat încă produse în ea. Întrebați la departamentul Vânzări, la [0733 988 311](tel:+40733988311) sau [0720 795 533](tel:+40720795533).
+  - Firma trebuie să trimită fotografiile modelelor pentru acest site. Prețurile, dimensiunile fiecărui model și stocul nu sunt publicate.
+  - Uși metalice și uși de interior Kastilio: categorii, modele și culori publicate de Select Doors Castilio.
+- `content/pages/04-produse-usi-metalice.json`
+  - Modelele: [lista de uși metalice](https://www.selectdoorscastilio.ro/usi-metalice/c1) de pe site-ul oficial, citit la 23 decembrie 2026. Desenul ușii: schița publicată de firmă la [instrucțiunile de montaj](https://www.selectdoorscastilio.ro/informatii-utile/instuctiuni-de-montaj--5.html). Construcția este descrisă la [Despre noi](/despre-noi).
+- `content/pages/05-produse-usi-de-interior.json`
+  - Uși pline, cu geam, duble, Lux și Lux Premium. După codul modelului sunt trecute culorile publicate.
+  - Codurile cu nume publicat: **S2** stejar închis, **S3** stejar deschis, **S5** alb, **S6** wenge. Pentru C1, C2, C3, U1, U2, UA și UB firma nu publică numele culorii: cereți o fotografie.
+  - Imagini scanate din agrementul tehnic AT 001-02/1030-2011, publicat de firmă. Nuanțele reale diferă.
+  - Modelele: [lista de uși de interior](https://www.selectdoorscastilio.ro/usi-de-interior/c2) de pe site-ul oficial, citit la 23 decembrie 2026. Agrementul: [pagina 11 din 15](https://www.selectdoorscastilio.ro/data/_editor/agrement%20int%2011%281%29.jpg).
+- `content/pages/06-informatii-utile-instructiuni-de-montaj.json`
+  - Sursa: [cele patru pagini scanate](https://www.selectdoorscastilio.ro/informatii-utile/instuctiuni-de-montaj--5.html) de pe site-ul oficial, citit la 23 decembrie 2026. Agrementul este din 2011; firma nu publică dacă mai este valabil.
+- `content/pages/07-informatii-utile-instructiuni-de-utilizare.json`
+  - Firma nu publică durata și condițiile garanției. Cereți-le în scris la cumpărare.
+  - Sursa: [Instrucțiuni de utilizare](https://www.selectdoorscastilio.ro/informatii-utile/instructiuni-de-utilizare--4.html) pe site-ul oficial, citit la 23 decembrie 2026.
+- `content/pages/08-distribuitori.json`
+  - Distribuitori în București și în 28 de județe. Lista publicată de firmă nu are dată, așa că sunați înainte de drum.
+  - Sursa: [Distribuitori](https://www.selectdoorscastilio.ro/pagini/distribuitori) pe site-ul oficial, citit la 23 decembrie 2026.
+- `content/pages/09-contact.json`
+  - Pentru modele, prețuri și comenzi sunați la Vânzări. Firma are și un departament administrativ-contabil.
+  - Firma nu publică orele la care este deschis. Sunați înainte să mergeți la sediu.
+  - Sursa: [Contact](https://www.selectdoorscastilio.ro/pagini/contact) pe site-ul oficial, citit la 23 decembrie 2026. Paginile legale ale firmei scriu „Șos. Voluntari nr. 106”; aici am folosit adresa de pe pagina de contact.

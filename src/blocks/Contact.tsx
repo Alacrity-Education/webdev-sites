@@ -86,7 +86,7 @@ export async function ContactPage({ formUrl, ask }: { formUrl: string; ask: stri
         <div className="wrap prose-wrap">
           <div className="prose">
             <h2>Cereți o ofertă</h2>
-            <p>Firma nu publică prețuri. Când sunați sau scrieți, spuneți de la început:</p>
+            <p>Când sunați sau scrieți, spuneți de la început:</p>
             <ul className="bullets">
               {ask.map((l) => (
                 <li key={l}>{joined(l)}</li>

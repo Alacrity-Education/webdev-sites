@@ -58,7 +58,7 @@ export async function RangeList({ family, ...section }: SectionProps & { family:
               {r.models.length > 0 && (
                 <p>
                   <A href={r.url}>
-                    Fotografii<span className="sr">: {r.title}</span>, pe site-ul oficial
+                    Fotografii<span className="sr">: {r.title}</span>
                   </A>
                 </p>
               )}

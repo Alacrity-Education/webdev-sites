@@ -28,7 +28,7 @@ export const DealerPicker: React.FC<{ dealers: Dealers; sales: { label: string; 
           </p>
         ) : county ? (
           <p>
-            <strong>Niciun distribuitor publicat pentru {county}</strong>
+            <strong>Niciun distribuitor pentru {county}</strong>
             <span>
               Sunați la departamentul Vânzări: <a href={sales.href}>{sales.label}</a>
             </span>
