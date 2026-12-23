@@ -24,7 +24,7 @@ The original menu is flat, without groups, so this one is flat too, with the sam
 
 - Address: Str. Evreilor Martiri nr. 4 on the home and contact pages; Str. Câmpului nr. 15 on the certificates (2019, 2020)
   and in the list of works (2020). The first is used, the second is mentioned on the contact page.
-- Depth: "up to 1500 meters" and "up to 4500 meters" in the text. The depths from the list of works are used, and the page says so.
+- Depth: "up to 1500 meters" and "up to 4500 meters" in the text. The depths from the list of works are used.
 - DEPOGAZ works: the news say 7 and 12 wells at Sarmasel, the list names 6 and 11. Both are shown.
 - CABOT 900: the depth in feet and the derrick floor height do not match the other columns. Left out, marked "To be confirmed".
 
@@ -49,3 +49,9 @@ The original menu is flat, without groups, so this one is flat too, with the sam
 - The largest photos are 565 x 360, so the first screen is a split and no photo is shown full width.
 - The best logo was inside a PDF (`pdfimages`), much larger than the one in the page.
 - `display: grid` on table rows removes the table semantics: `role="table"`, `row`, `cell` put them back.
+
+## Questions for the company
+
+- Which address is right for visits: Str. Evreilor Martiri nr. 4 (contact page) or Str. Câmpului nr. 15, 540175 (documents of 2019 and 2020)? The page shows the first and asks visitors to confirm by phone.
+- Which depth can be reached: 1,500 m or 4,500 m?
+- Is the figure of about 100 employees current?
