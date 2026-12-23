@@ -1,6 +1,6 @@
 # herlanassociates
 
-Accounting and tax consultancy in Sibiu. Official site: https://www.herlan-associates.ro/, read on 23 December 2026.
+Accounting and tax consultancy in Sibiu. Official site: https://www.herlan-associates.ro/.
 Romanian at `/`, English at `/en`, German at `/de`, twelve pages each. Plain CSS and typed JSON; the structure comes from `site/interaudit`, the blocks and style are new.
 
 ## Original menu and where each item went
@@ -22,7 +22,7 @@ Romanian at `/`, English at `/en`, German at `/de`, twelve pages each. Plain CSS
 | Tarife transparente | "Ce vă garantăm" on the home page and on `/servicii` |
 | Detalii legale (footer) | company numbers on `/contact`; the page is linked there and in the footer |
 
-News exists in Romanian and German; the English page is our translation.
+The English news page is our translation.
 
 ## Sources and choices
 
@@ -31,18 +31,17 @@ News exists in Romanian and German; the English page is our translation.
 - First screen: the panorama of Sibiu from the firm's home page, traced in two layers (`public/sibiu.svg`). The mountains are drawn over the photo.
 - The footer edge is the battlement of the logo. The logo tower is redrawn; the name is text.
 - Photos, portraits and client logos are linked, all under 100 KB.
-- Team: name, role and qualification. Personal phone numbers and e-mails are left out.
+- Team: name, role and qualification, worded as on the Romanian team page in all three languages. Personal phone numbers and e-mails are left out.
 - Newsletters: the five latest, with their dates, plus a link to the archive.
-- The job notice has no date, so visitors are asked to check which positions are open.
 
 ## Questions for the firm
 
 - Opening hours?
 - Which address and general e-mail should appear: for visitors, and as registered office?
-- Current team and qualifications?
-- Current list of reference clients, and the number of clients?
-- The year of the latest CECCAR award, and the current number of tax inspections per year?
-- Are the four templates and the dictionary definition the versions in use?
+- Which team members and qualifications should be shown?
+- Which reference clients and which number of clients should be shown?
+- Which CECCAR awards, and which number of tax inspections per year, should be shown?
+- Which templates and definitions should the page link to?
 - Does the German Economic Club have a page to link to?
 
 ## For the next site
