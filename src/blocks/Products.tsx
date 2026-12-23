@@ -1,5 +1,5 @@
 import React from 'react'
-import { A } from '@/components/Md'
+import { A, joined } from '@/components/Md'
 import { ProductCard } from '@/components/ProductCard'
 import { getGlobal } from '@/data/site'
 import type { Catalog } from '@/types'
@@ -27,7 +27,7 @@ export async function Products({ category }: { category: string }) {
             <div className="also">
               <h2>Mai căutați ceva?</h2>
               <p>
-                Pentru {k.also.map((a) => a[0]!.toLowerCase() + a.slice(1)).join('; ')}, sunați-ne sau{' '}
+                Pentru {k.also.map((a) => a[0]!.toLowerCase() + a.slice(1)).join('; ')}, {joined('sunați-ne')} sau{' '}
                 <A href="/cere-oferta">scrieți produsul în cererea de ofertă</A>.
               </p>
             </div>
