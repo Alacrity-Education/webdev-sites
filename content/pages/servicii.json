@@ -1,0 +1,134 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Serviciile Alliance Power: avize de racordare, proiectare și execuție de branșamente, linii electrice și posturi de transformare până la 20 kV, instalații interioare, verificări."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "De la avizul de racordare la verificarea instalației, pentru locuințe, clădiri civile și industriale.",
+    "actions": [
+      {
+        "label": "Sunați: 021 220 66 43",
+        "href": "tel:+40212206643"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "groups",
+      "title": "Toate serviciile",
+      "groups": [
+        {
+          "id": "consultanta",
+          "name": "Consultanță",
+          "items": [
+            "Consultanță tehnică pentru instalații electrice de joasă și medie tensiune",
+            "Încheierea contractelor de furnizare a energiei electrice, pentru consumatori mici și mari"
+          ]
+        },
+        {
+          "id": "proiectare",
+          "name": "Proiectare",
+          "items": [
+            "Linii electrice, aeriene sau subterane, cu tensiuni nominale de 0,4–20 kV",
+            "Posturi de transformare cu tensiunea nominală superioară de cel mult 20 kV",
+            "Instalații electrice interioare și branșamente la 0,4 kV"
+          ]
+        },
+        {
+          "id": "executie",
+          "name": "Execuție",
+          "items": [
+            "Branșamente aeriene și subterane de joasă tensiune, la 0,4 kV",
+            "Branșamente aeriene și subterane și posturi de transformare de medie tensiune, la 20 kV",
+            "Instalații electrice interioare pentru clădiri de locuit, civile și industriale",
+            "Instalații de curenți slabi: telefonie, TV, internet și interfon",
+            "Prize de împământare și instalații de paratrăsnet",
+            "Sisteme de automatizare"
+          ]
+        },
+        {
+          "id": "avize",
+          "name": "Obținere avize",
+          "items": [
+            "Avize de racordare",
+            "Avize de amplasament",
+            "Avize edilitare",
+            "Dosare de autorizare pentru instalații electrice de utilizare"
+          ]
+        },
+        {
+          "id": "verificari",
+          "name": "Verificări și reparații",
+          "items": [
+            "Verificarea instalațiilor electrice",
+            "Verificarea prizelor de împământare și a continuității lor",
+            "Reparații și service pentru rețele electrice aeriene și subterane"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "voltages",
+      "title": "La ce tensiune lucrăm",
+      "tone": "pale",
+      "head": [
+        "Lucrare",
+        "Tensiune",
+        "Proiectare",
+        "Execuție"
+      ],
+      "rows": [
+        [
+          "Instalații electrice interioare",
+          "0,4 kV",
+          "Atestat tip B",
+          "Atestat tip B"
+        ],
+        [
+          "Branșamente aeriene și subterane",
+          "0,4 kV",
+          "Atestat tip B",
+          "Atestat tip B"
+        ],
+        [
+          "Linii electrice aeriene și subterane",
+          "0,4–20 kV",
+          "Atestat tip C1A",
+          "Atestat tip C2A"
+        ],
+        [
+          "Posturi de transformare",
+          "Cel mult 20 kV",
+          "Atestat tip C1A",
+          "Atestat tip C2A"
+        ]
+      ],
+      "note": "Atestatele sunt emise de ANRE. [Ce acoperă fiecare](/despre-noi#atestate)"
+    },
+    {
+      "blockType": "call",
+      "title": "Cereți o ofertă",
+      "phone": {
+        "label": "021 220 66 43",
+        "href": "tel:+40212206643"
+      },
+      "text": [
+        "Spuneți-ne ce lucrare aveți și la ce adresă."
+      ],
+      "actions": [
+        {
+          "label": "Scrieți un e-mail",
+          "href": "mailto:office@alliancepower.ro?subject=Cerere%20de%20ofert%C4%83"
+        },
+        {
+          "label": "Adresa și faxul",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}

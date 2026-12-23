@@ -1,107 +1,56 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Alliance Power SRL: telefon 021 220 66 43, fax 021 220 66 44, office@alliancepower.ro, Str. Munții Gurghiului nr. 2, Sector 6, București."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, spuneți-ne ce lucrare aveți și la ce adresă.",
+    "actions": [
+      {
+        "label": "Sunați: 021 220 66 43",
+        "href": "tel:+40212206643"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@alliancepower.ro?subject=Cerere%20de%20ofert%C4%83"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "ALLIANCE POWER SRL",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[021 220 66 43](tel:+40212206643)"
+        },
+        {
+          "label": "Fax",
+          "value": "021 220 66 44"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@alliancepower.ro](mailto:office@alliancepower.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Munții Gurghiului nr. 2, Sector 6, București\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada%20Mun%C8%9Bii%20Gurghiului%202%2C%20Sector%206%2C%20Bucure%C8%99ti)\nSunați înainte de a veni la sediu."
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact de pe alliancepower.ro](https://www.alliancepower.ro/contact/)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru și datele firmei",
+      "text": "Zilele și orele în care se poate suna, codul unic de înregistrare și numărul din registrul comerțului."
+    }
+  ]
 }
