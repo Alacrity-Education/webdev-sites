@@ -7,7 +7,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" and "iat-o" after the hyphen; a word joiner keeps short pairs together.
  *  Dates ("22 decembrie"), short references ("nr. 301") and quantities
- *  ("1800 lei", "43 mm") stay on one line. */
+ *  ("43 mm", "10 ani") stay on one line. */
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
