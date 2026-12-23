@@ -5,7 +5,7 @@ import { getGlobal } from '@/data/site'
 import type { Nav } from '@/Header/Component'
 import type { MenuLink } from '@/Header/SiteMenu'
 import type { Contact } from '@/types'
-import { OFFICIAL_URL } from '@/utilities/siteMetadata'
+import { OFFICIAL_DOMAIN } from '@/utilities/siteMetadata'
 
 /** Contact, the same groups as the menu, and the notice that this site is unofficial. */
 export async function Footer() {
@@ -48,7 +48,7 @@ export async function Footer() {
           {f.groups.map((g) => list(g.label, g.links))}
         </div>
         <p className="footer-notice">
-          {f.notice} <A href={OFFICIAL_URL}>{OFFICIAL_URL.replace(/^https?:\/\/|\/$/g, '')}</A>
+          {f.notice} {OFFICIAL_DOMAIN}
         </p>
       </div>
     </footer>

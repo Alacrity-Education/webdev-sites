@@ -1,6 +1,6 @@
 # vogprotectionsistem
 
-Source: https://vogprotectionsistem.ro/ (Romanian only), read on 23 December 2026: the home page (about and services) and the contact page. `robots.txt` allows the pages used. There is no terms page and no copyright notice. The texts have no date.
+Source: vogprotectionsistem.ro. Romanian only.
 
 ## Original menu and where each item went
 
@@ -16,24 +16,23 @@ The menu is flat, so it stays flat, in the same order.
 
 The footer repeats the menu and lists the four services.
 
-## Open placeholders
+## Questions for the company
 
-- Number and validity of the operating licence, list of certificates (`/despre-noi`).
-- Open positions, conditions and documents (`/cariere`). The original careers page was not read.
+- Number and validity of the operating licence, list of certificates (`/despre-noi`)?
+- Open positions, conditions and documents (`/cariere`)?
+- Tax and trade register numbers, list of clients, area served, response time?
+- A presentation film or a brochure to link?
 
-## Choices to confirm with the company
+## Choices
 
-- "Peste 20 de ani" of experience is undated. It appears only on `/despre-noi`; no founding year is given.
-- Hours "Luni – Duminica: Non-Stop" are shown as published, with a request to phone before visiting.
-- Surveillance, intervention, transport of valuables and escort of persons are named only in the text about the management, as services the company can develop. They are a short section on `/servicii`, not services of their own.
-- "SRL" does not appear in the texts read; it comes from the assignment.
-- Left out: list of clients, tax and trade register numbers, area served, prices, response time. The company has to supply them.
-- Diacritics added. "Clip prezentare" and "Descarca brosura" have no file, so they are left out.
+- "Peste 20 de ani" of experience stands on `/despre-noi`.
+- Hours "Luni – Duminica: Non-Stop" are shown with a request to phone before visiting.
+- Surveillance, intervention, transport of valuables and escort of persons are a short section on `/servicii`, as services the company can develop.
 
 ## Pictures
 
-- No photographs: only the logo is shown on the pages read.
-- The crest is redrawn from the 175 px logo in the footer (`public/emblema.svg`).
+- No photographs.
+- The crest is redrawn from the logo (`public/emblema.svg`).
 - The first screen is an own drawing, one street with the four services (`src/components/Street.tsx`). The same drawings are used on `/servicii`.
 
 ## For the next site
