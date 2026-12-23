@@ -1,0 +1,187 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "produse/automat-vsf",
+  "title": "Automat de semaforizare VSF",
+  "meta": {
+    "description": "Automate de semaforizare VSF 06, VSF 12, VSF 24 și VSF 36: grupuri de semafoare, programe, racordări și date tehnice."
+  },
+  "hero": {
+    "title": "Automat de semaforizare VSF",
+    "lead": "VSF 06, VSF 12, VSF 24 și VSF 36, pentru intersecții mici, mijlocii și mari. Un automat dirijează până la 3 intersecții, care se pot sincroniza în undă verde.",
+    "photo": {
+      "$ref": "media/36"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "title": "Variante",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/37"
+          },
+          "caption": "VSF 06 mini: maximum 6 grupuri de semafoare, dulap de 647 × 436 × 250 mm"
+        },
+        {
+          "image": {
+            "$ref": "media/36"
+          },
+          "caption": "VSF 12: maximum 12 grupuri de semafoare"
+        },
+        {
+          "image": {
+            "$ref": "media/38"
+          },
+          "caption": "VSF 24/24: maximum 24 de grupuri de semafoare, pentru două intersecții"
+        }
+      ]
+    },
+    {
+      "blockType": "points",
+      "title": "Ce se poate racorda și programa",
+      "tone": "pale",
+      "columns": [
+        {
+          "title": "Se pot racorda",
+          "items": [
+            "butoane pietonale pentru cerere de verde",
+            "detectoare de trafic (bucle inductive)",
+            "ceas GPS, care corectează ceasul intern al automatului",
+            "comandă de la distanță, paralel sau serie",
+            "monitorizare prin GSM sau linie telefonică, printr-un modul special"
+          ]
+        },
+        {
+          "title": "Programe",
+          "items": [
+            "8 programe fixe, după oră și zilele săptămânii",
+            "8 programe declanșate de trafic, după oră și zilele săptămânii",
+            "program manual",
+            "galben intermitent, după un orar programabil",
+            "program separat pentru pornire și oprire"
+          ]
+        },
+        {
+          "title": "Control și siguranță",
+          "items": [
+            "tensiunea pe verde și pe galben",
+            "puterea disipată la roșu, pe două canale",
+            "protecție la roșu defect și la verde antagonist",
+            "timpii maximi de verde și de așteptare",
+            "matrice de conflict (intergreen)"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "points",
+      "title": "Echipare modulară",
+      "columns": [
+        {
+          "title": "De bază",
+          "items": [
+            "placă centrală CPU-VSF cu 2 microprocesoare (Intel 80188 și 8751)",
+            "placă de alimentare",
+            "placă de pornire și control"
+          ]
+        },
+        {
+          "title": "Plăci de comandă, pentru 6 grupuri",
+          "items": [
+            "pentru corpuri cu incandescență: LK 6 M 230V 60W",
+            "pentru corpuri cu LED 230 V: LK 6 M 230V LED",
+            "pentru corpuri cu LED 40 V: LK 6 M 40V LED"
+          ]
+        },
+        {
+          "title": "Opțional",
+          "items": [
+            "amplificator pentru detectoare de trafic",
+            "ceas GPS",
+            "modem GSM"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Programare",
+      "text": [
+        "Automatul se programează cu ajutorul unui PC. Programul se poate verifica înainte, cu simulatorul pe calculator."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Date tehnice (mai 2013)",
+      "items": [
+        {
+          "label": "Grupuri de semafoare",
+          "value": "6, 12, 24 sau 36, independente"
+        },
+        {
+          "label": "Intersecții",
+          "value": "maximum 3 cu un automat, deodată sau separat"
+        },
+        {
+          "label": "Alimentare",
+          "value": "230 V, +10% / −15%, 50 Hz"
+        },
+        {
+          "label": "Putere absorbită",
+          "value": "maximum 20 W pe partea de curenți slabi"
+        },
+        {
+          "label": "Putere comandată pe culori",
+          "value": "corpuri cu incandescență: 60–800 W\ncorpuri cu LED: 4–40 W"
+        },
+        {
+          "label": "Intrări",
+          "value": "maximum 24 pentru detectoare de trafic\nmaximum 12 pentru butoane pietonale"
+        },
+        {
+          "label": "Unitate logică",
+          "value": "2 procesoare (80188 și 8751)"
+        },
+        {
+          "label": "Comunicație",
+          "value": "RS 232"
+        },
+        {
+          "label": "Comutarea lămpilor",
+          "value": "prin semiconductori, la trecerea prin zero a tensiunii rețelei"
+        },
+        {
+          "label": "Protecție",
+          "value": "IP 65, clasa de protecție I, sistem de distribuție TN-C\nreleu diferențial și releu de supratensiune"
+        },
+        {
+          "label": "Condiții de lucru",
+          "value": "−25 până la +45 °C (plus raze solare), umiditate 85%"
+        },
+        {
+          "label": "Dulap",
+          "value": "policarbonat, rezistent la șocuri și UV"
+        }
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Preț și disponibilitate",
+      "phone": {
+        "label": "0265 260 509",
+        "href": "tel:+40265260509"
+      },
+      "text": [
+        "Descrierea și datele tehnice sunt din mai 2013. Sunați înainte de a comanda, ca să confirmați varianta, prețul și disponibilitatea."
+      ],
+      "actions": [
+        {
+          "label": "Cerere de informații",
+          "href": "/cerere-informatii"
+        }
+      ]
+    }
+  ]
+}
