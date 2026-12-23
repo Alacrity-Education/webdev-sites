@@ -17,7 +17,7 @@ export async function Header() {
         <Link className="brand" href="/">
           <Logo alt="Railing Design, pagina de început" />
         </Link>
-        {/* Narrow screens only: the company publishes an e-mail address and no phone number. */}
+        {/* Narrow screens only: offers are asked for by e-mail. */}
         <a aria-label={`Scrieți la ${EMAIL}`} className="call" href={`mailto:${EMAIL}`}>
           <svg aria-hidden="true" fill="none" height="22" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24" width="22">
             <path d="M3 6h18v13H3zM3 7l9 7 9-7" />
