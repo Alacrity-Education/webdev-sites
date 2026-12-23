@@ -83,8 +83,13 @@ a[href^='tel:'] { white-space: nowrap; }
   /* Pages without a photograph: the ring alone, partly outside the band. */
   .hero-plain .hero-row { position: relative; min-height: 15rem; }
   .hero-plain .hero-text { max-width: 44rem; }
-  .hero-plain .hero-row { grid-template-columns: minmax(0, 1fr) 16rem; }
-  .hero-plain .stator { position: absolute; right: -3rem; top: 2rem; width: 26rem; }
+  /* The second column is the visible part of the ring, so the text never runs under it. */
+  .hero-plain .hero-row { grid-template-columns: minmax(0, 1fr) 15rem; }
+  .hero-plain .stator { position: absolute; right: -3rem; top: 2rem; width: 18rem; }
+}
+@media (min-width: 64rem) {
+  .hero-plain .hero-row { grid-template-columns: minmax(0, 1fr) 23rem; }
+  .hero-plain .stator { width: 26rem; }
 }
 @media (min-width: 64rem) { .hero-home .hero-row { grid-template-columns: minmax(0, 1fr) 34rem; gap: 3rem; } }
 
