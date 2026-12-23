@@ -28,28 +28,24 @@ Read on 22 December 2026. 23 pages, Romanian only, like the original. Plain CSS,
 | Convocations (home page) | `/evenimente/adunari-generale` |
 | Message of 2022, obituary (home page) | `/evenimente/mesaj-2022`, `/despre-ager/gheorghe-zaman` |
 
-## Where official pages disagree
+## Questions for the association
 
-- Seat: Str. Tache Ionescu 11 in the statute of 2025, Calea Griviței 21 on the undated contact page. The statute is used; `/contact` shows both.
-- Telephone: the contact page has two numbers, the home page a third. The contact page is used; `/contact` shows all.
-- Dues: 200 lei (minutes of 2 December 2025); the older form has 120 lei, 1 200 lei for legal entities, and enrolment fees. 200 lei is used and the form's sums are shown as older.
-- General assembly of 2025: convened for 25 November, minutes dated 2 December. The minutes are used. They count 33 members present; the split they give (26 and 6) adds up to 32, so only the total is shown.
-- Day of the 2022 message: the page says Wednesday 24 November, the convocation of 2023 says 23 November. Only the month is shown.
-- Objectives and membership conditions: the statute of 2025 replaces the shorter undated pages.
-- REL category 9 is printed with codes 10A to 10Z; shown as 9A to 9Z, with a note.
-
-## Placeholders
-
-- Date of the next general assembly and of the next conference; Ziua Economiștilor in 2023 to 2026.
-- Current enrolment fee, dues for legal entities, bank account.
-- Address for visits and post, main telephone number, office hours.
-- Adoption date of the statute; list of branches.
-- Minutes of the 2023 assembly; awards after 2018; current projects; list of members' books.
-- Whether the GAER accreditation is still in use, and the accredited journals.
+- Which is the seat: Str. Tache Ionescu 11 or Calea Griviței 21? The statute of 2025 is used; `/contact` shows both.
+- Which is the main telephone number? `/contact` shows all the published ones.
+- Current enrolment fee, dues for individuals and legal entities, bank account? The site shows 200 lei (2 December 2025).
+- On which date was the general assembly of 2025, and how did the members present split? The minutes of 2 December are used, with the total of 33.
+- On which day was the 2022 message? Only the month is shown.
+- Are the objectives and membership conditions of the 2025 statute the ones to show? They are used here.
+- REL category 9: codes 9A to 9Z? They are shown so, with a note.
+- Date of the next general assembly and of the next conference; Ziua Economiștilor in 2023 to 2026?
+- Address for visits and post, office hours?
+- Adoption date of the statute; list of branches?
+- Minutes of the 2023 assembly; latest awards; current projects; list of members' books?
+- Is the GAER accreditation still in use, and which journals are accredited?
 
 ## For the next site
 
-- The association's journal has its own website, with a 2026 issue. Look for such sites before calling publications old.
+- The association's journal has its own website, with a 2026 issue. Look for such sites.
 - Logos on a white background are often inside programme PDFs: `pdfimages -png`. This emblem was rebuilt from one: clean ellipses, traced letters.
 - Photographs can hold facts: the folder in the 2013 gallery gives the date and room of that year's assembly.
 - All photos are linked.
