@@ -32,30 +32,28 @@ The post „Jurnalul de bord al excursiei” is covered by the entry about the s
 - The free transport service, its five localities and the phone number are from the foundation's own flyer, pictured on page 5 of the Dutch report for 2023.
 - The product list of the Centrul Comunitar is on its gate, in a photo.
 
-## Where official pages disagree
+- In which year was the adapted minibus received: 2023 or 2024? It is an open question on `/proiecte/donatii`.
+- The president's name is written Iosif Dim.
+- For posts of 2012 and 2013, the day of the event is shown.
+- Legal advice: is the period February 2011 - September 2013? The projects page's period is used.
+- Kindergarten in Ecuador: the project page's dates are used (started November 2010, opened 7 December 2011).
+- Bank account and income tax: those of the current page (3.5%, Banca Transilvania).
 
-- The adapted minibus: the Dutch report for 2023 says 2023, the one for 2024 says 2024. Shown as an open question on `/proiecte/donatii`.
-- The president is Iosif Dim on the Romanian site, Jozef Dim in the Dutch report. The Romanian form is used.
-- Some posts of 2012 and 2013 carry an earlier date than the event they describe. The day of the event is shown.
-- Legal advice: announced in a post of August 2010, but the projects page gives February 2011 - September 2013. The page's period is used.
-- Kindergarten in Ecuador: a post of 2012 says November 2011 - January 2012; the project page gives exact dates (started November 2010, opened 7 December 2011) and is used.
-- Posts of 2011 mention 2% of income tax and another bank account. The current page (3.5%, Banca Transilvania) is used.
+## Questions for the foundation
 
-## Placeholders
+- Do the transport service, both clubs and the Centrul Comunitar run at present; schedule, address, contact person?
+- Totals for 2023, 2024 and 2025?
+- Form 230 and its deadline for the current year; tax rules and contract for sponsors; where to bring goods?
+- Public opening hours. Current state of the kindergartens in Kenya and Ecuador?
+- Dates of the activities in Săveni, and photos there without recognisable children?
+- Original vector file of the emblem?
 
-- Whether the transport service, both clubs and the Centrul Comunitar run at present; schedule, address, contact person.
-- Totals for 2023, 2024 and 2025. Date of the minibus.
-- Form 230 and its deadline for the current year; tax rules and contract for sponsors; where to bring goods.
-- Public opening hours. Current state of the kindergartens in Kenya and Ecuador.
-- Dates of the activities in Săveni, and photos there without recognisable children.
-- Original vector file of the emblem.
-
-- The recovery club's address and hours (Strada Siretului 2, Friday 17:00-18:30) are shown as published on the official page, with the open question whether they still apply. The worker's mobile number and private e-mail are left out.
+- The recovery club's address and hours (Strada Siretului 2, Friday 17:00-18:30) are shown as published on the official page. Do they still apply?
 - Both phone numbers of the official Contact page are on `/contact`; everywhere else only the first.
 
 ## For the next site
 
-- Look in the reports of a parent or partner organisation when the last post is old, and at the pictures in them, not only the text.
+- Reports of a parent or partner organisation, and the pictures in them, can hold later facts than the posts.
 - The emblem is traced from the 512 px site icon of the parent foundation (same drawing), not from the small header logo.
 - An SVG with potrace's own coordinates (tens of thousands of units) fails in some converters. Scale the path down to a few hundred units.
 - Pages in folders: `[...slug]` with a slash in the page's `slug`.
