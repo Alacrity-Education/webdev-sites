@@ -24,6 +24,7 @@ The original menu is flat, so this one is too. The page addresses are the origin
 - 5:20 from Obogeni carries the printed mark "SAT", which is not explained. The page shows it as printed and asks people to phone.
 - The route list writes "Izvorul Rece", the timetable "Izvoru Rece"; the route list is used.
 - Phones: 0745 641 805 for routes, hire and jobs; 0747 078 620 for excursions; 0350 802 452 general.
+  The phone button in the header (`src/components/Header.tsx`) shows the excursions number on `/excursii` and `/galeriefoto`, the other one elsewhere.
 - "Peste 20 de ani" is the firm's own wording of 2016. No founding year is published, so no newer figure is computed.
 
 ## Open placeholders

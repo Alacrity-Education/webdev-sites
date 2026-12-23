@@ -34,7 +34,7 @@ export default function Page() {
       </section>
       <section className="wrap section">
         <h2>Carieră</h2>
-        <p>Suntem mereu dispuși să ne mărim familia. Posturile anunțate pe site: șoferi profesioniști (categoria D) și ghizi turistici.</p>
+        <p>Suntem mereu dispuși să ne mărim familia. Am anunțat posturi de șoferi profesioniști (categoria D) și de ghizi turistici.</p>
         <p>Întreabă mai întâi la <Tel n={PHONE} /> ce posturi sunt libere acum, apoi trimite {'CV\u2060-\u2060ul'} și o scrisoare de intenție la <Mail />.</p>
       </section>
     </>
