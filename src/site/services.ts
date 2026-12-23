@@ -23,7 +23,7 @@ export const services: Service[] = [
     id: 'itp',
     title: 'ITP',
     href: '/itp',
-    short: 'Linie de inspecție tehnică periodică acreditată RAR.',
+    short: 'Inspecție tehnică periodică, de la autoturisme la semiremorci.',
   },
   {
     id: 'tractari',

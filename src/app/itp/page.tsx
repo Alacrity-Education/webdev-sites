@@ -12,7 +12,7 @@ export default function Itp() {
   return (
     <>
       <PageHead title="ITP">
-        <p>Stație ITP, tahograf și verificări. Linia de inspecție tehnică periodică este acreditată RAR.</p>
+        <p>Stație ITP și verificări. Linia de inspecție tehnică periodică este acreditată RAR. Cereți autorizațiile în vigoare.</p>
       </PageHead>
       <section className="wrap block flow">
         <h2>Vehicule pe care le verificăm</h2>
@@ -42,7 +42,7 @@ export default function Itp() {
           <p>
             <MapLink />
           </p>
-          <Missing>tarifele ITP pentru fiecare tip de vehicul.</Missing>
+          <Missing>numărul și data autorizațiilor RAR, tarifele ITP pentru fiecare tip de vehicul.</Missing>
         </Row>
       </div>
     </>

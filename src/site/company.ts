@@ -1,6 +1,6 @@
 import type { Hours } from './dates'
 
-/** Facts from https://www.rollserv.ro/ (home, contact, ITP), read on 23 December 2026. */
+/** Facts from https://www.rollserv.ro/. */
 export type Phone = { show: string; href: string }
 const phone = (show: string): Phone => ({ show, href: `tel:+4${show.replace(/\D/g, '')}` })
 
@@ -20,7 +20,7 @@ export const company = {
 }
 export const mail = (subject: string) => `mailto:${company.email}?subject=${encodeURIComponent(subject)}`
 
-/** Contact page. The home page has 16:30 on Thursday; the earlier closing time is the safe one. */
+/** Monday first. */
 export const hours: Hours = {
   week: [
     ['8:00', '16:30'],

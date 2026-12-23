@@ -52,7 +52,7 @@ export default function Services() {
         </Row>
         <Row id="itp" title="ITP">
           <p>
-            Linia de inspecție tehnică periodică este acreditată RAR. Verificăm autoturisme, autoutilitare, camioane,
+            Linia de inspecție tehnică periodică este acreditată RAR. Cereți autorizația în vigoare. Verificăm autoturisme, autoutilitare, camioane,
             semiremorci, remorci și tractoare.
           </p>
           <p>

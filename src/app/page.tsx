@@ -33,8 +33,8 @@ export default function Home() {
       <section className="wrap block flow">
         <h2>Stație ITP, de la autoturisme la semiremorci</h2>
         <p>
-          Linia noastră de inspecție tehnică periodică este acreditată RAR. Verificăm și eficiența frânelor, farurile și
-          noxele.
+          Linia noastră de inspecție tehnică periodică este acreditată RAR. Cereți autorizația în vigoare. Verificăm și
+          eficiența frânelor, farurile și noxele.
         </p>
         <InspectionLane />
         <p>
@@ -72,7 +72,7 @@ export default function Home() {
           <p>
             Avem o experiență de peste 20 de ani în domeniu și un service dotat cu utilaje moderne. Suntem autorizați de
             Ministerul Transporturilor, prin Registrul Auto Român, pentru operațiuni de service auto și comerț cu piese de
-            schimb.
+            schimb. Cereți autorizațiile în vigoare.
           </p>
           <p>Piesele de schimb și reparațiile făcute în service au garanție conform legislației în vigoare.</p>
           <h3>Mărci pentru care avem experiență</h3>
