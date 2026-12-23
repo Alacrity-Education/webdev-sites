@@ -41,7 +41,7 @@ export const Calendar: React.FC<{ events: EventDoc[]; checked: string; short?: b
       {(!short || next.length === 0) && (
         <p className="todo">
           <strong>De completat de instituție:</strong>{' '}
-          {keep(`programul pe 2027. Pe ${formatDate(checked)} nu era publicat niciun eveniment după 24 decembrie 2026.`)}
+          {keep(`programul pe 2027. La ${formatDate(checked)} nu era anunțat niciun eveniment după 24 decembrie 2026.`)}
         </p>
       )}
       {!short && past.length > 0 && (
