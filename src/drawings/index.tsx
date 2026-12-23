@@ -76,24 +76,6 @@ const Bag = () => (
 )
 
 const VIEWS = {
-  /** Wide screens: the pieces in a row, the finished bag last. */
-  wide: (
-    <svg aria-hidden="true" className="drawing only-wide" viewBox="0 0 1180 332">
-      <At x={0} y={106}><Panel /></At>
-      <At x={338} y={106}><Gusset /></At>
-      <At x={442} y={106}><Flap /></At>
-      <At x={442} y={278}><Strap /></At>
-      <At x={780} y={106}><Tab /></At>
-      <At x={880} y={0}><Bag /></At>
-    </svg>
-  ),
-  /** Phones: the bag in front, one side piece beside it. */
-  narrow: (
-    <svg aria-hidden="true" className="drawing only-narrow" viewBox="0 0 420 332">
-      <At x={0} y={106}><Gusset /></At>
-      <At x={104} y={0}><Bag /></At>
-    </svg>
-  ),
   bag: (
     <svg aria-hidden="true" className="drawing" viewBox="0 0 300 334">
       <Bag />
@@ -110,23 +92,15 @@ const VIEWS = {
   ),
 }
 
-export type DrawingName = 'home' | 'bag' | 'pieces'
+export type DrawingName = 'bag' | 'pieces'
 
 const ALT: Record<DrawingName, string> = {
-  home: 'Disegno: i pezzi di una borsa e la borsa finita',
   bag: 'Disegno di una borsa a mano',
   pieces: 'Disegno dei pezzi di una borsa prima della cucitura',
 }
 
 export const Drawing: React.FC<{ name: DrawingName }> = ({ name }) => (
   <div aria-label={ALT[name]} className={`art art-${name}`} role="img">
-    {name === 'home' ? (
-      <>
-        {VIEWS.wide}
-        {VIEWS.narrow}
-      </>
-    ) : (
-      VIEWS[name]
-    )}
+    {VIEWS[name]}
   </div>
 )

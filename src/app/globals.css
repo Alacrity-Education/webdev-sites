@@ -64,25 +64,28 @@ a[href^='tel:'] { white-space: nowrap; }
 /* First screens */
 .hero { padding-block: clamp(2.25rem, 4.5vw, 4rem); }
 .hero-text > * + * { margin-top: 1.25rem; }
-.hero-home { background: var(--field); padding-bottom: clamp(1.75rem, 3vw, 2.5rem); }
-.hero-home .art { margin-top: clamp(2rem, 4vw, 3.25rem); }
+.hero-home { display: grid; }
+.hero-home > * { min-width: 0; }
+.hero-home figure { position: relative; display: grid; place-items: center; padding: 1.5rem var(--gutter) 2.75rem; background: var(--field); }
+.hero-home .art { width: 100%; }
+.hero-home .drawing { width: auto; height: 15rem; margin-inline: auto; }
+.hero-home figcaption { position: absolute; left: var(--gutter); bottom: .75rem; margin: 0; }
+.hero-home .hero-text { padding: 2rem var(--gutter) 0; }
 .hero-grid { display: grid; gap: 2rem clamp(2rem, 6vw, 6rem); align-items: center; }
 .hero-grid > * { min-width: 0; }
 .hero-grid .art { background: var(--field); display: grid; place-items: center; padding: clamp(1.5rem, 3vw, 2.5rem); }
 .hero-grid .drawing { width: 100%; max-width: 25rem; max-height: 19rem; }
 @media (min-width: 56rem) {
   .hero-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
-  .hero-home .hero-text { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2rem clamp(2rem, 6vw, 6rem); align-items: start; }
-  .hero-home .hero-text > * { margin-top: 0; }
+  .hero-home { grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: min(42rem, 100vh - var(--header)); }
+  .hero-home .drawing { height: clamp(20rem, 34vw, 32rem); }
+  .hero-home .hero-text { align-self: center; max-width: 42rem; padding: 2.5rem var(--gutter) 2.5rem clamp(2rem, 5vw, 5rem); }
 }
 
 figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; }
 figure { margin: 0; }
 
 /* Drawings */
-.only-narrow { display: none; }
-.hero-home .drawing { width: 100%; }
-@media (max-width: 47.99rem) { .only-wide { display: none; } .only-narrow { display: block; } }
 .skin { fill: var(--leather); }
 .skin-side { fill: var(--leather-dark); }
 .skin-back { fill: var(--leather-back); }
