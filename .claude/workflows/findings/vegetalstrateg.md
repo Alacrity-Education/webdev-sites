@@ -40,3 +40,7 @@ of flags. The four items before it lead to the sections of the page, which follo
   `src/app/global-not-found.tsx` and `experimental.globalNotFound: true`. No layout per language is needed.
 - `SiteMenu` got two small additions here: `hint` (a hidden word before a group's label, "Limba: Română") and `lang` on links.
 - `crawl.mjs` knows the unofficial-site notice only in Romanian, Hungarian and English. Its reports for `/it`, `/de`, `/fr` and `/es` are false; check those by hand.
+
+## Questions for the company
+
+- What are the street address and opening hours of the warehouse, and the current products and prices?
