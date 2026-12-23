@@ -15,5 +15,5 @@ export const REQUEST = [
   'Ce marfă este',
   'Greutatea și volumul',
   'Data încărcării',
-  'Un număr de telefon la care vă sunăm',
+  'Un număr de telefon',
 ]

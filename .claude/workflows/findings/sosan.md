@@ -35,3 +35,4 @@ The original menu is flat. The order is kept; the labels are in Romanian, like t
 - Four short menu items fit from 1024 px, so the breakpoint in `site-menu.css` is 1024 px.
 - A margin on the last child of a box collapses out of it: the drawing's wheels are placed from the bottom of the box, so it uses padding.
 - With a phone button and the menu button in the header, a wide logo needs `min(200px, 100vw - 226px)` on phones.
+- The disc and lines beside a page title need 900 px. Below that the lines ran behind the text, so the title stands on the plain colour.

@@ -102,6 +102,9 @@ main:focus { outline: none; }
 
 @media (min-width: 1024px) { .call { display: none; } .sm .sm-cta { margin-left: 0.8rem; } }
 @media (max-width: 899.98px) {
+  /* no room for the logo's disc and lines beside the title */
+  .page-head { background-image: none; }
+  .page-head .lead { max-width: 40rem; }
   /* the lorry seen from behind */
   .axles, .tractor { display: none; }
   .rig { width: min(100% - 2.5rem, 34rem); margin-inline: auto; padding: 1.5rem 0 0; }
@@ -122,8 +125,6 @@ main:focus { outline: none; }
   .pair, .request, .footer-top { grid-template-columns: minmax(0, 1fr); }
   .footer-top { justify-content: stretch; gap: 1.5rem; }
   .footer-top ul { justify-content: start; }
-  .page-head { background-position: right -7rem center; }
-  .page-head .wrap > * { max-width: calc(100% - 3.5rem); }
   .request .btn { width: 100%; }
 }
 @media (max-width: 350px) { .call { display: none; } .brand img { width: 160px; } }

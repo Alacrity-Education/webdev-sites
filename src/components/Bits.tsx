@@ -30,7 +30,7 @@ export const Address = () => (
 export const Request = () => (
   <div className="request">
     <div>
-      <p>{'Ca să primiți o ofertă, spuneți-\u2060ne:'}</p>
+      <p>Când cereți oferta, puteți să ne spuneți:</p>
       <ul className="ask">{REQUEST.map((r) => <li key={r}>{r}</li>)}</ul>
     </div>
     <div>
