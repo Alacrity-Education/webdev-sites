@@ -20,9 +20,9 @@ export const Grains: React.FC<SectionProps & { actions?: Action[] }> = ({ action
           const w = (min + max) * PX + (min ? 14 : 0)
           return (
             <li key={name}>
-              <svg aria-hidden="true" height={20 * PX} viewBox={`0 0 ${w} ${20 * PX}`} width={w}>
-                {min > 0 && <circle cx={(min * PX) / 2} cy={20 * PX - (min * PX) / 2} fill="currentColor" r={(min * PX) / 2} />}
-                <circle cx={w - (max * PX) / 2} cy={20 * PX - (max * PX) / 2} fill="currentColor" r={(max * PX) / 2} />
+              <svg aria-hidden="true" height={max * PX} style={{ height: `calc(var(--grain) * ${max / 20})` }} viewBox={`0 0 ${w} ${max * PX}`} width={w}>
+                {min > 0 && <circle cx={(min * PX) / 2} cy={max * PX - (min * PX) / 2} fill="currentColor" r={(min * PX) / 2} />}
+                <circle cx={w - (max * PX) / 2} cy={(max * PX) / 2} fill="currentColor" r={(max * PX) / 2} />
               </svg>
               <strong>{joined(name)}</strong>
             </li>
