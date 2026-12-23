@@ -28,7 +28,7 @@ export type Kind = 'tarp' | 'garment' | 'twelve' | 'seven' | 'van'
 export const fleet: { kind: Kind; count: number; name: string; detail?: string }[] = [
   { kind: 'tarp', count: 2, name: 'camioane de 20\u00a0de\u00a0tone', detail: 'cu prelată normală' },
   { kind: 'garment', count: 1, name: 'camion de 20\u00a0de\u00a0tone', detail: 'cu dubă pentru confecții' },
-  { kind: 'twelve', count: 1, name: 'camion de 12\u00a0tone', detail: '7,40 × 2,45 × 3\u00a0m, sarcină utilă 5.000\u00a0kg' },
+  { kind: 'twelve', count: 1, name: 'camion de 12\u00a0tone', detail: '7,40\u00a0×\u00a02,45\u00a0×\u00a03\u00a0m, sarcină utilă 5.000\u00a0kg' },
   { kind: 'seven', count: 5, name: 'camioane de 7,5\u00a0tone' },
   { kind: 'van', count: 2, name: 'sprintere', detail: 'pentru transporturi urgente' },
 ]

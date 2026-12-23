@@ -126,6 +126,7 @@ main:focus { outline: none; }
   .header-call { order: 1; }
   .sm { order: 2; }
   .header-call .number { display: none; }
+  .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .services ul { grid-template-columns: minmax(0, 1fr); }
   /* one vehicle to a row, still at one scale */
   .fleet { display: block; margin-top: 2.25rem; }
@@ -139,7 +140,6 @@ main:focus { outline: none; }
 }
 @media (max-width: 860px) {
   .split, .contact { grid-template-columns: minmax(0, 1fr); }
-  .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 620px) {
   :root { --bar: 64px; }
@@ -159,6 +159,8 @@ main:focus { outline: none; }
   .phones div { grid-template-columns: 5.5rem minmax(0, 1fr); }
 }
 @media (max-width: 374px) {
+  .fleet li { grid-template-columns: minmax(0, 36fr) minmax(0, 64fr); }
+  .fleet p { gap: 0.5rem; font-size: 1.0625rem; }
   .header-call { display: none; }
   .phones div { grid-template-columns: minmax(0, 1fr); }
 }

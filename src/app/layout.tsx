@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   title: { default: 'Opris Trans: transport de marfă intern și internațional, Satu Mare', template: '%s | Opris Trans, Satu Mare' },
   description: 'Opris Trans, Satu Mare: transport de marfă intern și internațional, grupaj și complet, ADR, agabaritice, depozitare și manipulare.',
   icons: { icon: '/brand/favicon.svg' },
-  openGraph: { locale: 'ro_RO', type: 'website', siteName: 'Opris Trans', images: [{ url: '/brand/share.png', width: 1200, height: 630, alt: 'Opris Trans, transport de marfă intern și internațional' }] },
+  openGraph: { locale: 'ro_RO', type: 'website', siteName: 'Opris Trans', images: [{ url: '/brand/share-card.png', width: 1200, height: 630, alt: 'Opris Trans, transport de marfă intern și internațional' }] },
 }
 export const viewport: Viewport = { themeColor: '#0070c0' }
 
