@@ -1,0 +1,78 @@
+{
+  "id": 3,
+  "slug": "produse",
+  "title": "Produse",
+  "_status": "published",
+  "meta": {
+    "description": "Monumente funerare din granit și marmură, crucifixe, litere, îngeri, vaze și felinare de la Funeris Brașov."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Monumente din granit și marmură și accesoriile care le completează. Pentru preț, sunați la 0722 564 439."
+  },
+  "layout": [
+    {
+      "blockType": "tiles",
+      "title": "Monumente comemorative",
+      "items": [
+        {
+          "label": "Monumente funerare granit",
+          "text": "11 lucrări în granit roșu, gri, negru și maroniu",
+          "href": "/produse/granit",
+          "image": {
+            "$ref": "media/32"
+          }
+        },
+        {
+          "label": "Monumente funerare marmură",
+          "text": "4 lucrări în marmură albă",
+          "href": "/produse/marmura",
+          "image": {
+            "$ref": "media/33"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "tiles",
+      "title": "Articole și accesorii funerare",
+      "items": [
+        {
+          "label": "Crucifixe bronz",
+          "href": "/produse/accesorii#crucifixe",
+          "image": {
+            "$ref": "media/34"
+          }
+        },
+        {
+          "label": "Litere bronz",
+          "href": "/produse/accesorii#litere",
+          "image": {
+            "$ref": "media/35"
+          }
+        },
+        {
+          "label": "Îngeri",
+          "href": "/produse/accesorii#ingeri",
+          "image": {
+            "$ref": "media/36"
+          }
+        },
+        {
+          "label": "Vaze granit, marmură și bronz",
+          "href": "/produse/accesorii#vaze",
+          "image": {
+            "$ref": "media/37"
+          }
+        },
+        {
+          "label": "Felinare marmură, granit și bronz",
+          "href": "/produse/accesorii#felinare",
+          "image": {
+            "$ref": "media/38"
+          }
+        }
+      ]
+    }
+  ]
+}
