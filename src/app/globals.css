@@ -160,6 +160,8 @@ select { appearance: none; padding-right: 2.25rem; background: #fff url("data:im
 .back { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin-top: 1rem; }
 .back a { padding-block: .375rem; }
 @media (min-width: 60rem) { .property > .wrap { grid-template: auto 1fr / minmax(0, 1.75fr) minmax(0, 1fr); row-gap: 0; } .property aside { grid-area: 1 / 2 / 3 / 3; } }
+.no-photos { display: grid; place-content: center; justify-items: center; gap: 1rem; aspect-ratio: 16 / 10; background: var(--pale); font-weight: 700; }
+.no-photos svg { height: clamp(7rem, 16vw, 13rem); color: var(--yellow); }
 .photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .625rem; }
 .photos a { display: block; }
 .photos img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: var(--pale); }

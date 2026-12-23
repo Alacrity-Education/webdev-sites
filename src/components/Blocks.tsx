@@ -152,7 +152,7 @@ const Saved = () => (
 )
 
 /** Exclusive offers. Each has its own page. */
-type Exclusive = { title: string; place: string; price: string; extra?: string; facts: string[]; href: string; image: Media }
+type Exclusive = { title: string; place: string; price: string; extra?: string; facts: string[]; href: string; image?: Media }
 const Featured: React.FC<Base & { items: Exclusive[]; actions?: Action[] }> = ({ items, actions, ...s }) => {
   const H = s.title ? 'h3' : 'h2'
   return (
@@ -163,7 +163,7 @@ const Featured: React.FC<Base & { items: Exclusive[]; actions?: Action[] }> = ({
             <H>
               <A href={o.href}>
                 <span className="card-photo">
-                  <Picture media={o.image} />
+                  {o.image ? <Picture media={o.image} /> : <Tower />}
                 </span>
                 <span className="card-title">{joined(o.title)}</span>
               </A>
@@ -232,7 +232,14 @@ const Property = async ({ offer: o }: { offer: Offer }) => {
     <section className="band property">
       <div className="wrap">
         <div>
-          <Photos images={o.photos} look="photos-lead" />
+          {o.photos.length ? (
+            <Photos images={o.photos} look="photos-lead" />
+          ) : (
+            <p className="no-photos">
+              <Tower />
+              Fotografii: la agent
+            </p>
+          )}
         </div>
         <aside>
           <p className="big">
