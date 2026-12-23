@@ -112,7 +112,7 @@ async function Tariffs() {
         </ul>
       </details>
       <p className="checked">
-        Tarife din decembrie 2026. Vedeți și <a href={`${m.official}tarife/`}>tarifele, pe site-ul oficial</a>.
+        Tarifele se pot schimba. Vedeți și <a href={`${m.official}tarife/`}>tarifele, pe site-ul oficial</a>.
       </p>
     </>
   )
