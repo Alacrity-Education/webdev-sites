@@ -154,13 +154,13 @@ export const People: React.FC<SectionProps & { items: { name: string; role: stri
   </Section>
 )
 
-/** Registration numbers and bank accounts. */
-export const Company: React.FC<SectionProps & { items: Row[] }> = async ({ items, ...section }) => {
+/** Registration numbers. */
+export const Company: React.FC<SectionProps> = async (section) => {
   const firm = await getFirm()
   const t = T[section.lang]
   return (
     <Section {...section}>
-      <Rows rows={[[t.taxId, firm.taxId], [t.register, firm.register], ...items.map((i): [string, React.ReactNode] => [i.label, i.text])]} />
+      <Rows rows={[[t.taxId, firm.taxId], [t.register, firm.register]]} />
     </Section>
   )
 }

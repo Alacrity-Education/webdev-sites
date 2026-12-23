@@ -79,8 +79,8 @@ strong { font-weight: 650; }
 /* First screen: the trailer comes in from the left edge and carries the title */
 .hero { overflow: hidden; background: var(--pale); }
 .convoy { display: flex; align-items: flex-end; padding-top: clamp(1.25rem, 4vw, 3rem); }
-.trailer { flex: none; width: calc(100vw - 3.25rem); }
-.trailer-side { display: flex; flex-direction: column; justify-content: center; min-height: 19rem; padding: 2rem 1.25rem 2rem var(--edge); border-radius: 0 8px 0 0; background: var(--deep); color: #fff; }
+.trailer { flex: none; width: 100%; }
+.trailer-side { display: flex; flex-direction: column; justify-content: center; min-height: 19rem; padding: 2rem 1.25rem 2rem var(--edge); background: var(--deep); color: #fff; }
 .trailer-side h1 { font-size: clamp(2rem, 3.4vw, 3rem); }
 .trailer-side .lead { max-width: 33rem; margin-top: 1rem; }
 .trailer-side .actions { margin-top: 1.625rem; }
@@ -90,14 +90,16 @@ strong { font-weight: 650; }
 .axles { --w: 3.75rem; display: flex; gap: .3rem; padding-left: var(--edge); padding-right: .75rem; background: linear-gradient(var(--ink) 0 .875rem, transparent 0); }
 .axles .wheel { width: var(--w); height: var(--w); margin-top: .375rem; }
 .axles .wheel-drive { margin-left: auto; }
-.cab { flex: none; width: 13.5rem; max-width: none; margin-left: .5rem; }
+.cab { display: none; flex: none; max-width: none; margin-left: .5rem; }
 .car { display: none; }
 .road { height: 2.25rem; background: linear-gradient(90deg, #fff 60%, transparent 0) 0 50% / 5rem 3px repeat-x, var(--ink); }
+/* The cab appears only where all of it fits. */
 @media (min-width: 48rem) {
-  .trailer { width: calc(var(--edge) + 37rem); }
+  .trailer { width: min(var(--edge) + 37rem, 100vw - 16.5rem); }
+  .trailer-side { border-radius: 0 8px 0 0; }
   .trailer-side { padding-right: 2rem; }
   .axles { --w: 5.5rem; padding-right: 1.5rem; }
-  .cab { width: 14.25rem; }
+  .cab { display: block; width: 14.25rem; }
 }
 @media (min-width: 64rem) { .trailer { width: calc(var(--edge) + 39rem); } .trailer-side { min-height: 21rem; } .cab { width: 15.5rem; } }
 @media (min-width: 80rem) { .car { display: block; flex: none; width: 21rem; max-width: none; margin-left: 2.25rem; } }
