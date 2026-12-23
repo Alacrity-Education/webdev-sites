@@ -25,7 +25,7 @@ The playful names of the rooms are kept; each menu item has a short plain note u
 
 - Price list: rates come only in a quotation for each project.
 - Opening hours.
-- Projects and case studies: the library page announces them and shows none.
+- Projects and case studies for the library page, with the clients' consent.
 - Team: no names or photos on the site today.
 - Offices in other cities, where notarized translations are picked up.
 
@@ -36,7 +36,7 @@ The playful names of the rooms are kept; each menu item has a short plain note u
 - Smallest unit for simultaneous and consecutive interpreting: one day in one part of the terms, half a day in another. The site says "in general, per day or half-day".
 - Interpreters: "in general 2 per event" in one part of the terms, two for each language pair at simultaneous and consecutive interpreting in another. Both are shown.
 - The English identification page of the original is from 2011 and has another address, capital and accounts. `/en/company-details` uses the Romanian page, changed on 18 February 2026.
-- The Romanian page lists four jobs, the English one two. Neither has a date, so visitors are asked to write or call first.
+- The Romanian page lists four jobs, the English one two. The page was last changed on 9 July 2020 (`wp-json/wp/v2/pages`), so both languages say so and ask visitors to write or call first.
 - The terms define a working day as at most 8 hours between 9:30 and 18:00. This is a definition in a contract, not opening hours, so it is not shown.
 
 ## Notes
