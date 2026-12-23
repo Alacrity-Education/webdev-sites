@@ -44,11 +44,12 @@ main p { max-width: 62ch; }
 .what { font-weight: 400; color: var(--ink); }
 
 /* first screen: the axle stands on the line that begins the two addresses */
-.hero { overflow: hidden; }
+.hero { position: relative; overflow: hidden; }
 .hero .wrap { padding-top: clamp(1.75rem, 4vw, 3.25rem); }
 .hero p { margin-top: 0.75rem; font-size: 1.25rem; }
 .axle { width: 100%; height: auto; margin-top: 1.5rem; }
-.for-wide { display: none; }
+/* hidden without display: none, so that a change of width does not play the movement again */
+.for-wide { position: absolute; visibility: hidden; }
 .settle { transform-origin: 0 0; animation: settle 1.6s 0.3s cubic-bezier(0.3, 0, 0.2, 1) both; }
 @keyframes settle { from { transform: rotate(-7deg); } 60% { transform: rotate(1.5deg); } to { transform: none; } }
 .road { border-top: 6px solid var(--ink); background: var(--tint); }
@@ -106,7 +107,8 @@ caption:not(.sr) { text-align: left; font-weight: 700; }
 .today { color: var(--red); font-weight: 600; }
 .prices td { text-align: right; padding-right: 0; font-weight: 600; white-space: nowrap; }
 .prices thead th:not(:first-child) { text-align: right; padding-right: 0; }
-.prices td:nth-child(2):not(:last-child), .prices thead th:nth-child(2):not(:last-child) { font-weight: 400; padding-right: 1.25rem; }
+.prices td:nth-child(2):not(:last-child) { font-weight: 400; }
+.prices :is(td, thead th):nth-child(2):not(:last-child) { padding-right: 1.25rem; }
 .labour { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem; align-items: start; }
 .block > .labour { margin-top: 1.75rem; }
 .labour caption { font-size: 1.2rem; padding-bottom: 0.35rem; }
@@ -150,8 +152,8 @@ footer :focus-visible { outline-color: #fff; }
   .contacts { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
 }
 @media (min-width: 760px) {
-  .for-wide { display: block; }
-  .for-phone { display: none; }
+  .for-wide { position: static; visibility: visible; }
+  .for-phone { position: absolute; visibility: hidden; }
   .two, .labour { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 4rem; }
 }
 @media (min-width: 900px) {

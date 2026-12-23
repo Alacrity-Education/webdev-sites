@@ -21,7 +21,8 @@ export default function Page() {
         <div>
           <h2>Cum cereți o ofertă</h2>
           <p>
-            Comanda se face la telefon, prin e-{'⁠'}mail sau la unul dintre punctele de lucru. Spuneți dimensiunea, mașina și câte bucăți vă trebuie.
+            Întrebați la telefon, prin e-{'⁠'}mail sau la unul dintre punctele de lucru. Spuneți dimensiunea, mașina și câte
+            bucăți vă trebuie.
           </p>
           <ul className="contacts">
             {points.map((p) => (

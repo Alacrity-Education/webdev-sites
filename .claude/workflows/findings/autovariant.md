@@ -34,6 +34,7 @@ The original is one long page without a menu, so the menu here is flat. It follo
 
 ## For the next site
 
+- A drawing that moves once on loading starts again whenever `display: none` is lifted, also during a full-page screenshot. Hide the second version with `visibility: hidden` and `position: absolute`.
 - A dithered GIF logo traces well with one mask per colour: blur a little, enlarge 12 times, threshold, `potrace`. Thin lines need less blur than letters.
 - Two phone numbers fit beside five short menu items from 1120 px; below that they get a row of their own under the logo.
 - Captions for a drawing belong in HTML, not in the SVG: they keep their size on a phone.

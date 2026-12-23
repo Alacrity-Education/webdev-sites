@@ -46,7 +46,10 @@ export default function Home() {
         <div className="wrap block split">
           <div>
             <h2>Prețuri la geometrie</h2>
-            <p>Verificarea geometriei este recomandată la cel mult 10.000 km parcurși și la fiecare schimb de anvelope.</p>
+            <p>
+              Firma recomandă verificarea geometriei la cel mult <span className="nb">10.000 km</span> parcurși și la fiecare
+              schimb de anvelope.
+            </p>
             <PriceNote>Prețurile conțin TVA.</PriceNote>
             <p className="buttons">
               <a className="button" href="/preturi">

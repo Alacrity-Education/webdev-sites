@@ -38,7 +38,7 @@ export default function Page() {
       <section className="tint" id="manopera">
         <div className="wrap block">
           <h2>Manoperă mecanică, schimb de piese</h2>
-          <p>Coloana „Buc.” arată numărul de bucăți, așa cum apare în lista firmei.</p>
+          <p>Coloana „Buc.” arată numărul de bucăți, așa cum apare în lista firmei; „–” înseamnă că lista nu îl precizează.</p>
           <div className="labour">
             {labour.map((g) => (
               <table className="prices" key={g.title}>
@@ -56,7 +56,14 @@ export default function Page() {
                   {g.rows.map(([name, pieces, price]) => (
                     <tr key={name}>
                       <th scope="row">{name}</th>
-                      <td>{pieces || <span className="sr">nespecificat</span>}</td>
+                      <td>
+                        {pieces || (
+                          <>
+                            <span aria-hidden="true">–</span>
+                            <span className="sr">nespecificat</span>
+                          </>
+                        )}
+                      </td>
                       <td>{price}</td>
                     </tr>
                   ))}
