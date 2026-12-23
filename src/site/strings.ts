@@ -2,7 +2,6 @@ import type { Lang } from './routes'
 
 export const SITE_NAME = 'Aticream'
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'
-export const READ = { ro: '23 decembrie 2026', en: '23 December 2026' }
 
 const ro = {
   locale: 'ro_RO',
@@ -32,7 +31,7 @@ const ro = {
   notice: 'Propunere de redesign realizată de Alacrity. Site neoficial; site-ul oficial:',
   band: {
     title: 'Comenzi și prețuri',
-    text: 'Firma nu publică prețuri și nici cantitatea minimă. Sunați la fabrică sau direct la vânzări.',
+    text: 'Pentru prețuri și cantitatea minimă, sunați la fabrică sau direct la vânzări.',
   },
   notFound: { title: 'Pagina nu a fost găsită', text: 'Adresa nu există sau a fost schimbată.' },
 }
@@ -65,7 +64,7 @@ const en: typeof ro = {
   notice: 'Redesign proposal by Alacrity. Unofficial website; official website:',
   band: {
     title: 'Orders and prices',
-    text: 'The company publishes no prices and no minimum order. Call the factory, or the sales contact directly.',
+    text: 'For prices and minimum order, call the factory, or the sales contact directly.',
   },
   notFound: { title: 'Page not found', text: 'The address does not exist or has changed.' },
 }

@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { CATEGORIES, href, site, type Lang, type Product } from '@/site/routes'
-import { READ, T } from '@/site/strings'
+import { T } from '@/site/strings'
 
 export type PageProps = { lang: Lang }
 
@@ -90,13 +90,11 @@ export const Source = ({ lang }: PageProps) => (
   <p className="source">
     {lang === 'ro' ? (
       <>
-        Datele sunt cele de pe <a href={site.official}>aticream.ro</a>, citit la {READ.ro}. Paginile firmei nu au dată, așa
-        că sunați înainte să vă bazați pe ele.
+        Gama și datele se pot schimba. Sunați înainte de comandă.
       </>
     ) : (
       <>
-        Data from <a href={site.official}>aticream.ro</a>, read on {READ.en}. The company’s pages are not dated, so please
-        call before relying on them.
+        The range and the details may change. Please call before you order.
       </>
     )}
   </p>

@@ -71,7 +71,7 @@ const Home = ({ lang }: PageProps) => {
             ))}
           </ul>
           <p className="featured">
-            {ro ? 'Marcate „nou” pe prima pagină a firmei, fără dată: ' : 'Marked “new” on the company’s home page, undated: '}
+            {ro ? 'Încercați și: ' : 'Also worth trying: '}
             <a href={`${href('premium', lang)}#${premiumTub.slug}`}>
               {ro ? 'whisky cu topping de whisky-cream, la 4750 ml' : 'whisky with whisky-cream topping, 4750 ml'}
             </a>{' '}
@@ -113,8 +113,8 @@ const Facts = ({ lang }: PageProps) => (
           ['1993', 'înființarea societății, cu capital privat'],
           ['iulie 1994', 'începutul producției, cu umplere manuală'],
           ['peste 1200 t/an', 'producția atinsă în 2007'],
-          ['cca. 6000 kg/zi', 'capacitatea de producție declarată'],
-          ['65', 'numărul mediu de salariați declarat'],
+          ['cca. 6000 kg/zi', 'capacitatea de producție'],
+          ['65', 'numărul mediu de salariați'],
         ]
       : [
           ['1993', 'the private company is founded'],
@@ -189,7 +189,7 @@ const About = ({ lang }: PageProps) => {
           </div>
           <div>
             <h2>{ro ? 'Calitate' : 'Quality'}</h2>
-            <p>{ro ? 'Firma declară că a implementat și menține:' : 'The company states that it has implemented and maintains:'}</p>
+            <p>{ro ? 'Sisteme de calitate implementate în fabrică. Pentru certificatele în vigoare, sunați-ne.' : 'Quality systems implemented in the factory. Please ask us for the certificates in force.'}</p>
             <ul className="list">
               <li>
                 <strong>ISO 9001:2000</strong>, {ro ? 'acordat de' : 'awarded by'} DEKRA Certification GmbH, Stuttgart
@@ -204,8 +204,8 @@ const About = ({ lang }: PageProps) => {
             </ul>
             <p>
               {ro
-                ? 'Tot firma arată că a ocupat locurile I și II în Topul Județean al Firmelor, la firme mici din industria alimentară. Anii nu sunt publicați.'
-                : 'The company also reports 1st and 2nd places in the County Top of Companies, among small food-industry firms. The years are not published.'}
+                ? 'Aticream a ocupat locurile I și II în Topul Județean al Firmelor, la firme mici din industria alimentară.'
+                : 'Aticream has taken 1st and 2nd place in the County Top of Companies, among small food-industry firms.'}
             </p>
             <Todo lang={lang}>
               {ro ? 'certificatele, cu număr și perioada de valabilitate.' : 'the certificates, with number and period of validity.'}
@@ -282,7 +282,7 @@ const Products = ({ lang }: PageProps) => {
           ))}
         </table>
         <Todo lang={lang}>
-          {ro ? 'prețurile, ingredientele, alergenii și termenul de valabilitate. Site-ul firmei nu le publică.' : 'prices, ingredients, allergens and shelf life. The company’s website does not publish them.'}
+          {ro ? 'prețurile, ingredientele, alergenii și termenul de valabilitate.' : 'prices, ingredients, allergens and shelf life.'}
         </Todo>
         <Source lang={lang} />
       </section>
@@ -502,8 +502,8 @@ export const PAGES: Record<string, { Body: ComponentType<PageProps>; meta: Meta 
   about: {
     Body: About,
     meta: {
-      ro: { title: 'Despre noi', description: 'S.C. ATI-CREAM S.A., societate privată înființată în 1993: fabrica din Târnovița, producția și sistemele de calitate declarate.' },
-      en: { title: 'About us', description: 'S.C. ATI-CREAM S.A., a private company founded in 1993: the factory in Târnovița, its production and stated quality systems.' },
+      ro: { title: 'Despre noi', description: 'S.C. ATI-CREAM S.A., societate privată înființată în 1993: fabrica din Târnovița, producția și sistemele de calitate.' },
+      en: { title: 'About us', description: 'S.C. ATI-CREAM S.A., a private company founded in 1993: the factory in Târnovița, its production and quality systems.' },
     },
   },
   products: {
