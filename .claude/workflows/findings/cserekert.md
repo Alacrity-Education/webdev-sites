@@ -35,14 +35,13 @@ Romanian and English keep their own menus. Programme pages without a translation
 - Can the Praid salt mine be visited at present? It is left out of the sights until then.
 - The logo is a signpost that really stands on the roof. It is traced from the published GIFs, and the four boards on the home page repeat it.
 
-## Open placeholders
+## Questions for the inn (pages still to be filled)
 
 Restaurant opening hours; check-in and check-out; parking, wifi, pets, payment; prices of the hall and of the buffet;
-2027 dates for Easter and Pentecost; whether the forest house is let at present; company data.
+2027 dates for Easter and Pentecost; is the forest house let at present; company data?
 
 ## For the next site
 
-- Old static sites: `Last-Modified` dates every page, and shows which language version is newest.
 - Strip HTML comments before extracting text, so that only what visitors see is copied.
 - Three languages: one flat `content/pages/` with `lang`, `key` (same page in another language) and `parent` (nearest one) is
   simpler than `{hu, ro, en}` objects when the languages have different pages. See `src/data/site.ts`.
