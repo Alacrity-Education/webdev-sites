@@ -1,0 +1,81 @@
+{
+  "id": 9,
+  "_status": "published",
+  "lang": "ro",
+  "key": "other",
+  "slug": "produse/alte-constructii",
+  "title": "Alte construcții",
+  "meta": {
+    "description": "Foișoare, locuri de joacă, fântâni cu roată, șoproane, garaje și locuri de parcare acoperite, din lemn."
+  },
+  "hero": {
+    "title": "Alte construcții",
+    "lead": "Lemnul se potrivește și în curte: iată câteva construcții făcute până acum.",
+    "image": {
+      "$ref": "media/18"
+    },
+    "caption": "Foișor, referința „Sikaszó”"
+  },
+  "layout": [
+    {
+      "blockType": "album",
+      "title": "Pentru curte și grădină",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/25"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/20"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/23"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/24"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "tone": "pale",
+      "title": "Pentru mașină",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/11"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/10"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/12"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate referințele",
+          "href": "/referinte"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "descrierea construcțiilor",
+      "text": "Aici pot sta dimensiunile și materialele fiecărei construcții."
+    }
+  ],
+  "offer": true
+}

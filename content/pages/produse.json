@@ -1,0 +1,68 @@
+{
+  "id": 5,
+  "_status": "published",
+  "lang": "ro",
+  "key": "prod",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Case de locuit, case de vacanță, case de grădină, alte construcții din lemn, podea și lambriu de la Karpat-Fa, Zetea."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Case și construcții din lemn, plus podea, lambriu și profile din molid."
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "items": [
+        {
+          "title": "Case de locuit",
+          "href": "/produse/case-de-locuit",
+          "text": "Din grinzi sau pe schelet din lemn, montate la fața locului după un proiect propriu.",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "title": "Case de vacanță",
+          "href": "/produse/case-de-vacanta",
+          "text": "Aceeași tehnologie ca la casele de locuit, de la fundație la interior.",
+          "image": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "title": "Case de grădină",
+          "href": "/produse/case-de-gradina",
+          "text": "Căsuțe și magazii de scule de la 4 la 16 m², ridicate în 1–2 zile.",
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "title": "Alte construcții",
+          "href": "/produse/alte-constructii",
+          "text": "Foișoare, locuri de joacă, fântâni, șoproane și garaje din lemn.",
+          "image": {
+            "$ref": "media/18"
+          }
+        },
+        {
+          "title": "Podea și lambriu",
+          "href": "/produse/podea-si-lambriu",
+          "text": "Podea, lambriu și profile din molid, în mai multe grosimi.",
+          "image": {
+            "$ref": "media/3"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "prețuri",
+      "text": "Aici pot sta prețuri orientative sau câteva modele cu planuri. Până atunci, cereți oferta la [0266 241 323](tel:+40266241323)."
+    }
+  ],
+  "offer": true
+}

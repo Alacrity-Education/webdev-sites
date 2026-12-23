@@ -1,0 +1,76 @@
+{
+  "id": 10,
+  "_status": "published",
+  "lang": "ro",
+  "key": "boards",
+  "slug": "produse/podea-si-lambriu",
+  "title": "Podea și lambriu",
+  "meta": {
+    "description": "Podea, lambriu și profile din molid pentru case din lemn: grosimi și lățimi."
+  },
+  "hero": {
+    "title": "Podea și lambriu",
+    "lead": "Podea, lambriu și profile din molid, pentru casele noastre din lemn."
+  },
+  "layout": [
+    {
+      "blockType": "boards",
+      "title": "Grosimi și lățimi",
+      "intro": [
+        "Dimensiuni publicate în 2007. Confirmați la telefon ce este disponibil acum."
+      ],
+      "note": "Secțiunile sunt desenate la aceeași scară, la lățimea de 120 mm. Forma îmbinării este orientativă.",
+      "labels": {
+        "thickness": "Grosimi",
+        "width": "Lățime"
+      },
+      "items": [
+        {
+          "title": "Podea",
+          "thickness": [
+            19,
+            28,
+            40
+          ],
+          "widths": "100/120 mm"
+        },
+        {
+          "title": "Lambriu",
+          "thickness": [
+            16,
+            19
+          ],
+          "widths": "80/100/120 mm",
+          "bevel": true
+        },
+        {
+          "title": "Profile pentru case din lemn",
+          "thickness": [
+            20,
+            35
+          ],
+          "widths": "100/120 mm"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Cum arată montate",
+      "text": [
+        "Lambriu pe pereți, scară și balustradă din lemn, într-o casă de locuit."
+      ],
+      "image": {
+        "$ref": "media/3"
+      },
+      "caption": "Referința „Zsámbék”",
+      "actions": [
+        {
+          "label": "Case de locuit",
+          "href": "/produse/case-de-locuit"
+        }
+      ]
+    }
+  ],
+  "offer": true
+}

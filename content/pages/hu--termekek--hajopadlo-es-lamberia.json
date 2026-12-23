@@ -1,0 +1,76 @@
+{
+  "id": 22,
+  "_status": "published",
+  "lang": "hu",
+  "key": "boards",
+  "slug": "hu/termekek/hajopadlo-es-lamberia",
+  "title": "Hajópadló és lambéria",
+  "meta": {
+    "description": "Hajópadló, lambéria és profilok lucfenyőből faházakhoz: vastagságok és szélességek."
+  },
+  "hero": {
+    "title": "Hajópadló és lambéria",
+    "lead": "Hajópadló, lambéria és profilok lucfenyőből, a faházainkhoz."
+  },
+  "layout": [
+    {
+      "blockType": "boards",
+      "title": "Vastagságok és szélességek",
+      "intro": [
+        "2007-ben közzétett méretek. Telefonon kérdezze meg, mi kapható most."
+      ],
+      "note": "A keresztmetszetek azonos léptékűek, 120 mm-es szélességgel. Az illesztés formája tájékoztató jellegű.",
+      "labels": {
+        "thickness": "Vastagság",
+        "width": "Szélesség"
+      },
+      "items": [
+        {
+          "title": "Hajópadló",
+          "thickness": [
+            19,
+            28,
+            40
+          ],
+          "widths": "100/120 mm"
+        },
+        {
+          "title": "Lambéria",
+          "thickness": [
+            16,
+            19
+          ],
+          "widths": "80/100/120 mm",
+          "bevel": true
+        },
+        {
+          "title": "Profilok faházakhoz",
+          "thickness": [
+            20,
+            35
+          ],
+          "widths": "100/120 mm"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Beépítve",
+      "text": [
+        "Lambéria a falakon, falépcső és korlát egy családi házban."
+      ],
+      "image": {
+        "$ref": "media/3"
+      },
+      "caption": "„Zsámbék” referencia",
+      "actions": [
+        {
+          "label": "Családi házak",
+          "href": "/hu/termekek/csaladi-hazak"
+        }
+      ]
+    }
+  ],
+  "offer": true
+}

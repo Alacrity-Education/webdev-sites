@@ -1,0 +1,208 @@
+{
+  "id": 23,
+  "_status": "published",
+  "lang": "hu",
+  "key": "refs",
+  "slug": "hu/referenciak",
+  "title": "Referenciák",
+  "meta": {
+    "description": "A Kárpát-Fa munkái képekben: családi házak, hétvégi házak, kerti házak, egyéb építmények és a Kamor panzió."
+  },
+  "hero": {
+    "title": "Referenciák",
+    "lead": "Kattintson egy fotóra a nagyításhoz."
+  },
+  "layout": [
+    {
+      "blockType": "album",
+      "id": "csaladi-hazak",
+      "title": "Családi házak: Zsámbék",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "id": "hetvegi-hazak",
+      "tone": "pale",
+      "title": "Hétvégi házak",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "id": "kerti-hazak",
+      "title": "Kerti házak",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/8"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "id": "egyeb-epitmenyek",
+      "tone": "pale",
+      "title": "Egyéb építmények",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/13"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/14"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/15"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/17"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/16"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/11"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/10"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/12"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "id": "sikaszo",
+      "title": "Egyéb építmények: Sikaszó",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/18"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/19"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/20"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/21"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/22"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/23"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/24"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/25"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "id": "kamor",
+      "tone": "pale",
+      "title": "Kamor panzió",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/26"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/27"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/28"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/29"
+          }
+        }
+      ]
+    }
+  ],
+  "offer": true
+}
