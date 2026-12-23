@@ -15,16 +15,15 @@ Source: https://manolo.ro/, read on 23 December 2026. Romanian and English, as o
 | Piese / Auto parts | Magazin piese auto / Auto Parts Store | `/magazin-piese-auto`, `/en/auto-parts-store` |
 | | Importator piese auto / Auto parts importer | `/importator-piese-auto`, `/en/auto-parts-importer` |
 | | Carrocerías Vic | `/carrocerias-vic`, `/en/carrocerias-vic` |
-| Outside the menu | Oferta lunii / Offer of the month | `#oferta` (`#offer`) on the store and service pages |
+| Outside the menu | Oferta lunii / Offer of the month | section "Promoții" ("Promotions"), `#oferta` (`#offer`), on the store and service pages: visitors are asked to phone |
 | Outside the menu | Contact form | link on `/contact`; e-mail buttons open a message that lists what to write |
 
 ## Choices
 
 - Three department signs carry the direct phone numbers. Their shape comes from the roadside sign in front of the building.
   Red is the logo; blue is the tarpaulin of the trailers and marks transport.
-- The offer of the month is dated winter 2013, so it is linked with that date and no price is repeated.
 - Romanian pages show national phone numbers, English pages +40.
-- Photos are linked. The only changed copy is the share picture. The logo was traced from the published one.
+- Photos are linked. Photos where another company's name is readable are left out. The only changed copy is the share picture. The logo was traced from the published one.
 - The map is drawn from OpenStreetMap data (map API, one request); the building with number 292 contains the published GPS point.
 
 ## Questions for the company
@@ -36,7 +35,7 @@ Source: https://manolo.ro/, read on 23 December 2026. Romanian and English, as o
 - Which insurers have a contract with the service now?
 - Which makes does the service represent now, and is the Carrocerías Vic exclusivity still in force?
 - Which vehicles does the ITP station accept, and are the tachograph checks still done?
-- Is there a current offer?
+- Which promotions apply now?
 - Is there a vector file of the logo?
 
 ## For the next site

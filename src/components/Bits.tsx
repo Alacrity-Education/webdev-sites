@@ -87,13 +87,12 @@ export const Inner = ({ title, lead, desk, lang, side, children }: {
   </div>
 )
 
-export const Offer = ({ lang, href }: { lang: Lang; href: string }) => {
+export const Offer = ({ lang }: { lang: Lang }) => {
   const t = tr(lang)
   return (
     <section id={t('oferta', 'offer')}>
-      <h2>{t('Oferta lunii', 'Offer of the month')}</h2>
-      <p>{t('Pentru promoțiile și prețurile de acum, sunați la piese: ', 'For current offers and prices, call the parts desk: ')}<Tel n={desks.parts.phone} lang={lang} />.</p>
-      <p><a href={href}>{t('Promoții din iarna 2013 (PDF)', 'Winter 2013 offers (PDF, in Romanian)')}</a>{t(', păstrate ca arhivă. Prețurile din document nu mai sunt valabile.', ', kept as an archive. The prices in the document no longer apply.')}</p>
+      <h2>{t('Promoții', 'Promotions')}</h2>
+      <p>{t('Pentru promoțiile de acum, sunați la piese: ', 'For current promotions, call the parts desk: ')}<Tel n={desks.parts.phone} lang={lang} />.</p>
     </section>
   )
 }

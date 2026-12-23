@@ -1,4 +1,3 @@
-import { OFFER_2013 } from '@content/company'
 import { photos } from '@content/photos'
 import { Inner, Mail, Offer, PartsSide, Pic, Tel } from '@/components/Bits'
 import { paths, tr, type Lang } from '@/site/lang'
@@ -30,7 +29,7 @@ export function Shop({ lang }: { lang: Lang }) {
         <h2>{t('Piese din import', 'Imported parts')}</h2>
         <p>{t('Pentru punți și suprastructuri de semiremorci, vedeți ', 'For trailer axles and superstructures, see ')}<a href={paths.importer[lang]}>{t('Importator piese auto', 'Auto parts importer')}</a>{t('. Pentru cisterne, vedeți ', '. For tankers, see ')}<a href={paths.vic[lang]}>Carrocerías Vic</a>.</p>
       </section>
-      <Offer lang={lang} href={OFFER_2013} />
+      <Offer lang={lang} />
     </Inner>
   )
 }

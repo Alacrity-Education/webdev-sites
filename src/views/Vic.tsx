@@ -7,7 +7,7 @@ export function Vic({ lang }: { lang: Lang }) {
   const t = tr(lang)
   return (
     <Inner lang={lang} desk="parts" side={<PartsSide lang={lang} />} title={t('Cisterne Carrocerías Vic', 'Carrocerías Vic tankers')}
-      lead={t('Manolo este unic importator și distribuitor în România de cisterne Carrocerías Vic și de piese pentru ele.', 'Manolo is the sole importer and distributor in Romania of Carrocerías Vic tankers and tanker parts.')}>
+      lead={t('Manolo este unic importator și distribuitor în România de cisterne Carrocerías Vic și de piese pentru ele. Confirmați la telefon.', 'Manolo is the sole importer and distributor in Romania of Carrocerías Vic tankers and tanker parts. Please confirm by phone.')}>
       <Pic photo={photos.vicLat} lang={lang} eager className="wide" />
       <section>
         <h2>{t('Pentru ce sunt', 'What they carry')}</h2>

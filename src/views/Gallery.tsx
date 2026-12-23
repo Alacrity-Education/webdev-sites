@@ -7,7 +7,7 @@ export function Gallery({ lang }: { lang: Lang }) {
   const p = photos
   const groups: { title: string; text: string; href: string; link: string; list: Photo[] }[] = [
     { title: t('Service-ul', 'The workshop'), text: t('Aici tehnicienii găsesc și rezolvă problemele camioanelor.', 'Here our technicians find and solve truck problems.'), href: paths.service[lang], link: t('Ce lucrări facem', 'What we do'),
-      list: [p.hala, p.cabina, p.electric, p.diagnoza, p.motor, p.tablou, p.clima, p.manometre, p.curte1, p.curte2, p.curte3] },
+      list: [p.cabina, p.electric, p.diagnoza, p.motor, p.tablou, p.clima, p.manometre] },
     { title: t('Flota', 'The fleet'), text: t('Camioanele noastre, conduse de șoferi profesioniști.', 'Our trucks, driven by professional drivers.'), href: paths.transport[lang], link: t('Despre transport', 'About transportation'), list: [p.trei, p.profil, p.flota] },
     { title: t('Sediul', 'The building'), text: t('Showroomul și recepția din Arad.', 'The showroom and reception in Arad.'), href: paths.about[lang], link: t('Despre noi', 'About us'), list: [p.hol, p.receptie] },
   ]

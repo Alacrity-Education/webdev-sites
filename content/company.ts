@@ -11,7 +11,6 @@ export const CIF = 'RO6527701'
 export const GEO = '46.173783,21.371196'
 export const MAP = `https://www.google.com/maps/search/?api=1&query=${GEO}`
 export const VIC = 'https://www.carroceriasvic.com/'
-export const OFFER_2013 = official('pdf/oferta.pdf')
 
 export const EMAIL = 'office@manolo.ro'
 /** National format; the English pages show +40. */

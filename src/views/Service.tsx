@@ -1,4 +1,4 @@
-import { OFFER_2013, RECEPTION } from '@content/company'
+import { RECEPTION } from '@content/company'
 import { photos } from '@content/photos'
 import { jobs, servicePartners } from '@content/services'
 import { Inner, Mail, Offer, Pic, Tel } from '@/components/Bits'
@@ -39,7 +39,7 @@ export function Service({ lang }: { lang: Lang }) {
         <p className="brands">{servicePartners.map((b) => <span key={b}>{b}</span>)}</p>
         <p>{t('Sunați ca să confirmați că lucrăm cu marca vehiculului dumneavoastră.', 'Please call to confirm that we work with the make of your vehicle.')}</p>
       </section>
-      <Offer lang={lang} href={OFFER_2013} />
+      <Offer lang={lang} />
     </Inner>
   )
 }
