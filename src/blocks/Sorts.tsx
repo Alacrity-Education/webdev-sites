@@ -18,7 +18,7 @@ export async function Sorts(section: SectionProps) {
                 <li id={s.id} key={s.name + s.size}>
                   <span className="heap">{s.art && <SortArt art={s.art} />}</span>
                   <span className="sort-text">
-                    <strong>{s.name}</strong> {s.size && <span className="nowrap">{s.size}</span>}
+                    <strong>{s.name}</strong> {s.size && <span className={/\d/.test(s.size) ? 'nowrap' : undefined}>{s.size}</span>}
                     {s.note && <span className="sort-note">{s.note}</span>}
                   </span>
                 </li>

@@ -45,3 +45,8 @@ The original menu is flat, so this one is too.
 - Photos are shown at 460 px at most and called illustrative, because they show truck makers' vehicles.
 - The logo is redrawn from the published 250 px picture; petrol blue comes from the sky of the first photo.
 - Six short items and the phone button fit from 1120 px.
+
+## Questions for the company
+
+- Which sizes do "mărgăritar" (7–16 or 3–7 mm) and "pietriș" (16–31 or 7–16 mm) have?
+- Can the company send photos of its own trucks?

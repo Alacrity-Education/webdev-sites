@@ -87,7 +87,7 @@ figcaption { margin-top: .625rem; color: var(--grey); font-size: .9375rem; line-
 .heaps li { text-align: center; }
 .heap { display: flex; align-items: flex-end; justify-content: center; }
 .heaps .heap { height: var(--stones); }
-.heap-label { display: block; padding-top: 1rem; color: #fff; line-height: 1.35; }
+.heap-label { display: block; max-width: min(11rem, 17vw); margin-inline: auto; padding-top: 1rem; color: #fff; line-height: 1.35; }
 .heap-label strong { display: block; }
 .hero-home figcaption { margin: 0; padding-block: 1.125rem 1.25rem; color: #fff; }
 .hero-home figcaption::before { content: ''; display: block; height: 5px; margin-bottom: 1.125rem; background: repeating-linear-gradient(90deg, #fff 0 3.5rem, transparent 3.5rem 6rem); }
@@ -97,7 +97,7 @@ figcaption { margin-top: .625rem; color: var(--grey); font-size: .9375rem; line-
   .heaps { display: block; }
   .heaps li { display: grid; grid-template-columns: calc(90 * var(--mm)) minmax(0, 1fr); gap: 1.25rem; align-items: center; padding-top: .75rem; border-bottom: 2px solid var(--ink); text-align: left; }
   .heaps .heap { height: auto; }
-  .heap-label { padding: 0; color: var(--ink); }
+  .heap-label { max-width: none; margin: 0; padding: 0 0 .5rem; color: var(--ink); }
   .hero-home figcaption { background: var(--ink); }
 }
 

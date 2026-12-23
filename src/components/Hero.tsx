@@ -43,7 +43,7 @@ export async function HomeHero({ hero }: { hero: HeroData }) {
           {river.items
             .filter((s) => s.art)
             .map((s) => (
-              <li key={s.size}>
+              <li key={s.name + s.size}>
                 <span className="heap">
                   <SortArt art={s.art!} />
                 </span>
@@ -54,7 +54,7 @@ export async function HomeHero({ hero }: { hero: HeroData }) {
             ))}
         </ul>
         <figcaption>
-          <div className="wrap">Sorturi de râu desenate la aceeași scară, după lista din 2012. Confirmați la telefon ce este disponibil.</div>
+          <div className="wrap">Sorturi de râu, după lista din 2012. Desene orientative. Confirmați la telefon sortul, dimensiunea și disponibilitatea.</div>
         </figcaption>
       </figure>
     </section>
