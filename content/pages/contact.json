@@ -1,107 +1,44 @@
 {
-  "id": 21,
+  "id": 8,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Două puncte de lucru în București. Sunați la cel mai apropiat de dumneavoastră."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "locations",
+      "contact": true
+    },
+    {
+      "blockType": "ambulance",
+      "title": "Ambulanță și pet taxi",
+      "text": "Puteți solicita serviciile ambulanței noastre la telefon.",
+      "href": "/ambulanta-pet-taxi"
+    },
+    {
+      "blockType": "text",
+      "title": "E-mail",
+      "text": [
+        "Adresa generală: [{{email}}](mailto:{{email}})"
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Prețuri",
+      "tone": "pale",
+      "text": [
+        "Pentru lista de prețuri actualizată, sunați la Tineretului, [{{locations.0.contact.phone}}](tel:0213304070) sau [{{locations.0.contact.mobile}}](tel:0729668972), ori la Bucureștii Noi, [{{locations.1.contact.phone}}](tel:0216671037) sau [{{locations.1.contact.mobile}}](tel:0729668942)."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "programul farmaciilor, programul de sărbători, locurile de parcare și mijloacele de transport din apropiere."
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "Adrese, telefoane, e-mail și program Healthy Vet: Tineretului, sector 4 și Bucureștii Noi, sector 1."
+  }
 }

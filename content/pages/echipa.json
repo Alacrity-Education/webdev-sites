@@ -1,0 +1,143 @@
+{
+  "id": 6,
+  "slug": "echipa",
+  "title": "Echipa",
+  "_status": "published",
+  "hero": {
+    "title": "Echipa Healthy Vet",
+    "lead": "Medici, asistenți și groomeri, devotați și iubitori de animale.",
+    "photo": {
+      "$ref": "media/5"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "team",
+      "groups": [
+        {
+          "title": "Medici veterinari",
+          "people": [
+            {
+              "name": "Oana Elena Girneata",
+              "role": "Doctor medic veterinar",
+              "photo": {
+                "$ref": "media/101"
+              }
+            },
+            {
+              "name": "Adrian Marin",
+              "role": "Doctor medic veterinar",
+              "photo": {
+                "$ref": "media/102"
+              }
+            },
+            {
+              "name": "Janeta Veronica Serafim",
+              "role": "Doctor medic veterinar",
+              "photo": {
+                "$ref": "media/103"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Asistenți veterinari",
+          "people": [
+            {
+              "name": "Bogdan Cristian Dinu",
+              "role": "Asistent veterinar",
+              "photo": {
+                "$ref": "media/104"
+              }
+            },
+            {
+              "name": "Claudia Andreea Preda",
+              "role": "Asistent veterinar",
+              "photo": {
+                "$ref": "media/105"
+              }
+            },
+            {
+              "name": "Andreea Tanase",
+              "role": "Asistent veterinar",
+              "photo": {
+                "$ref": "media/106"
+              }
+            },
+            {
+              "name": "Gratiela Ana Utina",
+              "role": "Asistent veterinar",
+              "photo": {
+                "$ref": "media/107"
+              }
+            },
+            {
+              "name": "Grigore Andreea Nicoleta",
+              "role": "Asistent veterinar",
+              "photo": {
+                "$ref": "media/108"
+              }
+            },
+            {
+              "name": "Piron Ionut Gabriel",
+              "role": "Asistent veterinar",
+              "photo": {
+                "$ref": "media/109"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Cosmetică",
+          "people": [
+            {
+              "name": "Iulia Popescu",
+              "role": "Expert groomer",
+              "photo": {
+                "$ref": "media/111"
+              }
+            },
+            {
+              "name": "Vlad Anghel",
+              "role": "Expert groomer",
+              "photo": {
+                "$ref": "media/112"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Conducere",
+          "people": [
+            {
+              "name": "Liviu Balosache",
+              "role": "General Manager, economist"
+            },
+            {
+              "name": "Mariana Tutulescu",
+              "role": "Manager, doctor medic veterinar"
+            },
+            {
+              "name": "Elena Coman",
+              "role": "Asistent manager",
+              "photo": {
+                "$ref": "media/110"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Căutați un anumit medic?",
+      "text": [
+        "Sunați la cabinet, [{{locations.0.contact.phone}}](tel:0213304070) sau [{{locations.0.contact.mobile}}](tel:0729668972), și întrebați când îl găsiți."
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Echipa Healthy Vet: medici veterinari, asistenți, groomeri și conducere."
+  }
+}

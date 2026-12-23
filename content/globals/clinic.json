@@ -1,0 +1,73 @@
+{
+  "name": "Healthy Vet",
+  "official": { "url": "https://www.healthy-vet.ro/", "label": "healthy-vet.ro" },
+  "email": "office@healthy-vet.ro",
+  "facebook": "https://www.facebook.com/HealthyVet",
+  "locations": [
+    {
+      "id": "tineretului",
+      "name": "Tineretului",
+      "offers": ["Cabinet veterinar", "farmacie", "pet shop", "cosmetică"],
+      "address": {
+        "lines": ["Str. Constantin Rădulescu-Motru nr. 6,", "bl. 35, parter, sector 4, București"],
+        "near": "Zona Piața Norilor",
+        "point": [44.414316, 26.106925]
+      },
+      "contact": { "phone": "021 330 40 70", "mobile": "0729 668 972", "email": "ao@healthy-vet.ro" },
+      "hours": [
+        {
+          "service": "cabinet",
+          "label": "Cabinet",
+          "week": [["9:00", "20:00"], ["9:00", "20:00"], ["9:00", "20:00"], ["9:00", "20:00"], ["9:00", "20:00"], ["10:00", "17:00"], null]
+        },
+        {
+          "service": "cosmetica",
+          "label": "Cosmetică, programări",
+          "week": [["9:00", "20:00"], ["9:00", "20:00"], ["9:00", "20:00"], ["9:00", "20:00"], ["9:00", "20:00"], ["9:00", "17:00"], ["9:00", "15:00"]]
+        }
+      ]
+    },
+    {
+      "id": "bucurestii-noi",
+      "name": "Bucureștii Noi",
+      "offers": ["Farmacie", "pet shop", "cosmetică"],
+      "address": {
+        "lines": ["B-dul Bucureștii Noi nr. 70,", "bl. 11, parter, sector 1, București"],
+        "point": [44.486999, 26.037963]
+      },
+      "contact": { "phone": "021 667 10 37", "mobile": "0729 668 942", "email": "sj@healthy-vet.ro" },
+      "hours": [
+        {
+          "service": "cosmetica",
+          "label": "Cosmetică, programări",
+          "week": [["9:00", "20:00"], ["9:00", "20:00"], ["9:00", "20:00"], ["9:00", "20:00"], ["9:00", "20:00"], ["9:00", "17:00"], ["9:00", "15:00"]]
+        }
+      ]
+    }
+  ],
+  "ambulance": { "phones": ["021 330 40 70", "0727 312 842"] },
+  "services": [
+    "Consultații și tratamente de urgență",
+    "Medicină preventivă",
+    "Chirurgie generală și ortopedică",
+    "Analize de laborator (sânge și urină)",
+    "Ecografie abdominală",
+    "Cardiologie",
+    "Gastroenteroscopie",
+    "Stomatologie",
+    "Fizioterapie",
+    "Neurologie",
+    "Dermatologie",
+    "Microcipare și pașaport",
+    "Consiliere nutrițională și comportamentală"
+  ],
+  "theme": {
+    "brand": "#84318d",
+    "deep": "#6b2673",
+    "accent": "#d4186f",
+    "ink": "#2c2430",
+    "muted": "#635866",
+    "pale": "#f8f1f8",
+    "line": "#dfcfe1"
+  }
+}

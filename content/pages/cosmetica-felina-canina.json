@@ -1,0 +1,71 @@
+{
+  "id": 5,
+  "slug": "cosmetica-felina-canina",
+  "title": "Cosmetică",
+  "_status": "published",
+  "hero": {
+    "title": "Cosmetică felină și canină",
+    "lead": "Un ambient prietenos pentru răsfăț și alint, într-un cadru profesionist.",
+    "photo": {
+      "$ref": "media/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "locations",
+      "title": "Programări și informații",
+      "service": "cosmetica"
+    },
+    {
+      "blockType": "split",
+      "photo": {
+        "$ref": "media/23"
+      },
+      "title": "Saloanele noastre",
+      "tone": "pale",
+      "text": [
+        "Expert groomerii salonului nostru de cosmetică felină și canină vă pun la dispoziție cele mai noi tehnici de grooming, produse de pet styling și echipamente profesionale de ultimă generație.",
+        "Pentru că animăluțul dvs. merită ce e mai bun, vă întâmpinăm cu o gamă variată de servicii cosmetice."
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "După o vizită la noi",
+      "photos": [
+        {
+          "$ref": "media/24"
+        },
+        {
+          "$ref": "media/25"
+        },
+        {
+          "$ref": "media/26"
+        },
+        {
+          "$ref": "media/28"
+        },
+        {
+          "$ref": "media/22"
+        },
+        {
+          "$ref": "media/65"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Prețuri",
+      "tone": "pale",
+      "text": [
+        "Pentru lista de prețuri actualizată, sunați la Tineretului, [{{locations.0.contact.phone}}](tel:0213304070) sau [{{locations.0.contact.mobile}}](tel:0729668972), ori la Bucureștii Noi, [{{locations.1.contact.phone}}](tel:0216671037) sau [{{locations.1.contact.mobile}}](tel:0729668942)."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "lista serviciilor de cosmetică, durata și prețurile."
+    }
+  ],
+  "meta": {
+    "description": "Cosmetică felină și canină Healthy Vet în Tineretului și Bucureștii Noi: telefoane și program pentru programări."
+  }
+}

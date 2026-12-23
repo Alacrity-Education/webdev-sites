@@ -1,0 +1,85 @@
+{
+  "id": 2,
+  "slug": "cabinet-veterinar",
+  "title": "Cabinet veterinar",
+  "_status": "published",
+  "hero": {
+    "title": "Cabinet veterinar",
+    "lead": "Mai bine prevenim decât să tratăm.",
+    "photo": {
+      "$ref": "media/4"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "locations",
+      "ids": [
+        "tineretului"
+      ],
+      "service": "cabinet"
+    },
+    {
+      "blockType": "services",
+      "title": "Servicii",
+      "tone": "pale",
+      "text": [
+        "Cabinetul acoperă o gamă largă de servicii veterinare:"
+      ]
+    },
+    {
+      "blockType": "split",
+      "photo": {
+        "$ref": "media/11"
+      },
+      "title": "Medicii noștri",
+      "text": [
+        "Din dorința de a-i oferi micului membru al familiei o viață cât mai sănătoasă și echilibrată, cabinetul veterinar Healthy Vet a selectat o echipă de medici bine pregătiți, specializați pe terapia de urgență, devotați și dornici să acorde ajutorul animăluțului dvs."
+      ],
+      "actions": [
+        {
+          "label": "Echipa",
+          "href": "/echipa"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "În cabinet",
+      "photos": [
+        {
+          "$ref": "media/18"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/15"
+        },
+        {
+          "$ref": "media/16"
+        },
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/57"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Prețuri",
+      "tone": "pale",
+      "text": [
+        "Pentru lista de prețuri actualizată, sunați la Tineretului, [{{locations.0.contact.phone}}](tel:0213304070) sau [{{locations.0.contact.mobile}}](tel:0729668972), ori la Bucureștii Noi, [{{locations.1.contact.phone}}](tel:0216671037) sau [{{locations.1.contact.mobile}}](tel:0729668942)."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "cum se procedează la urgențele din afara programului, ce specii sunt tratate și programul de sărbători."
+    }
+  ],
+  "meta": {
+    "description": "Cabinetul veterinar Healthy Vet din Tineretului, sector 4: program, telefoane și servicii, de la consultații și urgențe la chirurgie, ecografie și analize."
+  }
+}

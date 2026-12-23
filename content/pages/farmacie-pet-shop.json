@@ -1,0 +1,92 @@
+{
+  "id": 4,
+  "slug": "farmacie-pet-shop",
+  "title": "Farmacie și pet shop",
+  "_status": "published",
+  "hero": {
+    "title": "Farmacie și pet shop",
+    "lead": "Medicamente, diete, hrană și accesorii, în Tineretului și în Bucureștii Noi.",
+    "photo": {
+      "$ref": "media/3"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "locations",
+      "service": "farmacie"
+    },
+    {
+      "blockType": "placeholder",
+      "text": "programul farmaciilor. Sunați înainte de a veni."
+    },
+    {
+      "blockType": "list",
+      "title": "În farmacie",
+      "tone": "pale",
+      "text": [
+        "Farmaciile Healthy Vet vă pun la dispoziție o gamă variată de produse, în jur de 4000:"
+      ],
+      "items": [
+        "antiinfecțioase",
+        "antiinflamatorii",
+        "analgezice",
+        "antialergice",
+        "hepatoprotectoare",
+        "tonice cardiace",
+        "produse hormonale",
+        "soluții oftalmice și otice",
+        "antiparazitare interne și externe",
+        "produse topice",
+        "suplimente vitaminice și minerale",
+        "dezinfectante",
+        "furaje",
+        "insecticide",
+        "raticide"
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Diete și hrană",
+      "photo": {
+        "$ref": "media/34"
+      },
+      "text": [
+        "**Diete veterinare:** Hill’s, Royal Canin, Virbac, Purina, destinate tratării diferitelor afecțiuni urinare, renale, hepatice, gastrointestinale, articulare și dermatologice.",
+        "**Hrană:** Orijen, Acana, Belcando, Applaws, Eukanuba, Schesir.",
+        "Medicii veterinari din farmaciile noastre vă ajută să stabiliți o alimentație optimă, în funcție de vârsta, talia și rasa animalului dvs., și vă dau sfaturi utile de întreținere și îngrijire."
+      ]
+    },
+    {
+      "blockType": "text",
+      "id": "comenzi",
+      "tone": "pale",
+      "title": "Comenzi telefonice",
+      "text": [
+        "Orice produs indisponibil în stocul nostru poate fi comandat telefonic și pus la dispoziția dvs. în maximum 48 de ore.",
+        "Tineretului: [{{locations.0.contact.mobile}}](tel:0729668972)",
+        "Bucureștii Noi: [{{locations.1.contact.mobile}}](tel:0729668942)"
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "În magazin",
+      "photos": [
+        {
+          "$ref": "media/37"
+        },
+        {
+          "$ref": "media/56"
+        },
+        {
+          "$ref": "media/53"
+        },
+        {
+          "$ref": "media/40"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Farmacie veterinară și pet shop Healthy Vet în Tineretului și Bucureștii Noi: medicamente, diete, hrană, accesorii și comenzi la telefon."
+  }
+}
