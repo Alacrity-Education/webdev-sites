@@ -45,6 +45,7 @@ export default function Home() {
         <div>
           <h2>Sediul social</h2>
           <Address />
+          <p>Vă rugăm să sunați înainte de a veni.</p>
         </div>
       </section>
     </>

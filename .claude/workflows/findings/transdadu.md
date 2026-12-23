@@ -29,7 +29,7 @@ The original menu is flat, with three items. The order is kept.
 
 ## Decisions and lessons
 
-- The firm's facts are few, so the site has three pages and no general text.
+- Three pages, the same as the original menu, and no general text.
 - Header logo: the round badge with its "TD", drawn again as SVG, beside the name traced from the published logo. Blue #233AAD, grey-blue #B9C5D0 and #8CA4AD.
 - The motif is the round badge: it frames the linked photo on the first screen, holds our own lorry drawing on inner pages and marks the list of offer details.
 - The photo is 726 x 546 px. In a 580 px circle it stays sharp enough; a full-width picture would not.

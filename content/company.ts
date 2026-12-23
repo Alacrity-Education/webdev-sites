@@ -8,7 +8,7 @@ export const TOWN = 'Cluj-Napoca, jud. Cluj'
 export const MAP = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Bulevardul 21 Decembrie 1989 137, Cluj-Napoca')}`
 
 /** Linked from the firm's own home page. */
-export const PHOTO = { src: 'https://transdadu.ro/images/cotton-flower.jpg', width: 726, height: 546, alt: 'Dubă de marfă în mers, văzută din față' }
+export const PHOTO = { src: 'https://transdadu.ro/images/cotton-flower.jpg', width: 726, height: 546, alt: 'Dubă de marfă albă, văzută din față' }
 
 /** Our suggestion of what helps with an offer: the list on /detalii and the empty lines of the prepared e-mail. */
 export const REQUEST: [string, string][] = [
