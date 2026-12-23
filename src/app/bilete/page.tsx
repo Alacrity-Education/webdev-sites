@@ -58,7 +58,7 @@ export default async function Page() {
               lor intră gratuit, cu bilet onorific, în limita locurilor.
             </p>
             <p className="soft">
-              Prețuri din decembrie 2026. Unele evenimente au preț propriu, scris în program.
+              Prețurile se pot schimba. Unele evenimente au preț propriu, scris în program.
             </p>
             <p>
               <Ext href={doc('9c8cad8f12db42a2b4b0179bf3f26776')}>Lista de prețuri (PDF)</Ext>

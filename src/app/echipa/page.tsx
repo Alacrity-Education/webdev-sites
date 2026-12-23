@@ -82,8 +82,7 @@ export default function Page() {
           </React.Fragment>
         ))}
         <p className="soft">
-          Echipa din decembrie 2026, când era în desfășurare concursul pentru postul de
-          contabil-{'\u2060'}șef.
+          Pentru componența actuală, întreabă la secretariat.
         </p>
       </Section>
     </>
