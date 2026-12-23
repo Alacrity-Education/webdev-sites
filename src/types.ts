@@ -21,7 +21,7 @@ export type Clinic = {
   official: { url: string; label: string }
   phone: string
   fax: string
-  /** How old the contact details are, and the request to phone first. */
+  /** The date of the details and the request to phone first. */
   note: string
   address: { lines: string[]; map: string }
 }

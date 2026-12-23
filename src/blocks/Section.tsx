@@ -45,5 +45,5 @@ export const Section: React.FC<SectionProps & { wide?: boolean; children?: React
   )
 }
 
-/** Where the facts of a section come from and when they were read. */
+/** A short line under a section. */
 export const Source: React.FC<{ children: React.ReactNode }> = ({ children }) => <p className="source">{children}</p>
