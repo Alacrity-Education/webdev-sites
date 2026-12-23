@@ -312,7 +312,7 @@ const Entries: React.FC<{ items: NewsDoc[] }> = ({ items }) => (
             </p>
           )}
           <p>
-            <A href={n.href}>{n.linkLabel ?? 'Pagina de pe site-ul oficial'}</A>
+            <A href={n.href}>{n.linkLabel ?? 'Detalii, pe site-ul oficial'}</A>
           </p>
         </div>
       </li>
