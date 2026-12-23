@@ -8,7 +8,7 @@ export default function NotFound() {
     <Hero
       hero={{
         title: 'Pagina nu a fost găsită',
-        lead: 'Adresa nu există sau a fost schimbată. Folosiți meniul ori mergeți la una dintre paginile de mai jos.',
+        lead: 'Adresa nu există sau a fost schimbată. Folosiți meniul sau alegeți una dintre pagini.',
         actions: [
           { label: 'Pagina de început', href: '/' },
           { label: 'Produse', href: '/produse' },

@@ -1,5 +1,5 @@
 import React from 'react'
-import { Buttons, joined, Paragraphs } from '@/components/Md'
+import { A, Buttons, joined, Paragraphs } from '@/components/Md'
 import type { Action } from '@/types'
 
 /** The delivery area: text beside a drawing of the two counties. */
@@ -35,7 +35,7 @@ export const Delivery: React.FC<{ id?: string; title: string; figure: string; fi
         </svg>
         <figcaption>
           <span className="legend">Municipiul Satu Mare, unde este sediul firmei</span>
-          Contururi: <a href="https://www.geoboundaries.org/">geoBoundaries</a>, CC BY 4.0
+          Contururi simplificate după <A href="https://www.geoboundaries.org/">geoBoundaries</A>, licența <A href="https://creativecommons.org/licenses/by/4.0/deed.ro">CC BY 4.0</A>
         </figcaption>
       </figure>
     </div>

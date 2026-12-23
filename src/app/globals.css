@@ -17,7 +17,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 1rem); -webkit-text-size-adjust: 100%; }
-body { margin: 0; overflow-x: clip; background: #fff; color: var(--ink); font: 400 1.1875rem/1.5 var(--f-sans), 'Century Gothic', sans-serif; }
+body { display: flex; flex-direction: column; min-height: 100dvh; margin: 0; overflow-x: clip; background: #fff; color: var(--ink); font: 400 1.1875rem/1.5 var(--f-sans), 'Century Gothic', sans-serif; }
 h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
 ul { list-style: none; }
 img { display: block; max-width: 100%; height: auto; }
@@ -39,6 +39,8 @@ p { text-wrap: pretty; }
 .lead { max-width: 40rem; font-size: clamp(1.1875rem, 1.7vw, 1.4375rem); line-height: 1.4; }
 .ext { font-size: .85em; }
 a[href^='tel:'] { white-space: nowrap; }
+
+main { flex: 1; min-width: 0; }
 
 /* Buttons */
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; }

@@ -19,6 +19,7 @@ The original menu is flat, with three items. It is kept in the same order.
 - The seven groups are split in "Alimentare" and "Pentru casă", because foil and rubbish bags are not food.
 - Pack sizes are read from the labels in the firm's photos, introduced by "În fotografie", with a request to phone above the list.
 - All product photos are linked. `public/images/distribuire.jpg` (share image) is composed from three of them.
+- The tinned food photo is shown enlarged on its label (`zoom` and `origin` in `produse.json`).
 - Colours and wordmark: the green, white and lime of the firm's header. Font: Jost, close to Century Gothic.
 - `public/images/judete.svg`: outlines of the two counties from geoBoundaries (ROU ADM1, CC BY 4.0), simplified. The credit under the map must stay.
 
@@ -32,6 +33,7 @@ Opening hours, minimum order, delivery days, tax number (CUI), trade register nu
 - How many shops and food units are supplied today, and what kinds?
 - How is an order placed, and is there a price list for shops?
 - Which of the two phone numbers should come first?
+- Is there a newer photo of the tinned food?
 - Are there photos of the warehouse, the vehicles or the team?
 - Is there a logo file?
 
