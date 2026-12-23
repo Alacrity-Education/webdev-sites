@@ -25,22 +25,22 @@ Official site: https://www.bjbraila.ro. Language: Romanian only, as there.
 
 Changes: Interes public moved from the footer to the bar; catalogue items grouped under Catalog.
 
-## Which source was used where official pages differ
+## Which source was used
 
 - Main phone 0239 611 292 (contact page); 0239 626 128 is shown for Strada Belvedere.
 - E-mail bjpi@bjbraila.ro (contact page).
-- Section hours from the section pages, not from the 2023 regulation.
+- Section hours from the section pages.
 - Founding decree: 23 August 1881, as on the history page and the facsimile.
 - Prices: the 2026 list.
 - Panait Istrati quote on the front page: printed on the cover of every Ex Libris issue.
 - Workshop hours: the weekly posters from 16 November to 19 December 2026.
 
-## Open placeholders
+## Questions for the library
 
 Holiday hours 21 Dec 2026 to 6 Jan 2027 and summer hours; events after 19 Dec 2026; currency of the
 late fee; period of the "most borrowed" percentages; review texts; Robotics Club age; photos of the
-two branches; contact list confirmation; activity reports 2022, 2023, 2025; step-free access,
-parking and Facebook address. In the pages they are `placeholder` blocks or `{{…}}` in text.
+two branches; is the contact list right; activity reports 2022, 2023, 2025; step-free access,
+parking and Facebook address? In the pages they are `placeholder` blocks or `{{…}}` in text.
 
 ## What to edit
 
