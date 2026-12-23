@@ -124,7 +124,7 @@ const Marks: React.FC<Base & { list: string[]; ordered?: boolean; actions?: Acti
 }
 
 /** Adverts by kind of property, each with the price and the day it was published. */
-type Offer = { title: string; facts: string; price: string; date: string; code: string; href: string }
+type Offer = { title: string; facts: string; price: string; negotiable?: boolean; date: string; code: string; href: string }
 type OfferGroup = { id: string; title: string; all: Action; offers?: Offer[]; text?: string }
 const Offers: React.FC<Base & { groups: OfferGroup[] }> = ({ groups, ...s }) => (
   <Section {...s}>
@@ -150,7 +150,10 @@ const Offers: React.FC<Base & { groups: OfferGroup[] }> = ({ groups, ...s }) => 
                   <span>Cod {o.code}</span>
                   <span>{o.date}</span>
                 </p>
-                <p className="offer-price">{tight(o.price)}</p>
+                <p className="offer-price">
+                  {tight(o.price)}
+                  {o.negotiable && <span>negociabil</span>}
+                </p>
               </li>
             ))}
           </ul>

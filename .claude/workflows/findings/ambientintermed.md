@@ -38,7 +38,7 @@ Built on 23 December 2026 for https://www.ambient-intermed.ro/ (Romanian only). 
 
 ## Choices
 
-- Listings show 41 adverts, all from 2017, each with its date, code and price, under a heading with the year and a request to phone.
+- Listings show 41 adverts, all from 2017, each with its date, code, price and "negociabil" where the advert has it, under a heading with the year and a request to phone.
 - The number of rooms of the Kamsas flats comes from the floor plans. Prices per square metre stand under "Prețuri de la începutul construcției", with a request to phone.
 - "Peste 20 de imobile construite" carries the year of its page, 2016.
 - The four construction photos have no caption with a place: the company names none.

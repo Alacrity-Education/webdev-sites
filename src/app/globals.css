@@ -169,7 +169,8 @@ figcaption { margin-top: .75rem; }
 .offers li p > span { display: block; }
 .offer-title a { font-weight: 700; }
 .offer-title a:not(:hover) { text-decoration-color: transparent; }
-.offer-price { grid-column: 2; grid-row: 1; font-size: 1.25rem; font-weight: 700; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.offer-price { grid-column: 2; grid-row: 1; max-width: 6.5rem; font-size: 1.25rem; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+.offer-price span { color: var(--muted); font-size: 1rem; font-weight: 400; }
 .offer-code { grid-column: 1 / -1; color: var(--muted); font-size: 1rem; }
 .offer-code span { display: inline-block !important; margin-right: 1rem; }
 .offers > p { margin-top: 1rem; }
@@ -178,7 +179,7 @@ figcaption { margin-top: .75rem; }
   .offers li { grid-template-columns: minmax(0, 1fr) 11rem 11rem; align-items: center; }
   .offer-code { grid-column: 2; grid-row: 1; }
   .offer-code span { display: block !important; margin: 0; }
-  .offer-price { grid-column: 3; }
+  .offer-price { grid-column: 3; max-width: none; }
 }
 
 /* Flats of the Kamsas project */
