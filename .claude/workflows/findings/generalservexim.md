@@ -17,6 +17,7 @@ Romanian only, 21 pages. Sources: the firm's own pages.
 | Non-toxice / Insecticide | heading in the dropdown and section `/non-toxice#insecticide`: X-trap Prison, X-trap, one page each |
 | Contact | `/contact` |
 | Home, "Servicii deratizare-dezinsectie" | `/servicii`, added to the menu before Contact |
+| Home, "Detalii" at the services, to www.dezinsectie-deratizare.ro | not linked; see the questions below |
 | Home, "Stiati ca" | `/stiati-ca`, linked from the home page and the footer |
 
 ## Questions for the firm
@@ -24,6 +25,8 @@ Romanian only, 21 pages. Sources: the firm's own pages.
 - Which products and packs do you sell now, and at what prices?
 - What are the authorisation numbers, current labels and safety data sheets of the products?
 - Where do you offer pest control services, at what rates and hours?
+- Does www.dezinsectie-deratizare.ro present your own services, and should the services page link to it?
+- Is KO Trap meant for rodents only, or for insects too? The page says rodents.
 - What are the opening hours and the street address in Crevedia?
 - Which company data (CUI, trade register number) should the contact page show?
 - Which first-aid and disposal instructions stand on the labels today?
