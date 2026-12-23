@@ -1,6 +1,6 @@
 # panteraguard
 
-Source: https://panteraguard.ro/ (Romanian only), read on 23 December 2026. `robots.txt` allows all. No terms page, no copyright notice.
+Source: https://panteraguard.ro/ (Romanian only), read on 23 December 2026. `robots.txt` allows all.
 
 ## Original menu and where each item went
 
@@ -15,20 +15,21 @@ A flat menu of five items; kept flat, same order and labels.
 | Contact | `/contact` |
 | Pantera Ecologica (linked from the text of Servicii) | `/curatenie`, linked from `/servicii`, the home page and the footer |
 
-## Open placeholders
+## Questions for the company
 
-- Operating licence (number, validity), area served, how prices are set (`/servicii`).
-- Training authorisations in force; dates, length and price of courses (`/instruire`).
-- Opening hours, dispatch phone number, privacy information (`/contact`).
+- What are the number and validity of the operating licence, which area is served and how are prices set (`/servicii`)?
+- Which training authorisations are in force, and when are the courses, how long and at what price (`/instruire`)?
+- What are the opening hours, dispatch phone number and privacy information (`/contact`)?
+- What are today's figures of staff and equipment (`/dotari`)?
 
 ## Choices to confirm with the company
 
-- The figures on `/dotari` are shown only there, dated "până în 2014", with a request to phone. Question: today's figures?
+- The figures on `/dotari` are shown only there, with a request to phone.
 - Price of the control for explosives and radioactive substances: visitors are asked to phone.
-- Training authorisation: no law or authority is named; the one in force is an open question.
+- Training authorisation: the one in force is an open question.
 - The emblem in the header is redrawn from the banner, in the flat form it has on the cars.
-- Diacritics added. Repeated lines in the cleaning lists are shown once; hand tools are summed up as "unelte de mână".
-- The two certificates and the plan to buy ATVs are left out.
+- In the cleaning lists, hand tools are summed up as "unelte de mână".
+- The two certificates and the plan to buy ATVs are not used.
 - The administrative office is shown first, as the address for visits; the registered office is on `/contact`. The map link opens the institute building at that address in OpenStreetMap (way 166324277).
 
 ## For the next site
