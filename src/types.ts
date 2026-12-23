@@ -28,6 +28,8 @@ export type Product = {
   /** Protection class of the shoe: S1, S1P, S2, S3, S5. */
   cls?: string
   norms?: string[]
+  /** Only where the Hungarian catalogue words them differently. */
+  normsHu?: string[]
   /** Chairs, in cm, as text: back width, seat depth, total height. Load in kg, warranty in months. */
   dims?: { back?: string; seat?: string; height?: string; load?: string; warranty?: string }
   /** Left out when there is no photo of the company's own to show. */

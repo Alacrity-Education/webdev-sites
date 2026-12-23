@@ -19,11 +19,12 @@ export async function ProductPage({ product: p, lang }: { product: Product; lang
   const cat = CATS.find((x) => x.id === p.cat)
   const chair = p.group === 'scaune'
   const cm = (v?: string) => v && `${v} cm`
+  const norms = (lang === 'hu' && p.normsHu) || p.norms
   const facts = [
     [t.kind, chair ? kindLabel(lang, p) : p.kind && !cat ? kindLabel(lang, p) : undefined],
     [t.cls, p.cls],
     [t.sizes, p[lang].sizes === '?' ? t.ask : p[lang].sizes],
-    [p.norms?.some((n) => OLD.test(n)) ? t.normsOld : t.norms, p.norms?.join('\n')],
+    [norms?.some((n) => OLD.test(n)) ? t.normsOld : t.norms, norms?.join('\n')],
     [t.back, cm(p.dims?.back)],
     [t.seat, cm(p.dims?.seat)],
     [t.height, cm(p.dims?.height)],
