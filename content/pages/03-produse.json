@@ -1,0 +1,75 @@
+{
+  "id": 3,
+  "slug": "produse",
+  "title": "Produse",
+  "meta": { "description": "Scule pentru așchiere, portscule, fluide și aparate de măsură; matrițe, piese de schimb, scule la temă și reascuțiri la comandă, la Ratis Serv, Roman." },
+  "hero": {
+    "title": "Produse",
+    "lead": "Ce găsiți la noi gata făcut și ce executăm la comandă. Pentru preț și termen, sunați sau scrieți-ne."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "scule",
+      "title": "Scule așchietoare și consumabile",
+      "list": [
+        "Scule pentru așchiere",
+        "Accesorii și portscule",
+        "Mașini industriale",
+        "Fluide pentru prelucrarea metalelor",
+        "Produse pentru curățare, protecție și conservare",
+        "Aparate de măsură și control"
+      ],
+      "image": { "$ref": "media/8" }
+    },
+    {
+      "blockType": "names",
+      "tone": "pale",
+      "title": "Printre partenerii noștri",
+      "items": ["ATI Stellram", "Hartner", "Klaeger (Germania)", "Master Chemical Corporation", "Kemmler", "Wollschläger", "TaeguTec"],
+      "text": "Întrebați la telefon ce mărci și ce produse sunt disponibile acum: [0233 208 211](tel:+40233208211)."
+    },
+    {
+      "blockType": "services",
+      "title": "La comandă",
+      "items": [
+        {
+          "id": "matrite",
+          "title": "Matrițe",
+          "text": "Fabricația de matrițe este unul dintre domeniile pentru care producem piese și subansamble.",
+          "ask": "Trimiteți desenul sau modelul 3D și spuneți-ne materialul."
+        },
+        {
+          "id": "piese-de-schimb",
+          "title": "Piese de schimb",
+          "text": "Executăm piese prin strunjire și frezare, din oțel, inox, titan, aluminiu, alamă, aliaje de cupru sau materiale plastice.",
+          "ask": "Trimiteți desenul piesei și numărul de bucăți."
+        },
+        {
+          "id": "sisteme-de-reciclare",
+          "title": "Sisteme de reciclare",
+          "ask": "Spuneți-ne ce aveți de reciclat și în ce cantitate."
+        },
+        {
+          "id": "serie-mica",
+          "title": "Serie mică și înaltă precizie",
+          "text": "Pentru control avem mașină de măsurat 3D DEA, coloană digitală, micrometre și rugozimetru Mitutoyo.",
+          "ask": "Trimiteți desenul cu toleranțele și mărimea seriei."
+        },
+        {
+          "id": "scule-la-tema",
+          "title": "Scule la temă",
+          "ask": "Trimiteți schița sculei, materialul de prelucrat și mașina pe care o folosiți."
+        },
+        {
+          "id": "reascutiri",
+          "title": "Reascuțiri",
+          "text": "În atelier avem o mașină de rectificat ANCA GX7, în 5 axe.",
+          "ask": "Spuneți-ne tipul sculei, diametrul și numărul de bucăți."
+        }
+      ]
+    },
+    { "blockType": "placeholder", "text": "descrierea fiecărei categorii de produse la comandă, cu termene și exemple." }
+  ],
+  "_status": "published"
+}

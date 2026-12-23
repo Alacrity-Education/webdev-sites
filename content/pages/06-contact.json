@@ -1,0 +1,43 @@
+{
+  "id": 6,
+  "slug": "contact",
+  "title": "Contact",
+  "meta": { "description": "Ratis Serv, Aleea Vasile Lupu nr. 7, Roman, județul Neamț. Telefon 0233 208 211, office@ratis.ro. Cum cereți o ofertă de preț." },
+  "hero": { "title": "Contact" },
+  "layout": [
+    { "blockType": "contact", "image": { "$ref": "media/6" } },
+    {
+      "blockType": "offer",
+      "id": "oferta",
+      "tone": "pale",
+      "title": "Cereți o ofertă",
+      "text": "Scrieți-ne pe e-mail. Ca să primiți un răspuns util din prima, spuneți-ne:",
+      "columns": [
+        {
+          "title": "Pentru o piesă",
+          "list": ["desenul sau modelul 3D: STEP, IGES, DXF sau DWG", "materialul", "numărul de bucăți", "termenul dorit"],
+          "link": { "label": "Scrieți pentru o piesă", "href": "mailto:office@ratis.ro?subject=Cerere%20de%20ofert%C4%83%20pentru%20o%20pies%C4%83&body=Material%3A%0ANum%C4%83r%20de%20buc%C4%83%C8%9Bi%3A%0ATermen%20dorit%3A%0ATelefon%3A%0A%0A(ata%C8%99a%C8%9Bi%20desenul%3A%20STEP%2C%20IGES%2C%20DXF%20sau%20DWG)" }
+        },
+        {
+          "title": "Pentru scule",
+          "list": ["codul sau tipul sculei", "materialul pe care îl prelucrați", "cantitatea", "localitatea de livrare"],
+          "link": { "label": "Scrieți pentru scule", "href": "mailto:office@ratis.ro?subject=Cerere%20de%20ofert%C4%83%20pentru%20scule&body=Cod%20sau%20tip%20scul%C4%83%3A%0AMaterial%20prelucrat%3A%0ACantitate%3A%0ALocalitatea%20de%20livrare%3A%0ATelefon%3A" }
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "id": "cariere",
+      "columns": [
+        {
+          "title": "Cariere",
+          "text": [
+            "Vreți să lucrați la Ratis Serv? Sunați la [0233 208 211](tel:+40233208211) sau scrieți la [office@ratis.ro](mailto:office@ratis.ro?subject=Cariere) și întrebați ce posturi sunt libere."
+          ],
+          "placeholder": "posturile libere și condițiile de angajare."
+        }
+      ]
+    }
+  ],
+  "_status": "published"
+}

@@ -1,0 +1,87 @@
+{
+  "id": 4,
+  "slug": "tehnologie",
+  "title": "Tehnologie",
+  "meta": { "description": "Strunguri și centre de frezare CNC în 3, 4 și 5 axe la Ratis Serv, Roman: dimensiuni de lucru, materiale, aparate de măsură și formate CAD acceptate." },
+  "hero": {
+    "title": "Tehnologie",
+    "lead": "Strunjim și frezăm pe mașini CNC, până la 5 axe. Verificați dimensiunile piesei, apoi trimiteți-ne desenul."
+  },
+  "layout": [
+    {
+      "blockType": "fit",
+      "id": "capabilitati",
+      "title": "Capabilități tehnologice",
+      "text": "Dimensiunile maxime de lucru sunt cele din catalogul firmei din 2017. Confirmați-le la [0233 208 211](tel:+40233208211) înainte de comandă."
+    },
+    {
+      "blockType": "columns",
+      "tone": "pale",
+      "columns": [
+        {
+          "title": "Materiale",
+          "list": [
+            "Oțel nealiat: S235, S355, C15, C45 și altele",
+            "Oțel aliat: 16MnCr5, 100Cr6 și altele",
+            "Oțel inoxidabil",
+            "Titan",
+            "Aluminiu și aliaje de aluminiu",
+            "Alamă și aliaje de cupru",
+            "Materiale plastice"
+          ]
+        },
+        {
+          "title": "Semifabricate",
+          "list": ["Rotunde", "Pătrate", "Hexagonale", "Plăci și alte forme"]
+        },
+        {
+          "title": "Domenii",
+          "list": ["Aerospațial", "Auto", "Feroviar și energie", "Matrițe", "Echipamente de ridicat", "Mecanică generală"]
+        }
+      ]
+    },
+    {
+      "blockType": "equipment",
+      "id": "dotare",
+      "title": "Dotare",
+      "images": [{ "$ref": "media/3" }, { "$ref": "media/2" }],
+      "columns": [
+        {
+          "title": "Prelucrare",
+          "list": [
+            "2 strunguri CNC, dintre care unul cu scule antrenate",
+            "6 centre de frezare CNC, în 3, 4 și 5 axe",
+            "Mașină de rectificat ANCA GX7, în 5 axe",
+            "Ferăstrău cu bandă CNC, pentru diametre de până la 220 mm"
+          ]
+        },
+        {
+          "title": "Măsurare și control",
+          "list": [
+            "Mașină de măsurat 3D DEA",
+            "Coloană digitală Mitutoyo",
+            "20 de micrometre digitale Mitutoyo, de exterior și de interior",
+            "16 șublere digitale Mitutoyo, Mahr și Holex",
+            "Rugozimetru digital Mitutoyo",
+            "Durimetru",
+            "Refractometru pentru controlul emulsiei",
+            "Calibre pentru filete și găuri",
+            "Aparat pentru verificarea periodică a nivelului mașinilor"
+          ]
+        }
+      ],
+      "text": "Dotarea este cea din catalogul firmei din 2017."
+    },
+    {
+      "blockType": "split",
+      "id": "proiectare",
+      "tone": "pale",
+      "title": "Proiectare CAD/CAM",
+      "text": ["Lucrăm cu fișierele dumneavoastră în formatele obișnuite:"],
+      "list": ["STEP", "IGES", "DXF", "DWG"],
+      "link": { "label": "Trimiteți un desen", "href": "/contact#oferta" },
+      "image": { "$ref": "media/4" }
+    }
+  ],
+  "_status": "published"
+}

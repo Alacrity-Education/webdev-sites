@@ -1,0 +1,61 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Ratis Serv",
+  "meta": {
+    "title": "Ratis Serv, Roman: scule așchietoare și prelucrări CNC",
+    "description": "Ratis Serv din Roman, județul Neamț: distribuție de scule pentru așchiere și piese executate prin strunjire și frezare CNC. Telefon 0233 208 211."
+  },
+  "hero": {
+    "title": "Scule așchietoare și piese prelucrate CNC",
+    "lead": "La Roman, din 1996. Vă aducem scule pentru așchiere și executăm piese prin strunjire și frezare.",
+    "actions": [
+      { "label": "Cereți o ofertă", "href": "/contact#oferta" },
+      { "label": "Vedeți dimensiunile de lucru", "href": "/tehnologie#capabilitati" }
+    ],
+    "image": { "$ref": "media/1" }
+  },
+  "layout": [
+    {
+      "blockType": "parts",
+      "title": "Piese executate de noi",
+      "text": "Exemple de piese strunjite și frezate, din catalogul firmei.",
+      "groups": [
+        {
+          "title": "Strunjire",
+          "items": [{ "$ref": "media/20" }, { "$ref": "media/21" }, { "$ref": "media/22" }, { "$ref": "media/23" }, { "$ref": "media/24" }, { "$ref": "media/25" }]
+        },
+        {
+          "title": "Frezare",
+          "items": [{ "$ref": "media/26" }, { "$ref": "media/27" }, { "$ref": "media/28" }, { "$ref": "media/29" }, { "$ref": "media/30" }, { "$ref": "media/31" }]
+        }
+      ],
+      "link": { "label": "Verificați dacă piesa dumneavoastră se încadrează", "href": "/tehnologie#capabilitati" }
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Scule și consumabile pentru atelierul dumneavoastră",
+      "text": [
+        "Distribuim scule pentru așchiere, accesorii și portscule, mașini industriale, fluide pentru prelucrarea metalelor și aparate de măsură și control.",
+        "Echipa tehnică de vânzări vă oferă consultanță și livrează prompt în orice zonă a țării."
+      ],
+      "link": { "label": "Ce distribuim și cu cine lucrăm", "href": "/produse#scule" },
+      "image": { "$ref": "media/8" }
+    },
+    {
+      "blockType": "links",
+      "title": "La comandă",
+      "items": [
+        { "label": "Matrițe", "href": "/produse#matrite" },
+        { "label": "Piese de schimb", "href": "/produse#piese-de-schimb" },
+        { "label": "Sisteme de reciclare", "href": "/produse#sisteme-de-reciclare" },
+        { "label": "Serie mică și înaltă precizie", "href": "/produse#serie-mica" },
+        { "label": "Scule la temă", "href": "/produse#scule-la-tema" },
+        { "label": "Reascuțiri", "href": "/produse#reascutiri" }
+      ]
+    },
+    { "blockType": "visit", "title": "Ne găsiți la Roman", "image": { "$ref": "media/6" } }
+  ],
+  "_status": "published"
+}

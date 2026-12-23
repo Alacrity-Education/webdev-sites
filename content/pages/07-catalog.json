@@ -1,0 +1,24 @@
+{
+  "id": 7,
+  "slug": "catalog",
+  "title": "Catalog",
+  "meta": { "description": "Catalogul Ratis Serv: utilaje, dimensiuni de lucru, aparate de măsură și exemple de piese strunjite și frezate." },
+  "hero": {
+    "title": "Catalog",
+    "lead": "Patru pagini în limba engleză, din 2017: firma, utilajele, dimensiunile de lucru și exemple de piese.",
+    "actions": [{ "label": "Deschideți catalogul (PDF, 0,9 MB)", "href": "http://www.ratis.ro/wp-content/uploads/catalog-ratisserv.pdf" }]
+  },
+  "layout": [
+    {
+      "blockType": "sheets",
+      "items": [
+        { "image": { "$ref": "media/11" }, "label": "Prezentarea firmei" },
+        { "image": { "$ref": "media/12" }, "label": "Utilaje și aparate de măsură" },
+        { "image": { "$ref": "media/13" }, "label": "Piese și dimensiuni de lucru" },
+        { "image": { "$ref": "media/14" }, "label": "Date despre firmă" }
+      ],
+      "text": "Aceleași informații, în română: [utilaje și dimensiuni](/tehnologie), [despre firmă](/despre)."
+    }
+  ],
+  "_status": "published"
+}

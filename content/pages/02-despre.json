@@ -1,0 +1,44 @@
+{
+  "id": 2,
+  "slug": "despre",
+  "title": "Despre",
+  "meta": { "description": "Ratis Serv este o afacere de familie din Roman, înființată în 1996: distribuție de scule așchietoare și prelucrări prin așchiere." },
+  "hero": {
+    "title": "Despre Ratis Serv",
+    "lead": "O afacere de familie din Roman, înființată în 1996. Distribuim scule așchietoare și executăm piese prin strunjire și frezare."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Distribuție și consultanță",
+      "text": [
+        "Suntem reprezentant exclusiv în România al unor firme de prestigiu și lucrăm cu domenii industriale de înaltă tehnologie.",
+        "Echipa noastră tehnică de vânzări asigură consultanță tehnică și livrări prompte în orice zonă a țării."
+      ],
+      "link": { "label": "Ce distribuim", "href": "/produse#scule" },
+      "image": { "$ref": "media/6" }
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "title": "Producție",
+      "text": [
+        "Producem piese și subansamble pentru industria aerospațială, auto și feroviară, pentru matrițe, echipamente de ridicat, energie și mecanică generală.",
+        "Lucrăm pe strunguri și centre de frezare CNC, în atelierul nostru din Roman."
+      ],
+      "link": { "label": "Dotarea atelierului", "href": "/tehnologie#dotare" },
+      "image": { "$ref": "media/5" }
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Firma pe scurt",
+      "items": [
+        { "label": "Înființată", "value": "1996" },
+        { "label": "Export", "value": "circa 80% din producție (catalog 2017)" },
+        { "label": "Sediu", "value": "Roman, județul Neamț, pe drumul european E85, la 300 km de București" }
+      ]
+    }
+  ],
+  "_status": "published"
+}

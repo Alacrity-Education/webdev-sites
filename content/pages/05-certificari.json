@@ -1,0 +1,35 @@
+{
+  "id": 5,
+  "slug": "certificari",
+  "title": "Certificări",
+  "meta": { "description": "Certificări, diplome și control dimensional la Ratis Serv, Roman." },
+  "hero": {
+    "title": "Certificări",
+    "lead": "Aveți nevoie de un certificat pentru dosarul de furnizor? Cereți-l la [office@ratis.ro](mailto:office@ratis.ro)."
+  },
+  "layout": [
+    { "blockType": "placeholder", "text": "certificatele firmei, cu standardul, numărul, emitentul și perioada de valabilitate." },
+    {
+      "blockType": "split",
+      "title": "Diplome",
+      "list": [
+        "Locul I în Topul Firmelor 2015, Camera de Comerț și Industrie Neamț",
+        "Top Profit România 2010",
+        "Locul 1 în Top Afaceri România"
+      ],
+      "image": { "$ref": "media/7" }
+    },
+    {
+      "blockType": "columns",
+      "tone": "pale",
+      "columns": [
+        {
+          "title": "Cum verificăm piesele",
+          "text": ["Avem mașină de măsurat 3D, rugozimetru, durimetru, micrometre și calibre pentru filete și găuri."],
+          "link": { "label": "Lista aparatelor de măsură", "href": "/tehnologie#dotare" }
+        }
+      ]
+    }
+  ],
+  "_status": "published"
+}
