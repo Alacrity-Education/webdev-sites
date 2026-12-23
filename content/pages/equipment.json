@@ -1,0 +1,141 @@
+{
+  "id": 5,
+  "slug": "equipment",
+  "title": "Equipment",
+  "_status": "published",
+  "meta": {
+    "description": "Develtor workover and drilling rigs T-50 DH, P80-DH and CABOT 900: hook load, depth, power. Rigging, camps, well monitoring and reports."
+  },
+  "hero": {
+    "title": "Our equipment",
+    "lead": "We are able to perform the whole range of services related to drilling, testing, workover and completion projects.",
+    "photo": {
+      "$ref": "media/5"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "rigs",
+      "id": "rigs",
+      "title": "Workover and drilling rigs",
+      "note": "Values as published on the official website, without a date. The floor height of the CABOT 900 is incomplete there, and its depth in feet is left out here for the same reason."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "rig fleet",
+      "text": "How many rigs of each type are in service, and the derrick floor height of the CABOT 900."
+    },
+    {
+      "blockType": "prose",
+      "id": "rigging",
+      "title": "Rigging",
+      "tone": "pale",
+      "wide": true,
+      "list": [
+        "Martin-Decker weight indicators with a 6 pen drilling recorder: hook weight, penetration rate, pump strokes, pump pressure, rotary torque and rotary RPM",
+        "Mud preparing and cleaning systems: Swaco shale shakers, Swaco mud cleaners (with desilter and desander) and Swaco centrifuges (type 518 and 414)",
+        "Vacuum degassers",
+        "Mud pumps of different sizes, triplex or duplex",
+        "Pipe spinner and power tongs",
+        "Pramac generators on the diesel rigs",
+        "Drilling string: the whole range and sizes of drill collars and drill pipes, Premium class",
+        "BOP of all range, according to API RP 53",
+        "Koomey unit, driven both hydraulically and pneumatically",
+        "Methane gas and H2S sensor",
+        "Fully automatic pit level indicator",
+        "Power swivel",
+        "Float valve"
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "camps",
+      "title": "Camps",
+      "photo": {
+        "$ref": "media/7"
+      },
+      "text": [
+        "We have our own camps, for the drilling crew and for the operator’s representatives on location. They have:"
+      ],
+      "list": [
+        "2*2 cabins with good resting conditions and air conditioning",
+        "kitchens and dining rooms",
+        "showers",
+        "clubs with TV sets and video recordings"
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "monitoring",
+      "title": "Well monitoring",
+      "tone": "pale",
+      "wide": true,
+      "text": [
+        "During workover and drilling we can continuously monitor, among others:"
+      ],
+      "list": [
+        "Bit depth and tripping depth (metres)",
+        "Rate of penetration (min/metre) and tripping speed (metres per minute)",
+        "Rotary speed (revolutions per minute) and rotary torque (foot pounds)",
+        "Hookload, by weight sensor, and weight on bit",
+        "Standpipe pressure (pounds per square inch)",
+        "Independent pump stroke rates for 2 mud pumps",
+        "Total pump strokes for up to 3 pumps, individual and combined",
+        "Mud pit volume (barrels), individual and total for up to 2 pits",
+        "Mud temperature in and out (°C and/or °F)"
+      ]
+    },
+    {
+      "blockType": "columns",
+      "id": "reports",
+      "title": "Reports",
+      "items": [
+        {
+          "title": "Daily and interval reports",
+          "list": [
+            "Geological summary of formations drilled and hydrocarbon data",
+            "Summary of interval and bit run ROPs",
+            "Bit, pump and hole hydraulics data",
+            "Drilling parameters",
+            "Bit run data, including cost per foot economics",
+            "Formation pressure data",
+            "Recommendations and remarks"
+          ]
+        },
+        {
+          "title": "Weekly and final well reports",
+          "text": "According to the client company’s requirement:",
+          "list": [
+            "Statistical summary",
+            "Daily operations summary",
+            "Time breakdown analysis",
+            "Bit and core records",
+            "Pore pressure and fracture gradient discussion",
+            "Geological summary of the well"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "enquiry",
+      "id": "enquiry",
+      "title": "Planning a well or a workover?",
+      "text": [
+        "Call the office or write an e-mail. The e-mail opens with a short list to fill in: type of work, location, depth and period."
+      ],
+      "subject": "Enquiry for Develtor",
+      "fields": [
+        "Type of work (drilling, workover, testing, completion)",
+        "Location",
+        "Planned depth",
+        "Period"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Equipment",
+      "href": "https://develtor.ro/equipment/16.html"
+    }
+  ]
+}

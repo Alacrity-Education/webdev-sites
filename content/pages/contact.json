@@ -1,107 +1,116 @@
 {
-  "id": 21,
+  "id": 9,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "description": "Contact Develtor SRL in Târgu Mureș: address, phone and fax +40 265 268 669, office@develtor.ro, key personnel and company details."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Get in touch",
+    "lead": "For any information or questions, please feel free to contact us.",
+    "actions": [
+      {
+        "label": "Call +40 265 268 669",
+        "href": "tel:+40265268669"
+      },
+      {
+        "label": "office@develtor.ro",
+        "href": "mailto:office@develtor.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "facts",
+      "title": "Office",
+      "items": [
+        {
+          "label": "Address",
+          "value": "Str. Evreilor Martiri nr. 4, 540545 Târgu Mureș, Mureș county, Romania\n[The street on OpenStreetMap](https://www.openstreetmap.org/way/23097437)"
+        },
+        {
+          "label": "Before you visit",
+          "value": "Please phone first. The certificates and the list of works, from 2019 and 2020, give another address: Str. Câmpului nr. 15, 540175 Târgu Mureș."
+        },
+        {
+          "label": "Phone",
+          "value": "[+40 265 268 669](tel:+40265268669)"
+        },
+        {
+          "label": "Fax",
+          "value": "+40 265 268 669"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@develtor.ro](mailto:office@develtor.ro)"
+        },
+        {
+          "label": "Company",
+          "value": "DEVELTOR SRL\nVAT code RO27780943\nTrade register J26/810/2010"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "opening hours",
+      "text": "The official website does not give the office hours."
+    },
+    {
+      "blockType": "facts",
+      "id": "key-personnel",
+      "title": "Key personnel",
+      "tone": "pale",
+      "intro": [
+        "As listed on the [official contact page](https://develtor.ro/contact/19.html), which also gives their direct phone numbers."
+      ],
+      "items": [
+        {
+          "label": "Administrator",
+          "value": "Daniel Harja"
+        },
+        {
+          "label": "Project manager",
+          "value": "Paul Borcescu"
+        },
+        {
+          "label": "Rig manager",
+          "value": "Cristian Borcescu"
+        },
+        {
+          "label": "Accounting manager",
+          "value": "Dana Maier"
+        },
+        {
+          "label": "Accountant",
+          "value": "Ana Maria Trif"
+        }
+      ]
+    },
+    {
+      "blockType": "enquiry",
+      "id": "enquiry",
+      "title": "Asking about a project?",
+      "text": [
+        "Call the office or write an e-mail. The e-mail opens with a short list to fill in: type of work, location, depth and period."
+      ],
+      "subject": "Enquiry for Develtor",
+      "fields": [
+        "Type of work (drilling, workover, testing, completion)",
+        "Location",
+        "Planned depth",
+        "Period"
+      ]
     }
   ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+  "sources": [
+    {
+      "label": "Contact",
+      "href": "https://develtor.ro/contact/19.html"
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "label": "the list of major works (PDF)",
+      "href": "https://develtor.ro/files/Lista%20lucrari%20Develtor.pdf"
+    }
+  ]
 }
