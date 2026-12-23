@@ -22,6 +22,6 @@ export const pageMetadata = (page: { slug: string; title: string; meta: { title?
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path, images: [{ url: '/partajare.png', width: 1200, height: 630 }] },
   }
 }
