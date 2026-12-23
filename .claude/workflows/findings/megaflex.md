@@ -1,6 +1,6 @@
 # megaflex
 
-Read on 23 December 2026. No `robots.txt` (404), no terms page and no copyright notice. Romanian only.
+Read on 23 December 2026. Romanian only.
 
 ## Original menu and where each item went
 
@@ -18,24 +18,21 @@ Read on 23 December 2026. No `robots.txt` (404), no terms page and no copyright 
 | Contact | `/contact`; the contact form is linked on the official site |
 
 The five product pages were a side list on the original "Produse" page. They are a dropdown here,
-and the side list is kept on the page. Each had one paragraph, so they are sections of one page.
-
-## Open placeholders
-
-- Opening hours.
-- Founding year, CUI, trade register number.
-- Minimum quantity, delivery time, file formats for printing.
-- Model and printing width of the press, possible label sizes.
-- Photos of the company's own labels.
+and the side list is kept on the page. They are sections of one page.
 
 ## Choices and questions for the company
 
 - "4-6 culori și lăcuire" stands with the products, the press with 6+1 colours with the technology. Technical data carry a request to phone.
 - Superlatives and price comparisons were left out.
+- Which opening hours apply?
+- What are the founding year, the CUI and the trade register number?
+- What are the minimum quantity, the delivery time and the file formats for printing?
+- What are the model and printing width of the press, and which label sizes are possible?
+- Can the company send photos of its own labels?
 
 ## For the next site
 
-- The largest photo is 461 px wide. The first screen is a drawing (`public/rola-etichete.svg`), 2600 px wide with
+- The first screen is a drawing (`public/rola-etichete.svg`), 2600 px wide with
   `object-fit: cover; object-position: right`: the roll stays in place and wider screens show more of the strip.
 - The logo (175 px) was redrawn by hand from an enlarged copy: for square letters that gives cleaner edges than tracing.
 - The list in "Cereți o ofertă" and the headings in the e-mail are ours.
