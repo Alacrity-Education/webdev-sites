@@ -1,0 +1,51 @@
+{
+  "id": 4,
+  "slug": "services/prototypes",
+  "title": "Prototypes",
+  "_status": "published",
+  "meta": {
+    "description": "Clothing prototypes and samples made in Romania, 3–7 days from the moment the pattern is ready."
+  },
+  "hero": {
+    "title": "Prototypes",
+    "parent": {
+      "label": "Services",
+      "href": "/services"
+    },
+    "lead": "Sample making is one of the most important stages: you will probably want to see your design in real life before it goes to bulk production.",
+    "photo": {
+      "$ref": "media/25"
+    },
+    "shape": "portrait"
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Samples",
+      "items": [
+        {
+          "label": "Lead time",
+          "value": "3–7 days from the moment the pattern is ready. Please confirm the time when you order."
+        },
+        {
+          "label": "What we make",
+          "value": "Prototypes, salesman samples and pre-production samples"
+        },
+        {
+          "label": "What we need first",
+          "value": "A pattern: [ours or yours](/services/pattern-making)"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "After the sample",
+      "text": [
+        "Your style then goes into [production](/clothing-production) in the factory that suits it best."
+      ]
+    },
+    {
+      "blockType": "offer"
+    }
+  ]
+}

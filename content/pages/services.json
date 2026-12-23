@@ -1,0 +1,51 @@
+{
+  "id": 2,
+  "slug": "services",
+  "title": "Services",
+  "_status": "published",
+  "meta": {
+    "description": "Pattern making, prototypes, quality control, transport, washing, dyeing, embroidery, prints and purchase of materials for clothing made in Romania."
+  },
+  "hero": {
+    "title": "Services",
+    "lead": "What we do around the sewing itself, from the first pattern to the delivery of your garments.",
+    "photo": {
+      "$ref": "media/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "rows",
+      "items": [
+        {
+          "title": "Pattern Making",
+          "href": "/services/pattern-making",
+          "text": "Patterns from designs, sketches, photos or samples. Grading, layout, digitising and plotting."
+        },
+        {
+          "title": "Prototypes",
+          "href": "/services/prototypes",
+          "text": "Samples in 3–7 days from the moment the pattern is ready. Please confirm the time with us."
+        },
+        {
+          "title": "Quality Control",
+          "href": "/services/quality-control",
+          "text": "Checks from the raw fabrics to the final control before shipping."
+        },
+        {
+          "title": "Transport",
+          "href": "/services/transport",
+          "text": "Materials to Romania and finished garments to your address or to your clients."
+        },
+        {
+          "title": "Other Services",
+          "href": "/services/other-services",
+          "text": "Washing, dyeing, special effects, embroidery, prints, labels and purchase of materials."
+        }
+      ]
+    },
+    {
+      "blockType": "offer"
+    }
+  ]
+}

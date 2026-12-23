@@ -1,107 +1,64 @@
 {
-  "id": 21,
+  "id": 13,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "description": "Phone, WhatsApp, e-mail and location of Alex International, clothing production agent in Bucharest, Romania."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Do you have a question about our services? Please do not hesitate to contact us.",
+    "actions": [
+      {
+        "label": "Write an e-mail",
+        "href": "mailto:office@alexinternational.ro"
+      },
+      {
+        "label": "WhatsApp",
+        "href": "https://wa.me/40722272727"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Contact details",
+      "items": [
+        {
+          "label": "Company",
+          "value": "ALEX INTERNATIONAL SRL"
+        },
+        {
+          "label": "Mobile and WhatsApp",
+          "value": "[+40 722 272 727](tel:+40722272727)"
+        },
+        {
+          "label": "Phone",
+          "value": "[+40 21 222 4161](tel:+40212224161)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@alexinternational.ro](mailto:office@alexinternational.ro)"
+        },
+        {
+          "label": "Location",
+          "value": "Bucharest, Romania\n[Our point on Google Maps](https://www.google.com/maps/search/?api=1&query=44.455308,26.070111)\nPlease call before you visit."
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "address and company details",
+      "text": "Street address, opening hours and company registration number."
+    },
+    {
+      "blockType": "offer",
+      "id": "offer",
+      "title": "Ask for an offer",
+      "text": [
+        "Send us your design and the quantity you have in mind. The e-mail button opens a message with the main details to fill in."
+      ]
+    }
+  ]
 }

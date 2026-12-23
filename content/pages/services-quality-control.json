@@ -1,0 +1,63 @@
+{
+  "id": 5,
+  "slug": "services/quality-control",
+  "title": "Quality Control",
+  "_status": "published",
+  "meta": {
+    "description": "Quality control for clothing made in Romania, from the raw fabrics to the final control before shipping."
+  },
+  "hero": {
+    "title": "Quality Control",
+    "parent": {
+      "label": "Services",
+      "href": "/services"
+    },
+    "lead": "Quality control begins with checking the raw fabrics and ends with the final control before shipping.",
+    "photo": {
+      "$ref": "media/3"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "title": "What our people check",
+      "items": [
+        {
+          "title": "Raw materials",
+          "text": "Checked for flaws"
+        },
+        {
+          "title": "Cutting"
+        },
+        {
+          "title": "Sewing"
+        },
+        {
+          "title": "Trimming",
+          "text": "Matched to the garment"
+        },
+        {
+          "title": "Finishing",
+          "text": "Including ironing"
+        },
+        {
+          "title": "Packaging"
+        },
+        {
+          "title": "Final control",
+          "text": "Before shipping"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Samples during production",
+      "text": [
+        "On request, we can send you pre-production or production samples."
+      ]
+    },
+    {
+      "blockType": "offer"
+    }
+  ]
+}

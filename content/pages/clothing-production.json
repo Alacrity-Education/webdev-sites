@@ -1,0 +1,105 @@
+{
+  "id": 8,
+  "slug": "clothing-production",
+  "title": "Clothing Production",
+  "_status": "published",
+  "meta": {
+    "description": "Woven, leather and knitted clothing for women, men and children, made in Romanian factories, with no minimum quantity per style."
+  },
+  "hero": {
+    "title": "Clothing Production",
+    "lead": "We can do all types of clothing, from blouses to jackets and coats: woven, leather and knitted, for women, men and children.",
+    "photo": {
+      "$ref": "media/26"
+    },
+    "shape": "portrait"
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "The right factory for your order",
+      "text": [
+        "We choose the most suitable manufacturer from our network, depending on your quantity, the type of product and the price level: low, medium or high.",
+        "The factories we represent are very flexible. There is no minimum quantity per style: we take any quantity, from samples and prototypes to small and large orders."
+      ]
+    },
+    {
+      "blockType": "cards",
+      "title": "For women, men and children",
+      "items": [
+        {
+          "title": "Women’s clothing",
+          "href": "/clothing-production/womens-clothing-production",
+          "text": "Woven, from very simple tops to jackets and coats. Knitted, from caps and scarves to dresses and cardigans.",
+          "photo": {
+            "$ref": "media/24"
+          }
+        },
+        {
+          "title": "Men’s clothing",
+          "href": "/clothing-production/mens-clothing-production",
+          "text": "Woven, from very simple T-shirts to jackets and coats. Knitted, from caps and scarves to cardigans.",
+          "photo": {
+            "$ref": "media/52"
+          }
+        },
+        {
+          "title": "Children’s clothing",
+          "href": "/clothing-production/childrens-clothing-production",
+          "text": "Woven, from very simple T-shirts to jackets and coats. Knitted, from caps to cardigans.",
+          "photo": {
+            "$ref": "media/7"
+          }
+        }
+      ],
+      "tone": "pale"
+    },
+    {
+      "blockType": "facts",
+      "title": "Knitwear",
+      "items": [
+        {
+          "label": "Machines",
+          "value": "From 3 to 12 gauge"
+        },
+        {
+          "label": "Construction",
+          "value": "Fully fashioned, or cut and sewn"
+        },
+        {
+          "label": "Patterns",
+          "value": "Intarsia and jacquard are possible"
+        },
+        {
+          "label": "Yarn",
+          "value": "Yours, or we buy it for you"
+        },
+        {
+          "label": "By hand",
+          "value": "We also do hand knitting"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Time and samples",
+      "items": [
+        {
+          "label": "Production time",
+          "value": "2–6 weeks, depending on the number of styles, the quantity per style and the time of year. Please confirm it when you order."
+        },
+        {
+          "label": "Before production",
+          "value": "[Prototypes](/services/prototypes), salesman samples and pre-production samples"
+        },
+        {
+          "label": "During production",
+          "value": "[Quality control](/services/quality-control) at every stage"
+        }
+      ]
+    },
+    {
+      "blockType": "offer"
+    }
+  ]
+}
