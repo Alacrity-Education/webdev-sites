@@ -1,34 +1,21 @@
-/**
- * Site-wide metadata defaults.
- *
- * Kept in one module because the same name previously appeared as a literal in
- * six places — the SEO plugin, the OG defaults, generateMeta and three page
- * titles — which is how they drifted out of sync in the first place.
- */
+import type { Metadata } from 'next'
 
-export const SITE_NAME = 'Alacrity Education'
+export const SITE_NAME = 'MobiRomantik'
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
+/** The company's own site, linked from the footer of every page. */
+export const OFFICIAL_URL = 'https://mobiromantik.ro/'
+/** Where the firm keeps the full gallery of a work. */
+export const galleryUrl = (id: number) => `${OFFICIAL_URL}galerie-foto.php?p=${id}`
 
-export const SITE_TAGLINE = 'Chaotic curiosity, rigorous engineering'
+/** "+40 745 529 256" → "tel:+40745529256" */
+export const tel = (phone: string) => `tel:${phone.replace(/[^\d+]/g, '')}`
 
-/** Used where there is no document of its own to name. */
-export const SITE_TITLE = `${SITE_NAME} | ${SITE_TAGLINE}`
-
-/**
- * Social card image, relative to the site root. The navbar mark doubles as the
- * social image; it is square rather than the 1200x630 the platforms prefer, so
- * cards render it small rather than full-bleed.
- */
-export const SITE_OG_IMAGE = '/logo.png'
-
-/**
- * Titles a page. A document gets `Its Title | Alacrity Education` rather than
- * the full tagline appended, which would run past what search results show.
- */
-export const titleFor = (docTitle?: string | null): string => {
-  if (!docTitle) return SITE_TITLE
-  // SEO titles written in the CMS often carry the brand already
-  // ("About Us | Alacrity Education"); appending it again doubles it.
-  return docTitle.toLowerCase().includes(SITE_NAME.toLowerCase())
-    ? docTitle
-    : `${docTitle} | ${SITE_NAME}`
+export const metadataFor = (path: string, name: string, description: string): Metadata => {
+  const title = path === '/' ? name : `${name} | ${SITE_NAME}`
+  return {
+    title,
+    description,
+    alternates: { canonical: path },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'en_GB', title, description, url: path, images: ['/og.jpg'] },
+  }
 }
