@@ -30,7 +30,7 @@ The original menu is flat; order and labels are kept. Its German, Hungarian and 
 ## Notes
 
 - `robots.txt` leaves the pages open but closes `/images/` and `/templates/`, where every picture is. No picture is fetched or linked: all drawings are ours.
-- The pages carry no dates. The areas, partners and certificates say so, with a link to the source page.
+- The pages carry no dates. The areas, partners and certificates carry "în jurul anului 2011", the year in the footer.
 - Certificate names are written as on the source page. "Companie tânără" is left out, because the text has no date.
 - The trade note mentions pest control; the firm lists none, so the site has none.
 - The texts are the firm's own, shortened, with diacritics added. The two groups of services are ours; the order is the firm's.
@@ -43,3 +43,4 @@ The original menu is flat; order and labels are kept. Its German, Hungarian and 
 
 - From which year are the areas maintained (30,000 and 10,000 square metres) and the list of partners? The source pages were read on 23 December 2026.
 - Which certificates are in force? The names on the source page are ISO 9001/2008, ISO 14001/2005 and OHSAS 18001.
+- The areas, partners and certificates are dated around 2011 (year in the footer of the source pages). What are the figures today?
