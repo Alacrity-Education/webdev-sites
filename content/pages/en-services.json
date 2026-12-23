@@ -1,0 +1,269 @@
+{
+  "id": 9,
+  "_status": "published",
+  "lang": "en",
+  "slug": "en/services",
+  "other": "servicii",
+  "title": "Services",
+  "meta": {
+    "title": "Services: laser, pressing, machining, painting | CUSCO",
+    "description": "Metalworking services at CUSCO SRL, Brătuleni, Iași: painting, sandblasting, turning, milling, laser cutting and pressing."
+  },
+  "hero": {
+    "title": "Services",
+    "lead": "Processing and coating of metal parts.",
+    "jump": [
+      {
+        "label": "Painting",
+        "href": "/en/services#painting"
+      },
+      {
+        "label": "Sandblasting",
+        "href": "/en/services#sandblasting"
+      },
+      {
+        "label": "Machining",
+        "href": "/en/services#machining"
+      },
+      {
+        "label": "Laser cutting",
+        "href": "/en/services#laser"
+      },
+      {
+        "label": "Pressing",
+        "href": "/en/services#pressing"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "work",
+      "id": "painting",
+      "title": "Painting",
+      "text": [
+        "We paint in a professional booth. Baking and drying are done in an electric oven at a constant temperature, so that the paint layer polymerises efficiently.",
+        "We use several types of paint:"
+      ],
+      "list": [
+        "solvent-based",
+        "silicone, temperature-resistant"
+      ],
+      "photos": [
+        {
+          "$ref": "media/34"
+        },
+        {
+          "$ref": "media/31"
+        },
+        {
+          "$ref": "media/32"
+        },
+        {
+          "$ref": "media/30"
+        },
+        {
+          "$ref": "media/33"
+        }
+      ]
+    },
+    {
+      "blockType": "work",
+      "id": "sandblasting",
+      "title": "Sandblasting",
+      "text": [
+        "We blast metals in a booth, with a pneumatic system. It works with any granular abrasive: steel shot, fused alumina and others.",
+        "Blasting with metal shot gives a high-quality surface preparation before painting."
+      ],
+      "photos": [
+        {
+          "$ref": "media/35"
+        }
+      ]
+    },
+    {
+      "blockType": "work",
+      "id": "machining",
+      "title": "Machining",
+      "text": [
+        "We carry out various machining operations:"
+      ],
+      "list": [
+        "universal turning",
+        "milling",
+        "drilling",
+        "threading"
+      ],
+      "photos": [
+        {
+          "$ref": "media/37"
+        },
+        {
+          "$ref": "media/36"
+        },
+        {
+          "$ref": "media/38"
+        }
+      ]
+    },
+    {
+      "blockType": "work",
+      "id": "laser",
+      "title": "Laser cutting",
+      "text": [
+        "We laser-cut steel, stainless steel, aluminium, brass and copper sheet.",
+        "In the workshop we also cut with a band saw and a guillotine shear.",
+        "**Before you order, please confirm by phone** the thickness that can be cut in your material. The tables cover two power levels."
+      ],
+      "photosLast": true,
+      "photos": [
+        {
+          "$ref": "media/39"
+        },
+        {
+          "$ref": "media/40"
+        }
+      ],
+      "tables": [
+        {
+          "caption": "Cutting range, in mm",
+          "head": [
+            "Material",
+            "4,500 W",
+            "6,000 W"
+          ],
+          "rows": [
+            [
+              "black steel",
+              "0.5–28",
+              "0.5–28 (32)"
+            ],
+            [
+              "stainless steel",
+              "0.5–25",
+              "0.5–28 (50)"
+            ],
+            [
+              "aluminium",
+              "0.5–18",
+              "0.5–20 (25)"
+            ],
+            [
+              "brass, copper",
+              "0.5–6",
+              "0.5–6"
+            ]
+          ]
+        },
+        {
+          "caption": "The laser cutting machine",
+          "head": [
+            "Feature",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Design",
+              "mobile optical system, two exchangeable tables"
+            ],
+            [
+              "Resonator",
+              "Cross-Flow Mitsubishi"
+            ],
+            [
+              "Available power",
+              "4,500 W / 6,000 W"
+            ],
+            [
+              "Control",
+              "Mitsubishi M700, 15″ touch screen"
+            ],
+            [
+              "Maximum working area",
+              "3,100 × 1,565 mm"
+            ],
+            [
+              "Maximum sheet weight",
+              "930 kg"
+            ],
+            [
+              "Travel on the X / Y / Z axes",
+              "3,100 / 1,565 / 150 mm"
+            ],
+            [
+              "Simultaneous speed on X and Y",
+              "140 m/min"
+            ],
+            [
+              "Maximum work speed",
+              "50 m/min"
+            ],
+            [
+              "Positioning accuracy, X and Y",
+              "0.05 / 500 mm"
+            ],
+            [
+              "Repeatability, X and Y",
+              "0.01 mm"
+            ],
+            [
+              "Cutting head",
+              "PH-XS Mitsubishi, auto focus, 5″, 7.5″ and 10″ lenses"
+            ],
+            [
+              "Outside dimensions",
+              "10,180 × 3,130 × 2,260 mm"
+            ],
+            [
+              "Machine weight",
+              "10,000 kg"
+            ],
+            [
+              "Startup time",
+              "3 min"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "work",
+      "id": "pressing",
+      "title": "Pressing",
+      "text": [
+        "We have hydraulic and mechanical presses, from 25 tf to 250 tf, and pipe bending machines. We carry out:"
+      ],
+      "list": [
+        "cold forming",
+        "bending",
+        "drawing and deep drawing",
+        "contour stamping and punching"
+      ],
+      "photos": [
+        {
+          "$ref": "media/42"
+        },
+        {
+          "$ref": "media/41"
+        },
+        {
+          "$ref": "media/43"
+        },
+        {
+          "$ref": "media/45"
+        },
+        {
+          "$ref": "media/44"
+        },
+        {
+          "$ref": "media/46"
+        },
+        {
+          "$ref": "media/47"
+        }
+      ]
+    },
+    {
+      "blockType": "contactBand"
+    }
+  ]
+}

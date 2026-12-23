@@ -1,107 +1,49 @@
 {
-  "id": 21,
+  "id": 6,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "contact",
+  "other": "en/contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact: telefon, e-mail, adresă | CUSCO",
+    "description": "CUSCO SRL, Str. Basarabia, sat Brătuleni, comuna Miroslava, județul Iași. Telefon 0741 077 500, e-mail office@cusco-ltd.com."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Pentru oferte și comenzi, sunați sau scrieți-ne."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
+      "blockType": "contact",
+      "todo": [
+        "programul de lucru. Sunați înainte de a veni."
+      ],
+      "departments": {
+        "title": "Numere pe departamente",
+        "intro": "Dacă nu răspund, folosiți numărul principal.",
+        "items": [
+          {
+            "label": "Birou",
+            "href": "tel:+40741077501"
+          },
+          {
+            "label": "Tehnic",
+            "href": "tel:+40757068604"
+          },
+          {
+            "label": "Producție",
+            "href": "tel:+40757068603"
+          }
+        ]
+      },
       "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
+        "text": "Ne puteți trimite un mesaj și prin formular.",
+        "action": {
+          "label": "Formularul de contact",
+          "href": "https://cusco-ltd.com/Contact.html"
+        }
       }
     }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  ]
 }
