@@ -1,0 +1,68 @@
+{
+  "id": 14,
+  "slug": "livrare",
+  "title": "Livrare",
+  "_status": "published",
+  "hero": {
+    "title": "Livrare și mobilă la comandă",
+    "lead": "Transportul la domiciliu este gratuit în județul Sălaj."
+  },
+  "layout": [
+    {
+      "blockType": "text",
+      "id": "transport",
+      "title": "Transport la domiciliu",
+      "text": [
+        "Transportul este inclus în preț în județul Sălaj. Produsele ajung la dumneavoastră așa cum le-ați văzut în magazin, fără să se deterioreze pe drum.",
+        "Locuiți în alt județ? Întrebați despre livrare la [0749 015 033](tel:+40749015033)."
+      ],
+      "missing": "termenul de livrare, montajul, modalitățile de plată și garanția."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "id": "la-comanda",
+      "title": "Mobilă la comandă",
+      "text": [
+        "Vă place un model, dar ați prefera o altă combinație de culori sau nuanțe? Executăm mobilă și la comandă.",
+        "Veniți la sediul firmei, pe Str. Gării nr. 111 din Sărmășag, ca să alegeți modelul și culorile dorite. Produsele din catalog sunt doar o parte din gama noastră."
+      ],
+      "missing": "avansul și termenul pentru mobila la comandă."
+    },
+    {
+      "blockType": "picks",
+      "title": "Același scaun, trei culori",
+      "text": "Scaunul Wog, așa cum apare în catalog.",
+      "items": [
+        {
+          "label": "Roșu",
+          "image": {
+            "$ref": "media/186"
+          }
+        },
+        {
+          "label": "Maro",
+          "image": {
+            "$ref": "media/187"
+          }
+        },
+        {
+          "label": "Crem",
+          "image": {
+            "$ref": "media/188"
+          }
+        }
+      ],
+      "more": {
+        "label": "Vedeți scaunele",
+        "href": "/produse/scaune"
+      }
+    },
+    {
+      "blockType": "ask"
+    }
+  ],
+  "meta": {
+    "description": "Transport gratuit la domiciliu în județul Sălaj și mobilă la comandă, în culorile alese la sediul din Sărmășag."
+  }
+}
