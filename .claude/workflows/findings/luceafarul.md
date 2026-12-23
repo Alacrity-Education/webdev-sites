@@ -25,21 +25,22 @@ Source: https://luceafarul-theatre.ro, read on 22 December 2026. Romanian only.
 | Home page tabs (festivaluri, premiere, turnee, premii) | external links on `/noutati`, "Arhive pe teme" |
 | Footer: privacy policy | external link in the footer |
 
-## Where official pages differ, and what is used
+## Sources used
 
-- Ticket office, Sunday: `/bilete-cu-locuri...` (October 2026) says 9-18:30, `/contact` (October 2025) says 10-13 and 16-19. Used 9-18:30.
-- Ținutul mofturilor: 60 minutes on the show page (2 October 2026), 50 in the earlier festival programme. Used 60; the festival programme on `/fitpti/2026` keeps its own text.
-- Hansel și Gretel: 4+ in the summary, "over 3" in the text. Used 4+.
+- Ticket office, Sunday: 9-18:30, from `/bilete-cu-locuri...` (October 2026).
+- Ținutul mofturilor: 60 minutes, from the show page; the festival programme on `/fitpti/2026` keeps its own text.
+- Hansel și Gretel: 4+, from the summary.
 - Casa copiilor imaginari is 1 h 30 min.
 - Crăiasa Zăpezii: age 4+ comes from the article of 30 November 2026, the hall from the programme.
 
-## Placeholders
+## Questions for the theatre
 
-- Ticket office hours from 23 December to 4 January (the "open now" line says to phone during those days and on legal holidays).
-- Refund rules and accessibility information.
-- Programme after 31 January 2027.
-- Recommended age: Muzicanții din Bremen, Privighetoarea, Alexandru Lăpușneanul.
-- Duration, hall or description on some show pages; each is marked "De completat".
+- What are the ticket office hours on Sundays and from 23 December to 4 January? The "open now" line says to phone during those days and on legal holidays.
+- What are the refund rules and the accessibility information?
+- What is the programme after 31 January 2027?
+- How long is Ținutul mofturilor, and from what age is Hansel și Gretel?
+- From what age are Muzicanții din Bremen, Privighetoarea and Alexandru Lăpușneanul recommended?
+- What are the duration, hall or description of the shows whose pages are marked "De completat"?
 
 ## Notes for the next site
 
@@ -49,13 +50,13 @@ Source: https://luceafarul-theatre.ro, read on 22 December 2026. Romanian only.
 - To avoid an empty flash and a hydration mismatch, `useNow(built)` starts from the build time and then switches to the real time.
 - `crawl.mjs` asks for linked photos three at a time. With 200 photos on one site, run a copy that takes one per second.
 - Fixed ports such as 4871 are often taken by another site: check the page title first.
-- Photos with children among the audience were left out (one gallery photo, and the main photo of Miko was replaced with one of the actress).
+- Photos with children in the audience are not used (one gallery photo; the main photo of Miko is one of the actress).
 - `getShows()` returns new objects on each call. Compare shows by `slug`, not with `===`: a show was listed among its own "other shows".
 - Pages outside a menu group's addresses (`/spectacole/...`) need `section` on that group in `links.ts`, or the menu marks nothing as current.
 - A web address written out in an article is wider than a phone. Give running text `overflow-wrap: anywhere` and check articles too, not only the main pages.
 - Checked on 22 December 2026 against the official pages: programme, prices, ages, durations, casts, team and festival programme.
-- YouTube answers 200 for private videos too. Ask `https://www.youtube.com/oembed?format=json&url=<address>`: 401 or 403 means look closer. The 2015 festival trailer is private, so it is not in the video list.
+- YouTube answers 200 for private videos too. Ask `https://www.youtube.com/oembed?format=json&url=<address>`: 401 or 403 means look closer. The video list leaves out the 2015 festival trailer.
 
 ## Fixed after the independent check, 22 December 2026
 
-- Ticket office on Sunday: both official versions are shown under the hours. The "open now" line says "open" only when both agree, and otherwise asks to phone.
+- On Sundays the "open now" line says "open" only for the hours given on both `/contact` and the tickets page, and otherwise asks to phone.
