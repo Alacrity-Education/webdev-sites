@@ -44,3 +44,5 @@ in the order of the bottom menu.
 - Code started from the `farlilcom` branch. New: two languages with one root layout each and `global-not-found.tsx`, the address
   table in `src/i18n.ts`, the blocks `Rows` and `Works`.
 - `menu-test.mjs` passed while the header was 20 px too wide at 320 px and 16 px at 1024 px. Compare `scrollWidth` and `clientWidth` of the header row too.
+- A photo used on several pages needs an alt text that stands alone, not "the same niches".
+- An official address with a hyphen breaks after it in the footer: `white-space: nowrap` on the link.

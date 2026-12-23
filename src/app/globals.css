@@ -173,6 +173,7 @@ a[href^='tel:']:not(.btn) { white-space: nowrap; }
 .site-footer nav a { display: inline-block; padding-block: .3125rem; text-decoration-color: transparent; }
 .site-footer nav a:hover { text-decoration-color: currentColor; }
 .footer-notice { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2.5rem; margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid #bccbd7; font-size: 1rem; }
+.footer-notice p a { white-space: nowrap; }
 .footer-notice .logo > svg { height: 1.125rem; }
 @media (min-width: 30rem) { .site-footer nav { grid-template-columns: auto auto; justify-content: start; } }
 @media (min-width: 60rem) { .footer-grid { grid-template-columns: minmax(0, 1fr) auto; } }
