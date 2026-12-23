@@ -1,10 +1,11 @@
 import React from 'react'
 import { Buttons, joined, Md } from '@/components/Md'
 import { getGlobal } from '@/data/site'
-import type { Contact } from '@/types'
+import type { Action, Contact } from '@/types'
 
-/** How to ask for an offer: phone, e-mail with the questions already written, or the form on the company's site. */
-export async function Offer({ material, phone, phoneHref }: { material?: string; phone?: string; phoneHref?: string }) {
+/** How to ask for an offer: phone, e-mail with the questions already written, or the form on the company's site.
+ *  `calls` replaces the phone button where a product has a line of its own. */
+export async function Offer({ material, calls }: { material?: string; calls?: Action[] }) {
   const c = await getGlobal<Contact>('contact')
   const q = [`Produs: ${material ?? ''}`, 'Cantitate:', 'Localitatea:', 'Telefonul dumneavoastră:'].join('\r\n')
   const mail = `mailto:${c.emails[0]}?subject=${encodeURIComponent('Cerere de ofertă' + (material ? `: ${material}` : ''))}&body=${encodeURIComponent(q)}`
@@ -18,7 +19,7 @@ export async function Offer({ material, phone, phoneHref }: { material?: string;
         <div>
           <Buttons
             actions={[
-              { label: `Sunați: ${phone ?? c.phone}`, href: phoneHref ?? c.phoneHref },
+              ...(calls ?? [{ label: `Sunați: ${c.phone}`, href: c.phoneHref }]),
               { label: 'Scrieți un e-mail', href: mail },
             ]}
           />

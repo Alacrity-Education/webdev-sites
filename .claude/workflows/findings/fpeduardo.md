@@ -32,7 +32,7 @@ without products (Accesorii gips-carton, Unelte, Vată minerală) are rows with 
 
 ## Sources and choices
 
-- The first site gives 0233 223 401 (office) and 0758 837 999 (warehouse); the second gives 0749 660 499 and a Gmail address for both. The first pair leads everywhere; the second is on the expanded clay page and on `/contact`, under "Argilă expandată". Question: which numbers are current?
+- The first site gives 0233 223 401 (office) and 0758 837 999 (warehouse); the second gives 0749 660 499 and a Gmail address for both. The first pair leads everywhere; the second is on `/contact` and on the expanded clay page, labelled as the line for expanded clay, with the office number beside it. Question: which numbers are current?
 - The warehouse has no street number, so its map link opens the village.
 - The products are a selection, up to 15 per category or brand. The tables shorten the published descriptions.
 - Tools stand under "Echipament de protecție" in the original; the page says so in its introduction.

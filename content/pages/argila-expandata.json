@@ -14,8 +14,12 @@
     },
     "actions": [
       {
-        "label": "Sunați: 0749 660 499",
+        "label": "Linia pentru argilă expandată: 0749 660 499",
         "href": "tel:+40749660499"
+      },
+      {
+        "label": "Sediu: 0233 223 401",
+        "href": "tel:+40233223401"
       }
     ]
   },
@@ -120,8 +124,16 @@
     {
       "blockType": "offer",
       "material": "Argilă expandată",
-      "phone": "0749 660 499",
-      "phoneHref": "tel:+40749660499"
+      "calls": [
+        {
+          "label": "Linia pentru argilă expandată: 0749 660 499",
+          "href": "tel:+40749660499"
+        },
+        {
+          "label": "Sediu: 0233 223 401",
+          "href": "tel:+40233223401"
+        }
+      ]
     }
   ]
 }

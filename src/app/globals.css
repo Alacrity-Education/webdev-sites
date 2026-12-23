@@ -38,6 +38,7 @@ p { text-wrap: pretty; }
 .lead { font-size: clamp(1.1875rem, 1.6vw, 1.375rem); line-height: 1.5; }
 .ext { font-size: .85em; }
 a[href^='tel:'] { white-space: nowrap; }
+.actions a[href^='tel:'] { white-space: normal; }
 figcaption { color: var(--grey); font-size: 1rem; line-height: 1.45; }
 
 /* Buttons */
