@@ -93,7 +93,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .hero-home .btn-line { background: transparent; color: #fff; }
 .hero-home .btn:hover { background: var(--deep); border-color: #fff; color: #fff; }
 .hero-home :focus-visible { outline-color: #fff; }
-.parking { display: block; width: 100%; height: clamp(14rem, 48vw, 28rem); }
+.parking { display: block; width: 100%; height: clamp(14rem, 44vw, 28rem); }
 @media (min-width: 60rem) {
   .hero-home .wrap { display: grid; align-items: center; min-height: clamp(27rem, 42vw, 38rem); }
   .hero-home .hero-text { max-width: 34rem; width: 46%; }
