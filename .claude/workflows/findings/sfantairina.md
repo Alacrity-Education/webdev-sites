@@ -1,6 +1,6 @@
 # sfantairina
 
-Redesign of Fundația Sfânta Irina, a hospice in Voluntari (http://www.sfantairina.ro). Read on 22 December 2026.
+Prototype for Fundația Sfânta Irina, a hospice in Voluntari (http://www.sfantairina.ro). Read on 22 December 2026.
 Romanian only, as the original. 21 pages, plain CSS, own blocks in `src/blocks/site/`.
 
 ## Original menu and where each item went
@@ -27,36 +27,36 @@ Romanian only, as the original. 21 pages, plain CSS, own blocks in `src/blocks/s
 | (home) online donation platform | `/doneaza#online`, named without a link |
 | (not in the menu) admission | the highlighted button, `/internare`: joins Informații utile and Contact |
 
-Left out: the prayer, a campaign notice of another organisation, and an unsourced statistic, all on the home page.
+Not carried over: the prayer, a campaign notice of another organisation and a statistic of the home page.
 
-## Where official pages differ
+## Sources used
 
-- E-mail: sfantairina@gmail.com (complaints, admission, jobs), sf.irina@paliativecare.ro (header, Informații utile, sponsorship). `/contact` and `/reclamatii` show both.
-- Free of charge: only the presentation of January 2014 says so. The newest dated fact is the CAS Ilfov contract 432/01.07.2023, 273,08 lei a day. `/internare` shows both, with dates.
-- Patients helped: over 2.600 (2014), 3.100 (2015). Only the second is used, with its date, on `/proiecte`.
+- E-mail: `/contact` and `/reclamatii` show sfantairina@gmail.com (complaints, admission, jobs) and sf.irina@paliativecare.ro (header, Informații utile, sponsorship).
+- `/internare` shows the statement of the January 2014 presentation that care is free and the CAS Ilfov contract 432/01.07.2023, 273,08 lei a day, each with its date.
+- Patients helped: 3.100 (2015), with its date, on `/proiecte`.
 - Opening: inauguration on 25 October 2005, care from 2006.
-- Income tax: 2% in the overview and the presentation, 3,5% in the menu and on its page. 3,5% is used.
-- Bank: First Bank on the transfer page, Piraeus Bank in the 2014 papers, same IBANs. First Bank is used.
-- Admission telephone: the older job notice gives another number for the head nurse. The contact page is used.
+- Income tax: 3,5%.
+- Bank: First Bank.
+- Admission telephone: the contact page.
 
-## Placeholders
+## Questions for the foundation
 
-- What is free today, what a family pays, patients without insurance.
-- Children, waiting time, length of stay, visiting hours, what to bring.
-- Patients' rights and duties, personal data notice, accreditation status.
-- Secretariat hours and its e-mail for audience requests; one valid complaints address.
-- Present management and team, present funders and sponsors, history after 2011.
-- Form 230 for this year and its deadline; updated sponsorship contract and tax limits.
-- Whether the online donation platform is still used, and its address.
-- Present jobs, with dates; support group timetable.
-- Clinica Nera: present state and accounts. Where the book is sold. Whether workshops and charity events continue.
-- Medical sources and date of the three questionnaires; a banner on the official home page names prof. dr. Pavel Chirilă as author.
-- Name of the sponsor behind the sixth logo on Susținători (file name `logo-artri`).
+- What is free today, what does a family pay, and how are patients without insurance received?
+- Are children received, what are the waiting time, length of stay and visiting hours, and what should one bring?
+- What are the patients' rights and duties, the personal data notice and the accreditation status?
+- What are the secretariat hours and its e-mail for audience requests, and to which address are complaints sent?
+- Who is in the management and team, who are the funders and sponsors, and what is the history after 2011?
+- Which form 230 and deadline apply this year, and which sponsorship contract and tax limits?
+- Is there an online donation platform, and at which address?
+- Which jobs are open, with dates, and what is the support group timetable?
+- What are the state and accounts of Clinica Nera, where is the book sold, and are there workshops and charity events?
+- What are the medical sources and date of the three questionnaires? A banner on the official home page names prof. dr. Pavel Chirilă as author.
+- Which sponsor does the sixth logo on Susținători belong to (file name `logo-artri`)?
 
 ## Notes
 
 - Logo: `public/sigla.svg` holds the vector paths from page 1 of the 2014 presentation (`pdftocairo -svg`), in the colours of the website logo. `public/semn.svg` is its mark, the one motif.
-- Photos are linked over `https`, in the 615 and 1024 px sizes WordPress made. Only the front page photo is a changed copy (cropped). The photo with a patient and the one with names on a board are not used.
+- Photos are linked over `https`, in the 615 and 1024 px sizes WordPress made. Only the front page photo is a changed copy (cropped). Photos with patients or with names are not used.
 - The map link opens the centre's own OpenStreetMap node.
 - `content/pages` was written by a script; edit the JSON directly.
 
