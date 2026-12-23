@@ -12,7 +12,7 @@ export async function Ask() {
       <div className="wrap">
         <div>
           <h2>Cereți o ofertă</h2>
-          <p>Sunați sau scrieți prin formularul de pe site-ul firmei.</p>
+          <p>Sunați sau scrieți prin formularul de contact.</p>
         </div>
         <a className="ask-phone" href={tel(c.phone)}>
           {c.phone}
@@ -70,11 +70,10 @@ export async function Contact() {
             <h2 className="ruled">Cum cereți o ofertă</h2>
             <div className="stack">
               <p>
-                <strong>Prin telefon.</strong> Sunați la <span className="nowrap">{c.phone}</span>. Programul nu este publicat, așa că telefonați
-                și înainte de o vizită.
+                <strong>Prin telefon.</strong> Sunați la <span className="nowrap">{c.phone}</span>. Telefonați și înainte de o vizită, ca să aflați programul.
               </p>
               <p>
-                <strong>În scris.</strong> Formularul de pe site-ul firmei cere numele, adresa de e-mail, subiectul și mesajul. Numărul de telefon
+                <strong>În scris.</strong> Formularul de pe mobimex94.ro cere numele, adresa de e-mail, subiectul și mesajul. Numărul de telefon
                 este opțional.
               </p>
               <p>
@@ -88,10 +87,7 @@ export async function Contact() {
             </div>
           </div>
         </div>
-        <p className="source">
-          Datele sunt de pe <A href={c.source}>pagina de contact a firmei</A>, citită la {c.checked}.
-        </p>
-      </Section>
+        </Section>
       <Section title="Localizare">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img alt="Hartă: Mobimex 94 pe Șoseaua Chitilei, la numărul 125, lângă Strada Nuvelei" className="map" height={480} loading="lazy" src="/harta-chitilei-125.svg" width={1216} />

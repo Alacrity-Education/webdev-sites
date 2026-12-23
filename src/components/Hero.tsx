@@ -4,19 +4,27 @@ import type { Hero as HeroData } from '@/types'
 import { Buttons, joined } from './Md'
 import { Picture } from './Picture'
 
-/** First screen. With a photo: a charcoal panel, a red edge, then the photo, like a board with its edging. */
+/** First screen. On the home page: the title across a white sheet, then a row of furniture the company made. */
 export const Hero: React.FC<{ hero: HeroData }> = ({ hero }) => (
-  <section className={hero.image ? 'hero' : 'page-head wrap'}>
-    <div className="hero-text">
+  <section className={hero.images ? 'hero' : 'page-head wrap'}>
+    <div className={hero.images ? 'hero-text wrap' : undefined}>
       {hero.parent && (
         <p className="crumb">
           <Link href={hero.parent.href}>{hero.parent.label}</Link>
         </p>
       )}
       <h1>{joined(hero.title)}</h1>
-      {hero.lead && <p className="lead">{joined(hero.lead)}</p>}
-      <Buttons actions={hero.actions} />
+      <div>
+        {hero.lead && <p className="lead">{joined(hero.lead)}</p>}
+        <Buttons actions={hero.actions} />
+      </div>
     </div>
-    {hero.image && <Picture className="hero-image" media={hero.image} priority />}
+    {hero.images && (
+      <div className="hero-row">
+        {hero.images.map((m) => (
+          <Picture key={m.id} media={m} priority />
+        ))}
+      </div>
+    )}
   </section>
 )

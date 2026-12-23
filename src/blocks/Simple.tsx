@@ -125,16 +125,15 @@ export const Columns: React.FC<SectionProps & { items: { title: string; text?: s
 )
 
 /** One machine: photos on the left, what the company writes about it on the right. */
-export const Machine: React.FC<{ id: string; title: string; kind: string; images: Media[]; rows?: Row[]; items?: string[]; source: string }> = ({
+export const Machine: React.FC<{ id: string; title: string; kind: string; images: Media[]; rows?: Row[]; items?: string[] }> = ({
   id,
   title,
   kind,
   images,
   rows,
   items,
-  source,
 }) => (
-  <Section id={id} source={source} title={title}>
+  <Section id={id} title={title}>
     <div className="split split-top">
       <div className="machine-photos">
         {images.map((m) => (

@@ -8,7 +8,7 @@ export type Media = {
   fit?: 'contain'
 }
 export type Action = { label: string; href: string }
-export type Hero = { title: string; lead?: string; parent?: Action; image?: Media; actions?: Action[] }
+export type Hero = { title: string; lead?: string; parent?: Action; images?: Media[]; actions?: Action[] }
 export type Block = { blockType: string } & Record<string, unknown>
 export type Page = {
   id: number
@@ -26,7 +26,5 @@ export type Company = {
   /** The company's own contact form: this site has none. */
   form: string
   map: string
-  source: string
-  checked: string
   missing: string[]
 }

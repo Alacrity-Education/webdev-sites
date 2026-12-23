@@ -17,17 +17,23 @@ Redesign prototype for MOBIMEX 94 SRL, furniture maker, București. Source: http
 ## Open placeholders
 
 - E-mail, opening hours, CUI and trade register number (contact page).
-- Founding year: the official text gives a number of years but no date.
-- Which quality certificates are valid now: the three shown officially expired in 2010 and 2011.
+- Founding year.
+- The quality certificates in force: the site only says to ask the company for them.
 
 ## Choices
 
 - The home page gives no number of years and no certificates.
-- Client and hotel lists, machine data and the chair warranty are undated, and each says so beside the source.
-- "Muzeul Gazului" stands at Mediaș in one official list and at Bazna in the other. Both are kept as written, and each page says so.
-- Photos are converted copies, 630 px wide (809 px for the first screen), so no layout shows them much larger.
+- The client and hotel lists, machine data and chair warranty come from the company's own pages; the warranty asks visitors to phone.
+- Photos are converted copies, 630 px wide, so no layout shows them much larger. The first screen is a row of three of them: a conference table, a reception and a kitchen the company made.
 - Left out: photos with a person in them, a few living-room pictures, and one conference photo that repeats another.
 - Suppliers link only to addresses that still open on that brand's own site. The others are plain names.
+
+## Questions for the company
+
+- Is the gas museum it furnished in Mediaș or in Bazna?
+- Are all the clients, hotels, supplier brands and machines on the lists current?
+- Which Interspan company supplies it, and what is its address online? The name is shown without a link.
+- Are the chair warranty (5 years) and after-sales period (10 years) still the same?
 
 ## For the next site
 

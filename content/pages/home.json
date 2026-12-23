@@ -6,9 +6,6 @@
   "hero": {
     "title": "Mobilier de serie și la comandă",
     "lead": "Proiectăm și executăm mobilier pentru instituții, birouri, hoteluri și locuințe.",
-    "image": {
-      "$ref": "media/1"
-    },
     "actions": [
       {
         "label": "Vedeți portofoliul",
@@ -17,6 +14,17 @@
       {
         "label": "Cereți o ofertă",
         "href": "/contact"
+      }
+    ],
+    "images": [
+      {
+        "$ref": "media/1114"
+      },
+      {
+        "$ref": "media/1008"
+      },
+      {
+        "$ref": "media/201"
       }
     ]
   },
@@ -29,7 +37,7 @@
           "title": "Instituții și firme",
           "text": "Săli de conferință, recepții, birouri, biblioteci și muzee.",
           "image": {
-            "$ref": "media/1114"
+            "$ref": "media/1007"
           },
           "links": [
             {
@@ -138,8 +146,7 @@
       "action": {
         "label": "Lista completă, cu lucrările",
         "href": "/despre-noi#clienti"
-      },
-      "source": "După [pagina „Despre noi”](http://mobimex94.ro/despre.php) a site-ului oficial, fără dată."
+      }
     },
     {
       "blockType": "split",
@@ -162,8 +169,7 @@
           "label": "Vedeți lucrarea",
           "href": "/portofoliu/ultimele-lucrari"
         }
-      ],
-      "source": "Lucrarea este prezentată la „Ultimele lucrări” pe [prima pagină a site-ului firmei](http://mobimex94.ro/index.php), fără dată."
+      ]
     },
     {
       "blockType": "columns",
@@ -190,8 +196,7 @@
       "action": {
         "label": "Date tehnice",
         "href": "/utilaje"
-      },
-      "source": "După [pagina „Utilaje”](http://mobimex94.ro/utilaje.php?select=felder) a firmei, fără dată."
+      }
     },
     {
       "blockType": "ask"
