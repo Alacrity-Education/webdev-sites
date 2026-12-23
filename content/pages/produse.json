@@ -1,0 +1,102 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Piese pneumatice, hidraulice și electronice de la Bosch, Festo, Norgren, SMC, Omron, Siemens și alte mărci. Cereți ofertă la 0266 246 200."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Vindem piese și subansamble pneumatice, hidraulice și electronice.",
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact#oferta"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "range",
+      "id": "pneumatice",
+      "symbol": "pneumatic",
+      "title": "Piese pneumatice",
+      "brands": [
+        "Bosch-Rexroth-Aventics",
+        "Festo",
+        "AZ",
+        "Norgren",
+        "Omal",
+        "SMC",
+        "M&M",
+        "Metalwork"
+      ],
+      "photos": [
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/1"
+        }
+      ]
+    },
+    {
+      "blockType": "range",
+      "id": "hidraulice",
+      "symbol": "hydraulic",
+      "title": "Piese hidraulice",
+      "brands": [
+        "Bosch",
+        "Galtech",
+        "Duplomatic",
+        "Roemheld"
+      ],
+      "photos": [
+        {
+          "$ref": "media/4"
+        }
+      ]
+    },
+    {
+      "blockType": "range",
+      "id": "electronice",
+      "symbol": "electronic",
+      "title": "Piese electronice",
+      "brands": [
+        "Omron",
+        "Siemens",
+        "Sick",
+        "Telenot",
+        "IFM"
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Preț și livrare",
+      "tone": "pale",
+      "text": [
+        "Punctul nostru forte este prețul și termenul de livrare. Importăm direct din Germania, Ungaria, Italia și Austria.",
+        "Pentru mărcile, prețurile și termenele de livrare de acum, sunați la [0266 246 200](tel:+40266246200)."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0266 246 200",
+          "href": "tel:+40266246200"
+        },
+        {
+          "label": "Cereți o ofertă prin e-mail",
+          "href": "mailto:office@mcglsystem.ro?subject=Cerere%20de%20ofert%C4%83&body=Nume%3A%0D%0ATelefon%3A%0D%0AE-mail%3A%0D%0AMesaj%3A%0D%0A"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "catalogul",
+      "text": "Tipurile de piese pe fiecare marcă, codurile, cataloagele producătorilor și condițiile de livrare."
+    }
+  ]
+}

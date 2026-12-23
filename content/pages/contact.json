@@ -1,107 +1,95 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "MCGL System SRL, Str. Mihai Eminescu nr. 10/A/12, 535800 Vlăhița, jud. Harghita. Telefon și fax 0266 246 200, office@mcglsystem.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Sunați sau scrieți-ne pentru piese, reparații și oferte de preț."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
+      "blockType": "contact",
+      "title": "Telefon și adresă",
+      "phone": {
+        "label": "0266 246 200",
+        "href": "tel:+40266246200"
       },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "items": [
+        {
+          "label": "E-mail",
+          "value": "[office@mcglsystem.ro](mailto:office@mcglsystem.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Mihai Eminescu nr. 10/A/12\n535800 Vlăhița, jud. Harghita\n[Căutați adresa pe Google Maps](https://www.google.com/maps/search/?api=1&query=Strada+Mihai+Eminescu+10%2C+Vl%C4%83hi%C8%9Ba%2C+Harghita)"
+        },
+        {
+          "label": "Program",
+          "value": "**De completat.** Sunați înainte să veniți."
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "prose",
+      "id": "oferta",
+      "tone": "pale",
+      "title": "Cereți o ofertă de preț",
+      "text": [
+        "Scrieți-ne un e-mail cu:"
+      ],
+      "list": [
+        "numele dumneavoastră",
+        "numărul de telefon",
+        "adresa de e-mail",
+        "piesa sau lucrarea de care aveți nevoie"
+      ],
+      "actions": [
+        {
+          "label": "Cereți o ofertă prin e-mail",
+          "href": "mailto:office@mcglsystem.ro?subject=Cerere%20de%20ofert%C4%83&body=Nume%3A%0D%0ATelefon%3A%0D%0AE-mail%3A%0D%0AMesaj%3A%0D%0A"
+        },
+        {
+          "label": "Formularul de pe mcglsystem.ro",
+          "href": "https://mcglsystem.ro/contact.html#contact"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Persoane de contact",
+      "items": [
+        {
+          "label": "ing. Gáll Levente",
+          "value": "Manager general\n[0731 009 099](tel:+40731009099)"
+        },
+        {
+          "label": "ing. László Gábor",
+          "value": "Director comercial\n[0731 009 096](tel:+40731009096)"
+        }
+      ],
+      "note": "Pentru a confirma persoana de contact, sunați la [0266 246 200](tel:+40266246200)."
+    },
+    {
+      "blockType": "facts",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "MCGL SYSTEM SRL"
+        },
+        {
+          "label": "CUI",
+          "value": "RO 23474313"
+        },
+        {
+          "label": "Registrul comerțului",
+          "value": "J19/271/2008"
+        }
+      ]
+    }
+  ]
 }
