@@ -30,17 +30,17 @@ The numbered list at the top of each category page is kept, in the same order, b
 ## Content choices
 
 - Product names are translated; the maker's sheet numbers are kept (a second number of the same product is in `also`, and the search finds it), and the English text stays in a fold under each product (`lang="en"`).
-- "Manometre din inox" repeated three sheets of the first section. The two stainless entries of the first section stand there instead.
-- Headings without any text are kept as "În ofertă, fără descriere publicată". No empty pages.
+- Under "Manometre din inox" stand the two stainless entries of the first section.
+- Products known only by their heading are marked "În ofertă, fără descriere publicată". No empty pages.
 - Main phone numbers are those of the contact page. The two in the page header are shown on `/contact` as to be confirmed.
-- Pictures are linked at their own size (150 or 200 px). Pictures that show something else than their category are left out.
+- Pictures are linked at their own size (150 or 200 px). Not every picture is used.
 
-## Placeholders
+## Questions for the firm
 
-- Description of each service, warranty terms.
-- Opening hours.
-- Current quality certificate (number, issuer, validity) and current approvals of the catalogue products.
-- Which phone numbers are in use: the site shows the two of the contact page only.
+- How should each service be described, and what are the warranty terms?
+- Which opening hours apply?
+- Which quality certificate (number, issuer, validity) and which product approvals are in force?
+- Which phone numbers are in use? The site shows the two of the contact page.
 
 ## For the next site
 
