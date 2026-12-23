@@ -1,0 +1,152 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "pentru-office",
+  "title": "Pentru office",
+  "meta": {
+    "description": "Espresoare de birou în comodat, cu capsule Lavazza Blue și Lavazza Firma sau cu cafea boabe. Livrare, mentenanță și service. București."
+  },
+  "hero": {
+    "title": "Cafea la birou",
+    "lead": "Soluții personalizate, după nevoile dumneavoastră: cafea, echipamente, livrare, mentenanță și service.",
+    "image": {
+      "$ref": "media/78"
+    },
+    "focus": "45% 50%",
+    "actions": [
+      {
+        "label": "Sunați: 0756 566 656",
+        "href": "tel:+40756566656"
+      },
+      {
+        "label": "Alegeți după consum",
+        "href": "/espresoare"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "id": "espresoare",
+      "title": "Espresoare",
+      "intro": [
+        "Toate modelele de aici se pot lua în comodat."
+      ],
+      "items": [
+        {
+          "title": "Capsule Lavazza Blue",
+          "text": "Patru modele, de la 10 cafele pe zi.",
+          "href": "/espresoare/lavazza-blue",
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "title": "Automate, cu cafea boabe",
+          "text": "Șase modele pentru birou, de la 20 de cafele pe zi.",
+          "href": "/espresoare/automate",
+          "image": {
+            "$ref": "media/11"
+          }
+        },
+        {
+          "title": "Capsule Lavazza Firma",
+          "text": "Patru modele pentru birouri de 1–20 de persoane, de la 72 de cafele pe lună.",
+          "href": "/espresoare/lavazza-firma",
+          "image": {
+            "$ref": "media/8"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "id": "consumabile",
+      "tone": "pale",
+      "title": "Cafea pentru espresor",
+      "items": [
+        {
+          "title": "Capsule Lavazza Blue",
+          "text": "11 sortimente, 100 de capsule pe cutie.",
+          "href": "/cafea/capsule-lavazza-blue",
+          "image": {
+            "$ref": "media/37"
+          },
+          "photo": true
+        },
+        {
+          "title": "Cafea boabe Lavazza",
+          "text": "12 sortimente, pentru espresoarele automate.",
+          "href": "/cafea/boabe-lavazza",
+          "image": {
+            "$ref": "media/24"
+          },
+          "photo": true
+        },
+        {
+          "title": "Capsule Lavazza Firma",
+          "text": "10 sortimente, cu intensitatea de la 6 la 13.",
+          "href": "/cafea/capsule-lavazza-firma",
+          "image": {
+            "$ref": "media/49"
+          },
+          "photo": true
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "abonamente",
+      "title": "Abonamente de cafea",
+      "text": [
+        "Avem abonamente pentru capsule Lavazza Blue, capsule Lavazza Firma și cafea boabe Lavazza. Cereți detalii la [0756 566 656](tel:+40756566656) sau la [office@coffee-expert.ro](mailto:office@coffee-expert.ro)."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "prețul și conținutul abonamentelor pentru birou",
+      "text": "Până atunci, cereți o ofertă la telefon."
+    },
+    {
+      "blockType": "cards",
+      "id": "portofoliu",
+      "title": "Ceai, ciocolată caldă și siropuri",
+      "small": true,
+      "items": [
+        {
+          "title": "Ceaiuri Demmers Teehaus",
+          "text": "Plicuri BIO Quick-T și ceai pentru infuzie.",
+          "href": "/produse/demmers-teehaus",
+          "image": {
+            "$ref": "media/68"
+          }
+        },
+        {
+          "title": "Ciocolată caldă Eraclea",
+          "text": "Zece arome, la plic.",
+          "href": "/produse/eraclea",
+          "image": {
+            "$ref": "media/71"
+          }
+        },
+        {
+          "title": "Ceaiuri Althaus",
+          "text": "La plic și vrac.",
+          "href": "/produse/althaus",
+          "image": {
+            "$ref": "media/70"
+          }
+        },
+        {
+          "title": "Siropuri gourmet 1883",
+          "text": "63 de arome, la sticlă de 1000 ml.",
+          "href": "/produse/siropuri-1883",
+          "image": {
+            "$ref": "media/72"
+          }
+        }
+      ],
+      "tone": "pale"
+    }
+  ]
+}

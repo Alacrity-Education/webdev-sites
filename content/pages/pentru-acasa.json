@@ -1,0 +1,54 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "pentru-acasa",
+  "title": "Pentru acasă",
+  "meta": {
+    "description": "Pachet HOME: espresor Lavazza Blue închiriat, instalare, service și 50 de capsule pentru 100 lei pe lună, TVA inclus. București și Ilfov."
+  },
+  "hero": {
+    "title": "Espresor și cafea, cu abonament, acasă",
+    "lead": "Oferta este pentru persoane fizice din București și județul Ilfov."
+  },
+  "layout": [
+    {
+      "blockType": "offer",
+      "title": "Pachet HOME",
+      "price": "100 lei",
+      "unit": "pe lună, TVA inclus",
+      "list": [
+        "închirierea unui espresor, la alegere: Lavazza Blue 300 Classy Mini sau SGL Lavazza Blue Jolly",
+        "setarea și instalarea la dumneavoastră acasă",
+        "service și mentenanță periodică",
+        "50 de capsule Lavazza Blue Caffè Crema Lungo, de 9 grame"
+      ],
+      "delivery": "Livrarea este gratuită și se face o dată la 2 luni.",
+      "confirm": "Sunați înainte pentru a confirma prețul și condițiile.",
+      "subject": "Comandă: Pachet HOME"
+    },
+    {
+      "blockType": "machines",
+      "id": "espresoare",
+      "tone": "pale",
+      "title": "Alegeți espresorul",
+      "group": "acasa"
+    },
+    {
+      "blockType": "split",
+      "title": "Capsulele din pachet",
+      "text": [
+        "Lavazza Blue Caffè Crema Lungo este 100% Arabica: un gust echilibrat, savuros, cremos, catifelat, cu o notă de dulceață.",
+        "Celelalte sortimente Lavazza Blue sunt în cutii de 100 de capsule."
+      ],
+      "image": {
+        "$ref": "media/81"
+      },
+      "actions": [
+        {
+          "label": "Toate capsulele Lavazza Blue",
+          "href": "/cafea/capsule-lavazza-blue"
+        }
+      ]
+    }
+  ]
+}

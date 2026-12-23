@@ -1,0 +1,133 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "pentru-horeca",
+  "title": "Pentru HoReCa",
+  "meta": {
+    "description": "Espresoare profesionale tradiționale și automate în comodat, cafea boabe Lavazza și Le Piantagioni del Caffè, training pentru cafenele, restaurante și baruri."
+  },
+  "hero": {
+    "title": "Pentru cafeneaua sau restaurantul dumneavoastră",
+    "lead": "Espresoare profesionale, cafea boabe, produse complementare și accesorii de servire pentru cafenele, restaurante, baruri espresso și cluburi.",
+    "image": {
+      "$ref": "media/79"
+    },
+    "focus": "60% 50%",
+    "actions": [
+      {
+        "label": "Sunați: 0756 566 656",
+        "href": "tel:+40756566656"
+      },
+      {
+        "label": "Vedeți espresoarele",
+        "href": "#espresoare"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "id": "espresoare",
+      "title": "Espresoare profesionale",
+      "items": [
+        {
+          "title": "Tradiționale",
+          "text": "Cinci mașini de bar cu grupuri, în comodat de la 60 de cafele pe zi.",
+          "href": "/espresoare/traditionale",
+          "image": {
+            "$ref": "media/21"
+          }
+        },
+        {
+          "title": "Automate",
+          "text": "Șase modele pentru HoReCa, în comodat de la 80 de cafele pe zi.",
+          "href": "/espresoare/automate",
+          "image": {
+            "$ref": "media/16"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "id": "cafea",
+      "tone": "pale",
+      "title": "Cafea boabe",
+      "items": [
+        {
+          "title": "Lavazza",
+          "text": "12 sortimente, la bax.",
+          "href": "/cafea/boabe-lavazza",
+          "image": {
+            "$ref": "media/80"
+          }
+        },
+        {
+          "title": "Le Piantagioni del Caffè",
+          "text": "Șase cafele de origine, la 250 g și 500 g.",
+          "href": "/cafea/le-piantagioni",
+          "image": {
+            "$ref": "media/60"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "training",
+      "title": "Meniu, training și servire",
+      "list": [
+        "**Consultanță**: alegerea cafelei și a echipamentului, conceperea meniului cu rețete de cafea.",
+        "**Training**: folosirea și întreținerea echipamentelor, instruire regulată pentru prepararea rețetelor pe bază de cafea.",
+        "**Materiale de servire**: ceșcuțe espresso, long espresso și cappuccino cu farfurioare, pahare pentru rețete, meniuri."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți toate serviciile",
+          "href": "/servicii"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "id": "portofoliu",
+      "title": "Ceai, ciocolată caldă și siropuri",
+      "small": true,
+      "items": [
+        {
+          "title": "Ceaiuri Demmers Teehaus",
+          "text": "Plicuri BIO Quick-T și ceai pentru infuzie.",
+          "href": "/produse/demmers-teehaus",
+          "image": {
+            "$ref": "media/68"
+          }
+        },
+        {
+          "title": "Ciocolată caldă Eraclea",
+          "text": "Zece arome, la plic.",
+          "href": "/produse/eraclea",
+          "image": {
+            "$ref": "media/71"
+          }
+        },
+        {
+          "title": "Ceaiuri Althaus",
+          "text": "La plic și vrac.",
+          "href": "/produse/althaus",
+          "image": {
+            "$ref": "media/70"
+          }
+        },
+        {
+          "title": "Siropuri gourmet 1883",
+          "text": "63 de arome, la sticlă de 1000 ml.",
+          "href": "/produse/siropuri-1883",
+          "image": {
+            "$ref": "media/72"
+          }
+        }
+      ],
+      "tone": "pale"
+    }
+  ]
+}

@@ -1,107 +1,88 @@
 {
-  "id": 21,
+  "id": 8,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Coffee Expert: Drumul Osiei nr. 53-55, București, Sector 6. Telefon 0756 566 656 și 021 255 56 55, e-mail office@coffee-expert.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru comenzi, oferte și service, sunați sau scrieți-ne.",
+    "actions": [
+      {
+        "label": "Sunați: 0756 566 656",
+        "href": "tel:+40756566656"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@coffee-expert.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Mobil",
+          "value": "[0756 566 656](tel:+40756566656)"
+        },
+        {
+          "label": "Telefon",
+          "value": "[021 255 56 55](tel:+40212555655)"
+        },
+        {
+          "label": "Fax",
+          "value": "021 255 56 65"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@coffee-expert.ro](mailto:office@coffee-expert.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Drumul Osiei nr. 53-55, București, Sector 6\nPunct de reper: Metro Militari\n[Căutați adresa în Google Maps](https://www.google.com/maps/search/?api=1&query=Drumul%20Osiei%2053-55%2C%20Sector%206%2C%20Bucure%C8%99ti)"
+        },
+        {
+          "label": "Program",
+          "value": "Luni–vineri, 09:00–17:00\nSunați înainte să veniți."
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact de pe coffee-expert.ro](https://coffee-expert.ro/contact.php), pentru espresoare, consumabile și service"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Unde lucrăm",
+      "text": [
+        "București și zonele limitrofe, Ploiești, Brașov, Sinaia, Predeal, Sibiu, Giurgiu, Călărași, Slobozia și Târgoviște."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Date de firmă",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "S.C. COFFEE EXPERT S.R.L."
+        },
+        {
+          "label": "CUI",
+          "value": "RO24323718"
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J40/13494/2008"
+        },
+        {
+          "label": "Cont",
+          "value": "RO96 BACX 0000 0007 5435 1002, UniCredit Bank"
+        }
+      ]
+    }
+  ]
 }

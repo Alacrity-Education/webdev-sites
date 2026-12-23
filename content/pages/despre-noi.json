@@ -1,0 +1,68 @@
+{
+  "id": 7,
+  "_status": "published",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "description": "Coffee Expert, din 2008: cafea, espresoare, ceai, ciocolată caldă și siropuri pentru HoReCa, office și acasă. Brandurile din portofoliu."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Coffee Expert a fost înființată în 2008."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "text": [
+        "Oferim o soluție completă: cafea, echipamente pentru prepararea cafelei, ceai, ciocolată caldă pudră, siropuri și alte produse complementare, pentru HoReCa, office și acasă.",
+        "Misiunea noastră este să dezvoltăm parteneriate pe termen lung cu clienții și furnizorii noștri. Ne-am propus să furnizăm produse și servicii de cea mai bună calitate.",
+        "Principalul brand din portofoliu este Lavazza. Lucrăm și cu Le Piantagioni del Caffè, Demmers Teehaus, Althaus, Eraclea și Philibert Routin 1883."
+      ]
+    },
+    {
+      "blockType": "cards",
+      "id": "portofoliu",
+      "title": "Ceai, ciocolată caldă și siropuri",
+      "small": true,
+      "items": [
+        {
+          "title": "Ceaiuri Demmers Teehaus",
+          "text": "Plicuri BIO Quick-T și ceai pentru infuzie.",
+          "href": "/produse/demmers-teehaus",
+          "image": {
+            "$ref": "media/68"
+          }
+        },
+        {
+          "title": "Ciocolată caldă Eraclea",
+          "text": "Zece arome, la plic.",
+          "href": "/produse/eraclea",
+          "image": {
+            "$ref": "media/71"
+          }
+        },
+        {
+          "title": "Ceaiuri Althaus",
+          "text": "La plic și vrac.",
+          "href": "/produse/althaus",
+          "image": {
+            "$ref": "media/70"
+          }
+        },
+        {
+          "title": "Siropuri gourmet 1883",
+          "text": "63 de arome, la sticlă de 1000 ml.",
+          "href": "/produse/siropuri-1883",
+          "image": {
+            "$ref": "media/72"
+          }
+        }
+      ],
+      "tone": "pale"
+    },
+    {
+      "blockType": "order",
+      "title": "Contact"
+    }
+  ]
+}
