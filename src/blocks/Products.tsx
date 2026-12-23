@@ -4,11 +4,7 @@ import { Picture } from '@/components/Picture'
 import type { Product } from '@/types'
 import { Section, type SectionProps } from './Section'
 
-const MONTHS = ['ianuarie', 'februarie', 'martie', 'aprilie', 'mai', 'iunie', 'iulie', 'august', 'septembrie', 'octombrie', 'noiembrie', 'decembrie']
-const month = (d: string) => `${MONTHS[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}`
-const lei = (n: number) => `${String(n).replace(/\B(?=(\d{3})+$)/g, '.')}\u00a0lei`
-
-/** Items of the company's shop with their published data. Orders go through the company, so there is no cart. */
+/** Items of the company's shop. Orders go through the company, so there is no cart. */
 export const Products: React.FC<SectionProps & { items: Product[] }> = ({ items, ...section }) => (
   <Section {...section}>
     <ul className="products">
@@ -39,9 +35,6 @@ export const Products: React.FC<SectionProps & { items: Product[] }> = ({ items,
                 ))}
               </ul>
             )}
-            <p className="price">
-              <strong>{lei(p.price)}</strong> <span>{p.priceNote ? `${p.priceNote}, ` : ''}TVA inclus, fișă din {month(p.updated)}</span>
-            </p>
             <p className="product-links">
               <A href={p.href}>
                 Vedeți în magazin<span className="sr">: {p.name}</span>
