@@ -1,6 +1,6 @@
 # motoland
 
-Redesign prototype for Motoland Romania, Râșnov (official site: https://moto-land.ro/). Romanian, English
+Prototype for Motoland Romania, Râșnov (official site: https://moto-land.ro/). Romanian, English
 and French, like the original.
 
 ## Original menu and where each item went
@@ -19,27 +19,27 @@ and French, like the original.
 
 ## Decisions
 
-- Descriptions are dated "around 2013", with one request to phone. Which motorcycles, ATVs and snowmobiles are for rent today?
+- Descriptions carry one request to phone.
 - "Since 2003" and "since 2007" are used instead of a number of years, so they stay right.
-- The three languages say the same: lunch at chalets, guest houses or outdoors.
+- Lunch is at chalets, guest houses or outdoors, in all three languages.
 - Booking stays by phone and e-mail. The e-mail links open a message with the questions a tour needs answered.
 - Photos and films are linked from moto-land.ro. The two film posters, the logo and the icon are ours (frames
   taken from the films, logo and icon traced). The map is drawn from OpenStreetMap data, which has numbers 3
   and 5 of the street but not 4, so the pin is marked as approximate.
 
-## Open placeholders
+## Questions for the firm
 
-- Prices, length and programme of the tours, season, group size, minimum age, licence, equipment, booking terms.
-- Photos of the snowmobile tours (a drawing stands there), of the enduro tours, of the team, showroom and workshop.
-- Opening hours; who answers for tours, parts and service; legal name and tax number.
-- Current rental motorcycles, ATVs and snowmobiles.
-- Who are the guides today? The race results of Romeo Duicu are dated on the "about" page and no page names a current guide.
+- What are the prices, length and programme of the tours, the season, group size, minimum age, licence, equipment and booking terms?
+- Can the firm send photos of the snowmobile tours (a drawing stands there), the enduro tours, the team, the showroom and the workshop?
+- What are the opening hours, who answers for tours, parts and service, and what are the legal name and tax number?
+- Which motorcycles, ATVs and snowmobiles are for rent today?
+- Who are the guides?
 
 ## For the next site
 
 - Three languages: one route group per language (`(ro)`, `(en)/en/[[...slug]]`, `(fr)/fr/[[...slug]]`) that share
   `src/app/routes.tsx` and one address table in `src/i18n.ts`. The home page of `ro` needs its own `page.tsx`.
 - `crawl.mjs` reports "no unofficial notice" on French pages: it does not know "Site non officiel".
-- Old sites often have panoramas about 2000 px wide while their other photos are 800 px. A panorama fills the
+- A site can have panoramas about 2000 px wide while its other photos are 800 px. A panorama fills the
   first screen without enlargement.
 - Overpass answers 406 to curl's default name; a plain descriptive client name works.
