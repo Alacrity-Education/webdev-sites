@@ -1,10 +1,10 @@
 'use client'
 
 import React, { useId, useRef, useState } from 'react'
-import { type Lang, plain, T, terms } from '@/i18n'
+import { hasTemperature, type Lang, plain, T, terms } from '@/i18n'
 import type { Category } from '@/types'
 
-type Entry = { name: string; code: string; category: string; href: string; head: string; all: string }
+type Entry = { name: string; code: string; category: string; href: string; temperature: boolean; head: string; all: string }
 const SHOWN = 10
 
 /** All products of one language, loaded when the visitor starts to type. */
@@ -19,6 +19,7 @@ const load = async (lang: Lang, base: string): Promise<Entry[]> => {
           code: p.rows[0]?.[0] ?? '',
           category: c.name,
           href: `${base}/${c.slug}#p${p.id}`,
+          temperature: hasTemperature(p),
           head,
           all: `${head} ${plain([c.name, g.title ?? '', p.text].join(' '))}`,
         }
@@ -86,6 +87,7 @@ export function Search({ lang, base }: { lang: Lang; base: string }) {
                 <span>
                   {e.code} · {e.category}
                 </span>
+                {e.temperature && <span>{t.temperature}</span>}
               </a>
             </li>
           ))}

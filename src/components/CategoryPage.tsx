@@ -36,7 +36,7 @@ export const CategoryPage: React.FC<{ category: Category; lang: Lang }> = ({ cat
       {BY_TEMPERATURE.includes(category.key) && (
         <section className="band wrap stack" id="temperatura">
           <h2>{t.chart.title}</h2>
-          <p>{t.confirm}</p>
+          <p className="confirm">{t.temperature}</p>
           <TempChart category={category} lang={lang} />
         </section>
       )}

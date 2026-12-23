@@ -33,19 +33,20 @@ Source: https://meridianmetal.ro/ (Romanian and German, read on 23 December 2026
 - Are all 351 products available, and are there prices, delivery and payment terms to publish?
 - Which manufacturer's names may be shown beside the LOS, MCL, NM and RGD articles?
 - Which flammability class does LOS 9100 have?
-- Which temperature ranges and yields apply to LOS 105, LOS 207, LOS 415, LOS 430, NM 3120, NM 3260 and NM 3330?
-- Which temperature ranges apply to LOS 420, LOS 425, LOS 435, LOS 445, LOS 450, LOS 455, LOS 478, LOS 480 and LOS 492?
+- Which temperature ranges apply to the articles, by data sheet?
+- Which yields apply to the foams?
 - Which contents do the sets LOS 379 and LOS 384 and the bottle LOS 12-200 have?
-- Is the product "Adeziv sticlă / metal" LOS 302 or NM 3330, and which article number does the 114 g tube of LOS 362 HT have?
+- Which article number has the product "Adeziv sticlă / metal", and which does the 114 g tube of LOS 362 HT have?
 - Is the fax still in use?
 
 ## Choices
 
 - No photos: `robots.txt` keeps `/images/` and `/media/` closed to robots, so none were opened, linked or copied. The containers in `public/desene` are our own drawings, one for each category.
 - Colours: cobalt, with amber only for the line of adhesive under the name and the shelf.
-- Texts are the company's, with Romanian diacritics and split words repaired. Temperature, colour, pH, dilution, smell and yield were taken out of the text into labelled lines. Packaging is translated into Romanian.
+- Texts are the company's. Temperature, colour, pH, dilution, smell and yield were taken out of the text into labelled lines. Packaging is translated into Romanian.
 - Large categories are divided into groups by use (our own division, `groups` in `content/catalog`).
-- LOS 207 and LOS 105 use the lower temperature limit of the German page. LOS 214 (DIN 4102 class B1) is worded as on the German page.
+- Temperatures are the same in both languages, always the narrower range. `hasTemperature` in `src/i18n.ts` puts the request to confirm them under every product and search result that states one, and above the chart and the cyanoacrylate table.
+- LOS 9100 is treated as flammable, with a request for the safety data sheet. Certificates (DVGW, KTW) stand with a request for the valid one.
 - A request to phone first for stock, price and technical data stands at the top of every category, and again above the cyanoacrylate table and the temperature chart, which links open directly.
 
 ## Notes for the next site

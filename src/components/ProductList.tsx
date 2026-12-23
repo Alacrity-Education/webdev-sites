@@ -1,7 +1,7 @@
 'use client'
 
 import React, { useEffect, useRef, useState } from 'react'
-import { countOf, type Lang, plain, T, terms } from '@/i18n'
+import { countOf, hasTemperature, type Lang, plain, T, terms } from '@/i18n'
 import type { Group, Product, Row } from '@/types'
 import { toggle, useOfferList } from '@/utilities/offerList'
 
@@ -91,6 +91,7 @@ export function ProductList({ groups, lang }: { groups: Group[]; lang: Lang }) {
                       ))}
                     </dl>
                   )}
+                  {hasTemperature(p) && <p className="confirm">{t.temperature}</p>}
                 </div>
                 <div>
                   <table className="articles">

@@ -139,6 +139,7 @@ main > .wrap:has(> .products) + .band { padding-top: 0; }
 @media (max-width: 36rem) { .product summary { grid-template-columns: minmax(0, 1fr) auto; } .product-code { grid-row: 2; } .product summary svg { grid-row: 1 / 3; grid-column: 2; } }
 @media (prefers-reduced-motion: reduce) { .product summary svg { transition: none; } }
 .specs { margin-top: 1rem; }
+.confirm { margin-top: .75rem; padding-left: .75rem; border-left: .25rem solid var(--amber); }
 .specs > div { display: flex; flex-wrap: wrap; gap: 0 .5rem; padding-block: .1875rem; }
 .specs dt { font-weight: 600; }
 .specs dt::after { content: ':'; }

@@ -20,6 +20,7 @@ const ro = {
   table14: 'Tabel cianoacrilați',
   writeMail: 'Scrieți un e-mail',
   confirm: 'Sunați înainte de comandă pentru stoc, preț și date tehnice.',
+  temperature: 'Confirmați temperatura din fișa tehnică sau la telefon înainte de utilizare.',
   table: { code: 'Cod articol', pack: 'Ambalaj', pieces: 'Buc/\u200bcutie' },
   filter: 'Căutați în această categorie',
   none: 'Niciun produs nu se potrivește. Încercați alt cuvânt sau sunați-ne.',
@@ -68,6 +69,7 @@ const de: typeof ro = {
   table14: 'Tabelle Cyanacrylate',
   writeMail: 'E-Mail schreiben',
   confirm: 'Bitte vor der Bestellung anrufen: Verfügbarkeit, Preis und technische Daten.',
+  temperature: 'Temperatur vor der Anwendung anhand des Datenblatts oder telefonisch bestätigen lassen.',
   table: { code: 'Artikel-Nr.', pack: 'Gebinde', pieces: 'VE' },
   filter: 'In dieser Kategorie suchen',
   none: 'Kein Produkt gefunden. Versuchen Sie ein anderes Wort oder rufen Sie uns an.',
@@ -104,6 +106,9 @@ export const countOf = (n: number, lang: Lang) =>
 
 /** Text for comparing: no diacritics, no capitals, plain spaces. */
 export const plain = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').replace(/ß/g, 'ss').replace(/\s+/g, ' ').toLowerCase()
+
+/** Whether a product states a temperature: the request to confirm it then stands right below. */
+export const hasTemperature = (p: { text: string; specs: [string, string][] }) => [p.text, ...p.specs.map((s) => s[1])].some((s) => s.includes('°C'))
 
 /** The words of a search. Longer words lose their last vowel, so "frână" also finds "frâne" and "Bremse" finds "Bremsen". */
 export const terms = (s: string) =>

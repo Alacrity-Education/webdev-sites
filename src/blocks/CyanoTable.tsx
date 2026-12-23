@@ -9,6 +9,7 @@ export const CyanoTable: React.FC<{ lang: Lang }> = ({ lang }) => {
     <section className="band wrap stack" id="tabel">
       <h2>{title}</h2>
       <p>{T[lang].confirm}</p>
+      <p className="confirm">{T[lang].temperature}</p>
       <table className="compare">
         <thead>
           <tr>
