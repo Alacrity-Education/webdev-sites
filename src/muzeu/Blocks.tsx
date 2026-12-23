@@ -21,7 +21,7 @@ async function Places() {
               </>
             )}
           </p>
-          <p>{p.phone ? <>Telefon: <Tel n={p.phone} /></> : <span className="soft">Telefonul casei nu este publicat.</span>}</p>
+          <p>{p.phone ? <>Telefon: <Tel n={p.phone} /></> : <span className="soft">Telefon: sunați la muzeu, <Tel n="0262-211924" />.</span>}</p>
           {p.closed ? (
             <p className="closed-label">
               <strong>Închis temporar.</strong> {keep(p.closed)}
@@ -158,7 +158,7 @@ const render = (b: Block) => {
           {b.items.map((k) => (
             <li key={k.title}>
               <div className="cover">
-                {k.image ? <Picture image={k.image} /> : <span>Copertă nepublicată</span>}
+                {k.image ? <Picture image={k.image} /> : <span>Fără copertă</span>}
               </div>
               <H>{keep(k.title)}</H>
               {k.year && <p className="soft">{keep(k.year)}</p>}
