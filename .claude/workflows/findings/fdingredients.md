@@ -49,3 +49,9 @@ Left out: the promotion of July 2013 (ended).
   groups that unfold one by one on phones. It passes `menu-test.mjs`.
 - Each page draws its own header (`Shell`), so the language switch gets the address of the same page in the other language.
 - A small logo made of even strokes is quicker to redraw as SVG strokes than to trace.
+
+## Questions for the company
+
+- Which white colours and which flour oxidation agents, besides ascorbic acid, are supplied today? They are not listed until confirmed.
+- Is the black in the natural colours vegetable carbon (E 153)?
+- Which smoke flavorings are supplied for meat products? In the EU their use there ends on 1 July 2029 (Regulation (EU) 2024/2067).
