@@ -167,6 +167,7 @@ const Render: React.FC<{ block: Block; c: Contact; devices: DeviceGroup[] }> = (
       return (
         <>
           {title}
+          {b.text && <p>{b.text}</p>}
           <div className={b.columns.length === 4 ? 'columns four' : 'columns'}>
             {b.columns.map((col) => {
               const H = b.title ? 'h3' : 'h2'
@@ -261,6 +262,7 @@ const Render: React.FC<{ block: Block; c: Contact; devices: DeviceGroup[] }> = (
           <div>
             {title}
             <Facts items={b.items} />
+            {b.note && <p className="note">{b.note}</p>}
           </div>
         </div>
       )

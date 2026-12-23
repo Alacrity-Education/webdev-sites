@@ -24,11 +24,11 @@ export type Block = { title?: string; id?: string; tone?: 'pale' | 'orange' } & 
   | { blockType: 'timeline'; items: { title: string; text: string }[] }
   | { blockType: 'finder'; text: string; aside?: Titled }
   | { blockType: 'devices' }
-  | { blockType: 'columns'; columns: Titled[] }
+  | { blockType: 'columns'; text?: string; columns: Titled[] }
   | { blockType: 'lists' | 'fold'; text?: string; items: { title: string; text?: string; list: string[] }[] }
   | { blockType: 'cards'; items: { label: string; text: string; href: string; image?: Media }[] }
   | { blockType: 'text'; text?: string[]; list?: string[]; link?: Action; image?: Media }
-  | { blockType: 'spec'; items: Fact[]; text: string[] }
+  | { blockType: 'spec'; items: Fact[]; text: string[]; note?: string }
   | { blockType: 'facts'; text: string; items: Fact[]; note: string }
   | { blockType: 'gallery'; text?: string; items: Media[] }
   | { blockType: 'map'; text: string; items: string[]; placeholder: string }
