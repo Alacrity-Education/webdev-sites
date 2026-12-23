@@ -67,7 +67,8 @@ main:focus { outline: none; }
 .red { background: var(--red); color: #fff; }
 .red h2, .red a { color: #fff; }
 .red :focus-visible { outline-color: #fff; }
-.red .sub { margin-top: 0.6rem; }
+.red .sub { margin-top: 0.6rem; max-width: 46rem; }
+.red .sr + .sub { margin-top: 0; }
 .red .after { margin-top: 1.25rem; font-weight: 600; }
 .red .after a { display: inline-block; padding-block: 0.4rem; }
 .sub + .board { margin-top: 1.5rem; }

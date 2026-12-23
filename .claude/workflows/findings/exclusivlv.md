@@ -21,6 +21,8 @@ and no notice about a new website; the footer has a plain copyright line. Model:
 - The tables name a town over each column and do not say departure or arrival. The site reads them as departures and says so.
 - The next time today is marked in Romanian time. It is not marked on legal holidays, nor for Apateu, which runs in school time only.
 - For Tarna Mare, Apateu and Gherța Mică only Monday to Friday is published. The site says "orar nepublicat", not "no service".
+- The lists of all routes say above the times when the official pages were last changed (2013 for two routes, 2022 for three), show the
+  official route name for Culciu Mare and say that fewer times are published in Porumbești.
 - Each route page gives the date of the last change of the official page (HTTP `last-modified`) and asks to phone first.
 
 ## Open placeholders
@@ -30,7 +32,7 @@ times in Turț, and in Apateu and Corod on the Culciu Mare route.
 
 ## Choices between official pages
 
-- Address: contact page "nr. 1/3", press release "nr. 1". The contact page is used.
+- Address: contact page "nr. 1/3", press release "nr. 1". The contact page is used; Contact says so.
 - Phones: 0361-429229 on the main pages, also 0361-429049 on route pages (alone on the Gherța Mică page). Both are shown with their use.
 - E-mail: the Gmail address on the main pages, office@ on the route pages. Both are shown on Contact.
 - Volkswagen Crafter: 16 and 12 seats in the same line. Both are shown.
@@ -41,6 +43,8 @@ times in Turț, and in Apateu and Corod on the Culciu Mare route.
 
 - One photograph of a vehicle exists (800 x 600). It is linked. On the home page CSS shows its upper part; Prezentare shows all of it, with its date.
 - The name was traced from the banner with `potrace` (`public/brand/exclusiv-lv.svg`).
+
+- `public/brand/share.png`, the picture shown when the address is shared, is the traced name on red.
 
 ## For the next site
 

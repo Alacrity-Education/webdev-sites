@@ -19,6 +19,8 @@ export type Route = {
   changed: string
   phones: string[]
   notes: string[]
+  /** Shown under the name in the lists of departures from Satu Mare. */
+  short?: string
 }
 
 const rows = (text: string): Row[] =>
@@ -45,6 +47,7 @@ export const routes: Route[] = [
   },
   {
     slug: 'satu-mare-culciu-mare',
+    short: 'ruta Apateu – Corod – Culciu Mare',
     name: 'Satu Mare – Culciu Mare',
     to: 'Culciu Mare',
     towns: ['Satu Mare', 'Culciu Mare'],
@@ -98,6 +101,7 @@ export const routes: Route[] = [
   },
   {
     slug: 'satu-mare-porumbesti',
+    short: 'la Porumbești sunt publicate mai puține ore',
     name: 'Satu Mare – Halmeu – Porumbești',
     to: 'Halmeu, Porumbești',
     towns: ['Satu Mare', 'Halmeu', 'Porumbești'],

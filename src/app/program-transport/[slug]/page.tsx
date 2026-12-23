@@ -30,7 +30,7 @@ export default async function Page(props: Props) {
       />
       <div className="wrap section">
         <div className="confirm">
-          <p>Tabelul nu are dată; pagina oficială a fost modificată ultima oară la {r.changed}. <strong>Confirmați ora înainte de drum.</strong></p>
+          <p>Tabelul nu are dată; pagina oficială a fost modificată ultima oară la <span className="nowrap">{r.changed}</span>. <strong>Confirmați ora înainte de drum.</strong></p>
           <p className="confirm-tel">{r.phones.map((n) => <Tel key={n} n={n} className="big" />)}</p>
         </div>
         <Timetables route={r} />

@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
   title: { default: 'Exclusiv LV, Satu Mare: transport intern și internațional', template: '%s | Exclusiv LV Satu Mare' },
   description: 'Orarul celor cinci rute Exclusiv LV din Satu Mare și închirieri de microbuze și autocare pentru transport intern și internațional.',
+  openGraph: { type: 'website', locale: 'ro_RO', siteName: 'Exclusiv LV', images: [{ url: '/brand/share.png', width: 1200, height: 630, alt: 'Exclusiv LV' }] },
   icons: { icon: '/brand/favicon.svg' },
 }
 export const viewport: Viewport = { themeColor: '#aa0000' }

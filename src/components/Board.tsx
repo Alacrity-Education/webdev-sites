@@ -42,6 +42,7 @@ export function Board({ both }: { both?: boolean }) {
             <li key={r.slug + town}>
               <div className="line-name">
                 <a href={`/program-transport/${r.slug}`}>{back && <span className="sr">Din </span>}{label}</a>
+                {!back && r.short && times.length > 0 && <span>{r.short}</span>}
                 {r.school && times.length > 0 && <span>circulă în timpul școlii</span>}
               </div>
               {times.length ? (
@@ -57,7 +58,7 @@ export function Board({ both }: { both?: boolean }) {
           )
         })}
       </ul>
-      {marked && <p className="legend"><span aria-hidden="true" /> următoarea oră din program, azi</p>}
+      {marked && <p className="legend"><span aria-hidden="true" /> următoarea oră din program, azi; confirmați la telefon</p>}
       {today?.holiday && <p className="legend">Azi este sărbătoare legală. Programul de sărbători nu este publicat: sunați înainte.</p>}
     </div>
   )

@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: 'Contact', description: 'Telefon, fax
 export default function Page() {
   return (
     <>
-      <PageHead title="Contact" lead="Rezervări, comenzi și informații despre curse, la telefon sau prin e-mail." />
+      <PageHead title="Contact" lead="Rezervări, comenzi și informații despre curse, la telefon sau prin e‑mail." />
       <div className="wrap section two">
         <section>
           <h2>Rezervări și comenzi</h2>
@@ -31,6 +31,7 @@ export default function Page() {
             <div><dt>Fax</dt><dd className="nowrap">{PHONE}</dd></div>
             <div><dt>Hartă</dt><dd><a href={MAP}>Caută strada Horia pe Google Maps</a></dd></div>
           </dl>
+          <p className="small">Adresa este cea de pe pagina de contact oficială. Comunicatul de presă din 22 decembrie 2020 scrie str. Horia nr. 1.</p>
           <Gap>Programul de lucru al biroului nu este publicat pe site-ul oficial.</Gap>
         </div>
       </section>

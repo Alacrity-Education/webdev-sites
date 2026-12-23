@@ -1,6 +1,6 @@
-import { ADDRESS, COACH, MAP, PHONE, PHONE_ROUTES } from '@content/company'
+import { ADDRESS, COACH, MAP, PHONE } from '@content/company'
 import { Board } from '@/components/Board'
-import { CallButton, Mail, Tel } from '@/components/Bits'
+import { Age, CallButton, Mail, Tel } from '@/components/Bits'
 import { Vehicles } from '@/components/Vehicles'
 
 export default function Home() {
@@ -22,9 +22,7 @@ export default function Home() {
       <section className="red" id="program">
         <div className="wrap section">
           <h2>Plecări din Satu Mare</h2>
-          <p className="sub">
-            Programul publicat nu are dată. Confirmați ora înainte de drum: <Tel n={PHONE} /> sau <Tel n={PHONE_ROUTES} />.
-          </p>
+          <Age />
           <Board />
           <p className="after"><a href="/program-transport">Orele spre Satu Mare și toate rutele</a></p>
         </div>
