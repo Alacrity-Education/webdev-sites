@@ -10,33 +10,34 @@ Built on 22 December 2026 from https://www.gianimobila.ro (Romanian only).
 | Catalog (dropdown without a page) | Dropdown "Catalog", with a page of its own, `/catalog`, first |
 | Catalog: Mobilă dormitor, Mobilă bucătărie, Mobilă living, Baruri, Comode, Canapele | Same names, order and addresses |
 | Servicii | `/servicii` |
-| Magazine | `/magazine`, now with addresses, hours, phones and maps |
+| Magazine | `/magazine`, with addresses, hours, phones and maps |
 | Noutăți | `/noutati` |
 | Contact | `/contact`, as the highlighted button |
 | Privacy and cookie pages (not in the menu) | Footer links to the official pages |
 | Floating phone button | Phone link in the header |
 
-## Open placeholders
+## Questions for the firm
 
-- Indicative prices, delivery time, advance payment, guarantee, delivery area and cost.
-- Street number of the Roznov shop, photos of that shop, Sunday and holiday hours of both shops.
-- Recent news with a date and a description.
-- More models of chests of drawers.
-- Company history, team, photos from the workshop.
+- Which indicative prices, delivery time, advance payment, guarantee, delivery area and delivery cost apply?
+- What is the street number of the Roznov shop, and can the firm send photos of it?
+- What are the Sunday and holiday hours of both shops?
+- Which recent news should the site show, with a date and a description?
+- Which other models of chests of drawers should be shown?
+- Can the firm send its history, a presentation of the team and photos from the workshop?
 
 ## Choices
 
 - All catalogue photos of the official site are here, linked and grouped by kind inside each room. Names of models are the company's, with Romanian letters added. Photos without a name have a plain description.
-- "Since 2004" is not claimed: the year appears only in the trade register number.
+- No founding year is claimed.
 - The towns in the official footer (Târgu Neamț, Piatra Neamț, Roman, Bicaz, Roznov) are repeated there as written, not called a delivery area.
-- Shop hours come from the official contact page. Sunday is not published, so the page never says "closed" on Sundays.
+- Shop hours come from the official contact page. The page never says "closed" on Sundays.
 - The contact form is not repeated; the page gives phones and e-mail, and links to the official form.
 - `public/og.jpg` is a cropped copy of the photo "Mobilă living Adoro". No other photo is copied.
 - The white square with coloured neighbours on the first screen comes from the logo.
 
 ## Found by the check
 
-- "Deschidem luni" on a Saturday says that Sunday is closed. When some days have no published hours, write "următorul program publicat".
+- "Deschidem luni" on a Saturday says that Sunday is closed. When the hours of some days are unknown, write "următorul program publicat".
 - The photo viewer offers "Întrebați despre acest model" only in the catalogue, not for photos of the shop.
 
 ## For the next site
