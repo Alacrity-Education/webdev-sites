@@ -14,7 +14,9 @@ export const Places: React.FC<SectionProps & { note?: string }> = async ({ note,
           <li key={p.town}>
             <h3>{p.town}</h3>
             <p>{joined(p.address)}</p>
-            <p>{p.area}</p>
+            <p>
+              <Md>{p.area}</Md>
+            </p>
             <p>
               <Md>{`[Căutați adresa pe hartă](${p.map})`}</Md>
             </p>

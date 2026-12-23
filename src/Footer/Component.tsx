@@ -31,7 +31,7 @@ export async function Footer() {
           <p>
             <A href={`mailto:${c.email}`}>{c.email}</A>
             <br />
-            Program {c.hours}, sunați înainte de vizită
+            Program din 2016: {c.hours}. Sunați înainte de vizită.
           </p>
         </div>
         <div className="footer-grid">
