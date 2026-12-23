@@ -87,8 +87,8 @@ const Points: React.FC<Base & { items: Fact[]; actions?: Action[] }> = ({ items,
 const Rows: React.FC<Base & { items: Fact[]; amounts?: boolean; note?: string; actions?: Action[] }> = ({ items, amounts, note, actions, ...s }) => (
   <Section {...s}>
     <dl className={amounts ? 'rows amounts' : 'rows'}>
-      {items.map((i) => (
-        <div key={i.label}>
+      {items.map((i, n) => (
+        <div key={n}>
           <dt>
             <Md>{i.label}</Md>
           </dt>
