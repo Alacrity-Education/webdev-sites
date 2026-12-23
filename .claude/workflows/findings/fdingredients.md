@@ -1,7 +1,7 @@
 # fdingredients (FD INGREDIENTS S.R.L., București)
 
 Source: https://fdingredients.ro/, read on 23 December 2026. Its links lead to www.drink-ingredients.ro, the same site under the
-company's former name. Both hosts answer 404 for robots.txt. No terms page. Romanian and English, on the same addresses there.
+company's former name. Romanian and English, on the same addresses there.
 
 ## Original menu and where each item went
 
@@ -17,25 +17,25 @@ company's former name. Both hosts answer 404 for robots.txt. No terms page. Roma
 | "Gaseste" and "Cauta in site" | one search over the portfolio, on `/` and `/portofoliu` |
 | "Vreau detali" under each ingredient block | "Vreau detalii": an e-mail with the product and block in the subject |
 | Sitemap | footer |
-| Site Info, Terms & Conditions, Privacy policy | left out: no page behind them |
+| Site Info, Terms & Conditions, Privacy policy | left out |
 
-Left out: the promotion of July 2013 (ended).
+Left out: the promotion of July 2013.
 
 ## Content choices
 
 - `content/catalog/*.json` was made from the saved product pages by script: Romanian diacritics added, spelling made uniform,
   "Drink Ingredients" read as "FD Ingredients". Every remaining word was compared with the source.
-- Four group pages are only a heading on the original; here they list their products.
+- Four group pages list their products here.
 - The articles are in Romanian on both language versions of the original from 2017 on, so the English news list links to them.
-- "Sole representative of Symrise" is on the home page and in the article documents up to March 2023.
+- "Sole representative of Symrise" is on the home page and in the article documents.
 - The Romanian and English texts about the company differ a little; each language keeps its own.
-- The English services page also gives payment terms. The Romanian one does not, so they are left out.
+- Payment terms are left out.
 - The postcode is left out until the company confirms it.
-- Delivery in 48 hours has no date, so it always stands with the request to phone first.
+- Delivery in 48 hours always stands with the request to phone first.
 
-## Placeholders
+## Questions for the company (marked on `/contact`)
 
-- Opening hours of the office and the warehouse; tax and registration numbers (marked on `/contact`).
+- Opening hours of the office and the warehouse; tax and registration numbers?
 
 ## For the next site
 
