@@ -22,21 +22,21 @@ The original menu is flat, so this one is too, in the same order. Contact is the
 ## Open placeholders
 
 - Working hours (`/contact`).
-- Equipment sales: current range and contact (`/transport-utilaje`).
+- Equipment sales: range and contact (`/transport-utilaje`).
 - Guesthouse: rooms, facilities, rates, booking contact (`/turism`).
 
 ## Questions for the firm
 
-- Which phone number should customers of each activity call first? The site names none; the first mobile number is used on the buttons.
+- Which phone number should customers of each activity call first? The first mobile number is used on the buttons.
 - Which unit applies to the aggregate sorts? Are declarations of performance available?
 - When was each road and bridge on the list finished, and are there photos of them?
-- Are the place names Vâlsanu and Sălătruc written correctly with these letters?
+- Which spelling should be used for the place names Vâlsanu and Sălătruc?
 - Which building is in the photo on "Despre noi"?
-- Are larger photo files available, and photos of the machines for rent?
+- Which photos should be shown, also of the machines for rent?
 
 ## Notes
 
-- First screen: a drawing, not a photo, because every photo is 401 px wide or less. Photos stand beside the text at their own size.
+- First screen: a drawing. Photos stand beside the text at their own size.
 - `src/components/Scenes.tsx`: six SVG tiles that meet edge to edge, so the landscape works in rows of six, three or two. Each tile is a link. Layers must overrun the edge by different amounts (0.5, 1.5 and 3 units), or a pale hairline shows between tiles.
 - A `stroke-width` in the CSS beats the attribute of the same name on an SVG element.
 - `src/blocks/Sorts.tsx` draws the stones of each aggregate sort to one scale, after the upper figure. Unsorted stone has no figure, so it gets a mixed group and the caption says it is an example.
