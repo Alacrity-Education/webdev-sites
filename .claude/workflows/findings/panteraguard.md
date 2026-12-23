@@ -36,3 +36,7 @@ A flat menu of five items; kept flat, same order and labels.
 - `serve.mjs` stops silently when its port is taken: check the page title before starting any test, and stop the script if it is another site.
 - A greyscale emblem on a coloured star: `magick -fx "(r-b)<0.28?0:1"` separates the two, then `potrace`.
 - Five menu items, a two-word name and a phone button were 14 px too wide at 1024 px: the menu changes at 1100 px. Test 360 px as well; the header was 9 px too wide there while 320 and 375 px passed.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
