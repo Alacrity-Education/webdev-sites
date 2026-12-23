@@ -1,0 +1,130 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "lang": "ro",
+  "other": "en",
+  "title": "Acasă",
+  "meta": {
+    "title": "AXA Int’l Construct | Construcții civile și industriale, București",
+    "description": "Construcții civile și industriale la cheie, consultanță și antreprenoriat. Firmă de construcții din București, Str. Boteanu nr. 6. Telefon 021 311 24 17."
+  },
+  "hero": {
+    "title": "Construcții civile și industriale la cheie",
+    "lead": "Consultanță și antreprenoriat. AXA Int’l Construct este o firmă de construcții din București, înființată în primăvara anului 2001.",
+    "motto": {
+      "label": "Deviza firmei",
+      "words": [
+        "Promptitudine",
+        "Corectitudine",
+        "Calitate",
+        "Eficiență"
+      ]
+    },
+    "actions": [
+      {
+        "label": "Sunați: 021 311 24 17",
+        "href": "tel:+40213112417"
+      },
+      {
+        "label": "Vedeți lucrările",
+        "href": "/lucrari"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "title": "Lucrări executate",
+      "tone": "pale",
+      "items": [
+        {
+          "title": "Consolidarea Bisericii Armene",
+          "href": "/lucrari#biserica-armeana",
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "title": "Hale metalice, centura Militari",
+          "href": "/lucrari#hale-militari",
+          "image": {
+            "$ref": "media/20"
+          }
+        },
+        {
+          "title": "Săli de sport, jud. Covasna: închideri cu panouri termoizolante",
+          "href": "/lucrari#sali-covasna",
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "title": "Finisaje la un imobil de birouri S+P+3E",
+          "href": "/lucrari#imobil-birouri",
+          "image": {
+            "$ref": "media/21"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate lucrările",
+          "href": "/lucrari"
+        }
+      ]
+    },
+    {
+      "blockType": "kinds",
+      "title": "Ce a construit firma până acum",
+      "items": [
+        {
+          "title": "Construcții civile la cheie",
+          "text": "Pentru investitori și pentru persoane fizice."
+        },
+        {
+          "title": "Clădiri vechi",
+          "text": "Recondiționări și consolidări, de la infrastructură și structura de rezistență la finisaje și instalații."
+        },
+        {
+          "title": "Construcții industriale",
+          "text": "Confecții și hale metalice, depozite, platforme rutiere."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Oferta",
+          "href": "/oferta"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Contact",
+      "tone": "pale",
+      "intro": [
+        "Datele sunt cele din pagina de contact a site-ului oficial, din martie 2007. Sunați înainte de o vizită."
+      ],
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[021 311 24 17](tel:+40213112417)\n[021 311 24 18](tel:+40213112418)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[contact@axaintlconstruct.ro](mailto:contact@axaintlconstruct.ro)"
+        },
+        {
+          "label": "Adresa punctului de lucru",
+          "value": "Str. Boteanu nr. 6, București, Sector 1"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate datele de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}
