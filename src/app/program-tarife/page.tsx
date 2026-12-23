@@ -18,16 +18,16 @@ export default async function Visit() {
             <div><dt>Iarna</dt><dd>{range(p.winter)}</dd></div>
             <div><dt>Luni</dt><dd>închis</dd></div>
           </dl>
-          <p>Orele sunt aceleași la toate muzeele. Pagina <a href="/muzee/muzeul-viei-si-vinului">Muzeului Viei și Vinului</a> din Drăgășani precizează și lunile: vara înseamnă aprilie–octombrie, iar iarna, noiembrie–martie. Pentru acest muzeu nu este indicată o zi de închidere.</p>
-          <p>La <a href="/muzee/casa-memoriala-anton-pann">Casa Memorială „Anton Pann”</a>, pagina oficială în română dă numai lunea ca zi de închidere, iar <Ext href="https://muzee-valcea.ro/index.php?f=muzee&m=6&lb=en">versiunea în engleză</Ext> adaugă joia, vara. Până la confirmare, sunați înainte de o vizită într-o joi de vară.</p>
+          <p>Orele sunt aceleași la toate muzeele. La <a href="/muzee/muzeul-viei-si-vinului">Muzeul Viei și Vinului</a> din Drăgășani, programul de vară ține din aprilie până în octombrie, iar cel de iarnă, din noiembrie până în martie. Pentru ziua de închidere a acestui muzeu, sunați înainte.</p>
+          <p>La <a href="/muzee/casa-memoriala-anton-pann">Casa Memorială „Anton Pann”</a>, închis lunea. Vara, casa poate fi închisă și joia: sunați înainte de o vizită într-o joi de vară.</p>
           <Missing><p>Datele la care încep programul de vară și cel de iarnă la celelalte șapte muzee și programul de sărbători. Până atunci, sunați la <a href={tel(PHONE)}>{PHONE}</a> înainte de vizită.</p></Missing>
         </section>
 
         <section className="section" id="tarife">
           <h2>Bilete 2026</h2>
           <FeesTable fees={p.fees} />
-          <p className="note">* Preț de persoană, la grupuri de cel puțin 10. Tarife valabile din {p.feesFrom}, conform <Ext href={p.feesUrl}>deciziei muzeului</Ext>.</p>
-          <Missing><p>Tariful pentru Muzeul Viei și Vinului din Drăgășani și tariful pentru elevii și studenții care vin individual: nu apar în lista oficială.</p></Missing>
+          <p className="note">* Preț de persoană, la grupuri de cel puțin 10. Tarife valabile din {p.feesFrom}. <Ext href={p.feesUrl}>Decizia muzeului</Ext></p>
+          <Missing><p>Tariful pentru Muzeul Viei și Vinului din Drăgășani și tariful pentru elevii și studenții care vin individual.</p></Missing>
         </section>
 
         <section className="section" id="gratuitati">

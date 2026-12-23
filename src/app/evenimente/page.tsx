@@ -31,7 +31,7 @@ export default async function Events() {
       <div className="wrap">
         <section className="section" id="viitoare">
           <h2>Evenimente viitoare</h2>
-          <p>La {CHECKED}, pe site-ul muzeului nu era publicat niciun eveniment viitor. Noutățile pot apărea mai întâi pe <Ext href={FACEBOOK}>pagina de Facebook</Ext>.</p>
+          <p>La {CHECKED} nu era anunțat niciun eveniment viitor. Noutățile pot apărea mai întâi pe <Ext href={FACEBOOK}>pagina de Facebook</Ext>.</p>
         </section>
         <section className="section" id="recente">
           <h2>Cele mai recente expoziții anunțate</h2>

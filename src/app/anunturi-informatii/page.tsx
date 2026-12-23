@@ -16,11 +16,11 @@ export default async function Info() {
         </section>
         <section className="section" id="anunturi">
           <h2>Anunțuri curente</h2>
-          <p>La {CHECKED}, muzeul nu avea niciun anunț curent. Concursurile și examenele încheiate sunt în <Ext href={`${OFFICIAL}/inc_anunturi.php`}>arhiva de anunțuri</Ext>.</p>
+          <p>La {CHECKED} nu era niciun anunț curent. Concursurile și examenele încheiate sunt în <Ext href={`${OFFICIAL}/inc_anunturi.php`}>arhiva de anunțuri</Ext>.</p>
         </section>
         <section className="section" id="declaratii">
           <h2>Declarații de avere și de interese</h2>
-          <p>Declarațiile publicate, cele mai noi din 2024, sunt pe <Ext href={`${OFFICIAL}/inc_declaratii.php`}>pagina de declarații</Ext> a muzeului.</p>
+          <p>Declarațiile, cele mai noi din 2024, sunt pe <Ext href={`${OFFICIAL}/inc_declaratii.php`}>pagina de declarații</Ext> a muzeului.</p>
         </section>
         <section className="section" id="anticoruptie">
           <h2>Strategia Națională Anticorupție 2021–2025</h2>

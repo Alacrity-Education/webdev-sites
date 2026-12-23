@@ -73,7 +73,6 @@ export default async function Museum(props: Props) {
       <div className="wrap article">
         {l.missing && (
           <Missing>
-            <p>Pe site-ul oficial nu sunt publicate:</p>
             <ul>{l.missing.map((m) => <li key={m}>{m}</li>)}</ul>
           </Missing>
         )}
@@ -110,7 +109,7 @@ export default async function Museum(props: Props) {
         <div className="wrap">
           <h2>Alte muzee</h2>
           <div className="cards cards-3">{l.near.map((s) => <Card key={s} l={all.find((x) => x.slug === s)!} />)}</div>
-          <p className="note"><Ext href={l.source}>Pagina oficială a muzeului</Ext></p>
+          <p className="note"><Ext href={l.source}>Pagina muzeului, pe site-ul oficial</Ext></p>
         </div>
       </section>
     </>
