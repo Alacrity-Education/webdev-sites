@@ -44,3 +44,7 @@ The original is flat, in two languages, with English as the default. Both langua
 - Map labels are HTML over an SVG without text, so they keep their size on phones.
 - The mailto link carries a subject and headings (product, size, quantity). These are ours, not a requirement of the company.
 - `overpass-api.de` answers 406 to curl's default name; a generic script name works.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
