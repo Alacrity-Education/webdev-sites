@@ -7,7 +7,7 @@ the library's own blog. Read on 22 December 2026. Romanian only (the Translate w
 
 - `robots.txt` of the blog allows everything except `/search` (labels) and `/share-widget`. The post and page feeds give all 141 posts and 9 pages.
 - Everything on the site comes from the blog. The town hall's website, which the blog links to, does not allow our agents and was not opened.
-- The newest post (2 October 2025) sends readers to Facebook, facebook.com/biblioPetrila, for news. The site does the same on the first page. Facebook was not opened.
+- The blog sends readers to Facebook, facebook.com/biblioPetrila, for news. The site does the same on the first page. Facebook was not opened.
 
 ## Original menu and where each item went
 
@@ -17,7 +17,7 @@ The original menu is flat, with nine items. Order and labels are kept; related p
 | --- | --- |
 | Acasa (posts) | The logo leads home; 12 posts retold under Activități > Din blogul bibliotecii, linked to the originals |
 | Despre noi | Despre noi > Pe scurt, Premii și distincții, Filiala Cimpa; Cine a fost Gheorghe Ittu (from the July 2019 post) |
-| „SPIRIDUȘII POVEȘTILOR” | Activități > „Spiridușii poveștilor”: how a meeting went, without the diary of episodes, which names children |
+| „SPIRIDUȘII POVEȘTILOR” | Activități > „Spiridușii poveștilor”: how a meeting went, without the diary of episodes |
 | Donatori | Donatori și voluntari: institutions listed here, the people's names stay on the blog (link) |
 | Voluntari | Same page, section Voluntari |
 | Jurnal | Jurnal: excerpts, with a link to the whole text |
@@ -29,25 +29,21 @@ The original menu is flat, with nine items. Order and labels are kept; related p
 
 Left out: blog list, page view counter, translate widget, motto, the librarian's personal Facebook page.
 
-## Where sources differ
+## Questions for the library
 
-- Hours: the contact page (updated 9 April 2024) is the newest and is used. Posts from 2012 to 2020 give other hours. The site shows the month and asks readers to confirm.
-- Phone: 0354 882 088 on the contact page; 0254 550 006 in posts from 2012 and 2013. The first is used.
-- Founding year: not stated. 2001 comes from "18 years" on 18 July 2019 and "15 years" in July 2016.
-- The Cimpa branch was open on Fridays in 2018, when the main library was closed that day. The main library is now open on Fridays, so the branch's present hours are not known; the site says so.
-- Joining conditions come from posts of November 2017 and February 2018 and are labelled so.
-- The "Despre noi" text is dated 2019 but was written around 2012, so its events are dated by the other posts.
+- Which hours apply? Those of the contact page are used; the site shows the month and asks readers to confirm.
+- Which phone number applies? 0354 882 088, from the contact page, is used.
+- In which year was the library founded? 2001 is used.
+- What are the present hours of the Cimpa branch?
+- Are the joining conditions of the posts of November 2017 and February 2018 current? They are labelled with their source.
+- Activities scheduled now; do "Spiridușii poveștilor" and "Pagini de poveste" continue?
+- Loan period, number of books, extensions, catalogue, fees?
+- Number of computers now, printing and scanning, course enrolment?
+- Holiday hours, entrance and step-free access?
+- Current number of volumes and readers, the team?
+- Which parks have the mini-libraries; which donated books are welcome; how to volunteer?
 
-## Open placeholders
-
-- Activities scheduled now; whether "Spiridușii poveștilor" and "Pagini de poveste" continue.
-- Loan period, number of books, extensions, catalogue, fees.
-- Number of computers now, printing and scanning, course enrolment.
-- Hours of the Cimpa branch, holiday hours, entrance and step-free access.
-- Current number of volumes and readers, the team.
-- Which parks have the mini-libraries; which donated books are welcome; how to volunteer.
-
-Legal holidays and weekends are counted as closed in "Deschis acum"; the blog lists hours only for Monday to Friday.
+Legal holidays and weekends are counted as closed in "Deschis acum".
 
 ## For the next site
 
