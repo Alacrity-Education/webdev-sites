@@ -2,7 +2,7 @@ import React from 'react'
 import { getPhoto, getShows } from '@/site/content'
 import { DateList, Status } from '@/site/Dates'
 import { pageMeta } from '@/site/meta'
-import { FACEBOOK, OFFICIAL, PHONE, REPORT_2025, TICKETS } from '@/site/nav'
+import { FACEBOOK, PHONE, REPORT_2025, TICKETS } from '@/site/nav'
 import { Ext, Section } from '@/site/parts'
 import { Pic } from '@/site/Pic'
 import { ShowCard } from '@/site/ShowCard'
@@ -56,9 +56,8 @@ export default async function Home() {
               biletului: 20 de lei.
             </p>
             <p className="note">
-              La 22 decembrie 2026 nu era publicată o dată
-              următoare; anunțurile noi apar pe <Ext href={FACEBOOK}>pagina de Facebook</Ext> și se pot
-              afla la <a href={PHONE.href}>{PHONE.label}</a>.
+              Pentru următoarea dată, urmărește <Ext href={FACEBOOK}>pagina de Facebook</Ext> sau sună
+              la <a href={PHONE.href}>{PHONE.label}</a>.
             </p>
             <p className="buttons">
               <a className="btn" href={`/spectacole/${latest.slug}`}>
@@ -108,8 +107,7 @@ export default async function Home() {
             fost decorat cu Ordinul „Meritul Cultural” în grad de Ofițer.
           </p>
           <p>
-            Surse: <Ext href={REPORT_2025}>raportul de activitate pe 2025</Ext> pentru premiere și ordin,{' '}
-            <Ext href={`${OFFICIAL}/istoric.html`}>istoricul teatrului</Ext> pentru premii.
+            <Ext href={REPORT_2025}>Raportul de activitate pe 2025</Ext>
           </p>
           <p className="buttons">
             <a className="btn yellow" href="/istoric">

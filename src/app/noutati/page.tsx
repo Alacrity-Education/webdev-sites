@@ -27,8 +27,8 @@ export default async function News() {
     <>
       <PageHead title="Noutăți și program">
         <p>
-          La 22 decembrie 2026 teatrul nu publicase o dată următoare. Anunțurile noi apar pe{' '}
-          <Ext href={FACEBOOK}>pagina de Facebook</Ext>.
+          Pentru următoarea dată, urmărește{' '}
+          <Ext href={FACEBOOK}>pagina de Facebook</Ext> sau sună la teatru.
         </p>
       </PageHead>
       <Section title="Ultimul spectacol anunțat: „Elefănțelul curios”">
@@ -94,7 +94,7 @@ export default async function News() {
           <li>
             <strong>Interviu cu actrița Marcela Motoc</strong>, de Sorin Ciociu, despre teatru și
             spectacolul „Fata din Curcubeu”, jucat la Botoșani.{' '}
-            <Ext href="https://teatrulvasilache.ro/noutati.html">Fragmentul publicat de teatru</Ext>
+            <Ext href="https://teatrulvasilache.ro/noutati.html">Fragment din interviu, pe site-ul oficial</Ext>
           </li>
         </ul>
       </Section>

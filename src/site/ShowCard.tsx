@@ -17,7 +17,7 @@ export const ShowCard = ({ show, level = 2 }: { show: CardShow; level?: 2 | 3 })
         {poster ? (
           <Pic photo={poster} sizes="(min-width: 1024px) 280px, (min-width: 640px) 33vw, 50vw" alt="" />
         ) : (
-          <span>Afiș nepublicat</span>
+          <span>Fără afiș</span>
         )}
       </div>
       <H>

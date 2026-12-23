@@ -36,7 +36,7 @@ export default function Announcements() {
         <h3>Promovare în grade profesionale</h3>
         <p>
           Examen pentru actori și operator lumini sunet, încheiat în noiembrie 2026. Rezultatele sunt pe{' '}
-          <Ext href={ALL}>pagina oficială de anunțuri</Ext>.
+          <Ext href={ALL}>pagina de anunțuri a site-{'\u2060'}ului oficial</Ext>.
         </p>
         <Docs items={[['Anunțul de examen (PDF)', 'anunturi/2026/Anunt exament promovare in grade profesionale.pdf']]} />
       </Section>
@@ -60,7 +60,7 @@ export default function Announcements() {
       <Section title="Arhiva">
         <p>
           Rezultatele concursurilor și anunțurile din anii trecuți rămân pe{' '}
-          <Ext href={ALL}>pagina oficială de anunțuri</Ext>.
+          <Ext href={ALL}>pagina de anunțuri a site-{'\u2060'}ului oficial</Ext>.
         </p>
       </Section>
     </>

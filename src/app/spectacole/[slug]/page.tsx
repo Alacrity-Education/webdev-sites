@@ -59,7 +59,7 @@ export default async function ShowPage(props: Props) {
             </p>
             {show.award && <p>{show.award}</p>}
             {show.text?.map((t) => <p key={t}>{t}</p>)}
-            {!show.text && !quote && <Todo>prezentarea spectacolului (teatrul publică doar echipa).</Todo>}
+            {!show.text && !quote && <Todo>prezentarea spectacolului.</Todo>}
             {quote && (
               <figure className="quote">
                 <blockquote>
@@ -90,7 +90,7 @@ export default async function ShowPage(props: Props) {
               ))}
               <div>
                 <dt>Distribuția</dt>
-                <dd>{show.cast?.join(', ') ?? 'nepublicată încă'}</dd>
+                <dd>{show.cast?.join(', ') ?? 'întreabă la teatru'}</dd>
               </div>
               {show.duration && (
                 <div>
@@ -115,7 +115,7 @@ export default async function ShowPage(props: Props) {
                 <DateList sessions={show.sessions} />
               </>
             ) : (
-              <Todo>data următoarei reprezentații. Nicio dată publicată la 22 decembrie 2026.</Todo>
+              <Todo>data următoarei reprezentații.</Todo>
             )}
             <p className="buttons">
               <Ext className="btn" href={TICKETS}>
