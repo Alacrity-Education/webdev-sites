@@ -7,13 +7,14 @@ import { OtherSite } from './OtherSite'
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" and "Ioan-ul" after the hyphen; a word joiner keeps short pairs together.
- *  Dates ("22 decembrie") and short references ("Sector 1", "nr. 49") stay on one line. */
+ *  Dates ("22 decembrie") and short references ("Sector 1", "nr. 49", "FV 41") stay on one line. */
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/(\d) (?=(?:m²|mm|cm²?|MB)(?![\p{L}\d]))/gu, '$1\u00a0')
     .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
+    .replace(/(\b[A-Z]{2,3}) (?=\d)/g, '$1\u00a0')
     .replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0')
     .replace(/((?:Sector|District|[Nn]r\.|No\.|ISO|OHSAS|et\.|[Ss]tr\.)) (?=\d)/g, '$1\u00a0')
 

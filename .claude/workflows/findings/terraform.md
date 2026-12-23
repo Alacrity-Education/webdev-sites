@@ -54,4 +54,6 @@ lists the notices on its home page), and Servicii starts with an overview page.
 - `Tiles.tsx`: areas as tiles with `100cqw / 25` and two gradients, no element per tile.
 - Alt texts in two languages: `alt` and `altEn` on the photo, swapped in `src/data/site.ts`.
 - `joined()` in `Md.tsx` also keeps ranges ("250–400") and units ("m²") on one line.
+- One share image per language (`terraform-og.png`, `terraform-og-en.png`).
+- The EMCO catalogue gives one traffic rating for CONSUL, MARSCHALL, RADIAL and PLAZA together; do not split it.
 - Skeleton for two languages taken from axaintlconstruct.

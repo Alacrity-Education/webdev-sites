@@ -34,7 +34,7 @@ export const pageMetadata = (page: Page): Metadata => {
       title,
       description,
       url: path,
-      images: [{ url: '/terraform-og.png', width: 1200, height: 630 }],
+      images: [{ url: page.lang === 'ro' ? '/terraform-og.png' : '/terraform-og-en.png', width: 1200, height: 630 }],
     },
   }
 }
