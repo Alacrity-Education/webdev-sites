@@ -28,7 +28,6 @@ export const gallery: { title: string; items: Photo[] }[] = [
       p(15, 1024, 682, 'Camion roșu cu semiremorcă roșie'),
       trailer,
       p(21, 640, 480, 'Camion verde cu semiremorcă, seara'),
-      p(19, 640, 480, 'Camion roșu cu semiremorcă cisternă'),
       p(17, 640, 480, 'Cap tractor galben'),
       p(5, 1024, 768, 'Cap tractor alb, iarna'),
       p(12, 1024, 768, 'Cap tractor albastru, iarna'),

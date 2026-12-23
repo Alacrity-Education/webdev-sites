@@ -134,6 +134,9 @@ main:focus { outline: none; }
 .shots { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.6rem; margin-top: 1rem; }
 .shots button { display: block; width: 100%; padding: 0; border: 0; background: var(--tint); border-radius: 4px; overflow: hidden; cursor: zoom-in; }
 .shots img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.shots .wide { grid-column: span 2; position: relative; padding-top: calc(37.5% - 0.225rem); } /* an odd group: its first photo fills two places */
+.shots .wide button { position: absolute; inset: 0; }
+.shots .wide img { height: 100%; aspect-ratio: auto; }
 .shots button:hover img { filter: brightness(1.08); }
 .box { margin: auto; padding: 0; border: 0; max-width: min(1024px, 100vw - 1.5rem); max-height: calc(100dvh - 1.5rem); background: #fff; border-radius: 4px; }
 .box::backdrop { background: rgb(8 9 40 / 0.85); }

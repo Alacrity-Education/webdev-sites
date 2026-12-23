@@ -17,8 +17,10 @@ export function Gallery({ groups }: { groups: { title: string; items: Photo[] }[
         <section key={g.title} className="gallery">
           <h2>{g.title}</h2>
           <ul className="shots">
-            {g.items.map((p) => (
-              <li key={p.n}>
+            {g.items.map((p, i) => {
+              const wide = i === 0 && g.items.length % 2 === 1
+              return (
+              <li key={p.n} className={wide ? 'wide' : undefined}>
                 <button
                   type="button"
                   aria-label={`Mărește fotografia: ${p.alt}`}
@@ -27,10 +29,11 @@ export function Gallery({ groups }: { groups: { title: string; items: Photo[] }[
                     box.current?.showModal()
                   }}
                 >
-                  <img src={full(p)} srcSet={srcSet(p)} sizes="(max-width: 760px) 50vw, 300px" width={p.width} height={p.height} alt={p.alt} loading="lazy" />
+                  <img src={full(p)} srcSet={srcSet(p)} sizes={wide ? '(max-width: 760px) 100vw, 620px' : '(max-width: 760px) 50vw, 300px'} width={p.width} height={p.height} alt={p.alt} loading="lazy" />
                 </button>
               </li>
-            ))}
+              )
+            })}
           </ul>
         </section>
       ))}
