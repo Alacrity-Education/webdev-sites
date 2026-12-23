@@ -7,7 +7,6 @@ import { Offer } from './Offer'
 import { Placeholder } from './Placeholder'
 import { Prose } from './Prose'
 import { Services } from './Services'
-import { Source } from './Source'
 import { Stages } from './Stages'
 import { Tiles } from './Tiles'
 import { Works } from './Works'
@@ -21,7 +20,6 @@ const BLOCKS = {
   placeholder: Placeholder,
   prose: Prose,
   services: Services,
-  source: Source,
   stages: Stages,
   tiles: Tiles,
   works: Works,

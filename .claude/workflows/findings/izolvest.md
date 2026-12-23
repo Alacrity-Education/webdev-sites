@@ -22,19 +22,19 @@ Flat menu, five items, kept in the same order. Contact was an icon in the header
 ## Open placeholders
 
 - Opening hours and the area served (`/contact`).
-- Recent works: the newest dated one is from 2008-2009 (`/proiecte`).
-- Photos of intermediate insulation (`/izolatii`): the official one is 175 × 116 px.
+- Recent works (`/proiecte`).
+- Photos of intermediate insulation (`/izolatii`).
 
-## Choices to confirm with the company
+## Questions for the company
 
-- Address: Câmpina nr. 34, ap. 3, Timișoara, as on the contact page.
-- The third group is "izolații termice-frigorifice" on the front page and "izolații termice" on the insulation page. The first name is used here.
-- "Consultations are free" is an undated statement, shown with a request to confirm by phone.
-- Heat-loss and saving figures from the front page have no source there and are left out.
-- "BUILINDING ADCONS", "DUO DESIGN" and "DOUA DESIGN" are written as on the official page.
-- The shop on `/proiecte` has no date there. The date April 2006 comes from `/prezentare`, where the same photo stands under S.C. DOUA DESIGN S.R.L.
+- Is the address still Câmpina nr. 34, ap. 3, Timișoara, or does the company work from Becicherecu Mic? The site shows the first.
+- Is the third group called "izolații termice-frigorifice"? This name is used here.
+- Are consultations still free? The site says so with a request to confirm by phone.
+- Heat-loss and saving figures: is there a source for them? They are left out until then.
+- Are the names "BUILINDING ADCONS", "DUO DESIGN" and "DOUA DESIGN" written correctly?
+- Is the shop on `/proiecte` the work of April 2006 for S.C. DOUA DESIGN S.R.L.? The date on the site comes from the photo they share.
 - The administrator's name, given on the official presentation page, is not shown: customers use the general contacts.
-- Photos with the company van are left out: the landline painted on it differs from the contact page (address and mobile are the same). So is a photo of a restaurant entrance with a strong blue cast.
+- Which landline is current? Photos of the company van are left out until this is confirmed. So is a photo of a restaurant entrance with a blue cast.
 - The photo for the Dudeștii Noi works on `/prezentare` is another one of the same building, from `/proiecte`.
 
 ## For the next site
