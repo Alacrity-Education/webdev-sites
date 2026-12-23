@@ -44,3 +44,36 @@ The original bar is flat, with five items; the gallery is linked from the front 
 - Cross-sections drawn in SVGs with the same `viewBox` in equal columns are automatically at one scale (`src/blocks/Profiles.tsx`).
 - `src/blocks/Facts.tsx` takes a photo beside the rows, which is tighter than a text-and-photo block followed by a table.
 - `site-menu.css` puts a 3 px line under each menu item, which lifts the labels 2 px above a phone number or button beside them. A transparent `border-top` of the same width puts them back on one line.
+
+## Source notes moved off the pages
+
+Pages speak to visitors, so these notes on sources, dates and open points stand here only (official pages read on 23 December 2026).
+
+- `content/globals/contact.json`
+  - Numărul străzii nu este publicat. Sunați înainte de a veni, pentru indicații și program.
+  - Strada și numărul nu sunt publicate.
+- `content/pages/contact.json`
+  - Aceleași telefoane și aceeași adresă de e-mail sunt publicate pentru showroom, fabrică și sediu.
+  - Nu este publicat. Sunați înainte de a veni.
+  - Site-ul firmei nu are formular: ofertele se cer la telefon sau prin e-mail. Lista de mai jos este o sugestie, făcută după opțiunile din paginile de produse. E-mailul se deschide cu punctele deja scrise.
+  - Adresele și telefoanele: [pagina de contact a firmei](https://compactgrup.ro/contact.htm). Codul poștal și datele de înregistrare: [un document al firmei din noiembrie 2015](https://compactgrup.ro/cerere-oferta.html). Citite la 23 decembrie 2026.
+- `content/pages/despre-noi.json`
+  - Cum face Compact Grup profilele din lemn stratificat, garanția publicată, certificarea ISO 9001 și proiectele cu finanțare europeană.
+  - Garanția publicată
+  - „În condițiile unei exploatări normale”, după [site-ul firmei](https://compactgrup.ro/), citit la 23 decembrie 2026. Pagina nu are dată: cereți termenii actuali înainte de comandă.
+  - Site-ul firmei anunță certificarea sistemului de management al calității după ISO 9001:2000 și arată marcajele SRAC (certificat nr. 6297) și IQNet.
+  - Data emiterii și valabilitatea nu sunt publicate, iar ISO 9001:2000 este o ediție veche a standardului. Firma trebuie să trimită certificatul actual.
+  - **Dezvoltare unitate de producție tâmplărie din lemn multistrat**, cod RUE 1207. Finanțare prin schema de ajutor de minimis din HG 274/2013. În noiembrie 2015 firma a cerut oferte pentru utilaje: [cererea de ofertă](https://compactgrup.ro/cerere-oferta.html) și [caietul de sarcini](https://compactgrup.ro/caiet-sarcini.html). Termenul a trecut; rezultatul nu este publicat.
+  - După [prima pagină a site-ului firmei](https://compactgrup.ro/), citită la 23 decembrie 2026.
+- `content/pages/download.json`
+  - Aici firma își pune la dispoziție materialele de informare. În prezent este publicat logo-ul.
+- `content/pages/ferestre.json`
+  - Datele tehnice sunt preluate de pe pagina [Ferestre lemn stratificat](https://compactgrup.ro/ferestre-lemn-stratificat.htm), fără dată, citită la 23 decembrie 2026. Site-ul firmei dă secțiunile fără unitate de măsură; aici sunt notate în milimetri. Cereți confirmarea lor în ofertă.
+  - Site-ul firmei trimite la un paletar, dar nu îl publică, și nu are prețuri. Întrebați la telefon sau la showroom.
+- `content/pages/home.json`
+  - Desen schematic, la aceeași scară. Secțiunile sunt cele publicate de firmă, fără unitate de măsură; aici sunt notate în milimetri. Numărul de straturi și fibra lemnului sunt orientative.
+  - Programul nu este publicat. Sunați înainte de a veni la showroom sau la fabrică.
+- `content/pages/usi.json`
+  - Dotări standard, așa cum le publică firma. Pragul de aluminiu este ales pentru rezistență în timp și la trafic intens.
+  - Dotări standard, așa cum le publică firma. Garnitura este descrisă ca rezistentă la uzură și îmbătrânire.
+  - Datele tehnice sunt preluate de pe pagina [Uși lemn stratificat](https://compactgrup.ro/usi-lemn-stratificat.htm), fără dată, citită la 23 decembrie 2026. Site-ul firmei dă secțiunile fără unitate de măsură; aici sunt notate în milimetri. Cereți confirmarea lor în ofertă.
