@@ -1,7 +1,7 @@
 # cargosfera
 
 CARGOSFERA SRL, Timișoara: express, groupage, ADR and temperature-controlled road freight.
-Source: https://cargosfera.ro/ (one page, Romanian only), read on 23 December 2026.
+Source: https://cargosfera.ro/ (one page, Romanian only).
 
 ## Original menu and where each item went
 
@@ -11,9 +11,9 @@ The menu is flat, with four sections of one page. Labels and order are kept.
 | --- | --- |
 | Intro (`#top`) | `/` |
 | Servicii (`#servicii`) | `/servicii`, with `#expres`, `#grupaj`, `#adr`, `#frigorific` |
-| Evenimente (`#evenimente`) | link in the footer, between Servicii and Contact, to that section of the official site |
+| Evenimente (`#evenimente`) | link "Evenimente (2014)" in the footer, between Servicii and Contact, to that section of the official site |
 | Contact (`#contact`) | `/contact`; the message form is linked, not copied |
-| LinkedIn icon | link in the footer (not requested, so unchecked) |
+| LinkedIn icon | link in the footer |
 
 ## Choices
 

@@ -37,7 +37,7 @@ export function Shell({ children }: { children: ReactNode }) {
               {menu.map((l) => (
                 <Fragment key={l.label}>
                   {/* the order of the official menu: Evenimente stands before Contact */}
-                  {l.label === 'Contact' && <li><a href={NEWS}>Evenimente<Ext /></a></li>}
+                  {l.label === 'Contact' && <li><a href={NEWS}>Evenimente (2014)<Ext /></a></li>}
                   <li><a href={l.href}>{l.label}</a></li>
                 </Fragment>
               ))}
