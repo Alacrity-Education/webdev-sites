@@ -67,7 +67,7 @@ export default async function ProductPage(args: Args) {
             {p.key.map(([k, v]) => (
               <div key={k}>
                 <dt>{k}</dt>
-                <dd>{v}</dd>
+                <dd>{joined(v)}</dd>
               </div>
             ))}
           </dl>
@@ -114,7 +114,7 @@ export default async function ProductPage(args: Args) {
             {p.specs.map(([k, v]) => (
               <div key={k}>
                 <dt>{k}</dt>
-                <dd>{v}</dd>
+                <dd>{joined(v)}</dd>
               </div>
             ))}
           </dl>
@@ -140,7 +140,7 @@ export default async function ProductPage(args: Args) {
                   <th scope="row">{k}</th>
                   {v.map((x, i) => (
                     <td data-model={p.table!.head[i + 1]} key={i}>
-                      {x}
+                      {joined(x)}
                     </td>
                   ))}
                 </tr>

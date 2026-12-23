@@ -13,6 +13,7 @@ export const joined = (s: string) =>
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/((?:Sector|sector|nr\.|sc\.|ap\.|DIN|grupa|Corp)) (?=C?\d)/g, '$1\u00a0')
+    .replace(/(\d) (?=(?:mm|cm|m|m³\/h|kg|kW|W|J|Nm|V|Ah|A|kVA|kPa|kN|kgf|CP|Hz|dB|l|h|rot\.\/min)(?![\p{L}\d]))/gu, '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>

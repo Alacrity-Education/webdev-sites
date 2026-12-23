@@ -18,7 +18,7 @@ export const ProductRows: React.FC<{ group: string; products: Product[] }> = ({ 
           {p.key.map(([k, v]) => (
             <div key={k}>
               <dt>{k}</dt>
-              <dd>{v}</dd>
+              <dd>{joined(v)}</dd>
             </div>
           ))}
         </dl>
