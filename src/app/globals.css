@@ -146,6 +146,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .facts > div:last-child { border-bottom: 1px solid var(--line); }
 .facts dt { font-weight: 700; }
 .facts dd { grid-column: -2 / -1; overflow-wrap: anywhere; }
+.facts dd + dd { margin-top: .25rem; }
 @media (min-width: 40rem) { .facts > div { grid-template-columns: 17rem minmax(0, 1fr); } }
 
 /* Scanned documents */
