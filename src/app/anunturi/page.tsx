@@ -13,7 +13,7 @@ export default function Notices() {
   return (
     <>
       <PageHead
-        lead="Cele mai noi anunțuri, până în decembrie 2026. Termenele sunt în fiecare document."
+        lead="Cele mai noi anunțuri. Termenele sunt în fiecare document."
         title="Anunțuri"
       />
       <div className="wrap band docs">
