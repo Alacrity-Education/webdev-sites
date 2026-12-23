@@ -1,6 +1,6 @@
 # kronarhivlogic
 
-Source: https://kronarhivlogic.ro/ (Romanian only), read on 23 December 2026.
+Source: https://kronarhivlogic.ro/ (Romanian only).
 
 ## Original menu and where each item went
 
@@ -23,7 +23,7 @@ The original menu has no groups, so there are no dropdowns.
 - In which area do you work?
 - Do you also keep clients' archives in a storage building of your own?
 - How should electronic archiving be described (`/servicii#arhivare-electronica`)?
-- Which laws and articles should be listed today (`/servicii#baza-legala`, now headed "Baza legală în 2013")?
+- Which laws and articles should be listed today (`/servicii#baza-legala`)? The list is headed "Baza legală în 2013".
 - How many years of experience and how many finished works should `/despre-noi` give today? The figures there are headed "Echipa în 2013".
 - Whom does each of the two phone numbers reach?
 
@@ -41,5 +41,5 @@ The original menu has no groups, so there are no dropdowns.
 
 ## For the next site
 
-- When the photos are small, a drawing made of real links gives a sharp first screen that is also the index of the services.
+- A drawing made of real links gives a sharp first screen that is also the index of the services.
 - Vertical text (`writing-mode: vertical-rl`) works for up to about 35 characters at 23rem height. Below 640 px the same list becomes horizontal rows.
