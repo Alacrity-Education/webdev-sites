@@ -85,7 +85,7 @@ const FactsSection: React.FC<FactsBlock & { todo: string }> = ({ id, title, text
           </p>
         )}
       </div>
-      <Facts facts={facts} todo={todo} />
+      {facts && <Facts facts={facts} todo={todo} />}
     </div>
   </section>
 )

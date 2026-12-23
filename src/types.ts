@@ -10,7 +10,7 @@ export type Fact = { label: string; value?: string; todo?: boolean }
 export type OperationsBlock = { blockType: 'operations'; title: string; items: { title: string; text: string; href: string; shot: Shot }[] }
 export type BandBlock = { blockType: 'band'; title: string; action: Action; shots: Shot[] }
 export type WorkBlock = { blockType: 'work'; id: string; title: string; text: string; shots: Shot[] }
-export type FactsBlock = { blockType: 'facts'; id?: string; title: string; text?: string; list?: string[]; facts: Fact[]; action?: Action; pale?: boolean }
+export type FactsBlock = { blockType: 'facts'; id?: string; title: string; text?: string; list?: string[]; facts?: Fact[]; action?: Action; pale?: boolean }
 export type Block = OperationsBlock | BandBlock | WorkBlock | FactsBlock
 
 export type Page = {
@@ -32,8 +32,8 @@ export type Site = {
   todo: string
   menu: { nav: string; open: string; close: string; external: string }
   items: Action[]
-  cta: Action
-  contact: Fact[]
+  /** One line while the company still has to supply its contact details. */
+  contact: string
   contactTitle: string
   notice: string
 }

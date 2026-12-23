@@ -15,7 +15,6 @@ export const Header: React.FC<{ lang: Lang; site: Site }> = async ({ lang, site 
         <Logo tagline={site.tagline} />
       </Link>
       <SiteMenu
-        cta={site.cta}
         extra={<LangSwitch addresses={await getAddresses()} label={site.languages} lang={lang} />}
         items={site.items}
         strings={site.menu}

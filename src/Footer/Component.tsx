@@ -1,7 +1,6 @@
 import Link from 'next/link'
 import React from 'react'
 
-import { Facts } from '@/components/Facts'
 import { LangSwitch } from '@/components/LangSwitch'
 import { getAddresses } from '@/data/site'
 import type { Lang, Site } from '@/types'
@@ -16,7 +15,7 @@ export const Footer: React.FC<{ lang: Lang; site: Site }> = async ({ lang, site 
       </div>
       <div>
         <h2>{site.contactTitle}</h2>
-        <Facts facts={site.contact} todo={site.todo} />
+        <p>{site.contact}</p>
       </div>
       <nav aria-label={site.menu.open}>
         <h2>{site.menu.open}</h2>

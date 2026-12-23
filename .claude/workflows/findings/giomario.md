@@ -13,21 +13,21 @@ three slides). No `robots.txt`. Read on 23 December 2026.
 | Slide "Componente industriale pentru diferite domenii de activitate" | Purple area on the front page; `/prelucrari#componente-industriale` |
 | Slide "Dispunem de mașini clasice pentru execuția pieselor de dimensiuni mai mari" | `/prelucrari#masini-clasice` |
 
-The original has no menu groups, so the menu is flat: Acasă, Prelucrări, Contact, and the button "Cere ofertă".
+The original has no menu groups, so the menu is flat: Acasă, Prelucrări, Contact.
 English: `/en/machining`, `/en/contact`. Italian: `/it/lavorazioni`, `/it/contatti`.
 
-The operations (turning on CNC turning centres; milling, threading and drilling on CNC vertical machining centres) and the
-place (Beiuș, Bihor) come from the page descriptions in the source of the company's own pages.
+The operations (turning on CNC turning centres; milling, threading and drilling on CNC vertical machining centres)
+come from the page descriptions in the source of the company's own pages.
 
 ## Open placeholders
 
-- Phone, e-mail, street and number, opening hours (`/contact`, the front page, the footer).
+- Phone, e-mail and address: one line on `/contact`, the front page and the footer. No page names a town, and there is no
+  button for quotes until there is an address to send them to.
 - Machines, largest sizes, materials, tolerances, quantities (`/prelucrari`).
-- Where to send a request for a quote, what it contains, format of the drawings (`/contact#oferta`).
 
 ## Questions for the company
 
-- Which phone number, e-mail and address should customers use? Is the workshop in Beiuș or in Pocola?
+- Which phone number, e-mail and address should customers use?
 - When is the workshop open?
 - Which machines are in use, CNC and classic, and with which largest working sizes?
 - Which materials are machined? Plastics too?
@@ -37,7 +37,7 @@ place (Beiuș, Bihor) come from the page descriptions in the source of the compa
 ## Choices to confirm with the company
 
 - The photo captions only describe what is visible.
-- The logo is redrawn as SVG; its line of text is the published one in each language.
+- The logo is redrawn as SVG; its line of text is the published one in Romanian and Italian, and "Machining" in English.
 - The flange of the logo frames the first photo; no other shapes are used.
 
 ## For the next site
