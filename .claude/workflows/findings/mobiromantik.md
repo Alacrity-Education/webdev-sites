@@ -33,4 +33,5 @@ The original is one flat bar in English with five items, no groups and no second
 
 - With many galleries, one JSON file per gallery with its photos inside is simpler than one media file per photo.
 - Rows of uncropped photos: give each item `flex: var(--r) 1 calc(var(--r) * 16rem)`, where `--r` is width / height, and end the list with an empty item that grows.
+- The phone button beside a five-item menu is tight between 1280 and 1400 px: use a smaller logo there and `flex: none` on the icon.
 - Look at contact sheets of every gallery before linking: covers and file order do not show watermarks, people or repeated photos.
