@@ -90,10 +90,17 @@ a[href^='tel:'] { white-space: nowrap; }
 .ring { flex: none; width: clamp(4.25rem, 7.5vw, 5.5rem); height: auto; overflow: visible; }
 .ring-edge { fill: none; stroke: var(--brown); stroke-width: 13.5; }
 .ring-leaf { fill: var(--leaf); stroke: var(--brown); stroke-width: 2.25; stroke-linejoin: round; }
-.note { max-width: 44rem; margin-top: clamp(2rem, 4vw, 3rem); color: var(--muted); }
-/* Cut-out vegetables on white: they stand on the edge of the next, tinted band. */
-.band:has(> .strip) { padding-bottom: 0; }
-.strip { width: 844px; height: 67px; object-fit: cover; margin-top: clamp(2.5rem, 5vw, 4rem); }
+.goods-end { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: end; margin-top: clamp(2rem, 4vw, 3rem); }
+.note { max-width: 44rem; color: var(--muted); }
+/* Cut-out vegetables on white: they stand on the edge of the next, tinted band. The picture is cropped
+   between two vegetables: five of them where there is room, three on phones. */
+.band:has(.strip) { padding-bottom: 0; }
+.strip { width: 325px; height: 67px; object-fit: cover; object-position: 41.4% 50%; }
+@media (min-width: 36rem) { .strip { width: 523px; object-position: 35.2% 50%; } }
+@media (min-width: 60rem) {
+  .goods-end { grid-template-columns: minmax(0, 1fr) auto; }
+  .goods-end .note { padding-bottom: 1.5rem; }
+}
 .columns { display: grid; gap: 2.75rem clamp(2.5rem, 6vw, 5.5rem); }
 .columns h2, .contact h2 { margin-bottom: 1rem; }
 @media (min-width: 48rem) {

@@ -65,8 +65,10 @@ export async function HomePage({ page }: { page: Page }) {
             </li>
           ))}
         </ul>
-        <p className="note">{products.note}</p>
-        <img alt={products.alt} className="strip" height={products.image.height} loading="lazy" src={products.image.url} width={products.image.width} />
+        <div className="goods-end">
+          <p className="note">{products.note}</p>
+          <img alt={products.alt} className="strip" height={products.image.height} loading="lazy" src={products.image.url} width={products.image.width} />
+        </div>
       </section>
 
       <div className="band pale">

@@ -20,12 +20,12 @@ of flags. The four items before it lead to the sections of the page, which follo
 
 ## Content choices
 
-- Every sentence comes from the firm's own text. The other languages say what the Romanian text says, in corrected wording.
+- Every sentence comes from the firm's own text. The other languages say what the Romanian text says.
 - "Calitatea este garantată" is the firm's own claim and is kept only in its words.
 - The site speaks of sale from its own warehouse, not of wholesale, so the pages do not say "en gros".
 - The logo is traced from the header of the existing site. The first photo comes from the same header; it is
   enlarged and converted. It is an illustration: do not caption it as the firm's warehouse, staff or goods.
-- The row of vegetables is linked from the existing site. The text does not name those vegetables, so they are not listed as the assortment.
+- The row of vegetables is linked from the existing site. CSS crops it between two vegetables; its alt text names only what is visible. The text does not name those vegetables, so they are not listed as the assortment.
 - Fax numbers are plain text, not `tel:` links.
 
 ## Open placeholders
