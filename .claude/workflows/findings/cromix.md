@@ -1,7 +1,7 @@
 # cromix
 
-Source: https://www.cromix.ro/ (read on 23 December 2026). Romanian, a parts catalogue with thousands of listings.
-Its working navigation is the "Categorii" column at the left of every page, so our dropdown follows that column.
+Source: https://www.cromix.ro/. Romanian, a parts catalogue with thousands of listings.
+Its main navigation is the "Categorii" column at the left of every page, so our dropdown follows that column.
 
 ## Original menu and where each item went
 
@@ -32,7 +32,7 @@ Its working navigation is the "Categorii" column at the left of every page, so o
 - From 23 December to 7 January the open/closed line asks visitors to confirm the hours by phone.
 - Every link that leaves for the firm's site is marked with an arrow, on photos and part tiles too.
 - The chisel makes are plain text: parts for them are asked for by phone.
-- Service pictures come from the firm's own resizer (`thumb.php?w=520&h=390&action=zc`). One picture is a cropped copy in `public/images`.
+- Service pictures come from the firm's own resizer (`thumb.php?w=520&h=390&action=zc`). One picture is a cropped copy in `public/images`; the battery of "Sistem electric" is our own drawing.
 - The wordmark was rebuilt from Open Sans Bold with tight tracking (-0.06 em), which matches the published picture.
 
 ## Placeholders
@@ -46,7 +46,7 @@ Its working navigation is the "Categorii" column at the left of every page, so o
 - Which terms of sale apply?
 - Which e-mail address should customers use first?
 - Which catalogues should be offered for download?
-- Which makes should be listed on the Service page and on the Contact page?
+- Which makes should be listed?
 - Some films are on a second YouTube channel. Should they stay on the Service page?
 
 ## For the next site
