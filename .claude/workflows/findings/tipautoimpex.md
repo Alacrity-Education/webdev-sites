@@ -28,6 +28,7 @@ The original top menu is flat; its side lists on the section pages became the dr
 - Used Mercedes-Benz Atego: 2 February 2017. Its price stands only on its own page, with that date.
 - Block type A: the list says 160x80x40, the drawing shows a height of 800 mm. The page shows both.
 - Concrete table: the rows "CIFA" and "POMPA" have no column title in the list; here they are read as the way of delivery.
+  Class C6/7,5 has no such rows, so its delivery is marked "neprecizat".
 - EU project: planned for 19.12.2024 – 19.12.2026, from the launch communiqué. No page says the new unit is finished.
 
 ## Open placeholders
