@@ -1,7 +1,6 @@
 # aschiuta: Grădinița Așchiuță, Pitești
 
-Source: https://www.gradinitaaschiuta.ro/, read on 22 December 2026. `robots.txt` allows reading (only `/wp-admin/`
-is closed). There is no terms page (the footer has a general copyright line) and no notice of a new website. One language: Romanian.
+Source: https://www.gradinitaaschiuta.ro/, read on 22 December 2026. `robots.txt` allows reading. One language: Romanian.
 
 ## Original menu and where each item went
 
@@ -21,16 +20,13 @@ The menu is flat, so there are no dropdowns here either. Labels and order are ke
 The enrolment buttons of the original lead to its contact page; here they lead to `/contact` and to the phone.
 The pop-up contact form is not copied.
 
-## Dates of the facts
+## Facts
 
-WordPress gives the last change of each page (`/wp-json/wp/v2/pages?_fields=slug,modified`): Despre noi, Beneficii,
-Afterschool, Program and Misiune 17.09.2019, Contact 17.02.2020, Galerie foto 26.02.2020, Home 02.11.2021.
-Home repeats the same hours as Program. Every page names its source and date; hours come with a request to phone first.
+Home repeats the same hours as Program. Every page names its source; hours come with a request to phone first.
 
-- The founding year (2008) is used, not an anniversary, so the text does not age.
-- English is an "included optional" on Beneficii, "optional" in the short programme and a plain activity in the long one. Each page keeps its own wording.
+- The founding year (2008) is used, not an anniversary.
+- Is English an optional or a regular activity? Each page keeps its own wording.
 - "7/+14 zile din luna august" is quoted as published, with advice to phone.
-- A staff health notice for the school year 2021-2022 is not carried over.
 
 ## Pictures
 
@@ -40,10 +36,10 @@ Home repeats the same hours as Program. Every page names its source and date; ho
 - The logo carries the name in white under the circle. Only the circle is used; the name is set as text.
 - The sun on the pages is the outline of that paper sun (`public/soare.svg`).
 
-## Open placeholders
+## Questions for the kindergarten
 
 Fees (kindergarten, clubs, transport, afterschool), weekly menu, opening days, holiday programme, afterschool hours, ages and groups,
-number of places, enrolment documents, visiting hours, names of the teachers, photos of the building, rooms and yard without children.
+number of places, enrolment documents, visiting hours, names of the teachers, photos of the building, rooms and yard without children?
 
 ## For the next site
 
