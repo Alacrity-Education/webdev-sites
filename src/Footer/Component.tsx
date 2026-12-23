@@ -31,6 +31,9 @@ export async function Footer() {
             <a href={`mailto:${c.email}`}>{c.email}</a>
           </p>
           <p>Adresa: de completat</p>
+          <p>
+            <a href="/contact">Contact</a>
+          </p>
         </address>
         {nav.items
           .filter((i) => i.children)
@@ -45,7 +48,7 @@ export async function Footer() {
                 ))}
                 {i.label === 'Pentru scris' &&
                   nav.items
-                    .filter((x) => !x.children)
+                    .filter((x) => !x.children && x.href !== '/contact')
                     .map((x) => (
                       <li key={x.label}>
                         <a href={x.href}>{x.label}</a>

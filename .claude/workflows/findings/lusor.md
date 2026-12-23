@@ -46,6 +46,7 @@ Address, opening hours, tax and trade register numbers.
 - Which codes do the two clog models have?
 - How many pieces are in a pack of C3 wipes of 15,2 x 15,2 cm and of 45,7 x 45,7 cm?
 - Which sizes do the adhesive mats and the MW trolley come in?
+- What does the "left/right" value in the glove tables mean: gloves shaped for each hand, or gloves that fit both?
 
 ## For the next site
 
