@@ -49,7 +49,7 @@ export default function Page() {
               Sâmbăta, între <span className="nb">9:00 și 13:00</span>, lucrează doar service-⁠ul mobil.
             </p>
             <p className="source">
-              Program și condiții publicate în {published}. Confirmați-⁠le la telefon.
+              Program și condiții din {published}. Confirmați-⁠le la telefon.
             </p>
             <p>
               <CallButton />
@@ -72,7 +72,7 @@ export default function Page() {
             ))}
           </ul>
           <p className="source">
-            Listă publicată în {published}. Întrebați la telefon ce marcă este disponibilă pentru mașina dumneavoastră.
+            Listă din {published}. Întrebați la telefon ce marcă este disponibilă pentru mașina dumneavoastră.
           </p>
         </div>
       </section>

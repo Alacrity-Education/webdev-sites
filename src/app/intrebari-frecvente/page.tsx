@@ -24,14 +24,13 @@ const questions: { q: string; a: React.ReactNode }[] = [
   },
   {
     q: 'Se plătește ceva pentru că veniți la mine?',
-    a: <p>Nu percepem nicio taxă pentru acest lucru. Condiția a fost publicată în {published}; confirmați-⁠o la telefon.</p>,
+    a: <p>Nu percepem nicio taxă pentru acest lucru. Confirmați la telefon, înainte de lucrare.</p>,
   },
   {
     q: 'Lucrați sâmbăta?',
     a: (
       <p>
-        Doar cu service-⁠ul mobil, între <span className="nb">9:00 și 13:00</span>. Programul a fost publicat în {published};
-        sunați înainte.
+        Doar cu service-⁠ul mobil, între <span className="nb">9:00 și 13:00</span>. Sunați înainte.
       </p>
     ),
   },
@@ -40,8 +39,7 @@ const questions: { q: string; a: React.ReactNode }[] = [
     a: (
       <p>
         Da. Garanția pentru montaj este de <span className="nb">4 luni</span> cu parbrizul clientului și de{' '}
-        <span className="nb">2 ani</span> cu parbrizul nostru, dacă montarea este făcută de echipele noastre. Condițiile au fost
-        publicate în {published}; confirmați-⁠le la telefon.
+        <span className="nb">2 ani</span> cu parbrizul nostru, dacă montarea este făcută de echipele noastre. Confirmați condițiile la telefon (listă din {published}).
       </p>
     ),
   },

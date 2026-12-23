@@ -56,7 +56,7 @@ export default function Home() {
                 lucru nu percepem nicio taxă.
               </p>
               <p>Service-ul mobil se deplasează în București și în împrejurimi, de comun acord cu dumneavoastră.</p>
-              <p className="source">Condiții publicate în {published}. Confirmați-⁠le la telefon.</p>
+              <p className="source">Condiții din {published}. Confirmați-le la telefon.</p>
               <p>
                 <a className="more" href="/servicii#la-domiciliu">
                   Despre service-⁠ul mobil

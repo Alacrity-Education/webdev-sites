@@ -56,14 +56,14 @@ export const Hours = ({ heading }: { heading?: boolean }) => (
   <>
     {heading ? (
       <>
-        <h2>Program publicat în {published}</h2>
+        <h2>Program din {published}</h2>
         <p>Sunați înainte de a veni.</p>
       </>
     ) : (
-      <p className="source">Program publicat în {published}. Sunați înainte de a veni.</p>
+      <p className="source">Sunați înainte de a veni: orele pot fi altele.</p>
     )}
     <table className="week">
-      <caption className="sr">Program publicat în {published}</caption>
+      <caption className="sr">Program din {published}</caption>
       <thead className="sr">
         <tr>
           <th scope="col">Ziua</th>
@@ -99,7 +99,7 @@ export const Guarantee = () => (
       </div>
     </dl>
     <p>Garanția este valabilă dacă montarea parbrizului este făcută de echipele noastre.</p>
-    <p className="source">Condiții publicate în {published}. Confirmați-⁠le la telefon înainte de lucrare.</p>
+    <p className="source">Condiții din {published}. Confirmați-le la telefon înainte de lucrare.</p>
   </>
 )
 
