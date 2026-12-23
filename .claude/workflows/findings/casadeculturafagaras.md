@@ -1,6 +1,6 @@
 # casadeculturafagaras: Casa Municipală de Cultură Făgăraș
 
-Source: https://casadeculturafagaras.ro/ (read 2026-12-22). `robots.txt` allows everything but `/wp-admin/`.
+Source: https://casadeculturafagaras.ro/ (read 2026-12-22). `robots.txt` allows the pages used.
 Live: https://casadeculturafagaras.webdev.alacrity.ro
 
 ## Menu
@@ -14,7 +14,7 @@ Original order: Acasă, Despre noi, Echipa, Evenimente, Țara Făgărașului, Cu
 | Contact | `/contact`, the one highlighted button, so it moved after Interes public |
 | Interes public (a group without a page in the menu) | dropdown; its first link is `/interes-public`, which also covers the official page of the same name |
 | Interes public > Codul de conduită, Concursuri, Declarația de avere, Declarația de integritate, Drepturi salariale, Regulament de funcționare | sections of `/interes-public`, each linking to the official page, where the scans are |
-| Footer: Parteneri | "Legături"; cetateafagarasului.ro did not answer and is left out |
+| Footer: Parteneri | "Legături"; cetateafagarasului.ro is left out |
 | Contact form | e-mail links with a ready subject |
 
 ## How the site is built
@@ -51,33 +51,27 @@ No image for Acoustic Boyz and the charity evening: their posters show or name p
 
 `public/harta.svg` is drawn from OpenStreetMap data; its labels are in `Visit.tsx`. OpenStreetMap has no number 1A on strada Azotului, so the link opens the street, not the door. On phones the map is a square crop and the "Secretariat" sign moves inside it.
 
-## Where the official pages disagree
+## Questions for the house
 
-| Subject | Sources | Here |
-| --- | --- | --- |
-| Address | str. Mihai Viteazul 1 (seat, 2026 regulation) and str. Azotului 1A (secretariat, notice of 11.11.2026) | both, named |
-| Course price | 400 lei (2021) and 500 lei per school year (2024) | 500 lei, with the year |
-| Course list | the older pages list modern dance; 2024 does not, and adds double bass, accordion and seniors' dance | the 2024 list |
-| Hours | 8–16 (bulletin, 2025), 9–17 and 10–17 by phone (2024), 10–14 on weekdays for the job contest (2026) | 8–16, the others with their context |
-| Facebook | the header address and the one in the 2025 bulletin | the bulletin's |
-| Trei seri culturale 2024 | order of rock, jazz and folk acts in the text and on the poster | the poster |
-| Amurgul baroc | beside the cathedral (text), beside the citadel (poster) | both; they are neighbours |
-| Mândră-i Țara Oltului | 1–8 March (text), sign-up 14–28 February (poster) | 1–8 March |
-| Name | "Casa Municipală de Cultură" and, in the logo, "Casa de Cultura a Municipiului" | the first, used in the 2026 regulation |
-
-## Open placeholders
-
-- State of the building works, reopening date, places used meanwhile.
-- Whether halls can be rented now, current fees, seats, equipment, and which photo is which small hall.
-- Courses for 2026–2027: offer, prices, timetable, teachers, places.
-- Upcoming events; ticket office hours.
-- Days on which the secretariat is open.
-- Current team (the official page dates from March 2022).
-- Founding year and history; budget, balance sheet and annual programme.
+- Which address should be shown: str. Mihai Viteazul 1 (seat) or str. Azotului 1A (secretariat)? Both are shown, named.
+- What is the course price now? 500 lei per school year is shown, with the year.
+- Which courses are offered? The 2024 list is used.
+- What are the secretariat hours and days? 8–16 is shown, the others with their context.
+- Which Facebook address is right? The one of the 2025 bulletin is used.
+- In which order did the rock, jazz and folk acts of Trei seri culturale 2024 play? The poster is followed.
+- Is Amurgul baroc beside the cathedral or beside the citadel? Both are named; they are neighbours.
+- Was Mândră-i Țara Oltului on 1–8 March? 1–8 March is used.
+- Which name is right: "Casa Municipală de Cultură" or "Casa de Cultură a Municipiului"? The first is used, as in the 2026 regulation.
+- State of the building works, reopening date, places used meanwhile?
+- Can halls be rented now, with which fees, seats and equipment, and which photo is which small hall?
+- Courses for 2026–2027: offer, prices, timetable, teachers, places?
+- Upcoming events; ticket office hours?
+- Who is in the current team?
+- Founding year and history; budget, balance sheet and annual programme?
 
 ## For the next site
 
-- Facts were in pictures: the 2026 regulation, the bulletin with opening hours and the job notice with the current address are all scans.
+- The 2026 regulation, the bulletin with opening hours and the job notice with the current address are scans: read them.
 - Helpers of several sites share one scratch folder. Two photos in ours came from another town's institution. Use a folder per site and check what a downloaded picture shows.
 - Full-page screenshots left the main hall photo blank on `/sali`; the viewport screenshot showed it.
 - A function exported from a `'use client'` file cannot be called in a server component; keep date formatting in a shared file.
