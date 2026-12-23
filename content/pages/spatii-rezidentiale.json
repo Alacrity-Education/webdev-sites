@@ -1,0 +1,121 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "servicii/spatii-rezidentiale",
+  "title": "Spații rezidențiale",
+  "meta": {
+    "description": "Curățenie în apartamente și vile, Farlil Com, Craiova: ce cuprind curățenia de întreținere și curățenia generală, cu tarife informative."
+  },
+  "hero": {
+    "title": "Curățenie în apartamente și vile",
+    "lead": "La cerere sau pe bază de abonament: zilnic, bi/săptămânal sau lunar.",
+    "image": {
+      "$ref": "media/3"
+    },
+    "focus": "0% 50%",
+    "actions": [
+      {
+        "label": "Sunați: 0747 066 163",
+        "href": "tel:+40747066163"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "jobs",
+      "id": "intretinere",
+      "title": "Curățenie de întreținere",
+      "intro": [
+        "Zilnic sau bi/săptămânal."
+      ],
+      "groups": [
+        {
+          "items": [
+            "aspirarea întregii suprafețe: gresie, parchet, mochetă, linoleum",
+            "ștergerea prafului de pe mobilier și echipamente electronice",
+            "spălarea pardoselilor dure cu mopul",
+            "tratarea cu soluții protectoare a mobilei din lemn",
+            "ștergerea cu soluții speciale a obiectelor din aluminiu, inox sau crom",
+            "curățarea și igienizarea bucătăriei",
+            "curățarea, igienizarea și odorizarea grupului sanitar",
+            "golirea și curățarea coșurilor de gunoi și a scrumierelor, alimentarea coșurilor cu saci de plastic"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "jobs",
+      "id": "generala",
+      "title": "Curățenie generală",
+      "intro": [
+        "Lunar sau, ocazional, la cerere."
+      ],
+      "groups": [
+        {
+          "title": "Pardoseli și covoare",
+          "items": [
+            "aspirarea întregii suprafețe: gresie, parchet, mochetă, linoleum",
+            "spălarea mochetelor și covoarelor, curățarea prin șamponare uscată cu monodiscul sau prin injecție-extracție, scoaterea petelor",
+            "spălarea mecanizată a pardoselilor dure și, la cerere, ceruirea lor cu soluții speciale",
+            "spălarea pardoselilor dure cu mopul, cu soluții speciale"
+          ]
+        },
+        {
+          "title": "Mobilier și obiecte",
+          "items": [
+            "curățarea și spălarea tapițeriei: canapele, scaune, fotolii etc.",
+            "ștergerea prafului de pe mobilier și echipamente electronice",
+            "tratarea cu soluții protectoare a mobilei din lemn",
+            "ștergerea cu soluții speciale a obiectelor din aluminiu, inox sau crom",
+            "curățarea aparaturii electrocasnice",
+            "golirea și curățarea coșurilor de gunoi și a scrumierelor, alimentarea coșurilor cu saci de plastic"
+          ]
+        },
+        {
+          "title": "Geamuri, uși și pereți",
+          "items": [
+            "spălarea geamurilor accesibile, pe ambele fețe, și a pervazurilor",
+            "spălarea ușilor, tocurilor și balustradelor",
+            "îndepărtarea pânzelor de păianjen",
+            "curățarea prizelor, întrerupătoarelor și plintelor",
+            "îndepărtarea petelor de pe pereții lavabili"
+          ]
+        },
+        {
+          "title": "Băi și bucătărie",
+          "items": [
+            "spălarea, dezinfectarea și odorizarea grupurilor sanitare și a bucătăriei",
+            "spălarea pereților cu faianță din băi și bucătărie"
+          ]
+        },
+        {
+          "title": "Alte lucrări",
+          "items": [
+            "curățenie înainte și după mutare",
+            "călcat rufe, curățarea teraselor, garajelor și subsolurilor, aprovizionarea cu consumabile la cerere"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "tariffs",
+      "tone": "pale",
+      "title": "Cât costă",
+      "intro": [
+        "Sunt tarife informative, fără TVA. Sunați pentru tariful valabil acum."
+      ],
+      "ids": [
+        "intretinere",
+        "generala",
+        "geamuri",
+        "covoare"
+      ],
+      "actions": [
+        {
+          "label": "Toate tarifele",
+          "href": "/tarife"
+        }
+      ]
+    }
+  ]
+}
