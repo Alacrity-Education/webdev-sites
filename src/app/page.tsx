@@ -18,6 +18,7 @@ export default function Home() {
         <h2>Programul autobuzelor</h2>
         <Today />
         <p className="more"><a href="/program">Toate cele trei programe, pe o singură pagină</a></p>
+        <p><a href="/program#lamuriri">Cum se citesc perechile de ore și mențiunea „DAS”</a></p>
       </section>
 
       <section className="band">
@@ -45,7 +46,8 @@ export default function Home() {
               <a href="/despre-noi#excursii">Ce organizăm</a>
             </div>
           </div>
-          <p className="small services-note">Lista activităților este de pe site-ul oficial, unde nu are dată. Pentru preț, program de lucru și disponibilitate, sunați la <Phones />.</p>
+          <p className="services-note">Firma mai anunță <a href="/despre-noi#bilete-de-avion">bilete de avion</a>, <a href="/despre-noi#consultanta">consultanță gratuită în transporturi de persoane</a> și <a href="/despre-noi#inchirieri-auto">închirieri auto</a>.</p>
+          <p className="small services-date">Lista activităților este de pe site-ul oficial, unde nu are dată. Pentru preț, program de lucru și disponibilitate, sunați la <Phones />.</p>
         </div>
       </section>
     </>

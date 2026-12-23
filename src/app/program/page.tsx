@@ -32,10 +32,10 @@ export default function Program() {
             <h2>Cum se citesc orele</h2>
             <ul>
               <li>Fiecare rând are o pereche de ore, ca în imagine. Originalul nu spune dacă sunt plecări de la cele două capete sau plecare și sosire.</li>
-              <li>„DAS” apare după unele ore de la T4 și T5. Am păstrat mențiunea; originalul nu o explică.</li>
-              <li>T1, luni–vineri: după 12:30–13:00 urmează 14:30–15:00. Ora 13:30–14:00 apare numai sâmbătă și duminică.</li>
-              <li>T2: sensul CET – Comat apare numai în programul de luni–vineri.</li>
-              <li>T5: primul rând are o singură oră, 7:30. La fel rândul de la 16:30, luni–vineri.</li>
+              <li>„DAS” apare după unele ore de la T4 și T5. Am păstrat mențiunea; originalul nu o explică. În titlul liniei T4, DAS este unul dintre capete.</li>
+              <li>T1, luni⁠–⁠vineri: după 12:30–13:00 urmează 14:30–15:00. Ora 13:30–14:00 apare numai sâmbătă și duminică.</li>
+              <li>T2: sensul CET – Comat apare numai în programul de luni⁠–⁠vineri.</li>
+              <li>T5: primul rând are o singură oră, 7:30. La fel rândul de la 16:30, luni⁠–⁠vineri.</li>
             </ul>
           </div>
           <div>

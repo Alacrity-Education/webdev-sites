@@ -19,7 +19,7 @@ const image = (name: string) => `${OFFICIAL}images/libertrans-program-transport-
 
 export const days: Day[] = [
   {
-    key: 'lv', id: 'luni-vineri', label: 'Luni–vineri', title: 'Luni–vineri', image: image('local-luni-vineri'),
+    key: 'lv', id: 'luni-vineri', label: 'Luni⁠–⁠vineri', title: 'Luni⁠–⁠vineri', image: image('local-luni-vineri'),
     lines: [
       line('T1', P, 'Port', '6:30–7:00, 7:30–8:00, 8:30–9:00, 9:30–10:00, 10:30–11:00, 11:30–12:00, 12:30–13:00, 14:30–15:00, 15:30–16:00, 16:30–17:00, 17:30–18:00, 18:30–19:00'),
       line('T2', 'Comat', 'CET', '5:55–6:25, 6:55–7:25, 7:55–8:25, 8:55–9:25, 9:55–10:25, 10:55–11:25, 11:55–12:25, 12:55–13:25, 15:30–16:00, 16:30–17:00, 17:30–18:00, 18:30–19:00'),
@@ -32,7 +32,7 @@ export const days: Day[] = [
     ],
   },
   {
-    key: 'sa', id: 'sambata', label: 'Sâmbătă și zile nelucrătoare', title: 'Sâmbătă și zilele de luni–vineri declarate nelucrătoare', image: image('sambata-zilele-nelucratoare'),
+    key: 'sa', id: 'sambata', label: 'Sâmbătă și zile nelucrătoare', title: 'Sâmbătă și zilele de luni⁠–⁠vineri declarate nelucrătoare', image: image('sambata-zilele-nelucratoare'),
     lines: [
       line('T1', P, 'Port', '6:30–7:00, 7:30–8:00, 8:30–9:00, 9:30–10:00, 10:30–11:00, 11:30–12:00, 12:30–13:00, 13:30–14:00, 14:30–15:00'),
       line('T2', 'Comat', 'CET', '5:55–6:25, 6:55–7:25, 7:55–8:25, 8:55–9:25, 9:55–10:25, 10:55–11:25, 11:55–12:25, 12:55–13:25, 18:30–19:00'),

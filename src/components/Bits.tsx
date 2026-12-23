@@ -10,7 +10,7 @@ export const Tel = ({ n, className = '' }: { n: string; className?: string }) =>
 )
 export const Phones = () => <><Tel n={PHONE} /> sau <Tel n={PHONE2} /></>
 export const CallButton = ({ line }: { line?: boolean }) => (
-  <a className={line ? 'btn btn-line' : 'btn'} href={telHref(PHONE)}>Sună la {nb(PHONE)}</a>
+  <a className={line ? 'btn btn-line' : 'btn'} href={telHref(PHONE)}>Sunați la {nb(PHONE)}</a>
 )
 export const Mail = () => <a className="mail" href={`mailto:${EMAIL}`}>{EMAIL}</a>
 

@@ -17,7 +17,7 @@ export default function Jobs() {
           <h2>Solicitare de angajare</h2>
           <p>Formularul se completează pe site-ul oficial. Pregătiți:</p>
           <ul>
-            <li>numele, adresa, telefonul și e-mailul</li>
+            <li>numele, adresa, telefonul și e-⁠mailul</li>
             <li>studiile</li>
             <li>experiența profesională</li>
             <li>abilitățile și o scrisoare de intenție, dacă doriți</li>

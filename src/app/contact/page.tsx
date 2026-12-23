@@ -18,13 +18,13 @@ export default function Contact() {
           <h2>Dispecerat</h2>
           <p className="big"><Tel n={PHONE} /><br /><Tel n={PHONE2} /></p>
           <p>Tel./fax: <Tel n={LANDLINE} /><br />E-mail: <Mail /></p>
-          <p className="small">Dispeceratul și e-mailul: <a href={page('contact')}>pagina oficială de contact</a>, citită la {READ}. Tel./fax: antetul programelor, fișiere din {FILE_DATE}.</p>
+          <p className="small">Dispeceratul și e-⁠mailul: <a href={page('contact')}>pagina oficială de contact</a>, citită la {READ}. Tel./fax: antetul programelor, fișiere din {FILE_DATE}.</p>
         </section>
         <section>
           <h2>Adrese în Giurgiu</h2>
           <dl className="facts">
-            <div><dt>Autogara</dt><dd>{nb(STATION.street)}<br /><a href={STATION.map}>Caută pe Google Maps</a></dd></div>
-            <div><dt>Vulcanizare</dt><dd>{nb(TYRES.street)}<br /><a href={TYRES.map}>Caută pe Google Maps</a></dd></div>
+            <div><dt>Autogara</dt><dd>{nb(STATION.street)}<br /><a href={STATION.map}>Căutați pe Google Maps</a></dd></div>
+            <div><dt>Vulcanizare</dt><dd>{nb(TYRES.street)}<br /><a href={TYRES.map}>Căutați pe Google Maps</a></dd></div>
             <div><dt>Sediul firmei</dt><dd>{nb(TYRES.street)}</dd></div>
           </dl>
           <p className="small">

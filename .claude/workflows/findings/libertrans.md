@@ -28,6 +28,12 @@ The original menu is flat, in Romanian only. Order and labels are kept (with dia
 - Registered office: Str. Gloriei nr. 7 in the timetable pictures (2024), Str. Plevnei nr. 2 on the page "Acasa" (no date). The newer one is shown first, both on `/contact`.
 - Phones: the Contact page gives 0761 947 847 and 0762 268 796 (used everywhere); 0246 216 736 is from the timetable pictures. A further mobile number appears only in old pictures and is left out.
 
+## Shown with their source
+
+- Tourist transport ("linie intern și internațional") stands only in the picture on "Acasa"; it is on `/despre-noi` with that source.
+- "Zeci de mii de persoane" is the firm's own figure, quoted on `/propuneri-colaborare` with a link.
+- "DAS" is also one end of line T4 in the title of its column; the meaning after a time stays unexplained.
+
 ## Open placeholders
 
 - stops, fares and passes, validity date of the timetables
@@ -35,6 +41,7 @@ The original menu is flat, in Romanian only. Order and labels are kept (with dia
 - opening hours of the bus station, the tyre service and the dispatcher
 - list of vehicles; car hire: the official site only names it ("rent a car")
 - open jobs
+- prices, sizes and duration of advertising on the buses
 - a large photograph: the first screen uses a drawing of the bus from the logo
 
 ## For the next site

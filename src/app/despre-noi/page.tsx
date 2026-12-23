@@ -19,6 +19,8 @@ export default function About() {
           <h2>Transport de persoane</h2>
           <h3>Transport ocazional</h3>
           <p>Cu autoturism, microbuz, autobuz sau autocar. Remorca se atașează gratuit.</p>
+          <h3>Transport turistic</h3>
+          <p>Imaginea de pe <a href={page('home')}>pagina oficială „Acasa”</a>, fără dată, anunță transporturi turistice, „linie intern și internațional”. Destinațiile nu sunt publicate.</p>
           <h3>Transport de linie</h3>
           <table className="routes">
             <caption className="sr">Traseele de linie, în afara municipiului</caption>
@@ -45,7 +47,7 @@ export default function About() {
         <div className="wrap section two">
           <section id="autogara">
             <h2>Autogara Giurgiu</h2>
-            <p>{nb(STATION.street)}, municipiul Giurgiu. <a href={STATION.map}>Caută adresa pe Google Maps</a></p>
+            <p>{nb(STATION.street)}, municipiul Giurgiu. <a href={STATION.map}>Căutați adresa pe Google Maps</a></p>
             <ul>
               <li>servicii de peron</li>
               <li>închiriere de peron</li>
@@ -55,7 +57,7 @@ export default function About() {
           </section>
           <section id="vulcanizare">
             <h2>Vulcanizare</h2>
-            <p>{nb(TYRES.street)}, municipiul Giurgiu. <a href={TYRES.map}>Caută adresa pe Google Maps</a></p>
+            <p>{nb(TYRES.street)}, municipiul Giurgiu. <a href={TYRES.map}>Căutați adresa pe Google Maps</a></p>
             <ul>
               <li>autoturisme</li>
               <li>camionete și camioane</li>
@@ -78,7 +80,7 @@ export default function About() {
         </section>
         <section id="bilete-de-avion">
           <h2>Bilete de avion</h2>
-          <p>Serviciul este pe lista de activități a firmei. Pentru detalii, sunați la <Phones />.</p>
+          <p>Serviciul este pe lista de activități a firmei, fără dată. Pentru detalii, sunați la <Phones />.</p>
         </section>
         <section id="inchirieri-auto">
           <h2>Închirieri auto</h2>

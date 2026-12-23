@@ -16,7 +16,7 @@ export function Today() {
   const day = days.find((d) => d.key === shown)!
   return (
     <>
-      <div className="days" role="group" aria-label="Alege ziua">
+      <div className="days" role="group" aria-label="Alegeți ziua">
         {days.map((d) => (
           <button key={d.key} type="button" aria-pressed={d.key === shown} onClick={() => setPicked(d.key)}>
             {d.label}{d.key === today && <small> azi</small>}
