@@ -133,23 +133,55 @@ export async function Order({ title, text, hours }: { title: string; text: strin
   )
 }
 
+/** The three logos of the project paid in part by the European Union. */
+const Funders: React.FC = () => (
+  <ul className="funders">
+    <li>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img alt="Cofinanțat de Uniunea Europeană" height={90} src="/ue.webp" width={416} />
+    </li>
+    <li>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img alt="Guvernul României" height={88} src="/guvern.webp" width={88} />
+    </li>
+    <li>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img alt="Regio Sud-Muntenia 2021–2027" height={88} src="/regio.webp" width={280} />
+    </li>
+  </ul>
+)
+
+/** The project notice, word for word as the company publishes it; a list inside `body` is an array. */
+export const Notice: React.FC<{ title: string; body: (string | string[])[] }> = ({ title, body }) => (
+  <section className="band">
+    <div className="wrap stack">
+      <Funders />
+      <h2>{title}</h2>
+      <div className="prose">
+        {body.map((b) =>
+          typeof b === 'string' ? (
+            <p key={b}>
+              <Md>{b}</Md>
+            </p>
+          ) : (
+            <ul className="bullets" key={b[0]}>
+              {b.map((l) => (
+                <li key={l}>
+                  <Md>{l}</Md>
+                </li>
+              ))}
+            </ul>
+          ),
+        )}
+      </div>
+    </div>
+  </section>
+)
+
 /** The project paid in part by the European Union, with the logos the company shows beside it. */
 export const Funding: React.FC<SectionProps & { text?: string[]; facts?: Fact[]; actions?: Action[] }> = ({ text, facts, actions, ...section }) => (
   <Section {...section}>
-    <ul className="funders">
-      <li>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img alt="Cofinanțat de Uniunea Europeană" height={90} src="/ue.webp" width={416} />
-      </li>
-      <li>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img alt="Guvernul României" height={88} src="/guvern.webp" width={88} />
-      </li>
-      <li>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img alt="Regio Sud-Muntenia 2021–2027" height={88} src="/regio.webp" width={280} />
-      </li>
-    </ul>
+    <Funders />
     {text && (
       <div className="prose">
         <Paragraphs text={text} />

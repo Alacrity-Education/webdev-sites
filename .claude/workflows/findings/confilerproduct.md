@@ -25,6 +25,7 @@ The contact form is replaced by phone and e-mail links.
 - Capacity: 14 t/h on one page, at most 200 t in 24 hours on another. Both are shown under their own names. Has the capacity changed after the EU project?
 - Are the hours (Monday to Friday, 08:00 to 16:00) still right, and do they apply to loading at Căteasca?
 - Status of the EU project: the end date, 27 August 2026, has passed. The page gives the dates only.
+- The project notice on `/fonduri-europene` is the official text word for word, in the same order and under the same titles, with only the missing diacritics added. Do not shorten it.
 
 ## Open placeholders
 

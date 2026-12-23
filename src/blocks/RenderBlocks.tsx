@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Block } from '@/types'
-import { Documents, Facts, Funding, Motto, Order, Places, Split, Steps, Uses } from './blocks'
+import { Documents, Facts, Funding, Motto, Notice, Order, Places, Split, Steps, Uses } from './blocks'
 import { Placeholder } from './Placeholder'
 import { Prose } from './Prose'
 
@@ -10,6 +10,7 @@ const BLOCKS = {
   facts: Facts,
   funding: Funding,
   motto: Motto,
+  notice: Notice,
   order: Order,
   placeholder: Placeholder,
   places: Places,
