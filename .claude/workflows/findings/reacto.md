@@ -26,6 +26,8 @@ Official site: https://reacto.ro/, in Romanian and Hungarian, read on 23 Decembe
 - What is the share of cotton in the 230 g/m² fabric?
 - What are the measures of chairs Taurus NL and Taurus CL, and can you send your own photos of them?
 - Which sizes are made for 46292, 5847 and 5851?
+- Is chair Stilo T upholstered in fabric, leather or both?
+- Is mask 8913 sold as FFP1 only, or also as FFP2?
 - Is the shop in Rákoczi street open, and with what hours?
 - Are declarations of conformity available for the equipment, and under which current standards?
 - What are the holiday hours?
@@ -41,6 +43,7 @@ Official site: https://reacto.ro/, in Romanian and Hungarian, read on 23 Decembe
 - Two chairs (Taurus NL and Taurus CL) have no photo.
 - Logo redrawn from the published 227 px file; the grey letters are darker so that they can be read on white. The brush line under the logo is the only motif. `public/reacto-atelier.jpg` (share picture) is a crop of the workshop photo with the logo.
 - All other photos are linked.
+- `norms` in `products.json` is printed in both languages, so it holds only the norm numbers; remarks belong in the `specs` of each language.
 
 ## For the next site
 
