@@ -1,0 +1,71 @@
+{
+  "id": 13,
+  "_status": "published",
+  "slug": "farmacie",
+  "title": "Farmacie",
+  "hero": {
+    "title": "Farmacia Popârlan",
+    "lead": "Farmacist diriginte: Mariana Popârlan.",
+    "image": {
+      "$ref": "media/5"
+    },
+    "actions": [
+      {
+        "label": "Magazinul online al farmaciei",
+        "href": "https://farmacie.poparlan.ro/"
+      },
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "lists",
+      "title": "Ce eliberează farmacia",
+      "lists": [
+        {
+          "items": [
+            "Rețete gratuite și compensate",
+            "Rețete magistrale",
+            "Medicamente românești sau din import",
+            "Produse parafarmaceutice"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "hours",
+      "tone": "pale",
+      "title": "Program",
+      "show": [
+        "farmacie"
+      ],
+      "text": [
+        "Sunați înainte de a veni, mai ales sâmbăta, duminica și în preajma sărbătorilor."
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Echipa și comenzile",
+      "items": [
+        {
+          "label": "Farmaciști",
+          "text": "Mariana Popârlan, Irina Irimescu, Sabina Ana Oancea"
+        },
+        {
+          "label": "Asistente",
+          "text": "Olivia Calugaru, Steliana Stoleru, Georgiana Ploscaru"
+        },
+        {
+          "label": "Comenzi online",
+          "text": "Din [magazinul farmaciei](https://farmacie.poparlan.ro/), cu livrare prin curier."
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Farmacia Popârlan din Piatra Neamț: program, rețete compensate și magistrale, magazin online."
+  }
+}

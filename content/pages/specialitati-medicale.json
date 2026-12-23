@@ -1,0 +1,33 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "specialitati-medicale",
+  "title": "Specialități medicale",
+  "hero": {
+    "title": "Specialități medicale",
+    "lead": "Medicii, zilele și orele lor. Sunați pentru programare.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "specialties",
+      "group": "medicale"
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Înainte de a veni",
+      "text": [
+        "Programul se poate modifica din cauza gărzilor, cursurilor, congreselor, concediilor sau urgențelor. Sunați înainte de a veni: [{{contact.phone}}](tel:{{contact.tel}})."
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Alergologie, cardiologie, diabet, endocrinologie, medicina muncii, nefrologie, neurologie, nutriție, recuperare și reumatologie la Centrul Medical Popârlan."
+  }
+}

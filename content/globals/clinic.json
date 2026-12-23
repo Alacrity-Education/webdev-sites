@@ -1,0 +1,50 @@
+{
+  "name": "Centrul Medical Popârlan",
+  "legalName": "CENTRUL MEDICAL POPÂRLAN S.R.L.",
+  "registration": "J27/465/2000, CUI 13640788",
+  "city": "Piatra Neamț",
+  "official": {
+    "url": "https://poparlan.ro/",
+    "label": "poparlan.ro",
+    "contact": "https://poparlan.ro/index.php?option=com_contact&view=contact&id=1&Itemid=13"
+  },
+  "contact": {
+    "phone": "0233 215 744",
+    "phones": ["0233 215 744", "0233 215 717", "0734 771 080", "0734 771 081"],
+    "fax": "0233 215 707",
+    "email": "clinicapoparlan@yahoo.com"
+  },
+  "address": ["Str. Mihai Eminescu nr. 1", "Piatra Neamț, județul Neamț"],
+  "hours": {
+    "centru": {
+      "title": "Centrul medical și laboratorul",
+      "week": [["07:00", "19:00"], ["07:00", "19:00"], ["07:00", "19:00"], ["07:00", "19:00"], ["07:00", "19:00"], ["08:00", "13:00"], null],
+      "special": { "periods": [] },
+      "holidays": "ask"
+    },
+    "recoltare": {
+      "title": "Recoltarea analizelor",
+      "week": [["07:00", "11:00"], ["07:00", "11:00"], ["07:00", "11:00"], ["07:00", "11:00"], ["07:00", "11:00"], null, null],
+      "special": { "periods": [] },
+      "holidays": "ask",
+      "unknown": [5, 6]
+    },
+    "farmacie": {
+      "title": "Farmacia",
+      "week": [["08:00", "20:00"], ["08:00", "20:00"], ["08:00", "20:00"], ["08:00", "20:00"], ["08:00", "20:00"], ["08:00", "14:00"], null],
+      "special": { "periods": [] },
+      "holidays": "ask"
+    }
+  },
+  "theme": {
+    "brand": "#3b4088",
+    "action": "#2b2f69",
+    "deep": "#262a56",
+    "heart": "#f04e37",
+    "red": "#c5321e",
+    "ink": "#20233a",
+    "muted": "#565b76",
+    "pale": "#eef0f8",
+    "line": "#d3d7e8"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": 12,
+  "_status": "published",
+  "slug": "rezultate-analize",
+  "title": "Rezultate analize online",
+  "hero": {
+    "title": "Rezultate analize online",
+    "lead": "Le vedeți online dacă ați lăsat numărul de telefon la recoltare. Altfel, le ridicați de la recepție."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Online",
+          "text": "La înregistrare, lăsați numărul de telefon la recepție. Primiți un cod de acces cu care vedeți sau tipăriți buletinul de analize."
+        },
+        {
+          "label": "La recepție",
+          "text": "Buletinul se ridică personal, cu cartea de identitate."
+        },
+        {
+          "label": "E-mail și WhatsApp",
+          "text": "Rezultatele nu se trimit pe aceste căi, pentru protecția datelor."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "missing": "adresa paginii în care se introduce codul de acces."
+    }
+  ],
+  "meta": {
+    "description": "Cum primiți rezultatele analizelor de la laboratorul Centrului Medical Popârlan: online, cu cod de acces, sau la recepție."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": 8,
+  "_status": "published",
+  "slug": "stomatologie",
+  "title": "Stomatologie",
+  "hero": {
+    "title": "Stomatologie",
+    "lead": "Dr. Elena Filip și Dr. Daniela Liliana Caprioara, de luni până vineri.",
+    "image": {
+      "$ref": "media/4"
+    },
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "doctors",
+      "of": "stomatologie",
+      "title": "Medici și program",
+      "text": [
+        "Sunați pentru programare și pentru a confirma orele: [{{contact.phone}}](tel:{{contact.tel}})."
+      ]
+    },
+    {
+      "blockType": "lists",
+      "title": "Ce tratamente se fac",
+      "lists": [
+        {
+          "items": [
+            "Tratamente dentare",
+            "Extracții dentare",
+            "Lucrări din compozit și porțelan",
+            "Detartraj cu ultrasunete",
+            "Lucrări protetice din materiale biocompatibile"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "Prețuri",
+      "missing": "lista de prețuri. Întrebați la telefon."
+    }
+  ],
+  "meta": {
+    "description": "Cabinetul de stomatologie de la Centrul Medical Popârlan: medici, program, tratamente, telefon."
+  }
+}

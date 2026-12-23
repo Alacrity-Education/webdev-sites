@@ -1,0 +1,115 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "obstetrica-ginecologie",
+  "title": "Obstetrică-ginecologie",
+  "hero": {
+    "title": "Obstetrică-ginecologie",
+    "lead": "Cabinet înființat în 1991 de Dr. Neculai Popârlan.",
+    "image": {
+      "$ref": "media/3"
+    },
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "doctors",
+      "of": "obstetrica-ginecologie",
+      "title": "Medici și program",
+      "text": [
+        "Programul se poate modifica din cauza gărzilor, cursurilor, congreselor, concediilor sau urgențelor. Sunați înainte de a veni: [{{contact.phone}}](tel:{{contact.tel}})."
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Gratuit, cu bilet de trimitere",
+      "text": [
+        "Cabinetul are contract cu CAS Neamț. Cu trimitere de la medicul de familie și cu cardul de sănătate, serviciile alăturate sunt gratuite, în limita fondurilor.",
+        "Programarea se face la [0233 215 744](tel:{{contact.tel}}). Spuneți la telefon că veniți cu trimitere."
+      ],
+      "items": [
+        "Consultație",
+        "Test Babeș-Papanicolau",
+        "Colposcopie"
+      ]
+    },
+    {
+      "blockType": "lists",
+      "title": "Investigații și tratamente",
+      "lists": [
+        {
+          "title": "Consultații și sarcină",
+          "items": [
+            "Consultație ginecologică și obstetricală",
+            "Teste de sarcină",
+            "Dublu test și triplu test",
+            "Cerclaj al colului uterin",
+            "Tratamentul sterilității și infertilității",
+            "Avort medicamentos"
+          ]
+        },
+        {
+          "title": "Ecografie",
+          "items": [
+            "Ecografie endovaginală sau abdominală 2D, 3D sau 4D în timp real",
+            "Ecografia sânului 2D sau 3D",
+            "Sonohisterosalpingografie"
+          ]
+        },
+        {
+          "title": "Depistare și analize",
+          "items": [
+            "Test Babeș-Papanicolau și biopsii de col uterin",
+            "Videocolposcopie cu fotografie",
+            "Genotipare HPV și vaccinare pentru cancerul de col uterin",
+            "Depistarea precoce a cancerelor genito-mamare",
+            "Puncție biopsie mamară cu ac fin",
+            "Examen bacteriologic vaginal și cultură din col",
+            "Test Chlamydia",
+            "Examen histopatologic"
+          ]
+        },
+        {
+          "title": "Contracepție",
+          "items": [
+            "Planificare familială",
+            "Montare și extragere de sterilet",
+            "Montare de implant hormonal"
+          ]
+        },
+        {
+          "title": "Proceduri",
+          "items": [
+            "Excizie cu ansa LLETZ și electrocauterizare",
+            "Extirpare de polip, vegetații sau granulom de fir",
+            "Incizie de abces la sân",
+            "Ablație de chist al glandei Bartholin sau chist perineal",
+            "Instilație utero-tubară și blocaj parametrial",
+            "Laserterapie",
+            "Pansament, drenaj, scoaterea firelor",
+            "Tratament vaginal, cu antibiotice sau perfuzabil"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "De citit înainte",
+      "text": [
+        "Evidența pacientelor este computerizată, iar serviciile sunt strict confidențiale.",
+        "[Informații pentru paciente](https://poparlan.ro/index.php?option=com_content&view=article&id=32&Itemid=2): ecografii în sarcină, colposcopie, contracepție, ghidul sarcinii.",
+        "[Ecografia: precizări importante](https://poparlan.ro/ecografie-pdf.html)",
+        "[Utilitatea triplului test în sarcină (PDF)](https://poparlan.ro/triplu-test.pdf)"
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Cabinetul de obstetrică-ginecologie Popârlan: medici, program, ecografie 4D, colposcopie, servicii gratuite cu bilet de trimitere."
+  }
+}

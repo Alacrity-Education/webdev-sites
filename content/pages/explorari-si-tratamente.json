@@ -1,0 +1,62 @@
+{
+  "id": 7,
+  "_status": "published",
+  "slug": "explorari-si-tratamente",
+  "title": "Explorări și tratamente",
+  "hero": {
+    "title": "Explorări și tratamente",
+    "lead": "Investigații care arată cum funcționează inima, plămânii, auzul și oasele, și proceduri de fizioterapie.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Explorări funcționale",
+      "items": [
+        {
+          "label": "Inimă și tensiune",
+          "text": "EKG la repaus, EKG la efort, montare Holter cardiac, montare Holter de tensiune. [Cardiologie](/specialitati-medicale#cardiologie)"
+        },
+        {
+          "label": "Auz",
+          "text": "Audiometrie și timpanogramă. [ORL](/specialitati-chirurgicale#orl)"
+        },
+        {
+          "label": "Respirație",
+          "text": "Spirometrie"
+        },
+        {
+          "label": "Oase",
+          "text": "Osteodensitometrie. [Ce este osteoporoza](https://poparlan.ro/index.php?option=com_content&view=article&id=38&Itemid=2)"
+        }
+      ]
+    },
+    {
+      "blockType": "doctors",
+      "of": "osteodensitometrie",
+      "title": "Osteodensitometrie și EKG: program"
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Fizioterapie",
+      "text": [
+        "Pentru indicații și program, întrebați la telefon sau la cabinetul de [recuperare medicală](/specialitati-medicale#recuperare)."
+      ],
+      "items": [
+        "Electroterapie: curenți interferențiali, galvanici, diadinamici, faradici, TENS",
+        "Laserterapie",
+        "Ultrasunete",
+        "Magnetoterapie"
+      ]
+    }
+  ],
+  "meta": {
+    "description": "EKG, Holter, spirometrie, audiometrie, osteodensitometrie și fizioterapie la Centrul Medical Popârlan."
+  }
+}

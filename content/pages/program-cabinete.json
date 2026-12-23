@@ -1,0 +1,35 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "program-cabinete",
+  "title": "Program cabinete",
+  "hero": {
+    "title": "Program cabinete",
+    "lead": "Căutați după specialitate, după numele medicului sau după ziua în care puteți veni.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "schedule",
+      "text": [
+        "Programul se poate modifica din cauza gărzilor, cursurilor, congreselor, concediilor sau urgențelor. Sunați înainte de a veni: [{{contact.phone}}](tel:{{contact.tel}})."
+      ]
+    },
+    {
+      "blockType": "hours",
+      "tone": "pale",
+      "title": "Laborator și farmacie",
+      "text": [
+        "Confirmați orele la telefon, mai ales sâmbăta și în preajma sărbătorilor."
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Zilele și orele de consultație ale medicilor de la Centrul Medical Popârlan, programul laboratorului și al farmaciei."
+  }
+}

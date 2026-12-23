@@ -1,0 +1,62 @@
+{
+  "id": 6,
+  "_status": "published",
+  "slug": "ecografie",
+  "title": "Ecografie 4D",
+  "hero": {
+    "title": "Ecografie 4D",
+    "lead": "Ecograful 4D arată imagini în timp real. Vedeți ce medic face fiecare tip de ecografie.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Cine face ecografia",
+      "items": [
+        {
+          "label": "Obstetrică-ginecologie",
+          "text": "Dr. Neculai Popârlan și Dr. Tiberiu Popârlan. [Program și servicii](/obstetrica-ginecologie)"
+        },
+        {
+          "label": "Ecografie generală",
+          "text": "Dr. Narcisa Stejeran, miercuri 10:00–14:00"
+        },
+        {
+          "label": "Ecocardiografie și ecografie vasculară",
+          "text": "Dr. Georgiana Popârlan. [Program la cardiologie](/specialitati-medicale#cardiologie)"
+        },
+        {
+          "label": "Ecografie tiroidiană",
+          "text": "Dr. Marinela Mateiuc. [Program la endocrinologie](/specialitati-medicale#endocrinologie)"
+        },
+        {
+          "label": "Șold la nou-născut și sugar",
+          "text": "Dr. Simona Berea. [Program la recuperare](/specialitati-medicale#recuperare)"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Ecografia în sarcină",
+      "text": [
+        "Cabinetul a pregătit un text despre ce se vede la ecografie și ce limite are examinarea: [Ecografia: precizări importante](https://poparlan.ro/ecografie-pdf.html).",
+        "Programul se poate modifica din cauza gărzilor, cursurilor, congreselor, concediilor sau urgențelor. Sunați înainte de a veni: [{{contact.phone}}](tel:{{contact.tel}})."
+      ],
+      "actions": [
+        {
+          "label": "Program cabinete",
+          "href": "/program-cabinete"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Ecografie obstetricală 4D, generală, cardiacă, vasculară, tiroidiană și de șold la Centrul Medical Popârlan din Piatra Neamț."
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": 9,
+  "_status": "published",
+  "slug": "laborator",
+  "title": "Laborator de analize medicale",
+  "hero": {
+    "title": "Laborator de analize medicale",
+    "lead": "Recoltare de luni până vineri, între 7:00 și 11:00.",
+    "actions": [
+      {
+        "label": "Căutați o analiză",
+        "href": "/lista-de-analize"
+      },
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Cum vă faceți analizele",
+      "items": [
+        {
+          "label": "Cu trimitere",
+          "text": "Fără plată, prin contractul cu CAS Neamț. Aveți nevoie de cardul de sănătate și de biletul de trimitere de la medicul de familie."
+        },
+        {
+          "label": "Probe luate acasă",
+          "text": "Urina, scaunul, sputa și sperma au reguli de recoltare. [Instrucțiuni de autorecoltare](/autorecoltare)"
+        },
+        {
+          "label": "Rezultate",
+          "text": "Online, cu un cod de acces, sau la recepție, cu cartea de identitate. [Cum primiți rezultatele](/rezultate-analize)"
+        }
+      ]
+    },
+    {
+      "blockType": "hours",
+      "tone": "pale",
+      "title": "Program",
+      "show": [
+        "centru",
+        "recoltare"
+      ],
+      "text": [
+        "Sunați înainte de a veni, mai ales sâmbăta și în preajma sărbătorilor."
+      ]
+    },
+    {
+      "blockType": "lists",
+      "title": "Ce se analizează",
+      "lists": [
+        {
+          "items": [
+            "Hematologie",
+            "Biochimie",
+            "Imunologie și serologie",
+            "Markeri virali, endocrini și tumorali",
+            "Microbiologie, parazitologie, bacteriologie",
+            "Anatomie patologică și citodiagnostic"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Echipa",
+      "items": [
+        {
+          "label": "Șef de laborator",
+          "text": "Dr. Mia Stangu, medic primar de laborator"
+        },
+        {
+          "label": "Medic de laborator",
+          "text": "Dr. Tiberiu Popârlan, medic specialist laborator clinic, doctor în medicină"
+        },
+        {
+          "label": "Anatomie patologică",
+          "text": "Dr. Constantin Danciu și Dr. Alina Daniluc, medici primari"
+        },
+        {
+          "label": "Biochimiști și biolog",
+          "text": "Mihaela Cretu, Adina Enea și Alexandra Purice"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Acreditare",
+      "text": [
+        "Laborator acreditat RENAR, nr. LM 144. Certificatul în vigoare se poate cere la laborator."
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Laboratorul Centrului Medical Popârlan din Piatra Neamț: recoltare luni–vineri 7:00–11:00, analize cu trimitere, rezultate, echipă."
+  }
+}
