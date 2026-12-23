@@ -161,6 +161,6 @@ a[href^='tel:'] { white-space: nowrap; }
 .footer-links a { display: inline-block; padding-block: .375rem; line-height: 1.35; text-decoration-color: transparent; }
 .footer-links a:hover { text-decoration-color: currentColor; }
 .footer-links nav + nav { flex: 1; min-width: 0; }
-.footer-links nav + nav ul { columns: 2; column-gap: 2rem; }
+@media (min-width: 40rem) { .footer-links nav + nav ul { columns: 2; column-gap: 2rem; } }
 .footer-notice { margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid rgb(38 40 15 / .35); font-size: 1rem; }
 @media (min-width: 52rem) { .footer-contact { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .footer-links nav + nav ul { columns: 3; } }

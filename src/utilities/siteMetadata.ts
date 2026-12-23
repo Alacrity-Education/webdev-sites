@@ -36,7 +36,7 @@ export const pageMetadata = (page: Page): Metadata => {
       url: path,
       images: [
         {
-          url: '/images/distribuire.jpg',
+          url: '/images/imagine-distribuire.jpg',
           width: 1200,
           height: 630,
           alt: ro ? 'Sigla Imaculat Lukoserv și un rând de pliculețe de zahăr personalizate' : 'The Imaculat Lukoserv logo and a row of printed sugar sachets',

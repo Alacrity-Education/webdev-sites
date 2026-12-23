@@ -9,6 +9,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
  *  Figures and their units, and "nr. 11", stay on one line. */
 export const joined = (s: string) =>
   s
+    .replace(/\be-(?=mail)/g, 'e-\u2060')
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:g|kg|ml|de litri|litres)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/((?:nr\.|Str\.|S\.C\.)) (?=[\d\p{L}])/gu, '$1\u00a0')
