@@ -1,6 +1,6 @@
 # evosprint
 
-Read on 23 December 2026. No `robots.txt` (404), no terms page; the footer has only "©EVO SPRINT SRL, 2013-2026". Romanian only.
+Read on 23 December 2026. Romanian only.
 
 ## Original menu and where each item went
 
@@ -14,14 +14,14 @@ The original menu is flat, so this one is too, in the same order.
 | Despre Noi | `/despre-noi` |
 | Contact | `/contact`; the company data are at the end of the page |
 
-## Open placeholders
+## Questions for the company
 
-- Opening hours.
-- Printer brands and models, product list, prices.
-- Names and dates of the ISO certificates, warranty terms.
+- Opening hours?
+- Printer brands and models, product list, prices?
+- Names and dates of the ISO certificates, warranty terms?
 - Does the company repair or maintain printers? This site does not offer it.
-- Current promotions, their conditions and period.
-- Team, photos of the premises, start year, clients. "2013-2026" in the footer is not a stated founding year.
+- Current promotions, their conditions and period?
+- Team, photos of the premises, start year, clients?
 
 ## What is ours, not the company's
 
