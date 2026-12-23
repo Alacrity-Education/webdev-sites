@@ -1,0 +1,150 @@
+{
+  "groups": [
+    {
+      "id": "compactare",
+      "title": "Compactare"
+    },
+    {
+      "id": "beton",
+      "title": "Vibrarea și finisarea betonului"
+    },
+    {
+      "id": "taiere",
+      "title": "Tăiere, carotare și demolare"
+    },
+    {
+      "id": "energie",
+      "title": "Pompe, curent și aer comprimat"
+    }
+  ],
+  "items": [
+    {
+      "id": "taietoare-beton-asfalt",
+      "name": "Tăietoare beton/asfalt",
+      "brand": "Wacker Neuson",
+      "group": "taiere",
+      "image": {
+        "$ref": "media/1"
+      }
+    },
+    {
+      "id": "pompa-submersibila",
+      "name": "Pompă submersibilă",
+      "brand": "Wacker Neuson",
+      "group": "energie",
+      "image": {
+        "$ref": "media/2"
+      }
+    },
+    {
+      "id": "placa-vibranta",
+      "name": "Placă vibrantă",
+      "brand": "Bomag",
+      "group": "compactare",
+      "image": {
+        "$ref": "media/3"
+      }
+    },
+    {
+      "id": "placa-compactoare",
+      "name": "Placă compactoare",
+      "brand": "Wacker Neuson",
+      "group": "compactare",
+      "image": {
+        "$ref": "media/4"
+      }
+    },
+    {
+      "id": "motocompresor",
+      "name": "Motocompresor",
+      "brand": "Kaeser",
+      "group": "energie",
+      "image": {
+        "$ref": "media/5"
+      }
+    },
+    {
+      "id": "mica-mecanizare",
+      "name": "Mică mecanizare",
+      "brand": "Wacker Neuson",
+      "note": "În fotografie: pompă cu motor",
+      "group": "energie",
+      "image": {
+        "$ref": "media/6"
+      }
+    },
+    {
+      "id": "masina-de-taiat-beton",
+      "name": "Mașină de tăiat beton",
+      "brand": "Wacker Neuson",
+      "group": "taiere",
+      "image": {
+        "$ref": "media/7"
+      }
+    },
+    {
+      "id": "masina-de-carotat-beton",
+      "name": "Mașină de carotat beton",
+      "brand": "Hilti",
+      "group": "taiere",
+      "image": {
+        "$ref": "media/8"
+      }
+    },
+    {
+      "id": "generator-portabil",
+      "name": "Generator portabil",
+      "brand": "Wacker Neuson",
+      "group": "energie",
+      "image": {
+        "$ref": "media/9"
+      }
+    },
+    {
+      "id": "finisor-beton",
+      "name": "Finisor beton",
+      "brand": "Barikell",
+      "group": "beton",
+      "image": {
+        "$ref": "media/10"
+      }
+    },
+    {
+      "id": "compactor-manual",
+      "name": "Compactor manual",
+      "brand": "Wacker Neuson",
+      "group": "compactare",
+      "image": {
+        "$ref": "media/11"
+      }
+    },
+    {
+      "id": "vibrator-intern-de-inalta-frecventa",
+      "name": "Vibrator intern",
+      "brand": "Wacker Neuson",
+      "note": "De înaltă frecvență",
+      "group": "beton",
+      "image": {
+        "$ref": "media/12"
+      }
+    },
+    {
+      "id": "mai-compactor",
+      "name": "Mai compactor",
+      "brand": "Wacker Neuson",
+      "group": "compactare",
+      "image": {
+        "$ref": "media/13"
+      }
+    },
+    {
+      "id": "ciocan-demolator",
+      "name": "Ciocan demolator",
+      "brand": "Bosch",
+      "group": "taiere",
+      "image": {
+        "$ref": "media/14"
+      }
+    }
+  ]
+}

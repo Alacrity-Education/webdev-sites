@@ -1,107 +1,59 @@
 {
-  "id": 21,
+  "id": 4,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Sergio Impresa SRL: telefon 0765 452 775 (Abel) și 0762 654 021 (Sergiu), e-mail contact@sergioimpresa.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Cel mai repede aflați la telefon ce este disponibil și cât costă.",
+    "actions": [
+      {
+        "label": "Abel: 0765 452 775",
+        "href": "tel:+40765452775"
+      },
+      {
+        "label": "Sergiu: 0762 654 021",
+        "href": "tel:+40762654021"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "E-mail",
+          "value": "[contact@sergioimpresa.ro](mailto:contact@sergioimpresa.ro)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact de pe site-ul oficial](https://sergioimpresa.ro/contact/)"
+        },
+        {
+          "label": "Facebook",
+          "value": "[fb.com/sergioimpresa](https://facebook.com/sergioimpresa)"
+        },
+        {
+          "label": "Firma",
+          "value": "Sergio Impresa SRL"
+        },
+        {
+          "label": "Registrul comerțului",
+          "value": "J35/3469/2006"
+        },
+        {
+          "label": "CUI",
+          "value": "19164888"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "adresa și programul",
+      "text": "Adresa de unde se ridică utilajele și programul de lucru nu apar pe site-ul oficial. Sunați înainte de a veni."
+    }
+  ]
 }
