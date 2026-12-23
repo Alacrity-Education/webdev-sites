@@ -52,7 +52,7 @@ export function Gallery({ shots, offer }: { shots: Shot[]; offer?: Offer }) {
             }}
             type="button"
           >
-            Arată încă {Math.min(STEP, left)}
+            Arată încă {left === 1 ? 'o fotografie' : left < 20 ? `${left} fotografii` : `${Math.min(STEP, left)} de fotografii`}
           </button>
           <span aria-live="polite">
             Fotografii afișate: {shown} din {shots.length}
