@@ -50,3 +50,25 @@ The menu is flat in every language, so this one is too.
 - Three languages: a list instead of a switch, `alt` as an object per language, and one content script that writes all languages from one layout keep the pages equal.
 - Link the official pages with `http://` and the photos and logo with `https://`.
 - Romanian counts from 20 up take "de": "8 fotografii", "24 de fotografii". Text with a number filled in by code needs this rule.
+
+## Source notes moved off the pages
+
+Pages speak to visitors, so these notes on sources, dates and open points stand here only (official pages read on 23 December 2026).
+
+- `content/pages/en/offer.json`
+  - The offer published by the company is from 2017. Call first to learn today's price.
+  - 10–50 cm on the poster, 10–30 cm on the product page
+  - The poster does not say whether the price includes VAT or how long it was valid. Confirm the price and the length by phone.
+- `content/pages/en/products.json`
+  - Cut, rough and hewn andesite, river stone and sliced brick. The sizes are those published by the company.
+- `content/pages/hu/akcio.json`
+  - 10–50 cm a román plakáton, 10–30 cm a termék oldalán
+  - A plakát nem írja, hogy az ár tartalmazza-e az áfát, és azt sem, meddig volt érvényes. Az árat és a hosszúságot egyeztesse telefonon.
+- `content/pages/ro/home.json`
+  - Firma dă aceste culori pentru piatra tăiată, de placat, asortată și de alei. Piatra cubică variază între maroniu și gri verzui.
+- `content/pages/ro/oferte.json`
+  - Oferta publicată de firmă este din 2017. Sunați înainte ca să aflați prețul de azi.
+  - 10–50 cm pe afiș, 10–30 cm pe pagina produsului
+  - Afișul nu spune dacă prețul include TVA și nici până când a fost valabil. Confirmați prețul și lungimea la telefon.
+- `content/pages/ro/produse.json`
+  - Andezit tăiat, brut sau cioplit, piatră de râu și cărămidă feliată. Dimensiunile sunt cele publicate de firmă.
