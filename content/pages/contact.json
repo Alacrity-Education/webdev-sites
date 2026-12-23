@@ -1,107 +1,89 @@
 {
-  "id": 21,
+  "id": 9,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact și cerere de ofertă",
+    "description": "Contact Floris Construct: telefon/fax 021 345 26 87, office@florisconstruct.ro, Aleea Vârful cu Dor nr. 14, Sector 3, București. Cerere de ofertă și puncte de lucru."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact"
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "SC FLORIS CONSTRUCT SRL"
+        },
+        {
+          "label": "Telefon/fax",
+          "value": "[021 345 26 87](tel:+40213452687)"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0722 382 489](tel:+40722382489)\n[0722 288 966](tel:+40722288966)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@florisconstruct.ro](mailto:office@florisconstruct.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Aleea Vârful cu Dor nr. 14, Sector 3, București\n[Căutați strada pe hartă](https://www.google.com/maps/search/Aleea+V%C3%A2rful+cu+Dor+14,+Sector+3,+Bucure%C8%99ti)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "id": "oferta",
+      "title": "Cerere de ofertă",
+      "text": [
+        "Sunați-ne sau scrieți-ne pe e-mail ce aveți de construit. Puteți trimite cererea și prin formularul firmei, unde completați numele, prenumele, adresa de e-mail, telefonul și mesajul."
+      ],
+      "actions": [
+        {
+          "label": "Scrieți pe e-mail",
+          "href": "mailto:office@florisconstruct.ro?subject=Cerere%20de%20oferta"
+        },
+        {
+          "label": "Formularul firmei",
+          "href": "https://florisconstruct.ro/index.php?optiune=4"
+        }
+      ]
+    },
+    {
+      "blockType": "sites",
+      "title": "Puncte de lucru",
+      "intro": [
+        "Sunați înainte de vizită."
+      ],
+      "items": [
+        {
+          "title": "Strada Nicolae Teclu, București",
+          "text": "Str. Nicolae Teclu nr. 24, Sector 3. Hală de producție de 1.600 mp și birouri.",
+          "map": {
+            "label": "Căutați strada pe hartă",
+            "href": "https://www.google.com/maps/search/Strada+Nicolae+Teclu+24,+Sector+3,+Bucure%C8%99ti"
+          }
+        },
+        {
+          "title": "Glina, județul Ilfov",
+          "text": "Cu deschidere la Autostrada Soarelui și la Linia de Centură a Bucureștiului. Pe un teren de 8.300 mp: hală de producție de aproximativ 4.000 mp, corp de birouri P+3E, garaj auto și depozit de materiale.",
+          "map": {
+            "label": "Căutați comuna pe hartă",
+            "href": "https://www.google.com/maps/search/Comuna+Glina,+Ilfov"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "program de lucru, CUI și număr la Registrul Comerțului",
+      "text": "Datele vor fi completate de firmă."
+    }
+  ]
 }
