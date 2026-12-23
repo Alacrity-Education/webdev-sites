@@ -20,7 +20,7 @@ export async function Lineup() {
           </li>
         ))}
       </ul>
-      <p className="wrap">Numărul de bucăți este cel din lista publicată pe site-ul oficial, citită la 22&nbsp;decembrie 2026. Sunați ca să aflați ce este disponibil.</p>
+      <p className="wrap">Sunați ca să aflați ce este disponibil.</p>
     </nav>
   )
 }

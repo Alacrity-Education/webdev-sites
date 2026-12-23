@@ -47,3 +47,16 @@ Source: https://fiade.ro/, read on 22 December 2026. Romanian only. No robots.tx
 - Rows of labels in narrow cells: look at the first width of each breakpoint. At 1280 px the longest label was cut by its neighbour, and no tool reported it.
 - A map cropped to a square on phones needs its own `object-position`, or the street name ends at the edge.
 - `shot.mjs` pictures wider than the window (378 instead of 375 px) reveal sideways overflow that the other tools do not report.
+
+## Source notes taken off the pages
+
+The pages now speak only to visitors. The earlier wording, with the source and date of each fact:
+
+- 71 de utilaje, în zece categorii, închiriate cu personal de deservire. Datele sunt cele din lista publicată pe [fiade.ro](https://fiade.ro/prodlist.php), citită la 22 decembrie 2026. Lista nu are dată: sunați la [0722 446 986](tel:+40722446986) ca să aflați ce este disponibil.
+- Crește numărul de clienți și, odată cu el, numărul de utilaje și de deservenți. Prezentarea firmei, publicată fără dată, vorbește despre 50 de angajați și 47 de utilaje de construcții.
+- Excavator pe pneuri Komatsu, la încărcat. Fotografie de pe fiade.ro.
+- Lista publicată pe site-ul oficial, citită la 22 decembrie 2026, însumează 71 de utilaje. Numărul diferă de cel din prezentare; sunați pentru situația la zi.
+- Pe harta OpenStreetMap, strada Nicolae Filimon apare în cartierul Freidorf. Este marcată strada întreagă, nu clădirea de la nr. 6.
+- Site-ul oficial nu publică programul, prețurile, costul transportului, garanția sau perioada minimă de închiriere. Până le comunică firma, întrebați la telefon.
+- Societăți naționale și internaționale, așa cum apar în prezentarea firmei de pe site-ul oficial. Lista nu are dată.
+- inclus; lista menționează „20 tone”, fără alte precizări
