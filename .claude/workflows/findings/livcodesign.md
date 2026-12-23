@@ -28,7 +28,7 @@ The original menu is flat, so this one is flat too, in the same order.
 
 ## Decisions
 
-- Figures from the "Pe scurt" list have no date, so they stand only on `/despre-noi`, under a heading that says where they come from. The home page has none. The counters on the original home page and the sum invested "in the last year" were left out.
+- Figures from the "Pe scurt" list have no date, so they stand only on `/despre-noi`, under a heading that says where they come from. The home page and the portfolio page have none ("peste 250 clienti" stands on the original portfolio page too). The counters on the original home page and the sum invested "in the last year" were left out.
 - "București, sector 3" for the workshop and the CUI come from the waste programme (registered 5 July 2023). The contact page gives the street and gate, and sector 6 for the registered office.
 - Print speeds: the services page (330 x 1000 mm, 9,300 and 15,000 A4 sheets per hour) and the C1085 description (330 x 487 mm, 5,100 sheets per hour) are kept on their own pages, as published. To be confirmed by the company.
 - One recommendation is signed "Brand Manager" on the recommendations page and "Marketing and Sales Brand Manager" on the home page; the first is used. Texts got diacritics and corrected typing errors. One is in English, as published.

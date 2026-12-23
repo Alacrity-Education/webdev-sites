@@ -13,6 +13,7 @@ export const joined = (s: string) =>
     .replace(/(nr\.|str\.|jud\.) (?=\S)/g, '$1\u00a0')
     .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
     .replace(/(\d) (?=culori|mm)/g, '$1\u00a0')
+    .replace(/(\d) × (?=\d)/g, '$1\u00a0×\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>
