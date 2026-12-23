@@ -56,3 +56,7 @@ The side list "Servicii", on every original page, became the dropdown, in the sa
 - An emblem laid over a photograph can still be traced: subtract the stronger of green and blue from red, enlarge 12 times, blur slightly, threshold, `potrace`, then drop the paths outside the emblem.
 - When only small photos exist, the emblem drawn large on a flat brand colour makes a sharp first screen.
 - `site-menu.css` splits a panel with more than eight links into two columns and mixes the order when it has a heading. Nine links fit in one column: see `.sm-panel[data-long]` in `globals.css`.
+
+## Final check
+
+- `public/_redirects` is deleted: the publisher does not accept redirect rules. Old addresses are not forwarded.
