@@ -44,3 +44,43 @@ Source: https://www.inventoartdesign.ro/ (read 23 December 2026). No robots.txt 
 - Upright photos that take two grid rows leave holes unless the cells add up. `src/components/Photos.tsx` counts the
   cells first and keeps the grid even when they do not.
 - "în" before "o" becomes "într-o": check labels put together from a count ("într-o lucrare", "în 3 lucrări", "23 de proiecte").
+
+## Source notes moved off the pages
+
+Pages speak to visitors, so these notes on sources, dates and open points stand here only (official pages read on 23 December 2026).
+
+- `content/globals/specs.json`
+  - Nota firmei: „Datele tehnice au fost preluate de pe site-ul producătorului. Nu ne asumăm eventualele greșeli sau omisiuni.” Rapoartele sunt din 2003–2008; cereți datele actuale înainte de a comanda. [Tabelul pe site-ul oficial](https://www.inventoartdesign.ro/game/1/Corian/specificatii/)
+- `content/pages/contact.json`
+  - Sunați înainte de vizită: programul nu este publicat pe site-ul firmei.
+- `content/pages/despre-noi.json`
+  - Firma spune că beneficiile de care se bucură clienții sunt viteza de reacție și atenția către detaliu.
+  - Sursa: [pagina „Despre noi” de pe site-ul oficial](https://www.inventoartdesign.ro/despre/)
+- `content/pages/galerie.json`
+  - Imagini de prezentare de pe site-ul firmei. Lucrările realizate de Invento Art Design sunt la [Proiecte](/proiecte).
+- `content/pages/intretinere-si-garantie.json`
+  - Sursa: [pagina „Întreținere și garanție” de pe site-ul oficial](https://www.inventoartdesign.ro/intretinere/)
+  - Cataloagele DuPont de pe site-ul firmei, din 2007 și 2009, menționează o garanție limitată de produs de 10 ani.
+  - condițiile de garanție ale firmei. Pagina oficială are doar sfaturi de întreținere.
+- `content/pages/materiale--corian.json`
+  - Firma scrie că materialul nu este toxic și că spitalele îl folosesc la recepții, pe pereți și în zone de lucru.
+  - Sursa: [pagina „Corian” de pe site-ul oficial](https://www.inventoartdesign.ro/game/1/Corian/detalii/). Limitele de rezistență sunt la [Specificații tehnice](/materiale/specificatii-tehnice).
+- `content/pages/materiale--culori.json`
+  - 48 de culori Corian, în 8 serii, așa cum apar pe site-ul firmei.
+  - Lista este cea publicată de firmă și nu are dată. Producătorul poate schimba gama, iar pe ecran nuanțele diferă: confirmați culoarea la telefon și cereți să vedeți o mostră. [Paletarul pe site-ul oficial](https://www.inventoartdesign.ro/game/1/Corian/culori/)
+- `content/pages/materiale.json`
+  - Sursa: [pagina „Mobilier pentru bucătărie” de pe site-ul oficial](https://www.inventoartdesign.ro/utile/1/Mobilier-pentru-bucatarie/)
+- `content/pages/produse--cluburi-si-restaurante.json`
+  - Firma arată că materialele folosite au trecut testele de rezistență la compuși chimici.
+  - Sursa: [pagina „Cluburi și restaurante” de pe site-ul oficial](https://www.inventoartdesign.ro/utile/5/Cluburi-si-restaurante/)
+- `content/pages/produse.json`
+  - prețuri orientative, termen de execuție, transport și montaj. Site-ul firmei nu le publică.
+- `content/pages/proiecte.json`
+  - 23 de lucrări, cu materialele folosite. Cele cu dată pe site-ul firmei sunt din 2011⁠–⁠2013; pentru lucrări mai noi, întrebați firma.
+- `content/projects/receptie-clinica-medicala.json`
+  - Recepție din Corian pentru o clinică medicală. Firma arată că materialul nu are pori și se folosește în domeniul medical la recepții, laboratoare și placări verticale.
+- `content/projects/restaurant-teppanyaki.json`
+  - Amenajare de restaurant în Băneasa Shopping Mall. Site-ul firmei arată fotografii, fără descriere.
+  - nespecificate pe site-ul firmei
+- `content/projects/scara-corian.json`
+  - Fotografiile sunt din timpul lucrărilor: pe site-ul firmei, proiectul apare ca fiind în derulare.
