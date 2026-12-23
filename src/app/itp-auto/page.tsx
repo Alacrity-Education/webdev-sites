@@ -28,7 +28,7 @@ export default function Itp() {
           <ol className="steps">
             <li>Mașina este verificată pe linia de ITP.</li>
             <li>Service-ul nostru remediază defecțiunile constatate.</li>
-            <li>Mașina este reinspectată și i se acordă ITP-ul.</li>
+            <li>Mașina este reinspectată, pentru acordarea ITP-ului.</li>
           </ol>
           <p>Reparația și inspecția se fac în același loc, deci câștigați timp.</p>
         </div>
