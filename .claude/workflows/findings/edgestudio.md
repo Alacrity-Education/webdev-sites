@@ -1,7 +1,7 @@
 # edgestudio
 
 Edge Studio, architecture and urban planning, Bucharest.
-Source: https://www.edge-studio.ro/ (read 22 December 2026). No robots.txt (404), no terms page; the footer has only a copyright line.
+Source: https://www.edge-studio.ro/ (read 22 December 2026).
 
 ## Original menu and where each item went
 
@@ -9,27 +9,27 @@ Source: https://www.edge-studio.ro/ (read 22 December 2026). No robots.txt (404)
   - arhitectura: `/proiecte/arhitectura`
     - locuinte, industrial, conversii – revitalizari, rezidential, public, birouri: `/proiecte/arhitectura/<category>`
   - design interior: `/proiecte/design-interior`
-  - urbanism (no projects published): `/proiecte/urbanism`, with the planning services listed on the official home page and a placeholder for projects
-  - concursuri: `/proiecte/concursuri`. The studio's list there shows only the Ploiești pavilion; the page of the Chișinău monument is in its own project archive (`?post_type=contests`) and opens normally
+  - urbanism: `/proiecte/urbanism`, with the planning services listed on the official home page and a placeholder for projects
+  - concursuri: `/proiecte/concursuri`. The page of the Chișinău monument is in the studio's project archive (`?post_type=contests`)
   - consultanta: `/proiecte/consultanta`
 - ECHIPA: `/echipa`
 - CONTACT: `/contact`, the highlighted button
-- INFO, with presa and noutati: no content is published there on the reading date, so there is no page here
-- English switch: the English version has no complete text, so the site is in Romanian only
+- INFO, with presa and noutati: no page here
+- English switch: the site is in Romanian only
 
 Every project page links to its page on the official site. Match projects by title, not by address.
 
-## Open placeholders
+## Questions for the studio
 
-- Phone number (footer and Contact), office hours, legal name and CUI.
-- Urban planning projects.
-- Presentations of Anca Romee and Georgiana Popa.
-- Interior photos of the Huawei offices.
+- Phone number (footer and Contact), office hours, legal name and CUI?
+- Urban planning projects?
+- Presentations of Anca Romee and Georgiana Popa?
+- Interior photos of the Huawei offices?
 
 ## Choices
 
-- Texts are the studio's, with diacritics added and spelling corrected. People's names are kept as published ("Margulescu").
-- Projects are from 2009 to 2014. Dated stages ("în construcție", "avizare") carry the year; Contact and Echipa ask visitors to check.
+- Texts are the studio's, with diacritics added. People's names are kept as published.
+- Dated stages ("în construcție", "avizare") carry the year; Contact and Echipa ask visitors to check.
 - Hotel "Vila 23" is listed by the studio under architecture and under interior design; both entries stay. 6.600 mp is the whole hotel.
 - The second prize in Chișinău is the only award shown; it is on the studio's own page.
 - The staircase on the first screen is the one in the Porcelanosa showroom: photo 03 of that project is the same picture.
