@@ -43,3 +43,5 @@ Official website: http://www.ophtatop.ro/ (read 23 December 2026, Romanian only)
 - `Md` does not nest: a link inside `**bold**` is printed as text.
 - `pdfimages` splits a logo with transparency into a picture and a mask; ImageMagick 7 joins them with `-compose copy-opacity`, picture first, then paste the result on white.
 - A share picture can be photographed from the built page with Playwright. Turn JavaScript off in that context, or React puts the original page back.
+- `joined` in `src/components/Md.tsx` also keeps "e-mail", "CRK-7000", "9.075 lei", "6 luni" and "nr. 66" on one line at 320 px.
+- The phone menu list uses the page's `--gutter`, so its items line up with the logo at 1024 px too.

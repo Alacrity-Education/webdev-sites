@@ -92,7 +92,7 @@ export const Cards: React.FC<{ title?: string; items: { title: string; text: str
 
 export const Placeholder: React.FC<{ text: string }> = ({ text }) => (
   <p className="placeholder">
-    <strong>De completat:</strong> {text}
+    <strong>De completat:</strong> {joined(text)}
   </p>
 )
 
