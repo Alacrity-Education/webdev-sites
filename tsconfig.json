@@ -26,9 +26,6 @@
       }
     ],
     "paths": {
-      "@payload-config": [
-        "./src/payload.config.ts"
-      ],
       "react": [
         "./node_modules/@types/react"
       ],
@@ -41,7 +38,6 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",
-    "redirects.js",
     "next-env.d.ts",
     "next.config.js",
     "next-sitemap.config.cjs",
