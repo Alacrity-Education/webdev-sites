@@ -1,0 +1,93 @@
+{
+  "id": 4,
+  "slug": "servicii",
+  "title": "Servicii",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii",
+    "lead": "Sunați înainte pentru a confirma serviciul de care aveți nevoie și prețul.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.phone}}"
+      },
+      {
+        "label": "Formularul de solicitare",
+        "href": "https://umanserv.ro/index-3.html"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "group",
+      "id": "transport",
+      "title": "Transport",
+      "items": [
+        "transport programat la și de la spital, în București sau în alte localități din țară",
+        "transport medicalizat către unități spitalicești, tur-retur, pentru copii, adulți și gravide",
+        "transport asistat medical în țară și în străinătate",
+        "transport asistat medical la și de la aeroport",
+        "supraveghere și asistență medicală pentru pacienții transportați în străinătate, cu medic însoțitor",
+        "transport în cadrul contractelor de medicina muncii, la cerere"
+      ],
+      "after": [
+        "În formularul de solicitare alegeți tipul de transport: caz critic cu medic, caz cu supraveghere medicală sau transport sanitar."
+      ]
+    },
+    {
+      "blockType": "group",
+      "id": "urgente",
+      "title": "Urgențe",
+      "text": [
+        "Numărul unic de urgență este [112](tel:112)."
+      ],
+      "items": [
+        "răspuns la urgența majoră prin susținerea avansată a funcțiilor vitale, în conformitate cu protocoalele Consiliului European al Resuscitării și ale Consiliului Național Român al Resuscitării",
+        "colici de orice natură: tratament și rețetă medicală pentru viitor; dacă, după prima evaluare, este în pericol viața sau o anumită funcție, transport la o unitate spitalicească aleasă de noi sau la cererea pacientului ori a familiei",
+        "fracturi, contuzii",
+        "terapie de primă intenție",
+        "transportul urgențelor stomatologice"
+      ]
+    },
+    {
+      "blockType": "group",
+      "id": "domiciliu",
+      "title": "La domiciliu",
+      "items": [
+        "consulturi de specialitate",
+        "EKG și pulsoximetrie",
+        "recoltare pentru analize de laborator"
+      ]
+    },
+    {
+      "blockType": "group",
+      "id": "evenimente",
+      "title": "Evenimente și firme",
+      "items": [
+        "asistență medicală de urgență la evenimente: show-uri, concerte, spectacole, filmări",
+        "[cursuri de prim ajutor](/primul-ajutor#cursuri) la sediul firmelor"
+      ]
+    },
+    {
+      "blockType": "group",
+      "id": "alte",
+      "title": "Alte servicii medicale",
+      "items": [
+        "asistență medicală pediatrică",
+        "tratamente de prevenție (vaccinări)",
+        "activități de mică chirurgie",
+        "asistență medicală periodică",
+        "consiliere medicală telefonică, asigurată de medici primari sau medici specialiști",
+        "eliberare de adeverințe și trimiteri"
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Cereți o ambulanță",
+      "text": "Pregătiți numele și adresa pacientului, motivul solicitării și destinația."
+    }
+  ],
+  "meta": {
+    "description": "Serviciile Uman Serv în județul Vâlcea: transport programat, urgențe, consulturi la domiciliu, asistență la evenimente."
+  }
+}

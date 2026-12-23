@@ -1,0 +1,86 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Uman Serv este un serviciu privat de ambulanță din județul Vâlcea. Echipa este formată din cadre medicale cu experiență în domeniu."
+  },
+  "layout": [
+    {
+      "blockType": "group",
+      "id": "echipa",
+      "title": "Echipa",
+      "text": [
+        "Un serviciu care păstrează decența pacienților la standardele cele mai înalte."
+      ],
+      "gap": "prezentarea firmei și a echipei"
+    },
+    {
+      "blockType": "gallery",
+      "id": "parc-auto",
+      "tone": "pale",
+      "title": "Parcul auto",
+      "text": [
+        "Fotografii publicate în 2008. Întrebați la telefon ce ambulanță vine."
+      ],
+      "images": [
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "dotare",
+      "title": "Dotarea ambulanței",
+      "text": [
+        "Fotografii publicate în 2008."
+      ],
+      "images": [
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        }
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Aveți nevoie de o ambulanță?",
+      "text": "Spuneți-ne de unde pleacă pacientul și unde trebuie să ajungă."
+    }
+  ],
+  "meta": {
+    "description": "Echipa, ambulanțele și dotarea Uman Serv, serviciu privat de ambulanță din județul Vâlcea."
+  }
+}
