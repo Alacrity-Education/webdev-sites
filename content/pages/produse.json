@@ -1,0 +1,51 @@
+{
+  "id": 3,
+  "_status": "published",
+  "locale": "ro",
+  "slug": "produse",
+  "other": "/hu/termekek",
+  "title": "Produse",
+  "meta": {
+    "description": "Balast natural 0–63 și 0–31,5 mm și sorturi 0–4, 4–8, 8–16, 16–31,5 și 31,5–63 mm, produse de Readymix Agregate."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Readymix Agregate produce sorturi de cea mai înaltă calitate, supuse periodic controalelor necesare în vederea menținerii standardelor de calitate și conformitate."
+  },
+  "layout": [
+    {
+      "blockType": "sortTable",
+      "head": [
+        "Denumire produs",
+        "Granulație"
+      ],
+      "drawing": "La scară"
+    },
+    {
+      "blockType": "split",
+      "id": "comanda",
+      "tone": "pale",
+      "title": "Preț, disponibilitate, încărcare",
+      "image": {
+        "$ref": "media/47"
+      },
+      "text": [
+        "Sunați înainte de a veni și spuneți sortul, cantitatea și balastiera.",
+        "**Zimandu Nou (Arad):** dispecerat [0755 013 199](tel:+40755013199) sau [0257 899 781](tel:+40257899781), director vânzări [0734 550 388](tel:+40734550388).",
+        "**Codlea (Brașov):** director zonal [0742 432 056](tel:+40742432056)."
+      ],
+      "actions": [
+        {
+          "label": "Toate datele de contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "id": "calitate",
+      "title": "De completat: documentele de calitate",
+      "text": "Declarațiile de performanță și rapoartele de încercare pentru fiecare sort."
+    }
+  ]
+}

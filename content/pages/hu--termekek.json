@@ -1,0 +1,58 @@
+{
+  "id": 9,
+  "_status": "published",
+  "locale": "hu",
+  "slug": "hu/termekek",
+  "other": "/produse",
+  "title": "Termékek",
+  "meta": {
+    "description": "Natúr bányakavics 0–63 és 0–31,5 mm, valamint 0–4, 4–8, 8–16, 16–31,5 és 31,5–63 mm-es frakciók."
+  },
+  "hero": {
+    "title": "Termékek",
+    "lead": "A Readymix Agregate a legjobb minőségű frakciókat gyártja, rendszeres ellenőrzés mellett, a minőségi és megfelelőségi szabványok fenntartása érdekében."
+  },
+  "layout": [
+    {
+      "blockType": "sortTable",
+      "head": [
+        "Termék megnevezése",
+        "Szemcsésség"
+      ],
+      "drawing": "Léptékhelyesen"
+    },
+    {
+      "blockType": "split",
+      "id": "rendeles",
+      "tone": "pale",
+      "title": "Ár, készlet, rakodás",
+      "image": {
+        "$ref": "media/47"
+      },
+      "text": [
+        "Indulás előtt telefonáljon, és mondja meg a frakciót, a mennyiséget és a kavicsbányát.",
+        "**Zimandu Nou (Arad megye):** diszpécser [0755 013 199](tel:+40755013199) vagy [0257 899 781](tel:+40257899781), értékesítési igazgató [0734 550 388](tel:+40734550388).",
+        "**Codlea (Brassó megye):** területi igazgató [0742 432 056](tel:+40742432056)."
+      ],
+      "actions": [
+        {
+          "label": "Minden elérhetőség",
+          "href": "/hu/kapcsolat"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "minoseg",
+      "title": "Minőségpolitika",
+      "text": [
+        "A frakciókat rendszeresen ellenőrzik, a minőségi és megfelelőségi szabványok fenntartása érdekében."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "Kiegészítendő: minőségi dokumentumok",
+      "text": "Teljesítménynyilatkozatok és vizsgálati jegyzőkönyvek minden frakcióhoz."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": 12,
+  "_status": "published",
+  "locale": "hu",
+  "slug": "hu/kapcsolat",
+  "other": "/contact",
+  "title": "Kapcsolat",
+  "meta": {
+    "description": "Telefonszámok és címek: Zimandu Nou-i (Arad megye) és codleai (Brassó megye) kavicsbánya, nagyváradi székhely."
+  },
+  "hero": {
+    "title": "Kapcsolat",
+    "lead": "Rakodás előtt telefonáljon. Zimandu Nou esetében a diszpécsert, Codlea esetében a területi igazgatót hívja."
+  },
+  "layout": [
+    {
+      "blockType": "pits",
+      "full": true,
+      "missing": "Kiegészítendő:"
+    },
+    {
+      "blockType": "placeholder",
+      "title": "Kiegészítendő: a kavicsbányák nyitvatartása",
+      "text": "A rakodás napjai és órái Zimandu Nouban és Codleán."
+    },
+    {
+      "blockType": "office",
+      "id": "szekhely",
+      "tone": "pale",
+      "title": "Központi székhely",
+      "addressLabel": "Cím",
+      "actions": [
+        {
+          "label": "Írjon nekünk űrlapon",
+          "href": "https://www.readymixagregate.ro/hu/kapcsolat.html"
+        }
+      ]
+    }
+  ]
+}

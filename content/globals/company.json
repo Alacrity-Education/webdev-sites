@@ -1,0 +1,175 @@
+{
+  "name": "Readymix Agregate SRL",
+  "sorts": [
+    {
+      "min": 0,
+      "max": 63,
+      "raw": true
+    },
+    {
+      "min": 0,
+      "max": 31.5,
+      "raw": true
+    },
+    {
+      "min": 0,
+      "max": 4
+    },
+    {
+      "min": 4,
+      "max": 8
+    },
+    {
+      "min": 8,
+      "max": 16
+    },
+    {
+      "min": 16,
+      "max": 31.5
+    },
+    {
+      "min": 31.5,
+      "max": 63
+    }
+  ],
+  "note": {
+    "ro": "Produsele sortate conțin aproximativ 5% material concasat.",
+    "hu": "Az osztályozott termékek kb. 5% zúzott anyagot tartalmaznak."
+  },
+  "pits": [
+    {
+      "id": "zimandu-nou",
+      "name": "Zimandu Nou",
+      "title": {
+        "ro": "Balastiera Zimandu Nou",
+        "hu": "Zimandu Nou-i kavicsbánya"
+      },
+      "county": {
+        "ro": "jud. Arad",
+        "hu": "Arad megye"
+      },
+      "address": {
+        "ro": "Sat Zimandu Nou, com. Zimandu Nou, CF 3049 (la 5 km de DN 79 spre Sântana), jud. Arad",
+        "hu": "Zimándújfalu, Zimándújfalu község, CF 3049 (a 79-es országúttól 5 km-re Újszentanna felé), Arad megye"
+      },
+      "map": "https://www.google.com/maps/search/?api=1&query=46.2793901,21.4374506",
+      "x": 76,
+      "y": 182,
+      "main": {
+        "label": {
+          "ro": "Dispecerat",
+          "hu": "Diszpécser"
+        },
+        "phone": "0755 013 199"
+      },
+      "image": {
+        "$ref": "media/101"
+      },
+      "rows": [
+        {
+          "label": {
+            "ro": "Dispecerat",
+            "hu": "Diszpécser"
+          },
+          "lines": [
+            "0755 013 199",
+            "0257 899 781",
+            "Fax: 0257 899 881",
+            "[c.morar@readymix.ro](mailto:c.morar@readymix.ro)"
+          ]
+        },
+        {
+          "label": {
+            "ro": "Director vânzări",
+            "hu": "Értékesítési igazgató"
+          },
+          "lines": [
+            "0734 550 388",
+            "[c.morar@readymix.ro](mailto:c.morar@readymix.ro)"
+          ]
+        },
+        {
+          "label": {
+            "ro": "Director zonal",
+            "hu": "Területi igazgató"
+          },
+          "lines": [
+            "0720 001 101",
+            "[d.secheres@readymix.ro](mailto:d.secheres@readymix.ro)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "codlea",
+      "name": "Codlea",
+      "title": {
+        "ro": "Balastiera Codlea",
+        "hu": "Codleai kavicsbánya"
+      },
+      "county": {
+        "ro": "jud. Brașov",
+        "hu": "Brassó megye"
+      },
+      "address": {
+        "ro": "Mun. Codlea, CF 101313 (la 3 km de 112A spre Hălchiu), jud. Brașov",
+        "hu": "Codlea, CF 101313 (a 112A úttól 3 km-re Hălchiu felé), Brassó megye"
+      },
+      "map": "https://www.google.com/maps/search/?api=1&query=45.7092641,25.5048684",
+      "x": 334,
+      "y": 234,
+      "main": {
+        "label": {
+          "ro": "Director zonal",
+          "hu": "Területi igazgató"
+        },
+        "phone": "0742 432 056"
+      },
+      "rows": [
+        {
+          "label": {
+            "ro": "Director zonal",
+            "hu": "Területi igazgató"
+          },
+          "lines": [
+            "0742 432 056",
+            "[c.cristea@readymix.ro](mailto:c.cristea@readymix.ro)"
+          ]
+        }
+      ]
+    }
+  ],
+  "office": {
+    "address": {
+      "ro": "str. Ogorului nr. 51/A, 410554 Oradea, jud. Bihor",
+      "hu": "410554 Nagyvárad, Ogorului út 51/A, Bihar megye"
+    },
+    "phone": "0259 476 911",
+    "mail": "office@readymix.ro",
+    "rows": [
+      {
+        "label": {
+          "ro": "Secretariat",
+          "hu": "Titkárság"
+        },
+        "lines": [
+          "0259 476 911",
+          "Fax: 0259 471 184",
+          "[office@readymix.ro](mailto:office@readymix.ro)"
+        ]
+      },
+      {
+        "label": {
+          "ro": "Contabilitate",
+          "hu": "Könyvelés"
+        },
+        "lines": [
+          "0740 014 927",
+          "Tel./fax: [0259 437 053](tel:+40259437053)",
+          "[d.daraban@readymix.ro](mailto:d.daraban@readymix.ro)"
+        ]
+      }
+    ]
+  },
+  "outline": "M167 30L170 29L170 25L175 27L179 24L181 19L184 16L190 18L198 26L204 28L206 28L208 25L211 25L219 26L225 26L229 31L239 29L252 34L261 32L264 29L273 30L279 33L282 40L290 44L295 52L307 48L310 46L316 36L319 34L350 31L359 28L373 27L376 26L383 17L385 6L386 6L409 0L411 1L412 0L412 2L418 2L422 6L423 8L425 6L426 7L426 9L429 10L427 12L432 14L431 18L436 22L435 24L436 24L438 26L439 27L438 29L440 31L439 32L442 35L442 39L445 41L443 42L447 48L447 51L446 51L448 56L452 61L456 64L459 71L464 73L466 75L465 78L466 79L465 82L467 83L469 88L475 91L479 98L480 103L483 105L482 106L488 111L488 112L493 114L494 113L497 119L499 122L498 125L500 129L500 131L507 147L508 152L507 154L506 161L508 164L508 168L507 169L507 171L504 176L505 179L504 181L501 183L501 185L499 186L501 191L498 201L497 206L500 215L501 219L499 221L500 223L502 229L503 241L499 242L496 244L501 248L503 250L503 254L506 258L507 257L510 260L510 262L513 269L529 276L537 278L542 277L543 276L541 275L540 274L542 272L542 269L545 269L551 273L553 273L554 269L567 263L570 260L574 260L576 258L583 259L592 263L597 267L598 274L598 278L597 279L595 279L598 284L600 284L598 288L596 307L594 310L595 312L591 315L590 314L566 318L559 323L556 327L554 322L562 319L564 316L565 314L562 310L562 313L560 314L559 312L559 304L563 301L559 298L554 298L553 300L550 300L548 303L547 306L548 310L553 314L551 316L552 316L551 318L552 320L548 321L542 325L543 327L544 326L543 327L542 328L542 331L547 329L550 326L549 324L555 327L555 328L553 331L552 332L554 327L553 326L553 328L550 328L541 335L543 332L540 333L540 335L542 336L539 338L539 339L540 338L541 339L539 345L540 347L542 343L547 338L550 336L551 333L550 335L546 345L543 347L537 355L536 358L535 358L533 360L532 366L535 374L533 374L532 376L535 390L531 401L529 413L520 414L506 411L491 403L487 390L483 391L475 394L470 388L469 387L465 388L453 388L451 386L446 382L446 379L445 379L435 377L431 374L429 375L421 375L413 380L385 385L375 389L370 393L369 396L361 402L352 414L344 415L337 420L333 420L328 422L325 421L318 417L307 415L300 413L286 414L268 408L261 412L248 412L226 406L221 404L215 405L213 405L206 401L196 400L190 401L183 404L168 404L166 401L168 390L177 387L177 381L169 379L155 369L155 362L151 361L146 358L142 347L142 344L146 343L148 338L151 338L156 340L159 339L160 337L156 332L149 331L142 324L139 323L136 326L131 328L123 343L120 344L117 342L116 340L114 338L111 330L102 326L96 328L90 327L85 319L73 318L72 315L70 314L71 311L79 310L82 309L82 307L81 305L74 302L70 299L72 297L75 296L76 290L79 288L79 285L74 280L63 278L57 271L54 272L47 268L37 256L33 255L33 254L35 252L33 243L34 237L34 229L32 229L31 232L28 231L26 227L25 223L21 218L15 215L7 210L4 203L0 198L3 194L13 194L14 192L23 196L27 195L29 193L30 190L32 190L32 186L35 183L38 183L40 184L42 183L48 184L50 186L54 182L57 181L59 172L66 169L64 164L67 158L67 152L68 151L73 150L76 146L78 146L80 143L80 141L78 140L78 139L81 133L85 130L85 125L89 121L91 117L88 114L97 107L98 103L100 101L103 89L106 84L110 83L112 80L111 71L112 69L118 64L122 63L125 55L129 50L132 49L137 49L138 45L140 44L147 47L152 46L156 42L159 41L160 36L165 34Z"
+}
