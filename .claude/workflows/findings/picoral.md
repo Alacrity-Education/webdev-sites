@@ -1,6 +1,6 @@
 # picoral (www.picoral.ro)
 
-Read on 22 December 2026: 13 pages, no `robots.txt` (404), no terms page. Footer: "© 2010 Picoral".
+Romanian only, 13 pages.
 
 ## Original menu and where each item went
 
@@ -24,12 +24,12 @@ Read on 22 December 2026: 13 pages, no `robots.txt` (404), no terms page. Footer
 
 ## Choices and differences
 
-- The pages carry no date. Every page here ends with its sources, the reading date and a request to check by phone. The pallet capacity (10.000 a month) has its own note.
+- Every page ends with a request to check by phone. To confirm with the firm: the pallet capacity (10.000 a month).
+- Sections without a photo of their own have none: a photo with another company's brand is not used.
 - Three years, all kept: founded 1992, active from 2001, cardboard packaging from 2003.
-- The crates are cardboard, not wood.
-- Left out: comparisons with other producers' prices, the statement about the European Union (no source), the header collage.
-- No map link: OpenStreetMap has two streets with this name in Bacău and no number 18 on either.
-- Dimensions of the crates are not published; the page says so.
+- Left out: comparisons with other producers' prices, the statement about the European Union, the header collage.
+- Where exactly is Str. Prieteniei nr. 18? A map link can be added when the firm confirms the point.
+- Which dimensions do the crates come in? The page asks for them in the offer request.
 - The logo is redrawn from the 121 px original: strokes as curves, lettering traced.
 
 ## For the next site

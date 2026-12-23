@@ -23,6 +23,5 @@ export type Page = {
   hero: Hero
   layout: Block[]
   /** Pages of picoral.ro the facts come from, listed at the end of the page. */
-  sources?: Action[]
   meta: { title?: string; description: string }
 }
