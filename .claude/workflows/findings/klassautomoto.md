@@ -1,8 +1,7 @@
 # klassautomoto
 
-Source: http://www.klassautomoto.ro/ (Romanian only), read on 23 December 2026. `robots.txt` allows the pages and excludes
-several folders, among them `/images/` and `/templates/`; no `Crawl-delay`. No terms page; the footer has an ordinary
-copyright line. Structure compared with adpaneuro.
+Source: http://www.klassautomoto.ro/. Romanian only. `robots.txt` excludes several folders, among them `/images/` and
+`/templates/`; no `Crawl-delay`. Structure compared with adpaneuro.
 
 ## Original menu and where each item went
 
@@ -14,32 +13,29 @@ The original menu is flat, so this one is flat too, in the same order.
 | Service auto | `/service-auto` (`#lucrari`, `#geometrie`, `#dotari`) |
 | Service rapid | `/service-rapid` |
 | ITP Auto | `/itp-auto` |
-| Cosmetica auto | `/cosmetica-auto`: the firm's one sentence, and the polishing still in its list of work |
+| Cosmetica auto | `/cosmetica-auto`: the firm's sentence about the bay, and polishing by phone |
 | Magazin piese auto | `/magazin-piese-auto` |
 | Galerie foto | Link to the firm's own gallery |
-| Contact details in the header and footer (no menu item) | Header, footer and `/contact`, the highlighted button |
+| Contact details in the header and footer | Header, footer and `/contact`, the highlighted button |
 
-## Open placeholders
+## Questions for the firm
 
-- Weekend hours, tax code and registration number.
-- Documents needed for the ITP, and whether it needs a booking.
-- Brands of parts, tyres and oils sold.
-- Logo and photos (see below).
+- Weekend hours, tax code and registration number?
+- Number and date of the RAR authorisation in force?
+- Documents needed for the ITP, and does it need a booking?
+- Price of the front geometry for a car?
+- Is professional polishing offered, and at what price?
+- Which brands of parts, tyres and oils are sold?
+- Can you send the logo, photographs and the exact point on the map?
 
 ## Choices
 
-- The logo and all photos are in `/images/`, which `robots.txt` excludes, so they were not opened, linked or copied. The name is
-  set as text. The red follows the "red" style named in the source of the firm's pages; check it against the logo.
+- The name is set as text, because `/images/` is closed to robots. Check the red against the logo.
 - The first drawing is to scale: a 7.3 m van on the 5.5 m scissor lift, the two figures the firm gives.
-- Geometry price: the offers box, on every page, says from 150 lei (car, front); the text of "Service auto" says from 125 lei.
-  150 is shown, with a request to phone.
-- The home text still lists a car-cosmetics stand, but the "Cosmetica auto" page says that bay is now used for mechanics. Cleaning
-  is not offered here.
-- Prices and hours have no date on the original, so each is shown with a request to phone first.
-- The list of work is the firm's own, sorted by part of the car. "Cauciucuri" and "anvelope" are one entry.
-- The point on the firm's own map is about 1.3 km south of Strada Arinilor in OpenStreetMap. The map link searches for the
-  address instead, and the page invites visitors to phone for directions.
-- "The newest device" and "one of the longest lifts in Bacău" are left out: the text is from 2014.
+- Geometry is shown as "de la 150 lei", from the offers box.
+- Prices and hours are shown with a request to phone first.
+- The list of work is the firm's own, sorted by part of the car.
+- The map link searches for the address, and the page invites visitors to phone for directions.
 
 ## For the next site
 
