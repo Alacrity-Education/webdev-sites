@@ -1,107 +1,73 @@
 {
-  "id": 21,
+  "id": 8,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Navoflex, Str. Duzilor nr. 11A, Reghin, județul Mureș. Telefon 0742 076 170 și 0754 954 604, e-mail contact@navoflex.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Comenzile și întrebările se primesc la telefon sau pe e-mail."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0742 076 170](tel:+40742076170)\n[0754 954 604](tel:+40754954604)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[contact@navoflex.ro](mailto:contact@navoflex.ro)"
+        },
+        {
+          "label": "Fax",
+          "value": "0265 511 040"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Duzilor nr. 11A, Reghin, județul Mureș\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+Duzilor+11A,+Reghin)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact de pe navoflex.ro](https://www.navoflex.ro/contacteaz%C4%83-ne.html)"
+        },
+        {
+          "label": "Firma",
+          "value": "SC NAVOFLEX SRL"
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J26/141/2001"
+        },
+        {
+          "label": "Cod fiscal",
+          "value": "RO13728309"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele în care puteți veni. Sunați înainte de a porni la drum."
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "id": "livrare-si-returnare",
+      "title": "Livrare și returnare",
+      "list": [
+        "Livrare gratuită pentru comenzi peste 100 lei",
+        "Returnarea produselor în termen de 30 de zile"
+      ],
+      "after": [
+        "Confirmați condițiile la telefon înainte de a comanda."
+      ]
+    },
+    {
+      "blockType": "order"
+    }
+  ]
 }
