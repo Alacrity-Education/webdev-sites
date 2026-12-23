@@ -8,6 +8,12 @@ import { A } from './Md'
 
 const BACK = { elemente: 'Elemente din fier forjat', ridicare: 'Echipamente de ridicare', automatizari: 'Automatizări' }
 
+const ASK = {
+  elemente: 'Spuneți-ne codul articolului și cantitatea.',
+  ridicare: 'Spuneți-ne articolul, sarcina și lungimea de care aveți nevoie.',
+  automatizari: 'Spuneți-ne modelul.',
+}
+
 /** One category of the catalogue: its articles, then the other categories of the group. */
 export async function CategoryPage({ category: c }: { category: Category }) {
   const all = await getCategories(c.group)
@@ -37,7 +43,7 @@ export async function CategoryPage({ category: c }: { category: Category }) {
           ))}
         </div>
       </section>
-      <Offer text="Spuneți-ne codul articolului și cantitatea. Produsele pot fi livrate la domiciliu sau rezervate." title="Comandați la telefon" />
+      <Offer text={`${ASK[c.group]} Produsele pot fi livrate la domiciliu sau rezervate.`} title="Comandați la telefon" />
       <nav aria-labelledby="alte" className="band">
         <div className="wrap stack">
           <h2 id="alte">Celelalte categorii</h2>

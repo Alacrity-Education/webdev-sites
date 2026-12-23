@@ -95,6 +95,7 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
 /* Other pages: title, with or without a photo */
 .top { padding-top: clamp(1.75rem, 3.5vw, 3rem); }
 .top > div { display: grid; justify-items: start; gap: 1rem; min-width: 0; }
+.top:last-child { padding-bottom: var(--space); }
 .top .lead { max-width: 44rem; }
 .top .actions { margin-top: .5rem; }
 .back { font-size: 1rem; }

@@ -26,6 +26,7 @@ export function CodeSearch({ rows, example }: { rows: Row[]; example: string }) 
             : found.length > MAX
               ? `${articles(found.length)}. Se văd primele ${MAX}; scrieți mai mult din cod.`
               : `${articles(found.length)}.`}
+        {found.some((r) => r[5]) && ' Prețurile se confirmă la telefon.'}
       </p>
       {found.length > 0 && (
         <ul>

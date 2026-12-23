@@ -21,7 +21,7 @@ export async function Visit({ title, image, caption, full }: { title: string; im
         <div>
           <h2>{title}</h2>
           <FactList items={items} />
-          <Buttons actions={[{ label: 'Vedeți pe hartă', href: c.map }]} quiet />
+          <Buttons actions={[{ label: 'Vedeți zona pe hartă', href: c.map }]} quiet />
         </div>
         <figure>
           <Picture media={image} />
