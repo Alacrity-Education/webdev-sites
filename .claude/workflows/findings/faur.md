@@ -14,7 +14,7 @@ and "Profilul companiei" form the first group, "Compania"; the six product group
 | Dotare tehnica | `/dotare-tehnica` |
 | Calitate; footer "Protectia mediului" | `/calitate`, `/calitate#mediu` |
 | Noutati | `/noutati` (A380, LDH 450 CP, list of machine tools) |
-| AGA | `/aga`: links to the company's own files, newest first |
+| AGA | `/aga`: links to the company's own files, newest first, and to the full archive |
 | Foto/Video | `/foto-video` |
 | Confectii metalice | `/confectii-metalice` |
 | Metalurgie: furnale, reductoare, siderurgie | `/confectii-metalice/metalurgie` (`#furnale`, `#reductoare`, `#siderurgie`) |
@@ -27,6 +27,8 @@ and "Profilul companiei" form the first group, "Compania"; the six product group
 | Cardane si Locomotive: eight items | `/cardane-si-locomotive` |
 | Motoare termice: eight items | `/motoare-termice` |
 | Acoperiri metalice | `/acoperiri-metalice` |
+| Sitemap | the footer lists every page |
+| Footer "Descarca prezentarea" (.pps) | link on `/foto-video` |
 | Contact | `/contact`; the form is linked, not copied |
 
 ## Questions for the company

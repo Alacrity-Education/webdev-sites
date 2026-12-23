@@ -29,7 +29,7 @@ export const Table: React.FC<SectionProps & { tables: Data[]; after?: string[] }
                       {joined(cell)}
                     </td>
                   ) : (
-                    <th key={n} scope="row">
+                    <th data-label={/^[\d./ ]+$/.test(cell) ? t.head[n] : undefined} key={n} scope="row">
                       {joined(cell)}
                     </th>
                   ),
