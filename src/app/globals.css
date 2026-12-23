@@ -197,6 +197,11 @@ strong {
   min-height: 44px;
   font-weight: 500 !important;
 }
+@media (max-width: 1023.98px) {
+  .lang {
+    justify-content: flex-start;
+  }
+}
 .sm .lang:hover {
   color: var(--water);
   text-decoration: underline;
@@ -259,7 +264,9 @@ strong {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background: var(--water);
+    /* Inset, so that rounding never shows an edge against the water in the drawing. */
+    padding-block: 2px;
+    background: var(--water) content-box;
     width: min(35rem, 100% - var(--h) * 0.93);
     color: #fff;
   }
@@ -430,6 +437,11 @@ figcaption {
 }
 .page-head .btn {
   border-color: #fff;
+  color: #fff;
+}
+.page-head .btn:hover {
+  background: #fff;
+  color: var(--water);
 }
 .page-head :focus-visible {
   outline-color: #fff;
