@@ -1,6 +1,6 @@
 # transilvaniapost
 
-Redesign prototype for Transilvania Post, regional courier, Cluj-Napoca and Timișoara. Source: https://transilvaniapost.ro/, read on 23 December 2026. Romanian only, like the original.
+Prototype for Transilvania Post, regional courier, Cluj-Napoca and Timișoara. Source: https://transilvaniapost.ro/, read on 23 December 2026. Romanian only, like the original.
 
 ## Original menu and where each item went
 
@@ -16,24 +16,17 @@ The original menu is one flat column of six items, without groups. Same labels a
 | Despre noi | `/despre-noi`, with company data and events |
 | Top bar: EasyAWB | last item in the menu, link to the company's app |
 | Urmărire expediție | highlighted button, link to the official `/awb` page |
-| Evenimente (list on the coverage page) | `/despre-noi`: cups of 2013, 2015, 2016. Romanian Open Squash 2014 is left out: its page has no content |
+| Evenimente (list on the coverage page) | `/despre-noi`: cups of 2013, 2015, 2016. Romanian Open Squash 2014 is not listed |
 | Holiday schedule on the home page | home page and `/contact`, disappears by itself after 8 January 2027 |
-| Footer documents, ANPC links | footer, external links. The link to the EU online dispute platform is left out: the platform was closed in 2025 |
+| Footer documents, ANPC links | footer, external links. The EU online dispute platform is not linked |
 | General terms (PDF) | external link, and a short version on `/conditii` |
 
-## Open placeholders
+## Sources used
 
-- Pickup cut-off time, Saturday work, address in Sibiu (box on `/contact`).
-- Price of redirecting a parcel and of the Prima Oră service: "sunați".
-- Dates of the price list and of the job notice are not published: the pages ask visitors to confirm by phone.
-- No photographs of the company's vans, depot or people are published. The home page shows the company's own greeting card, linked, only together with the holiday schedule.
-
-## Official pages that differ
-
-- Delivery times: the pages list Prima Oră, 24 and 48; the general terms list Express (12, 24, 36 hours) and 2 working days. Shown separately, with a request to ask.
-- Size: the price page has a rule for parcels over 2 m; the general terms allow at most 120 cm and 31,5 kg. Both shown.
-- București is in the general terms but not on the map. Said on `/acoperire`.
-- Tracking: the pages offer electronic tracking and a tracking page; the general terms word this differently. The site links to the tracking page. To be confirmed by the company.
+- Delivery times: Prima Oră, 24 and 48 from the pages, and Express (12, 24, 36 hours) and 2 working days from the general terms. They are shown separately, with a request to ask.
+- Size: the rule of the price page for parcels over 2 m and the limit of the general terms (120 cm, 31,5 kg) are both shown.
+- București: `/acoperire` has a note on it.
+- Tracking: the site links to the tracking page.
 
 ## For the next site
 
@@ -47,7 +40,11 @@ The original menu is one flat column of six items, without groups. Same labels a
 ## Questions for the company
 
 - Which parcels over 50 × 70 × 120 cm or 31.5 kg are accepted, and at what price?
-- Which delivery times apply: Prima Oră, 24 and 48, or Express 12, 24 and 36 of the general terms of 30 October 2024?
-- Is București served? The terms include it, the map does not.
+- Which delivery times apply: Prima Oră, 24 and 48, or Express 12, 24 and 36?
+- Is București served?
 - What is the schedule on 1, 6 and 7 January 2027?
-- From which date do the tariffs apply? They were read on 23 December 2026.
+- From which date do the tariffs apply?
+- How does electronic tracking work for customers?
+- What are the pickup cut-off time, Saturday work and the address in Sibiu (box on `/contact`)?
+- What do redirecting a parcel and the Prima Oră service cost? The pages say "sunați".
+- Can the company send photos of its vans, depot and people? The home page shows the company's own greeting card, linked, only together with the holiday schedule.
