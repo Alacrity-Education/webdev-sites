@@ -1,78 +1,50 @@
-import React, { Fragment } from 'react'
+import React from 'react'
+import { getGlobal } from '@/data/site'
+import type { Lang } from '@/i18n'
+import type { Block, Media } from '@/types'
+import { Cards, Clients, Columns, Documents, Facts, News, Offer, Placeholder, Prose, Split } from './Basic'
+import { Gallery } from './Gallery'
+import { Section, type SectionProps } from './Section'
+import { Brands, Finder, Models, Scale } from './Vans'
 
-import type { Page } from '@/payload-types'
+const Photos: React.FC<SectionProps & { photos: Media[] }> = ({ photos, ...section }) => (
+  <Section {...section}>
+    <Gallery lang={section.lang} photos={photos} />
+  </Section>
+)
 
-import { ArchiveBlock } from '@/blocks/ArchiveBlock/Component'
-import { CallToActionBlock } from '@/blocks/CallToAction/Component'
-import { ContentBlock } from '@/blocks/Content/Component'
-import { FormBlock } from '@/blocks/Form/Component'
-import { MediaBlock } from '@/blocks/MediaBlock/Component'
-import { CarouselLogoBlock } from '@/blocks/CarouselLogoBlock/Component'
-import { GalleryBlock } from '@/blocks/GalleryBlock/Component'
-import { CardBlock } from './CardBlock/Component'
-import { Timeline } from '@/blocks/Timeline/Component'
-import { StatsBlock } from '@/blocks/StatsBlock/Component'
-import { PersonCardBlock } from '@/blocks/PersonCardBlock/Component'
-import ContactMap from '@/blocks/Form/Map'
-import { MapBlockComponent } from '@/blocks/Map/Component'
-import { ContactBlockComponent } from '@/blocks/Contact/Component'
-
-const blockComponents = {
-  archive: ArchiveBlock,
-  content: ContentBlock,
-  cta: CallToActionBlock,
-  formBlock: FormBlock,
-  mediaBlock: MediaBlock,
-  carouselLogoBlock: CarouselLogoBlock,
-  galleryBlock: GalleryBlock,
-  cardBlock: CardBlock,
-  timeline: Timeline,
-  statsBlock: StatsBlock,
-  personCardBlock: PersonCardBlock,
-  mapBlock: MapBlockComponent,
-  contactBlock: ContactBlockComponent,
+/** How the insulation is made: the same text on every make's page and on the overview. */
+const Build: React.FC<{ lang: Lang }> = async ({ lang }) => {
+  const b = (await getGlobal<Record<Lang, React.ComponentProps<typeof Split>>>('build'))[lang]
+  return <Split {...b} lang={lang} />
 }
 
-export const RenderBlocks: React.FC<{
-  blocks: Page['layout'][0][]
-}> = (props) => {
-  const { blocks } = props
-
-  const hasBlocks = blocks && Array.isArray(blocks) && blocks.length > 0
-
-  if (hasBlocks) {
-    return (
-      <Fragment>
-        {blocks.map((block, index) => {
-          const { blockType } = block
-
-          if (blockType && blockType in blockComponents) {
-            const Block = blockComponents[blockType]
-
-            if (Block) {
-              // Special handling for FormBlock to include map component
-              if (blockType === 'formBlock') {
-                return (
-                  <div className="my-16" key={index}>
-                    {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                    <FormBlock {...block} disableInnerContainer mapComponent={ContactMap} />
-                  </div>
-                )
-              }
-
-              return (
-                <div className="my-16" key={index}>
-                  {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                  <Block {...block} disableInnerContainer />
-                </div>
-              )
-            }
-          }
-          return null
-        })}
-      </Fragment>
-    )
-  }
-
-  return null
+/* eslint-disable @typescript-eslint/no-explicit-any */
+const blocks: Record<string, React.FC<any>> = {
+  prose: Prose,
+  columns: Columns,
+  split: Split,
+  cards: Cards,
+  facts: Facts,
+  documents: Documents,
+  clients: Clients,
+  news: News,
+  offer: Offer,
+  placeholder: Placeholder,
+  gallery: Photos,
+  scale: Scale,
+  brands: Brands,
+  finder: Finder,
+  models: Models,
+  build: Build,
 }
+
+export const RenderBlocks: React.FC<{ blocks: Block[]; lang: Lang }> = ({ blocks: list, lang }) => (
+  <>
+    {list.map(({ blockType, ...props }, i) => {
+      const Component = blocks[blockType]
+      if (!Component) throw new Error(`content/pages: unknown blockType "${blockType}"`)
+      return <Component key={i} lang={lang} {...props} />
+    })}
+  </>
+)

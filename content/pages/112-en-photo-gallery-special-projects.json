@@ -1,0 +1,64 @@
+{
+  "id": 112,
+  "_status": "published",
+  "lang": "en",
+  "slug": "en/photo-gallery/special-projects",
+  "pair": "/galerie-foto/proiecte-speciale",
+  "title": "Photo gallery: special projects",
+  "meta": {
+    "description": "Housings fitted on a production line."
+  },
+  "hero": {
+    "title": "Photo gallery: special projects",
+    "lead": "Housings fitted on a production line.",
+    "actions": [
+      {
+        "label": "Special vehicles",
+        "href": "/en/special-vehicles"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "photos": [
+        {
+          "$ref": "media/201"
+        },
+        {
+          "$ref": "media/202"
+        },
+        {
+          "$ref": "media/203"
+        },
+        {
+          "$ref": "media/204"
+        },
+        {
+          "$ref": "media/205"
+        },
+        {
+          "$ref": "media/206"
+        }
+      ],
+      "title": "Photos"
+    },
+    {
+      "blockType": "offer",
+      "title": "Ask for a quote",
+      "text": [
+        "You receive prices and further information by e-mail, after a request for a quote, or by phone."
+      ],
+      "actions": [
+        {
+          "label": "Call +40 745 349 888",
+          "href": "tel:+40745349888"
+        },
+        {
+          "label": "Write to office@davidson.ro",
+          "href": "mailto:office@davidson.ro"
+        }
+      ]
+    }
+  ]
+}

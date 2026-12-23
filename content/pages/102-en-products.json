@@ -1,0 +1,85 @@
+{
+  "id": 102,
+  "_status": "published",
+  "lang": "en",
+  "slug": "en/products",
+  "pair": "/produse",
+  "title": "Products",
+  "meta": {
+    "description": "Insulated and refrigerated van fit-outs, truck body boxes and special vehicles, by the goods they carry."
+  },
+  "hero": {
+    "title": "Products",
+    "lead": "For chilled and frozen goods, medicines, bakery products and general cargo."
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "items": [
+        {
+          "title": "Insulated and refrigerated van fit-outs",
+          "list": [
+            "refrigerated, for chilled and frozen goods",
+            "insulated, for chilled and frozen goods",
+            "refrigerated, for pharmaceuticals",
+            "insulated, for bakery products",
+            "insulated, for general cargo"
+          ],
+          "href": "/en/van-insulations",
+          "label": "Van insulations",
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "title": "Truck body boxes",
+          "list": [
+            "refrigerated, for chilled and frozen goods",
+            "refrigerated, for pharmaceuticals",
+            "insulated, for bakery products",
+            "insulated, for general cargo",
+            "closed aluminium bodies, for general cargo"
+          ],
+          "href": "/en/truck-body-boxes",
+          "label": "Truck body boxes",
+          "image": {
+            "$ref": "media/307"
+          },
+          "fit": "contain"
+        },
+        {
+          "title": "Special vehicles",
+          "list": [
+            "closed bodies for mobile shops",
+            "mobile laboratories",
+            "mobile workshops",
+            "conversion of commercial vehicles",
+            "special intervention vehicles"
+          ],
+          "href": "/en/special-vehicles",
+          "label": "Special vehicles",
+          "image": {
+            "$ref": "media/120"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Ask for a quote",
+      "text": [
+        "You receive prices and further information by e-mail, after a request for a quote, or by phone."
+      ],
+      "actions": [
+        {
+          "label": "Call +40 745 349 888",
+          "href": "tel:+40745349888"
+        },
+        {
+          "label": "Write to office@davidson.ro",
+          "href": "mailto:office@davidson.ro"
+        }
+      ]
+    }
+  ]
+}

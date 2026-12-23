@@ -1,0 +1,64 @@
+{
+  "id": 12,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "galerie-foto/proiecte-speciale",
+  "pair": "/en/photo-gallery/special-projects",
+  "title": "Galerie foto: proiecte speciale",
+  "meta": {
+    "description": "Carcase montate pe o linie de producție."
+  },
+  "hero": {
+    "title": "Galerie foto: proiecte speciale",
+    "lead": "Carcase montate pe o linie de producție.",
+    "actions": [
+      {
+        "label": "Carosări speciale",
+        "href": "/carosari-speciale"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "photos": [
+        {
+          "$ref": "media/201"
+        },
+        {
+          "$ref": "media/202"
+        },
+        {
+          "$ref": "media/203"
+        },
+        {
+          "$ref": "media/204"
+        },
+        {
+          "$ref": "media/205"
+        },
+        {
+          "$ref": "media/206"
+        }
+      ],
+      "title": "Fotografii"
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Prețurile și informațiile suplimentare le primiți prin e-mail, în urma unei cereri de ofertă, sau la telefon."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0745 349 888",
+          "href": "tel:+40745349888"
+        },
+        {
+          "label": "Scrieți: office@davidson.ro",
+          "href": "mailto:office@davidson.ro"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": 2,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "produse",
+  "pair": "/en/products",
+  "title": "Produse",
+  "meta": {
+    "description": "Amenajări izoterme și frigorifice pentru autoutilitare, suprastructuri și carosări speciale, după marfa transportată."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Pentru produse refrigerate și congelate, medicamente, panificație și mărfuri generale."
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "items": [
+        {
+          "title": "Amenajări izoterme și frigorifice pentru autoutilitare",
+          "list": [
+            "echipări frigorifice pentru produse refrigerate și congelate",
+            "amenajări izoterme pentru produse refrigerate și congelate",
+            "echipări frigorifice pentru produse farmaceutice",
+            "amenajări izoterme pentru produse de panificație",
+            "amenajări izoterme pentru mărfuri generale"
+          ],
+          "href": "/incinte-izoterme",
+          "label": "Incinte izoterme",
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "title": "Suprastructuri",
+          "list": [
+            "frigorifice, pentru produse refrigerate și congelate",
+            "frigorifice, pentru produse farmaceutice",
+            "izoterme, pentru produse de panificație",
+            "izoterme, pentru mărfuri generale",
+            "închise, din aluminiu, pentru mărfuri generale"
+          ],
+          "href": "/suprastructuri",
+          "label": "Suprastructuri",
+          "image": {
+            "$ref": "media/307"
+          },
+          "fit": "contain"
+        },
+        {
+          "title": "Carosări speciale",
+          "list": [
+            "suprastructuri închise pentru magazin mobil",
+            "autolaboratoare",
+            "autoateliere",
+            "conversie vehicule comerciale",
+            "autospeciale pentru intervenție"
+          ],
+          "href": "/carosari-speciale",
+          "label": "Carosări speciale",
+          "image": {
+            "$ref": "media/120"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Prețurile și informațiile suplimentare le primiți prin e-mail, în urma unei cereri de ofertă, sau la telefon."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0745 349 888",
+          "href": "tel:+40745349888"
+        },
+        {
+          "label": "Scrieți: office@davidson.ro",
+          "href": "mailto:office@davidson.ro"
+        }
+      ]
+    }
+  ]
+}

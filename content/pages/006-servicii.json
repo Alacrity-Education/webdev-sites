@@ -1,0 +1,87 @@
+{
+  "id": 6,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "servicii",
+  "pair": "/en/services",
+  "title": "Servicii",
+  "meta": {
+    "description": "Reparații și recondiționări de amenajări și suprastructuri, conversie de vehicule utilitare, montaj de sisteme frigorifice și de climatizare."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "Pe lângă fabricație, reparăm, recondiționăm și montăm."
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "items": [
+        {
+          "title": "Reparații",
+          "list": [
+            "amenajări și suprastructuri frigorifice",
+            "amenajări și suprastructuri închise"
+          ]
+        },
+        {
+          "title": "Recondiționare",
+          "list": [
+            "amenajări și suprastructuri frigorifice",
+            "amenajări și suprastructuri închise"
+          ]
+        },
+        {
+          "title": "Montaj și conversie",
+          "list": [
+            "sisteme frigorifice pentru vehicule comerciale",
+            "sisteme de climatizare pentru vehicule comerciale",
+            "conversie vehicule utilitare"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Toată gama",
+      "list": [
+        "izolații termice pentru autovehicule",
+        "incinte izoterme pentru autoutilitare",
+        "amenajare interioară frigorifică pentru autofurgonete tip van",
+        "mașini frigorifice și mașini termoizolate",
+        "kituri termoizolante",
+        "climatizări auto",
+        "suprastructuri frigorifice",
+        "autofurgonete frigorifice",
+        "carosări speciale"
+      ],
+      "actions": [
+        {
+          "label": "Vedeți produsele",
+          "href": "/produse"
+        }
+      ],
+      "image": {
+        "$ref": "media/12"
+      },
+      "caption": "Șine cu cârlige pe plafonul unui compartiment izolat"
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Prețurile și informațiile suplimentare le primiți prin e-mail, în urma unei cereri de ofertă, sau la telefon."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0745 349 888",
+          "href": "tel:+40745349888"
+        },
+        {
+          "label": "Scrieți: office@davidson.ro",
+          "href": "mailto:office@davidson.ro"
+        }
+      ]
+    }
+  ]
+}
