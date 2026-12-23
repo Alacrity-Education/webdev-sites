@@ -32,7 +32,7 @@ export default function PartsPage() {
       <section className="band section">
         <div className="wrap">
           <h2>Principalii furnizori</h2>
-          <p className="intro">Lucrăm cu producători și importatori ai pieselor pe care le vindem. În total, avem <span className="nowrap">peste 50 de furnizori</span>.</p>
+          <p className="intro">Lucrăm cu producători și importatori ai pieselor pe care le vindem, firme din România și din străinătate. În total, avem <span className="nowrap">peste 50 de furnizori</span>.</p>
           <ul className="suppliers">{suppliers.map((s) => <li key={s}>{s}</li>)}</ul>
           <p className="intro">Furnizorii și stocul se pot schimba. Pentru o anumită piesă, sunați înainte.</p>
           <Gap>mărcile de piese vândute acum în magazin și condițiile pentru comenzi en-gross.</Gap>

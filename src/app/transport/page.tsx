@@ -37,7 +37,7 @@ export default function Transport() {
           </div>
           <div className="prose">
             <h2>Din anul 2000</h2>
-            <p>Am înființat departamentul de transport în anul 2000, din dorința de a oferi clienților noștri soluții complete, cu calitate și profesionalism.</p>
+            <p>Am înființat departamentul de transport în anul 2000, din dorința de a oferi clienților noștri soluții complete, cu calitate și profesionalism. Ne-a avantajat poziția din centrul țării.</p>
             <p>Echipa managerială și angajații bine pregătiți, împreună cu promptitudinea serviciilor, ne-au ajutat să ne formăm un portofoliu de clienți.</p>
           </div>
         </div>

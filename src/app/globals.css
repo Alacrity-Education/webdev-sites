@@ -54,6 +54,7 @@ main:focus { outline: none; }
 .brand b { display: block; font-size: 1.75rem; letter-spacing: -0.015em; white-space: nowrap; }
 .brand span { display: block; color: var(--soft); font-size: 1.0625rem; }
 .sm { --sm-ink: var(--ink); --sm-brand: var(--petrol); --sm-tint: var(--tint); --sm-line: var(--line); --sm-radius: 4px; }
+.sm-cta a[aria-current] { background: var(--petrol-dark); }
 .sm-burger { min-width: 6.4rem; justify-content: flex-end; }
 
 /* front page: the title is written on the side of the trailer */
@@ -114,6 +115,8 @@ main:focus { outline: none; }
 .card > p { margin: 0.5rem 0 1.25rem; }
 .card .card-note { margin: 1.25rem 0 0; }
 .card .facts > div { grid-template-columns: minmax(0, 1fr); }
+.card .facts:last-child > div:last-child { border-bottom: 0; padding-bottom: 0; }
+.three + .intro { margin-top: 1.5rem; }
 .company { margin-top: 3rem; }
 .company h2 + p { margin-top: 0.8rem; }
 

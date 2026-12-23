@@ -32,9 +32,10 @@ excludes several folders, among them `/images/`; no `Crawl-delay`. No terms page
   The name is set as text and all pictures are our own drawings (`src/components/Drawings.tsx`).
 - Petrol and orange are our choice, not the logo's. Motif: one thick line, the road under the truck and the shelf under the parts.
 - The title on the front page is real text on the side of a drawn trailer. Below 860 px the cab goes away and the trailer runs off the right edge.
-- `public/brand/inter-expres-share.png` is a screenshot of that drawing.
+- `public/brand/inter-expres-camion.png` is a screenshot of that drawing.
 
 ## For the next site
 
+- "Transport de marfă și piese auto" reads as if the company transports car parts. With two trades in one title, use two verbs.
 - A global `svg { width: 100% }` also enlarges the arrow in `SiteMenu`, and `menu-test.mjs` does not notice. Limit such rules to your own drawings.
 - "en-gross" breaks after the hyphen on phones: wrap it in a `nowrap` span.

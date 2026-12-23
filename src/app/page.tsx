@@ -8,7 +8,7 @@ export default function Home() {
       <div className="hero">
         <div className="wrap rig">
           <div className="rig-box">
-            <h1>Transport de marfă și piese auto, din Câmpulung Muscel</h1>
+            <h1>Transportăm marfă și vindem piese auto, din Câmpulung Muscel</h1>
             <p className="lead">{SLOGAN}.</p>
             <p className="buttons">
               <CallButton n={transport.phone}>Transport</CallButton>
