@@ -1,6 +1,6 @@
 # sistemeuroteh
 
-Sistem Euroteh SRL, Mărăcineni, Buzău county. Official website: https://sistemeuroteh.ro/ (read on 22 December 2026).
+Sistem Euroteh SRL, Mărăcineni, Buzău county. Official website: https://sistemeuroteh.ro/.
 
 ## Original menu and where each item went
 
@@ -19,14 +19,14 @@ The footer links to the official Products, Quality and Contact pages and to the 
 
 ## Decisions
 
-- `robots.txt` does not allow robots in `/images/`, where all photos and the logo are. They were not requested, linked or copied.
+- The logo and product photos are to be supplied by the company (`robots.txt` closes `/images/`).
   The drawings in `public/drawings/` were made for this site; every page that shows them says that they are not products of the company.
 - The name is plain text in place of the logo. Maroon is the heading colour of the official pages.
-- Linear motors are named in the quality statement but not in the product list; the Products page says so.
+- Should linear motors be on the product list? The Products page names them in a section of their own.
 - Transformers appear only as part of the certificate scope, quoted on the Quality page.
-- Certificates: "Valabil până la" stands over the stamps, so a stamp over 04-2026 means valid until that month. The expiry date is 21.07.2027.
+- Certificates: expiry date 21.07.2027, stamps valid until April 2026. Is there a newer copy, with the next stamp?
 - Only the Mărăcineni address from the contact page is shown.
-- The front page names the ISO standards together with the April 2026 limit of the published copies, as the Quality page does.
+- The front page names the ISO standards and links to the Quality page, which has the numbers and dates.
 
 ## Open placeholders
 
