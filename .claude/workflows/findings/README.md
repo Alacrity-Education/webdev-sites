@@ -1,7 +1,7 @@
 # Findings from earlier sites
 
-Required reading before building or checking a site. It combines what the agents learned on the
-first batch: 11 redesign prototypes for Romanian cultural institutions, December 2026.
+Required reading before building or checking a site. It combines what the agents and the independent checks
+learned on redesign prototypes for Romanian institutions, associations and firms, December 2026.
 
 ## Before building
 
@@ -10,7 +10,9 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 2. Look for a "we have a new website" notice and for a second official site. Two of the 11 organisations had moved; another kept its current news on a second domain.
 3. Write down the original menu as a tree, then design. Skipping this cost the whole batch a second pass.
 4. Look for copyright and terms notices too: in the footer, on a separate legal page, or as a picture. A notice that forbids reuse counts as a refusal (see `AGENTS.md`). The page can have another name ("Disclaimer", "Privacy-Copyright"), and branches or magazines on their own domain can have their own terms. Do this before the first helper starts, and look for a newer website of the same organisation.
+   Check that the site names the same legal entity as the brief (name, tax number): several addresses belonged to another firm with a similar name.
 5. Test one photo early, from the host that really serves it: it can refuse although the site opens. Read that host's `robots.txt` first.
+   If `robots.txt` closes the picture folder, do not link its pictures either: build without photos and list them as "to be supplied by the firm".
 6. A menu item is not proof of a page. Many load normally and are empty: fetch each one before linking to it. Take addresses from the links, not from the titles.
 7. Facts are often only in posters or scanned PDFs (dates, opening hours, fees, rules). Look at them (`pdftoppm -r 80 -png file.pdf out`) before calling a fact missing, read scanned decisions to the last annex, then try activity reports, the reports of the parent body (town hall, county council), requests for quotes and job notices: these often give event dates, addresses and new managers. On WordPress, `/wp-json/wp/v2/posts?search=...` and `/wp-json/tribe/events/v1/events` often hold newer facts than the menu pages, if robots.txt allows them.
 8. Official pages contradict each other on prices, hours and founding years. Use the most recent or most specific page, and write the difference in your report only (`problems`), neither on the page nor in the findings file.
@@ -45,6 +47,13 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 - Official notices about funded projects (EU, PNRR) shortened or rewritten. Copy them word for word, with their titles and logos.
 - No share picture (`og:image`) on some pages. Check every page.
 - Markdown left in the text. Search the built pages for `](`.
+- Authorisations, certificates and quality systems from an old text ("authorised by ISCIR", "certified ISO 9001"). Write "from the firm's presentation" with its year if one is published, then ask visitors to request the document in force. Do not state an end date as a reproach, and never the present tense.
+- "Authorised dealer", "official partner" or "represents" beside a brand when the firm itself does not say so. Titles found only on an affiliated company's site, in a page description or in hidden text do not count.
+- "In stock", "special offer" and price tables without a date. Call them products shown and ask visitors to phone for stock and today's price. Remove a price table whose period has ended.
+- A year taken from the footer, a file date or an upload date and given to a list of works or clients. Mark the list as undated instead.
+- Safety, health or legal advice that the firm does not publish. Leave a marked gap, for example for an emergency number; do not fill it from general knowledge.
+- Product categories copied without reading the data sheet. If page and data sheet disagree on a figure, show neither as certain.
+- Photos that look like stock or catalogue pictures, especially in the first screen, where they pass for the firm's own place or work. Use our own drawing or a layout without photos.
 
 ## What must not end up in the repository
 
@@ -52,7 +61,9 @@ Git history keeps what a later commit removes, so check before the first commit.
 
 - Images that we did not make or modify (see "Images and people" in `AGENTS.md`).
 - Personal details that the organisation's own public website does not publish.
-
+- Readable names, dates or faces on gravestones, number plates, name badges and personal details in linked documents. Look at every photo and at every page of a linked scan, enlarged.
+- Bank account numbers, and private phone numbers or e-mail addresses of a manager when the firm has a general one.
+- Mistakes corrected by `git commit --amend` or a force-push after the first push. Others already have the old commit: make a new one.
 - Remarks about the organisation's current website, in any file or commit message: its age, errors, gaps, contradictions or security. The repository is public, and the organisation may read it. The findings file holds the sources, where each menu item went, decisions, technical lessons and neutral questions ("Which opening hours apply now?"). Everything else goes in your report.
 - Addresses of admin or control pages.
 
@@ -135,6 +146,7 @@ Run these from a checkout that has `node_modules`:
 - The browser tools ask other websites for photos once a second and keep them for a day, so a first run can take a minute or two. In your own Playwright scripts, call `photos(page)` from `tools/lib.mjs` before `goto()`.
 - Test once with linked photos blocked: put `PHOTOS=off` before the `menu-test.mjs` or `shot.mjs` command.
 - Look at 320, 375, 768, 1024 and 1440 px. Several faults showed only between phone and desktop.
+- Compare the home pages of firms of the same trade side by side before finishing. Change one first screen when two share both layout and kind of picture.
 - Open every dropdown and look at the longest panel yourself.
 - Blank pictures in full-page screenshots are usually lazy loading, not a fault. Scroll to the picture and capture the viewport before reporting it.
 - The tools use Brave or Chromium if installed; otherwise set `BROWSER_PATH`.
