@@ -1,0 +1,55 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
+  "title": "Contact",
+  "meta": {
+    "description": "Aidacris: Str. Mioriței nr. 153, comuna Botiz, județul Satu Mare. Telefon 0745 633 052, 0742 639 756, 0261 750 020."
+  },
+  "hero": {
+    "title": "Contact",
+    "lead": "Sunați înainte de a veni, ca să stabilim când ne găsiți."
+  },
+  "layout": [
+    {
+      "blockType": "address"
+    },
+    {
+      "blockType": "prose",
+      "missing": {
+        "title": "program",
+        "text": "Orele de lucru și dacă există un showroom deschis publicului."
+      }
+    },
+    {
+      "blockType": "order",
+      "id": "oferta",
+      "tone": "pale",
+      "title": "Cereți ofertă",
+      "intro": [
+        "Scrieți-ne sau sunați. Ne ajută să știm:"
+      ],
+      "list": [
+        "ce vă trebuie: ferestre, uși, jaluzele, accesorii sau uși de interior",
+        "materialul dorit: PVC sau aluminiu",
+        "câte bucăți și ce dimensiuni aproximative",
+        "localitatea și dacă doriți montaj",
+        "un număr de telefon"
+      ],
+      "subject": "Cerere de ofertă",
+      "body": [
+        "Bună ziua,",
+        "",
+        "Doresc o ofertă pentru:",
+        "Material (PVC sau aluminiu):",
+        "Bucăți și dimensiuni:",
+        "Localitate:",
+        "Montaj (da/nu):",
+        "Telefon:",
+        "",
+        "Vă mulțumesc."
+      ]
+    }
+  ],
+  "offer": false
+}

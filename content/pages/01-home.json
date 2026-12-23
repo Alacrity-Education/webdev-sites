@@ -1,0 +1,129 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Aidacris | Tâmplărie PVC și aluminiu, Satu Mare",
+    "description": "Aidacris produce și montează ferestre și uși din PVC și aluminiu cu geam termoizolant, în Botiz, județul Satu Mare. Telefon 0745 633 052."
+  },
+  "hero": {
+    "title": "Profilul casei tale!",
+    "lead": "Producem și montăm ferestre și uși din PVC și aluminiu, cu geam termoizolant. Ne găsiți în Botiz, județul Satu Mare.",
+    "image": {
+      "$ref": "media/1"
+    },
+    "focus": "44% 50%",
+    "actions": [
+      {
+        "label": "Cereți ofertă",
+        "href": "/contact#oferta"
+      },
+      {
+        "label": "0745 633 052",
+        "href": "tel:+40745633052"
+      }
+    ],
+    "groups": [
+      {
+        "title": "Termopane",
+        "href": "/produse",
+        "text": "Ferestre și uși din PVC și aluminiu",
+        "drawing": "termopane"
+      },
+      {
+        "title": "Jaluzele și accesorii",
+        "href": "/produse#jaluzele-accesorii",
+        "drawing": "jaluzele"
+      },
+      {
+        "title": "Uși interior",
+        "href": "/produse#usi-interior",
+        "drawing": "usi"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Din 1997",
+      "text": [
+        "Aidacris a luat ființă în anul 1997, din pasiune pentru acest domeniu. De la înființare am mizat pe cel mai bun raport calitate-preț, ca să răspundem nevoilor clienților din fiecare clasă economică."
+      ],
+      "actions": [
+        {
+          "label": "Despre noi",
+          "href": "/despre-noi"
+        }
+      ]
+    },
+    {
+      "blockType": "fitting",
+      "tone": "pale",
+      "title": "Montaj făcut de profesioniști",
+      "text": [
+        "Calitatea unei tâmplării PVC este influențată de calitatea montajului. De aceea, montajul este făcut de personal profesionist, cu materiale de cea mai bună calitate.",
+        "Respectăm întocmai specificațiile de montaj pentru ferestrele și ușile locuințelor."
+      ],
+      "links": [
+        {
+          "label": "Cu ce materiale montăm",
+          "href": "/montaj"
+        }
+      ]
+    },
+    {
+      "blockType": "brands",
+      "id": "marci",
+      "title": "Mărci pe care le prezentăm",
+      "intro": [
+        "Întrebați-ne care dintre ele se potrivesc lucrării dumneavoastră."
+      ],
+      "marks": [
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/14"
+        },
+        {
+          "$ref": "media/15"
+        }
+      ]
+    }
+  ],
+  "offer": true
+}
