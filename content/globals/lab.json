@@ -1,0 +1,566 @@
+{
+  "example": "glicemie",
+  "rows": [
+    {
+      "label": "Recoltare analize",
+      "days": [
+        {
+          "t": [
+            "8:00–12:30"
+          ]
+        },
+        {
+          "t": [
+            "8:00–12:30"
+          ]
+        },
+        {
+          "t": [
+            "8:00–12:30"
+          ]
+        },
+        {
+          "t": [
+            "8:00–12:30"
+          ]
+        },
+        {
+          "t": [
+            "8:00–12:30"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Ridicare rezultate",
+      "days": [
+        {
+          "t": [
+            "15:00–16:00"
+          ]
+        },
+        {
+          "t": [
+            "15:00–16:00"
+          ]
+        },
+        {
+          "t": [
+            "15:00–16:00"
+          ]
+        },
+        {
+          "t": [
+            "15:00–16:00"
+          ]
+        },
+        {
+          "t": [
+            "15:00–16:00"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Program policlinică",
+      "group": "Toată clinica",
+      "days": [
+        {
+          "t": [
+            "6:00–22:00"
+          ]
+        },
+        {
+          "t": [
+            "6:00–22:00"
+          ]
+        },
+        {
+          "t": [
+            "6:00–22:00"
+          ]
+        },
+        {
+          "t": [
+            "6:00–22:00"
+          ]
+        },
+        {
+          "t": [
+            "6:00–22:00"
+          ]
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "hematologie",
+      "name": "Hematologie",
+      "tests": [
+        {
+          "name": "Grup sanguin ABO",
+          "price": "30 lei"
+        },
+        {
+          "name": "Rh",
+          "price": "30 lei"
+        },
+        {
+          "name": "Hemoleucogramă",
+          "price": "25 lei"
+        },
+        {
+          "name": "Fibrinogen",
+          "price": "25 lei"
+        },
+        {
+          "name": "Timp Quick și INR",
+          "price": "15 lei"
+        },
+        {
+          "name": "VSH",
+          "price": "16 lei"
+        },
+        {
+          "name": "Timp de coagulare",
+          "price": "10 lei"
+        },
+        {
+          "name": "Timp de sângerare",
+          "price": "10 lei"
+        }
+      ]
+    },
+    {
+      "id": "biochimie",
+      "name": "Biochimie",
+      "tests": [
+        {
+          "name": "Uree",
+          "price": "12 lei"
+        },
+        {
+          "name": "Creatinină",
+          "price": "12 lei"
+        },
+        {
+          "name": "Acid uric",
+          "price": "12 lei"
+        },
+        {
+          "name": "Magneziu",
+          "price": "12 lei"
+        },
+        {
+          "name": "Calciu seric",
+          "price": "12 lei"
+        },
+        {
+          "name": "Sideremie",
+          "price": "12 lei"
+        },
+        {
+          "name": "Glicemie",
+          "price": "12 lei"
+        },
+        {
+          "name": "Colesterol total",
+          "price": "12 lei"
+        },
+        {
+          "name": "HDL colesterol",
+          "price": "21 lei"
+        },
+        {
+          "name": "LDL colesterol",
+          "price": "21 lei"
+        },
+        {
+          "name": "VLDL colesterol",
+          "price": "16 lei"
+        },
+        {
+          "name": "Trigliceride",
+          "price": "12 lei"
+        },
+        {
+          "name": "Proteine totale",
+          "price": "12 lei"
+        },
+        {
+          "name": "Lipide totale",
+          "price": "16 lei"
+        },
+        {
+          "name": "Gama GT",
+          "price": "24 lei"
+        },
+        {
+          "name": "TGO",
+          "price": "12 lei"
+        },
+        {
+          "name": "TGP",
+          "price": "12 lei"
+        },
+        {
+          "name": "Bilirubină totală",
+          "price": "12 lei"
+        },
+        {
+          "name": "Bilirubină directă",
+          "price": "12 lei"
+        },
+        {
+          "name": "Bilirubină indirectă",
+          "price": "20 lei"
+        },
+        {
+          "name": "Fosfatază alcalină",
+          "price": "20 lei"
+        },
+        {
+          "name": "Amilazemie",
+          "price": "16 lei"
+        },
+        {
+          "name": "ELFO (electroforeza proteinelor)",
+          "price": "36 lei"
+        },
+        {
+          "name": "Calciu ionic",
+          "price": "20 lei"
+        },
+        {
+          "name": "Natremie",
+          "price": "15 lei"
+        },
+        {
+          "name": "Potasemie",
+          "price": "15 lei"
+        },
+        {
+          "name": "Hemoglobină glicozilată",
+          "price": "35 lei"
+        }
+      ]
+    },
+    {
+      "id": "markeri-endocrini",
+      "name": "Markeri endocrini",
+      "tests": [
+        {
+          "name": "TSH cantitativ",
+          "price": "35 lei"
+        },
+        {
+          "name": "FT4",
+          "price": "34 lei"
+        },
+        {
+          "name": "FT3",
+          "price": "34 lei"
+        },
+        {
+          "name": "FSH calitativ",
+          "price": "16 lei"
+        }
+      ]
+    },
+    {
+      "id": "urina",
+      "name": "Analize de urină",
+      "tests": [
+        {
+          "name": "Examen complet de urină",
+          "price": "25 lei"
+        },
+        {
+          "name": "Urocultură",
+          "price": "47 lei"
+        },
+        {
+          "name": "Creatinină urinară",
+          "price": "14 lei"
+        },
+        {
+          "name": "Amilazurie",
+          "price": "14 lei"
+        },
+        {
+          "name": "Microalbuminurie",
+          "price": "33 lei"
+        },
+        {
+          "name": "Cultură fungi și antifungigramă",
+          "price": "55 lei"
+        },
+        {
+          "name": "Proteină urinară",
+          "price": "15 lei"
+        }
+      ]
+    },
+    {
+      "id": "materii-fecale",
+      "name": "Materii fecale",
+      "tests": [
+        {
+          "name": "Examen coproparazitologic",
+          "price": "20 lei"
+        },
+        {
+          "name": "Coprocultură",
+          "price": "50 lei"
+        },
+        {
+          "name": "Ag Giardia",
+          "price": "45 lei"
+        },
+        {
+          "name": "Ag H. pylori",
+          "price": "70 lei"
+        },
+        {
+          "name": "Hemoragii oculte",
+          "price": "30 lei"
+        }
+      ]
+    },
+    {
+      "id": "exudat-faringian",
+      "name": "Exudat faringian",
+      "tests": [
+        {
+          "name": "Exudat faringian, cultură și antibiogramă",
+          "price": "47 lei"
+        },
+        {
+          "name": "Exudat faringian, cultură fungi",
+          "price": "60 lei"
+        }
+      ]
+    },
+    {
+      "id": "secretii",
+      "name": "Secreții și alte produse",
+      "tests": [
+        {
+          "name": "Secreție uretrală, cultură și antibiogramă",
+          "price": "60 lei"
+        },
+        {
+          "name": "Secreție uretrală, cultură fungi",
+          "price": "60 lei"
+        },
+        {
+          "name": "Secreție otică, cultură și antibiogramă",
+          "price": "60 lei"
+        },
+        {
+          "name": "Secreție otică, cultură fungi",
+          "price": "60 lei"
+        },
+        {
+          "name": "Secreție nazală, cultură și antibiogramă",
+          "price": "60 lei"
+        },
+        {
+          "name": "Secreție nazală, cultură fungi",
+          "price": "60 lei"
+        },
+        {
+          "name": "Secreție conjunctivală, cultură și antibiogramă",
+          "price": "60 lei"
+        },
+        {
+          "name": "Secreție conjunctivală, cultură fungi",
+          "price": "60 lei"
+        },
+        {
+          "name": "Secreție purulentă, cultură și antibiogramă",
+          "price": "60 lei"
+        },
+        {
+          "name": "Secreție purulentă, cultură fungi",
+          "price": "60 lei"
+        },
+        {
+          "name": "Secreție vaginală, cultură și antibiogramă",
+          "price": "60 lei"
+        },
+        {
+          "name": "Secreție vaginală, cultură fungi",
+          "price": "60 lei"
+        },
+        {
+          "name": "Spută, cultură și antibiogramă",
+          "price": "60 lei"
+        },
+        {
+          "name": "Spută, cultură fungi",
+          "price": "60 lei"
+        },
+        {
+          "name": "Alte produse patologice, cultură și antibiogramă",
+          "price": "50 lei"
+        },
+        {
+          "name": "Alte produse patologice, cultură fungi",
+          "price": "50 lei"
+        }
+      ]
+    },
+    {
+      "id": "microbiologie",
+      "name": "Microbiologie",
+      "tests": [
+        {
+          "name": "Examen de scuamă",
+          "price": "50 lei"
+        },
+        {
+          "name": "Examen fir de păr",
+          "price": "50 lei"
+        }
+      ]
+    },
+    {
+      "id": "imunologie",
+      "name": "Imunogramă și imunologie",
+      "tests": [
+        {
+          "name": "IgA",
+          "price": "25 lei"
+        },
+        {
+          "name": "IgM",
+          "price": "25 lei"
+        },
+        {
+          "name": "IgG",
+          "price": "25 lei"
+        },
+        {
+          "name": "IgE total",
+          "price": "35 lei"
+        },
+        {
+          "name": "Feritină",
+          "price": "50 lei"
+        }
+      ]
+    },
+    {
+      "id": "markeri-tumorali",
+      "name": "Teste rapide pentru markeri tumorali",
+      "tests": [
+        {
+          "name": "PSA",
+          "price": "45 lei"
+        },
+        {
+          "name": "CEA",
+          "price": "45 lei"
+        },
+        {
+          "name": "CA 19-9",
+          "price": "60 lei"
+        }
+      ]
+    },
+    {
+      "id": "infectioase",
+      "name": "Boli infecțioase și alte analize",
+      "tests": [
+        {
+          "name": "Ac anti H. pylori",
+          "price": "44 lei"
+        },
+        {
+          "name": "Ag HBs",
+          "price": "40 lei"
+        },
+        {
+          "name": "Ac HCV",
+          "price": "49 lei"
+        },
+        {
+          "name": "Ac HAV",
+          "price": "50 lei"
+        },
+        {
+          "name": "Ac HIV",
+          "price": "49 lei"
+        },
+        {
+          "name": "VDRL",
+          "price": "17 lei"
+        },
+        {
+          "name": "RPR",
+          "price": "17 lei"
+        },
+        {
+          "name": "TPHA",
+          "price": "40 lei"
+        },
+        {
+          "name": "Test rapid antigen COVID",
+          "price": "120 lei"
+        },
+        {
+          "name": "ASLO",
+          "price": "25 lei"
+        },
+        {
+          "name": "Factor reumatoid",
+          "price": "25 lei"
+        },
+        {
+          "name": "PCR (proteina C reactivă)",
+          "price": "25 lei"
+        },
+        {
+          "name": "IgE calitativ",
+          "price": "30 lei"
+        },
+        {
+          "name": "PSA calitativ",
+          "price": "30 lei"
+        },
+        {
+          "name": "C3",
+          "price": "28 lei"
+        },
+        {
+          "name": "C4",
+          "price": "28 lei"
+        },
+        {
+          "name": "CK (creatinfosfokinază)",
+          "price": "15 lei"
+        },
+        {
+          "name": "Fosfor",
+          "price": "11 lei"
+        },
+        {
+          "name": "TTG",
+          "price": "35 lei"
+        }
+      ]
+    },
+    {
+      "id": "recoltare",
+      "name": "Recoltare",
+      "tests": [
+        {
+          "name": "Taxă de recoltare",
+          "price": "8 lei"
+        }
+      ]
+    }
+  ]
+}

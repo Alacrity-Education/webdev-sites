@@ -1,0 +1,75 @@
+{
+  "id": 22,
+  "slug": "galerie-foto",
+  "title": "Galerie foto",
+  "_status": "published",
+  "hero": {
+    "title": "Galerie foto",
+    "lead": "Clădirea, cabinetele și laboratorul, în fotografii din 2013."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Clădirea clinicii"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Strada Făgăraș nr. 3"
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Laborator"
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          },
+          "caption": "Microscop"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Cameră de recoltare"
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Cabinet ORL"
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "Cabinet de endoscopie digestivă"
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          },
+          "caption": "Cabinet cu bicicletă pentru testul de efort"
+        },
+        {
+          "image": {
+            "$ref": "media/8"
+          },
+          "caption": "Cabinet de pediatrie",
+          "crop": "left"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Fotografii cu clădirea, cabinetele și laboratorul Centrului Medical Dr. Cev din Lugoj."
+  }
+}
