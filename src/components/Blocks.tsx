@@ -66,7 +66,7 @@ const Freight: React.FC<Base & { facts: Fact[]; note?: string; actions?: Action[
   </section>
 )
 
-const Split: React.FC<Base & { image: Media; rows: Fact[]; note?: string }> = ({ id, title, text, image, rows, note }) => (
+const Split: React.FC<Base & { image?: Media; rows: Fact[]; note?: string }> = ({ id, title, text, image, rows, note }) => (
   <section className="band" id={id}>
     <div className="wrap split">
       <div>
@@ -84,10 +84,7 @@ const Split: React.FC<Base & { image: Media; rows: Fact[]; note?: string }> = ({
         </dl>
         <Note>{note}</Note>
       </div>
-      <figure>
-        <Picture media={image} />
-        <figcaption>{image.caption}</figcaption>
-      </figure>
+      {image && (<figure><Picture media={image} /><figcaption>{image.caption}</figcaption></figure>)}
     </div>
   </section>
 )

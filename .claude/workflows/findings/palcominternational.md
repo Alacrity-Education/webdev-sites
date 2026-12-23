@@ -27,7 +27,7 @@ A flat menu of five items, so it stays flat here.
 - The source gives no addresses for the photographed spaces, so the pages say so. Captions describe only what is visible.
 - Str. Republicii nr. 45 is the contact address, not presented as a space for rent. The map link opens the point that OpenStreetMap has for this number.
 - The subjects and fields of the contact form became three e-mail links that open a message with the subject and the questions already in it (`Contact` in `src/components/Blocks.tsx`).
-- The lorry in the photo carries another name. It stays on the transport page, with a caption that says only where it comes from.
+- The only lorry photo carries another company's name ("5 Star"), so it is not shown. Ask for a photo of one of the company's own lorries.
 - `public/logo.svg` is the figure of the company's logo, redrawn. The name beside it is set in the site's typeface.
 - The photos are linked and are shown at about their own size, 380 px, three in a row.
 - The first screen is a drawing (`src/components/Street.tsx`): the tiled eave, small canopies and shop windows come from the company's photos. The eave returns under the title of each inner page.
