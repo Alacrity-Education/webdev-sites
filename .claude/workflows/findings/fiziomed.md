@@ -1,6 +1,6 @@
 # fiziomed (sister of bioanaliza)
 
-Official website: https://fizio-med.ro/ (read 22 December 2026, Romanian only, no robots.txt, a plain copyright line in the footer).
+Official website: https://fizio-med.ro/ (read 22 December 2026, Romanian only).
 A clinic with one address: consultations and physiotherapy first, medical tests second, appointments by phone.
 
 ## Original menu and where each item went
@@ -18,20 +18,19 @@ A clinic with one address: consultations and physiotherapy first, medical tests 
 
 The original menu is flat, so this one is too, in the same order. The front page puts consultations and physiotherapy before the tests.
 
-## Open placeholders
+## Questions for the clinic
 
-- Doctors, consultation days for each speciality, prices.
-- Physiotherapy procedures and length of sessions.
-- The tests in each category, collection hours, preparation, how results are received.
-- Which consultations and scans are covered by the health insurance house, papers needed, date of the contract.
-- Hours on Sunday and legal holidays: shown as "nepublicat", never as closed.
+- Doctors, consultation days for each speciality, prices?
+- Physiotherapy procedures and length of sessions?
+- The tests in each category, collection hours, preparation, how are results received?
+- Which consultations and scans are covered by the health insurance house, papers needed, date of the contract?
+- Hours on Sunday and legal holidays? They are shown as "nepublicat", never as closed.
 
 ## Choices to check
 
 - The ten services are grouped under three headings (physiotherapy and massage, investigations, treatments and counselling). The headings are ours, the items are the clinic's.
 - "Bârlad" comes from the official page titles; the county and the diacritics were added.
-- The list of services covered by insurance has no date on the official page, and ours says so.
-- The official text about a "new" building has no date; here it is only called modern, as the clinic's own words.
+- The building is called modern, in the clinic's own words.
 - Other signs on the building in the photo are not on the official website, so they are not mentioned.
 
 ## For the next site
