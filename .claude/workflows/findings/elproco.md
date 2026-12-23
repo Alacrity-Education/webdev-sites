@@ -18,7 +18,7 @@ Source: https://elproco.ro/ (Romanian only: home, six product pages, references,
 - Working hours, CUI and trade register number (`/despre-noi`)?
 - ANRE attestation and ISO certificates in force: type, number, edition, validity (`/despre-noi`)?
 - Works after May 2016 (`/referinte`)?
-- Which of the products are supplied today, and which standards do the controllers meet?
+- Which of the products are supplied today, and which standards do the controllers meet now (the product pages show those of 2013)?
 - Is there a logo to use instead of the name set in type?
 - May the two mobile numbers of the staff be shown too?
 
@@ -36,3 +36,4 @@ Source: https://elproco.ro/ (Romanian only: home, six product pages, references,
 - First screen: `src/components/Crossing.tsx`, a signalled crossing with a real push button. It runs one cycle only when pressed, so nothing moves by itself. `aria-live` announces each phase.
 - `src/components/Picture.tsx` (`Captioned`): rows of photos of different shapes at one height, with only `flex` and the ratio of each photo.
 - `src/data` reads only the files directly in `content/pages/`. For an address such as `/produse/automat-vsf`, name the file `produse-automat-vsf.json` and put the slash in `slug`.
+- Tables with three columns also need `stack` (rows as lists on phones): at 320 px a column of colour codes widened the page.
