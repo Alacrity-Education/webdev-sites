@@ -1,0 +1,120 @@
+{
+  "id": 7,
+  "lang": "en",
+  "key": "services",
+  "slug": "services",
+  "title": "Services",
+  "_status": "published",
+  "hero": {
+    "title": "Services",
+    "lead": "Audit, accounting expertise, accounting, consultancy and human resources. For an offer, phone or write what you need.",
+    "actions": [
+      {
+        "label": "Request an offer",
+        "href": "mailto:office@interaudit.ro?subject=Request%20for%20an%20offer&body=Name%3A%0D%0ACompany%3A%0D%0APhone%3A%0D%0AMessage%3A"
+      },
+      {
+        "label": "+40 21 330 4492",
+        "href": "tel:+40 21 330 4492"
+      }
+    ],
+    "photo": {
+      "$ref": "media/1"
+    },
+    "photoAlt": "Woman with a headset at a desk with a monitor"
+  },
+  "layout": [
+    {
+      "blockType": "services",
+      "items": [
+        {
+          "id": "audit",
+          "label": "Financial audit",
+          "items": [
+            "Statutory audit",
+            "Audit in line with international standards",
+            "Financial reports",
+            "Specialist advice"
+          ]
+        },
+        {
+          "id": "accounting-expertise",
+          "label": "Accounting expertise",
+          "items": [
+            "Checking the documents recorded in the accounts",
+            "Accounting expert reports requested by legal entities",
+            "Checking the activity of company directors",
+            "Statements of taxes and duties recorded and paid"
+          ]
+        },
+        {
+          "id": "accounting",
+          "label": "Financial and management accounting",
+          "items": [
+            "Recording source documents in the accounts",
+            "Sales and purchase journals",
+            "Calculating VAT and preparing the VAT return",
+            "Accounting registers and monthly trial balances",
+            "Payment orders for amounts owed to the State Budget and the Social Insurance Budget",
+            "Calculating payments due to the State Budget (VAT, profit tax, dividend tax etc.) and preparing the payment orders",
+            "Preparing and filing annual financial statements, tax records, tax returns and other documents required by the tax offices",
+            "Preparing and filing monthly returns to other institutions"
+          ]
+        },
+        {
+          "id": "accounting-consultancy",
+          "label": "Accounting and tax consultancy",
+          "items": [
+            "Organising and controlling the finance and accounting department",
+            "Training the staff of the finance and accounting department",
+            "Analysing, testing and assessing the IT systems used in finance and accounting",
+            "Solutions for maximising profit and minimising amounts owed to the state",
+            "Assistance during tax inspections",
+            "Regular information about changes in legislation",
+            "Checking how various taxes and duties are calculated",
+            "Censor services under Romanian company law (cenzorat)",
+            "Various financial analyses and reports (financial indicators, profitability, liquidity, capital etc.)"
+          ]
+        },
+        {
+          "id": "business-consultancy",
+          "label": "Financial and business consultancy",
+          "items": [
+            "Assistance with starting a business",
+            "Business plans and feasibility studies",
+            "Income and expenditure budgets",
+            "Analysis of various economic indicators",
+            "Initial training of the staff of the finance and accounting department",
+            "Assessing the business from a tax point of view",
+            "Recommendations on financial policy and on organising finance and accounting",
+            "Studying double taxation treaties"
+          ]
+        },
+        {
+          "id": "human-resources",
+          "label": "Human resources",
+          "items": [
+            "Payroll statements",
+            "Recording employment contracts, decisions and addenda in Revisal, the register of employees",
+            "Preparing payroll-related returns and filing them with the competent institutions",
+            "Testing the knowledge of the finance and accounting staff and giving them initial training"
+          ]
+        },
+        {
+          "id": "other-services",
+          "label": "Other services",
+          "items": [
+            "Advice on interpreting and applying commercial, financial and administrative law",
+            "Assistance with setting up new companies, addenda and dealings with the Trade Register",
+            "Financial reports, business plans and feasibility studies for obtaining loans or funding",
+            "Assistance with organising the finance and accounting department, the flow of documents, IT solutions and systems, and training the staff concerned",
+            "Regular information about changes in legislation that affect the business environment"
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Statutory audit, accounting expertise, financial and management accounting, tax and business consultancy, payroll, setting up companies."
+  }
+}

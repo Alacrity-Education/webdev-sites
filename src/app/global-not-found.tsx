@@ -1,0 +1,37 @@
+import type { Metadata } from 'next'
+import { Hero } from '@/components/Hero'
+import { Shell } from '@/components/Shell'
+import { baseMetadata, SITE_NAME } from '@/utilities/siteMetadata'
+
+export const metadata: Metadata = {
+  ...baseMetadata,
+  title: `Pagina nu a fost găsită | ${SITE_NAME}`,
+  description: 'Adresa nu există pe acest site.',
+}
+
+/** One 404 page for both languages. */
+export default function NotFound() {
+  return (
+    <Shell lang="ro">
+      <Hero
+        hero={{
+          title: 'Pagina nu a fost găsită',
+          lead: 'Adresa nu există sau a fost schimbată.',
+          actions: [
+            { label: 'Prima pagină', href: '/' },
+            { label: 'Contact', href: '/contact' },
+          ],
+        }}
+        lang="ro"
+      />
+      <section className="band" lang="en">
+        <div className="wrap stack">
+          <h2>Page not found</h2>
+          <p>
+            This address does not exist or has changed. <a href="/en">Go to the English home page</a>
+          </p>
+        </div>
+      </section>
+    </Shell>
+  )
+}

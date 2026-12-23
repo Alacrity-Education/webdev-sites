@@ -1,0 +1,41 @@
+export type Lang = 'ro' | 'en'
+
+/** Words of the interface. Page text is in content/. */
+export const T = {
+  ro: {
+    skip: 'Sari la conținut',
+    menu: { nav: 'Meniu principal', open: 'Meniu', close: 'Închide', external: 'pe alt site' },
+    home: 'Interaudit, prima pagină',
+    other: { short: 'EN', name: 'English version', lang: 'en' },
+    contact: 'Contact',
+    pages: 'Pagini',
+    phone: 'Telefon/fax',
+    email: 'E-mail',
+    address: 'Sediul social',
+    map: 'Căutați adresa pe hartă',
+    legal: 'Denumire',
+    register: 'Registrul comerțului',
+    taxId: 'Cod fiscal (CUI)',
+    capital: 'Capital social',
+    missing: 'De completat:',
+    onPage: 'Servicii pe această pagină',
+  },
+  en: {
+    skip: 'Skip to content',
+    menu: { nav: 'Main menu', open: 'Menu', close: 'Close', external: 'on another site' },
+    home: 'Interaudit, home page',
+    other: { short: 'RO', name: 'Versiunea în română', lang: 'ro' },
+    contact: 'Contact',
+    pages: 'Pages',
+    phone: 'Phone/fax',
+    email: 'E-mail',
+    address: 'Registered office',
+    map: 'Search for the address on a map',
+    legal: 'Company name',
+    register: 'Trade Register',
+    taxId: 'Tax identification code (CUI)',
+    capital: 'Share capital',
+    missing: 'To be completed:',
+    onPage: 'Services on this page',
+  },
+} as const

@@ -1,0 +1,62 @@
+{
+  "id": 9,
+  "lang": "en",
+  "key": "contact",
+  "slug": "contact",
+  "title": "Contact",
+  "_status": "published",
+  "hero": {
+    "title": "Contact",
+    "lead": "For an offer, write your name, company, a phone number and the services you are interested in.",
+    "actions": [
+      {
+        "label": "Request an offer by e-mail",
+        "href": "mailto:office@interaudit.ro?subject=Request%20for%20an%20offer&body=Name%3A%0D%0ACompany%3A%0D%0APhone%3A%0D%0AMessage%3A"
+      },
+      {
+        "label": "Form on interaudit.ro",
+        "href": "https://interaudit.ro/html/contact_en.php"
+      }
+    ],
+    "photo": {
+      "$ref": "media/3"
+    },
+    "photoAlt": "Two people shaking hands across a desk"
+  },
+  "layout": [
+    {
+      "blockType": "contact",
+      "title": "Company details",
+      "full": true,
+      "missing": "opening hours and postal code. Please phone before you come."
+    },
+    {
+      "blockType": "people",
+      "title": "Contact persons",
+      "tone": "pale",
+      "items": [
+        {
+          "name": "Carmela Bobocea",
+          "roles": [
+            "accounting expert",
+            "financial auditor",
+            "tax consultant",
+            "degree in economics and law"
+          ]
+        },
+        {
+          "name": "Mihai Bobocea",
+          "roles": [
+            "accounting expert",
+            "financial auditor",
+            "tax consultant",
+            "degree in economics and law"
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "SC Interaudit SRL, 29 Vitejescu Street, District 4, Bucharest, Romania. Phone/fax +40 21 330 4492, office@interaudit.ro."
+  }
+}
