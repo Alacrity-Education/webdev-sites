@@ -41,3 +41,26 @@ The original menu is flat and opens in Hungarian, so Hungarian is at `/` and Rom
 - A header picture cut into slices can be joined again and give a wide photo without the text on it.
 - Number fields: people type "1.000" and "1 000" for a thousand. `Number()` reads the first as 1 and refuses the second; see `src/blocks/Estimate.tsx`.
 - Romanian numbers in a calculator need "de" from 20 on: "19 bucăți", "20 de bucăți", "101 bucăți".
+
+## Source notes taken off the pages
+
+The pages now speak only to visitors. The earlier wording, with the source and date of each fact:
+
+- A cég magyar táblázatában db/m, a románban db/m² szerepel; a méretek alapján négyzetméterről van szó.
+- A cég nem közöl nyitvatartást. Mielőtt odamegy, telefonáljon.
+- A cég nem közöl árlistát: telefonos egyeztetés után személyre szabott ajánlatot küld.
+- A cég nem írja le, hogy szállít-e, hová és mennyiért, sem a legkisebb rendelhető mennyiséget. Kérdezzen rá telefonon.
+- A cég oldalán az ár oszlopa üres. A szilárdság, a tömeg, a kitöltő beton mennyisége és a teljesítménynyilatkozat nincs közzétéve; ezeket a cégnek kell megadnia.
+- Az űrlap a cég hivatalos oldalán nyílik meg. Ezeket kéri:
+- EURO: europalet. Pentru mărimea 120 × 400 mm firma nu publică un desen.
+- EURO: europaletta. A 120 × 400 mm-es mérethez a cég nem közöl rajzot.
+- Firma nu precizează dacă livrează, unde și cu ce cost, nici cantitatea minimă de comandă. Întrebați la telefon.
+- Firma nu publică o listă de prețuri: după consultarea telefonică primiți o ofertă personalizată.
+- Firma nu publică un program. Sunați înainte să mergeți.
+- Formularul se deschide pe site-ul oficial al firmei. Vă cere:
+- LAF raklap: a cég román oldala Lafarge raklapot ír.
+- Négy termékcsoport méretekkel, darabszámmal és raklapozással. A táblázatok a cég hivatalos oldalának adatai, dátum nélkül; rendelés előtt egyeztesse őket telefonon.
+- Oferta de preț în doi pași: consultare telefonică, apoi formularul de pe site-ul oficial al firmei.
+- Patru grupe de produse, cu mărimi, număr de bucăți și paletizare. Datele din tabele sunt de pe site-ul oficial al firmei, unde nu au dată; verificați-le la telefon înainte de comandă.
+- Pe site-ul firmei coloana de preț este goală. Rezistența, greutatea, cantitatea de beton de umplere și declarația de performanță nu sunt publicate; le poate da numai firma.
+- Árajánlat két lépésben: telefonos egyeztetés, majd az űrlap a cég hivatalos oldalán.
