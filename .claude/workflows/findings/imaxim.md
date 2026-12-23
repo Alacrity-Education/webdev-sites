@@ -12,20 +12,21 @@ Source: http://www.imaxim.ro/, read on 22 December 2026. Romanian only. Model: a
 | Detalii ITP | `/itp` |
 | Contact | `/contact` |
 
-## Open placeholders
+## Questions for the firm
 
-- The phone number for towing. The contact page says towing is non-stop, without a number.
-- What each "Rev." column of the ITP table covers. The abbreviations are kept as published.
-- The date of the opening hours and of the ITP tariffs. Both are shown with a request to phone first.
-- The exact point on a map. The address is a street corner without a number, and the map link is a search for it.
-- Photos of the premises and the workshop.
-- The current quality certification. The official site has a certificate (SR EN ISO 9001:2008, C 1965) valid from 24 January 2014 to 23 January 2017 and an ISO 9001:2000 seal; neither is shown, because both are out of date.
+- Which phone number should be called for towing?
+- What does each "Rev." column of the ITP table cover? The abbreviations are kept as published.
+- Which opening hours and ITP tariffs apply? Both are shown with a request to phone first.
+- What is the exact point on the map? The map link is a search for the address.
+- Can the firm send photos of the premises and the workshop?
+- Which quality certification is in force?
+- Does the firm sell vehicles, parts or LPG?
 
 ## Choices
 
 - General hours and ITP hours differ, so each has its own heading.
-- The certificate of 2014 has another form of the address. The contact page's address is used.
-- Vehicle sales, parts and LPG are named only on that certificate, so they are not listed as services.
+- The contact page's address is used.
+- Vehicle sales, parts and LPG are not listed as services.
 - The first screen is a drawing. Its red pointers have the shape of the red "i" in the logo and refer to the body measuring system, which measures 6 points at once.
 - Two small pictures from the site are kept as WebP copies, not enlarged: the headlight (its empty left edge cropped off) and the blue panel. No caption says that they show the firm's work.
 
