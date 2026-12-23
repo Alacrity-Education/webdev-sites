@@ -1,107 +1,65 @@
 {
-  "id": 21,
+  "id": 17,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact I.A.B. Construct SRL, Timișoara: telefon 0721 228 559 și 0722 287 435, office@iabconstruct.ro, punct de lucru Str. Constantin Brâncoveanu nr. 129."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați înainte de a veni la punctul de lucru.",
+    "actions": [
+      {
+        "label": "Sunați: 0721 228 559",
+        "href": "tel:+40721228559"
+      },
+      {
+        "label": "Sunați: 0722 287 435",
+        "href": "tel:+40722287435"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "S.C. I.A.B. CONSTRUCT S.R.L."
+        },
+        {
+          "label": "Telefon mobil",
+          "value": "[0721 228 559](tel:+40721228559)\n[0722 287 435](tel:+40722287435)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@iabconstruct.ro](mailto:office@iabconstruct.ro)"
+        },
+        {
+          "label": "Punct de lucru",
+          "value": "Str. Constantin Brâncoveanu nr. 129, Timișoara"
+        },
+        {
+          "label": "Adresa firmei",
+          "value": "Str. Lorena nr. 2/C, ap. 59, Timișoara"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul",
+      "text": "Zilele și orele la care ne găsiți la punctul de lucru."
+    },
+    {
+      "blockType": "prose",
+      "title": "Întrebați specialistul",
+      "id": "intrebati-specialistul",
+      "tone": "pale",
+      "text": [
+        "Aveți o problemă tehnică sau vă trebuie un service rapid? Sunați-ne, scrieți-ne pe e-mail sau folosiți [formularul pentru întrebări](http://iabconstruct.ro/ro/intreaba)."
+      ]
+    }
+  ]
 }

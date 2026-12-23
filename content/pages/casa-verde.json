@@ -1,0 +1,108 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "casa-verde",
+  "title": "Case pasive",
+  "meta": {
+    "title": "Casa verde: case pasive",
+    "description": "Ce este o casă pasivă, ce consum are și cum se proiectează. Tot aici: fose biologice Imhof, ministații de epurare SBR și panouri solare."
+  },
+  "hero": {
+    "title": "Case pasive",
+    "lead": "O casă pasivă are un climat interior confortabil vara și iarna, fără o sursă convențională de încălzire.",
+    "image": {
+      "$ref": "media/110"
+    },
+    "caption": "Termosistem pe suport OSB"
+  },
+  "layout": [
+    {
+      "blockType": "featured",
+      "title": "Criterii pe metru pătrat de suprafață locuibilă",
+      "plain": true,
+      "items": [
+        {
+          "size": "15 kWh/mp pe an",
+          "title": "Încălzire",
+          "text": "necesarul anual maxim pentru încălzirea spațiului"
+        },
+        {
+          "size": "42 kWh/mp pe an",
+          "title": "Energie totală",
+          "text": "necesarul anual maxim de energie consumată"
+        },
+        {
+          "size": "10 W/mp",
+          "title": "Necesar caloric",
+          "text": "maximul necesarului caloric constant"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "De ce funcționează",
+      "text": [
+        "Energia soarelui și căldura dată de aparate și de oamenii din casă ajung aproape singure să păstreze temperatura în anotimpul rece. Tehnologiile eficiente reduc energia luată din alte surse, mai ales curentul electric pentru aparatele din gospodărie.",
+        "Când necesarul caloric maxim scade sub 10 W/mp, sistemul de ventilație poate distribui și căldura. Casa nu mai are nevoie de un sistem separat de încălzire.",
+        "Sub acest prag, costurile de construcție cresc mult fără un beneficiu în plus."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "La ce ne uităm când o proiectăm",
+      "tone": "pale",
+      "text": [
+        "Costurile nu sunt exagerate dacă arhitectura și orientarea casei sunt planificate riguros."
+      ],
+      "list": [
+        "formă compactă, cu o amprentă la sol cât mai mică",
+        "ferestre mari spre sud și nicio fereastră spre nord",
+        "cât mai puține uși exterioare",
+        "o jumătate de acoperiș exact spre sud, pentru panouri solare",
+        "un singur corp de clădire",
+        "eventual un duplex, cu două sau mai multe apartamente într-o clădire"
+      ]
+    },
+    {
+      "blockType": "tiles",
+      "title": "Apă uzată",
+      "items": [
+        {
+          "title": "Fose biologice Imhof",
+          "text": "Pentru locuințe, pensiuni, restaurante și școli.",
+          "href": "/casa-verde/fose-biologice-imhof",
+          "image": {
+            "$ref": "media/303"
+          },
+          "whole": true
+        },
+        {
+          "title": "Ministații de epurare SBR",
+          "text": "Epurare cu nămol activ, într-un singur recipient.",
+          "href": "/casa-verde/ministatii-de-epurare-sbr",
+          "image": {
+            "$ref": "media/186"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Panouri solare",
+      "id": "panouri-solare",
+      "text": [
+        "Pentru panouri solare, sunați-ne la [0721 228 559](tel:+40721228559) sau la [0722 287 435](tel:+40722287435)."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "panouri solare",
+      "text": "Tipurile de panouri, montajul și prețurile."
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": "Spuneți-ne ce lucrare aveți, unde și când vreți să începeți. Prețurile se cer prin telefon sau e-mail."
+    }
+  ]
+}
