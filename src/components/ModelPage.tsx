@@ -35,7 +35,7 @@ export async function ModelPage({ model }: { model: Model }) {
           </p>
           <p className="small">Montăm oriunde în țară. Lucrările finalizate au garanție de 10 ani.</p>
         </div>
-        <Photos images={model.photos} lead />
+        {model.photos.length > 0 && <Photos images={model.photos} lead />}
       </div>
       <Section title="Vedeți și alte modele">
         <ul className="cards">

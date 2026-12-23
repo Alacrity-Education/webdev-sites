@@ -12,7 +12,7 @@ export type Page = {
   meta: { title?: string; description: string }
 }
 
-export type Colour = 'rosu' | 'negru' | 'gri' | 'maroniu' | 'marmura'
+export type Colour = 'rosu' | 'negru' | 'gri' | 'marmura'
 /** A finished monument from the company's catalogue. */
 export type Model = {
   id: number
@@ -23,8 +23,8 @@ export type Model = {
   colours: Colour[]
   text: string
   /** Index in `photos` of the picture on the card, and the part to keep when it is cropped. */
-  cover: number
-  focus: string
+  cover?: number
+  focus?: string
   photos: Media[]
 }
 export type Company = {
