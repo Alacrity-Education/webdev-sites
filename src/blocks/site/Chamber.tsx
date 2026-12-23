@@ -36,8 +36,7 @@ export const HomeHero: React.FC<{ title: string; lead: string; note: string }> =
 )
 
 /** The Chamber's list. With `county`, only that county's bailiffs. */
-export const Executors: React.FC<{ note: string; warning: string; county?: County }> = async ({
-  note,
+export const Executors: React.FC<{ warning: string; county?: County }> = async ({
   warning,
   county,
 }) => {
@@ -49,14 +48,11 @@ export const Executors: React.FC<{ note: string; warning: string; county?: Count
     <Section>
       <Warning text={warning} />
       <ExecutorSearch executors={executors} courts={courts} phone={contact.phones[0]!.number} />
-      <p className="small source">
-        <Rich text={note} />
-      </p>
     </Section>
   )
 }
 
-export const Courts: React.FC<{ note: string; warning: string }> = async ({ note, warning }) => {
+export const Courts: React.FC<{ warning: string }> = async ({ warning }) => {
   const all = await getExecutors()
   const courts = await getCourts()
   const at = (court: string, status: (s?: string) => boolean) =>
@@ -71,9 +67,6 @@ export const Courts: React.FC<{ note: string; warning: string }> = async ({ note
       <CourtMap courts={courts} link={(c) => `#${c.slug}`} label="Alege judecătoria pe hartă" />
       <Warning text={warning} />
       <CourtList courts={rows} />
-      <p className="small source">
-        <Rich text={note} />
-      </p>
     </Section>
   )
 }
