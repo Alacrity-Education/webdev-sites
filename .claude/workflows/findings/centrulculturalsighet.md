@@ -20,30 +20,27 @@ Source: https://centrulculturalsighet.ro/ , read on 22 December 2026. There is n
 
 Added: „Toate festivalurile” (`/festivaluri`). Pages that have an address on the official site keep it.
 
-## Open placeholders (yellow „De completat” on the pages)
+## Questions for the centre (yellow „De completat” on the pages)
 
-- General opening hours of the Centrul Cultural
-- Library: opening hours, membership and lending rules, history, size of the collection
-- Performance hall: number of seats, hire conditions
-- Art school: class timetable, enrolment dates for 2027–2028, what prof. Cornel Costiuc teaches
-- Theatre section: rehearsal times. Ansamblul „Mara”: next selection
-- Calendar for 2027 and the 2027 edition of each festival
-- „Marmația” 2026: list of groups, programme of the scientific session. „Poveste de Crăciun”: day-by-day programme
-
-## Differences between official pages, and what was used
-
-- Head of the art school: Kovy Cristina (contact page), Ioan Dunca (school page, 2 October 2026 fee sheet, December 2026 poster). Ioan Dunca used.
-- School fees: 2025–2026 and 2026–2027 are both linked. 2026–2027 used.
-- Ansamblul „Mara”: 55, 57 and 58 years. 58 used (November 2026).
-- „Marmația”: 55th edition on one page, 58th in the 2026 announcement. 58 used.
-- Medieval festival: the calendar gives 14–17 May for all of „Sighet 700”; the announcement of 13 May gives 16–17 May for the festival and 14 May for the parade. The announcement is used.
-- Poetry festival: 23–25 September and 15–17 October in the calendar; 24–26 September in the programme and in the report of the opening. 24–26 September used.
-- „Viorel Costin”: 12–13 November in the calendar, 13 November in the last announcement and on the poster. 13 November used.
-- „Cântecul Neamului”: the calendar has „Festivalul Național de Cântece de Cătănie și Cântece Patriotice”, 28–29 May. The regulations, the poster and the report say 28 May and use the name „Cântecul Neamului” for the same two sections. Those are used.
-- „Floare de Colț”: 17.00 on the August poster, 18.30 on the festival's own poster. 18.30 used.
-- Medieval parade, 14 May: 16.00 on the poster, 15.30 in the later article. 15.30 used.
-- E-mail: a yahoo address on the fee sheet, contact@centrulculturalsighet.ro on the site. The second is used.
-- „Poveste de Crăciun”: the opening evening has no date in its article. 5 December comes from the calendar and the photo's name.
+- General opening hours of the Centrul Cultural?
+- Library: opening hours, membership and lending rules, history, size of the collection?
+- Performance hall: number of seats, hire conditions?
+- Art school: class timetable, enrolment dates for 2027–2028, what does prof. Cornel Costiuc teach?
+- Theatre section: rehearsal times? Ansamblul „Mara”: next selection?
+- Calendar for 2027 and the 2027 edition of each festival?
+- „Marmația” 2026: list of groups, programme of the scientific session? „Poveste de Crăciun”: day-by-day programme?
+- Who is the head of the art school? Ioan Dunca is named.
+- Which school fees apply? Those of 2026–2027 are used; both years are linked.
+- How old is Ansamblul „Mara”? 58 years is used.
+- Which edition of „Marmația” is it? 58 is used.
+- Medieval festival: the announcement of 13 May (16–17 May for the festival, 14 May for the parade) is used. Is that right?
+- Poetry festival: 24–26 September is used. Is that right?
+- „Viorel Costin”: 13 November is used. Is that right?
+- „Cântecul Neamului”: 28 May and this name are used. Is that right?
+- „Floare de Colț”: does it start at 17.00 or 18.30? 18.30 is used.
+- Medieval parade, 14 May: 15.30 or 16.00? 15.30 is used.
+- Which e-mail address applies? contact@centrulculturalsighet.ro is used.
+- „Poveste de Crăciun”: was the opening evening on 5 December? That date comes from the calendar and the photo's name.
 
 ## How this branch is built
 
