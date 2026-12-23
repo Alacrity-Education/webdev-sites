@@ -1,0 +1,151 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "title": "Prima pagină",
+  "meta": {
+    "title": "Livco Design | Tipar offset și digital, finisări, direct mailing",
+    "description": "Tipografie din București: tipar offset și digital, finisări și direct mailing. Cărți de vizită, flyere, broșuri, cataloage, calendare, mape, plicuri."
+  },
+  "hero": {
+    "title": "Tipar offset și digital, în București",
+    "lead": "Livco Design este o tipografie care lucrează și tiraje mici, și tiraje foarte mari, de la cărți de vizită la cataloage.",
+    "actions": [
+      {
+        "label": "Cere o ofertă",
+        "href": "/contact#oferta"
+      },
+      {
+        "label": "Ce producem",
+        "href": "/producem"
+      }
+    ],
+    "services": [
+      {
+        "label": "Tipar offset",
+        "href": "/servicii#offset"
+      },
+      {
+        "label": "Tipar digital",
+        "href": "/servicii#digital"
+      },
+      {
+        "label": "Finisări",
+        "href": "/servicii#finisari"
+      },
+      {
+        "label": "Direct mailing",
+        "href": "/servicii#direct-mailing"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "tone": "pale",
+      "title": "Producem",
+      "groups": [
+        {
+          "items": [
+            "cărți de vizită",
+            "flyere",
+            "pliante",
+            "broșuri",
+            "cataloage",
+            "calendare",
+            "mape",
+            "agende",
+            "plicuri",
+            "pungi de hârtie"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Vezi toate produsele",
+          "href": "/producem"
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "title": "Offset sau digital?",
+      "items": [
+        {
+          "title": "Tipar offset",
+          "mark": "cyan",
+          "lead": "Ideal pentru tiraje mari și foarte mari.",
+          "items": [
+            "Prețul unitar scade pe măsură ce crește tirajul",
+            "Culori speciale (coduri PANTONE), nu doar CMYK",
+            "Hârtii subțiri, groase și cartoane speciale"
+          ],
+          "action": {
+            "label": "Despre tiparul offset",
+            "href": "/servicii#offset"
+          }
+        },
+        {
+          "title": "Tipar digital",
+          "mark": "yellow",
+          "lead": "Ideal pentru tiraje mici și mijlocii.",
+          "items": [
+            "Fără costuri de pregătire a materialelor pentru tipar",
+            "Execuție și livrare rapide",
+            "Fiecare exemplar poate fi personalizat"
+          ],
+          "action": {
+            "label": "Despre tiparul digital",
+            "href": "/servicii#digital"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "quote",
+      "quote": {
+        "company": "Holcim România",
+        "name": "Anna Maria Palaghianu",
+        "role": "Brand Manager",
+        "text": [
+          "Holcim România își alege cu grijă partenerii. Pentru noi este foarte important să lucrăm cu colaboratori serioși, de încredere și flexibili. În Livco am găsit un partener care răspunde exigențelor noastre, care dă dovadă de proactivitate și care tratează cu profesionalism orice proiect, de la DTP la print."
+        ]
+      },
+      "actions": [
+        {
+          "label": "Vezi toate recomandările",
+          "href": "/recomandari"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Echipamente",
+      "text": [
+        "Prese Ryobi și Konica Minolta, ghilotine Polar și FL, mașini de fălțuit, de broșat, de plastifiat și de biguit.",
+        "Toate operațiunile de finisare se fac intern."
+      ],
+      "media": {
+        "$ref": "media/1"
+      },
+      "caption": "Konica Minolta C1085",
+      "actions": [
+        {
+          "label": "Vezi echipamentele",
+          "href": "/echipamente"
+        }
+      ]
+    },
+    {
+      "blockType": "visit",
+      "title": "Contact",
+      "text": "Scrie-ne înainte de a veni.",
+      "actions": [
+        {
+          "label": "Detalii de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}
