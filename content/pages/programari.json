@@ -1,0 +1,43 @@
+{
+  "id": 6,
+  "slug": "programari",
+  "title": "Programări online",
+  "_status": "published",
+  "hero": {
+    "title": "Programări online",
+    "lead": "Vă puteți programa la telefon, la recepție, sau prin formularul clinicii.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      },
+      {
+        "label": "Deschideți formularul",
+        "href": "{{official.booking}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "schedule",
+      "id": "program",
+      "tone": "pale",
+      "title": "Program cu programare: sunați înainte",
+      "text": [
+        "Orele se pot schimba. Confirmați la [{{contact.phone}}](tel:{{contact.tel}}) înainte de a veni."
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "formular",
+      "title": "Ce vă cere formularul",
+      "text": [
+        "Nume, prenume, e-mail, telefon, medicul ales, data și ora dorite.",
+        "În listă găsiți medicii Florescu, Mihaita, Eliad, Stanciu, Bobe, Stroe și Voicu, precum și recoltarea de analize. Pentru medicina muncii, sunați la recepție."
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Programări la Munor Cris Medica: telefon 021 318 80 20, formularul clinicii și programul medicilor și al recoltărilor."
+  }
+}

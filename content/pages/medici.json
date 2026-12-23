@@ -1,0 +1,63 @@
+{
+  "id": 4,
+  "slug": "medici",
+  "title": "Medici",
+  "_status": "published",
+  "hero": {
+    "title": "Medici",
+    "lead": "Medicii, echipa laboratorului și asistentele. Programul se poate schimba, așa că sunați înainte de a veni.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "people",
+      "id": "familie",
+      "title": "Medicină de familie",
+      "people": [
+        "florescu",
+        "mihaita",
+        "stanciu",
+        "eliad"
+      ]
+    },
+    {
+      "blockType": "people",
+      "id": "specialitati",
+      "title": "Alte cabinete",
+      "people": [
+        "costas",
+        "stroe",
+        "voicu",
+        "bobe"
+      ]
+    },
+    {
+      "blockType": "people",
+      "id": "laborator",
+      "title": "Laborator",
+      "people": [
+        "mateizel",
+        "grigore",
+        "mihai",
+        "stochita"
+      ]
+    },
+    {
+      "blockType": "people",
+      "id": "asistente",
+      "title": "Asistente medicale",
+      "people": [
+        "ivascu",
+        "niculae"
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Medicii Munor Cris Medica: medicină de familie, medicina muncii, ginecologie, ecografie și laborator, cu programul fiecăruia."
+  }
+}

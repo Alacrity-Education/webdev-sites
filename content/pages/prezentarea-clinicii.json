@@ -1,0 +1,139 @@
+{
+  "id": 3,
+  "slug": "prezentarea-clinicii",
+  "title": "Prezentarea clinicii",
+  "_status": "published",
+  "hero": {
+    "title": "Prezentarea clinicii",
+    "lead": "Aparatura din laborator și cabinete, și oamenii care lucrează cu ea."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "id": "aparatura",
+      "title": "Aparatură",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/26"
+          },
+          "caption": "Miura One, biochimie"
+        },
+        {
+          "image": {
+            "$ref": "media/27"
+          },
+          "caption": "Hematologie"
+        },
+        {
+          "image": {
+            "$ref": "media/29"
+          },
+          "caption": "Turbiquick"
+        },
+        {
+          "image": {
+            "$ref": "media/24"
+          },
+          "caption": "Hotă cu flux laminar"
+        },
+        {
+          "image": {
+            "$ref": "media/25"
+          },
+          "caption": "Sterilizator cu termostat"
+        },
+        {
+          "image": {
+            "$ref": "media/23"
+          },
+          "caption": "Autoclav pentru deșeuri biologice"
+        },
+        {
+          "image": {
+            "$ref": "media/22"
+          },
+          "caption": "Recoltare analize"
+        },
+        {
+          "image": {
+            "$ref": "media/28"
+          },
+          "caption": "EKG"
+        },
+        {
+          "image": {
+            "$ref": "media/21"
+          },
+          "caption": "Scaun ginecologic"
+        }
+      ],
+      "after": "Laboratorul mai are un aparat de chemiluminiscență și un coagulometru, iar clinica este dotată cu ecograf."
+    },
+    {
+      "blockType": "gallery",
+      "id": "personal",
+      "tone": "pale",
+      "title": "Personal",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Dr. Eleonora Florescu, director general"
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "Dr. Grigore Nicolae, medic de laborator"
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          },
+          "caption": "Biolog Stochita Anisoara"
+        },
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Asistent medical Niculae Ionela-Elena"
+        },
+        {
+          "image": {
+            "$ref": "media/8"
+          },
+          "caption": "Asistent medical Rodica Ivascu"
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          },
+          "caption": "Dr. Stanciu Adrian, medic de familie"
+        },
+        {
+          "image": {
+            "$ref": "media/10"
+          },
+          "caption": "Dr. Ion Mihaita Emanoil, medic de familie"
+        },
+        {
+          "image": {
+            "$ref": "media/11"
+          },
+          "caption": "Dr. Eliad Alexandru, medic de familie"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toți medicii",
+          "href": "/medici"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Fotografii din clinica Munor Cris Medica: aparatura de laborator, EKG, cabinetele și personalul medical."
+  }
+}

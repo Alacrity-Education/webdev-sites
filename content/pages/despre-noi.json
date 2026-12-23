@@ -1,0 +1,61 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "O echipă medicală competentă și omogenă, preocupată să ofere servicii medicale la standarde ridicate de calitate și să-și asigure o permanentă pregătire și perfecționare profesională."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "receptie",
+      "title": "Recepția",
+      "image": {
+        "$ref": "media/2"
+      },
+      "text": [
+        "Recepția se ocupă de registratura medicală și de relațiile cu publicul. O coordonează doamna Poptean Gabriela.",
+        "Tot aici faceți programări: [{{contact.phone}}](tel:{{contact.tel}})."
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "laborator",
+      "tone": "pale",
+      "title": "Laboratorul de analize medicale",
+      "image": {
+        "$ref": "media/7"
+      },
+      "text": [
+        "Laborator acreditat RENAR, dotat cu aparatură medicală de specialitate pentru investigații medicale complexe. Certificatul în vigoare îl puteți cere la recepție.",
+        "Recoltarea se face luni–vineri, 8:00–11:45, cu programare la telefon."
+      ],
+      "people": [
+        "mateizel",
+        "grigore",
+        "mihai"
+      ],
+      "actions": [
+        {
+          "label": "Aparatura laboratorului",
+          "href": "/prezentarea-clinicii#aparatura"
+        }
+      ],
+      "missing": "lista analizelor, prețurile, pregătirea pentru recoltare, felul în care primiți rezultatele și certificatul RENAR."
+    },
+    {
+      "blockType": "cabinets",
+      "id": "cabinete",
+      "title": "Cabinete de consultații",
+      "text": [
+        "Programul se poate schimba. Sunați înainte de a veni."
+      ],
+      "missing": "tarifele consultațiilor, lista serviciilor de medicina muncii și serviciile decontate de casa de asigurări."
+    }
+  ],
+  "meta": {
+    "description": "Echipa, laboratorul de analize, recepția și cabinetele Munor Cris Medica: medicină de familie, medicina muncii, ginecologie, ecografie, EKG."
+  }
+}
