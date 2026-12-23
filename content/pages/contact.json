@@ -1,107 +1,70 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Getinstal, Str. Secerei nr. 32, Târgu Mureș. Telefon 0365 430 306 și 0748 141 600, e-mail office@getinstal.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru programări, sunați sau scrieți-ne ce serviciu vă trebuie și în ce localitate.",
+    "actions": [
+      {
+        "label": "Sunați: 0365 430 306",
+        "href": "tel:+40365430306"
+      },
+      {
+        "label": "Scrieți la office@getinstal.ro",
+        "href": "mailto:office@getinstal.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "GETINSTAL SRL",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0365 430 306](tel:+40365430306)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0748 141 600](tel:+40748141600)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@getinstal.ro](mailto:office@getinstal.ro), pentru programări\n[service@getinstal.ro](mailto:service@getinstal.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Secerei nr. 32, Târgu Mureș"
+        },
+        {
+          "label": "Facebook",
+          "value": "[facebook.com/GETINSTAL](https://www.facebook.com/GETINSTAL)"
+        },
+        {
+          "label": "Zona de lucru",
+          "value": "Târgu Mureș și celelalte localități din județul Mureș"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "map",
+      "id": "harta",
+      "title": "Unde ne găsiți",
+      "text": "Strada Secerei leagă Bulevardul 1 Decembrie 1918 de Bulevardul Pandurilor.",
+      "link": {
+        "label": "Deschideți în OpenStreetMap",
+        "href": "https://www.openstreetmap.org/?mlat=46.53581&mlon=24.57165#map=17/46.53581/24.57165"
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "title": "Program și date de firmă",
+      "text": "programul de lucru, intervențiile în afara programului, codul fiscal și numărul de la Registrul Comerțului. Sunați înainte de a veni la sediu."
+    }
+  ]
 }
