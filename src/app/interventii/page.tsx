@@ -12,7 +12,7 @@ export default function CallOuts() {
   return (
     <>
       <Head title="Intervenții non-stop">
-        <p>Serviciul de intervenții gaze este disponibil 24h/7z. Sunați la:</p>
+        <p>Serviciul de intervenții gaze este disponibil 24h/7z. Confirmați la telefon disponibilitatea:</p>
         <Tel className="big" />
       </Head>
       <div className="wrap block two">

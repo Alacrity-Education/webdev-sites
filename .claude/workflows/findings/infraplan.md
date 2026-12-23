@@ -23,12 +23,17 @@ Left out: the staff e-mail link, the visitor counter, the web designer's link, t
 
 - The contact page is the newest source: Str. Jiului nr. 143, sector 1. The documents of 2008 and 2009 show earlier addresses.
 - The map link is a search for the written address and says so.
-- The 24h/7z call-out service is on an undated page, so every place that states it asks visitors to confirm by phone.
-- All ANRE authorisations and ISO certificates shown are past the validity written on them. The page gives their dates and says so; the home page does not mention them.
-- The brand list and the list of works have no dates. The pages say so.
+- Every place that states the 24h/7z call-out service asks visitors to confirm it by phone.
+- All ANRE authorisations and ISO certificates shown are past the validity written on them. The page gives their dates and says so; the home page does not mention them. The policy section names no standard.
+- Clients are headed "de-a lungul anilor", without GDF Suez and Bricostore. The works in the portfolio keep their beneficiaries.
 - In the list of works, diacritics were added and capitals made even. "Secia Mare" is written Șeica Mare, "Fatanele" Fântânele, and "?700mm" Ø 700 mm. "Calvaser" is left as published.
 - Works 17/37 and 18/38 under Proiectare are the same work for two beneficiaries, as published.
 - "Guvernul României" is a name in the client list; the coat of arms is not shown.
+
+## Questions for the firm
+
+- Is the 24h/7z call-out service still running, and on which number?
+- Which clients may be named today?
 
 ## Open placeholders
 

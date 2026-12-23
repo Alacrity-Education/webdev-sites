@@ -5,13 +5,13 @@ import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
   'Clienți | Infra Plan',
-  'O parte din clienții Infra Plan, așa cum îi prezintă firma: E.ON, GDF Suez, Transgaz, Romgaz, Petrom, Bricostore, Romstal și alții.',
+  'Clienți cu care Infra Plan a lucrat de-a lungul anilor: E.ON, Transgaz, Romgaz, Petrom, Romstal și alții.',
 )
 
 export default function Clients() {
   return (
     <>
-      <Head title="O parte din clienții noștri">
+      <Head title="Clienți cu care am lucrat de-a lungul anilor">
         <p>Unde există, legătura duce la lucrările din portofoliu.</p>
       </Head>
       <div className="wrap block">

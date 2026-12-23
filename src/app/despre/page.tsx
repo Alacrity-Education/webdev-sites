@@ -5,7 +5,7 @@ import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
   'Despre firmă | Infra Plan',
-  'Infra Plan S.R.L., București: viziune, sisteme de management pentru calitate, mediu și securitate în muncă, organigramă și documente.',
+  'Infra Plan S.R.L., București: viziune, politica de calitate, mediu și securitate, organigramă și documente.',
 )
 
 const anre = [
@@ -36,8 +36,7 @@ export default function About() {
         <section>
           <h2>Viziune</h2>
           <p>
-            „Deschiderea pentru problemele beneficiarilor, preocuparea continuă pentru îmbunătățirea calității confortului acestora.” De aici a pornit,
-            scrie firma, și serviciul de <a href="/interventii">intervenții non-stop</a>.
+            „Deschiderea pentru problemele beneficiarilor, preocuparea continuă pentru îmbunătățirea calității confortului acestora.” De aici a pornit și serviciul de <a href="/interventii">intervenții non-stop</a>.
           </p>
           <p>
             La baza relațiilor cu beneficiarii și cu instituțiile partenere stă „comunicarea empatică”. Vedeți <a href="/clienti">o parte din clienți</a>.
@@ -58,23 +57,21 @@ export default function About() {
 
       <div className="tint">
         <div className="wrap block">
-          <h2>Sisteme de management</h2>
-          <p>Serviciile sunt realizate pentru a satisface necesitățile și așteptările clienților și cerințele legale și de reglementare din domeniu.</p>
-          <div className="three">
+          <h2>Politica de calitate, mediu și securitate</h2>          <div className="three">
             <div>
-              <h3>Calitate, 9001</h3>
-              <p>Firma se prezintă printre organizațiile „certificate pentru calitatea serviciilor acordate”.</p>
+              <h3>Calitate</h3>
+              <p>Serviciile sunt realizate pentru a satisface necesitățile și așteptările clienților și cerințele legale și de reglementare din domeniu.</p>
             </div>
             <div>
-              <h3>Mediu, 14001</h3>
+              <h3>Mediu</h3>
               <p>
                 Examinarea și supravegherea activității și analiza punctelor critice pentru mediu; evaluarea, prevenirea și diminuarea riscurilor de
                 emitere a substanțelor poluante.
               </p>
             </div>
             <div>
-              <h3>Sănătate și securitate, 18001</h3>
-              <p>Sistemul de management al sănătății și securității ocupaționale, după standardul internațional OHSAS 18001.</p>
+              <h3>Sănătate și securitate</h3>
+              <p>Politica firmei cuprinde și sănătatea și securitatea ocupațională.</p>
             </div>
           </div>
         </div>

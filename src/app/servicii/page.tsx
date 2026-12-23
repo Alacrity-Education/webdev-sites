@@ -72,7 +72,7 @@ export default function Services() {
           <h2>Intervenții non-stop</h2>
           <div className="flow">
             <p>
-              Remedierea defecțiunilor și verificări. Pentru gaze, serviciul este disponibil 24h/7z, la <Tel />.
+              Remedierea defecțiunilor și verificări. Pentru gaze, serviciul este disponibil 24h/7z. Confirmați la telefon: <Tel />.
             </p>
             <p>
               <a href="/interventii">Despre intervenții</a>
