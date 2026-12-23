@@ -29,6 +29,7 @@ The web pages give authorisations from 2009 and 2010; the manual of April 2013 g
 | ISU, alarm and extinguishing | 1777 and 1776 of 2009 | 2339 and 2332 of 13.06.2012 |
 | Domains | CAEN 2007 (CA 11, DF 23 and so on) | CAEN rev. 2 (06, 19 and so on) |
 
+- MEF is spelled out as on the English authorisations page (Ministry of Economy and Finance).
 - Checks and expertise: "HG 95/1999" and "OG 95/1999" both appear. OG is used.
 - Code 26 is in the manual's table, but its lists of checks and expertise name only 2651, so only 2651 is shown.
 - Works: the web list plus the five the manual adds. Clients: the web list plus OSCAR Downstream from the manual; TECON is listed once.
