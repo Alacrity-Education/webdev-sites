@@ -1,6 +1,6 @@
 # frpsc (Federația Română de Pescuit Sportiv)
 
-Source: https://frpsc.ro/ (WordPress, Romanian only). robots.txt closes only `/wp-admin/`, no crawl delay. No terms page.
+Source: https://frpsc.ro/ (WordPress, Romanian only). robots.txt allows the pages used.
 
 ## Original menu and where each item went
 
@@ -15,7 +15,7 @@ Source: https://frpsc.ro/ (WordPress, Romanian only). robots.txt closes only `/w
 | Forum | External link |
 
 Sidebar: Comisii si colegii is on `/conducerea-frps#comisii`; Crap, Stationar, Feminin and the other disciplines are filters in the calendar and `/probe-sportive`.
-Left out: Galerie foto (no pictures), Uncategorized, recent comments, two advertisements.
+Left out: Galerie foto, Uncategorized, recent comments, two advertisements.
 
 ## Content files of this site
 
@@ -24,21 +24,19 @@ Left out: Galerie foto (no pictures), Uncategorized, recent comments, two advert
 - `src/blocks/RenderBlocks.tsx` lists the blocks. The site does not use Tailwind.
 - `public/sigla.webp` is cut out of the letterhead of the March 2025 decision.
 
-## Open placeholders
+## Questions for the federation
 
-Calendars for 2023 to 2027; results for 2022 and 2024 to 2026; current members; current leadership after the assembly of 26 April 2025; next referee course and its fee; validity of the 2015 base certificates and the approved criteria; current affiliation fee and deadline; licence exam date and fees; visas for 2027; international affiliation; opening hours.
+Calendars for 2023 to 2027; results for 2022 and 2024 to 2026; current members; current leadership after the assembly of 26 April 2025; next referee course and its fee; validity of the 2015 base certificates and the approved criteria; current affiliation fee and deadline; licence exam date and fees; visas for 2027; international affiliation; opening hours?
 
-## Where official pages differ
-
-- Bank account: BCR (5 January 2026) is used; older pages have a Raiffeisen account.
-- Licence booklet: 3 lei in 2019, 2,5 lei in 2020. The newer is used, both are mentioned.
-- First carp semifinal 2022: 4–7 July in the calendar, 3–7 July in the programme. The programme explains it: arrival on the 3rd, start on the 4th.
-- Names: "Ciușdic Ioan" (May 2023) is used rather than "Ciusdic Ion"; "Monica Aurelia Matias" (January 2023) rather than "Monia".
-- Arrears deadline: the announcement of January 2026 says "12 ianuarie 2016"; quoted and marked.
-- The affiliation page links a form for founding members; the form for associate members, from December 2016, is linked instead.
-- Affiliation file: the form of December 2016 and art. 2 of the regulation changed on 16 March 2026 ask for different documents, and the statute and the regulation name different bodies for provisional approval. `/afiliere` shows both.
-- Championship for predators from the shore, 10–12 September 2021: postponed to October by the announcement of 9 September 2021. The new date was not published.
-- Landline and fax come from the contact page changed in September 2015; the letterhead of March 2025 has only the mobile number.
+- Which bank account applies? BCR (5 January 2026) is used.
+- Is the licence booklet 3 lei or 2,5 lei? 2,5 lei is used, both are mentioned.
+- First carp semifinal 2022: the calendar gives 4–7 July, the programme 3–7 July, with arrival on the 3rd and start on the 4th.
+- Are the names "Ciușdic Ioan" and "Monica Aurelia Matias" right? They are used.
+- Which is the arrears deadline of the announcement of January 2026? It is quoted and marked.
+- Which form applies for affiliation? The one for associate members, from December 2016, is linked.
+- Affiliation file: which documents are needed, and which body gives provisional approval? `/afiliere` shows both versions.
+- When was the 2021 championship for predators from the shore held, after its postponement to October?
+- Are the landline and fax of the contact page in use?
 
 ## For the next site
 
