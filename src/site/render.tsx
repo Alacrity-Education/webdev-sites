@@ -10,6 +10,7 @@ import { Body, Electrics, Itp, Mechanics, Service, Tyres } from '@/views/Service
 import { Accessories, Credit, Gear, Offroad, Parts } from '@/views/Shop'
 import { Detail, List } from '@/views/Vehicles'
 
+import { shareImage } from './document'
 import { DESC, NAMES } from './names'
 import { href, other, pick, ROUTES, type Lang, type PageKey } from './routes'
 
@@ -63,7 +64,7 @@ export const pagesOf = (lang: Lang) => {
       description,
       robots: { index: false, follow: false },
       alternates: { canonical: url, languages: { [lang]: url, [other(lang)]: href(r.page, other(lang), r.id) } },
-      openGraph: { title, description, url, siteName: 'Autosport', locale: lang === 'ro' ? 'ro_RO' : 'hu_HU' },
+      openGraph: { title, description, url, siteName: 'Autosport', locale: lang === 'ro' ? 'ro_RO' : 'hu_HU', images: [shareImage(lang)] },
     }
   }
 
