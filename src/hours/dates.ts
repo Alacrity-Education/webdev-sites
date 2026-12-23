@@ -19,7 +19,7 @@ export const DAYS = ['luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă'
 export const weekRows = (hours: Hours, unknown: number[] = []) => {
   const rows: { from: number; to: number; text: string; open: boolean }[] = []
   hours.week.forEach((d, i) => {
-    const text = unknown.includes(i) ? 'nepublicat' : d ? d.map((t) => t.replace(/^0/, '')).join('–') : 'închis'
+    const text = unknown.includes(i) ? 'sunați' : d ? d.map((t) => t.replace(/^0/, '')).join('–') : 'închis'
     const last = rows.at(-1)
     if (last?.text === text) last.to = i
     else rows.push({ from: i, to: i, text, open: !!d && !unknown.includes(i) })
