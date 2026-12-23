@@ -97,7 +97,7 @@ export const ExecutorSearch: React.FC<{ executors: Executor[]; courts: Court[]; 
         )}
         {empty.map((c) => (
           <p key={c.slug} className="notice">
-            <strong>Judecătoria {c.name}:</strong> niciun executor în funcție în decembrie 2026. Întreabă
+            <strong>Judecătoria {c.name}:</strong> niciun executor în lista Camerei. Întreabă
             secretariatul Camerei la <a href={tel(phone)}>{nb(phone)}</a>.
           </p>
         ))}
