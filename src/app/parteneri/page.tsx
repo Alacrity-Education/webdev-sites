@@ -3,7 +3,7 @@ import { Out, PageHead, Tel } from '@/components/Bits'
 import { company } from '@/site/company'
 import { pageMeta } from '@/site/meta'
 
-export const metadata = pageMeta('Parteneri', 'Asigurătorii și colaboratorii Auto-Dom Luduș: AD Garage, Autototal, Augsburg International, Materom și alții.')
+export const metadata = pageMeta('Parteneri', 'Partenerii Auto-Dom Luduș pentru asigurări și colaboratorii: AD Garage, Autototal, Augsburg International, Materom și alții.')
 
 const insurers = [
   ['Allianz-Țiriac', 'https://www.allianztiriac.ro/'],

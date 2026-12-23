@@ -43,6 +43,7 @@ main p { max-width: 60ch; }
 .sm-cta { margin-left: 0.8rem; white-space: nowrap; }
 
 .head { padding-block: clamp(3.25rem, 6vw, 5rem) 0.5rem; }
+.head:last-child { padding-bottom: clamp(3.25rem, 6vw, 5rem); }
 .block { padding-block: clamp(2rem, 4vw, 3.25rem); }
 .head > * + *, .block > * + *, .split > div > * + *, .two > * > * + *, .kinds > div > * + *, .paint > div > * + *, .people > div > * + * { margin-top: 1rem; }
 .split.block > * + *, .two.block > * + * { margin-top: 0; }

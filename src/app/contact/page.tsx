@@ -23,7 +23,10 @@ export default function Contact() {
             <br />
             E-⁠mail: <Mail to={company.serviceMail} />
           </p>
-          <p>Pentru camioane, remorci și utilaje agricole, sunați înainte și întrebați unde aduceți vehiculul.</p>
+          <p>
+            Pentru camioane, remorci și utilaje agricole, sunați înainte șeful de service, la{' '}
+            <Tel to={company.chief.phone} />, și întrebați unde aduceți vehiculul.
+          </p>
         </div>
         <div>
           <h2>Sediu și atelier auto</h2>
@@ -75,7 +78,10 @@ export default function Contact() {
       <section className="wrap block">
         <figure className="find">
           <Photo name="fata" />
-          <figcaption>Așa arată atelierul din curte: porțile cu firma AD GARAGE și clădirea cu triunghiul roșu AUTO-DOM.</figcaption>
+          <figcaption>
+            Așa arată atelierul din curte: porțile cu firma AD GARAGE și clădirea cu triunghiul roșu{' '}
+            <span className="nb">AUTO-DOM</span>.
+          </figcaption>
         </figure>
       </section>
     </>

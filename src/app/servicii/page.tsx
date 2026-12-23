@@ -54,7 +54,7 @@ export default function Services() {
             <li>Medierea reparațiilor cu asigurări</li>
           </ul>
           <p>
-            Asigurătorii cu care lucrăm sunt pe pagina <a href="/parteneri">Parteneri</a>.
+            Partenerii noștri pentru asigurări sunt pe pagina <a href="/parteneri">Parteneri</a>.
           </p>
           <Missing>telefonul și orele pentru tractare, condițiile de închiriere a mașinilor.</Missing>
         </div>
@@ -66,8 +66,8 @@ export default function Services() {
           <div>
             <h2 id="camioane">Camioane și utilaje agricole</h2>
             <p>
-              Reparăm camioane, remorci, semiremorci și utilaje agricole. Sunați înainte la{' '}
-              <Tel to={company.service} /> și întrebați unde aduceți vehiculul.
+              Reparăm camioane, remorci, semiremorci și utilaje agricole. Sunați înainte
+              șeful de service, la <Tel to={company.chief.phone} />, și întrebați unde aduceți vehiculul.
             </p>
           </div>
           <div>

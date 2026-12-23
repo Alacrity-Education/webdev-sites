@@ -45,7 +45,7 @@ export default function Home() {
             <h3>Camioane, remorci și utilaje agricole</h3>
             <p>Reparăm și camioane, remorci, semiremorci și mașini agricole. Întrebați la telefon unde aduceți vehiculul.</p>
             <p>
-              <Tel to={company.service}>Sunați: </Tel>
+              <Tel to={company.chief.phone}>Șef service: </Tel>
             </p>
           </div>
         </div>

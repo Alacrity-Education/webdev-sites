@@ -25,7 +25,7 @@ The original menu is one flat row, so this one is flat too, with the same labels
 ## For the firm to confirm
 
 - The first page and `contact.html` give different contact lists. We use `contact.html`, the newer one: Monday to Friday 8:00–17:00, break 12:00–13:00, closed at weekends.
-- The first page also lists a second place of work, for trucks. It is not on `contact.html`, so it is not shown; visitors with trucks, trailers and farm machines are asked to phone and ask where to bring the vehicle.
+- The first page also lists a second place of work, for trucks. It is not on `contact.html`, so it is not shown; visitors with trucks, trailers and farm machines are asked to phone the head of service (0744 502 562, the number both pages give) and ask where to bring the vehicle.
 - One insurer from the original partner list, City Insurance, is not shown until the firm confirms it.
 - Which number to call for towing, rent a car, the restaurant and the cabins: the pages give the general service numbers.
 
