@@ -37,5 +37,5 @@ The original menu is flat, so this one is too.
 ## For the next site
 
 - When the published photos are only 640 px wide, a first screen with the photo at about 640 px beside the text stays sharp.
-- Code base: the finished site of the same trade (`ramsbusinesspark`), with its own first screen, blocks and styles. The setup took one build.
+- Code base: an earlier finished site, with its own first screen, blocks and styles. The setup took one build.
 - With four short items, a phone number and a highlighted button, the bar fits from 1080 px.
