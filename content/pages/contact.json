@@ -1,107 +1,48 @@
 {
-  "id": 21,
+  "id": 9,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact MecFIL: Parc Industrial Cugir, Str. 21 Decembrie 1989 nr. 1, jud. Alba. Birou 0358 401 904, comercial 0733 051 230, tehnic 0724 198 281."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Ne găsiți în Parcul Industrial Cugir, județul Alba. Sunați înainte de vizită."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "desks",
+      "title": "Cereți o ofertă",
+      "text": "Scrieți sau sunați la Departamentul Comercial. Pentru întrebări despre piesă, dimensiuni sau execuție, sunați la Departamentul Tehnic. Spuneți ce piesă doriți, din ce material și câte bucăți. Dacă aveți un desen, atașați-l la e-mail.",
+      "id": "oferta"
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "title": "Adrese și datele firmei",
+      "items": [
+        {
+          "label": "Punct de lucru",
+          "value": "Parc Industrial Cugir\nStr. 21 Decembrie 1989 nr. 1\n515600 Cugir, jud. Alba\n[Căutați strada pe Google Maps](https://www.google.com/maps/search/?api=1&query=Strada+21+Decembrie+1989+1%2C+Cugir%2C+Alba)"
+        },
+        {
+          "label": "Sediu social",
+          "value": "Str. Viilor nr. 23 A\n515600 Cugir, jud. Alba"
+        },
+        {
+          "label": "Firma",
+          "value": "SC MecFIL SRL"
+        },
+        {
+          "label": "CUI",
+          "value": "RO16055550"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele în care atelierul primește vizite și livrări."
+    }
+  ]
 }
