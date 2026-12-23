@@ -19,7 +19,7 @@ The contact form is not copied. `/contact#oferta` opens an e-mail with the same 
 - The name is set as text in a serif (Gelasio, same widths as Georgia). Colour: the company's teal, darkened for text.
 - Motif: signs from circuit diagrams, an outlined triangle for compressed air, a filled one for oil, a diode for electronics.
 - All photos are linked. They have a white ground, so `mix-blend-mode: multiply` sets them on the tinted first screen without a cut-out.
-- Brands and import countries follow the products page. Every brand list stands with a request to phone.
+- Brands follow the pages "Produse" and "Despre noi", import countries the products page. Every brand list stands with a request to phone.
 
 ## Placeholders
 
