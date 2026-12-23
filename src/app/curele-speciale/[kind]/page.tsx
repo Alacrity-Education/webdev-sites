@@ -37,6 +37,9 @@ export default async function SpecialPage({ params }: Args) {
             Vedeți și: <Link href={s.also.href}>{s.also.label}</Link>
           </p>
         )}
+        <p>
+          Adăugați modelele dorite în <Link href="/contact#cerere">cerere</Link>, apoi trimiteți-o prin e-mail.
+        </p>
         <ul className="tiles samples">
           {s.items.map((x) => (
             <li id={x.id} key={x.id}>

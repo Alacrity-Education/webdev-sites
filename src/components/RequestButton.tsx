@@ -8,7 +8,7 @@ export const RequestButton: React.FC<{ item: string }> = ({ item }) => {
   return (
     <button aria-pressed={on} className="pick" onClick={() => toggle(item)} type="button">
       <span className="pick-text">
-        <span aria-hidden={on}>Adaugă</span>
+        <span aria-hidden={on}>Adăugați</span>
         <span aria-hidden={!on}>În cerere</span>
       </span>
       <span className="sr">: {item}</span>

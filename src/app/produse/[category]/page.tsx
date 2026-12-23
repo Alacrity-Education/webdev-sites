@@ -153,7 +153,7 @@ export default async function CategoryPage(args: Args) {
           </details>
         )}
         <p>
-          {sizes ? 'Atingeți o lungime ca să o puneți în cerere. ' : ''}Pentru stoc și preț, sunați la <a href="tel:+40727874243">0727 874 243</a> sau trimiteți{' '}
+          {sizes ? 'Atingeți o lungime ca să o puneți în cerere. ' : 'Adăugați produsele dorite în cerere. '}Pentru stoc și preț, sunați la <a href="tel:+40727874243">0727 874 243</a> sau trimiteți{' '}
           <Link href="/contact#cerere">cererea</Link> prin e-mail.
         </p>
         {c.also && (

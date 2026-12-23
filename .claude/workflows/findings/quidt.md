@@ -21,7 +21,7 @@ category pages: rubber timing belts, plastic timing belts, ribbed and V-belts, o
 
 ## Content choices
 
-- Tables: 683 published lines, 680 here. Three lines were identical to another one (H 300, T5 270, DS8M 2600).
+- Tables: 683 published lines, 680 here; identical lines are shown once (H 300, T5 270, DS8M 2600).
 - Decimal comma everywhere, no separator for thousands. The length in mm is shown when it differs from the length in the list (inch profiles).
 - "RMA" and "Obs." hold codes, widths, materials or remarks, depending on the category; each value stands under the heading it belongs to.
 - Codes of makers (MBL, DEL, NN, BAN...) are shown as published.
@@ -45,3 +45,4 @@ category pages: rubber timing belts, plastic timing belts, ribbed and V-belts, o
 - Long lists of sizes read better as a grid of buttons than as a table: one tap adds a size to the request, and 60 lengths fit on one screen.
 - `Search.tsx`: a length is found only as itself; if it is missing, the closest lengths of the same profile are shown.
 - Photos already downloaded for research can fill the cache of the browser tools (`tools/lib.mjs`: file name = sha1 of the address, plus a `.json` with status and content type), so the organisation's site is asked only once.
+- A `:hover` rule placed after an `[aria-pressed='true']` rule hides the white text of a pressed button, on phones too. Limit it with `:not([aria-pressed='true'])` and look at a pressed button while the pointer is still on it.
