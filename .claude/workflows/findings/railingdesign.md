@@ -1,6 +1,6 @@
 # railingdesign
 
-Redesign prototype for Railing Design SRL, distributor of Q-railing glass and stainless balustrade systems, București.
+Prototype for Railing Design SRL, distributor of Q-railing glass and stainless balustrade systems, București.
 Source: https://www.railingdesign.ro/ (Romanian).
 
 ## Original menu and where each item went
@@ -22,18 +22,18 @@ Source: https://www.railingdesign.ro/ (Romanian).
 | search box | search on `/produse`: name, MOD, code, material |
 | contact form, newsletter | not copied; the form is linked |
 
-## Open placeholders
+## Questions for the company
 
-- Phone number, opening hours, tax code, contact persons.
-- Prices, delivery times and costs, warranty, price and area of the services.
-
-## Choices to confirm with the company
-
+- What are the phone number, opening hours, tax code and contact persons?
+- What are the prices, delivery times and costs, warranty, and the price and area of the services?
 - Product 6915: is it fixed to the floor or to the side? Product 0561: which height? Products 51/52, 4752 and 0754: which glass thickness? These cards ask customers to confirm before ordering.
-- Is the newest catalogue the 2018/2019 edition, as on its cover? The site calls it that.
-- "Partener exclusiv" is quoted as the company's own words, only on `/despre-noi`.
+- Which catalogue edition should be offered? The site names the 2018/2019 one as on its cover.
 - Works abroad: what part did the company have in them? `/portofoliu` presents them as examples of Q-railing systems.
-- Social links are left out until the company confirms its current pages.
+- Which social pages should be linked?
+
+## Choices
+
+- "Partener exclusiv" is quoted as the company's own words, only on `/despre-noi`.
 
 ## Notes
 
