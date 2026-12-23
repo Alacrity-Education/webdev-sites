@@ -34,7 +34,7 @@ export default function Page() {
         <div className="prose">
           <h2>Adresă</h2>
           <p>{ADDRESS.map((l) => <span className="row" key={l}>{l}</span>)}</p>
-          <p>Pe DN 59, pe partea dreaptă după Metro. <a href={MAP}>Caută pe Google Maps</a></p>
+          <p>Pe DN 59, pe partea dreaptă după Metro. <a href={MAP}>Caută pe Google Maps</a></p>
           <Pic photo={photos.office} eager />
           <p><a href={FACEBOOK}>Paul Trans pe Facebook ↗</a><br /><a href={PRIVACY}>Protecția datelor (GDPR), pe paul-trans.ro ↗</a></p>
         </div>

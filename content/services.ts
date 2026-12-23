@@ -107,7 +107,7 @@ export const services: Service[] = [
       },
       {
         h: 'Cât durează',
-        p: ['Grupajul este mai lent decât transportul complet, pentru că marfa se strânge din mai multe locuri și se descarcă în mai multe locuri. Termenul publicat în februarie 2016 este de 3–7 zile; cereți termenul actual pentru ruta dvs.'],
+        p: ['Grupajul este mai lent decât transportul complet, pentru că marfa se strânge din mai multe locuri și se descarcă în mai multe locuri. În februarie 2016, termenul era de 3–7 zile; cereți termenul actual pentru ruta dvs.'],
       },
       {
         h: 'Țări',
@@ -130,7 +130,7 @@ export const services: Service[] = [
     blocks: [
       {
         h: 'Cât durează',
-        p: ['Între 24 și 48 de ore pentru aproape orice destinație, termen publicat în august 2017. Confirmați⁠-⁠l pentru ruta dvs. când comandați.'],
+        p: ['În august 2017, termenul era de 24–48 de ore pentru aproape orice destinație. Confirmați⁠-⁠l pentru ruta dvs. când comandați.'],
       },
       {
         h: 'Mașini',
@@ -283,7 +283,7 @@ export const services: Service[] = [
       },
       {
         h: 'Locomotive și tramvaie',
-        p: ['Transportăm și locomotive și tramvaie. În 18 august 2017 am încărcat la Timișoara, pentru Craiova, o locomotivă de 40 t, lungă de 16 m, lată de 3,2 m și înaltă de 3,35 m.'],
+        p: ['Transportăm și locomotive și tramvaie. Pe 18 august 2017 am încărcat la Timișoara, pentru Craiova, o locomotivă de 40 t, lungă de 16 m, lată de 3,2 m și înaltă de 3,35 m.'],
       },
     ],
     source: s('Transport-agabaritic-greu-si-special-cu-acoperire-pe-tot-mapamondul--_104'),

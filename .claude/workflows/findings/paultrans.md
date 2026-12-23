@@ -15,7 +15,7 @@ The menu is flat: seven items. Labels and order are kept; the groups come from t
 | Distributie marfa | `/distributie-marfa` |
 | Depozitare logistica | `/depozitare-logistica`, with `#transbordare` from the 2017 and 2018 articles |
 | Service auto (home teaser) | `/service-auto`, with `#itp` and `#parcare`, as an item of its own because truck drivers look for it |
-| Noutati | `/noutati`: 33 dated articles that link to the official text, and a link to the full archive |
+| Noutati | `/noutati`: 33 dated articles that link to the official text, and a link to the full archive, which also holds the greetings, the call for subcontractors and three general articles |
 | Contact | `/contact` |
 | "Solicita oferta transport" button | `/cerere-oferta`, the highlighted button: official form, e-mail with the same fields, phone |
 | GDPR | link in the footer and on `/contact` |

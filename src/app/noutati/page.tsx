@@ -25,7 +25,7 @@ export default function Page() {
               {news.filter((n) => n.date.startsWith(y)).map((n) => (
                 <li key={n.path}>
                   <time dateTime={n.date}>{day(n.date)}</time>
-                  <span><a href={official(n.path)}>{n.title}<span aria-hidden="true"> ↗</span><span className="sr"> (pe paul-trans.ro)</span></a>
+                  <span><a href={official(n.path)}>{n.title}<span aria-hidden="true"> ↗</span><span className="sr"> (pe paul-trans.ro)</span></a>
                     {n.here && <a className="here" href={n.here}>Vezi serviciul<span className="sr">: {n.title}</span></a>}</span>
                 </li>
               ))}

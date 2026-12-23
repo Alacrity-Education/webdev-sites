@@ -33,7 +33,7 @@ export default function Page() {
           </section>
           <section className="block">
             <h2>Vendor Hub</h2>
-            <p>Strângem într⁠-⁠un singur loc fluxurile de intrare și de ieșire, apoi le livrăm împreună.</p>
+            <p>Consolidăm fluxurile de intrare și de ieșire ale mărfii dvs.</p>
           </section>
           <section className="block">
             <h2>Din depozit, la cerere</h2>

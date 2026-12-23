@@ -135,8 +135,8 @@ main:focus { outline: none; }
 .block + .block, .block + .gap { margin-top: 2.25rem; }
 .block > * + * { margin-top: 0.75rem; }
 .block > h3 { margin-top: 1.25rem; }
-aside { display: grid; gap: 1.5rem; }
-aside > img { width: 100%; border-radius: 6px; }
+aside { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+aside > img { width: 100%; min-width: 0; border-radius: 6px; }
 aside > img.tall { height: 22rem; object-fit: cover; }
 aside > img.portrait { height: 26rem; object-fit: cover; }
 .small-photos { display: flex; flex-wrap: wrap; gap: 1rem; }
@@ -182,7 +182,7 @@ aside > img.portrait { height: 26rem; object-fit: cover; }
 @media (min-width: 1360px) {
   .call { display: none; }
   .sm-list { gap: 0; }
-  .sm-top, .sm-plain > a { padding: 0 0.5rem; font-size: 1rem; }
+  .sm-top, .sm-plain > a { padding: 0 0.44rem; font-size: 1rem; }
   .sm-cta { margin-left: 0.6rem; }
   .sm-cta a { white-space: nowrap; }
 }

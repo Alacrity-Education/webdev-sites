@@ -10,7 +10,7 @@ export const EMAIL = 'contact@paul-trans.ro'
 export const CUI = 'RO13451525'
 export const REG = 'J35/999/2000'
 export const FACEBOOK = 'https://www.facebook.com/pages/Paul-Trans/129823023762370'
-export const ADDRESS = ['Calea Șagului, DN 59 (E70), km 8+700 m', 'Parc Industrial Monlandys, Strada Palermo', 'Timișoara, jud. Timiș']
+export const ADDRESS = ['Calea Șagului, DN 59 (E70), km 8+700 m', 'Parc Industrial Monlandys, Strada Palermo', 'Timișoara, jud. Timiș']
 export const MAP = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Paul Trans SRL, Calea Șagului, Timișoara')}`
 export const OFFER_FORM = official('Casa-exepeditii-Transport-marfa.html')
 export const CONTACT_FORM = official('Contact-Casa-exepeditii-Transport-marfa.html')

@@ -20,12 +20,13 @@ export default function Page() {
           <p>Din Timișoara organizăm transporturi atât către țările Uniunii Europene, cât și către țările CSI.</p>
           <p>Din 2015 avem și un <a href="/service-auto">service pentru camioane</a>, cu stație ITP, pe Calea Șagului.</p>
           <h2>Certificate și autorizații</h2>
+          <p>De-a lungul anilor, firma a obținut:</p>
           <ul>
             <li>ISO 9001:2008, de la TÜV Austria</li>
             <li>GMP+, pentru transportul de cereale (2016)</li>
             <li>autorizație sanitar-veterinară pentru transportul furajelor (martie 2016)</li>
           </ul>
-          <p>Cereți documentele în vigoare odată cu oferta.</p>
+          <p>Pentru documentele valabile acum, întrebați când cereți oferta.</p>
           <Gap>certificatele valabile acum, cu data lor, și numărul de camioane proprii.</Gap>
         </div>
         <div>

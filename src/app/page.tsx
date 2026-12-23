@@ -76,7 +76,7 @@ export default function Home() {
 
       <section className="wrap section">
         <h2>La Timișoara, pe Calea Șagului</h2>
-        <p className="intro">Sediul, depozitul și service-ul sunt pe DN 59, pe partea dreaptă după Metro.</p>
+        <p className="intro">Sediul, depozitul și service-ul sunt pe DN 59, pe partea dreaptă după Metro.</p>
         <Pic photo={photos.row} className="wide" />
         <div className="yard">
           <div>

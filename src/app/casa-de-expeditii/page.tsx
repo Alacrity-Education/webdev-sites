@@ -44,8 +44,8 @@ export default function Page() {
           </section>
           <section className="block" id="asigurare">
             <h2>Asigurarea mărfii</h2>
-            <p>Pe lângă asigurarea CMR, compania are o asigurare globală de 1,5 milioane de euro, pentru transport rutier, aerian, naval sau multimodal.</p>
-            <p>Informația este din ianuarie 2018. Cereți polița în vigoare împreună cu oferta.</p>
+            <p>Marfa este acoperită de asigurarea CMR. În ianuarie 2018, firma avea în plus o asigurare globală de 1,5 milioane de euro, pentru transport rutier, aerian, naval sau multimodal.</p>
+            <p>Cereți polița în vigoare împreună cu oferta.</p>
           </section>
           <section className="block" id="externalizare">
             <h2>Externalizarea transportului și a logisticii</h2>

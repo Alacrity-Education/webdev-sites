@@ -39,7 +39,7 @@ export default function Page() {
           <section className="block" id="itp">
             <h2>Stație ITP</h2>
             <p>Facem inspecția tehnică pentru toate tipurile de mașini, inclusiv autobuze și autoutilitare. Facem și verificări de tahograf.</p>
-            <p>Programul publicat în noiembrie 2018 este de luni până sâmbătă, până la ora 20:00. <strong>Sunați înainte de a veni</strong>, la <Tel n={OFFICE} />.</p>
+            <p>Program (noiembrie 2018): de luni până sâmbătă, până la ora 20:00. <strong>Sunați înainte de a veni</strong>, la <Tel n={OFFICE} />.</p>
             <h3>Ce aduceți, în original</h3>
             <ul>
               <li>cartea de identitate a șoferului</li>
