@@ -47,7 +47,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .sm-panel a { font-weight: 500; }
 .sm-burger { min-width: 7rem; }
 .lang { font-weight: 600; font-size: 1.125rem; display: inline-flex; align-items: center; min-height: 44px; }
-@media (max-width: 480px) {
+@media (max-width: 560px) {
   :root { --bar: 72px; }
   .site-header > .wrap { gap: 0.75rem; }
   .logo-mark { height: 46px; }
@@ -57,7 +57,7 @@ a[href^='tel:'] { white-space: nowrap; }
   .sm { order: 2; }
   .sm-burger { min-width: 0; font-size: 0 !important; width: 44px; justify-content: center; gap: 0 !important; }
 }
-@media (min-width: 481px) and (max-width: 1279.98px) { .lang { order: 1; } .sm { order: 2; } }
+@media (min-width: 561px) and (max-width: 1279.98px) { .lang { order: 1; } .sm { order: 2; } }
 
 /* Buttons */
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
@@ -123,6 +123,7 @@ h2 + .tiles { margin-top: 2rem; }
   .photos::after { content: none; }
   .photos li { max-width: none; }
   .photos .frame { aspect-ratio: 1; }
+  .photos .frame img { object-position: 50% 12%; }
   .caption { font-size: 1rem; }
 }
 .measure + .photos, .measure + .swatches, h2 + .photos, h2 + .swatches { margin-top: 1.75rem; }
