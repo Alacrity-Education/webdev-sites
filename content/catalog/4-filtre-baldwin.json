@@ -1,0 +1,63 @@
+{
+  "id": "filtre-baldwin",
+  "order": 4,
+  "page": "filtre-baldwin",
+  "name": {
+    "ro": "Filtre Baldwin",
+    "en": "Baldwin filters"
+  },
+  "groups": [
+    {
+      "key": "pre-filtre-filtre-de-aer-si-de-cabina",
+      "name": {
+        "ro": "Pre-filtre, filtre de aer și de cabină",
+        "en": "Pre-filters, air and cabin filters"
+      },
+      "image": {
+        "$ref": "media/16"
+      },
+      "items": [
+        {
+          "ro": "Pre-filtre",
+          "en": "Pre-filters"
+        },
+        {
+          "ro": "Filtre cu autocurățire",
+          "en": "Self-cleaning filters"
+        },
+        {
+          "ro": "Filtre de aer",
+          "en": "Air filters"
+        },
+        {
+          "ro": "Filtre de cabină",
+          "en": "Cabin filters"
+        }
+      ]
+    },
+    {
+      "key": "filtre-de-benzina-ulei-si-apa",
+      "name": {
+        "ro": "Filtre de benzină, ulei și apă",
+        "en": "Gasoline, oil and water filters"
+      },
+      "image": {
+        "$ref": "media/17"
+      },
+      "items": [
+        {
+          "ro": "Filtre de benzină",
+          "en": "Gasoline filters"
+        },
+        {
+          "ro": "Filtre de ulei",
+          "en": "Oil filters"
+        },
+        {
+          "ro": "Filtre de apă",
+          "en": "Water filters"
+        }
+      ]
+    }
+  ]
+}

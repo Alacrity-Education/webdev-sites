@@ -1,0 +1,115 @@
+{
+  "id": "02",
+  "_status": "published",
+  "key": "home",
+  "lang": "en",
+  "slug": "",
+  "title": "Home",
+  "meta": {
+    "title": "Conemixt: parts and service for Caterpillar machinery and forklifts",
+    "description": "Original and aftermarket parts, equipment and service for Caterpillar construction machinery and forklifts. Free quotes by e-mail."
+  },
+  "hero": {
+    "title": "Parts, equipment and service for Caterpillar machinery and forklifts",
+    "lead": "Original and aftermarket parts, undercarriage made in Italy and Baldwin filters.",
+    "actions": [
+      {
+        "label": "Ask for a quote",
+        "href": "mailto:sales@conemixt.ro?subject=E-Quotes"
+      },
+      {
+        "label": "Call +40 268 367 003",
+        "href": "tel:+40268367003"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "times",
+      "id": "e-quotes",
+      "title": "E-Quotes: free of charge, by e-mail",
+      "text": [
+        "Tick the parts on the [product pages](/en/products) and send the list by e-mail, or write directly to [sales@conemixt.ro](mailto:sales@conemixt.ro?subject=E-Quotes).",
+        "You can add the machine model, serial number and part reference. Conemixt has the references for construction machinery and forklifts."
+      ],
+      "actions": [
+        {
+          "label": "Choose the parts",
+          "href": "/en/products"
+        }
+      ],
+      "items": [
+        {
+          "value": "24 hours",
+          "label": "Free quote"
+        },
+        {
+          "value": "48 hours",
+          "label": "Urgent delivery"
+        },
+        {
+          "value": "5–10 days",
+          "label": "Normal delivery"
+        }
+      ],
+      "note": "For construction machinery parts; delivery counts from the confirmed order. Please confirm the term on [+40 268 367 003](tel:+40268367003)."
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Service for construction machinery and forklifts",
+      "text": [
+        "Qualified and experienced staff for any Caterpillar equipment and for Caterpillar and Mitsubishi forklifts."
+      ],
+      "list": [
+        "Service contracts: periodic maintenance",
+        "Full service contracts: maintenance, repairs and the parts required",
+        "Consulting and technical inspections"
+      ],
+      "image": {
+        "$ref": "media/26"
+      },
+      "actions": [
+        {
+          "label": "See the services",
+          "href": "/en/services"
+        }
+      ]
+    },
+    {
+      "blockType": "engines",
+      "title": "Industrial engines",
+      "text": [
+        "Conemixt is an authorised IPD dealer in Romania, for engine components.",
+        "We do engine overhauls in our Brașov workshop, and maintenance and inspections throughout the country with specialised service teams."
+      ],
+      "items": [
+        {
+          "name": "Caterpillar",
+          "series": "C series and the 300 to 3600 series"
+        },
+        {
+          "name": "Cummins",
+          "series": "ISX/QSX and K19"
+        },
+        {
+          "name": "Waukesha",
+          "series": "VHP 7042 and 7044"
+        },
+        {
+          "name": "Volvo",
+          "series": "D12 A, B, C and D"
+        }
+      ],
+      "image": {
+        "$ref": "media/24"
+      },
+      "actions": [
+        {
+          "label": "Engine parts",
+          "href": "/en/industrial-engines"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "echipamente-de-productie",
+  "order": 3,
+  "page": "echipamente-de-productie",
+  "name": {
+    "ro": "Echipamente de producție",
+    "en": "Production equipment"
+  },
+  "groups": [
+    {
+      "key": "cupe",
+      "name": {
+        "ro": "Cupe",
+        "en": "Buckets"
+      },
+      "image": {
+        "$ref": "media/14"
+      },
+      "items": [
+        {
+          "ro": "Cupe de uz general",
+          "en": "General purpose buckets"
+        },
+        {
+          "ro": "Cupe pentru condiții grele",
+          "en": "Heavy duty buckets"
+        },
+        {
+          "ro": "Cupe pentru condiții extragrele",
+          "en": "Extreme duty buckets"
+        },
+        {
+          "ro": "Cupe de curățare",
+          "en": "Cleaning buckets"
+        },
+        {
+          "ro": "Cupe de încărcare",
+          "en": "Loading buckets"
+        },
+        {
+          "ro": "Cupe pentru aplicații speciale",
+          "en": "Special application buckets"
+        }
+      ]
+    },
+    {
+      "key": "picoane",
+      "name": {
+        "ro": "Picoane",
+        "en": "Breakers"
+      },
+      "items": []
+    },
+    {
+      "key": "sisteme-de-cuplare-rapida",
+      "name": {
+        "ro": "Sisteme de cuplare rapidă",
+        "en": "Quick couplers"
+      },
+      "image": {
+        "$ref": "media/15"
+      },
+      "items": [
+        {
+          "ro": "Diverse sisteme de cuplare rapidă",
+          "en": "Various quick coupler systems"
+        }
+      ]
+    }
+  ]
+}
