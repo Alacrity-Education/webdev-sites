@@ -3,7 +3,7 @@ import { getBasalt } from '@/data/site'
 import type { Action } from '@/types'
 
 /** A few mean values on the front page, read from the same file as the full table. */
-export const Figures = async ({ title, text, keys, note, link, documents }: { title: string; text: string; keys: string[]; note: string; link: Action; documents: { title: string; text: string; link: Action } }) => {
+export const Figures = async ({ title, text, keys, note, link }: { title: string; text: string; keys: string[]; note: string; link: Action }) => {
   const { rows } = await getBasalt()
   return (
     <section className="band tint">
@@ -33,17 +33,7 @@ export const Figures = async ({ title, text, keys, note, link, documents }: { ti
             })}
           </dl>
           <p className="note">{note}</p>
-        </div>
-        <div>
-          <h3>{documents.title}</h3>
-          <p>{documents.text}</p>
-          <p>
-            <a className="more" href={documents.link.href}>
-              {documents.link.label}
-            </a>
-          </p>
-        </div>
-      </div>
+        </div>      </div>
     </section>
   )
 }

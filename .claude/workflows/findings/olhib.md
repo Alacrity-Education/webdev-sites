@@ -22,15 +22,20 @@ Flat menu, no dropdowns, so ours is flat too.
 
 Romanian only: the texts are published in Romanian.
 
-The front page names the two certificates with the dates they ended, because the original shows them on every page.
+The front page only says that certificates in force are asked from the firm. The two published ones, with their dates, are on `/caracteristici-bazalt`.
 
 ## Open placeholders
 
 - Opening and loading hours, prices, transport, minimum quantity.
-- Current certificates, railway authorisation and declarations of performance. The published ones were valid until 21.09.2013 (ISO 9001) and 22.08.2011 (AFER).
+- Current certificates, railway authorisation and declarations of performance. 
 - Third side of the 8×8 sett and length of the 20×25 kerb; unit of the sett and kerb sizes.
-- Test date, laboratory and standard for the basalt data.
-- Year and products of each reference work; which work each photo shows.
+- Year and products of each reference work; names of the works in the photos.
+
+## Questions for the firm
+
+- Which certificates and authorisations are in force today?
+- Which test report do the basalt values come from?
+- Which work does each photo show?
 
 ## For the next site
 

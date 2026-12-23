@@ -68,7 +68,7 @@ export const Dressed = async ({ title, text, note, unclearTitle }: { title: stri
         <p className="note">{note}</p>
         <div className="pair">
           <div>
-            <h3>Fără dimensiuni publicate</h3>
+            <h3>Dimensiuni la cerere</h3>
             <ul className="ticks">
               {p.loose.map((i) => (
                 <li key={i}>{i}</li>

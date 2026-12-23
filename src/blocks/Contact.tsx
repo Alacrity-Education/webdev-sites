@@ -96,7 +96,7 @@ export const Contact = async () => {
           </p>
           <p>
             <a className="more" href={c.contactPage}>
-              Formularul de contact de pe site-ul oficial ↗
+              Formularul de contact ↗
             </a>
           </p>
         </div>
@@ -107,7 +107,7 @@ export const Contact = async () => {
             De la Brașov mergeți spre Hoghiz. Lângă cabana Torzun, drumul spre Racoș se desparte de cel spre Rupea și
             Sighișoara.
           </p>
-          <p className="note">Schemă orientativă, fără scară, redesenată după cea publicată de firmă.</p>
+          <p className="note">Schemă orientativă, fără scară.</p>
           <p>
             <a className="more" href="https://www.openstreetmap.org/search?query=Raco%C8%99%2C%20Bra%C8%99ov">
               Localitatea Racoș pe OpenStreetMap ↗
@@ -116,9 +116,7 @@ export const Contact = async () => {
           <h2>Date de înregistrare</h2>
           <p>
             {c.name}, Registrul Comerțului {c.registry}, CUI {c.taxId}.
-          </p>
-          <p className="note">Din autorizația de furnizor feroviar eliberată la 23 august 2010.</p>
-        </div>
+          </p>        </div>
       </div>
     </section>
   )
