@@ -112,8 +112,7 @@ async function Tariffs() {
         </ul>
       </details>
       <p className="checked">
-        Tarife afișate pe <a href={`${m.official}tarife/`}>pagina oficială de tarife</a>, verificate
-        pe {m.checked}.
+        Tarife din decembrie 2026. Vedeți și <a href={`${m.official}tarife/`}>tarifele, pe site-ul oficial</a>.
       </p>
     </>
   )

@@ -60,7 +60,7 @@ export default async function EventPage({ params }: Args) {
                 <h2 className="sr-only">Despre eveniment</h2>
                 <Paragraphs body={e.body!} />
                 <p className="checked">
-                  Sursa: <a href={e.source}>anunțul de pe site-ul oficial al muzeului</a>.
+                  Mai multe: <a href={e.source}>anunțul, pe site-ul oficial</a>.
                 </p>
               </div>
               {e.aside && (
