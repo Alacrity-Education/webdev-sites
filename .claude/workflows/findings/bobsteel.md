@@ -17,17 +17,17 @@ The original menu is flat: six entries. The subjects below come from the service
 
 New page: `/certificate`, for the certificate pictures that stand on the original home page. The menu labels are ours.
 
-## Open placeholders
+## Questions for the company
 
-- About the company, logo, photos of works.
-- Standards, methods, equipment, working area, lead times and prices of each service.
-- Certificates valid today: names, numbers, dates.
-- Opening hours, and who answers requests for an offer.
+- About the company, logo, photos of works?
+- Standards, methods, equipment, working area, lead times and prices of each service?
+- Certificates valid today: names, numbers, dates?
+- Opening hours, and who answers requests for an offer?
 
 ## Notes
 
 - The logo and the pictures in `/images/` are to be supplied by the company (`robots.txt` closes that folder). The ABS certificate is linked.
-- The ABS certificate is valid from 13 February 2017 to 12 February 2020. The dates stand on `/certificate` and `/servicii`; the home page has one link. Which certificates are valid today?
+- The dates of the ABS certificate stand on `/certificate` and `/servicii`; the home page has one link.
 - Does the company also work on ships? The site names only the five listed services and the ABS service, "ESP Hull Gauging Firm".
 - Ultrasound is for thickness measurement and RX for welds: two separate services.
 - Staff names are left out; the roles are kept ("Operator PC").
