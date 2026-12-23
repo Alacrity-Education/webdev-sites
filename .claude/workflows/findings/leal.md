@@ -8,10 +8,10 @@ Sources of the content:
 - Product, about and contact pages of the three sections: read in the Internet Archive copies, mostly from 2017 and 2019. The texts themselves are dated January 2012, and the card download page 5 August 2013.
 - Photos: linked from the firm's own addresses, which open.
 
-The addresses (Str. Eroilor 66 and Str. Viitorului 2) stand only in the archived pages, so the site gives their date and asks visitors to phone first.
+The work point address (Str. Eroilor 66) was published in 2012: the footer, Contact and every page that shows it say so. No registered office is shown.
 
 A firm with two trades: doors, gates and automation, and tachographs. Three menu groups, each with its own section of the original website.
-The product texts date from January 2012 and the card download page from August 2013, so every product page asks visitors to phone first.
+The product texts date from January 2012 and the card download page from August 2013, so a line under the title of every product page and of `/foto` says so and asks visitors to phone. Offers from those years are in the past tense.
 
 ## Original menu and where each item went
 
@@ -48,11 +48,20 @@ The three groups keep their original order and labels.
 - Place and year of the works in the photo gallery, and which ones the firm installed.
 - Year of founding, exact area served.
 
+## Questions for the firm
+
+- Which products and services from 2012 does it still offer?
+- What is the registered office, and is the work point still at Str. Eroilor 66?
+- Are card downloads still offered, on which days, and are the archives since 2008 kept?
+- Is the third mobile number, or any mailbox besides office@leal.ro, still in use? Only the ones on the home page are shown.
+- Does the firm still work with Manolly, Nice, Tachonan Service, VDO and Webasto?
+- How long is the blue MICHELANGELO 60 barrier, 4 m or 6 m?
+- Can the firm send the original photos? They are linked from its own addresses.
+
 ## Choices to check
 
-- Phones and e-mail are the ones on the home page. The contact pages also list a third mobile and other e-mail addresses.
-- The text about mounting names both spring positions "in fata"; the drawings show the second one at the back, with 70 mm (manual) or 140 mm (automatic).
-- MICHELANGELO 60 barrier: 6 m for one colour, 4 m for the other. The page says so.
+- Spring position: the site follows the drawings, with the second one at the back, 70 mm (manual) or 140 mm (automatic).
+
 - Air Top table: one column with a repeated heading is left out.
 - Legal texts about tachographs and speed limiters from 2005-2007 are left out, and so are the card download points in other cities.
 - The firm is a partner of Tachonan Service, which it presents as the authorised VDO partner. The site does not call LEAL itself authorised.

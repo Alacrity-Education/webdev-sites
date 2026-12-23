@@ -21,6 +21,7 @@ export const Hero: React.FC<{ hero: HeroData }> = ({ hero }) => (
         )}
         <h1>{joined(hero.title)}</h1>
         {hero.lead && <p className="lead">{joined(hero.lead)}</p>}
+        {hero.note && <p className="hero-note">{joined(hero.note)}</p>}
         <Buttons actions={hero.actions} />
         {hero.jump && (
           <nav aria-label="Pe această pagină" className="jump">

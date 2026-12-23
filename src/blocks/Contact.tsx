@@ -33,24 +33,20 @@ export const Contact = async () => {
             </div>
           </dl>
         </div>
-        {[c.workshop, c.office].map((p) => (
-          <address className="stack" key={p.title}>
-            <h2>{p.title}</h2>
-            <p>
-              {p.lines.map((l) => (
-                <span key={l}>{l}</span>
-              ))}
-            </p>
-            {'map' in p && (
-              <p>
-                <A className="btn btn-line" href={(p as typeof c.workshop).map}>
-                  Căutați adresa pe hartă
-                </A>
-              </p>
-            )}
-          </address>
-        ))}
-      </div>
+        <address className="stack">
+          <h2>{c.workshop.title}</h2>
+          <p>
+            {c.workshop.lines.map((l) => (
+              <span key={l}>{l}</span>
+            ))}
+          </p>
+          <p>
+            <A className="btn btn-line" href={c.workshop.map}>
+              Căutați adresa pe hartă
+            </A>
+          </p>
+        </address>
+</div>
     </Section>
   )
 }

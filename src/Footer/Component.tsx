@@ -33,14 +33,12 @@ export async function Footer() {
               {c.email}
             </a>
           </p>
-          {[c.workshop, c.office].map((p) => (
-            <address key={p.title}>
-              <strong>{p.title}</strong>
-              {p.lines.map((l) => (
-                <span key={l}>{l}</span>
-              ))}
-            </address>
-          ))}
+          <address>
+            <strong>{c.workshop.title}</strong>
+            {c.workshop.lines.map((l) => (
+              <span key={l}>{l}</span>
+            ))}
+          </address>
         </div>
         <div className="footer-grid">
           {columns.map((col) => (

@@ -15,6 +15,8 @@ export type Action = { label: string; href: string }
 export type Hero = {
   title: string
   lead?: string
+  /** How old the information is, under the lead. */
+  note?: string
   parent?: Action
   image?: Media
   actions?: Action[]
@@ -38,5 +40,4 @@ export type Company = {
   fax: string
   email: string
   workshop: { title: string; lines: string[]; map: string }
-  office: { title: string; lines: string[] }
-}
+  }
