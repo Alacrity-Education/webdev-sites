@@ -15,7 +15,7 @@ Official website: https://www.mondomedica.ro/ (read 23 December 2026, Romanian o
 | Contact | `/contact` |
 | Home and footer: patient brochure | `/pregatire`, in the menu as "Pregătire"; the PDF is linked |
 | Footer: Formular Feedback | `/calitate`, linked PDF |
-| Footer: Linkuri utile | footer. Casa de Asigurări de Sănătate Vâlcea is left out until its address is confirmed |
+| Footer: Linkuri utile | footer. Casa de Asigurări de Sănătate Vâlcea is linked at `cas.cnas.ro/casvl` |
 | Footer: Estetica medicala | left out; is this service still offered? |
 
 The original has no groups, so the menu is flat.
@@ -46,3 +46,4 @@ The original has no groups, so the menu is flat.
 - When a logo is only about 300 px wide, potrace gives wavy edges. Redrawing it with straight lines and arcs over the enlarged copy took less time and is sharper.
 - A price list without categories: group by letter instead of inventing departments.
 - `git checkout <branch> -- src` leaves the template's files in place. List the files of both branches and pass the difference to `git rm --pathspec-from-file`.
+- Open the share picture (`og:image`) itself before publishing: the checks only confirm that the file exists. Capturing a small HTML page with the site's own font is safer than converting an SVG that holds text.

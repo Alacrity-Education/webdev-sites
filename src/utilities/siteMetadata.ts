@@ -14,6 +14,6 @@ export const pageMetadata = (page: Page): Metadata => {
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path, images: ['/og.png'] },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path, images: [{ url: '/og-mondomedica.png', width: 1200, height: 630, alt: 'Mondomedica, analize medicale la Râmnicu Vâlcea' }] },
   }
 }
