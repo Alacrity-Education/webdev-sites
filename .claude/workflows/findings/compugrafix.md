@@ -1,7 +1,6 @@
 # compugrafix
 
-Read on 23 December 2026. `robots.txt` sets no restriction. No terms page;
-the footer has only "Copyright © 2012 - CompuGraFix - All Rights Reserved."
+Read on 23 December 2026. `robots.txt` sets no restriction.
 
 ## Original menu and where each item went
 
@@ -17,13 +16,13 @@ The original is flat, in two languages, with English as the default. Both langua
 | Footer list of 12 services | home page ("What you can order") and footer, each linked to its section |
 | Flag switch | "RO" / "EN" in the header, leads to the same page in the other language |
 | ANPC (SAL) badge | text link in the footer |
-| EU ODR badge | left out: the EU closed that platform in July 2025 |
+| EU ODR badge | left out |
 
-## Open placeholders
+## Questions for the company (pages still to be filled)
 
-- Opening hours (work is in three shifts).
-- Full company name, CUI, trade register number.
-- Large photos of finished orders. 
+- Opening hours (work is in three shifts)?
+- Full company name, CUI, trade register number?
+- Large photos of finished orders?
 
 ## Choices and questions for the company
 
