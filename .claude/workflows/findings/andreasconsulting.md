@@ -24,7 +24,7 @@ The original menu has no groups, so this one has none. Same order.
 ## Decisions
 
 - Three pages, with only what is published. No photo and no map drawing.
-- The abacus on the front page, the small mark beside the name and the share image are our own drawings.
+- The abacus on the front page, the small mark beside the name and the share image are our own drawings. The "Compania" section says that the mark is provisional.
 - Code structure from `site/docontab`, with its lists, quotes and timeline removed.
 
 ## Open placeholders (questions for the owner)

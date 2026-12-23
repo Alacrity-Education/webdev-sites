@@ -39,7 +39,7 @@ export const Address: React.FC<SectionProps> = async (section) => {
       <address className="address">
         <Md>{address.street}</Md>
         <br />
-        {address.town}
+        <Md>{address.town}</Md>
       </address>
       <p>
         <MapLink />
@@ -58,7 +58,7 @@ export const Contact: React.FC<SectionProps> = async (section) => {
             'Adresă',
             <React.Fragment key="a">
               <address>
-                <Md>{address.street}</Md>, {address.town}
+                <Md>{address.street}</Md>, <Md>{address.town}</Md>
               </address>
               <MapLink />
             </React.Fragment>,

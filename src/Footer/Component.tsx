@@ -15,7 +15,7 @@ export async function Footer() {
             <address>
               <Md>{firm.address.street}</Md>
               <br />
-              {firm.address.town}
+              <Md>{firm.address.town}</Md>
             </address>
             <p>{firm.kind}</p>
           </div>

@@ -61,6 +61,7 @@ p { text-wrap: pretty; }
 .brand b { font-size: 1.3125rem; font-weight: 700; line-height: 1; letter-spacing: -.03em; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--brand); --sm-button: var(--brand); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); }
 .sm { flex: none; }
+.sm-cta a[aria-current] { background: var(--deep); }
 .sm-burger { min-width: 6.25rem; }
 
 /* First screen: the text on white, an abacus from edge to edge under it */
