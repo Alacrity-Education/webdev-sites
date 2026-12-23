@@ -3,12 +3,17 @@ import { joined, Md } from '@/components/Md'
 import { getCategories } from '@/data/site'
 import { Section, type SectionProps } from './Section'
 
-/** The units of one category. On a phone every row becomes a card, with the column name before each value. */
+/** The units of one category, under the request to confirm them by phone. On a phone every row becomes a card, with the column name before each value. */
 export const Models: React.FC<SectionProps & { category: string; note?: string }> = async ({ category, note, ...section }) => {
   const c = (await getCategories()).find((x) => x.slug === category)
   if (!c) throw new Error(`content/pages: unknown category "${category}"`)
   return (
     <Section {...section}>
+      {note && (
+        <p className="note">
+          <Md>{note}</Md>
+        </p>
+      )}
       <table className="models" role="table">
         <caption className="sr">{c.title}</caption>
         <thead role="rowgroup">
@@ -39,11 +44,6 @@ export const Models: React.FC<SectionProps & { category: string; note?: string }
           ))}
         </tbody>
       </table>
-      {note && (
-        <p className="note">
-          <Md>{note}</Md>
-        </p>
-      )}
     </Section>
   )
 }

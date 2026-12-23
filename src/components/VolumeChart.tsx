@@ -7,6 +7,9 @@ type Group = { slug: string; title: string; models: { name: string; slug: string
 
 const START = 20
 
+/** Romanian puts "de" after numbers that end in 00 or 20 to 99: 19 metri, 20 de metri. */
+const cubicMetres = (n: number) => `${n} ${n % 100 === 0 || n % 100 > 19 ? 'de ' : ''}metri cubi`
+
 /** A slider for the volume of the body. Units whose published maximum reaches it stay coloured. */
 export const VolumeChart: React.FC<{ groups: Group[] }> = ({ groups }) => {
   const [wanted, setWanted] = useState(START)
@@ -18,7 +21,7 @@ export const VolumeChart: React.FC<{ groups: Group[] }> = ({ groups }) => {
       <div className="chart-ask">
         <label htmlFor="volum">Volumul util al caroseriei</label>
         <input
-          aria-valuetext={`${wanted} metri cubi`}
+          aria-valuetext={cubicMetres(wanted)}
           id="volum"
           max={max}
           min={5}
