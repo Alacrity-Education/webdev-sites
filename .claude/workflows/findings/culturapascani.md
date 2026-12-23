@@ -1,6 +1,6 @@
 # culturapascani: Casa Municipală de Cultură „Mihail Sadoveanu” Pașcani
 
-Source: https://culturapascani.ro/ (read 2026-12-22). `robots.txt` allows everything but `/wp-admin/` and `/imunify-bot-check`. Romanian only.
+Source: https://culturapascani.ro/ (read 2026-12-22). `robots.txt` allows the pages used. Romanian only.
 Live: https://culturapascani.webdev.alacrity.ro
 
 ## Menu
@@ -18,7 +18,7 @@ The original menu is flat: Acasă, Evenimente, Teatru, InfoCenter, G.D.P.R., Con
 | Contact | `/contact`, the one highlighted button |
 | Search | left out: the site has 38 pages and no server |
 | Contact form | e-mail links with a ready subject |
-| Footer: Biblioteca Municipală (no address) | left out |
+| Footer: Biblioteca Municipală | left out |
 
 ## How the site is built
 
@@ -45,34 +45,29 @@ Copies in `public/images/`, only where changed:
 | `55-afis-cenusareasa` | cropped above the list of young actors |
 | `58-afis-dragobete` | cropped, and over 1 MB before |
 
-## Where the official pages disagree
+## Questions for the house
 
-| Subject | Sources | Here |
-| --- | --- | --- |
-| Address | nr. 2B (contact, home), nr. 2 (2026 regulations, G.D.P.R.) | 2B |
-| Dance group ages | 11–14 and 14–19 (group page), 6–9, 10–12, 13–15 (auditions, September 2026) | the 2026 ones |
-| Rapsozii, founding | spring 2016 (group page, home), ten years celebrated in May 2025 | 2016 |
-| Rapsozii, earlier group | 2002–2006 (group page), 2002–2005 (management project) | 2002–2006 |
-| Singer's name, 3 March | Oatu (text), Ouatu (poster) | Ouatu |
-| „Domnul cu camelii”, 2025 | 5 May (text), 10 April (poster) | only the year |
-| Icons exhibition | the dates are only on the poster | 6 April – 4 May |
-| Rampa Teatrală | "național" (file name), "internațional" (regulation, poster) | internațional |
-| Zilele Mihail Sadoveanu | held every year since 1961 (home), LV edition of the symposium in 2026 | both stated, no edition count for Zile |
-
-## Open placeholders
-
-- Opening hours, ticket office hours, ways to pay.
-- Joining the theatre troupe and the brass band; rehearsal timetable; free places in the dance groups.
-- Hall equipment, rental terms and fees, accessibility.
-- Staff list and organisation chart; budget, annual report, internal regulation, Law 544/2001 form.
-- Repertoire of Prometeu in 2019 and 2020 and its prizes after 2019; prizes of Rapsozii in 2020 and after 2021.
-- End of the „Configurații” exhibition; company and price for „Mizerabilii”; dates of the 2027 festivals.
-- A photo of the whole brass band without recognisable children.
+- Is the address nr. 2B or nr. 2? 2B is used.
+- Which ages do the dance groups take? The 2026 ones (6–9, 10–12, 13–15) are used.
+- Were Rapsozii founded in 2016? 2016 is used.
+- Was the earlier group active 2002–2006? It is used.
+- Is the singer's name of 3 March spelled Ouatu? The poster is used.
+- „Domnul cu camelii”, 2025: 5 May or 10 April? Only the year is shown.
+- Icons exhibition: 6 April – 4 May, from the poster. Is that right?
+- Rampa Teatrală: „național” or „internațional”? internațional is used.
+- Zilele Mihail Sadoveanu: which edition is it? No edition count is given.
+- Opening hours, ticket office hours, ways to pay?
+- Joining the theatre troupe and the brass band; rehearsal timetable; free places in the dance groups?
+- Hall equipment, rental terms and fees, accessibility?
+- Staff list and organisation chart; budget, annual report, internal regulation, Law 544/2001 form?
+- Latest repertoire and prizes of Prometeu and of Rapsozii?
+- End of the „Configurații” exhibition; company and price for „Mizerabilii”; dates of the 2027 festivals?
+- A photo of the whole brass band without recognisable children?
 
 ## For the next site
 
-- Hall names, the 309 seats and most of the timeline were only in a scanned 47-page management project linked from InfoCenter. Look through such PDFs before calling a fact missing.
-- A group's own page can stop years ago while the archived event posts go on: Prometeu's shows of 2021–2025 and a 2021 prize of Rapsozii came from there. Search all pages of `/wp-json/wp/v2/posts`.
-- Sign-up hours (Monday to Friday, 9–12) were only on a workshop poster.
+- Hall names, the 309 seats and most of the timeline are in a scanned 47-page management project linked from InfoCenter. Look through such PDFs before calling a fact missing.
+- Archived event posts hold facts beside a group's own page: Prometeu's shows of 2021–2025 and a 2021 prize of Rapsozii came from there. Search all pages of `/wp-json/wp/v2/posts`.
+- Sign-up hours (Monday to Friday, 9–12) are on a workshop poster.
 - A cropped poster keeps the title and date and loses phone numbers and pupils' names.
 - In zsh `"$B:src/..."` is read as a modifier and stops the script; run such loops with `bash`.
