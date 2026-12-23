@@ -16,13 +16,13 @@ The original menu has four items and no groups, so it stays flat, in the same or
 ## Open placeholders
 
 - Opening hours, tax and trade register numbers.
-- Year, client and description of each reference work; what was built at Galambfalva / Porumbeni (the source gives only the place).
+- Year, client and description of each reference work; what was built at Galambfalva / Porumbeni.
 
 ## Notes
 
-- The two language versions differ slightly. Funeral chapels stand only in the Hungarian list, finishing works only in the Romanian one. Both are shown in both languages.
-- "Külső munkálatok" / "Construcții exterioare" is one of the three main activities, but has no list of its own on the services page. Its items (earthworks, green areas, roads and bridges) come from the list of work phases on the about page.
-- Place names follow each language's own page: Fenyéd is Brădești, Ivó is Izvoare, Keresztúr is Cristuru Secuiesc. The two language versions list the works in different orders; here one order is used for both, and Galambfalva, which has no description, is not first.
+- Funeral chapels and finishing works are shown in both languages. Question: does the firm offer both?
+- "Külső munkálatok" / "Construcții exterioare" is one of the three main activities. Its items (earthworks, green areas, roads and bridges) come from the list of work phases on the about page.
+- Place names follow each language's own page: Fenyéd is Brădești, Ivó is Izvoare, Keresztúr is Cristuru Secuiesc. The works stand in one order in both languages.
 - The two photos of the water network carry a camera date from 2014. It is not used as the year of the work, which stays a placeholder.
 - The map link is a search for the address, and is labelled so.
 - Eight photos have resized copies here; five are linked. Alt texts describe only what is visible.
