@@ -27,7 +27,7 @@ The site shows 25 products. Snowy, Mini Lady, Rewita, Tini, Jessica and Premiamo
 - Quality systems (HACCP, IFS) and the places in the county top are given as the company's own statement, with a request for the certificates in force.
 - Vafă and Rolatti: the source names S.C. MEOTIS S.R.L. as producer and ATI-CREAM as distributor. Shown on both products.
 - ARO cornet: 60 g.
-- Fruit Cup: "Ingredientele sunt pe ambalaj". Allergens and ingredients are never guessed.
+- Fruit Cup: "Întrebați la telefon ce ingrediente și alergeni are". Allergens and ingredients are never guessed.
 - The names of the sundaes are those of the company's picture files.
 - Contact numbers are shown by role (sales, director), without names.
 - English texts are the company's, in current spelling (biscuits, lime, pistachio, blood orange).
