@@ -15,7 +15,7 @@ export default function Home() {
           </p>
           <h2 id="parc-auto">Mașinile noastre</h2>
           <Fleet />
-          <p className="hero-note">Desene orientative. Confirmați la telefon mașina potrivită și disponibilitatea ei.</p>
+          <p className="hero-note">Desene orientative. Întrebați la telefon ce mașini sunt disponibile acum.</p>
         </div>
       </section>
 
@@ -40,13 +40,12 @@ export default function Home() {
               Opris Trans S.R.L. a fost înființată în 2001 în Medieșu Aurit, județul Satu Mare, și se ocupă cu servicii de
               transport de marfă.
             </p>
-            <p>
-              Toți angajații Opris Trans au atestat profesional de transport marfă, pentru ca marfa dumneavoastră să ajungă
-              în cel mai scurt timp la destinație și în condiții de maximă siguranță.
+            <p>              Întrebați la telefon ce atestate au șoferii și ce mărfuri putem prelua.
             </p>
             <p>Punctele noastre forte sunt promptitudinea, seriozitatea, flexibilitatea, punctualitatea și profesionalismul.</p>
-            <h3>Printre clienții noștri</h3>
+            <h3>Clienți cu care am lucrat</h3>
             <ul className="clients">{clients.map((c) => <li key={c}>{c}</li>)}</ul>
+            <p>Întrebați-ne despre transporturi asemănătoare.</p>
             <Gap>fotografii cu mașinile și cu echipa firmei.</Gap>
           </div>
         </div>

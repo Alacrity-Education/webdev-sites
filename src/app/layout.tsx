@@ -13,7 +13,8 @@ const sans = Saira({ subsets: ['latin', 'latin-ext'], axes: ['wdth'], variable: 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
   title: { default: 'Opris Trans: transport de marfă intern și internațional, Satu Mare', template: '%s | Opris Trans, Satu Mare' },
-  description: 'Opris Trans, Satu Mare: transport de marfă intern și internațional, grupaj și complet, ADR, agabaritice, depozitare și manipulare.',
+  description: 'Opris Trans, Satu Mare: transport de marfă intern și internațional, grupaj și complet, ADR, agabaritice, depozitare și manipulare.',  // An unofficial prototype under a real company's name: never indexed.
+  robots: { index: false, follow: false },
   icons: { icon: '/brand/favicon.svg' },
   openGraph: { locale: 'ro_RO', type: 'website', siteName: 'Opris Trans', images: [{ url: '/brand/share-card.png', width: 1200, height: 630, alt: 'Opris Trans, transport de marfă intern și internațional' }] },
 }

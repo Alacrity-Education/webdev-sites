@@ -1,6 +1,6 @@
 # opristrans
 
-Prototype for Opris Trans S.R.L., road haulier in Satu Mare. Source: https://www.opristrans.ro/ (four pages, Romanian), read on 23 December 2026. `robots.txt` allows everything; no terms page or copyright notice.
+Prototype for Opris Trans S.R.L., road haulier in Satu Mare. Source: https://www.opristrans.ro/ (four pages, Romanian), read on 23 December 2026. `robots.txt` allows everything.
 
 ## Original menu
 
@@ -13,20 +13,18 @@ Flat, no groups, one language.
 | Cerere oferta | `/cerere-oferta`, with a link to the company's own form |
 | Contact | `/contact`, with a link to the company's own form |
 
-## Facts and choices
+## Choices
 
-- The fleet, the client list and "all employees have a professional certificate" are undated in the source. One line on the home page asks visitors to confirm the vehicle by phone.
-- "Over 9 years of experience" is left out; the page says "founded in 2001".
-- Founded in Medieșu Aurit; head office now at Str. Paris nr. 16, Satu Mare. Two different facts.
-- The name appears as "Opris Trans S.R.L." and "OPRISTRANS". The first is used. "Opriș" appears nowhere.
-- ADR, groupage and storage are named on the original front page only.
+- The home page shows the kinds of vehicles without numbers and asks visitors to phone. The clients stand under "Clienți cu care am lucrat".
+- The page says "founded in 2001", in Medieșu Aurit; the head office is at Str. Paris nr. 16, Satu Mare.
+- The name is written "Opris Trans S.R.L.".
 - The one-line explanations of groupage, full load, ADR and oversize are general definitions, not the company's text.
-- The map link is an address search; the point on the company's own map was not checked.
+- The map link is an address search.
 - The official form asks for: from, destination, e-mail, description. The e-mail button opens a message with these headings (the sender's address is already in it).
 
 ## Pictures
 
-- `kamion.jpg` (346 x 629) is linked, without a caption: the source does not say that it is a company vehicle. The other two photos of the front page are not used.
+- `kamion.jpg` (346 x 629) is linked, without a caption.
 - The logo was redrawn from the 5x enlarged header picture; an overlay on the original matches. The line that breaks into road dashes is the site's one motif.
 - The vehicle drawings are our own (`src/components/Vehicles.tsx`), at one scale, and marked as indicative.
 
@@ -38,6 +36,13 @@ Flat, no groups, one language.
 
 ## For the next site
 
-- A haulier without usable photos: draw the published fleet as the first screen. In a grid whose columns are as wide in `fr` as the drawings' viewBox, all vehicles keep one scale.
+- Drawing the published fleet can be the first screen. In a grid whose columns are as wide in `fr` as the drawings' viewBox, all vehicles keep one scale.
 - A grid with full-width `::before` and `::after` needs `grid-column` set on every item, or the items flow into other columns.
 - Tracing a 300 px logo gave wavy edges; drawing it by hand from measured points on the enlarged copy took less time.
+
+## Questions for the company
+
+- How many vehicles of each kind does the company have today?
+- Which certificates do the drivers hold?
+- Which clients may be named?
+- Which ADR classes and oversize limits apply?
