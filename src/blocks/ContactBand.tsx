@@ -1,4 +1,5 @@
 import React from 'react'
+import { Md } from '@/components/Md'
 import { getCompany } from '@/data/site'
 
 /** The last band of every page except Contact. */
@@ -26,7 +27,7 @@ export async function ContactBand() {
           <br />
           {c.city}
           <br />
-          Sunați înainte de a veni la birou.
+          <Md>{c.source}</Md>
         </p>
       </div>
     </section>

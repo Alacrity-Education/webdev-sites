@@ -21,11 +21,14 @@ letter by letter: "Experiența în Estimarea Valorii", the firm's own explanatio
 - The front page: services, fields of valuation (EPI, EBM, EI), memberships, standards, quality, team work.
 - The August and September 2019 versions of the firm's own inner pages, from the Internet Archive: contact details, company
   data, the list of purposes, external collaborators, suggestions, the eight steps. Each use carries that date and
-  a request to confirm by phone where a customer would act on it.
-- No source lines on the pages: this file says which of the two applies.
+  a request to confirm where a customer would act on it.
+- The pages say "Date publicate de firmă în 2019" beside everything from those versions, also in the footer, and "din 2018"
+  beside memberships and quality, after the years on the front page.
+- The front page carries a standard copyright line.
 
 ## Placeholders
 
+- To confirm: phone, e-mail and address.
 - Opening hours; fees, delivery times and the documents a customer has to bring.
 - Names, specialisations and card numbers of the current valuers.
 - Dedicated address for suggestions and complaints.
@@ -52,4 +55,4 @@ letter by letter: "Experiența în Estimarea Valorii", the firm's own explanatio
 
 ## Final check
 
-- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
+- Working notes were taken off the pages; the years of the texts stay on them.
