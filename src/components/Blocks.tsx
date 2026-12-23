@@ -50,7 +50,7 @@ const Tiles = ({ lang, title, items }: Of<'tiles'>) => (
       {items.map((p) => (
         <li key={p.title}>
           <a href={checkHref(p.href)}>
-            <Photo lang={lang} media={p.image} />
+            <Photo lang={lang} media={p.image} small={Math.min(p.image.thumb?.width ?? 0, p.image.thumb?.height ?? 0) >= 290} />
             <strong>{p.title}</strong>
           </a>
           {p.text && <p><Inline lang={lang} text={p.text} /></p>}
