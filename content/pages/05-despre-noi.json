@@ -1,0 +1,39 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "description": "Agro Universal, firmă înființată în 2002 în Carei, județul Satu Mare: piese originale, utilaje agricole și service."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Agro Universal a fost înființată în anul 2002, în Carei, județul Satu Mare."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "text": [
+        "Comercializăm o gamă largă de piese pentru utilaje agricole: tractoare, combine, grape, pluguri, semănători, tocători, anvelope de tractor și multe altele.",
+        "Piesele sunt originale, de cea mai înaltă calitate, în conformitate cu standardele de calitate ale fiecărei mărci.",
+        "Fiecare produs și serviciu pornește de la cerințele și așteptările clienților noștri. Orientarea către client este valoarea de bază a firmei."
+      ],
+      "actions": [
+        {
+          "label": "Mărcile noastre",
+          "href": "/marci"
+        },
+        {
+          "label": "Servicii",
+          "href": "/servicii"
+        }
+      ],
+      "image": {
+        "$ref": "media/240"
+      }
+    },
+    {
+      "blockType": "call"
+    }
+  ]
+}
