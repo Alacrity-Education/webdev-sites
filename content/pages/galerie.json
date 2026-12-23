@@ -1,0 +1,75 @@
+{
+  "id": 3,
+  "slug": "galerie",
+  "title": "Galerii de imagini",
+  "_status": "published",
+  "meta": {
+    "title": "Galerii de imagini",
+    "description": "Imagini cu geotextile, turnări de beton, pardoseli și big bag din galeriile EdilCom."
+  },
+  "hero": {
+    "title": "Galerii de imagini",
+    "parent": {
+      "label": "Despre noi",
+      "href": "/despre-noi"
+    },
+    "lead": "Apăsați pe o fotografie ca să o vedeți mare."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "title": "Șantier",
+      "images": [
+        {
+          "$ref": "media/28"
+        },
+        {
+          "$ref": "media/23"
+        },
+        {
+          "$ref": "media/29"
+        },
+        {
+          "$ref": "media/30"
+        },
+        {
+          "$ref": "media/31"
+        },
+        {
+          "$ref": "media/24"
+        },
+        {
+          "$ref": "media/25"
+        },
+        {
+          "$ref": "media/32"
+        },
+        {
+          "$ref": "media/33"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "Hale și big bag",
+      "images": [
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/34"
+        },
+        {
+          "$ref": "media/35"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Containere",
+      "text": [
+        "Desenele tuturor tipurilor de saci sunt pe pagina [Eurocontainere](/eurocontainere#lifting-1-2-puncte)."
+      ]
+    }
+  ]
+}

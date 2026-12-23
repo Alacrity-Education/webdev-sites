@@ -1,0 +1,99 @@
+{
+  "id": 4,
+  "slug": "servicii",
+  "title": "Servicii",
+  "_status": "published",
+  "meta": {
+    "title": "Servicii",
+    "description": "Servicii EdilCom: construcții civile și industriale, pardoseli industriale, amenajări interioare și exterioare, drumuri și poduri."
+  },
+  "hero": {
+    "title": "Servicii de construcții",
+    "lead": "Patru feluri de lucrări. Pentru deviz, trimiteți tipul lucrării, suprafața și localitatea."
+  },
+  "layout": [
+    {
+      "blockType": "rows",
+      "items": [
+        {
+          "id": "constructii-civile",
+          "title": "Construcții civile și industriale",
+          "text": [
+            "Construcții civile și industriale de calitate superioară, la un preț optim, cu cele mai noi tehnologii și materiale existente."
+          ]
+        },
+        {
+          "id": "pardoseli-industriale",
+          "title": "Pardoseli industriale",
+          "photo": {
+            "$ref": "media/25"
+          },
+          "text": [
+            "Pardoseli din beton armat, cu strat de uzură finisat mecanizat. Betonul se armează cu fibre EDIFIBER 3."
+          ],
+          "actions": [
+            {
+              "label": "Fibrele EDIFIBER 3",
+              "href": "/fibre-de-armare"
+            }
+          ]
+        },
+        {
+          "id": "amenajari",
+          "title": "Amenajări interioare și exterioare",
+          "photo": {
+            "$ref": "media/26"
+          },
+          "groups": [
+            {
+              "title": "Interior",
+              "list": [
+                "Reparații și finisaje",
+                "Tencuieli interioare și tencuieli mecanizate, glet",
+                "Placări cu gresie și faianță",
+                "Rigips: pereți, plafoane, compartimentări, scafe și măști",
+                "Izolații fonice și termoizolații",
+                "Montaj de uși"
+              ]
+            },
+            {
+              "title": "Exterior",
+              "list": [
+                "Tencuieli exterioare și decorative, calciu exterior",
+                "Termoizolații",
+                "Garduri",
+                "Trotuare și pavele"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drumuri-si-poduri",
+          "title": "Construcții edilitare, drumuri și poduri",
+          "photo": {
+            "$ref": "media/27"
+          },
+          "text": [
+            "Întreținere și reparații la:"
+          ],
+          "list": [
+            "drumuri și poduri",
+            "terasamente",
+            "îmbrăcăminți asfaltice",
+            "platforme carosabile și necarosabile"
+          ]
+        }
+      ]
+    }
+  ],
+  "offer": {
+    "title": "Cereți un deviz",
+    "subject": "Cerere de ofertă: lucrare de construcții",
+    "fields": [
+      "Tipul lucrării",
+      "Suprafața sau dimensiunile",
+      "Localitatea",
+      "Când ar trebui să înceapă"
+    ]
+  }
+}

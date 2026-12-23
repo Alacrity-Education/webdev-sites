@@ -1,0 +1,145 @@
+{
+  "id": 6,
+  "slug": "fibre-de-armare",
+  "title": "Fibre de armare",
+  "_status": "published",
+  "meta": {
+    "title": "Fibre de armare",
+    "description": "Fibre din polipropilenă EDIFIBER 3 pentru beton și mortar: comparație FIBRI și MULTI, lungimi, doză și punere în operă."
+  },
+  "hero": {
+    "title": "Fibre de armare pentru beton și mortar",
+    "parent": {
+      "label": "Produse",
+      "href": "/produse"
+    },
+    "photo": {
+      "$ref": "media/1"
+    },
+    "lead": "Fibrele din polipropilenă EDIFIBER 3® apără betonul de crăpături și fisuri și îi cresc mult rezistența la uzură și la îngheț-dezgheț.",
+    "actions": [
+      {
+        "label": "Calculați cantitatea",
+        "href": "#doza"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "title": "FIBRI sau MULTI",
+      "items": [
+        {
+          "title": "EDIFIBER 3® FIBRI",
+          "href": "/edifiber-3-fibri",
+          "image": {
+            "$ref": "media/2"
+          },
+          "text": "Pentru orice element din beton sau mortar: pardoseli, platforme, conducte, ziduri de sprijin, piste."
+        },
+        {
+          "title": "EDIFIBER 3® MULTI",
+          "href": "/edifiber-3-multi",
+          "image": {
+            "$ref": "media/3"
+          },
+          "text": "Pentru pardoseli finisate la luciu, mortare normale și hidrofuge, gleturi și adezivi."
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "title": "Date tehnice",
+      "columns": [
+        "Caracteristica",
+        "FIBRI",
+        "MULTI"
+      ],
+      "rows": [
+        [
+          "Material",
+          "Polipropilenă pură 100%",
+          "Polipropilenă pură 100%"
+        ],
+        [
+          "Formă",
+          "Lenticulară, fibrilată fin",
+          "Multifilamentară"
+        ],
+        [
+          "Densitate",
+          "0,91 g/cm³",
+          "0,91 g/cm³"
+        ],
+        [
+          "Lungimi",
+          "12, 19, 28, 35, 42, 50 mm",
+          "6, 8, 12, 19, 28 mm (±2%)"
+        ],
+        [
+          "Rezistență la rupere",
+          "510 N/mm²",
+          "480 N/mm²"
+        ],
+        [
+          "Diametrul filamentului",
+          "–",
+          "circa 10 microni"
+        ]
+      ]
+    },
+    {
+      "blockType": "dose",
+      "id": "doza",
+      "title": "Câtă fibră vă trebuie",
+      "text": "Doza standard este de 1 kg de fibre la 1 m³ de beton sau mortar, ±10%. La amestecuri speciale poate ajunge la 2,5 kg/m³."
+    },
+    {
+      "blockType": "table",
+      "title": "Ce lungime alegeți",
+      "columns": [
+        "Agregate",
+        "FIBRI",
+        "MULTI"
+      ],
+      "rows": [
+        [
+          "Sub 16 mm",
+          "12 sau 19 mm",
+          "6, 8, 12 sau 19 mm"
+        ],
+        [
+          "Peste 16 mm",
+          "28, 35, 42 sau 50 mm",
+          "28 mm"
+        ]
+      ],
+      "note": "Pentru mortare cu MULTI, cel mult 12 mm."
+    },
+    {
+      "blockType": "steps",
+      "title": "Cum se pun în beton",
+      "items": [
+        "Păstrați raportul apă/ciment al clasei de beton: fibra are deja superplastifiant.",
+        "Aruncați sacul de hârtie hidrosolubilă, cu tot cu fibre, în malaxor sau în autobetonieră.",
+        "Amestecați 4–5 minute."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "text": [
+        "De unde vine ideea de a arma betonul cu fibre: [Istoricul și avantajele fibrelor de armare](/stiri), articol din 2008."
+      ]
+    }
+  ],
+  "offer": {
+    "title": "Cereți ofertă pentru fibre",
+    "subject": "Cerere de ofertă: fibre EDIFIBER 3",
+    "fields": [
+      "Tipul: FIBRI sau MULTI",
+      "Lungimea fibrei, în mm",
+      "Cantitatea, în kg sau m³ de beton",
+      "Lucrarea și localitatea"
+    ]
+  }
+}
