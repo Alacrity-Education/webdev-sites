@@ -34,17 +34,17 @@ export type Company = {
 }
 
 export type Block =
-  | { blockType: 'hero'; title: string; lead: string; image: Media; actions: Link[] }
+  | { blockType: 'hero'; title: string; lead: string; drawing: { title: string; text: string; action: Link }; actions: Link[] }
   | { blockType: 'head'; title: string; lead: string }
-  | { blockType: 'lineup'; title: string; text: string; action: Link }
+  | { blockType: 'wide'; image: Media }
   | { blockType: 'split'; title: string; text: string[]; image: Media; list?: string[] }
   | { blockType: 'products'; title: string; items: { title: string; text: string; image: Media; href: string }[] }
   | { blockType: 'photos'; title: string; text?: string; images: Media[]; action?: Link }
-  | { blockType: 'quotes'; title: string; note: string }
+  | { blockType: 'quotes'; title: string }
   | { blockType: 'contact'; title: string; text: string }
   | { blockType: 'sizes'; kind: 'cobbles' | 'kerbs'; title: string; notes: string[] }
   | { blockType: 'text'; title: string; text: string[]; pale?: boolean }
-  | { blockType: 'prices'; notes: string[]; cobbles: string; kerbs: string; ask: string }
+  | { blockType: 'prices'; notes: string[]; cobbles: string; kerbs: string; intro: string; ask: string; missing: string }
   | { blockType: 'gallery'; set: PhotoSet; id: string; title: string }
   | { blockType: 'details'; image: Media; missing: string[] }
 

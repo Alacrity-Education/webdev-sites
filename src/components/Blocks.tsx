@@ -29,15 +29,26 @@ const Contacts = ({ lang }: { lang: Lang }) => (
   </p>
 )
 
-const Hero = ({ lang, title, lead, image, actions }: Of<'hero'>) => (
+/** The first picture is the drawing of every standard piece side by side, at one scale. */
+const Hero = ({ lang, title, lead, drawing, actions }: Of<'hero'>) => (
   <div className="hero">
-    <div className="hero-text">
+    <div className="wrap">
       <h1>{title}</h1>
       <p className="lead"><Inline lang={lang} text={lead} /></p>
       <Actions lang={lang} links={actions} />
+      <ul className="lineup">
+        {products.cobbles.map((p) => <li key={p.size}><Stone size={p.size} />{size(p)}</li>)}
+        {products.kerbs.map((p) => <li key={p.size}><Stone kerb size={p.size} />{size(p)}</li>)}
+      </ul>
+      <h2>{drawing.title}</h2>
+      <p className="measure"><Inline lang={lang} text={drawing.text} /></p>
+      <Actions lang={lang} links={[drawing.action]} />
     </div>
-    <Photo eager lang={lang} media={image} />
   </div>
+)
+
+const Wide = ({ lang, image }: Of<'wide'>) => (
+  <div className="wrap wide-photo"><Photo lang={lang} media={image} /></div>
 )
 
 const Head = ({ lang, title, lead }: Of<'head'>) => (
@@ -47,18 +58,6 @@ const Head = ({ lang, title, lead }: Of<'head'>) => (
       <p className="lead"><Inline lang={lang} text={lead} /></p>
     </div>
   </div>
-)
-
-/** Every standard piece side by side, at one scale. */
-const Lineup = ({ lang, title, text, action }: Of<'lineup'>) => (
-  <Section title={title} pale>
-    <p className="measure"><Inline lang={lang} text={text} /></p>
-    <ul className="lineup">
-      {products.cobbles.map((p) => <li key={p.size}><Stone size={p.size} />{size(p)}</li>)}
-      {products.kerbs.map((p) => <li key={p.size}><Stone kerb size={p.size} />{size(p)}</li>)}
-    </ul>
-    <Actions lang={lang} links={[action]} />
-  </Section>
 )
 
 const Split = ({ lang, title, text, image, list }: Of<'split'>) => (
@@ -96,7 +95,7 @@ const PhotoRow = ({ lang, title, text, images, action }: Of<'photos'>) => (
   </Section>
 )
 
-const Quotes = ({ lang, title, note }: Of<'quotes'>) => (
+const Quotes = ({ lang, title }: Of<'quotes'>) => (
   <Section title={title} pale>
     <div className="quotes">
       {quotes.filter((q) => q[lang]).map((q) => (
@@ -105,9 +104,7 @@ const Quotes = ({ lang, title, note }: Of<'quotes'>) => (
           <figcaption>{q.name}</figcaption>
         </figure>
       ))}
-    </div>
-    <p className="note"><Inline lang={lang} text={note} /></p>
-  </Section>
+    </div>  </Section>
 )
 
 const Contact = ({ lang, title, text }: Of<'contact'>) => (
@@ -165,14 +162,15 @@ const PriceTable = ({ lang, title, pieces, kerb }: { lang: Lang; title: string; 
   )
 }
 
-const Prices = ({ lang, cobbles, kerbs, notes, ask }: Of<'prices'>) => (
-  <Section>
+const Prices = ({ lang, cobbles, kerbs, intro, notes, ask, missing }: Of<'prices'>) => (  <Section>
+    <p className="measure prices-intro"><strong><Inline lang={lang} text={intro} /></strong></p>
     <div className="tables">
       <PriceTable lang={lang} title={cobbles} pieces={products.cobbles} />
       <PriceTable kerb lang={lang} title={kerbs} pieces={products.kerbs} />
     </div>
     <ul className="measure">{notes.map((n, i) => <li key={i}><Inline lang={lang} text={n} /></li>)}</ul>
     <p className="notice"><Inline lang={lang} text={ask} /></p>
+    <p className="placeholder">{missing}</p>
     <Contacts lang={lang} />
   </Section>
 )
@@ -228,7 +226,7 @@ const render = (block: Block, lang: Lang) => {
   switch (block.blockType) {
     case 'hero': return <Hero {...block} lang={lang} />
     case 'head': return <Head {...block} lang={lang} />
-    case 'lineup': return <Lineup {...block} lang={lang} />
+    case 'wide': return <Wide {...block} lang={lang} />
     case 'split': return <Split {...block} lang={lang} />
     case 'products': return <ProductCards {...block} lang={lang} />
     case 'photos': return <PhotoRow {...block} lang={lang} />

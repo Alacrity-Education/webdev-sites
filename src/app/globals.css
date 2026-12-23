@@ -63,14 +63,14 @@ main:focus { outline: none; }
 .frame img { display: block; width: 100%; height: 100%; object-fit: cover; scale: 1.025; }
 
 /* First screen */
-.hero { display: grid; grid-template-columns: minmax(0, 1fr); }
-.hero-text { padding: 2.5rem 1.25rem; }
-.hero .lead { margin-top: 1.25rem; }
-.hero .frame { aspect-ratio: 22 / 15; }
+.hero { background: var(--pale); padding: clamp(2.5rem, 4vw, 3.5rem) 0 clamp(2.5rem, 4vw, 3.5rem); }
+.hero .lead { margin-top: 1.25rem; max-width: 46rem; }
+.hero .stone { stroke: var(--pale); }
+.hero h2 { margin-top: 2.5rem; }
+.wide-photo { padding-block: clamp(2.75rem, 5vw, 4.5rem); }
+.wide-photo .frame { aspect-ratio: 22 / 15; }
 @media (min-width: 900px) {
-  .hero { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
-  .hero-text { align-self: center; padding: 3rem 3rem 3rem max(1.25rem, 50vw - 600px); }
-  .hero .frame { aspect-ratio: auto; height: clamp(26rem, 41vw, 40rem); }
+  .wide-photo .frame { aspect-ratio: auto; height: clamp(24rem, 40vw, 34rem); }
 }
 .page-head { padding: clamp(2.5rem, 5vw, 4.5rem) 0 0; }
 .page-head .lead { max-width: 48rem; margin-top: 1.25rem; }
@@ -133,6 +133,7 @@ main:focus { outline: none; }
 .note { margin-top: 1.5rem; font-size: 1rem; color: var(--soft); }
 
 /* Prices */
+.prices-intro { margin-bottom: 1.75rem; }
 .tables { display: grid; gap: 2.5rem 4rem; grid-template-columns: minmax(0, 1fr); align-items: start; margin-bottom: 2rem; }
 @media (min-width: 1000px) { .tables { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }

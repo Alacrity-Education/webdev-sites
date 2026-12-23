@@ -8,9 +8,6 @@
       "blockType": "hero",
       "title": "Kockakő és szegélykő andezitből",
       "lead": "A gyergyóújfalusi Cubicstone Andezit kockakövet, szegélyköveket, térköveket és járólapokat készít természetes andezitből, szabványos vagy egyedi méretben.",
-      "image": {
-        "$ref": "media/147"
-      },
       "actions": [
         {
           "label": "Árak 2026",
@@ -20,15 +17,20 @@
           "label": "Referenciák",
           "href": "/hu/referenciak"
         }
-      ]
+      ],
+      "drawing": {
+        "title": "Tíz szabványos méret",
+        "text": "Négy kockakő és hat szegélykő, azonos léptékben rajzolva. Más méretek rendelésre készülnek.",
+        "action": {
+          "label": "Az összes méret",
+          "href": "/hu/meretek"
+        }
+      }
     },
     {
-      "blockType": "lineup",
-      "title": "Tíz szabványos méret",
-      "text": "Négy kockakő és hat szegélykő, azonos léptékben rajzolva. Más méretek rendelésre készülnek.",
-      "action": {
-        "label": "Az összes méret",
-        "href": "/hu/meretek"
+      "blockType": "wide",
+      "image": {
+        "$ref": "media/147"
       }
     },
     {
@@ -111,13 +113,12 @@
     },
     {
       "blockType": "quotes",
-      "title": "Ajánlások",
-      "note": "A cég [hivatalos honlapján](https://www.cubicstoneandezit.ro/hu/) közzétett, dátum nélküli ajánlások."
+      "title": "Ajánlások"
     },
     {
       "blockType": "contact",
       "title": "Rendelés, ajánlatkérés",
-      "text": "Hívjon vagy írjon, és adja meg, melyik termékre, milyen méretben és hány darabra van szüksége. A 2026-ra közzétett árakról telefonon kérjen megerősítést."
+      "text": "Hívjon vagy írjon, és adja meg, melyik termékre, milyen méretben és hány darabra van szüksége. A 2026-os árakról telefonon kérjen megerősítést."
     }
   ],
   "meta": {

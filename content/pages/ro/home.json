@@ -8,9 +8,6 @@
       "blockType": "hero",
       "title": "Piatră cubică și borduri din andezit",
       "lead": "Cubicstone Andezit, din Suseni, județul Harghita, produce piatră cubică, borduri, pavele și dale din andezit natural, la dimensiuni standard sau la comandă.",
-      "image": {
-        "$ref": "media/147"
-      },
       "actions": [
         {
           "label": "Prețuri 2026",
@@ -20,15 +17,20 @@
           "label": "Referințe",
           "href": "/referinte"
         }
-      ]
+      ],
+      "drawing": {
+        "title": "Zece dimensiuni standard",
+        "text": "Patru de piatră cubică și șase de borduri, desenate la aceeași scară. Alte dimensiuni se fac la comandă.",
+        "action": {
+          "label": "Toate dimensiunile",
+          "href": "/dimensiuni"
+        }
+      }
     },
     {
-      "blockType": "lineup",
-      "title": "Zece dimensiuni standard",
-      "text": "Patru de piatră cubică și șase de borduri, desenate la aceeași scară. Alte dimensiuni se fac la comandă.",
-      "action": {
-        "label": "Toate dimensiunile",
-        "href": "/dimensiuni"
+      "blockType": "wide",
+      "image": {
+        "$ref": "media/147"
       }
     },
     {
@@ -111,13 +113,12 @@
     },
     {
       "blockType": "quotes",
-      "title": "Recomandări",
-      "note": "Recomandări publicate de firmă pe [site-ul oficial](https://www.cubicstoneandezit.ro/), fără dată."
+      "title": "Recomandări"
     },
     {
       "blockType": "contact",
       "title": "Comandă sau ofertă",
-      "text": "Sunați sau scrieți și spuneți ce piesă vă trebuie, la ce dimensiune și câte bucăți. Prețurile publicate pentru 2026 se confirmă la telefon."
+      "text": "Sunați sau scrieți și spuneți ce piesă vă trebuie, la ce dimensiune și câte bucăți. Prețurile pentru 2026 se confirmă la telefon."
     }
   ],
   "meta": {
