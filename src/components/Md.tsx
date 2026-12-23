@@ -10,7 +10,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
-    .replace(/(\d) (?=(?:de ani|mm|cm|mp|dB|ani|kg|W\/|°C|%|(?:iunie|august|noiembrie|decembrie))(?!\p{L}))/gu, '$1\u00A0')
+    .replace(/(\d) (?=(?:de ani|mm|cm|mp|m²|dB|ani|kg|W(?:\/m²K)?|V|Pa|MHz|°C|%|(?:iunie|august|noiembrie|decembrie))(?!\p{L}))/gu, '$1\u00A0')
     .replace(/((?:(?<!\p{L})[Nn]r\.|(?<!\p{L})S|RAL|ISO|Str\.|Bd\.|Uf|=|până la)) (?=[\d\p{L}=])/gu, '$1\u00A0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */

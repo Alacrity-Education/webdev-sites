@@ -39,6 +39,7 @@ The original bar is flat; the real groups stand in a side column. Both are joine
 - Vitralii 01, 10 and 15 are left out: a cartoon-like figure, a person's reflection, another company's name on the protective film.
 - Colour 38 has the same name and number as colour 5 and is shown once.
 - Accessory photos with a child or a pet are left out.
+- Bent glass for the ornamental panels comes from the text on the glass sheet (`usi/2/1sticle.jpg`).
 - All photos are linked. The logo (without the small slogan) and the 31 door drawings are redrawn as SVG.
 
 ## For the next site
