@@ -7,6 +7,8 @@ export type Hero = {
   image?: Media
   /** CSS object-position for the cropped photo. */
   focus?: string
+  /** Front page: the other photos of the row. */
+  more?: Media[]
   actions?: Action[]
 }
 export type Contact = { name: string; phones: Action[]; email: Action; address: string[] }

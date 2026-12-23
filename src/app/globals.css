@@ -1,5 +1,5 @@
 /* Colours from the company's logo: its dark teal for headings and flat areas, and a light tint of it.
-   Motif: the notched end of the band in the logo, on the first photo and as list marks. */
+   Motif: the notched end of the band in the logo, as list marks. */
 :root {
   --ink: #263130;
   --teal: #154846;
@@ -31,7 +31,7 @@ p { text-wrap: pretty; }
 :where(main a) { color: var(--teal); }
 :where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
-:is(.site-footer, .hero-home, .offer) :focus-visible { outline-color: #fff; }
+:is(.site-footer, .offer) :focus-visible { outline-color: #fff; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 .wrap { width: min(100% - 2 * var(--gutter), 76rem); margin-inline: auto; }
@@ -74,25 +74,14 @@ a[href^='tel:'] { white-space: nowrap; }
 .hero-split img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 @media (min-width: 56rem) { .hero-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 
-/* Front page: the photo has the pointed edge of the band in the logo */
-.hero-home { padding-top: 0; background: var(--teal); color: #fff; }
-.hero-home h1 { color: #fff; }
-.hero-home .hero-text { padding-block: .25rem 2.5rem; }
-.hero-home figure { order: -1; margin-inline: calc(-1 * var(--gutter)); }
-.hero-home img { aspect-ratio: 4 / 3; clip-path: polygon(0 0, 100% 0, 100% 92%, 50% 100%, 0 92%); }
-.hero-home .btn { border-color: #fff; background: #fff; color: var(--teal); }
-.hero-home .btn:hover { border-color: var(--mint); background: var(--mint); }
-.hero-home .btn-line { background: transparent; color: #fff; }
-.hero-home .btn-line:hover { border-color: #fff; background: #fff; color: var(--teal); }
-@media (min-width: 40rem) and (max-width: 55.98rem) { .hero-home img { aspect-ratio: 16 / 9; } }
-@media (min-width: 56rem) {
-  .hero-home .hero-split { grid-template-columns: minmax(0, 1fr) minmax(0, 44rem); gap: clamp(1.5rem, 3vw, 3rem); }
-  .hero-home .hero-text { padding-block: 2.5rem; }
-  /* the photo runs to the right edge of the screen */
-  .hero-home figure { order: 0; margin-inline: 0 min(-1 * var(--gutter), (76rem - 100vw) / 2); }
-  .hero-home img { aspect-ratio: auto; height: clamp(27rem, 38vw, 36rem); clip-path: polygon(12% 0, 100% 0, 100% 100%, 12% 100%, 0 50%); }
-}
-@media (min-width: 56rem) and (max-width: 74.98rem) { .hero-home .hero-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .hero-home h1 { font-size: 2.5rem; } }
+/* Front page: a row of photos from edge to edge, the title and the text on white under it. Phones show the first photo only. */
+.hero-home { padding-top: 0; }
+.hero-photos { display: grid; gap: .5rem; }
+.hero-photos img { width: 100%; aspect-ratio: 4 / 3; max-height: 27rem; object-fit: cover; }
+.hero-photos img + img { display: none; }
+.hero-home .hero-text { padding-top: clamp(1.75rem, 3.5vw, 2.75rem); }
+.hero-home h1 { max-width: 60rem; }
+@media (min-width: 40rem) { .hero-photos { grid-template-columns: repeat(3, minmax(0, 1fr)); } .hero-photos img + img { display: block; } }
 
 /* Sections */
 .band { padding-block: var(--space); }
