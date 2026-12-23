@@ -60,8 +60,8 @@ main:focus { outline: none; }
 }
 
 /* first screen: photograph on the left, flat yellow on the right, one slanted edge between them */
-.hero { display: grid; grid-template-columns: minmax(0, 58fr) minmax(0, 42fr); background: var(--yellow); }
-.hero-photo { width: 100%; height: clamp(26rem, 42vw, 36rem); object-fit: cover; clip-path: polygon(0 0, 100% 0, calc(100% - var(--slant)) 100%, 0 100%); }
+.hero { display: grid; grid-template-columns: minmax(0, 58fr) minmax(0, 42fr); min-height: clamp(26rem, 42vw, 36rem); background: var(--yellow); }
+.hero-photo { width: 100%; height: 0; min-height: 100%; object-fit: cover; clip-path: polygon(0 0, 100% 0, calc(100% - var(--slant)) 100%, 0 100%); }
 .hero-text { align-self: center; max-width: 36rem; padding: 2rem 2.5rem 2rem 1.75rem; }
 .hero-text > * + * { margin-top: 1.25rem; }
 .on-yellow { color: var(--ink); font-weight: 600; display: inline-block; padding-block: 0.4rem; }
@@ -131,8 +131,8 @@ figcaption { margin-top: 0.5rem; font-size: 1rem; color: var(--soft); }
   .hero-text { padding-right: 1.25rem; }
 }
 @media (max-width: 900px) {
-  .hero { grid-template-columns: minmax(0, 1fr); }
-  .hero-photo { height: clamp(13rem, 46vw, 24rem); clip-path: polygon(0 0, 100% 0, 100% calc(100% - 1.75rem), 0 100%); }
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .hero-photo { height: clamp(13rem, 46vw, 24rem); min-height: 0; clip-path: polygon(0 0, 100% 0, 100% calc(100% - 1.75rem), 0 100%); }
   .hero-text { max-width: none; padding: 1.25rem 1.25rem 1.75rem; }
   .split { grid-template-columns: minmax(0, 1fr); }
   .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -151,6 +151,8 @@ figcaption { margin-top: 0.5rem; font-size: 1rem; color: var(--soft); }
 }
 @media (max-width: 480px) {
   .gallery { gap: 0.6rem; }
+  .viewer-bar { gap: 0.4rem; padding-inline: 0.6rem; font-size: 1rem; }
+  .viewer-bar button { padding-inline: 0.6rem; }
   .years div { grid-template-columns: minmax(0, 1fr); }
   .hero-text .btn { width: 100%; }
 }
