@@ -1,0 +1,89 @@
+{
+  "id": 19,
+  "slug": "evaluare-gratuita",
+  "title": "Evaluare gratuită",
+  "_status": "published",
+  "hero": {
+    "title": "Evaluare gratuită",
+    "lead": "Aflați prețul corect al proprietății dumneavoastră. Completați formularul, iar agenția vă contactează în cel mai scurt timp.",
+    "actions": [
+      {
+        "label": "Formularul de evaluare",
+        "href": "https://www.imobiliarexpert.ro/evaluare.php"
+      },
+      {
+        "label": "0742 035 555",
+        "href": "tel:+40742035555"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "rows",
+      "title": "Ce completați în formular",
+      "items": [
+        {
+          "label": "Date de contact",
+          "text": "nume, adresă de e-mail și telefon"
+        },
+        {
+          "label": "Proprietatea",
+          "text": "localitatea și adresa"
+        },
+        {
+          "label": "Tipul",
+          "text": "teren, casă, spațiu comercial, spațiu industrial, bloc de birouri sau hotel"
+        },
+        {
+          "label": "Suprafețe",
+          "text": "suprafața terenului și suprafața imobilului"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "id": "adauga",
+      "tone": "pale",
+      "title": "Adăugați o ofertă sau o cerere",
+      "text": [
+        "Vindeți sau închiriați? Trimiteți oferta. Căutați ceva anume? Trimiteți o cerere."
+      ],
+      "items": [
+        {
+          "label": "Tranzacția",
+          "text": "ofertă sau cerere, de vânzare sau de închiriere"
+        },
+        {
+          "label": "Locul",
+          "text": "localitatea, zona și adresa"
+        },
+        {
+          "label": "Proprietatea",
+          "text": "tipul imobilului, numărul de camere, suprafața și prețul în euro"
+        },
+        {
+          "label": "Prezentarea",
+          "text": "fotografii și o descriere"
+        },
+        {
+          "label": "Date de contact",
+          "text": "nume, telefon și adresă de e-mail"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Adaugă ofertă sau cerere",
+          "href": "https://www.imobiliarexpert.ro/adauga.php"
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Preferați să vorbiți cu cineva?",
+      "text": "Sunați și descrieți proprietatea la telefon."
+    }
+  ],
+  "meta": {
+    "description": "Evaluare gratuită a proprietății: teren, casă, spațiu comercial sau industrial, birouri, hotel. Trimiteți și oferte sau cereri către Imobiliar Expert Grup."
+  }
+}
