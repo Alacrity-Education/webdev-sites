@@ -1,0 +1,129 @@
+{
+  "id": 3,
+  "slug": "programe-de-instruiri",
+  "title": "Programe de instruiri",
+  "_status": "published",
+  "hero": {
+    "title": "Programe de instruiri",
+    "lead": "Certificarea IPC de instructori și specialiști pentru realizarea și inspecția de calitate a aplicațiilor electrice și electronice.",
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "mailto:office@lg-advice.ro?subject=Cerere%20de%20ofert%C4%83%20programe%20IPC&body=Program%3A%20programe%20IPC%0D%0AInstructor%20sau%20specialist%3A%20%0D%0ANum%C4%83r%20de%20participan%C8%9Bi%3A%20%0D%0ALocul%20dorit%3A%20%0D%0AFirma%3A%20%0D%0ATelefon%3A%20%0D%0A"
+      },
+      {
+        "label": "0745 085 227",
+        "href": "tel:0745 085 227"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "programmes",
+      "title": "Alegeți programul",
+      "groups": [
+        {
+          "label": "Asamblarea și inspecția aplicațiilor electronice",
+          "items": [
+            {
+              "what": "Inspectează plăci echipate",
+              "code": "IPC-A-610",
+              "note": "Acceptabilitatea ansamblurilor electronice",
+              "href": "/ipc-a-610"
+            },
+            {
+              "what": "Lipește componente și fire",
+              "code": "IPC J-STD-001",
+              "note": "Cerințe pentru ansamblurile electrice și electronice lipite",
+              "href": "/ipc-j-std-001"
+            },
+            {
+              "what": "Repară și modifică plăci",
+              "code": "IPC-7711/7721",
+              "note": "Refacerea, modificarea și reparația ansamblurilor electronice",
+              "href": "/ipc-7711-7721"
+            },
+            {
+              "what": "Realizează cabluri și ansambluri de fire",
+              "code": "IPC/WHMA-A-620",
+              "note": "Cerințe și criterii de acceptare pentru cabluri și ansambluri de fire",
+              "href": "/ipc-whma-a-620"
+            }
+          ]
+        },
+        {
+          "label": "Fabricația de plăci cu circuite imprimate",
+          "items": [
+            {
+              "what": "Fabrică sau recepționează plăci neechipate",
+              "code": "IPC-A-600",
+              "note": "Acceptabilitatea plăcilor cu circuite imprimate",
+              "href": "/ipc-a-600"
+            },
+            {
+              "what": "Proiectează circuite imprimate",
+              "code": "Certified Interconnect Designer (CID)",
+              "note": "Certificare pentru proiectarea PCB, modulul de bază",
+              "href": "/certified-interconnect-designer"
+            }
+          ]
+        },
+        {
+          "label": "Expert în standarde",
+          "items": [
+            {
+              "what": "Are nevoie de un expert în standarde",
+              "code": "Certified Standard Expert (CSE)",
+              "note": "Expert certificat, fără obligația de a ține cursuri",
+              "href": "/certified-standard-expert"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Instructor, specialist sau expert?",
+      "facts": [
+        [
+          "Instructor certificat (CIT)",
+          "Urmează cursul complet. După examen poate instrui și certifica, la rândul său, specialiști."
+        ],
+        [
+          "Specialist certificat (CIS)",
+          "Urmează module separate, alese după nevoile firmei."
+        ],
+        [
+          "Expert certificat (CSE)",
+          "Dă examene din unul sau mai multe standarde. Nu este obligat să țină cursuri."
+        ]
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Certificarea se face online",
+      "text": [
+        "Examenele și certificatele sunt administrate pe platforma IPC EDGE 2.0. Certificatul apare în contul creat de participant pe [portalul de certificare IPC](https://my.ipcedge.org)."
+      ],
+      "missing": "calendarul sesiunilor și prețurile cursurilor."
+    },
+    {
+      "blockType": "text",
+      "tone": "solid",
+      "title": "Cursuri la sediul dumneavoastră",
+      "text": [
+        "Cursurile se pot ține la sediul firmei dumneavoastră, la momentul potrivit, sau în alte locații stabilite împreună."
+      ],
+      "actions": [
+        {
+          "label": "Externalizarea instruirilor",
+          "href": "/externalizarea-instruirilor"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Programele IPC de instruire și certificare: asamblare, lipire, inspecție, reparații, cabluri, circuite imprimate, proiectare PCB și expert în standarde."
+  }
+}

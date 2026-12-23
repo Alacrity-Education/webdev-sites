@@ -1,107 +1,37 @@
 {
-  "id": 21,
+  "id": 16,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Pentru cursuri, certificări și comenzi de standarde, sunați sau scrieți."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "contact",
+      "full": true,
+      "missing": "programul de lucru și politica de confidențialitate a firmei."
+    },
+    {
+      "blockType": "links",
+      "tone": "pale",
+      "title": "Ce să scrieți în mesaj",
+      "items": [
+        {
+          "label": "Vreți un curs",
+          "href": "mailto:office@lg-advice.ro?subject=Cerere%20de%20ofert%C4%83%20programe%20IPC&body=Program%3A%20programe%20IPC%0D%0AInstructor%20sau%20specialist%3A%20%0D%0ANum%C4%83r%20de%20participan%C8%9Bi%3A%20%0D%0ALocul%20dorit%3A%20%0D%0AFirma%3A%20%0D%0ATelefon%3A%20%0D%0A",
+          "text": "Scrieți programul, dacă doriți instructori sau specialiști, câți participanți sunt și unde ar avea loc cursul."
+        },
+        {
+          "label": "Vreți un standard",
+          "href": "mailto:office@lg-advice.ro?subject=Comand%C4%83%20de%20standarde%20IPC&body=Standardul%20dorit%3A%20%0D%0ALimba%3A%20%0D%0ANum%C4%83r%20de%20exemplare%3A%20%0D%0AFirma%3A%20%0D%0ATelefon%3A%20%0D%0A",
+          "text": "Scrieți codul standardului, limba și numărul de exemplare."
+        }
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "Contact L&G Advice Serv SRL: telefon 0745 085 227, office@lg-advice.ro, Str. Petre Antonescu 13, Sector 2, București."
+  }
 }
