@@ -66,7 +66,7 @@ export async function ContactStrip({ title, tone }: { title: string; tone?: 'pal
 const MAIL = ['Bună ziua,', '', 'Aș dori o ofertă pentru:', 'Fereastră sau ușă: ', 'Sistemul (One 4, One 6, One 6 Plus): ', 'Dimensiuni în mm (lățime x înălțime): ', 'Deschidere: ', 'Culoare: ', 'Cu montaj (da/nu): ', 'Localitatea: ', 'Telefon: ', '', 'Mulțumesc.']
 
 /** What to have ready for an offer; the e-mail opens with these points already written. */
-export async function Offer({ title, text, list, formUrl }: { title: string; text: string; list: string[]; formUrl: string }) {
+export async function Offer({ title, text, list, form }: { title: string; text: string; list: string[]; form: string }) {
   const c = await getContact()
   const mail = `mailto:${c.email}?subject=${encodeURIComponent('Cerere de ofertă tâmplărie PVC')}&body=${encodeURIComponent(MAIL.join('\r\n'))}`
   return (
@@ -84,10 +84,8 @@ export async function Offer({ title, text, list, formUrl }: { title: string; tex
             <a className="btn" href={mail}>
               Scrieți un e-mail
             </a>
-            <A className="btn btn-line" href={formUrl}>
-              Formular de contact
-            </A>
           </p>
+          <p className="muted">{joined(form)}</p>
         </div>
       </div>
     </section>

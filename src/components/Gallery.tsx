@@ -4,7 +4,7 @@ import React, { useRef, useState } from 'react'
 import type { Photo } from '@/types'
 
 /** Captioned photos that open enlarged in a <dialog>, with buttons, arrow keys and Escape.
- *  Without JavaScript each one is a plain link to the photo. */
+ *  No photo is a link: this site has no links to the official one. */
 export function Gallery({ photos, mosaic }: { photos: Photo[]; /** First photo large, captions only when enlarged. */ mosaic?: boolean }) {
   const dialog = useRef<HTMLDialogElement>(null)
   const [at, setAt] = useState<number | null>(null)
@@ -16,19 +16,17 @@ export function Gallery({ photos, mosaic }: { photos: Photo[]; /** First photo l
       <ul className={mosaic ? 'gallery mosaic' : 'gallery'}>
         {photos.map((p, n) => (
           <li key={p.image.id}>
-            <a
-              href={p.image.url}
-              onClick={(e) => {
-                if (e.metaKey || e.ctrlKey || e.shiftKey) return
-                e.preventDefault()
+            <button
+              onClick={() => {
                 setAt(n)
                 dialog.current?.showModal()
               }}
+              type="button"
             >
               <span className="sr">Măriți: </span>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img alt={p.image.alt} decoding="async" height={p.image.height} loading="lazy" sizes={mosaic && !n ? '(min-width: 60rem) 38rem, 92vw' : '(min-width: 60rem) 25rem, 46vw'} src={p.image.url} srcSet={p.image.small && `${p.image.small} 768w, ${p.image.url} ${p.image.width}w`} width={p.image.width} />
-            </a>
+            </button>
             {!mosaic && <p>{p.caption}</p>}
           </li>
         ))}

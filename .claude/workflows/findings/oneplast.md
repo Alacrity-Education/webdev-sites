@@ -13,9 +13,9 @@ Source: https://oneplast.ro/ and https://calculator.oneplast.ro/, read on 23 Dec
 | The six text tabs repeated on each product page | `/produse/materiale-si-intretinere`, once |
 | Galerie Foto (home page) | `/galerie`, five of the photos on the home page |
 | Produse & servicii (home page and `/servicii/`) | home page, "De la alegere la montaj" |
-| Certificari | `/certificari`, with the three PDF files linked |
-| Cariere | `/cariere`; the CV form is linked, not copied |
-| Contact | `/contact`; the form is linked, not copied |
+| Certificari | `/certificari`; the three documents are named, on request |
+| Cariere | `/cariere`; the page with the CV form is named in plain text |
+| Contact | `/contact`; the page with the form is named in plain text |
 | Calculator Prețuri | the highlighted button, linked and not copied |
 | Politica de confidentialitate | no form here collects data, so there is no link |
 | Blog | left out |
@@ -23,7 +23,7 @@ Source: https://oneplast.ro/ and https://calculator.oneplast.ro/, read on 23 Dec
 ## Questions for the firm
 
 - Where can customers visit: str. Uzinei nr. 65, or another address?
-- Which hardware is standard today, and which brands can be chosen?
+- Which hardware is standard, and which brands can be chosen?
 - Up to which thickness of glass does each system go?
 - Is One 6 Plus also offered through the calculator?
 - Which certificates are in force, for the profiles and for the finished windows?
@@ -43,8 +43,7 @@ Source: https://oneplast.ro/ and https://calculator.oneplast.ro/, read on 23 Dec
 - What class A and class B mean comes from the two profile certificates.
 - Certificates are shown with their dates, as documents of the profile maker, with a request to ask for the current ones.
 - One 6 Plus leads to the phone and the offer request: the calculator lists Klass 400 and Klass 600.
-- "Largest producer" claims are left out.
-- The official address in the footer is plain text, as asked in the brief.
+- The official address is plain text on every page and no document or photo links to it. Photos are shown from their address there.
 
 ## For the next site
 
