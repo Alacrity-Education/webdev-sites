@@ -1,0 +1,152 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Serviciile CRG ExpertConstruct: construcții civile, industriale și agrozootehnice, amenajări, instalații, consultanță tehnică și urbanistică, expertiză tehnică."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "De la certificatul de urbanism la finisaje. Pentru o ofertă, spuneți-ne ce lucrare aveți și unde este.",
+    "actions": [
+      {
+        "label": "Sunați: 0371 301 958",
+        "href": "tel:+40371301958"
+      },
+      {
+        "label": "Vedeți tarifele",
+        "href": "/tarife"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "offer",
+      "id": "constructii",
+      "title": "Construcții",
+      "groups": [
+        {
+          "title": "Construcții civile",
+          "list": [
+            "Clădiri cu destinație rezidențială sau comercială",
+            "Vile: individuale, duplexuri sau ansambluri",
+            "Mentenanță în construcții"
+          ]
+        },
+        {
+          "title": "Construcții industriale",
+          "list": [
+            "Hale din beton armat prefabricat sau monolit",
+            "Hale din metal",
+            "Hale cu structuri mixte"
+          ]
+        },
+        {
+          "title": "Construcții agrozootehnice",
+          "list": [
+            "Ferme de animale"
+          ]
+        },
+        {
+          "title": "Alte lucrări",
+          "list": [
+            "Alte lucrări de construcții, la cerere: [sunați-ne](tel:+40371301958)"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "amenajari",
+      "tone": "pale",
+      "title": "Amenajări, reabilitări și instalații",
+      "text": [],
+      "list": [
+        "demolări, consolidări, reabilitări și reparații;",
+        "amenajări interioare sau exterioare, peisagistică;",
+        "lucrări edilitare;",
+        "instalații electrice, inclusiv curenți slabi;",
+        "instalații sanitare și termice;",
+        "ventilație, aer condiționat, instalații de incendiu."
+      ],
+      "image": {
+        "$ref": "media/12"
+      },
+      "caption": "Reabilitare termică",
+      "actions": [
+        {
+          "label": "Tarife pentru aceste lucrări",
+          "href": "/tarife"
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "id": "consultanta",
+      "title": "Consultanță tehnică",
+      "groups": [
+        {
+          "title": "Consultanță tehnică de specialitate",
+          "list": [
+            "Furnizare de soluții tehnice"
+          ]
+        },
+        {
+          "title": "Consultanță urbanistică",
+          "list": [
+            "Întocmirea documentațiilor tehnice",
+            "Obținerea certificatului de urbanism, a avizelor de specialitate și a autorizației de construire"
+          ]
+        },
+        {
+          "title": "Expertiză tehnică",
+          "list": [
+            "Specialitățile A1, A2, A3",
+            "[Expertize realizate](/portofoliu#expertize)"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Dicționar de termeni",
+          "href": "/dictionar"
+        }
+      ]
+    },
+    {
+      "blockType": "index",
+      "tone": "pale",
+      "title": "Închirieri",
+      "intro": [
+        "Schele, cofraje și utilaje mici. Sunați pentru disponibilitate și preț."
+      ],
+      "items": [
+        {
+          "label": "Schelă",
+          "href": "/inchirieri#schela"
+        },
+        {
+          "label": "Multifuncțional Bobcat",
+          "href": "/inchirieri#bobcat"
+        },
+        {
+          "label": "Motopompă de apă",
+          "href": "/inchirieri#motopompa"
+        },
+        {
+          "label": "Mai compactor",
+          "href": "/inchirieri#mai-compactor"
+        },
+        {
+          "label": "Popi metalici",
+          "href": "/inchirieri#popi-metalici"
+        },
+        {
+          "label": "Panouri Doka",
+          "href": "/inchirieri#panouri-doka"
+        }
+      ]
+    }
+  ]
+}
