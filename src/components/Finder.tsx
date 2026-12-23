@@ -3,11 +3,14 @@ import { useEffect, useMemo, useState, type ReactNode } from 'react'
 
 import { connections, matchTowns, plain, stopKey, towns, type Connection } from '@content/routes'
 import { PhoneFirst } from './Bits'
+import { Combobox } from './Combobox'
 
 const HOME = 'Bârlad'
 /** Two villages have the same name: "Popeni (între Zorleni și Bursuci)". */
 const name = (key: string) => key.replace(/ \(.*/, '')
 const detail = (key: string, place: string) => place || /\((.*)\)/.exec(key)?.[1] || ''
+/** The name of the town that was typed, or nothing while the text still fits several names. */
+const same = (found: string[] | null) => (new Set(found?.map(name)).size === 1 ? name(found![0]!) : '')
 
 function Row({ c, pair }: { c: Connection; pair: boolean }) {
   const leave = detail(stopKey(c.from), c.from.place)
@@ -55,6 +58,11 @@ export function Finder({ title, intro, photo, note }: { title: string; intro?: R
   const start = plain(from) ? matchTowns(from) : null
   const end = plain(to) ? matchTowns(to) : null
   const list = useMemo(() => connections(start, end), [from, to]) // eslint-disable-line react-hooks/exhaustive-deps
+  // Towns with a direct service to or from the one in the other field, offered first in its list.
+  const direct = useMemo(() => ({
+    from: same(end) ? towns.filter((t) => connections([t], end).length) : [],
+    to: same(start) ? towns.filter((t) => connections(start, [t]).length) : [],
+  }), [from, to]) // eslint-disable-line react-hooks/exhaustive-deps
   const fromHome = start?.length === 1 && start[0] === HOME && !end
   const elsewhere = fromHome ? connections(['Tulcea'], null) : []
   const pair = !!end
@@ -83,19 +91,33 @@ export function Finder({ title, intro, photo, note }: { title: string; intro?: R
               r.focus({ preventScroll: true })
             }}
           >
-            <label>
-              <span>Din localitatea</span>
-              <input list="localitati" value={from} onChange={(e) => change(e.target.value, to)} onFocus={(e) => e.target.select()} autoComplete="off" />
-            </label>
+            <Combobox
+              label="Din localitatea"
+              value={from}
+              onChange={(de) => change(de, to)}
+              options={towns}
+              first={direct.from}
+              firstLabel={`Direct spre ${same(end)}`}
+              restLabel="Alte localități"
+              match={matchTowns}
+              none="Localitatea nu apare în orare."
+            />
             <button type="button" className="swap" aria-label="Schimbă plecarea cu destinația" onClick={() => change(to, from)}>
               <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M8 20V5M4 9l4-4 4 4M16 4v15M12 15l4 4 4-4" /></svg>
             </button>
-            <label>
-              <span>Spre</span>
-              <input list="localitati" value={to} placeholder="de ex. Brașov" onChange={(e) => change(from, e.target.value)} onFocus={(e) => e.target.select()} autoComplete="off" />
-            </label>
+            <Combobox
+              label="Spre"
+              value={to}
+              onChange={(la) => change(from, la)}
+              options={towns}
+              first={direct.to}
+              firstLabel={`Direct din ${same(start)}`}
+              restLabel="Alte localități"
+              match={matchTowns}
+              placeholder="de ex. Brașov"
+              none="Localitatea nu apare în orare."
+            />
             <button type="submit" className="btn btn-go">Vezi orele</button>
-            <datalist id="localitati">{towns.map((t) => <option key={t} value={t} />)}</datalist>
           </form>
         </div>
         {photo && <div className="hero-photo">{photo}</div>}

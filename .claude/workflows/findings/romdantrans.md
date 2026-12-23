@@ -46,6 +46,9 @@ Files of 300 to 1000 KB were made smaller (`public/images/`); lighter ones are l
 
 ## For the next site
 
+- `src/components/Combobox.tsx` with `combobox.css` is a searchable dropdown for town fields, instead of a native `<datalist>`. It knows nothing about this site:
+  give it the options, the matching function and, if wanted, the options to offer first. It uses the colour variables of `globals.css`.
+- On a phone, closing the keyboard takes the focus from the field without giving it to anything else. A list that closes on every loss of focus then loses the tap.
 - Two villages can share a name on one route (Popeni). Give each its own search key.
 - When only one direction is published, the search should say so instead of "no direct service".
 - In zsh, write `"${B}:path"` for `git show`; `$B:t` is read as a modifier.

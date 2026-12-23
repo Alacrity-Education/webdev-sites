@@ -1,0 +1,26 @@
+/* Text field with a list. Uses the site's --blue, --deep, --ink, --soft, --line and --tint; the field itself keeps the form's own style. */
+.cb { min-width: 0; }
+.cb > label { display: block; }
+.cb-field { position: relative; }
+.cb .cb-field > input { padding-right: 78px; text-overflow: ellipsis; }
+.cb .cb-field > input:placeholder-shown { padding-right: 42px; }
+.cb-clear, .cb-arrow { position: absolute; top: 0; bottom: 0; width: 38px; padding: 0; display: grid; place-items: center; background: none; border: 0; border-radius: 6px; color: var(--soft); cursor: pointer; touch-action: manipulation; }
+.cb-arrow { right: 2px; color: var(--deep); }
+.cb-clear { right: 40px; }
+.cb-clear:hover, .cb-arrow:hover { color: var(--blue); }
+.cb-arrow[aria-expanded='true'] svg { rotate: 180deg; }
+.cb-list { position: absolute; z-index: 20; top: calc(100% + 6px); left: 0; right: 0; max-height: 380px; overflow: hidden auto; overscroll-behavior: contain; background: #fff; color: var(--ink); border: 1px solid var(--line); border-radius: 6px; box-shadow: 0 10px 28px rgb(0 0 0 / 0.28); font-size: 1.125rem; line-height: 1.3; -webkit-user-select: none; user-select: none; }
+.cb-heading { position: sticky; top: 0; z-index: 1; padding: 0.5rem 0.9rem; background: var(--tint); color: var(--deep); font-size: 1rem; font-weight: 700; }
+.cb-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; min-height: 44px; padding: 0.4rem 0.9rem; cursor: pointer; touch-action: manipulation; }
+.cb-row + .cb-row { border-top: 1px solid var(--line); }
+.cb-row > span { min-width: 0; overflow-wrap: anywhere; }
+.cb-row small { font-size: 1rem; color: var(--soft); }
+.cb-row mark { background: none; color: var(--blue); font-weight: 800; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.18em; }
+.cb-row svg { flex: none; color: var(--blue); }
+.cb-row[aria-selected='true'] { font-weight: 700; }
+@media (hover: hover) { .cb-row:hover { background: var(--tint); } }
+.cb-row[data-active] { background: var(--deep); }
+.cb-row[data-active], .cb-row[data-active] :is(mark, small, svg) { color: #fff; }
+.cb-none { padding: 0.8rem 0.9rem; }
+@media (scripting: none) { .cb-clear, .cb-arrow { display: none; } }
+@media (forced-colors: active) { .cb-row[data-active] { outline: 3px solid Highlight; outline-offset: -3px; } }
