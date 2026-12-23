@@ -1,0 +1,41 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
+  "title": "Contact",
+  "meta": {
+    "description": "Megaflex, str. Crinului nr. 24, Reghin, județul Mureș. Comenzi: +40 745 773 662, +40 744 147 392, +40 733 947 119, office@megaflex.ro."
+  },
+  "hero": {
+    "title": "Contact",
+    "lead": "Pentru comenzi, sunați la secretariat sau la vânzări. Ne puteți scrie și pe e-mail."
+  },
+  "layout": [
+    {
+      "blockType": "contact"
+    },
+    {
+      "blockType": "offer",
+      "id": "oferta",
+      "tone": "pale",
+      "title": "Cereți o ofertă",
+      "text": "Ca să primiți mai repede un răspuns, scrieți de la început:",
+      "items": [
+        "pe ce produs se lipește eticheta",
+        "dimensiunea etichetei",
+        "materialul, dacă îl știți deja",
+        "cantitatea",
+        "dacă aveți grafica, un logo sau doar o mostră"
+      ],
+      "note": "Lista este o propunere, nu o cerință a firmei. Butonul deschide un e-mail în care aceste rubrici sunt deja scrise.",
+      "form": {
+        "label": "Formularul de contact de pe megaflex.ro",
+        "href": "https://megaflex.ro/contact.php"
+      }
+    },
+    {
+      "blockType": "map",
+      "title": "Unde suntem"
+    }
+  ]
+}

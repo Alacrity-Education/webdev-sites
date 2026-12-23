@@ -1,0 +1,135 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Megaflex Reghin | Etichete autoadezive în rolă",
+    "description": "Megaflex, tipografie flexografică din Reghin, județul Mureș: etichete autoadezive tipărite, pretipărite și cu coduri de bare, în rolă, plus design grafic."
+  },
+  "hero": {
+    "title": "Etichete autoadezive tipărite în rolă",
+    "lead": "Megaflex este o tipografie flexografică din Reghin, județul Mureș. Tipărim etichete personalizate pentru orice domeniu, de la cel alimentar până la cel industrial.",
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact#oferta"
+      },
+      {
+        "label": "Vedeți produsele",
+        "href": "/produse"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "title": "Ce tipărim",
+      "items": [
+        {
+          "title": "Etichete tipărite",
+          "text": "Etichete personalizate, pe role, pentru ambalarea produselor.",
+          "media": {
+            "$ref": "media/1"
+          },
+          "focus": "64% 50%",
+          "href": "/produse#tiparite"
+        },
+        {
+          "title": "Etichete pretipărite",
+          "text": "Primiți eticheta cu logo-ul și culorile dvs. Data, ora sau lotul le imprimați singuri, în zona lăsată goală.",
+          "media": {
+            "$ref": "media/2"
+          },
+          "focus": "100% 50%",
+          "href": "/produse#pretiparite"
+        },
+        {
+          "title": "Preț și coduri de bare",
+          "text": "Role cu spații ștanțate, pe care imprimați lotul, data de expirare și codul de bare.",
+          "media": {
+            "$ref": "media/3"
+          },
+          "focus": "0% 50%",
+          "href": "/produse#pret-coduri-bare"
+        }
+      ]
+    },
+    {
+      "blockType": "specs",
+      "items": [
+        {
+          "title": "Suport",
+          "values": [
+            "hârtie autoadezivă",
+            "polietilenă",
+            "carton",
+            "film",
+            "PVC"
+          ]
+        },
+        {
+          "title": "Adeziv",
+          "values": [
+            "permanent",
+            "extra permanent",
+            "deep freeze"
+          ]
+        },
+        {
+          "title": "Tipar",
+          "values": [
+            "4–6 culori",
+            "lăcuire"
+          ]
+        },
+        {
+          "title": "Format",
+          "values": [
+            "în rolă"
+          ]
+        }
+      ],
+      "note": "Date de pe pagina [Produse](https://megaflex.ro/produse.php) a site-ului oficial, care nu este datată. Confirmați-le la telefon înainte de comandă.",
+      "title": "Din ce se face eticheta",
+      "tone": "pale"
+    },
+    {
+      "blockType": "split",
+      "title": "Aveți doar o mostră a etichetei?",
+      "text": [
+        "Nicio problemă: Megaflex poate recrea eticheta după ea.",
+        "Departamentul grafic poate proiecta eticheta pornind de la logo-ul dvs. sau vă ajută cu proiectarea completă și cu aspectul produsului."
+      ],
+      "actions": [
+        {
+          "label": "Design grafic",
+          "href": "/produse#design"
+        }
+      ],
+      "drawing": "sample"
+    },
+    {
+      "blockType": "split",
+      "title": "Utilaj flexografic cu 6+1 culori",
+      "text": [
+        "Pe el tipărim filmul și îl transformăm direct în etichete. Un sistem de uscare îi permite viteze comparabile cu ale echipamentelor în linie."
+      ],
+      "actions": [
+        {
+          "label": "Tehnologie",
+          "href": "/tehnologie"
+        }
+      ],
+      "media": {
+        "$ref": "media/4"
+      },
+      "flip": true
+    },
+    {
+      "blockType": "order",
+      "title": "…noi punem preț pe etichetă!",
+      "text": "Sunați sau scrieți-ne ce etichete vă trebuie."
+    }
+  ]
+}
