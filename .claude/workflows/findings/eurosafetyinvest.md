@@ -41,3 +41,4 @@ founded, CUI and trade register number, certificates in force, photos of the pre
 - Products with no code and the same name need a label ("poza 2") in an order list.
 - Put pictures already downloaded for checking into the cache of `tools/lib.mjs` (sha1 of the address): the browser tests then ask the source for nothing.
 - Five long group names, two links, a search icon and a button fit at 1280 px with a semi-condensed font at 15 px and a 40 px logo.
+- `:target` styles do not apply after a `next/link` click. Search results that should mark one product need a plain `<a href>`.

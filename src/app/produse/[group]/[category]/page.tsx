@@ -110,7 +110,7 @@ export default async function CategoryPage(args: Args) {
             <section>
               <h2>Cu sigla firmei dumneavoastră</h2>
               <p>
-                Articolele textile se pot inscripționa prin serigrafie, transfer termic sau broderie, în una sau mai multe culori. <Link href="/inscriptionare">Confecții și inscripționare</Link>
+                Articolele textile se pot inscripționa prin serigrafie, transfer termic sau broderie, într-una sau mai multe culori. <Link href="/inscriptionare">Confecții și inscripționare</Link>
               </p>
             </section>
           )}

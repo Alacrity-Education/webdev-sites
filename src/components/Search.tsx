@@ -1,5 +1,4 @@
 'use client'
-import Link from 'next/link'
 import React, { useEffect, useMemo, useState } from 'react'
 
 export type Entry = { t: string; k: string; c: string; h: string; w: string }
@@ -62,7 +61,8 @@ export const Search: React.FC<{ phone: string }> = ({ phone }) => {
         <ul className="results">
           {found.slice(0, LIMIT).map((e) => (
             <li key={e.h + e.t}>
-              <Link href={e.h}>{e.t}</Link>
+              {/* A plain link: the browser marks the product (:target) only after a full page load. */}
+              <a href={e.h}>{e.t}</a>
               <span>{e.k}</span>
               <small>{e.c}</small>
             </li>
