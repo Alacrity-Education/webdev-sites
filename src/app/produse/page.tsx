@@ -3,7 +3,7 @@ import { Call } from '@/components/Call'
 import { Picture } from '@/components/Picture'
 import { PageHead } from '@/components/RenderPage'
 import { Search } from '@/components/Search'
-import { getCatalog } from '@/data/site'
+import { getCatalog, getPage } from '@/data/site'
 import { pageMetadata } from '@/utilities/siteMetadata'
 
 export const metadata = pageMetadata({
@@ -13,7 +13,8 @@ export const metadata = pageMetadata({
 })
 
 export default async function Products() {
-  const catalog = await getCatalog()
+  const [catalog, green] = await Promise.all([getCatalog(), getPage('seko-green-line')])
+  const photo = green!.layout.map((b) => ('image' in b ? b.image : undefined)).find(Boolean)
   return (
     <>
       <PageHead hero={{ title: 'Categorii produse', lead: 'Alegeți categoria utilajului sau căutați o marcă ori un model.' }} />
@@ -32,6 +33,15 @@ export default async function Products() {
                 </div>
               </li>
             ))}
+            <li>
+              {photo && <Picture alt="" media={photo} />}
+              <div>
+                <h2>
+                  <Link href="/seko-green-line">Compostare: Seko Green Line</Link>
+                </h2>
+                <p>Seko</p>
+              </div>
+            </li>
           </ul>
           <Call />
         </div>

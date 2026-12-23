@@ -24,6 +24,7 @@ Romanian only. 50 pages, about 330 pictures.
 - 191 models and 21 stock machines are data: `content/catalog/*.json` (one file per category) and `content/stock/*.json`.
 - Table headings and feature lists are in Romanian; figures are those published. Tables published as pictures were transcribed by eye.
 - In the Rinieri tables, columns marked only by a symbol are shown where the symbol is clear, and left out otherwise.
+- Arbos 5100 and Arbos 122 CP show the figures of their own tables only; the series' maximum power and torque are left out.
 - Benefits of drones compared with other methods are not shown; the technical data are.
 - No opening hours, e-mail or prices are published, so the pages ask visitors to phone first.
 - 17 pictures over 500 KB have lighter copies in `public/images/`; the others are linked.
@@ -40,6 +41,7 @@ Romanian only. 50 pages, about 330 pictures.
 - Which combine makers apply: also John Deere?
 - Which GPS makers apply: TeeJet, Raven, Müller?
 - Which department do the numbers under "Pop Adrian" belong to?
+- What are the rated and maximum engine speeds of the Arbos 4100 Q?
 - How many people work in the firm now?
 - For which machines is financing offered, and on what terms?
 

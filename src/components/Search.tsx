@@ -22,11 +22,11 @@ export const Search: React.FC = () => {
       .then((list: Entry[]) => setIndex(list.map((e) => ({ ...e, w: plain(`${e.t} ${e.k} ${e.c} ${e.w}`) }))))
       .catch(() => setFailed(true))
   }, [])
-  // The last vowel goes, so "remorca" also finds "remorci" and "semanatoare" finds "semănători".
+  // Endings go, so "remorca" also finds "remorci", "tractor" finds "Tractoare" and "pluguri" finds "Plug".
   const words = plain(q)
     .split(/\s+/)
     .filter(Boolean)
-    .map((w) => (w.length > 4 ? w.replace(/[aeiu]+$/, '') : w))
+    .map((w) => (w.length > 6 && /(oare|ori|or)$/.test(w) ? w.replace(/(oare|ori|or)$/, 'o') : w.length > 6 && w.endsWith('uri') ? w.slice(0, -3) : w.length > 4 ? w.replace(/[aeiu]+$/, '') : w))
   const found = useMemo(() => {
     if (!words.length || !index) return []
     // Names that begin with the word first, then other names, then products that only mention it.

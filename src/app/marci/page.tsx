@@ -55,7 +55,11 @@ export default async function Brands() {
           <ul className="brands">
             {brands.map((b) => (
               <li id={brandId(b.name)} key={b.name}>
-                <div className="brand-logo">{b.logo && <Picture alt="" media={b.logo} />}</div>
+                {b.logo && (
+                  <div className="brand-logo">
+                    <Picture alt="" media={b.logo} />
+                  </div>
+                )}
                 <h3>{b.name}</h3>
                 <ul>{links(b)}</ul>
               </li>
