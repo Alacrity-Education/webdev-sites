@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useState } from 'react'
+import { joined } from './Md'
 
 export type Chapter = { id: string; title: string; rows: [work: string, unit: string, price: string][] }
 
@@ -10,16 +11,22 @@ const plain = (s: string) =>
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
 
-/** Without the ending, so "fațadă" also finds "fațade". */
-const stem = (w: string) => (w.length > 4 ? w.replace(/[aeiou]+$/, '') : w)
+/** One form for "ușă" and "uși", "tencuială" and "tencuieli". */
+const stem = (w: string) => (w.length > 2 ? w.replace(/ia/g, 'ie').replace(/ea/g, 'e').replace(/(?<=..)[aeiou]+$/, '') : w)
+const split = (s: string) => plain(s).split(/[^a-z0-9,]+/).filter(Boolean)
+
+/** A word of the search fits a word of the list that starts with it or has the same stem: "usi" does not find "inclusiv". */
+const fits = (typed: string, listed: string) => listed.startsWith(typed) || stem(listed) === stem(typed)
 
 /** The price list by chapters, with a search that ignores diacritics and accepts the words in any order. */
 export function PriceList({ chapters }: { chapters: Chapter[] }) {
   const [query, setQuery] = useState('')
-  const words = plain(query).split(/\s+/).filter(Boolean).map(stem)
-  const shown = chapters
-    .map((c) => ({ ...c, rows: c.rows.filter((r) => words.every((w) => plain(`${c.title} ${r[0]}`).includes(w))) }))
-    .filter((c) => c.rows.length)
+  const words = split(query)
+  const found = (title: string, work: string) => {
+    const listed = split(`${title} ${work}`)
+    return words.every((w) => listed.some((l) => fits(w, l)))
+  }
+  const shown = chapters.map((c) => ({ ...c, rows: c.rows.filter((r) => found(c.title, r[0])) })).filter((c) => c.rows.length)
   const count = shown.reduce((n, c) => n + c.rows.length, 0)
 
   return (
@@ -55,7 +62,7 @@ export function PriceList({ chapters }: { chapters: Chapter[] }) {
             <tbody>
               {c.rows.map(([work, unit, price]) => (
                 <tr key={work}>
-                  <td>{work.replace(/ (?=(?:mm|cm|m|mp|ml|mc)\b)/g, ' ').replace('gips-carton', 'gips-⁠carton')}</td>
+                  <td>{joined(work.replace(/ (?=(?:mm|cm|m|mp|ml|mc)\b)/g, '\u00a0'))}</td>
                   <td>
                     <strong>{price}</strong> lei/{unit}
                   </td>

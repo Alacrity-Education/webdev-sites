@@ -12,7 +12,7 @@ export const Project: React.FC<{ logos: Photo[]; heads: string[]; text?: string[
           {logos.map((l) => (
             <li key={l.image.id}>
               <Picture media={l.image} />
-              <span>{l.caption}</span>
+              <span>{l.caption && joined(l.caption)}</span>
             </li>
           ))}
         </ul>

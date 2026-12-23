@@ -57,6 +57,8 @@ a[href^='tel:'] { white-space: nowrap; }
 .brand:hover { background: none !important; }
 .brand .logo { width: 13.5rem; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--coal-deep); --sm-tint: var(--pale); --sm-line: var(--line); --sm-button: var(--yellow); --sm-button-ink: var(--coal-deep); --sm-radius: var(--radius); }
+/* The two-column panel: the group's own page stands alone on the first row. */
+@media (min-width: 1280px) { .sm-panel[data-long] > li:first-child { grid-column: 1 / -1; } }
 .sm-cta a { white-space: nowrap; }
 .sm-burger { min-width: 6.5rem; }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius); background: var(--yellow); color: var(--coal-deep); }
