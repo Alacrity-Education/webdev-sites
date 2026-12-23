@@ -21,17 +21,17 @@ The menu is one row without groups, so it stays flat, in the same order and with
 
 ## Questions for the firm
 
-- Which of these models are made today, and are there newer ones?
+- Which models does the firm make?
 - In which unit are the dimensions?
 - What are the dimensions of the bunk bed, and of the products shown without any?
 - What are the opening hours, prices, lead times and delivery area?
 - Which kinds of wood and finishes can customers choose?
-- Are there larger photos and a logo file?
+- Can the firm send photos and a logo file?
 - Are the names we gave to the products without a name right? (Foișor, Pergolă, Arcadă, Scară interioară, Etajere de bucătărie, Cărucior de bucătărie, Etajeră și suport pentru reviste, Măsuță pentru pat și taburet, Sfeșnice, Ladă cu capac, Suport pentru sticle, Gărdulețe și taburete, Trenulețe, Camioane.)
 
 ## Choices
 
-- The first screen draws six products at one scale, from their published dimensions (`src/drawings/Lineup.tsx`). The photos are at most 400 px wide, too small for a large picture.
+- The first screen draws six products at one scale, from their published dimensions (`src/drawings/Lineup.tsx`).
 - The colours come from the products: the red of the gazebo roof and the colour of pine. The name is set in type.
 - The short descriptions under the product names say what the photo shows.
 - All photos are linked over `https://`. None is copied.
