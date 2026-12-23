@@ -1,0 +1,80 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Ne străduim să aducem clienților noștri tot ce e nou în domeniul medical și să fim mereu aproape de nevoile lor."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "title": "Ce analize facem",
+      "items": [
+        "Hematologie",
+        "Biochimie",
+        "Imunologie și serologie",
+        "Bacteriologie",
+        "Parazitologie"
+      ],
+      "actions": [
+        {
+          "label": "Analize și prețuri",
+          "href": "/servicii"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Cum lucrăm",
+      "tone": "pale",
+      "text": [
+        "Calitatea nu este numai un atribut al produselor și serviciilor oferite de noi, este un țel pe care îl urmăm continuu, zi de zi, în încercarea de a contura și păstra personalitatea distinctă a laboratorului.",
+        "Conștienți fiind că profesionalismul și calitatea vor adânci colaborarea dintre noi, suntem pregătiți permanent să răspundem solicitărilor dumneavoastră."
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "În laborator",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Datele firmei",
+      "tone": "pale",
+      "items": [
+        {
+          "label": "Firma",
+          "text": "SC MONDO MEDICA SRL"
+        },
+        {
+          "label": "Registrul comerțului",
+          "text": "J38/1029/2007"
+        },
+        {
+          "label": "CUI",
+          "text": "22596100"
+        },
+        {
+          "label": "Adresa",
+          "text": "Str. Daniil Ionescu nr. 2A, Râmnicu Vâlcea"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Despre noi",
+    "description": "Centrul de analize medicale Mondomedica din Râmnicu Vâlcea: hematologie, biochimie, imunologie și serologie, bacteriologie, parazitologie."
+  }
+}

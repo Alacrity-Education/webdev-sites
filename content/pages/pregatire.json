@@ -1,0 +1,37 @@
+{
+  "id": 4,
+  "slug": "pregatire",
+  "title": "Pregătirea pentru analize",
+  "_status": "published",
+  "hero": {
+    "title": "Pregătirea pentru analize",
+    "lead": "Analizele se fac, de obicei, la indicația medicului de familie sau a medicului specialist, dar și din proprie inițiativă, pentru a vă controla starea de sănătate."
+  },
+  "layout": [
+    {
+      "blockType": "preparation"
+    },
+    {
+      "blockType": "text",
+      "title": "Când veniți la laborator",
+      "tone": "pale",
+      "text": [
+        "Dimineața, între orele 7:00 și 11:00, cu mici excepții: de exemplu, cortizolul se dozează și la ora 18:00. Pentru această oră, stabiliți întâi la telefon."
+      ],
+      "actions": [
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.phone}}"
+        },
+        {
+          "label": "Broșura pentru pacienți, PDF",
+          "href": "https://www.mondomedica.ro/BROSURA.pdf"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Pregătirea pentru analize",
+    "description": "Cum vă pregătiți pentru recoltarea de sânge, urină, exsudat faringian, materii fecale și secreții, la laboratorul Mondomedica din Râmnicu Vâlcea."
+  }
+}
