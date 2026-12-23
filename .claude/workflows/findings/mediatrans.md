@@ -1,36 +1,31 @@
 # mediatrans
 
-Redesign prototype for SC MEDIA TRANS SRL, Galați: fuel station with car wash, shop, tyre service and carpet washing.
+Prototype for SC MEDIA TRANS SRL, Galați: fuel station with car wash, shop, tyre service and carpet washing.
 Source: https://media-trans.ro/, read on 23 December 2026. Romanian only, as the original.
 
 ## Original menu and where each item went
 
-Flat menu of five items, no dropdowns. Same order and labels, with diacritics added.
+Flat menu of five items, no dropdowns. Same order and labels.
 
 | Original | Here |
 | --- | --- |
 | Acasa | `/` (also "Despre noi", the trade mark and the fuel text under "Promotii") |
-| Statie carburanti | `/statie-carburanti` (a picture page; text here comes from the home page) |
+| Statie carburanti | `/statie-carburanti` (text from the home page) |
 | Spalatorie | `/spalatorie` (the whole text, six services) |
-| Comercializare produse | `/comercializare-produse` (a picture page; text here comes from the home page) |
+| Comercializare produse | `/comercializare-produse` (text from the home page) |
 | Contact | `/contact` |
 
-## Open placeholders (boxes marked "De completat")
+## Questions for the firm (boxes marked "De completat")
 
-- opening hours of the station, car wash, shop and café
-- fuel types, today's prices, service prices, ways to pay
-- product list and brands
-- logo: the name is set in type, because no logo was read
-- photos: see below
-
-## To ask the firm
-
-- The car wash text dates from 8 November 2013. The durations (4–5 hours and 2–3 hours) stand next to a request to phone first, and only on the inner page.
-- Is everything (car wash, tyre service, carpets, shop, café) at Drumul de Centură nr. 67? The site names one work point only.
-- The home page names tyre service, truck and carpet washing in one sentence; nothing more is published about them.
-- 0236 410 038 is a telephone number on the home page and stands in the fax field on "Contact". Here: "Telefon / fax".
-- The trade mark: registered at OSIM on 10 February 2011, certificate no. 114766. No renewal date is published, so the text gives only the registration.
-- The home page lists "solid, liquid and gaseous fuels" as field of activity; that is not a list of what the pumps sell.
+- What are the opening hours of the station, car wash, shop and café?
+- Which fuel types do the pumps sell, what are today's prices and the service prices, and how can one pay?
+- Which products and brands are sold?
+- Can the firm send its logo and photos? The name is set in type.
+- How long do the car wash services take? The durations stand next to a request to phone first, and only on the inner page.
+- Is everything (car wash, tyre service, carpets, shop, café) at Drumul de Centură nr. 67?
+- What do the tyre service, truck washing and carpet washing include?
+- Is 0236 410 038 a telephone or a fax number? Here: "Telefon / fax".
+- What is the present state of the trade mark (OSIM, certificate no. 114766)? The text gives the registration.
 
 ## Choices
 
@@ -38,7 +33,7 @@ Flat menu of five items, no dropdowns. Same order and labels, with diacritics ad
 - Colours: `#0299DC` (the name) and `#383838` (the header) from the original page. `#0369A1` is the darker blue for text and buttons. Amber appears only in drawings.
 - `CarZone` in `src/components/Drawings.tsx`: one car drawn six times, blue on the part that is cleaned. It explains the services without photos.
 - `public/harta.svg` is drawn from OpenStreetMap data, which has the station at Strada Drumul de Centură 67, 37 m from the marker on the firm's own contact map. Keep the credit line.
-- The "seven steps" of the exterior wash are only counted in the original, not listed as seven. The list here is not numbered and starts with "Cuprinde:", so its eight points do not read as the seven steps.
+- The list of the exterior wash is not numbered and starts with "Cuprinde:".
 
 ## For the next site
 
