@@ -6,6 +6,7 @@ import type { Action } from '@/types'
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" and "Ioan-ul" after the hyphen; a word joiner keeps short pairs together.
+ *  Long pairs ("restaurare/conservare") may break after the slash.
  *  Dates ("22 decembrie") and short references ("Sector 1", "nr. 49") stay on one line. */
 export const joined = (s: string) =>
   s
@@ -15,6 +16,7 @@ export const joined = (s: string) =>
     .replace(/Sector (\d)/g, 'Sector\u00a0$1')
     .replace(/(\d) (?=B(?!\p{L}))/gu, '$1\u00a0')
     .replace(/(\d) (?=ani(?!\p{L}))/gu, '$1\u00a0')
+    .replace(/(\p{L}{4})\/(?=\p{L}{4})/gu, '$1/\u200b')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>

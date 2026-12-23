@@ -2,6 +2,7 @@
 
 import React, { useRef, useState } from 'react'
 import type { Photo } from '@/types'
+import { joined } from './Md'
 
 /** Rows keep one height, at most 15% over the size of their smallest photo. */
 const cap = (row: Photo[]) => Math.round(Math.min(...row.map((p) => p.image.height)) * 1.15)
@@ -33,7 +34,7 @@ export function Gallery({ rows }: { rows: Photo[][] }) {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img alt={p.image.alt} decoding="async" height={p.image.height} loading="lazy" src={p.image.url} width={p.image.width} />
                 </button>
-                <p>{p.caption}</p>
+                <p>{joined(p.caption)}</p>
               </li>
             ))}
           </ul>

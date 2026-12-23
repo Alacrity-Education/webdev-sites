@@ -31,6 +31,7 @@ Programul și vizitele, cum se face o comandă, termenele, denumirea completă �
 - Vitraliile nu se decupează: `Gallery.tsx` așază fotografiile pe rânduri de aceeași înălțime, după raportul lor (`--r`), cel mult cu 15% peste mărimea celei mai mici din rând. Bun pentru orice lucrări cu forme diferite.
 - Fotografiile au fundal negru, așa că stau pe un „perete” aproape negru și marginea lor dispare. Restul paginii rămâne alb.
 - Prima pagină: trei ferestre ale aceleiași biserici. Pe telefon, cea din mijloc rămâne întreagă.
-- Sfinții sunt numiți doar după inscripția de pe vitraliu; fără inscripție, legenda spune ce se vede.
+- Sfinții sunt numiți doar după inscripția de pe vitraliu; fără inscripție, legenda spune ce se vede. Măriți fotografia de 10 ori înainte de a scrie că nu are inscripție: la Ghighiu numele (Nicolae, Mina) se citesc doar așa.
+- La 320 px, „restaurare/conservare” nu se rupe singur și lățește pagina: `joined()` permite ruperea după bară.
 - Fotografiile din atelier au fost publicate ca fundal întunecat; `dim` le luminează din CSS, fără copie în git.
 - Sigla e un PNG gri, transparent: canalul alfa mărit de 16 ori, `-auto-level`, prag și `potrace`. În bară stă doar ancora din mijloc, cu numele scris alături; în subsol, sigla întreagă.
