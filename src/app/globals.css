@@ -74,7 +74,7 @@ main:focus { outline: none; }
 .rows a:hover { border-bottom-color: var(--orange); box-shadow: 0 2px 0 var(--orange); }
 .rows a:hover strong { text-decoration: underline; text-decoration-color: var(--orange); }
 
-.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-block: 1.5rem 1.25rem; }
+.single { margin-block: 1.5rem 1.25rem; }
 .gallery { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem; margin-bottom: 2.25rem; }
 .pic { min-width: 0; }
 .pic img { width: 100%; background: var(--tint); }
@@ -125,7 +125,7 @@ main:focus { outline: none; }
   :root { --bar: 70px; }
   .brand img { width: 172px; }
   .split { grid-template-columns: minmax(0, 1fr); }
-  .rows a, .pair, .footer-top { grid-template-columns: minmax(0, 1fr); }
+  .rows a, .footer-top { grid-template-columns: minmax(0, 1fr); }
   .hero-photo { aspect-ratio: 8 / 5; min-height: 0; object-position: 22% 50%; }
   .board { outline-offset: -8px; outline-width: 2px; }
   .board .wrap { width: calc(100% - 3rem); padding-block: 1.9rem; }

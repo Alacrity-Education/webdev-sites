@@ -15,7 +15,7 @@ export const Offer = () => <a className="btn" href={offer.href}>{offer.label}</a
 export const Write = () => <a className="btn" href={mailto}>Scrieți un e-mail</a>
 export const Hours = () => <>{nb(HOURS)}. Confirmați ziua și ora la telefon.</>
 
-/** Something the company has not published yet. */
+/** Something the company is to supply. */
 export const Gap = ({ children }: { children: ReactNode }) => (
   <p className="gap"><strong>De completat de firmă:</strong> {children}</p>
 )

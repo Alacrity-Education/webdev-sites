@@ -29,8 +29,7 @@ Order and labels are kept, with diacritics. The footer repeats both groups.
 - Address: from the press release of 31 December 2023. Hours are shown with a request to phone.
 - The list of what to write in a request (`REQUEST` in `content/company.ts`) is our proposal, not a company rule.
 - The press release is copied word for word, spelling included, with the table of contracts and the three logos from its PDF. The contact person's own phone and e-mail at its end are left out: the site shows the general contacts only. The PDF is not linked, because the page holds the rest of its text.
-- The roles in the team are translated from English.
-- Photos are linked from the company's website, with the 768 px copies in `srcset`. Used: the crate, the mobile crane, the excavator.
+- Photos are linked from the company's website, with the 768 px copies in `srcset`. Used: the crate and the excavator.
 - The logo was traced from the published 1600 px file, one layer for each colour. Orange is used only for flat areas, with dark text on it.
 - The motif is the orange board with a dark frame that oversize loads carry: across the first screen, and around the title of each page.
 
@@ -47,7 +46,7 @@ Order and labels are kept, with diacritics. The footer repeats both groups.
 - On which days does the 7.00–19.00 schedule apply?
 - Is Str. Garoafei nr. 7, scara A, ap. 6 the address customers should use? Is there a yard elsewhere?
 - Is there a separate number for offers?
-- Which loads and places may the photo captions name? Are there newer, larger photos of the fleet with the company's name on it?
+- Which loads and places may the photo captions name? Can you send photos of the fleet with the company's name on it?
 - Is the list of requested details complete?
 
 ## For the next site

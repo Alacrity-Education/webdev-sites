@@ -1,4 +1,4 @@
-import { crane, crate, excavator } from '@content/photos'
+import { crate, excavator } from '@content/photos'
 import { services } from '@content/services'
 import { Call, Offer, OfferBand, Pic } from '@/components/Bits'
 
@@ -36,11 +36,8 @@ export default function Home() {
       </section>
 
       <section className="wrap section-tail">
-        <h2>De la excavatoare la macarale</h2>
-        <div className="pair">
-          <Pic photo={crane} sizes="(max-width: 700px) 100vw, 640px" />
-          <Pic photo={excavator} sizes="(max-width: 700px) 100vw, 640px" />
-        </div>
+        <h2>Utilaje grele, pe trailer</h2>
+        <div className="single"><Pic photo={excavator} sizes="(max-width: 1320px) 100vw, 1280px" /></div>
         <p className="more"><a href="/flota">Vedeți flota</a></p>
       </section>
 
