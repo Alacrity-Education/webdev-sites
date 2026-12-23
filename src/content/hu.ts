@@ -61,7 +61,7 @@ export const hu: Texts = {
   products: {
     title: 'Termékek',
     lead: 'Import és forgalmazás. Jelölje be, amire szüksége van, majd küldje el a listát e-mailben, vagy olvassa be telefonon.',
-    note: 'A lista nincs keltezve, a készlet pedig változik: a készletet, a méreteket és az árat telefonon egyeztesse.',
+    note: 'A kínálat és a készlet változik: a készletet, a méreteket és az árat telefonon egyeztesse.',
     order: {
       size: 'Méret és mennyiség',
       placeholder: 'méret, mennyiség',

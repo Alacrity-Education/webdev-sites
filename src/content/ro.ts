@@ -61,7 +61,7 @@ export const ro: Texts = {
   products: {
     title: 'Produse',
     lead: 'Import și comercializare. Bifați ce vă trebuie, apoi trimiteți lista pe e-mail sau citiți-o la telefon.',
-    note: 'Lista nu are dată, iar stocul se schimbă: confirmați la telefon stocul, dimensiunile și prețul.',
+    note: 'Gama și stocul se schimbă: confirmați la telefon stocul, dimensiunile și prețul.',
     order: {
       size: 'Dimensiune și cantitate',
       placeholder: 'dimensiune, cantitate',
