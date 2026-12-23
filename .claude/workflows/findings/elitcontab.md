@@ -22,20 +22,20 @@ The original menu is flat, so this one is flat too, in the same order.
 
 - The accounting details (evidență financiară și de gestiune, evidență de personal, INTRASTAT, documentație pentru credite) come from the description of the official site, not from its visible text.
 - E-mail: office@elitcontab.ro is used.
-- The sentence about funding programmes "running now" is left out, because it has no date.
-- Certificates: one past-tense sentence with the year of the official site (2009), no emblems. OHSAS 18001 ended in 2021.
+- The sentence about funding programmes "running now" is left out.
+- Certificates: one past-tense sentence with the year of the official site, no emblems.
 - The address opens a map search, not a confirmed point.
-- No photographs are published, so the first screen is our own drawing of an account book. The double line under a final total is the one motif.
+- The first screen is our own drawing of an account book. The double line under a final total is the one motif.
 
-## Open placeholders
+## Questions for the firm
 
-- Opening hours, floor or office number, postal code
-- To confirm: the e-mail address, and the street number of the office (93 or 271)
-- Prices
-- Team and professional membership of the accountants
-- Certificates in force, with date and validity
-- Funding programmes the firm works with now
-- Photographs of the office or team
+- Opening hours, floor or office number, postal code?
+- Is the e-mail address right, and is the street number of the office 93 or 271?
+- Prices?
+- Team and professional membership of the accountants?
+- Certificates in force, with date and validity?
+- Which funding programmes does the firm work with now?
+- Photographs of the office or team?
 
 ## For the next site
 
