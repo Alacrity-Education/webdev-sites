@@ -195,10 +195,10 @@ export async function Blocks({ blocks }: { blocks: Block[] }) {
         )
       case 'contact':
         return (
-          <section className="section" id="showroom" key={i}>
+          <section className="section" key={i}>
             <div className="wrap halves">
               <div>
-                <h2>{c.showroom.label}</h2>
+                <h2 id="showroom">{c.showroom.label}</h2>
                 <address className="big">
                   {c.showroom.street}
                   <br />
