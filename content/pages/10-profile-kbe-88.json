@@ -1,0 +1,75 @@
+{
+  "id": 10,
+  "_status": "published",
+  "slug": "profile/kbe-88",
+  "title": "KBE 88",
+  "hero": {
+    "back": {
+      "label": "Tipuri de profile",
+      "href": "/profile"
+    },
+    "title": "KBE 88",
+    "lead": "Profil din PVC de 88 mm, cu garnitură centrală și geam de până la 54 mm.",
+    "image": {
+      "$ref": "media/22"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "seriesSheet",
+      "series": "k88",
+      "title": "Date tehnice",
+      "note": "Uf este coeficientul de transfer termic al profilului. O valoare mai mică înseamnă pierderi mai mici de căldură."
+    },
+    {
+      "blockType": "prose",
+      "title": "Construcția profilului",
+      "side": true,
+      "tone": "pale",
+      "list": [
+        "Poate fi folosit cu trei rânduri de garnituri sau cu două, fără garnitura centrală.",
+        "Armătura stă în jumătatea interioară a profilului și reduce puntea termică a metalului.",
+        "Pentru solicitări deosebite se folosește armătură închisă.",
+        "Garniturile coextrudate pot fi înlocuite.",
+        "Este compatibil cu accesoriile sistemului de 70 mm."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Sticlă și feronerie",
+      "side": true,
+      "text": [
+        "Sticla este Saint-Gobain, cu LowE în standard. Se poate alege din toată gama: clar, LowE, 4S (patru anotimpuri), colorat, sablat, reflexiv, duplex sau securizat, vitraliu sau pictat, ornament.",
+        "Feroneria este Siegenia în standard, cu Winkhaus sau GU la cerere. Balamalele de ușă sunt Dr. Hahn sau GU, iar mânerele și clanțele cu șild sunt Hoppe.",
+        "Feroneria Siegenia are și elemente antiefracție. Cu ea se poate face o fereastră în două canate fără stâlp la mijloc, la care ambele cercevele sunt și basculante, fiecare cu mânerul ei.",
+        "Sistemul include accesorii pentru montarea pervazurilor, a plaselor contra insectelor și a rulourilor."
+      ],
+      "actions": [
+        {
+          "label": "Accesorii",
+          "href": "/profile/accesorii",
+          "quiet": true
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Culori",
+      "side": true,
+      "text": [
+        "Albul și patru nuanțe de furnir (stejar auriu, nuc, mahon, stejar închis) sunt în stocul curent. Alte nuanțe de furnir și culorile RAL se aduc la comandă."
+      ],
+      "actions": [
+        {
+          "label": "Lista de culori",
+          "href": "/profile/culori",
+          "quiet": true
+        }
+      ]
+    }
+  ],
+  "ask": true,
+  "meta": {
+    "description": "Profil PVC KBE 88: 88 mm, șase camere, Uf 0,92 W/m²K, trei rânduri de garnituri și geam termopan de până la 54 mm."
+  }
+}
