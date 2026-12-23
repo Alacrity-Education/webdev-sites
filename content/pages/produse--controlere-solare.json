@@ -1,0 +1,62 @@
+{
+  "id": 8,
+  "_status": "published",
+  "slug": "produse/controlere-solare",
+  "title": "Controlere solare",
+  "meta": {
+    "description": "Regulatoare care încarcă bateriile de la panouri: MPPT și PWM. Free Energy Solutions, Suceava, telefon 0740 041 234."
+  },
+  "hero": {
+    "parent": {
+      "label": "Produse",
+      "href": "/produse"
+    },
+    "title": "Controlere solare",
+    "lead": "Regulatoare care încarcă bateriile de la panouri: MPPT și PWM.",
+    "actions": [
+      {
+        "label": "Sunați: 0740 041 234",
+        "href": "tel:+40740041234"
+      },
+      {
+        "label": "Categoria în magazin",
+        "href": "http://free-energy-monitor.com/magazin/ro/14-controlere-solare"
+      }
+    ]
+  },
+  "noContactBand": true,
+  "layout": [
+    {
+      "blockType": "products",
+      "title": "Prețuri din 2020, de confirmat la telefon",
+      "items": [
+        {
+          "$ref": "products/15"
+        },
+        {
+          "$ref": "products/17"
+        },
+        {
+          "$ref": "products/36"
+        },
+        {
+          "$ref": "products/35"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "MPPT sau PWM?",
+      "text": [
+        "Un controler MPPT urmărește punctul în care panourile dau puterea cea mai mare. Un controler PWM este mai simplu și costă mai puțin."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0740 041 234",
+          "href": "tel:+40740041234"
+        }
+      ]
+    }
+  ]
+}

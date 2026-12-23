@@ -1,0 +1,104 @@
+{
+  "id": 21,
+  "_status": "published",
+  "slug": "proiecte/panouri-fotovoltaice",
+  "title": "Panouri fotovoltaice construite de noi",
+  "meta": {
+    "description": "Panouri fotovoltaice construite și probate în atelier, cu explicații despre celule și panouri. Free Energy Solutions, Suceava."
+  },
+  "hero": {
+    "parent": {
+      "label": "Proiecte",
+      "href": "/proiecte"
+    },
+    "title": "Panouri fotovoltaice făcute în atelier",
+    "lead": "Am legat celule, le-am închis în rame și le-am probat la soare, apoi am montat panourile pe acoperiș.",
+    "image": {
+      "$ref": "media/1"
+    },
+    "caption": "Panourile, pe acoperiș."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Cum produce curent un panou",
+      "list": [
+        "Lumina eliberează electroni în celula de siliciu.",
+        "Celula are două straturi diferite. Câmpul electric dintre ele împinge electronii într-un singur sens și apare curentul.",
+        "O celulă dă puțină energie. De aceea se leagă multe împreună, într-un panou.",
+        "Panoul produce cel mai mult când razele cad perpendicular pe el. Iarna, unul așezat orizontal este de două ori mai puțin eficient decât unul înclinat corect."
+      ]
+    },
+    {
+      "blockType": "album",
+      "tone": "pale",
+      "title": "Fotografii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/10"
+          },
+          "caption": "Celulele unui panou, în plin soare"
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          },
+          "caption": "Panou pus la probă pe iarbă"
+        },
+        {
+          "image": {
+            "$ref": "media/8"
+          },
+          "caption": "Un panou la soare, cu multimetrul legat"
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          },
+          "caption": "Măsurarea tensiunii și a curentului"
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "Probă cu baterie, invertor și o lampă aprinsă"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Ramele de aluminiu, înainte de montaj"
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Două panouri cu rama montată"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Panourile de pe acoperiș, văzute de aproape"
+        }
+      ]
+    },
+    {
+      "blockType": "documents",
+      "title": "Mai multe",
+      "items": [
+        {
+          "title": "Articolul complet despre energia fotovoltaică",
+          "href": "https://free-energy-monitor.com/index.php/energy/fotovoltaice",
+          "text": "De la efectul fotoelectric la tipuri de celule și de sisteme."
+        },
+        {
+          "title": "Panouri din magazin",
+          "href": "/produse/panouri-fotovoltaice",
+          "text": "Solar Fabrik, Trina și Longi, cu garanția producătorului."
+        }
+      ]
+    }
+  ]
+}

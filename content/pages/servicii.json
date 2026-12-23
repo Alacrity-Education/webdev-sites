@@ -1,0 +1,99 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Consultanță, execuție, montaj, mentenanță și monitorizare pentru sisteme fotovoltaice și eoliene. Free Energy Solutions, Suceava, telefon 0740 041 234."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "Oferim consultanță, execuție și monitorizare pentru sisteme energetice fotovoltaice sau eoliene.",
+    "actions": [
+      {
+        "label": "Sunați: 0740 041 234",
+        "href": "tel:+40740041234"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@free-energy-monitor.com"
+      }
+    ]
+  },
+  "noContactBand": true,
+  "layout": [
+    {
+      "blockType": "services",
+      "items": [
+        {
+          "title": "Consultanță",
+          "text": "Discutăm ce consum aveți și ce sistem vi se potrivește, fotovoltaic sau eolian."
+        },
+        {
+          "title": "Execuție și montaj",
+          "text": "Montăm sisteme fotovoltaice complete, ON GRID și OFF GRID."
+        },
+        {
+          "title": "Întreținere",
+          "text": "Asigurăm mentenanța pe toată durata de funcționare a instalației."
+        },
+        {
+          "title": "Monitorizare",
+          "text": "Urmărim instalații fotovoltaice și eoliene în timp real. Datele se păstrează pe servere dedicate."
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Pentru cine lucrăm",
+      "text": [
+        "Pentru utilizatori casnici, în două situații:"
+      ],
+      "list": [
+        "**ON GRID:** gospodării cu branșament la rețeaua electrică. Rețeaua acoperă diferența când panourile produc mai puțin decât consumă casa.",
+        "**OFF GRID:** gospodării fără branșament. Energia se păstrează în baterii, iar iarna este nevoie de un generator."
+      ],
+      "images": [
+        {
+          "$ref": "media/42"
+        }
+      ],
+      "caption": "Montajul unui panou solar pentru apă caldă.",
+      "actions": [
+        {
+          "label": "Kituri ON / OFF GRID",
+          "href": "/produse/kit-fotovoltaic-on-off-grid"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Cum cereți o ofertă",
+      "id": "oferta",
+      "text": [
+        "Sunați la [0740 041 234](tel:+40740041234) sau scrieți la [office@free-energy-monitor.com](mailto:office@free-energy-monitor.com). Spuneți-ne:"
+      ],
+      "list": [
+        "dacă aveți sau nu branșament la rețea;",
+        "ce consum aveți sau ce aparate vreți să alimentați;",
+        "dacă vă interesează doar produsele sau și montajul."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0740 041 234",
+          "href": "tel:+40740041234"
+        },
+        {
+          "label": "Scrieți un e-mail",
+          "href": "mailto:office@free-energy-monitor.com"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "informații despre lucrări",
+      "text": "Zona în care facem montaj, autorizațiile firmei, garanția lucrărilor, durata și costul unui montaj."
+    }
+  ]
+}

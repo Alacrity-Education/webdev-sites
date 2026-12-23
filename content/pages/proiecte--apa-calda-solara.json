@@ -1,0 +1,107 @@
+{
+  "id": 19,
+  "_status": "published",
+  "slug": "proiecte/apa-calda-solara",
+  "title": "Apă caldă cu panouri solare",
+  "meta": {
+    "description": "Panouri solare cu tuburi vidate pentru apă caldă menajeră: nepresurizat, cu boiler din inox, și presurizat, cu heat pipe și colector din cupru."
+  },
+  "hero": {
+    "parent": {
+      "label": "Proiecte",
+      "href": "/proiecte"
+    },
+    "title": "Apă caldă cu panouri solare",
+    "lead": "Două instalații cu tuburi vidate, la care urmărim temperatura apei.",
+    "image": {
+      "$ref": "media/38"
+    },
+    "caption": "Panoul solar presurizat."
+  },
+  "noContactBand": true,
+  "layout": [
+    {
+      "blockType": "prose",
+      "id": "nepresurizat",
+      "title": "Panou nepresurizat, cu boiler din inox",
+      "text": [
+        "Încălzește apa menajeră pentru locuințe, instituții sau firme, din martie până în octombrie. Nu consumă altă energie în timpul funcționării.",
+        "Rezervorul stă deasupra panoului. Apa din tuburi se încălzește, devine mai ușoară și urcă în rezervor, iar în locul ei coboară apă rece. Vidul din tuburile de sticlă izolează, așa că pierderile de căldură sunt foarte mici."
+      ],
+      "actions": [
+        {
+          "label": "Temperatura apei din boiler",
+          "href": "https://free-energy-monitor.com/index.php/energy/panou_solar?tabela=data_log_burdujeni"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/41"
+          },
+          "caption": "Rezervorul și tuburile vidate, la montaj"
+        },
+        {
+          "image": {
+            "$ref": "media/42"
+          },
+          "caption": "Montajul panoului solar pe acoperișul unei case"
+        },
+        {
+          "image": {
+            "$ref": "media/43"
+          },
+          "caption": "Automatizarea panoului solar"
+        },
+        {
+          "image": {
+            "$ref": "media/44"
+          },
+          "caption": "Conductele instalației de apă caldă"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "id": "presurizat",
+      "title": "Panou presurizat, cu heat pipe",
+      "text": [
+        "Are tuburi vidate cu heat pipe și colector din cupru. Se urmăresc temperatura colectorului și cea a boilerului."
+      ],
+      "actions": [
+        {
+          "label": "Temperaturile panoului",
+          "href": "https://free-energy-monitor.com/index.php/energy/panou_solar_presurizat?tabela=data_log_panou_presurizat"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "tone": "pale",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/38"
+          },
+          "caption": "Panou solar cu tuburi vidate pe un acoperiș de tablă"
+        },
+        {
+          "image": {
+            "$ref": "media/39"
+          },
+          "caption": "Boilerul panoului solar presurizat"
+        },
+        {
+          "image": {
+            "$ref": "media/40"
+          },
+          "caption": "Regulatorul panoului solar presurizat"
+        }
+      ]
+    }
+  ]
+}

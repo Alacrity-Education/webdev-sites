@@ -1,0 +1,95 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "energia-eoliana",
+  "title": "Energia eoliană",
+  "meta": {
+    "description": "Avantajele și limitele energiei eoliene, harta potențialului eolian al României și ce trebuie verificat înainte de o turbină. Free Energy Solutions, Suceava."
+  },
+  "hero": {
+    "title": "Energia eoliană",
+    "lead": "Vântul rotește elicea, iar generatorul transformă mișcarea în curent electric.",
+    "image": {
+      "$ref": "media/24"
+    },
+    "caption": "Elicea unei turbine construite de noi."
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "items": [
+        {
+          "title": "Avantaje",
+          "list": [
+            "Nu se ard combustibili, deci nu apar gaze cu efect de seră.",
+            "Producerea energiei nu lasă deșeuri.",
+            "La sfârșitul vieții, turbina se scoate din funcțiune cu costuri mici și se poate recicla."
+          ]
+        },
+        {
+          "title": "Dezavantaje",
+          "list": [
+            "Viteza vântului se schimbă, iar multe locuri nu au destul vânt.",
+            "Turbina face zgomot și se vede în peisaj.",
+            "Terenul, vecinătățile și distanța până la rețea contează la amplasare."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Înainte să vă hotărâți",
+      "text": [
+        "Câteva sfaturi din [articolul despre turbina construită în atelier](https://free-energy-monitor.com/index.php/energy/turbina_eoliana), scris de ECOWINDSOLAR:"
+      ],
+      "list": [
+        "O turbină, chiar și de 2 kW, nu acoperă singură consumul unei locuințe normale.",
+        "Turbina începe să producă de la un vânt de circa 3 m/s, iar la început produce puțin.",
+        "Elicea trebuie să stea cu cel puțin 3–4 m mai sus decât obstacolele din jur.",
+        "Un stâlp ancorat are nevoie de spațiu liber în jur, pentru cabluri."
+      ],
+      "actions": [
+        {
+          "label": "Cum am construit turbina",
+          "href": "/proiecte/turbina-eoliana"
+        },
+        {
+          "label": "Regulatoare pentru turbine",
+          "href": "/produse/regulator-de-incarcare-turbina-eoliana"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "harta",
+      "title": "Harta potențialului eolian din România",
+      "text": [
+        "În România sunt cinci zone eoliene, după mediu și relief, pentru înălțimi de 50 m și peste. Potențialul este ridicat mai ales pe litoral și la munte, pe platouri și în văile alpine.",
+        "Potențialul energetic anual al vântului este apreciat la circa 23 TWh."
+      ],
+      "images": [
+        {
+          "$ref": "media/45"
+        }
+      ],
+      "caption": "Resursele de vânt ale României la 50 m înălțime."
+    },
+    {
+      "blockType": "documents",
+      "title": "Linkuri utile",
+      "items": [
+        {
+          "title": "Vântul în timp real, pe glob",
+          "href": "https://earth.nullschool.net/",
+          "text": "Hartă animată a curenților de aer, în engleză."
+        },
+        {
+          "title": "VAWT",
+          "href": "https://vawt.ro/",
+          "text": "Despre turbine eoliene cu ax vertical."
+        }
+      ]
+    }
+  ]
+}

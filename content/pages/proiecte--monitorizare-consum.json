@@ -1,0 +1,93 @@
+{
+  "id": 17,
+  "_status": "published",
+  "slug": "proiecte/monitorizare-consum",
+  "title": "Monitorizarea consumului",
+  "meta": {
+    "description": "Modul cu Arduino care măsoară consumul de energie electrică pe un branșament trifazat. Free Energy Solutions, Suceava."
+  },
+  "hero": {
+    "parent": {
+      "label": "Proiecte",
+      "href": "/proiecte"
+    },
+    "title": "Monitorizarea consumului",
+    "lead": "Un modul cu Arduino Uno, care măsoară consumul de energie electrică pe un branșament trifazat.",
+    "image": {
+      "$ref": "media/36"
+    },
+    "caption": "Modulul, cu trei senzori de curent."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Cum măsoară",
+      "text": [
+        "Senzorii de curent sunt neinvazivi: se prind în jurul cablului, fără să îl taie. Modulul trimite valorile prin internet, iar graficul se vede într-o pagină web."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți un exemplu de date",
+          "href": "https://free-energy-monitor.com/index.php/energy/live_data_consum?tabela=data_log_consum"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Componente",
+      "items": [
+        {
+          "label": "Placă",
+          "value": "Arduino Uno"
+        },
+        {
+          "label": "Legătura la internet",
+          "value": "Modul Ethernet W5100"
+        },
+        {
+          "label": "Senzori de curent",
+          "value": "Neinvazivi, 100 A"
+        },
+        {
+          "label": "Alți senzori",
+          "value": "Tensiune până la 80 V și temperatură"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "title": "Fotografii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/35"
+          },
+          "caption": "Senzor de curent prins pe cablul unui aparat"
+        },
+        {
+          "image": {
+            "$ref": "media/36"
+          },
+          "caption": "Modulul cu trei senzori de curent"
+        },
+        {
+          "image": {
+            "$ref": "media/37"
+          },
+          "caption": "Placa Arduino a modulului de consum"
+        }
+      ]
+    },
+    {
+      "blockType": "documents",
+      "title": "Pentru cei care vor să-l construiască",
+      "items": [
+        {
+          "title": "Descrierea completă a modulului",
+          "href": "https://free-energy-monitor.com/index.php/energy/monitorizare_consum",
+          "text": "Componente și programul pentru Arduino."
+        }
+      ]
+    }
+  ]
+}

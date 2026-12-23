@@ -1,0 +1,119 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Panouri fotovoltaice, invertoare, controlere, baterii, kituri ON / OFF GRID, prindere K2 Systems și accesorii. Prețuri din magazin, comenzi la 0740 041 234."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Panouri, invertoare, baterii și tot ce ține de montajul lor. Pentru comandă, prețul actual și stoc, sunați la [0740 041 234](tel:+40740041234)."
+  },
+  "noContactBand": true,
+  "layout": [
+    {
+      "blockType": "catalog",
+      "objects": true,
+      "items": [
+        {
+          "title": "Panouri fotovoltaice",
+          "href": "/produse/panouri-fotovoltaice",
+          "text": "Panouri monocristaline de 375, 425 și 495 W",
+          "image": {
+            "$ref": "media/52"
+          }
+        },
+        {
+          "title": "Invertoare solare",
+          "href": "/produse/invertoare-solare",
+          "text": "Pentru case cu rețea, fără rețea și hibride",
+          "image": {
+            "$ref": "media/59"
+          }
+        },
+        {
+          "title": "Controlere solare",
+          "href": "/produse/controlere-solare",
+          "text": "Regulatoare MPPT și PWM pentru baterii",
+          "image": {
+            "$ref": "media/62"
+          }
+        },
+        {
+          "title": "Baterii solare",
+          "href": "/produse/baterii-solare",
+          "text": "Litiu, gel și semitracțiune",
+          "image": {
+            "$ref": "media/69"
+          }
+        },
+        {
+          "title": "Regulatoare pentru turbine eoliene",
+          "href": "/produse/regulator-de-incarcare-turbina-eoliana",
+          "text": "Un model PWM și unul hibrid, eolian și solar",
+          "image": {
+            "$ref": "media/72"
+          }
+        },
+        {
+          "title": "Kituri fotovoltaice ON / OFF GRID",
+          "href": "/produse/kit-fotovoltaic-on-off-grid",
+          "text": "Trei kituri, de la 1 la 4 kWp",
+          "image": {
+            "$ref": "media/48"
+          }
+        },
+        {
+          "title": "Sisteme de susținere K2 Systems",
+          "href": "/produse/sisteme-de-sustinere-k2-systems",
+          "text": "Șine, cleme și șuruburi pentru acoperiș",
+          "image": {
+            "$ref": "media/73"
+          }
+        },
+        {
+          "title": "Accesorii pentru sisteme fotovoltaice",
+          "href": "/produse/accesorii-sisteme-fotovoltaice",
+          "text": "Cablu solar și conectori MC4",
+          "image": {
+            "$ref": "media/81"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "id": "comanda",
+      "title": "Cum comandați",
+      "list": [
+        "Alegeți produsele de aici sau din [magazinul online](http://free-energy-monitor.com/magazin/ro/).",
+        "Sunați-ne sau scrieți-ne ca să aflați prețul de azi și dacă produsul este pe stoc.",
+        "Spuneți-ne dacă vreți și montaj."
+      ],
+      "after": [
+        "Prețurile afișate sunt cele din magazin, cu luna în care a fost schimbată ultima dată fișa produsului."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0740 041 234",
+          "href": "tel:+40740041234"
+        },
+        {
+          "label": "Scrieți un e-mail",
+          "href": "mailto:office@free-energy-monitor.com"
+        },
+        {
+          "label": "Magazin online",
+          "href": "http://free-energy-monitor.com/magazin/ro/"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "livrare, plată și retur",
+      "text": "Cum se livrează, cât costă transportul, cum se plătește și în ce condiții se poate returna un produs."
+    }
+  ]
+}

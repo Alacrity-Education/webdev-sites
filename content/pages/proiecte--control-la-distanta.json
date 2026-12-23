@@ -1,0 +1,59 @@
+{
+  "id": 18,
+  "_status": "published",
+  "slug": "proiecte/control-la-distanta",
+  "title": "Control de la distanță",
+  "meta": {
+    "description": "Comanda unui sistem fotovoltaic sau eolian de pe telefon sau calculator, prin internet, cu modulul Energy-BOX și Arduino."
+  },
+  "hero": {
+    "parent": {
+      "label": "Proiecte",
+      "href": "/proiecte"
+    },
+    "title": "Control de la distanță",
+    "lead": "Cu modulul Energy-BOX vă conectați la sistemul dumneavoastră de pe telefon sau calculator, îl urmăriți și îi dați comenzi prin internet.",
+    "image": {
+      "$ref": "media/33"
+    },
+    "caption": "Placa Arduino cu modulul de rețea."
+  },
+  "noContactBand": true,
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "La ce folosește",
+      "text": [
+        "Un Arduino acționează relee normale sau statice (SSR). Două exemple:"
+      ],
+      "list": [
+        "**Frânarea turbinei:** releul cuplează o rezistență de sarcină la ieșirea generatorului.",
+        "**Folosirea surplusului:** când panourile produc mai mult decât consumați, releul pornește, de exemplu, boilerul electric."
+      ],
+      "after": [
+        "Comenzile sunt independente una de alta și rămân înregistrate, așa că puteți vedea istoricul lor. Se pot adăuga și altele."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0740 041 234",
+          "href": "tel:+40740041234"
+        },
+        {
+          "label": "Scrieți un e-mail",
+          "href": "mailto:office@free-energy-monitor.com"
+        }
+      ]
+    },
+    {
+      "blockType": "documents",
+      "title": "Mai multe",
+      "items": [
+        {
+          "title": "Proiectul de control cu Arduino",
+          "href": "https://free-energy-monitor.com/index.php/energy/control_distanta",
+          "text": "Descrierea și fotografia montajului."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": 16,
+  "_status": "published",
+  "slug": "proiecte/monitorizare-productie",
+  "title": "Monitorizarea producției",
+  "meta": {
+    "description": "Energy monitor: modul cu Arduino care măsoară producția panourilor și a turbinei, tensiunea bateriilor și temperatura și trimite datele pe internet."
+  },
+  "hero": {
+    "parent": {
+      "label": "Proiecte",
+      "href": "/proiecte"
+    },
+    "title": "Monitorizarea producției",
+    "lead": "Energy monitor este un modul cu Arduino Uno, care măsoară energia produsă de panouri și de turbina eoliană.",
+    "image": {
+      "$ref": "media/32"
+    },
+    "caption": "Modulul, în cutia lui."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Cum funcționează",
+      "list": [
+        "Un senzor măsoară curentul de la panouri, altul pe cel de la turbină.",
+        "Un senzor de tensiune urmărește bateriile.",
+        "Senzorii de temperatură stau la baterii și afară.",
+        "Modulul face media citirilor pe două secunde și o trimite prin internet la un server, unde rămâne istoricul."
+      ],
+      "actions": [
+        {
+          "label": "Sisteme monitorizate",
+          "href": "/proiecte/sisteme-monitorizate"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Componente",
+      "items": [
+        {
+          "label": "Placă",
+          "value": "Arduino Uno, cu microcontroler ATmega328"
+        },
+        {
+          "label": "Legătura la internet",
+          "value": "Modul Ethernet, montat peste placa Arduino"
+        },
+        {
+          "label": "Senzori de curent",
+          "value": "Neinvazivi: 0–75 A în curent alternativ, 0–100 A în curent continuu"
+        },
+        {
+          "label": "Senzor de tensiune",
+          "value": "0–80 V, curent continuu"
+        },
+        {
+          "label": "Senzori de temperatură",
+          "value": "DS18B20, de la −55 la +125 °C; precizie ±0,5 °C între −10 și +85 °C"
+        },
+        {
+          "label": "Afișaj",
+          "value": "LCD cu două rânduri de 16 caractere, opțional"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "title": "Fotografii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/32"
+          },
+          "caption": "Modulul de monitorizare, în cutia lui"
+        },
+        {
+          "image": {
+            "$ref": "media/33"
+          },
+          "caption": "Placa Arduino cu modulul de rețea"
+        },
+        {
+          "image": {
+            "$ref": "media/34"
+          },
+          "caption": "Modulul legat la afișaj"
+        }
+      ]
+    },
+    {
+      "blockType": "documents",
+      "title": "Pentru cei care vor să-l construiască",
+      "items": [
+        {
+          "title": "Descrierea completă a modulului",
+          "href": "https://free-energy-monitor.com/index.php/energy/energy_monitor",
+          "text": "Componente, scheme și programul pentru Arduino."
+        }
+      ]
+    }
+  ]
+}

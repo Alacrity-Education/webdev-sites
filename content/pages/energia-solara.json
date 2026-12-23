@@ -1,0 +1,92 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "energia-solara",
+  "title": "Energia solară",
+  "meta": {
+    "description": "Avantajele și limitele energiei solare, panouri fotovoltaice monocristaline și harta radiației solare. Free Energy Solutions, Suceava."
+  },
+  "hero": {
+    "title": "Energia solară",
+    "lead": "Lumina soarelui poate produce curent electric, cu panouri fotovoltaice, sau apă caldă, cu panouri cu tuburi vidate.",
+    "image": {
+      "$ref": "media/2"
+    },
+    "caption": "Panouri fotovoltaice construite de noi."
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "items": [
+        {
+          "title": "Avantaje",
+          "list": [
+            "Este disponibilă în cantități imense și nu se termină.",
+            "Captarea ei nu poluează atmosfera.",
+            "În România, potențialul solar este răspândit aproape pe întreg teritoriul țării.",
+            "Sistemele sunt în general fiabile și nu cer întreținere costisitoare."
+          ]
+        },
+        {
+          "title": "De ce trebuie să țineți cont",
+          "list": [
+            "Investiția de la început este mare și se amortizează în timp.",
+            "Producția depinde de oră, de anotimp și de vreme.",
+            "Contează mult unghiul sub care cad razele pe panou.",
+            "Panourile lucrează mai bine la rece: când celula se încălzește, randamentul scade."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "id": "monocristaline",
+      "title": "Panouri fotovoltaice monocristaline",
+      "text": [
+        "Celulele monocristaline transformă radiația solară în curent electric și îl trimit la invertor. Au un randament de până la 21%, de aceea costă mai mult.",
+        "Durata medie de viață este de 25 de ani. Sticla este securizată, iar panourile rezistă la vânt și la încărcarea de zăpadă.",
+        "O instalație cu panouri are nevoie de un proiect de specialitate, iar montajul și întreținerea se fac cu firme specializate."
+      ],
+      "actions": [
+        {
+          "label": "Panouri din magazin",
+          "href": "/produse/panouri-fotovoltaice"
+        },
+        {
+          "label": "Servicii",
+          "href": "/servicii"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Harta radiației solare în Europa",
+      "text": [
+        "Potențialul de vânt este concentrat mai ales în Dobrogea și în Moldova. Cel solar se găsește aproape peste tot în țară."
+      ],
+      "images": [
+        {
+          "$ref": "media/46"
+        }
+      ],
+      "caption": "Media anuală, aprilie 2004 – martie 2010. © 2011 GeoModel Solar."
+    },
+    {
+      "blockType": "documents",
+      "title": "Mai multe despre energia solară",
+      "items": [
+        {
+          "title": "Apă caldă cu panouri solare",
+          "href": "/proiecte/apa-calda-solara",
+          "text": "Panouri cu tuburi vidate, nepresurizate și presurizate."
+        },
+        {
+          "title": "Panouri fotovoltaice făcute în atelier",
+          "href": "/proiecte/panouri-fotovoltaice",
+          "text": "Fotografii și explicații despre celule și panouri."
+        }
+      ]
+    }
+  ]
+}

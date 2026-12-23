@@ -1,107 +1,74 @@
 {
-  "id": 21,
+  "id": 23,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "meta": {
+    "description": "Free Energy Solutions, 720169 Suceava. Telefon 0740 041 234, e-mail office@free-energy-monitor.com."
   },
+  "hero": {
+    "title": "Contact",
+    "lead": "Pentru ofertă, comenzi sau întreținere, cel mai simplu este să ne sunați.",
+    "actions": [
+      {
+        "label": "Sunați: 0740 041 234",
+        "href": "tel:+40740041234"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@free-energy-monitor.com"
+      }
+    ]
+  },
+  "noContactBand": true,
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0740 041 234](tel:+40740041234)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@free-energy-monitor.com](mailto:office@free-energy-monitor.com)"
+        },
+        {
+          "label": "Localitate",
+          "value": "720169 Suceava, județul Suceava"
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact din magazin](http://free-energy-monitor.com/magazin/ro/contact)"
+        },
+        {
+          "label": "Magazin online",
+          "value": "[Produse și prețuri](http://free-energy-monitor.com/magazin/ro/)"
+        },
+        {
+          "label": "Facebook",
+          "value": "[Free-energy-monitor](https://www.facebook.com/pages/Free-energy-monitor/773163069414103)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "title": "Program orientativ: sunați înainte de a veni",
+      "items": [
+        {
+          "label": "Luni–vineri",
+          "value": "09:00–19:00"
+        },
+        {
+          "label": "Sâmbătă–duminică",
+          "value": "10:00–16:00"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "date despre firmă",
+      "text": "Strada și numărul punctului de lucru, codul fiscal și numărul din registrul comerțului."
+    }
+  ]
 }
