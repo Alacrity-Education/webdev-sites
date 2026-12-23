@@ -1,0 +1,100 @@
+{
+  "id": 5,
+  "lang": "ro",
+  "key": "service",
+  "slug": "service",
+  "title": "Service și piese",
+  "hero": {
+    "title": "Service, reparații și piese",
+    "lead": "Tehnicienii noștri întrețin și repară generatoare cu puteri de peste 8 kVA.",
+    "actions": [
+      {
+        "label": "Serviciul tehnic: 0721 468 778",
+        "href": "tel:+40721468778"
+      },
+      {
+        "label": "Piese și consumabile",
+        "href": "#piese"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "feature",
+      "title": "Service și reparații",
+      "image": {
+        "$ref": "media/20"
+      },
+      "text": [
+        "Generatorul are nevoie de mentenanță, verificări periodice și uneori de intervenții.",
+        "Avem în stoc piesele cele mai folosite la generatoarele cu motoare **Volvo, Perkins, Yanmar, Iveco și Deutz**. Pe celelalte le aducem de la furnizori și producători din Europa."
+      ],
+      "list": [
+        "mentenanță periodică sau la cerere",
+        "reparații",
+        "curățarea rezervorului și recondiționarea motorinei"
+      ],
+      "links": [
+        {
+          "label": "Mai multe despre service",
+          "href": "https://www.generatoare-de-curent.ro/service-generatoare.html"
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "id": "piese",
+      "title": "Piese și consumabile",
+      "text": [
+        "Pentru generatoare industriale de peste 8 kVA. Ce nu avem în stoc aducem la comandă."
+      ],
+      "items": [
+        {
+          "title": "Piese",
+          "list": [
+            "panouri de comandă",
+            "regulatoare de tensiune pentru alternator",
+            "încărcătoare de baterii",
+            "racorduri flexibile de eșapament",
+            "panouri de transfer automat (ATS)"
+          ]
+        },
+        {
+          "title": "Consumabile",
+          "list": [
+            "filtre de ulei",
+            "filtre de motorină",
+            "ulei de motor"
+          ]
+        },
+        {
+          "title": "Ce ne trimiteți pentru ofertă",
+          "list": [
+            "datele de pe eticheta generatorului",
+            "tipul motorului diesel",
+            "fotografii ale etichetelor sau ale piesei"
+          ],
+          "links": [
+            {
+              "label": "Scrieți-ne pentru piese",
+              "href": "mailto:office@electroexim.com?subject=Ofert%C4%83%20piese%20generator"
+            },
+            {
+              "label": "Toate categoriile de piese",
+              "href": "https://www.pieseschimb-consumabile-generatoarecurent.ro/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Luați legătura cu noi"
+    }
+  ],
+  "meta": {
+    "title": "Service, reparații și piese pentru generatoare",
+    "description": "Mentenanță și reparații pentru generatoare de peste 8 kVA; piese și consumabile din stoc sau la comandă."
+  },
+  "_status": "published"
+}

@@ -1,0 +1,145 @@
+{
+  "id": 14,
+  "lang": "en",
+  "key": "rental",
+  "slug": "rental",
+  "title": "Generator rental",
+  "hero": {
+    "title": "Generator rental",
+    "lead": "Our own fleet, from 22 to 550 kVA, for short or long periods. We bring the generator to your address and get it ready to work.",
+    "actions": [
+      {
+        "label": "Call 021 223 13 47",
+        "href": "tel:+40212231347"
+      },
+      {
+        "label": "Write to us",
+        "href": "mailto:office@electroexim.com?subject=Generator%20rental"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "table",
+      "title": "Generators in the fleet",
+      "head": [
+        "Apparent power",
+        "Active power"
+      ],
+      "rows": [
+        [
+          "22 kVA",
+          "16 kW"
+        ],
+        [
+          "45 kVA",
+          "36 kW"
+        ],
+        [
+          "66 kVA",
+          "52 kW"
+        ],
+        [
+          "100 kVA",
+          "80 kW"
+        ],
+        [
+          "220 kVA",
+          "180 kW"
+        ],
+        [
+          "550 kVA",
+          "440 kW"
+        ]
+      ],
+      "note": "Examples of the sizes on offer. Please call for availability and price.",
+      "links": [
+        {
+          "label": "Fuel use, dimensions and data sheets (in Romanian)",
+          "href": "https://inchirierigeneratoare.ro/"
+        },
+        {
+          "label": "Power calculator (in Romanian)",
+          "href": "https://inchirierigeneratoare.ro/calcul-putere-generator-inchiriere.html"
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "tone": "pale",
+      "title": "Who does what",
+      "items": [
+        {
+          "title": "We provide",
+          "list": [
+            "transport of the generator to your site",
+            "help with installation and training for the people who use it",
+            "maintenance: oil and filter changes, other parts needed"
+          ]
+        },
+        {
+          "title": "You provide",
+          "list": [
+            "diesel fuel",
+            "guarding and normal working conditions",
+            "the people in charge of using the generator",
+            "a call to the technical service if anything goes wrong"
+          ]
+        },
+        {
+          "title": "On request",
+          "list": [
+            "external fuel tank of 1000, 2000 or 3000 litres",
+            "fuel level shown online",
+            "refuelling, at most 995 litres per transport",
+            "a second, stand-by generator with manual or automatic changeover",
+            "distribution panels"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "feature",
+      "title": "Stand-by generator for buildings",
+      "image": {
+        "$ref": "media/6"
+      },
+      "flip": true,
+      "text": [
+        "For office or residential buildings. The generator starts automatically when the mains fail and stops when the power returns.",
+        "The contract runs for at least one year, with a monthly payment.",
+        "Please confirm terms and price on [021 223 13 47](tel:+40212231347)."
+      ]
+    },
+    {
+      "blockType": "photos",
+      "title": "From our rental work",
+      "items": [
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/5"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "rental prices",
+        "minimum rental period for short jobs"
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Generator rental",
+    "description": "Generators for rent from 22 to 550 kVA, with transport, preparation and maintenance by the company."
+  },
+  "_status": "published"
+}
