@@ -49,6 +49,7 @@ export async function Footer({ lang }: { lang: Lang }) {
               ))}
               <a href={`mailto:${c.email}`}>{c.email}</a>
             </p>
+            <p className="dated">{t.dated}</p>
           </address>
           <Links lang={lang} links={single} title={t.pages} />
           {groups.map((g) => (

@@ -50,6 +50,7 @@ export async function ContactBlock(props: SectionProps) {
           </dd>
         </div>
       </dl>
+      <p className="dated">{t.dated}</p>
     </Section>
   )
 }

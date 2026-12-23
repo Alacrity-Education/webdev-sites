@@ -18,6 +18,7 @@ export async function RenderPage({ page }: { page: Page }) {
             <div>
               <h2>{t.offer.title}</h2>
               <p>{t.offer.text}</p>
+              <p className="dated">{t.dated}</p>
             </div>
             <p className="actions">
               <a aria-label={`${t.call} ${phone.label}`} className="btn" href={phone.href}>

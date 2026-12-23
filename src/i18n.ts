@@ -8,6 +8,7 @@ export const T = {
     address: 'Adresă', phone: 'Telefon', mobile: 'Mobil', pages: 'Pagini', map: 'Căutați Zetea pe hartă',
     enlarge: 'Măriți fotografia: ', enlarged: 'Fotografie mărită', prev: 'Înapoi', next: 'Înainte', close: 'Închideți', of: 'din',
     missing: 'De completat', write: 'Scrieți un e-mail',
+    dated: 'Informații publicate de firmă în 2007. Confirmați la telefon sau prin e-mail ce este valabil acum.',
     offer: { title: 'Aveți un plan sau o idee?', text: 'Fiecare casă se face după un proiect propriu. Spuneți-ne ce doriți să construiți și cereți oferta la telefon sau prin e-mail.' },
   },
   hu: {
@@ -16,6 +17,7 @@ export const T = {
     address: 'Cím', phone: 'Telefon', mobile: 'Mobil', pages: 'Oldalak', map: 'Zetelaka keresése a térképen',
     enlarge: 'Fotó nagyítása: ', enlarged: 'Nagyított fotó', prev: 'Előző', next: 'Következő', close: 'Bezárás', of: '/',
     missing: 'Kiegészítendő', write: 'E-mail írása',
+    dated: 'A cég 2007-ben közzétett adatai. Telefonon vagy e-mailben egyeztesse, mi érvényes ma.',
     offer: { title: 'Van terve vagy ötlete?', text: 'Minden ház egyedi terv alapján készül. Mondja el, mit szeretne építeni, és kérjen ajánlatot telefonon vagy e-mailben.' },
   },
   en: {
@@ -24,6 +26,7 @@ export const T = {
     address: 'Address', phone: 'Phone', mobile: 'Mobile', pages: 'Sections', map: 'Find Zetea on the map',
     enlarge: 'Enlarge photo: ', enlarged: 'Enlarged photo', prev: 'Previous', next: 'Next', close: 'Close', of: 'of',
     missing: 'To be supplied', write: 'Write an e-mail',
+    dated: 'Published by the company in 2007. Please confirm by phone or e-mail what applies now.',
     offer: { title: 'Do you have a plan or an idea?', text: 'Every house is made to its own design. Tell us what you would like to build and ask for an offer by phone or e-mail.' },
   },
 } as const satisfies Record<Lang, unknown>
