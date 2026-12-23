@@ -24,13 +24,13 @@ const questions: { q: string; a: React.ReactNode }[] = [
   },
   {
     q: 'Se plătește ceva pentru că veniți la mine?',
-    a: <p>Nu percepem nicio taxă pentru acest lucru. Confirmați la telefon, înainte de lucrare.</p>,
+    a: <p>Nu percepem nicio taxă pentru acest lucru.</p>,
   },
   {
     q: 'Lucrați sâmbăta?',
     a: (
       <p>
-        Doar cu service-⁠ul mobil, între <span className="nb">9:00 și 13:00</span>. Sunați înainte.
+        Doar cu service-⁠ul mobil, între <span className="nb">9:00 și 13:00</span>.
       </p>
     ),
   },
@@ -39,13 +39,13 @@ const questions: { q: string; a: React.ReactNode }[] = [
     a: (
       <p>
         Da. Garanția pentru montaj este de <span className="nb">4 luni</span> cu parbrizul clientului și de{' '}
-        <span className="nb">2 ani</span> cu parbrizul nostru, dacă montarea este făcută de echipele noastre. Confirmați condițiile la telefon (listă din {published}).
+        <span className="nb">2 ani</span> cu parbrizul nostru, dacă montarea este făcută de echipele noastre.
       </p>
     ),
   },
   {
     q: 'Ce mărci de parbrize aveți?',
-    a: <p>{brands.join(', ')}. Lista este din {published}; întrebați ce marcă este disponibilă pentru mașina dumneavoastră.</p>,
+    a: <p>{brands.join(', ')}. Întrebați ce marcă este disponibilă pentru mașina dumneavoastră.</p>,
   },
   {
     q: 'Se poate plăti prin asigurare?',
@@ -61,7 +61,9 @@ const questions: { q: string; a: React.ReactNode }[] = [
 export default function Page() {
   return (
     <>
-      <PageHead title="Întrebări frecvente" />
+      <PageHead title="Întrebări frecvente">
+        <p className="lead">Condiții din {published}. Confirmați la telefon.</p>
+      </PageHead>
       <div className="wrap block faq">
         {questions.map((x) => (
           <section key={x.q}>

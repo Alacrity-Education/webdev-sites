@@ -14,6 +14,6 @@ export const area = 'sector 5, București'
 export const mapSearch =
   'https://www.google.com/maps/search/?api=1&query=' +
   encodeURIComponent('Strada Spătaru Preda 7A, Sector 5, București')
-/** The year in which the firm published its opening hours, guarantee and makes of glass. */
+/** The year of the opening hours, guarantee and makes of glass. */
 export const published = '2010'
 export const brands = ['Sekurit Saint-Gobain', 'Guardian', 'Splintex', 'Pilkington']

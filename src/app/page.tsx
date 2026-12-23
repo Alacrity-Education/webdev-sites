@@ -83,8 +83,7 @@ export default function Home() {
         <div>
           <h2>Daune prin asigurare</h2>
           <p>
-            Facem decontare directă a daunelor. Sunați înainte, ca să aflați dacă lucrăm cu asigurătorul dumneavoastră și ce
-            acte vă trebuie.
+            Facem decontare directă a daunelor. Condiții din {published}. Confirmați la telefon dacă lucrăm cu asigurătorul dumneavoastră și ce acte vă trebuie.
           </p>
         </div>
       </section>

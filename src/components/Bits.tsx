@@ -18,7 +18,7 @@ export const Out = ({ href, className, children }: { href: string; className?: s
   </a>
 )
 
-/** A fact the firm has not published. */
+/** Something the firm still has to supply. */
 export const Missing = ({ children }: { children: React.ReactNode }) => (
   <p className="missing">
     <strong>De completat de firmă:</strong> {children}
@@ -51,7 +51,7 @@ export const PageHead = ({ title, children }: { title: string; children?: React.
   </div>
 )
 
-/** The published hours. They are old, so the year and the request to phone come first. */
+/** The hours, after their year and the request to phone. */
 export const Hours = ({ heading }: { heading?: boolean }) => (
   <>
     {heading ? (

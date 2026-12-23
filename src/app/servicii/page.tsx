@@ -81,8 +81,7 @@ export default function Page() {
         <div id="decontare">
           <h2>Decontare directă a daunelor</h2>
           <p>
-            Dacă geamul se plătește din asigurare, facem decontare directă a daunei. Sunați înainte, ca să aflați dacă lucrăm
-            cu asigurătorul dumneavoastră.
+            Dacă geamul se plătește din asigurare, facem decontare directă a daunei. Condiții din {published}. Confirmați la telefon dacă lucrăm cu asigurătorul dumneavoastră și ce acte vă trebuie.
           </p>
         </div>
         <div id="tarife">
