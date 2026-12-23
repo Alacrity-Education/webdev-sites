@@ -40,21 +40,8 @@ export const Hero: React.FC<{ hero: HeroData }> = ({ hero }) => {
               <Md>{hero.lead}</Md>
             </p>
           )}
-          {hero.price && (
-            <div className="price">
-              <p>{hero.price.value}</p>
-              <p>{joined(hero.price.note)}</p>
-            </div>
-          )}
+          {hero.ask && <p className="ask">{joined(hero.ask)}</p>}
           <Buttons actions={hero.actions} />
-          {hero.sample && (
-            <figure className="sample">
-              <img alt={hero.sample.photo.alt} height={hero.sample.photo.height} src={hero.sample.photo.url} width={hero.sample.photo.width} />
-              <figcaption>
-                <Md>{hero.sample.caption}</Md>
-              </figcaption>
-            </figure>
-          )}
         </div>
       </div>
       {hero.shelf && <Shelf />}

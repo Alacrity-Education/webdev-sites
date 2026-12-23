@@ -7,10 +7,8 @@ export type Hero = {
   shelf?: boolean
   drawing?: string
   photo?: Photo
-  /** The firm's own small photo, shown at its real size. */
-  sample?: { photo: Photo; caption: string }
-  /** Published price, with the request to confirm it. */
-  price?: { value: string; note: string }
+  /** The request to phone for price and stock. */
+  ask?: string
   actions?: Action[]
 }
 export type Company = {
