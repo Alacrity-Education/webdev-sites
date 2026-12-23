@@ -32,5 +32,5 @@ Flat, four items; the same four are in the footer. The order and labels are kept
 ## For the next site
 
 - An e-mail link can carry a ready-made list: `mailto:...?subject=...&body=...` with `\r\n` between the lines. It replaces a form that could not be sent.
-- A drawing can turn with the page in plain CSS: `animation-timeline: scroll()` inside `@supports` and `prefers-reduced-motion: no-preference`.
+- A drawing can turn with the page in plain CSS: `animation-timeline: scroll(root)` inside `@supports` and `prefers-reduced-motion: no-preference`.
 - Logo, telephone number and menu button fit in one row at 320 px if the menu button has no icon there.

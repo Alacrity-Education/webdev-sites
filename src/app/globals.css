@@ -52,9 +52,9 @@ main p { max-width: 60ch; text-wrap: pretty; }
 .hero .number:hover { background: var(--tint); }
 .hero :focus-visible, footer :focus-visible { outline-color: #fff; }
 .wheel { position: absolute; left: 58%; top: 50%; width: clamp(34rem, 58vw, 50rem); max-width: none; translate: 0 -42%; }
-@supports (animation-timeline: scroll()) {
+@supports (animation-timeline: scroll(root)) {
   @media (prefers-reduced-motion: no-preference) {
-    .wheel { animation: roll linear both; animation-timeline: scroll(); animation-range: 0 100vh; }
+    .wheel { animation: roll linear both; animation-timeline: scroll(root); animation-range: 0 100vh; }
   }
 }
 @keyframes roll { to { rotate: 110deg; } }
