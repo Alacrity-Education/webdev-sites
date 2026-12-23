@@ -365,7 +365,7 @@ p {
   padding-block: 0.25rem;
   color: var(--deep);
 }
-.crumbs li::after {
+.crumbs li:not(:last-child)::after {
   content: '/';
   margin-inline: 0.5rem;
   color: var(--muted);
@@ -533,7 +533,9 @@ p {
   object-fit: contain;
 }
 .viewer-crop {
-  width: min(68rem, 100vw - 2rem, (100vh - 9rem) * var(--r));
+  width: min(68rem, 100vw - 2 * clamp(0.5rem, 2vw, 1.5rem), (100vh - 9rem) * var(--r));
+  max-width: 100%;
+  margin-inline: auto;
 }
 .viewer-bar {
   flex: none;

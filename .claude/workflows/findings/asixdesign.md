@@ -12,7 +12,7 @@ with a slanted top.
 | Who we are > General information | `/who-we-are#general-information` |
 | Who we are > Office profile | `/who-we-are#office-profile` (services, fields of work, mission, values) |
 | Who we are > Team | `/who-we-are#team` (composition only, no names) |
-| Our Projects > Projects info | Not brought over: no project list to show at the date of reading. Placeholder below |
+| Our Projects > Projects info | `/projects`, as "All projects". The page itself shows no project list at the date of reading; see the placeholders |
 | Our Projects > Projects by Categories > 9 categories | `/projects#health` and so on, same names and order |
 | Contact | `/contact` |
 
