@@ -1,0 +1,46 @@
+# euroeval (EUROEVAL SRL, property and business valuers, Cluj-Napoca)
+
+Official site: https://euroeval.ro/, read on 23 December 2026. Romanian, no second language. Brick red
+and black from the "eev" mark, Archivo with its width axis. The first screen is the mark itself, read
+letter by letter: "Experiența în Estimarea Valorii", the firm's own explanation of EEV.
+
+## Original menu and where each item went
+
+| Original (flat, eight items) | Here |
+| --- | --- |
+| Despre noi | `/#despre-noi`; the original item is the front page itself |
+| Competente | `/competente` |
+| Echipa | `/echipa` |
+| Contact | `/contact` |
+| AQ Calitate, Afilieri | `/calitate-si-afilieri` |
+| EEV(TM) | first screen of the home page, `/#eev`, linked from the footer |
+| Procedura | `/procedura` |
+
+## Sources
+
+- The front page: services, fields of valuation (EPI, EBM, EI), memberships, standards, quality, team work.
+- The August 2018 version of the firm's own inner pages, from the Internet Archive: contact details, company
+  data, the list of purposes, external collaborators, suggestions, the eight steps. Each use carries that date and
+  a request to confirm by phone where a customer would act on it.
+- A source line on every page says which of the two applies.
+
+## Placeholders
+
+- Opening hours; fees, delivery times and the documents a customer has to bring.
+- Names, specialisations and card numbers of the current valuers.
+- Certificates in force: ANEVAR corporate membership, ISO 9001, professional insurance.
+
+## Choices
+
+- The office is published as "bl. L2" and the registered office as "104/L1/14". Both are shown as published.
+- The front page says "Experiența în Estimarea Valorii", the older EEV picture "Experiența Estimării Valorii".
+  The front page is followed.
+- The grouping of the 16 purposes under six headings is ours; the items keep the firm's wording, with diacritics added.
+- What to say when asking for an offer (what, for what purpose, for whom) is our wording.
+- Certificate numbers and the separate address for complaints from 2018 are left out.
+
+## For the next site
+
+- `src/components/Logo.tsx`: a mark redrawn by hand from a 1071 px picture. Fitting curves between corners named by
+  hand (contour from matplotlib, least squares per segment) gave clean outlines; `potrace` rounded the corners.
+- `src/blocks/Section.tsx` takes `missing` and `source`, so every block can carry its placeholders and its source.
