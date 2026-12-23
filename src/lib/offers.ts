@@ -11,9 +11,9 @@ export const offerState = (o: Pick<SpecialOffer, 'from' | 'to' | 'fixed' | 'due'
   if (today > o.to) return { state: 'ended', label: 'Încheiată', note: 'Perioada acestei oferte a trecut. Sunați pentru ofertele noi.' }
   if (today >= o.from) {
     const label = o.fixed ? 'În desfășurare' : today === o.to ? 'Ultima zi a perioadei' : 'În perioada ofertei'
-    const last = !o.fixed && today === o.to ? 'Perioada publicată se încheie azi. ' : ''
+    const last = !o.fixed && today === o.to ? 'Oferta se încheie azi. ' : ''
     return { state: 'running', label, note: o.fixed ? 'Sejurul a început.' : last + SEATS }
   }
-  const late = o.due && today > o.due ? `Termenul publicat pentru plata integrală, ${formatDate(o.due)}, a trecut. ` : ''
+  const late = o.due && today > o.due ? `Termenul pentru plata integrală, ${formatDate(o.due)}, a trecut. ` : ''
   return { state: 'upcoming', label: `Începe pe ${formatDate(o.from)}`, note: late + SEATS }
 }

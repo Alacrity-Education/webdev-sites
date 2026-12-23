@@ -63,7 +63,6 @@ export type SpecialOffer = {
 export type Offer = {
   rates: {
     currency: string
-    source: string
     note: string
     columns: string[]
     rows: { name: string; prices: number[] }[]

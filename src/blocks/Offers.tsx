@@ -2,7 +2,7 @@ import React from 'react'
 import { OfferCards, OfferDates, OfferNote } from '@/components/OfferStatus'
 import { Buttons, Picture, Section, type SectionProps, Text } from '@/components/ui'
 import { getOffer, getSite } from '@/data/site'
-import { day, UI } from '@/i18n'
+import { UI } from '@/i18n'
 import type { Lang } from '@/types'
 import { tel } from '@/utilities/site'
 
@@ -49,9 +49,6 @@ export const OfferDetails = async ({ offer: id, lang, tone }: Props & { offer: s
             ]}
             lang={lang}
           />
-          <p className="small">
-            Sursa: documentul publicat pe perlabucovinei.ro, {o.published}, citit la {day(site.checked)}.
-          </p>
           <Picture media={o.image} />
         </div>
         <div>
