@@ -1,0 +1,64 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "description": "Topotrust Construct, Cluj-Napoca: firmă de instalații înființată în 2002. Autorizații pentru instalații electrice și antiefracție, certificări pentru semnalizare incendiu și cablare structurată."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Firmă de instalații din Cluj-Napoca, înființată în 2002."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Istoric",
+      "text": [
+        "Societatea a fost înființată în anul 2002, în Cluj-Napoca, având ca domeniu principal de activitate proiectarea și execuția instalațiilor electrice de joasă tensiune de uz general și industrial.",
+        "Pe fondul extinderii activităților, domeniile de interes au fost diversificate de la an la an. Pe lângă instalațiile electrice de joasă tensiune realizăm și rețele de comunicații electronice, sisteme de protecție antiefracție și sisteme de semnalizare a incendiilor."
+      ],
+      "actions": [
+        {
+          "label": "Toate domeniile de activitate",
+          "href": "/domenii-de-activitate"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "certificari",
+      "title": "Certificări",
+      "text": [
+        "Am obținut următoarele autorizații și certificări:"
+      ],
+      "list": [
+        "Autorizație instalații electrice",
+        "Autorizație instalații protecție antiefracție",
+        "Certificare instalații semnalizare incendiu",
+        "Certificare rețele cablare structurată Molex"
+      ],
+      "after": [
+        "Înainte de o lucrare, cereți-ne documentele valabile la zi."
+      ],
+      "placeholder": {
+        "title": "datele autorizațiilor",
+        "text": "Numărul, emitentul și valabilitatea fiecărui document."
+      }
+    },
+    {
+      "blockType": "prose",
+      "id": "productie-proprie",
+      "title": "Producție proprie",
+      "placeholder": {
+        "title": "producția proprie",
+        "text": "Ce produce firma, cu fotografii și date tehnice. Până atunci, întrebați la [0264 406 498](tel:+40264406498)."
+      }
+    },
+    {
+      "blockType": "contact",
+      "title": "Cereți o ofertă",
+      "text": "Spuneți-ne ce clădire aveți, unde se află și ce instalații vă trebuie. Sunați înainte de a veni la sediu."
+    }
+  ]
+}

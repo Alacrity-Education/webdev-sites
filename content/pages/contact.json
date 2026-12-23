@@ -1,107 +1,55 @@
 {
-  "id": 21,
+  "id": 6,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Topotrust Construct, str. Tăietura Turcului nr. 47, Cluj-Napoca. Telefon și fax 0264 406 498, e-mail topotrust@topotrust.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, spuneți-ne ce clădire aveți, unde se află și ce instalații vă trebuie.",
+    "actions": [
+      {
+        "label": "Sunați: 0264 406 498",
+        "href": "tel:+40264406498"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:topotrust@topotrust.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0264 406 498](tel:+40264406498)"
+        },
+        {
+          "label": "Fax",
+          "value": "0264 406 498"
+        },
+        {
+          "label": "E-mail",
+          "value": "[topotrust@topotrust.ro](mailto:topotrust@topotrust.ro)\n[tehnic@topotrust.ro](mailto:tehnic@topotrust.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Tăietura Turcului nr. 47, Cluj-Napoca, România\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+T%C4%83ietura+Turcului+47%2C+Cluj-Napoca)"
+        },
+        {
+          "label": "Firma",
+          "value": "S.C. TOPOTRUST CONSTRUCT S.R.L."
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "program și date legale",
+      "text": "Orele de program, codul fiscal, numărul de la registrul comerțului, zona în care lucrează firma și informarea privind datele personale. Sunați înainte de a veni la sediu."
+    }
+  ]
 }

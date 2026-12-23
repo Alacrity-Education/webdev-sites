@@ -1,0 +1,190 @@
+/* Blue, black and grey from the company's logo, as flat areas on white. Motif: the open frame of the emblem, used as a building plan. */
+:root {
+  --ink: #17181a;
+  --blue: #153eba;
+  --deep: #0f2f91;
+  --grey: #9c9ea2;
+  --pale: #f1f2f4;
+  --line: #cdd0d5;
+  --muted: #54575d;
+  --header: 5rem;
+  --gutter: clamp(1rem, 4vw, 3.5rem);
+  --space: clamp(3rem, 6vw, 5.5rem);
+  --cond: var(--f-cond), 'Arial Narrow', Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 1.25rem); -webkit-text-size-adjust: 100%; }
+body { display: flex; flex-direction: column; min-height: 100vh; margin: 0; background: #fff; color: var(--ink); font: 400 1.125rem/1.55 var(--f-sans), Arial, sans-serif; }
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+address { font-style: normal; }
+img { display: block; height: auto; }
+h1, h2 { font-family: var(--cond); font-weight: 700; line-height: 1.06; text-wrap: balance; }
+h1 { font-size: clamp(2.5rem, 5vw, 3.75rem); line-height: 1; }
+h2 { color: var(--blue); font-size: clamp(1.875rem, 3vw, 2.5rem); }
+h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.25; }
+p { text-wrap: pretty; }
+strong { font-weight: 700; }
+:where(a:not(.sm a)) { color: var(--blue); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+:where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.site-footer :focus-visible { outline-color: #fff; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.wrap { width: min(100% - 2 * var(--gutter), 77.5rem); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 100; padding: .75rem 1rem; background: #fff; color: var(--ink); }
+.skip:focus { top: .5rem; }
+.lead { font-size: clamp(1.1875rem, 1.6vw, 1.375rem); line-height: 1.45; }
+.ext { text-decoration: none; }
+a[href^='tel:'] { white-space: nowrap; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.btn { display: inline-block; min-height: 3rem; padding: .625rem 1.25rem; border: 2px solid var(--blue); background: var(--blue); color: #fff; font-weight: 700; line-height: 1.4; text-align: center; text-decoration: none; }
+.btn:hover { border-color: var(--deep); background: var(--deep); }
+.btn-line { background: transparent; color: var(--blue); }
+.btn-line:hover { color: #fff; }
+.photo { width: 100%; }
+
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+.header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header); }
+.brand { flex: none; margin-right: auto; color: var(--ink); text-decoration: none; }
+.logo { display: inline-flex; align-items: center; gap: .75rem; font: 700 1.625rem/.95 var(--cond); text-transform: uppercase; letter-spacing: .03em; }
+.logo-name > span { display: block; color: var(--blue); font-size: .72em; }
+.site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--blue); --sm-tint: #e9edf9; --sm-line: var(--line); --sm-radius: 0; --sm-button: var(--blue); }
+.sm-cta a { white-space: nowrap; }
+.sm-burger { min-width: 6.25rem; }
+.call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: var(--blue); color: #fff; }
+.call:hover { background: var(--deep); }
+@media (min-width: 1280px) { .call { display: none; } .sm-panel[data-long] > li:first-child { grid-column: 1 / -1; } .sm-cta { margin-left: 1rem; } }
+@media (max-width: 420px) { .header-row { gap: .5rem; } .logo { gap: .5rem; font-size: 1.375rem; } }
+@media (max-width: 350px) { .logo { font-size: 1.1875rem; } .logo svg { width: 1.875rem; height: 2.4375rem; } }
+
+/* Front page: the emblem's frame is the outer wall of a plan; --u is one unit of the drawing. From 80rem the title
+   stands in a room of the plan; on narrower screens the frame closes around the drawing alone. */
+.hero-home .wrap { container-type: inline-size; padding-top: clamp(2.5rem, 7vw, 6rem); }
+.plan-frame { --plan: min(100cqw, 44rem); --u: calc(var(--plan) / 712); --wall: calc(16 * var(--u)) solid var(--grey); }
+.hero-text .lead { margin-top: 1rem; max-width: 44rem; }
+.hero-text .actions { margin-top: 1.75rem; }
+.plan { display: block; box-sizing: content-box; width: calc(680 * var(--u)); height: calc(500 * var(--u)); margin-top: calc(95 * var(--u)); overflow: visible; border: var(--wall); border-left-color: #0b0b0c; border-right-color: var(--blue); }
+@media (min-width: 56rem) and (max-width: 79.99rem) {
+  .plan-frame { --plan: 58cqw; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2.5rem; align-items: center; }
+  .plan { margin-top: 1rem; }
+}
+@media (min-width: 80rem) {
+  .plan-frame { --plan: calc(100cqw * 712 / 1240); display: grid; grid-template-columns: minmax(0, 1fr) auto; border: var(--wall); border-left-color: #0b0b0c; border-right-color: var(--blue); }
+  .hero-home .hero-text { align-self: center; padding: 1rem 2.25rem; }
+  .plan { margin: 0; border: 0; }
+}
+.plan .wall { fill: none; stroke: var(--grey); stroke-width: 9; }
+.plan .door { fill: none; stroke: var(--grey); stroke-width: 2; }
+.plan .gap { stroke: #fff; stroke-width: 18; }
+.plan .circuit { fill: none; stroke: var(--blue); stroke-width: 3; stroke-linejoin: round; }
+.plan .board { fill: #0b0b0c; }
+.plan .breakers { stroke: #fff; stroke-width: 5; }
+.plan .bolt { fill: var(--blue); }
+.sign { fill: #fff; stroke: #0b0b0c; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.sign .b { fill: var(--blue); stroke: none; }
+@media (max-width: 79.99rem) { .plan .wall-room { display: none; } }
+@media (max-width: 47.99rem) { .plan .sign { scale: 1.3; } .plan .circuit { stroke-width: 4; } }
+
+/* Top of the inner pages */
+.hero { padding-top: clamp(2.5rem, 5vw, 4rem); }
+
+/* Sections */
+.band { padding-block: var(--space); }
+.band:not(.tone-pale, .contact-band) + .band:not(.tone-pale, .contact-band) { padding-top: 0; }
+.hero + .band { padding-top: clamp(2.25rem, 4vw, 3.5rem); }
+.tone-pale { background: var(--pale); }
+.stack > * + * { margin-top: 1.5rem; }
+.prose { max-width: 44rem; min-width: 0; }
+.prose > * + * { margin-top: 1rem; }
+.prose > .actions { margin-top: 1.5rem; }
+.prose > h3:not(h2 + h3) { margin-top: 2rem; }
+.prose > .photo { margin-top: 1.5rem; }
+.bullets > li { position: relative; padding-left: 1.375rem; }
+.bullets > li + li, .steps > li + li { margin-top: .5rem; }
+.bullets > li::before { content: ''; position: absolute; left: 0; top: .58em; width: .5rem; height: .5rem; background: var(--blue); }
+.steps { counter-reset: step; }
+.steps > li { display: grid; grid-template-columns: 2rem minmax(0, 1fr); counter-increment: step; }
+.steps > li::before { content: counter(step) '.'; color: var(--blue); font-weight: 700; }
+@media (min-width: 60rem) {
+  .stack:has(> .prose) { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 44rem); gap: 1.5rem 4rem; }
+  .stack:has(> .prose) > * { margin-top: 0; }
+}
+
+/* Front page: fields of work, set as the plan's legend */
+.legend { display: grid; column-gap: 4rem; grid-template-columns: minmax(0, 1fr); margin-top: 1.75rem; }
+.legend > li { position: relative; display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: 1.25rem; align-items: start; padding-block: 1.25rem; border-top: 1px solid var(--line); }
+.sign-icon { display: block; width: 3.5rem; height: 3.5rem; overflow: visible; }
+.legend a { display: block; color: var(--ink); font-size: 1.25rem; font-weight: 700; line-height: 1.25; text-decoration: none; text-wrap: balance; }
+.legend a::after { content: ''; position: absolute; inset: 0; }
+.legend > li:hover a { color: var(--blue); text-decoration: underline; text-decoration-thickness: 2px; }
+.legend p { margin-top: .25rem; color: var(--muted); }
+@media (min-width: 60rem) { .legend { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.columns { display: grid; gap: 3rem 4rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 68rem) { .columns { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Fields of work page */
+.services { display: grid; gap: 2.5rem 4rem; grid-template-columns: minmax(0, 1fr); }
+.services nav li { border-top: 1px solid var(--line); }
+.services nav li:last-child { border-bottom: 1px solid var(--line); }
+.services nav a { display: block; padding-block: .5625rem; color: var(--ink); line-height: 1.35; text-decoration: none; }
+.services nav a:hover { color: var(--blue); text-decoration: underline; }
+.service { display: grid; gap: 1rem 1.5rem; grid-template-columns: minmax(0, 1fr); }
+.service + .service { margin-top: 3rem; padding-top: 3rem; border-top: 1px solid var(--line); }
+@media (min-width: 40rem) { .service { grid-template-columns: 3.5rem minmax(0, 1fr); } }
+@media (min-width: 64rem) {
+  .services { grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); }
+  .services nav { position: sticky; top: calc(var(--header) + 1.25rem); align-self: start; }
+}
+
+/* Clients */
+.names { display: grid; column-gap: 4rem; grid-template-columns: minmax(0, 1fr); border-top: 1px solid var(--line); }
+.names li { padding-block: .75rem; border-bottom: 1px solid var(--line); font-size: 1.25rem; font-weight: 700; line-height: 1.3; }
+@media (min-width: 48rem) { .names { grid-template-columns: repeat(2, minmax(0, 1fr)); border: 0; } .names li { border: 0; border-top: 1px solid var(--line); } }
+
+/* Facts: ruled rows */
+.facts { max-width: 60rem; }
+.facts > div { display: grid; gap: .125rem 2rem; padding-block: .875rem; border-top: 1px solid var(--line); }
+.facts > div:last-child { border-bottom: 1px solid var(--line); }
+.facts dt { font-weight: 700; }
+.facts dd { grid-column: -2 / -1; overflow-wrap: anywhere; }
+.facts dd a { display: inline-block; padding-block: .25rem; }
+@media (min-width: 48rem) { .facts > div { grid-template-columns: 14rem minmax(0, 1fr); align-items: baseline; } }
+
+/* How to get an offer */
+.contact-band { background: var(--pale); }
+.tone-pale + .contact-band { background: #fff; }
+.contact-band .wrap { display: grid; gap: 2rem 4rem; grid-template-columns: minmax(0, 1fr); align-items: center; }
+.contact-band p { margin-top: .75rem; max-width: 32rem; }
+.contact-band address { display: grid; justify-items: start; }
+.contact-band address a { padding-block: .1875rem; }
+.big-phone { font: 700 clamp(2.5rem, 5vw, 3.75rem)/1.1 var(--cond); text-decoration: none; }
+.big-phone:hover { text-decoration: underline; }
+@media (min-width: 60rem) { .contact-band .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+
+.placeholder-wrap { padding-bottom: var(--space); }
+.band:has(+ .placeholder-wrap) { padding-bottom: 2.5rem; }
+.placeholder { max-width: 44rem; padding: 1rem 1.25rem; border: 2px dashed var(--muted); }
+/* The "not found" page has only a title */
+main > .hero:last-child { padding-bottom: var(--space); }
+
+/* Footer: a flat blue area, as on the company's site */
+.site-footer { margin-top: auto; background: var(--blue); color: #fff; }
+.site-footer > .wrap { padding-block: 3rem 2rem; }
+.site-footer a { color: #fff; }
+.footer-grid { display: grid; gap: 2.25rem 3rem; grid-template-columns: minmax(0, 1fr); }
+.site-footer .logo { margin-bottom: 1.25rem; }
+.site-footer .logo-name > span { color: #fff; }
+.site-footer h2 { margin-bottom: .5rem; font-size: 1.375rem; color: #fff; }
+.site-footer address p > * { display: block; width: fit-content; }
+.site-footer address p + p { margin-top: .5rem; }
+.site-footer :is(nav, address p) a { padding-block: .25rem; }
+.site-footer nav a { display: inline-block; line-height: 1.35; text-decoration: none; }
+.site-footer nav a:hover { text-decoration: underline; }
+.footer-notice { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid #6f88d6; font-size: 1rem; }
+@media (min-width: 40rem) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .footer-grid { grid-template-columns: 1.4fr .8fr .9fr 1.9fr; } }
