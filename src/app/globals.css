@@ -159,7 +159,7 @@ thead th { border-bottom: 3px solid var(--charcoal); }
 .rim h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); }
 .rim-pictures { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; align-content: start; }
 .rim-pictures img { width: 100%; background: var(--pale); }
-.rim-pictures img:first-child { grid-column: 1 / -1; }
+.rim-pictures .wheels { grid-column: 1 / -1; }
 .drawing { display: grid; place-items: center; padding: .75rem; background: var(--pale); }
 .dims { fill: none; stroke: var(--muted); stroke-width: .22; }
 .profile text { font-size: 3px; font-weight: 600; fill: var(--ink); }

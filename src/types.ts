@@ -27,7 +27,8 @@ export type Rim = {
   brake: string
   ebike?: boolean
   options: string[]
-  wheels: Media
+  /** Only where the firm has a photo without a customer's decals. */
+  wheels?: Media
   section: Media
 }
 

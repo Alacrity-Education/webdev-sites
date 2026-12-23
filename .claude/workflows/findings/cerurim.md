@@ -28,7 +28,8 @@ The original has no menu: the pages follow each other in a catalogue. The menu h
   data sheets all read it.
 - The cross-sections are traced from the catalogue drawings. Their proportions match the printed dimensions, so one unit in
   the SVG is one millimetre and all seven stand at the same scale.
-- Pictures are cut out of the catalogue pages; `source` in `content/media/` names the page. The wheels are captioned with the rim only.
+- Pictures are cut out of the catalogue pages; `source` in `content/media/` names the page. Wheel photos stand with URSA, LYRA and OTHIN;
+  ATLAS, ARTEMIS, TAURUS and ASTRA show the cut piece and the drawing.
 - Figures on capacity and quality come with a request to ask for the current ones; ISO 9001 with a request for the certificate.
 
 ## Open placeholder
@@ -42,7 +43,8 @@ The original has no menu: the pages follow each other in a catalogue. The menu h
 - What are the number and validity of the current ISO 9001 certificate, and is SRAC still the issuer?
 - What are the opening hours?
 - Which partners should be named?
-- Are there larger product photos, and photos of the factory? May wheels with customers' decals be shown?
+- Are there larger product photos, photos of the factory, and photos of ATLAS, ARTEMIS, TAURUS and ASTRA
+  wheels without decals?
 
 ## For the next site
 

@@ -127,7 +127,7 @@ export const RimSheet: React.FC<{ rim: Rim }> = ({ rim: r }) => (
       />
     </div>
     <div className="rim-pictures">
-      <Picture media={r.wheels} sizes="(min-width: 64rem) 44rem, 100vw" />
+      {r.wheels && <Picture className="wheels" media={r.wheels} sizes="(min-width: 64rem) 44rem, 100vw" />}
       <Picture media={r.section} sizes="(min-width: 64rem) 22rem, 50vw" />
       <div className="drawing">
         <Profile dims rim={r} />
