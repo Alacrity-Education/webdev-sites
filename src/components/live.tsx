@@ -10,7 +10,7 @@ import { useNow } from '@/site/useNow'
 /** Visitor Centre, as published: Tuesday to Sunday 09:00–17:00, closed on Monday. No holiday hours are published. */
 const DAY: [string, string] = ['09:00', '17:00']
 const CENTRE: Hours = { week: [null, DAY, DAY, DAY, DAY, DAY, DAY], special: { periods: [] } }
-const noHolidays = { ro: 'Programul de sărbători nu este publicat; sunați înainte.', en: 'Holiday hours are not published; please call first.' }
+const noHolidays = { ro: 'De sărbători, sunați înainte.', en: 'During the holidays, please call first.' }
 const plan = { ro: 'După programul obișnuit:', en: 'By the usual hours:' }
 
 export function OpenNow({ lang }: { lang: Lang }) {

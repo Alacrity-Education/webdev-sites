@@ -11,8 +11,8 @@ const LINKS = {
   en: [{ label: 'Fees and payment', href: '/en/fees' }, { label: 'Conduct rules', href: '/en/conduct-rules' }],
 }
 const CHECK = {
-  ro: 'Datele sunt cele publicate de administrația parcului pe pagina traseului. Înainte de plecare, întrebați de starea traseului la',
-  en: 'These are the facts published by the park administration on the trail page. Before you leave, ask about the state of the trail:',
+  ro: 'Înainte de plecare, întrebați de starea traseului la',
+  en: 'Before you leave, ask about the state of the trail:',
 }
 
 export const TrailPage: React.FC<{ trail: Trail; trails: Trail[]; lang: Lang }> = ({ trail: tr, trails, lang }) => {
