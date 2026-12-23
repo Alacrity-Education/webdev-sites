@@ -1,107 +1,68 @@
 {
-  "id": 21,
+  "id": 13,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact M&P Agro: telefon 0728 306 185 și 0267 367 604, office@mpagro.ro, Cernat, str. Füzi nr. 405/A, județul Covasna."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru oferte și informații despre produse, sunați la 0728 306 185.",
+    "actions": [
+      {
+        "label": "Sunați: 0728 306 185",
+        "href": "tel:+40728306185"
+      },
+      {
+        "label": "Scrieți la office@mpagro.ro",
+        "href": "mailto:office@mpagro.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Telefon, e-mail și adresă",
+      "items": [
+        {
+          "label": "Oferte și produse",
+          "value": "[0728 306 185](tel:+40728306185)"
+        },
+        {
+          "label": "Alte telefoane",
+          "value": "[0727 390 587](tel:+40727390587)\n[0723 184 976](tel:+40723184976)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0267 367 604](tel:+40267367604)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@mpagro.ro](mailto:office@mpagro.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "SC M&P AGRO SRL\n527070 comuna Cernat, str. Füzi nr. 405/A\njudețul Covasna, România\n[Vedeți ferma pe hartă](https://www.openstreetmap.org/?mlat=45.96000&mlon=26.02892#map=16/45.96000/26.02892)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "split",
+      "title": "Cum recunoașteți ferma",
+      "tone": "pale",
+      "text": [
+        "Depozitul alb este în capătul curții, după halele lungi.",
+        "Sunați înainte de a veni."
+      ],
+      "image": {
+        "$ref": "media/15"
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele la care ferma primește clienți și încarcă marfă."
+    }
+  ]
 }

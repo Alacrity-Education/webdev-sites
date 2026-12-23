@@ -1,0 +1,98 @@
+{
+  "id": 11,
+  "_status": "published",
+  "slug": "galerie-foto",
+  "title": "Galerie foto",
+  "meta": {
+    "description": "Fotografii de la M&P Agro, Cernat: câmpul de cartofi, recoltatul, depozitul, linia de sortare și ambalarea."
+  },
+  "hero": {
+    "title": "Galerie foto",
+    "lead": "Câmpul, depozitul și linia de sortare."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "title": "Pe câmp",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/16"
+          },
+          "caption": "Tractor în câmpul de cartofi"
+        },
+        {
+          "image": {
+            "$ref": "media/37"
+          },
+          "caption": "Încărcarea recoltei în camion"
+        },
+        {
+          "image": {
+            "$ref": "media/38"
+          },
+          "caption": "Transportul grânelor"
+        },
+        {
+          "image": {
+            "$ref": "media/14"
+          },
+          "caption": "Recoltatul cartofilor"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "Depozit, sortare și ambalare",
+      "tone": "pale",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/39"
+          },
+          "caption": "Depozitul, cu lăzi stivuite"
+        },
+        {
+          "image": {
+            "$ref": "media/40"
+          },
+          "caption": "Linia de sortare"
+        },
+        {
+          "image": {
+            "$ref": "media/41"
+          },
+          "caption": "Cartofi în buncăr"
+        },
+        {
+          "image": {
+            "$ref": "media/42"
+          },
+          "caption": "Mașina de ambalat"
+        },
+        {
+          "image": {
+            "$ref": "media/43"
+          },
+          "caption": "Stivuitorul"
+        },
+        {
+          "image": {
+            "$ref": "media/17"
+          },
+          "caption": "Saci pe paleți, gata de livrare"
+        }
+      ]
+    },
+    {
+      "blockType": "film",
+      "title": "Ferma, filmată de sus",
+      "src": "https://www.mpagro.ro/wp-content/uploads/2016/08/ez-lenne-hasznalva_2.mp4",
+      "poster": {
+        "$ref": "media/13"
+      },
+      "label": "Film: curtea fermei și recoltatul cartofilor",
+      "caption": "Film de 16 secunde, 11 MB."
+    }
+  ]
+}

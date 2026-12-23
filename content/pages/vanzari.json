@@ -1,0 +1,56 @@
+{
+  "id": 10,
+  "_status": "published",
+  "slug": "vanzari",
+  "title": "Vânzări",
+  "meta": {
+    "description": "Când și cum se vând cartofii, ceapa, morcovii, grâul, rapița și soia de la M&P Agro: perioade, ambalaje și telefon pentru ofertă."
+  },
+  "hero": {
+    "title": "Vânzări",
+    "lead": "Pentru o ofertă de preț sau alte informații despre produse, sunați la 0728 306 185.",
+    "actions": [
+      {
+        "label": "Sunați: 0728 306 185",
+        "href": "tel:+40728306185"
+      },
+      {
+        "label": "Scrieți la office@mpagro.ro",
+        "href": "mailto:office@mpagro.ro"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "calendar",
+      "title": "Disponibilitate și ambalaj (tabel din 2016)",
+      "id": "tabel",
+      "intro": [
+        "Perioadele și ambalajele se pot schimba. Confirmați la telefon înainte de a veni."
+      ],
+      "note": "Pentru sfeclă de zahăr și porumb, întrebați la telefon."
+    },
+    {
+      "blockType": "split",
+      "title": "Ce să spuneți când sunați",
+      "text": [
+        "Ca să primiți mai repede oferta:"
+      ],
+      "list": [
+        "produsul și soiul",
+        "la cartofi: consum, industrializare sau sămânță, clasa A ori B",
+        "cantitatea și ambalajul",
+        "când aveți nevoie de marfă"
+      ],
+      "image": {
+        "$ref": "media/17"
+      },
+      "actions": [
+        {
+          "label": "Sunați: 0728 306 185",
+          "href": "tel:+40728306185"
+        }
+      ]
+    }
+  ]
+}
