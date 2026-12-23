@@ -153,6 +153,8 @@ p { text-wrap: pretty; }
 .brands { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem clamp(1.5rem, 5vw, 4rem); }
 .brands li { display: flex; align-items: end; min-width: 0; }
 .brand-cut { position: relative; display: block; overflow: hidden; }
+/* The name shows only when the picture does not load: otherwise the picture covers it. */
+.brand-cut::before { content: attr(data-name) / ''; position: absolute; left: 0; bottom: 0; font-size: 1.0625rem; font-weight: 700; line-height: 1; white-space: nowrap; }
 .brand-cut img { position: absolute; max-width: none; height: auto; }
 /* Leaves out the frame line of the picture, which runs behind this logo. */
 .brand-cut[data-name='Hettich'] { clip-path: polygon(0 45%, 59% 45%, 59% 0, 91.5% 0, 91.5% 45%, 100% 45%, 100% 100%, 0 100%); }
