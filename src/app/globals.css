@@ -74,6 +74,7 @@ a[href^='tel:']:not(.btn) { white-space: nowrap; }
   .logo { font-size: 1.125rem; gap: .375rem; }
   .site-header .logo svg { width: 2rem; }
 }
+@media (max-width: 359.98px) { .site-header .logo { font-size: 1rem; } .site-header .logo svg { width: 1.75rem; } .sm-burger { min-width: 5.75rem; gap: .4rem; } }
 @media (min-width: 1024px) {
   .call { display: none; }
   .site-header .sm-cta { margin-left: .75rem; }
