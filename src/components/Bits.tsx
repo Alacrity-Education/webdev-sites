@@ -99,7 +99,7 @@ export const Guarantee = () => (
       </div>
     </dl>
     <p>Garanția este valabilă dacă montarea parbrizului este făcută de echipele noastre.</p>
-    <p className="source">Condiții publicate în {published}. Confirmați-le la telefon înainte de lucrare.</p>
+    <p className="source">Condiții publicate în {published}. Confirmați-⁠le la telefon înainte de lucrare.</p>
   </>
 )
 

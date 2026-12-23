@@ -46,8 +46,10 @@ export default function Page() {
             </p>
             <p>Service-ul mobil se deplasează în București și în împrejurimi. Deplasarea se stabilește de comun acord.</p>
             <p>
-              Sâmbăta, între <span className="nb">9:00 și 13:00</span>, lucrează doar service-⁠ul mobil. Programul a fost
-              publicat în {published}, așa că sunați înainte.
+              Sâmbăta, între <span className="nb">9:00 și 13:00</span>, lucrează doar service-⁠ul mobil.
+            </p>
+            <p className="source">
+              Program și condiții publicate în {published}. Confirmați-⁠le la telefon.
             </p>
             <p>
               <CallButton />

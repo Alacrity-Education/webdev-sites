@@ -1,6 +1,5 @@
 import React from 'react'
-import { Out, PageHead, Photo } from '@/components/Bits'
-import { official } from '@/site/company'
+import { PageHead, Photo } from '@/components/Bits'
 import { pageMeta } from '@/site/meta'
 import { photos, type PhotoItem } from '@/site/photos'
 
@@ -44,9 +43,6 @@ export default function Page() {
             [photos.coupeFront, 'Aceeași mașină, văzută din față'],
           ]}
         />
-        <p>
-          <Out href={`${official}galerie%20foto.html`}>Toate fotografiile, pe mccautoglass.ro</Out>
-        </p>
       </section>
       <section className="tint">
         <div className="wrap block">
