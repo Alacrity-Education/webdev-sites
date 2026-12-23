@@ -8,7 +8,8 @@ import { usePathname } from 'next/navigation'
  * An item with `children` is a button that opens a group; it has no page itself.
  * A child with `children` is a small heading over its own links.
  */
-export type MenuLink = { label: string; href: string; external?: boolean }
+/** `note`: a second, smaller line in the link. */
+export type MenuLink = { label: string; href: string; external?: boolean; note?: string }
 export type MenuGroup = { label: string; children: MenuLink[] }
 export type MenuItem = { label: string; href?: string; external?: boolean; children?: (MenuLink | MenuGroup)[] }
 type Strings = { nav: string; open: string; close: string; external: string }
@@ -95,6 +96,7 @@ export function SiteMenu({
       }}
     >
       {l.label}
+      {l.note && <small className="sm-note">{l.note}</small>}
       {l.external && (
         <>
           <span aria-hidden="true" className="sm-ext"> ↗</span>

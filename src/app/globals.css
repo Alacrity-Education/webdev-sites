@@ -30,7 +30,7 @@ p { text-wrap: pretty; }
 .ext::after { content: "\2060\00a0↗" / " (pe alt site)"; font-size: .85em; }
 :lang(en) .ext::after { content: "\2060\00a0↗" / " (other website)"; }
 :focus-visible { outline: 3px solid var(--deep); outline-offset: 3px; }
-.hero-room :focus-visible, .site-footer :focus-visible { outline-color: var(--sun); }
+.site-footer :focus-visible { outline-color: var(--sun); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 .wrap { width: min(100% - 2 * var(--gutter), 70rem); margin-inline: auto; }
@@ -55,6 +55,8 @@ p { text-wrap: pretty; }
 .lang { display: inline-flex; align-items: center; min-height: 44px; padding-inline: .6rem; font-weight: 600; }
 .lang:hover { text-decoration: underline; }
 .sm-cta { white-space: nowrap; }
+.sm-cta a { line-height: 1.25; }
+.sm-note { display: block; font-size: .8125rem; font-weight: 400; }
 @media (min-width: 1120px) { .lang { margin-top: -3px; } }
 @media (max-width: 1119.98px) { .lang { padding-inline: 0; } }
 /* 320 px phones: name and menu button together are wider than the screen otherwise. */
@@ -67,25 +69,17 @@ p { text-wrap: pretty; }
 .hero .lead { margin-top: 1rem; }
 .hero .actions { margin-top: 1.75rem; }
 
-/* The lit room: the wall is the background, the floor starts at 76% of the drawing's height. */
-.hero-room { --wall: var(--deep); --floor: #12294a; position: relative; background: var(--wall); color: #fff; }
-.hero-room h1 { color: #fff; }
-.hero-room .btn { background: var(--sun); border-color: var(--sun); color: var(--deeper); }
-.hero-room .btn:hover { background: #fff; border-color: #fff; }
-.hero-room .btn-line { background: transparent; border-color: #fff; color: #fff; }
-.hero-room .btn-line:hover { color: var(--deeper); }
-.room { display: block; }
-@media (max-width: 59.99rem) {
-  .hero-room { display: flex; flex-direction: column-reverse; }
-  .hero-room .hero-text { padding-bottom: 1rem; }
-  .room { width: 100%; height: auto; max-height: 26rem; background: linear-gradient(var(--wall) 76%, var(--floor) 76%); }
-}
-@media (min-width: 60rem) {
-  .hero-room { display: flex; align-items: center; min-height: min(46vw, clamp(32rem, 100svh - var(--header) - 4rem, 42rem)); background: linear-gradient(var(--wall) 76%, var(--floor) 76%); }
-  .hero-room .hero-text { position: relative; padding-block: 3rem; }
-  .hero-room .hero-text > * { max-width: min(27rem, 40vw); }
-  :lang(en) .hero-room h1 { max-width: min(30rem, 42vw); }
-  .room { position: absolute; right: max(var(--gutter) - 2rem, 50% - 37rem); bottom: 0; height: 100%; }
+/* The bright room: title on the left, the rest beside it, and the drawing as a strip across the whole page. */
+.hero-room { overflow: hidden; }
+.hero-room .hero-text { padding-bottom: clamp(1.5rem, 3vw, 2.25rem); }
+.hero-room .actions { align-items: center; gap: .75rem 1.5rem; }
+.hero-room .btn-line { min-height: 2.75rem; padding-inline: 0; border: 0; text-decoration: underline; text-decoration-thickness: 1px; }
+.hero-room .btn-line:hover { background: none; color: var(--deep); text-decoration-thickness: 2px; }
+.room { display: block; width: 100%; height: clamp(15rem, 27.8vw, 30rem); }
+@media (max-width: 24rem) { .room { height: 62vw; } }
+@media (min-width: 56rem) {
+  .hero-room .hero-text { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 3rem; align-items: end; }
+  .hero-room .lead { margin-top: 0; }
 }
 
 /* Sections */
