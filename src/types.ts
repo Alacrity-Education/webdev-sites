@@ -39,9 +39,7 @@ export type Site = {
   address: string[]
   mapUrl: string
   phones: Phone[]
-  /** Published only on the official English contact page. */
   fax: string
-  faxNote: string
   /** Which of `phones` the header shows. */
   headerPhone: number
   emails: string[]

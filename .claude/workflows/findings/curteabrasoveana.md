@@ -31,14 +31,19 @@ Booking is by phone or e-mail, as today. There is no form and no highlighted boo
 
 ## Choices to know
 
-- "Pensiune", not "hotel": the presentation page, the room page and the sign on the house all say pensiune with four stars. The official page header says "Hotel de Lux".
+- "Pensiune" is used, as on the sign of the house.
 - Prices come from the Romanian price list, changed on 21 March 2026. They stand once, in `content/globals/offer.json`, and every page takes them from there with the same note and a request to confirm by phone.
-- Triple room for one person (100 EUR/day): only on the room's page of May 2025. The room page here says so.
-- Single beds in the suite: 0.9 m on the price list, 1 m on the suite's page. The newer one is used, with a note.
-- Local taxes are in lei, as on the Romanian list. The official English page gives them in euro (1 and 1.4 EUR).
-- The fax number is only on the official English contact page; the contact page here says so.
+
+- Local taxes are in lei, as on the Romanian list.
 - Photos `12.jpg` and `30.jpg` are not used: a board in them shows older prices.
-- Stars, room numbers and the 38 places come from the presentation page, last changed in February 2018. The source line says so.
+- The four stars are shown only with "2018", the year of the presentation, on the home page (lower down) and on `/prezentare`; not on the first screen.
+
+## Questions for the guest house
+
+- Is the four-star classification in force? Is "pensiune" or "hotel" the name to use?
+- What does a triple room cost for one person?
+- Are the single beds in the suite 0.9 m or 1 m wide? The site uses the price list.
+- Is the fax number still in use?
 - The date a page was changed comes from `/wp-json/wp/v2/pages`.
 
 ## For the next site

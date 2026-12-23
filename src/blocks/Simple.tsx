@@ -47,7 +47,7 @@ export const Gallery = ({ images, actions, lang, ...section }: Props & { images:
 )
 
 /** The organisation's own map beside the address. */
-export const Location = async ({ image, body, source, lang, ...section }: Props & { image: Media; body: string[]; source: string }) => {
+export const Location = async ({ image, body, lang, ...section }: Props & { image: Media; body: string[] }) => {
   const site = await getSite(lang)
   const t = UI[lang]
   return (
@@ -62,9 +62,6 @@ export const Location = async ({ image, body, source, lang, ...section }: Props 
           {body.map((p) => (
             <p key={p}>{p}</p>
           ))}
-          <p className="small">
-            <Text lang={lang}>{source}</Text>
-          </p>
           <Buttons
             actions={[
               { label: t.mapLink, href: site.mapUrl },
@@ -107,10 +104,7 @@ export const Contact = async ({ image, booking, lang, ...section }: Props & { im
           </p>
           <h2>{t.fax}</h2>
           <p>
-            <span className="nowrap">{site.fax}</span>{' '}
-            <span className="small">
-              <Text lang={lang}>{site.faxNote}</Text>
-            </span>
+            <span className="nowrap">{site.fax}</span>
           </p>
         </div>
         <div className="contact-side">
