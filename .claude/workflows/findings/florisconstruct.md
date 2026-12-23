@@ -15,6 +15,8 @@ Source: https://florisconstruct.ro/ (Romanian only; no `robots.txt`, no terms pa
 | Column "Oferta produse": Structuri metalice | `/structuri-metalice`, in the "Produse" dropdown |
 | Column: Confecții metalice | `/confectii-metalice`, in the "Produse" dropdown |
 | Column: Profile sudate | `/profile-sudate`, in the "Produse" dropdown |
+| Column: Tâmplărie PVC și aluminiu | `/tamplarie-pvc-aluminiu`, in the "Produse" dropdown |
+| Column: Echipamente, subansamble; Proiectare | Left out until there is a text (see the questions) |
 | Column: Noutăți (the Glina work point) | `/despre-noi` and the home page, "Puncte de lucru" |
 | Photo gallery of the home page | `/portofoliu`, "De pe șantiere și din atelier" |
 
@@ -24,14 +26,15 @@ Source: https://florisconstruct.ro/ (Romanian only; no `robots.txt`, no terms pa
 - Are both work points, Strada Nicolae Teclu and Glina, in use, with the areas shown here?
 - Which quality certificate is in force today?
 - Are the six jobs open now?
-- Which phone number should people use for job applications? The site uses 021 345 26 87.
-- Does the company also offer design, or PVC and aluminium joinery?
+- Is 021 345 26 88 the number for job applications?
+- What should be written about "Echipamente, subansamble" and "Proiectare"?
+- Are there photos of the PVC and aluminium joinery? The page has a drawing of a window (`public/tamplarie.svg`).
 - What are the year, size and scope of each work in the portfolio, and which photo belongs to which work?
 - Are larger versions of the photos available?
 
 ## Choices
 
-- Photos are linked and have no place in the alt text: the source gives no captions.
+- Photos are linked; their alt texts name no place.
 - No photo that shows another company's sign is used.
 - Logo redrawn as SVG from the published one. Its navy flanges frame the first screen and the product list; photos and text keep one common left edge.
 - The offer form is not copied.
