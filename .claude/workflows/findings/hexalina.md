@@ -38,6 +38,7 @@ The newest project had no menu item of its own; it is now Proiecte > ProfesioNex
 - The item of 26 October 2020 says "first series" in its title and "second series" in its text. Shown as the second.
 - The item of 8 November 2019 is titled as a trainer selection, but its text and document describe the launch conference. Shown as the launch.
 - The work point is on B-dul Regele Ferdinand; 2024 project documents write "str. Grănicerilor (B-dul Regele Ferdinand)". Both are on the contact page.
+- Work points: the contact pages give only Baia Mare; the site description also names three other towns. The home and contact pages say so.
 - Registered office: "Griviței 94A" on the contact page, other forms in a 2020 notice. The contact page is used.
 
 ## Open placeholders
@@ -46,7 +47,7 @@ The newest project had no menu item of its own; it is now Proiecte > ProfesioNex
 - Addresses and phones in Cluj-Napoca, Târgu Lăpuș and Sighetu Marmației.
 - Opening hours.
 - Photos from courses and exams.
-- Documents for the course series announced on 1 October 2020, 26 October 2020 and 18 January 2021. They are listed without a link.
+- Documents for the course series announced on 1 October 2020, 26 October 2020 and 18 January 2021. They are listed without a link; a marker below the list names them.
 
 ## For the next site
 

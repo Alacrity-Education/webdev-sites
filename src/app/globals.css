@@ -168,6 +168,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .docs { margin-top: .625rem; }
 .docs li { padding-block: .1875rem; }
 .docs a { overflow-wrap: anywhere; }
+.docs .note { white-space: nowrap; }
 @media (min-width: 52rem) { .events > li { grid-template-columns: 13rem minmax(0, 1fr); } .events :is(time, .when) { padding-top: .125rem; } }
 
 .facts > div { display: grid; gap: .125rem 2.5rem; padding-block: .875rem; border-top: 1px solid var(--line); }

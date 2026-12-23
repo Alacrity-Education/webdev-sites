@@ -1,5 +1,6 @@
 'use client'
 import React, { useState } from 'react'
+import { joined } from '@/components/Md'
 import type { Domain } from '@/types'
 
 /** "Îngrijitoare" and "ingrijitoare" must both match. */
@@ -32,7 +33,7 @@ export const CourseFinder: React.FC<{ domains: Domain[] }> = ({ domains }) => {
             {d.courses.map((c) => (
               <li key={c.name}>
                 {c.name}
-                {c.note && <span className="note">{c.note}</span>}
+                {c.note && <span className="note">{joined(c.note)}</span>}
               </li>
             ))}
           </ul>

@@ -50,7 +50,7 @@ export const Contact: React.FC<SectionProps & { short?: boolean }> = async ({ sh
             <div>
               <dt>Firmă</dt>
               <dd>
-                {legalName}, CUI {cui}, Reg. Com. {register}
+                {legalName}, CUI {cui}, {'Reg.\u00a0Com.\u00a0' + register}
               </dd>
             </div>
           </>

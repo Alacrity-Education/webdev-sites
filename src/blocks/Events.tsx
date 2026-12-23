@@ -3,7 +3,7 @@ import { A, Buttons, Md, joined } from '@/components/Md'
 import { getEvents } from '@/data/site'
 import type { Action, Doc, Event } from '@/types'
 import { formatDate } from '@/utilities/dates'
-import { Section, type SectionProps, Source } from './Section'
+import { Missing, Section, type SectionProps, Source } from './Section'
 
 const Docs: React.FC<{ docs?: Doc[] }> = ({ docs }) =>
   docs ? (
@@ -17,7 +17,7 @@ const Docs: React.FC<{ docs?: Doc[] }> = ({ docs }) =>
   ) : null
 
 /** The company's announcements with full dates and links to its own documents, by year. */
-export const Events: React.FC<SectionProps & { project?: Event['project']; limit?: number; actions?: Action[]; source?: string }> = async ({ project, limit, actions, source, ...section }) => {
+export const Events: React.FC<SectionProps & { project?: Event['project']; limit?: number; actions?: Action[]; source?: string; missing?: string }> = async ({ project, limit, actions, source, missing, ...section }) => {
   const events = (await getEvents()).filter((e) => !project || e.project === project).slice(0, limit)
   const H = section.title ? 'h3' : 'h2'
   return (
@@ -40,6 +40,13 @@ export const Events: React.FC<SectionProps & { project?: Event['project']; limit
         <Source>
           <Md>{source}</Md>
         </Source>
+      )}
+      {missing && (
+        <div className="after">
+          <Missing>
+            <Md>{missing}</Md>
+          </Missing>
+        </div>
       )}
       {actions && (
         <div className="after">
