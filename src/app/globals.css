@@ -63,17 +63,12 @@ p { text-wrap: pretty; }
 }
 @media (max-width: 47.99rem) { .header-phone-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 @media (max-width: 30rem) { :root { --header: 5rem; } .brand img { height: 3.625rem; } }
-/* First screen: a red area, as in the firm's own header, and one photo seen through the lenses of its logo. */
-.hero { overflow: hidden; background: var(--red); color: #fff; }
+/* First screen: a cream area and one photo seen through the lenses of its logo. */
+.hero { overflow: hidden; background: var(--pale); }
 .hero > .wrap { display: grid; gap: 2.75rem clamp(2.5rem, 6vw, 6rem); align-items: center; padding-block: clamp(2.5rem, 6vw, 5.5rem); }
 .hero > .wrap > * { min-width: 0; }
-.hero h1 { color: #fff; }
 .hero .lead { max-width: 30rem; margin-top: 1.25rem; }
 .hero .actions { margin-top: 1.875rem; }
-.hero .btn { border-color: #fff; background: #fff; color: var(--brand); }
-.hero .btn-line { background: transparent; color: #fff; }
-.hero .btn-line:hover { background: #fff; color: var(--brand); }
-.hero :focus-visible { outline-color: #fff; }
 .spectacles { width: 100%; height: auto; overflow: visible; }
 .arm-left { display: none; }
 @media (max-width: 59.99rem) { .spectacles { max-width: 34rem; margin-inline: auto; } .arm-left { display: inline; } .arm-left-short { display: none; } }
@@ -136,8 +131,6 @@ p { text-wrap: pretty; }
 .article img { width: 100%; aspect-ratio: 4 / 3; border-radius: var(--radius); object-fit: cover; }
 .article img.tall { aspect-ratio: 1; object-position: 50% 35%; }
 @media (min-width: 52rem) { .article { grid-template-columns: minmax(0, 26rem) minmax(0, 1fr); } }
-#laveta { align-items: start; }
-#laveta img { max-width: 20rem; aspect-ratio: 1; }
 
 .split img { width: 100%; border-radius: var(--radius); }
 

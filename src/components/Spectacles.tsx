@@ -22,15 +22,15 @@ export const Spectacles: React.FC<{ photo: Photo }> = ({ photo }) => (
       </clipPath>
     </defs>
     <g fill="none" strokeWidth={RING}>
-      <circle cx="200" cy="0" r="100" stroke="#fff" />
+      <circle cx="200" cy="0" r="100" stroke="var(--red)" />
       <circle cx="0" cy="0" r="100" stroke="var(--accent)" />
-      <path d={GAP} stroke="var(--red)" strokeWidth={RING + 13} />
+      <path d={GAP} stroke="var(--pale)" strokeWidth={RING + 13} />
       <path d={CROSSING} stroke="var(--accent)" />
     </g>
     {/* The arms run on to the edges of the screen; the section cuts them off. */}
     <path className="arm-left" d="M-104 -40 H-2000 V-16 H-104z" fill="var(--accent)" />
     <path className="arm-left-short" d="M-104 -40 H-150 V-16 H-104z" fill="var(--accent)" />
-    <path d="M304 -40 H2300 V-16 H304z" fill="#fff" />
+    <path d="M304 -40 H2300 V-16 H304z" fill="var(--red)" />
     <image
       clipPath="url(#lenses)"
       height={2 * LENS + 1}
