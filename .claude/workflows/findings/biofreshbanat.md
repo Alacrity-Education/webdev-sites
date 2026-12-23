@@ -1,6 +1,6 @@
 # biofreshbanat (S.C. BIOFRESH BANAT S.R.L., Timișoara, Timiș)
 
-Source: www.biofreshbanat.ro, read on 23 December 2026. `robots.txt` allows the pages used. Romanian only.
+Source: www.biofreshbanat.ro. Romanian only.
 
 ## Original menu and where each item went
 
@@ -33,10 +33,10 @@ Source: www.biofreshbanat.ro, read on 23 December 2026. `robots.txt` allows the 
 
 ## Questions for the firm
 
-- Which products are available now, in which months, and at what prices?
-- Do the delivery days, localities, minimum order and free delivery of November 2018 still apply? Do they cover seedlings and jars too?
+- Which products are available, in which months, and at what prices?
+- Which delivery days, localities, minimum order and delivery terms should be shown? Do they cover seedlings and jars too?
 - At what hours is the phone answered? Can products be collected, and from where?
-- Do you have your own photos of the garden, the seedlings and the jars?
+- Which photos of the garden, the seedlings and the jars may be shown?
 - Which organic certificate and control body should be shown beside "100% bio"?
 - What are the title, code and value of the PNDR project, if they should be shown?
 - What are the ingredients of the pickled cucumbers?
