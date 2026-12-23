@@ -46,7 +46,7 @@ They are listed in two groups: how the goods travel, and what they are.
 
 ## Photos and look
 
-- Photos are linked from the company's website. Only the first picture is a changed copy (three widths, WebP), because the original is 1.8 MB.
+- Photos are linked from the company's website. Only the first picture is a changed copy (three widths, WebP).
 - Colours come from the logo: lime for flat areas, a dark shade of it for text, charcoal.
 
 ## For the next site
