@@ -1,7 +1,7 @@
 # favorittrans
 
 FAVORIT TRANS SRL, coach hire and regular bus routes, Gheorgheni. Official site: https://www.favorittrans.ro/
-Read on 23 December 2026. No robots.txt, no terms page, no notice against reuse. Footer: "© 2026 Favorit Trans SRL".
+Read on 23 December 2026. No robots.txt.
 
 ## Original menu and where each item went
 
@@ -23,29 +23,21 @@ The strip with the EU, Government and Structural Instruments 2014-2020 logos sta
 
 - Contact page: company registration number and CUI.
 
-Not published, so the pages ask visitors to phone: timetable validity dates, ticket, pass and hire prices, stops on the way to Budapest,
-arrival times there, days on which the office is open, number of vehicles, year of founding.
-
-## Differences between official pages
-
-- Seats: the home page lists 16, 20, 26, 35, 49, 50; the inner pages 17, 19-20, 26, 35, 49, 50; the fleet page has an Iveco with 16-20 and an Iveco Daily with 19.
-  Here: "16-50", each vehicle as captioned on the fleet page, and one line for the 17 and 26 seat vehicles, which have no photo.
-- Route title: Ártánd in Hungarian, Borș in Romanian (two sides of one border crossing). Kept as in each language.
-- The page description, not the visible text, of the timetable names Reghin and Oradea on the Budapest route. Left out: ask the company.
-- Two departures are marked as temporarily not running (Monday 06:00 from Gheorgheni, Wednesday 18:00 from Budapest). They are struck out in the
-  timetable and absent from the home page.
-- "Abonamentul este valabil și cu rambursare!" / "A bérlet érvényes visszafizetés esetén is!" is copied as published; ask the company what it means.
-- The slogan says "ieftin" (cheap) in Romanian and "gyorsan" (quickly) in Hungarian. Kept as in each language.
-- Equipment (air conditioning, WC and so on) is published for the fleet as a whole, so no single vehicle claims it.
-
-- House numbers on the Hungarian pages are printed as "11 szám"; written here as "11. szám".
+Pages ask visitors to phone for timetable validity, prices, stops on the way to Budapest and office days.
 
 ## For the next site
 
 - Own small app: `src/views/` has one component per page for both languages, `src/lib/i18n.ts` holds all addresses, one root layout per language.
-- `SeatBar.tsx` draws one mark per seat on a scale of 50. It compares a fleet without inventing seat plans.
+- `SeatBar.tsx` draws one mark per seat on a scale of 50. It compares a fleet without inventing seat plans. Each vehicle has the seats of its caption on the fleet page.
 - A timetable with four stops and two trips fits a phone when stops are rows and trips are columns.
-- Photos are at most 1000 px wide, so the first photo fills only the left 56% of the window. All are linked and under 1 MB;
-  `public/og.jpg` is the only changed copy.
+- The first photo fills the left 56% of the window. All photos are linked; `public/og.jpg` is the only changed copy.
 - Two photos carry a photographer's credit in the lower left corner. The crop keeps it, and a caption repeats it.
 - Not opened: the Facebook and Google Maps links.
+
+## Questions for the company
+
+- Until when does the present timetable apply, and when do the two suspended departures start again?
+- How many seats does each vehicle have today?
+- Which towns does the Budapest route serve?
+- Under which conditions can a pass be refunded?
+- Which prices should be shown for tickets, passes and hire?
