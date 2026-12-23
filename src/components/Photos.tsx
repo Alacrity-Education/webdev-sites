@@ -60,20 +60,26 @@ function useViewer(images: Media[], lang: Lang) {
         <div className="viewer-bar">
           <p aria-live="polite">
             {m.alt}{' '}
-            <span className="viewer-count">
-              {at! + 1} {t.of} {images.length}
-            </span>
+            {images.length > 1 && (
+              <span className="viewer-count">
+                {at! + 1} {t.of} {images.length}
+              </span>
+            )}
           </p>
           <div className="viewer-buttons">
             <a className="btn btn-line" href={m.url}>
               {t.full}
             </a>
-            <button className="btn btn-line" onClick={() => step(-1)} type="button">
-              {t.prev}
-            </button>
-            <button className="btn btn-line" onClick={() => step(1)} type="button">
-              {t.next}
-            </button>
+            {images.length > 1 && (
+              <>
+                <button className="btn btn-line" onClick={() => step(-1)} type="button">
+                  {t.prev}
+                </button>
+                <button className="btn btn-line" onClick={() => step(1)} type="button">
+                  {t.next}
+                </button>
+              </>
+            )}
             <button className="btn" onClick={() => ref.current?.close()} type="button">
               {t.close}
             </button>
