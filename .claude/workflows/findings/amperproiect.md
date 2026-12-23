@@ -25,12 +25,12 @@ The original menu is flat, so this one is too. Same labels and order.
 ## Choices
 
 - Design covers 0,4–110 kV and execution 0,4–20 kV: the home page keeps the two apart for each voltage. "0,4–110 kV" for attestation C1B follows the services page.
-- The city is not in the address block of the contact page; Oradea comes from the site's title.
+- Address: street and postcode from the contact page, Oradea from the site's title.
 - "Lucrări în nouă județe" counts the counties named in, or containing the places of, the list of works. Mădăras is not placed on the map.
 - The firm's statement that no client ever complained is left out: it has no date.
 - Standards and attestations are dated July 2014 in their headings; the SRAC marks are not shown.
 - Press: only dates, titles and own one-sentence summaries. No photos, quotes or payback figures from the articles. The dates of two articles stand in the screenshots on the posts; the third says only August 2015.
-- The second link of "Coltul verde" (a wind energy site) no longer resolves and is left out. www.afm.ro does not answer automated requests, so that link is not checked.
+- "Coltul verde" keeps its link to www.afm.ro, which has to be opened by hand: it does not answer automated requests.
 
 ## For the next site
 
