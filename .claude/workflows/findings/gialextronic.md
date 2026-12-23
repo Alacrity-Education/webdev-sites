@@ -34,3 +34,7 @@ The original menu is flat, so this one is too. Same labels, same order.
 - `public/images/electrician-tablou.webp` is a crop of `image/poza03.jpg`; all other photos are linked.
 - Logo in `src/components/Logo.tsx`: arc redrawn, letters from Liberation Sans outlines, coloured by CSS.
 - The menu fits from 1024 px with five short items and the phone button.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
