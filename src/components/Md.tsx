@@ -14,7 +14,7 @@ export const joined = (s: string) =>
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/\be-(?=mail)/gi, '$&\u2060')
     .replace(/(nr\.|et\.|Sector|District|SIPOCA|SMIS|LOT|lot|code|cod|ISO|IEC|axele|axes|peste|than) (?=\d)/g, '$1\u00a0')
-    .replace(new RegExp(`(\\d) (?=lei\\b|euro\\b|(?:${MONTHS})\\b)`, 'g'), '$1\u00a0')
+    .replace(new RegExp(`(\\d) (?=lei\\b|euro\\b|ani\\b|luni\\b|years\\b|months\\b|(?:${MONTHS})\\b)`, 'g'), '$1\u00a0')
     .replace(new RegExp(`(${MONTHS}) (?=\\d{4})`, 'g'), '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */

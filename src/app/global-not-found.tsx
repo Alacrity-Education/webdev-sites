@@ -24,7 +24,7 @@ export default function NotFound() {
         }}
         lang="ro"
       />
-      <section className="band" lang="en">
+      <section className="section" lang="en">
         <div className="wrap stack">
           <h2>Page not found</h2>
           <p>

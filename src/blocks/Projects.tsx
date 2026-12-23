@@ -18,7 +18,9 @@ const words = (p: Project, lang: Lang, site: string) => ({
   funding: p.funding && joined(p.funding[lang]),
   /** The label as the project page has it, and the amount: "Valoarea estimată (fără TVA)", "980.000 lei". */
   value: p.value ? (p.value[lang].split(': ').map(joined) as [string, string]) : (['', undefined] as const),
-  href: site.replace(/\/$/, '') + p.path,
+  href: site.replace(/\/$/, '') + ((lang === 'en' && p.pathEn) || p.path),
+  /** An English page that can only link to the Romanian one says so. */
+  romanian: lang === 'en' && !p.pathEn,
 })
 export type ProjectWords = ReturnType<typeof words>
 

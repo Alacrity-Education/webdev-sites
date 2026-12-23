@@ -51,6 +51,8 @@ export type Project = {
   end: number
   /** Address of the project on the firm's own site. */
   path: string
+  /** The same page in English, where the firm has one with the same data. */
+  pathEn?: string
   title: Words
   client: Words
   period: Words

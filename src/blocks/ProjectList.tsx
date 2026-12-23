@@ -13,6 +13,7 @@ type Strings = {
   partners: string
   funding: string
   more: string
+  moreRomanian: string
   kinds: Record<Kind, string>
 }
 
@@ -83,7 +84,7 @@ export const ProjectList: React.FC<{ items: ProjectWords[]; t: Strings; external
                     </dl>
                     <p>
                       <a href={p.href}>
-                        {t.more}
+                        {p.romanian ? t.moreRomanian : t.more}
                         <span aria-hidden="true" className="ext">
                           {'\u2060\u00a0↗'}
                         </span>

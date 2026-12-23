@@ -30,6 +30,7 @@ Not taken over: funding news and guides from 2014-2021, lists of authorities, th
   published on several pages has one entry. The year is the one in which the project ended; projects published only with a
   duration are under "Alte proiecte". The types used by the filter are ours.
 - Amounts keep the label of the project page. Those that cover a whole investment and not the contract are left out.
+- English pages link to the English page of a project or article where one exists with the same data (`pathEn`); the others are marked "in Romanian".
 - Every published project period has ended, so all are listed as finalised.
 - Company data: contact page and the 2025 procurement notices. English address: the one of the Romanian contact page.
 - "Over 300 senior experts" counts those who joined the team in all projects so far.
@@ -47,6 +48,7 @@ Not taken over: funding news and guides from 2014-2021, lists of authorities, th
 
 ## For the next site
 
+- The sitemap lists the pages of the second language: link to those, not only to the first language.
 - A logo with one stroke width is quicker drawn as SVG strokes over the enlarged original than traced. A white stroke under the front loop makes the gap.
 - A list of `<details>` with a filter: open the entry named in the address (`#id`) in the browser, because `:target` does not open it.
 - A caption over the first photo met the text panel between 992 and 1200 px. The panel now starts at 1200 px.

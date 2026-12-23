@@ -32,6 +32,7 @@ export const T = {
       partners: 'Parteneri',
       funding: 'Finanțare',
       more: 'Pagina proiectului',
+      moreRomanian: 'Pagina proiectului',
       kinds: {
         evaluare: 'Evaluare și verificare',
         asistenta: 'Asistență pentru instituții',
@@ -70,7 +71,8 @@ export const T = {
       period: 'Period',
       partners: 'Partners',
       funding: 'Funding',
-      more: 'Project page, in Romanian',
+      more: 'Project page',
+      moreRomanian: 'Project page, in Romanian',
       kinds: {
         evaluare: 'Evaluation and verification',
         asistenta: 'Assistance for institutions',
