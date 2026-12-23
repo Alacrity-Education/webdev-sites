@@ -19,7 +19,7 @@ export default function Page() {
             <div><dt>Marfă</dt><dd>Mărfuri generale</dd></div>
             <div><dt>Intern</dt><dd>În întreaga țară</dd></div>
             <div><dt>Internațional</dt><dd>În Europa</dd></div>
-            <div><dt>Experiență</dt><dd>10 ani în domeniu, în 2012</dd></div>
+            <div><dt>Experiență</dt><dd>10 ani, la nivelul anului 2012</dd></div>
           </dl>
           <div className="after"><Gap>numărul de camioane, tipurile de semiremorci, capacitatea de încărcare și țările deservite</Gap></div>
         </div>

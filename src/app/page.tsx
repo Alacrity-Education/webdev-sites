@@ -28,7 +28,7 @@ export default function Page() {
       <section className="wrap section">
         <div className="title-row">
           <h2>Camioanele GRIGMAN</h2>
-          <a href="/galerie-foto">Toate fotografiile</a>
+          <a href="/galerie-foto">Galeria foto, 2012</a>
         </div>
         <ul className="cabs">
           {cabs.map((c) => (
@@ -45,7 +45,7 @@ export default function Page() {
           <h2>Distanța nu contează, punctualitatea da</h2>
           <p>Echipa GRIGMAN vă asigură că marfa va ajunge întotdeauna la timp, indiferent de distanță.</p>
           <p>Oferim seriozitate, punctualitate și transportul mărfii în cele mai bune condiții. Avem și respectăm proceduri de lucru care asigură un nivel înalt și constant al serviciilor.</p>
-          <p>Fiecare serviciu pornește de la profilul, cerințele și așteptările clientului.</p>
+          <p>Fiecare serviciu pornește de la profilul, cerințele și așteptările clientului. Principala noastră preocupare este să vă sprijinim în găsirea celor mai bune soluții.</p>
           <p><a href="/produse-si-servicii">Produse și servicii</a></p>
         </div>
         <div className="prose">

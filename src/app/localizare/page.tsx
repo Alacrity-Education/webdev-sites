@@ -29,7 +29,7 @@ export default function Page() {
         </div>
         <div className="prose">
           <Picture photo={yard} sizes="(max-width: 860px) 100vw, 580px" />
-          <p>De la șosea se văd cele trei steaguri GRIGMAN și camioanele parcate.</p>
+          <p>Sediul văzut de la șosea, în 2012.</p>
           <p>Sunați înainte să veniți: <Tel n={MOBILE} /></p>
         </div>
       </div>
