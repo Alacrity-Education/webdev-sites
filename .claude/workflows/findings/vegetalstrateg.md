@@ -28,12 +28,6 @@ of flags. The four items before it lead to the sections of the page, which follo
 - The row of vegetables is linked from the existing site. CSS crops it between two vegetables; its alt text names only what is visible. The text does not name those vegetables, so they are not listed as the assortment.
 - Fax numbers are plain text, not `tel:` links.
 
-## Open placeholders
-
-- Street address of the warehouse and opening hours (marked in the contact section).
-- Product list and prices (the page says they are not published and asks visitors to call).
-- Legal name, CUI and registration number: not on the firm's site, so left out.
-
 ## For the next site
 
 - `<html lang>` for several languages with one route: put the root layout in `src/app/[[...slug]]/layout.tsx`, with
@@ -43,4 +37,6 @@ of flags. The four items before it lead to the sections of the page, which follo
 
 ## Questions for the company
 
-- What are the street address and opening hours of the warehouse, and the current products and prices?
+- What are the street address and opening hours of the warehouse? Both are marked in the contact section.
+- What are the current products and prices? The page asks visitors to call.
+- What are the legal name, CUI and registration number?
