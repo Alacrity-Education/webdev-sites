@@ -43,3 +43,4 @@ and no "we have moved" notice. Romanian only.
 - Cut-out photos with a baked-in background: give the box behind them that exact colour and the edge disappears.
 - A multi-coloured logo: enlarge it, sort the pixels by nearest colour, and trace each colour separately with `potrace`.
 - Take a free port from the system (bind to port 0) instead of guessing one: other sites are served at the same time.
+- The third fat content of the milk is written "1,%" in the original list. The page asks visitors to phone.
