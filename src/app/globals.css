@@ -98,6 +98,8 @@ p { text-wrap: pretty; }
   /* The blade stands beside the text instead of under it. */
   .coat { padding-bottom: calc(var(--w) * 167 / 155 + 3.25rem); }
   .coat .hero-text { max-width: calc(100% - var(--w) - 2rem); }
+  /* The next heading stands beside the handle, so no empty band is left under the coat. */
+  .coat + .band { margin-top: -5rem; }
 }
 
 /* First screen of the other pages */
@@ -153,7 +155,7 @@ p { text-wrap: pretty; }
 .split img { width: 100%; }
 @media (min-width: 56rem) { .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 .maker { display: grid; gap: 1.5rem clamp(2rem, 4vw, 3.5rem); align-items: center; grid-template-columns: minmax(0, 1fr); }
-.maker img { width: 15.625rem; }
+.maker img { width: 15.625rem; background: none; mix-blend-mode: multiply; }
 @media (min-width: 44rem) { .maker { grid-template-columns: 15.625rem minmax(0, 1fr); } }
 .bullets > li { padding-block: .5rem; border-top: 1px solid var(--line); }
 .bullets > li:last-child { border-bottom: 1px solid var(--line); }
@@ -212,6 +214,7 @@ p { text-wrap: pretty; }
 .site-footer nav a { text-decoration-color: transparent; }
 .site-footer a:hover { text-decoration-color: currentColor; }
 .site-footer address a, .footer-notice a { text-decoration-color: var(--green); }
+.footer-notice a { display: inline-block; padding-block: .125rem; }
 .footer-notice { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / .3); }
 @media (min-width: 40rem) { .footer-grid { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 64rem) { .footer-grid { grid-template-columns: 11rem minmax(0, 1fr) auto auto; gap: 2rem 4rem; } }

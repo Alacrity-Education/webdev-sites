@@ -36,7 +36,7 @@ Product list (`/malta-fina`), profile sizes (`/edilferro`), wire and spacer size
 
 ## Choices
 
-- The first screen is a drawing: the trowel of the logo at the end of a coat of the logo's green. The product photos are 600 to 800 px wide, too small for a full-width picture.
+- The first screen is a drawing: the trowel of the logo at the end of a coat of the logo's green. The product photos are used at the size at which they stay sharp.
 - The logo is traced from the largest published copy (`potrace`), in the green the company uses in its header.
 - Photo captions describe only what the photo shows.
 - Every group on `/malta-fina` has an e-mail link with the subject and the questions already written.
@@ -46,4 +46,4 @@ Product list (`/malta-fina`), profile sizes (`/edilferro`), wire and spacer size
 
 - Structure taken from `site/bricodomo` (reader, `SiteMenu`, gallery), with its own blocks and stylesheet.
 - Before tracing a small logo, enlarge it eight times with a slight blur and then threshold it; without the blur the outline keeps the steps of the pixels.
-- A drawing beside text needs a check at every width between two breakpoints: its tip touched the text at 1024 and 1240 px only.
+- A drawing beside text needs a check at every width between two breakpoints: its tip touched the text at 1024 and 1240 px only. Look at the space under it too: between 768 and 1239 px the next heading now stands beside the handle.
