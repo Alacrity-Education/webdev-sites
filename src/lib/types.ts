@@ -29,7 +29,7 @@ export type Company = {
   desks: Desk[]
   hoursNote: Text
   map: string
-  official: string
+  official: Text
   officialLinks: { label: Text; href: string }[]
 }
 export type Table = { caption: Text; columns: Text[]; rows: { label: Text; cells: string[] }[] }

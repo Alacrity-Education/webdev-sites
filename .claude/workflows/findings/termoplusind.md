@@ -50,3 +50,6 @@ Source: https://termoplusind.ro/ (Hungarian by default, Romanian with `?nyelv=ro
 - A grid box with a fixed height needs `grid-template: minmax(0, 1fr) / minmax(0, 1fr)`, or `height: 100%` on the picture has no effect.
 - A dropdown with 14 links reads better down the columns: `grid-auto-flow: column` with fixed rows.
 - A map with labels can be enlarged around its point on phones with a wider inner box and a negative margin.
+- Search keywords count for a whole product group. Use only words true of every product in it: "kondenzációs" on the gas boilers also returned boilers that are not condensing.
+- `minmax(min-content, 2fr)` in label and value rows keeps "2070 × 1070 × 95" inside a 320 px screen; test with the tables open.
+- The official home page opens in Romanian with `?nyelv=ro`; its other pages do not take the language from the address.

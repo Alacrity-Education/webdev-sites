@@ -198,7 +198,7 @@ a.tile:hover h3 { color: var(--blue); }
 .product h3 + * { margin-top: 0.5rem; }
 .product .plus { margin-top: 0.75rem; }
 .product dl { margin: 1rem 0 0; }
-.product dl div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1rem; padding: 0.4rem 0; border-top: 1px solid var(--line); }
+.product dl div { display: grid; grid-template-columns: minmax(min-content, 2fr) minmax(min-content, 3fr); gap: 0.75rem; padding: 0.4rem 0; border-top: 1px solid var(--line); }
 .product dt { color: var(--soft); }
 .product dd { margin: 0; font-weight: 500; }
 .product .soft { margin-top: 0.75rem; }
@@ -223,7 +223,7 @@ tbody th { font-weight: 600; white-space: nowrap; }
   table, tbody, tr, tbody th, td { display: block; }
   tr { border-bottom: 1px solid var(--line); padding: 0.75rem 0; }
   tbody th, td { border: 0; padding: 0.1rem 0; }
-  td { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 0.75rem; }
+  td { display: grid; grid-template-columns: minmax(0, 3fr) minmax(min-content, 2fr); gap: 0.75rem; }
   td::before { content: attr(data-label); color: var(--soft); }
 }
 .ask { margin-top: clamp(2.5rem, 5vw, 3.5rem); padding: clamp(1.5rem, 3vw, 2.25rem); background: var(--pale); border-radius: 4px; }

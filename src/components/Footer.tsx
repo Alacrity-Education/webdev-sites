@@ -41,7 +41,7 @@ export const Footer = ({ lang }: { lang: Lang }) => {
           </nav>
         </div>
         <p className="disclaimer">
-          {t.disclaimer} <SmartLink lang={lang} href={company.official}>termoplusind.ro</SmartLink>
+          {t.disclaimer} <SmartLink lang={lang} href={say(company.official, lang)}>termoplusind.ro</SmartLink>
         </p>
       </div>
     </footer>
