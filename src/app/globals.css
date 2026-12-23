@@ -176,6 +176,7 @@ td, .f-vol, .box, .vol, dd { font-variant-numeric: tabular-nums; }
   .finder tbody :is(td, th) { padding: 0; border: 0; }
   .finder .f-vol { grid-row: 1 / 4; font-size: 1.125rem; }
   .finder :is(.f-size, .f-pay) { grid-column: 2; }
+  .finder .f-pay::before { content: attr(data-label); }
 }
 
 /* One make: its models */

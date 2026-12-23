@@ -24,9 +24,9 @@ Source: https://davidson.ro/, read on 23 December 2026: the Romanian and English
 - The tables of the 28 brochures are data: `content/globals/models.json`. It feeds the make pages, the search by load and
   the drawing of five cargo spaces at one scale. Pages show "broșură din 2013" or "2014" and a request to phone.
 - Each brochure is linked. Repeated text of the brochures (insulation, options) stands once, in `content/globals/build.json`.
-- Footnotes of the brochures became a row of their own: maximum authorised mass per version.
-- Certificates are listed by year as an archive, with links, not pictures. Two documents are left out: one names another
-  company, one names a person and a vehicle.
+- Footnotes of the brochures became a row of their own: maximum authorised mass per version. For the longer Berlingo and
+  Partner the row says "nespecificat".
+- Certificates are listed by year as an archive, with links, not pictures. Two documents are left out.
 - Clients are names only. No links to their websites.
 - Contact page numbers are used everywhere.
 - Model photos: cropped copies, all on the same white tile (`public/images/modele/`). All other photos are linked.
@@ -52,4 +52,5 @@ Source: https://davidson.ro/, read on 23 December 2026: the Romanian and English
 - Which phone numbers should the brochures carry?
 - What is the relation between Davidson SRL and Termotop Prod SRL, and which name goes in the footer?
 - Which recent projects, news and clients can be shown? Are larger photos available?
+- What is the maximum authorised mass of the longer Berlingo and Partner?
 - Are the thermal figure (0.314 W/m²K) and the ATP classes for truck bodies current?

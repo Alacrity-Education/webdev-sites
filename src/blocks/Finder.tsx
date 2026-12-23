@@ -74,7 +74,7 @@ export const Finder: React.FC<{ rows: Row[]; lang: Lang }> = ({ rows, lang }) =>
                 <td className="f-size">
                   {num(r.l, lang)} × {num(r.w, lang)} × {num(r.h, lang)} mm
                 </td>
-                <td className="f-pay">{r.payload === null ? T[lang].notGiven : `${num(r.payload, lang)} kg`}</td>
+                <td className="f-pay" data-label={`${t.pay}: `}>{r.payload === null ? T[lang].notGiven : `${num(r.payload, lang)} kg`}</td>
               </tr>
             ))}
           </tbody>
