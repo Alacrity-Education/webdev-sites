@@ -40,6 +40,7 @@ The original menu is flat, so this one is too, with the same order and labels.
 - The photos are 350 px wide, so they are never shown larger. The first screen uses the sign of the centre, redrawn as SVG (`src/components/Sign.tsx`): two ellipses for each loop and a cross with rounded ends.
 - The four pictures of the TECAR device were left out: they show another company's mark.
 - "Curent Teas" is written TENS. Abbreviations in the list of tests are spelled out where the meaning is certain.
+- "Diabet, nutritie si boli metabolice" is a speciality without a physician, while nutrition has one. The page asks visitors to phone only about diabetes and metabolic diseases.
 - The centre's superlatives and the words "new" and "from this month" were left out.
 
 ## For the next site

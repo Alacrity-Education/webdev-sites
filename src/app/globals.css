@@ -177,6 +177,8 @@ small { display: block; margin-top: .25rem; color: var(--muted); font-size: 1rem
 .article h3 { margin-bottom: .5rem; font-size: 1.125rem; }
 .lists { display: grid; gap: 1.5rem 2.5rem; }
 .lists > * { min-width: 0; }
+/* One list without titles, split into columns: on a phone it reads as a single list. */
+@media (max-width: 39.99rem) { .lists:not(:has(h3)) { gap: .25rem; } }
 @media (min-width: 40rem) { .lists[data-count='2'] { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lists[data-count='3'] { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 64rem) { .article { grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); } }
 
