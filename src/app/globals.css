@@ -123,8 +123,8 @@ h2 + .two { margin-top: 1.5rem; }
 .shots-large li { flex: 0 1 calc((100% - 1rem) / 2); max-width: 600px; }
 .shots-tall img { aspect-ratio: 200 / 297; }
 .shots figcaption { margin-top: 0.5rem; font-weight: 600; line-height: 1.3; }
-.own-size { justify-self: end; align-self: start; }
-.own-size img { background: var(--tint); width: 380px; }
+.own-size { min-width: 0; max-width: 100%; justify-self: end; align-self: start; }
+.own-size img { background: var(--tint); width: 380px; max-width: 100%; }
 
 /* trucks drawn to scale */
 .trucks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem clamp(2rem, 5vw, 5rem); margin-top: 1.5rem; }
