@@ -1,107 +1,60 @@
 {
-  "id": 21,
+  "id": 4,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "TEHNIC-SEB, str. 13 Decembrie nr. 34, Lugoj, județul Timiș. Telefon 0256 336 672 și 0256 357 124, e-mail info@tehnic-seb.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o lucrare, o verificare sau un contract de service, sunați-ne ori scrieți-ne.",
+    "actions": [
+      {
+        "label": "Sunați: 0256 336 672",
+        "href": "tel:+40256336672"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:info@tehnic-seb.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon fix",
+          "value": "[0256 336 672](tel:+40256336672)\n[0256 357 124](tel:+40256357124)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0788 452 474](tel:+40788452474)\n[0722 530 749](tel:+40722530749)\n[0788 453 798](tel:+40788453798)"
+        },
+        {
+          "label": "Fax",
+          "value": "0256 336 672"
+        },
+        {
+          "label": "E-mail",
+          "value": "[info@tehnic-seb.ro](mailto:info@tehnic-seb.ro)"
+        },
+        {
+          "label": "Punct de lucru",
+          "value": "Str. 13 Decembrie nr. 34, Lugoj, județul Timiș\n[Căutați strada pe hartă](https://www.openstreetmap.org/search?query=Strada%2013%20Decembrie%2C%20Lugoj)"
+        },
+        {
+          "label": "Sediu social",
+          "value": "Al. Nucilor, bl. 1, sc. B, ap. 18, Lugoj, județul Timiș"
+        }
+      ],
+      "note": "Sunați înainte să veniți la punctul de lucru."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul și zona deservită",
+      "text": "Zilele și orele de lucru, localitățile în care se fac deplasări."
+    }
+  ]
 }
