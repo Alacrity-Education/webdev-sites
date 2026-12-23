@@ -118,7 +118,7 @@ export const Facts: React.FC<SectionProps & { items: { label: string; value: str
 )
 
 /** Certificates and approvals, with the years they were issued for. */
-export const Documents: React.FC<SectionProps & { items: { years: string; title: string; text: string; links: Action[] }[] }> = ({ items, ...section }) => (
+export const Documents: React.FC<SectionProps & { items: { years: string; title: string; text: string; links?: Action[] }[] }> = ({ items, ...section }) => (
   <Section {...section}>
     <ul className="documents">
       {items.map((d) => (
@@ -129,13 +129,15 @@ export const Documents: React.FC<SectionProps & { items: { years: string; title:
             <p>
               <Md lang={section.lang}>{d.text}</Md>
             </p>
-            <p className="links">
-              {d.links.map((l) => (
-                <A href={l.href} key={l.href} lang={section.lang}>
-                  {joined(l.label)}
-                </A>
-              ))}
-            </p>
+            {d.links && (
+              <p className="links">
+                {d.links.map((l) => (
+                  <A href={l.href} key={l.href} lang={section.lang}>
+                    {joined(l.label)}
+                  </A>
+                ))}
+              </p>
+            )}
           </div>
         </li>
       ))}

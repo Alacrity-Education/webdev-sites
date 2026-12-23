@@ -211,6 +211,8 @@ export const Models: React.FC<SectionProps & { brand: string }> = async ({ brand
                     <A href={`https://davidson.ro/incinte-izoterme-${m.brand}-${m.slug}.pdf`} lang={lang}>
                       {t.brochure(name)}
                     </A>
+                    <br />
+                    <Md lang={lang}>{t.call}</Md>
                   </p>
                 </div>
               </div>

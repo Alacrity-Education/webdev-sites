@@ -8,7 +8,8 @@ export const getModels = () => getGlobal<{ brands: Brand[]; models: Model[] }>('
 
 export const brandPath = (brand: string, lang: Lang) => `${T[lang].vans}/${brand}`
 export const fullName = (m: Model, brands: Brand[]) => `${brands.find((b) => b.slug === m.brand)!.name} ${m.name}`
-export const photo = (m: Model) => `/images/modele/${m.brand}-${m.slug}.webp`
+/** The Transit Farma is a Transit with its own equipment, so it shows the picture of the Transit. */
+export const photo = (m: Model) => `/images/modele/${m.brand}-${m.slug.replace(/-farma$/, '')}.webp`
 export const volumes = (models: Model[]) => models.flatMap((m) => m.useful ?? []).filter((v): v is number => v !== null)
 export const range = (models: Model[], lang: Lang) => {
   const v = volumes(models)
