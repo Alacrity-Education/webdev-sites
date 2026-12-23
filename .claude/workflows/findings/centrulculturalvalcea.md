@@ -19,7 +19,7 @@ Both documents are scans: look at the page images.
 |---|---|
 | Acasă | `/` |
 | Home panels: Filarmonica, Teatrul Ariel, Cinema | Centrul Cultural ▾ `/filarmonica`, `/teatrul-ariel`, `/cinema`, and the home page |
-| Home, Teatrul Ariel: Spre Website | `/teatrul-ariel` instead; check the theatre's own address before linking to it |
+| Home, Teatrul Ariel: Spre Website | `/teatrul-ariel` instead; the theatre's own address is to be confirmed before linking to it |
 | Home: Unde ne găsești | `/unde-ne-gasesti` and the home page |
 | Home: Agenții de bilete, Bilete.ro | Button „Bilete” `/bilete`, and the home page |
 | Informații publice | Informații publice ▾ `/informatii-publice` |
@@ -31,24 +31,21 @@ Both documents are scans: look at the page images.
 New: `/program` with a page for each event, `/centrul-cultural`, and the group label „Centrul Cultural”, which is the
 label of the same group in the original footer.
 
-## Open placeholders (yellow „De completat” on the pages)
+## Questions for the centre (yellow „De completat” on the pages)
 
-- Theatre: January 2027 shows, ticket prices, history, actors, repertoire, photographs
-- Cinema: photographs of the hall and building
-- Wheelchair access and parking at each hall
-- Office hours of the secretariat; box office hours on public holidays
-- Budgets for 2024–2026; procurement programmes for 2023–2026
-- The institution has no logo of its own. The header uses its strip of three logos
+- Theatre: January 2027 shows, ticket prices, history, actors, repertoire, photographs?
+- Cinema: photographs of the hall and building?
+- Wheelchair access and parking at each hall?
+- Office hours of the secretariat; box office hours on public holidays?
+- Budgets for 2024–2026; procurement programmes for 2023–2026?
+- Is the cinema at „nr. 2” or „nr. 2A”? 2A is used.
+- What is the address of the Studio hall? Both „Parcul Zăvoi” and „str. Știrbei Vodă nr. 11 (Parcul Zăvoi)” are shown.
+- Cinema desk hours: Monday to Friday 12:00–19:00 and weekends 11:00–19:00 are used. Is that right?
+- Which address is the seat: Calea lui Traian 138 B or Bd. Tudor Vladimirescu 15? Both are shown.
+- Is the regulation dated 1 September 2026? The official list's date is used.
+- Who is the choir conductor? Marian Stroe (since November 2024) is named.
 
-## Differences between official pages, and what was used
-
-- Cinema address: „nr. 2” on the home page, „nr. 2A” in the regulation and on the cinema site. 2A used.
-- Studio hall: „Parcul Zăvoi” on the home page, „str. Știrbei Vodă nr. 11 (Parcul Zăvoi)” in the regulation. Both shown.
-- Cinema desk: the prices page says daily except Monday from 10:00; the contact and home pages say Monday to Friday
-  12:00–19:00 and weekends 11:00–19:00. The second is used: it appears twice and is the more specific.
-- Seat: Calea lui Traian 138 B in the decision and regulation; the offices are at Bd. Tudor Vladimirescu 15. Both shown.
-- Regulation: the official list dates it 1 September 2026; the stamp on its first page is from May 2026. The list's date is used.
-- Choir conductor: older pages name Aurel Poenaru; Marian Stroe since November 2024 is used.
+The header uses the institution's strip of three logos.
 
 ## How this branch is built
 
