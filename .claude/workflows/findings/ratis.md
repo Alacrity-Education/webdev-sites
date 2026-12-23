@@ -38,18 +38,19 @@ Added to the Produse group: "Scule așchietoare" (`/produse#scule`), the distrib
 - Postal code 611069, as on the website.
 - Diplomas are those readable in the firm's own photo; two of them show no full year or rank, so none is added.
 - Products without a published description say what to send for an offer, not what the firm does.
+- The six categories stand under "Produse și servicii la cerere": the firm does not say which of them it makes itself.
 
 ## Placeholders
 
-- Description of each made-to-order category.
+- Description of each of the six categories, with lead times and examples.
 - Certificates: standard, number, issuer, validity.
 - Open positions.
 
 ## Pictures
 
 All are changed copies (converted, resized or cropped); the source address is in each `content/media/*.json`.
-The example parts are cut out of page 3 of the catalogue. The picture of the tools is a crop of the firm's brochure
-without the piece that carries another maker's name.
+The example parts are cut out of page 3 of the catalogue. The picture of the tools is a plain crop of the firm's brochure,
+left of the milling cutter that carries another maker's name. Do not paint over parts of a photo: it shows.
 
 ## For the next site
 
