@@ -7,7 +7,7 @@ import { Today, Week, WeekNotes } from '@/components/Program'
 const pick = (id: string, label: string, note?: string): Price => ({ label, note, lei: price(id).lei })
 const main: Price[] = [
   pick('adult', 'Intrare adult', '2 ore, cu bazine și saune'),
-  pick('copil', 'Intrare copil, 0,85–1,20 m', '2 ore'),
+  pick('copil', 'Intrare copil, 0,85–1,20 m', '2 ore'),
   pick('ab8', 'Abonament', '8 ședințe de 2 ore'),
   pick('init8', 'Curs de inițiere în înot', '8 ședințe de 50 de minute'),
   pick('aqua8', 'Aquagym', '8 ședințe de 50 de minute'),

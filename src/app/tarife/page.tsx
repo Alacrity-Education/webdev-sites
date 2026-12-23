@@ -46,7 +46,7 @@ export default function Page() {
               Intrarea pentru adulți include bazinul mic, bazinul mare de 25 m, sauna uscată, sauna umedă, sauna cu sare de Himalaya și cascada cu
               hidromasaj.
             </p>
-            <Gap>Tariful pentru copiii mai înalți de 1,20 m. Site-ul oficial nu îl menționează.</Gap>
+            <Gap>Tariful pentru copiii mai înalți de 1,20 m. Site-ul oficial nu îl menționează.</Gap>
             <h3 id="pensionari">Pensionari, elevi, studenți</h3>
             <Prices items={reduced} />
             <p className="note">

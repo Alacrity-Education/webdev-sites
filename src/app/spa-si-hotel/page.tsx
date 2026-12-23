@@ -67,7 +67,7 @@ export default function Page() {
           <p>Prezentarea hotelului trece la servicii incluse:</p>
           <ul>
             <li>parcare privată</li>
-            <li>bazinul mic (1 m adâncime, 33 °C) și bazinul mare (2 m, 29 °C)</li>
+            <li>bazinul mic (1 m adâncime, 33 °C) și bazinul mare (2 m, 29 °C)</li>
             <li>sauna uscată, sauna umedă și sauna cu sare de Himalaya</li>
             <li>cascada cu hidromasaj și jacuzzi</li>
             <li>ciubărul exterior încălzit, cu apă sărată</li>

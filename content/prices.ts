@@ -3,7 +3,7 @@ export type Price = { id?: string; label: string; note?: string; lei: number }
 
 export const entry: Price[] = [
   { id: 'adult', label: 'Intrare adult', note: '2 ore', lei: 95 },
-  { id: 'copil', label: 'Intrare copil, 0,85–1,20 m înălțime', note: '2 ore', lei: 50 },
+  { id: 'copil', label: 'Intrare copil, 0,85–1,20 m înălțime', note: '2 ore', lei: 50 },
 ]
 export const passes: Price[] = [
   { label: '4 ședințe', note: 'circa 87 lei ședința', lei: 350 },

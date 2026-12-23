@@ -189,7 +189,8 @@ blockquote p + p { margin-top: 0.8rem; }
   .hero-photo::after { -webkit-mask-size: 90px 18px; mask-size: 90px 18px; height: 18px; }
 }
 @media (max-width: 380px) {
-  .week { font-size: 1rem; }
+  .week { font-size: 0.9375rem; }
+  .week th, .week td { padding-inline: 0.15rem; }
   .mark { display: block; }
   .mark::before { content: none; }
 }
