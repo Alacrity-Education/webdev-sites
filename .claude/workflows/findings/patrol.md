@@ -1,6 +1,6 @@
 # patrol (Patrol Exim SRL, Șoimuș)
 
-Sources, read on 23 December 2026: http://patrol.ro/ (four pages, dated June 2010) and https://autodeva.ro/,
+Sources, read on 23 December 2026: http://patrol.ro/ (four pages) and https://autodeva.ro/,
 the site of the car market, linked from the market page of patrol.ro. Romanian only.
 
 ## Original menu (flat, no groups) and where it went
@@ -30,7 +30,7 @@ the site of the car market, linked from the market page of patrol.ro. Romanian o
 ## For the next site
 
 - Overpass sits high on its line: buttons need about 0.2em more padding on top.
-- Small old GIF photos: `magick -selective-blur 0x1.2+12% -filter Lanczos -resize 200%` removes the dither pattern.
+- Small GIF photos: `magick -selective-blur 0x1.2+12% -filter Lanczos -resize 200%` removes the dither pattern.
 
 ## Questions for the company
 

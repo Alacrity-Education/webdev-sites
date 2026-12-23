@@ -110,10 +110,11 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .bullets > li { position: relative; padding-left: 1.25rem; }
 .bullets > li + li { margin-top: .375rem; }
 .bullets > li::before { content: ''; position: absolute; left: 0; top: .7em; width: .625rem; height: .1875rem; background: var(--blue); }
-.split { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(2rem, 5vw, 4.5rem); align-items: start; }
 .split .actions { margin-top: 1.5rem; }
 .split figure img { border-radius: var(--radius); }
-@media (min-width: 48rem) { .split { grid-template-columns: minmax(0, 1fr) minmax(0, auto); justify-content: start; } }
+@media (min-width: 48rem) { .split { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
+@media (min-width: 60rem) { .split { grid-template-columns: minmax(0, 1fr) minmax(0, auto); justify-content: start; } }
 
 /* Home: the market */
 .market { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(2rem, 5vw, 4.5rem); align-items: center; }
@@ -148,7 +149,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 
 /* Places on the site: photos at their own size */
 .gallery { display: grid; gap: 1.75rem; grid-template-columns: minmax(0, 1fr); }
-.gallery img { width: 100%; max-width: 12.3125rem; aspect-ratio: 5 / 4; object-fit: cover; border-radius: var(--radius); }
+.gallery img { width: 100%; max-width: 12.3125rem; aspect-ratio: 5 / 4; object-fit: cover; object-position: 50% 100%; border-radius: var(--radius); }
 .gallery h3 { margin-top: .75rem; color: var(--deep); }
 @media (min-width: 40rem) { .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; max-width: 60rem; } }
 
