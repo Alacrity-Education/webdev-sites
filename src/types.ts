@@ -27,7 +27,7 @@ export type Page = {
 export type Company = {
   name: string
   legalName: string
-  phone: string
+  phone: Text
   phoneHref: string
   email: string
   address: Record<Lang, string[]>

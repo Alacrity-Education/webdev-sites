@@ -15,7 +15,7 @@ export async function ContactBand({ lang }: { lang: Lang }) {
         </div>
         <p className="band-phone">
           <a className="nowrap" href={`tel:${c.phoneHref}`}>
-            {c.phone}
+            {c.phone[lang]}
           </a>
           <a href={`mailto:${c.email}`}>{c.email}</a>
         </p>

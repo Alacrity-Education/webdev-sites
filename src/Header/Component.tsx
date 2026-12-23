@@ -20,7 +20,7 @@ export async function Header({ lang }: { lang: Lang }) {
           <img alt={t.home} height={772} src="/images/logo-bon-steel.svg" width={1780} />
         </Link>
         <SiteMenu
-          cta={{ label: c.phone, href: `tel:${c.phoneHref}` }}
+          cta={{ label: c.phone[lang], href: `tel:${c.phoneHref}` }}
           extra={
             <LangSwitch
               fallback={lang === 'ro' ? '/en' : '/'}

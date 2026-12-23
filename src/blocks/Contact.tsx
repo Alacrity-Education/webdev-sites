@@ -15,7 +15,7 @@ export async function ContactCard({ lang }: { lang: Lang }) {
             <dt>{t.phone}</dt>
             <dd>
               <a className="nowrap" href={`tel:${c.phoneHref}`}>
-                {c.phone}
+                {c.phone[lang]}
               </a>
             </dd>
           </div>

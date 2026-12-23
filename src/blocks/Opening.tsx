@@ -19,7 +19,7 @@ export async function Opening({ page }: { page: Page }) {
           <p className="lead">{hero.lead}</p>
           <p className="actions">
             <a className="btn" href={`tel:${c.phoneHref}`}>
-              {t.call} {c.phone}
+              {t.call} {c.phone[lang]}
             </a>
             <Link className="btn btn-line" href={t.contactHref}>
               {t.offer}

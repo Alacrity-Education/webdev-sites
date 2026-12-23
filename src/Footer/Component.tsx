@@ -33,7 +33,7 @@ export async function Footer({ lang }: { lang: Lang }) {
             <h2>{t.contact}</h2>
             <p>
               <a className="nowrap" href={`tel:${c.phoneHref}`}>
-                {c.phone}
+                {c.phone[lang]}
               </a>
               <br />
               <a href={`mailto:${c.email}`}>{c.email}</a>
