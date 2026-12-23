@@ -31,7 +31,7 @@ export const Order: React.FC<{ list: { groups: ProductGroup[] }; example: string
       <div className="wrap stack">
         <div className="section-head">
           <h2>Bifați ce vă trebuie</h2>
-          <p>Lista bifată se deschide ca e-mail către {email}, unde completați cantitățile.</p>
+          <p>Lista bifată se deschide ca e-mail către {email}, unde completați cantitățile. Întrebați la telefon ce este disponibil acum, prețul și termenul.</p>
         </div>
         <div className="search">
           <label htmlFor="cauta">Căutați în listă</label>

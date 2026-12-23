@@ -1,6 +1,6 @@
 # crisserv (SC CRISSERV SRL, Mediaș)
 
-Source: https://crisserv.ro/ (read on 23 December 2026). Romanian only. Pages dated February to December 2013.
+Source: https://crisserv.ro/ (read on 23 December 2026). Romanian only.
 
 ## Original menu and where each item went
 
@@ -40,6 +40,8 @@ Opening hours; course calendar, fees and documents; photos.
 - Which phone numbers and e-mail addresses should customers use?
 - Which safety documents does the company prepare for clients?
 - Which printing and stationery products are still offered, and which are out of the range?
+- Is there an online shop today, and at what address?
+- Which EU project logos should stand beside the two notices on `/despre-noi`?
 - Where is the second work point?
 - Is there a logo file, and photos of the workshop, crane work, print shop and store?
 
