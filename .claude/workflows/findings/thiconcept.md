@@ -44,3 +44,7 @@ A flat bar of six items. "Produse" and "Aplicatii" lead to list pages, so they b
 - A table of values with one bar per row (`src/blocks/Bars.tsx`) needs only three columns, so it fits a phone without stacking.
 - Pictures of 250 to 350 px: size the card columns to the file instead of enlarging it.
 - Check the port: `serve.mjs` on a taken port tests another site. Ask the system for a free one (bind to port 0).
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
