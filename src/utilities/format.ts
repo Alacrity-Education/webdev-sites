@@ -11,8 +11,11 @@ export const count = (n: number) => (n === 1 ? '1 produs' : `${n}${n % 100 > 19 
 
 export const IMAGES = 'https://www.oftamedica.ro/imagini/'
 
-/** An order or a question about one product, ready to send from the visitor's own e-mail program. */
-export const orderMail = (email: string, p: Pick<Product, 'name' | 'code'>) =>
-  `mailto:${email}?subject=${encodeURIComponent(`Comandă: ${p.name} (cod ${p.code})`.replace(/\u00a0/g, ' '))}&body=${encodeURIComponent(
-    `Bună ziua,\n\nDoresc să comand:\n${p.name}, cod ${p.code}\nCantitate: \n\nDate de facturare: \nAdresa de livrare: \nTelefon: \n`.replace(/\u00a0/g, ' '),
+/** An order, or a question about a product that is out of stock, ready to send from the visitor's own e-mail program. */
+export const orderMail = (email: string, p: Pick<Product, 'name' | 'code' | 'stock'>) => {
+  const [subject, start] = p.stock ? ['Comandă', 'Doresc să comand:'] : ['Întrebare stoc', 'Când revine în stoc produsul:']
+  const mail = (s: string) => encodeURIComponent(s.replace(/\u00a0/g, ' '))
+  return `mailto:${email}?subject=${mail(`${subject}: ${p.name} (cod ${p.code})`)}&body=${mail(
+    `Bună ziua,\n\n${start}\n${p.name}, cod ${p.code}\nCantitate: \n\n${p.stock ? 'Date de facturare: \nAdresa de livrare: \n' : ''}Telefon: \n`,
   )}`
+}

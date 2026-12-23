@@ -98,7 +98,7 @@ export default async function ProductPage(args: Args) {
               Sunați {contact.phone.label}
             </a>
             <a className="btn btn-line" href={orderMail(contact.email, p)}>
-              Comandați prin e-mail
+              {p.stock ? 'Comandați prin e-mail' : 'Întrebați de stoc prin e-mail'}
             </a>
           </p>
           <p className="muted">

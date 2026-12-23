@@ -191,6 +191,7 @@ const inner = async (b: Block) => {
             { label: 'CUI', value: c.cui },
             { label: 'Registrul comerțului', value: c.registration },
             { label: `Cont ${c.bank}`, value: <span className="iban">{c.iban}</span> },
+            { label: 'Cont Trezorerie', value: 'Cereți-l la telefon sau prin e-mail.' },
           ]}
         />
       )

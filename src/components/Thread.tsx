@@ -2,11 +2,12 @@ import React from 'react'
 import type { Action } from '@/types'
 
 // The product groups written along the curve of the company's own header, in the same order.
-const STOPS: (Action & { x: number; y: number })[] = [
+// `shift` moves a long label along itself, off the slope of the thread.
+const STOPS: (Action & { x: number; y: number; shift?: string })[] = [
   { label: 'implanturi', href: '/produse/implanturi', x: 5.2, y: 79 },
   { label: 'bisturie', href: '/produse/cutite', x: 14.2, y: 129 },
   { label: 'suturi', href: '/produse/suturi-neabsorbabile', x: 25.7, y: 182 },
-  { label: 'substanțe de contrast', href: '/produse/solutii#coloranti', x: 34.7, y: 212 },
+  { label: 'substanțe de contrast', href: '/produse/solutii#coloranti', x: 34.7, y: 212, shift: '-12%' },
   { label: 'instrumentar titaniu și inox', href: '/produse/pense', x: 45.5, y: 235 },
   { label: 'soluții vâscoelastice', href: '/produse/solutii#ovd', x: 59.7, y: 240 },
   { label: 'teste diagnostice', href: '/produse/teste', x: 69.4, y: 231 },
@@ -27,7 +28,7 @@ export const Thread: React.FC = () => (
     </svg>
     <ul>
       {STOPS.map((s, i) => (
-        <li data-above={i % 2 || undefined} key={s.label} style={{ left: `${s.x}%`, top: `${(s.y / 300) * 100}%` }}>
+        <li data-above={i % 2 || undefined} key={s.label} style={{ left: `${s.x}%`, top: `${(s.y / 300) * 100}%`, '--shift': s.shift } as React.CSSProperties}>
           <a href={s.href}>{s.label}</a>
         </li>
       ))}

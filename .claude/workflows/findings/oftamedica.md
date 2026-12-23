@@ -35,6 +35,8 @@ gathered in four dropdowns. The same groups, with the tiles' own pictures, are o
 - A model that is also in the clearance list at its own price has two pages that link to each other.
 - `content/globals/list.json` holds the date of the list and the holiday closure (19 December 2026 to 10 January 2027).
   The notice on every page and "open now" on the contact block follow it.
+- Products without stock offer a question by e-mail (`orderMail`) instead of an order.
+- The billing data ask visitors to request the Treasury account by phone or e-mail.
 - Pictures are linked. The tiles carry a frame and a caption, so only a part of each is shown, by CSS (`crop` in `content/media`).
 - Motif: a suture thread with its needle, along the curve of the company's header, with the product groups in the same order.
 
@@ -47,6 +49,7 @@ gathered in four dropdowns. The same groups, with the tiles' own pictures, are o
 
 - Which pack sizes and dimensions apply to the products marked "Confirmați la telefon"?
 - Which device approvals or certificates should be shown, with number and validity?
+- Which Treasury account should public institutions use?
 - What are the return and warranty conditions?
 - May customers visit the workplace, and by appointment only?
 - Should each product page also offer the manufacturer's video?
