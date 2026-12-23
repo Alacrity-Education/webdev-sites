@@ -1,8 +1,7 @@
 # rtscluj
 
-Source: https://rtscluj.ro/ (Romanian only), read on 23 December 2026. `robots.txt` allows the pages and closes
-`/images/`, `/media/` and `/templates/`. All covers and the PDF samples are in `/images/`, so none of them is fetched,
-shown or copied; the sample pages are reached through the firm's own product pages. No terms that limit reuse.
+Source: https://rtscluj.ro/ (Romanian only). The site uses no photos or logo files; the sample pages are reached
+through the firm's own product pages.
 
 ## Original menu and where each item went
 
@@ -27,12 +26,12 @@ Group names, items and their order are the original ones. The groups with tests 
 
 ## Decisions
 
-- No photo or logo file could be used. The name is set as text, and the first screen is a drawing: an answer sheet whose
+- The name is set as text, and the first screen is a drawing: an answer sheet whose
   filled circles show the ages each instrument is for. Every row is a link, and the data is `ages` in `content/products/`.
 - Colour: the green of the firm's site, as the ink of a printed form, with pencil grey.
-- Prices are in one file, `content/globals/prices.json`; product pages, lists and `/tarife` read from it.
+- Prices are in one file, `content/globals/prices.json`; product pages, lists and `/tarife` read from it. Each page with prices says once "Prețuri de confirmat la comandă".
 - Raven packages are shown with and without the General Manual, which is compulsory.
-- WISC-IV and the SEC answer sheets are only on the price list, with no page of their own.
+- WISC-IV and the SEC answer sheets are listed on `/tarife`.
 - The d2 page asks for psychologists with the right of free practice; the home page and `/licentiere` say so too.
 - The order list is kept in the browser and opens an e-mail with the data the firm asks for. Nothing is sent from the site.
 
@@ -48,7 +47,7 @@ Group names, items and their order are the original ones. The groups with tests 
 - Can the parts of a test package be bought separately, apart from ASEBA?
 - Are SCID I, SCID II and KID-SCID available, and at what price?
 - Can you send a logo file, book covers and a photograph for the site?
-- What should be said about WISC-IV and the SEC answer sheets?
+- Should WISC-IV and the SEC answer sheets have pages of their own, and with which text?
 - Which page should visitors open for the diagnosis and clinical evaluation course? Until then `/licentiere` gives the phone number.
 - Do the study requirements for cognitive tests also apply to d2, beside the right of free practice?
 

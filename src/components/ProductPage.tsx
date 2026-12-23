@@ -41,7 +41,7 @@ export const ProductPage: React.FC<{ p: Product }> = async ({ p }) => {
             {!book && <p>{joined(main.name)}</p>}
             <OrderButton big item={`${group.short}: ${main.name}`} />
             <p className="small">
-              Confirmați prețul la telefon <a href={c.phone.href}>{c.phone.label}</a>.
+              Prețuri de confirmat la comandă, la telefon <a href={c.phone.href}>{c.phone.label}</a>.
             </p>
           </div>
           <dl className="facts">
@@ -93,7 +93,7 @@ export const ProductPage: React.FC<{ p: Product }> = async ({ p }) => {
         <div className="band" data-tone="pale" id="preturi">
           <div className="wrap">
             <h2>Prețuri pe componente</h2>
-            <p>Prețurile sunt în lei. Confirmați-le la telefon înainte de a comanda.</p>
+            <p>Prețurile sunt în lei.</p>
             {group.note && (
               <p>
                 <Md>{group.note}</Md>
