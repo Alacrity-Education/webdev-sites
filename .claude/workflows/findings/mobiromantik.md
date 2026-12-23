@@ -17,16 +17,16 @@ The original is one flat bar in English with five items, no groups and no second
 
 ## Open placeholders
 
-- Opening hours (contact page). Prices, lead times and delivery area are not published; the pages ask visitors to call or write.
+- Opening hours (contact page). Prices, lead times and delivery area: the pages ask visitors to call or write.
 
 ## Choices
 
 - Generic gallery titles are translated and keep the Romanian title under them. Names of places stay as published. Titles are shown as titles only: no claim about a client, a branch or a showroom is built on them.
 - The groups in the filters are ours, chosen from titles and photos.
-- Each gallery page shows a selection of photos with our own descriptions and links to the full gallery. Left out: photos about people, photos without any of the work, near duplicates, and the logo used as a photo.
-- Three galleries (Apartament Cotroceni, Bocca Lupo, Restaurant Divan Floreasca) carry another firm's or a photographer's mark on every photo, so they are only linked.
-- The About text is undated and says "until 20 years ago". The page leaves that period out.
-- Covers are resized copies (400 and 720 px); all other photos are linked. The originals are about 1000 px wide at most, so no photo is stretched across the screen.
+- Each gallery page shows a selection of photos with our own descriptions and links to the full gallery. Left out: photos in which people can be recognised, photos without any of the work, near duplicates, and the logo used as a photo.
+- Three galleries (Apartament Cotroceni, Bocca Lupo, Restaurant Divan Floreasca) are only linked, because their photos carry another name. Question: may they be shown?
+- Question: in which year was the company founded? The About page gives no period.
+- Covers are resized copies (400 and 720 px); one photo (Divan Express) is a crop without the people in it; all other photos are linked. The originals are about 1000 px wide at most, so no photo is stretched across the screen.
 - The logo is traced from the 200 px monogram and the 400 px wordmark.
 
 ## For the next site
