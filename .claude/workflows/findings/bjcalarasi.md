@@ -2,11 +2,11 @@
 
 Biblioteca Județeană „Alexandru Odobescu” Călărași. Romanian only. Official site: https://www.bjcalarasi.ro
 
-## Photos: decision needed
+## Photos
 
-The official site serves its images with `Cross-Origin-Resource-Policy: same-origin`, so browsers do not show them on other sites. `AGENTS.md` treats that as a refusal, so no photo or poster from it is linked or copied here. The logo was redrawn as SVG before this was noticed; confirm that it may be used, or replace `public/logo.svg` and `public/favicon.svg`.
+The official site serves its images with `Cross-Origin-Resource-Policy: same-origin`, so browsers do not show them on other sites. `AGENTS.md` treats that as a refusal, so no photo or poster from it is linked or copied here. The logo is redrawn as SVG (`public/logo.svg`, `public/favicon.svg`). May it be used?
 
-If photos are allowed later: add records to `content/media/`, then give `image` to a `pageHead`, `split` or event, or use the `gallery` block. All of these still accept pictures.
+If photos are allowed: add records to `content/media/`, then give `image` to a `pageHead`, `split` or event, or use the `gallery` block. All of these accept pictures.
 
 **For the next site:** check this header on one photo before designing, with `curl -sI <photo> | grep -i cross-origin-resource-policy`. A normal `curl` download works, so only the header or a browser shows it.
 
@@ -38,7 +38,7 @@ Original main menu, 22 December 2026: Acasă, Despre noi, Informații publice, T
 | Footer: Linkuri utile, Intranet, cookies, privacy | official pages |
 | Home: catalogue, holiday hours, figures, open government link | menu button, `content/notices`, home page, `#transparenta` |
 
-"Pentru cititori" is new: halls, hours and enrolment had no menu entry of their own. Transparență decizională moved inside a group to keep seven items. "Buletin informativ" has no page here because the original has no content yet. The partner logos on the home page were not carried over.
+"Pentru cititori" is new: halls, hours and enrolment. Transparență decizională moved inside a group to keep seven items. "Buletin informativ" has no page here. The partner logos on the home page were not carried over.
 
 ## What to edit for what
 
@@ -52,26 +52,23 @@ Original main menu, 22 December 2026: Acasă, Despre noi, Informații publice, T
 
 Purple and red from the logo, Albert Sans, white pages. One motif, the red bookmark from the logo: large with today's hours on the home page, small at the top of the other pages. In CSS, a `polygon()` stored in a variable on `:root` cannot use another variable set lower down; write it where it is used.
 
-## Open placeholders
+## Questions for the library
 
-- Photos of the building, the halls, SmartLab and the branch.
-- Late fee and the tariffs of paid services (shown at the library).
-- Results of the 2026 prose contest; events of 2027.
-- Days and hours of the clubs in 2026–2027.
-- Current SmartLab courses and time slots; floor of SmartLab and of Clubul Artelor Nirvana.
-- Days for Sala Presei; hours on 25–26 December and 1–2 January; access for people with disabilities.
-
-## Differences between official pages
-
-- Street number: 1 bis in the 2026 regulation and the 2026 contest rules (used), 1 on the contact page and the October 2026 poster.
-- Holdings: over 350,000 items and 320,000 in the history; the home page gives 320,000 books in the online catalogue. The site uses the first for holdings and the last for the catalogue.
-- Staff: 27 in the history, 23 posts in the 2026 chart, 16 librarians on the home page. The site gives only the 16.
-- Home loans: for people who live in the county (conditions page), or who live, work or study there (internal rules, used).
-- Children: birth certificate (conditions page), or a parent's identity card under 14 (internal rules, used).
-- Names: Maria or Mariana Bratu, Maereanu or Măereanu. The contact page is used.
-- Iulia Ivănescu is an adviser on the staff page and deputy economic director in the 2025 declarations. The staff page is used.
+- Photos of the building, the halls, SmartLab and the branch?
+- Late fee and the tariffs of paid services?
+- Results of the 2026 prose contest; events of 2027?
+- Days and hours of the clubs in 2026–2027?
+- Current SmartLab courses and time slots; floor of SmartLab and of Clubul Artelor Nirvana?
+- Days for Sala Presei; hours on 25–26 December and 1–2 January; access for people with disabilities?
+- Is the street number 1 bis or 1? 1 bis is used.
+- How large are the holdings? The site uses over 350,000 items for holdings and 320,000 books for the online catalogue.
+- How many staff are there? The site gives the 16 librarians of the home page.
+- Who can borrow books home? The internal rules are used (people who live, work or study in the county).
+- Which document is needed for children? The internal rules are used (a parent's identity card under 14).
+- Is it Maria or Mariana Bratu, Maereanu or Măereanu? The contact page is used.
+- What is Iulia Ivănescu's post? The staff page is used.
 
 ## Links
 
 - The catalogue is linked at `https://tinread.bjcalarasi.ro/opac`, without `www`.
-- `sgg.gov.ro`, `sts.ro` and the catalogue answer 403 to scripts, so open those three by hand before a presentation.
+- `sgg.gov.ro`, `sts.ro` and the catalogue answer 403 to scripts, so open those three by hand.
