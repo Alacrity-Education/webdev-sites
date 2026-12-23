@@ -22,25 +22,25 @@ Sources: https://www.teatrulalba.ro/ and https://fitab.ro/ , read on 22 December
 
 New pages from facts scattered over the official pages: `/grupuri`, `/festival`, `/ateliere`.
 
-## Placeholders
+## Questions for the theatre
 
-- Next performance dates: nothing after 19 December 2026 is published.
-- Group bookings: steps, price, minimum number, contact. Marketing Cultural is our suggestion.
-- Reservations by phone or e-mail; box office hours on holidays.
-- Festival and workshop dates for 2027.
-- Access with a wheelchair or pram, parking.
-- Running time of „Tati e trăsnit”; presentation of „Alba – meleaguri de poveste” and „Ciuboțelele ogarului”.
+- What are the next performance dates?
+- Group bookings: what are the steps, price, minimum number and contact? The site suggests Marketing Cultural.
+- Can one reserve by phone or e-mail, and what are the box office hours on holidays?
+- What are the festival and workshop dates for 2027?
+- Is there access with a wheelchair or pram, and parking?
+- How long is „Tati e trăsnit”, and how should „Alba – meleaguri de poveste” and „Ciuboțelele ogarului” be presented?
 
-## Choices between official pages
+## Sources used
 
-- Accounting phone: the Romanian contact page (…938); the English page ends in 939.
-- Running times differ between the Romanian and English pages of several shows: the Romanian ones are used in both languages. Where the Romanian page has none, the English one is used and the show page says so (`fromEnglish`).
-- „Aproximativ 20 de spectacole permanente” (presentation) and 31 titles (repertoire page): the full list is shown, plus „Cina Regelui Bubu”, which has only event pages: 32.
+- Accounting phone: the Romanian contact page (…938).
+- Running times: the Romanian pages, in both languages. Where the Romanian page has none, the English one is used and the show page says so (`fromEnglish`).
+- Shows: the full list of the repertoire page, plus „Cina Regelui Bubu” from the event pages: 32.
 - „Șoricelul și balerina”: premiere date from the September 2026 poster; its text is a summary of the English page.
 - Places of the performances from 18 November 2026 come from the monthly programme poster.
 - Workshop ages, days and cost come from the January 2026 poster.
-- Two Facebook pages and two Eventim addresses are listed; the ones in the Romanian header are used.
-- „Universul din lanterna magică” (archive): the page says both 8 years and 6 years; the "vârsta minimă" line is used.
+- Facebook and Eventim: the addresses of the Romanian header.
+- „Universul din lanterna magică” (archive): the "vârsta minimă" line.
 
 ## How this branch is built
 
@@ -58,5 +58,5 @@ Plain React and one stylesheet, two root layouts (`(ro)`, `(en)`) and `global-no
 
 - WordPress portfolio pages carry galleries that the REST answer leaves out: read the page itself. It also lists the smaller sizes, good for `srcset`.
 - Monthly programme posters and workshop posters are in the media library even when no page shows them.
-- Event pages can hold a new production that the repertoire page lacks.
+- Event pages can hold new productions: read them beside the repertoire page.
 - The logo was traced with `potrace` from a 374 px file enlarged 8 times.
