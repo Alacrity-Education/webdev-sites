@@ -1,0 +1,107 @@
+{
+  "id": 3,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "constructii",
+  "title": "Construcții",
+  "meta": {
+    "description": "Lucrări de șantier, construcții și reparații, instalații, închiriere de utilaje cu operator și transport. Tipurile de lucrări din portofoliul EMI TRANS COM."
+  },
+  "hero": {
+    "title": "Construcții",
+    "lead": "Cu utilajele și echipamentele din dotare și cu personal calificat și experimentat, vă putem oferi servicii de calitate pentru o gamă largă de lucrări.",
+    "image": {
+      "$ref": "media/1"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "services",
+      "title": "Lucrări și servicii",
+      "items": [
+        {
+          "id": "santier",
+          "title": "Lucrări specifice de șantier",
+          "list": [
+            "Demolări",
+            "Decopertare",
+            "Îndepărtarea rocilor, molozului și vegetației",
+            "Stabilizarea și drenarea solului",
+            "Excavare",
+            "Forare",
+            "Subtraversare",
+            "Rambleiere",
+            "Taluzare",
+            "Nivelarea și compactarea terasamentelor"
+          ]
+        },
+        {
+          "id": "cladiri",
+          "title": "Construcții și reparații",
+          "list": [
+            "Construcții și reparații complete sau parțiale, la clădiri și imobile cu destinații diverse",
+            "Finisaje",
+            "Amenajări"
+          ]
+        },
+        {
+          "id": "instalatii",
+          "title": "Instalații",
+          "list": [
+            "Alimentare cu apă",
+            "Canalizare"
+          ]
+        },
+        {
+          "id": "utilaje",
+          "title": "Închiriere de utilaje și echipamente",
+          "text": "Utilajele se închiriază cu operator."
+        },
+        {
+          "id": "transport",
+          "title": "Transport",
+          "text": "Agregate de balastieră, pământ, moloz etc."
+        }
+      ]
+    },
+    {
+      "blockType": "works",
+      "id": "portofoliu",
+      "tone": "slate",
+      "title": "Portofoliul de lucrări",
+      "items": [
+        "Platforme pentru parcări și zone industriale",
+        "Rampe de acces",
+        "Drumuri tehnologice",
+        "Drumuri forestiere",
+        "Fundații",
+        "Șanțuri",
+        "Canale pentru apă și gaze",
+        "Subtraversări",
+        "Întărirea malurilor (ziduri de sprijin)",
+        "Terasamente",
+        "Garduri din prefabricate proprii din beton",
+        "Demolare și demontare, cu evacuarea materialelor rezultate"
+      ]
+    },
+    {
+      "blockType": "ask",
+      "id": "tavane-metalice",
+      "title": "Tavane metalice",
+      "text": [
+        "Pentru informații despre tavane metalice, sunați-ne sau scrieți-ne."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0763 675 641",
+          "href": "tel:+40763675641"
+        },
+        {
+          "label": "Scrieți un e-mail",
+          "href": "mailto:office@emitranscom.ro"
+        }
+      ],
+      "missing": "tipurile de tavane metalice, cu fotografii și date tehnice."
+    }
+  ]
+}

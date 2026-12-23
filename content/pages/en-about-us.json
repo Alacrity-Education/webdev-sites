@@ -1,0 +1,61 @@
+{
+  "id": 6,
+  "_status": "published",
+  "lang": "en",
+  "slug": "about-us",
+  "title": "About us",
+  "meta": {
+    "description": "EMI TRANS COM S.R.L., a construction company with private capital established in 1994: how we work and our fields of activity."
+  },
+  "hero": {
+    "title": "About us",
+    "lead": "EMI TRANS COM S.R.L. is a Romanian company with private capital, established in 1994."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "How we work",
+      "image": {
+        "$ref": "media/2"
+      },
+      "text": [
+        "Over the years our main objectives have been quality, professionalism and promptness in the projects we have been involved in, and these are confirmed and appreciated by our partners and clients.",
+        "With high-performance machinery and qualified, experienced staff, our company has the capacity to carry out highly complex works successfully.",
+        "These recognised qualities and good management have led to a growing turnover and a good reputation on the Romanian construction market."
+      ]
+    },
+    {
+      "blockType": "works",
+      "tone": "slate",
+      "title": "Fields of activity",
+      "items": [
+        "Residential and non-residential buildings",
+        "Finishing works and interior fitting out",
+        "Roads and embankments",
+        "Road haulage",
+        "Trade"
+      ],
+      "actions": [
+        {
+          "label": "Works and services",
+          "href": "/en/construction"
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "id": "certificates",
+      "title": "Certificates",
+      "text": [
+        "For the URS certifications (ISO 9001, ISO 14001 and OHSAS 18001), please ask us for the certificates in force."
+      ],
+      "actions": [
+        {
+          "label": "Ask for the certificates",
+          "href": "mailto:office@emitranscom.ro"
+        }
+      ],
+      "missing": "the certificates in force, with number and validity."
+    }
+  ]
+}

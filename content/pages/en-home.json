@@ -1,0 +1,101 @@
+{
+  "id": 5,
+  "_status": "published",
+  "lang": "en",
+  "slug": "home",
+  "title": "Home",
+  "meta": {
+    "description": "Construction company in Cartojani, Giurgiu county, Romania: site works, buildings, roads, earthworks, utilities, machinery with operator and transport. Phone +40 763 675 641.",
+    "title": "EMI Trans Com: buildings, roads and earthworks, Giurgiu, Romania"
+  },
+  "hero": {
+    "title": "Buildings, roads and earthworks",
+    "lead": "EMI TRANS COM is a construction company in Cartojani, Giurgiu county, Romania, established in 1994.",
+    "image": {
+      "$ref": "media/1"
+    },
+    "actions": [
+      {
+        "label": "See our work",
+        "href": "/en/construction"
+      }
+    ],
+    "strip": {
+      "label": "For an offer:",
+      "phone": {
+        "label": "+40 763 675 641",
+        "href": "tel:+40763675641"
+      },
+      "address": "27 Trandafirului Str., Cartojani, Giurgiu county"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "services",
+      "title": "What we do",
+      "items": [
+        {
+          "title": "Site works",
+          "href": "/en/construction#site-works",
+          "text": "Demolition, stripping, excavation, drilling, slope shaping, levelling and compaction"
+        },
+        {
+          "title": "Construction and repairs",
+          "href": "/en/construction#buildings",
+          "text": "Buildings for various uses, complete or partial works, finishing, fitting out"
+        },
+        {
+          "title": "Utilities",
+          "href": "/en/construction#utilities",
+          "text": "Water supply and sewerage"
+        },
+        {
+          "title": "Machinery rental",
+          "href": "/en/construction#machinery",
+          "text": "Machinery and equipment, with operator"
+        },
+        {
+          "title": "Transport",
+          "href": "/en/construction#transport",
+          "text": "Gravel-pit aggregates, earth, debris"
+        }
+      ]
+    },
+    {
+      "blockType": "works",
+      "tone": "slate",
+      "title": "From our portfolio",
+      "items": [
+        "Platforms for car parks and industrial areas",
+        "Service roads",
+        "Forest roads",
+        "Water and gas channels",
+        "Retaining walls for banks",
+        "Fences from our own precast concrete"
+      ],
+      "actions": [
+        {
+          "label": "All types of work",
+          "href": "/en/construction#portfolio"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "About us",
+      "image": {
+        "$ref": "media/2"
+      },
+      "text": [
+        "We are a private company established in 1994. We build buildings, roads and embankments, and we do finishing works, interior fitting out and road haulage.",
+        "With high-performance machinery and qualified, experienced staff, we can carry out highly complex works."
+      ],
+      "actions": [
+        {
+          "label": "About the company",
+          "href": "/en/about-us"
+        }
+      ]
+    }
+  ]
+}

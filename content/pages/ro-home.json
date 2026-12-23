@@ -1,0 +1,101 @@
+{
+  "id": 1,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "home",
+  "title": "Prima pagină",
+  "meta": {
+    "description": "Firmă de construcții din Cartojani, județul Giurgiu: lucrări de șantier, clădiri, drumuri, terasamente, instalații, utilaje cu operator și transport. Telefon 0763 675 641.",
+    "title": "EMI Trans Com: construcții, drumuri și terasamente, Cartojani, Giurgiu"
+  },
+  "hero": {
+    "title": "Construcții, drumuri și terasamente",
+    "lead": "EMI TRANS COM este o firmă de construcții din Cartojani, județul Giurgiu, înființată în 1994.",
+    "image": {
+      "$ref": "media/1"
+    },
+    "actions": [
+      {
+        "label": "Vedeți lucrările",
+        "href": "/constructii"
+      }
+    ],
+    "strip": {
+      "label": "Pentru ofertă:",
+      "phone": {
+        "label": "0763 675 641",
+        "href": "tel:+40763675641"
+      },
+      "address": "Str. Trandafirului nr. 27, Cartojani, jud. Giurgiu"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "services",
+      "title": "Ce lucrări facem",
+      "items": [
+        {
+          "title": "Lucrări de șantier",
+          "href": "/constructii#santier",
+          "text": "Demolări, decopertare, excavare, forare, taluzare, nivelare și compactare de terasamente"
+        },
+        {
+          "title": "Construcții și reparații",
+          "href": "/constructii#cladiri",
+          "text": "Clădiri și imobile cu destinații diverse, lucrări complete sau parțiale, finisaje, amenajări"
+        },
+        {
+          "title": "Instalații",
+          "href": "/constructii#instalatii",
+          "text": "Alimentare cu apă și canalizare"
+        },
+        {
+          "title": "Închiriere de utilaje",
+          "href": "/constructii#utilaje",
+          "text": "Utilaje și echipamente, cu operator"
+        },
+        {
+          "title": "Transport",
+          "href": "/constructii#transport",
+          "text": "Agregate de balastieră, pământ, moloz"
+        }
+      ]
+    },
+    {
+      "blockType": "works",
+      "tone": "slate",
+      "title": "Din portofoliul nostru",
+      "items": [
+        "Platforme pentru parcări și zone industriale",
+        "Drumuri tehnologice",
+        "Drumuri forestiere",
+        "Canale pentru apă și gaze",
+        "Ziduri de sprijin pentru maluri",
+        "Garduri din prefabricate proprii din beton"
+      ],
+      "actions": [
+        {
+          "label": "Toate tipurile de lucrări",
+          "href": "/constructii#portofoliu"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Despre noi",
+      "image": {
+        "$ref": "media/2"
+      },
+      "text": [
+        "Suntem o societate cu capital privat, înființată în anul 1994. Construim clădiri, drumuri și terasamente, facem finisaje și amenajări interioare și transport rutier de mărfuri.",
+        "Avem utilaje performante și personal calificat și experimentat, cu care putem efectua lucrări de complexitate ridicată."
+      ],
+      "actions": [
+        {
+          "label": "Prezentarea firmei",
+          "href": "/despre-noi"
+        }
+      ]
+    }
+  ]
+}

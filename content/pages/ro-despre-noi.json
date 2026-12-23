@@ -1,0 +1,61 @@
+{
+  "id": 2,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "description": "EMI TRANS COM S.R.L., firmă de construcții cu capital privat, înființată în 1994: cum lucrăm și domeniile de activitate."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "EMI TRANS COM S.R.L. este o societate comercială cu capital privat, înființată în anul 1994."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Cum lucrăm",
+      "image": {
+        "$ref": "media/2"
+      },
+      "text": [
+        "Principalele obiective urmărite de-a lungul timpului au fost calitatea, profesionalismul și promptitudinea cu care am realizat proiectele în care am fost implicați, iar acestea sunt confirmate și apreciate de partenerii și beneficiarii noștri.",
+        "Beneficiind de utilaje performante, precum și de personal calificat și experimentat, firma noastră are capacitatea de a efectua cu succes lucrări de complexitate ridicată.",
+        "Toate aceste calități recunoscute și un bun management au determinat creșterea cifrei de afaceri și câștigarea unui bun renume pe piața lucrărilor de construcții din România."
+      ]
+    },
+    {
+      "blockType": "works",
+      "tone": "slate",
+      "title": "Domenii de activitate",
+      "items": [
+        "Construcția clădirilor rezidențiale și nerezidențiale",
+        "Finisaje și amenajări interioare",
+        "Construcția de drumuri și terasamente",
+        "Transport rutier de mărfuri",
+        "Comerț"
+      ],
+      "actions": [
+        {
+          "label": "Lucrări și servicii",
+          "href": "/constructii"
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "id": "certificate",
+      "title": "Certificate",
+      "text": [
+        "Pentru certificările URS (ISO 9001, ISO 14001 și OHSAS 18001), cereți-ne certificatele în vigoare."
+      ],
+      "actions": [
+        {
+          "label": "Cereți certificatele",
+          "href": "mailto:office@emitranscom.ro"
+        }
+      ],
+      "missing": "certificatele în vigoare, cu număr și dată de valabilitate."
+    }
+  ]
+}
