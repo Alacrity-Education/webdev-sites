@@ -119,8 +119,7 @@ figcaption { font-size: .9375rem; line-height: 1.45; color: var(--muted); }
 
 /* Cards */
 .cards { display: grid; gap: 2.25rem 1.5rem; grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 36rem) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 56rem) { .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 40rem) { .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .card { display: block; text-decoration: none; }
 .card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: 1rem; background: var(--line); }
 .card p { margin-top: .25rem; color: var(--muted); }
@@ -169,4 +168,4 @@ a.card:hover h3 { text-decoration: underline; text-underline-offset: .2em; }
 .site-footer nav a, .site-footer address a { display: inline-block; padding-block: .3rem; }
 .footer-notice { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); font-size: .9375rem; }
 @media (min-width: 40rem) { .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr) minmax(0, 1fr); } .site-footer nav ul { columns: 2; column-gap: 2rem; } }
-@media (min-width: 40rem) and (max-width: 56rem) { .footer-grid > :first-child { grid-column: 1 / -1; } }
+@media (min-width: 40rem) and (max-width: 56rem) { .footer-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } .footer-grid > :first-child { grid-column: 1 / -1; } }

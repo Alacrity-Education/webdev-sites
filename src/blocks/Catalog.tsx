@@ -8,7 +8,7 @@ type Item = { title: string; href?: string; id?: string; text?: string; image: M
 
 const Card: React.FC<Item> = (i) => (
   <>
-    <Picture focus={i.focus} media={i.image} sizes="(min-width: 60rem) 25rem, (min-width: 36rem) 50vw, 100vw" />
+    <Picture focus={i.focus} media={i.image} sizes="(min-width: 60rem) 25rem, (min-width: 40rem) 33vw, 100vw" />
     <h3>{joined(i.title)}</h3>
     {i.text && <p>{joined(i.text)}</p>}
   </>
