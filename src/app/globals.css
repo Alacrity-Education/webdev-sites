@@ -54,7 +54,7 @@ figcaption { margin-top: .625rem; font-size: .9375rem; line-height: 1.4; color: 
 .wordmark { color: var(--blue); font-size: 2rem; font-weight: 700; font-stretch: 66%; line-height: 1; text-transform: uppercase; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--blue); --sm-bg: #fff; --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: 4px; }
 .sm-burger { min-width: 6.25rem; }
-.menu-phone { font-weight: 700; color: var(--blue); }
+.menu-phone { display: inline-block; padding-block: .5rem; font-weight: 700; color: var(--blue); }
 .menu-phone:hover { text-decoration: underline; }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 4px; background: var(--blue); color: #fff; }
 .call:hover { background: var(--blue-deep); }
@@ -114,6 +114,8 @@ figcaption { margin-top: .625rem; font-size: .9375rem; line-height: 1.4; color: 
 @media (min-width: 40rem) and (max-width: 63.99rem) { .wall li:nth-child(10):last-child { display: none; } }
 @media (min-width: 64rem) { .wall { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 .lightbox { width: min(100vw - 1.5rem, 68rem); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 1rem; border: 0; border-radius: 4px; color: var(--ink); }
+.stack > .lightbox { margin: auto; }
+html:has(.lightbox[open]) { overflow: hidden; }
 .lightbox::backdrop { background: rgb(16 34 58 / .9); }
 .lightbox img { width: auto; max-height: calc(100dvh - 12rem); margin-inline: auto; object-fit: contain; background: var(--ground); }
 .lightbox figcaption { text-align: center; color: var(--ink); }

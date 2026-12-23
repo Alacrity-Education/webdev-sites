@@ -41,3 +41,5 @@ A flat menu of six items; labels and order are kept.
 - One request to the OpenStreetMap API with a small `bbox` gives enough data for a location map. Put the labels over
   the SVG as HTML, so they stay readable on phones.
 - Roboto Flex with `axes: ['wdth']` gives a narrow cut for headings and the normal width for text in one family.
+- A spacing rule such as `.stack > * + * { margin-top }` also hits a `<dialog>` among the children and moves it off
+  centre: give the dialog `margin: auto`. Stop the page behind it from scrolling with `html:has(dialog[open])`.
