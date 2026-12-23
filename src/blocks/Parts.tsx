@@ -1,6 +1,5 @@
 import React from 'react'
 import { joined, Paragraphs } from '@/components/Md'
-import { Picture } from '@/components/Picture'
 import { PickList, QuoteLink } from '@/components/Quote'
 import { getRanges } from '@/data/site'
 import type { Lang } from '@/types'
@@ -19,7 +18,6 @@ export const Parts = async ({ lang, range, title, intro }: { lang: Lang; range: 
         <div className="groups">
           {r.groups.map((g) => (
             <section className="group" id={g.key} key={g.key}>
-              <div className="group-pic">{g.image && <Picture lang={lang} media={g.image} />}</div>
               <div className="group-head">
                 <h3>{joined(g.name[lang])}</h3>
                 {g.note && <p>{joined(g.note[lang])}</p>}

@@ -16,5 +16,5 @@ export type Page = {
 }
 export type Text = Record<Lang, string>
 /** A group of parts: the unit for which the company takes e-mail quote requests. */
-export type Group = { key: string; name: Text; note?: Text; image?: Media; items: Text[] }
+export type Group = { key: string; name: Text; note?: Text; items: Text[] }
 export type Range = { id: string; order: number; page: string; name: Text; groups: Group[] }

@@ -1,6 +1,6 @@
 # conemixt (CONEMIXT S.R.L., Hărman, Brașov county)
 
-Source: https://www.conemixt.ro/ (read on 23 December 2026), Romanian and English. Parts, equipment and service
+Source: https://www.conemixt.ro/, Romanian and English. Parts, equipment and service
 for Caterpillar construction machinery, forklifts and industrial engines.
 
 ## Original menu and where each item went
@@ -23,28 +23,28 @@ for Caterpillar construction machinery, forklifts and industrial engines.
 ## Choices
 
 - First screen: a drawn excavator (`src/components/Machine.tsx`). White marks what the company supplies, and each white
-  part is a link. Inner pages keep only their own part white. The published photos are small, so they stay at their own size.
+  part is a link. Inner pages keep only their own part white. Photos are shown at their own size.
 - Colours and the slanted bars come from the logo, which is redrawn as SVG from the published picture.
 - E-Cotații keeps the company's route: an e-mail to sales@conemixt.ro with the category in the subject. Parts can also be
   ticked (`src/components/Quote.tsx`); the list goes into the text of that e-mail, or is copied. Nothing is sent from the page.
   The lines to fill in (machine, reference, company, fiscal code, phone) follow the company's form, plus machine and reference.
 - Parts lists are data in `content/catalog/`, in both languages. The English lists are translated from the Romanian ones.
 - Finding a Baldwin equivalent is offered by e-mail.
-- Street address, fiscal code and trade register number come from the ISCIR authorisation of 14 May 2009 published by the
-  company, so the pages ask visitors to phone first. The authorisation itself is not reproduced.
+- Street address, fiscal code and trade register number come from a document published by the company; the pages ask visitors
+  to phone first.
+- Parts groups are lists without pictures.
 - Delivery times and the engine kit warranty carry a request to confirm them.
 
 ## Placeholders on the site
 
 - Opening hours (`/contact`)
-- ISCIR authorisation in force (`/servicii`)
 - History, team and photos (`/despre-conemixt`)
 
 ## Questions for the company
 
-- What is the current address of the office, and where is the engine workshop?
+- Which address should be shown for the office, and which for the engine workshop?
 - What are the opening hours?
-- Which ISCIR authorisation is in force (number, scope, validity)?
+- Which ISCIR authorisation should be shown (number, scope, validity)?
 - Do the quote and delivery times (24 hours, 48 hours, 5–10 days) apply to forklift parts too?
 - Which Detroit Diesel engines do you cover, and which types of breakers and protection parts do you supply?
 - Do you also supply used and rebuilt parts?
