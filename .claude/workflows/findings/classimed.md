@@ -1,7 +1,7 @@
 # classimed
 
-Source: https://classimed.ro/ (read on 23 December 2026). One page in Romanian, no menu, plus one PDF announcement.
-No robots.txt (404), no terms page; the footer has the usual "Toate drepturile rezervate" line, without a ban on reuse. Base: the messystech skeleton (Next static export, plain CSS, `SiteMenu`).
+Source: https://classimed.ro/ (read on 23 December 2026). One page in Romanian and one PDF announcement.
+robots.txt answers 404; the footer has the usual "Toate drepturile rezervate" line. Base: the messystech skeleton (Next static export, plain CSS, `SiteMenu`).
 
 ## Original content and where each item went
 
@@ -14,15 +14,15 @@ No robots.txt (404), no terms page; the footer has the usual "Toate drepturile r
 | Seven product groups | Menu "Produse" (dropdown), `/produse` with one section per group, cards on Home |
 | Anunțuri (one PDF) | `/anunturi` |
 | PNRR banner | Home and `/anunturi`, linked to the same post |
-| Facebook icon | Left out: no address of a company page |
+| Facebook icon | Left out until the company gives its address |
 
 ## Content choices
 
-- Product lines are copied line by line. Spelling used here: tărgi, detergenți lichizi, oxigen activ, Timișoara. The price remark in the line about dosing stations is left out.
+- Product lines are kept line by line, with Romanian letters (tărgi, detergenți lichizi, oxigen activ, Timișoara). The line about dosing stations has no price remark.
 - "direct", "furnizor RO" and "custodie" are the company's own notes and stand beside each product.
-- Address: the one on the home page, Calea Lugojului 134/8. The 2022 announcement has another one (Bd. Take Ionescu 42), not shown.
+- Address: the one on the home page, Calea Lugojului 134/8.
 - CUI and registration number come from the announcement of 14.04.2022.
-- Year: only the company's sentence about 2011 is used.
+- Year: 2011, from the company's text.
 - The logo is traced from the published picture. The drawings are our own.
 
 ## Placeholders
@@ -35,6 +35,13 @@ No robots.txt (404), no terms page; the footer has the usual "Toate drepturile r
 ## Not checked
 
 - `mfe.gov.ro` answers 403 to scripts; Instagram and Google Maps are not requested. Open these links by hand.
+
+## Questions for the company
+
+- Is Calea Lugojului 134/8 the address for visits and deliveries, and is Bd. Take Ionescu 42 still used?
+- What do "direct", "furnizor RO" and "custodie" mean for an order?
+- Which address does the company's Facebook page have?
+- What are the name, value and period of the PNRR project?
 
 ## For the next site
 
