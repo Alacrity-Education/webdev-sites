@@ -21,7 +21,7 @@ The original menu is flat and exists in Romanian and English, so this one is fla
 
 - Services: the official services page. Diacritics added; the English text is a translation of the Romanian one, which is newer.
 - Registration numbers, turnover, quality inspection, independence and rotation: the 2025 transparency report, dated 15 April 2026.
-- Fiscal code: the one in the 2024 and 2025 reports. To be confirmed by the firm.
+- Fiscal code: the one on the firm's contact page, the same as in the public fiscal register.
 - The 2025 report says that no audit of financial statements was provided that year; `/noutati` says so too. Do not write about audit clients.
 - News: two notices about 2012 and 2019 are listed with their dates and linked, without their figures.
 - Contact persons appear with the qualifications the firm publishes. Only the office number is shown.
@@ -32,7 +32,6 @@ The original menu is flat and exists in Romanian and English, so this one is fla
 ## Open placeholders
 
 - Opening hours and postal code (marked on the contact page)
-- Fiscal code to be confirmed
 - Photographs of the office or team, fees, map point, privacy page
 
 ## For the next site
