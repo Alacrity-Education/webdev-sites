@@ -5,8 +5,8 @@ import type { Action, Lang } from '@/types'
 /** Browsers break "Luk-Oil", voltages, telephone numbers and "nr. 41" at the wrong place; keep them on one line. */
 export const joined = (s: string) =>
   s
-    .replace(/Luk-(?=Oil)/g, 'Luk-\u2060')
-    .replace(/(\d) (?=kV)/g, '$1\u00a0')
+    .replace(/(Luk|Cereți|sunați)-(?=Oil|ne)/g, '$1-\u2060')
+    .replace(/0([.,])4, 6 (și|and) 10 kV/g, '0$14,\u00a06\u00a0$2\u00a010\u00a0kV')
     .replace(/((?:Sector|sector|nr\.|Obiect|Object|SP|SPA|SRP|ISO|SR)) (?=\S)/g, '$1\u00a0')
     .replace(/(\d{3}) (?=\d{2,3}(?!\d))/g, '$1\u00a0')
     .replace(/(\d{2}) (?=\d{2}(?!\d))/g, '$1\u00a0')
