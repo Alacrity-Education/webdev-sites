@@ -1,107 +1,105 @@
 {
-  "id": 21,
+  "id": 9,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "SC ALTAIR SRL, Calea Feldioarei nr. 80, 500483 Brașov. Telefon 0730 005 966, office@altair-brasov.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru case, cherestea și beton răspundem la același număr de telefon.",
+    "actions": [
+      {
+        "label": "Sunați: 0730 005 966",
+        "href": "tel:+40730005966"
+      },
+      {
+        "label": "office@altair-brasov.ro",
+        "href": "mailto:office@altair-brasov.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Unde ne găsiți",
+      "items": [
+        {
+          "label": "Depozit și fabrică",
+          "value": "Calea Feldioarei nr. 80, 500483 Brașov\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Calea+Feldioarei+80+Bra%C8%99ov)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0730 005 966](tel:+40730005966)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@altair-brasov.ro](mailto:office@altair-brasov.ro)"
+        },
+        {
+          "label": "Construcții de case",
+          "value": "Manager general: ing. Gabriel Grapa"
+        },
+        {
+          "label": "Program",
+          "value": "Sunați înainte de a veni."
+        },
+        {
+          "label": "Formular",
+          "value": "[Trimiteți un mesaj din pagina de contact](https://www.altair-brasov.ro/case-din-lemn-contact-altair-brasov-modele-case-din-lemn-preturi-ieftine-mansarde/con/)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "ask",
+      "id": "oferta",
+      "title": "Cereți o ofertă",
+      "intro": [
+        "Alegeți ce vă interesează: se deschide un e-mail cu detaliile de completat. Puteți pregăti aceleași informații și pentru telefon."
+      ],
+      "tone": "pale",
+      "email": "office@altair-brasov.ro",
+      "items": [
+        {
+          "title": "Pentru o casă",
+          "subject": "Cerere de ofertă: casă din lemn",
+          "label": "Scrieți pentru o casă",
+          "ask": [
+            "Localitatea terenului",
+            "Suprafața dorită și numărul de niveluri",
+            "Fundație nouă sau existentă",
+            "Proiect existent, dacă aveți unul"
+          ]
+        },
+        {
+          "title": "Pentru cherestea",
+          "subject": "Cerere de ofertă: cherestea",
+          "label": "Scrieți pentru cherestea",
+          "ask": [
+            "Produsul și dimensiunile",
+            "Cantitatea",
+            "Lemn verde sau uscat",
+            "Localitatea, dacă doriți transport"
+          ]
+        },
+        {
+          "title": "Pentru pomparea betonului",
+          "subject": "Cerere de ofertă: pompare de beton",
+          "label": "Scrieți pentru pompare",
+          "ask": [
+            "Adresa lucrării",
+            "Ce se toarnă: fundație, placă, stâlpi, șapă",
+            "Cantitatea de beton",
+            "Distanța și înălțimea de pompare"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul și datele de facturare",
+      "text": "Programul depozitului, codul de înregistrare fiscală și contul bancar."
+    }
+  ]
 }
