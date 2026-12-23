@@ -7,7 +7,7 @@ import { Section, type SectionProps } from './Section'
 import { Quote } from './Text'
 
 /** Front page: a few projects, and one sentence from a recommendation letter. */
-export const Works: React.FC<SectionProps & { names: string[]; action: Action; quote: string; by: string; link: Action }> = ({ names, action, quote, by, link, ...section }) => (
+export const Works: React.FC<SectionProps & { names: string[]; note: string; action: Action; quote: string; by: string; link: Action }> = ({ names, note, action, quote, by, link, ...section }) => (
   <Section {...section}>
     <div className="works">
       <div>
@@ -16,6 +16,7 @@ export const Works: React.FC<SectionProps & { names: string[]; action: Action; q
             <li key={n}>{joined(n)}</li>
           ))}
         </ul>
+        <p className="note">{joined(note)}</p>
         <Buttons actions={[action]} />
       </div>
       <Quote by={by} quote={quote}>
@@ -75,7 +76,7 @@ export async function Letters({ lang }: { lang: Lang }) {
         {items.map((l) => (
           <li id={l.id} key={l.id}>
             <h2>{l.company}</h2>
-            <p>{joined(l.text[lang])}</p>
+            {l.text && <p>{joined(l.text[lang])}</p>}
             {l.period && <p className="note">{joined(l.period[lang])}</p>}
             {l.href && (
               <p>

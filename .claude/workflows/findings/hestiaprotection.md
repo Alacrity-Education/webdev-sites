@@ -1,6 +1,6 @@
 # hestiaprotection
 
-Source: https://www.hestiaprotection.ro/ (Romanian and English), read on 23 December 2026.
+Source: https://www.hestiaprotection.ro/ (Romanian and English).
 
 ## Original menu and where each item went
 
@@ -26,7 +26,6 @@ Seven items in one row, in the same order here. The side list "Servicii oferite"
 - Which licences and certificates may be shown, with number and validity (`/despre-noi`)?
 - Which systems of the presentation have a Romanian approval in force today (`/prezentarea-serviciilor`)?
 - Which recent projects may be added, with year, and what was done at ProLogis Bolintin (`/portofoliu`)?
-- May the Siemens letter be linked, and which project does it cover (`/recomandari`)?
 - Which area is served?
 
 ## Choices
@@ -36,6 +35,7 @@ Seven items in one row, in the same order here. The side list "Servicii oferite"
 - Letters are linked, not copied, and the people who signed them are not named. The Nuclearelectrica letter is described by its subject, the svt PYRO-SAFE material.
 - The films are links to YouTube.
 - Not used: insurance savings and superlatives.
+- Projects are shown as entries of the company's portfolio, with a year only where one is published.
 
 ## Pictures
 

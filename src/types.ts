@@ -21,7 +21,7 @@ export type Service = {
 export type ServiceGroup = { title: Both; text: Both; keys: string[]; cover: string }
 export type System = { n: number; name: Both; text?: Both; rating?: Both; approved?: boolean; at: [number, number][]; image: Photo }
 export type Project = { name: Both; works: Both[]; services: string[]; letter?: string }
-export type Letter = { id: string; company: string; text: Both; period?: Both; href?: string; kind?: Both }
+export type Letter = { id: string; company: string; text?: Both; period?: Both; href?: string; kind?: Both }
 export type Block = { blockType: string } & Record<string, unknown>
 export type Page = {
   id: number
