@@ -18,11 +18,10 @@ Five items, same order and labels. The product categories stood in a list beside
 
 ## Decisions
 
-- The two published lists of categories are joined into six groups. Entries that name the same thing
-  appear once: radiatoare and calorifere, centrale, boilere, panouri solare.
+- The two published lists of categories are joined into six groups.
 - The company's name is written "New Era Termo-Instal". The legal form is not shown.
 - "Domenii" on `/despre-noi` is the line of text in the company's logo.
-- The authorisation numbers carry a request to ask for the current document.
+- The authorisation numbers stand under "din prezentarea firmei (fără dată)" and carry a request to ask for the current document.
 - Brands stand only beside the supplier they belong to.
 - The official address in the footer is plain text, as the brief asks.
 - No photographs. The first screen is our own drawing.
