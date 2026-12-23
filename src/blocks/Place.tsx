@@ -4,11 +4,11 @@ import { Address, directions, Phones } from '@/components/Place'
 import { StreetMap } from '@/components/StreetMap'
 import { WeekHours } from '@/components/WeekHours'
 import { getClinic } from '@/data/site'
-import { Section, type SectionProps, Source } from './Section'
+import { Section, type SectionProps } from './Section'
 
 /** Address and map; `full` adds phones, e-mail and hours (the front page has them in its first screen). */
 export const Place: React.FC<SectionProps & { full?: boolean }> = async ({ full, ...section }) => {
-  const { address, contact, hours, official, checked, fullName } = await getClinic()
+  const { address, contact, hours, fullName } = await getClinic()
   return (
     <Section {...section}>
       <div className="place">
@@ -28,7 +28,7 @@ export const Place: React.FC<SectionProps & { full?: boolean }> = async ({ full,
                 <dd>
                   <WeekHours hours={hours} />
                   <p className="caution">
-                    Orele apar fără dată pe site-ul clinicii. <strong>Sunați înainte de a veni.</strong>
+                    <strong>Sunați înainte de a veni.</strong>
                   </p>
                 </dd>
               </div>
@@ -52,11 +52,6 @@ export const Place: React.FC<SectionProps & { full?: boolean }> = async ({ full,
               Traseu pe Google Maps
             </A>
           </p>
-          {full && (
-            <Source>
-              Date de pe <A href={official.url}>{official.label}</A>, citite la {checked.replace(/ /g, '\u00a0')}.
-            </Source>
-          )}
         </div>
         <StreetMap label={`Harta străzilor din jurul adresei: ${fullName}, ${address.lines.join(', ')}`} />
       </div>
@@ -78,7 +73,7 @@ export const Call: React.FC = async () => {
         </div>
         <div>
           <WeekHours hours={hours} />
-          <p className="caution">Orele apar fără dată pe site-ul clinicii. Sunați înainte de a veni.</p>
+          <p className="caution">Sunați înainte de a veni.</p>
         </div>
       </div>
     </Section>

@@ -1,11 +1,11 @@
 # canivet
 
-Clinica Veterinară Canivet, Str. Cireșului 35, sector 2, București. Source: https://canivet.ro/ (read on 22 December 2026).
+Clinica Veterinară Canivet, Str. Cireșului 35, sector 2, București. Source: https://canivet.ro/.
 Five pages in Romanian, with a lean structure and plain CSS.
 
 ## Original menu and where each item went
 
-The original has no menu: one page with section headings, then three links in the footer. The bar is therefore flat.
+The original is one page with section headings and three links in the footer. The bar is therefore flat.
 
 | Original heading or link | Here |
 | --- | --- |
@@ -20,11 +20,12 @@ The original has no menu: one page with section headings, then three links in th
 
 ## Sources and decisions
 
-- Hours (Monday to Friday 12-20, weekend closed) have no date on the source, so every place that shows them asks visitors to phone first. "Open now" is not claimed; only the published hours of today are named, and on legal holidays the text asks to phone.
+- Hours: Monday to Friday 12-20, weekend closed. Every place that shows them asks visitors to phone first. There is no "open now"; on legal holidays the text asks to phone.
+- Question for the clinic: are these hours current?
 - The point on the map comes from the clinic's own map; OpenStreetMap has number 35 within about 20 m of it.
-- "obstetico - ginecologice" is written "obstetrico-ginecologice". "citoscopie" is kept as published; the clinic should confirm whether it means "cistoscopie".
+- Question for the clinic: is "citoscopie" or "cistoscopie" meant in the list of endoscopies?
 - Phone numbers are grouped as the clinic writes them.
-- The company name is written "CANIVET SRL" on its own pages; the site uses only the clinic's name.
+- The site uses the clinic's name, not the company name CANIVET SRL.
 
 ## Placeholders on the pages
 
@@ -33,7 +34,7 @@ grooming prices and duration, current stock and brands, holiday hours, a photo o
 
 ## For the next site
 
-- The source has no photographs. The first screen uses its own dog and cat silhouettes, traced with `potrace` from a 100 px high GIF (enlarge 16 times, blur, threshold), standing on the white panel with the hours.
+- First screen without photographs: the cat and the dog of the clinic's own header, traced with `potrace` from a 100 px high GIF (enlarge 16 times, blur, threshold). They stand at the two ends of the blue band, on its lower edge (`.pet` in `globals.css`). Below 104rem the band keeps a strip free for them; `public/og.png` has the same layout.
 - `https://api.openstreetmap.org/api/0.6/map?bbox=...` answers curl's default name and is enough for a street map of about 800 m (`public/harta-strazi.svg`). Labels are SVG text in `StreetMap.tsx`, larger on phones, where the minor ones are hidden.
 - `<use href="/file.svg#id">` keeps large paths out of the HTML.
 - In a multi-column list use padding on the items: margins make the columns start at different heights.

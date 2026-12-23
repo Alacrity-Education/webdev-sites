@@ -37,8 +37,6 @@ p { text-wrap: pretty; }
 .ext { font-size: .85em; }
 .line { display: block; }
 .phone { display: table; padding-block: .1875rem; }
-.source { margin-top: 1.5rem; color: var(--muted); font-size: 1rem; }
-.source a { color: inherit; }
 .after { margin-top: 1.5rem; }
 .big { font-size: 1.625rem; font-weight: 700; line-height: 1.3; font-variant-numeric: tabular-nums; }
 .caution { font-size: 1rem; color: var(--muted); }
@@ -71,26 +69,30 @@ p { text-wrap: pretty; }
 @media (max-width: 30rem) { :root { --header: 4.75rem; } .brand { gap: .5rem; } .brand img { height: 3.375rem; } .brand strong { font-size: 1.375rem; } .brand span span { font-size: .875rem; } }
 @media (max-width: 23rem) { .header-row { gap: .375rem; } .brand-text > span { display: none; } .brand strong { font-size: 1.25rem; } .sm-burger { min-width: 5.75rem; } }
 
-/* First screen: the dog and the cat stand on the white panel with the hours, one white shape on the blue. */
-.hero { background: var(--brand); color: #fff; }
-.hero > .wrap { display: grid; gap: 2.25rem clamp(2rem, 6vw, 6rem); padding-block: clamp(2.25rem, 4.5vw, 4rem); }
+/* First screen: the cat and the dog stand on the lower edge of the blue band, at its two ends. */
+.hero { --pet: clamp(5.5rem, 12vw, 10.5rem); position: relative; background: var(--brand); color: #fff; }
+.hero > .wrap { display: grid; gap: 2.25rem clamp(2rem, 6vw, 6rem); padding-block: clamp(2.25rem, 4.5vw, 4rem) calc(var(--pet) + 1.5rem); }
 .hero > .wrap > * { min-width: 0; }
 .hero h1 { color: #fff; }
 .hero .lead { max-width: 33rem; margin-top: 1.25rem; }
 .hero-phones { display: grid; margin-top: 1.625rem; font-size: clamp(2rem, 4.4vw, 3.125rem); font-weight: 700; line-height: 1.15; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
 .hero-phones a { width: max-content; color: #fff; text-decoration-color: transparent; }
 .hero-phones a:hover { text-decoration-color: currentColor; }
-.counter img { width: min(78%, 22rem); margin: 0 auto -1px; }
-.counter-panel { padding: 1.5rem clamp(1.25rem, 3vw, 2rem); border-radius: var(--radius); background: #fff; color: var(--ink); }
-.counter-panel h2 { margin-bottom: .5rem; font-size: 1.5rem; }
+.pet { position: absolute; bottom: -1px; width: auto; height: var(--pet); }
+.pet-cat { left: clamp(.75rem, 2vw, 2.5rem); }
+.pet-dog { right: clamp(.75rem, 2vw, 2.5rem); }
+.counter { padding: 1.5rem clamp(1.25rem, 3vw, 2rem); border-radius: var(--radius); background: #fff; color: var(--ink); }
+.counter h2 { margin-bottom: .5rem; font-size: 1.5rem; }
 @media (min-width: 60rem) { .hero > .wrap { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; } }
+/* Wide enough for both beside the text */
+@media (min-width: 104rem) { .hero > .wrap { padding-bottom: 4rem; } }
 
 /* Hours */
 .week > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.25rem; padding-block: .375rem; border-bottom: 1px solid var(--line); }
 .week dd { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .week [data-today] { color: var(--accent); font-weight: 700; }
 .today { min-height: 1.55em; margin-block: .5rem .25rem; color: var(--accent); font-weight: 700; }
-.counter-panel .week { font-size: 1.25rem; }
+.counter .week { font-size: 1.25rem; }
 
 .page-head { padding-block: clamp(2rem, 4.5vw, 3.5rem) clamp(1.5rem, 3vw, 2.25rem); }
 .page-head .lead { max-width: 44rem; margin-top: .75rem; }

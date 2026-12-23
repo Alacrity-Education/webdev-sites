@@ -17,9 +17,6 @@ export const Section: React.FC<SectionProps & { children?: React.ReactNode }> = 
   </section>
 )
 
-/** Where the facts of a section come from and when they were read. */
-export const Source: React.FC<{ children: React.ReactNode }> = ({ children }) => <p className="source">{children}</p>
-
 /** Something the clinic still has to supply. */
 export const Missing: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <p className="placeholder">

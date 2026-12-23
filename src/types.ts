@@ -24,8 +24,6 @@ export type Clinic = {
   fullName: string
   kind: string
   official: { url: string; label: string }
-  /** When the official pages were last read. */
-  checked: string
   /** As people read them. The dial forms are worked out by src/utilities/phone.ts. */
   contact: { phone: string; mobile: string; email: string }
   /** `point` is latitude and longitude, from the map on the clinic's own site. */

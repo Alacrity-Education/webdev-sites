@@ -6,7 +6,7 @@ import { Phones } from './Place'
 import { WeekHours } from './WeekHours'
 
 export const Hero: React.FC<{ hero: HeroData }> = async ({ hero }) => {
-  const { contact, hours, official } = await getClinic()
+  const { contact, hours } = await getClinic()
   if (!hero.front)
     return (
       <section className="page-head">
@@ -29,17 +29,16 @@ export const Hero: React.FC<{ hero: HeroData }> = async ({ hero }) => {
           </p>
         </div>
         <div className="counter">
-          {/* The dog and the cat of the clinic's own site, standing on the panel with the hours. */}
-          <img alt="" height="1600" src="/caine-si-pisica.svg" width="3120" />
-          <div className="counter-panel">
-            <h2>Program</h2>
-            <WeekHours hours={hours} />
-            <p className="caution">
-              Program preluat de pe {official.label}, unde apare fără dată. <strong>Sunați înainte de a veni.</strong>
-            </p>
-          </div>
+          <h2>Program</h2>
+          <WeekHours hours={hours} />
+          <p className="caution">
+            <strong>Sunați înainte de a veni.</strong>
+          </p>
         </div>
       </div>
+      {/* The cat and the dog stand at the two ends of the band, as in the header of the clinic's own site. */}
+      <img alt="" className="pet pet-cat" height="1600" src="/pisica.svg" width="1320" />
+      <img alt="" className="pet pet-dog" height="1600" src="/caine.svg" width="1404" />
     </section>
   )
 }
