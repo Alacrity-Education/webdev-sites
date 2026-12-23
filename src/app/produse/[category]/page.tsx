@@ -7,6 +7,7 @@ import { ProductRows } from '@/components/ProductRows'
 import { getCatalog, getGlobal, getSections } from '@/data/site'
 import type { Contact, ListInfo } from '@/types'
 import { formatDate } from '@/utilities/dates'
+import { asksLot, CONFIRM_LOT } from '@/utilities/format'
 import { pageMetadata } from '@/utilities/siteMetadata'
 
 type Args = { params: Promise<{ category: string }> }
@@ -50,6 +51,7 @@ export default async function CategoryPage(args: Args) {
       <div className="wrap category">
         <p className="list-date">
           Prețuri în lei, cu TVA inclus, și stoc la {joined(formatDate(date))}. Confirmați-le la comandă: <a href={contact.phone.href}>{contact.phone.label}</a>.
+          {asksLot(c.slug) && ` ${CONFIRM_LOT}`}
         </p>
         {sections.map((s) => (
           <section id={s.id} key={s.id}>

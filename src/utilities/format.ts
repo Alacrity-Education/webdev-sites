@@ -19,3 +19,7 @@ export const orderMail = (email: string, p: Pick<Product, 'name' | 'code' | 'sto
     `Bună ziua,\n\n${start}\n${p.name}, cod ${p.code}\nCantitate: \n\n${p.stock ? 'Date de facturare: \nAdresa de livrare: \n' : ''}Telefon: \n`,
   )}`
 }
+
+/** Sutures and the clearance list: visitors confirm the lot's use-by date before ordering. */
+export const CONFIRM_LOT = 'Confirmați termenul de valabilitate al lotului înainte de comandă.'
+export const asksLot = (category: string) => category === 'oferte' || category.startsWith('suturi-')

@@ -54,12 +54,13 @@ a[href^='tel:'], .iban { white-space: nowrap; }
 .brand .logo { width: 12rem; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--blue); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: .375rem; }
 .sm-cta a { white-space: nowrap; }
-@media (min-width: 1340px) { .sm-cta { margin-left: .625rem; } }
+@media (min-width: 1280px) { .sm-cta { margin-left: .625rem; } }
+@media (min-width: 1280px) and (max-width: 1339.98px) { .header-row { gap: .75rem; } .brand .logo { width: 11rem; } .sm-top, .sm-plain > a { padding-inline: .4375rem !important; } }
 .sm-cta a:hover { background: var(--blue-deep); text-decoration: none !important; }
 .sm-burger { min-width: 6.25rem; }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: .375rem; background: var(--blue); color: #fff; }
 .call:hover { background: var(--blue-deep); }
-@media (min-width: 1340px) { .call { display: none; } }
+@media (min-width: 1280px) { .call { display: none; } }
 @media (max-width: 419.98px) {
   .header-row { gap: .5rem; }
   .brand .logo { width: 9rem; }

@@ -1,11 +1,11 @@
 # oftamedica
 
-Source: https://www.oftamedica.ro/ (read on 23 December 2026). Romanian only. One page with 18 picture tiles over
+Source: https://www.oftamedica.ro/. Romanian only. One page with 18 picture tiles over
 the whole price list (December 2026, dated 11 December), and one page for each of 389 products.
 
 ## Original navigation and where each item went
 
-The original has no text menu: the tiles lead to sections of the page. They keep their order and labels here,
+The tiles lead to sections of the page. They keep their order and labels here,
 gathered in four dropdowns. The same groups, with the tiles' own pictures, are on the home page and on `/produse`.
 
 | Original tile or section | Here |
@@ -35,6 +35,7 @@ gathered in four dropdowns. The same groups, with the tiles' own pictures, are o
 - A model that is also in the clearance list at its own price has two pages that link to each other.
 - `content/globals/list.json` holds the date of the list and the holiday closure (19 December 2026 to 10 January 2027).
   The notice on every page and "open now" on the contact block follow it.
+- Suture pages and the clearance page ask visitors to confirm the use-by date of the lot before ordering (`asksLot` in `src/utilities/format.ts`).
 - Products without stock offer a question by e-mail (`orderMail`) instead of an order.
 - The billing data ask visitors to request the Treasury account by phone or e-mail.
 - Pictures are linked. The tiles carry a frame and a caption, so only a part of each is shown, by CSS (`crop` in `content/media`).
@@ -43,7 +44,6 @@ gathered in four dropdowns. The same groups, with the tiles' own pictures, are o
 ## Left out
 
 - Manufacturers' videos: they are on the original product pages.
-- Certificates, warranty and return conditions, the company's history: no text to take over.
 
 ## Questions for the firm
 

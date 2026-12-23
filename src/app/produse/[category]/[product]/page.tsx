@@ -6,7 +6,7 @@ import { PageHead } from '@/components/PageHead'
 import { getCatalog, getGlobal, getProducts } from '@/data/site'
 import type { Contact, ListInfo, Maker } from '@/types'
 import { formatDate } from '@/utilities/dates'
-import { IMAGES, lei, orderMail, STOCK } from '@/utilities/format'
+import { asksLot, CONFIRM_LOT, IMAGES, lei, orderMail, STOCK } from '@/utilities/format'
 import { OFFICIAL_URL, pageMetadata } from '@/utilities/siteMetadata'
 
 type Args = { params: Promise<{ category: string; product: string }> }
@@ -87,6 +87,7 @@ export default async function ProductPage(args: Args) {
             la {day}
           </p>
           {p.confirm && <p className="confirm">{p.confirm}</p>}
+          {asksLot(c.slug) && <p className="confirm">{CONFIRM_LOT}</p>}
           {other && (
             <p>
               {p.offer ? 'Același model, la ofertă din stoc limitat: ' : 'Prețul obișnuit al modelului: '}
