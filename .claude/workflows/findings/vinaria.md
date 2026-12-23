@@ -1,6 +1,6 @@
 # vinaria (VINARIA SA, Sibiu)
 
-Source: https://vinaria.ro/, read on 23 December 2026. `robots.txt` has no restriction, and there is no terms page.
+Source: https://vinaria.ro/.
 Languages: Romanian and English, as on the original.
 
 ## Original menu and where each item went
@@ -19,7 +19,7 @@ The original menu is flat, with seven items. It is kept flat, in the same order;
 
 ## Decisions
 
-- Every list of products asks visitors to phone for availability and prices.
+- The range is shown as history: "Colecția Vinaria, etichete din anii 1990", in the past tense, in both languages. For information, visitors phone or write.
 - Year of establishment (1991): annual report for 2014, linked on the page AGA din 25.05.2015.
 - The English product texts follow the Romanian ones.
 - The six product pictures are linked, at 200 x 285 px. They are never shown wider than that.
@@ -33,15 +33,14 @@ The original menu is flat, with seven items. It is kept flat, in the same order;
 
 ## Questions for the firm
 
-- Which products are available today, in which sizes and vintages, and at what prices?
-- How can customers order, and is there a shop or a cellar to visit?
+- How should the collection be presented, and which labels should be shown?
+- Is there a cellar to visit?
 - What are the opening hours?
 - Which address should customers use?
 - Which partners should be named?
-- What are the alcohol content, ingredients and allergens of each product?
 - Which distinctions, with year and competition, may be shown?
 - Which shareholder documents should be on the website?
-- Are there larger photos of the bottles, the cellar and the vineyards, and the logo as a vector file?
+- Which photos of the bottles, the cellar and the vineyards may be shown, and is there a vector file of the logo?
 - Which notice on responsible drinking should the website carry?
 
 ## For the next site
