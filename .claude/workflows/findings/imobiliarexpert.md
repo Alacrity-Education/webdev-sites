@@ -41,7 +41,7 @@ The three forms (valuation, offer or request, contact) stay on the agency's webs
 - `content/listings/oferte.json` holds 1,336 offers as they stood on 23 December 2026: title, zone, price, rooms, area, photo name. Short keys are explained in `src/types.ts`. Titles are the agency's; only spaces and cedilla letters were changed.
 - Every price stands with "la 23 decembrie 2026" and a request to phone. The lists ask visitors to check VAT for each offer. Offers without a clear total price say "Preț la cerere".
 - The seven exclusive offers have their own page. The others open on the agency's website, where the photos, the agent and the message form are.
-- Photos are linked. Offers shown by a map or a plan get the tower and, on their own page, "Fotografii: la agent". `public/logo.svg` is redrawn from the logo. The tower on the first screen is the logo's tower with two photos from offers in its stripes; without photos the stripes are yellow.
+- Photos are linked. Offers whose picture is a map, a satellite or street view image, a plan or a document get the tower and, on their own page, "Fotografii: la agent". `public/logo.svg` is redrawn from the logo. The tower on the first screen is the logo's tower with two photos from offers in its stripes; without photos the stripes are yellow.
 - Code base: `site/ambientintermed`, with other blocks, colours and first screen.
 
 ## For the next site
