@@ -1,0 +1,87 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Rora Agri Trade | Reparații de paleți și reciclarea lemnului, Dumbrava, Prahova",
+    "description": "Recondiționăm, furnizăm și închiriem paleți din lemn și colectăm deșeuri de lemn de la firme. Comuna Dumbrava, județul Prahova. Telefon 0760 624 270."
+  },
+  "hero": {
+    "title": "Reparăm paleți și reciclăm deșeuri de lemn",
+    "lead": "Recondiționăm paleți și ambalaje din lemn uzate, ca firma dumneavoastră să le folosească din nou, cu un cost redus.",
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact"
+      },
+      {
+        "label": "Servicii pentru paleți",
+        "href": "/paleti"
+      }
+    ],
+    "scene": {
+      "wide": "/desene/paleti.svg",
+      "small": "/desene/paleti-mic.svg",
+      "alt": "Desen: un palet din lemn reparat cu scânduri noi",
+      "caption": "Cu verde: elementele noi din paleții reparați."
+    }
+  },
+  "layout": [
+    {
+      "blockType": "needs",
+      "title": "Ce putem face pentru firma dumneavoastră",
+      "items": [
+        {
+          "title": "Aveți paleți uzați",
+          "list": [
+            "Service total: recondiționare, oricare ar fi starea lor",
+            "Service parțial: sortare și reparații",
+            "Întreținerea parcului de paleți"
+          ],
+          "link": {
+            "label": "Comparați cele două servicii",
+            "href": "/paleti#service"
+          }
+        },
+        {
+          "title": "Vă trebuie paleți",
+          "list": [
+            "Paleți recondiționați",
+            "Înlocuirea integrală a parcului de paleți",
+            "Închirierea paleților de lemn"
+          ],
+          "link": {
+            "label": "Paleți din stocul nostru",
+            "href": "/paleti#stoc"
+          }
+        },
+        {
+          "title": "Vreți să vă recuperați paleții",
+          "list": [
+            "Recuperarea de pe piață, în numele dumneavoastră",
+            "Depozitarea și livrarea paleților, la cerere"
+          ],
+          "link": {
+            "label": "Recuperare și depozitare",
+            "href": "/paleti#recuperare"
+          }
+        }
+      ],
+      "note": "Pentru condiții și disponibilitate, sunați la [0760 624 270](tel:+40760624270)."
+    },
+    {
+      "blockType": "waste",
+      "title": "Colectăm deșeuri de lemn de la punctele dumneavoastră de lucru",
+      "text": [
+        "Avem logistica necesară pentru preluarea la nivel național și asigurăm trasabilitatea deșeurilor, pentru obiectivele anuale de valorificare."
+      ],
+      "actions": [
+        {
+          "label": "Colectarea deșeurilor",
+          "href": "/deseuri-de-lemn"
+        }
+      ]
+    }
+  ]
+}
