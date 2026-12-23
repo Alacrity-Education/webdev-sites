@@ -13,28 +13,31 @@ Furniture hardware maker in Sângeorgiu de Mureș. Official site: https://www.mi
 | Chei | `/chei` |
 | Mânere și inele trăgătoare (dropdown): fixe, mobile, îngropate | Same dropdown: `/manere-fixe`, `/manere-mobile`, `/manere-ingropate` |
 | Balamale (dropdown): cu aripi plane, cu cep | Same dropdown: `/balamale-cu-aripi-plane`, `/balamale-cu-cep` |
-| Finisaje (beside every page, not in the menu) | `/finisaje`, now in the menu |
+| Finisaje (beside every page, not in the menu) | `/finisaje`, in the menu here |
 | Servicii | `/servicii` |
 | Contact | `/contact`, the highlighted button |
 | Facebook icon | Footer link |
 | Floating contact button (phone, WhatsApp, e-mail) | Phone in the header, all three on `/contact` |
 
-## Open placeholders (box on `/contact`)
+## Questions for the company (box on `/contact`)
 
-- Opening hours; minimum order, lead time and delivery; fiscal and trade register numbers; photos of the workshop.
+- Which opening hours apply?
+- What are the minimum order, lead time and delivery, and the fiscal and trade register numbers?
+- Can the company send photos of the workshop?
+- Is the code of the key card FM5-012 or FM2-012?
+- What are the H and h1 measures of FM4-005B?
+- Are there models of coat hooks to show?
 
 ## Choices
 
 - `content/catalogs/<kind>.json` holds the 245 models: code, link to the company's card, position of the product on the card, and the measures. They were read by OCR from the tables on the cards and compared with the cards by eye. The card itself opens on click.
 - `src/components/Cutout.tsx` shows only the product out of a linked card, with CSS: no changed copy in git.
 - The first screen is the sample knob in its 14 finishes on the tile from the logo. The knobs in `public/images/` are cropped copies of the finish samples, because the originals have the name written above the knob.
-- Codes follow the card. Exceptions: the key card FM5-012 is printed "FM2-012", which is also a knob, so the page says both.
-- FM4-005B is published with H 56 and h1 60; both are shown as published, with a note to check when ordering.
-- The home page dates its model counts (company pages updated in July 2015); the services and wrought-iron pages were updated in October 2014 (sitemap).
-- The hinge drawings say `hi` and `li`, the tables `h1, h2, l1, l2`; the legend explains both.
+- Codes follow the card. For the key FM5-012 the page also gives FM2-012.
+- FM4-005B carries a note to check the measures when ordering.
+- The legend of the hinges explains the letters of the drawings and of the tables.
 - "Over 20 years of experience" is quoted as the company's statement, without a founding year.
-- Coat hooks are mentioned in the company's text but have no models, so there is no page.
-- Eight of the 35 wrought-iron photos are not shown: duplicates or near-duplicates, people or a company name in the picture, one turned on its side.
+- 27 of the 35 wrought-iron photos are shown.
 - The accounting department's contact is linked, not copied.
 
 ## For the next site
