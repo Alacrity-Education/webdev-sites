@@ -44,6 +44,7 @@ Source: https://energoplast.ro/. Romanian only. Read on 23 December 2026.
 - Do you have photos of the sanitary items, and larger photos of the other products?
 - Are the three phone numbers and the contact person current?
 - Do you want the registration number and tax code on the contact page?
+- What do the three Mitsubishi L200 photos on the Dacia page show: your canopy, or something else? They are left out here.
 - Is the carbon-fibre tray for the Dacia pick-up meant to protect the load bed?
 
 ## For the next site
@@ -53,4 +54,5 @@ Source: https://energoplast.ro/. Romanian only. Read on 23 December 2026.
 - Photos that exist only at 180 px look right at 180 px, several side by side. Do not stretch them.
 - A dropdown that mixes a group with plain links reads best as a grid: the group in one column, the links in the other.
   On phones, indent the group's links, or the links after it seem to belong to it.
+- A no-break space after an en dash does not stop a line break there ("1,5 –" / "3 tone"). Put a word joiner (U+2060) between them.
 - `crawl.mjs` reports linked photos whose server sends another content type than `image/*`. Check those in a real browser.

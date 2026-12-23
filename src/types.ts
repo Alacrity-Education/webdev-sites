@@ -22,7 +22,7 @@ export type Entry = { label: string; text?: string; list?: string[] }
 export type WorksSection = { id: string; title: string; images: Media[]; entries: Entry[] }
 
 export type Block = { title?: string; tone?: 'pale' } & (
-  | { blockType: 'cards'; cards: Card[] }
+  | { blockType: 'cards'; text?: string; cards: Card[] }
   | { blockType: 'photo'; image: Media; caption: string; link: Action }
   | { blockType: 'years'; rows: { year: string; text: string; href: string; label: string }[] }
   | { blockType: 'offer'; text: string }

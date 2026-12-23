@@ -6,10 +6,11 @@ import type { Action } from '@/types'
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" and "R-524" after the hyphen; a word joiner keeps them together.
- *  Dates, spans of years and "nr. 007" stay on one line. */
+ *  Dates, spans of years and "nr. 007" stay on one line;
+ *  a dash also needs the joiner, because a line may break between it and a no-break space. */
 export const joined = (s: string) =>
   s
-    .replace(/(\d) – (?=\d)/g, '$1 – ')
+    .replace(/(\d) – (?=\d)/g, '$1\u00a0–\u2060\u00a0')
     .replace(/ – /g, ' – ')
     .replace(/(\d|\bR)-(?=\d)/g, '$1-⁠')
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-⁠')

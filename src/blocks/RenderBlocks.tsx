@@ -61,6 +61,7 @@ const Render: React.FC<{ block: Block; c: Contact }> = ({ block: b, c }) => {
       return (
         <>
           <h2>{b.title}</h2>
+          <Paragraphs text={b.text ? [b.text] : undefined} />
           <ul className="cards">
             {b.cards.map((card) => (
               <li key={card.href}>
