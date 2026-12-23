@@ -11,5 +11,5 @@ export const Address: React.FC<{ address: Clinic['address'] }> = ({ address }) =
   </address>
 )
 
-/** A search for the address: the clinic publishes no exact map point. */
+/** A search for the address. */
 export const MAP = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Strada C.A. Rosetti 11, Roman, Neamț')}`

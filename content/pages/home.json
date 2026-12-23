@@ -22,7 +22,10 @@
     {
       "blockType": "schedule",
       "id": "program",
-      "title": "Cine consultă în ziua în care puteți veni",
+      "title": "Programul cabinetelor, pe zile",
+      "text": [
+        "Program publicat de clinică. Sunați la [{{contact.phone}}](tel:{{contact.tel}}) înainte de a veni, ca să confirmați medicul, ziua, ora și decontarea CAS."
+      ],
       "mode": "day",
       "actions": [
         {

@@ -20,7 +20,7 @@ export type Page = {
 /** content/globals/floors.json, top floor first, as in the photo. */
 export type Floors = { photo: Media; floors: { name: string; items: Action[] }[] }
 
-/** content/globals/schedule.json. `week` is Monday to Friday; null means nothing is published for that day. */
+/** content/globals/schedule.json. `week` is Monday to Friday; null means no hours that day. */
 export type Doctor = { name: string; week: (string | null)[] }
 export type Cabinet = { id: string; name: string; cas?: boolean; doctors: Doctor[] }
 
@@ -31,8 +31,6 @@ export type Clinic = {
   company: string
   kind: string
   official: { url: string; label: string; contact: string }
-  /** When the official pages were last read. */
-  checked: string
   /** `phone` as people read it. The dial form, {{contact.tel}}, is worked out from it in src/data/site.ts. */
   contact: { phone: string; mobile: string; fax: string; email: string }
   /** Colours, written as CSS variables on <html>. */

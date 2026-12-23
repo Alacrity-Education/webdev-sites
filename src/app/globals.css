@@ -25,7 +25,6 @@ p { text-wrap: pretty; }
 :where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
 :where(main a:not(.btn)) { color: var(--brand); }
 :focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; border-radius: 2px; }
-.site-footer :focus-visible { outline-color: #fff; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 main { flex: 1 0 auto; }
@@ -192,7 +191,7 @@ main { flex: 1 0 auto; }
 }
 @media (min-width: 40rem) and (max-width: 61.99rem) { .week tr { display: grid; grid-template-columns: 1fr 1fr; } .week tbody th { grid-column: 1 / -1; } .week .who { grid-column: 1; grid-row: 2 / span 5; } .week td.hours { grid-column: 2; } .week tr:not(:first-child) .who { grid-row: 1 / span 5; } }
 
-/* Photos. The published files are 590 px wide, so nothing is shown much larger. */
+/* Photos. Shown at up to about 590 px. */
 .feature { display: grid; gap: 1.5rem clamp(2rem, 5vw, 4.5rem); align-items: center; }
 .feature > * { min-width: 0; }
 .feature img { width: 100%; max-width: 37rem; background: var(--line); }
@@ -229,14 +228,14 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; }
 
 .placeholder { max-width: 52rem; padding: .875rem 1.125rem; border: 2px dashed var(--muted); border-radius: var(--radius); }
 
-/* Footer */
-.site-footer { padding-block: 3rem 2rem; background: var(--brand); color: #fff; font-size: 1.0625rem; }
+/* Footer: light, with headings in the brand colour */
+.site-footer { padding-block: 3rem 2rem; border-top: 1px solid var(--line); background: #ececec; color: var(--ink); font-size: 1.0625rem; }
 .footer-grid { display: grid; gap: 2.5rem 2.5rem; }
 .footer-grid > * { min-width: 0; }
 .site-footer .phone { overflow-wrap: anywhere; }
-.site-footer h2 { margin-bottom: .375rem; font-size: 1.0625rem; letter-spacing: 0; color: var(--line); }
+.site-footer h2 { margin-bottom: .375rem; font-size: 1.0625rem; letter-spacing: 0; color: var(--brand); }
 .site-footer li a { display: inline-block; padding-block: .3125rem; text-decoration-color: transparent; }
 .site-footer li a:hover { text-decoration-color: currentColor; }
-.footer-notice { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgb(255 255 255 / .28); }
+.footer-notice { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #cfcaca; }
 @media (min-width: 40rem) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 68rem) { .footer-grid { grid-template-columns: 1.5fr 1.2fr .7fr 1.2fr 1fr; } }

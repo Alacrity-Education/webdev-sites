@@ -5,7 +5,7 @@ import { getClinic } from '@/data/site'
 import { tel } from '@/utilities/phone'
 import { Section, type SectionProps, Source } from './Section'
 
-/** Phone, e-mail, address. No hours are published for the building, so visitors are asked to phone first. */
+/** Phone, e-mail, address. Visitors are asked to phone first. */
 export const Contact: React.FC<SectionProps & { short?: boolean }> = async ({ short, ...section }) => {
   const { contact, address, official, fullName, company } = await getClinic()
   return (
@@ -41,7 +41,10 @@ export const Contact: React.FC<SectionProps & { short?: boolean }> = async ({ sh
         </div>
         <div>
           <dt>Program</dt>
-          <dd><A href="/servicii">Vedeți programul cabinetelor</A> și sunați înainte de a veni.</dd>
+          <dd>
+            <A href="/servicii">Vedeți programul cabinetelor</A>
+            {!short && ' și sunați înainte de a veni.'}
+          </dd>
         </div>
         {!short && (
           <div>

@@ -13,10 +13,7 @@ export const Schedule: React.FC<Common & { mode: 'day' | 'week' }> = async ({ mo
   return (
     <Section {...section}>
       <Table cabinets={cabinets} />
-      <Source>
-        Sunați înainte de a veni, ca să confirmați ora.
-        {mode === 'week' && ' „CAS” înseamnă decontare CAS cu bilet de trimitere de la medicul de familie; confirmați și asta la telefon.'}
-      </Source>
+      {mode === 'week' && <Source>„CAS” înseamnă decontare CAS cu bilet de trimitere de la medicul de familie.</Source>}
       <End actions={actions} missing={missing} />
     </Section>
   )
