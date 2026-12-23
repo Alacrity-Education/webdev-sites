@@ -31,6 +31,7 @@ The original home page is one column of company data followed by three groups of
 - Warehouses: clear height, utilities, access hours, parking for lorries?
 - On which floor and in which room should visitors ask for you?
 - When is the office open?
+- Whom should visitors contact about spaces to let, besides Cristian Pricopie?
 - Travel agency: which services and offers, who answers, and which insurance policy is in force?
 - Newer photos of the warehouses and of the shop, without the fittings of an earlier tenant?
 

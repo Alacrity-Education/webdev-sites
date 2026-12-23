@@ -223,7 +223,7 @@ const CompanyData = async (s: Base) => {
           { label: 'Denumire', text: c.name },
           { label: 'Cod fiscal (CUI)', text: c.cui },
           { label: 'Registrul Comerțului', text: c.register },
-          { label: 'Cont bancar', text: c.iban.replace(/ /g, '\u00a0') },
+          { label: 'Cont bancar', text: c.iban },
           { label: 'Banca', text: c.bank },
         ]}
       />
