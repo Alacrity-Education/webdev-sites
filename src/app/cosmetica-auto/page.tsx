@@ -14,8 +14,7 @@ export default function Cosmetics() {
         Din motive obiective, boxa destinată pentru detailing auto a fost transformată în boxă pentru mecanică auto.
       </p>
       <p>
-        În lista de lucrări a service-ului a rămas polishul profesional. Sunați înainte, ca să aflați dacă se face și cât
-        costă.
+        Polish profesional: sunați înainte, ca să aflați dacă se face și cât costă.
       </p>
       <div className="buttons">
         <Tel className="button">Sunați: </Tel>

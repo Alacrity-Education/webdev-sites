@@ -21,7 +21,7 @@ export default function Itp() {
           <Prices show={['itpCar', 'itpVan']} />
           <p>Confirmați prețul și ora la telefon, înainte să veniți.</p>
           <Tel className="button">Telefon ITP: </Tel>
-          <Missing>actele necesare la inspecție și dacă este nevoie de programare.</Missing>
+          <Missing>numărul și data autorizației RAR, actele necesare la inspecție și dacă este nevoie de programare.</Missing>
         </div>
         <div>
           <h2>Dacă se găsește o defecțiune</h2>
@@ -39,7 +39,7 @@ export default function Itp() {
             <h2>Cine face verificările</h2>
             <p>
               Inspecțiile sunt făcute de specialiștii noștri, pe standuri care permit toate operațiile prevăzute de
-              legislație, sub asistența și autorizarea Registrului Auto Român.
+              legislație, sub asistența și autorizarea Registrului Auto Român. Cereți autorizația în vigoare.
             </p>
           </div>
           <div>

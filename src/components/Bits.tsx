@@ -18,7 +18,7 @@ export const Out = ({ href, className, children }: { href: string; className?: s
   </a>
 )
 
-/** Something the firm has not published. */
+/** Something the firm still has to supply. */
 export const Missing = ({ children }: { children: React.ReactNode }) => (
   <p className="missing">
     <strong>De completat de firmă:</strong> {children}
