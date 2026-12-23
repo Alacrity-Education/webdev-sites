@@ -8,7 +8,7 @@ export type SectionProps = {
   text?: string[]
   tone?: 'plain' | 'pale'
   actions?: Action[]
-  /** Where the facts come from and when they were read. */
+  /** A short note under the section. */
   source?: string
 }
 

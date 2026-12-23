@@ -17,8 +17,6 @@ export type Firm = {
   name: string
   legalName: string
   official: { url: string; label: string }
-  /** When the official pages were last read. */
-  checked: string
   /** `phone` as people read it. The dial form, {{contact.tel}}, is worked out from it in src/data/site.ts. */
   contact: { phone: string; mobile: string; email: string; facebook: string }
   address: string[]

@@ -5,7 +5,7 @@
   "_status": "published",
   "hero": {
     "title": "Widex Vital",
-    "lead": "Modern, flexibil și rezistent. Vorbirea în șoaptă este mult mai ușor de înțeles.",
+    "lead": "Familie de aparate auditive Widex, cu modele BTE, ITE și CIC.",
     "image": {
       "$ref": "media/15"
     }
@@ -13,8 +13,10 @@
   "layout": [
     {
       "blockType": "text",
+      "title": "Cum descrie Sonorom aparatele Vital",
       "text": [
-        "Pentru a vă ajuta să vă bucurați de un sunet amplu și bogat, Widex Vital amplifică sunetele ușoare. În același timp, sunetele puternice sunt gestionate și amplificate în așa fel încât să nu atingă pragul de disconfort."
+        "„Pentru a vă ajuta să vă bucurați de un sunet amplu și bogat, Widex VITAL amplifică sunetele ușoare, astfel încât vorbirea în șoaptă să fie mult mai ușor de înțeles.”",
+        "„În același timp sunetele puternice sunt gestionate și amplificate în așa fel încât acestea să nu atingă pragul de disconfort.”"
       ]
     },
     {
@@ -22,25 +24,22 @@
       "items": [
         {
           "label": "Protecție",
-          "text": "împotriva prafului și a apei"
-        },
-        {
-          "label": "Ușor de purtat",
-          "text": "doar îl pui la ureche și auzi"
+          "text": "„împotriva prafului și a apei”"
         },
         {
           "label": "Construit pentru a rezista",
-          "text": "robust și rezistent în timp"
+          "text": "„robust și rezistent în timp”"
         },
         {
           "label": "Materiale",
-          "text": "moderne și non-alergice"
+          "text": "„moderne și non-alergice”"
         },
         {
           "label": "Decontare",
-          "text": "„Acum inclus în prețul deciziei și decontat integral de către CAS”, scrie pagina oficială, fără dată. Întrebați la telefon dacă este valabil și astăzi."
+          "text": "„acum inclus în prețul deciziei și decontat integral de către CAS”, text din jurul anului 2015. Confirmați la punctul de lucru dacă este valabil acum."
         }
-      ]
+      ],
+      "source": "Text Sonorom din jurul anului 2015. Pentru sfatul potrivit auzului dumneavoastră, întrebați la punctul de lucru."
     },
     {
       "blockType": "models",
@@ -69,14 +68,14 @@
           }
         }
       ],
-      "source": "Numele modelelor sunt din fișele publicate de Sonorom, din octombrie 2015. Textele sunt de pe [pagina oficială Vital](http://sonorom.ro/vital.html), citită la {{checked}}."
+      "source": "Modele după fișele din octombrie 2015."
     },
     {
       "blockType": "text",
       "tone": "pale",
       "title": "Luați legătura cu cel mai apropiat punct de lucru Sonorom",
       "text": [
-        "Oferta de pe această pagină este cea publicată pe site-ul Sonorom, fără dată și fără prețuri. Sunați ca să aflați ce modele sunt disponibile și cât costă."
+        "Sunați ca să aflați ce modele sunt disponibile și cât costă."
       ],
       "actions": [
         {
@@ -92,6 +91,6 @@
   ],
   "meta": {
     "title": "Widex Vital",
-    "description": "Widex Vital la Sonorom: aparat robust, modele BTE, ITE și CIC."
+    "description": "Widex Vital la Sonorom: modele BTE, ITE și CIC."
   }
 }

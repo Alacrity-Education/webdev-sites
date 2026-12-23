@@ -55,7 +55,7 @@ export async function Footer() {
           ))}
         </div>
         <p className="footer-notice">
-          {notice} <a href={firm.official.url}>{firm.official.url}</a>
+          {notice} <a href={firm.official.url}>{firm.official.label}</a>
         </p>
       </div>
     </footer>
