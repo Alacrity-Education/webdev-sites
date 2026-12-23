@@ -34,14 +34,14 @@ The original has a flat top bar and a side list of materials and products with s
 
 ## Questions for the firm
 
-- Are both showrooms, Cantemir and Dacia, open, and is there another location?
-- Do the 25% reduction, the free transport and fitting, and the 5-year fitting guarantee apply now? The home page asks visitors to confirm them by phone.
-- Which profile series are offered today, and what is the greatest sash weight for M300?
-- Is the team list current?
-- Can it send the suppliers' certificates that are valid today?
+- Which showrooms should the page show, and at which addresses?
+- Which offer and guarantee conditions should the page show (reduction, transport, fitting)? The home page asks visitors to confirm them by phone.
+- Which profile series should the page show, and which sash weight for M300?
+- Which team members should the page name?
+- Which supplier certificates should the page show?
 - In which places and years were the projects done? Photos have no captions here.
-- Which photo shows the Dacia showroom?
-- Which brands may appear on the showroom signs in photos: is Schüco still one of them?
+- Is there a photo of each showroom?
+- Which brands does the firm work with, and which may appear in photos?
 - Is the glazed terrace shown for curtain walls made of PVC or aluminium?
 
 ## Choices
@@ -49,7 +49,7 @@ The original has a flat top bar and a side list of materials and products with s
 - Colours: the blue and red of the logo. Motif: its red stripes, only under the first screen and above the footer.
 - The logo is traced in two colourings: blue letters on white, and white letters on blue, as on the shop signs (`public/images/`).
 - All photos are linked. The small profile pictures (190 px) stay at that size and are cropped with CSS to the part above the supplier's logo.
-- The home page video is not used: nothing says which factory it shows.
+- The home page video is not used.
 - Certificates are the suppliers' and carry their dates.
 - There is no form on the original, so none here: phone, or an e-mail that opens with the points to fill in.
 
