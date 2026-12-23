@@ -44,3 +44,5 @@ Redesign prototype for S.C. GEO CONSTRUCT S.R.L. (GeoConstruct), Lindab roofing 
 - Only the Salina Turda, the casino in the Central Park and the police school can be recognised (file names, reference list, sign on the building). The other photos have no place in the caption.
 - The tile gallery shows 34 of the 58 original photos; near duplicates are left out.
 - Code started from the `arnold` branch. New blocks: `Groups`, `Models`, `Documents`, `Partners`; `Split` takes several pictures and a fact list. In `SiteMenu`, a first link followed by two groups needs `grid-column: 1 / -1` on the first item to give two clean columns.
+
+Two reference photos with other companies' signs in the foreground or background (`image004`, `image038`) are not used. The home page shows the plain hall (`image039`) for light structures.
