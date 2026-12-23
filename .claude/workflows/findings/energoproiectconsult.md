@@ -1,6 +1,6 @@
 # energoproiectconsult (Energo Proiect Consult SRL, electrical design, Pitești)
 
-Official site: https://energoproiectconsult.ro/, read on 23 December 2026. Romanian. Blue and tan from the
+Official site: https://energoproiectconsult.ro/. Romanian. Blue and tan from the
 logo, Barlow. First screen: the firm's photograph of a pylon, which fades to white and needs no frame.
 
 ## Original menu and where each item went
@@ -30,7 +30,7 @@ Flat, so this one is flat too. Same labels and order.
 - Numbers and dates of the attestation and certificates come from the scans. The ISO certificates carry
   their expiry dates (28.02.2027 and 21.04.2027): change `/certificate` and the home page when they are renewed.
 - Client names as published, without "SC".
-- The pylon photographs have no captions, so they are not presented as the firm's own works.
+- The pylon photographs are not presented as the firm's own works.
 - The slogan on `/despre-noi` is the one in the firm's page header.
 - The map link searches for the street, and its label says so.
 
