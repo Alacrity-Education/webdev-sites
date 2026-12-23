@@ -6,7 +6,7 @@ import { Section, type SectionProps } from './Section'
 export const Columns: React.FC<SectionProps & { items: { title: string; text?: string; list?: string[] }[] }> = ({ items, ...section }) => {
   const H = section.title ? 'h3' : 'h2'
   return (
-  <Section {...section}>
+    <Section {...section}>
       <ul className={items.length === 2 ? 'columns columns-2' : 'columns'}>
         {items.map((i) => (
           <li key={i.title}>
@@ -28,4 +28,4 @@ export const Columns: React.FC<SectionProps & { items: { title: string; text?: s
       </ul>
     </Section>
   )
-  }
+}

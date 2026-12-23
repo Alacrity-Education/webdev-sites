@@ -48,3 +48,5 @@ The original menu is flat, without groups, so this one is flat too, in the same 
 - `Space`: squares whose area is in proportion to the figures. `Documents`: certificate or announcement as image plus text.
 - Logo redrawn from a 241 px copy with Liberation Serif Bold outlines fitted to the letters (fontTools), sharper than a trace.
 - Product photos on pure white stand on a white page without a frame: a cheap, clean first screen.
+- Links: mfe.gov.ro answers 403 to command-line requests and inforegio.ro could not be verified, so the first is linked
+  as printed in the release and the second is plain text. Open both in a browser before a presentation.
