@@ -22,9 +22,7 @@ The original menu is flat, so this one is too.
 - Which e-mail address should visitors use? Until then the contact page links to indus.ro.
 - What is the exact address or map point of Centrul Indus Giarmata, and the street number of Casa cu Atlanți?
 - What are the office hours?
-- Do the listed logistics services and the WMS still apply as described?
-- Is the warehouse door 4 m wide and 4,5 m high?
-- Are there newer photos?
+- What are the width and the height of the warehouse doors?
 
 ## Choices
 
@@ -36,6 +34,6 @@ The original menu is flat, so this one is too.
 
 ## For the next site
 
-- When the published photos are only 640 px wide, a first screen with the photo at about 640 px beside the text stays sharp.
+- A photo of 640 px stays sharp on a first screen when it stands beside the text, at about its own width.
 - Code base: an earlier finished site, with its own first screen, blocks and styles. The setup took one build.
 - With four short items, a phone number and a highlighted button, the bar fits from 1080 px.

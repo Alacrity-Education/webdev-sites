@@ -87,7 +87,10 @@ const Offers: React.FC<Base & { items: Offer[] }> = ({ items, ...s }) => (
     <ul className="offers">
       {items.map((i) => (
         <li key={i.href}>
-          <Picture media={i.image} />
+          <div className="offer-photo">
+            <Picture media={i.image} />
+            {i.image.caption && <p className="photo-note">{i.image.caption}</p>}
+          </div>
           <div className="stack">
             <h3>{joined(i.title)}</h3>
             <p>

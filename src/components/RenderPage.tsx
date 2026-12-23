@@ -15,6 +15,7 @@ export const RenderPage: React.FC<{ page: Page }> = ({ page: { hero, layout } })
           {hero.image && (
             <div className="head-image">
               <Picture media={hero.image} priority />
+              {hero.image.caption && <p className="photo-note">{hero.image.caption}</p>}
             </div>
           )}
           <div className="head-text">

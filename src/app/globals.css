@@ -108,6 +108,10 @@ strong { font-weight: 700; }
 .figures dd { color: var(--blue); font-size: clamp(1.375rem, 2.3vw, 1.875rem); font-weight: 700; line-height: 1.25; letter-spacing: -.01em; }
 @media (min-width: 56rem) { .figures { grid-template-columns: repeat(4, auto); justify-content: space-between; } }
 
+/* On the lower edge of a photo */
+.photo-note { position: absolute; left: 0; bottom: 0; padding: .375rem .875rem; background: #fff; font-size: 1rem; line-height: 1.4; }
+.offer-photo { position: relative; }
+
 /* What the company offers */
 .offers { display: grid; gap: clamp(2.25rem, 4vw, 3.5rem); }
 .offers > li { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem clamp(2rem, 5vw, 4.5rem); align-items: center; }

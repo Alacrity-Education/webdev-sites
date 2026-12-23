@@ -1,4 +1,6 @@
 export type Media = {
+  /** Shown on the photo: when it was taken. */
+  caption?: string
   id: number
   alt: string
   url: string
