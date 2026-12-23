@@ -44,3 +44,4 @@ To confirm with the clinic: hours, current team, how the services are split betw
 - A small logo with simple strokes is better redrawn than traced: enlarge it 20 times with a coordinate grid over it, note the points, join them with a spline, draw the letters as strokes. `potrace` gave wavy lines from one-pixel strokes.
 - Header photos of 1000 x 290 px fit a split first screen (title on a flat colour, photo to the edge of the screen) without looking stretched.
 - `HoursTable.tsx` puts several services in one table and joins equal days.
+- `focus` and `zoom` in a media file leave out an edge of a linked photo (here a small shelf label) without a copy in git.

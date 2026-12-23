@@ -132,6 +132,9 @@ p { text-wrap: pretty; }
 .hours [data-today] :is(th, td) { background: var(--pale); font-weight: 600; }
 .day { margin-right: .5rem; white-space: nowrap; }
 .today { display: inline-block; padding: .0625rem .5rem .125rem; border-radius: 1rem; background: var(--brand); color: #fff; font-size: .9375rem; font-weight: 500; }
+/* Two services beside the days: the day column gives its spare width to the hours. */
+@media (max-width: 30rem), (min-width: 60rem) and (max-width: 74.99rem) { .hours:has(thead th:nth-child(3)) tr > :first-child { width: 1%; } .hours:has(thead th:nth-child(3)) .day { margin-right: .25rem; } .hours th:nth-child(2):nth-last-child(2) { width: 31%; } }
+@media (max-width: 30rem) { .hours th:nth-child(2):nth-last-child(2) { width: 37%; } }
 @media (max-width: 30rem) { .hours { font-size: 1.0625rem; } .hours th, .hours td { padding-right: .5rem; } }
 @media (max-width: 22rem) { .hours { font-size: .9375rem; } .hours th, .hours td { padding-right: .375rem; } }
 .caution { margin-top: .625rem; }

@@ -2,7 +2,7 @@ import type { DayHours } from '@/hours/dates'
 
 export type Action = { label: string; href: string }
 /** content/media/*.json. `url` is the address on the clinic's own website. */
-export type Media = { id: number; alt: string; url: string; width: number; height: number; focus?: string }
+export type Media = { id: number; alt: string; url: string; width: number; height: number; focus?: string; zoom?: number }
 export type Hero = { title: string; lead?: string; photo?: Media; actions?: Action[]; front?: boolean }
 export type Block = { blockType: string } & Record<string, unknown>
 export type Page = {
