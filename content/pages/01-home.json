@@ -1,0 +1,171 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Sentinel Cluj-Napoca: aparatură medicală și sisteme de securitate",
+    "description": "Sentinel, Cluj-Napoca: aparatură pentru stomatologie și laborator clinic, consumabile și reactivi, service specializat și sisteme de securitate."
+  },
+  "hero": {
+    "title": "Aparatură medicală și sisteme de securitate",
+    "lead": "Suntem în Cluj-Napoca. Oferim aparatură pentru stomatologie și laborator clinic, reactivi, service și soluții de securitate.",
+    "actions": [
+      {
+        "label": "Sunați: 0743 390 248",
+        "href": "tel:+40743390248"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ],
+    "areas": [
+      {
+        "image": {
+          "$ref": "media/7"
+        },
+        "label": "Aparatură stomatologică",
+        "text": "Produse și service complet pentru cabinete.",
+        "href": "/aparatura-stomatologica"
+      },
+      {
+        "image": {
+          "$ref": "media/8"
+        },
+        "label": "Aparatură medicală",
+        "text": "Analizoare, reactivi și service pentru laboratorul clinic.",
+        "href": "/aparatura-medicala"
+      },
+      {
+        "image": {
+          "$ref": "media/10"
+        },
+        "label": "Sisteme de securitate",
+        "text": "Alarmă, supraveghere video, control acces, incendiu.",
+        "href": "/sisteme-de-securitate"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "models",
+      "items": [
+        {
+          "brand": "Mindray",
+          "models": [
+            "BC2800",
+            "BC3000",
+            "BC5500",
+            "BS300",
+            "BS200"
+          ]
+        },
+        {
+          "brand": "Coulter",
+          "models": [
+            "Onyx",
+            "HMX",
+            "ACT"
+          ]
+        },
+        {
+          "brand": "IL",
+          "models": [
+            "ILab 300",
+            "ILab 300+"
+          ]
+        }
+      ],
+      "title": "Service specializat",
+      "text": "Oferim service pentru aceste analizoare de laborator.",
+      "link": {
+        "label": "Cereți o intervenție",
+        "href": "/service"
+      }
+    },
+    {
+      "blockType": "products",
+      "tone": "pale",
+      "title": "Analizoare de laborator",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "kind": "Hematologie",
+          "label": "Mindray BC3200",
+          "text": "60 de probe pe oră, lucru cu tub închis (cap pierce).",
+          "href": "/aparatura-medicala/mindray-bc3200"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "kind": "Hematologie",
+          "label": "Mindray BC5500",
+          "text": "Diferențiere în 5 părți, până la 80 de probe pe oră.",
+          "href": "/aparatura-medicala/mindray-bc5500"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "kind": "Biochimie",
+          "label": "Pointe 180 II",
+          "text": "Semiautomat, cu 43 de teste preprogramate.",
+          "href": "/aparatura-medicala/pointe-180-ii"
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "kind": "Biochimie",
+          "label": "Mindray BS300",
+          "text": "Automat, 300 de teste pe oră fără modul ISE.",
+          "href": "/aparatura-medicala/mindray-bs300"
+        }
+      ],
+      "note": "Sunați pentru disponibilitate și ofertă."
+    },
+    {
+      "blockType": "columns",
+      "columns": [
+        {
+          "title": "Reactivi de hematologie",
+          "text": [
+            "Diluenți, soluții de liză și de curățare pentru Mindray BC3000 Plus, BC3200 și BC5500."
+          ],
+          "link": {
+            "label": "Vedeți reactivii de hematologie",
+            "href": "/consumabile-reactivi#hematologie"
+          }
+        },
+        {
+          "title": "Sânge control",
+          "text": [
+            "Fiole cu nivel scăzut, normal și ridicat, pentru analizoare Mindray și Coulter."
+          ],
+          "link": {
+            "label": "Vedeți fiolele",
+            "href": "/consumabile-reactivi#sange-control"
+          }
+        },
+        {
+          "title": "Reactivi de biochimie",
+          "text": [
+            "Pentru Mindray BS300, Pointe 180 II și alte analizoare în circuit deschis."
+          ],
+          "link": {
+            "label": "Vedeți reactivii de biochimie",
+            "href": "/consumabile-reactivi#biochimie"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Cereți o ofertă"
+    }
+  ],
+  "_status": "published"
+}

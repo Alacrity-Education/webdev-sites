@@ -1,0 +1,53 @@
+# sentinel
+
+Source: https://sentinel.ro/ (read on 23 December 2026). Small static site in Romanian: a home page with three
+fields of work, and a laboratory section with its own menu and a left column.
+
+## Original menu and where each item went
+
+| Original | Here |
+| --- | --- |
+| Aparatura stomatologica | Aparatură stomatologică (dropdown), `/aparatura-stomatologica` |
+| Aparatura stomatologie (LightWalker) | `/aparatura-stomatologica#lightwalker`, with a link to the brochure |
+| Aparatura medicala | Aparatură medicală (dropdown), `/aparatura-medicala` |
+| Analizoare, Hematologie: Mindray BC 3200, BC-5500 | `/aparatura-medicala/mindray-bc3200`, `/aparatura-medicala/mindray-bc5500` |
+| Analizoare, Biochimie: Pointe 180 II, BS-300 | `/aparatura-medicala/pointe-180-ii`, `/aparatura-medicala/mindray-bs300` |
+| Consumabile si reactivi: Reactivi de hematologie (3 pages) | `/consumabile-reactivi#hematologie` |
+| Consumabile si reactivi: Sange control, Fiole | `/consumabile-reactivi#sange-control` |
+| Consumabile si reactivi: Reactivi biochimie (2 pages) | `/consumabile-reactivi#biochimie` |
+| Service specializat | `/service` |
+| Certificate si autorizatii | `/certificate`, linked to the PDF files |
+| Sisteme de securitate | `/sisteme-de-securitate` |
+| Contact | `/contact` |
+
+## Content choices
+
+- The home page keeps the choice between three fields of work. Colours: the logo's slate blue and one yellow from the
+  security section. Motif: the logo's three beams, each ending on one field.
+- Main phone: 0743 390 248, the number given for every field. The other numbers stand under their own field.
+- Laboratory data is from 2010 and says so; visitors are asked to phone for the present offer.
+- Both packaging lists (July 2010) are shown as tables and linked as PDF.
+- Documents are named after what each file holds, with the date in the file.
+- Bank accounts are left out: not needed to ask for an offer.
+
+## Open placeholders
+
+- CUI and trade register number.
+- Opening hours.
+- List of dental equipment on offer now.
+
+## Questions for the firm
+
+- Which phone and fax numbers are in use, and for which field?
+- Which analyzers, reagents and brands are on offer now? Is LightWalker still offered?
+- Which warranty applies to new equipment?
+- Which documents and authorisations are in force? Are there files for Coulter Onyx training and the M-50 safety sheet?
+- Which brands of alarm, video and access control systems are installed, and is there a licence to mention?
+- Should bank details appear on the contact page?
+
+## For the next site
+
+- Zilla Slab has old-style figures by default: "BC5500" looked like "BCssoo". Set `font-variant-numeric: lining-nums`.
+- Source Sans 3 from Google Fonts has ¹ ² ³ but not ⁹: write powers with `<sup>`.
+- Tables from a PDF: `pdftotext -layout`, then split at two or more spaces and assert the number of columns.
+- `data-label` on each cell lets three- and four-column tables stack on phones without a second markup.
