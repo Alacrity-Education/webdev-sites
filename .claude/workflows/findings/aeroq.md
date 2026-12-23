@@ -1,7 +1,6 @@
 # aeroq: AEROQ SA, organism de certificare, București
 
-Source: https://aeroq.ro/ (Romanian, with some English pages). Read on 23 December 2026. No robots.txt,
-no terms page, copyright line only.
+Source: https://aeroq.ro/ (Romanian, with some English pages).
 
 ## Original menu and where each item went
 
@@ -25,7 +24,7 @@ The original is one flat list, "Cuprins"; the groups of services are on its home
 | Linkuri utile (iso.org, renar.ro) | `/documente`, "Linkuri utile" |
 | Buletine informative, Seminarii | linked from `/documente`, "Linkuri utile" |
 | Forum on-line, Legislație | not brought over; see the questions |
-| English pages | one page, `/en`, written from the current facts |
+| English pages | one page, `/en`, a summary of the Romanian pages |
 
 ## Sources and decisions
 
@@ -39,17 +38,17 @@ The original is one flat list, "Cuprins"; the groups of services are on its home
   to the edge of the first screen.
 - Photo: the group at the entrance (December 2013) is linked on `/prezentare`; the home page has a cropped copy.
 - Requests go by phone or by an e-mail with the fields already written; the forms stay on aeroq.ro and are linked.
-- Course programmes leave out the edition years of the standards and ask visitors to confirm them.
+- Course programmes are given without edition years.
 
 ## Questions for the owner
 
 - At what hours can people call or visit?
 - Which auditors may be named on the team page, and with what specialisations?
 - Which edition of the standards do the auditor courses follow, and when is the next course?
-- Do seminars, newsletters or the forum continue?
+- Which of the seminars, newsletters and forum should the site carry?
 - Is there an application form for management systems and products that visitors may download?
 - Which phone number should be shown first?
-- Is there a newer team photo?
+- Which team photo should be shown?
 
 ## For the next site
 
