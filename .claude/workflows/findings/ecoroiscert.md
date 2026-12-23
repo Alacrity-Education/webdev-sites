@@ -25,7 +25,6 @@ Ghiduri and Formulare, Legislație, Legături utile, Contact) and the list of co
 - The list of controlled clients names private persons, so it is linked with its date and not copied.
 - The firm states that it gives no consultancy: never call it a consultancy.
 - Fees and the validity of certificates are left to a phone call.
-- The payment agency for rural development is listed as AFIR, its present name.
 - Structure of the code (JSON blocks, plain CSS) taken over from `site/elinstal`. Font: Commissioner.
 - The menu becomes a list below 1320 px.
 
