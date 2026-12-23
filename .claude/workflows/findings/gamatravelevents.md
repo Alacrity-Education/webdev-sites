@@ -1,7 +1,6 @@
 # gamatravelevents
 
-Redesign prototype for Gama Travel & Events (travel agency, congress organiser, gift baskets), read on
-23 December 2026. Official site: https://www.gamatravelevents.ro/
+Redesign prototype for Gama Travel & Events (travel agency, congress organiser, gift baskets). Official site: https://www.gamatravelevents.ro/
 Romanian only, eight pages, at the same addresses as on the company's site. Plain CSS and a few own blocks;
 the page skeleton was borrowed from `site/scalaevents`.
 
@@ -24,21 +23,20 @@ the page skeleton was borrowed from `site/scalaevents`.
 ## Open placeholders
 
 - Opening hours.
-- The insurance policy now in force.
+- The insurance policy.
 
 ## Questions for the owner
 
-- Which mobile number applies now? The site here uses the one on the company's contact page.
-- What is in the present gift offer, with which prices and delivery terms?
+- Which mobile number should stand first?
+- What should the gift offer contain, with which prices and delivery terms?
 - Which events since 2014 should the portfolio show?
-- Which hotels on the two lists are still recommended?
-- Are there larger originals of the photos?
+- Which hotels should the two lists name?
+- Which photos may be shown?
 
 ## Decisions
 
 - The 2015 baskets are shown with their contents and without prices, with a request to phone for the present offer.
-- The list for Romania is dated 2019, the one for other countries 2015; each date stands in the heading. The lists here are
-  slightly shorter: ask the owner to go through them.
+- The list for Romania is dated 2019, the one for other countries 2015; each date stands in the heading.
 - One mark for photos: the hand-brushed frame of the logo. Some pictures are published with it; the others get the same
   shape in CSS (`public/rama-forma.svg` as mask, `public/rama-contur.svg` as line, `Framed` in `src/components/Picture.tsx`).
 - Colours from the logo: navy, orange, pale green. Orange is never text on white.
