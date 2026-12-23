@@ -196,6 +196,8 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .gallery .contain { object-fit: contain !important; background: #fff !important; border: 1px solid var(--line); }
 .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); background: var(--pale); }
 .gallery a:hover img { opacity: .9; }
+/* One photo alone fills the row instead of leaving empty columns. */
+.gallery > li:only-child { grid-column: 1 / -1; max-width: 32rem; }
 .gallery p { margin-top: .5rem; line-height: 1.4; }
 @media (min-width: 60rem) { .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem 1.5rem; } }
 .mosaic { gap: 1rem; }

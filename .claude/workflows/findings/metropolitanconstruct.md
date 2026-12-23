@@ -39,8 +39,9 @@ Code started from `site/oneplast` (sections, gallery, contact); texts, figures, 
 - Which profile series, brands and colours are offered today, and which are in stock?
 - What guarantee applies to aluminium work?
 - How many rows of gaskets and which Uf does Eurofutur have?
+- What is the frame width of Reynaers CS 59?
+- Which PVC series, besides those named on the AluClip page, can be clad in aluminium?
 - What is the thickest glass for KBE 70, and with which adapter?
-- On which profiles can AluClip be fitted today?
 - Where and when were the works in the gallery done?
 - Is there a vector file of the logo?
 
@@ -51,7 +52,7 @@ Code started from `site/oneplast` (sections, gallery, contact); texts, figures, 
 - The logo is redrawn as SVG: Gelasio and Archivo Narrow outlines placed over the published picture, the window drawn by hand.
 - First picture: the firm's photo of a tall glazing in a red frame, linked.
 - The home page starts from the job ("Alegeți după lucrare") and leads to the profiles.
-- Changed photo copies in `public/images`: accessories and one interior view (files of 0.8 to 1.5 MB made smaller), three gallery photos cropped to leave out people or another company's sign, and the share picture. Everything else is linked.
+- Changed photo copies in `public/images`: accessories and one interior view (files of 0.8 to 1.5 MB made smaller), four gallery photos cropped or retouched to leave out people or another company's sign, and the share picture. Everything else is linked.
 - Figures of the PVC series are in `content/globals/series.json`; the comparison and the series pages read the same values.
 - Interior views that show no work of the firm carry the caption "Imagine de prezentare".
 - The scanned certificate is not copied: it may be reproduced only with the consent of its issuer.
