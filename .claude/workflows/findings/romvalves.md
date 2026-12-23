@@ -1,7 +1,6 @@
 # romvalves
 
-Source: https://www.romvalves.ro/ (read on 23 December 2026). WordPress site in Romanian: 12 pages, one article for each
-product category, no news and no documents. No `robots.txt`, no terms page, no copyright notice.
+Source: https://www.romvalves.ro/. Romanian only.
 
 ## Original menu and where each item went
 
@@ -25,27 +24,24 @@ The side list of categories is kept on every product page, in the same order.
 
 ## Content choices
 
-- The tables are pictures on the original. Here they are real tables. Sizes and pressures stand once, in
+- The tables are real tables. Sizes and pressures stand once, in
   `content/globals/ranges.json`; the size tables and the finder on the home page both read it.
-- The size table of the ball valves heads all pressures "PN". The rows under API 6D are shown as classes (150 to 1500, the
-  classes of that standard) and the rows under API 6A as plain numbers, without a unit.
-- The breathing valves have a range without a unit (0,0025-3,5 and -0,0025--0,8). It is shown with a request to ask for the unit.
-- The non-destructive tests are mentioned without the standard number, printed as "SR EN1256-1": to be confirmed by the company.
-- ISO 9001:2008, ISO 14001:2004 and PED 97/23/CE are the editions the company names. The page asks visitors to request the
-  certificates in force. The quality mark in the original footer has no number or date and is left out.
-- "Over 25 years of experience" belongs to the team and has no date; no founding year is derived from it.
-- "RVV", a mark cast on some valves, is not explained on the original and is not mentioned.
-- Gallery photos that mainly show another maker's name are left out (`2013_01_10_Romvalves_0019`, `0026`;
-  `2015_07_16_Romvalves_0001`, `0014`, `0016`, `0017`, `0020`). The company names two makers itself: AUMA and Biffi.
-- Photos are linked. The photographer's mark stays in the full picture, which every gallery photo opens.
+- The size table of the ball valves shows the rows under API 6D as classes (150 to 1500, the classes of that standard) and the
+  rows under API 6A as plain numbers.
+- ISO 9001, ISO 14001 and PED stand without edition or directive number: "Cereți certificatele în vigoare".
+- "Over 25 years of experience" belongs to the team.
+- The gallery keeps the photos that show the firm's own products and equipment. The company names two makers itself: AUMA and Biffi.
+- Photos are linked. Every gallery photo opens the full picture.
 
-- The card for the small ball valves (DN 10 to DN 40) shows the crate with small valves: the yellow valve of the gallery is much larger.
-- One gallery photo (`IMG_1293`, the only one under "Facilitati") shows the maker's name on the test bench. The company shows it as its own equipment.
+- The card for the small ball valves (DN 10 to DN 40) shows the crate with small valves.
 
-## Placeholders
+## Questions for the company
 
-- Opening hours.
-- Current certificates: number, issuer, validity.
+- Opening hours?
+- Current certificates: number, issuer, validity?
+- Working range of the breathing valves, with its unit?
+- Which standard do the non-destructive tests follow?
+- Full list of forged high-alloy steels?
 
 ## For the next site
 
