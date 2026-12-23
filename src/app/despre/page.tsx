@@ -76,7 +76,7 @@ export default async function Page() {
             <dd>de deplasări în județ și în țară</dd>
           </div>
         </dl>
-        <Docs items={[['Sursa: Raportul de activitate pe anul 2025 (PDF)', '2026/11/Raport-de-activitate-2025.pdf']]} />
+        <Docs items={[['Raportul de activitate pe anul 2025 (PDF)', '2026/11/Raport-de-activitate-2025.pdf']]} />
         <figure className="wide">
           <Pic photo={full} sizes="(min-width: 1180px) 1180px, 100vw" />
         </figure>

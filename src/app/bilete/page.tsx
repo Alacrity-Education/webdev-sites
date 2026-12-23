@@ -2,7 +2,7 @@ import React from 'react'
 import { AgencyHours, AgencyStatus } from '@/site/Agency'
 import { getPhoto } from '@/site/content'
 import { pageMeta } from '@/site/meta'
-import { MAP, READ, TICKETS } from '@/site/nav'
+import { MAP, TICKETS } from '@/site/nav'
 import { Ext, PageHead, Section, Todo } from '@/site/parts'
 import { Pic } from '@/site/Pic'
 
@@ -32,7 +32,7 @@ export default async function Page() {
           <div>
             <AgencyStatus />
             <AgencyHours />
-            <p className="note">Program publicat pe pagina de contact a teatrului, citit la {READ}.</p>
+            <p className="note">Program din decembrie 2026. Sună înainte de a veni.</p>
             <Todo>programul agenției de sărbători.</Todo>
           </div>
           <div>

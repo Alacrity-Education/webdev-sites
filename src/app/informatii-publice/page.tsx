@@ -15,7 +15,7 @@ export default function Page() {
   return (
     <>
       <PageHead title="Informații de interes public">
-        <p>Documentele se deschid de pe site-{'\u2060'}ul oficial al teatrului.</p>
+        <p>Documentele teatrului.</p>
         <nav className="jump" aria-label="Pe această pagină">
           {PUBLIC_INFO.map((l) => (
             <a key={l.href} href={l.href.replace('/informatii-publice', '')}>

@@ -2,7 +2,7 @@ import React from 'react'
 import { AgencyHours, AgencyStatus } from '@/site/Agency'
 import { getPhoto, getProgramme } from '@/site/content'
 import { pageMeta } from '@/site/meta'
-import { READ, TICKETS } from '@/site/nav'
+import { TICKETS } from '@/site/nav'
 import { Ext, Section } from '@/site/parts'
 import { Pic } from '@/site/Pic'
 import { NextUp, Soon } from '@/site/Programme'
@@ -51,7 +51,7 @@ export default async function Home() {
           <div>
             <AgencyStatus />
             <AgencyHours />
-            <p className="note">Program citit pe site-{'\u2060'}ul oficial la {READ}.</p>
+            <p className="note">Program din decembrie 2026. Sună înainte de a veni.</p>
           </div>
           <div>
             <p>

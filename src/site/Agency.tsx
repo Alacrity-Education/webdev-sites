@@ -22,14 +22,14 @@ export function AgencyStatus() {
   // Between Christmas and Epiphany the usual hours may not apply, and none are published.
   const md = now.ymd.slice(5)
   if (md >= '12-24' || md <= '01-07')
-    return <p>Programul agenției între Crăciun și Bobotează nu este publicat. Sună înainte de a veni.</p>
+    return <p>Între Crăciun și Bobotează, sună înainte de a veni.</p>
   if (isHoliday(now.ymd))
     return (
       <p>
         <span className="status" data-over>
           Azi este sărbătoare legală
         </span>{' '}
-        Programul de sărbători nu este publicat.
+        Pentru programul de sărbători, sună înainte.
       </p>
     )
   const today = WEEK[weekday(now.ymd)]!

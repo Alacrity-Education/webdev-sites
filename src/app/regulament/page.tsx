@@ -1,6 +1,6 @@
 import React from 'react'
 import { pageMeta } from '@/site/meta'
-import { OFFICIAL, READ } from '@/site/nav'
+import { OFFICIAL } from '@/site/nav'
 import { Ext, PageHead, Section } from '@/site/parts'
 
 export const metadata = pageMeta(
@@ -21,7 +21,7 @@ export default function Page() {
   return (
     <>
       <PageHead title="Regulament pentru public">
-        <p>Regulile publicate de teatru, pe scurt.</p>
+        <p>Regulile teatrului, pe scurt.</p>
         <p>
           <Ext href={`${OFFICIAL}/regulament_public/`}>Textul integral, pe site-{'\u2060'}ul oficial</Ext>
         </p>
@@ -49,7 +49,7 @@ export default function Page() {
         />
         <p className="todo">
           <strong>De clarificat:</strong> pentru forță majoră, regulamentul spune într-un loc că banii nu se returnează, iar în
-          alt loc că biletele pot fi rambursate sau reînnoite. Citit la {READ}.
+          alt loc că biletele pot fi rambursate sau reînnoite.
         </p>
       </Section>
       <Section title="Facilități pentru persoanele cu dizabilități">

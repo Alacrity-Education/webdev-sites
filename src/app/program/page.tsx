@@ -1,7 +1,7 @@
 import React from 'react'
 import { getProgramme } from '@/site/content'
 import { pageMeta } from '@/site/meta'
-import { OFFICIAL, READ } from '@/site/nav'
+import { OFFICIAL } from '@/site/nav'
 import { Ext, PageHead, Section } from '@/site/parts'
 import { Programme } from '@/site/Programme'
 
@@ -20,8 +20,7 @@ export default async function Page() {
       <Section>
         <Programme items={await getProgramme()} />
         <p className="note">
-          Program preluat de pe site-{'\u2060'}ul oficial la {READ}. Teatrul poate modifica datele; varianta actualizată
-          este pe <Ext href={OFFICIAL}>teatruldavila.ro</Ext>.
+          Datele se pot schimba; varianta actualizată este pe <Ext href={OFFICIAL}>teatruldavila.ro</Ext>.
         </p>
       </Section>
     </>

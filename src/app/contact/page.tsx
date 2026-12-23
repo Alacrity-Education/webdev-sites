@@ -1,7 +1,7 @@
 import React from 'react'
 import { AgencyHours, AgencyStatus } from '@/site/Agency'
 import { pageMeta } from '@/site/meta'
-import { EMAIL, FACEBOOK, INSTAGRAM, MAP, OFFICIAL, PHONE, PHONE2, READ } from '@/site/nav'
+import { EMAIL, FACEBOOK, INSTAGRAM, MAP, OFFICIAL, PHONE, PHONE2 } from '@/site/nav'
 import { Ext, PageHead, Section, Todo } from '@/site/parts'
 
 export const metadata = pageMeta(
@@ -24,7 +24,7 @@ export default function Page() {
             <h2>Agenția de bilete</h2>
             <AgencyStatus />
             <AgencyHours />
-            <p className="note">Program citit pe site-{'\u2060'}ul oficial la {READ}.</p>
+            <p className="note">Program din decembrie 2026. Sună înainte de a veni.</p>
           </div>
           <div>
             <h2>Secretariat</h2>

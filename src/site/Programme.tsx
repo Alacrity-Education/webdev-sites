@@ -21,7 +21,7 @@ const Buy = ({ p, className = 'btn' }: { p: Performance; className?: string }) =
 )
 const Empty = () => (
   <p>
-    Programul publicat pe acest site s-{'\u2060'}a încheiat. Datele noi sunt pe{' '}
+    Reprezentațiile afișate aici s-{'\u2060'}au încheiat. Datele noi sunt pe{' '}
     <a href="https://www.teatruldavila.ro">site-{'\u2060'}ul oficial</a>.
   </p>
 )
@@ -159,7 +159,7 @@ export function ShowDates({ items }: { items: Performance[] }) {
   if (!list.length)
     return (
       <p className="dates-none">
-        Nicio dată anunțată. Programul publicat este pe pagina <a href="/program">Program</a>.
+        Nicio dată anunțată. Celelalte spectacole sunt pe pagina <a href="/program">Program</a>.
       </p>
     )
   return (

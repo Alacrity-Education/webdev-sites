@@ -10,7 +10,7 @@ export const FestList = ({ rows }: { rows: FestRow[] }) => (
   <ol className="fest">
     {rows.map(([date, title, details, href]) => (
       <li key={title}>
-        <p className="when">{date ? `${DAYS[weekday(date)]}, ${formatDate(date)}` : 'data nu este publicată'}</p>
+        <p className="when">{date ? `${DAYS[weekday(date)]}, ${formatDate(date)}` : 'dată de confirmat'}</p>
         <div>
           <h3>{href.startsWith('/') ? <a href={href}>{title}</a> : <Ext href={`${OFFICIAL}/event/${href}/`}>{title}</Ext>}</h3>
           {details && <p>{details}</p>}

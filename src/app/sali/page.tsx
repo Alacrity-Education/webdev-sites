@@ -8,7 +8,7 @@ import { Pic } from '@/site/Pic'
 export const metadata = pageMeta(
   '/sali',
   'Sălile teatrului',
-  'Sala Mare și Sala Studio „Liviu Ciulei” ale Teatrului „Alexandru Davila” Pitești, cu dotările tehnice publicate.',
+  'Sala Mare și Sala Studio „Liviu Ciulei” ale Teatrului „Alexandru Davila” Pitești, cu dotările tehnice.',
 )
 
 const TECH: [string, string][] = [
