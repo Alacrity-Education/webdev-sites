@@ -11,7 +11,7 @@ while (q.length) {
     const h = await r.text(); const ids = new Set([...h.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1])); seen.set(u, ids)
     if (!/<html[^>]*lang="/.test(h)) say(`${u} no lang`); if (!/<title>[^<]+/.test(h)) say(`${u} no title`)
     if (!/name="description" content="[^"]+/.test(h)) say(`${u} no description`); if ((h.match(/<h1[\s>]/g) || []).length !== 1) say(`${u} h1 count`)
-    if (!/Site neoficial|nem hivatalos|unofficial (web)?site/i.test(h)) say(`${u} no unofficial notice`)
+    if (!/Site neoficial|nem hivatalos|unofficial (web)?site|inoffizielle (web)?s|site non officiel|sito non ufficiale|sitio no oficial/i.test(h)) say(`${u} no unofficial notice`)
     if (/alacrity\.education|cms\.alacrity/i.test(h)) say(`${u} mentions alacrity.education/cms`)
     if (!/noindex/.test((r.headers.get('x-robots-tag') || '') + h)) say(`${u} no noindex`)
     for (const m of h.matchAll(/<a\b[^>]*\shref="([^"]+)"/g)) { const x = m[1].replaceAll('&amp;', '&'); if (/^(mailto|tel):/.test(x)) continue
