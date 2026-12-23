@@ -1,6 +1,6 @@
 # bbcaudit
 
-Audit and accounting firm in Arad. Official site: https://www.bbcaudit.ro/, read on 23 December 2026.
+Audit and accounting firm in Arad. Official site: https://www.bbcaudit.ro/.
 Romanian at `/`, English at `/en`, five pages each. Plain CSS and typed JSON; the structure comes from `site/interaudit`.
 
 ## Original menu and where each item went
@@ -21,7 +21,7 @@ The original menu is flat and exists in Romanian and English, so this one is fla
 ## Sources and choices
 
 - Every fact comes from the official page of the same name. The English text is the firm's own, with small edits.
-- The portfolio figures cover the firm's first 9 years. They carry that period in the heading and are not on the home page.
+- The portfolio figures carry their period in the heading.
 - First screen: our own drawing. The three slanted bars of the logo become papers standing in its disc. The slanted bar also marks the lists.
 - One share picture for each language, `public/bbc-audit-share-<lang>.png`, with the drawing and the font of the site.
 - The logo is redrawn as shapes from the published one. Charcoal is the main colour, the red of the firm's menu the accent.
@@ -30,9 +30,9 @@ The original menu is flat and exists in Romanian and English, so this one is fla
 ## Questions for the firm
 
 - Which opening hours apply? They are marked as missing on the contact page.
-- Is the team still of 3 professionals, 2 of them financial auditors and accounting experts?
-- Which registrations and memberships should the site list today?
-- Which portfolio figures should the site show today?
+- How should the team be presented?
+- Which registrations and memberships should the site list?
+- Which portfolio figures should the site show?
 - Can the firm send photographs of the office or team, and the exact map point?
 - Are there periodic reports to publish?
 
