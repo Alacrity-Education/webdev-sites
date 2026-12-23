@@ -1,6 +1,6 @@
 # mobimex94
 
-Redesign prototype for MOBIMEX 94 SRL, furniture maker, București. Source: http://mobimex94.ro/, read 22 December 2026.
+Prototype for MOBIMEX 94 SRL, furniture maker, București. Source: http://mobimex94.ro/, read 22 December 2026.
 
 ## Original menu and where each item went
 
@@ -14,26 +14,23 @@ Redesign prototype for MOBIMEX 94 SRL, furniture maker, București. Source: http
 | Contact | `/contact`, the one highlighted button |
 | Search box | Left out: every page is in the menu and the footer |
 
-## Open placeholders
-
-- E-mail, opening hours, CUI and trade register number (contact page).
-- Founding year.
-- The quality certificates in force: the site only says to ask the company for them.
-
 ## Choices
 
 - The home page gives no number of years and no certificates.
 - The client and hotel lists, machine data and chair warranty come from the company's own pages; the warranty asks visitors to phone.
 - Photos are converted copies, 630 px wide, so no layout shows them much larger. The first screen is a row of three of them: a conference table, a reception and a kitchen the company made.
-- Left out: photos with a person in them, a few living-room pictures, and one conference photo that repeats another.
-- Suppliers link only to addresses that still open on that brand's own site. The others are plain names.
+- Not used: photos with a person in them and some other pictures.
+- Suppliers link to the brand's own site where there is one. The others are plain names.
 
 ## Questions for the company
 
 - Is the gas museum it furnished in Mediaș or in Bazna?
 - Are all the clients, hotels, supplier brands and machines on the lists current?
 - Which Interspan company supplies it, and what is its address online? The name is shown without a link.
-- Are the chair warranty (5 years) and after-sales period (10 years) still the same?
+- What are the chair warranty and after-sales periods? The company pages give 5 and 10 years.
+- What are the e-mail, opening hours, CUI and trade register number (contact page)?
+- In which year was the company founded?
+- Which quality certificates are in force? The site says to ask the company for them.
 
 ## For the next site
 
