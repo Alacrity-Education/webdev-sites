@@ -83,7 +83,7 @@ export const HomeStatus: React.FC<{
               </p>
             }
           />
-          <p className="small">Verificat la {formatDate(CHECKED)}.</p>
+          <p className="small">Situația la {formatDate(CHECKED)}.</p>
           <p>
             <A href="/calendar-sesiuni">Calendarul sesiunilor</A>
           </p>

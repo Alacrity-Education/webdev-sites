@@ -68,7 +68,7 @@ export default async function InterventionPage({ params }: Args) {
         <p className="small">
           Rezumat după strategia în vigoare (versiunea 5, publicată la 30 octombrie 2026). Condițiile
           complete sunt în Ghidul solicitantului al fiecărui apel.{' '}
-          <A href={item.source}>Pagina oficială a intervenției</A>
+          <A href={item.source}>Intervenția, pe site-ul oficial</A>
         </p>
       </Part>
     </InnerPage>

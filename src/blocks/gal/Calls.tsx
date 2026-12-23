@@ -69,7 +69,7 @@ export const CallList: React.FC<{ heading?: string; id?: string; none: string }>
               </p>
             }
           />
-          <p className="small">Verificat pe paginile oficiale la {formatDate(CHECKED)}.</p>
+          <p className="small">Situația la {formatDate(CHECKED)}.</p>
         </div>
       </Part>
       <Part heading={heading} id={id}>
