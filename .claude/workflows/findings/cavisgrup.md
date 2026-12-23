@@ -19,7 +19,7 @@ The original has no groups, so the menu is flat.
 ## Choices
 
 - Logo redrawn as SVG from the published one, mark and lettering side by side. The crescent beside the first photo comes from its ring.
-- Photos: resized copies with lighter haze. The two of the bus shelters are also cropped, and a poster in them is blurred.
+- Photos: resized copies. The two of the bus shelters are also cropped, and a poster in them is blurred.
 - Captions name only the work and the place that the company names.
 - The structure of the code comes from `site/tflavanda`; colours, first screen and order of the home page are different.
 
@@ -28,7 +28,7 @@ The original has no groups, so the menu is flat.
 - What are the address and the opening hours (`/contact`)?
 - What are the full legal name and the registration details (`/contact`)?
 - Who should visitors ask for, and may the first name stay on the contact page?
-- In which years were the three works made, and are there photos of halls, gates, stairs, railings and wrought iron (`/galerie-foto`)?
+- In which years were the three works made, and which photos of other works may be shown (`/galerie-foto`)?
 - Are there open positions now (`/despre-noi#cariera`)?
 
 ## For the next site
