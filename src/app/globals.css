@@ -65,6 +65,11 @@ a[href^='tel:'], .iban { white-space: nowrap; }
   .brand .logo { width: 9rem; }
 }
 
+@media (max-width: 359.98px) {
+  .header-row { gap: .25rem; }
+  .brand .logo { width: 7.75rem; }
+}
+
 /* Holiday closure */
 .notice { background: var(--blue-deep); color: #fff; }
 .notice p { padding-block: .75rem; font-weight: 600; }

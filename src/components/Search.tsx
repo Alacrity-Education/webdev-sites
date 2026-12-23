@@ -33,7 +33,10 @@ export const Search: React.FC = () => {
       .filter(Boolean)
       .map((w) => (w.length > 4 && !/\d/.test(w) ? w.replace(/[aeiu]+$/, '') : w))
     if (!words.length || !index) return []
-    const rank = (e: Entry) => (words.every((w) => plain(e.t).includes(w)) ? 0 : 1)
+    const rank = (e: Entry) => {
+      const name = plain(e.t)
+      return words.every((w) => name.split(' ').includes(w)) ? 0 : words.every((w) => name.includes(w)) ? 1 : 2
+    }
     return index
       .filter((e) => words.every((w) => e.w.includes(w)))
       .map((e) => ({ e, r: rank(e) }))
