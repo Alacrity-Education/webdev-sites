@@ -70,7 +70,7 @@ export default async function EventPage({ params }: Args) {
             </section>
           ))}
           <p className="small">
-            Sursa: <A href={e.source}>anunțul de pe site-ul bibliotecii</A>
+            <A href={e.source}>Anunțul de pe site-ul oficial</A>
           </p>
         </div>
         {e.image && <Photo eager img={e.image} />}
