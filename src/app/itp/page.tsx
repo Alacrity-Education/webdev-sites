@@ -16,7 +16,7 @@ export default function Itp() {
           Inspecția tehnică periodică se face la aceeași adresă cu atelierul: <span className="nb">Str. Alexandru Alexandridi nr. 2</span>,
           Zona Baba Novac.
         </p>
-        <p>Lucrările și dotările sunt cele de pe site-ul oficial, fără dată. Confirmați la telefon.</p>
+        <p>Lucrările și dotările se pot schimba. Confirmați la telefon.</p>
         <Call />
       </PageHead>
       <section className="wrap split block">

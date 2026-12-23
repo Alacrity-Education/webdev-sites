@@ -29,7 +29,7 @@ export default function ServicePage() {
           Pentru autoturisme și autovehicule de până la <span className="nb">3,5 tone</span> din gama VW, Audi, Seat și Skoda.
           Pentru o programare sau un preț, sunați.
         </p>
-        <p>Lucrările și dotările sunt cele de pe site-ul oficial, fără dată. Confirmați la telefon.</p>
+        <p>Lucrările și dotările se pot schimba. Confirmați la telefon.</p>
         <Call />
       </PageHead>
       {services.map((s) => (
@@ -45,7 +45,7 @@ export default function ServicePage() {
                   <div className="turbo" id="turbosuflante">
                     <h3>Turbosuflante</h3>
                     <p>
-                      Reprezentanță în Constanța pentru reparații de turbosuflante, potrivit firmei. Lucrăm și în sistem cu turbosuflantă la schimb.
+                      Reprezentanță în Constanța pentru reparații de turbosuflante. Lucrăm și în sistem cu turbosuflantă la schimb.
                     </p>
                     <ul className="dots">
                       <li>Montaj și recondiționare cu garanție 1 an</li>

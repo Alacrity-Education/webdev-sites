@@ -33,7 +33,7 @@ export default function Contact() {
           </ul>
           <p>
             Puteți trimite un mesaj și prin{' '}
-            <a href="http://mancarmotors.ro/contact.html">formularul de pe mancarmotors.ro</a>.
+            <a href="http://mancarmotors.ro/contact.html">formularul de pe site-ul oficial</a>.
           </p>
         </div>
         <figure className="tall">
