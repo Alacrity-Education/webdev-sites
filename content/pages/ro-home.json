@@ -1,0 +1,181 @@
+{
+  "id": 1,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Colcear Servcom | Lemn, agregate, betoane, drumuri | Caraș-Severin",
+    "description": "Colcear Servcom SRL, Zăvoi, Caraș-Severin: exploatare forestieră, agregate de carieră, betoane, drumuri și poduri, transport, închirieri de utilaje și turism."
+  },
+  "hero": {
+    "title": "Lemn, piatră, beton și drumuri în Caraș-Severin",
+    "lead": "Colcear Servcom este o companie cu capital integral privat, înființată în 1993, cu punct de lucru la Zăvoi.",
+    "actions": [
+      {
+        "label": "Sunați: 0748 128 800",
+        "href": "tel:+40748128800"
+      },
+      {
+        "label": "Date de contact",
+        "href": "/contact"
+      }
+    ],
+    "scenes": [
+      {
+        "scene": "forest",
+        "title": "Exploatare forestieră",
+        "text": "Bușteni, cherestea, semifabricate, lemn de foc",
+        "href": "/exploatare-forestiera"
+      },
+      {
+        "scene": "quarry",
+        "title": "Agregate de carieră",
+        "text": "Criblură, piatră spartă, piatră brută",
+        "href": "/agregate"
+      },
+      {
+        "scene": "concrete",
+        "title": "Betoane",
+        "text": "La comandă, inclusiv beton rutier",
+        "href": "/betoane"
+      },
+      {
+        "scene": "bridge",
+        "title": "Drumuri și poduri",
+        "text": "Construcții, reparații, terasamente",
+        "href": "/drumuri-poduri"
+      },
+      {
+        "scene": "machines",
+        "title": "Transport și utilaje",
+        "text": "Transport în toată țara, utilaje cu deservent",
+        "href": "/transport-utilaje"
+      },
+      {
+        "scene": "guesthouse",
+        "title": "Turism",
+        "text": "Pensiunea Trei Moroșeni, Poiana Mărului",
+        "href": "/turism"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "order",
+      "title": "Comenzi și cereri de ofertă",
+      "text": [
+        "Sunați înainte pentru preț, stoc și termen, sau trimiteți cererea pe e-mail."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0748 128 800",
+          "href": "tel:+40748128800"
+        },
+        {
+          "label": "Scrieți un e-mail",
+          "href": "mailto:office@colcear.ro?subject=Cerere%20de%20ofert%C4%83"
+        }
+      ],
+      "items": [
+        {
+          "label": "Tel./fax",
+          "value": "[0255 534 990](tel:+40255534990)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0748 128 800](tel:+40748128800)\n[0748 128 810](tel:+40748128810)\n[0744 538 511](tel:+40744538511)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@colcear.ro](mailto:office@colcear.ro)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Zăvoi, 23 August nr. 48\n327435, jud. Caraș-Severin"
+        }
+      ]
+    },
+    {
+      "blockType": "feature",
+      "image": {
+        "$ref": "media/6"
+      },
+      "parts": [
+        {
+          "title": "Betoane la comandă",
+          "text": [
+            "Stația noastră de betoane este complet automatizată și fabrică diferite tipuri de beton, inclusiv beton rutier."
+          ],
+          "grades": [
+            {
+              "name": "C6/7,5",
+              "note": "B100"
+            },
+            {
+              "name": "C8/10",
+              "note": "B150"
+            },
+            {
+              "name": "C12/15",
+              "note": "B200"
+            },
+            {
+              "name": "C16/20",
+              "note": "B250"
+            },
+            {
+              "name": "C18/22,5",
+              "note": "B300"
+            },
+            {
+              "name": "C20/25",
+              "note": "B350"
+            },
+            {
+              "name": "C25/30",
+              "note": "B400"
+            },
+            {
+              "name": "BcR 4,5"
+            }
+          ]
+        },
+        {
+          "title": "Piatră din cariera „Dealul Priboilor”",
+          "text": [
+            "Exploatăm cariera de granodiorit din Caraș-Severin. Agregatele se obțin prin concasare și sortare și pot fi folosite pentru betoane și mixturi asfaltice."
+          ],
+          "actions": [
+            {
+              "label": "Vedeți sorturile",
+              "href": "/agregate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "feature",
+      "flip": true,
+      "image": {
+        "$ref": "media/11"
+      },
+      "parts": [
+        {
+          "title": "Am început cu lemnul",
+          "text": [
+            "Exploatarea forestieră și prelucrarea lemnului au fost primul nostru domeniu de activitate. Au urmat drumurile și podurile, cariera, betoanele, transportul, închirierile de utilaje și turismul.",
+            "Exploatăm brad, molid, fag, paltin, stejar, cireș, tei și alte specii, cu utilaje proprii, și livrăm produsele la destinație."
+          ],
+          "actions": [
+            {
+              "label": "Despre noi",
+              "href": "/despre-noi"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

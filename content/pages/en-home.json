@@ -1,0 +1,181 @@
+{
+  "id": 10,
+  "_status": "published",
+  "lang": "en",
+  "slug": "home",
+  "title": "Home",
+  "meta": {
+    "title": "Colcear Servcom | Timber, aggregates, concrete, roads | Romania",
+    "description": "Colcear Servcom SRL, Zăvoi, Caraș-Severin, Romania: forestry, quarry aggregates, concrete, roads and bridges, transport, equipment rental and tourism."
+  },
+  "hero": {
+    "title": "Timber, stone, concrete and roads in Caraș-Severin",
+    "lead": "Colcear Servcom is a privately owned company, founded in 1993, with a work site in Zăvoi, western Romania.",
+    "actions": [
+      {
+        "label": "Call +40 748 128 800",
+        "href": "tel:+40748128800"
+      },
+      {
+        "label": "Contact details",
+        "href": "/en/contact"
+      }
+    ],
+    "scenes": [
+      {
+        "scene": "forest",
+        "title": "Forestry",
+        "text": "Logs, sawn timber, blanks, firewood",
+        "href": "/en/forestry"
+      },
+      {
+        "scene": "quarry",
+        "title": "Quarry aggregates",
+        "text": "Chippings, crushed stone, raw stone",
+        "href": "/en/aggregates"
+      },
+      {
+        "scene": "concrete",
+        "title": "Concrete",
+        "text": "Made to order, road concrete included",
+        "href": "/en/concrete"
+      },
+      {
+        "scene": "bridge",
+        "title": "Roads and bridges",
+        "text": "Construction, repairs, earthworks",
+        "href": "/en/roads-bridges"
+      },
+      {
+        "scene": "machines",
+        "title": "Transport and equipment",
+        "text": "Transport across Romania, machines with operators",
+        "href": "/en/transport-rental"
+      },
+      {
+        "scene": "guesthouse",
+        "title": "Tourism",
+        "text": "Trei Moroșeni guesthouse, Poiana Mărului",
+        "href": "/en/tourism"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "order",
+      "title": "Orders and offers",
+      "text": [
+        "Please call first for prices, stock and lead times, or send your request by e-mail."
+      ],
+      "actions": [
+        {
+          "label": "Call +40 748 128 800",
+          "href": "tel:+40748128800"
+        },
+        {
+          "label": "Write an e-mail",
+          "href": "mailto:office@colcear.ro?subject=Offer%20request"
+        }
+      ],
+      "items": [
+        {
+          "label": "Phone/fax",
+          "value": "[+40 255 534 990](tel:+40255534990)"
+        },
+        {
+          "label": "Mobile",
+          "value": "[+40 748 128 800](tel:+40748128800)\n[+40 748 128 810](tel:+40748128810)\n[+40 744 538 511](tel:+40744538511)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@colcear.ro](mailto:office@colcear.ro)"
+        },
+        {
+          "label": "Address",
+          "value": "Zăvoi, 23 August no. 48\n327435, Caraș-Severin county, Romania"
+        }
+      ]
+    },
+    {
+      "blockType": "feature",
+      "image": {
+        "$ref": "media/6"
+      },
+      "parts": [
+        {
+          "title": "Concrete made to order",
+          "text": [
+            "Our concrete plant is fully automated and makes different types of concrete, including road concrete."
+          ],
+          "grades": [
+            {
+              "name": "C6/7,5",
+              "note": "B100"
+            },
+            {
+              "name": "C8/10",
+              "note": "B150"
+            },
+            {
+              "name": "C12/15",
+              "note": "B200"
+            },
+            {
+              "name": "C16/20",
+              "note": "B250"
+            },
+            {
+              "name": "C18/22,5",
+              "note": "B300"
+            },
+            {
+              "name": "C20/25",
+              "note": "B350"
+            },
+            {
+              "name": "C25/30",
+              "note": "B400"
+            },
+            {
+              "name": "BcR 4,5"
+            }
+          ]
+        },
+        {
+          "title": "Stone from the “Dealul Priboilor” quarry",
+          "text": [
+            "We work the granodiorite quarry in Caraș-Severin. The aggregates are crushed and screened, and can be used for concrete and asphalt mixes."
+          ],
+          "actions": [
+            {
+              "label": "See the sizes",
+              "href": "/en/aggregates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "feature",
+      "flip": true,
+      "image": {
+        "$ref": "media/11"
+      },
+      "parts": [
+        {
+          "title": "We started with timber",
+          "text": [
+            "Forestry and wood processing were our first line of business. Roads and bridges, the quarry, concrete, transport, equipment rental and tourism followed.",
+            "We harvest fir, spruce, beech, sycamore, oak, cherry, lime and other species with our own machines, and deliver the products to their destination."
+          ],
+          "actions": [
+            {
+              "label": "About us",
+              "href": "/en/about-us"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
