@@ -39,7 +39,7 @@ sheep farm. Source: http://www.rogera.ro/ (read on 23 December 2026).
 - Founding year, founder, series per year, sectors, machinery, and export years appear only on the English and French versions.
 - Transport licence: "AAR" in English, "ARR" with an explanation in French. ARR is used.
 - Brand names are written as their makers write them: Swingfog, CLAAS.
-- No page is dated and 2007 is the newest year in the text, so every page asks visitors to phone first.
+- No page is dated and 2007 is the newest year in the text, so the pages carry the year and ask visitors to phone first.
 
 ## Notes for the next site
 
@@ -56,3 +56,4 @@ sheep farm. Source: http://www.rogera.ro/ (read on 23 December 2026).
 - How much land is leased for feed: 315 ha (used here) or 300 ha?
 - Are the farm figures and clients current? The newest year in the source text is 2007.
 - Which certificates and permits are in force?
+- Services, permits and clients are dated 2009 (footer year of the source pages); the farm figures are dated around 2007. Which are current?

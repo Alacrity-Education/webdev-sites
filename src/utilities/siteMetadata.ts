@@ -22,6 +22,6 @@ export const pageMetadata = (page: { slug: string; title: string; meta: { title?
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: { en: 'en_GB', fr: 'fr_FR' }[page.slug] ?? 'ro_RO', title, description, url: path },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: { en: 'en_GB', fr: 'fr_FR' }[page.slug] ?? 'ro_RO', title, description, url: path, images: [{ url: '/distribuire.png', width: 1200, height: 630, alt: { en: 'Drawing: field, trees and power line', fr: 'Dessin : champ, arbres et ligne électrique' }[page.slug] ?? 'Desen: câmp, copaci și linie electrică' }] },
   }
 }
