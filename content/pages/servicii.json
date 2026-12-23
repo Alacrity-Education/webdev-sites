@@ -1,0 +1,62 @@
+{
+  "id": 4,
+  "lang": "ro",
+  "key": "services",
+  "slug": "servicii",
+  "title": "Servicii",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii",
+    "lead": "Leasing operațional pentru autovehicule noi și second-hand, cu o ofertă făcută pentru fiecare client.",
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "mailto:office@nl-leasing.ro?subject=Cerere%20de%20ofert%C4%83&body=Firma%20sau%20numele%3A%20%0D%0ATelefon%3A%20%0D%0AVehiculul%20dorit%3A%20%0D%0ANou%20sau%20second-hand%3A%20"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "points",
+      "title": "Avantajele leasingului la noi",
+      "id": "avantaje",
+      "items": [
+        "Formalități simple",
+        "Pachet integrat de servicii incluse în contractele de leasing: înmatriculare și asigurare",
+        "Răspuns rapid",
+        "Consultanță pe toată durata contractului de leasing",
+        "Menajarea capitalului propriu: TVA-ul și asigurarea CASCO se plătesc eșalonat, odată cu ratele de leasing lunare"
+      ]
+    },
+    {
+      "blockType": "documents",
+      "title": "Documentele necesare",
+      "id": "documente",
+      "tone": "pale",
+      "photo": {
+        "$ref": "media/1"
+      },
+      "items": [
+        "Certificat de înregistrare fiscală (copie)",
+        "Statutul firmei (copie)",
+        "Certificat constatator de la Registrul Comerțului, în care să se specifice numele administratorului",
+        "Cartea de identitate a administratorului (copie)",
+        "Ultima balanță și ultimul bilanț",
+        "Fișa tip, pentru persoane juridice sau pentru persoane fizice. O primiți la cerere, prin e-mail sau telefonic."
+      ],
+      "note": "Numai dosarele complete vor fi analizate, iar răspunsul se primește în termen de **maxim 48 de ore** de la primirea dosarului complet.",
+      "text": [
+        "Sunați înainte de a trimite dosarul, pentru a confirma lista și termenul: [+40 356 440775](tel:+40356440775)."
+      ],
+      "actions": [
+        {
+          "label": "Cereți fișa tip prin e-mail",
+          "href": "mailto:office@nl-leasing.ro?subject=Fi%C8%99a%20tip&body=Persoan%C4%83%20juridic%C4%83%20sau%20persoan%C4%83%20fizic%C4%83%3A%20%0D%0AFirma%20sau%20numele%3A%20%0D%0ATelefon%3A%20"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Leasing cu înmatriculare și asigurare incluse, TVA și CASCO plătite eșalonat. Lista documentelor necesare pentru dosarul de leasing la NL-Leasing Timișoara."
+  }
+}

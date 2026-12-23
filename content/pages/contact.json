@@ -1,107 +1,70 @@
 {
-  "id": 21,
+  "id": 6,
+  "lang": "ro",
+  "key": "contact",
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, sunați sau scrieți ce vehicul doriți și dacă este nou sau second-hand.",
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "mailto:office@nl-leasing.ro?subject=Cerere%20de%20ofert%C4%83&body=Firma%20sau%20numele%3A%20%0D%0ATelefon%3A%20%0D%0AVehiculul%20dorit%3A%20%0D%0ANou%20sau%20second-hand%3A%20"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "contact",
+      "title": "Biroul din Timișoara",
+      "full": true,
+      "missing": "programul de lucru. Sunați înainte de a veni."
+    },
+    {
+      "blockType": "people",
+      "title": "Persoane de contact",
+      "tone": "pale",
+      "split": true,
+      "text": [
+        "Le găsiți la telefonul și la adresa de e-mail ale biroului."
+      ],
+      "items": [
+        {
+          "role": "Relații cu clienții",
+          "name": "Beatrix Ferencz-Gross"
+        },
+        {
+          "role": "Director",
+          "name": "Zsuzsanna Tomoniu-Herman"
+        }
+      ]
+    },
+    {
+      "blockType": "company",
+      "title": "Informații fiscale",
+      "split": true,
+      "text": [
+        "Confirmați telefonic contul înainte de orice plată."
+      ],
+      "items": [
+        {
+          "label": "Banca",
+          "text": "Unicredit Tiriac Bank Timișoara"
+        },
+        {
+          "label": "IBAN (RON)",
+          "text": "RO91 BACX 0000 0000 6609 7001"
+        },
+        {
+          "label": "IBAN (EUR)",
+          "text": "RO21 BACX 0000 0000 6609 7000"
+        }
+      ]
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "NL-Leasing S.R.L., Calea Dorobanților nr. 20, et. 3, ap. 14, 300298 Timișoara. Telefon +40 356 440775, office@nl-leasing.ro."
+  }
 }

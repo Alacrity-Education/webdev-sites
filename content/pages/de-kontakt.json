@@ -1,0 +1,70 @@
+{
+  "id": 12,
+  "lang": "de",
+  "key": "contact",
+  "slug": "kontakt",
+  "title": "Kontakt",
+  "_status": "published",
+  "hero": {
+    "title": "Kontakt",
+    "lead": "Für ein Angebot rufen Sie uns an oder schreiben Sie uns, welches Fahrzeug Sie möchten und ob es neu oder gebraucht ist.",
+    "actions": [
+      {
+        "label": "Angebot anfordern",
+        "href": "mailto:office@nl-leasing.ro?subject=Angebotsanfrage&body=Firma%20oder%20Name%3A%20%0D%0ATelefon%3A%20%0D%0AGew%C3%BCnschtes%20Fahrzeug%3A%20%0D%0ANeu%20oder%20gebraucht%3A%20"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "contact",
+      "title": "Büro in Timișoara",
+      "full": true,
+      "missing": "die Öffnungszeiten. Bitte rufen Sie an, bevor Sie kommen."
+    },
+    {
+      "blockType": "people",
+      "title": "Ansprechpartner",
+      "tone": "pale",
+      "split": true,
+      "text": [
+        "Sie erreichen sie über Telefon und E-Mail des Büros."
+      ],
+      "items": [
+        {
+          "role": "Kundenberatung",
+          "name": "Beatrix Ferencz-Gross"
+        },
+        {
+          "role": "Direktor",
+          "name": "Zsuzsanna Tomoniu-Herman"
+        }
+      ]
+    },
+    {
+      "blockType": "company",
+      "title": "Firmendaten",
+      "split": true,
+      "text": [
+        "Bestätigen Sie das Konto vor jeder Zahlung telefonisch."
+      ],
+      "items": [
+        {
+          "label": "Bank",
+          "text": "Unicredit Tiriac Bank Timișoara"
+        },
+        {
+          "label": "IBAN (RON)",
+          "text": "RO91 BACX 0000 0000 6609 7001"
+        },
+        {
+          "label": "IBAN (EUR)",
+          "text": "RO21 BACX 0000 0000 6609 7000"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "NL-Leasing S.R.L., Calea Dorobanților Nr. 20, 3. Etage, Ap. 14, RO-300298 Timișoara. Telefon +40 356 440775, office@nl-leasing.ro."
+  }
+}

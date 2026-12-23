@@ -1,0 +1,63 @@
+{
+  "id": 10,
+  "lang": "de",
+  "key": "services",
+  "slug": "dienstleistungen",
+  "title": "Dienstleistungen",
+  "_status": "published",
+  "hero": {
+    "title": "Dienstleistungen",
+    "lead": "Operatives Leasing für neue und gebrauchte Fahrzeuge, mit einem individuellen Angebot für jeden Kunden.",
+    "actions": [
+      {
+        "label": "Angebot anfordern",
+        "href": "mailto:office@nl-leasing.ro?subject=Angebotsanfrage&body=Firma%20oder%20Name%3A%20%0D%0ATelefon%3A%20%0D%0AGew%C3%BCnschtes%20Fahrzeug%3A%20%0D%0ANeu%20oder%20gebraucht%3A%20"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "points",
+      "title": "Unsere Leistungen",
+      "id": "leistungen",
+      "items": [
+        "Einfache Formalitäten",
+        "Integriertes Servicepaket: Anmeldung und Versicherung",
+        "Prompte Antwort",
+        "Beratung während der gesamten Laufzeit des Leasingvertrages",
+        "Schonung des Eigenkapitals: Mehrwertsteuer und Kaskoprämien werden in die monatliche Leasingrate integriert"
+      ]
+    },
+    {
+      "blockType": "documents",
+      "title": "Notwendige Unterlagen",
+      "id": "unterlagen",
+      "tone": "pale",
+      "photo": {
+        "$ref": "media/1"
+      },
+      "photoAlt": "Hände mit einem Stift über einem Vertrag, daneben gedruckte Diagramme",
+      "items": [
+        "Steuerliche Registrierungsbescheinigung (Certificat de Înregistrare Fiscală), Kopie",
+        "Satzung der Firma (Statutul firmei), Kopie",
+        "Auszug aus dem Handelsregister (Certificat Constatator), in dem der Name des Geschäftsführers angegeben ist",
+        "Personalausweis des Geschäftsführers, Kopie",
+        "Letzte Saldenliste (balanță) und letzte Bilanz (bilanț)",
+        "Selbstauskunft für Firmen oder für Privatpersonen. Sie erhalten das Formular auf Anfrage per E-Mail oder Telefon."
+      ],
+      "note": "Nur komplette Unterlagen werden bearbeitet. Die Antwort erfolgt in **maximal 48 Stunden** nach der Einreichung der kompletten Unterlagen.",
+      "text": [
+        "Rufen Sie vor dem Einreichen an, um Liste und Frist zu bestätigen: [+40 356 440775](tel:+40356440775)."
+      ],
+      "actions": [
+        {
+          "label": "Selbstauskunft per E-Mail anfordern",
+          "href": "mailto:office@nl-leasing.ro?subject=Selbstauskunft&body=Firma%20oder%20Privatperson%3A%20%0D%0AName%3A%20%0D%0ATelefon%3A%20"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Leasing mit Anmeldung und Versicherung, Mehrwertsteuer und Kasko in der Monatsrate. Die notwendigen Unterlagen für Ihren Leasingantrag bei NL-Leasing Timișoara."
+  }
+}
