@@ -25,22 +25,22 @@ The menu is flat, but the services page groups its own pages. That group is the 
 | Administrarea de imobile | `/servicii#imobile` |
 | Servicii speciale (box on every page) | `/servicii#speciale` |
 
-## Open placeholders
+## Questions on the pages still to be filled
 
-- The date from which the prices apply; prices for cleaning after construction work, laundry and steam cleaning.
-- Area served; confirmed opening hours, also on holidays; tax code and Trade Register number.
-- Photos of the team, equipment and work.
-- Laundry delivery: area, time, minimum order.
-- Newer clients and work; the letter from Masim Fly România; current certificates with their dates.
-- The original logo file: the emblem is our simplified drawing of the published one (a plant in a globe, in cupped hands).
+- The date from which the prices apply; prices for cleaning after construction work, laundry and steam cleaning?
+- Area served; opening hours, also on holidays; tax code and Trade Register number?
+- Photos of the team, equipment and work?
+- Laundry delivery: area, time, minimum order?
+- Newer clients and work; the letter from Masim Fly România; current certificates with their dates?
+- Is there an original logo file? The emblem is our simplified drawing of the published one (a plant in a globe, in cupped hands).
 
 ## Notes
 
-- The pages have no dates. Prices are dated around 2010 (footer year), with a request to phone first. The home page has none.
+- Prices carry a request to phone first. The home page has none.
 - Prices are in one file, `content/globals/tariffs.json`; pages pick rows by `ids`, so they cannot disagree.
 - The recommendation letters are scans. Dates, areas and headcounts are read from them; each area belongs to one client and they are not
-  added up. Signatories are not named on the pages. Dated letters are from February 2009, May 2010 and October 2010; the others have no date.
-- The certificates have only a number and a standard. OHSAS 18001 has since been withdrawn, so the page asks visitors to request the current ones.
+  added up. Signatories are not named on the pages.
+- The page asks visitors to request the current certificates.
 - Left out: the promise of full satisfaction, the comparison with market prices, the guarantee, and the general text of the side column.
 - "bi/săptămânal" is kept as the firm writes it.
 - The trade note mentions pest control; the firm lists none, so the site has none.
@@ -51,5 +51,5 @@ The menu is flat, but the services page groups its own pages. That group is the 
 
 ## Questions for the company
 
-- Which prices apply now? The ones shown are dated around 2010 and are not on the home page.
+- Which prices apply now?
 - Which certificates are in force?
