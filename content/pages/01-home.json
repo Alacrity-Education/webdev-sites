@@ -1,0 +1,53 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Cromix Prodcom, piese pentru tractoare și utilaje, Cluj-Napoca",
+    "description": "Piese de schimb pentru tractoare, combine și utilaje de construcții și reparații în atelier. Str. Câmpina 62, Cluj-Napoca, telefon 0774 069 270."
+  },
+  "hero": {
+    "title": "Piese pentru tractoare, combine și utilaje de construcții",
+    "lead": "Vindem piese de schimb și reparăm utilaje în Cluj-Napoca. Firmă înființată în 1993.",
+    "image": {
+      "$ref": "media/1"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "machines",
+      "title": "Alegeți utilajul",
+      "text": "Marca deschide lista de modele, iar modelul lista lui de piese."
+    },
+    {
+      "blockType": "works",
+      "tone": "pale",
+      "title": "Lucrări din atelier",
+      "text": "Reparăm în garanție și postgaranție utilajele pe care le oferim. Facem și reparații postgaranție pentru toate tipurile de utilaje.",
+      "ids": [
+        3,
+        12,
+        19,
+        21
+      ],
+      "link": {
+        "label": "Toate lucrările",
+        "href": "/service"
+      }
+    },
+    {
+      "blockType": "parts",
+      "title": "Piese de tractor, după sistem"
+    },
+    {
+      "blockType": "offer",
+      "tone": "pale",
+      "title": "Cum cereți o ofertă",
+      "text": "Prețul și disponibilitatea se confirmă la telefon sau prin ofertă. Pregătiți:"
+    },
+    {
+      "blockType": "where",
+      "title": "Unde ne găsiți"
+    }
+  ]
+}
