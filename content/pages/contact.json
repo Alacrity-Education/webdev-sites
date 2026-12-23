@@ -1,107 +1,58 @@
 {
-  "id": 21,
+  "id": 20,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Telefoane și adrese de e-mail Blaustern Impex pentru sticlă, parchet și piatră naturală, adresa sediului social și datele firmei."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Pentru oferte, scrieți sau sunați direct la departamentul care vinde materialul."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "departments",
+      "title": "Vânzări"
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "S.C. Blaustern Impex S.R.L."
+        },
+        {
+          "label": "Sediu social",
+          "value": "Str. Fântânica nr. 36, sector 2, 021805 București"
+        },
+        {
+          "label": "Formă legală",
+          "value": "Societate cu răspundere limitată"
+        },
+        {
+          "label": "Capital social",
+          "value": "700.000 lei"
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J40/652/06.02.2002"
+        },
+        {
+          "label": "Cod unic de înregistrare",
+          "value": "RO14428881"
+        },
+        {
+          "label": "Angajări",
+          "value": "[office@blaustern.ro](mailto:office@blaustern.ro)\n[021 318 81 73](tel:+40213188173)"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "program și depozit",
+      "text": "orele de lucru, adresa depozitului și locul unde se pot vedea mostrele. Sunați înainte de a veni."
+    }
+  ]
 }

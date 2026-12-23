@@ -1,0 +1,43 @@
+{
+  "id": 9,
+  "_status": "published",
+  "slug": "parchet",
+  "title": "Parchet",
+  "meta": {
+    "description": "Parchet din bambus și parchet laminat de la Blaustern Impex, București: finisaje și coduri de culoare, cu fotografii."
+  },
+  "hero": {
+    "title": "Parchet din bambus și laminat",
+    "lead": "Alegeți finisajul sau codul, apoi sunați pentru stoc și preț.",
+    "image": {
+      "$ref": "media/38"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "models",
+      "category": "bambus",
+      "title": "Bambus",
+      "intro": [
+        "Parchet vertical din bambus, lucios sau mat."
+      ],
+      "id": "bambus"
+    },
+    {
+      "blockType": "models",
+      "category": "laminat",
+      "title": "Laminat",
+      "intro": [
+        "Fiecare decor are codul lui. Folosiți codul când cereți o ofertă."
+      ],
+      "id": "laminat",
+      "tone": "pale",
+      "restTitle": "Alte coduri din gamă"
+    },
+    {
+      "blockType": "offer",
+      "dept": "parchet",
+      "product": "Parchet"
+    }
+  ]
+}
