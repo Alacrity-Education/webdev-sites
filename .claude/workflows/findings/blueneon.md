@@ -27,11 +27,12 @@ Water-treatment chemicals and equipment. Read on 23 December 2026. Language: Rom
 | Sisteme complete, Instrumente, Debitmetre, Sonde, Accesorii | `/echipamente` |
 | ANIOS (tile) | `/dezinfectanti-anios` |
 | AMOEBA (tile) | `/biocid-amoeba` |
-| FOTON PLUS (tile) | "Echipamente solare", external link |
+| FOTON PLUS (tile) | "Energie FOTON PLUS", external link |
 | Contact (every section) | `/contact` |
 
 ## Decisions
 
+- The menu follows the order of the five logos on the front page: FINEAMIN, ANIOS, AMOEBA, FOTON PLUS, dosing pumps.
 - Colours: the blue and greys of the firm's molecule logo, redrawn as flat vectors in `src/components/Logo.tsx`.
 - Motif: atom and bond. One pipe with round nodes joins the six drawings (`src/components/StationArt.tsx`) and closes the first screen of the inner pages.
 - Product photos are linked from pompadozare.ro at 400 px. The photo of the drums is a lighter, converted copy.
@@ -52,6 +53,7 @@ Water-treatment chemicals and equipment. Read on 23 December 2026. Language: Rom
 - Which certificates are in force?
 - Which ANIOS and Amoéba products are supplied now?
 - Which references may be shown, and are there newer ones?
+- Which delivery conditions apply now to pumps and equipment?
 - Are there photos of the firm's own work, team or premises?
 - Is there compliance documentation for food plants and hospitals that visitors may download?
 
