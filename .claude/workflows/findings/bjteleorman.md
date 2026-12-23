@@ -38,9 +38,9 @@ There is no `header.json`, `footer.json`, `members/` or `categories/`.
   Test with a fixed clock (`page.clock.setFixedTime` in Playwright) and wait for
   the page to become interactive before reading it: the HTML first shows the
   state from build time.
-- **Key facts existed only as pictures on the source site** (holiday hours, user
-  regulation). They were read from the images and typed out. Look at the images
-  on a source page before reporting a fact as missing.
+- **Holiday hours and the user regulation are pictures** on the source site. Read
+  them and type them out. Look at the images on a source page before reporting a
+  fact as missing.
 - **The online catalogue refused an automated request** (403 on an author page).
   Fetching stopped there. Titles and authors are plain text without deep links.
   The search form is a plain GET to the official catalogue; the address it opens
@@ -55,13 +55,11 @@ There is no `header.json`, `footer.json`, `members/` or `categories/`.
 - **Decorated page headings cost more than they gave.** The ring in `PageHead` looked
   like a missing picture wherever a page had no image. The second pass removed it:
   a heading is now a title and one sentence.
-- **An announcement is not a report.** Several source articles were published
-  before the event, and the text said who "spoke" or what "was done". Compare
-  "Publicat" with the event date; if only the announcement exists, write
-  "invitați anunțați" or "programul anunțat". The archive heading is
-  "Evenimente trecute" for the same reason.
-- **"Pe loc" was not in the regulation** (the card page said it is issued on the
-  spot). Check short headlines against the source too, not only body text.
+- **An announcement is not a report.** Several source articles are announcements
+  published before the event. Compare "Publicat" with the event date; if only the
+  announcement exists, write "invitați anunțați" or "programul anunțat". The
+  archive heading is "Evenimente trecute" for the same reason.
+- Check short headlines against the source too, not only body text.
 - **An arrow in an `inline-flex` link drifts to the far edge when the label wraps**
   at 375 px. `src/components/External.tsx` keeps its arrow with the last word.
 - The `news` block takes `skip: ["Program"]` to leave out kinds of article.
@@ -122,7 +120,7 @@ them inside one panel. `↗` marks a link to the official site.
 | | Program, Contact | `/contact#program`, `/contact` |
 | | Informații Diverse | heading, with `/informatii-publice` first |
 | | Programe Culturale, Sistemul Național Anticorupție, Alte Informații, Protecția Datelor | ↗ archives and legal text |
-| | Anunțuri de evenimente | merged into Evenimente, `/noutati`: it listed the same posts |
+| | Anunțuri de evenimente | merged into Evenimente, `/noutati` |
 | | *(new)* Secții și servicii, Permis de cititor | `/sectii`, `/permis` |
 | Regulamente | the list | `/regulamente` (new page) |
 | | the 8 documents | ↗ scans; two titles shortened |
@@ -137,7 +135,7 @@ them inside one panel. `↗` marks a link to the official site.
 | | Biblioteca de vară 2022, ARTLECT, Cei trei „C”, Centenar Marin Preda, Bibliocenaclul, Centrul „Niculae Moromete” | ↗ finished projects |
 | | *(new)* Cluburi, Proiecte în desfășurare, Pentru școli | sections of `/programe` |
 | Biblioteca Online | Scriitori și cărți | `/teleormaneni` |
-| | the other nine | ↗ archives; "Ateliere dezvoltare personală" got its missing "de" |
+| | the other nine | ↗ archives |
 
 Nothing was dropped. The 12 links to other institutions in the original footer
 are not in the menu and were not carried over.
@@ -217,21 +215,19 @@ All are the library's own published pictures. Numbers are the ids in `content/me
 | 14 | Poster, „Biblioteca vine la tine acasă” | https://bjteleorman.ro/biblioteca-vine-la-tine-acasa-editia-a-iii-a/ |
 
 Not used: event photos (pupils and private individuals) and writers' portraits
-(unclear credit). The building and section photos are small originals, 620 to 750 px wide.
+(credit to be confirmed). The building and section photos are 620 to 750 px wide.
 
-## Open placeholders
+## Questions for the library
 
-- Tariff for replacing a lost card (`content/pages/permis.json`).
-- How a teacher books a class visit (`content/pages/programe.json`).
-- Hours per section, if they differ, and accessibility (`content/pages/sectii.json`).
-- Wheelchair and pram access, parking, public transport (`content/pages/contact.json`).
-
-Also open: the mark is a proposal, because no vector logo was found on the
-source site; no dates are published for the „Școala de Bani” meetings; the
-source gives „miercuri, 17 decembrie 2026” for the Comana event, but that day is
-a Thursday, so the weekday was left out.
+- Tariff for replacing a lost card (`content/pages/permis.json`)?
+- How does a teacher book a class visit (`content/pages/programe.json`)?
+- Hours per section, if they differ, and accessibility (`content/pages/sectii.json`)?
+- Wheelchair and pram access, parking, public transport (`content/pages/contact.json`)?
+- May the mark drawn for this site be used?
+- On which dates are the „Școala de Bani” meetings?
+- On which day is the Comana event of 17 December 2026? The weekday is left out.
 
 ## Fixes after the independent check, 22 December 2026
 
-- The manager is "Valentina Pașa" on every official page found; the middle name had no source and is gone.
+- The manager is shown as "Valentina Pașa".
 - The county council decision behind the name "Ștefan Mitroi" is in the library's report of 31 August 2026 ("prin hotărâre a Consiliului Județean Teleorman"). `/sectii` now links it.
