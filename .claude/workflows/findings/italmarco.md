@@ -47,6 +47,7 @@ In Italian, French and English the original menu lists About and Contact and rea
 - Four languages with one root layout: `src/app/[[...path]]/layout.tsx` gets `params.path`, takes the language from its first part and sets `<html lang>`. The 404 page is `src/app/global-not-found.tsx` with `experimental.globalNotFound`.
 - A page's `key` is the same in every language, and the language switch finds the other address by it.
 - A map as first screen: give the section the colour of the sea and let the text stand on the ocean. Place the picture from the middle of the page, keep place names in HTML so they stay readable on phones, and fade the top edge with `mask-image` where the map sits below the text.
+- Put a figure under the heading it belongs to: "36 countries" is about VAT and first stood under the fuel excise heading.
 - `crawl.mjs` knows the unofficial-site notice only in Romanian, Hungarian and English, so French and Italian pages are reported without cause.
 - `contrast.mjs` does not see a picture under a text and reports light place names on a dark country.
 - U+00A0 and U+2060 can land in a source file as invisible characters. Write them as escapes and search with `grep -P`.
