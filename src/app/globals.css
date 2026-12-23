@@ -154,9 +154,9 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
 @media (min-width: 40rem) { .news li { grid-template-columns: 11rem minmax(0, 1fr); align-items: baseline; } }
 
 /* Heights of crosses, drawn to scale */
-.scale ul { display: flex; align-items: flex-end; gap: clamp(.375rem, 2.5vw, 2.5rem); max-width: 56rem; border-bottom: 1px solid var(--line); padding-bottom: .625rem; }
+.scale ul { display: flex; align-items: flex-start; gap: clamp(.375rem, 2.5vw, 2.5rem); max-width: 56rem; border-bottom: 1px solid var(--line); padding-bottom: .625rem; }
 .scale li { flex: 0 1 auto; display: grid; justify-items: center; font-weight: 650; line-height: 1.25; text-align: center; }
-.scale-box { display: flex; align-items: flex-end; height: clamp(11rem, 44vw, 24rem); margin-bottom: .625rem; }
+.scale-box { display: flex; align-items: flex-end; height: clamp(8rem, 44vw, 24rem); margin-bottom: .625rem; }
 .scale-box svg { width: auto; }
 .scale .scale-person { color: var(--muted); font-weight: 400; max-width: 6rem; }
 .scale .scale-person svg { color: #a39d97; }
@@ -167,8 +167,9 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
 .gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; }
 .gallery button:hover img { opacity: .88; }
 .gallery li > p { margin-top: .5rem; font-size: .9375rem; line-height: 1.35; }
+@media (max-width: 24rem) { .scale li { font-size: .875rem; } .scale .scale-person { max-width: 4rem; } }
 @media (min-width: 40rem) { .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 1rem; } }
-@media (min-width: 64rem) { .gallery:not(:has(> :nth-child(3):last-child)) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .gallery:not(:has(> :is(:nth-child(3), :nth-child(6)):last-child)) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .lightbox { width: min(100vw - 1.5rem, 64rem); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 1rem; border: 0; color: var(--ink); }
 .lightbox::backdrop { background: rgb(16 13 11 / .92); }
 .lightbox img { width: auto; max-height: calc(100dvh - 12rem); margin-inline: auto; object-fit: contain; }
