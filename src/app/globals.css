@@ -166,4 +166,4 @@ a.card:hover h3 { color: var(--red); }
 .site-footer nav a:hover { text-decoration-color: currentColor; }
 .footer-notice { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
 @media (min-width: 40rem) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 64rem) { .footer-grid { grid-template-columns: repeat(4, auto); justify-content: space-between; } }
+@media (min-width: 64rem) { .footer-grid { grid-template-columns: repeat(3, auto); justify-content: space-between; } }

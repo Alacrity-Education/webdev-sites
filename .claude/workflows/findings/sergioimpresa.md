@@ -54,3 +54,7 @@ The pages now speak only to visitors. The earlier wording, with the source and d
 - Ne rezervăm dreptul de a cere o garanție. Condițiile sunt publicate în mai 2016; confirmați-le la telefon.
 - Nu sunt publicate pe site. Le aflați la telefon, de la Abel sau Sergiu.
 - [Formularul de contact de pe site-ul oficial](https://sergioimpresa.ro/contact/)
+
+## Questions for the company
+
+- Are Abel and Sergiu still the people to call? The contact details date from May 2016.

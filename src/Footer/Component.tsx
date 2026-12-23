@@ -6,7 +6,7 @@ import type { Nav } from '@/Header/Component'
 import type { Action, Contact } from '@/types'
 import { OFFICIAL_URL } from '@/utilities/siteMetadata'
 
-type FooterData = { official: { label: string; links: Action[] }; notice: string }
+type FooterData = { notice: string }
 
 const Links: React.FC<{ title: string; links: Action[] }> = ({ title, links }) => (
   <nav aria-label={title}>
@@ -21,7 +21,7 @@ const Links: React.FC<{ title: string; links: Action[] }> = ({ title, links }) =
   </nav>
 )
 
-/** Contact, the menu again, the official site's own pages and the notice that this site is unofficial. */
+/** Contact, the menu again and the notice that this site is unofficial. */
 export async function Footer() {
   const [f, nav, c] = await Promise.all([getGlobal<FooterData>('footer'), getGlobal<Nav>('header'), getGlobal<Contact>('contact')])
   return (
@@ -38,12 +38,10 @@ export async function Footer() {
             ))}
             <p>
               <a href={`mailto:${c.email}`}>{c.email}</a>
-            </p>
+            </p>            <p className="muted">{c.since}</p>
             <p className="muted">{c.address}</p>
           </address>
-          <Links links={nav.items as Action[]} title="Pagini" />
-          <Links links={f.official.links} title={f.official.label} />
-        </div>
+          <Links links={nav.items as Action[]} title="Pagini" />        </div>
         <p className="footer-notice">
           {f.notice} <A href={OFFICIAL_URL}>{OFFICIAL_URL.replace(/^https?:\/\/|\/$/g, '')}</A>
         </p>
