@@ -21,31 +21,31 @@ Romanian only. No limits for automated reading were set on the site, its news si
 | Sidebar "Linkuri": Site Fapte Verzi | Produse și servicii > Fapte Verzi (external) |
 | Sidebar "Linkuri": Sustine! | Susține! |
 | 3,5% and company sponsorship pages (not in the menu) | Susține! |
-| Echipa, Publicații and shop pages and the finished daibau.ro campaign | left out |
+| Echipa, Publicații and shop pages and the daibau.ro campaign | left out |
 
 The original groups its pages only in the sidebar, so those groups became the dropdowns.
 
-## Open placeholders
+## Questions for the foundation
 
-- Opening hours of the office and of the day centre
-- Day centre: current licence (the published one ran until 2025), current co-payment, papers and steps for enrolling
-- Current board and team; current activity of SC „Impuls Art TN” SRL
-- Foundation activity reports for 2023, 2024 and 2025
-- Form and deadline for the 3.5% redirection, current year
-- Results of the project „A doua migrație”
+- Opening hours of the office and of the day centre?
+- Day centre: current licence, current co-payment, papers and steps for enrolling?
+- Current board and team; current activity of SC „Impuls Art TN” SRL?
+- Latest foundation activity reports?
+- Form and deadline for the 3.5% redirection, current year?
+- Results of the project „A doua migrație”?
+- Day centre ages: 18–54 or 16–55? 18–54 is used.
+- Are the services free or with a co-payment? The page follows the reports, which show a co-payment from 2018.
+- Is "O comunitate implicată…" the mission or the vision? The newest report (2019–2022) is used, also for the list of values.
+- Did the first protected unit start in 2007 or 2006? 2007 is used.
+- Does „Biodiversitatea” end on 17 July 2022 or 19 June 2022? The report is used.
+- „A doua migrație”: what are the parts of the budget? Only the total and the grant are shown.
 
-## Where official pages differ
+## Choices
 
-- Protected unit: Impact Plus lost the status in 2017; the 2025 report shows Secția Accept authorised in April 2025. Both are shown that way.
-- Day centre ages: 18–54 on "Cine suntem?", 16–55 in the category text. Used 18–54, since later reports call it a centre for adults.
-- Cost: one text says the services are free, the reports show a co-payment from 2018. The page follows the reports.
-- Mission and vision: the website and the 2017–2018 report call "O comunitate implicată…" the vision; the 2019–2022 report calls it the mission. Used the newest report, also for the list of values. Ask the foundation which one it wants.
-- First protected unit: 2007 on the "Secția Impact Plus" page and in the 2019–2022 report, 2006 on fapteverzi.ro. Used 2007.
-- Social services for people with disabilities started in 2005, not with the foundation in 1995. Keep the two dates apart.
-- The contact page also lists a mobile number. It is left out, because its owner is not stated.
-- „Biodiversitatea” ends on 17 July 2022 in the first release and 19 June 2022 in the report. Used the report.
-- „A doua migrație”: the parts of the budget do not add up to the total. Only the total and the grant are shown.
-- Company tax rules on the sponsorship page date from 2016, so no limits are quoted.
+- Protected unit: Impact Plus had the status until 2017; Secția Accept was authorised in April 2025. Both are shown that way.
+- Social services for people with disabilities started in 2005, the foundation in 1995. Keep the two dates apart.
+- The mobile number of the contact page is not shown.
+- No tax limits for company sponsorship are quoted.
 
 ## For the next site
 
@@ -58,4 +58,4 @@ The original groups its pages only in the sidebar, so those groups became the dr
 ## Fixed after the independent check, 22 December 2026
 
 - `/servicii-sociale` names the sources for the ages and the co-payment; the Biodiversitatea period names both end dates.
-- The sponsorship contract published in 2016 contains an old Bancpost account. It is no longer linked; companies ask for the contract by e-mail. The account shown comes from the official 3.5% page.
+- Companies ask for the sponsorship contract by e-mail. The account shown comes from the official 3.5% page.
