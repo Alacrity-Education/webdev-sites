@@ -1,7 +1,7 @@
 # italmarco
 
-Foreign VAT refund, temporary employment agency and investment consulting in Oradea. Official site: https://italmarco.ro/, read on 23 December 2026.
-Six pages in four languages (Romanian, Italian, French, English), plain CSS and typed JSON. The JSON reader and `tel()` come from `main` and `site/elitcontab`.
+Foreign VAT refund, temporary employment agency and investment consulting in Oradea. Source: https://italmarco.ro/.
+Four languages (Romanian, Italian, French, English), plain CSS and typed JSON. The JSON reader and `tel()` come from `main` and `site/elitcontab`.
 
 ## Original menu and where each item went
 
@@ -20,27 +20,29 @@ The original menu is flat, so this one is flat too.
 | FSE logo | Not carried over |
 | Language flags | RO IT FR EN above the menu, in the original order; each leads to the same page |
 
-In Italian, French and English the original menu lists About and Contact and reaches the services through banners. Here every language has the same menu.
+Every language has the same menu here.
+
+## Questions for the firm
+
+- Opening hours?
+- VAT refund: how is the claim filed today, which documents are needed, how long does it take and what does it cost?
+- Which countries and which excise states does the service cover now?
+- Which contract does a temporary worker sign, and with whom?
+- Which permit is in force?
+- Jobs available, countries of work, rates for companies?
+- List of consulting services and fees?
+- Can you send photographs of the office or team?
 
 ## Choices
 
-- The map in the first screen shows the four states the firm names for the fuel excise duty (Belgium, France, Italy, Slovenia) and Oradea. The legend says so. Borders: Natural Earth, public domain.
-- The logo is redrawn as SVG from the published JPG: every dot of the lettering was located in the picture.
-- "36 countries", the excise states, "5 years" and "over 25 years" come from undated text. The VAT page and the map legend ask visitors to phone for the current list; the number of countries is not on the home page.
-- The authorisation is dated 12 October 2015 on the scan. The page gives the date and asks visitors to phone for its current status. The ministry's name follows the scan.
-- The scan adds "Ap. 2" to the address; the contact page does not, and is followed.
-- Who hires and pays the temporary staff: the Romanian, English and French pages say the agency, the Italian page says the client may. All four languages here follow the Romanian page.
-- English, French and Italian texts are the firm's own, with the grammar tidied.
-- The stock photographs are small or carry Romanian lettering, so none is used.
-
-## Open placeholders
-
-- Opening hours
-- VAT refund: documents needed, time limits, cost
-- Jobs available, countries of work, rates for companies
-- List of consulting services and fees
-- Current status of the authorisation
-- Photographs of the office or team
+- The map in the first screen shows the four states named for the fuel excise duty and Oradea. The legend says so. Borders: Natural Earth, public domain.
+- The logo is redrawn as SVG.
+- The VAT page and the map legend ask visitors to phone for the current list.
+- The permit is shown with its year, 2015, and a request for the one in force. The ministry's name follows the scan.
+- Legal and procedural sentences are left out until the firm confirms them.
+- All four languages say the same and follow the Romanian page.
+- The address follows the contact page.
+- No stock photographs are used.
 
 ## For the next site
 
