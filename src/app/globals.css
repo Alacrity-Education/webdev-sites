@@ -58,6 +58,12 @@ h2 + .two { margin-top: 1.5rem; }
 .brand img { width: 178px; }
 .sm { --sm-ink: var(--ink); --sm-brand: var(--red); --sm-tint: var(--tint); --sm-line: var(--line); --sm-radius: 0; }
 .sm-burger { min-width: 6.4rem; justify-content: flex-end; }
+@media (max-width: 1023.98px) {
+  /* in the phone list, the pages of a division sit under it, apart from the next division */
+  .sm .sm-panel[data-long] > li > a, .sm .sm-panel[data-long] .sm-group-title { font-weight: 600; color: var(--ink); }
+  .sm .sm-panel[data-long] > li > a[aria-current] { color: var(--red); }
+  .sm .sm-group > ul { margin-block: 0.15rem 0.5rem; padding-left: 1rem; border-left: 2px solid var(--line); }
+}
 @media (min-width: 1024px) {
   .sm .sm-panel:not([data-long]) > li > a, .sm .sm-panel[data-long] > li > a { font-weight: 600; }
   /* the four divisions side by side, in the order of the original menu */
