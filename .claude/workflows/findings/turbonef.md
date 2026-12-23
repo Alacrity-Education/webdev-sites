@@ -27,7 +27,7 @@ The privacy policy is about the company's own forms. This site has none, so it h
 
 ## Choices to confirm with the company
 
-- Bells are given from 10 kg to 12 tonnes, crosses from 0.75 m to 4 m, as on the services page.
+- Bells are given from 10 kg to 12 tonnes, crosses from 0.75 m to 4 m.
 - ISO 9001:2015, certificate 33/6/9/1, with a request to ask for the current one.
 - Works on `/blog` carry the dates of the articles.
 - Photos are linked. Bells with the names of donors and busts of present-day people are left out.
