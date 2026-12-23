@@ -22,13 +22,14 @@ Source: www.biofreshbanat.ro, read on 23 December 2026. `robots.txt` allows the 
 
 - One products page with three sections, because the groups hold 4, 11 and 2 products.
 - All products are shown as unavailable for now, as the firm's home page says, with a request to phone.
-- Delivery days, the minimum order and free delivery are from November 2018. The date stands beside them.
+- Delivery days, the minimum order and free delivery are from November 2018. The date stands in the headings,
+  on the home page too.
 - Product cards give the unit in which the firm sells each product. Product descriptions are not brought over.
 - No photos of products: the firm marks them as informative. All plants and products are our own drawings in
   `public/images/desene.svg`. The first screen repeats the logo's ground line, with plants above and roots below.
 - Copies in `public/`: the logo made smaller, the round mark traced as `favicon.svg`, the share image. The funding logos are linked.
 - Colours from the logo: green #5e7803, dark red #640008; tomato red only inside the drawings.
-- The map link opens the area around the point on the firm's contact page, near Satchinez.
+- The map link is centred on the point on the firm's contact page and wide enough to show Satchinez.
 
 ## Questions for the firm
 

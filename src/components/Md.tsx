@@ -11,7 +11,7 @@ export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
-    .replace(/(\d) (?=(?:g|lei|leu|buc|bucăți|angajați|județe|sortimente|de județe)(?!\p{L}))/gu, '$1\u00a0')
+    .replace(/(\d) (?=(?:g|lei)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/(ora) (?=\d)/g, '$1\u00a0')
     .replace(/((?:nr\.|et\.|ap\.|art\.)) (?=\d)/g, '$1\u00a0')
 
