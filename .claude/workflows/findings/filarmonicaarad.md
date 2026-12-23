@@ -38,25 +38,22 @@ Built from the structure of `site/filarmonicams`: own `src/` and plain CSS inste
 
 "Bilete" is the one highlighted button.
 
-## Official pages that differ
+## Questions for the institution
 
-- New Year's Concert: two listings name Erkel Ferenc; both event pages name Brahms and Dvořák. The event pages are used.
-- "Caprichos latinos": one sentence says 2026; title, date and ticket link say 2027.
-- Corso Simfonic: "Remus Grama" in the credits, "Remus Gama" once in the text. "Grama" is used.
-- Robert Daniel Rădoiaș: list page "activând aici prima dată în 2004", biography "din anul 2007". The biography is used.
-- The English pages give other ticket prices, history dates and founding texts than the Romanian ones. The English here is translated from the Romanian pages.
-- Names of staff keep the official order (family name first). Capitals were made even, and "Gheorghiiță" was written "Gheorghiță".
-
-## Open placeholders
-
-- The season the subscriptions cover and when they go on sale.
-- Box office hours on public holidays; office hours; parking and public transport.
-- Step-free access to the building and the hall.
-- Hire fee and capacity of the concert hall. No bank account is shown: payment follows the invoice.
-- Works of the New Year's Concert (only composers are published).
-- Next festivals and cultural projects; dates of the next educational concerts and how a class books.
-- A colour photograph of the hall and one of the building today.
-- English translations need the owner's check.
+- New Year's Concert: Erkel Ferenc, or Brahms and Dvořák? The event pages are used.
+- "Caprichos latinos": is it in 2027? Title, date and ticket link say so.
+- Corso Simfonic: is the name "Remus Grama"? It is used.
+- Robert Daniel Rădoiaș: since 2004 or 2007? The biography is used.
+- Which ticket prices and history dates apply in English? The English here is translated from the Romanian pages.
+- Names of staff keep the official order (family name first), with even capitals. Is the name "Gheorghiță"? It is written so.
+- The season the subscriptions cover and when they go on sale?
+- Box office hours on public holidays; office hours; parking and public transport?
+- Step-free access to the building and the hall?
+- Hire fee and capacity of the concert hall? No bank account is shown: payment follows the invoice.
+- Works of the New Year's Concert?
+- Next festivals and cultural projects; dates of the next educational concerts and how does a class book?
+- A colour photograph of the hall and one of the building today?
+- Can the owner check the English translations?
 
 ## Images
 
