@@ -1,0 +1,137 @@
+{
+  "id": 2,
+  "slug": "magazin",
+  "title": "Magazin",
+  "_status": "published",
+  "hero": {
+    "title": "Magazin",
+    "lead": "În magazinul nostru de pe str. Balanței nr. 7 găsești tot ce ai nevoie pentru mobilierul tău."
+  },
+  "layout": [
+    {
+      "blockType": "visit",
+      "place": "magazin",
+      "image": {
+        "$ref": "media/2"
+      }
+    },
+    {
+      "blockType": "list",
+      "id": "accesorii",
+      "tone": "pale",
+      "title": "Ce găsești la noi",
+      "items": [
+        "Balamale",
+        "Sisteme de glisare",
+        "Profile mâner",
+        "Mânere cu dimensiuni variabile între găuri",
+        "Cadre și picioare de masă",
+        "Blaturi de bucătărie",
+        "Sisteme de iluminat",
+        "Bare rotunde și ovale pentru umerașe de haine",
+        "Socluri H100, H120 și H150",
+        "Picioare pentru mobilier",
+        "Canturi ABS de diverse culori",
+        "Suporți de tacâmuri pentru sertare de bucătărie (organizatoare)"
+      ],
+      "note": "Pentru prețuri și stoc, sună la magazin:",
+      "place": "magazin"
+    },
+    {
+      "blockType": "gallery",
+      "title": "Imagini produse",
+      "groups": [
+        {
+          "id": "manere",
+          "title": "Mânere și butoni",
+          "images": [
+            {
+              "$ref": "media/15"
+            },
+            {
+              "$ref": "media/6"
+            },
+            {
+              "$ref": "media/7"
+            },
+            {
+              "$ref": "media/8"
+            },
+            {
+              "$ref": "media/9"
+            },
+            {
+              "$ref": "media/10"
+            },
+            {
+              "$ref": "media/11"
+            },
+            {
+              "$ref": "media/12"
+            },
+            {
+              "$ref": "media/13"
+            },
+            {
+              "$ref": "media/14"
+            },
+            {
+              "$ref": "media/25"
+            },
+            {
+              "$ref": "media/20"
+            }
+          ]
+        },
+        {
+          "id": "sertare",
+          "title": "Balamale, sertare și organizatoare",
+          "images": [
+            {
+              "$ref": "media/23"
+            },
+            {
+              "$ref": "media/22"
+            },
+            {
+              "$ref": "media/17"
+            }
+          ]
+        },
+        {
+          "id": "blaturi",
+          "title": "Blaturi, culori și corpuri de bucătărie",
+          "images": [
+            {
+              "$ref": "media/18"
+            },
+            {
+              "$ref": "media/16"
+            },
+            {
+              "$ref": "media/24"
+            }
+          ]
+        },
+        {
+          "id": "cadre",
+          "title": "Cadre de masă, profile și iluminat",
+          "images": [
+            {
+              "$ref": "media/21"
+            },
+            {
+              "$ref": "media/26"
+            },
+            {
+              "$ref": "media/19"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Balamale, glisiere, mânere, blaturi, iluminat, canturi și picioare pentru mobilier, în magazinul Soradi Prod de pe str. Balanței nr. 7, Sibiu."
+  }
+}

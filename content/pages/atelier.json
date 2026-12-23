@@ -1,0 +1,87 @@
+{
+  "id": 3,
+  "slug": "atelier",
+  "title": "Atelier producție",
+  "_status": "published",
+  "hero": {
+    "title": "Atelier producție",
+    "lead": "Facem la comandă toate tipurile de mobilier, în atelierul nostru din Sibiu."
+  },
+  "layout": [
+    {
+      "blockType": "visit",
+      "place": "atelier",
+      "image": {
+        "$ref": "media/3"
+      }
+    },
+    {
+      "blockType": "list",
+      "tone": "pale",
+      "title": "Ce lucrăm",
+      "items": [
+        "Corpuri de bucătărie",
+        "Corpuri pentru birouri",
+        "Dormitoare",
+        "Camere ale copiilor"
+      ],
+      "note": "Avem peste 10 ani de experiență în domeniu și o echipă experimentată."
+    },
+    {
+      "blockType": "steps",
+      "title": "Proiectare",
+      "image": {
+        "$ref": "media/1"
+      },
+      "items": [
+        {
+          "title": "Venim la tine",
+          "text": "Vedem ce îți dorești în materie de mobilier și facem măsurătorile."
+        },
+        {
+          "title": "Proiect și preț",
+          "text": "Punem proiectul pe hârtie și calculăm prețul."
+        },
+        {
+          "title": "Începem treaba",
+          "text": "În urma acordului, lucrăm mobila în atelierul nostru."
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "id": "oferta",
+      "title": "Cere o ofertă",
+      "text": "Spune-ne ce mobilier îți dorești și unde. Stabilim împreună când venim să facem măsurătorile.",
+      "place": "atelier"
+    },
+    {
+      "blockType": "gallery",
+      "title": "Portofoliu lucrări",
+      "groups": [
+        {
+          "id": "portofoliu",
+          "title": null,
+          "images": [
+            {
+              "$ref": "media/27"
+            },
+            {
+              "$ref": "media/28"
+            },
+            {
+              "$ref": "media/29"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "termenul de execuție, garanția, livrarea și montajul, zona în care se fac măsurători, fotografii datate ale lucrărilor."
+    }
+  ],
+  "meta": {
+    "description": "Mobilier la comandă în Sibiu: bucătării, birouri, dormitoare, camere ale copiilor. Măsurători, proiect și preț, apoi execuție în atelierul propriu."
+  }
+}
