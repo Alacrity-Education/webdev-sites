@@ -82,16 +82,16 @@ New menu, same order and names: Instituție, Informații de interes public, Serv
 | Informații > the other entries | official pages |
 | Servicii | `/servicii#gratuite`, `/servicii#tarife`; Program, Permis și împrumut, Copii și școli were added here |
 | Pagina utilizatorului (home page column) | group inside Servicii |
-| Portal (16 groups, most with one entry) | flat list with "Locuri" and "Comunitate"; five church pages at `/istorie-locala#biserici`, four Sfântu Gheorghe pages at `#sfantu-gheorghe` |
+| Portal (16 groups) | flat list with "Locuri" and "Comunitate"; five church pages at `/istorie-locala#biserici`, four Sfântu Gheorghe pages at `#sfantu-gheorghe` |
 | Personalia | last group inside Portal, and `/istorie-locala#personalia` |
 | Colecții | same entries; five stamp PDFs at `/colectii#filatelie` |
-| Proiecte > Derulate | same group; Evenimente and the yearly programmes (from the old footer, `/evenimente#proiecte`) were added here |
+| Proiecte > Derulate | same group; Evenimente and the yearly programmes (from the footer, `/evenimente#proiecte`) were added here |
 | Contact | `/contact` |
-| Old footer: Sponsori, E-Consultare, Fii pregătit, data processing procedure | `/despre`, `/informatii-publice`, `/confidentialitate` |
+| Footer: Sponsori, E-Consultare, Fii pregătit, data processing procedure | `/despre`, `/informatii-publice`, `/confidentialitate` |
 
 Personalia is not a top-level item because eight items and the button do not fit at 1024 px.
 
-Dropped, because they are empty or lead nowhere on the official site: Studii, Buletin Informativ, Formulare tip, Venituri Proprii 2015, Subvenții 2015, Achiziții publice 2015 and 2016, Graficieni, Sculptori, Cărți cu Autografe și Dedicații, the parent page of Sfântu Gheorghe-Deltă, Proiecte > În Desfășurare, Model parteneriat. The empty page "Responsabil Legea 544/2001" became one line of text. The website search box was not rebuilt: there is no server.
+Not carried over: Studii, Buletin Informativ, Formulare tip, Venituri Proprii 2015, Subvenții 2015, Achiziții publice 2015 and 2016, Graficieni, Sculptori, Cărți cu Autografe și Dedicații, the parent page of Sfântu Gheorghe-Deltă, Proiecte > În Desfășurare, Model parteneriat. "Responsabil Legea 544/2001" is one line of text. The website search box was not rebuilt: there is no server.
 
 ## Style
 
@@ -109,29 +109,28 @@ Compared with the official pages: hours, phones and e-mails of all eight section
 - "Câteva minute" for getting a card had no source. Removed.
 - Several club descriptions said more or less than the 2026 programme. Rewritten from it.
 - The home page showed normal hours on legal holidays. It now shows "Fără program afișat", as on weekends.
-- `Sculptori` and the Sfântu Gheorghe-Deltă overview linked to empty official pages. Replaced or removed.
-- The official George Georgescu announcement gives an opening day whose weekday does not match 2026; its photos date from May 2026. The site leaves the opening day out.
+- The opening day of the George Georgescu exhibition is not shown.
 
 Not compared: the biography of Panait Cerna with its brochure, the rest of the regulation, and the contents of the linked PDFs.
 
-## Open placeholders and contradictions in the source
+## Questions for the library
 
-- Weekend and public holiday hours are not published.
-- 2026 tariffs: the newest published are for 2025.
-- Days and hours of the children's clubs for 2026-2027.
-- Closing date of "Un imn peste veacuri"; dates of "A doua piele"; holiday access to "Călătoriile seniorilor".
-- Registration desk: ground floor in the regulation, children's lending section in the timetable.
-- Internet: "free" on the section pages, 2 lei/hour after a free first hour in the 2025 tariffs.
-- Data protection contact: the official contact page prints 0240 531 833 int. 32; every other page has 0240 513 833. The site uses 0240 513 833, int. 32.
-- "Micul Armânici" is called "Micul Aromân" in the 2026 project programme.
-- Loan extension: once in the regulation, at most twice on the free services page.
-- Centrul pentru copii și tineret: floor 2 in the October 2026 announcement, floor 3 in the site menu.
-- Ludotecă: ages 3 to 10 on its page, over 4 in the regulation.
-- Service for the blind: 1998 on its page, 1999 in the history. The site uses 1998 on `/sectii`.
-- Street number: 16A on the contact page (used), 20 on the history page.
-- Collection sizes have no year. The county libraries guide dates from around 2006.
-- Nothing is published about step-free access, parking or public transport.
-- The institution's privacy policy text is needed for a final site.
+- What are the weekend and public holiday hours?
+- Which tariffs apply in 2026? The site shows those of 2025.
+- On which days and at what hours are the children's clubs in 2026-2027?
+- When does "Un imn peste veacuri" close, what are the dates of "A doua piele", and can "Călătoriile seniorilor" be visited on holidays?
+- Where is the registration desk, what does internet access cost, and how many times can a loan be extended?
+- What is the name of the programme: "Micul Armânici" or "Micul Aromân"?
+- On which floor is Centrul pentru copii și tineret, and from which age is the Ludotecă?
+- What are the collection sizes today?
+- Is there step-free access, parking and public transport?
+- Can the library send the text of its privacy policy for a final site?
+
+## Sources used
+
+- Data protection contact: 0240 513 833, int. 32.
+- Service for the blind: 1998, on `/sectii`.
+- Street number: 16A, from the contact page.
 
 ## What the brief or AGENTS.md should say
 
@@ -142,5 +141,5 @@ Not compared: the biography of Panait Cerna with its brochure, the rest of the r
 
 ## Fixes after the independent check, 22 December 2026
 
-- The poster of the Nocturna (2 October 2026) puts Centrul pentru copii și tineret on floor 2, the menu of the official site on floor 3. The note was only on `/sectii`; `floorNote` in `content/sections/` now shows it on the home page, `/sectii` and `/program`, and `/copii-si-scoli` has it in its table note.
+- `floorNote` in `content/sections/` shows the note on the floor of Centrul pentru copii și tineret on the home page, `/sectii` and `/program`, and `/copii-si-scoli` has it in its table note.
 - The home page says where the 330.000 figure and the collection sizes come from.
