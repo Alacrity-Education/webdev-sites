@@ -11,10 +11,10 @@ The original menu is flat, with nine items, so the bar is flat too. Labels and o
 | --- | --- |
 | Acasa | the logo, and "Acasă" in the footer |
 | Cabinet veterinar | `/cabinet-veterinar` |
-| Ambulanta si pet taxi | `/ambulanta-pet-taxi`: the original page has no text yet; the phones come from the original front page |
+| Ambulanta si pet taxi | `/ambulanta-pet-taxi`; the phones come from the original front page |
 | Farmacie si pet shop | `/farmacie-pet-shop` |
 | Cosmetica | `/cosmetica-felina-canina` |
-| Magazin online | left out of the bar: the original page has no content yet. Orders by phone: `/farmacie-pet-shop#comenzi` |
+| Magazin online | not in the bar; orders are taken by phone: `/farmacie-pet-shop#comenzi` |
 | Echipa | `/echipa` |
 | Galerie foto (three pages) | `/galerie-foto`, one page in four groups |
 | Contact | `/contact` |
