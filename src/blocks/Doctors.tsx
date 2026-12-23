@@ -46,10 +46,10 @@ export const DoctorBlock: React.FC<{ of: string }> = async ({ of }) => {
         </div>
         <div className="panel stack">
           <h2>Program la clinică</h2>
-          {d.days && <Hours days={d.days} />}
           <p>
-            Sunați înainte de a veni: <a href={tel(contact.phone)}>{contact.phone}</a>
+            Înainte de a veni, sunați la <a href={tel(contact.phone)}>{contact.phone}</a> ca să confirmați medicul, ziua și ora.
           </p>
+          {d.days && <Hours days={d.days} />}
           {his.map((s) => (
             <p key={s.id}>
               <Link href={specialtyHref(s)}>{s.id === 'laborator' ? 'Laboratorul de analize' : `${s.name}: medici și prețuri`}</Link>
