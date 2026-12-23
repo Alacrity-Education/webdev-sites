@@ -1,107 +1,66 @@
 {
-  "id": 21,
+  "id": 13,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact DISTRISAN SRL: Șos. Vizirului km 10, Brăila. Telefon 0239 650 275 și 0726 186 502, e-mail office@distrisan.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați-ne sau scrieți-ne pentru o ofertă, o verificare PRAM sau orice altă lucrare.",
+    "actions": [
+      {
+        "label": "Sunați la 0726 186 502",
+        "href": "tel:+40726186502"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@distrisan.ro?subject=Cerere%20de%20ofert%C4%83"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Companie",
+          "value": "DISTRISAN SRL"
+        },
+        {
+          "label": "Adresă",
+          "value": "Șos. Vizirului km 10, Brăila"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0239 650 275](tel:+40239650275)\n[0726 186 502](tel:+40726186502)"
+        },
+        {
+          "label": "Fax",
+          "value": "0239 650 275"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@distrisan.ro](mailto:office@distrisan.ro)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "points",
+      "tone": "pale",
+      "title": "Ce să ne scrieți",
+      "items": [
+        "Numele și numărul de telefon",
+        "Ce lucrare aveți și unde",
+        "Tipul clădirii: casă, sediu de firmă sau hală"
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru și poziția pe hartă",
+      "text": "Sunați înainte de a veni la sediu."
+    }
+  ]
 }

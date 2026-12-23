@@ -1,0 +1,86 @@
+{
+  "id": 12,
+  "_status": "published",
+  "slug": "intrebari-frecvente",
+  "title": "Întrebări frecvente",
+  "meta": {
+    "description": "Întrebări și răspunsuri despre energia electrică: legarea la pământ, factorul de putere, acciza și scăderea facturii."
+  },
+  "hero": {
+    "title": "Întrebări frecvente",
+    "lead": "Întrebări și răspunsuri din domeniul energiei electrice."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "id": "factura",
+      "title": "Cum pot diminua costul facturii de energie electrică?",
+      "text": [
+        "Consumul se poate optimiza, mai ales la consumatorii industriali, la fabricile de mobilă și la atelierele de tâmplărie.",
+        "Scădem consumul de energie reactivă prin compensarea factorului de putere și automatizăm utilajele, care ajung astfel la un randament mai bun."
+      ],
+      "actions": [
+        {
+          "label": "Instalații electrice",
+          "href": "/executii-instalatii-electrice"
+        },
+        {
+          "label": "Automatizări",
+          "href": "/automatizari"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "factor-de-putere",
+      "title": "Ce este factorul de putere?",
+      "text": [
+        "Este raportul dintre puterea activă și puterea aparentă.",
+        "**Puterea activă** este puterea utilă pentru consumator: becuri, utilaje, încălzire.",
+        "**Puterea reactivă** nu este utilă în mod direct, dar este necesară pentru câmpurile magnetice ale utilajelor, de exemplu ale motoarelor electrice."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "legare-la-pamant",
+      "title": "Cum funcționează protecția contra electrocutării prin legare la pământ?",
+      "text": [
+        "Carcasele metalice ale aparatelor electrice, care în mod normal nu sunt sub tensiune, se leagă de regulă la conductorul de protecție.",
+        "Dacă un defect pune carcasa sub tensiune, prin conductorul de protecție și priza de pământ trece un curent suficient de mare ca să acționeze protecția aparatului, de exemplu siguranța.",
+        "Protecția are un timp de reacție de fracțiuni de secundă. În acest timp, carcasa rămâne sub tensiune, chiar dacă este legată la pământ."
+      ],
+      "actions": [
+        {
+          "label": "Verificarea prizelor de pământ",
+          "href": "/laborator-pram"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "acciza",
+      "title": "Ce este acciza pentru energie din factură?",
+      "text": [
+        "Acciza este o taxă percepută de stat pentru anumite bunuri de consum, printre care și electricitatea. Se stabilește conform Codului fiscal."
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Aveți altă întrebare?",
+      "text": [
+        "Sunați-ne sau scrieți-ne.",
+        "Ne găsiți pe Șos. Vizirului km 10, Brăila."
+      ],
+      "phones": [
+        "[0239 650 275](tel:+40239650275)",
+        "[0726 186 502](tel:+40726186502)"
+      ],
+      "actions": [
+        {
+          "label": "Scrieți un e-mail",
+          "href": "mailto:office@distrisan.ro?subject=Cerere%20de%20ofert%C4%83"
+        }
+      ]
+    }
+  ]
+}
