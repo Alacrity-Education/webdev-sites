@@ -276,7 +276,7 @@ async function Render(b: Block) {
     case 'fees':
       return (
         <>
-          <Table head={['Pentru ce', 'Suma', 'Sursa']} rows={f.fees.rows} />
+          <Table head={['Pentru ce', 'Suma', 'Document']} rows={f.fees.rows} />
         </>
       )
     case 'accounts':
@@ -288,7 +288,7 @@ async function Render(b: Block) {
               <li key={a.iban}>
                 <h3>{a.bank}</h3>
                 <p className="iban">{a.iban.replace(/ /g, '\u00a0').replace(/^((?:\S+\u00a0){3}\S+)\u00a0/, '$1 ')}</p>
-                <p className="note">{a.source}</p>
+                {a.source && <p className="note">{a.source}</p>}
                 <CopyIban iban={a.iban} />
               </li>
             ))}

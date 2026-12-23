@@ -56,9 +56,6 @@ export const Band: React.FC<Props & { phone: string; phoneHref: string }> = ({ h
         <div>
           <dt>{aviz!.label}</dt>
           <dd>{describe(aviz!.hours)}</dd>
-          <dd className="small">
-            <Inline text={`Sursa: ${aviz!.source}`} />
-          </dd>
         </div>
         {show ? (
           <div className="is-now">
@@ -100,9 +97,6 @@ export const HoursList: React.FC<Props> = ({ hours, unconfirmed }) => {
             <dt>{s.label}</dt>
             <dd>
               {describe(s.hours)}
-              <span className="note">
-                <Inline text={`Sursa: ${s.source}.`} />
-              </span>
               {i === 0 && <span className="note">{now ? status(now, s.hours, unconfirmed) : '\u00a0'}</span>}
             </dd>
           </div>

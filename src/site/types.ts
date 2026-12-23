@@ -77,7 +77,7 @@ export type Branch = {
   hours: ServiceHours[]
   /** Days for which no schedule was announced: the visitor is asked to call. */
   unconfirmed: Unconfirmed
-  accounts: { bank: string; iban: string; source: string }[]
+  accounts: { bank: string; iban: string; source?: string }[]
   fees: { rows: string[][] }
   aviz: {
     year: number
