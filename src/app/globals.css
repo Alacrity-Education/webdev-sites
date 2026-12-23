@@ -121,6 +121,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .categories > li { position: relative; padding: 1rem 1.25rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); }
 .categories > li:hover { border-color: var(--blue); }
 .category-photo { overflow: hidden; display: grid; place-items: center; height: 9.25rem; margin-bottom: .75rem; }
+.category-photo svg { width: min(100%, 11rem); max-height: 100%; }
 .categories a { text-decoration: none; }
 .categories a::after { content: ''; position: absolute; inset: 0; }
 .categories > li:hover a { text-decoration: underline; }

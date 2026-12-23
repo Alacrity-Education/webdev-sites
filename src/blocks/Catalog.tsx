@@ -36,6 +36,7 @@ export const Catalog: React.FC<{ note?: string; groups: Group[] }> = ({ note, gr
                     <div className="buy">
                       <p className={p.price ? 'price' : 'price ask'}>{p.price ?? 'Preț la cerere'}</p>
                       {p.note && <p>{joined(p.note)}</p>}
+                      {p.price && <p>Sunați pentru prețul actual</p>}
                       {p.status && <p className="status">{p.status}</p>}
                       <p>
                         <A href={p.href}>

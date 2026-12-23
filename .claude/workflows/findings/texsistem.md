@@ -1,6 +1,6 @@
 # texsistem
 
-Source: https://texsistem.ro/ (Romanian only), read on 23 December 2026.
+Source: https://texsistem.ro/ (Romanian only).
 
 ## Original menu and where each item went
 
@@ -39,24 +39,22 @@ Subcategories are sections of the category pages. A category with at most one pr
 ## Questions for the company
 
 - Which prices apply now, and do all of them include VAT?
-- Which price applies now for the Elka taxi lamp, with and without magnets, and is a lamp part of the Elitax package?
 - Which taximeters are sold now, and which fiscal rules do they meet?
 - Which products are still sold, and which models of radios, telephone exchanges, time clocks, DVRs and NVRs are available?
-- Which brand should the four cameras carry?
 - What does the lifetime warranty of the Viper CAN alarm cover?
 - What are the opening hours, the area served and the valid authorisations?
 - Is there a photo of the workshop, the team or finished work that may be used?
 
 ## Choices
 
-- Prices are shown as published, under "Prețuri orientative", with the phone number above them. Products without a published price say "Preț la cerere".
+- Prices are shown as published, under "Prețuri orientative din magazinul online texsistem.ro", with the phone number above them and "Sunați pentru prețul actual" at each. The other products say "Preț la cerere".
 - The word mark is redrawn from its typeface (DejaVu Sans Bold, a free font) in flat blue.
 - The first screen is a drawing, `public/strada.svg`: a house, a block of flats, a car and a taxi. Yellow marks what the company fits. The product links stand under each drawing.
-- Product pictures are linked from the company's site and never shown wider than their own size.
+- Product pictures are linked from the company's site and shown at their own size. The "Auto" card uses our own car drawing.
 - The map link searches for the street and says so.
 
 ## For the next site
 
-- When a word mark uses a common font, find the font and export its outlines: cleaner than tracing a small picture.
-- When only small product pictures exist, one picture per group beside a list of products looks better than one picture per product.
+- When a word mark uses a common font, find the font and export its outlines: cleaner than tracing.
+- One picture per group beside a list of products reads more calmly than one picture per product.
 - `<symbol>` drawings in one file under `public/` serve the page, the share picture and the phone version.
