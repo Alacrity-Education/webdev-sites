@@ -23,18 +23,19 @@ Romanian only, 21 pages. Sources: the firm's own pages.
 ## Questions for the firm
 
 - Which products and packs do you sell now, and at what prices?
-- What are the authorisation numbers, current labels and safety data sheets of the products?
+- What are the authorisation numbers, labels and safety data sheets of the products?
 - Where do you offer pest control services, at what rates and hours?
 - Does www.dezinsectie-deratizare.ro present your own services, and should the services page link to it?
-- Is KO Trap meant for rodents only, or for insects too? The page says rodents.
+- Is KO Trap meant for rodents only, or for insects too?
 - What are the opening hours and the street address in Crevedia?
 - Which company data (CUI, trade register number) should the contact page show?
-- Which first-aid and disposal instructions stand on the labels today?
+- Which first-aid and disposal instructions stand on the labels?
 - Can you send photos of the team and of the works at Crevedia?
 
 ## Choices
 
-- Technical data carry the year 2015 in their heading, and every product page asks visitors to phone first and to follow the label.
+- Technical data carry the year 2015 in their heading, and every product page asks visitors to phone first.
+- Safety: every rodenticide and insecticide carries one sentence, "Citiți eticheta de pe ambalaj. La înghițire sau contact, sunați la 112." (`src/blocks/Label.tsx`). First aid and disposal are a marked gap. Storage and use lines are the firm's own words.
 - First screen: the rat with its "Testament" from the Masterrat packaging, standing on the red band of the logo.
 - `src/blocks/Finder.tsx` lists the products pest by pest, from the uses named on each product page.
 - Copies in `public/images/`: the rat (cropped, stickers removed), the Masterrat wordmark (cropped), the bait blocks and Sanitox (lighter files). All other photos are linked, large ones in WordPress's `-1024x` size.

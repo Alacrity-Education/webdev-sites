@@ -3,6 +3,7 @@ import type { Block } from '@/types'
 import { Columns } from './Columns'
 import { Facts } from './Facts'
 import { Finder } from './Finder'
+import { Label } from './Label'
 import { Offer } from './Offer'
 import { Pair } from './Pair'
 import { Placeholder } from './Placeholder'
@@ -16,6 +17,7 @@ const BLOCKS = {
   columns: Columns,
   facts: Facts,
   finder: Finder,
+  label: Label,
   offer: Offer,
   pair: Pair,
   placeholder: Placeholder,

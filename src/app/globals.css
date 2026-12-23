@@ -169,6 +169,9 @@ figcaption { margin-top: .75rem; color: var(--muted); font-size: 1rem; line-heig
 .offer .wrap > .actions { max-width: none; margin-top: 1.5rem; }
 
 /* Something the company still has to supply */
+.label-wrap { padding-block: 0 var(--space); }
+.label-note { max-width: 60rem; padding: .875rem 1.25rem; border-left: .5rem solid var(--red); background: var(--pale); font-weight: 700; }
+.label-wrap + .band:not(.tone-pale, .offer) { padding-top: 0; }
 .placeholder-wrap { padding-bottom: var(--space); }
 .tone-pale + .placeholder-wrap { padding-top: var(--space); }
 .placeholder { max-width: 60rem; padding: 1rem 1.25rem; border: 2px dashed #9a6700; border-radius: var(--radius); }
