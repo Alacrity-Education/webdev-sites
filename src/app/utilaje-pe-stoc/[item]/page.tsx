@@ -35,7 +35,7 @@ export default async function StockPage({ params }: Args) {
           <Link href="/utilaje-pe-stoc">Utilaje pe stoc</Link> <span aria-hidden="true">/</span> <Link href={`/utilaje-pe-stoc#${c.slug}`}>{c.label}</Link>
         </p>
         <div className="machine-top">
-          <div className="gallery" data-count={rest.length}>
+          <div className={first!.width < 600 ? 'gallery small' : 'gallery'}>
             <Picture media={first!} priority />
             {rest.length > 0 && (
               <div>

@@ -19,7 +19,7 @@ export const SpecTable: React.FC<{ spec: Spec; label: string }> = ({ spec, label
         </dl>
       ) : (
         <div aria-label={name} className="scroll" role="region" tabIndex={0}>
-          <table>
+          <table className={spec.head.length < 5 ? 'few' : undefined}>
             <caption className="sr">{name}</caption>
             <thead>
               <tr>
@@ -41,7 +41,7 @@ export const SpecTable: React.FC<{ spec: Spec; label: string }> = ({ spec, label
                     {r[0]}
                   </th>
                   {r.slice(1).map((c, j) => (
-                    <td data-label={spec.head[j + 1]} key={j}>
+                    <td data-empty={c === '–' || undefined} data-label={spec.head[j + 1]} key={j}>
                       {c}
                     </td>
                   ))}
