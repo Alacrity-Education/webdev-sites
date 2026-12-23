@@ -25,7 +25,7 @@ The order and labels of the bar are the original ones. Servicii and Medicina mun
 
 - Opening hours of the building, laboratory, optics shop and permanence centre; Saturday hours.
 - Hours for general medicine, homeopathy and work psychology (listed by floor, without a schedule).
-- Prices, list of lab tests, preparation for tests, how results are given.
+- Who runs the laboratory now and its address; prices, list of lab tests, preparation for tests, how results are given.
 - Home care: area, conditions, price, and which investigations are done at home.
 - Titles of the doctors, company details, the ISO standard and its date.
 
@@ -34,7 +34,8 @@ The order and labels of the bar are the original ones. Servicii and Medicina mun
 - Doctors' hours are the published ones. The official pages carry no date, so every place asks visitors to phone first.
 - "CAS" marks the five cabinets whose page says "Decontare CAS cu bilet de trimitere de la medicul de familie".
 - The official item "Chirurgie" opens the schedule of the ultrasound cabinet. The home list says "Chirurgie Generala/Echografie", so both words are shown.
-- Fields of the laboratory and goods in the optics shop come from the signs in the clinic's photos 1 and 2, which have no date. The laboratory sign is small: check it.
+- Goods in the optics shop come from the sign in the clinic's photo 2, which has no date. The fields on the laboratory sign (photo 1) are too small to read for certain, so they are not listed.
+- Laboratory: the history page speaks of the clinic's own laboratory since April 2009, while the newer list of services (August 2025) sends to Prolife Diagnostics Roman. The page names both and asks visitors to phone; the address of the laboratory is not linked until the clinic confirms it.
 - Names of the staff are written as the clinic writes them. Staff numbers from 2008-2009 are left out.
 - Spelling corrected: Pneomologie, Echografie, missing diacritics.
 

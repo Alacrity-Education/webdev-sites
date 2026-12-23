@@ -52,7 +52,7 @@ export const Contact: React.FC<SectionProps & { short?: boolean }> = async ({ sh
       </dl>
       {!short && (
         <Source>
-          Din <A href={official.contact}>pagina de contact</A> a clinicii, citită la {checked}. Acolo găsiți și formularul prin care îi puteți scrie.
+          Din <A href={official.contact}>pagina de contact</A> a clinicii, citită la {checked}. Acolo găsiți și formularul prin care îi puteți scrie; clinica anunță că răspunde în cel mult 24 de ore, în limita posibilităților.
         </Source>
       )}
     </Section>
