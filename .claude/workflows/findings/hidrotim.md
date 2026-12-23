@@ -1,6 +1,6 @@
 # hidrotim (HIDROTIM SA, hydromechanical equipment, Timișoara)
 
-Source: https://hidrotim.ro/ (four pages in Romanian, four in English), read on 23 December 2026.
+Source: https://hidrotim.ro/ (four pages in Romanian, four in English).
 Photos: 14 linked from there. Changed copies in git: the logo, redrawn as SVG
 from the firm's own files (`public/images/logo-hidrotim*.svg`, `public/favicon.svg`).
 
@@ -25,21 +25,16 @@ Flat in the original, so flat here: same names and order.
 
 - What are the working hours?
 - Which ISO certificates are in force, with number and date?
-- What is the tonnage of the equipment designed for Porțile de Fier I, in total and for each side?
 - Who are the current contacts for offers and for technical questions?
 - Which works are newer, and in which years were the listed ones done? Are there photographs of them?
 - What do the wind units cover?
-- Which equipment do the photographs without a caption show, and where?
-- How should the places abroad be spelled (Donetk, Pescov, Ufaleiski, Vafreghan, Las Camariacos, Ghezende)?
-- Is the list of countries for export complete?
 
 ## Choices
 
-- Places abroad are spelled as published. The plant on the Olt is written Strejești.
-- The eight plants on the lower Olt and the equipment designed for them come from the English page and stand in both languages.
-- Management names, the tonnage of Porțile de Fier I and the photo of the building are left out until confirmed.
-- Photos without a caption in the original have none here; their alt texts say only what is visible.
-- The English list of equipment has "Lock gates" for "Porți", after "porți de ecluză" on the About page.
+- The eight plants on the lower Olt and the equipment designed for them stand in both languages.
+- Management names and the photo of the building are left out until confirmed.
+- Alt texts say only what is visible.
+- The English list of equipment has "Lock gates" for "Porți".
 - The map link searches for the address, and its label says so.
 
 ## Technical notes
