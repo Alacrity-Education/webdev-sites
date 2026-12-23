@@ -1,0 +1,103 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "title": "Servicii",
+    "description": "Vânzare și închiriere de echipamente, reumplere de cartușe laser și inkjet, întreținere, service la sediul clientului și buy back pentru copiatoare."
+  },
+  "hero": {
+    "title": "Servicii oferite",
+    "lead": "Pentru prețuri și programare, sunați la [0721 019 009](tel:+40721019009)."
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "items": [
+        {
+          "id": "vanzari",
+          "title": "Vânzări echipamente",
+          "text": "Vindem o gamă variată de echipamente de birou.",
+          "image": {
+            "$ref": "media/1"
+          },
+          "link": {
+            "label": "Vedeți soluțiile",
+            "href": "/solutii"
+          }
+        },
+        {
+          "id": "inchirieri",
+          "title": "Închirieri echipamente",
+          "text": "Aveți nevoie de un echipament doar pentru un eveniment sau nu vă permiteți să cumpărați unul nou?",
+          "image": {
+            "$ref": "media/2"
+          },
+          "link": {
+            "label": "Cum funcționează închirierea",
+            "href": "/solutii#inchiriere"
+          }
+        },
+        {
+          "id": "cartuse",
+          "title": "Reumplere cartușe laser",
+          "text": "Reîncărcări de cartușe pentru imprimanta laser, cu testare și livrare.",
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "id": "cartuse-inkjet",
+          "title": "Reumplere cartușe inkjet",
+          "text": "Cu cartușele reîncărcabile tipăriți cu până la 95% mai ieftin. Cereți prețul pentru modelul dumneavoastră.",
+          "image": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "id": "intretinere",
+          "title": "Întreținerea echipamentelor",
+          "text": "Noi avem grijă ca toate echipamentele dumneavoastră să funcționeze așa cum trebuie.",
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "id": "service",
+          "title": "Service la sediul clientului",
+          "text": "În cazul defectării unui echipament, doar sunați-ne și venim noi.",
+          "image": {
+            "$ref": "media/6"
+          }
+        },
+        {
+          "id": "consiliere",
+          "title": "Consiliere la cumpărarea unui echipament nou",
+          "text": "Sunați-ne și vă sfătuim în cumpărarea echipamentului.",
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "id": "buy-back",
+          "title": "Buy back copiatoare",
+          "text": "Veniți la noi cu echipamentul vechi și primiți discount pentru unul nou.",
+          "image": {
+            "$ref": "media/8"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0721 019 009",
+          "href": "tel:+40721019009"
+        },
+        {
+          "label": "Scrieți-ne",
+          "href": "/contact#mesaj"
+        }
+      ]
+    }
+  ]
+}

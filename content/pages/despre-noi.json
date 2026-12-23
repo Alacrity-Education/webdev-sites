@@ -1,0 +1,97 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "title": "Despre noi",
+    "description": "S.C. Best Copiers S.R.L. din Medgidia, înființată în 2006, vinde și repară echipamente de birou. Partenerii firmei."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Bine ați venit!"
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "S.C. Best Copiers S.R.L.",
+      "intro": [
+        "Societatea a fost înființată în anul 2006 și are ca obiect de activitate comercializarea și repararea echipamentelor de birou: copiatoare, imprimante, reumpleri de cartușe."
+      ],
+      "items": [
+        {
+          "label": "Înființată",
+          "value": "2006"
+        },
+        {
+          "label": "Sediu",
+          "value": "Bd. Independenței nr. 49, bl. 41, sc. A, parter\nMedgidia, județul Constanța"
+        },
+        {
+          "label": "Director",
+          "value": "Ovidiu Nicolae"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate soluțiile",
+          "href": "/solutii"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "partners",
+      "title": "Parteneri",
+      "tone": "pale",
+      "items": [
+        {
+          "name": "Konica Minolta",
+          "kind": "Partener autorizat",
+          "href": "https://www.konicaminolta.ro/",
+          "image": {
+            "$ref": "media/11"
+          }
+        },
+        {
+          "name": "FTnet Development",
+          "kind": "Partener, servicii IT",
+          "href": "https://www.ftnet.ro/",
+          "image": {
+            "$ref": "media/12"
+          }
+        },
+        {
+          "name": "Network Systems Solutions",
+          "kind": "Partener autorizat",
+          "href": "https://net-sys.ro/",
+          "image": {
+            "$ref": "media/13"
+          }
+        },
+        {
+          "name": "Canon",
+          "kind": "Dealer autorizat",
+          "href": "https://www.canon.com/",
+          "image": {
+            "$ref": "media/14"
+          }
+        },
+        {
+          "name": "Hewlett-Packard",
+          "kind": "Dealer autorizat",
+          "href": "https://www.hp.com/",
+          "image": {
+            "$ref": "media/15"
+          }
+        }
+      ],
+      "intro": [
+        "Pentru autorizările valabile acum, sunați la [0721 019 009](tel:+40721019009)."
+      ]
+    }
+  ]
+}

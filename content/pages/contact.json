@@ -1,107 +1,73 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Best Copiers, Bd. Independenței nr. 49, bl. 41, sc. A, parter, Medgidia, județul Constanța. Telefon 0721 019 009, office@bestcopiers.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Suntem în Medgidia, pe Bd. Independenței. Sunați înainte să veniți.",
+    "actions": [
+      {
+        "label": "Sunați: 0721 019 009",
+        "href": "tel:+40721019009"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@bestcopiers.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Locația noastră",
+      "items": [
+        {
+          "label": "Adresă",
+          "value": "Bd. Independenței nr. 49, bl. 41, sc. A, parter\nMedgidia, județul Constanța\n[Harta locului](https://www.google.com/maps/search/?api=1&query=44.256256%2C28.263316)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0721 019 009](tel:+40721019009)\n[0762 662 441](tel:+40762662441)"
+        },
+        {
+          "label": "Fix și fax",
+          "value": "[0241 818 137](tel:+40241818137)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@bestcopiers.ro](mailto:office@bestcopiers.ro)"
+        },
+        {
+          "label": "Director",
+          "value": "Ovidiu Nicolae"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele în care este deschis."
+    },
+    {
+      "blockType": "facts",
+      "id": "mesaj",
+      "tone": "pale",
+      "title": "Contact direct",
+      "intro": [
+        "Scrieți-ne numele, telefonul și mesajul dumneavoastră. Pentru un echipament sau un cartuș, treceți și modelul."
+      ],
+      "items": [],
+      "actions": [
+        {
+          "label": "Scrieți mesajul",
+          "href": "mailto:office@bestcopiers.ro?subject=Mesaj%20pentru%20Best%20Copiers&body=Nume%3A%0D%0ATelefon%3A%0D%0AMesaj%3A%0D%0A"
+        }
+      ]
+    }
+  ]
 }
