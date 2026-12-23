@@ -14,8 +14,8 @@ Source: http://veerall.ro/, read on 23 December 2026. Romanian only, as the orig
 | Distributie, Erik & Krauss | `/distributie/utilaje` |
 | Distributie, Sinax | `/distributie/plase-de-tantari` |
 | Feronerie, Delta Aluminium, Roto, VBH (named on the front page and in Despre noi) | `/distributie#feronerie` |
-| Comenzi | `/comenzi`: phone, e-mail, fax, and what to write for each group, with an e-mail already started |
-| Cariera | `/contact#cariera`, linked in the footer |
+| Comenzi | `/comenzi`: phone, e-mail, fax, and what to write for each group (hardware included), with an e-mail already started |
+| Cariera | `/contact#cariera`, in the menu and in the footer |
 | Contact | `/contact` |
 | Despre noi (linked from the front page) | `/#despre-noi` |
 
@@ -24,6 +24,7 @@ Source: http://veerall.ro/, read on 23 December 2026. Romanian only, as the orig
 - Which brands and models are on offer now, and for which of them is VeerAll the importer?
 - Which hardware does it sell, and which products from Delta Aluminium, Roto and VBH?
 - What does each Erik & Krauss machine do? Is the last model called A-550 or AT-550?
+- Do the published figures of each machine, A-410 included, still apply?
 - In which unit are the sizes of the Sinax accessories (17x25, 10x20, 17x42)?
 - Does the photo of the 60 mm profile show ECOLINE60 or LINE60?
 - Opening hours, prices, minimum order, payment, delivery area and terms, open positions?

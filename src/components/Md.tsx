@@ -10,6 +10,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,4}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/(Duma-|\bA-)(?=Board|Frame|\d)/g, '$1\u2060')
     .replace(/(\d)([-/])(?=\d)/g, '$1$2\u2060')
     .replace(/(\d) (?=(?:mm|kW|V|Hz|bar|kg|°C|camere)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/((?:nr\.|cod|Str\.)) (?=[\d\p{L}])/gu, '$1\u00a0')

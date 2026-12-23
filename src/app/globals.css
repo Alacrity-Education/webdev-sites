@@ -227,7 +227,8 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; }
 .offer > li { display: grid; gap: .875rem; align-content: start; padding-top: 1rem; border-top: 3px solid var(--orange); }
 .offer .btn { justify-self: start; margin-top: .5rem; }
 @media (min-width: 36rem) { .offer { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 64rem) { .offer { grid-template-columns: repeat(4, minmax(0, 1fr)); } .offer > li { grid-template-rows: auto 1fr auto; } }
+@media (min-width: 52rem) { .offer { grid-template-columns: repeat(3, minmax(0, 1fr)); } .offer > li { grid-template-rows: auto 1fr auto; } }
+@media (min-width: 74rem) { .offer { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
 
 /* Contact */
 .contact { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem clamp(1.5rem, 4vw, 4rem); }
@@ -238,12 +239,14 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; }
 .visit { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(2rem, 5vw, 5rem); align-items: center; }
 .visit .address > * { display: block; }
 .visit figure { min-width: 0; }
-.map { position: relative; overflow: hidden; }
+.map { position: relative; overflow: hidden; container-type: inline-size; }
 .map img { width: 100%; }
 .map-pin { position: absolute; left: 55%; top: 58%; transform: translate(-50%, 0); margin-top: 6.5%; padding: .25rem .625rem; background: var(--ink); color: #fff; font-size: 1rem; font-weight: 700; line-height: 1.3; white-space: nowrap; }
 .map-street { position: absolute; color: var(--muted); font-size: 1rem; line-height: 1; white-space: nowrap; }
 .map-p { left: 9%; top: 60%; rotate: -8.4deg; }
 .map-s { left: 71.5%; top: 41%; rotate: -83deg; transform-origin: 0 0; }
+/* Too low a map for the upright name: write it level, to the left of the street. */
+@container (max-width: 38rem) { .map-s { left: auto; right: 32%; top: 9%; rotate: none; padding: .125rem .25rem; background: #f0eeec; } }
 @media (min-width: 56rem) { .visit { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); } }
 
 /* Something the company still has to supply */
