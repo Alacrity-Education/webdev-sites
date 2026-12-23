@@ -40,3 +40,7 @@ The original menu is flat, so this one is flat too.
 - With one photo of 1800 x 400 px, a full-width band at most 400 px tall stays sharp. A flat panel standing on its lower edge gives the first screen its height.
 - Three menu items can lead to one page: `SiteMenu` marks only the item without `#`.
 - A logo with thin strokes at the edge of its file looks cut when traced: add a few units to the `viewBox`.
+
+## Questions for the company
+
+- Which address is right: Str. Mioriței 153, Botiz, or the one on the 2013 certificates?
