@@ -1,6 +1,6 @@
 import React from 'react'
 import table from '../../content/catalog/cianoacrilati.json'
-import type { Lang } from '@/i18n'
+import { type Lang, T } from '@/i18n'
 
 /** Fourteen cyanoacrylate adhesives side by side. On phones each row becomes a small list, so no figure is hidden. */
 export const CyanoTable: React.FC<{ lang: Lang }> = ({ lang }) => {
@@ -8,6 +8,7 @@ export const CyanoTable: React.FC<{ lang: Lang }> = ({ lang }) => {
   return (
     <section className="band wrap stack" id="tabel">
       <h2>{title}</h2>
+      <p>{T[lang].confirm}</p>
       <table className="compare">
         <thead>
           <tr>
@@ -25,7 +26,7 @@ export const CyanoTable: React.FC<{ lang: Lang }> = ({ lang }) => {
               {[...r.slice(1), use[i]!].map((v, k) =>
                 v ? (
                   <td data-label={columns[k + 1]} key={k}>
-                    {lang === 'de' ? v.replace(/^Etil$/, 'Ethyl').replace(/^Metil$/, 'Methyl') : v}
+                    {lang === 'de' ? v.replace(/^Etil$/, 'Ethyl').replace(/^Metil$/, 'Methyl').replace(/^cca\. /, 'ca. ') : v}
                   </td>
                 ) : (
                   <td className="empty" key={k} />

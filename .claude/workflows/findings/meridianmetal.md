@@ -34,6 +34,9 @@ Source: https://meridianmetal.ro/ (Romanian and German, read on 23 December 2026
 - Which manufacturer's names may be shown beside the LOS, MCL, NM and RGD articles?
 - Which flammability class does LOS 9100 have?
 - Which temperature ranges and yields apply to LOS 105, LOS 207, LOS 415, LOS 430, NM 3120, NM 3260 and NM 3330?
+- Which temperature ranges apply to LOS 420, LOS 425, LOS 435, LOS 445, LOS 450, LOS 455, LOS 478, LOS 480 and LOS 492?
+- Which contents do the sets LOS 379 and LOS 384 and the bottle LOS 12-200 have?
+- Is the product "Adeziv sticlă / metal" LOS 302 or NM 3330, and which article number does the 114 g tube of LOS 362 HT have?
 - Is the fax still in use?
 
 ## Choices
@@ -43,7 +46,7 @@ Source: https://meridianmetal.ro/ (Romanian and German, read on 23 December 2026
 - Texts are the company's, with Romanian diacritics and split words repaired. Temperature, colour, pH, dilution, smell and yield were taken out of the text into labelled lines. Packaging is translated into Romanian.
 - Large categories are divided into groups by use (our own division, `groups` in `content/catalog`).
 - LOS 207 and LOS 105 use the lower temperature limit of the German page. LOS 214 (DIN 4102 class B1) is worded as on the German page.
-- A request to phone first for stock, price and technical data stands at the top of every category.
+- A request to phone first for stock, price and technical data stands at the top of every category, and again above the cyanoacrylate table and the temperature chart, which links open directly.
 
 ## Notes for the next site
 
