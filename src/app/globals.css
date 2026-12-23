@@ -66,6 +66,8 @@ figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-heigh
   .site-header .sm { font-size: 1.0625rem; }
 }
 
+@media (max-width: 374.98px) { .header-row { gap: .625rem; } .brand .logo { width: 7.5rem; } }
+
 /* First screens */
 .hero { padding-top: clamp(1.75rem, 3.2vw, 2.75rem); padding-bottom: var(--space); }
 .hero-text > div > * + *, .hero-text h1 + div { margin-top: 1.125rem; }
