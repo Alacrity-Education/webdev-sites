@@ -1,0 +1,193 @@
+/* Colours from the company's own material: the navy of its logo tile for text, buttons and flat areas,
+   and one accent, the yellow of gas pipes. Motif: one pipe, thin lines while it is a plan, yellow once built. */
+:root {
+  --navy: #000378;
+  --navy-2: #2a2fa8;
+  --ink: #14163a;
+  --pale: #f1f2f8;
+  --yellow: #ffc800;
+  --line: #cfd2e4;
+  --muted: #50537a;
+  --header: 5rem;
+  --gutter: clamp(1.125rem, 4vw, 3.5rem);
+  --space: clamp(3rem, 5.5vw, 5.25rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + .5rem); -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fff; color: var(--ink); font: 400 1.125rem/1.55 var(--f-sans), Arial, sans-serif; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+img { display: block; max-width: 100%; height: auto; background: var(--line); }
+h1, h2, h3 { color: var(--navy); font-weight: 800; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(2.25rem, 4.6vw, 3.875rem); line-height: 1.04; letter-spacing: -.025em; }
+h2 { font-size: clamp(1.625rem, 2.7vw, 2.25rem); letter-spacing: -.015em; }
+h3 { font-size: 1.3125rem; line-height: 1.25; }
+p { text-wrap: pretty; }
+:where(a:not(.sm a)) { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
+:where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.tone-navy :focus-visible { outline-color: var(--yellow); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.wrap { width: min(100% - 2 * var(--gutter), 76rem); margin-inline: auto; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 90; background: #fff; padding: .75rem 1rem; }
+.skip:focus { top: 1rem; }
+.lead { font-size: clamp(1.1875rem, 1.6vw, 1.375rem); line-height: 1.45; }
+.ext { font-size: .85em; }
+a[href^='tel:'] { white-space: nowrap; }
+
+/* Logo */
+.logo { display: inline-flex; align-items: center; gap: .75rem; }
+.logo svg { flex: none; }
+.logo-tile { fill: var(--navy); }
+.logo-name { color: var(--navy); font-size: 1.375rem; font-weight: 800; line-height: 1.05; letter-spacing: -.01em; }
+.logo-name span { display: block; font-weight: 400; }
+
+/* Buttons */
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .5rem 1.375rem; border: 2px solid var(--navy); background: var(--navy); color: #fff; font: inherit; font-weight: 600; line-height: 1.25; text-decoration: none; }
+.btn:hover { background: var(--navy-2); border-color: var(--navy-2); }
+.btn-line { background: transparent; color: var(--navy); }
+.btn-line:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
+.tone-navy .btn { background: var(--yellow); border-color: var(--yellow); color: var(--navy); }
+.tone-navy .btn:hover { background: #fff; border-color: #fff; }
+
+/* Header */
+.site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+.header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header); }
+.brand { flex: none; margin-right: auto; text-decoration: none; }
+.site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--navy); --sm-button: var(--navy); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: 0; }
+.sm-cta { margin-left: .75rem; }
+.sm-cta a { white-space: nowrap; }
+.sm-burger { min-width: 6.25rem; }
+.call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: var(--navy); color: #fff; }
+.call:hover { background: var(--navy-2); }
+@media (min-width: 1024px) { .call { display: none; } }
+@media (max-width: 1023.98px) { .sm-cta { margin-left: 0; } }
+@media (max-width: 374.98px) { .header-row { gap: .5rem; } .site-header .logo { gap: .5rem; } .site-header .logo svg { width: 40px; height: 40px; } .site-header .logo-name { font-size: 1.0625rem; } }
+
+/* First screens */
+.hero .lead { margin-top: 1.25rem; }
+.hero .actions { margin-top: 1.75rem; }
+.hero-page { position: relative; background: var(--pale); padding-block: clamp(2.25rem, 4vw, 3.5rem) calc(clamp(2.25rem, 4vw, 3.5rem) + 1rem); }
+.hero-page .hero-text { max-width: 42rem; }
+.hero-page .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(2rem, 5vw, 5rem); align-items: center; }
+@media (min-width: 48rem) { .hero-page .hero-grid:has(.photo) { grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); } }
+/* The pipe under the title of every inner page: a plan on the left, built on the right. */
+.pipe-line { position: absolute; inset: auto 0 0; height: 1rem; border-block: 2px solid var(--navy); background: #fff; }
+.pipe-line::after { content: ''; position: absolute; inset: -2px 0 -2px 60%; background: var(--yellow); }
+
+.hero-home { position: relative; overflow: hidden; }
+.hero-home .wrap { position: relative; z-index: 1; }
+.pipe-drawing { display: block; overflow: visible; }
+.pd-navy { fill: var(--navy); }
+.pd-ground { fill: #00024f; }
+.pd-pipe { fill: none; stroke: var(--yellow); stroke-width: 48; }
+.pd-steel { fill: #dfe2ee; }
+.pd-seam { fill: none; stroke: #7d82a8; stroke-width: 3; }
+.pd-plan path { fill: none; stroke: var(--navy); stroke-width: 2; }
+.pd-plan .pd-paper { fill: #fff; }
+.pd-plan .pd-axis { stroke-width: 1.5; stroke-dasharray: 22 6 4 6; }
+.pipe-drawing text { font-size: 24px; font-weight: 600; }
+.pd-t1 { fill: var(--navy); }
+.pd-t2 { fill: #fff; }
+@media (max-width: 1023.98px) {
+  .hero-home { padding-top: 2.25rem; }
+  /* --w: width of the whole drawing; --c: the point of it that stands in the middle of the screen. */
+  .pipe-drawing { --w: max(56rem, 118vw); --c: .7; width: var(--w); margin: calc(2rem - var(--w) * .041) 0 0 calc(50% - var(--w) * var(--c)); }
+  /* The drawing may run past the sides of the screen, but not up behind the text. Its empty top is cut off. */
+  .pipe-drawing { clip-path: inset(9% -200vw 0); }
+}
+@media (max-width: 559.98px) { .pipe-drawing { --w: 200vw; --c: .72; } .pipe-drawing text { font-size: 34px; } }
+@media (min-width: 1024px) {
+  .hero-home { height: 41.25rem; padding-top: 4rem; }
+  .hero-home .hero-text { width: 53%; max-width: 38rem; }
+  .pipe-drawing { position: absolute; bottom: 0; left: calc(50% - 45rem); width: 90rem; height: 41.25rem; }
+}
+@media (min-width: 1024px) and (max-width: 1279.98px) { .hero-home .hero-text { width: 50%; } .pipe-drawing { left: calc(50% - 50.25rem); } h1 { font-size: 3rem; } }
+
+/* Sections */
+.band { padding-block: var(--space); }
+.band:not(.tone-pale, .tone-navy) + .band:not(.tone-pale, .tone-navy), .placeholder-wrap + .band:not(.tone-pale, .tone-navy) { padding-top: 0; }
+.tone-pale { background: var(--pale); }
+.tone-navy { background: var(--navy); color: #fff; }
+.tone-navy :is(h2, h3) { color: #fff; }
+.stack > * + * { margin-top: 2rem; }
+.section-head { max-width: 45rem; min-width: 0; }
+.section-head > * + *, .prose > * + * { margin-top: .875rem; }
+.prose > .actions { margin-top: 1.5rem; }
+.stack-s > * + * { margin-top: 1rem; }
+.stack-s > .actions { margin-top: 1.5rem; }
+.note { max-width: 45rem; color: var(--muted); }
+
+/* Heading on the left, content on the right */
+.group { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 60rem) { .group { grid-template-columns: minmax(0, 24rem) minmax(0, 42rem); justify-content: space-between; gap: 3rem; } }
+
+/* Photos: the originals are small, so they stay near their own width */
+.photo { max-width: 30rem; }
+.hero-page .photo { max-width: 20rem; }
+.photo img { width: 100%; }
+.photo figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-height: 1.4; }
+
+/* Authorities */
+.domains { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr)); }
+.domains li { padding-top: 1rem; border-top: 2px solid var(--navy); }
+.domains h3 { font-size: 1.625rem; letter-spacing: -.01em; }
+.domains p { margin-top: .625rem; }
+
+/* Branches off one pipe */
+.branches-grid { display: grid; gap: 2.5rem clamp(2rem, 6vw, 6rem); grid-template-columns: minmax(0, 1fr); align-items: center; }
+@media (min-width: 56rem) { .branches-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 30rem); } }
+.branches { border-left: 14px solid var(--yellow); }
+.branches li { position: relative; padding: .6875rem 0 .6875rem 4rem; color: var(--navy); font-size: clamp(1.1875rem, 1.7vw, 1.4375rem); font-weight: 600; line-height: 1.3; }
+.branches li::before { content: ''; position: absolute; left: 0; top: calc(.6875rem + .65em - 4px); width: 2.5rem; height: 8px; background: var(--yellow); }
+.branches li::after { content: ''; position: absolute; left: 2.5rem; top: calc(.6875rem + .65em - 10px); width: 5px; height: 20px; background: var(--navy); }
+
+/* Reasons */
+.reasons { display: grid; gap: 2.25rem clamp(1.5rem, 3vw, 2.5rem); grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
+.reasons li { max-width: 24rem; }
+.reasons img { width: 100%; aspect-ratio: 8 / 5; object-fit: cover; }
+.reasons h3 { margin-top: 1rem; }
+.reasons p { margin-top: .5rem; }
+
+/* Rows of text */
+.points li { padding-block: .875rem; border-top: 1px solid #b9bdd8; color: var(--navy); font-size: 1.375rem; font-weight: 600; line-height: 1.3; }
+.points-small li { color: inherit; font-size: 1.1875rem; font-weight: 400; line-height: 1.45; padding-block: .6875rem; }
+.points ~ .note, .points ~ .actions { margin-top: 1.25rem; }
+
+/* Contact on navy */
+.contact-groups { display: grid; gap: 2rem 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.contact-groups h3 { margin-bottom: .5rem; padding-top: 1rem; border-top: 2px solid var(--yellow); }
+.contact-groups p { padding-block: .1875rem; }
+
+/* Rows of facts */
+.facts { max-width: 60rem; }
+.facts > div { display: grid; gap: .125rem 1.5rem; padding-block: .75rem; border-top: 1px solid #b9bdd8; }
+.facts > div:last-child { border-bottom: 1px solid #b9bdd8; }
+.facts dt { color: var(--navy); font-weight: 600; }
+.facts dd { grid-column: -2 / -1; overflow-wrap: anywhere; }
+@media (min-width: 40rem) { .facts > div { grid-template-columns: 14rem minmax(0, 1fr); } }
+
+/* Something the company still has to supply */
+.placeholder-wrap { padding-bottom: var(--space); }
+.placeholder-wrap + .placeholder-wrap { margin-top: calc(1.25rem - var(--space)); }
+.tone-pale + .placeholder-wrap { padding-top: var(--space); }
+.placeholder { max-width: 60rem; padding: 1.25rem 1.5rem; border: 2px dashed #8b90b8; }
+.placeholder h2 { margin-bottom: .375rem; font-size: 1.3125rem; letter-spacing: 0; }
+
+/* Footer */
+.site-footer { padding-block: 3rem 2rem; font-size: 1.0625rem; }
+.tone-pale + .site-footer, main:has(> :is(.placeholder-wrap, .hero):last-child) + .site-footer { border-top: 1px solid var(--line); }
+.footer-grid { display: grid; gap: 2.25rem 3rem; }
+.site-footer address { font-style: normal; }
+.site-footer address strong { display: block; margin: 1.25rem 0 .375rem; font-weight: 600; }
+.site-footer address a { display: inline-block; padding-block: .1875rem; }
+.site-footer h2 { margin-bottom: .25rem; font-size: 1.1875rem; letter-spacing: 0; }
+.site-footer nav a { display: inline-block; padding-block: .25rem; line-height: 1.35; text-decoration-color: transparent; }
+.site-footer nav a:hover { text-decoration-color: currentColor; }
+.footer-notice { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+@media (min-width: 40rem) { .footer-grid { grid-template-columns: repeat(3, auto); justify-content: space-between; } .footer-grid address { grid-column: 1 / -1; } }
+@media (min-width: 64rem) { .footer-grid { grid-template-columns: 1fr auto auto auto; gap: 2rem 4rem; } .footer-grid address { grid-column: auto; } }

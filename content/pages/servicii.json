@@ -1,0 +1,148 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Proiectare și execuție de instalații, dirigenție de șantier și consultanță. Domeniile în care este autorizată firma Instal 5F Construct."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "Proiectare, consultanță și execuție în instalații și construcții.",
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact"
+      }
+    ],
+    "photo": {
+      "image": {
+        "$ref": "media/3"
+      },
+      "caption": "Dulap de gaze. Imagine de pe site-ul firmei."
+    }
+  },
+  "layout": [
+    {
+      "blockType": "points",
+      "id": "instalatii",
+      "small": true,
+      "title": "Proiectare și execuție instalații",
+      "items": [
+        "Gaze naturale",
+        "Instalații termice",
+        "Instalații sanitare",
+        "Alimentare cu apă",
+        "Branșamente de apă",
+        "Hidranți interiori și exteriori",
+        "Racorduri canalizare",
+        "Canalizare exterioară",
+        "Instalații electrice interioare",
+        "Aer condiționat și ventilație"
+      ]
+    },
+    {
+      "blockType": "points",
+      "id": "dirigentie",
+      "small": true,
+      "tone": "pale",
+      "title": "Dirigenție de șantier",
+      "items": [
+        "Instalații electrice interioare",
+        "Instalații de gaze naturale"
+      ]
+    },
+    {
+      "blockType": "points",
+      "id": "consultanta",
+      "small": true,
+      "title": "Consultanță și verificare",
+      "items": [
+        "Consultanță pentru dezvoltatorii de parcuri industriale și imobiliare",
+        "Management și consultanță tehnică",
+        "Verificare proiecte"
+      ]
+    },
+    {
+      "blockType": "domains",
+      "id": "autorizatii",
+      "tone": "pale",
+      "title": "Autorizații",
+      "intro": [
+        "Firma este autorizată în următoarele domenii."
+      ],
+      "items": [
+        {
+          "name": "ANRE, gaze",
+          "scope": [
+            "Proiectare instalații și sisteme de distribuție gaze naturale",
+            "Execuție instalații de gaze naturale"
+          ]
+        },
+        {
+          "name": "ANRE, electrice",
+          "scope": [
+            "Proiectare instalații și sisteme de distribuție energie electrică"
+          ]
+        },
+        {
+          "name": "IGSU",
+          "scope": [
+            "Proiectare instalații de stingere incendiu",
+            "Proiectare instalații de detecție și semnalizare incendiu"
+          ]
+        },
+        {
+          "name": "ISCIR",
+          "scope": [
+            "Verificarea ISCIR a proiectelor de instalare"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "Numerele autorizațiilor",
+      "text": "numărul, gradul și valabilitatea fiecărei autorizații ANRE, IGSU și ISCIR. Până atunci, cereți-le la [0256 242 164](tel:+40256242164)."
+    },
+    {
+      "blockType": "contact",
+      "title": "Putem trece la treabă?",
+      "text": [
+        "Spuneți-ne ce instalație vă trebuie și unde este lucrarea."
+      ],
+      "groups": [
+        {
+          "title": "Oferte de preț",
+          "lines": [
+            "[0256 242 164](tel:+40256242164)",
+            "[0728 326 682](tel:+40728326682)",
+            "[smq@instal5f.ro](mailto:smq@instal5f.ro)"
+          ]
+        },
+        {
+          "title": "Informații generale",
+          "lines": [
+            "[0256 242 164](tel:+40256242164)",
+            "[0722 645 128](tel:+40722645128), [0720 280 801](tel:+40720280801)",
+            "[office@instal5f.ro](mailto:office@instal5f.ro)"
+          ]
+        },
+        {
+          "title": "Punct de lucru",
+          "lines": [
+            "Str. Mircea cel Bătrân nr. 5, Timișoara",
+            "Luni–vineri, 8:00–17:00",
+            "Sunați înainte de vizită."
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate datele de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}

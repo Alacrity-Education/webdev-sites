@@ -1,107 +1,56 @@
 {
-  "id": 21,
+  "id": 4,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Telefon, e-mail, adresă și program: Instal 5F Construct, Str. Mircea cel Bătrân nr. 5, Timișoara."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă de preț, sunați sau scrieți-ne ce instalație vă trebuie și unde este lucrarea.",
+    "actions": [
+      {
+        "label": "Sunați: 0256 242 164",
+        "href": "tel:+40256242164"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@instal5f.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Telefon și e-mail",
+      "items": [
+        {
+          "label": "Oferte de preț",
+          "value": "Tel/Fax: [0256 242 164](tel:+40256242164)\nMobil: [0728 326 682](tel:+40728326682)\nE-mail: [smq@instal5f.ro](mailto:smq@instal5f.ro)"
+        },
+        {
+          "label": "Informații generale",
+          "value": "Tel/Fax: [0256 242 164](tel:+40256242164)\nMobil: [0722 645 128](tel:+40722645128)\nMobil: [0720 280 801](tel:+40720280801)\nE-mail: [office@instal5f.ro](mailto:office@instal5f.ro)\nE-mail: [instal5f@gmail.com](mailto:instal5f@gmail.com)"
+        }
+      ],
+      "note": "Datele sunt cele de pe prima pagină a site-ului firmei. Celelalte pagini dau pentru oferte [office@instal5f.ro](mailto:office@instal5f.ro) și [0722 645 128](tel:+40722645128)."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Adresă și program",
+      "items": [
+        {
+          "label": "Punct de lucru",
+          "value": "Str. Mircea cel Bătrân nr. 5, Timișoara\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+Mircea+cel+B%C4%83tr%C3%A2n+5%2C+Timi%C8%99oara)"
+        },
+        {
+          "label": "Program",
+          "value": "Luni–vineri, 8:00–17:00"
+        }
+      ],
+      "note": "Sunați înainte de vizită: adresa și programul sunt publicate fără dată, iar harta de pe site-ul firmei arată alt loc, Str. Ioan Plavișin nr. 7A."
+    }
+  ]
 }
