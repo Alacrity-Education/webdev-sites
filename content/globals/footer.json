@@ -1,310 +1,66 @@
 {
-  "id": 7,
-  "navColumns": [
+  "name": "Tricorp Events",
+  "text": [
+    "Strada Calea Chișinăului nr. 23, Iași",
+    "Mobil: [0722 580 683](tel:+40722580683)",
+    "Tel/Fax: [0232 215 911](tel:+40232215911)",
+    "E-mail: [office@tricorp-events.ro](mailto:office@tricorp-events.ro)"
+  ],
+  "groups": [
     {
-      "id": "6abfbe2aa022a5579f299ad6",
-      "title": "NGO",
+      "title": "Echipamente",
       "links": [
         {
-          "id": "6abfbe58a022a5579f299adc",
-          "download": false,
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/3"
-              }
-            },
-            "url": null,
-            "label": "About us"
-          }
+          "label": "Toate echipamentele",
+          "href": "/echipamente"
         },
         {
-          "id": "6abfbe61a022a5579f299add",
-          "download": false,
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/5"
-              }
-            },
-            "url": null,
-            "label": "Meet the Team"
-          }
+          "label": "Sunet",
+          "href": "/echipamente/sunet"
         },
         {
-          "id": "6abfbe71a022a5579f299adf",
-          "download": false,
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/21"
-              }
-            },
-            "url": null,
-            "label": "Contact us"
-          }
+          "label": "Lumini",
+          "href": "/echipamente/lumini"
+        },
+        {
+          "label": "Scenotehnică",
+          "href": "/echipamente/scenotehnica"
+        },
+        {
+          "label": "Video / Multimedia",
+          "href": "/echipamente/multimedia"
+        },
+        {
+          "label": "Electrice",
+          "href": "/echipamente/electrice"
         }
       ]
     },
     {
-      "id": "6abfbe3fa022a5579f299ad7",
-      "title": "Projects",
+      "title": "Pagini",
       "links": [
         {
-          "id": "6abfbefba022a5579f299ae0",
-          "download": false,
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/13"
-              }
-            },
-            "url": null,
-            "label": "Alacrity AirBox V2"
-          }
+          "label": "Acasă",
+          "href": "/"
         },
         {
-          "id": "6abfbf17a022a5579f299ae2",
-          "download": false,
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/19"
-              }
-            },
-            "url": null,
-            "label": "Alacrity Center for Culture and Technology"
-          }
+          "label": "Galerie",
+          "href": "/galerie"
         },
         {
-          "id": "6abfbf03a022a5579f299ae1",
-          "download": false,
-          "link": {
-            "type": "custom",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/1"
-              }
-            },
-            "url": "https://wiki.alacrity.ro/en/Projects/spinspinspin",
-            "label": "SPINSPINSPIN"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6abfbe43a022a5579f299ad8",
-      "title": "Events",
-      "links": [
-        {
-          "id": "6acfb4b89bddb5f15a3b0484",
-          "download": false,
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/23"
-              }
-            },
-            "url": null,
-            "label": "Events Archive"
-          }
+          "label": "Noutăți",
+          "href": "/noutati"
         },
         {
-          "id": "6abfbf31a022a5579f299ae4",
-          "download": false,
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/26"
-              }
-            },
-            "url": null,
-            "label": "Ecocrafting"
-          }
+          "label": "Cariere",
+          "href": "/cariere"
         },
         {
-          "id": "6abfbf23a022a5579f299ae3",
-          "download": false,
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/14"
-              }
-            },
-            "url": null,
-            "label": "AirBox Bootcamp"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6ae37c57c9e1bc0001cd2686",
-      "title": "Contribute",
-      "links": [
-        {
-          "id": "6ae37c57c9e1bc0001cd2680",
-          "download": false,
-          "link": {
-            "type": "custom",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/25"
-              }
-            },
-            "url": "https://donate.alacrity.ro/?contact",
-            "label": "Become a Partner"
-          }
-        },
-        {
-          "id": "6ae37c57c9e1bc0001cd2681",
-          "download": false,
-          "link": {
-            "type": "custom",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/1"
-              }
-            },
-            "url": "https://donate.alacrity.ro/?who=personal&where=ro&method=direct_donation",
-            "label": "Donate as an individual"
-          }
-        },
-        {
-          "id": "6ae37c57c9e1bc0001cd2682",
-          "download": false,
-          "link": {
-            "type": "custom",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/1"
-              }
-            },
-            "url": "https://donate.alacrity.ro/?who=personal&where=ro",
-            "label": "Redirect 3.5%"
-          }
-        },
-        {
-          "id": "6ae37c57c9e1bc0001cd2683",
-          "download": false,
-          "link": {
-            "type": "custom",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/1"
-              }
-            },
-            "url": "https://donate.alacrity.ro/?who=company&where=ro&method=sponsorship_contract",
-            "label": "Support us with infrastructure"
-          }
-        },
-        {
-          "id": "6ae37c57c9e1bc0001cd2684",
-          "download": false,
-          "link": {
-            "type": "custom",
-            "newTab": null,
-            "url": "https://donate.alacrity.ro/?who=company&where=ro&method=bank_transfer",
-            "label": "Donate as a company"
-          }
-        },
-        {
-          "id": "6ae37c57c9e1bc0001cd2685",
-          "download": false,
-          "link": {
-            "type": "custom",
-            "newTab": null,
-            "url": "https://donate.alacrity.ro/?who=company&where=ro&method=form177",
-            "label": "Redirect up to 20% as a company"
-          }
-        }
-      ]
-    },
-    {
-      "id": "6abfbe46a022a5579f299ad9",
-      "title": "Legal",
-      "links": [
-        {
-          "id": "6abfbf78a022a5579f299ae6",
-          "download": false,
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/25"
-              }
-            },
-            "url": null,
-            "label": "Privacy policy"
-          }
+          "label": "Contact",
+          "href": "/contact"
         }
       ]
     }
   ],
-  "tagline": "Changing the education of the future.",
-  "socialLinks": [
-    {
-      "id": "6abfbe4ba022a5579f299ada",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/alacrity_education/"
-    },
-    {
-      "id": "6ae21c419cbad100012dc263",
-      "platform": "facebook",
-      "url": "https://www.facebook.com/people/Alacrity-Education/61565652875550/"
-    },
-    {
-      "id": "6ae21c419cbad100012dc264",
-      "platform": "linkedin",
-      "url": "https://www.linkedin.com/company/alacrity-education"
-    },
-    {
-      "id": "6ae21c569cbad100012dc265",
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@alacrity_edu"
-    },
-    {
-      "id": "6abfbe52a022a5579f299adb",
-      "platform": "github",
-      "url": "https://github.com/Alacrity-Education"
-    }
-  ],
-  "updatedAt": "2026-12-16T15:00:01.078Z",
-  "createdAt": "2026-10-02T14:35:17.477Z",
-  "globalType": "footer"
+  "notice": "Propunere de redesign realizată de Alacrity. Site neoficial; site-ul oficial:"
 }
