@@ -1,7 +1,6 @@
 # develtor (DEVELTOR SRL, Târgu Mureș)
 
 Source: https://develtor.ro/, read on 23 December 2026. English only, so this site is in English too.
-No robots.txt, no terms page, only an "All rights reserved" line in the footer.
 
 ## Original menu and where each item went
 
@@ -20,25 +19,23 @@ The original menu is flat, without groups, so this one is flat too, with the sam
 | Contact (top bar) | `/contact`, the highlighted button |
 | Sitemap (top bar) | no page of its own: the footer lists every page |
 
-## Where official pages differ, and what is used here
+## Choices
 
-- Address: Str. Evreilor Martiri nr. 4 on the home and contact pages; Str. Câmpului nr. 15 on the certificates (2019, 2020)
-  and in the list of works (2020). The first is used, the second is mentioned on the contact page.
-- Depth: "up to 1500 meters" and "up to 4500 meters" in the text. The depths from the list of works are used.
-- DEPOGAZ works: the news say 7 and 12 wells at Sarmasel, the list names 6 and 11. Both are shown.
-- CABOT 900: the depth in feet and the derrick floor height do not match the other columns. Left out, marked "To be confirmed".
+- The depths from the list of works are used.
 
-## Placeholders for the company
+## Questions for the company (placeholders)
 
-- ISO certificates in force (the published ones run to July 2022 and July 2023); number and date of the ANRM certificate.
-- Number of rigs of each type, derrick floor height of the CABOT 900.
-- Works since August 2020.
-- Office hours.
+- ISO certificates in force; number and date of the ANRM certificate?
+- Number of rigs of each type, derrick floor height of the CABOT 900?
+- Latest works?
+- Office hours?
+- DEPOGAZ works at Sarmasel: 7 and 12 wells, or 6 and 11? Both are shown.
+- CABOT 900: what are the depth in feet and the derrick floor height? Marked "To be confirmed".
 
 ## Left out on purpose
 
 - Direct mobile numbers and personal e-mail addresses of the staff: the contact page links to the official one.
-- The undated statement about years without accidents.
+- The statement about years without accidents.
 - The bank account in the footer of the list of works.
 
 ## For the next site
@@ -52,7 +49,7 @@ The original menu is flat, without groups, so this one is flat too, with the sam
 
 ## Questions for the company
 
-- Which address is right for visits: Str. Evreilor Martiri nr. 4 (contact page) or Str. Câmpului nr. 15, 540175 (documents of 2019 and 2020)? The page shows the first and asks visitors to confirm by phone.
+- Which address is right for visits: Str. Evreilor Martiri nr. 4 or Str. Câmpului nr. 15, 540175? The page shows the first and asks visitors to confirm by phone.
 - Which depth can be reached: 1,500 m or 4,500 m?
 - How many permanent employees are there today? No figure is shown.
 - Are there client recommendations to show?
