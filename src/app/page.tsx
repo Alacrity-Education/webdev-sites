@@ -71,7 +71,7 @@ export default async function Home() {
         </div>
         <div>
           <h2>Certificate de calitate</h2>
-          <p>Produsele LUSOR sunt însoțite de certificate de calitate, care atestă testarea lor în conformitate cu normele internaționale. Cereți certificatul odată cu oferta.</p>
+          <p>Întrebați-ne, odată cu oferta, ce certificate de calitate au produsele alese.</p>
         </div>
       </section>
     </>

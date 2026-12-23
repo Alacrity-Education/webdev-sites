@@ -46,7 +46,7 @@ export default async function ContactPage() {
               </li>
             ))}
             <li>
-              <a href={mailTo(c.email, 'Evaluare gratuită')}>Evaluare gratuită a costurilor cu materialele consumabile</a>
+              <a href={mailTo(c.email, 'Evaluarea costurilor')}>Evaluarea costurilor cu materialele consumabile</a>
             </li>
           </ul>
         </section>

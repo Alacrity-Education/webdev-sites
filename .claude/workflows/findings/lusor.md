@@ -1,7 +1,7 @@
 # lusor
 
-Source: http://lusor.ro/ (read on 23 December 2026). Small Romanian catalogue of cleanroom equipment. Catalogue date on its
-pages: March 2003. A home page, six groups, about 25 pages with product tables. No `robots.txt`, no terms page.
+Source: http://lusor.ro/, a Romanian catalogue of cleanroom equipment: a home page, six groups, about 25 pages with
+product tables. The pages show their catalogue date on our site.
 
 ## Original menu and where each item went
 
@@ -29,9 +29,10 @@ pages: March 2003. A home page, six groups, about 25 pages with product tables. 
 - "Lavete sterile" lists the wipes whose own table says they come sterile.
 - Requests are `mailto:` links with the subject filled in, as on the original.
 - The catalogue date and the request to phone first stand at the top of every product page and above the home table.
-- Photos are changed copies (cropped, converted), 100 to 480 px wide
-  and are never enlarged beyond that. The triple pictures of the hoods are cut into one picture per model.
+- Photos are changed copies (cropped, converted), shown at their own size. Three products are shown without a photo
+  (wet wipes, detergents for mats). The triple pictures of the hoods are cut into one picture per model.
 - The logo is traced from the published picture. The drawing on the first screen is our own.
+- Certificates of quality and the evaluation of costs are worded as an invitation to ask.
 
 ## Open placeholders
 
@@ -39,9 +40,10 @@ Address, opening hours, tax and trade register numbers.
 
 ## Questions for the firm
 
-- Which of the products are offered today, and which are new?
+- Which products should the catalogue show?
 - What are the address and the opening hours?
-- Which certificates and standards apply to the products today?
+- Which certificates and standards should be named for the products?
+- What does the evaluation of consumable costs include?
 - Which garments are recommended for each cleanroom class and industry?
 - Which codes do the two clog models have?
 - How many pieces are in a pack of C3 wipes of 15,2 x 15,2 cm and of 45,7 x 45,7 cm?
@@ -51,7 +53,7 @@ Address, opening hours, tax and trade register numbers.
 ## For the next site
 
 - Where a page sets µ in the Symbol font, plain extraction gives "mm" and "mg" for µm and µg.
-- With only small photos, a simple drawing whose label lines are links makes a sharp first screen. The labels are HTML
+- A simple drawing whose label lines are links makes a sharp first screen. The labels are HTML
   placed by percentages over the SVG, so their text keeps its size on phones.
 - "Size: packaging" lists read well as two columns under their label (`.pairs` in `globals.css`).
 - Commissioner has a flare axis (`FLAR`) that suits logos with calligraphic letters.
