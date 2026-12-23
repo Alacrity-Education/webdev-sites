@@ -1,0 +1,68 @@
+{
+  "id": 14,
+  "lang": "en",
+  "key": "consulting",
+  "slug": "consulting",
+  "title": "Consulting",
+  "_status": "published",
+  "hero": {
+    "title": "Business consulting",
+    "lead": "We combine expertise in accounting, tax, law and IT with the help of our partners.",
+    "photo": {
+      "$ref": "media/4"
+    },
+    "photoAlt": "Meeting with a notebook and a laptop"
+  },
+  "layout": [
+    {
+      "blockType": "detail",
+      "help": {
+        "label": "Quick help",
+        "href": "/en/contact#quick-help"
+      },
+      "others": [
+        {
+          "label": "Accounting & Payroll",
+          "href": "/en/accounting-payroll"
+        },
+        {
+          "label": "Taxes",
+          "href": "/en/taxes"
+        }
+      ],
+      "items": [
+        {
+          "id": "start-up",
+          "title": "Start-up consulting",
+          "text": [
+            "Nothing is more important than a good start. Together with the law office Florin Mălai and our local contacts in Transylvania, we help you take the right decisions and avoid mistakes when you set up your company."
+          ]
+        },
+        {
+          "id": "business-consulting",
+          "title": "Business consulting",
+          "text": [
+            "We use your current figures to support you in planning and in analysing results. In personal discussions we look for ways to reduce costs, increase turnover and manage liquidity better."
+          ]
+        },
+        {
+          "id": "it",
+          "title": "IT consulting",
+          "text": [
+            "We help you connect your accounting with the software you use:"
+          ],
+          "points": [
+            "interfaces to group systems and other software extensions",
+            "hosting and administration of accounting software",
+            "archiving solutions",
+            "installation and support for contabSQL, the software of our partner [Cometa](/en/partners)",
+            "online teamrooms where you can see declarations, payrolls, personnel data, monthly and annual statements and contracts"
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Start-up, business and IT consulting in Sibiu and Transylvania."
+  }
+}

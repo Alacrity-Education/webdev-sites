@@ -1,0 +1,107 @@
+{
+  "id": 27,
+  "lang": "de",
+  "key": "info",
+  "slug": "info",
+  "title": "H&A Info",
+  "_status": "published",
+  "hero": {
+    "title": "H&A Info",
+    "lead": "Vorlagen für Kunden, Newsletter und Lexikon.",
+    "photo": {
+      "$ref": "media/7"
+    },
+    "photoAlt": "Seiten eines Buches über Steuererklärungen"
+  },
+  "layout": [
+    {
+      "blockType": "links",
+      "id": "vorlagen",
+      "title": "Vorlagen",
+      "text": [
+        "Wenn Sie uns Ihre Daten im Format dieser Vorlagen senden, übernehmen wir sie automatisch in das Buchhaltungsprogramm und können günstigere Tarife anbieten. Fragen Sie uns vor der ersten Nutzung, ob die Vorlage aktuell ist."
+      ],
+      "items": [
+        {
+          "label": "Kundenrechnungen (.xls)",
+          "href": "https://www.herlan-associates.ro/wp-content/uploads/2013/01/01_macheta-import-facturi-clienti-HA_DE.xls",
+          "text": "Die in einem Monat oder Teilzeitraum ausgestellten Rechnungen. Senden Sie die Datei im Format .csv. Die Spalten können nicht geändert werden."
+        },
+        {
+          "label": "Lieferantenrechnungen (.xls)",
+          "href": "https://www.herlan-associates.ro/wp-content/uploads/2013/01/02_macheta-import-facturi-furnizori-HA_DE.xls",
+          "text": "Die in einem Monat oder Teilzeitraum erhaltenen Rechnungen. Senden Sie die Datei im Format .xls. Die Struktur ist festgelegt."
+        },
+        {
+          "label": "Zeiterfassung (.xlsm)",
+          "href": "https://www.herlan-associates.ro/wp-content/uploads/2013/01/03_macheta-pontaj-HA_DE.xlsm",
+          "text": "Die monatliche Zeiterfassung für die Lohn- und Gehaltsabrechnung."
+        },
+        {
+          "label": "Kassenbuch (.xls)",
+          "href": "https://www.herlan-associates.ro/wp-content/uploads/2013/01/04_macheta-registru-de-casa-HA_DE.xls",
+          "text": "Das täglich geführte Kassenbuch."
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "id": "newsletter",
+      "tone": "pale",
+      "title": "Newsletter bis Februar 2021",
+      "text": [
+        "Die Texte beschreiben die Rechtslage zum Zeitpunkt der Veröffentlichung. Rufen Sie uns an, bevor Sie sie anwenden."
+      ],
+      "items": [
+        {
+          "label": "Newsletter Nr. 1/2021",
+          "href": "https://www.herlan-associates.ro/de/newsletter-nr-1-2021/",
+          "text": "5. Februar 2021. Änderungen ab 2021: Gesetz 296/2020 und DV 226/2020"
+        },
+        {
+          "label": "Newsletter Nr. 14/2020",
+          "href": "https://www.herlan-associates.ro/de/newsletter-nr-14-2020/",
+          "text": "3. Februar 2021. DV 192/2020: Telearbeit"
+        },
+        {
+          "label": "Newsletter Nr. 13/2020",
+          "href": "https://www.herlan-associates.ro/de/newsletter-nr-13-2020/",
+          "text": "3. Februar 2021. DV 181/2020: Zinsen und Säumniszuschläge für offene Steuern"
+        },
+        {
+          "label": "Newsletter Nr. 12/2020",
+          "href": "https://www.herlan-associates.ro/de/newsletter-nr-12-2020/",
+          "text": "3. Februar 2021. Gesetz 193/2020: Behinderten-Ausgleichsabgabe"
+        },
+        {
+          "label": "Newsletter Nr. 11/2020",
+          "href": "https://www.herlan-associates.ro/de/10706/",
+          "text": "3. Februar 2021. DV 147/2020: freie Tage für Eltern"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Gesamtes Archiv",
+          "href": "https://www.herlan-associates.ro/de/info-3/newsletter/"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "id": "lexikon",
+      "title": "Lexikon",
+      "text": [
+        "Was der Begriff „realer Begünstigter“ bedeutet. Fragen Sie uns, welche Definition aktuell gilt."
+      ],
+      "actions": [
+        {
+          "label": "Realer Begünstigter",
+          "href": "https://www.herlan-associates.ro/de/info-3/newsletter/lexikon/"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Vorlagen für Rechnungen, Zeiterfassung und Kassenbuch, Newsletter-Archiv und Lexikon von Herlan & Associates."
+  }
+}

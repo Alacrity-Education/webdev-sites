@@ -1,0 +1,58 @@
+{
+  "id": 35,
+  "lang": "en",
+  "key": "contact",
+  "slug": "contact",
+  "title": "Contact",
+  "_status": "published",
+  "hero": {
+    "title": "Contact",
+    "lead": "Please call before you visit the office.",
+    "photo": {
+      "$ref": "media/10"
+    },
+    "photoAlt": "The roofs of central Sibiu"
+  },
+  "layout": [
+    {
+      "blockType": "contact",
+      "full": true,
+      "id": "company-details",
+      "missing": "office hours."
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "id": "quick-help",
+      "title": "Quick help",
+      "text": [
+        "You can ask a question or request an offer even if you are not our client yet. We are happy to answer simple requests free of charge.",
+        "Describe what you need in as much detail as possible and leave a phone number. We send you a price offer by e-mail or contact you personally, within 24 hours. The form is in Romanian and also accepts documents. You can write to us in English by e-mail."
+      ],
+      "actions": [
+        {
+          "label": "Write an e-mail",
+          "href": "mailto:office@herlan-associates.com?subject=Question%20or%20request%20for%20an%20offer&body=My%20question%20or%20the%20service%20I%20need%3A%0D%0A%0D%0ACompany%3A%0D%0APhone%20number%20for%20a%20call%20back%3A%0D%0A"
+        },
+        {
+          "label": "Open the form (in Romanian)",
+          "href": "https://www.herlan-associates.ro/preturi/ajutor-imediat/"
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "title": "Legal information",
+      "items": [
+        {
+          "label": "Data protection and imprint",
+          "href": "https://www.herlan-associates.ro/en/imprint-3/",
+          "text": "How the firm uses the data you send."
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Herlan & Associates, Calea Dumbrăvii no. 40, office 8, Sibiu. Phone +40 269 206 660, office@herlan-associates.com."
+  }
+}

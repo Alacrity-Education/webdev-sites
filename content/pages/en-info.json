@@ -1,0 +1,107 @@
+{
+  "id": 26,
+  "lang": "en",
+  "key": "info",
+  "slug": "info",
+  "title": "H&A Info",
+  "_status": "published",
+  "hero": {
+    "title": "H&A Info",
+    "lead": "Templates for clients, newsletters and a dictionary.",
+    "photo": {
+      "$ref": "media/7"
+    },
+    "photoAlt": "Pages of a book on tax declarations"
+  },
+  "layout": [
+    {
+      "blockType": "links",
+      "id": "templates",
+      "title": "Templates",
+      "text": [
+        "If you send us your data in the format of these templates, we transfer it automatically into the accounting software and you can benefit from lower rates. Before first use, ask us whether the template is the current one."
+      ],
+      "items": [
+        {
+          "label": "Customer invoices (.xls)",
+          "href": "https://www.herlan-associates.ro/wp-content/uploads/2013/01/01_macheta-import-facturi-clienti-HA_EN..xls",
+          "text": "Invoices you issued in a month or part of a month. Send the file in .csv format. The columns cannot be changed."
+        },
+        {
+          "label": "Supplier invoices (.xls)",
+          "href": "https://www.herlan-associates.ro/wp-content/uploads/2013/01/02_macheta-import-facturi-furnizori-HA_EN.xls",
+          "text": "Invoices you received in a month or part of a month. Send the file in .xls format. The structure is fixed."
+        },
+        {
+          "label": "Timesheet (.xlsm)",
+          "href": "https://www.herlan-associates.ro/wp-content/uploads/2013/01/03_macheta-pontaj-HA_EN.xlsm",
+          "text": "The monthly timesheet, used to prepare the payroll."
+        },
+        {
+          "label": "Cash book (.xls)",
+          "href": "https://www.herlan-associates.ro/wp-content/uploads/2013/01/04_macheta-registru-de-casa-HA_EN.xls",
+          "text": "The cash book, filled in daily."
+        }
+      ]
+    },
+    {
+      "blockType": "links",
+      "id": "newsletter",
+      "tone": "pale",
+      "title": "Newsletters up to February 2021",
+      "text": [
+        "The texts describe the law at the date of publication. Call us before you apply them."
+      ],
+      "items": [
+        {
+          "label": "Newsletter no. 1/2021",
+          "href": "https://www.herlan-associates.ro/en/newsletter-no-1-2021/",
+          "text": "5 February 2021. Changes applicable from 2021: Law 296/2020 and EO 226/2020"
+        },
+        {
+          "label": "Newsletter no. 14/2020",
+          "href": "https://www.herlan-associates.ro/en/newsletter-no-14-2020/",
+          "text": "1 February 2021. EO 192/2020: teleworking"
+        },
+        {
+          "label": "Newsletter no. 13/2020",
+          "href": "https://www.herlan-associates.ro/en/newsletter-no-13-2020/",
+          "text": "1 February 2021. EO 181/2020: interest and penalties for outstanding tax"
+        },
+        {
+          "label": "Newsletter no. 12/2020",
+          "href": "https://www.herlan-associates.ro/en/newsletter-no-12-2020/",
+          "text": "1 February 2021. Law 193/2020: disability compensation charge"
+        },
+        {
+          "label": "Newsletter no. 11/2020",
+          "href": "https://www.herlan-associates.ro/en/newsletter-no-11-2020/",
+          "text": "1 February 2021. EO 147/2020: days off for parents"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Full archive",
+          "href": "https://www.herlan-associates.ro/en/info/newsletters/"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "id": "dictionary",
+      "title": "Dictionary",
+      "text": [
+        "What the term “real beneficiary” means. Ask us which definition is in force."
+      ],
+      "actions": [
+        {
+          "label": "Real beneficiary",
+          "href": "https://www.herlan-associates.ro/en/info/newsletters/dictionary/"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Templates for invoices, timesheet and cash book, the newsletter archive and the dictionary of Herlan & Associates."
+  }
+}

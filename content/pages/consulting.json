@@ -1,0 +1,67 @@
+{
+  "id": 13,
+  "lang": "ro",
+  "key": "consulting",
+  "slug": "consultanta",
+  "title": "Consultanță",
+  "_status": "published",
+  "hero": {
+    "title": "Consultanță pentru firme",
+    "lead": "Combinăm competențe de contabilitate, fiscalitate, drept și IT, cu ajutorul partenerilor noștri.",
+    "photo": {
+      "$ref": "media/4"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "detail",
+      "help": {
+        "label": "Ajutor imediat",
+        "href": "/contact#ajutor-imediat"
+      },
+      "others": [
+        {
+          "label": "Contabilitate",
+          "href": "/contabilitate"
+        },
+        {
+          "label": "Taxe",
+          "href": "/taxe"
+        }
+      ],
+      "items": [
+        {
+          "id": "infiintare",
+          "title": "Consultanță la înființare",
+          "text": [
+            "Nimic nu este mai important decât un start bun. Vă ajutăm să luați deciziile potrivite și să evitați greșelile la constituirea societății, împreună cu cabinetul de avocatură Florin Mălai și cu contactele noastre din Transilvania."
+          ]
+        },
+        {
+          "id": "consultanta-economica",
+          "title": "Consultanță economică",
+          "text": [
+            "Pe baza cifrelor actuale vă sprijinim în planificare și în analiza rezultatelor. În discuții personale căutăm posibilități de reducere a cheltuielilor, de creștere a cifrei de afaceri și de dirijare mai bună a lichidității."
+          ]
+        },
+        {
+          "id": "it",
+          "title": "Consultanță IT",
+          "text": [
+            "Vă ajutăm să legați contabilitatea de programele pe care le folosiți:"
+          ],
+          "points": [
+            "interfețe spre sistemele grupului sau alte extensii ale programelor",
+            "găzduirea și administrarea programelor de contabilitate",
+            "soluții de arhivare",
+            "instalare și suport pentru programul contabSQL, al partenerului nostru [Cometa](/parteneri)",
+            "camere de lucru online (teamrooms), în care vedeți declarațiile, statele de plată, datele de personal, situațiile lunare și anuale și contractele"
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Consultanță la înființarea firmei, consultanță economică și IT, la Sibiu și în Transilvania."
+  }
+}

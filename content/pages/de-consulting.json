@@ -1,0 +1,68 @@
+{
+  "id": 15,
+  "lang": "de",
+  "key": "consulting",
+  "slug": "unternehmensberatung",
+  "title": "Unternehmensberatung",
+  "_status": "published",
+  "hero": {
+    "title": "Unternehmensberatung",
+    "lead": "Wir bündeln Buchhaltungs-, Steuer-, Rechts- und IT-Kompetenz mit Hilfe unseres Partnernetzwerks.",
+    "photo": {
+      "$ref": "media/4"
+    },
+    "photoAlt": "Besprechung mit Notizbuch und Laptop"
+  },
+  "layout": [
+    {
+      "blockType": "detail",
+      "help": {
+        "label": "Soforthilfe",
+        "href": "/de/kontakt#soforthilfe"
+      },
+      "others": [
+        {
+          "label": "Buchhaltung",
+          "href": "/de/buchhaltung"
+        },
+        {
+          "label": "Steuerberatung",
+          "href": "/de/steuerberatung"
+        }
+      ],
+      "items": [
+        {
+          "id": "gruendung",
+          "title": "Gründungsberatung",
+          "text": [
+            "Nichts ist wichtiger als ein guter Start. Gemeinsam mit der Anwaltskanzlei Florin Mălai und unseren Kontakten in Siebenbürgen helfen wir Ihnen, bei der Gründung die richtigen Entscheidungen zu treffen und Fehler zu vermeiden."
+          ]
+        },
+        {
+          "id": "betriebswirtschaft",
+          "title": "Betriebswirtschaftliche Beratung",
+          "text": [
+            "Auf der Grundlage aktueller Zahlen unterstützen wir Sie bei der Planung und der Ergebnisanalyse. In persönlichen Gesprächen finden wir Möglichkeiten zur Kostensenkung, Umsatzsteigerung und besseren Liquiditätssteuerung."
+          ]
+        },
+        {
+          "id": "it",
+          "title": "IT-Beratung",
+          "text": [
+            "Wir helfen Ihnen, die Buchhaltung mit Ihren Programmen zu verbinden:"
+          ],
+          "points": [
+            "Schnittstellen zu Konzernsystemen oder andere Programmerweiterungen",
+            "Hosting und Administration von Buchhaltungssystemen",
+            "Archivierungslösungen",
+            "Installation und Support für contabSQL, die Software unseres Partners [Cometa](/de/partner)",
+            "Teamrooms in der Cloud, in denen Sie Steuermeldungen, Gehaltsabrechnungen, Personaldaten, Monats- und Jahresabschlüsse und Verträge einsehen"
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Gründungsberatung, betriebswirtschaftliche Beratung und IT-Beratung in Sibiu und Siebenbürgen."
+  }
+}
