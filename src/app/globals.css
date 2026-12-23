@@ -58,7 +58,7 @@ strong { font-weight: 600; }
 @media (min-width: 1200px) {
   .header-phone { order: 2; }
   .header-phone svg { display: none; }
-  .site-header .sm-plain > a { min-height: var(--header); padding-inline: .75rem; }
+  .site-header .sm-plain > a { min-height: var(--header); padding-inline: .75rem; border-top: 3px solid transparent; }
   .site-header .sm-cta { margin-left: .5rem; }
 }
 @media (max-width: 40rem) {
