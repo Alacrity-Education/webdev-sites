@@ -20,11 +20,11 @@ export const OpenNow: React.FC<{ hours: Hours }> = ({ hours }) => {
 }
 
 /** Announced leaves; those that have ended disappear by themselves. */
-export const LeaveList: React.FC<{ leaves: Leave[]; read: string }> = ({ leaves, read }) => {
+export const LeaveList: React.FC<{ leaves: Leave[] }> = ({ leaves }) => {
   const now = useNow()
   const shown = now ? leaves.filter((l) => l.to >= now.ymd) : leaves
   if (!shown.length)
-    return <p>Niciun concediu în curs sau viitor în anunțurile citite la {formatDate(read)}.</p>
+    return <p>Niciun concediu anunțat acum. Sunați la birou înainte de a veni.</p>
   return (
     <ul className="leaves">
       {shown.map((l) => (

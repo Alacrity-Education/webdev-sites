@@ -293,7 +293,7 @@ export const Leaves: React.FC<Common> = async (rest) => {
   const c = await getChamber()
   return (
     <Section {...rest}>
-      <LeaveList leaves={c.leaves} read={c.read} />
+      <LeaveList leaves={c.leaves} />
     </Section>
   )
 }
