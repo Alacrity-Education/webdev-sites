@@ -35,9 +35,9 @@ The 22 reference galleries are cards on `/referencia-munkalatok`; a card opens a
 
 ## Notes
 
-- The offer page opens an e-mail with the questions of the company's form. The form itself is linked, not copied.
+- The offer page opens an e-mail with the questions of the company's form, plus the number of the type house. Compare the e-mail with the form again if the form changes. The form itself is linked, not copied.
 - Photos are linked. Most are 680 x 510 px, so the first screen shows one at that size beside a red panel, like the company's sign. Only the covers load with a page; the rest load when a card is opened.
-- Floor plans of types I to V have Romanian labels; the page explains the words.
+- Floor plans of types I to V have Romanian labels; the page explains every word used on them. When a drawing keeps another language, check the list against all drawings, not only the first.
 - The logo is redrawn as outlines from Open Sans in the published proportions and colours.
 - Captions of the step-by-step photos describe what is visible. They are ours.
 - Code started from the `buildeco` branch. New blocks: `Works` (one card per building, photos in a dialog), `Table` (comparison, stacked on phones), `Columns`, `Quote`.
