@@ -49,6 +49,8 @@ export type Project = {
   id: string
   kind: Kind
   end: number
+  /** Shown in a section of its own (block `project`), not among the finished projects. */
+  apart?: boolean
   /** Address of the project on the firm's own site. */
   path: string
   /** The same page in English, where the firm has one with the same data. */

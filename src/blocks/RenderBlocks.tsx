@@ -3,7 +3,7 @@ import type { Lang } from '@/i18n'
 import type { Block } from '@/types'
 import { Band, Contact } from './Firm'
 import { Audiences, Domains, Facts, List, News, Partners, Services } from './Lists'
-import { Picked, Projects } from './Projects'
+import { Picked, Projects, Single } from './Projects'
 import { Section } from './Section'
 
 /** `blockType` in content/pages/*.json → component. The other fields are the component's props. */
@@ -17,6 +17,7 @@ const BLOCKS: Record<string, unknown> = {
   news: News,
   partners: Partners,
   picked: Picked,
+  project: Single,
   projects: Projects,
   services: Services,
   text: Section,

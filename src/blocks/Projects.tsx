@@ -1,5 +1,5 @@
 import React from 'react'
-import { joined } from '@/components/Md'
+import { A, joined } from '@/components/Md'
 import { getFirm, getProjects } from '@/data/site'
 import { type Lang, T } from '@/i18n'
 import type { Project } from '@/types'
@@ -24,12 +24,46 @@ const words = (p: Project, lang: Lang, site: string) => ({
 })
 export type ProjectWords = ReturnType<typeof words>
 
-/** Every project, by the year it ended, with a filter by type. */
+/** The finished projects, by the year they ended, with a filter by type. */
 export const Projects: React.FC<SectionProps> = async ({ lang, ...section }) => {
   const [all, firm] = await Promise.all([getProjects(), getFirm()])
   return (
     <Section {...section} lang={lang} wide>
-      <ProjectList items={all.map((p) => words(p, lang, firm.official.url))} external={T[lang].menu.external} t={T[lang].projects} />
+      <ProjectList items={all.filter((p) => !p.apart).map((p) => words(p, lang, firm.official.url))} external={T[lang].menu.external} t={T[lang].projects} />
+    </Section>
+  )
+}
+
+/** One project in a section of its own. The section carries its id, so the links of the home page lead here. */
+export const Single: React.FC<SectionProps & { project: string }> = async ({ project, lang, ...section }) => {
+  const [all, firm] = await Promise.all([getProjects(), getFirm()])
+  const found = all.find((x) => x.id === project)
+  if (!found) throw new Error(`content/pages: no project "${project}"`)
+  const p = words(found, lang, firm.official.url)
+  const t = T[lang].projects
+  const facts = [[t.client, p.client], [t.partners, p.partners], [t.funding, p.funding], p.value] as const
+  return (
+    <Section {...section} id={project} lang={lang}>
+      <div className="p-body">
+        <h3>{p.title}</h3>
+        <p>{p.text}</p>
+        <dl>
+          {facts.map(
+            ([label, value]) =>
+              value && (
+                <div key={label}>
+                  <dt>{label}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ),
+          )}
+        </dl>
+        <p>
+          <A href={p.href} lang={lang}>
+            {p.romanian ? t.moreRomanian : t.more}
+          </A>
+        </p>
+      </div>
     </Section>
   )
 }

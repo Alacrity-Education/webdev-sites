@@ -165,6 +165,7 @@ strong { font-weight: 600; }
 .p-title { display: block; font-weight: 600; line-height: 1.35; }
 .p-client { display: block; margin-top: .125rem; color: var(--muted); }
 .p-body { max-width: 46rem; padding-bottom: 1.5rem; }
+.p-body h3 + p { margin-top: .5rem; }
 .p-body dl { margin-block: .875rem; }
 .p-body dl > div { padding-block: .1875rem; }
 .p-body dt { font-weight: 600; }

@@ -28,7 +28,7 @@ Not taken over: funding news and guides from 2014-2021, lists of authorities, th
 
 - Projects: one entry for each project, in `content/globals/projects.json`, with a link to its official page. A project
   published on several pages has one entry. The year is the one in which the project ended; projects published only with a
-  duration or a start year are under "Alte proiecte". The types used by the filter are ours.
+  duration are under "Alte proiecte". "Zero birocrație" has a section of its own, "Proiect început în 2023". The types used by the filter are ours.
 - Amounts keep the label of the project page. Those that cover a whole investment and not the contract are left out.
 - English pages link to the English page of a project or article where available (`pathEn`); the others are marked "in Romanian".
 - Projects are listed by the year their period ended.
@@ -41,6 +41,7 @@ Not taken over: funding news and guides from 2014-2021, lists of authorities, th
 
 ## Questions for the firm
 
+- At what stage is the "Zero birocrație" project?
 - Which projects are ongoing now, and which positions are open?
 - What are the office hours?
 - Which certificates are valid today?
