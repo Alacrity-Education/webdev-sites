@@ -20,8 +20,6 @@ export type Company = {
   legalName: string
   kind: string
   official: { url: string; label: string }
-  /** When the official pages were last read. */
-  checked: string
   contact: { phone: string; email: string; address: string[]; map: string }
 }
 
