@@ -1,0 +1,125 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "clienti",
+  "title": "Clienți și galerie",
+  "meta": {
+    "description": "Beneficiari ai serviciilor Global Solutions de-a lungul timpului și fotografii cu instalații de încălzire, utilaje și tablouri electrice."
+  },
+  "hero": {
+    "title": "Clienți și galerie",
+    "lead": "Firme pentru care am lucrat și fotografii cu instalații, utilaje și tablouri electrice."
+  },
+  "layout": [
+    {
+      "blockType": "names",
+      "title": "Beneficiari de-a lungul timpului",
+      "id": "clienti",
+      "names": [
+        "Zoppas Industries Romania",
+        "Delphi Packard Romania",
+        "Carpatair",
+        "FM Logistic",
+        "Fimotex",
+        "Clagi Romania",
+        "Kronospan Sebeș",
+        "Systema Romania",
+        "Sotec Grup",
+        "Profix Plus",
+        "Euroconcept",
+        "Banatex",
+        "Zuma Invest"
+      ],
+      "more": "Li se adaugă alți aproximativ 20 de beneficiari, la care am finalizat lucrări în subantrepriză."
+    },
+    {
+      "blockType": "gallery",
+      "title": "Galerie de imagini",
+      "id": "galerie",
+      "tone": "pale",
+      "groups": [
+        {
+          "title": "Încălzirea halelor",
+          "rows": [
+            {
+              "photos": [
+                {
+                  "$ref": "media/3"
+                },
+                {
+                  "$ref": "media/2"
+                },
+                {
+                  "$ref": "media/4"
+                }
+              ]
+            },
+            {
+              "photos": [
+                {
+                  "$ref": "media/1"
+                },
+                {
+                  "$ref": "media/5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Utilaje și automatizări",
+          "rows": [
+            {
+              "photos": [
+                {
+                  "$ref": "media/6"
+                },
+                {
+                  "$ref": "media/10"
+                }
+              ]
+            },
+            {
+              "photos": [
+                {
+                  "$ref": "media/7"
+                },
+                {
+                  "$ref": "media/8"
+                },
+                {
+                  "$ref": "media/9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tablouri electrice",
+          "rows": [
+            {
+              "photos": [
+                {
+                  "$ref": "media/11"
+                },
+                {
+                  "$ref": "media/13"
+                },
+                {
+                  "$ref": "media/12"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "contactBand",
+      "title": "Spuneți-ne ce instalație aveți",
+      "text": [
+        "Sunați sau scrieți pentru o ofertă ori pentru service. Dacă vreți să veniți la sediu, sunați înainte."
+      ]
+    }
+  ]
+}
