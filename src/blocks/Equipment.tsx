@@ -16,7 +16,7 @@ export async function Equipment({ category, note }: { category: string; note: st
     <section className="band">
       <div className="wrap stack">
         <p className="note">
-          {joined(note)} <A href={`${OFFICIAL_URL}echipamente/${c.slug}`}>Fișele complete pe site-ul oficial</A>
+          {joined(note)} <A href={`${OFFICIAL_URL}echipamente/${c.slug}`}>Fișele tehnice complete</A>
         </p>
         {c.groups.map((g) => {
           const Name = g.title ? 'h3' : 'h2'
