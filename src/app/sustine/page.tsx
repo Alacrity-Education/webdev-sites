@@ -55,7 +55,7 @@ export default function Page() {
             <li className="card" id="firme">
               <h3>Sponsorizare de la firma ta</h3>
               <p>Cere contractul de sponsorizare la <a href={`mailto:${EMAIL}`}>{EMAIL}</a>. Îl completezi cu datele firmei și suma, apoi îl trimiți înapoi. Primești contractul semnat.</p>
-              <p>Modelul din 2016 de pe site-ul oficial are un cont bancar vechi. Contul de mai sus este cel de pe pagina oficială pentru 3,5%.</p>
+              <p>Modelul din 2016 are un cont bancar vechi. Contul valabil este cel de mai sus.</p>
               <p>Întreabă-⁠ți contabilul cât din sponsorizare poți scădea din impozit.</p>
             </li>
             <li className="card" id="cumpara">

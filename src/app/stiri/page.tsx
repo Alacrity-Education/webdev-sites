@@ -1,6 +1,6 @@
 import { Ext, Go, PageHead } from '@/site/components/ui'
 import { news } from '@/site/content'
-import { CHECKED, NEWS_SITE } from '@/site/facts'
+import { NEWS_SITE } from '@/site/facts'
 import { formatDate } from '@/site/lib/dates'
 import { pageMeta } from '@/site/meta'
 
@@ -31,7 +31,7 @@ export default async function Page() {
           ))}
         </ul>
         <p className="notice">
-          Nu am găsit evenimente viitoare anunțate la {CHECKED}. Știrile mai vechi sunt în{' '}
+          Știrile mai vechi sunt în{' '}
           <Ext href={NEWS_SITE}>arhiva fundației</Ext>.
         </p>
       </section>

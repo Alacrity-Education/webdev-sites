@@ -3,8 +3,6 @@ import type { MenuItem } from './components/SiteMenu'
 export const OFFICIAL = 'http://fundatiasperanta.ro'
 const UP = `${OFFICIAL}/wp-content/uploads`
 export const SITE_NAME = 'Fundația de Dezvoltare Locală „Speranța”'
-/** The day the official website was last read for this proposal. */
-export const CHECKED = '22 decembrie 2026'
 
 export const PHONE = { label: '0233\u00a0791\u00a0554', href: 'tel:+40233791554' }
 export const EMAIL = 'office@fundatiasperanta.ro'

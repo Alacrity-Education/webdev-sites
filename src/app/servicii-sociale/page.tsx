@@ -31,8 +31,7 @@ export default async function Page() {
             ]}
           />
           <p className="source">
-            Vârsta este cea de pe pagina oficială „Cine suntem?”, iar coplata apare în rapoartele 2017–2018 și 2019–2022.
-            Prezentarea din 2012 dădea 16–55 de ani și servicii gratuite.
+            Vârsta și costul se confirmă la telefon, înainte de înscriere.
           </p>
         </div>
         <Pic className="shot" photo={croset} sizes="(min-width: 900px) 34rem, 100vw" />
@@ -82,7 +81,7 @@ export default async function Page() {
             </tbody>
           </table>
           <p>
-            Sursa: <a href="/rapoarte">raportul de activitate 2019–2022</a>.
+            Date din <a href="/rapoarte">raportul de activitate 2019–2022</a>.
           </p>
         </div>
         <div className="prose">

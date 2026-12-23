@@ -55,7 +55,7 @@ export default async function Page() {
             </tbody>
           </table>
           <p>Donațiile și sponsorizările au însemnat 61.075 lei, adică 31% din veniturile fundației și ale centrului de zi. Impact Plus a contribuit cu încă 69.240 lei la serviciile sociale.</p>
-          <p>Sursa: raportul de activitate 2019–2022.</p>
+          <p>Date din raportul de activitate 2019–2022.</p>
         </div>
       </section>
     </>
