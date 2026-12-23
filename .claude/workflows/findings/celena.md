@@ -1,7 +1,7 @@
 # celena
 
-Redesign proposal for Celena, Piatra-Neamț: windows and doors from REHAU profiles, blinds, shutters, garage doors.
-Source: https://celena.ro/ (Romanian only), read on 23 December 2026. No terms page; the footer has a plain copyright line. No notice of a move.
+Redesign of Celena, Piatra-Neamț: windows and doors from REHAU profiles, blinds, shutters, garage doors.
+Source: https://celena.ro/ (Romanian only), read on 23 December 2026.
 
 `robots.txt` closes `/include/`, where all photos are. None is linked, copied or used here, and automatic checks must not request that folder.
 Only the logo and the three partner logos come from `/image/`, which is open. The drawings in `src/components/Art.tsx` are ours.
@@ -19,23 +19,23 @@ Only the logo and the three partner logos come from `/image/`, which is open. Th
 | Galerie | `/galerie`: the four groups of doors, with a link to the official gallery |
 | Contact | `/contact`; the form is linked, not copied. The e-mail link opens with the points of an offer already written |
 
-## To be supplied by the firm
+## Questions for the firm
 
-- photos: door models, showrooms, works, production
-- opening hours of the head office and both showrooms
-- aluminium systems, sliding doors, facades, winter gardens, terraces, shutters (obloane): models and technical data
-- number and validity of the passive house certificate (Geneo PHZ) and of the CE and ISO certificates mentioned on the dealer page
-- conditions of the free transport, delivery times, conditions of the 5-year guarantee
-- company registration data
+- Photos: door models, showrooms, works, production?
+- Opening hours of the head office and both showrooms?
+- Aluminium systems, sliding doors, facades, winter gardens, terraces, shutters (obloane): models and technical data?
+- Number and validity of the passive house certificate (Geneo PHZ) and of the CE and ISO certificates mentioned on the dealer page?
+- Conditions of the free transport, delivery times, conditions of the 5-year guarantee?
+- Company registration data?
+- Which is the second phone of the head office: 0736 644463 or 0744 881777? The first is used.
+- Does Geneo save up to 76% or 80%? 76% is used, with its comparison base.
+- Up to which width are exterior sills made: 210 mm or 450 mm? Both are shown, each in its place.
+- Are the insect screens of glass fibre or carbon fibre? Glass fibre is used.
 
-## Choices where the pages differ
+## Choices
 
-- Second phone of the head office: 0736 644463 stands beside every page, 0744 881777 only in the text of the contact page. The first is used.
-- Geneo saves up to 76% on its own page and 80% in a short text about a tower in Freiburg. 76% is used, with its comparison base.
-- Exterior sills: widths of 110 and 210 mm; the general list says up to 450 mm. Both are shown, each in its place.
-- Insect screens: glass fibre in most places, carbon fibre once. Glass fibre is used.
 - REHAU's own offers to its partners and general market remarks are left out.
-- The 5-year guarantee is published only for condensation between the panes, so it is mentioned only there.
+- The 5-year guarantee is mentioned with condensation between the panes.
 
 ## For the next site
 
