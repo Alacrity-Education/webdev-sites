@@ -39,3 +39,7 @@ Addresses are the original ones. The always-open side list is kept beside every 
 - `Documents` in `src/blocks/Simple.tsx`: a list of papers with the form each needs (original, certified copy).
 - `src/Header/ServiceTree.tsx`: side list built from the same `header.json` as the menu.
 - Three columns in the dropdown: see `.sm-panel[data-long]` in `globals.css`.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.

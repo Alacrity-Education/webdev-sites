@@ -5,7 +5,7 @@ import { getCompany } from '@/data/site'
 import { Section } from './Section'
 
 /** Both offices, each with a plan of the streets around it. */
-export async function Offices({ credit, source }: { credit: string; source: string }) {
+export async function Offices({ credit, source }: { credit: string; source?: string }) {
   const c = await getCompany()
   return (
     <Section source={source}>
