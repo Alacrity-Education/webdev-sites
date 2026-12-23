@@ -1,0 +1,100 @@
+{
+  "id": 105,
+  "lang": "en",
+  "key": "location",
+  "slug": "location",
+  "title": "Location",
+  "hero": {
+    "title": "Location",
+    "lead": "In the east of Bucharest, near the Titan and Pantelimon areas, 7 km from the city center, inside the FAUR Industrial Platform.",
+    "actions": [
+      {
+        "label": "Look up the address on Google Maps",
+        "href": "https://www.google.com/maps/search/?api=1&query=Bulevardul%20Basarabia%20256%2C%20Bucure%C8%99ti"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "way",
+      "title": "On the FAUR platform",
+      "text": [
+        "The hall is inside the platform. From either gate, follow the red line. On the map, “Poarta” means gate."
+      ],
+      "crop": true,
+      "image": {
+        "$ref": "media/14"
+      },
+      "caption": "Tap the map to enlarge it.",
+      "flip": true,
+      "actions": [
+        {
+          "label": "Call for directions",
+          "href": "tel:+40213450276"
+        }
+      ]
+    },
+    {
+      "blockType": "groups",
+      "tone": "pale",
+      "title": "The two gates",
+      "text": [
+        "Please check the public transport lines before you travel."
+      ],
+      "groups": [
+        {
+          "title": "Gate 3 (Poarta 3)",
+          "rows": [
+            {
+              "label": "Address",
+              "text": "Bd. Basarabia nr. 256"
+            },
+            {
+              "label": "Tram",
+              "text": "16 and 36"
+            },
+            {
+              "label": "Bus",
+              "text": "153"
+            },
+            {
+              "label": "Metro",
+              "text": "Republica station"
+            }
+          ]
+        },
+        {
+          "title": "Gate 4 (Poarta 4)",
+          "rows": [
+            {
+              "label": "Address",
+              "text": "Bd. 1 Decembrie 1918"
+            },
+            {
+              "label": "Tram",
+              "text": "23 or 40"
+            },
+            {
+              "label": "Bus",
+              "text": "311 and 101"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "way",
+      "title": "In the city",
+      "text": [
+        "You have easy access to the ring road, to the A2 motorway towards the Port of Constanța and to the main Pan-European corridor."
+      ],
+      "image": {
+        "$ref": "media/13"
+      }
+    }
+  ],
+  "meta": {
+    "description": "Bd. Basarabia nr. 256, FAUR premises, Sector 3, Bucharest. Entrance through Gate 3 or Gate 4, Republica metro station, access to the A2 motorway."
+  },
+  "_status": "published"
+}

@@ -1,0 +1,73 @@
+{
+  "id": 104,
+  "lang": "en",
+  "key": "gallery",
+  "slug": "gallery",
+  "title": "Photo gallery",
+  "hero": {
+    "title": "Photo gallery",
+    "lead": "The hall, the yard and the inside of a storage space. Tap a photo to enlarge it."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "title": "Outside",
+      "images": [
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        }
+      ],
+      "captions": true
+    },
+    {
+      "blockType": "gallery",
+      "tone": "pale",
+      "title": "Inside",
+      "images": [
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        }
+      ],
+      "captions": true,
+      "note": "When you ask for an offer, please check which fittings stay in the space."
+    },
+    {
+      "blockType": "gallery",
+      "title": "From the project",
+      "text": [
+        "Computer images by Remco Romania, the builder of the hall."
+      ],
+      "images": [
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/1"
+        }
+      ],
+      "captions": true
+    }
+  ],
+  "meta": {
+    "description": "Photos of the hall, the paved platform, the offices and the storage space inside Bucharest East Logistic Center."
+  },
+  "_status": "published"
+}

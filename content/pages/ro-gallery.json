@@ -1,0 +1,73 @@
+{
+  "id": 4,
+  "lang": "ro",
+  "key": "gallery",
+  "slug": "galerie",
+  "title": "Galerie foto",
+  "hero": {
+    "title": "Galerie foto",
+    "lead": "Hala, curtea și interiorul unui spațiu de depozitare. Atingeți o fotografie ca să o măriți."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "title": "Exterior",
+      "images": [
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        }
+      ],
+      "captions": true
+    },
+    {
+      "blockType": "gallery",
+      "tone": "pale",
+      "title": "Interior",
+      "images": [
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        }
+      ],
+      "captions": true,
+      "note": "Întrebați la ofertare ce dotări rămân în spațiu."
+    },
+    {
+      "blockType": "gallery",
+      "title": "Din proiect",
+      "text": [
+        "Imagini realizate pe calculator de Remco Romania, constructorul halei."
+      ],
+      "images": [
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/1"
+        }
+      ],
+      "captions": true
+    }
+  ],
+  "meta": {
+    "description": "Fotografii cu hala, platforma carosabilă, birourile și interiorul spațiilor de depozitare din Bucharest East Logistic Center."
+  },
+  "_status": "published"
+}

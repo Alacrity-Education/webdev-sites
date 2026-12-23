@@ -1,0 +1,100 @@
+{
+  "id": 5,
+  "lang": "ro",
+  "key": "location",
+  "slug": "localizare",
+  "title": "Localizare",
+  "hero": {
+    "title": "Localizare",
+    "lead": "În estul Bucureștiului, lângă cartierele Titan și Pantelimon, la 7 km de centrul orașului, în incinta Platformei Industriale FAUR.",
+    "actions": [
+      {
+        "label": "Căutați adresa pe Google Maps",
+        "href": "https://www.google.com/maps/search/?api=1&query=Bulevardul%20Basarabia%20256%2C%20Bucure%C8%99ti"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "way",
+      "title": "Pe platforma FAUR",
+      "text": [
+        "Hala este în interiorul platformei. De la fiecare poartă, urmați drumul trasat cu roșu."
+      ],
+      "crop": true,
+      "image": {
+        "$ref": "media/14"
+      },
+      "caption": "Atingeți harta ca să o măriți.",
+      "flip": true,
+      "actions": [
+        {
+          "label": "Sunați pentru indicații",
+          "href": "tel:+40213450276"
+        }
+      ]
+    },
+    {
+      "blockType": "groups",
+      "tone": "pale",
+      "title": "Cele două intrări",
+      "text": [
+        "Verificați liniile de transport în comun înainte de drum."
+      ],
+      "groups": [
+        {
+          "title": "Poarta 3",
+          "rows": [
+            {
+              "label": "Adresă",
+              "text": "Bd. Basarabia nr. 256"
+            },
+            {
+              "label": "Tramvai",
+              "text": "16 și 36"
+            },
+            {
+              "label": "Autobuz",
+              "text": "153"
+            },
+            {
+              "label": "Metrou",
+              "text": "stația Republica"
+            }
+          ]
+        },
+        {
+          "title": "Poarta 4",
+          "rows": [
+            {
+              "label": "Adresă",
+              "text": "Bd. 1 Decembrie 1918"
+            },
+            {
+              "label": "Tramvai",
+              "text": "23 sau 40"
+            },
+            {
+              "label": "Autobuz",
+              "text": "311 și 101"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "way",
+      "title": "În oraș",
+      "text": [
+        "Aveți acces ușor spre centură și spre autostrada A2 către Portul Constanța și ajungeți repede la principalul coridor pan-european."
+      ],
+      "image": {
+        "$ref": "media/13"
+      }
+    }
+  ],
+  "meta": {
+    "description": "Bd. Basarabia nr. 256, incinta FAUR, Sector 3, București. Intrare prin Poarta 3 sau Poarta 4, metrou Republica, acces spre autostrada A2."
+  },
+  "_status": "published"
+}
