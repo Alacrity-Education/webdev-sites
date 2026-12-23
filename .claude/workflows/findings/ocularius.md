@@ -1,6 +1,6 @@
 # ocularius
 
-Official website: https://ocularius.ro/ (read 23 December 2026, Romanian only, no terms page and no copyright notice).
+Official website: https://ocularius.ro/ (read 23 December 2026, Romanian only, no ban on reuse).
 An eye clinic with an optician's shop and a paediatric practice at one address in Craiova. Contact by phone and e-mail.
 
 ## Original menu and where each item went
@@ -17,35 +17,34 @@ An eye clinic with an optician's shop and a paediatric practice at one address i
 | Info Pacient (group): Cataracta, Glaucom, Strabism, Ochelari de vedere, Lentile de contact | the same dropdown, one section each on `/info-pacient` |
 | Two articles under Ochelari de vedere | linked as external from `/info-pacient#ochelari` |
 
-Strabism and Lentile de contact are filled from what Oftalmologie and Home say about them.
+Strabism and Lentile de contact use the texts of Oftalmologie and Home.
 
 ## Open placeholders
 
-- Opening hours of the eye clinic and of the optician. Only the paediatric practice publishes hours, and they are shown on its page alone.
+- Opening hours of the eye clinic and of the optician. The hours of the paediatric practice are on its page.
 - Prices of consultations, frames and lenses.
-- Photos and logo: `robots.txt` leaves out `/images/` and `/templates/`, so none was opened, linked or copied. The name is live text and the drawing is ours. The brick red is the colour of the slogan on the home page.
+- Photos and logo from the clinic. `robots.txt` closes `/images/`, `/templates/`, `/media/` and `/components/`, so nothing in them was opened, linked or copied. The name is live text and the drawing is ours. The brick red is the colour of the slogan.
 - Legal name and company details.
 
 ## Questions for the clinic
 
-- Dr. Alin Ștefănescu-Dima Jr. appears as "medic specialist, asistent universitar" and as "medic primar, șef lucrări". The later grade is shown. Is it current?
-- Do all three doctors still see patients here?
+- Which doctors see patients now, and with which grades?
 - Is the contract with the health insurance house in force, and on what terms are free prescriptions given?
-- Are operations still done at the university clinic of the county hospital, with a wait of 7 to 14 days? Which papers are needed now?
-- Hospital stay for cataract: "short" on one page, "3-7 days" on another. Shown as short, without a figure. The need for stitches also differs between the pages, so it is left out.
-- Which frame brands are in the shop now? They are listed as published, with a request to phone.
-- Is the emergency number of the paediatric practice still in use?
+- Where are operations done, how long is the wait, how long is the stay, and which papers are needed?
+- Which frame brands are in the shop?
+- Which emergency number should the paediatric practice show?
 
-## Choices to check
+## Choices
 
-- Nothing on the official pages is dated, so hours, waiting time, insurance and brands come with a request to phone.
-- The list of admission papers and the advice on medicines before an operation are linked and not repeated.
-- The cataract sheet is a consent form with risk figures. Only its first explanations are summarised; the rest is linked.
+- Hours, waiting time, insurance, free prescriptions, doctors and brands come with a request to phone.
+- The later grade is shown for Dr. Ștefănescu-Dima Jr.; the hospital stay for cataract is described as short, without a figure.
+- The admission papers and the advice on medicines before an operation are linked, because a medical instruction should have one source.
+- The first explanations of the cataract sheet are summarised; the rest is linked.
 - Paediatrics here is general paediatrics. Children's eyesight is under Oftalmologie, and the two pages say so.
 
 ## For the next site
 
-- `src/components/Glasses.tsx` is a first screen without photos: the firm's slogan drawn twice in one SVG, blurred behind and sharp inside a `clipPath`. `textLength` fixes the width of each word, so it holds while the font loads.
+- `src/components/Glasses.tsx` is a first screen without photos: the slogan in one SVG, inside a `clipPath` with the shape of the lenses. `textLength` fixes the width of each word, so it holds while the font loads. Test with `getExtentOfChar` and `isPointInFill` that every letter, with its accents, lies inside a lens, and read the share picture letter by letter.
 - Lexend is wide: seven items and a phone number need a breakpoint of 1340 px. The phone number needs `flex: none`: without it the box shrinks and the number sticks out past the page edge, with no horizontal scroll to show it.
 - Code base taken from `oculusmed`; the footer now repeats dropdown groups under their own headings.
 - `contrast.mjs` reports the words in the drawing, because it does not see the white lens behind them.
