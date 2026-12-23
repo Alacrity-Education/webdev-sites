@@ -39,7 +39,7 @@ export function DoorStreet({ foils }: { foils: Foil[] }) {
       </ul>
       <div className="street-floor">
         <div className="wrap">
-          <FoilChoice choices={choices} legend="Schimbați culoarea ușilor" name="strada" onChange={setValue} value={value} />
+          <FoilChoice choices={choices} legend="Schimbați culoarea (orientativă)" name="strada" onChange={setValue} value={value} />
         </div>
       </div>
     </div>
