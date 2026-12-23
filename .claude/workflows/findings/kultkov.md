@@ -2,7 +2,6 @@
 
 Kovászna Megyei Művelődési Központ / Centrul de Cultură al Județului Covasna, Sfântu Gheorghe. Existing website:
 https://www.kultkov.ro/ (the same as www.cultcov.ro). Read on 22 December 2026, one request a second. `robots.txt` closes only `/new`.
-No terms page; the footer has a copyright line only.
 
 Three languages: Hungarian at `/`, Romanian at `/ro`, English at `/en`.
 
@@ -10,7 +9,7 @@ Three languages: Hungarian at `/`, Romanian at `/ro`, English at `/en`.
 
 | Hungarian | Here |
 | --- | --- |
-| Aktuális | Aktuális: Hírek, Eseménynaptár (was in the side panel), Pályázatok (calls were only in the news) |
+| Aktuális | Aktuális: Hírek, Eseménynaptár (was in the side panel), Pályázatok (calls from the news) |
 | Magunkról: Intézményről, Szakterületek, two Szolgáltatásaink, Logó, Archívum | Magunkról; one page with sections. Archívum is an external link |
 | Rendezvények: Őszi Közművelődési Napok, Háromszékünk, Benedek Elek, Jeles Napok | Rendezvények: recurring events first, the four old pages as external links |
 | Zene, Néptánc | One group, Zene és néptánc, with both headings |
@@ -29,27 +28,29 @@ Three languages: Hungarian at `/`, Romanian at `/ro`, English at `/en`.
 | Cărțile C.C.J.C. and side panel Publicații | Publicații |
 | Proiecte: Bienala, Tabere | Proiecte, with the projects known from the news, and Dans și meșteșuguri |
 | Noutăți | Știri și actualități |
-| Galerie, Harta culturală, Colaboratori | Left out: no content |
+| Galerie, Harta culturală, Colaboratori | Not carried over |
 
 English: Current, About us (About the institute, Fields) and Publications are kept; Contact and a list of news in the other languages were added.
 
-## Where sources differ
+## Sources used
 
-- Workshop of 2026: the Hungarian poster gives 29 June – 5 July, the call and the report 3 July. The report is used.
-- The report names the County Council and the Művészeti Népiskola as organisers; the call names the County Council and the centre. Both are mentioned.
-- Graphic biennial 2026: the call says 6 May, the biennial's own website says that entries closed on 11 May. Both are shown.
-- Address: "str. Libertății" in the page header, "Piața Libertății" in the regulations and in the calls. The second is used.
-- Staff: 13 on an older page, 14 posts in the chart approved in 2023. The chart is used.
-- Háromszéki útirajzok: the Hungarian list prints 2009, the Romanian text speaks of a journey in 2010. The printed year is used.
-- "Értékeink nyomában": the text gives registration on 1–15 March 2026, the poster says 2025. The text is used.
-- Two dates from posters: the Csoma opening at 18.00 and the Perkő gathering on 14 June 2025.
+- Workshop of 2026: dates from the report.
+- Organisers: the pages mention the County Council, the centre and the Művészeti Népiskola.
+- Graphic biennial 2026: the pages show the dates of the call and of the biennial's own website.
+- Address: "Piața Libertății", as in the regulations and the calls.
+- Staff: the chart approved in 2023.
+- Háromszéki útirajzok: the year printed in the Hungarian list.
+- "Értékeink nyomában": registration dates from the text.
+- Two dates come from posters: the Csoma opening at 18.00 and the Perkő gathering on 14 June 2025.
 
-## Open placeholders
+## Questions for the centre
 
-- Opening hours, holiday hours, postal code, step-free access.
-- Events, calls and dates for 2027; Mozsika and Perkő in 2026.
-- Files for the staff list of 28 March 2025 and the list of posts of 30 March 2026; budget, annual reports, how to request public information.
-- Current prices and stock of the books; year and price of the Csoma catalogue "A távolság közelsége".
+- Which opening hours, holiday hours and postal code apply, and is there step-free access?
+- Which events, calls and dates are planned for 2027, and what about Mozsika and Perkő in 2026?
+- Can the centre send the files of the staff list of 28 March 2025 and the list of posts of 30 March 2026, the budget, the annual reports and how to request public information?
+- What are the current prices and stock of the books, and the year and price of the Csoma catalogue "A távolság közelsége"?
+- When did entries to the 2026 graphic biennial close?
+- Which are the registration dates of "Értékeink nyomában"?
 
 ## For the next site
 
