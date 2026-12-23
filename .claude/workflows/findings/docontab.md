@@ -18,10 +18,10 @@ The original menu is flat, so this one is flat too, in the same order.
 ## Choices
 
 - First screen: our own drawing of a maze, after the firm's line "labirintul taxelor" and the maze in its banner. Turned 45 degrees, its left corner is the chevron and dot of the logo. It is a real maze and the route is its real solution. The home page's first question became the title.
-- The pictures on the official site are at most 185 px wide, so none is used as a photo. The CECCAR emblem and the Saga logo are linked at natural size.
+- The first screen is a drawing, so no photo is used. The CECCAR emblem and the Saga logo are linked at natural size.
 - The logo is redrawn as shapes, with the name as text.
 - The official home page says "tu", the inner pages "dvs.". This site says "tu" everywhere.
-- Diacritics and typing errors are corrected, in the client quotes too; their words are unchanged. "Rantrop & Straton" is written Rentrop & Straton. Names of people are as published.
+- Texts and client quotes are written with diacritics; their words are unchanged. The quotes carry no date. "Rantrop & Straton" is written Rentrop & Straton. Names of people are as published.
 - Dates: the inner pages date from September 2009, the home page from November 2011. The partners page gives the year, the other pages ask visitors to phone for current services and prices.
 - Violeta Butiseaca is "șef contabil" on the about page and "manager clienți" on the contact page. The contact page is newer, so its title is used.
 - Only the general phone number and e-mail are shown. The mobile numbers listed beside staff names are left out.
