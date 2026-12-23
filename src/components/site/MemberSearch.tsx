@@ -102,7 +102,7 @@ export const MemberSearch: React.FC<{ members: Member[] }> = ({ members }) => {
                   Telefon: <a href={`tel:+4${m.phone.replace(/ /g, '')}`}>{nb(m.phone)}</a>
                 </>
               ) : (
-                'Telefon: nu apare în lista oficială'
+                'Telefon: întreabă la UCECOM'
               )}
               <br />
               Reprezentant: {m.representative}
