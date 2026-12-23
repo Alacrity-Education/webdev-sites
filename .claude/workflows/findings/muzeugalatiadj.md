@@ -1,11 +1,11 @@
 # muzeugalatiadj
 
 Muzeul Istoriei, Culturii și Spiritualității Creștine de la Dunărea de Jos (muzeul eparhial din Galați).
-Sources: the museum's own website and brochure, and the news pages of its owner, Arhiepiscopia Dunării de Jos (`https://edj.ro`). Checked on 22 December 2026. The museum's pages were read in the Internet Archive's copies, mostly from January to July 2026 (contact page: 10 February 2026; older exhibition pages: earlier copies); the news pages directly.
+Sources: the museum's own website and brochure, and the news pages of its owner, Arhiepiscopia Dunării de Jos (`https://edj.ro`). Checked on 22 December 2026. The museum's pages were read in the Internet Archive's copies; the news pages directly.
 
 ## Original menu and where each item went
 
-The original menu is flat: eight items, no groups. Labels got their diacritics; the order is kept.
+The original menu is flat: eight items, no groups. The order is kept.
 
 | Original | Here |
 | --- | --- |
@@ -31,26 +31,26 @@ Eight items plus a button do not fit one row at 1024 px, so Parteneri moved into
 - Pages: `content/pages/`; `a--b.json` is `/a/b`.
 - Legal holidays: `openStatus` in `src/muzeu/dates.ts` never promises that the museum is open; it asks visitors to call. Add real holiday hours under `hours.special.periods`.
 
-## Placeholders, to be supplied by the museum
+## Questions for the museum
 
-- Holiday hours.
-- Confirmation of the ticket prices for 2026 and 2027.
-- Closing day of „Apostolat la Dunărea de Jos” (the poster says "ianuarie 2027"; the page counts it as open until 31 January).
-- Events in 2027; video recordings and press material.
-- PDF, cover and year of six catalogues, and the PDF of the museum's brochure ("vezi broșura" on the original Despre page), which is not linked yet.
-- Current web addresses of three partners shown without a link: the Tecuci museum, Direcția pentru Cultură Galați and the Galați school inspectorate.
-- Courses running now, their ages and dates, and confirmation of the prices (the ones shown come from the contact page).
-- Services held in the chapel during the year.
-- Whether the restoration workshops take outside work, and the contact person.
-- Step-free access, parking, contact persons.
-- Dates and origin of the objects shown.
-- Larger photos of the rooms and of the objects (the published ones are 114 to 961 px wide).
+- What are the holiday hours, and the ticket prices for 2026 and 2027?
+- On which day does „Apostolat la Dunărea de Jos” close? The poster says "ianuarie 2027"; the page counts it as open until 31 January.
+- Which events are planned for 2027, and are there video recordings and press material?
+- Can the museum send the PDF, cover and year of six catalogues, and the PDF of its brochure?
+- What are the web addresses of the Tecuci museum, Direcția pentru Cultură Galați and the Galați school inspectorate?
+- Which courses are running, for which ages, on which dates and at what prices?
+- Which services are held in the chapel during the year?
+- Do the restoration workshops take outside work, and who is the contact person?
+- Is there step-free access and parking, and who are the contact persons?
+- What are the dates and origin of the objects shown? Can the museum send larger photos of the rooms and objects?
+- What are the opening hours? The site uses Tuesday to Saturday, 08:00–16:00.
+- In which year did the construction start, and how many objects does the permanent exhibition hold?
 
-## Where official pages differ
+## Sources used
 
-- Hours: four announcements from 2024–2026 say Tuesday to Saturday, 08:00–16:00. The contact page and the brochure say 9:00–17:00. The site uses the announcements.
-- Start of the construction: 1898 in the museum's history and brochure, 1895 in two articles. The site uses 1898.
-- Size of the permanent exhibition: about 1,200 objects in the brochure, "over 1,000" in a 2025 article. The site says "peste 1.000".
+- Hours: the announcements from 2024–2026.
+- Start of the construction: 1898, from the museum's history and brochure.
+- Size of the permanent exhibition: "peste 1.000".
 
 ## For the next site
 
