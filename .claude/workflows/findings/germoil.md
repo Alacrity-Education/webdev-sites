@@ -19,8 +19,7 @@ The menu is flat because the original is flat.
 ## Content choices
 
 - Only the general phone/fax and the general e-mail are shown.
-- Operator and brand names are listed as published, with the date of reading, the only year shown there (2007, in the footer) and a request
-  to phone first.
+- Operator and brand names are dated 2007 (footer year), with a request to phone first.
 - "Un partener inteligent!" is the firm's own slogan, from its page header.
 - Names used: "Germoil Impex" (text) and "Germoil SRL" (footer), both as published.
 - No photos: those on the original are general pictures, none shows the firm. The drawings are our own.
@@ -45,3 +44,5 @@ The menu is flat because the original is flat.
 
 - Are the lists of cards and batteries current? The only year on the source pages is 2007.
 - Is the legal name Germoil Impex SRL or Germoil SRL? Both appear.
+- Which card operators are distributed today? The pages name Vodafone, Orange and international cards, dated 2007.
+- Which phone numbers should the contact page show, besides the general one?
