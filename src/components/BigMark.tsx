@@ -10,7 +10,7 @@ export const BigMark: React.FC = () => (
         <path d="M539 365v340M369 535h340M394 450h290M394 620h290" />
       </g>
       <use href="/logo.svg#semn" />
-      <rect height="1200" width="133" x="976" y="800" />
+      <rect height="910" width="133" x="976" y="1089" />
     </svg>
   </div>
 )

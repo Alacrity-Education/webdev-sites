@@ -1,6 +1,6 @@
 # aeroq: AEROQ SA, organism de certificare, București
 
-Source: https://aeroq.ro/ (Romanian, with an older partial English version). Read on 23 December 2026. No robots.txt,
+Source: https://aeroq.ro/ (Romanian, with some English pages). Read on 23 December 2026. No robots.txt,
 no terms page, copyright line only.
 
 ## Original menu and where each item went
@@ -23,7 +23,8 @@ The original is one flat list, "Cuprins"; the groups of services are on its home
 | Contact | `/contact` |
 | Știri de presă, Statistica | linked from `/documente`, "Linkuri utile" |
 | Linkuri utile (iso.org, renar.ro) | `/documente`, "Linkuri utile" |
-| Forum on-line, Legislație, Buletine informative, Seminarii | not brought over; see the questions |
+| Buletine informative, Seminarii | linked from `/documente`, "Linkuri utile" |
+| Forum on-line, Legislație | not brought over; see the questions |
 | English pages | one page, `/en`, written from the current facts |
 
 ## Sources and decisions
