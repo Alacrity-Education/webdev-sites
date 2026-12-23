@@ -1,6 +1,6 @@
 # initiumcapital
 
-Consultancy for EU funds in Bucharest. Official site: https://initiumcapital.ro/, read on 23 December 2026.
+Consultancy for EU funds in Bucharest. Official site: https://initiumcapital.ro/.
 Six pages in Romanian, plain CSS and typed JSON. The code base comes from `site/docontab`; the first screen, blocks and style are new.
 
 ## Original menu and where each item went
@@ -13,8 +13,8 @@ Six pages in Romanian, plain CSS and typed JSON. The code base comes from `site/
 | - Obiective | `/despre-noi#obiective` |
 | Fonduri structurale (also "Servicii" in the footer) | group: `/fonduri-structurale` |
 | - Portofoliu clienti | `/portofoliu-clienti` |
-| Cariere | `/cariere`, with a link to the firm's own form |
-| Contact | `/contact` (header button), with a link to the firm's own form |
+| Cariere | `/cariere`, with the year 2012 |
+| Contact | `/contact` (header button): phone, fax, address |
 
 ## Choices
 
@@ -28,11 +28,11 @@ Six pages in Romanian, plain CSS and typed JSON. The code base comes from `site/
 
 ## Placeholders and questions for the firm
 
-- Which e-mail address should be published?
+- Which e-mail address should be published, and where should messages go?
+- Which positions are open now?
 - Opening hours? Tax code and registration number?
 - Which funding programmes do you advise on now?
 - Projects after 2010?
-- Do you find parts ("piese") or markets ("piețe") for your clients' products? The sentence is left out until then.
 - Photographs of the team and office?
 
 ## For the next site

@@ -4,9 +4,9 @@ import { Phones } from '@/components/Phones'
 import { getFirm } from '@/data/site'
 import { Section, type SectionProps } from './Section'
 
-/** Phone, address and the firm's own contact form. */
+/** Phone, address and what the firm still has to supply. */
 export const Contact: React.FC<SectionProps> = async (section) => {
-  const { address, legal, official } = await getFirm()
+  const { address, legal } = await getFirm()
   const facts: [string, React.ReactNode][] = [
     ['Telefon și fax', <Phones key="t" />],
     [
@@ -19,10 +19,10 @@ export const Contact: React.FC<SectionProps> = async (section) => {
       </React.Fragment>,
     ],
     [
-      'Mesaj',
-      <A href={`${official.url}contact/`} key="m">
-        Formularul de contact al firmei
-      </A>,
+      'E-mail',
+      <p className="placeholder" key="m">
+        <strong>De completat:</strong> adresa de e-mail
+      </p>,
     ],
     ['Denumire', legal],
   ]

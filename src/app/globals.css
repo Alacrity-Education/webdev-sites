@@ -46,6 +46,7 @@ p { text-wrap: pretty; }
 .flow > * + * { margin-top: 1.75rem; }
 .after { max-width: 44rem; }
 .placeholder { max-width: 44rem; padding: .875rem 1.125rem; border: 2px dashed var(--sky); border-radius: var(--radius); }
+.facts .placeholder { width: fit-content; margin-top: .25rem; padding: .375rem .75rem; }
 
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .5rem 1.375rem; border: 2px solid var(--brand); border-radius: var(--radius); background: var(--brand); color: #fff; font: 600 1rem/1.25 var(--head); text-align: center; text-decoration: none; }
