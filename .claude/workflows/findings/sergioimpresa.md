@@ -39,3 +39,18 @@ The original menu is flat, so this one is too.
 - With a grid of links to `/page#item`, use plain `<a>`: after Next's client navigation `:target` does not match.
 - 14 cards leave gaps in 3 and 4 columns. One "who to call" cell, two columns wide on large screens, fills both.
 - Outfit almost closes the space before "î" ("Condiții închiriere") and between groups of digits: set `word-spacing` on `body`, and on `button`, which does not inherit it.
+
+## Source notes taken off the pages
+
+The pages now speak only to visitors. The earlier wording, with the source and date of each fact:
+
+- Adresa de unde se ridică utilajele și programul de lucru nu apar pe site-ul oficial. Sunați înainte de a veni.
+- Condițiile sunt cele de pe [pagina oficială](https://sergioimpresa.ro/conditii-inchiriere/), publicată la 24 mai 2016. Confirmați-le la telefon.
+- Datele de contact sunt cele de pe [pagina oficială](https://sergioimpresa.ro/contact/), modificată ultima dată la 27 mai 2016 și citită la 23 decembrie 2026.
+- Firma nu publică aceste informații. Întrebați la telefon înainte de a veni.
+- Firma nu publică prețuri de închiriere, date tehnice sau stocul la zi.
+- Lista publicată de firmă în mai 2016. Alegeți utilajul, apoi întrebați la telefon dacă este disponibil.
+- Lista, mărcile și fotografiile sunt cele publicate de firmă pe [sergioimpresa.ro](https://sergioimpresa.ro/) în 26 și 27 mai 2016. Împărțirea pe lucrări aparține acestei propuneri. Modelul pe care îl primiți poate fi diferit de cel din fotografie: întrebați la telefon.
+- Ne rezervăm dreptul de a cere o garanție. Condițiile sunt publicate în mai 2016; confirmați-le la telefon.
+- Nu sunt publicate pe site. Le aflați la telefon, de la Abel sau Sergiu.
+- [Formularul de contact de pe site-ul oficial](https://sergioimpresa.ro/contact/)
