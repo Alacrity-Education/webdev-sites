@@ -16,7 +16,8 @@ const words = (p: Project, lang: Lang, site: string) => ({
   text: joined(p.text[lang]),
   partners: p.partners,
   funding: p.funding && joined(p.funding[lang]),
-  value: p.value && joined(p.value[lang]),
+  /** The label as the project page has it, and the amount: "Valoarea estimată (fără TVA)", "980.000 lei". */
+  value: p.value ? (p.value[lang].split(': ').map(joined) as [string, string]) : (['', undefined] as const),
   href: site.replace(/\/$/, '') + p.path,
 })
 export type ProjectWords = ReturnType<typeof words>

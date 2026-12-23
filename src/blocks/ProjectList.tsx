@@ -12,7 +12,6 @@ type Strings = {
   period: string
   partners: string
   funding: string
-  value: string
   more: string
   kinds: Record<Kind, string>
 }
@@ -70,7 +69,7 @@ export const ProjectList: React.FC<{ items: ProjectWords[]; t: Strings; external
                           [t.period, p.period],
                           [t.partners, p.partners],
                           [t.funding, p.funding],
-                          [t.value, p.value],
+                          p.value,
                         ] as const
                       ).map(
                         ([label, value]) =>

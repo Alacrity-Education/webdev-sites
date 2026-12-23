@@ -11,6 +11,7 @@ export const baseMetadata: Metadata = {
   // An unofficial prototype under a real company's name: never indexed.
   robots: { index: false, follow: false },
   icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }] },
+  openGraph: { images: ['/smart-integration-share.png'] },
   twitter: { card: 'summary_large_image' },
 }
 

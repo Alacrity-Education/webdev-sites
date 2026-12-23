@@ -31,7 +31,6 @@ export const T = {
       period: 'Perioada',
       partners: 'Parteneri',
       funding: 'Finanțare',
-      value: 'Valoare',
       more: 'Pagina proiectului',
       kinds: {
         evaluare: 'Evaluare și verificare',
@@ -71,7 +70,6 @@ export const T = {
       period: 'Period',
       partners: 'Partners',
       funding: 'Funding',
-      value: 'Value',
       more: 'Project page, in Romanian',
       kinds: {
         evaluare: 'Evaluation and verification',
