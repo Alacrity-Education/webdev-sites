@@ -1,0 +1,66 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Produsele F&P Eduardo: acoperișuri, adezivi, argilă expandată, BCA, cărămidă, gips-carton, polistiren, vopsele, fier beton și altele."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "16 categorii de materiale. Căutați un produs sau deschideți o categorie. Prețul și stocul le aflați la telefon."
+  },
+  "layout": [
+    {
+      "blockType": "search"
+    },
+    {
+      "blockType": "categories",
+      "full": true
+    },
+    {
+      "blockType": "album",
+      "title": "Mozaic, piatră naturală, fier beton",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/29"
+          },
+          "title": "Mozaic"
+        },
+        {
+          "image": {
+            "$ref": "media/30"
+          },
+          "title": "Mozaic Tip 2"
+        },
+        {
+          "image": {
+            "$ref": "media/31"
+          },
+          "title": "Mozaic Tip 3"
+        },
+        {
+          "image": {
+            "$ref": "media/32"
+          },
+          "title": "Limestone"
+        },
+        {
+          "image": {
+            "$ref": "media/33"
+          },
+          "title": "Fier beton PC 8 – PC 18"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "prețuri și produse noi",
+      "text": "Lista de prețuri cu data ei și produsele pentru accesorii gips-carton, unelte și vată minerală."
+    },
+    {
+      "blockType": "offer"
+    }
+  ]
+}
