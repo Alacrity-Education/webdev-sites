@@ -1,0 +1,99 @@
+{
+  "id": 11,
+  "lang": "en",
+  "key": "home",
+  "path": "/en",
+  "slug": "/en",
+  "title": "Home",
+  "_status": "published",
+  "hero": {
+    "title": "Maria Rosetti Tower",
+    "lead": "Office space to let in the heart of Bucharest, at Strada Maria Rosetti No. 6.",
+    "image": {
+      "$ref": "media/1"
+    },
+    "actions": [
+      {
+        "label": "Call 021 212 30 29",
+        "href": "tel:+40212123029"
+      },
+      {
+        "label": "Send an e-mail",
+        "href": "mailto:info@mariarosetti.ro"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "plans",
+      "title": "Space to let",
+      "text": [
+        "Choose a level by its plan. For the floors free now and the rent, call [021 212 30 29](tel:+40212123029)."
+      ],
+      "page": "/en/building-presentation",
+      "actions": [
+        {
+          "label": "All levels and facilities",
+          "href": "/en/building-presentation"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "tone": "pale",
+      "title": "Inside the building",
+      "row": true,
+      "images": [
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/17"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Photo gallery",
+          "href": "/en/photo-gallery"
+        }
+      ]
+    },
+    {
+      "blockType": "about",
+      "title": "A modern office building in an area with the aura of the last century",
+      "text": [
+        "Maria Rosetti Tower has hosted internationally renowned companies since 2008, its opening year.",
+        "The spaces are large and can be partitioned to suit each client. Extensive glazing brings natural light into the offices.",
+        "If you are looking for a modern, quiet office in a central location, please visit the building."
+      ],
+      "facts": [
+        {
+          "label": "Opened",
+          "text": "2008"
+        },
+        {
+          "label": "Office building",
+          "text": "class A"
+        },
+        {
+          "label": "Panoramic lifts",
+          "text": "3"
+        },
+        {
+          "label": "Backup power",
+          "text": "own electric generator"
+        }
+      ]
+    },
+    {
+      "blockType": "ask"
+    }
+  ],
+  "meta": {
+    "title": "Maria Rosetti Tower | Offices to let in central Bucharest",
+    "description": "Office building at Strada Maria Rosetti No. 6, Sector 2, Bucharest. Areas, floor plans, photos and contact for letting."
+  }
+}

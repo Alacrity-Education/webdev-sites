@@ -1,0 +1,99 @@
+{
+  "id": 1,
+  "lang": "ro",
+  "key": "home",
+  "path": "/",
+  "slug": "/",
+  "title": "Prima pagină",
+  "_status": "published",
+  "hero": {
+    "title": "Maria Rosetti Tower",
+    "lead": "Birouri de închiriat în inima Bucureștiului, pe Strada Maria Rosetti nr. 6.",
+    "image": {
+      "$ref": "media/1"
+    },
+    "actions": [
+      {
+        "label": "Sunați 021 212 30 29",
+        "href": "tel:+40212123029"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:info@mariarosetti.ro"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "plans",
+      "title": "Suprafețe de închiriat",
+      "text": [
+        "Alegeți nivelul după plan. Pentru etajele libere acum și pentru chirie, sunați la [021 212 30 29](tel:+40212123029)."
+      ],
+      "page": "/prezentare-imobil",
+      "actions": [
+        {
+          "label": "Toate nivelurile și dotările",
+          "href": "/prezentare-imobil"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "tone": "pale",
+      "title": "În clădire",
+      "row": true,
+      "images": [
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/17"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Galerie foto",
+          "href": "/galerie-foto"
+        }
+      ]
+    },
+    {
+      "blockType": "about",
+      "title": "O clădire de birouri modernă, într-o zonă cu aura secolului trecut",
+      "text": [
+        "Maria Rosetti Tower găzduiește din 2008, anul inaugurării, companii de renume internațional.",
+        "Spațiile sunt generoase și pot fi partiționate după nevoile clienților. Suprafețele vitrate ample luminează natural birourile.",
+        "Dacă sunteți în căutarea unui spațiu de birou modern, liniștit, într-o locație centrală, vă invităm să vizitați clădirea."
+      ],
+      "facts": [
+        {
+          "label": "Inaugurare",
+          "text": "2008"
+        },
+        {
+          "label": "Clădire de birouri",
+          "text": "clasa A"
+        },
+        {
+          "label": "Lifturi panoramice",
+          "text": "3"
+        },
+        {
+          "label": "Curent de rezervă",
+          "text": "generator electric propriu"
+        }
+      ]
+    },
+    {
+      "blockType": "ask"
+    }
+  ],
+  "meta": {
+    "title": "Maria Rosetti Tower | Birouri de închiriat în centrul Bucureștiului",
+    "description": "Clădire de birouri pe Strada Maria Rosetti nr. 6, Sector 2, București. Suprafețe, planuri, fotografii și contact pentru închiriere."
+  }
+}

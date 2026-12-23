@@ -1,0 +1,111 @@
+{
+  "id": 3,
+  "lang": "ro",
+  "key": "building",
+  "path": "/prezentare-imobil",
+  "slug": "/prezentare-imobil",
+  "title": "Prezentare imobil",
+  "_status": "published",
+  "hero": {
+    "title": "Prezentare imobil",
+    "lead": "Suprafețele și planurile fiecărui nivel, apoi dotările clădirii.",
+    "actions": [
+      {
+        "label": "Clădire",
+        "href": "#cladire"
+      },
+      {
+        "label": "Dotări",
+        "href": "#dotari"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "tower",
+      "id": "cladire",
+      "title": "Clădire",
+      "text": [
+        "Alegeți un nivel ca să vedeți planul și suprafețele lui."
+      ]
+    },
+    {
+      "blockType": "areas",
+      "tone": "pale",
+      "title": "Toate suprafețele",
+      "note": "Confirmați suprafața exactă, chiria și etajele libere la [021 212 30 29](tel:+40212123029)."
+    },
+    {
+      "blockType": "lists",
+      "id": "dotari",
+      "title": "Dotări",
+      "groups": [
+        {
+          "title": "Construcție",
+          "list": [
+            "clădire de birouri clasa A",
+            "structură din beton armat",
+            "perete cortină din aluminiu și sticlă",
+            "ferestre largi din aluminiu și sticlă",
+            "fațadă ventilată cu design modern",
+            "exterior placat cu piatră naturală, granit și panouri HPL"
+          ]
+        },
+        {
+          "title": "Intrare și circulație",
+          "list": [
+            "intrare generoasă, cu rampă de acces pentru persoane cu dizabilități",
+            "recepție modernă",
+            "3 lifturi panoramice"
+          ]
+        },
+        {
+          "title": "Spații de birouri",
+          "list": [
+            "echipamente și finisaje de cea mai înaltă clasă pentru birouri și spații comune",
+            "pardoseală flotantă",
+            "tavan fals",
+            "greutate maximă susținută de placă: 350 kg/m²"
+          ]
+        },
+        {
+          "title": "Instalații",
+          "list": [
+            "sistem de aer condiționat",
+            "echipamente de încălzire independente",
+            "generator electric propriu",
+            "separatoare pentru consumul de utilități",
+            "sistem de management al clădirii (BMS)"
+          ]
+        },
+        {
+          "title": "Siguranță",
+          "list": [
+            "sisteme de securitate și control acces",
+            "sistem de alarmă antiefracție",
+            "detectoare de foc și fum"
+          ]
+        },
+        {
+          "title": "Comunicații",
+          "list": [
+            "conexiuni cu fibră optică",
+            "alegerea furnizorului de telefonie, date și internet",
+            "posibilitatea de instalare a antenelor de satelit cu vizibilitate de 360°"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "etajele libere acum, chiria, cheltuielile de administrare și condițiile contractului."
+    },
+    {
+      "blockType": "ask"
+    }
+  ],
+  "meta": {
+    "title": "Prezentare imobil | Maria Rosetti Tower",
+    "description": "Suprafețe utile și de închiriat pe niveluri, planuri, locuri de parcare și dotări în Maria Rosetti Tower, București."
+  }
+}

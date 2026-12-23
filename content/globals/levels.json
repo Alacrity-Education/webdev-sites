@@ -1,0 +1,81 @@
+{
+  "items": [
+    {
+      "id": "etajele-6-9",
+      "storeys": 4,
+      "name": {
+        "ro": "Etajele 6–9",
+        "en": "Floors 6–9"
+      },
+      "usable": 641.27,
+      "rentable": 600.27,
+      "terrace": 106.58,
+      "terraceNote": {
+        "ro": "etajul 6",
+        "en": "floor 6"
+      },
+      "toilets": true,
+      "plan": {
+        "$ref": "media/35"
+      }
+    },
+    {
+      "id": "etajele-1-5",
+      "storeys": 5,
+      "name": {
+        "ro": "Etajele 1–5",
+        "en": "Floors 1–5"
+      },
+      "usable": 766.84,
+      "rentable": 725.88,
+      "toilets": true,
+      "plan": {
+        "$ref": "media/34"
+      }
+    },
+    {
+      "id": "parter",
+      "storeys": 1,
+      "name": {
+        "ro": "Parter",
+        "en": "Ground floor"
+      },
+      "usable": 651.95,
+      "rentable": 555.49,
+      "parking": 15,
+      "terrace": 517.1,
+      "toilets": true,
+      "plan": {
+        "$ref": "media/33"
+      }
+    },
+    {
+      "id": "demisol",
+      "storeys": 1,
+      "below": true,
+      "name": {
+        "ro": "Demisol",
+        "en": "Semi-basement"
+      },
+      "usable": 1061.13,
+      "parking": 32,
+      "plan": {
+        "$ref": "media/32"
+      }
+    },
+    {
+      "id": "subsol",
+      "storeys": 1,
+      "below": true,
+      "name": {
+        "ro": "Subsol",
+        "en": "Basement"
+      },
+      "usable": 1055.14,
+      "parking": 33,
+      "plan": {
+        "$ref": "media/31"
+      }
+    }
+  ]
+}

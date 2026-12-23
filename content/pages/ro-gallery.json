@@ -1,0 +1,100 @@
+{
+  "id": 2,
+  "lang": "ro",
+  "key": "gallery",
+  "path": "/galerie-foto",
+  "slug": "/galerie-foto",
+  "title": "Galerie foto",
+  "_status": "published",
+  "hero": {
+    "title": "Galerie foto",
+    "lead": "Clădirea, recepția, spațiile de birouri și terasa."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "title": "Clădirea",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/7"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "Recepția și holurile",
+      "images": [
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "Spațiile de birouri",
+      "text": [
+        "Fotografiile arată spații goale, înainte de amenajare. Pentru etajele libere acum, sunați la [021 212 30 29](tel:+40212123029)."
+      ],
+      "images": [
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/14"
+        },
+        {
+          "$ref": "media/15"
+        },
+        {
+          "$ref": "media/16"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "Terasa",
+      "images": [
+        {
+          "$ref": "media/17"
+        }
+      ]
+    },
+    {
+      "blockType": "ask"
+    }
+  ],
+  "meta": {
+    "title": "Galerie foto | Maria Rosetti Tower",
+    "description": "Fotografii cu Maria Rosetti Tower: fațada, recepția, lifturile, spațiile de birouri și terasa."
+  }
+}

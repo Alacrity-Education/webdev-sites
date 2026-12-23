@@ -1,0 +1,100 @@
+{
+  "id": 12,
+  "lang": "en",
+  "key": "gallery",
+  "path": "/en/photo-gallery",
+  "slug": "/en/photo-gallery",
+  "title": "Photo gallery",
+  "_status": "published",
+  "hero": {
+    "title": "Photo gallery",
+    "lead": "The building, the reception, the office floors and the terrace."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "title": "The building",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/7"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "Reception and halls",
+      "images": [
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "Office floors",
+      "text": [
+        "The photos show empty space, before fit-out. For the floors free now, call [021 212 30 29](tel:+40212123029)."
+      ],
+      "images": [
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/11"
+        },
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/14"
+        },
+        {
+          "$ref": "media/15"
+        },
+        {
+          "$ref": "media/16"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "The terrace",
+      "images": [
+        {
+          "$ref": "media/17"
+        }
+      ]
+    },
+    {
+      "blockType": "ask"
+    }
+  ],
+  "meta": {
+    "title": "Photo gallery | Maria Rosetti Tower",
+    "description": "Photos of Maria Rosetti Tower: the façade, reception, lifts, office floors and terrace."
+  }
+}
