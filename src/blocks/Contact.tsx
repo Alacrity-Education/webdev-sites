@@ -12,7 +12,7 @@ export async function Contact({ actions, ...section }: SectionProps & { actions?
     <Section {...section}>
       <FactList
         items={[
-          { label: 'Program de lucru', value: `${c.hours}\n**De completat:** zilele săptămânii. Site-ul oficial publică doar orele.` },
+          { label: 'Program de lucru', value: `${c.hours}\n**De completat:** zilele săptămânii.` },
           { label: 'Telefon', value: `[${c.phone}](${c.phoneHref})` },
           { label: 'E-mail', value: `[${c.email}](mailto:${c.email})` },
           { label: 'Adresă', value: `${c.address}\n[Caută adresa pe hartă](${c.map})` },

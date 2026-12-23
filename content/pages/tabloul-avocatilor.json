@@ -5,15 +5,14 @@
   "_status": "published",
   "hero": {
     "title": "Tabloul avocaților",
-    "lead": "Listele publicate de {{name}}, cu data de {{register.dateText}}."
+    "lead": "Listele {{nameOf}}, din {{register.dateText}}."
   },
   "layout": [
     {
       "blockType": "register",
-      "note": "Listele se deschid de pe site-ul oficial.",
       "actions": [
         {
-          "label": "Pagina oficială a tabloului",
+          "label": "Tabloul, pe site-ul oficial",
           "href": "https://www.baroulsm.ro/tabloul-avocatilor"
         }
       ]

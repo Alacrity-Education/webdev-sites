@@ -16,7 +16,7 @@ export const DutyMonths: React.FC<Bar['duty']> = ({ months, archive }) => {
     <>
       {now && !months.some((m) => m.month === now) && (
         <p className="note">
-          Listele pentru {name(now)} nu au fost încă adăugate aici. Vezi <A href={archive}>pagina Oficii de pe site-ul oficial</A>.
+          Listele pentru {name(now)} sunt la <A href={archive}>Oficii, pe site-ul oficial</A>.
         </p>
       )}
       <div className="months">
