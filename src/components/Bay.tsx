@@ -1,6 +1,6 @@
 import React from 'react'
 
-/** One bay of the house on the front page: an opening in the wall with the product the firm makes for it.
+/** One drawing of the row on the front page: an opening in the wall with the product the firm makes for it.
  *  In every bay the product itself is cobalt, the window around it white. */
 export type Kind = 'pvc' | 'aluminiu' | 'plase' | 'verticale' | 'orizontale' | 'glafuri' | 'rulouri' | 'garaj'
 

@@ -6,7 +6,7 @@ import type { Media } from '@/types'
 
 type Item = { id: string; kind: Kind; title: string; text: string[]; list?: string[]; image?: Media; missing?: string }
 
-/** The smaller products, one row each: its bay of the house, the text, a photo where the firm has one. */
+/** The smaller products, one row each: its drawing, the text, a photo where the firm has one. */
 export const Products: React.FC<{ items: Item[] }> = ({ items }) => (
   <section className="band">
     <div className="wrap products">

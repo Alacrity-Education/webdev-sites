@@ -42,6 +42,6 @@ accessories. Source: http://avglobal.ro/, read on 23 December 2026. One language
 
 ## For the next site
 
-- Small firms with small photos: a drawing can carry the first screen. Here a house has one bay per product, and each bay is a link (`src/components/House.tsx`, `Bay.tsx`). It is a CSS grid, so eight bays are two storeys of four on wide screens and four storeys of two on phones. The same bays illustrate the product rows.
+- Small firms with small photos: a drawing can carry the first screen. Here one drawing per product stands in a row under the title, and each is a link (`src/components/ProductRow.tsx`, `Bay.tsx`): eight across on wide screens, four on tablets, two on phones. The same drawings illustrate the product rows.
 - The four ways a window opens (`src/blocks/Openings.tsx`) and the largest sizes to scale (`src/blocks/MaxSizes.tsx`) are drawn from published text.
 - Read `robots.txt` of map and geocoding services too, before the first request: Nominatim closes `/search` to robots.

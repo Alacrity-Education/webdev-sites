@@ -1,5 +1,5 @@
 /* Colours: the cobalt and sky blue of the company's sign, and the amber of the stained glass in its own door photo.
-   Motif: a house with one bay for each product (House, Bay). In every drawing the product is cobalt and glass is sky blue. */
+   Motif: one drawing for each product (ProductRow, Bay). In every drawing the product is cobalt and glass is sky blue. */
 :root {
   --ink: #17203d;
   --cobalt: #2b459c;
@@ -30,7 +30,7 @@ strong { font-weight: 700; }
 :where(a:not(.sm a)) { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
 :where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--cobalt); outline-offset: 3px; }
-:is(.site-footer, .ask, .hero-home) :focus-visible { outline-color: var(--amber); }
+:is(.site-footer, .ask) :focus-visible { outline-color: var(--amber); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 
 .wrap { width: min(100% - 2 * var(--gutter), 74rem); margin-inline: auto; }
@@ -49,9 +49,9 @@ a[href^='tel:'] { white-space: nowrap; }
 .btn:hover { background: var(--deep); border-color: var(--deep); }
 .btn-line { background: transparent; color: var(--cobalt); }
 .btn-line:hover { background: var(--cobalt); border-color: var(--cobalt); color: #fff; }
-:is(.hero-home, .ask) .btn { background: #fff; border-color: #fff; color: var(--cobalt); }
-:is(.hero-home, .ask) .btn-line { background: transparent; color: #fff; }
-:is(.hero-home, .ask) .btn:hover { background: var(--amber); border-color: var(--amber); color: var(--ink); }
+.ask .btn { background: #fff; border-color: #fff; color: var(--cobalt); }
+.ask .btn-line { background: transparent; color: #fff; }
+.ask .btn:hover { background: var(--amber); border-color: var(--amber); color: var(--ink); }
 
 /* Header */
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
@@ -94,32 +94,25 @@ path.b-cobalt[d^='M132'] { stroke: none; }
 .sizes text { fill: var(--ink); font: 600 15px var(--f-sans), Arial, sans-serif; }
 .sizes .b-name { font-weight: 800; font-size: 17px; fill: var(--cobalt); }
 
-/* Front page: the house stands on the edge of the next section */
-.hero-home { background: var(--cobalt); color: #fff; overflow: hidden; }
-.hero-home > .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem clamp(2rem, 5vw, 4.5rem); padding-top: clamp(2rem, 4vw, 3.25rem); }
-.hero-home h1 { color: #fff; }
+/* Front page: title and text side by side, then the products in one row on a cobalt band */
+.hero-home > .wrap { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0 clamp(2rem, 5vw, 4.5rem); padding-block: clamp(2rem, 4vw, 3.5rem) clamp(2rem, 3.5vw, 3rem); }
 .hero-text .lead { margin-top: 1rem; max-width: 38rem; }
 .hero-text .actions { margin-top: 1.5rem; }
-.house { width: 100%; max-width: 46rem; margin-inline: auto; }
-.house-roof { display: block; width: calc(100% + 2rem); height: clamp(2.25rem, 5vw, 3.75rem); margin-left: -1rem; fill: var(--deep); }
-.house ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); background: var(--pale); }
-.house li { border-bottom: 4px solid var(--sky); }
-.house li:nth-last-child(-n + 2) { border-bottom: 0; }
-.house a { display: flex; flex-direction: column; height: 100%; padding: .75rem .25rem .625rem; color: var(--ink); text-align: center; text-decoration: none; }
-.house a span { padding: .25rem .25rem 0; font-size: .9375rem; font-weight: 700; line-height: 1.25; }
-.house .bay { max-width: 12rem; margin-inline: auto; }
-.house a:is(:hover, :focus-visible) .b-glass { fill: var(--amber); }
-.house a:hover span { text-decoration: underline; text-underline-offset: .2em; }
-.house a:focus-visible { outline-color: var(--cobalt); outline-offset: -4px; }
-@media (min-width: 40rem) {
-  .house ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .house li:nth-last-child(-n + 4) { border-bottom: 0; }
+.product-row { background: var(--cobalt); padding-block: clamp(1.125rem, 2.5vw, 2rem); }
+.product-row ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.product-row li { min-width: 0; }
+.product-row a { display: flex; flex-direction: column; height: 100%; padding: .75rem .25rem .625rem; border-radius: var(--radius); background: var(--pale); color: var(--ink); text-align: center; text-decoration: none; }
+.product-row a span { padding: .25rem .25rem 0; font-size: .9375rem; font-weight: 700; line-height: 1.25; }
+.product-row .bay { max-width: 12rem; margin-inline: auto; }
+.product-row a:is(:hover, :focus-visible) .b-glass { fill: var(--amber); }
+.product-row a:hover span { text-decoration: underline; text-underline-offset: .2em; }
+.product-row a:focus-visible { outline-color: var(--amber); }
+@media (min-width: 40rem) { .product-row ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 60rem) {
+  .hero-home > .wrap { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: end; }
+  .hero-home .hero-text .lead { margin-top: 0; }
 }
-@media (min-width: 74rem) {
-  .hero-home > .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 44rem); }
-  .hero-home .hero-text { align-self: center; padding-bottom: 3rem; }
-  .house { align-self: end; margin-right: 0; }
-}
+@media (min-width: 74rem) { .product-row ul { grid-template-columns: repeat(8, minmax(0, 1fr)); } }
 
 /* Inner pages */
 .hero { padding-block: clamp(2.25rem, 5vw, 4rem) 0; }

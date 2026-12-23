@@ -6,7 +6,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3
 /** The company's own site, linked from the footer of every page. */
 export const OFFICIAL_URL = 'http://avglobal.ro/'
 
-const images = [{ url: '/images/avglobal-og.png', width: 1200, height: 630 }]
+const images = [{ url: '/images/avglobal-share.png', width: 1200, height: 630 }]
 
 /** Defaults for every page. */
 export const baseMetadata: Metadata = {
