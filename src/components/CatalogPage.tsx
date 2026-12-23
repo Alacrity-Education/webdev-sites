@@ -60,7 +60,11 @@ export const CatalogPage: React.FC<{ catalog: Catalog; lang: Lang }> = ({ catalo
             </ul>
           </nav>
         )}
-        {legend && <p className="legend">{legend}</p>}
+        {legend && (
+          <p className="legend">
+            {legend}. {texts.ui.confirm[lang]}
+          </p>
+        )}
       </div>
       {c.groups.map((g, i) => (
         <section className="wrap group" id={g.id} key={g.id ?? i}>

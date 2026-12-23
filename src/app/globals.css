@@ -152,7 +152,8 @@ a[href^='tel:'] { white-space: nowrap; }
 /* Footer: its top edge is the wavy edge of the firm's boards */
 .site-footer { position: relative; margin-top: 1.25rem; background: var(--red-deep); color: #fff; padding-block: clamp(2.25rem, 4vw, 3.5rem) 1.75rem; }
 .site-footer::before { content: ''; position: absolute; inset: auto 0 calc(100% - 1px); height: .75rem; background: radial-gradient(ellipse 1.5rem .75rem at 50% 100%, var(--red-deep) 98%, transparent) center bottom / 3rem .75rem repeat-x; }
-.tone + .site-footer, .band.tone:last-child { margin-bottom: 0; }
+/* After a grey section the waves lie on the grey, without a white strip between them. */
+main:has(> .tone:last-child) + .site-footer { margin-top: 0; }
 .footer-grid { display: grid; gap: 2rem 4rem; }
 .site-footer address { font-style: normal; }
 .site-footer address strong { display: block; margin-bottom: .25rem; font-size: 1.25rem; }
