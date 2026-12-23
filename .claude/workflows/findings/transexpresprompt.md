@@ -1,7 +1,8 @@
 # transexpresprompt
 
 Source: https://transexpresprompt.ro/ (Romanian only), read on 23 December 2026. There is no `robots.txt` (404).
-The page called "Termeni si conditii" is a privacy notice; it says nothing about reuse. The pages carry no date.
+The page called "Termeni si conditii" is a privacy notice; it says nothing about reuse.
+The footer reads "© Toate drepturile rezervate 2015-2018", without further conditions; that is the only date on the pages.
 
 ## Original menu and where each item went
 
@@ -21,12 +22,13 @@ The phone number, which stands in the official header, is the only highlighted b
 
 ## Open placeholders
 
-Rates, number of vehicles, photos of the fleet; name of the insurer and limit of compensation; open jobs;
+Which of the two work addresses is current (see below); rates, number of vehicles, photos of the fleet; name of the insurer and limit of compensation; open jobs;
 opening hours of the office and of the dispatch; tax number.
 
 ## Choices between official statements
 
-- Address: the title of the contact page names Bd. Theodor Pallady 44 D, the text and every footer name Șos. Olteniței 181.
+- Address: the title of the contact page names Bd. Theodor Pallady 44 D and its map picture marks the same boulevard;
+  the text and every footer name Șos. Olteniței 181.
   The second is used, and the contact page says so.
 - Vans and curtain-siders: "up to 3.5 tonnes" and "goods up to 1,500 kg" stand side by side. The home page gives the lower figure,
   the services page both, with a request to ask by phone.
