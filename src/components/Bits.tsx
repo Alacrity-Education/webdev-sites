@@ -26,7 +26,7 @@ export const Photo = ({ name, sizes, eager }: { name: PhotoName; sizes: string; 
   )
 }
 
-/** A fact the company has not published. */
+/** A fact the company still has to supply. */
 export const Missing = ({ children }: { children: React.ReactNode }) => (
   <p className="missing">
     <strong>De completat de firmă:</strong> {children}

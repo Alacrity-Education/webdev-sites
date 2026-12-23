@@ -14,8 +14,9 @@ export default function Itp() {
       <PageHead title="ITP">
         <p>
           Inspecția tehnică periodică se face la aceeași adresă cu atelierul: <span className="nb">Str. Alexandru Alexandridi nr. 2</span>,
-          Zona Baba Novac. Sunați înainte să veniți.
+          Zona Baba Novac.
         </p>
+        <p>Lucrările și dotările sunt cele de pe site-ul oficial, fără dată. Confirmați la telefon.</p>
         <Call />
       </PageHead>
       <section className="wrap split block">

@@ -33,12 +33,12 @@ export default function Contact() {
           </ul>
           <p>
             Puteți trimite un mesaj și prin{' '}
-            <a href="http://mancarmotors.ro/contact.html">formularul de pe site-ul oficial</a>.
+            <a href="http://mancarmotors.ro/contact.html">formularul de pe mancarmotors.ro</a>.
           </p>
         </div>
         <figure className="tall">
           <Photo eager name="totem" sizes="(min-width: 900px) 450px, 100vw" />
-          <figcaption>Panoul firmei de la drum. Fotografie fără dată.</figcaption>
+          <figcaption>Panoul firmei de la drum.</figcaption>
         </figure>
       </section>
     </>

@@ -37,7 +37,7 @@ export default function About() {
           </ul>
           <blockquote>
             <p>„Suntem profesioniști în ceea ce facem și căutăm în fiecare proiect să ne depășim pe noi înșine, tinzând către perfecțiune.”</p>
-            <footer>Mancar Motors, pe site-ul oficial</footer>
+            <footer>Mancar Motors</footer>
           </blockquote>
           <a className="more" href="/service">
             Toate lucrările și dotările
@@ -68,8 +68,7 @@ export default function About() {
             <Photo key={n} name={n} sizes="(min-width: 1000px) 400px, 50vw" />
           ))}
         </div>
-        <p className="source">Fotografiile sunt ale firmei, de pe site-ul oficial. Nu au dată.</p>
-      </section>
+        </section>
     </>
   )
 }

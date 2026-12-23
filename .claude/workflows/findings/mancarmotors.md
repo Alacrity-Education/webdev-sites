@@ -1,6 +1,6 @@
 # mancarmotors
 
-Source: http://mancarmotors.ro/, all 9 pages, read on 23 December 2026. Romanian only. The pages carry no date.
+Source: http://mancarmotors.ro/, all 9 pages, read on 23 December 2026. Romanian only. `/service` and `/itp` ask visitors to confirm by phone.
 Structure taken over from `automobileviena`; menu, order of the home page, colours, photos and all facts are this firm's own.
 
 ## Original menu and where each item went
@@ -28,8 +28,8 @@ The original menu is a flat list of eight items plus a Contact button. It stays 
 
 ## Choices
 
-- Turbochargers: the 1-year guarantee and the "over 30 types in stock" are shown with their source and a request to confirm by phone.
-- Paint brand written "MaxMeyer", as on the signs in the firm's photos; the text page spells it "MAX MAYER".
+- Turbochargers: the site asks visitors to phone about the 1-year guarantee and the "over 30 types in stock".
+- Paint brand written "MaxMeyer", as on the signs in the firm's photos.
 - The second number under Fax (0241 619 338) stays a fax number.
 - The firm's statement about its size compared with other workshops is left out.
 - Photos are WebP copies, since our pages load over https. Two number plates that could still be read are covered, as the firm did on the others. Photos that show another company's name and phone, the office staff, or that the firm no longer displays are left out.
