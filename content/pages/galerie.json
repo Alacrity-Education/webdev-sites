@@ -1,0 +1,114 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "galerie",
+  "title": "Galerie",
+  "meta": {
+    "description": "Fotografii de la TEHNOMIVA SERV: conducte și bazine, instalații termice, șantiere și clădiri."
+  },
+  "hero": {
+    "title": "Galerie",
+    "lead": "Conducte și bazine, instalații termice, șantiere și clădiri."
+  },
+  "layout": [
+    {
+      "blockType": "photos",
+      "title": "Conducte și bazine",
+      "rows": [
+        [
+          {
+            "media": {
+              "$ref": "media/2"
+            },
+            "caption": "Bazine cu balustrade, lângă o clădire albastră"
+          },
+          {
+            "media": {
+              "$ref": "media/7"
+            },
+            "caption": "Conductă portocalie așezată în șanț"
+          }
+        ],
+        [
+          {
+            "media": {
+              "$ref": "media/10"
+            },
+            "caption": "Lucru la o conductă de diametru mare"
+          },
+          {
+            "media": {
+              "$ref": "media/9"
+            },
+            "caption": "Conducte de-a lungul unor bazine"
+          }
+        ]
+      ]
+    },
+    {
+      "blockType": "photos",
+      "tone": "pale",
+      "title": "Instalații termice",
+      "rows": [
+        [
+          {
+            "media": {
+              "$ref": "media/3"
+            },
+            "caption": "Centrală termică cu două cazane"
+          },
+          {
+            "media": {
+              "$ref": "media/6"
+            },
+            "caption": "Radiatoare montate în trepte, într-o sală"
+          }
+        ]
+      ]
+    },
+    {
+      "blockType": "photos",
+      "title": "Șantiere și clădiri",
+      "rows": [
+        [
+          {
+            "media": {
+              "$ref": "media/5"
+            },
+            "caption": "Armătura unei plăci de beton"
+          },
+          {
+            "media": {
+              "$ref": "media/11"
+            },
+            "caption": "Compactarea pământului lângă un rezervor metalic"
+          }
+        ],
+        [
+          {
+            "media": {
+              "$ref": "media/8"
+            },
+            "caption": "Clădire cu acoperiș roșu și coș de fum"
+          },
+          {
+            "media": {
+              "$ref": "media/1"
+            },
+            "caption": "Hală cu linii de hrănire și de adăpare"
+          }
+        ]
+      ],
+      "actions": [
+        {
+          "label": "Lista lucrărilor",
+          "href": "/despre-noi#lucrari"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}
