@@ -21,7 +21,7 @@ Flat menu, five items, kept in the same order. Contact was an icon in the header
 
 ## Open placeholders
 
-- Opening hours (`/contact`).
+- Opening hours and the area served (`/contact`).
 - Recent works: the newest dated one is from 2008-2009 (`/proiecte`).
 - Photos of intermediate insulation (`/izolatii`): the official one is 175 × 116 px.
 
@@ -32,7 +32,9 @@ Flat menu, five items, kept in the same order. Contact was an icon in the header
 - "Consultations are free" is an undated statement, shown with a request to confirm by phone.
 - Heat-loss and saving figures from the front page have no source there and are left out.
 - "BUILINDING ADCONS", "DUO DESIGN" and "DOUA DESIGN" are written as on the official page.
-- Photos with the company van are left out: the contact details painted on it differ from the contact page. So is a photo of a restaurant entrance with a strong blue cast.
+- The shop on `/proiecte` has no date there. The date April 2006 comes from `/prezentare`, where the same photo stands under S.C. DOUA DESIGN S.R.L.
+- The administrator's name, given on the official presentation page, is not shown: customers use the general contacts.
+- Photos with the company van are left out: the landline painted on it differs from the contact page (address and mobile are the same). So is a photo of a restaurant entrance with a strong blue cast.
 - The photo for the Dudeștii Noi works on `/prezentare` is another one of the same building, from `/proiecte`.
 
 ## For the next site

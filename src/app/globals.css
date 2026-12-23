@@ -54,7 +54,9 @@ figcaption { margin-top: .5rem; font-size: 1rem; line-height: 1.35; color: var(-
 /* The last column of the logo file is lighter: hide it. */
 .logo { width: auto; height: 2.75rem; background: none; clip-path: inset(0 1px 0 0); }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--ink); --sm-bg: #fff; --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: 0px; --sm-button: var(--yellow); --sm-button-ink: var(--ink); }
-.site-header .sm-item[data-current] > a { box-shadow: inset 0 -.25rem var(--yellow); border-bottom-color: transparent; }
+.site-header .sm-item[data-current] > a { box-shadow: inset 0 -.25rem var(--yellow); }
+/* The bar of the current page touches the edge of the header. */
+@media (min-width: 1120px) { .site-header .sm-plain > a { border-bottom: 0; } }
 .sm-cta { margin-left: .75rem; }
 .sm-cta a { white-space: nowrap; font-weight: 700; }
 .sm-burger { min-width: 6.25rem; }
@@ -115,9 +117,10 @@ figcaption { margin-top: .5rem; font-size: 1rem; line-height: 1.35; color: var(-
 .phase h3 { margin-bottom: .75rem; }
 .phases > * + * { margin-top: 2.25rem; }
 .phases-row .photos { grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); }
-@media (min-width: 60rem) {
+@media (min-width: 44rem) {
   .phases-row { display: grid; gap: 1rem; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: start; }
   .phases-row > :nth-child(2) { grid-column: span 2; }
+  .phases-row .photos { grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); }
   .phases-row > * { margin-top: .5rem; }
   .phases-row > :last-child { margin-top: 0; }
 }
