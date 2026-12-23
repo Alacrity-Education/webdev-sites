@@ -20,7 +20,7 @@ Redesign prototype for Depozit Lemn Scandinav SRL, sauna builder and timber depo
 ## Questions for the firm
 
 - Which opening hours, prices and phone number should visitors use first?
-- How many saunas have been built up to now? The site shows the figure for the first nine years.
+- How many saunas have been built up to now?
 - Company registration data for the contact page?
 - Is the showroom with the three modular models open, and at the same address?
 - Volume range of the Narvi 22 NM stove; sizes of the ash decking; which larch sizes are in stock?
@@ -28,9 +28,8 @@ Redesign prototype for Depozit Lemn Scandinav SRL, sauna builder and timber depo
 
 ## Notes
 
-- Health statements about saunas and salt are not repeated.
 - The elk of the logo was traced with potrace from the published logo (16 times enlarged, blurred, threshold).
-- Photos are at most 800 px wide, so none runs across the page. All are linked; about 190 of them. Only the share picture holds a changed copy.
+- All photos are linked; about 190 of them. Only the share picture holds a changed copy.
 - The slats beside the first photo come from a sauna bench; they are used once.
 - Code started from the `arnold` branch. New blocks: `Specs` (name, size, note; stacks on phones), `Projects` (index and one gallery for each work, the rest of a long set behind a button), `Steps`, `Map`.
 - `joined()` in `Md.tsx` also keeps sizes and units on one line ("45 × 90 mm").
