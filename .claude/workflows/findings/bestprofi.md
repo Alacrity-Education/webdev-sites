@@ -1,6 +1,6 @@
 # bestprofi: BESTPROFI IMPEX SRL, hygiene courses
 
-Source: http://www.bestprofi.ro/ (4 pages, Romanian, read December 2026). No robots.txt, no terms page.
+Source: http://www.bestprofi.ro/. Romanian only.
 
 ## Original menu (flat, 4 items) and where each item went
 
@@ -13,23 +13,24 @@ Source: http://www.bestprofi.ro/ (4 pages, Romanian, read December 2026). No rob
 
 The menu stays flat because the original has no groups.
 
-## Choices where the pages differ
+## Questions for the firm
 
-- Counties: the partners page lists 26 entries for courses (with Olt and Suceava), the others 24. The home page uses the 26. The HACCP page keeps its own list of 24.
-- "Ordinul 1955/11995" is written 1955/1995. The other acts keep the company's descriptions, with diacritics; the description of Order 976/1998 should be checked by the company.
-- The 2011 fines appear only on `/legislatie`, with the year in the heading and a request to check today's amounts.
-- Partners: only names that a visitor can see or read on the page today. The logos are on third-party hosts, so none is linked or copied.
-- The centre's full name, "Centrul Național de Instruire pentru Noțiuni Fundamentale de Igienă", stands in the banner of every original page; the home page gives it beside the approvals.
-- Approvals: the two ministries as the company names them; no number or date is published.
+- Courses: price, duration, dates, venue, enrolment steps, certificate and its validity? Who attends modules 2 and 5?
+- Number, date and validity of the approvals in force?
+- Which legal acts should the pages name today?
+- HACCP: price, stages, duration?
+- Which partners may be named, and for what period and services?
+- In which counties are courses and HACCP plans offered?
+- Opening hours, tax code, trade register number?
+- Can you send photographs?
 
-## Open placeholders
+## Choices
 
-- Courses: price, duration, dates, venue, enrolment steps, certificate and its validity; who attends modules 2 and 5
-- Approvals: number, date, validity
-- HACCP: price, stages, duration
-- Partners: period and services
-- Contact: opening hours, tax code, trade register number
-- No photographs are published; the first screen uses the winged staff from the company's badge
+- The approval, the partner list, the fines and the legal acts are dated 2011, with a request for the versions in force.
+- The home page has 26 counties for courses, the HACCP page 24.
+- Partners are named as text; no logo is linked or copied.
+- The centre's full name comes from the banner.
+- The first screen uses the winged staff from the company's badge.
 
 ## For the next site
 
