@@ -37,6 +37,7 @@ The contact form stays on the official site and is linked from `/contact`.
 - The team list has no date. The colleagues are shown; the three students in practice are left out.
 - Mobile numbers that belong to named persons are left out; the office number is on every page.
 - An older address on drawings from 2012 is not used; the contact page wins.
+- Order 1071/2009 is left out of the list: a newer methodology, Mc 001-2022, exists. Question for the office: which acts should be listed?
 - The laws are listed without links; the reader is sent to the legislative portal for the form in force
   (its `robots.txt` refuses ClaudeBot, so that link was not opened).
 - The renderings are 693 px wide and there are no larger files, so nothing is shown much wider than that.

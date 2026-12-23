@@ -43,7 +43,7 @@ export async function ContactDetails({
         <div>
           <dt>Program</dt>
           <dd className="more">
-            <span className="todo">de completat de birou</span> Sunați înainte de a veni.
+            <span className="todo">De completat de birou.</span> Sunați înainte de a veni.
           </dd>
         </div>
         <div>
