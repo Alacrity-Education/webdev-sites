@@ -1,0 +1,92 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Romvalves | Robineți industriali, Bistrița",
+    "description": "Romvalves, Bistrița: robineți industriali, acționări și echipamente de conductă pentru gaz, agent termic, centrale termice și rafinării. Telefon 0263 232 786."
+  },
+  "hero": {
+    "title": "Robineți industriali, de la DN 10 la DN 1050",
+    "lead": "Furnizăm robineți, acționări și echipamente de conductă pentru gaz, agent termic, centrale termice și rafinării.",
+    "actions": [
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact"
+      },
+      {
+        "label": "Vedeți produsele",
+        "href": "/produse"
+      }
+    ],
+    "image": {
+      "$ref": "media/1"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "finder"
+    },
+    {
+      "blockType": "categories",
+      "title": "Produse"
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Unde se folosesc",
+      "image": {
+        "$ref": "media/2"
+      },
+      "list": [
+        "Gaz: extracție, magistrale de transport, distribuție",
+        "Agent termic și transportul energiei termice",
+        "Producerea energiei electrice în centrale termice",
+        "Rafinării și petrochimie",
+        "Procese industriale"
+      ],
+      "text": [
+        "Avem robineți cu sertar, cu ventil și de reținere în stocul propriu și în stocul furnizorilor, ceea ce permite o livrare rapidă. Sunați pentru stocul de azi."
+      ]
+    },
+    {
+      "blockType": "columns",
+      "columns": [
+        {
+          "title": "Echipa",
+          "text": [
+            "Echipa Romvalves are o experiență de peste 25 de ani în domeniul robineților industriali."
+          ],
+          "link": {
+            "label": "Despre noi",
+            "href": "/despre-noi"
+          }
+        },
+        {
+          "title": "Controlul produselor",
+          "text": [
+            "Măsurăm grosimea de perete, stratul de vopsea și duritatea cu echipamente proprii. Controalele nedistructive se fac prin firme autorizate."
+          ],
+          "link": {
+            "label": "Cum controlăm",
+            "href": "/despre-noi#control"
+          }
+        },
+        {
+          "title": "Standarde",
+          "text": [
+            "Robineții sunt realizați după standarde EN, SR EN, ISO, API și BS."
+          ],
+          "link": {
+            "label": "Standarde și certificate",
+            "href": "/despre-noi#calitate"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "title": "Cereți o ofertă"
+    }
+  ]
+}
