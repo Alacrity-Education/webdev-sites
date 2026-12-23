@@ -38,11 +38,13 @@ The contact form became the phone number and the e-mail addresses.
 - What is the usable area of the ground floor shop today?
 - What are the conditions for the 59 parking places?
 - Is there a drawing of office 18?
+- Are the offices on floors 4 to 8 offered one by one, or also joined in threes as on the floor plans?
 - Which e-mail address is for which kind of question?
 - Where may the drone film be shown from?
 
 ## Choices
 
+- Floors 4 to 8: the floor plan shows the offices joined in threes, the drawings show each office. The text above each plan says so.
 - Every page with areas gives their month in the heading or beside the figure, and asks visitors to phone first.
 - Renderings are captioned as such. The first picture is a resized copy of the largest rendering; the second site photo of February 2016 is cropped. All other photos, plans and documents are linked.
 - Six of the panoramic photos are shown, one per view.

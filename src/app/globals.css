@@ -64,7 +64,7 @@ figcaption { margin-top: .75rem; }
   .site-header .sm-list { gap: 0; }
   .header-phone { order: 2; }
   .header-phone svg { display: none; }
-  .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); }
+  .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); border-top: 3px solid transparent; }
   .site-header .sm-cta { margin-left: .5rem; }
 }
 @media (max-width: 34rem) {
@@ -72,7 +72,7 @@ figcaption { margin-top: .75rem; }
   .brand img { width: 10rem; }
   .header-phone-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
-@media (max-width: 22rem) { .brand img { width: 8.75rem; } }
+@media (max-width: 22rem) { .brand img { width: 7.5rem; } }
 
 /* First screen */
 .hero { display: grid; grid-template-columns: minmax(0, 1fr); background: var(--blue); color: #fff; }
