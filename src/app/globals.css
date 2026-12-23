@@ -67,6 +67,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
   .call { display: none; }
   /* The profiles panel: its own page across the top, PVC on the left, aluminium and accessories on the right. */
   .sm-panel[data-long] > li:first-child { grid-column: 1 / -1; border-bottom: 1px solid var(--line); }
+  .sm-panel[data-long]:not([hidden]) { grid-template-rows: auto auto 1fr; }
   .sm-panel[data-long] > li:nth-child(2) { grid-row: span 2; }
 }
 @media (max-width: 29.99rem) { .header-row { gap: .5rem; } .brand { flex: 0 1 auto; min-width: 0; } .brand img { width: 11rem; } }
