@@ -18,24 +18,24 @@ The original is one column, always open, in this order. The labels and the order
 | Contact | `/contact` |
 | Noutati (team building) | `/noutati` |
 
-## Open placeholders
+## Questions on the pages still to be filled
 
-- Courses: timetable, length, group size, fees, enrolment, teachers, a text for the three subjects.
-- Summer school: year, period, timetable, fee, age.
-- Camps: dates, length, fee, ages and places, photos without recognisable children.
-- Events: dates of those without a year, upcoming events. News: date and details of the team building offer.
-- Contact: opening hours, legal name and registration, social pages.
+- Courses: timetable, length, group size, fees, enrolment, teachers, a text for the three subjects?
+- Summer school: year, period, timetable, fee, age?
+- Camps: dates, length, fee, ages and places, photos without recognisable children?
+- Events: dates of those without a year, upcoming events? News: date and details of the team building offer?
+- Contact: opening hours, legal name and registration, social pages?
 
 ## Questions for the gallery
 
-- Is Bd. Pache Protopopescu nr. 20 the only address today? An earlier one is named once on the events page, with past events.
+- Is Bd. Pache Protopopescu nr. 20 the only address today?
 - Ages are 4–11 hobby, 7–15 intensive, over 15 adults. Is this still right?
 - Does the architecture course prepare for admission to a university? The site does not claim it.
 - Are the courses, summer school, camps and team building offered this year, and when? Each asks the visitor to phone first.
 
 ## Choices
 
-- Original text has no diacritics; they were added. Repeated exclamation marks were reduced to one.
+- Diacritics were added to the text.
 - Three press articles are linked on the official site, not copied. The two short press quotes are the ones the gallery shows on its first page.
 - Photos are resized or cropped copies in `public/images/`. The photos of classes and camps show children: two were cropped to hands and work only (`3-pictura-pe-sevalet`, `4-arhitectura`), the rest are not used.
 - The wordmark is traced from the header picture (`public/wordmark.svg`), black on white and white on black. The gold is that of the original page panel; for text on white it is darkened to `#6f5820`.
