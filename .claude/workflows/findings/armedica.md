@@ -1,6 +1,6 @@
 # armedica (sister site of bioanaliza)
 
-Official website: https://armedicalaborator.ro/ (read 22 December 2026, Romanian only, no robots.txt, a general copyright line in the footer, no terms page).
+Official website: https://armedicalaborator.ro/ (read 22 December 2026, Romanian only).
 
 ## Original menu and where each item went
 
@@ -18,19 +18,19 @@ Official website: https://armedicalaborator.ro/ (read 22 December 2026, Romanian
 | Cabinete | `/cabinete` |
 | Footer: Politica de confidentialitate, Politica cookies | links in the footer |
 
-## Open placeholders
+## Questions on the pages still to be filled
 
-- The accreditation certificate, its date and its validity. The official page gives only the number and the standard.
-- Which tests are covered by the health insurance house now, and the papers needed. The linked PDF is from 2018.
-- The hours of most practices, and at which address each one works.
-- Prices are not published; the page says so.
+- The accreditation certificate, its date and its validity?
+- Which tests are covered by the health insurance house now, and which papers are needed?
+- The hours of the practices, and at which address does each one work?
+- Prices?
 
 ## Choices to check
 
-- The days for sampling and results: the official page gives the hours and says Saturday and Sunday are closed; Monday to Friday is taken from the general hours.
-- A sign in one official photo shows other booking hours and more specialities than the Contact and Cabinete pages. Those pages were followed, and the photo is cropped above that part of the sign.
-- The official page prints two mobile numbers under the two psychologists without saying whose is whose; both are shown together.
-- Photos have no captions on the official site, so none here names an address.
+- For sampling and results, Monday to Friday is taken from the general hours.
+- Which booking hours and specialities apply? Those of the Contact and Cabinete pages are shown, and the photo of the sign is cropped above that part.
+- Which mobile number belongs to which psychologist? Both are shown together.
+- Photos here name no address.
 - The county insurance house and the insured-status check are linked through cnas.ro; the consumer authority through anpc.ro.
 - Names of people and devices are written as published. Test names have diacritics here.
 
