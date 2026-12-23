@@ -1,6 +1,5 @@
 import Link from 'next/link'
 import React from 'react'
-import { A } from '@/components/Md'
 import { getGlobal, getLab } from '@/data/site'
 import type { Doctors } from '@/types'
 import { Section, type SectionProps, Source } from './Section'
@@ -28,7 +27,7 @@ export const DoctorsBlock: React.FC<SectionProps & { of: 'specialties' | 'invest
       </ul>
       {source && d.source && (
         <Source>
-          Lista medicilor este cea de pe <A href={d.source}>pagina oficială „Despre noi”</A>, citită la {checked}.
+          Lista medicilor la {checked}.
         </Source>
       )}
     </Section>

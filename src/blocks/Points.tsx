@@ -4,14 +4,14 @@ import { WeekHours } from '@/components/WeekHours'
 import { getLab } from '@/data/site'
 import type { Point } from '@/types'
 import { tel } from '@/utilities/phone'
-import { Missing, Section, type SectionProps, Source } from './Section'
+import { Missing, Section, type SectionProps } from './Section'
 
 export const directions = (p: Point) =>
   `https://www.google.com/maps/dir/?api=1&destination=${p.lat && p.lng ? `${p.lat},${p.lng}` : encodeURIComponent(p.address.join(', '))}`
 
 /** Every collection point: address, hours for each service, phone, directions, map. */
 export const PointsBlock: React.FC<SectionProps & { missing?: string }> = async ({ missing, ...section }) => {
-  const { points, contact, official, checked } = await getLab()
+  const { points, contact } = await getLab()
   const several = points.length > 1
   const gap = missing && (
     <Missing>
@@ -45,7 +45,7 @@ export const PointsBlock: React.FC<SectionProps & { missing?: string }> = async 
               {p.services.map((s) => (
                 <div key={s.label}>
                   <h4>{s.label}</h4>
-                  {s.hours ? <WeekHours hours={s.hours} unknown={s.unknown} /> : <p className={s.time && 'time'}>{s.time ?? 'Program nepublicat, sunați înainte.'}</p>}
+                  {s.hours ? <WeekHours hours={s.hours} unknown={s.unknown} /> : <p className={s.time && 'time'}>{s.time ?? 'Sunați înainte pentru program.'}</p>}
                 </div>
               ))}
               {p.note && (
@@ -60,9 +60,6 @@ export const PointsBlock: React.FC<SectionProps & { missing?: string }> = async 
         ))}
       </ul>
       {several && gap && <div className="after">{gap}</div>}
-      <Source>
-        Adresa și programul sunt cele de pe <A href={official.contact}>prima pagină a site-ului oficial</A>, citită la {checked}.
-      </Source>
     </Section>
   )
 }

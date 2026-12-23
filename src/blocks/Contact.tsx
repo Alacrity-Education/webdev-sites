@@ -2,11 +2,11 @@ import React from 'react'
 import { A } from '@/components/Md'
 import { getLab } from '@/data/site'
 import { tel } from '@/utilities/phone'
-import { Section, Source } from './Section'
+import { Section } from './Section'
 
 /** Phones, e-mail and the number for appointments. The form stays on the official website. */
 export const Contact: React.FC = async () => {
-  const { contact, official, checked } = await getLab()
+  const { contact, official } = await getLab()
   return (
     <Section>
       <div className="split split-top">
@@ -40,7 +40,7 @@ export const Contact: React.FC = async () => {
           </p>
           {official.form && (
             <p>
-              Puteți trimite un mesaj prin formularul de contact de pe <A href={official.contact}>site-ul oficial</A>, în josul primei pagini.
+              Puteți trimite un mesaj prin formularul de pe <A href={official.contact}>site-ul oficial</A>, în josul primei pagini.
             </p>
           )}
           <p className="actions">
@@ -50,9 +50,6 @@ export const Contact: React.FC = async () => {
           </p>
         </div>
       </div>
-      <Source>
-        Date de pe <A href={official.contact}>site-ul oficial</A>, citite la {checked}.
-      </Source>
     </Section>
   )
 }
