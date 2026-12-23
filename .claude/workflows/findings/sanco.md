@@ -27,10 +27,10 @@ The red button in the bar is the phone number.
 
 - Which ISO 9001 certificate is in force, and may it be shown?
 - Until when is the CHARTEK applicator qualification valid?
-- Which jobs are open, and how should a CV be sent?
-- Is post@sanco.ro the right address for requests for offers? It is published with the job notice.
+- Which jobs are open, and how should a CV be sent? `/cariera` asks visitors to call.
+- Is post@sanco.ro the right address for requests for offers?
 - Which ships, years and shipyards may be named under the photos?
-- Are there photos of metallising and of the blasting towers, and larger copies of the present ones?
+- Are there photos of metallising and of the blasting towers?
 - Is an English version wanted?
 
 ## Choices to confirm
@@ -38,7 +38,7 @@ The red button in the bar is the phone number.
 - The equipment list is grouped by operation. Anything whose use is not stated (compressors, DUOMIX pumps, high-pressure pumps, dehumidifiers, heaters) stands under "Alte echipamente".
 - Blasting work is described only by the equipment the company lists.
 - Photos have no captions; their alt texts say only what is visible.
-- Bureau Veritas is named as the ISO 9001 certifier because the company shows that mark on every page.
+- Bureau Veritas is named as the ISO 9001 certifier as named by the company; the sentence is in the past tense.
 - The map marker is the point the company marks on its own contact map.
 - Logo redrawn as SVG from the published one.
 
