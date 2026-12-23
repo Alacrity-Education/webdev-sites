@@ -9,6 +9,7 @@ export const RequestList: React.FC<{ email: string; whatsapp: string }> = ({ ema
   const list = useOfferList()
   const [more, setMore] = useState('')
   const [place, setPlace] = useState('')
+  const [when, setWhen] = useState('')
   const [who, setWho] = useState('')
   const [copied, setCopied] = useState('')
   const text = [
@@ -19,6 +20,7 @@ export const RequestList: React.FC<{ email: string; whatsapp: string }> = ({ ema
     ...more.split('\n').filter((l) => l.trim()).map((l) => `- ${l.trim()}`),
     '',
     `Localitatea livrării: ${place.trim()}`,
+    `Data dorită pentru livrare: ${when.trim()}`,
     `Nume sau firmă, telefon: ${who.trim()}`,
   ]
   const mail = `mailto:${email}?subject=${encodeURIComponent('Cerere de ofertă')}&body=`
@@ -71,6 +73,10 @@ export const RequestList: React.FC<{ email: string; whatsapp: string }> = ({ ema
         <label>
           Localitatea livrării
           <input onChange={(e) => setPlace(e.target.value)} value={place} />
+        </label>
+        <label>
+          Data dorită pentru livrare
+          <input onChange={(e) => setWhen(e.target.value)} value={when} />
         </label>
         <label>
           Nume sau firmă și telefon

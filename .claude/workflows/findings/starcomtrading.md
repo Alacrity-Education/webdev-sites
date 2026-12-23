@@ -12,7 +12,7 @@ The original menu is flat, so this one is flat too; the category list beside the
 | Acasa | `/` |
 | Despre noi | `/despre-noi` |
 | Produse, with the category list | `/produse` (search and 15 categories), `/produse/<category>` |
-| Blog | `/blog`: 33 articles by topic, linked to the company's blog |
+| Blog | `/blog`: 33 of the 55 articles, those closest to the shop's products, by topic; the button at the end leads to the whole blog |
 | Contact | `/contact` |
 | Cere ofertă | `/cere-oferta`, the one highlighted button; the company's own form is linked for lists in a file |
 | Contul meu | External link in the footer |
