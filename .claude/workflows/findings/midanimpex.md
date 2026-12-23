@@ -26,7 +26,7 @@ The original menu is flat and opens in Hungarian, so Hungarian is at `/` and Rom
 ## Choices
 
 - Pieces of wall blocks: the Hungarian table says per metre, the Romanian one per m². The sizes fit m², which is used and explained on the page.
-- The introduction says that all wall blocks have the same height; the tables give 200 and 190 mm. Both are on `/rolunk`, with a note.
+- The introduction says that all wall blocks have the same height; the tables give 200 and 190 mm. The sentence is on `/rolunk`, the heights are in the product tables.
 - Pallet types stand in words only on the Romanian page (Lafarge, Euro).
 - The company's form names wall blocks differently from its product page ("falazótégla", "bolțari de beton cu goluri"). The product page here gives both names.
 - The tables have no unit. The drawings give the same sizes with mm or cm, so the tables here say millimetres.
