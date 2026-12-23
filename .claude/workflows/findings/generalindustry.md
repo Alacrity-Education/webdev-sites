@@ -21,7 +21,7 @@ The original menu has nine items and no groups. Labels and order are kept; two g
 | Hartă site (footer) | the search covers the same product list |
 | Noutăți (`noutati.php`) | linked from `/distributie#noutati`, with its years in the heading |
 
-English: Services is `/en#services`; Portfolio and Careers are linked from there and open the Romanian pages, because the firm publishes those texts in Romanian only.
+English: Services is `/en#services`; Portfolio and Careers are linked from there and open the Romanian pages.
 Pages: `/en`, `/en/distribution`, `/en/stock-info`, `/en/offer-request`, `/en/contact`. The language link leads to the same page, or to the home page when there is none.
 
 ## Open placeholders
@@ -38,22 +38,22 @@ Pages: `/en`, `/en/distribution`, `/en/stock-info`, `/en/offer-request`, `/en/co
 - Which product groups should stay in the online list?
 - Is the sales position open?
 - Which colleagues should appear on the contact page?
-- Are there recent works, with years, and larger photos?
+- Which other works should be shown, with their years?
 
 ## Choices
 
 - Red is the logo's, blue is the firm's website colour. Motif: the two steps under the letters of the logo carry the titles.
 - The logo is redrawn with straight lines in `public/favicon.svg`; the header and footer use the same file.
 - Brand names are set in type, without the manufacturers' logos.
-- `public/catalog.json` holds the product list (name, code, group). A result opens the group's page in the firm's catalogue, because the quantity field is there. Lost diacritics were restored in the group names only.
+- `public/catalog.json` holds the product list (name, code, group). A result opens the group's page in the firm's catalogue, because the quantity field is there. Group names are written with diacritics.
 - A group without products in the list has no link on the brand page.
 - On the home page the three photos stand in the order of the three works below them, each from its own work.
-- Photos are linked. Empty side bars are cut by the browser (`ratio` in `content/media/`), so no changed copies were needed. `public/og.jpg` is the only made picture.
-- Statements about standards carry their edition, with a request to ask for the current certificate.
+- Photos are linked and cropped by the browser (`ratio` in `content/media/`). `public/og.jpg` is the only made picture.
+- The quality certificate is told in the past tense, "din prezentarea firmei", with a request to ask for the one in force.
 
 ## For the next site
 
-- `object-fit: cover` with an `aspect-ratio` removes black side bars from a linked photo without a copy in git.
+- `object-fit: cover` with an `aspect-ratio` crops a linked photo without a copy in git.
 - `PhotoRow` (`src/components/Picture.tsx`) puts photos of different shapes side by side at one height: `flex-grow` equals width / height.
 - `CatalogSearch` loads its list only when the field is used; 1,505 products are 17 KB compressed.
-- A site that keeps the language in the session needs `lang=` on every link to it.
+- When the language is kept in the session, links need `lang=`.
