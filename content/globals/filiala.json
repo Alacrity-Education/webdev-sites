@@ -105,8 +105,7 @@
     {
       "use": "Cotizație și taxe",
       "iban": "RO04 BRDE 270S V901 0652 2700",
-      "details": "Beneficiar: OAMGMAMR Filiala Mureș, CIF {{contact.cif}}. Cont deschis la BRD Târgu Mureș. La sediu puteți plăti și cu cardul.",
-      "source": "Sursa: pagina Contact și comunicatul filialei din 30.09.2025"
+      "details": "Beneficiar: OAMGMAMR Filiala Mureș, CIF {{contact.cif}}. Cont deschis la BRD Târgu Mureș. La sediu puteți plăti și cu cardul."
     }
   ],
   "aviz": {
@@ -129,7 +128,7 @@
         "[Cererea pentru aviz 2027]({{forms.aviz.href}}), completată și semnată personal."
       ],
       [
-        "Surse",
+        "Documente",
         "[Anunțul din 15.09.2026]({{pages.aviz}}), [anunțul din 09.12.2026]({{pages.avizReminder}}) și [Hotărârea nr. 5/2020]({{law.hcn5}})"
       ]
     ],
@@ -145,7 +144,7 @@
           "Copia cărții de identitate. Pentru cărțile noi: copie față-verso și adeverința de domiciliu.",
           "Copiile certificatelor de curs, pentru 30 de credite EPC din 2026."
         ],
-        "note": "dacă extrasul REGES se cere și celor care nu sunt salariați. Cererea nu menționează o excepție."
+        "note": "dacă extrasul REGES se cere și celor care nu sunt salariați."
       },
       {
         "id": "dupa-caz",
@@ -194,7 +193,7 @@
       {
         "when": "30 octombrie – 11 decembrie 2026",
         "title": "Ridicarea certificatelor de la filială",
-        "text": "Vinerea, între orele 7 și 13. Anunțul spune că certificatele neridicate se returnează la Secretariatul general și se ridică de la sediul din București."
+        "text": "Vinerea, între orele 7 și 13. Certificatele neridicate se returnează la Secretariatul general și se ridică de la sediul din București."
       }
     ],
     "links": [
@@ -221,7 +220,6 @@
     ]
   },
   "leadership": {
-    "election": "Așa cum apare pe pagina filialei la {{checkedText}}.",
     "rolesTitle": "Biroul Executiv",
     "roles": [
       [
@@ -256,8 +254,7 @@
       "Magos Imre",
       "Maior Ildiko Gabriela",
       "Opriș Angela Mirela"
-    ],
-    "source": "Sursa: [Despre Noi]({{pages.about}}). Numele păstrează scrierea de pe pagina oficială."
+    ]
   },
   "forms": {
     "aviz": {
@@ -664,6 +661,6 @@
         "href": "https://oammr-mures.ro/wp-content/uploads/2026/01/Anunt-concurs-functii-contractuale_Adamus.pdf"
       }
     ],
-    "source": "Sursa: [arhiva filialei]({{pages.archive}})."
+    "source": "Mai multe în [arhiva filialei]({{pages.archive}})."
   }
 }
