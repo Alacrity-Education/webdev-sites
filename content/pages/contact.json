@@ -1,107 +1,67 @@
 {
-  "id": 21,
+  "id": 6,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Pantera Guard: telefon și fax 021 310 35 35, e-mail office@panteraguard.ro, Splaiul Independenței nr. 202, Sector 6, București."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, spuneți ce trebuie păzit, în ce loc și în ce perioadă. Pentru o vizită, stabiliți ora la telefon.",
+    "actions": [
+      {
+        "label": "Sunați: 021 310 35 35",
+        "href": "tel:+40213103535"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@panteraguard.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon și fax",
+          "value": "[021 310 35 35](tel:+40213103535)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@panteraguard.ro](mailto:office@panteraguard.ro)"
+        },
+        {
+          "label": "Sediu administrativ",
+          "value": "Splaiul Independenței nr. 202, Sector 6, București\nîn incinta I.C.E.C.H.I.M.\n[Căutați strada pe hartă](https://www.openstreetmap.org/search?query=Splaiul%20Independen%C8%9Bei%20202%2C%20Bucure%C8%99ti)"
+        },
+        {
+          "label": "Sediu social",
+          "value": "Str. Soldat Modoran Ene nr. 11, Sector 5, București"
+        },
+        {
+          "label": "Firma",
+          "value": "S.C. PANTERA GUARD S.R.L."
+        },
+        {
+          "label": "Registrul comerțului",
+          "value": "J40/11276/7.11.2002"
+        },
+        {
+          "label": "CUI",
+          "value": "RO 14996083"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "program și dispecerat",
+      "text": "Firma trebuie să trimită programul de la sediu, numărul de telefon al dispeceratului pentru urgențe și informarea privind datele personale."
+    },
+    {
+      "blockType": "source",
+      "text": "După [pagina firmei](https://panteraguard.ro/contact.html), citită la 23 decembrie 2026."
+    }
+  ]
 }
