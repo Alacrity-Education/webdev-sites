@@ -1,0 +1,77 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Transport de materiale și beton, lucrări de terasamente și drumuri, prelucrarea agregatelor și închiriere de utilaje, la Tip-Autoimpex, județul Harghita."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "Transport de materiale și de beton, lucrări cu utilaje și închiriere de utilaje.",
+    "actions": [
+      {
+        "label": "Servicii de transport",
+        "href": "#transport"
+      },
+      {
+        "label": "Lucrări cu utilaje",
+        "href": "#lucrari-cu-utilaje"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "transport",
+      "title": "Servicii de transport",
+      "image": {
+        "$ref": "media/21"
+      },
+      "text": [
+        "Ne ocupăm și de transportul materialelor necesare pentru construcția dumneavoastră."
+      ],
+      "list": [
+        "Transport de materiale cu autobasculanta cu 2, 3 sau 4 axe",
+        "Transport cu trailerul",
+        "Transport de beton cu cifa de 7 sau 9 mc și pompare"
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "lucrari-cu-utilaje",
+      "title": "Lucrări cu utilaje",
+      "tone": "pale",
+      "image": {
+        "$ref": "media/6"
+      },
+      "whole": true,
+      "text": [
+        "Executăm lucrări și închiriem utilaje."
+      ],
+      "list": [
+        "Lucrări de terasamente și amenajări de teren",
+        "Construire, reparații și reabilitare de drumuri",
+        "Exploatări miniere de suprafață",
+        "Prelucrarea materialelor din exploatări miniere: sortare, concasare-sortare, spălare-sortare",
+        "Închiriere de utilaje: excavatoare, vibrocompactoare, mijloace de transport, stații de sortare, stații de concasare și sortare"
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "zona și tarifele",
+      "text": "Zona de livrare și de lucru, tarifele de transport și de închiriere. Până atunci, întrebați la telefon."
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă pentru transport sau lucrări",
+      "text": "Spuneți ce aveți de transportat sau de lucrat, unde și când. Tarifele nu sunt publicate: le aflați la telefon.",
+      "subject": "Cerere de ofertă: servicii",
+      "ask": [
+        "Serviciul:",
+        "Locul:",
+        "Perioada:"
+      ]
+    }
+  ]
+}

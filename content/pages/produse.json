@@ -1,0 +1,285 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Clase de beton, blocuri prefabricate din beton cu dimensiuni și volume, 14 sorturi de nisip și pietriș, la Tip-Autoimpex, județul Harghita."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Beton din stația proprie, blocuri prefabricate și agregate de balastieră. Produsele au certificate de conformitate și sunt însoțite de declarații de performanță.",
+    "actions": [
+      {
+        "label": "Prefabricate",
+        "href": "#prefabricate"
+      },
+      {
+        "label": "Beton",
+        "href": "#beton"
+      },
+      {
+        "label": "Balastieră",
+        "href": "#balastiera"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "id": "prefabricate",
+      "title": "Produse prefabricate din beton",
+      "intro": [
+        "Șapte tipuri de blocuri, cu dimensiunile din desene și volumul unei bucăți. Listă publicată la 5 februarie 2015."
+      ],
+      "items": [
+        {
+          "title": "Bloc din beton tip 80x80x40",
+          "image": {
+            "$ref": "media/7"
+          },
+          "facts": "0,256 m³",
+          "text": "800 × 800 × 400 mm"
+        },
+        {
+          "title": "Bloc din beton tip 80x80x80",
+          "image": {
+            "$ref": "media/8"
+          },
+          "facts": "0,512 m³",
+          "text": "800 × 800 × 800 mm"
+        },
+        {
+          "title": "Bloc din beton tip 160x80x40",
+          "image": {
+            "$ref": "media/9"
+          },
+          "facts": "0,512 m³",
+          "text": "1600 × 800 × 400 mm"
+        },
+        {
+          "title": "Bloc din beton tip 160x80x80",
+          "image": {
+            "$ref": "media/10"
+          },
+          "facts": "1,024 m³",
+          "text": "1600 × 800 × 800 mm"
+        },
+        {
+          "title": "Bloc din beton tip A 160x80x40",
+          "image": {
+            "$ref": "media/11"
+          },
+          "facts": "0,768 m³",
+          "text": "În desen: 1600 × 800 × 800 mm, cu partea de sus în două ape. Denumirea din listă spune 40 la înălțime: confirmați la telefon."
+        },
+        {
+          "title": "Bloc din beton tip T 160x80x80",
+          "image": {
+            "$ref": "media/12"
+          },
+          "facts": "0,768 m³",
+          "text": "1600 × 800 × 800 mm, cu ambele capete înclinate"
+        },
+        {
+          "title": "Bloc din beton tip V 160x80x80",
+          "image": {
+            "$ref": "media/13"
+          },
+          "facts": "0,768 m³",
+          "text": "1600 × 800 × 800 mm, cu un capăt înclinat"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "beton",
+      "title": "Beton",
+      "tone": "pale",
+      "image": {
+        "$ref": "media/3"
+      },
+      "text": [
+        "Opt clase de beton, produse în stația de betoane proprie.",
+        "Clasele de la C8/10 la C30/37 au în listă câte trei variante: două cu cifa și una cu pompa.",
+        "**S1** și **S2** arată consistența, iar **Dmax** este dimensiunea maximă a agregatului."
+      ]
+    },
+    {
+      "blockType": "table",
+      "tone": "pale",
+      "caption": "Sortimente de beton, listă publicată la 5 februarie 2015",
+      "columns": [
+        "Clasa",
+        "Marca",
+        "Cu cifa",
+        "Cu pompa"
+      ],
+      "groups": [
+        {
+          "rows": [
+            [
+              "C6/7,5",
+              "B100",
+              "Dmax 31,5 mm*",
+              "–"
+            ],
+            [
+              "C8/10",
+              "B150",
+              "S1, Dmax 31,5 sau 16 mm",
+              "S2, Dmax 16 mm"
+            ],
+            [
+              "C12/15",
+              "B200",
+              "S1, Dmax 31,5 sau 16 mm",
+              "S2, Dmax 16 mm"
+            ],
+            [
+              "C16/20",
+              "B250",
+              "S1, Dmax 31,5 sau 16 mm",
+              "S2, Dmax 16 mm"
+            ],
+            [
+              "C18/22,5",
+              "B300",
+              "S1, Dmax 31,5 sau 16 mm",
+              "S2, Dmax 16 mm"
+            ],
+            [
+              "C20/25",
+              "B350",
+              "S1, Dmax 31,5 sau 16 mm",
+              "S2, Dmax 16 mm"
+            ],
+            [
+              "C25/30",
+              "B400",
+              "S1, Dmax 31,5 sau 16 mm",
+              "S2, Dmax 16 mm"
+            ],
+            [
+              "C30/37",
+              "B450",
+              "S1, Dmax 31,5 sau 16 mm",
+              "S2, Dmax 16 mm"
+            ]
+          ]
+        }
+      ],
+      "note": [
+        "* Pentru C6/7,5 lista dă numai Dmax 31,5 mm, fără consistență și fără felul livrării. Întrebați la telefon."
+      ]
+    },
+    {
+      "blockType": "grains",
+      "id": "balastiera",
+      "title": "Produse de balastieră",
+      "intro": [
+        "Paisprezece sorturi, vândute la tonă. Listă publicată la 5 februarie 2015."
+      ],
+      "columns": [
+        [
+          {
+            "title": "Nisip",
+            "rows": [
+              {
+                "name": "Nisip",
+                "from": 0,
+                "to": 1
+              },
+              {
+                "name": "Nisip",
+                "from": 0,
+                "to": 4
+              }
+            ]
+          },
+          {
+            "title": "Pietriș",
+            "rows": [
+              {
+                "name": "Pietriș",
+                "from": 4,
+                "to": 8
+              },
+              {
+                "name": "Pietriș",
+                "from": 8,
+                "to": 16
+              },
+              {
+                "name": "Pietriș",
+                "from": 16,
+                "to": 31.5
+              },
+              {
+                "name": "Pietriș",
+                "from": 0,
+                "to": 100
+              },
+              {
+                "name": "Pietriș",
+                "from": 50,
+                "to": 200
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "title": "Materiale concasate",
+            "rows": [
+              {
+                "name": "Nisip concasat",
+                "from": 0,
+                "to": 4
+              },
+              {
+                "name": "Pietriș concasat",
+                "from": 4,
+                "to": 8
+              },
+              {
+                "name": "Pietriș concasat",
+                "from": 8,
+                "to": 16
+              },
+              {
+                "name": "Pietriș concasat",
+                "from": 16,
+                "to": 31.5
+              },
+              {
+                "name": "Pietriș concasat",
+                "from": 0,
+                "to": 16
+              },
+              {
+                "name": "Pietriș concasat",
+                "from": 0,
+                "to": 31.5
+              },
+              {
+                "name": "Pietriș concasat",
+                "from": 0,
+                "to": 63
+              }
+            ]
+          }
+        ]
+      ],
+      "note": "Cercul arată cel mai mare granul din fiecare sort. Toate sunt desenate la aceeași scară, iar granulele sub 6 mm apar ca un punct."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "prețuri, livrare și documente",
+      "text": "Prețurile, cantitatea minimă, zona și costul livrării, certificatele de conformitate și declarațiile de performanță. Până atunci, cereți-le la telefon."
+    },
+    {
+      "blockType": "offer"
+    }
+  ]
+}
