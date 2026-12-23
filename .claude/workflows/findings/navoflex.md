@@ -36,7 +36,7 @@ Source: https://www.navoflex.ro/ (Romanian, read on 23 December 2026). Eight pag
 
 ## Sources and choices
 
-- Spelling "Thermelt", as in the brand logo. Shade names and temperatures come from the colour chart picture `7_thermelt.jpg`; names are translated, codes kept, and the drawn colours are sampled from it.
+- The brand is written "Thermelt". Shade names and temperatures come from the colour chart picture `7_thermelt.jpg`; names are translated, codes kept, and the drawn colours are sampled from it.
 - Price, delivery and returns always stand beside a request to phone first.
 - First screen: a drawing (`public/lemn.svg`), wood grain around a knot, with the knot as the sanding disc of the logo. The grain lines are streamlines around a circle, y(1 − R²/r²) = constant.
 - Logo redrawn: letters traced, disc and underlines as geometry.
