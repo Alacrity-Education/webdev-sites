@@ -92,8 +92,7 @@ export const MemberSearch: React.FC<{ members: Organisation[]; counties: [string
         ))}
       </ul>
       <p className="note">
-        Adresele sunt cele de pe pagina oficială a membrilor, citită în decembrie 2026. Filtrul folosește județele acestor adrese; federația
-        arată că membrii ei oferă servicii în 26 de județe.
+        Adrese din decembrie 2026. Filtrul caută după județul adresei; membrii oferă servicii în 26 de județe.
       </p>
     </>
   )
