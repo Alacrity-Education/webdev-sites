@@ -16,6 +16,8 @@ export type Project = {
   programme?: Text
   beneficiary: Record<Lang, string[]>
   designer?: Text
+  /** What EBC did, for lists, when it was a part of the project. */
+  part?: Text
   role?: Text
   status?: 'done' | 'running'
   value?: Text

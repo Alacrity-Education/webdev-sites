@@ -11,6 +11,7 @@ const Line: React.FC<{ p: Project; lang: Lang }> = ({ p, lang }) => {
   const side = (p.short ?? p.value)?.[lang] ?? (p.status === 'running' ? t.runningShort : undefined)
   // The programme with its years, when it has them: "PHARE CES 2004-2006".
   const years = p.programme?.[lang].match(/^[A-Z ]+ \d{4}(-\d{4})?/)?.[0]
+  const who = [p.part?.[lang], p.designer && `${t.designer}: ${p.designer[lang]}`].filter(Boolean).join(' · ')
   return (
     <li>
       <div>
@@ -27,6 +28,7 @@ const Line: React.FC<{ p: Project; lang: Lang }> = ({ p, lang }) => {
           {p.beneficiary[lang].join(', ')}
           {years && ` · ${years}`}
         </p>
+        {who && <p>{who}</p>}
       </div>
       {side && <p className="side">{side}</p>}
     </li>

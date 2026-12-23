@@ -1,7 +1,7 @@
 # ebconsult
 
 European Business Consult S.R.L. (EBC), design office for civil and industrial buildings, water
-supply and sewerage, roads and bridges, Bucharest. Source: `https://ebconsult.ro/`, read in December 2026.
+supply and sewerage, roads and bridges, Bucharest. Source: `https://ebconsult.ro/`.
 
 ## Original menu and where each item went
 
@@ -26,6 +26,7 @@ supply and sewerage, roads and bridges, Bucharest. Source: `https://ebconsult.ro
 - Each language keeps its own list of services and of design software.
 - 27 projects in five groups. The groups are ours, the names, beneficiaries and values are the firm's.
   Six projects of the regional programme 2007-2013 have a title and a beneficiary only: they stand in the list without a page.
+- Lists show the value of the whole investment, the general designer when it is another firm, and EBC's part where it is published.
 - Lists show the programme with its years after the beneficiary (`PHARE CES 2004-2006`), when the project has one.
 - `src/utilities/glue.ts` keeps street numbers on one line in links and titles.
 - `fields` in `content/projects/` follows the objectives of each project. The page Servicii lists the projects by field.
@@ -33,8 +34,8 @@ supply and sewerage, roads and bridges, Bucharest. Source: `https://ebconsult.ro
 - First screen: the three squares of the logo on one line, with drawings of the three fields. They are in
   `src/components/FieldDrawing.tsx`: the ground line is at the same height in all three, so any two placed side by side join.
 - The logo is redrawn as SVG from the published picture.
-- The pictures in `public/images/` were taken out of two presentation files in another format, so they are copies. They are at most 397 px wide and
-  are not enlarged. They have no captions in the source: the captions describe what is seen and name no project.
+- The pictures in `public/images/` were taken out of two presentation files in another format, so they are copies. They
+  are not enlarged. The captions describe what is seen and name no project.
 
 ## Placeholders
 
@@ -47,7 +48,7 @@ supply and sewerage, roads and bridges, Bucharest. Source: `https://ebconsult.ro
 - Which certificates are valid now?
 - What is the present stage of Tiago Mall Ploiești, Retail Park Magnolia, the residential building S+P+4+5,6R and the Salvamont base in Sinaia?
 - Which other projects should be shown?
-- Which project does each picture show, and are larger versions available?
+- Which project does each picture show?
 - What is the total area of the halls in the Imobest park?
 - Which services should both languages list?
 
