@@ -22,7 +22,7 @@ letter by letter: "Experiența în Estimarea Valorii", the firm's own explanatio
 - The August and September 2019 versions of the firm's own inner pages, from the Internet Archive: contact details, company
   data, the list of purposes, external collaborators, suggestions, the eight steps. Each use carries that date and
   a request to confirm by phone where a customer would act on it.
-- A source line on every page says which of the two applies.
+- No source lines on the pages: this file says which of the two applies.
 
 ## Placeholders
 
@@ -49,3 +49,7 @@ letter by letter: "Experiența în Estimarea Valorii", the firm's own explanatio
 - `src/components/Logo.tsx`: a mark redrawn by hand from a 1071 px picture. Fitting curves between corners named by
   hand (contour from matplotlib, least squares per segment) gave clean outlines; `potrace` rounded the corners.
 - `src/blocks/Section.tsx` takes `missing` and `source`, so every block can carry its placeholders and its source.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
