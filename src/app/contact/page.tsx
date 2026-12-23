@@ -34,7 +34,7 @@ export default function Page() {
             <div><dt>Mobil</dt><dd><Tel n={MOBILE} /><br /><Tel n={MOBILE_2} /></dd></div>
             <div><dt>E-mail</dt><dd><Mail to={CLUB_EMAIL} /></dd></div>
           </dl>
-          <Source page="contact.html" />
+          <Source page="contact.html">Numărul locurilor de parcare este de pe prima pagină a site-ului oficial.</Source>
         </div>
         <div>
           <h2>Program</h2>

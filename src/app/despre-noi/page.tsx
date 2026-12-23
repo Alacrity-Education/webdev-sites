@@ -56,7 +56,7 @@ export default function Page() {
           </dl>
           <p><Ext to="230-2026.png">Formularul completat cu datele clubului</Ext></p>
           <p className="note">
-            Formularul publicat este pentru veniturile din 2025. Pentru anul următor, cereți la recepție formularul nou. Contul este cel de pe{' '}
+            Formularul publicat este pentru veniturile din 2025 și are bifată opțiunea pentru doi ani. Pentru anul următor, cereți la recepție formularul nou. Contul este cel de pe{' '}
             <Ext to="contact.html">pagina de contact</Ext> a site-ului oficial.
           </p>
         </div>

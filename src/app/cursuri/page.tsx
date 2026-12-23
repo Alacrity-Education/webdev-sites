@@ -69,7 +69,7 @@ export default function Page() {
         </p>
         <p><a href="/competitii">Competiții și rezultate</a></p>
         <Gap>Grupa de performanță: antrenamente, condiții de intrare și antrenori.</Gap>
-        <Source page="index-1.html" />
+        <Source page="index-1.html">Cele două cupe sunt pe prima pagină a site-ului oficial.</Source>
       </section>
     </>
   )

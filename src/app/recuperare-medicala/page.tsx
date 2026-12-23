@@ -27,7 +27,7 @@ export default function Page() {
           <h2>Înainte să veniți</h2>
           <p>Discutați cu medicul dumneavoastră, apoi sunați la recepție și întrebați ce ședințe se fac și cu cine.</p>
           <Gap>Serviciile de recuperare oferite acum, specialiștii, programul, tarifele și dacă este nevoie de trimitere.</Gap>
-          <p>Complexul are și cursuri de <a href="/aquagym">aquagym</a> și de <a href="/cursuri">înot</a>, cu program și tarife publicate.</p>
+          <p>Complexul are și cursuri de <a href="/aquagym">aquagym</a>, cu program și tarife publicate, și de <a href="/cursuri">înot</a>, cu tarife publicate.</p>
         </div>
       </section>
     </>

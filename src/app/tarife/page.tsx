@@ -106,7 +106,7 @@ export default function Page() {
           <li>Bazinele și saunele se folosesc pe propria răspundere. În bazin pot fi cel mult 200 de persoane odată.</li>
         </ul>
         <p><Ext to="regulament-complex.pdf">Regulamentul întreg (PDF)</Ext><br /><Ext to="reguli-de-folosire-saune.pdf">Regulile saunelor (PDF)</Ext></p>
-        <Source page="regulament-complex.pdf" />
+        <Source page="regulament-complex.pdf">Limita de 200 de persoane este de pe prima pagină a site-ului oficial.</Source>
       </section>
     </>
   )

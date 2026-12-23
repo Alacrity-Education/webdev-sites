@@ -18,7 +18,7 @@ const main: Price[] = [
 const cards = [
   { href: '/cursuri', title: 'Cursuri de înot', photo: photos.lanes, text: 'Pentru copii și adulți, în grup sau individual. Copiii lucrează pe culoare separate, după nivel.' },
   { href: '/aquagym', title: 'Aquagym', photo: photos.aquagym, text: 'Luni, joi și vineri, de la 19:00, cu Marinela Zaharia.' },
-  { href: '/spa-si-hotel', title: 'Saune, masaj, hotel', photo: photos.steam, text: 'Saună uscată, umedă și cu sare de Himalaya, jacuzzi, masaj și un hotel cu 11 camere.' },
+  { href: '/spa-si-hotel', title: 'Saune, masaj, hotel', photo: photos.steam, text: 'Saună uscată, umedă și cu sare de Himalaya, jacuzzi, masaj și camere de hotel.' },
 ]
 
 export default function Home() {
