@@ -13,7 +13,7 @@ Source: http://www.bacanianoua.ro/, read on 23 December 2026. `robots.txt` allow
 | Branzeturi si lactate, Peste, Masline, Condimente, Delicatese, Sucuri, Bere | rows on `/produse` with their subcategories |
 | Patiserie si inghetata | `/produse/patiserie-si-inghetata` |
 | Vin: Vrac, Sticla, Crama Oprisor | `/produse/vin` |
-| Evenimente, Noutati | no page: there is no event or news item to show yet |
+| Evenimente, Noutati | no page while there is no event or news item; named in the placeholder on `/contact` |
 | Contact | `/contact`, without the form; address and phone |
 | Home: "Produse speciale" | `/`, the same six products |
 | Footer: Termeni si conditii, Sitemap | no page; the footer lists all pages and categories |
@@ -40,5 +40,7 @@ Source: http://www.bacanianoua.ro/, read on 23 December 2026. `robots.txt` allow
 
 ## For the next site
 
+- `SiteMenu`: a group heading can be a link (`href` on the group), so a category page is reachable from the menu itself.
+- Logo, phone button and menu button in one row: measure 353 to 400 px too, not only 320. A logo width of `clamp(min, 100vw - rest, max)` keeps the row inside the margins.
 - `SiteMenu` with a long group: a grid with six rows and `grid-auto-flow: column` keeps the original order in three columns, if headed groups span as many rows as they have lines.
 - `<use href="/file.svg#id">` with `fill="currentColor"` gives one logo file for a light header and a dark footer.

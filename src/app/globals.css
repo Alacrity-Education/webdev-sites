@@ -16,7 +16,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 1rem); -webkit-text-size-adjust: 100%; }
-body { margin: 0; overflow-x: clip; background: #fff; color: var(--ink); font: 400 1.125rem/1.6 var(--f-sans), Verdana, sans-serif; }
+body { display: flex; flex-direction: column; min-height: 100dvh; margin: 0; overflow-x: clip; background: #fff; color: var(--ink); font: 400 1.125rem/1.6 var(--f-sans), Verdana, sans-serif; }
 h1, h2, h3, h4, p, ul, dl, dd, table { margin: 0; padding: 0; }
 ul { list-style: none; }
 img, svg { display: block; max-width: 100%; }
@@ -50,7 +50,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header); }
 .brand { flex: none; margin-right: auto; color: var(--ink); }
-.brand .logo { width: 11.25rem; }
+.brand .logo { width: clamp(7rem, 100vw - 14.25rem, 11.25rem); }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--link); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); --sm-button: var(--ink); }
 .sm-cta a { white-space: nowrap; }
 .sm-burger { min-width: 6.25rem; }
@@ -61,9 +61,12 @@ a[href^='tel:'] { white-space: nowrap; }
   /* Six rows, filled column by column, so the ten categories keep their order. */
   .sm .sm-panel[data-long]:not([hidden]) { grid-template: repeat(6, minmax(2.75rem, auto)) / repeat(3, auto); grid-auto-flow: column; max-width: calc(100vw - 2rem); padding: .75rem !important; }
   .sm-panel > .sm-group:nth-child(2) { grid-row: span 5; }
-  .sm-panel > .sm-group:last-child { grid-row: span 3; }
+  .sm-panel > .sm-group:last-child { grid-row: span 4; }
 }
-@media (max-width: 22rem) { .header-row { gap: .5rem; } .brand .logo { width: 7.75rem; } }
+@media (max-width: 22rem) { .header-row { gap: .5rem; } }
+
+main { flex: 1; }
+.not-found { padding-bottom: var(--space); }
 
 /* First screens */
 .hero { padding-block: clamp(2rem, 4vw, 3.25rem) 0; }

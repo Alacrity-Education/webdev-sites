@@ -5,7 +5,8 @@ export const metadata: Metadata = { title: 'Pagina nu a fost găsită | Băcăni
 
 export default function NotFound() {
   return (
-    <Hero
+    <div className="not-found">
+      <Hero
       hero={{
         title: 'Pagina nu a fost găsită',
         lead: 'Adresa nu există sau a fost schimbată. Folosiți meniul ori mergeți la una dintre paginile de mai jos.',
@@ -16,5 +17,6 @@ export default function NotFound() {
         ],
       }}
     />
+    </div>
   )
 }
