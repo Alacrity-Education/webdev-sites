@@ -15,7 +15,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + 1.25rem); -webkit-text-size-adjust: 100%; }
+html { scroll-padding-top: calc(var(--header) + 1.25rem); -webkit-text-size-adjust: 100%; }
 body { margin: 0; overflow-x: clip; background: #fff; color: var(--ink); font: 400 1.0625rem/1.55 var(--f-sans), Arial, sans-serif; }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
@@ -30,7 +30,6 @@ p { text-wrap: pretty; }
 button { font: inherit; color: inherit; cursor: pointer; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
 [data-tone='brand'] :focus-visible { outline-color: #fff; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 .wrap { width: min(100% - 2 * var(--gutter), 76rem); margin-inline: auto; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -122,8 +121,9 @@ a[href^='tel:'] { white-space: nowrap; }
 
 /* A list beside a picture */
 .beside { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem 4rem; }
-.beside > img { width: auto; max-height: 24rem; min-width: 0; object-fit: contain; justify-self: center; mix-blend-mode: multiply; }
-@media (min-width: 56rem) { .beside { grid-template-columns: minmax(0, 1fr) auto; align-items: center; } .beside > img { max-width: 24rem; max-height: 32rem; } }
+/* The size is known before the picture loads, so links to a line further down stop at the right place. */
+.beside > img { --max-h: 24rem; width: min(var(--w), var(--max-h) * var(--r)); min-width: 0; object-fit: contain; justify-self: center; mix-blend-mode: multiply; }
+@media (min-width: 56rem) { .beside { grid-template-columns: minmax(0, 1fr) auto; align-items: center; } .beside > img { max-width: 24rem; --max-h: 32rem; } }
 .lines { border-top: 2px solid var(--blue); margin-top: 1.25rem !important; }
 .lines li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-block: .75rem; border-bottom: 1px solid var(--line); }
 .lines li > span { flex: 1 1 16rem; min-width: 0; }

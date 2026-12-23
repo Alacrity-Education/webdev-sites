@@ -13,7 +13,7 @@ export const Picture: React.FC<{ media: Media; priority?: boolean; sizes?: strin
     sizes={media.srcSet ? sizes : undefined}
     src={media.url}
     srcSet={media.srcSet}
-    style={media.focus ? { objectPosition: media.focus } : undefined}
+    style={{ '--w': `${media.width}px`, '--r': media.width / media.height, objectPosition: media.focus } as React.CSSProperties}
     width={media.width}
   />
 )

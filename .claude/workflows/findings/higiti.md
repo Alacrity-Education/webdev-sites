@@ -47,3 +47,4 @@ Source: http://higiti.ro/ (read on 23 December 2026). Ten static pages in Romani
 - Rows that would look the same after grouping but have different photos must stay apart.
 - Decode by the charset the page states (here ISO-8859-2, with a Romanian alphabet of ş and ţ).
 - A heavy italic logo of straight letters is quicker and cleaner to redraw by coordinates over a sixfold enlargement than to trace with `potrace`.
+- Leave `scroll-behavior: smooth` out on a long catalogue: a link from the search then flies over 50 screens and can stop beside its card. Lazy pictures with `width: auto` take no room until they load, which moves the target too; give them a computed width.
