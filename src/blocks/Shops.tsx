@@ -40,7 +40,7 @@ export const Shops: React.FC<SectionProps & { map?: string }> = async ({ map, ..
         ))}
       </ul>
       <p className="note">
-        <Md>{'**Sunați înainte de a veni.** Program afișat în decembrie 2026; se poate schimba, mai ales de sărbători.'}</Md>
+        <Md>{'**Sunați înainte de a veni.** Programul se poate schimba, mai ales de sărbători.'}</Md>
         {map && (
           <>
             {' '}
