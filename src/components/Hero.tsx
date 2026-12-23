@@ -50,7 +50,9 @@ export const Hero: React.FC<{ hero: HeroData }> = ({ hero }) => {
           {hero.sample && (
             <figure className="sample">
               <img alt={hero.sample.photo.alt} height={hero.sample.photo.height} src={hero.sample.photo.url} width={hero.sample.photo.width} />
-              <figcaption>{joined(hero.sample.caption)}</figcaption>
+              <figcaption>
+                <Md>{hero.sample.caption}</Md>
+              </figcaption>
             </figure>
           )}
         </div>
