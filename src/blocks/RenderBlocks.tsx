@@ -85,11 +85,10 @@ const Render: React.FC<{ block: Block } & Data> = ({ block: b, c, offers, groups
                       <React.Fragment key={n}>
                         <span>
                           {n}
-                          {i < v.names.length - 1 && ','}
+                          {i < v.names.length - 1 ? ',' : <span className="rest"> {v.after}</span>}
                         </span>{' '}
                       </React.Fragment>
                     ))}
-                    <span className="rest">{v.after}</span>
                   </p>
                   {v.text && <p>{joined(v.text)}</p>}
                 </div>

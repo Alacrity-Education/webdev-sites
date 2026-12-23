@@ -86,7 +86,7 @@ img { max-width: 100%; }
 .vehicles section:last-child { padding-bottom: 0; }
 .vehicles h3 { padding-top: 0.35rem; }
 .names { color: var(--navy); font: 700 clamp(1.6rem, 1.2rem + 1.2vw, 2.25rem)/1.2 var(--f-heads), var(--f-sans), sans-serif; }
-.names span { display: inline-block; }
+.names > span { display: inline-block; }
 .names .rest { font-weight: 400; font-family: var(--f-sans), sans-serif; font-size: 0.62em; }
 .names + p { max-width: 44rem; margin-top: 0.75rem; }
 
@@ -121,6 +121,8 @@ address span { display: block; }
 .band-catalog + .band-text { background: var(--pale); }
 .parts > div { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 0.1rem 1.5rem; padding: 0.7rem 0; border-top: 1px solid var(--rule); }
 .parts dt { font-weight: 600; }
+
+@media (min-width: 860px) { .page-head:has(+ .band-text) .head-text { width: 52%; } }
 
 /* Products */
 .catalog { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 2.5rem clamp(2rem, 5vw, 4.5rem); align-items: start; }

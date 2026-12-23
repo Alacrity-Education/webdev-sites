@@ -10,8 +10,8 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 export const joined = (s: string) =>
   s
     .replace(/(\d) (?=(?:m|t|km|de kilometri|găuri)(?!\p{L}))/gu, '$1\u00a0')
-    .replace(/com\. (?=\p{L})|jud\. (?=\p{L})/gu, (m) => m.trimEnd() + '\u00a0')
-    .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/sat (?=\p{Lu})|com\. (?=\p{L})|jud\. (?=\p{L})/gu, (m) => m.trimEnd() + '\u00a0')
+    .replace(/(\p{L}{1,4}|\d)-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/((?:nr\.|până la|din)) (?=\d)/g, '$1\u00a0')
 
