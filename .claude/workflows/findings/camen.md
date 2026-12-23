@@ -30,23 +30,23 @@ If photos are allowed, the best ones are the ultrasound rooms, the dental X-ray 
 | Footer: Chestionar satisfacție | `/informatii-pacienti#chestionar`, which links to both official forms |
 | English | `/en`, one page with links to the official English pages |
 
-## Open placeholders
+## Questions for the centre
 
-- CT: start date, hours, the doctor who reads the scans, prices, papers needed, whether the health insurance house pays.
-- Prices of all services; hours and doctor for dental radiology; sample collection hours.
-- Certificates in force: the published ones ended on 30 August 2025 (ANMCS) and 12 December 2018 (ISO 9001).
-- Hours of Dr. Camen Dragoș; opening hours at weekends and on holidays.
-- Photos and the logo (see above).
+- CT: start date, hours, the doctor who reads the scans, prices, papers needed, does the health insurance house pay?
+- Prices of all services; hours and doctor for dental radiology; sample collection hours?
+- Which certificates are in force (ANMCS, ISO 9001)?
+- Hours of Dr. Camen Dragoș; opening hours at weekends and on holidays?
+- Photos and the logo (see above)?
 
 ## Choices to check
 
-- The scanner is "CT-5300" in the announcement and "CT-5300 PRO" on the service page. The announcement has no date.
-- The European project ends on 17 August 2026 in the final press release and on 17 February 2026 in the first one. The final one is used, and `/noutati` says so. The releases do not name the CT, so the site does not connect them.
-- The English part lists five more specialities than the Romanian one, and older hours. The Romanian pages are used in both languages.
-- Dr. Ioviță is on the list of doctors but on no service page; "Consiliere psihologică" is our heading for her.
+- Is the scanner a "CT-5300" or a "CT-5300 PRO"?
+- When does the European project end: 17 August 2026 or 17 February 2026? The final press release is used, and `/noutati` says so. The releases do not name the CT, so the site does not connect them.
+- The Romanian pages are used in both languages. Do the English lists of specialities and hours apply too?
+- On which service does Dr. Ioviță consult? "Consiliere psihologică" is our heading.
 
-- The official "Despre noi" page compares the centre with others in the region. Those superlatives are left out; the dates (1985, 1995, 1998) are kept.
-- The opening hours and the scanner announcement have no date, so the home page and `/contact` ask visitors to call first.
+- Left out: the comparisons with other centres in the region. The dates (1985, 1995, 1998) are kept.
+- The home page and `/contact` ask visitors to call first about the opening hours and the scanner.
 - The official contact page also names CMI Dr. Camen Dragoș and SC Analize Laborator SRL at the same address; `/contact` repeats them.
 
 ## What differs from the model in the code
