@@ -33,9 +33,9 @@ export async function ModelPage({ model }: { model: Model }) {
               Sunați: {c.phone}
             </a>
           </p>
-          <p className="small">Montăm oriunde în țară. Lucrările finalizate au garanție de 10 ani.</p>
+          <p className="small">Montăm oriunde în țară. Lucrările finalizate au garanție de 10 ani. Numele de pe pietre sunt estompate.</p>
         </div>
-        {model.photos.length > 0 && <Photos images={model.photos} lead />}
+        <Photos images={model.photos} lead />
       </div>
       <Section title="Vedeți și alte modele">
         <ul className="cards">

@@ -11,13 +11,16 @@ export async function Models({ stone, ...head }: Head & { stone?: Model['stone']
   return (
     <Section {...head}>
       {stone ? (
-        <ul className="cards">
-          {models
-            .filter((m) => m.stone === stone)
-            .map((m) => (
-              <ModelCard key={m.slug} model={m} />
-            ))}
-        </ul>
+        <>
+          <ul className="cards">
+            {models
+              .filter((m) => m.stone === stone)
+              .map((m) => (
+                <ModelCard key={m.slug} model={m} />
+              ))}
+          </ul>
+          <p className="goods-note">Numele de pe pietre sunt estompate.</p>
+        </>
       ) : (
         <ModelWall models={models} />
       )}
