@@ -57,33 +57,33 @@ as facts, not shown.
 `public/harta.svg` is drawn from OpenStreetMap data, labels in `Visit.tsx`. OpenStreetMap has the
 building of the Casa de Cultură, but not number 15 on strada General Teleman, so that street is coloured instead.
 
-## Where the official pages disagree
+## Choices and questions
 
-| Subject | Sources | Here |
-| --- | --- | --- |
-| Phone | 0335413106 (header, footer, contact) and 0235481035 (side panel) | the first |
-| Free cinema tickets for people with disabilities | 5 a month (price list), 2 per film (rules) | the price list |
-| Cinema hours | closing at 17:00 Tuesday to Thursday, but films start later | the published hours, beside a link to the programme |
-| "Remember", first edition | the poster has no year | 2024, from the weekdays and the upload date |
-| Tour of July 2004 | 16–19 July or 17–20 July in Switzerland | only "July 2004" |
-| Giugaru's Caragiale titles of 1942, 1953, 1958 | called plays; the directors and years are those of the films | title, year and director, without calling them either |
+| Question | Here |
+| --- | --- |
+| Which phone applies: 0335413106 or 0235481035? | the first |
+| Free cinema tickets for people with disabilities: 5 a month or 2 per film? | the price list |
+| Which are the cinema hours? | the published hours, beside a link to the programme |
+| Is 2024 the year of the first „Remember”? | 2024, from the weekdays and the upload date |
+| Tour of July 2004: 16–19 July or 17–20 July in Switzerland? | only "July 2004" |
+| Are Giugaru's Caragiale titles of 1942, 1953, 1958 plays or films? | title, year and director |
 
-## Open placeholders
+## Questions for the house
 
-- History of the house, founding year, leadership and team.
-- Whether "zilnic" includes weekends and legal holidays.
-- Social media addresses.
-- Upcoming events.
-- Folk ensemble: rehearsals, enrolment, current leadership.
-- Chess club: days, ages, fee, coach, contests.
-- Ballet group: ages, days, fee, teacher, shows, a photo without recognisable children.
-- A photo of Cinema Dacia.
-- Names of partners and sponsors.
+- History of the house, founding year, leadership and team?
+- Does "zilnic" include weekends and legal holidays?
+- Social media addresses?
+- Upcoming events?
+- Folk ensemble: rehearsals, enrolment, current leadership?
+- Chess club: days, ages, fee, coach, contests?
+- Ballet group: ages, days, fee, teacher, shows, a photo without recognisable children?
+- A photo of Cinema Dacia?
+- Names of partners and sponsors?
 
 ## For the next site
 
 - Browsers break "10:00–17:00" after the dash on phones. `nb()` in `ui.tsx` keeps hours, "nr. 2" and hyphenated words together.
-- Almost every fact was in a poster, a photo or a newspaper scan.
+- Read posters, photos and newspaper scans: many facts are there.
 - WordPress keeps reduced copies next to the originals (`-1024x683`, `-724x1024`). The height is rounded either way: try it before linking.
 - Check each linked file by number: two ensemble photos were mixed up here until a screenshot showed it.
 - For screenshots, answer the official site's photo requests from local copies, so that testing does not load it.
