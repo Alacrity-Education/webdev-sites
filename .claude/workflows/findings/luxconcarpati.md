@@ -9,7 +9,7 @@ Redesign prototype for LUXCON CARPATI SRL, construction company, Domnești, Ilfo
 | prima pagina | `/` (logo, footer) |
 | despre firma | `/despre-firma` |
 | servicii | `/servicii`, first in the dropdown "Servicii" |
-| produse | `/servicii#produse`: the page repeats one paragraph under "case", "proiectare" and "constructii industriale", so it is one section with links to those three pages |
+| produse | "Produse" in the bar, leading to the section `/servicii#produse`: the original page repeats one paragraph under "case", "proiectare" and "constructii industriale", so it is one section with links to those three pages |
 | portofoliu | `/portofoliu`, all 28 photos, grouped by what they show |
 | baza materiala | `/baza-materiala` |
 | contact | `/contact` |
