@@ -21,7 +21,11 @@ Original, in order: Prima pagină, Servicii, Instalații, Documente, Proiectare,
 - Authorisations (number, validity), service area, boiler brands serviced (`/servicii`).
 - Place, year and client of each photographed project (`/proiecte`).
 - Opening hours (`/contact`).
-- To confirm: the document list. It cites rules of 2004 and 2007; the pages ask visitors to phone first.
+- The document list is headed as the one published in 2013, with one sentence that asks visitors to phone first.
+
+## Questions for the firm
+
+- Which documents are needed today for each kind of applicant?
 
 ## Choices
 
@@ -31,6 +35,10 @@ Original, in order: Prima pagină, Servicii, Instalații, Documente, Proiectare,
 - Left out: product pictures, and three office portraits.
 - The area plan is redrawn from the plan on the contact page, without the other organisation shown there. The Google Maps link searches the address.
 - Two project photos show the boiler maker's name, so they appear only on `/proiecte`. The text claims no partnership.
+
+## Share picture
+
+`public/og.jpg` (1200 x 630) is a capture of the first screen, named in `src/utilities/siteMetadata.ts` for every page.
 
 ## For the next site
 
