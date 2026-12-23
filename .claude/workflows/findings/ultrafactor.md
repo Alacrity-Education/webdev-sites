@@ -27,7 +27,7 @@ Source: https://www.ultrafactor.ro/ (read on 23 December 2026). Romanian only, a
 | AJUTOR: Suport tehnic | `/ajutor/suport`: manuals and films; drivers and older models link to the company's page |
 | Despre barcode | external link to the company's own page |
 | Caracter de control | `/ajutor/cifra-de-control`, a calculator in the browser |
-| Generator (page of the maker) | not linked: that address gives no page text without its own application |
+| Generator (page of the maker) | not linked |
 | CONTACT | `/contact` |
 | Home page only: SGR, saci, gestiune | added to Soluții |
 | Home page only: guide by volume, label programs | added to Ajutor |
@@ -47,12 +47,12 @@ Source: https://www.ultrafactor.ro/ (read on 23 December 2026). Romanian only, a
 - Which prices apply now, and until when? The site shows GS220, EZ DT2, G300, the AWB printer, the printer for sacks and the ZX1200i + GS220 package.
 - Is the G300 offer valid for the GE300 too?
 - Which scanner, terminal and Zebra models can be ordered today?
-- Printing speed and memory of EZ DT2, GE300, EZ2250i and ZX1200i: which figures should be shown?
+- Please confirm printing speed and memory of EZ DT2, GE300, EZ2250i and ZX1200i.
 - How many characters does the price marker 2112 print, and does the EZ6200+ come with Ethernet?
 - What are the delivery terms, payment methods and service conditions?
 - Which model is the AWB printer?
 - What are the opening hours between 24 December and 7 January?
-- Are there larger photos of the printers, of the shop and of the stock?
+- Which photos of the printers, the shop and the stock may be shown?
 
 ## For the next site
 
@@ -62,4 +62,4 @@ Source: https://www.ultrafactor.ro/ (read on 23 December 2026). Romanian only, a
 - Joining "a × b" with no-break spaces is right for numbers only; with words the line cannot break and widens the page.
 - A logo whose letters fade from dark to light: compare each pixel with the expected grey of its column, then trace.
 - A loop that runs `identify` or `curl` inside `while read` needs its list on another file descriptor (`<&3`), or the command eats the list.
-- Compare the price list with the whole promotions page: packages stand below the first offer. Look inside each PDF before naming its link: a file can be a data sheet, or in another language.
+- Compare the price list with the whole promotions page: packages stand below the first offer. Put the size beside the link of a large PDF.
