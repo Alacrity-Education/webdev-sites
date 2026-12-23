@@ -31,7 +31,7 @@ Each service text is about 80 words, so one page is easier to read than eight.
 
 ## Decisions
 
-- Texts are the company's own, with diacritics and small slips corrected.
+- Texts are the company's own, written with ș, ț, ă, â and î throughout.
 - Grădina Floreasca is named only as a venue the company works with. No photo is captioned with a place or a client, because the site has no captions.
 - Photographers' marks stay visible in the photos.
 - Colours: black from the wordmark, yellow from the lemons in the company's own first photo. Font: Outfit, near the geometric lettering of the site.
