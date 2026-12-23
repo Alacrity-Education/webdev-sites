@@ -25,7 +25,7 @@ export function Gallery({ items }: { items: Photo[] }) {
               <span className="sr">Măriți fotografia: </span>
               <span className="frame">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img alt={p.image.alt} decoding="async" height={p.image.height} loading={n < 3 ? 'eager' : 'lazy'} src={p.image.url} width={p.image.width} />
+                <img alt={p.image.alt} decoding="async" height={p.image.height} loading={n < 3 ? 'eager' : 'lazy'} src={p.image.url} style={p.image.height > p.image.width ? { objectPosition: '50% 22%' } : undefined} width={p.image.width} />
               </span>
               {p.caption && <span className="caption">{p.caption}</span>}
             </button>

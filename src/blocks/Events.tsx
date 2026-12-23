@@ -63,7 +63,7 @@ export async function Events({ limit, years, actions, ...section }: SectionProps
 export const Film: React.FC<{ url: string }> = ({ url }) => (
   <p className="actions">
     <A className="btn btn-line" href={url}>
-      Filmul de la eveniment, pe YouTube
+      Film pe YouTube
     </A>
   </p>
 )
