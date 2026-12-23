@@ -126,7 +126,6 @@ async function AboutPage({ lang }: { lang: Lang }) {
           {t.about.text.map((p) => (
             <p key={p}>{p}</p>
           ))}
-          <p className="small">{t.about.source}</p>
           <p className="actions">
             <a className="btn" href={href('meniu', lang)}>
               {t.home.menuButton}
