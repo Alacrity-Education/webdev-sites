@@ -7,12 +7,12 @@ import type { Block, Contact, Lang, Project } from '@/types'
 const T = {
   ro: {
     call: 'Sunați', write: 'Scrieți', visit: 'Adresa', map: 'Vedeți pe hartă', phone: 'Telefon', technical: 'serviciul tehnic', mail: 'E-mail',
-    hours: 'Program', days: 'Luni–vineri, 9:00–17:00.', confirm: 'Sunați înainte de a veni.', always: 'Asistență telefonică: 24 de ore din 24.', firm: 'Date de identificare', reg: 'Registrul Comerțului',
+    hours: 'Program', days: 'Luni–vineri, 9:00–17:00.', confirm: 'Sunați înainte de a veni.', always: 'Întrebați la telefon dacă linia de asistență de 24 de ore este activă.', firm: 'Date de identificare', reg: 'Registrul Comerțului',
     todo: 'De completat:', offer: 'Pentru oferte și comenzi', service: 'Pentru intervenții la generatoare',
   },
   en: {
     call: 'Call', write: 'Write', visit: 'Address', map: 'See it on the map', phone: 'Telephone', technical: 'technical service', mail: 'E-mail',
-    hours: 'Opening hours', days: 'Monday to Friday, 9:00–17:00.', confirm: 'Please call before you come.', always: 'Telephone assistance: 24 hours a day.', firm: 'Company details', reg: 'Trade Register',
+    hours: 'Opening hours', days: 'Monday to Friday, 9:00–17:00.', confirm: 'Please call before you come.', always: 'Please ask by phone whether the 24-hour assistance line is active.', firm: 'Company details', reg: 'Trade Register',
     todo: 'To be completed:', offer: 'For offers and orders', service: 'For work on generators',
   },
 }
