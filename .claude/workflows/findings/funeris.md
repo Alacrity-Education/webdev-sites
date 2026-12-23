@@ -10,7 +10,7 @@ Funeral monuments in granite and marble, Brașov. Official site: https://funeris
 | Despre Noi | `/despre-noi` |
 | Produse (one page with two groups) | Dropdown with the same two groups: `/produse/granit`, `/produse/marmura`, and the five kinds of accessories as sections of `/produse/accesorii`. The overview is `/produse` |
 | 15 product pages of monuments | `/produse/granit/<name>`, `/produse/marmura/<name>` |
-| 16 product pages of accessories | `/produse/accesorii`, photos open large |
+| 16 product pages of accessories, and the two other bronze crucifixes in the category list | `/produse/accesorii`, photos open large |
 | Servicii | `/servicii` |
 | Oferte & Idei | `/oferte-idei`, a list of the current offer and five articles |
 | Contact | `/contact`, the highlighted button |
@@ -43,4 +43,5 @@ Funeral monuments in granite and marble, Brașov. Official site: https://funeris
 - The official photos are at most 1032 px wide, so the first screen puts the photo beside the text and not under it.
 - 4:3 cards suit monuments, but letters need 5:3 and statues 4:5 with the top kept.
 - Commissioner has a flare axis (`axes: ['FLAR']`) and correct ș and ț.
+- Compare category lists with product pages: several products can share one address, and only the list shows them all.
 - Pictures that a helper has already downloaded can be put into the photo cache of the test tools, so they are not requested again.
