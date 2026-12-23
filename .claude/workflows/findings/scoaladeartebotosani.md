@@ -1,7 +1,7 @@
 # scoaladeartebotosani
 
 Școala Populară de Arte „George Enescu” Botoșani, under Consiliul Județean Botoșani. Source read on
-22 December 2026: https://scoaladeartebotosani.ro/ (`robots.txt` closes only `/wp-admin/`). Romanian only.
+22 December 2026: https://scoaladeartebotosani.ro/ (`robots.txt` allows the public pages). Romanian only.
 
 ## Original menu and where each item went
 
@@ -14,7 +14,7 @@
 | … ▸ Organizare ▸ Plan școlarizare, organigramă, stat de funcții 2026 | `/organizare#plan-de-scolarizare`, `#organigrama` |
 | … ▸ Organizare ▸ Taxe școlare 2026 | `/taxe` |
 | … ▸ Organizare ▸ Regulament intern | `/organizare#regulament-intern` |
-| … ▸ Organizare ▸ Organigrama 2023 | Left out: replaced by the one from 2026 |
+| … ▸ Organizare ▸ Organigrama 2023 | not carried over; the 2026 one is used |
 | Secții la sediu ▸ 16 sections, each with its teachers | `/sectii-la-sediu` and one page each, `/sectii/<name>`; the teachers are on the section's page |
 | Secții externe ▸ 13 sections, each with its teacher | `/sectii-externe` and one page each. The two sections in Adășeni are not in the 2026–2027 plan: a note on `/sectii-externe` links to their official pages |
 | Informații publice ▸ all items | `/informatii-publice`, one part each |
@@ -27,23 +27,23 @@
 
 Added from the newest documents: Icoane – Silișcani, Ceramică, Teatru folcloric – Vârfu Câmpului.
 
-## Placeholders on the pages
+## Questions for the school (placeholders on the pages)
 
-- Dates of the next admission session; timetable; addresses of the sections in the county; the village where the ceramics section works.
-- Fee for: ansamblu coral, ansamblu instrumental, educație financiară, muzică instrumentală Dorohoi, icoane, ceramică, teatru folcloric. The decision on fees does not name them clearly.
-- Coordinator of the folk theatre section.
-- Presentations: Alina Călinescu, Ștefania Puiu, Veronica Bota, Ionuț Manta, Florin Vecliuc, Angela Hreniuc, Ioan Cașcaval, Raluca Andronache, Ionela Pînzariu, Lăcrămioara Todireanu.
-- ROF, bilanțuri contabile, other standard forms, data-protection notice, documents for public consultation and adopted acts.
-- Postal code and social media accounts.
+- When is the next admission session, what is the timetable, what are the addresses of the sections in the county, and in which village does the ceramics section work?
+- What is the fee for: ansamblu coral, ansamblu instrumental, educație financiară, muzică instrumentală Dorohoi, icoane, ceramică, teatru folcloric?
+- Who coordinates the folk theatre section?
+- Can the school send presentations of Alina Călinescu, Ștefania Puiu, Veronica Bota, Ionuț Manta, Florin Vecliuc, Angela Hreniuc, Ioan Cașcaval, Raluca Andronache, Ionela Pînzariu and Lăcrămioara Todireanu?
+- Can it send the ROF, bilanțuri contabile, other standard forms, the data-protection notice, and documents for public consultation and adopted acts?
+- What are the postal code and the social media accounts?
 
-## Where official pages differ, and what is used
+## Sources used
 
-- Teachers: the list dated 17 September 2026, not the menu. It differs at canto popular and at the ensemble (Alexandru Ciobanu).
-- Sections: the 2026–2027 plan. The admission poster leaves out Corni, Bucecea, Vorona, Vârfu Câmpului and dans popular Dorohoi; `/admitere` says so.
+- Teachers: the list dated 17 September 2026.
+- Sections: the 2026–2027 plan.
 - Counting: the plan has 17 + 15 disciplines. Here there are 16 + 14 sections, because pictură and grafică share a page, as in the original menu, and so do the two dance classes in Dorohoi.
-- Hours: 07:00–20:00 on the contact page, 8:00–20:00 for lessons in the regulation, 8:00–15:00 for enrolment. All three are shown with what they mean.
-- Founding: 1968/1969 on the painting section's page and by the anniversaries; two teacher pages say 1969. The first is used.
-- "Dîngeni" and "Dângeni" both appear; the plan's spelling is used.
+- Hours: 07:00–20:00 (contact page), 8:00–20:00 for lessons (regulation), 8:00–15:00 for enrolment. All three are shown with what they mean.
+- Founding: 1968/1969, from the painting section's page and the anniversaries.
+- Village names follow the plan.
 - Dans modern Dorohoi and actorie Dorohoi show 700 lei, the fee of the discipline: they are not among the exempt sections.
 
 ## Images
@@ -51,7 +51,7 @@ Added from the newest documents: Icoane – Silișcani, Ceramică, Teatru folclo
 - Linked: `content/media/21`–`28`. Changed copies: `1`–`14`; `source` names the original.
 - Photos with young people were cropped to hands and instruments (pian, chitară, saxofoane, lână), so no face is left. Name cards were cropped out of the carving photo.
 - `public/enescu.svg` was traced with potrace from the school's logo. It is the logo, the hero, the 404 drawing and the share image.
-- Left out: personal phone numbers and e-mail addresses, pupils' names, stage and group photos.
+- Not used: stage and group photos. Only the school's contacts are shown.
 
 ## For the next site
 
