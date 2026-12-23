@@ -35,7 +35,7 @@ export type Clinic = {
 export type Person = {
   id: string
   name: string
-  /** Empty when the clinic does not publish it: shown as a placeholder. */
+  /** Empty: shown as a placeholder. */
   role: string
   short?: string
   image?: Media
@@ -43,7 +43,7 @@ export type Person = {
   focus?: string
   /** Monday to Friday; "" is a day without hours. */
   week?: string[]
-  /** Instead of `week`, when the days are not published. */
+  /** Instead of `week`, when the days are confirmed by phone. */
   hours?: string
 }
 export type People = { sampling: string[]; people: Person[] }

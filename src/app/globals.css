@@ -72,7 +72,7 @@ p { text-wrap: pretty; }
 @media (max-width: 25.5rem) { .brand strong { white-space: normal; line-height: 1.15; } .brand-text > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 @media (max-width: 23rem) { .sm-burger { min-width: 5.75rem; } .brand .mark { width: 32px; height: 32px; } .brand strong { font-size: 1.0625rem; } }
 
-/* First screen: the title across the page, then a photo joined to the list of services. */
+/* First screen: the title across the page, then the list of services joined to a photo. */
 .front h1 { max-width: 48rem; }
 .front .hero-more { display: grid; gap: 1.25rem 3rem; margin-top: 1.125rem; }
 .page-head.front .lead, .page-head.front .actions { margin-top: 0; }
@@ -90,7 +90,7 @@ p { text-wrap: pretty; }
 @media (min-width: 56rem) {
   .front .hero-more { grid-template-columns: minmax(0, 34rem) auto; justify-content: space-between; align-items: end; }
   .front-panel ul { grid-auto-rows: 1fr; }
-  .front-panel { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); }
+  .front-panel { grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); }
 }
 
 .page-head { padding-block: clamp(2rem, 4.5vw, 3.5rem) clamp(1.5rem, 3vw, 2.25rem); }
@@ -129,8 +129,15 @@ p { text-wrap: pretty; }
 .split > .photo { max-width: 37.5rem; }
 .split > .photo[width='350'], .split > .photo[width='400'] { max-width: 30rem; }
 
-.gallery { display: grid; gap: 1.75rem 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); }
-@media (min-width: 56rem) { .gallery[data-count='9'] { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.gallery { display: grid; gap: 1.75rem 1.5rem; }
+/* Photos are shown at up to 300 px. The title stands beside them where three fit in a row. */
+.gallery { --photo: 18.75rem; justify-content: start; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), var(--photo))); }
+@media (min-width: 82rem) {
+  .band > .wrap:has(> .gallery) { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 2rem; }
+  .band > .wrap > .gallery { grid-column: 2; grid-template-columns: repeat(3, var(--photo)); }
+  .band > .wrap > .gallery ~ * { grid-column: 2; }
+  .section-head + .gallery { margin-top: 0; }
+}
 .gallery li { min-width: 0; }
 .gallery figure { margin: 0; }
 .gallery img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--radius); }

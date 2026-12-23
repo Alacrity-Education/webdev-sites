@@ -20,7 +20,6 @@ export const Hero = async ({ hero }: { hero: HeroData }) => {
         </div>
         {hero.image && (
           <div className="front-panel">
-            <Picture eager media={hero.image} />
             <nav aria-label="Servicii">
               <ul>
                 {services.map((s) => (
@@ -35,6 +34,7 @@ export const Hero = async ({ hero }: { hero: HeroData }) => {
                 ))}
               </ul>
             </nav>
+            <Picture eager media={hero.image} />
           </div>
         )}
       </div>
