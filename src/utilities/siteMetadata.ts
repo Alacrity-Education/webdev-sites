@@ -1,34 +1,54 @@
-/**
- * Site-wide metadata defaults.
- *
- * Kept in one module because the same name previously appeared as a literal in
- * six places — the SEO plugin, the OG defaults, generateMeta and three page
- * titles — which is how they drifted out of sync in the first place.
- */
+import type { Metadata } from 'next'
+import { CATALOG, categoryPath, sizeOf } from '@/catalog'
+import { getContact, getPairs, pathOf } from '@/data/site'
+import { countOf, type Lang } from '@/i18n'
+import type { Category, Page } from '@/types'
 
-export const SITE_NAME = 'Alacrity Education'
+export const SITE_NAME = 'Meridian Metal'
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
+/** The company's own site, linked from the footer of every page. */
+export const OFFICIAL_URL = 'https://meridianmetal.ro/'
 
-export const SITE_TAGLINE = 'Chaotic curiosity, rigorous engineering'
+export const baseMetadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  // An unofficial prototype under a real company's name: never indexed.
+  robots: { index: false, follow: false },
+  icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }] },
+  twitter: { card: 'summary_large_image' },
+}
 
-/** Used where there is no document of its own to name. */
-export const SITE_TITLE = `${SITE_NAME} | ${SITE_TAGLINE}`
+const metadata = async (lang: Lang, path: string, title: string, description: string, twin = true): Promise<Metadata> => {
+  const other = (await getPairs())[path]!
+  return {
+    ...baseMetadata,
+    title,
+    description,
+    alternates: { canonical: path, ...(twin && { languages: lang === 'ro' ? { ro: path, de: other } : { ro: other, de: path } }) },
+    openGraph: {
+      type: 'website',
+      siteName: SITE_NAME,
+      locale: lang === 'ro' ? 'ro_RO' : 'de_DE',
+      title,
+      description,
+      url: path,
+      images: [{ url: `/og-${lang}.jpg`, width: 1200, height: 630, alt: title }],
+    },
+  }
+}
 
-/**
- * Social card image, relative to the site root. The navbar mark doubles as the
- * social image; it is square rather than the 1200x630 the platforms prefer, so
- * cards render it small rather than full-bleed.
- */
-export const SITE_OG_IMAGE = '/logo.png'
+export const pageMetadata = (p: Page) =>
+  metadata(p.lang, pathOf(p), p.slug === 'home' ? p.meta.title! : `${p.meta.title ?? p.title} | ${SITE_NAME}`, p.meta.description)
 
-/**
- * Titles a page. A document gets `Its Title | Alacrity Education` rather than
- * the full tagline appended, which would run past what search results show.
- */
-export const titleFor = (docTitle?: string | null): string => {
-  if (!docTitle) return SITE_TITLE
-  // SEO titles written in the CMS often carry the brand already
-  // ("About Us | Alacrity Education"); appending it again doubles it.
-  return docTitle.toLowerCase().includes(SITE_NAME.toLowerCase())
-    ? docTitle
-    : `${docTitle} | ${SITE_NAME}`
+export const categoryMetadata = async (lang: Lang, c: Category) => {
+  const { phone } = await getContact()
+  const n = countOf(sizeOf(c), lang)
+  return metadata(
+    lang,
+    categoryPath(lang, c),
+    `${c.name} | ${SITE_NAME}`,
+    lang === 'ro'
+      ? `${c.name}: ${n} cu descriere, cod de articol și ambalaj. Meridian Metal, Hunedoara, telefon ${phone}.`
+      : `${c.name}: ${n} mit Beschreibung, Artikelnummer und Gebinde. Meridian Metal, Hunedoara, Telefon ${phone}.`,
+    CATALOG[lang === 'ro' ? 'de' : 'ro'].some((d) => d.key === c.key),
+  )
 }
