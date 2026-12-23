@@ -13,7 +13,7 @@ Source: https://presint.ro/, read on 23 December 2026. Five pages here; Romanian
 | GDPR (link on the home page) | `/gdpr`, in the footer |
 | ANPC badge | footer link |
 
-Baling twine, chains and lubricants are named in the strip under the header of the source; they have a section of their own, `/produse#sfoara`.
+Baling twine, chains and lubricants are named in the strip under the header of the source; they have a section of their own, `/produse#sfoara`, which is also the last entry of the dropdown because the shelf on the home page shows it.
 
 ## Choices
 
