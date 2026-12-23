@@ -1,0 +1,98 @@
+{
+  "id": 3,
+  "key": "services",
+  "slug": "szolgaltatasaink",
+  "_status": "published",
+  "meta": {
+    "title": "Szolgáltatásaink",
+    "description": "Kivitelezés, épületgépészeti szerelés, felújítás és külső munkálatok: a Baumont Kft. szolgáltatásai."
+  },
+  "layout": [
+    {
+      "blockType": "head",
+      "title": "Szolgáltatá­saink",
+      "lead": "Az ország bármely területén vállalunk építkezési munkálatokat."
+    },
+    {
+      "blockType": "service",
+      "id": "kivitelezes",
+      "title": "Kivitelezés",
+      "list": [
+        "Kulcsrakész házak építése",
+        "Középületek építése: iskolák, óvodák, polgármesteri hivatalok, egészségügyi házak, művelődési házak, ravatalozók stb."
+      ],
+      "image": {
+        "$ref": "media/5"
+      },
+      "example": {
+        "label": "Referencia: egészségház, Székelyvarság",
+        "href": "/referenciak#szekelyvarsag"
+      }
+    },
+    {
+      "blockType": "service",
+      "id": "szereles",
+      "title": "Szerelés",
+      "list": [
+        "Víz- és csatornázási munkák",
+        "Villanyszerelés és villámhárítás",
+        "Fűtésrendszerek, kazánházak szerelési munkálatai"
+      ],
+      "image": {
+        "$ref": "media/4"
+      },
+      "example": {
+        "label": "Referencia: vízhálózat, Csíkszereda",
+        "href": "/referenciak#csikszereda"
+      }
+    },
+    {
+      "blockType": "service",
+      "id": "felujitas",
+      "title": "Felújítás",
+      "list": [
+        "Meglévő épületek átalakítása",
+        "Bővítés",
+        "Korszerűsítés"
+      ]
+    },
+    {
+      "blockType": "service",
+      "id": "kulso-munkalatok",
+      "title": "Külső munkálatok, tereprendezés",
+      "list": [
+        "Földmunka",
+        "Parkosítás",
+        "Utak és hidak építése"
+      ],
+      "image": {
+        "$ref": "media/13"
+      },
+      "example": {
+        "label": "Referencia: turisztikai panzió, Ivó",
+        "href": "/referenciak#ivo"
+      }
+    },
+    {
+      "blockType": "phases",
+      "title": "Kulcsrakész kivitelezés",
+      "text": "Az építkezés bármely munkafázisát elvégezzük:",
+      "items": [
+        "Földmunka",
+        "Épületek alapozása",
+        "Szerkezetépítés",
+        "Befejező munkálatok",
+        "Víz- és csatornarendszerek szerelése",
+        "Elektromos hálózat szerelése",
+        "Fűtésrendszerek szerelése",
+        "Parkosítás",
+        "Utak és hidak építése"
+      ]
+    },
+    {
+      "blockType": "contact",
+      "title": "Ajánlatot kér?",
+      "text": "Hívjon minket, vagy írja meg, mit és hol szeretne építeni."
+    }
+  ]
+}

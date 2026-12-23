@@ -1,0 +1,97 @@
+{
+  "id": 3,
+  "key": "services",
+  "slug": "servicii",
+  "_status": "published",
+  "meta": {
+    "title": "Servicii",
+    "description": "Construcții la cheie, clădiri publice, instalații, reparații și construcții exterioare: serviciile firmei Baumont."
+  },
+  "layout": [
+    {
+      "blockType": "head",
+      "title": "Servicii",
+      "lead": "Executăm lucrări de construcții de toate felurile, în toată țara."
+    },
+    {
+      "blockType": "service",
+      "id": "constructii",
+      "title": "Construcții",
+      "list": [
+        "Construcții la cheie",
+        "Clădiri publice: școli, grădinițe, primării, case de sănătate, case de cultură, capele mortuare etc."
+      ],
+      "image": {
+        "$ref": "media/5"
+      },
+      "example": {
+        "label": "Referință: casa de sănătate, Vărșag",
+        "href": "/ro/referinte#szekelyvarsag"
+      }
+    },
+    {
+      "blockType": "service",
+      "id": "instalatii",
+      "title": "Instalații în construcții",
+      "list": [
+        "Instalații de apă și canalizare",
+        "Instalații electrice și paratrăsnet",
+        "Instalații termice și montarea echipamentelor în centrale termice"
+      ],
+      "image": {
+        "$ref": "media/4"
+      },
+      "example": {
+        "label": "Referință: rețeaua de apă, Miercurea Ciuc",
+        "href": "/ro/referinte#csikszereda"
+      }
+    },
+    {
+      "blockType": "service",
+      "id": "reparatii",
+      "title": "Reparații",
+      "list": [
+        "Modernizarea clădirilor existente",
+        "Transformarea și extinderea clădirilor existente"
+      ]
+    },
+    {
+      "blockType": "service",
+      "id": "exterior",
+      "title": "Construcții exterioare",
+      "list": [
+        "Amenajări de teren",
+        "Spații verzi",
+        "Drumuri și poduri"
+      ],
+      "image": {
+        "$ref": "media/13"
+      },
+      "example": {
+        "label": "Referință: pensiune turistică, Izvoare",
+        "href": "/ro/referinte#ivo"
+      }
+    },
+    {
+      "blockType": "phases",
+      "title": "Construcții la cheie",
+      "text": "Executăm orice fază a construcției:",
+      "items": [
+        "Amenajări de teren",
+        "Fundații",
+        "Structura de rezistență",
+        "Finisaje",
+        "Instalații de apă și canalizare",
+        "Instalații electrice",
+        "Instalații termice",
+        "Spații verzi",
+        "Drumuri și poduri"
+      ]
+    },
+    {
+      "blockType": "contact",
+      "title": "Doriți o ofertă?",
+      "text": "Sunați-ne sau scrieți-ne ce doriți să construiți și unde."
+    }
+  ]
+}

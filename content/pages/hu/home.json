@@ -1,0 +1,73 @@
+{
+  "id": 1,
+  "key": "home",
+  "slug": "home",
+  "_status": "published",
+  "meta": {
+    "title": "Építkezés és épületgépészet, Székelyudvarhely",
+    "description": "Kulcsrakész házak, középületek, épületgépészet és külső munkálatok az ország bármely területén. Baumont Kft., Székelyudvarhely, Kuvar utca 70. szám."
+  },
+  "layout": [
+    {
+      "blockType": "hero",
+      "title": "Építünk, mert ez a hivatásunk.",
+      "lead": "Kulcsrakész házakat és középületeket építünk Székelyudvarhelyről, az ország bármely területén.",
+      "image": {
+        "$ref": "media/8"
+      },
+      "link": {
+        "label": "Referenciáink",
+        "href": "/referenciak"
+      }
+    },
+    {
+      "blockType": "trades",
+      "title": "Három szakterület, egy kivitelező",
+      "items": [
+        {
+          "title": "Építkezés",
+          "href": "/szolgaltatasaink#kivitelezes",
+          "text": "Kulcsrakész házak, középületek, meglévő épületek átalakítása, bővítése és korszerűsítése."
+        },
+        {
+          "title": "Épületgépészet",
+          "href": "/szolgaltatasaink#szereles",
+          "text": "Víz- és csatornázási munkák, villanyszerelés és villámhárítás, fűtésrendszerek és kazánházak."
+        },
+        {
+          "title": "Külső munkálatok",
+          "href": "/szolgaltatasaink#kulso-munkalatok",
+          "text": "Földmunka, tereprendezés, parkosítás, utak és hidak építése."
+        }
+      ]
+    },
+    {
+      "blockType": "works",
+      "title": "Referenciák",
+      "action": {
+        "label": "Az összes fotó",
+        "href": "/referenciak"
+      }
+    },
+    {
+      "blockType": "band",
+      "title": "Kulcsrakészen, a távolabbi helyszíneken is",
+      "text": [
+        "Bármely munkafázist vállaljuk, a földmunkától és az alapozástól a szerelésig és a parkosításig.",
+        "Betartjuk a határidőket, és figyelünk a magas színvonalra."
+      ],
+      "image": {
+        "$ref": "media/12"
+      },
+      "action": {
+        "label": "Miért válasszon minket?",
+        "href": "/rolunk"
+      }
+    },
+    {
+      "blockType": "contact",
+      "title": "Ajánlatot kér?",
+      "text": "Hívjon minket, vagy írja meg, mit és hol szeretne építeni."
+    }
+  ]
+}
