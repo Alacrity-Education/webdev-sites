@@ -163,8 +163,9 @@ figcaption { margin-top: .625rem; color: var(--grey); font-size: 1rem; line-heig
 .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--pale); }
 .gallery a:hover img { opacity: .9; }
 .gallery p { margin-top: .5rem; font-size: 1rem; line-height: 1.4; }
-@media (min-width: 60rem) { .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; } .gallery-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-@media (max-width: 59.98rem) { .gallery-3 li:first-child { grid-column: 1 / -1; } }
+@media (min-width: 60rem) { .gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; } }
+@media (min-width: 40rem) { .gallery-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 39.98rem) { .gallery-3 li:first-child { grid-column: 1 / -1; } }
 .lightbox { width: min(100vw - 1.5rem, 54rem); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 1rem; border: 0; color: var(--ink); }
 .lightbox::backdrop { background: rgb(28 29 30 / .9); }
 .lightbox img { width: auto; max-height: calc(100dvh - 12rem); margin-inline: auto; object-fit: contain; }
