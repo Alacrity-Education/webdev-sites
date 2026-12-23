@@ -1,0 +1,131 @@
+{
+  "id": 1,
+  "_status": "published",
+  "lang": "ro",
+  "key": "home",
+  "slug": "",
+  "title": "Acasă",
+  "hero": {
+    "title": "Măsline, conserve și halva",
+    "lead": "De la pachetul de 200 g la cutia de 12 kg, din depozitul nostru de lângă București.",
+    "image": {
+      "$ref": "media/50"
+    },
+    "small": {
+      "$ref": "media/51"
+    },
+    "actions": [
+      {
+        "label": "Vedeți catalogul",
+        "href": "/catalog-online"
+      },
+      {
+        "label": "Cereți o ofertă",
+        "href": "#comenzi"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "families",
+      "title": "Ce găsiți la noi",
+      "intro": [
+        "Gama din catalogul nostru din 2013. Sunați pentru produsele și cantitățile disponibile azi."
+      ],
+      "items": [
+        {
+          "family": "olives",
+          "text": "Negre, verzi și naturale: Kalamata, Gemlik, în ulei, cu sau fără sâmburi, umplute cu gogoșari.",
+          "href": "/masline",
+          "image": {
+            "$ref": "media/52"
+          }
+        },
+        {
+          "family": "preserves",
+          "text": "Gogoșari și castraveți în oțet, ardei capia, ardei iute, roșii uscate, bulion și pastă de tomate, murături.",
+          "href": "/conserve",
+          "image": {
+            "$ref": "media/53"
+          },
+          "cutout": true
+        },
+        {
+          "family": "halva",
+          "text": "Halva din susan, cu cacao sau cu vanilie, la calup de 3 kg.",
+          "href": "/halva",
+          "image": {
+            "$ref": "media/54"
+          },
+          "cutout": true
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Produsele noastre, sub marca dumneavoastră",
+      "text": [
+        "Pe lângă marca Prima, furnizăm produsele și sub marca proprie a clientului, cu eticheta lui.",
+        "Spuneți-ne ce produs vă interesează, în ce ambalaj și în ce cantitate."
+      ],
+      "image": {
+        "$ref": "media/55"
+      },
+      "actions": [
+        {
+          "label": "Despre marca proprie",
+          "href": "/despre-noi#marca-proprie"
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "id": "comenzi",
+      "title": "Cum comandați",
+      "items": [
+        {
+          "title": "Sunați la depozit",
+          "main": {
+            "label": "021 352 87 58",
+            "href": "tel:+40213528758"
+          },
+          "text": "Aflați prețul și ce este în stoc."
+        },
+        {
+          "title": "Scrieți un e-mail",
+          "main": {
+            "label": "office@primaolives.ro",
+            "href": "mailto:office@primaolives.ro?subject=Cerere%20de%20ofert%C4%83&body=Produs%3A%0D%0AAmbalaj%3A%0D%0ACantitate%3A%0D%0ALocalitatea%3A%0D%0ATelefon%3A"
+          },
+          "text": "Trecem deja în mesaj ce trebuie completat: produs, ambalaj, cantitate."
+        },
+        {
+          "title": "Veniți la stand",
+          "main": {
+            "label": "Expo Market Doraly",
+            "href": "/contact"
+          },
+          "text": "Pavilionul Legume-Fructe, stand 5-24, Afumați, județul Ilfov. Sunați înainte pentru program."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Din 2010, în țară și în străinătate",
+      "tone": "pale",
+      "text": [
+        "SC Prima Olives SRL a luat ființă în 2010 și comercializează produse alimentare în România și în străinătate: către AldiGross, în Germania, și către distribuitori din Italia și Spania."
+      ],
+      "actions": [
+        {
+          "label": "Despre noi",
+          "href": "/despre-noi"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Prima Olives | Măsline, conserve și halva, Afumați, Ilfov",
+    "description": "Prima Olives, Regele Măslinei: măsline, conserve de legume și halva din depozitul de la Afumați, Ilfov. Ambalaje de la 200 g la 12 kg și marcă proprie."
+  }
+}

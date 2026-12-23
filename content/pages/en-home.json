@@ -1,0 +1,131 @@
+{
+  "id": 8,
+  "_status": "published",
+  "lang": "en",
+  "key": "home",
+  "slug": "en",
+  "title": "Home",
+  "hero": {
+    "title": "Olives, preserves and halva",
+    "lead": "From 200 g packs to 12 kg tins, from our warehouse near Bucharest.",
+    "image": {
+      "$ref": "media/50"
+    },
+    "small": {
+      "$ref": "media/51"
+    },
+    "actions": [
+      {
+        "label": "See the catalogue",
+        "href": "/en/online-catalog"
+      },
+      {
+        "label": "Ask for an offer",
+        "href": "#orders"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "families",
+      "title": "What we sell",
+      "intro": [
+        "The range in our 2013 catalogue. Please call for the products and quantities available today."
+      ],
+      "items": [
+        {
+          "family": "olives",
+          "text": "Black, green and natural: Kalamata, Gemlik, in oil, with stones or pitted, stuffed with red pepper.",
+          "href": "/en/olives",
+          "image": {
+            "$ref": "media/52"
+          }
+        },
+        {
+          "family": "preserves",
+          "text": "Red peppers and cucumbers in vinegar, capia peppers, hot peppers, dried tomatoes, tomato purée and paste, mixed pickles.",
+          "href": "/en/preserved-products",
+          "image": {
+            "$ref": "media/53"
+          },
+          "cutout": true
+        },
+        {
+          "family": "halva",
+          "text": "Sesame halva with cocoa or vanilla, in 3 kg blocks.",
+          "href": "/en/halva",
+          "image": {
+            "$ref": "media/54"
+          },
+          "cutout": true
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "Our products under your own brand",
+      "text": [
+        "Besides the Prima brand, we supply our products under the customer’s own brand, with a personalised label.",
+        "Tell us which product you are interested in, in which pack and how much of it."
+      ],
+      "image": {
+        "$ref": "media/55"
+      },
+      "actions": [
+        {
+          "label": "More about own brands",
+          "href": "/en/about-us#own-brand"
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "id": "orders",
+      "title": "How to order",
+      "items": [
+        {
+          "title": "Call the warehouse",
+          "main": {
+            "label": "021 352 87 58",
+            "href": "tel:+40213528758"
+          },
+          "text": "Ask for the price and what is in stock. From abroad: +40 21 352 87 58."
+        },
+        {
+          "title": "Write an e-mail",
+          "main": {
+            "label": "office@primaolives.ro",
+            "href": "mailto:office@primaolives.ro?subject=Request%20for%20an%20offer&body=Product%3A%0D%0APack%3A%0D%0AQuantity%3A%0D%0ADelivery%20place%3A%0D%0APhone%3A"
+          },
+          "text": "The message already lists what to fill in: product, pack, quantity."
+        },
+        {
+          "title": "Visit the stand",
+          "main": {
+            "label": "Expo Market Doraly",
+            "href": "/en/contact"
+          },
+          "text": "Fruit and vegetable hall, stand 5-24, Afumați, Ilfov county. Call first for opening hours."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Since 2010, in Romania and abroad",
+      "tone": "pale",
+      "text": [
+        "SC Prima Olives SRL was founded in 2010 and sells food products in Romania and abroad: to AldiGross in Germany and to distributors in Italy and Spain."
+      ],
+      "actions": [
+        {
+          "label": "About us",
+          "href": "/en/about-us"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Prima Olives | Olives, preserves and halva, Romania",
+    "description": "Prima Olives: olives, preserved vegetables and halva from the warehouse in Afumați, near Bucharest. Packs from 200 g to 12 kg, and own-brand supply."
+  }
+}
