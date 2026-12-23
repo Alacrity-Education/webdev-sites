@@ -19,12 +19,13 @@ A flat menu of five items; kept flat, same order and labels.
 
 - Operating licence (number, validity), area served, how prices are set (`/servicii`).
 - Training authorisations in force; dates, length and price of courses (`/instruire`).
-- Opening hours, dispatch phone number, privacy information (`/contact`). A dispatch number is painted on the car in one photo of the source page, but its last digits cannot be read with certainty, so it is not given.
+- Opening hours, dispatch phone number, privacy information (`/contact`).
 
 ## Choices to confirm with the company
 
-- The figures on `/dotari` carry no date on the source page. They are shown only there, with a request to phone.
-- The control for explosives and radioactive substances is shown as free of charge only as a statement of the company's page, with a request to confirm.
+- The figures on `/dotari` are shown only there, dated "până în 2014", with a request to phone. Question: today's figures?
+- Price of the control for explosives and radioactive substances: visitors are asked to phone.
+- Training authorisation: no law or authority is named; the one in force is an open question.
 - The emblem in the header is redrawn from the banner, in the flat form it has on the cars.
 - Diacritics added. Repeated lines in the cleaning lists are shown once; hand tools are summed up as "unelte de mână".
 - The two certificates and the plan to buy ATVs are left out.
@@ -39,4 +40,4 @@ A flat menu of five items; kept flat, same order and labels.
 
 ## Final check
 
-- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
+- Working notes were taken off the pages.
