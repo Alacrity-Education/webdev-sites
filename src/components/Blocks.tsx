@@ -127,7 +127,7 @@ const Floors: React.FC<{ items: FloorItem[]; head?: string[] }> = ({ items, head
           <p>
             <Md>{f.text}</Md>
           </p>
-          <FloorPlan floor={f} head={head} />
+          {f.plan && <FloorPlan floor={{ ...f, plan: f.plan }} head={head} />}
           <Buttons actions={f.actions} />
         </section>
       ))}

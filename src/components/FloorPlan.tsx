@@ -6,10 +6,10 @@ import { useViewer } from './Photos'
 import { Picture } from './Picture'
 
 export type Unit = { name: string; cells: string[]; plan?: Media; pdf?: string }
-export type FloorItem = { id: string; title: string; text: string; plan: Media; units?: Unit[]; actions?: Action[] }
+export type FloorItem = { id: string; title: string; text: string; plan?: Media; units?: Unit[]; actions?: Action[] }
 
 /** One level: its plan and, where it has several units, their areas and drawings. */
-export const FloorPlan: React.FC<{ floor: FloorItem; head?: string[] }> = ({ floor: { plan, units }, head = [] }) => {
+export const FloorPlan: React.FC<{ floor: FloorItem & { plan: Media }; head?: string[] }> = ({ floor: { plan, units }, head = [] }) => {
   const drawn = units?.filter((u) => u.plan) ?? []
   const viewer = useViewer([plan, ...drawn.map((u) => u.plan!)])
   const cols = head.slice(1, -1)
