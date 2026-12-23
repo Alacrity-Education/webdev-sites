@@ -110,7 +110,7 @@ function Offer({ lang, v }: { lang: Lang; v: Vehicle }) {
       <p>
         {x(
           `Oferta a fost pentru perioada de mai sus, în limita stocului. Întrebați care este prețul de azi și dacă include TVA, la `,
-          `az akció a fenti időszakra és a készlet erejéig szólt. Kérdezze meg a mai árat, és hogy tartalmazza-e az ÁFÁ-t: `,
+          `Az akció a fenti időszakra és a készlet erejéig szólt. Kérdezze meg a mai árat, és hogy tartalmazza-e az ÁFÁ-t: `,
         )}
         <Tel to="atv" />.
       </p>
