@@ -1,107 +1,53 @@
 {
-  "id": 21,
+  "id": 6,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Galeria Ancora: telefon 021 253 19 37, e-mail galeriaancora2010@gmail.com, Str. Mecet 39 B, Sector 2, București."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru un vitraliu nou sau pentru o restaurare, sunați ori scrieți. Sunați și înainte de a veni: programul nu este publicat.",
+    "actions": [
+      {
+        "label": "Sunați: 021 253 19 37",
+        "href": "tel:+40212531937"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:galeriaancora2010@gmail.com"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "rows",
+      "narrow": true,
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[021 253 19 37](tel:+40212531937)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[galeriaancora2010@gmail.com](mailto:galeriaancora2010@gmail.com)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Mecet 39 B, Sector 2, București",
+          "note": "[Vedeți adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+Mecet+39B%2C+Sector+2%2C+Bucure%C8%99ti)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact de pe site-ul oficial](https://galeriaancora.ro/contact.html)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "date pe care atelierul nu le publică",
+      "text": "Programul de lucru și de vizitare, modul în care se face o comandă, termenele, denumirea completă a firmei și codul fiscal. De confirmat și adresa de e-mail: pagina „Tehnici” a site-ului oficial arată contact@galeriaancora.ro, celelalte pagini adresa de mai sus."
+    }
+  ]
 }

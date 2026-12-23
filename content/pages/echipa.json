@@ -1,0 +1,124 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "echipa",
+  "title": "Echipa",
+  "meta": {
+    "description": "Artiștii Galeriei Ancora: studiile, specializările și câte o lucrare a fiecăruia."
+  },
+  "hero": {
+    "title": "Echipa",
+    "lead": "Artiști cu specializări în sticlă, ceramică, metal și grafică. Descrierile sunt cele publicate pe site-ul atelierului; lângă fiecare portret este câte o lucrare."
+  },
+  "layout": [
+    {
+      "blockType": "team",
+      "people": [
+        {
+          "name": "Csaba Barabas",
+          "text": [
+            "Absolvent în 1996 al Academiei de Artă, Facultatea de Artă Decorativă și Design, București, secția ceramică/sticlă/metal, specializarea ceramică."
+          ],
+          "portrait": {
+            "$ref": "media/33"
+          },
+          "work": {
+            "$ref": "media/34"
+          }
+        },
+        {
+          "name": "George Cristea",
+          "text": [
+            "Masterand la Universitatea Națională de Arte, Facultatea de Arte Decorative și Design, București, secția ceramică-sticlă-metal, specializarea ceramică.",
+            "Descriere fără dată; site-ul oficial este din iulie 2017."
+          ],
+          "portrait": {
+            "$ref": "media/35"
+          },
+          "work": {
+            "$ref": "media/36"
+          }
+        },
+        {
+          "name": "Sandel Ene",
+          "text": [
+            "Absolvent în 2010 al Academiei de Artă, Facultatea de Artă Decorativă și Design, București, secția ceramică/sticlă/metal, specializarea sticlă."
+          ],
+          "portrait": {
+            "$ref": "media/37"
+          },
+          "work": {
+            "$ref": "media/38"
+          }
+        },
+        {
+          "name": "Victor Sararu",
+          "text": [
+            "Absolvent în 1994 al Academiei de Artă, Facultatea de Artă Decorativă și Design, București, secția ceramică/sticlă/metal, specializarea sticlă.",
+            "**Posesor al atestatului de specialist conservare/restaurare vitralii și sticlă, eliberat de INP.**"
+          ],
+          "portrait": {
+            "$ref": "media/39"
+          },
+          "work": {
+            "$ref": "media/40"
+          }
+        },
+        {
+          "name": "Marian Gheorghe",
+          "text": [
+            "Absolvent în 1994 al Academiei de Artă, Facultatea de Artă Decorativă și Design, București, secția ceramică/sticlă/metal, specializarea metal."
+          ],
+          "portrait": {
+            "$ref": "media/41"
+          },
+          "work": {
+            "$ref": "media/42"
+          }
+        },
+        {
+          "name": "Ecaterina Orbulescu",
+          "text": [
+            "Absolventă în 1994 a Academiei de Artă, Facultatea de Arte Plastice, București, secția grafică."
+          ],
+          "portrait": {
+            "$ref": "media/43"
+          },
+          "work": {
+            "$ref": "media/44"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "În atelier",
+      "text": [
+        "Prietenii artiști vin din mai multe domenii, dar lucrează mai ales vitraliu."
+      ],
+      "image": {
+        "$ref": "media/31"
+      },
+      "dim": true,
+      "caption": "Fotografie de pe pagina „Echipa” a site-ului oficial.",
+      "actions": [
+        {
+          "label": "Despre noi",
+          "href": "/despre-noi"
+        },
+        {
+          "label": "Tehnici",
+          "href": "/tehnici"
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Vorbiți cu atelierul",
+      "text": [
+        "Pentru un vitraliu nou sau pentru o restaurare, sunați ori scrieți. Sunați și înainte de a veni: programul nu este publicat."
+      ]
+    }
+  ]
+}

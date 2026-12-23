@@ -1,0 +1,57 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "description": "Un grup de prieteni artiști dintr-un loc al Bucureștiului vechi, care creează și restaurează mai ales vitralii."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Galeria Ancora este un loc din Bucureștiul vechi în care un grup de prieteni artiști încearcă să schimbe atitudinea celorlalți iubitori de frumos despre artă în general și despre vitraliu în mod special."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Locul",
+      "text": [
+        "După restaurarea, consolidarea și ambientarea locului, au trecut la crearea unei biblioteci de documentare, conștienți fiind de importanța acesteia.",
+        "Au mai investit în „unelte de bază”, adică în mașinării, și au trecut la fapte: crearea mult visatelor lucrări de artă."
+      ],
+      "image": {
+        "$ref": "media/32"
+      },
+      "caption": "Atelierul, văzut prin arcada de cărămidă."
+    },
+    {
+      "blockType": "prose",
+      "title": "Lucrările",
+      "tone": "pale",
+      "text": [
+        "Prietenii vin din mai multe domenii ale artei: sticlă și metal, ceramică, pictură monumentală, decorațiuni interioare, grafică. Lucrările lor sunt variate, dar preponderent este vitraliul.",
+        "Prezentarea atelierului, fără dată, vorbește despre 5 ani în care aici au fost create lucrări prezente în diferite expoziții naționale și internaționale, dar mai ales:"
+      ],
+      "list": [
+        "vitralii, inclusiv vitralii religioase",
+        "restaurări de patrimoniu, în conformitate cu stilul și canoanele bizantine, baroce, neoclasice, art-deco"
+      ],
+      "actions": [
+        {
+          "label": "Vedeți lucrările",
+          "href": "/vitraliu"
+        },
+        {
+          "label": "Echipa",
+          "href": "/echipa"
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Vorbiți cu atelierul",
+      "text": [
+        "Pentru un vitraliu nou sau pentru o restaurare, sunați ori scrieți. Sunați și înainte de a veni: programul nu este publicat."
+      ]
+    }
+  ]
+}
