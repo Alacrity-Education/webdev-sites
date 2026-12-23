@@ -15,7 +15,7 @@ export async function Contact({ actions, ...section }: SectionProps & { actions?
           { label: 'Telefon și fax', value: `[${c.phone}](${c.phoneHref})` },
           { label: 'E-mail', value: `[${c.email}](mailto:${c.email})` },
           { label: 'Adresă', value: `${c.address}\n[Caută adresa pe hartă](${c.map})` },
-          { label: 'Program', value: '**De completat:** zilele și orele de lucru cu publicul. Site-ul oficial nu le publică.' },
+          { label: 'Program', value: '**De completat:** zilele și orele de lucru cu publicul.' },
         ]}
       />
       <Buttons actions={actions} />

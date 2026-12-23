@@ -16,7 +16,7 @@ export async function Duty(section: SectionProps) {
       <FileList items={duty.lists} />
       <p className="note">
         Fiecare tabel arată zilele de serviciu și telefoanele avocaților. Tabelele mai noi apar pe{' '}
-        <A href={duty.archive}>pagina oficială de anunțuri SAJ</A>.
+        <A href={duty.archive}>pagina de anunțuri SAJ, de pe site-ul oficial</A>.
       </p>
     </Section>
   )
