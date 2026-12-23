@@ -54,6 +54,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--red-dark); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); --sm-button: var(--red); --sm-button-ink: #fff; }
 .sm-cta a { white-space: nowrap; }
 .sm-burger { min-width: 6.25rem; }
+@media (max-width: 1119.98px) { .site-header .sm-list { padding-inline: var(--gutter); } }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius); background: var(--red); color: #fff; }
 .call:hover { background: var(--ink); }
 @media (min-width: 1120px) {
