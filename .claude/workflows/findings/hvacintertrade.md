@@ -32,6 +32,12 @@ A flat menu of five items, so there are no dropdowns here either. Same order and
 - The account number is shown with a request to confirm it before paying.
 - The logo is redrawn as SVG, with the ring beside the lettering instead of above it.
 
+## Questions for the firm
+
+- Are there openings now? The careers section says there are none, as on `cariere.html`.
+- Which works may be named today, and in which year was each done?
+- Is the bank account still in use?
+
 ## For the next site
 
 - No usable photos of works: a section through a building, with one label for each service, fills the first screen and explains the services.
