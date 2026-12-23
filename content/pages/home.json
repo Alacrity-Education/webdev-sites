@@ -8,8 +8,14 @@
     "lead": "Consultații, investigații și operații fără internare, în sala de operație proprie.",
     "drawing": true,
     "actions": [
-      { "label": "Sunați {{contact.phone}}", "href": "tel:{{contact.tel}}" },
-      { "label": "Vezi tarifele", "href": "/tarife" }
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      },
+      {
+        "label": "Vezi tarifele",
+        "href": "/tarife"
+      }
     ]
   },
   "layout": [
@@ -19,18 +25,41 @@
       "groups": [
         {
           "title": "Consultații și investigații",
-          "items": ["Consultație oftalmologică standard", "Fund de ochi, cu fotografiere", "Câmp vizual computerizat", "Tomografie de retină și de nerv optic"],
-          "action": { "label": "Toate investigațiile", "href": "/despre-noi#investigatii" }
+          "items": [
+            "Consultație oftalmologică standard",
+            "Fund de ochi, cu fotografiere",
+            "Câmp vizual computerizat",
+            "Tomografie de retină și de nerv optic"
+          ],
+          "action": {
+            "label": "Toate investigațiile",
+            "href": "/despre-noi#investigatii"
+          }
         },
         {
           "title": "Operații",
-          "items": ["Cataractă", "Glaucom", "Pterigion și strabism", "Capsulotomie și iridotomie cu laser YAG"],
-          "action": { "label": "Despre operații", "href": "/chirurgie" }
+          "items": [
+            "Cataractă",
+            "Glaucom",
+            "Pterigion și strabism",
+            "Capsulotomie și iridotomie cu laser YAG"
+          ],
+          "action": {
+            "label": "Despre operații",
+            "href": "/chirurgie"
+          }
         },
         {
           "title": "Optică medicală",
-          "items": ["Ochelari de vedere și de soare", "Lentile de contact moi", "Soluții de întreținere"],
-          "action": { "label": "Despre optică", "href": "/despre-noi#optica" }
+          "items": [
+            "Ochelari de vedere și de soare",
+            "Lentile de contact moi",
+            "Soluții de întreținere"
+          ],
+          "action": {
+            "label": "Despre optică",
+            "href": "/despre-noi#optica"
+          }
         }
       ]
     },
@@ -43,36 +72,77 @@
           "title": "Consultații",
           "valid": "Valabile de la 1 iunie 2021",
           "items": [
-            { "name": "Consultație oftalmologică standard", "price": "250 lei" },
-            { "name": "Tomografie retiniană, ambii ochi", "price": "300 lei" },
-            { "name": "Consultație de control, în 14 zile de la prima", "price": "gratuit" }
+            {
+              "name": "Consultație oftalmologică standard",
+              "price": "250 lei"
+            },
+            {
+              "name": "Tomografie retiniană, ambii ochi",
+              "price": "300 lei"
+            },
+            {
+              "name": "Consultație de control, în 14 zile de la prima",
+              "price": "gratuit"
+            }
           ]
         },
         {
           "title": "Operații",
           "valid": "Valabile de la 1 februarie 2026",
           "items": [
-            { "name": "Cataractă, în funcție de cristalin", "price": "3200–7000 lei" },
-            { "name": "Pterigion", "price": "1500 lei" },
-            { "name": "Capsulotomie cu laser YAG", "price": "500 lei" }
+            {
+              "name": "Cataractă, în funcție de cristalin",
+              "price": "3200–7000 lei"
+            },
+            {
+              "name": "Pterigion",
+              "price": "1500 lei"
+            },
+            {
+              "name": "Capsulotomie cu laser YAG",
+              "price": "500 lei"
+            }
           ]
         }
       ],
-      "source": "Din [lista de tarife a clinicii](https://oculusmed.ro/tarife), citită la {{checked}}. Sunați înainte ca să confirmați prețul.",
-      "actions": [{ "label": "Lista completă de tarife", "href": "/tarife" }]
+      "source": "Confirmați prețul la clinică.",
+      "actions": [
+        {
+          "label": "Lista completă de tarife",
+          "href": "/tarife"
+        }
+      ]
     },
     {
       "blockType": "people",
       "title": "Medicii",
       "items": [
-        { "label": "Dr. Laurentiu Bodolan", "text": "medic primar oftalmolog" },
-        { "label": "Dr. Mihaela Bodolan", "text": "medic specialist oftalmolog" },
-        { "label": "Dr. Mihail Carstea", "text": "medic primar anestezie-terapie intensivă" }
+        {
+          "label": "Dr. Laurentiu Bodolan",
+          "text": "medic primar oftalmolog"
+        },
+        {
+          "label": "Dr. Mihaela Bodolan",
+          "text": "medic specialist oftalmolog"
+        },
+        {
+          "label": "Dr. Mihail Carstea",
+          "text": "medic primar anestezie-terapie intensivă"
+        }
       ],
-      "source": "Din [pagina Despre noi a clinicii](https://oculusmed.ro/despre-noi), citită la {{checked}}.",
-      "actions": [{ "label": "Echipa și istoria clinicii", "href": "/despre-noi" }]
+      "actions": [
+        {
+          "label": "Echipa și istoria clinicii",
+          "href": "/despre-noi"
+        }
+      ]
     },
-    { "blockType": "contact", "title": "Programări și adresă", "tone": "pale", "short": true }
+    {
+      "blockType": "contact",
+      "title": "Programări și adresă",
+      "tone": "pale",
+      "short": true
+    }
   ],
   "meta": {
     "title": "Oculus Med: clinică de oftalmologie și optică medicală în Focșani",

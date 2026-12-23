@@ -24,7 +24,12 @@
       "groups": [
         {
           "title": "Generale",
-          "items": ["Consultație oftalmologică standard (completă)", "Examen și fotografiere de fund de ochi", "Prescriere de ochelari și lentile de contact", "Autorefractometrie computerizată"]
+          "items": [
+            "Consultație oftalmologică standard (completă)",
+            "Examen și fotografiere de fund de ochi",
+            "Prescriere de ochelari și lentile de contact",
+            "Autorefractometrie computerizată"
+          ]
         },
         {
           "title": "Pentru glaucom",
@@ -38,47 +43,99 @@
         },
         {
           "title": "Pentru cataractă",
-          "items": ["Biometrie prin imersie: calculul dioptriei cristalinului artificial", "Keratometrie computerizată și manuală", "Microscopie speculară corneană: numărul și forma celulelor endoteliale"]
+          "items": [
+            "Biometrie prin imersie: calculul dioptriei cristalinului artificial",
+            "Keratometrie computerizată și manuală",
+            "Microscopie speculară corneană: numărul și forma celulelor endoteliale"
+          ]
         },
         {
           "title": "Pentru retină",
-          "items": ["Tomografie în coerență optică: secțiuni ale retinei în două sau trei dimensiuni, metodă neinvazivă și neiradiantă"]
+          "items": [
+            "Tomografie în coerență optică: secțiuni ale retinei în două sau trei dimensiuni, metodă neinvazivă și neiradiantă"
+          ]
         }
       ],
       "actions": [
-        { "label": "Tarifele investigațiilor", "href": "/tarife#consultatii" },
-        { "label": "Operațiile clinicii", "href": "/chirurgie" }
+        {
+          "label": "Tarifele investigațiilor",
+          "href": "/tarife#consultatii"
+        },
+        {
+          "label": "Operațiile clinicii",
+          "href": "/chirurgie"
+        }
       ]
     },
     {
       "blockType": "facts",
       "id": "optica",
       "title": "Optică medicală",
-      "text": ["Magazinul clinicii vinde ochelari de vedere și de soare. Execuția ochelarilor este verificată de medicii clinicii."],
+      "text": [
+        "Magazinul clinicii vinde ochelari de vedere și de soare. Execuția ochelarilor este verificată de medicii clinicii."
+      ],
       "items": [
-        { "label": "Rame", "text": "din acetat, ruthinium, titan și alte materiale" },
-        { "label": "Lentile", "text": "sferice, asferice, cilindrice, bifocale sau multifocale (progresive)" },
-        { "label": "Tratamente", "text": "antireflex multistrat și împotriva zgârieturilor; lentile colorate, fotocrome sau cu indice de refracție mare, mai subțiri" },
-        { "label": "Lentile de contact", "text": "moi, pentru corectarea vederii, estetice sau protetice, și soluții de întreținere" }
+        {
+          "label": "Rame",
+          "text": "din acetat, ruthinium, titan și alte materiale"
+        },
+        {
+          "label": "Lentile",
+          "text": "sferice, asferice, cilindrice, bifocale sau multifocale (progresive)"
+        },
+        {
+          "label": "Tratamente",
+          "text": "antireflex multistrat și împotriva zgârieturilor; lentile colorate, fotocrome sau cu indice de refracție mare, mai subțiri"
+        },
+        {
+          "label": "Lentile de contact",
+          "text": "moi, pentru corectarea vederii, estetice sau protetice, și soluții de întreținere"
+        }
       ]
     },
-    { "blockType": "placeholder", "text": "prețurile din magazinul de optică și mărcile de rame. Până atunci, întrebați la [{{contact.phone}}](tel:{{contact.tel}})." },
+    {
+      "blockType": "placeholder",
+      "text": "prețurile din magazinul de optică și mărcile de rame. Până atunci, întrebați la [{{contact.phone}}](tel:{{contact.tel}})."
+    },
     {
       "blockType": "people",
       "id": "echipa",
       "tone": "pale",
       "title": "Echipa",
       "items": [
-        { "label": "Dr. Laurentiu Bodolan", "text": "medic primar oftalmolog" },
-        { "label": "Dr. Mihaela Bodolan", "text": "medic specialist oftalmolog" },
-        { "label": "Dr. Mihail Carstea", "text": "medic primar anestezie-terapie intensivă" },
-        { "label": "Mirela Soitu", "text": "asistent" },
-        { "label": "Nicu Vlad", "text": "asistent" },
-        { "label": "Marinela Petrea", "text": "optician" },
-        { "label": "Claudia Mocanu", "text": "optician" }
+        {
+          "label": "Dr. Laurentiu Bodolan",
+          "text": "medic primar oftalmolog"
+        },
+        {
+          "label": "Dr. Mihaela Bodolan",
+          "text": "medic specialist oftalmolog"
+        },
+        {
+          "label": "Dr. Mihail Carstea",
+          "text": "medic primar anestezie-terapie intensivă"
+        },
+        {
+          "label": "Mirela Soitu",
+          "text": "asistent"
+        },
+        {
+          "label": "Nicu Vlad",
+          "text": "asistent"
+        },
+        {
+          "label": "Marinela Petrea",
+          "text": "optician"
+        },
+        {
+          "label": "Claudia Mocanu",
+          "text": "optician"
+        }
       ],
-      "source": "Din [pagina Despre noi a clinicii](https://oculusmed.ro/despre-noi), citită la {{checked}}. Numele sunt scrise ca acolo. Pentru programare la un anumit medic, sunați înainte."
+      "source": "Pentru programare la un anumit medic, sunați înainte."
     }
   ],
-  "meta": { "description": "Istoria clinicii Oculus Med din Focșani, investigațiile, magazinul de optică medicală și echipa." }
+  "meta": {
+    "description": "Istoria clinicii Oculus Med din Focșani, investigațiile, magazinul de optică medicală și echipa."
+  }
 }

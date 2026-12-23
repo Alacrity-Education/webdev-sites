@@ -26,13 +26,20 @@ The original menu is flat, so this one is too, with the same order and labels.
 - Which procedures the clinic does for diabetic retinopathy.
 - Diacritics in the names of the team: kept as the clinic writes them.
 
+## Questions for the clinic
+
+- Is Tecnis Eyhance 3200 lei? How does it differ from "Eyhence", 4200 lei? Both are shown as in the price list, with its date.
+- What else does the standard consultation include, after the pachymetry?
+- What are the opening hours of the clinic and of the shop?
+- Which news items (VERION, CENTURION, PanOptix) are current?
+
 ## Choices to check
 
 - Consultation prices are valid from 1 June 2021, operation prices from 1 February 2026. Both dates are shown, with a request to phone first.
-- The price list has "Tecnis Eyhance" (3200 lei) and "Eyhence" (4200 lei). Both are shown, with a note.
-- In the official list, what the standard consultation includes ends with the single word "nerv". It is left out here.
-- Length of a cataract operation: 5-7 minutes in the article on the operation, 5-10 in the one on the disease. Both are shown.
-- An undated article under Utile gives other prices for the lens alone. Only the dated price list is used.
+
+
+- Length of a cataract operation: 5-10 minutes, up to 20 in complicated cases.
+- Only the dated price list is used for prices.
 - 1995 is the start of the clinic, 2003 the start of surgery and of the company, as on Despre noi.
 - `/chirurgie` says the clinic corrects refraction only by replacing the lens, as its article does. No corneal laser is promised anywhere.
 - Medical texts are summaries of the clinic's own articles. Nothing was added.
