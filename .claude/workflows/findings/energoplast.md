@@ -29,7 +29,7 @@ Source: https://energoplast.ro/. Romanian only. Read on 23 December 2026.
   Entries without a date have a subject instead of a year.
 - The drawing on the first screen shows the three steps the company names: mastermodel, matriță, piesă. It is ours, and shows no real product.
 - The logo is redrawn from the company's header picture. Colours: blue from the logo, yellow from the painted parts.
-- Two header pictures are cropped and enlarged copies in `public/images/`. All other photos are linked.
+- Two header pictures are cropped copies in `public/images/`. All other photos are linked.
 - "Scaune pentru stadioane", "săli de spectacol" and "teatre de vară" are one item: seats for these places.
 
 ## Open placeholders
@@ -41,17 +41,15 @@ Source: https://energoplast.ro/. Romanian only. Read on 23 December 2026.
 
 - Which of the listed products do you make today?
 - What is the full postal address, and what are the opening hours?
-- Do you have photos of the sanitary items, and larger photos of the other products?
+- Which photos of the sanitary items may be shown?
 - Are the three phone numbers and the contact person current?
 - Do you want the registration number and tax code on the contact page?
-- What do the three Mitsubishi L200 photos on the Dacia page show: your canopy, or something else? They are left out here.
-- Is the carbon-fibre tray for the Dacia pick-up meant to protect the load bed?
+- May photos of canopies for other vehicles be shown?
 
 ## For the next site
 
 - An exploded drawing can be computed: one cross-section, extruded along one slanted vector, faces sorted by their
   position along that vector. The SVG stays under 15 KB and is sharp at any size.
-- Photos that exist only at 180 px look right at 180 px, several side by side. Do not stretch them.
 - A dropdown that mixes a group with plain links reads best as a grid: the group in one column, the links in the other.
   On phones, indent the group's links, or the links after it seem to belong to it.
 - A no-break space after an en dash does not stop a line break there ("1,5 –" / "3 tone"). Put a word joiner (U+2060) between them.
