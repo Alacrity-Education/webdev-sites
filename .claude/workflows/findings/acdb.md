@@ -23,29 +23,25 @@ The original has an English version (`/home`), so this site has one too, under `
 
 News titles lead to the full articles on the official website.
 English: same groups. Projects, species and areas are one page each, with a section per item. The texts were translated from the
-Romanian pages, which are the newer ones.
+Romanian pages.
 
-## Placeholders
+## Questions for ACDB
 
-- An emergency phone number for the Centre (the official page names individuals, so it is linked instead).
-  ACDB announced a free line, 0800 800 778, in 2017 with Wildlife Help. The placeholder names it, without a link to dial, until ACDB confirms it.
-- Opening hours of the office and of the Centre, and whether the Centre can be visited.
-- Annual reports for 2024 and 2025.
-- The current link to the Teaming group for monthly donations.
-- Period of eight projects, start date of Wildlife Help, and funder of two (Biodiversitatea și agricultura, LIFE ROsalia).
-
-## Official pages that disagree
-
-- IBAN: the bank transfer page (2026) and the older English page differ. The 2026 one is used.
-- Year of the Centre: 2007 on the Romanian pages, 2004 on the English "About us". 2007 is used.
-- Daily weight gain of bear cubs: 70 g in Romanian, 700 g in English. Left out.
-- Wildlife Help lists the results of Wolflife. Left out.
-- The official page gives 25 March as the deadline for form 230. Shown as ACDB's date; to be confirmed.
+- Which emergency phone number should the Centre show? The official page is linked. Is it the free line 0800 800 778, announced in 2017 with Wildlife Help? The site names it without a link to dial.
+- Opening hours of the office and of the Centre; can the Centre be visited?
+- Annual reports for 2024 and 2025?
+- The current link to the Teaming group for monthly donations?
+- Period of eight projects, start date of Wildlife Help, and funder of two (Biodiversitatea și agricultura, LIFE ROsalia)?
+- Which IBAN should donors use? The one of the bank transfer page (2026) is shown.
+- In which year did the Centre open? 2007 is shown.
+- Daily weight gain of bear cubs?
+- Which results belong to Wildlife Help?
+- Is 25 March the deadline for form 230? It is shown as ACDB's date.
 
 ## For the next site
 
-- A gap on a project page may be filled in the news: the dates and funder of Focus Natura and the end of Wildlife Help were
-  only in the 2017 closing articles. Search the whole news archive before leaving a placeholder.
+- Dates and funders of projects may be in the news: those of Focus Natura and the end of Wildlife Help are in the 2017
+  closing articles. Search the whole news archive.
 - `SiteMenu` now draws a three-column panel when an item has groups (`data-wide`, `data-big`), and on phones a group is a
   button that opens its own list. With 22 projects, a flat phone list was too long.
 - `ProjectList`, `OnlyCurrent` and `Status` move a project to "Încheiat" by themselves, from today's date in Romania.
