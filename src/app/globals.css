@@ -107,8 +107,8 @@ a[href^='tel:'] { white-space: nowrap; }
 .marks a { display: inline-block; padding-block: .25rem; font-weight: 700; }
 .marks a:hover { color: var(--red); }
 .assembly { width: 100%; height: clamp(12.5rem, 24vw, 24rem); background: var(--pale); }
-/* On a phone the whole bolt and its dimension line stay in the picture. */
-@media (max-width: 479.98px) { .assembly { height: 42vw; } .assembly .dim text { font-size: 38px; } }
+/* On a phone the picture holds the wall, the whole bolt and the washer: no part is cut at an edge. */
+@media (max-width: 639.98px) { .assembly { height: 43vw; } .as-all { transform: translateX(-58px); } .as-bit, .nut { display: none; } .assembly .dim text { font-size: 38px; } }
 @media (min-width: 62rem) { .hero .wrap { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; } }
 @media (prefers-reduced-motion: no-preference) {
   .as-bit, .as-bolt, .as-nut { animation: apart 1s .15s cubic-bezier(.2, .8, .2, 1) backwards; }

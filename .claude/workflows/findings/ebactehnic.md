@@ -23,13 +23,10 @@ catalogue with 8 groups and 105 products.
 
 ## Content choices
 
-- Texts are the company's own, with diacritics added. The four Hitachi texts are translated from English.
+- Texts are the company's own.
 - Topex products have a name and sizes, so they stand in a list and have no page of their own.
 - Units: speeds are "rot./min", strokes and blows "/min".
-- Left out until confirmed: the frequency row of the two screeds, the working depth of the rammers, the packed
-  dimensions of the HX 6000-2, the normal duty current of the VX 170/4I, the electrode note of the VX 180/4 DE
-  (its table gives the types).
-- The site has no photos and the company's name is set in type. Lists and key figures carry the pages; the drill, bolt and nut are our own drawings.
+- No photos; the company's name is set in type. Lists and key figures carry the pages; the drill, bolt and nut are our own drawings.
 - The search also reads the engine and the fuel, so "Honda" and "diesel" give results.
 
 ## Open placeholders and questions for the company
@@ -48,7 +45,7 @@ catalogue with 8 groups and 105 products.
 ## For the next site
 
 - `serve.mjs` does not say when its port is taken: ask the system for a free port and compare the page title before testing.
-- Old catalogues without diacritics: a word list plus a short list of phrases corrected 100 products in one run;
+- A word list plus a short list of phrases added diacritics in one run;
   read every distinct line once afterwards.
 - Check by script that every figure of the new catalogue stands in the text of the same product, and count the sizes.
 - CSS classes beat SVG attributes: a drawing with its own scale needs `style={{ strokeWidth, fontSize }}`.

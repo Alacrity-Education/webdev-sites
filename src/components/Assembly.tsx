@@ -20,6 +20,7 @@ export const Assembly: React.FC = () => (
         <path d="M-20 -38H378L418 0L378 38H-20Z" />
       </clipPath>
     </defs>
+    <g className="as-all">
     <path className="axis" d={`M0 ${Y}H1600`} />
     <g transform={`translate(0 ${Y})`}>
       <g className="as-bit">
@@ -52,9 +53,10 @@ export const Assembly: React.FC = () => (
       </g>
       <g className="as-nut">
         <rect className="steel-mid" height="150" rx="2" width="15" x="1232" y="-75" />
-        <path className="steel-dark" d="M1304 -72H1356Q1366 -54 1360 -36Q1370 0 1360 36Q1366 54 1356 72H1304Q1294 54 1300 36Q1290 0 1300 -36Q1294 -54 1304 -72Z" />
-        <path className="steel-line" d="M1300 -36H1360M1300 36H1360" />
+        <path className="nut steel-dark" d="M1304 -72H1356Q1366 -54 1360 -36Q1370 0 1360 36Q1366 54 1356 72H1304Q1294 54 1300 36Q1290 0 1300 -36Q1294 -54 1304 -72Z" />
+        <path className="nut steel-line" d="M1300 -36H1360M1300 36H1360" />
       </g>
+    </g>
     </g>
   </svg>
 )
