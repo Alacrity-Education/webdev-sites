@@ -43,6 +43,7 @@ without products (Accesorii gips-carton, Unelte, Vată minerală) are rows with 
 ## Notes for the next site
 
 - A product photo on a white ground becomes part of a coloured first screen with `mix-blend-mode: multiply`; the file stays linked and unchanged.
+- The first photo cuts one grain at its right edge. `transform: rotate(90deg)` puts the cut on the lower edge of the coloured area, at every width.
 - One table per brand (`src/blocks/Catalog.tsx`) carries 200 products on nine pages. Rows stack on phones, and cells without a value disappear there.
 - `src/components/SearchBox.tsx` searches a static list without a server and reads `?q=`, so a plain form on the home page can open it.
 - The product descriptions of this platform are in the hover captions of the pictures, not in the visible list.

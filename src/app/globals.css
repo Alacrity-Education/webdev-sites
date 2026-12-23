@@ -74,16 +74,18 @@ figcaption { color: var(--grey); font-size: 1rem; line-height: 1.45; }
 .hero .lead { margin-top: 1rem; }
 .hero .actions { margin-top: 1.75rem; }
 .hero a:not(.btn) { text-decoration-color: currentColor; }
-.hero-image { mix-blend-mode: multiply; width: min(100%, 17rem); margin-inline: auto; }
-.hero-photo .hero-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem clamp(2rem, 4vw, 4rem); align-items: center; }
+/* The photo cuts one grain off at its right edge. A quarter turn puts that cut on the lower edge of the yellow, where it looks natural. */
+.hero-image { mix-blend-mode: multiply; width: min(100%, 17rem); margin-inline: auto; transform: rotate(90deg); align-self: end; color: transparent; }
+.hero-photo .hero-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem clamp(2rem, 4vw, 4rem); align-items: center; padding-bottom: 0; }
 @media (min-width: 48rem) {
-  .hero-photo .hero-row { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); padding-block: 2rem; }
+  .hero-photo .hero-row { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); padding-block: 2rem 0; }
+  .hero-photo .hero-text { padding-bottom: 2rem; }
   .hero-image { width: min(100%, 22rem); }
   .hero-home .hero-image { width: min(100%, 31.25rem); }
 }
 .trail { margin-bottom: .75rem; font-size: 1.0625rem; }
 .trail ol { display: flex; flex-wrap: wrap; }
-.trail li::after { content: '/'; margin-inline: .5rem; }
+.trail li + li::before { content: '/'; margin-inline: .5rem; }
 .trail a { display: inline-block; padding-block: .25rem; }
 
 /* Sections */

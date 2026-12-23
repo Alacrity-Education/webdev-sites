@@ -18,7 +18,10 @@ export function SearchBox({ list }: { list: Found[] }) {
   useEffect(() => setQ(new URLSearchParams(window.location.search).get('q') ?? ''), [])
   const index = useMemo(() => list.map((f) => plain(`${f.name} ${f.where} ${f.more}`)), [list])
   const words = plain(q).split(/\s+/).filter(Boolean)
-  const found = words.length ? list.filter((_, i) => words.every((w) => index[i]!.includes(w))) : []
+  const all = words.length ? list.filter((_, i) => words.every((w) => index[i]!.includes(w))) : []
+  // Names that begin with the first word come first: "argilă" leads to expanded clay before clay tiles.
+  const first = (f: Found) => (plain(f.name).startsWith(words[0]!) ? 0 : 1)
+  const found = [...all].sort((a, b) => first(a) - first(b))
 
   return (
     <form action="/produse" className="search" onSubmit={(e) => e.preventDefault()} role="search">
