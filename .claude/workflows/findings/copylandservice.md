@@ -1,7 +1,7 @@
 # copylandservice
 
-Read on 23 December 2026. No `robots.txt` (404), no terms page; the footer has only "copyright Copyland Service Brasov". Romanian only.
-The pages carry the server date 8 November 2010 and the pictures 10 June 2010, so prices and hours are shown as "din 2010", with a request to phone first.
+Read on 23 December 2026. Romanian only.
+Prices and hours are shown as "din 2010", with a request to phone first.
 
 ## Original menu and where each item went
 
@@ -23,20 +23,20 @@ The pages carry the server date 8 November 2010 and the pictures 10 June 2010, s
 - Service contacts: the numbers under "Service și închiriere copiatoare" are used. Are they the current ones?
 - Is the name "Copyland Service" (used, as in the logo) or "Copy Land Service"? Is the company hiring?
 
-## Open placeholders
+## Questions on the pages still to be filled
 
-- Current prices and opening hours, holiday hours; whether both shops and all numbers are still in use.
-- How files are sent for printing. Prices for laser cartridges.
-- Terms of the maintenance contract and of copier rental.
-- Product list, stock, delivery.
-- Full company name, tax code, trade register number.
+- Current prices and opening hours, holiday hours; are both shops and all numbers in use?
+- How are files sent for printing? Prices for laser cartridges?
+- Terms of the maintenance contract and of copier rental?
+- Product list, stock, delivery?
+- Full company name, tax code, trade register number?
 
 ## Choices
 
-- Prices are only on the inner pages. They are written with "lei" everywhere; the original mixes "LEI" and "RON".
+- Prices are only on the inner pages. They are written with "lei" everywhere.
 - Left out from the refill questions: savings in percent, prices of new cartridges and printers, opinions on printer warranties.
-- The four photos with text banners are cropped copies in `public/images/`; two photos are linked. None is identified as the company's premises, so no caption says so.
-- The contact page also names the service director with a personal e-mail address. Left out: general company contacts are enough; the two service phones are shown.
+- The four photos with text banners are cropped copies in `public/images/`; two photos are linked. No caption names the premises.
+- Contacts shown: the general company contacts and the two service phones.
 - Logo: letters traced, swirl enlarged five times, both in one SVG. The turquoise is the start key in the first photo and a colour of the logo.
 
 ## For the next site
