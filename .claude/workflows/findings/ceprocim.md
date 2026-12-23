@@ -27,6 +27,7 @@ Plain CSS and typed JSON; the bilingual structure comes from `site/interaudit`.
 | Infrastructură de cercetare: Brevete, Distincții | `/infrastructura-de-cercetare`, `/brevete-si-distinctii` |
 | Relația cu investitorii | `/relatia-cu-investitorii` ("Investitori" in the menu); archive years link to the official pages |
 | Noutăți: Achiziții publice | `/achizitii-publice`; each category links to the official page |
+| Noutăți: Anunțuri | add it when there is an announcement to show |
 | Cariere | `/cariere`, in the group "Noutăți" |
 | Contact | `/contact` (header button) |
 
