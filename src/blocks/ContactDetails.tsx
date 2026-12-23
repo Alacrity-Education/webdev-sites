@@ -35,7 +35,7 @@ export async function ContactDetails({ mail, map }: { mail: { title: string; tex
           </div>
         </dl>
         <p className="source">
-          Adresa și e-mailul sunt cele de pe <A href={c.contactPage}>pagina de contact a studioului</A>, citită la 22 decembrie 2026. Înainte de o vizită, întrebați prin e-mail.
+          Înainte de o vizită, întrebați prin e-mail.
         </p>
       </div>
       <div className="stack">
