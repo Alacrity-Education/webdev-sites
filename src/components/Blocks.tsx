@@ -174,48 +174,52 @@ const Ask = async ({ id, title, text }: { id?: string; title: string; text: stri
   )
 }
 
-const Contact = async () => {
+/** The ways to reach the company, laid out like the hours above it. */
+const Contact = async ({ title, ...s }: Base) => {
   const c = await getCompany()
   return (
-    <Section id="adresa">
-      <dl className="rows rows-contact">
-        <div>
-          <dt>Telefon</dt>
-          <dd>
-            {c.phones.map((p) => (
-              <a className="phone" href={tel(p)} key={p}>
-                {tight(p)}
+    <Section id="adresa" {...s}>
+      <div className="pair">
+        <h2>{title}</h2>
+        <dl className="rows">
+          <div>
+            <dt>Telefon</dt>
+            <dd>
+              {c.phones.map((p) => (
+                <a className="phone" href={tel(p)} key={p}>
+                  {tight(p)}
+                </a>
+              ))}
+            </dd>
+          </div>
+          <div>
+            <dt>E-mail</dt>
+            <dd>
+              <a className="phone" href={`mailto:${c.email}`}>
+                {c.email}
               </a>
-            ))}
-          </dd>
-        </div>
-        <div>
-          <dt>E-mail</dt>
-          <dd>
-            <a className="phone" href={`mailto:${c.email}`}>
-              {c.email}
-            </a>
-          </dd>
-        </div>
-        <div>
-          <dt>Fax</dt>
-          <dd>{tight(c.fax)}</dd>
-        </div>
-        <div>
-          <dt>Adresă</dt>
-          <dd>
-            {tight(c.street)}, {c.city}, {c.county}, cod poștal {c.postcode}
-            <br />
-            <A href={c.map}>Clădirea Luceafărul pe hartă</A>
-          </dd>
-        </div>
-        <div>
-          <dt>Societatea</dt>
-          <dd>
-            {c.name}, CUI {c.taxId}, {c.register}
-          </dd>
-        </div>
-      </dl>
+            </dd>
+          </div>
+          <div>
+            <dt>Fax</dt>
+            <dd>{tight(c.fax)}</dd>
+          </div>
+          <div>
+            <dt>Adresă</dt>
+            <dd>
+              {tight(c.street)}, {c.city}, {c.county}, cod poștal {c.postcode}
+              <br />
+              <A href={c.map}>Clădirea Luceafărul pe hartă</A>
+            </dd>
+          </div>
+          <div>
+            <dt>Societatea</dt>
+            <dd>
+              {c.name}, CUI {c.taxId}, {c.register}
+            </dd>
+          </div>
+        </dl>
+      </div>
     </Section>
   )
 }
