@@ -34,7 +34,6 @@ export type Group = { id: number; slug: string; title: string; short?: string; s
 
 export type PageBase = { id: number; slug: string; title: string; lead: string; meta: { title?: string; description: string } }
 export type HomePage = PageBase & {
-  photo: Media
   headline: string[]
   chain: { title: string; text: string; photos: Record<string, Media> }
   uses: { title: string; text: string; rows: [string, [string, string][]][] }

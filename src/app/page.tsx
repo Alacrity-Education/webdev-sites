@@ -34,7 +34,8 @@ export default async function Home() {
           />
         </div>
         <div className="hero-photo">
-          <Picture media={p.photo} priority />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img alt="Desen: conductă cu traductor, vană și regulator, legate prin semnal" height={374} src="/bucla-de-control.svg" width={1160} />
         </div>
       </div>
 
