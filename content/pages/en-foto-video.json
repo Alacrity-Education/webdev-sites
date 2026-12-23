@@ -1,0 +1,69 @@
+{
+  "id": 14,
+  "_status": "published",
+  "lang": "en",
+  "slug": "en/photo-video",
+  "other": "/foto-video",
+  "title": "Photo/Video",
+  "meta": {
+    "description": "Photos of locomotives, bogies, cardan shafts and trams, and two FAUR presentation films."
+  },
+  "hero": {
+    "title": "Photo/Video",
+    "lead": "Pictures from the company’s presentation and two films."
+  },
+  "layout": [
+    {
+      "blockType": "photos",
+      "title": "Photos",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Locomotive in the workshop, 2005.",
+          "focus": "30% 50%"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Bogies in the workshop."
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Cardan shaft."
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Articulated tram on line 41, Bucharest."
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "tone": "pale",
+      "title": "Presentation films",
+      "id": "video",
+      "groups": [
+        {
+          "title": "YouTube",
+          "links": [
+            {
+              "label": "FAUR Bucharest, part 1 (in Romanian)",
+              "href": "https://www.youtube.com/watch?v=mHjV4dQojTQ"
+            },
+            {
+              "label": "FAUR Bucharest, part 2 (in Romanian)",
+              "href": "https://www.youtube.com/watch?v=cfbwCU96C98"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

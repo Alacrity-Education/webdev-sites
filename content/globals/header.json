@@ -1,1008 +1,614 @@
 {
-  "id": 1,
-  "enableHighlightButton": false,
-  "enableHighlightBanner": false,
-  "highlightBanner": {
-    "bannerText": null
-  },
-  "highlightButton": {
-    "link": {
-      "type": "custom",
-      "newTab": null,
-      "reference": {
-        "relationTo": "pages",
-        "value": {
-          "$ref": "pages/1"
-        }
+  "ro": {
+    "items": [
+      {
+        "label": "Compania",
+        "children": [
+          {
+            "label": "Profilul companiei",
+            "href": "/profilul-companiei"
+          },
+          {
+            "label": "Dotare tehnică",
+            "href": "/dotare-tehnica"
+          },
+          {
+            "label": "Calitate și mediu",
+            "href": "/calitate"
+          },
+          {
+            "label": "Noutăți",
+            "href": "/noutati"
+          },
+          {
+            "label": "AGA",
+            "href": "/aga"
+          },
+          {
+            "label": "Foto/Video",
+            "href": "/foto-video"
+          }
+        ]
       },
-      "url": "https://donate.alacrity.ro",
-      "label": "Donate",
-      "appearance": "primary"
+      {
+        "label": "Confecții metalice",
+        "children": [
+          {
+            "label": "Toate confecțiile metalice",
+            "href": "/confectii-metalice"
+          },
+          {
+            "label": "Metalurgie",
+            "children": [
+              {
+                "label": "Echipament pentru furnale",
+                "href": "/confectii-metalice/metalurgie#furnale"
+              },
+              {
+                "label": "Reductoare",
+                "href": "/confectii-metalice/metalurgie#reductoare"
+              },
+              {
+                "label": "Siderurgie",
+                "href": "/confectii-metalice/metalurgie#siderurgie"
+              }
+            ]
+          },
+          {
+            "label": "Fabrici de ciment",
+            "children": [
+              {
+                "label": "Moară rotativă",
+                "href": "/confectii-metalice/fabrici-de-ciment#moara-rotativa"
+              },
+              {
+                "label": "Echipament de depozitare",
+                "href": "/confectii-metalice/fabrici-de-ciment#depozitare"
+              },
+              {
+                "label": "Reductoare",
+                "href": "/confectii-metalice/fabrici-de-ciment#reductoare"
+              },
+              {
+                "label": "Răcitor grătar",
+                "href": "/confectii-metalice/fabrici-de-ciment#racitor"
+              },
+              {
+                "label": "Moară verticală",
+                "href": "/confectii-metalice/fabrici-de-ciment#moara-verticala"
+              },
+              {
+                "label": "Construcții civile",
+                "href": "/confectii-metalice/fabrici-de-ciment#civile"
+              }
+            ]
+          },
+          {
+            "label": "Subansamble",
+            "children": [
+              {
+                "label": "Componente macarale",
+                "href": "/confectii-metalice/subansamble#macarale"
+              },
+              {
+                "label": "Clești din material special",
+                "href": "/confectii-metalice/subansamble#clesti"
+              },
+              {
+                "label": "Mașini de împletit cabluri",
+                "href": "/confectii-metalice/subansamble#cabluri"
+              },
+              {
+                "label": "Cuptor de tratament termic",
+                "href": "/confectii-metalice/subansamble#cuptor"
+              },
+              {
+                "label": "Construcții de mașini",
+                "href": "/confectii-metalice/subansamble#masini"
+              }
+            ]
+          },
+          {
+            "label": "Chimie și petrochimie",
+            "children": [
+              {
+                "label": "Rezervoare sferice",
+                "href": "/confectii-metalice/chimie-petrochimie#rezervoare"
+              },
+              {
+                "label": "Instalații de foraj",
+                "href": "/confectii-metalice/chimie-petrochimie#foraj"
+              },
+              {
+                "label": "Piese pentru compresoare",
+                "href": "/confectii-metalice/chimie-petrochimie#compresoare"
+              }
+            ]
+          },
+          {
+            "label": "Energie",
+            "children": [
+              {
+                "label": "Microhidrocentrale",
+                "href": "/confectii-metalice/energie#microhidrocentrale"
+              },
+              {
+                "label": "Energie eoliană",
+                "href": "/confectii-metalice/energie#eoliana"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Construcții metalice",
+        "children": [
+          {
+            "label": "Toate construcțiile metalice",
+            "href": "/constructii-metalice"
+          },
+          {
+            "label": "Carcase sudate și prelucrate",
+            "href": "/constructii-metalice#carcase"
+          },
+          {
+            "label": "Carcase pentru motoare",
+            "href": "/constructii-metalice#motoare"
+          },
+          {
+            "label": "Elemente de cuplaj",
+            "href": "/constructii-metalice#cuplaj"
+          },
+          {
+            "label": "Utilaje pentru fabrici de zahăr",
+            "href": "/constructii-metalice#zahar"
+          }
+        ]
+      },
+      {
+        "label": "Piese forjate/turnate",
+        "children": [
+          {
+            "label": "Toate piesele",
+            "href": "/piese-forjate-turnate"
+          },
+          {
+            "label": "Forjare liberă",
+            "href": "/piese-forjate-turnate#forjare"
+          },
+          {
+            "label": "Tije Caterpillar",
+            "href": "/piese-forjate-turnate#tije"
+          },
+          {
+            "label": "Axe și axe cardanice",
+            "href": "/piese-forjate-turnate#axe"
+          },
+          {
+            "label": "Arbori cotiți",
+            "href": "/piese-forjate-turnate#arbori"
+          },
+          {
+            "label": "Roți dințate",
+            "href": "/piese-forjate-turnate#roti"
+          },
+          {
+            "label": "Axe pentru atacuri de osii",
+            "href": "/piese-forjate-turnate#atacuri"
+          }
+        ]
+      },
+      {
+        "label": "Cardane și locomotive",
+        "children": [
+          {
+            "label": "Toată oferta feroviară",
+            "href": "/cardane-si-locomotive"
+          },
+          {
+            "label": "Construcții de locomotive",
+            "href": "/cardane-si-locomotive#constructii"
+          },
+          {
+            "label": "Reparații de locomotive",
+            "href": "/cardane-si-locomotive#reparatii"
+          },
+          {
+            "label": "Componente",
+            "children": [
+              {
+                "label": "Boghiuri",
+                "href": "/cardane-si-locomotive#boghiuri"
+              },
+              {
+                "label": "Axe cardanice",
+                "href": "/cardane-si-locomotive#axe-cardanice"
+              },
+              {
+                "label": "Grupuri conice",
+                "href": "/cardane-si-locomotive#grupuri-conice"
+              },
+              {
+                "label": "Atacuri de osii",
+                "href": "/cardane-si-locomotive#atacuri"
+              },
+              {
+                "label": "Axe de locomotive",
+                "href": "/cardane-si-locomotive#axe"
+              },
+              {
+                "label": "Bandajări",
+                "href": "/cardane-si-locomotive#bandajari"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Motoare termice",
+        "children": [
+          {
+            "label": "Toate motoarele",
+            "href": "/motoare-termice"
+          },
+          {
+            "label": "Reparații de motoare",
+            "children": [
+              {
+                "label": "Motoare 331",
+                "href": "/motoare-termice#331"
+              },
+              {
+                "label": "Motoare 396",
+                "href": "/motoare-termice#396"
+              },
+              {
+                "label": "Motoare MB 820–836",
+                "href": "/motoare-termice#mb-820-836"
+              }
+            ]
+          },
+          {
+            "label": "Piese de schimb",
+            "children": [
+              {
+                "label": "Prelucrări arbori cotiți",
+                "href": "/motoare-termice#arbori"
+              },
+              {
+                "label": "Axe cu came",
+                "href": "/motoare-termice#came"
+              },
+              {
+                "label": "Pistoane",
+                "href": "/motoare-termice#pistoane"
+              },
+              {
+                "label": "Biele",
+                "href": "/motoare-termice#biele"
+              },
+              {
+                "label": "Roți de distribuție",
+                "href": "/motoare-termice#distributie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Acoperiri metalice",
+        "href": "/acoperiri-metalice"
+      }
+    ],
+    "cta": {
+      "label": "Contact",
+      "href": "/contact"
     }
   },
-  "navItems": [
-    {
-      "id": "6acfa7829bddb5f15a3b047c",
-      "itemType": "link",
-      "label": null,
-      "appearance": "default",
-      "columns": [],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
+  "en": {
+    "items": [
+      {
+        "label": "Company",
+        "children": [
+          {
+            "label": "Company profile",
+            "href": "/en/company-profile"
+          },
+          {
+            "label": "Technical facilities",
+            "href": "/en/technical-facilities"
+          },
+          {
+            "label": "Quality and environment",
+            "href": "/en/quality"
+          },
+          {
+            "label": "News",
+            "href": "/en/news"
+          },
+          {
+            "label": "General meetings",
+            "href": "/en/general-meetings"
+          },
+          {
+            "label": "Photo/Video",
+            "href": "/en/photo-video"
           }
-        },
-        "url": null,
-        "label": "Home",
-        "appearance": "default"
-      }
-    },
-    {
-      "id": "6a948439d2dc770fe20c1a6a",
-      "itemType": "parent",
-      "label": "Learn More",
-      "appearance": "default",
-      "columns": [
-        {
-          "id": "6a948450d2dc770fe20c1a6b",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a948460d2dc770fe20c1a6c",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "About Us",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Learn about what Alacrity Education is and what it does",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
+        ]
+      },
+      {
+        "label": "Welded constructions",
+        "children": [
+          {
+            "label": "All welded constructions",
+            "href": "/en/welded-constructions"
+          },
+          {
+            "label": "Metallurgy",
+            "children": [
+              {
+                "label": "Furnace equipment",
+                "href": "/en/welded-constructions/metallurgy#furnale"
               },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/3"
-                  }
-                },
-                "url": null
-              }
-            },
-            {
-              "id": "6a948487d2dc770fe20c1a6d",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Meet the Team",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity is run almost entirely by students and recent graduates who volunteer their time. Here's who's behind the projects.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
+              {
+                "label": "Gearboxes",
+                "href": "/en/welded-constructions/metallurgy#reductoare"
               },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/5"
-                  }
-                },
-                "url": null
+              {
+                "label": "Steelmaking",
+                "href": "/en/welded-constructions/metallurgy#siderurgie"
               }
-            }
-          ]
-        }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
-    },
-    {
-      "id": "6a9484c1d2dc770fe20c1a71",
-      "itemType": "parent",
-      "label": "Projects",
-      "appearance": "default",
-      "columns": [
-        {
-          "id": "6a9484c1d2dc770fe20c1a72",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a9484c1d2dc770fe20c1a74",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity Education Center for Culture and Technology",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Click here to learn more about the first open access lab in Romania",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
+            ]
+          },
+          {
+            "label": "Cement plants",
+            "children": [
+              {
+                "label": "Rotary mill",
+                "href": "/en/welded-constructions/cement-factories#moara-rotativa"
               },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/19"
-                  }
-                },
-                "url": null
-              }
-            }
-          ]
-        },
-        {
-          "id": "6a9484c1d2dc770fe20c1a75",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a9484c1d2dc770fe20c1a76",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity AirBox V2",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Open-source air quality measurement framework. ",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
+              {
+                "label": "Storage equipment",
+                "href": "/en/welded-constructions/cement-factories#depozitare"
               },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/13"
-                  }
-                },
-                "url": null
-              }
-            },
-            {
-              "id": "6a9484c1d2dc770fe20c1a77",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "SPINSPINSPIN",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Compact no-compromise ESC build",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
+              {
+                "label": "Gearboxes",
+                "href": "/en/welded-constructions/cement-factories#reductoare"
               },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://wiki.alacrity.ro/en/Projects/spinspinspin"
+              {
+                "label": "Grate cooler",
+                "href": "/en/welded-constructions/cement-factories#racitor"
+              },
+              {
+                "label": "Vertical mill",
+                "href": "/en/welded-constructions/cement-factories#moara-verticala"
+              },
+              {
+                "label": "Civil engineering",
+                "href": "/en/welded-constructions/cement-factories#civile"
               }
-            }
-          ]
-        }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
+            ]
+          },
+          {
+            "label": "Subassemblies",
+            "children": [
+              {
+                "label": "Crane components",
+                "href": "/en/welded-constructions/subassemblies#macarale"
+              },
+              {
+                "label": "Tongs in special steel",
+                "href": "/en/welded-constructions/subassemblies#clesti"
+              },
+              {
+                "label": "Cable stranding machines",
+                "href": "/en/welded-constructions/subassemblies#cabluri"
+              },
+              {
+                "label": "Heat treatment furnace",
+                "href": "/en/welded-constructions/subassemblies#cuptor"
+              },
+              {
+                "label": "Machine building",
+                "href": "/en/welded-constructions/subassemblies#masini"
+              }
+            ]
+          },
+          {
+            "label": "Chemical, petrochemical",
+            "children": [
+              {
+                "label": "Spherical tanks",
+                "href": "/en/welded-constructions/chemical-petrochemical#rezervoare"
+              },
+              {
+                "label": "Drilling rigs",
+                "href": "/en/welded-constructions/chemical-petrochemical#foraj"
+              },
+              {
+                "label": "Compressor parts",
+                "href": "/en/welded-constructions/chemical-petrochemical#compresoare"
+              }
+            ]
+          },
+          {
+            "label": "Energy",
+            "children": [
+              {
+                "label": "Small hydropower plants",
+                "href": "/en/welded-constructions/energy#microhidrocentrale"
+              },
+              {
+                "label": "Wind energy",
+                "href": "/en/welded-constructions/energy#eoliana"
+              }
+            ]
           }
-        },
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
-    },
-    {
-      "id": "6accb6dd789753224d08b33b",
-      "itemType": "parent",
-      "label": "Events",
-      "appearance": "default",
-      "columns": [
-        {
-          "id": "6accb6f3789753224d08b33c",
-          "heading": "Latest Events",
-          "links": [
-            {
-              "id": "6accb716789753224d08b33e",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h3",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "EcoCrafting",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Recycle ceramics into glazes",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "url": null
-              }
-            },
-            {
-              "id": "6accb6f8789753224d08b33d",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "AirBox Bootcamp ",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Our full fledged STEAM-intensive engineering bootcamp",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/14"
-                  }
-                },
-                "url": null
-              }
-            }
-          ]
-        }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
+        ]
+      },
+      {
+        "label": "Metallic constructions",
+        "children": [
+          {
+            "label": "All metallic constructions",
+            "href": "/en/metallic-constructions"
+          },
+          {
+            "label": "Welded and machined housings",
+            "href": "/en/metallic-constructions#carcase"
+          },
+          {
+            "label": "Engine housings",
+            "href": "/en/metallic-constructions#motoare"
+          },
+          {
+            "label": "Coupling elements",
+            "href": "/en/metallic-constructions#cuplaj"
+          },
+          {
+            "label": "Machinery for sugar factories",
+            "href": "/en/metallic-constructions#zahar"
           }
-        },
-        "url": null,
-        "label": null,
-        "appearance": "default"
-      }
-    },
-    {
-      "id": "6a9af127c6cc1fcf30ec49d0",
-      "itemType": "parent",
-      "label": "Contribute",
-      "appearance": "default",
-      "columns": [
-        {
-          "id": "6a9af147c6cc1fcf30ec49d1",
-          "heading": "As an Individual",
-          "links": [
-            {
-              "id": "6a9af163c6cc1fcf30ec49d2",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Become a Partner",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Contact us and help with your skills from any domain or culture (be a Speaker, Mentor, etc.).",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?contact"
-              }
-            },
-            {
-              "id": "6accb806789753224d08b342",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Donate directly.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "One time or recurring donations though our donation partner.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=personal&where=ro&method=direct_donation"
-              }
-            },
-            {
-              "id": "6accb8c0789753224d08b344",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Redirect 3.5%",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "If you are from Romania, you can redirect 3.5% from taxes free of charge to support any NGO.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/23"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=personal&where=ro"
-              }
-            }
-          ]
-        },
-        {
-          "id": "6a9af170c6cc1fcf30ec49d3",
-          "heading": "As a Company",
-          "links": [
-            {
-              "id": "6a9af170c6cc1fcf30ec49d4",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Support us with infrastructure",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Help us build the open education and research infrastructure",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=sponsorship_contract"
-              }
-            },
-            {
-              "id": "6accb8b5789753224d08b343",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Donate directly",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Through our partner on the donate.alacrity.ro website",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=bank_transfer"
-              }
-            },
-            {
-              "id": "6accb915789753224d08b345",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Redirect up to 20%",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "As a company in Romania you can redirect up to 20% of taxes on profit totally free of charge.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=form177"
-              }
-            }
-          ]
-        }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
+        ]
+      },
+      {
+        "label": "Forged/cast parts",
+        "children": [
+          {
+            "label": "All parts",
+            "href": "/en/forged-cast-parts"
+          },
+          {
+            "label": "Free forging",
+            "href": "/en/forged-cast-parts#forjare"
+          },
+          {
+            "label": "Caterpillar rods",
+            "href": "/en/forged-cast-parts#tije"
+          },
+          {
+            "label": "Shafts and cardan shafts",
+            "href": "/en/forged-cast-parts#axe"
+          },
+          {
+            "label": "Crankshafts",
+            "href": "/en/forged-cast-parts#arbori"
+          },
+          {
+            "label": "Gear wheels",
+            "href": "/en/forged-cast-parts#roti"
+          },
+          {
+            "label": "Axle drive shafts",
+            "href": "/en/forged-cast-parts#atacuri"
           }
-        },
-        "url": null,
-        "label": "Contribute",
-        "appearance": "default"
-      }
-    },
-    {
-      "id": "6a9484d5d2dc770fe20c1a7f",
-      "itemType": "link",
-      "label": null,
-      "appearance": "default",
-      "columns": [],
-      "link": {
-        "type": "custom",
-        "newTab": true,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
+        ]
+      },
+      {
+        "label": "Cardan shafts, locomotives",
+        "children": [
+          {
+            "label": "All railway products",
+            "href": "/en/cardan-shafts-and-locomotives"
+          },
+          {
+            "label": "Locomotive building",
+            "href": "/en/cardan-shafts-and-locomotives#constructii"
+          },
+          {
+            "label": "Locomotive repairs",
+            "href": "/en/cardan-shafts-and-locomotives#reparatii"
+          },
+          {
+            "label": "Components",
+            "children": [
+              {
+                "label": "Bogies",
+                "href": "/en/cardan-shafts-and-locomotives#boghiuri"
+              },
+              {
+                "label": "Cardan shafts",
+                "href": "/en/cardan-shafts-and-locomotives#axe-cardanice"
+              },
+              {
+                "label": "Bevel gear units",
+                "href": "/en/cardan-shafts-and-locomotives#grupuri-conice"
+              },
+              {
+                "label": "Axle drives",
+                "href": "/en/cardan-shafts-and-locomotives#atacuri"
+              },
+              {
+                "label": "Locomotive axles",
+                "href": "/en/cardan-shafts-and-locomotives#axe"
+              },
+              {
+                "label": "Wheel tyres",
+                "href": "/en/cardan-shafts-and-locomotives#bandajari"
+              }
+            ]
           }
-        },
-        "url": "https://blog.alacrity.ro",
-        "label": "Blog",
-        "appearance": "default"
+        ]
+      },
+      {
+        "label": "Thermal engines",
+        "children": [
+          {
+            "label": "All engines",
+            "href": "/en/thermal-engines"
+          },
+          {
+            "label": "Engine repairs",
+            "children": [
+              {
+                "label": "Type 331",
+                "href": "/en/thermal-engines#331"
+              },
+              {
+                "label": "Type 396",
+                "href": "/en/thermal-engines#396"
+              },
+              {
+                "label": "MB 820–836",
+                "href": "/en/thermal-engines#mb-820-836"
+              }
+            ]
+          },
+          {
+            "label": "Spare parts",
+            "children": [
+              {
+                "label": "Crankshaft machining",
+                "href": "/en/thermal-engines#arbori"
+              },
+              {
+                "label": "Camshafts",
+                "href": "/en/thermal-engines#came"
+              },
+              {
+                "label": "Pistons",
+                "href": "/en/thermal-engines#pistoane"
+              },
+              {
+                "label": "Connecting rods",
+                "href": "/en/thermal-engines#biele"
+              },
+              {
+                "label": "Timing gears",
+                "href": "/en/thermal-engines#distributie"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Metallic coating",
+        "href": "/en/metallic-coating"
       }
+    ],
+    "cta": {
+      "label": "Contact",
+      "href": "/en/contact"
     }
-  ],
-  "updatedAt": "2026-11-07T12:56:29.508Z",
-  "createdAt": "2026-08-30T19:30:19.300Z",
-  "globalType": "header"
+  }
 }

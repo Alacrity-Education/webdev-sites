@@ -1,0 +1,69 @@
+{
+  "id": 13,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "foto-video",
+  "other": "/en/photo-video",
+  "title": "Foto/Video",
+  "meta": {
+    "description": "Fotografii cu locomotive, boghiuri, axe cardanice și tramvaie și două filme de prezentare FAUR."
+  },
+  "hero": {
+    "title": "Foto/Video",
+    "lead": "Imagini din prezentarea companiei și două filme."
+  },
+  "layout": [
+    {
+      "blockType": "photos",
+      "title": "Fotografii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Locomotivă în hală, 2005.",
+          "focus": "30% 50%"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Boghiuri în hală."
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Ax cardanic."
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Tramvai articulat pe linia 41, București."
+        }
+      ]
+    },
+    {
+      "blockType": "docs",
+      "tone": "pale",
+      "title": "Filme de prezentare",
+      "id": "video",
+      "groups": [
+        {
+          "title": "YouTube",
+          "links": [
+            {
+              "label": "FAUR București, partea 1",
+              "href": "https://www.youtube.com/watch?v=mHjV4dQojTQ"
+            },
+            {
+              "label": "FAUR București, partea a 2-a",
+              "href": "https://www.youtube.com/watch?v=cfbwCU96C98"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
