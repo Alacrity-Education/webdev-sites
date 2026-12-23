@@ -26,8 +26,7 @@ export default function Contact() {
             <MapLink />
           </p>
           <Missing>
-            punctul exact pe hartă. Adresa scrisă de firmă este Str. Constructorului <span className="nb">nr. 3</span>, dar harta de pe{' '}
-            <Out href={pages.contact}>pagina ei de contact</Out> arată Bulevardul Constructorilor. Dacă nu găsiți locul, sunați.
+            punctul exact pe hartă. Dacă nu găsiți locul, sunați.
           </Missing>
         </div>
         <div>

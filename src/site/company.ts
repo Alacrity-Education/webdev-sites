@@ -24,6 +24,5 @@ export const pages = {
   papers: page(24),
   validity: page(26),
   tachographs: page(8),
-  alignment: page(57),
   contact: page(9),
 }

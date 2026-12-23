@@ -48,13 +48,11 @@ export default function Home() {
         </div>
         <div id="reglat-directii">
           <h2>Reglat direcții</h2>
-          <p>Pentru reglatul direcției, sunați și spuneți ce vehicul aveți.</p>
-          <Missing>tipurile de vehicule și tariful.</Missing>
-          <ul className="links">
-            <li>
-              <Out href={pages.alignment}>Pagina despre reglat direcții</Out>
-            </li>
-          </ul>
+          <p>
+            Reglăm direcția la autoturisme, autoutilitare și camioane. Verificați geometria roților când schimbați anvelopele, când mașina
+            trage într-o parte sau după ce ați lovit o bordură ori o groapă.
+          </p>
+          <Missing>tariful. Sunați și spuneți ce vehicul aveți.</Missing>
         </div>
       </section>
 

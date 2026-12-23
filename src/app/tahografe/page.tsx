@@ -16,7 +16,8 @@ export default function Tachographs() {
         <h1>Tahografe</h1>
         <p>
           Montăm, verificăm, reparăm și calibrăm tahografe analogice și digitale. {company.legal} este autorizată de Registrul Auto Român,
-          după cum scrie pe <Out href={pages.tachographs}>pagina firmei despre tahografe</Out>.
+          după cum scrie pe <Out href={pages.tachographs}>pagina firmei despre tahografe</Out> (pagină fără dată;
+          cereți autorizația în vigoare).
         </p>
         <div className="buttons">
           <Tel className="button">Sunați: </Tel>
@@ -56,7 +57,7 @@ export default function Tachographs() {
             </p>
             <h3>Tahograf digital</h3>
             <p>
-              Păstrează viteza, timpii de odihnă și celelalte date de drum pe suport magnetic. Fiecare utilizator are un card pe care se
+              Păstrează viteza, timpii de odihnă și celelalte date de drum. Fiecare utilizator are un card pe care se
               înregistrează și activitatea lui. Tahografele de generație nouă folosesc două surse de semnal, conform normelor europene.
             </p>
             <h3>Ce tahograf alegeți</h3>

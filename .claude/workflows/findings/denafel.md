@@ -12,16 +12,16 @@ Source: https://www.denafel.ro/, read on 22 December 2026: page header and foote
 | - Acte necesare ITP | External link, `?page_id=24` |
 | - Verifica Valabilitatea ITP | External link, `?page_id=26` |
 | Tahografe | `/tahografe` |
-| Reglat directii | `/#reglat-directii`, with an external link to `?page_id=57` |
+| Reglat directii | `/#reglat-directii`: the vehicle types and the advice come from `?page_id=57`, which is not linked |
 | Contact | `/contact`, with a link to the firm's own form |
 
-The four linked pages answer, but their text was not read, so nothing is said here about what they contain.
+`?page_id=23`, `24`, `26` and `57` were read on 23 December 2026. The first three are linked.
 
 ## Open placeholders
 
 - Opening hours and prices.
 - Vehicle classes accepted for ITP.
-- Vehicle types and price for wheel alignment.
+- Price for wheel alignment.
 - Tachograph brands.
 - The exact point on the map: the written address is Str. Constructorului nr. 3, the firm's map shows Bulevardul Constructorilor. The written address is used, and the map link is labelled as a search.
 - A photo of the station. None on the pages read shows the firm, so there are no photos here.
