@@ -1,0 +1,177 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Cele zece categorii de produse Texsistem: antiefracție, CCTV, interfonie, control acces, auto, taximetrie, GPS, stații radio, automatizări și telefonie."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Zece categorii, de la alarme pentru casă la aparate de taxat. Pentru ce nu găsiți aici, sunați-ne."
+  },
+  "layout": [
+    {
+      "blockType": "categories",
+      "title": "Categorii",
+      "items": [
+        {
+          "label": "Antiefracție",
+          "text": "Alarme imobiliare și accesorii",
+          "href": "/produse/antiefractie",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "label": "CCTV",
+          "text": "Camere video, accesorii, DVR și NVR",
+          "href": "/produse/cctv",
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "label": "Interfonie",
+          "text": "Interfoane, videointerfoane și accesorii",
+          "href": "/produse/interfonie",
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "label": "Control acces",
+          "text": "Sisteme de pontaj",
+          "href": "/produse#control-acces",
+          "image": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "label": "Auto",
+          "text": "Alarme, senzori de parcare, închideri centralizate",
+          "href": "/produse/auto",
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "label": "Taximetrie",
+          "text": "Aparate de taxat, lămpi, consumabile",
+          "href": "/produse/taximetrie",
+          "image": {
+            "$ref": "media/6"
+          }
+        },
+        {
+          "label": "Monitorizare GPS",
+          "text": "Modul GPS pentru mașini",
+          "href": "/produse#monitorizare-gps",
+          "image": {
+            "$ref": "media/7"
+          }
+        },
+        {
+          "label": "Stații radio",
+          "text": "CB, taxi, antene și accesorii",
+          "href": "/produse#statii-radio",
+          "image": {
+            "$ref": "media/8"
+          }
+        },
+        {
+          "label": "Automatizări",
+          "text": "Automatizări porți",
+          "href": "/produse#automatizari",
+          "image": {
+            "$ref": "media/9"
+          }
+        },
+        {
+          "label": "Telefonie",
+          "text": "Centrale telefonice și telefoane",
+          "href": "/produse#telefonie",
+          "image": {
+            "$ref": "media/10"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "catalog",
+      "groups": [
+        {
+          "id": "control-acces",
+          "title": "Control acces",
+          "text": [
+            "Sisteme de pontaj. Sunați pentru modelele disponibile și preț.",
+            "Cititoarele și tagurile pentru interfon sunt la [Interfonie](/produse/interfonie#accesorii)."
+          ]
+        },
+        {
+          "id": "monitorizare-gps",
+          "title": "Monitorizare GPS",
+          "text": [
+            "Montăm și sisteme de localizare GPS: [vedeți serviciile](/servicii#gps)."
+          ],
+          "products": [
+            {
+              "name": "Modul GPS",
+              "text": "Arată pe hartă poziția și traseul mașinii.",
+              "list": [
+                "Transmite prin GPRS, apelează prin GSM și trimite SMS",
+                "Istoric de poziții și trasee, viteză, parcări și durata călătoriei",
+                "Grafic și raport de consum de carburant, foaie de parcurs",
+                "Hartă detaliată a României și Google Maps, cu puncte proprii",
+                "Afișare pe web sau pe un server propriu, pentru dispecerat"
+              ],
+              "href": "https://texsistem.ro/modul-gps/64.htm"
+            }
+          ]
+        },
+        {
+          "id": "statii-radio",
+          "title": "Stații radio",
+          "text": [
+            "Stații radio CB, stații radio taxi, antene și accesorii. Sunați pentru modelele disponibile și preț.",
+            "Montăm și reparăm stații radio taxi și CB: [vedeți serviciile](/servicii#statii-radio)."
+          ]
+        },
+        {
+          "id": "automatizari",
+          "title": "Automatizări porți",
+          "text": [
+            "Montăm și porți electrice: [vedeți serviciile](/servicii#porti)."
+          ],
+          "products": [
+            {
+              "name": "Kit automatizare porți batante Proteco Elite 3",
+              "list": [
+                "2 actuatoare, pentru o poartă de maximum 2 × 2 m",
+                "Controler cu receptor radio și două telecomenzi",
+                "Lampă de semnalizare și fotocelule",
+                "Actuatoare alimentate la 220 V"
+              ],
+              "href": "https://texsistem.ro/kit-automatizare-porti-batante/36.htm"
+            }
+          ]
+        },
+        {
+          "id": "telefonie",
+          "title": "Telefonie",
+          "text": [
+            "Centrale telefonice și telefoane. Sunați pentru modelele disponibile și preț.",
+            "Montăm centrale telefonice și le asigurăm service: [vedeți serviciile](/servicii#centrale-telefonice)."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "contact",
+      "title": "Cereți prețul",
+      "text": [
+        "Spuneți-ne produsul și dacă vreți și montaj."
+      ]
+    }
+  ]
+}

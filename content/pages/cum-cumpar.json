@@ -1,0 +1,68 @@
+{
+  "id": 9,
+  "_status": "published",
+  "slug": "cum-cumpar",
+  "title": "Cum cumpăr?",
+  "meta": {
+    "description": "Cum comandați de la Texsistem: din magazinul online, în trei pași, sau direct, la telefon și pe e-mail."
+  },
+  "hero": {
+    "title": "Cum cumpăr?",
+    "lead": "Din magazinul online, în trei pași, sau direct, la telefon ori pe e-mail.",
+    "actions": [
+      {
+        "label": "Sunați: 0234 518 648",
+        "href": "tel:+40234518648"
+      },
+      {
+        "label": "Magazinul online",
+        "href": "https://texsistem.ro/"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Din magazinul online",
+      "items": [
+        {
+          "label": "1. Puneți produsele în coș",
+          "value": "Apăsați „Pune în coș” pe pagina produsului. Coșul se păstrează 7 zile."
+        },
+        {
+          "label": "2. Intrați în cont",
+          "value": "Folosiți adresa de e-mail și parola. Dacă nu aveți cont, îl creați atunci."
+        },
+        {
+          "label": "3. Finalizați comanda",
+          "value": "Verificați produsele și prețul, apoi alegeți adresa de livrare și modalitatea de plată. Tot aici puteți scrie un cod promoțional și mențiuni pentru comandă.\nPrimiți un e-mail automat, iar un responsabil al magazinului preia comanda."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Direct, fără cont",
+      "text": [
+        "Pe pagina fiecărui produs din magazin găsiți „Comandă instant”, unde lăsați e-mailul și telefonul.",
+        "Ne puteți și suna. Este calea cea mai scurtă pentru produsele cu preț la cerere și pentru montaj."
+      ],
+      "actions": [
+        {
+          "label": "Toate produsele",
+          "href": "/produse"
+        }
+      ],
+      "placeholder": {
+        "title": "livrare, plată și retur",
+        "text": "Costul și zona de livrare, modalitățile de plată, condițiile de retur și de garanție."
+      }
+    },
+    {
+      "blockType": "contact",
+      "title": "Comandați la telefon",
+      "text": [
+        "Spuneți-ne produsul, cantitatea și dacă vreți montaj."
+      ]
+    }
+  ]
+}
