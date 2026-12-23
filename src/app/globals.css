@@ -66,6 +66,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--brand); color: #fff; }
 .call:hover { background: var(--brand-deep); }
 @media (min-width: 1280px) { .call { display: none; } }
+@media (min-width: 1280px) and (max-width: 1399.98px) { .header-row { gap: .5rem; } .brand { width: 8rem; } .site-header .sm { font-size: 1.0625rem; } .site-header .sm-top, .site-header .sm-plain > a { padding-inline: .5rem; } .site-header .sm-cta { margin-left: .5rem; } }
 @media (max-width: 374.98px) { .header-row { gap: .5rem; } .brand { width: 7rem; } }
 
 /* First screens */

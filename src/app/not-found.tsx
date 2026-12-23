@@ -1,7 +1,11 @@
 import type { Metadata } from 'next'
 import { Hero } from '@/components/Hero'
+import { pageMetadata } from '@/utilities/siteMetadata'
 
-export const metadata: Metadata = { title: 'Pagina nu a fost găsită | NOVIA Events', description: 'Adresa căutată nu există pe acest site.' }
+const title = 'Pagina nu a fost găsită'
+const description = 'Adresa căutată nu există pe acest site.'
+// No canonical address: this page answers for every wrong one.
+export const metadata: Metadata = { ...pageMetadata({ slug: '404', title, meta: { description } }), alternates: undefined }
 
 export default function NotFound() {
   return (
