@@ -18,13 +18,15 @@ Stone workshop in Miercurea Ciuc: gravestones, countertops, stairs, plaques, mon
 - The logo is traced from the published picture (threshold on a 16 times enlargement, then `potrace`). The outline of its black block frames the first photograph (`--cut` in `globals.css`), and its red diamond marks list items. Nothing else is decorative.
 - The first title is the company's motto, in each language.
 - Galleries show the company's 400 px copies in rows of equal height, uncropped; the viewer opens the large file.
-- Four pictures are changed copies in `public/images/`: two resized, two cropped to the countertop.
-- Gravestone captions give the stone only. Family names are not repeated in texts.
+- Two pictures in `public/images/` are copies cropped to the countertop.
+- Gravestones: eleven of our own reduced copies in `public/images/monumente/`, with names, dates and portraits blurred beyond reading. Never link or commit an unblurred gravestone photo, and use no family name as a file name.
+- Gravestone captions give the stone only.
 - Designers and bronze casters of the public monuments are credited in the captions, as the company does.
 - Map: OpenStreetMap data from `api.openstreetmap.org/api/0.6/map.json` (3 by 3 km), drawn as SVG. It marks the street, not a house.
 
 ## For the next site
 
+- To blur names: shrink the picture to 1/26, enlarge it again and use it inside the marked areas only, with the soft edge outside them. Then look at every copy at full size, also at the stones in the background.
 - Rows of uncropped photos need no script: `flex: ratio 1 calc(ratio * height)` on each item, `aspect-ratio` on the frame, and `::after { flex: 1000 }` for the last row. Below 700 px two columns of squares work better.
 - `pgrep -f name` in a waiting loop finds the loop's own shell and never ends. Wait for a "done" line in the log instead.
 

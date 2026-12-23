@@ -36,7 +36,7 @@ export const Photos = ({ images, lang, swatches }: { images: Media[]; lang: Lang
             >
               <Photo lang={lang} media={p} small />
               {p.caption && <span className="caption">{p.caption[lang]}</span>}
-              <span className="sr">, {t.enlarge}</span>
+              <span className="sr">{p.caption ? `, ${t.enlarge}` : ` ${t.enlarge[0]!.toUpperCase()}${t.enlarge.slice(1)}`}</span>
             </a>
           </li>
         ))}
