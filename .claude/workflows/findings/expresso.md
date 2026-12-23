@@ -1,6 +1,6 @@
 # expresso (Expresso trolleys, Cablero Steel Group, Iași)
 
-Sources, read on 23 December 2026: https://expresso.ro/ (all pages), its catalogue
+Sources: https://expresso.ro/ (all pages), its catalogue
 https://expresso.ro/res/catalog-expresso.pdf, and https://cablero.ro/contact/ (address, second phone, hours, company data).
 
 ## Original menu and where it went
@@ -20,7 +20,8 @@ https://expresso.ro/res/catalog-expresso.pdf, and https://cablero.ro/contact/ (a
 - Menu order and labels are kept. The dropdown is the original second level of "Produse".
 - `content/globals/catalog.json` holds each model once. Cards, tables, the load ranges on the home page and the filter on
   `/produse` read from it, so they cannot disagree.
-- Model names follow the labels on the product photos. Codes and figures come from the tables.
+- Codes and figures are those of the catalogue; the code is the key of each model.
+- Cablero Steel Group is presented as the official partner for Romania, as the catalogue says.
 - Tables say "catalog 2007" in their heading and ask visitors to confirm before ordering.
 - Base plates are written length × width everywhere, as in the catalogue tables. Models with two plates state the load of each plate.
 - Photos are linked, none is copied. The logo and the favicon are vector shapes drawn from the logo in the catalogue.
@@ -38,11 +39,8 @@ https://expresso.ro/res/catalog-expresso.pdf, and https://cablero.ro/contact/ (a
 
 ## Questions for the company
 
-- Which models are sold today, and is there a newer catalogue?
-- Which code belongs to each of these: Lider, Lider PBR, Favorit-Doggie, Universal, and the G.P.D. and F.M.D. trolleys for couriers?
-- Are Flexi and Lider with code 2 015 25 the same trolley?
-- Weight of model 243 814 21?
+- Is the model list with codes and weights current?
 - Which ramps are on offer, with what lengths and loads?
 - Prices, delivery times, warranty, minimum order?
-- Are address, phones, hours and office@expresso.ro right for trolley orders?
-- Are foldable base plates still offered at no extra cost?
+- Which address, phones, hours and e-mail should be shown for trolley orders?
+- On what terms are foldable base plates offered?

@@ -22,7 +22,7 @@ export const pageMetadata = (page: { slug: string; title: string; meta: { title?
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path, images: [{ url: '/images/distribuire.png', width: 1200, height: 630, alt: 'Expresso: echipamente de transport profesionale, prin Cablero Steel Group, Iași' }] },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path, images: [{ url: '/images/distribuire.png', width: 1200, height: 630, alt: 'Expresso: echipamente de transport profesionale, Cablero Steel Group, partener oficial pentru România, conform catalogului' }] },
     twitter: { card: 'summary_large_image' },
   }
 }
