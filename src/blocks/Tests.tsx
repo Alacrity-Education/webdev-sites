@@ -58,7 +58,7 @@ export const TestsTeaser: React.FC<SectionProps & { href: string }> = async ({ h
               </li>
             ))}
           </ul>
-          <p className="after">Prețurile s-au putut schimba, sunați înainte să veniți.</p>
+          <p className="after">Confirmați prețul la telefon.</p>
         </div>
       </div>
     </Section>

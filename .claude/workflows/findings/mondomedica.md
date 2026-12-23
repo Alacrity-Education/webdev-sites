@@ -1,6 +1,6 @@
 # mondomedica
 
-Official website: https://www.mondomedica.ro/ (read 23 December 2026, Romanian only). Page structure borrowed from armedica.
+Official website: https://www.mondomedica.ro/ (Romanian only). Page structure borrowed from armedica.
 
 ## Original menu and where each item went
 
@@ -23,7 +23,7 @@ The original has no groups, so the menu is flat.
 ## Questions for the owner
 
 - Which opening and collection hours apply now, and on which days is blood collected?
-- Which prices apply now, and in which currency? The list shown is from 6 May 2022 and is copied without a currency.
+- Which prices apply now, and in which currency? The list shown is from 6 May 2022.
 - What does the asterisk after some names in the price list mean? It is not shown here.
 - What do the packages (Cardio, Nutriție, post-covid 19) contain?
 - What are the prices of "IgE specific venin de albină" and "TPA, antigen polipeptidic tisular"? The page says "la telefon".
@@ -31,11 +31,10 @@ The original has no groups, so the menu is flat.
 - How do patients get their access data for the online results, and when are results ready?
 - Are any tests covered by the health insurance house?
 - Is cortisol still collected at 18:00?
-- Is the street "Daniil Ionescu"? The contact page's form is used.
 
 ## Choices to check
 
-- Test names: Romanian diacritics added, spelling and spacing made uniform, repeated rows with the same price merged. The search also finds the published spellings.
+- Test names are normalised for display and search.
 - Three packages are shown: Cardio, Nutriție and post-covid 19. Which other packages should be listed?
 - The six prices on the front page are taken from the list by name (`shown` in `tests.json`), so they cannot differ from it. The choice of tests is ours.
 - The logo is redrawn as SVG from the largest published copy (in `images/slide-mondomedica1.jpg`). The drawing on the front page uses its ring and stripes.
@@ -43,7 +42,7 @@ The original has no groups, so the menu is flat.
 
 ## For the next site
 
-- When a logo is only about 300 px wide, potrace gives wavy edges. Redrawing it with straight lines and arcs over the enlarged copy took less time and is sharper.
+- A logo made of straight lines and arcs is quicker to redraw by hand over an enlarged copy than to trace, and sharper.
 - A price list without categories: group by letter instead of inventing departments.
 - `git checkout <branch> -- src` leaves the template's files in place. List the files of both branches and pass the difference to `git rm --pathspec-from-file`.
 - Open the share picture (`og:image`) itself before publishing: the checks only confirm that the file exists. Capturing a small HTML page with the site's own font is safer than converting an SVG that holds text.
