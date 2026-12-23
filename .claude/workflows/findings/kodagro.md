@@ -22,7 +22,7 @@ No robots.txt rules, no terms page, a plain "all rights reserved" line in the fo
 - Photos are cropped to 3:2 with CSS. One photo of ploughed land is left out.
 - Areas: the crop table and the chart differ for 2011 (597 and 610 ha) and 2012 (722,35 and 730 ha). Each page uses its own source; the home page uses the table.
 - Crop lists differ between pages: the home page lists what is sold (2022), Prezentare what was grown (2012). Each carries its date.
-- Certified seed is stated for wheat only.
+- Seed is stated for wheat only.
 - E-mail: the contact page's address is used; the 2022 project notice has another one.
 - Dates of the pages (HTTP `Last-Modified`): home 19 December 2022, project 21 December 2022, contact 2 August 2021, the other three 12 September 2012.
 - The machine list on the home page is partial: the official page names four and its full list is not available. The placeholder on Prezentare says so.
@@ -44,3 +44,4 @@ full list of machines; what became of the 2012 plan (storage, silos).
 
 - Which area figures are right: 597 and 722.35 ha (crop table) or 610 and 730 ha (chart) for 2011 and 2012? The home page uses the table.
 - Should the bank account be shown? It was left out.
+- Is the wheat seed certified, and for which lots? The pages say "sămânță de grâu".
