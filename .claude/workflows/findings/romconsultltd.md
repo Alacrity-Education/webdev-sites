@@ -25,9 +25,8 @@ The original menu is flat, so this one is flat too, in the same order.
 - The logo is redrawn as shapes, with the name as text.
 - The nine explosives items are grouped under short headings, and the first one is split into its eight activities. No item is added or left out.
 - "Despre noi" sorts the services under the five words of the firm's own tagline: autorizații, licențe, documentații, proiectare, asistență.
-- One photo is linked at its natural size, 255 × 400. It has no caption, because its place is not known. The other pictures are 170 to 180 px wide, so our own icons replace them.
-- Texts have diacritics. "Precursor" is written "precursori".
-- The authorities keep the abbreviations the firm uses. I.J.P. and I.G.P. lead to the same address, as published.
+- One photo is linked at its natural size, 255 × 400. It has no caption. The services have our own icons.
+- The authorities keep the abbreviations the firm uses.
 - The contact form is replaced by a link that opens an e-mail with the same fields: name, phone, message.
 - The address opens a map search, not a confirmed point.
 
