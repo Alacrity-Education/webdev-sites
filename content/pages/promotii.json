@@ -1,0 +1,38 @@
+{
+  "id": 6,
+  "slug": "promotii",
+  "title": "Promoții",
+  "_status": "published",
+  "hero": {
+    "title": "Promoții",
+    "lead": "Sunați-ne ca să aflați ce oferte avem acum.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "articles",
+      "items": [
+        {
+          "id": "laveta",
+          "title": "Lavetă antiaburire",
+          "photo": {
+            "$ref": "media/24"
+          },
+          "text": [
+            "**35 de lei**, preț din perioada în care masca de protecție era obligatorie. Întrebați la telefon dacă o mai avem și cât costă acum.",
+            "Laveta uscată conține nanoparticule care protejează lentila împotriva aburirii. Se folosește și la ochelari de înot sau de schi, la obiectivul aparatului foto, la oglinda din baie și la retrovizoarele mașinii.",
+            "**Mod de utilizare:** aburiți ochelarii pe ambele fețe, apoi ștergeți cu laveta cel puțin 20 de secunde pe fiecare parte."
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Promoții la Optim Optic, optică medicală în Cluj-Napoca. Pentru ofertele de acum, sunați la {{contact.phone}}."
+  }
+}

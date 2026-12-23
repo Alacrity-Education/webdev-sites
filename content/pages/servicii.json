@@ -1,0 +1,66 @@
+{
+  "id": 4,
+  "slug": "servicii",
+  "title": "Servicii",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii",
+    "lead": "Consultul, alegerea ramei și reparațiile se fac în magazin. Telefonați înainte de a veni.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "articles",
+      "items": [
+        {
+          "id": "consultatie",
+          "title": "Consultație optometrică",
+          "photo": {
+            "$ref": "media/21"
+          },
+          "tall": true,
+          "text": [
+            "Consultul optometric în cadrul opticii medicale Optim Optic este **gratuit**.",
+            "Aveți deja o rețetă de la medicul dumneavoastră sau din alt centru medical? Aduceți-o și executăm ochelarii după ea."
+          ]
+        },
+        {
+          "id": "consultanta",
+          "title": "Consultanță",
+          "photo": {
+            "$ref": "media/22"
+          },
+          "tall": true,
+          "text": [
+            "Vă așteptăm în magazin să alegem împreună rama.",
+            "Ochelarii ocupă aproximativ o treime din suprafața feței și pot da o notă aparte ținutei. Varietatea ramelor este foarte mare, așa că alegerea cere atenție: cele mai importante sunt forma și culoarea."
+          ],
+          "actions": [
+            {
+              "label": "Vedeți produsele",
+              "href": "/produse"
+            }
+          ]
+        },
+        {
+          "id": "reparatii",
+          "title": "Reparații ochelari",
+          "photo": {
+            "$ref": "media/23"
+          },
+          "text": [
+            "V-ați așezat pe ochelari? S-a rupt rama? Colegii noștri vă ajută. Oferim o gamă largă de servicii de reparații."
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Consult optometric gratuit, consultanță la alegerea ramelor și reparații de ochelari la Optim Optic, în Cluj-Napoca. Tel. {{contact.phone}}."
+  }
+}

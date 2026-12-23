@@ -1,0 +1,92 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre Optim Optic",
+    "lead": "Suntem o optică medicală din Cluj-Napoca, înființată în 2006. Facem ochelari de vedere după rețetă medicală, iar consultul optometric este gratuit."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Consult optometric",
+          "text": "Gratuit, în optica noastră. [Consultație optometrică](/servicii#consultatie)"
+        },
+        {
+          "label": "Rețete",
+          "text": "Executăm ochelari și pe baza rețetelor din alte centre medicale."
+        },
+        {
+          "label": "Montaj",
+          "text": "În laboratorul propriu, de către opticienii noștri. [Laboratorul de montaj](/laborator-de-montaj)"
+        },
+        {
+          "label": "Magazin",
+          "text": "Showroom de 100 de metri pătrați, cu rame, ochelari de soare și accesorii."
+        },
+        {
+          "label": "Catalog",
+          "text": "Peste 3000 de modele de ochelari. Întrebați la telefon ce modele sunt acum în magazin."
+        }
+      ]
+    },
+    {
+      "blockType": "brands",
+      "title": "Producătorii lentilelor",
+      "tone": "pale",
+      "text": [
+        "Lucrăm cu lentile produse de firme precum:"
+      ],
+      "logos": [
+        {
+          "$ref": "media/30"
+        },
+        {
+          "$ref": "media/31"
+        },
+        {
+          "$ref": "media/32"
+        },
+        {
+          "$ref": "media/33"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Ce lentile găsiți la noi",
+          "href": "/produse#lentile"
+        }
+      ]
+    },
+    {
+      "blockType": "brands",
+      "title": "Mărci de rame din catalog",
+      "names": [
+        "Inflecto",
+        "Guess",
+        "Point",
+        "Bellutti",
+        "Lacoste",
+        "Vivo",
+        "Soho",
+        "Enzo Tom Jones",
+        "Anna Milano",
+        "Celine Dion",
+        "Spirit",
+        "Esprit",
+        "Python",
+        "Revlon",
+        "Paparazzi",
+        "Boss",
+        "Puma"
+      ],
+      "note": "Căutați o anumită marcă? Sunați întâi la [{{contact.phone}}](tel:{{contact.tel}})."
+    }
+  ],
+  "meta": {
+    "description": "Optică medicală înființată în 2006 în Cluj-Napoca: consult optometric gratuit, laborator propriu de montaj, lentile și rame de la producători cunoscuți."
+  }
+}

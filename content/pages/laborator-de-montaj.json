@@ -1,0 +1,51 @@
+{
+  "id": 5,
+  "slug": "laborator-de-montaj",
+  "title": "Laborator de montaj",
+  "_status": "published",
+  "hero": {
+    "title": "Laborator de montaj",
+    "lead": "Avem propriul laborator de montaj, astfel putem realiza rapid comenzile de ochelari."
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "title": "Ce trebuie să se potrivească",
+      "items": [
+        {
+          "label": "Consultația și măsurătorile",
+          "text": "Pornim de la consultația optometrică și de la parametrii individuali de purtare, măsurați cu precizie."
+        },
+        {
+          "label": "Rama și lentilele",
+          "text": "Alegeți rama din multe modele și culori, apoi varianta de lentile potrivită cu nevoile ochilor și cu stilul de viață."
+        },
+        {
+          "label": "Montajul",
+          "text": "Opticienii noștri montează lentilele în laborator, cu cea mai mare atenție, folosind aparatură modernă."
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Aveți deja o rețetă?",
+      "text": [
+        "Executăm ochelari și pe baza rețetelor din alte centre medicale. Sunați-ne înainte de a veni."
+      ],
+      "actions": [
+        {
+          "label": "Sunați {{contact.phone}}",
+          "href": "tel:{{contact.tel}}"
+        },
+        {
+          "label": "Adresa",
+          "href": "/contact"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Optim Optic are laborator propriu de montaj în Cluj-Napoca: opticienii montează lentilele în ramă, cu aparatură modernă, pe baza consultului sau a rețetei."
+  }
+}

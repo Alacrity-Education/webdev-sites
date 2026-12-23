@@ -1,0 +1,140 @@
+{
+  "id": 3,
+  "slug": "produse",
+  "title": "Produse",
+  "_status": "published",
+  "hero": {
+    "title": "Produse",
+    "lead": "Ochelari de vedere, de citit, de soare și pentru calculator, pentru orice vârstă. Prețurile le aflați în magazin sau la telefon.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "articles",
+      "jump": "Produse pe pagină",
+      "items": [
+        {
+          "id": "barbati",
+          "title": "Ochelari de vedere bărbați",
+          "photo": {
+            "$ref": "media/4"
+          },
+          "text": [
+            "Alegeți dintr-o gamă largă de ochelari pe bază de prescripție medicală.",
+            "Avem rame din plastic, metal sau titan, în diferite culori și nuanțe, și accesorii."
+          ]
+        },
+        {
+          "id": "femei",
+          "title": "Ochelari de vedere femei",
+          "photo": {
+            "$ref": "media/5"
+          },
+          "text": [
+            "Alegeți dintr-o gamă largă de ochelari pe bază de prescripție medicală.",
+            "Ramele sunt din plastic, metal sau titan, în diferite culori și nuanțe. Dacă ezitați între mai multe forme, [vă ajutăm să alegeți](/servicii#consultanta)."
+          ]
+        },
+        {
+          "id": "citit",
+          "title": "Ochelari pentru citit",
+          "photo": {
+            "$ref": "media/6"
+          },
+          "text": [
+            "Ochelarii de citit sunt corecția optică de care ochiul are nevoie pentru a vedea clar și fără efort la 30–40 cm.",
+            "De obicei se simte întâi la vederea de aproape: scrisul pare dublat sau în ceață, iar telefonul trebuie îndepărtat ca să se vadă mai clar."
+          ]
+        },
+        {
+          "id": "multifocali",
+          "title": "Ochelari multifocali, progresivi și degresivi",
+          "short": "Ochelari multifocali",
+          "photo": {
+            "$ref": "media/7"
+          },
+          "text": [
+            "**Lentilele progresive** vă ajută să vedeți limpede la orice distanță, în funcție de activitățile obișnuite. Fiecare pereche este unică și este realizată împreună de medicul oftalmolog sau optometrist, optician și producătorul de lentile.",
+            "**Lentilele degresive** sunt pentru vederea de aproape și medie, până la patru metri: calculator, tabletă, telefon. Nu sunt recomandate la condus, unde un ochelar de distanță este cea mai bună soluție."
+          ]
+        },
+        {
+          "id": "soare",
+          "title": "Ochelari de soare",
+          "photo": {
+            "$ref": "media/20"
+          },
+          "text": [
+            "Ochelarii de soare au rolul de a proteja ochii de razele puternice și de radiațiile ultraviolete.",
+            "Pot fi și ochelari de vedere: există lentile cu dioptrii colorate, polarizate sau întunecate."
+          ]
+        },
+        {
+          "id": "copii",
+          "title": "Ochelari pentru copii",
+          "photo": {
+            "$ref": "media/8"
+          },
+          "text": [
+            "Ramele pentru copii trebuie să fie ușoare, rezistente, incasabile și elastice, dar și hipoalergenice, ca să nu provoace disconfort.",
+            "Cele mai multe sunt din plastic special. Pot fi și din titan pur sau din silicon."
+          ]
+        },
+        {
+          "id": "calculator",
+          "title": "Ochelari de protecție pentru calculator, cu filtru de lumină albastră",
+          "short": "Ochelari pentru calculator",
+          "photo": {
+            "$ref": "media/9"
+          },
+          "text": [
+            "Computerul, tableta, telefonul, televizorul și lămpile sunt surse de lumină albastră la care suntem expuși de dimineața până seara.",
+            "Lentilele Ultra Blue au filtru pentru lumina albastră și se pot folosi la orice vârstă, cu sau fără corecție a vederii."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "lentile",
+      "tone": "pale",
+      "title": "Lentile",
+      "items": [
+        {
+          "label": "Material",
+          "text": "Minerale (din sticlă) sau organice (din plastic)"
+        },
+        {
+          "label": "Tip",
+          "text": "Monofocale, bifocale, progresive"
+        },
+        {
+          "label": "Tratamente",
+          "text": "Superantireflex, protecție pentru calculator"
+        },
+        {
+          "label": "Soare și UV",
+          "text": "Colorate, polarizate, heliomatice, heliomatice cu polarizare"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Producătorii lentilelor",
+          "href": "/despre-noi"
+        },
+        {
+          "label": "Cum se montează",
+          "href": "/laborator-de-montaj"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Ochelari de vedere pentru bărbați, femei și copii, ochelari de citit, multifocali, de soare și pentru calculator, lentile minerale și organice, la Optim Optic în Cluj-Napoca."
+  }
+}
