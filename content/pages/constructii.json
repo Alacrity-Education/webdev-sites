@@ -1,0 +1,97 @@
+{
+  "id": 4,
+  "slug": "constructii",
+  "title": "Servicii de construcții",
+  "_status": "published",
+  "hero": {
+    "title": "Construcții, consolidări și amenajări",
+    "lead": "Lucrăm în orașul Constanța și în județ, pentru persoane fizice, companii, dezvoltatori, investitori și instituții.",
+    "tile": "constructii",
+    "actions": [
+      {
+        "label": "Sunați: 0732 522 222",
+        "href": "tel:+40732522222"
+      },
+      {
+        "label": "Portofoliu lucrări",
+        "href": "/portofoliu"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "works",
+      "rows": true,
+      "title": "Ce facem",
+      "items": [
+        {
+          "id": "constructii-noi",
+          "title": "Construcții noi",
+          "text": "Construim casa după ideile și cerințele dumneavoastră și ne organizăm ca să respectăm termenele din contract. În 2016, portofoliul nostru avea peste 20 de imobile construite, în oraș și în zonele rurale ale județului. Dacă nu aveți încă teren, vă ajutăm cu informații despre terenuri cu utilități.",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "id": "consolidari",
+          "title": "Consolidări",
+          "text": "Executăm lucrări de reabilitare și consolidare structurală a clădirilor existente, cu oameni și resurse specializate. O clădire veche cere mai multă atenție decât una nouă, pentru că nicio expertiză nu arată tot ce se găsește în execuție.",
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "id": "case-vechi",
+          "title": "Reamenajări de case vechi",
+          "text": "Renovăm case vechi, oricare ar fi gradul lor de degradare, cu finisaje și materiale de calitate.",
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "id": "acoperisuri",
+          "title": "Acoperișuri",
+          "text": "Montăm și reparăm acoperișuri și oferim asistență de specialitate. Mărimea echipei se stabilește după lucrare, ca durata să fie cât mai scurtă.",
+          "image": {
+            "$ref": "media/4"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "id": "amenajari",
+      "tone": "pale",
+      "title": "Amenajări interioare",
+      "text": [
+        "Alegem împreună designul interior al casei. Stabilim mai întâi liniile generale, apoi pregătim fiecare detaliu, după ce aflăm ce vă place, ce nu vă place și cum trăiți."
+      ],
+      "actions": [
+        {
+          "label": "Lucrări la apartamente",
+          "href": "/portofoliu#apartamente"
+        }
+      ]
+    },
+    {
+      "blockType": "marks",
+      "title": "Lucrări conexe",
+      "list": [
+        "Cadastru",
+        "Proiectare",
+        "Tâmplărie PVC",
+        "Instalații termice și electrice",
+        "Transport de mobilă",
+        "Curățenie"
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Aveți o lucrare?",
+      "text": "Spuneți-ne unde este și ce doriți să faceți."
+    }
+  ],
+  "meta": {
+    "description": "Case noi, consolidări, reamenajări de case vechi, acoperișuri și amenajări interioare în Constanța și în județ."
+  }
+}

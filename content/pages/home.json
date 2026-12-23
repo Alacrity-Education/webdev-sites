@@ -1,1009 +1,165 @@
 {
   "id": 1,
-  "title": "Home",
+  "slug": "home",
+  "title": "Acasă",
+  "_status": "published",
   "hero": {
-    "type": "highImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "$": {
-                  "color": "primary"
-                },
-                "mode": "normal",
-                "text": "Chaotic curiosity, rigorous engineering.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "A Romanian network for hands-on engineering, in the public interest. Building the first open-access laboratory in Romania. ",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              },
-              {
-                "type": "linebreak",
-                "version": 1
-              },
-              {
-                "$": {
-                  "color": "primary"
-                },
-                "mode": "normal",
-                "text": "All open source.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 1,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [
+    "title": "Imobiliare și construcții în Constanța, din 2004",
+    "lead": "Intermediem vânzări și închirieri de locuințe, terenuri și spații. Construim case și amenajăm interioare, în oraș și în județ.",
+    "actions": [
       {
-        "id": "6a948297d2dc770fe20c1a51",
-        "link": {
-          "type": "reference",
-          "newTab": null,
-          "reference": {
-            "relationTo": "pages",
-            "value": {
-              "$ref": "pages/19"
-            }
-          },
-          "url": null,
-          "label": "See the Lab",
-          "appearance": "primary"
-        }
+        "label": "De vânzare",
+        "href": "/vanzari"
+      },
+      {
+        "label": "De închiriat",
+        "href": "/inchirieri"
       }
     ],
-    "media": {
-      "$ref": "media/1"
-    },
-    "imageVariant": "circle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "skyline": [
+      {
+        "tile": "apartamente",
+        "label": "Apartamente",
+        "href": "/vanzari#apartamente"
+      },
+      {
+        "tile": "case",
+        "label": "Case și vile",
+        "href": "/vanzari#case"
+      },
+      {
+        "tile": "terenuri",
+        "label": "Terenuri",
+        "href": "/vanzari#terenuri"
+      },
+      {
+        "tile": "spatii",
+        "label": "Spații comerciale",
+        "href": "/vanzari#comerciale"
+      },
+      {
+        "tile": "constructii",
+        "label": "Construcții",
+        "href": "/constructii"
+      },
+      {
+        "tile": "amenajari",
+        "label": "Amenajări interioare",
+        "href": "/constructii#amenajari"
+      }
+    ]
   },
   "layout": [
     {
-      "id": "6a9482acd2dc770fe20c1a52",
-      "variant": "primary",
-      "rows": 1,
-      "blockName": null,
-      "cells": [
-        {
-          "id": "6a9482b0d2dc770fe20c1a53",
-          "cellType": "text",
-          "title": "200+ ",
-          "description": {
-            "root": {
-              "type": "root",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "children": [
-                {
-                  "type": "paragraph",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "students taught directly by us. Either in bootcamps or in 1-on-1 trainings, we make sure our students receive the best learning experience every time.",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null,
-                  "textStyle": "",
-                  "textFormat": 0
-                }
-              ],
-              "direction": null
-            }
-          },
-          "media": null,
-          "overlay": "dark",
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "url": null
-          }
-        },
-        {
-          "id": "6a9482c2d2dc770fe20c1a54",
-          "cellType": "text",
-          "title": "1st ",
-          "description": {
-            "root": {
-              "type": "root",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "children": [
-                {
-                  "type": "paragraph",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "Romanian open source laboratory.  The Alacrity Center for Culture & Technology is open-access. If you have a socially impactful tech idea, come build it here.",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null,
-                  "textStyle": "",
-                  "textFormat": 0
-                }
-              ],
-              "direction": null
-            }
-          },
-          "media": null,
-          "overlay": "dark",
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "url": null
-          }
-        },
-        {
-          "id": "6a9482c7d2dc770fe20c1a55",
-          "cellType": "text",
-          "title": "100%",
-          "description": {
-            "root": {
-              "type": "root",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "children": [
-                {
-                  "type": "paragraph",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "dedicated to open source. Our courses and products serve the public. So we're putting the power over the product in public hands.",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null,
-                  "textStyle": "",
-                  "textFormat": 0
-                }
-              ],
-              "direction": null
-            }
-          },
-          "media": null,
-          "overlay": "dark",
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "url": null
-          }
-        },
-        {
-          "id": "6a9482ccd2dc770fe20c1a56",
-          "cellType": "link",
-          "title": "See our reports",
-          "description": {
-            "root": {
-              "type": "root",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "children": [
-                {
-                  "type": "paragraph",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "See our annual reports to find out more.",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null,
-                  "textStyle": "",
-                  "textFormat": 0
-                }
-              ],
-              "direction": null
-            }
-          },
-          "media": {
-            "$ref": "media/6"
-          },
-          "overlay": "primary",
-          "link": {
-            "type": "reference",
-            "newTab": true,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/22"
-              }
-            },
-            "url": null
-          }
-        }
-      ],
-      "blockType": "statsBlock"
-    },
-    {
-      "id": "6a9482dbd2dc770fe20c1a57",
-      "variant": "featured",
-      "layout": "grid",
-      "title": "Projects",
-      "blockName": null,
-      "cards": [],
-      "featuredCards": [
-        {
-          "id": "6a948338d2dc770fe20c1a58",
-          "richText": {
-            "root": {
-              "type": "root",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "children": [
-                {
-                  "tag": "h2",
-                  "type": "heading",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "Alacrity AirBox V2",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null
-                },
-                {
-                  "type": "paragraph",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "Romania has some of the worst urban air in Europe and almost no public data at street level. AirBox is our answer: an open-source monitor that tracks PM, CO₂, VOC, NOx, temperature and humidity, and reports them continuously. V2 runs on an ESP32-S2 with Sensirion sensors, and it's designed to be built by a teenager with a soldering iron. The board files, the firmware and the full course are open source, so any school, anywhere, can build its own node and put its own air on the map.",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null,
-                  "textStyle": "",
-                  "textFormat": 0
-                }
-              ],
-              "direction": null
-            }
-          },
-          "gallery": [
-            {
-              "id": "6a94833bd2dc770fe20c1a59",
-              "image": {
-                "$ref": "media/10"
-              }
-            },
-            {
-              "id": "6a948342d2dc770fe20c1a5a",
-              "image": {
-                "$ref": "media/8"
-              }
-            },
-            {
-              "id": "6a948344d2dc770fe20c1a5b",
-              "image": {
-                "$ref": "media/11"
-              }
-            }
-          ],
-          "links": [
-            {
-              "id": "6a9acbf13f478e1092a56c39",
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "url": "https://wiki.alacrity.ro/en/Courses/courses_breakdown",
-                "label": "AirBox Courses",
-                "appearance": "baseOverlap"
-              }
-            },
-            {
-              "id": "6a9acd3d3f478e1092a56c3a",
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "url": "https://github.com/Alacrity-Education/AirBoxV2",
-                "label": "GitHub",
-                "appearance": "baseOverlap"
-              }
-            }
-          ]
-        },
-        {
-          "id": "6a94835cd2dc770fe20c1a5c",
-          "richText": {
-            "root": {
-              "type": "root",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "children": [
-                {
-                  "tag": "h2",
-                  "type": "heading",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "The Alacrity Center for Culture & Technology",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null
-                },
-                {
-                  "type": "paragraph",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "The Alacrity Center for Culture & Technology is our home and pride. 130 square meters right in the center of Bucharest. It features en electronics & robotics facility, a classroom, reception and a neat little yard. This is where every one of our projects is born and where champions (like the robotics team we host) train their minds and sharpen their skills. All the equipment is open for everyone to use. Come to build or come to learn, you'll find us here.",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null,
-                  "textStyle": "",
-                  "textFormat": 0
-                }
-              ],
-              "direction": null
-            }
-          },
-          "gallery": [
-            {
-              "id": "6a94835cd2dc770fe20c1a5d",
-              "image": {
-                "$ref": "media/12"
-              }
-            },
-            {
-              "id": "6a94835cd2dc770fe20c1a5e",
-              "image": {
-                "$ref": "media/12"
-              }
-            },
-            {
-              "id": "6a94835cd2dc770fe20c1a5f",
-              "image": {
-                "$ref": "media/12"
-              }
-            }
-          ],
-          "links": [
-            {
-              "id": "6a9aed753f478e1092a56c3c",
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": null,
-                "label": "See lab capabilities",
-                "appearance": "baseOverlap"
-              }
-            }
-          ]
-        },
-        {
-          "id": "6a94835ed2dc770fe20c1a60",
-          "richText": {
-            "root": {
-              "type": "root",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "children": [
-                {
-                  "tag": "h2",
-                  "type": "heading",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "Alacrity AirBox Bootcamp",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null
-                },
-                {
-                  "type": "paragraph",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "Our flaghsip STEAM Bootcamp, teaching students everything they need to know, from the electron to the microcontroller, in order to design, build and assemble the AirBox V2 by themselves. Featuring Physics, Chemistry, Electronics, Programming and Scientific Communication courses, all open access.",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null,
-                  "textStyle": "",
-                  "textFormat": 0
-                }
-              ],
-              "direction": null
-            }
-          },
-          "gallery": [
-            {
-              "id": "6a94835ed2dc770fe20c1a63",
-              "image": {
-                "$ref": "media/90"
-              }
-            },
-            {
-              "id": "6a94835ed2dc770fe20c1a62",
-              "image": {
-                "$ref": "media/77"
-              }
-            },
-            {
-              "id": "6a94835ed2dc770fe20c1a61",
-              "image": {
-                "$ref": "media/24"
-              }
-            }
-          ],
-          "links": [
-            {
-              "id": "6a9aedee3f478e1092a56c3d",
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/14"
-                  }
-                },
-                "url": "https://wiki.alacrity.ro/Projects/spinspinspin",
-                "label": "Read more",
-                "appearance": "baseOverlap"
-              }
-            }
-          ]
-        }
-      ],
-      "blockType": "cardBlock"
-    },
-    {
-      "id": "6a948365d2dc770fe20c1a64",
-      "blockName": null,
-      "columns": [
-        {
-          "id": "6a948368d2dc770fe20c1a65",
-          "size": "half",
-          "richText": {
-            "root": {
-              "type": "root",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "children": [
-                {
-                  "tag": "h2",
-                  "type": "heading",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "We are ",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    },
-                    {
-                      "mode": "normal",
-                      "text": "Alacrity Education",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 1,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null
-                },
-                {
-                  "type": "paragraph",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "mode": "normal",
-                      "text": "These are the people who make that happen. Students, researchers, engineers, teachers and professionals, most of us young enough to remember exactly how frustrating it is to want to build something and have nowhere to do it.  So we became that community where innovation is born and we're building a space to go along with it.",
-                      "type": "text",
-                      "style": "",
-                      "detail": 0,
-                      "format": 0,
-                      "version": 1
-                    }
-                  ],
-                  "direction": null,
-                  "textStyle": "",
-                  "textFormat": 0
-                },
-                {
-                  "type": "paragraph",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "id": "6a9d65fd8c30a968fe7181d4",
-                      "type": "link",
-                      "fields": {
-                        "doc": {
-                          "label": "home",
-                          "value": {
-                            "$ref": "pages/5"
-                          },
-                          "relationTo": "pages"
-                        },
-                        "linkType": "internal"
-                      },
-                      "format": "",
-                      "indent": 0,
-                      "version": 3,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "See the team behind Alacrity Education",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    }
-                  ],
-                  "direction": null,
-                  "textStyle": "",
-                  "textFormat": 0
-                }
-              ],
-              "direction": null
-            }
-          },
-          "centerContent": false
-        },
-        {
-          "id": "6a94836dd2dc770fe20c1a66",
-          "size": "half",
-          "richText": {
-            "root": {
-              "type": "root",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "children": [
-                {
-                  "id": "6a9483cff6cdb8c81a462736",
-                  "type": "upload",
-                  "value": {
-                    "$ref": "media/3"
-                  },
-                  "fields": null,
-                  "format": "",
-                  "version": 3,
-                  "relationTo": "media"
-                },
-                {
-                  "type": "paragraph",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [],
-                  "direction": null,
-                  "textStyle": "",
-                  "textFormat": 0
-                }
-              ],
-              "direction": null
-            }
-          },
-          "centerContent": false
-        }
-      ],
-      "blockType": "content"
-    },
-    {
-      "id": "6a9483e7d2dc770fe20c1a67",
-      "title": "Advisory Board",
-      "blockName": "Advisory Board",
-      "members": [
-        {
-          "id": "6a9483ead2dc770fe20c1a68",
-          "member": {
-            "$ref": "members/3"
-          }
-        },
-        {
-          "id": "6ac63325793cee3404a0bbcb",
-          "member": {
-            "$ref": "members/8"
-          }
-        },
-        {
-          "id": "6ac63237793cee3404a0bbca",
-          "member": {
-            "$ref": "members/7"
-          }
-        },
-        {
-          "id": "6a948409d2dc770fe20c1a69",
-          "member": {
-            "$ref": "members/4"
-          }
-        },
-        {
-          "id": "6acf97f99bddb5f15a3b0466",
-          "member": {
-            "$ref": "members/9"
-          }
-        }
-      ],
-      "links": [],
-      "blockType": "personCardBlock"
-    },
-    {
-      "id": "6acfaf369bddb5f15a3b0483",
-      "blockName": null,
-      "columns": [],
-      "blockType": "content"
-    },
-    {
-      "id": "6a9d8db08fb2d74cf9a96e4c",
-      "title": "Our Sponsors",
-      "blockName": "Our Sponsors",
+      "blockType": "points",
+      "title": "Aveți o proprietate?",
       "items": [
         {
-          "id": "6a9d8db28fb2d74cf9a96e4d",
-          "title": "Andonstar",
-          "media": {
-            "$ref": "media/53"
-          },
-          "link": "https://andonstarmicroscope.com/"
+          "label": "Vindeți sau închiriați prin noi",
+          "text": "Vă publicăm oferta gratuit pe site și o promovăm mai departe. Comisionul se stabilește de la început. [Info vânzători](/info-vanzatori)"
         },
         {
-          "id": "6ac10764e988513ef4a2cb26",
-          "title": "Datacamp",
-          "media": {
-            "$ref": "media/70"
-          },
-          "link": "https://www.datacamp.com/"
+          "label": "Ne vindeți nouă",
+          "text": "Cumpărăm garsoniere și apartamente în Constanța și terenuri agricole în zona Constanța. Sunați la [0732 522 222](tel:+40732522222) pentru condițiile de acum."
         },
         {
-          "id": "6ac10437e988513ef4a2cb17",
-          "title": "eduClick",
-          "media": {
-            "$ref": "media/55"
-          },
-          "link": "https://educlick.ro/despre-educlick/"
-        },
-        {
-          "id": "6ac10446e988513ef4a2cb18",
-          "title": "Fundația Națională pentru Tineret",
-          "media": {
-            "$ref": "media/56"
-          },
-          "link": "https://rotineret.ro/"
-        },
-        {
-          "id": "6ac10457e988513ef4a2cb19",
-          "title": "JBC The Soldering Company",
-          "media": {
-            "$ref": "media/58"
-          },
-          "link": "https://www.jbctools.com/"
-        },
-        {
-          "id": "6ac1073ee988513ef4a2cb25",
-          "title": "Nordic Semiconductors",
-          "media": {
-            "$ref": "media/118"
-          },
-          "link": "www.nordicsemi.com"
-        },
-        {
-          "id": "6ac10483e988513ef4a2cb1a",
-          "title": "Semiconductor Production Systems",
-          "media": {
-            "$ref": "media/59"
-          },
-          "link": "https://www.sps-international.com/"
-        },
-        {
-          "id": "6ac104a8e988513ef4a2cb1b",
-          "title": "UNI-T",
-          "media": {
-            "$ref": "media/60"
-          },
-          "link": "https://uni-trendus.com/"
+          "label": "Aflați cât valorează",
+          "text": "Evaluăm garsoniere, apartamente, case și terenuri. Prețul evaluării se scade din comision dacă tranzacționați cu noi. [Servicii și tarife](/servicii)"
         }
       ],
-      "blockType": "carouselLogoBlock"
+      "actions": [
+        {
+          "label": "Adăugați un anunț",
+          "href": "https://www.ambient-intermed.ro/adauga-anunt-landing-page"
+        }
+      ]
     },
     {
-      "id": "6ac104e4e988513ef4a2cb1c",
-      "title": "Our partners",
-      "blockName": "Our Partners",
+      "blockType": "works",
+      "tone": "pale",
+      "title": "Construim și renovăm",
+      "text": [
+        "Pentru persoane fizice, companii, dezvoltatori, investitori și instituții. În 2016, portofoliul nostru avea peste 20 de imobile construite, în oraș și în județ."
+      ],
       "items": [
         {
-          "id": "6ac10510e988513ef4a2cb22",
-          "title": "Badger Lab Robotics",
-          "media": {
-            "$ref": "media/66"
+          "title": "Construcții noi",
+          "text": "Case noi, după ideile și cerințele dumneavoastră.",
+          "image": {
+            "$ref": "media/1"
           },
-          "link": "https://www.instagram.com/robobadgers/"
+          "href": "/constructii#constructii-noi"
         },
         {
-          "id": "6ac104f9e988513ef4a2cb1f",
-          "title": "Innovalia",
-          "media": {
-            "$ref": "media/63"
+          "title": "Consolidări",
+          "text": "Reabilitarea și consolidarea clădirilor existente.",
+          "image": {
+            "$ref": "media/2"
           },
-          "link": "https://innovalia.org/en/"
+          "href": "/constructii#consolidari"
         },
         {
-          "id": "6ac10500e988513ef4a2cb20",
-          "title": "Memorialul Ipotești, Centrul Național de Studii Mihai Eminescu",
-          "media": {
-            "$ref": "media/64"
+          "title": "Case vechi",
+          "text": "Reamenajare, oricare ar fi starea casei.",
+          "image": {
+            "$ref": "media/3"
           },
-          "link": "https://eminescuipotesti.ro/"
+          "href": "/constructii#case-vechi"
         },
         {
-          "id": "6ac10508e988513ef4a2cb21",
-          "title": "Măgurele Science Park",
-          "media": {
-            "$ref": "media/65"
+          "title": "Acoperișuri",
+          "text": "Montaj și reparații.",
+          "image": {
+            "$ref": "media/4"
           },
-          "link": "https://magurelesciencepark.ro/"
-        },
-        {
-          "id": "6b084d297a26b32fb34526d8",
-          "title": "Voron Design",
-          "media": {
-            "$ref": "media/115"
-          },
-          "link": "https://vorondesign.com/"
-        },
-        {
-          "id": "6b084e607a26b32fb34526db",
-          "title": "Centrul Cultural Botosani",
-          "media": {
-            "$ref": "media/117"
-          },
-          "link": "https://ccbt.ro"
-        },
-        {
-          "id": "6b0851e27a26b32fb34526dc",
-          "title": "Clockworks Robotics",
-          "media": {
-            "$ref": "media/119"
-          },
-          "link": "https://teamclockworks.ro/"
+          "href": "/constructii#acoperisuri"
         }
       ],
-      "blockType": "carouselLogoBlock"
+      "actions": [
+        {
+          "label": "Servicii de construcții",
+          "href": "/constructii"
+        }
+      ]
     },
     {
-      "id": "6a9d8d6d8fb2d74cf9a96e4a",
-      "variant": "primary",
-      "richText": {
-        "root": {
-          "type": "root",
-          "format": "",
-          "indent": 0,
-          "version": 1,
-          "children": [
-            {
-              "tag": "h2",
-              "type": "heading",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "children": [
-                {
-                  "mode": "normal",
-                  "text": "Subscribe to our Newsletter",
-                  "type": "text",
-                  "style": "",
-                  "detail": 0,
-                  "format": 0,
-                  "version": 1
-                }
-              ],
-              "direction": null
-            },
-            {
-              "type": "paragraph",
-              "format": "",
-              "indent": 0,
-              "version": 1,
-              "children": [
-                {
-                  "mode": "normal",
-                  "text": "Text to subscribe about this newsletter",
-                  "type": "text",
-                  "style": "",
-                  "detail": 0,
-                  "format": 0,
-                  "version": 1
-                }
-              ],
-              "direction": null,
-              "textStyle": "",
-              "textFormat": 0
-            }
-          ],
-          "direction": null
-        }
+      "blockType": "project",
+      "title": "Apartamente în zona Kamsas",
+      "text": [
+        "Imobil P+3 pe strada Baba Novac, cu garsoniere și apartamente de 2 și 3 camere. Vedeți planul fiecăruia.",
+        "Sunați pentru stadiul lucrărilor și apartamentele disponibile."
+      ],
+      "image": {
+        "$ref": "media/5"
       },
-      "media": null,
-      "blockName": null,
-      "links": [
+      "note": "Fațada, desen din proiect",
+      "actions": [
         {
-          "id": "6a9d8d888fb2d74cf9a96e4b",
-          "ctaType": "form",
-          "link": {
-            "type": "reference",
-            "newTab": null,
-            "reference": {
-              "relationTo": "pages",
-              "value": {
-                "$ref": "pages/1"
-              }
-            },
-            "url": null,
-            "label": "Subscribe",
-            "appearance": "default"
-          },
-          "formCta": {
-            "label": "Subscribe",
-            "appearance": "default",
-            "form": {
-              "$ref": "forms/3"
-            }
-          }
+          "label": "Vedeți apartamentele",
+          "href": "/proiect-kamsas"
         }
-      ],
-      "blockType": "cta"
+      ]
+    },
+    {
+      "blockType": "quote",
+      "title": "Ce ne caracterizează",
+      "text": "„Ambiția, perseverența, optimismul și, nu în ultimul rând, capacitatea de a înțelege nevoile clientului înaintea nevoilor noastre.”",
+      "by": "Mihai Suciu, administrator",
+      "actions": [
+        {
+          "label": "Despre noi",
+          "href": "/despre-noi"
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Spuneți-ne ce căutați",
+      "text": "Sunați înainte de a veni la sediu."
     }
   ],
   "meta": {
-    "title": "Alacrity Education | Open-Source STEAM Lab in Romania",
-    "image": {
-      "$ref": "media/3"
-    },
-    "description": "Alacrity Education is a Romanian non-profit for hands-on, open-source STEAM education, running bootcamps and building Romania's first open-access lab.",
-    "keywords": "Alacrity Education, STEAM education Romania, open source, open lab Bucharest, AirBox, engineering bootcamp, NGO"
-  },
-  "background": {
-    "image": null,
-    "opacity": 90
-  },
-  "publishedAt": "2026-11-07T12:56:29.187Z",
-  "generateSlug": false,
-  "slug": "home",
-  "updatedAt": "2026-11-26T16:32:17.054Z",
-  "createdAt": "2026-08-30T19:20:11.255Z",
-  "_status": "published"
+    "description": "Agenție imobiliară și constructor în Constanța, din 2004: vânzări, închirieri, construcții de case și amenajări. Telefon 0732 522 222.",
+    "title": "Ambient Intermed | Imobiliare și construcții în Constanța"
+  }
 }
