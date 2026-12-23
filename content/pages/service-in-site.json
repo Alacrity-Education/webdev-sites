@@ -1,0 +1,60 @@
+{
+  "id": 8,
+  "_status": "published",
+  "slug": "service-in-site",
+  "title": "Service in-site",
+  "meta": {
+    "description": "Service in-site ALMIPA PROD: reparații și întreținere la locul echipamentului, lucrări la generatoare în șantier și echilibrarea rotoarelor de motor la locul de amplasare."
+  },
+  "hero": {
+    "title": "Service in-site",
+    "lead": "Reparații și servicii de întreținere la locul în care se află echipamentul.",
+    "actions": [
+      {
+        "label": "Sunați: 021 330 05 35, int. 331",
+        "href": "tel:+40213300535"
+      },
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact"
+      }
+    ],
+    "photo": {
+      "$ref": "media/3"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "points",
+      "title": "Ce facem la locul echipamentului",
+      "items": [
+        "**Generatoare:** lucrările pot fi executate în șantier. [Reparații de generatoare](/generatoare)",
+        "**Motoare de 6 kV:** echilibrarea statică și dinamică a rotoarelor la locul de amplasare al motorului. [Reparații de motoare](/motoare-electrice-6kv)"
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "detalii despre service in-site",
+      "text": "Alte lucrări executate la fața locului, zona în care se deplasează echipa și timpul de intervenție."
+    },
+    {
+      "blockType": "call",
+      "title": "Cereți o intervenție",
+      "phone": {
+        "label": "021 330 05 35",
+        "href": "tel:+40213300535"
+      },
+      "extension": "interior 331",
+      "text": [
+        "Spuneți-ne ce echipament aveți, ce putere are și unde se află. Puteți trimite datele și fotografiile prin e-mail, la [almipaprod@gmail.com](mailto:almipaprod@gmail.com).",
+        "Înainte de a veni la atelier sau la birou, sunați."
+      ],
+      "actions": [
+        {
+          "label": "Adrese și date de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}

@@ -1,107 +1,80 @@
 {
-  "id": 21,
+  "id": 10,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact ALMIPA PROD: telefon 021 330 05 35 interior 331, e-mail almipaprod@gmail.com. Atelier în Bd. Energeticienilor 13-15, birou în Str. Poterași 29, București."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, spuneți-ne ce echipament aveți, ce putere are și unde se află.",
+    "actions": [
+      {
+        "label": "Sunați: 021 330 05 35, int. 331",
+        "href": "tel:+40213300535"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:almipaprod@gmail.com"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Telefon, e-mail și adrese",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[021 330 05 35](tel:+40213300535), interior 331"
+        },
+        {
+          "label": "Fax",
+          "value": "021 330 05 32"
+        },
+        {
+          "label": "E-mail",
+          "value": "[almipaprod@gmail.com](mailto:almipaprod@gmail.com)"
+        },
+        {
+          "label": "Atelier",
+          "value": "Bd. Energeticienilor nr. 13-15, sector 3, București\n[Caută adresa atelierului pe hartă](https://www.google.com/maps/search/?api=1&query=Bulevardul%20Energeticienilor%2013-15%2C%20Sector%203%2C%20Bucure%C8%99ti)"
+        },
+        {
+          "label": "Birou",
+          "value": "Str. Poterași nr. 29, sector 4, București\n[Caută adresa biroului pe hartă](https://www.google.com/maps/search/?api=1&query=Strada%20Potera%C8%99i%2029%2C%20Sector%204%2C%20Bucure%C8%99ti)"
+        },
+        {
+          "label": "Sediu social",
+          "value": "Str. Cuza Vodă nr. 130, bl. 1A, sc. 3, ap. 98, sector 4, București"
+        }
+      ],
+      "note": "Înainte de a veni la atelier sau la birou, sunați."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele în care se poate suna și se pot aduce echipamente la atelier."
+    },
+    {
+      "blockType": "facts",
+      "title": "Date pentru contracte și facturi",
+      "tone": "pale",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "ALMIPA PROD S.R.L."
+        },
+        {
+          "label": "CUI",
+          "value": "RO 16173733"
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J40/2825/2004"
+        }
+      ]
+    }
+  ]
 }

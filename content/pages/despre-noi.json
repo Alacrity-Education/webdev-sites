@@ -1,0 +1,133 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "description": "Cine este ALMIPA PROD: firmă din București care repară din 2004 echipamente energetice. Meseriile din atelier, experiența echipei și organizarea firmei."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "ALMIPA PROD este o firmă din București care realizează produse și prestează servicii pentru industria energetică, din 2004."
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Ce urmărim",
+      "text": [
+        "Scopul nostru este de a susține economia românească, fiind un partener de nădejde pentru clienții noștri.",
+        "Întreaga activitate a firmei este concentrată spre realizarea de produse și prestarea de servicii performante, care să satisfacă din toate punctele de vedere cerințele clienților: calitate, termen de execuție, inovație."
+      ],
+      "actions": [
+        {
+          "label": "Misiunea noastră",
+          "href": "/misiune"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "echipa",
+      "title": "Echipa",
+      "tone": "pale",
+      "text": [
+        "Echipa ALMIPA PROD este caracterizată de un grad înalt de calificare, datorat cunoștințelor teoretice și practice acumulate de fiecare membru al ei pe parcursul profesional.",
+        "O constantă comună a echipei este „școala” acumulată la un reper al energeticii românești: **Energoreparații**. Mai mulți colegi au lucrat și la ABB România și ALSTOM Power România.",
+        "Motto-ul nostru este: **Eficiență, competență, profesionalism.**"
+      ]
+    },
+    {
+      "blockType": "organisation",
+      "id": "organigrama",
+      "title": "Cum suntem organizați",
+      "head": {
+        "name": "Director general",
+        "people": "inginer"
+      },
+      "branches": [
+        {
+          "name": "Birou",
+          "units": [
+            {
+              "name": "Ofertare și contracte",
+              "people": "inginer și economist"
+            },
+            {
+              "name": "Contabilitate și aprovizionare",
+              "people": "inginer și economist"
+            }
+          ]
+        },
+        {
+          "name": "Atelier",
+          "units": [
+            {
+              "name": "Inginerie",
+              "people": "inginer"
+            },
+            {
+              "name": "Producție și aprovizionare",
+              "people": "inginer",
+              "units": [
+                {
+                  "name": "Sector mecanic",
+                  "people": "lăcătuși, strungari, frezori, caruselist, sudori"
+                },
+                {
+                  "name": "Sector electric",
+                  "people": "bobinator, electricieni"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "echipa de azi",
+      "text": "Numele și funcțiile persoanelor pe care firma dorește să le prezinte."
+    },
+    {
+      "blockType": "facts",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "ALMIPA PROD S.R.L."
+        },
+        {
+          "label": "CUI",
+          "value": "RO 16173733"
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J40/2825/2004"
+        },
+        {
+          "label": "Sediu social",
+          "value": "Str. Cuza Vodă nr. 130, bl. 1A, sc. 3, ap. 98, sector 4, București"
+        }
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Cereți o ofertă",
+      "phone": {
+        "label": "021 330 05 35",
+        "href": "tel:+40213300535"
+      },
+      "extension": "interior 331",
+      "text": [
+        "Spuneți-ne ce echipament aveți, ce putere are și unde se află. Puteți trimite datele și fotografiile prin e-mail, la [almipaprod@gmail.com](mailto:almipaprod@gmail.com).",
+        "Înainte de a veni la atelier sau la birou, sunați."
+      ],
+      "actions": [
+        {
+          "label": "Adrese și date de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}
