@@ -15,7 +15,7 @@ const unannounced = (ymd: string, h: Hours) =>
 
 const status = (now: Now, h: Hours) => {
   if (isHoliday(now.ymd)) return 'Azi este sărbătoare legală. Sunați înainte de a veni.'
-  if (unannounced(now.ymd, h)) return 'Programul de azi nu este publicat. Sunați înainte de a veni.'
+  if (unannounced(now.ymd, h)) return 'Sunați înainte de a veni: programul de azi se poate schimba.'
   const today = dayOn(now.ymd, h).hours
   if (today) {
     const [from, to] = today

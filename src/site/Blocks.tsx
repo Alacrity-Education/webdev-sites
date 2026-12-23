@@ -203,18 +203,18 @@ export const Blocks: React.FC<{ blocks: Block[] }> = ({ blocks }) => (
   </>
 )
 
-/** Where the facts of the page come from. */
-export const Sources: React.FC<{ items: LinkItem[]; checked: string }> = ({ items, checked }) => (
-  <aside className="sources wrap" aria-label="Surse">
+/** Links to the same subject on the official site. */
+export const Sources: React.FC<{ items: LinkItem[] }> = ({ items }) => (
+  <aside className="sources wrap" aria-label="Pe site-ul oficial">
     <p>
-      Sursa, pe site-ul oficial:{' '}
+      Pe site-ul oficial:{' '}
       {items.map((s, i) => (
         <React.Fragment key={s.href}>
           {i > 0 && ', '}
           <A href={s.href}>{keep(s.label)}</A>
         </React.Fragment>
       ))}
-      . Citit la {keep(checked)}.
+      .
     </p>
   </aside>
 )

@@ -22,7 +22,7 @@ export default async function Page({ params }: Args) {
     <main id="continut">
       <PageHero hero={page.hero} fund={f} />
       <Blocks blocks={page.layout} />
-      {page.sources && <Sources items={page.sources} checked={f.checkedText} />}
+      {page.sources && <Sources items={page.sources} />}
     </main>
   )
 }
