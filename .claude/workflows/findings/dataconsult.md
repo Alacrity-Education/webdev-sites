@@ -26,6 +26,7 @@ Dealer of sheet-metal machines. Romanian only. 16 pages, plain CSS skeleton take
 | Scule și consumabile (banner) | external link to langsin.ro in the menu |
 | contact | `/contact`; the form fields are the lines of a prepared e-mail |
 | harta site | the footer repeats the groups |
+| link-uri | not carried over: a list of web directories |
 | "Documentație" boxes | on each machine and together in `/documentatie` |
 
 ## Decisions
@@ -39,6 +40,7 @@ Dealer of sheet-metal machines. Romanian only. 16 pages, plain CSS skeleton take
 
 - `Model` keeps each picture at its published size (250 or 460 px); `Hero` uses a narrower plate for small ones.
 - Column headings with links need `plain()` before they go into `data-label`, or the phone view shows the marks.
+- In the wide dropdown the first group spans two grid rows, so the shorter groups fill the second column.
 - Six menu items and a phone number need the 1360 px breakpoint.
 - A plate that holds a photo needs `grid-template-columns: minmax(0, 1fr)`: a blocked photo widened the page at 375 px.
 

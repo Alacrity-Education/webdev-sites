@@ -10,7 +10,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 export const joined = (s: string) =>
   s
     .replace(/Lang & Sin/g, 'Lang\u00a0&\u00a0Sin')
-    .replace(/(?<!\p{L})(\p{Lu}{1,3})-(?=\p{Lu})/gu, '$1-\u2060')
+    .replace(/(?<!\p{L})(\p{Lu}{1,3})-(?=[\p{Lu}\d])/gu, '$1-\u2060')
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:mm|m|kg|t|tone|kN|kW|CP|l|bari|lovituri|scule|curse)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/(\d)([-–])(?=\d)/g, '$1\u2060$2\u2060')

@@ -1,5 +1,5 @@
 import React from 'react'
-import { Md, plain } from '@/components/Md'
+import { joined, Md, plain } from '@/components/Md'
 import { Section, type SectionProps } from './Section'
 
 /** A table whose rows become stacked lists on phones. The first cell names the row. */
@@ -23,7 +23,7 @@ export const Table: React.FC<SectionProps & { caption: string; columns: string[]
           <tr key={r[0]}>
             {r.map((c, i) =>
               i ? (
-                <td data-label={plain(columns[i]!)} key={i}>
+                <td data-label={joined(plain(columns[i]!))} key={i}>
                   <Md>{c}</Md>
                 </td>
               ) : (
