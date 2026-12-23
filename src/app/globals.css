@@ -60,6 +60,7 @@ h3 { font-size: 1.25rem; }
 .btn:hover { background: var(--deep); border-color: var(--deep); }
 .btn-line { background: none; color: var(--green); }
 .btn-line:hover { background: var(--green); border-color: var(--green); color: #fff; }
+@media (min-width: 40rem) and (max-width: 63.99rem) { .hero-image { max-height: max(28rem, 62dvh); object-fit: cover; object-position: 40% 80%; } }
 @media (min-width: 64rem) {
   .hero { grid-template-columns: minmax(0, 1.62fr) minmax(0, 1fr); align-items: end; }
   .hero-image { min-height: 23rem; max-height: max(28rem, calc(100dvh - var(--head))); object-fit: cover; object-position: 40% 70%; }
