@@ -18,7 +18,7 @@ The original menu is flat, with six items. It is kept in the same order.
 ## Decisions
 
 - The latest price list is from autumn 2018. Its period is in the heading, with a request to phone first, on the home page too.
-- 0723 543 612 is the main number. 0240 532 158 is published both as fax and as phone, so it is labelled "Telefon și fax". 0730 081 471 comes from the 2018 offer and the e-mail address from a 2013 notice; both carry their year.
+- 0723 543 612 is the main number. 0240 532 158 is labelled "Telefon și fax". 0730 081 471 comes from the 2018 offer and the e-mail address from a 2013 notice; both carry their year.
 - The registered office is in Tulcea and the nursery in Enisala. They are always shown as two addresses.
 - No species names in photo captions.
 - Copies in `public/images/`: five photos of about 2 MB in two smaller sizes, 13 scanned photos at 720 px for the page (the enlarged view opens the original), the share image. The rest is linked.
@@ -27,7 +27,7 @@ The original menu is flat, with six items. It is kept in the same order.
 
 ## Questions for the firm
 
-- Which species and ages are for sale now, at what price and from what quantity? Is polyculture of vara a III-a 6 lei/kg?
+- Which species and ages are for sale now, at what price and from what quantity?
 - Is fish delivered, or only collected from the nursery?
 - What are the working hours, and how does one reach the nursery? What is its exact point on the map?
 - Which phone numbers and e-mail address should customers use now?
