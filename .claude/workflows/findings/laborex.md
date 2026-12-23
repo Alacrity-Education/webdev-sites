@@ -1,7 +1,7 @@
 # laborex
 
 Private testing laboratory: office in Bucharest, Sector 1, laboratory in Săftica, Ilfov county. Official site: https://laborex.ro/, read on 23 December 2026.
-Romanian at `/`, English at `/en`, 13 pages each. Plain CSS and typed JSON; the structure comes from `site/omnitestlaborator`.
+Romanian at `/`, English at `/en`, 13 pages each. Plain CSS and typed JSON.
 
 ## Original menu and where each item went
 
@@ -16,7 +16,7 @@ Romanian at `/`, English at `/en`, 13 pages each. Plain CSS and typed JSON; the 
 | Probe energetice și de zgomot | Servicii: `/probe-energetice-zgomot` | `/en/energy-and-noise-tests` |
 | Preluare a documentelor în regim electronic ("Află mai multe despre") | Află mai multe: `/documente-in-regim-electronic` | `/en/electronic-documents` |
 | Consultanță și amenajări de laborator | Află mai multe: `/consultanta-amenajari-laborator` | `/en/consulting-laboratory-fit-out` |
-| Cercetare / Research | Află mai multe: `/cercetare` | `/en/research` |
+| Cercetare / Research | Află mai multe: `/cercetare`; its documents by a link to the official page | `/en/research` |
 | Login clienți / Clients login | Află mai multe: external link to the official site | same |
 | Acreditări / Credentials | `/acreditari` | `/en/credentials` |
 | Referințe / References | `/referinte` | `/en/references` |

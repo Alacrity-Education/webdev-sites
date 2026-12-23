@@ -18,9 +18,9 @@ export const Chamber: React.FC = () => (
   <svg aria-hidden="true" className="chamber" viewBox="8 14 660 426">
     {/* field between the two */}
     <g className="c-wave">
-      <path d="M296 108a150 150 0 0 1 0 142" />
-      <path d="M336 84a205 205 0 0 1 0 190" />
-      <path d="M376 60a262 262 0 0 1 0 238" />
+      <path d="M300 129a106 106 0 0 1 0 100" />
+      <path d="M340 112a142 142 0 0 1 0 134" />
+      <path d="M380 95a178 178 0 0 1 0 168" />
     </g>
 
     {/* appliance: a front-loading washing machine */}

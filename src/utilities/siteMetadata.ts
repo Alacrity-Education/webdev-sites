@@ -32,7 +32,7 @@ export const pageMetadata = async (page: Page): Promise<Metadata> => {
       title: full,
       description,
       url: path,
-      images: ['/laborex-share.png'],
+      images: ['/laborex-share-2.png'],
     },
   }
 }
