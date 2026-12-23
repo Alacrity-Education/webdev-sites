@@ -1,7 +1,7 @@
 # motoland
 
 Redesign prototype for Motoland Romania, Râșnov (official site: https://moto-land.ro/). Romanian, English
-and French, like the original. Pages read on 22 December 2026. `/robots.txt` gives 404; no terms page.
+and French, like the original.
 
 ## Original menu and where each item went
 
@@ -19,13 +19,9 @@ and French, like the original. Pages read on 22 December 2026. `/robots.txt` giv
 
 ## Decisions
 
-- The texts are undated and the site carries the year 2013. Rental models (motorcycles 2007-2011, Suzuki
-  KingQuad 700 model 2007) and the guides' years of experience are shown with that remark and a request to phone.
-- The official text about "10 years in off-road, over 5 in enduro tours" and "over 7 years in ATV" was
-  left out: it would be wrong today. The pages say "since 2003" and "since 2007" instead.
-- Romeo Duicu's years as a mechanic at the Dakar (2010-2012) are only in the French original. The page says so.
-- The French ATV page names only chalets for lunch; the Romanian and English ones also name guest houses, so all three
-  languages do. The home page says that the texts are undated and asks visitors to phone before booking.
+- Descriptions are dated "around 2013", with one request to phone. Which motorcycles, ATVs and snowmobiles are for rent today?
+- "Since 2003" and "since 2007" are used instead of a number of years, so they stay right.
+- The three languages say the same: lunch at chalets, guest houses or outdoors.
 - Booking stays by phone and e-mail. The e-mail links open a message with the questions a tour needs answered.
 - Photos and films are linked from moto-land.ro. The two film posters, the logo and the icon are ours (frames
   taken from the films, logo and icon traced). The map is drawn from OpenStreetMap data, which has numbers 3
@@ -37,6 +33,7 @@ and French, like the original. Pages read on 22 December 2026. `/robots.txt` giv
 - Photos of the snowmobile tours (a drawing stands there), of the enduro tours, of the team, showroom and workshop.
 - Opening hours; who answers for tours, parts and service; legal name and tax number.
 - Current rental motorcycles, ATVs and snowmobiles.
+- Who are the guides today? The race results of Romeo Duicu are dated on the "about" page and no page names a current guide.
 
 ## For the next site
 
