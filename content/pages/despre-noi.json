@@ -1,0 +1,84 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "title": "Despre noi",
+    "description": "Con Filer Product SRL, societate privată cu capital 100% românesc din Pitești, cu fabrică de filer de calcar în comuna Căteasca, județul Argeș."
+  },
+  "hero": {
+    "title": "Despre noi",
+    "lead": "CON FILER PRODUCT SRL este o societate privată cu capital 100% românesc. Procesăm calcarul în filer în comuna Căteasca, județul Argeș."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Lucrul bine făcut",
+      "image": {
+        "$ref": "media/1"
+      },
+      "text": [
+        "Firma s-a născut din dorința de a demonstra că sunt și români care știu ce înseamnă lucrul bine făcut, cărora le pasă de calitatea produsului finit, de onestitate și de buna-credință în afaceri.",
+        "Vrem să arătăm că, dacă vrei, se poate trăi mai bine."
+      ]
+    },
+    {
+      "blockType": "motto",
+      "title": "Cel mai lung drum începe cu primul pas",
+      "text": [
+        "Noi l-am făcut! Vă invităm să fiți partenerii noștri, pentru ca pașii făcuți de noi toți să fie pe un drum bun, fără gropi ivite după prima zăpadă și fără asfalt topit de soarele mistuitor al verii."
+      ]
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "title": "Ce facem la Căteasca",
+      "image": {
+        "$ref": "media/2"
+      },
+      "text": [
+        "La sediul secundar din comuna Căteasca avem o fabrică pentru procesarea calcarului în filer, cu o capacitate de producție de **14 t/h**.",
+        "Produsul se depozitează în silozuri de mare capacitate, în condiții de temperatură și umiditate optime, ca să nu i se altereze proprietățile fizico-chimice.",
+        "La livrare folosim un cântar electronic de mare precizie, verificat permanent din punct de vedere metrologic."
+      ],
+      "actions": [
+        {
+          "label": "Proces tehnologic",
+          "href": "/proces-tehnologic"
+        },
+        {
+          "label": "Echipamente",
+          "href": "/echipamente"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "CON FILER PRODUCT SRL"
+        },
+        {
+          "label": "Cod fiscal",
+          "value": "RO 28827017"
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J03/985/2011"
+        },
+        {
+          "label": "Sediul social",
+          "value": "Str. Ștefan Ciobanu nr. 30, Pitești, județul Argeș"
+        },
+        {
+          "label": "Sediul secundar",
+          "value": "Comuna Căteasca, județul Argeș"
+        }
+      ]
+    }
+  ]
+}

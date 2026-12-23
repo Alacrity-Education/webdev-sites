@@ -1,0 +1,98 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "proces-tehnologic",
+  "title": "Proces tehnologic",
+  "meta": {
+    "title": "Proces tehnologic",
+    "description": "Cum se obține filerul de calcar la Căteasca, în opt pași: piatră brută, concasare la cel mult 35 mm, măcinare, cicloni, filtre, buncăr și încărcare."
+  },
+  "hero": {
+    "title": "Proces tehnologic",
+    "lead": "De la piatra brută la mașina de transport, în opt pași. Cantitatea de filer obținută este egală cu cantitatea de piatră intrată, fără pierderi în fabricație."
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "items": [
+        {
+          "title": "Piatra",
+          "text": "Cumpărăm piatră de calcar în formă brută.",
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "title": "Concasarea",
+          "text": "Concasorul o mărunțește la cel mult 35 mm."
+        },
+        {
+          "title": "Elevatorul",
+          "text": "Piatra concasată urcă într-o cuvă de alimentare intermediară.",
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "title": "Măcinarea",
+          "text": "În unitatea centrală, tăvălugii o macină până la stadiul de pulbere."
+        },
+        {
+          "title": "Ciclonii",
+          "text": "Pulberea se adună în doi cicloni.",
+          "image": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "title": "Filtrele",
+          "text": "Pulberea în exces este reținută de o baterie de filtre cu 40 de ciorapi filtranți."
+        },
+        {
+          "title": "Buncărul",
+          "text": "Șnecurile duc pulberea din cicloni și din filtre în buncărul extern."
+        },
+        {
+          "title": "Încărcarea",
+          "text": "Din buncăr, filerul se încarcă în mașini speciale pentru transportul pulberilor.",
+          "image": {
+            "$ref": "media/3"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Cifrele fabricii",
+      "items": [
+        {
+          "label": "Capacitate de producție",
+          "value": "14 t/h"
+        },
+        {
+          "label": "Cantitate maximă procesată",
+          "value": "200 t în 24 de ore"
+        },
+        {
+          "label": "Materie primă",
+          "value": "piatră de calcar în formă brută"
+        },
+        {
+          "label": "Putere electrică instalată",
+          "value": "aproximativ 300 kW"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Lista echipamentelor",
+          "href": "/echipamente"
+        },
+        {
+          "label": "Produse",
+          "href": "/produse"
+        }
+      ]
+    }
+  ]
+}

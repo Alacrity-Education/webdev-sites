@@ -1,107 +1,79 @@
 {
-  "id": 21,
+  "id": 7,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Con Filer Product SRL: telefon 0785 808 291, sediul în Pitești, str. Ștefan Ciobanu nr. 30, fabrica în comuna Căteasca, județul Argeș."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru oferte și comenzi, sunați-ne sau scrieți-ne.",
+    "actions": [
+      {
+        "label": "Sunați: 0785 808 291",
+        "href": "tel:+40785808291"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:alex.acea@confilerproduct.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "places",
+      "title": "Unde ne găsiți"
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Departamente",
+      "intro": [
+        "Toate departamentele răspund la [0785 808 291](tel:+40785808291)."
+      ],
+      "items": [
+        {
+          "label": "General Manager, Alex Acea",
+          "value": "[alex.acea@confilerproduct.ro](mailto:alex.acea@confilerproduct.ro)"
+        },
+        {
+          "label": "Marketing",
+          "value": "[marketing@confilerproduct.ro](mailto:marketing@confilerproduct.ro)"
+        },
+        {
+          "label": "Juridic",
+          "value": "[juridic@confilerproduct.ro](mailto:juridic@confilerproduct.ro)"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "Program și date de facturare",
+      "items": [
+        {
+          "label": "Program",
+          "value": "Luni–vineri, 08:00–16:00, în afara sărbătorilor legale. Sunați înainte să veniți."
+        },
+        {
+          "label": "Adresa poștală",
+          "value": "CON FILER PRODUCT SRL, Str. Ștefan Ciobanu nr. 30, Pitești, județul Argeș"
+        },
+        {
+          "label": "Cod fiscal",
+          "value": "RO 28827017"
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J03/985/2011"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "strada și drumul de acces la fabrica din Căteasca, programul de încărcare",
+      "text": "Cereți indicații la [0785 808 291](tel:+40785808291) înainte să veniți cu mașina."
+    }
+  ]
 }
