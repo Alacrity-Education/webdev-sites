@@ -215,10 +215,10 @@ img.hero-art { aspect-ratio: 5 / 4; margin-bottom: 1.5rem; border-radius: var(--
 .specs { display: grid; gap: 2.5rem 4rem; grid-template-columns: minmax(0, 1fr); }
 .specs h3 { padding-bottom: .625rem; border-bottom: 3px solid var(--navy); }
 .specs dl > div { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: 0 1rem; padding-block: .5rem; border-bottom: 1px solid var(--line); line-height: 1.45; }
-.specs dt { color: var(--muted); }
+.specs dt { color: var(--muted); grid-row: 1 / span 12; }
 .specs dd { grid-column: 2; font-weight: 500; font-variant-numeric: tabular-nums; }
 @media (max-width: 27.99rem) { .specs dl > div { grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); } }
-@media (max-width: 24rem) { .specs dl > div { grid-template-columns: minmax(0, 1fr); } .specs dd { grid-column: 1; } }
+@media (max-width: 24rem) { .specs dl > div { grid-template-columns: minmax(0, 1fr); } .specs dt { grid-row: auto; } .specs dd { grid-column: 1; } }
 @media (min-width: 60rem) { .specs { columns: 2; column-gap: 4rem; display: block; } .specs > section { break-inside: avoid; margin-bottom: 2.5rem; } }
 
 .feature { display: grid; gap: 2rem clamp(2rem, 6vw, 6rem); grid-template-columns: minmax(0, 1fr); align-items: center; }
