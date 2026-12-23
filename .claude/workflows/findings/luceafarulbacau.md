@@ -30,11 +30,12 @@ Built on 23 December 2026 for http://luceafarul.ro/ (Romanian only). Not related
 - Which shops are open now, on which level and with which hours?
 - Which opening hours apply now, and during the holidays?
 - Parking: number of places, fee, hours?
-- Is there a vector file of the logo, and recent photos of the building and the interior?
+- Is there a vector file of the logo, and photos of the building and the interior?
 
 ## Choices
 
-- "Chiriași în 2025" holds the shops that also stand in the list of main tenancy contracts for 2025; the others follow under "Alte magazine și servicii".
+- "Dintre chiriașii din 2025": from the list of main tenancy contracts in the management report, the four largest with their area, then the shops. The other shops follow under "Magazine prezentate în 2020".
+- The call for partners carries its year, 2018. The photo on the first screen and in the share picture carries the year 2020.
 - No "open now" mark: the hours are to be confirmed.
 - Shareholder documents are linked, not copied. Each was opened once and compared with its title. The newest are listed, with one link to each full list.
 - Photos are changed copies (cropped, converted to webp). Shops without a suitable picture get the star of the logo.

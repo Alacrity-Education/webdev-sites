@@ -20,7 +20,12 @@ export const RenderPage: React.FC<{ page: Page }> = ({ page: { hero, layout } })
           )}
           <Buttons actions={hero.actions} />
         </div>
-        {hero.image && <Picture media={hero.image} priority sizes="(min-width: 60rem) 56vw, 100vw" />}
+        {hero.image && (
+          <figure className="head-figure">
+            <Picture media={hero.image} priority sizes="(min-width: 60rem) 56vw, 100vw" />
+            {hero.image.caption && <figcaption>{hero.image.caption}</figcaption>}
+          </figure>
+        )}
       </section>
       <RenderBlocks blocks={layout} />
     </main>
