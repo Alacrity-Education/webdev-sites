@@ -3,6 +3,7 @@ import { A, Buttons } from '@/components/Md'
 import { Picture } from '@/components/Picture'
 import { Shot } from '@/components/Shot'
 import { coverOf, getCategories, hrefOf, itemsOf } from '@/data/site'
+import { articles } from '@/utilities/count'
 import type { Action, Category, Media } from '@/types'
 import { Section, type SectionProps } from './Section'
 
@@ -10,8 +11,8 @@ const Count: React.FC<{ c: Category }> = ({ c }) => {
   const n = itemsOf(c).length
   return (
     <span className="muted">
-      {n}
-      <span className="sr"> articole</span>
+      <span aria-hidden>{n}</span>
+      <span className="sr">{articles(n)}</span>
     </span>
   )
 }

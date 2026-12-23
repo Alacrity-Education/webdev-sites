@@ -62,7 +62,7 @@ export function Items({ items, priced, tint }: { items: Item[]; priced: boolean;
           <li id={i.id} key={i.id}>
             <div className="shot">{i.shot ? <Shot alt={i.name} shot={i.shot} /> : <span className="muted">fără imagine</span>}</div>
             <h3>{i.name}</h3>
-            {i.original && <p className="muted">În catalog: {i.original}</p>}
+            {i.todo && <p className="muted">De completat: {i.todo}</p>}
             <Facts item={i} />
             {priced && <p className="price">{i.price ? lei(i.price) : 'Preț la cerere'}</p>}
             {i.sheets && (

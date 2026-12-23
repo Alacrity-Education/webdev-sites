@@ -29,8 +29,8 @@ export type Shot = [path: string, width: number, height: number]
 export type Item = {
   id: string
   name: string
-  /** Name in the company's catalogue, when it is not Romanian. */
-  original?: string
+  /** What the company still has to supply. */
+  todo?: string
   shot?: Shot
   section?: string
   size?: string
