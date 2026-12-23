@@ -35,17 +35,23 @@ The original has two rows without dropdowns, four tiles on the home page and a f
 
 ## Choices
 
-- Opening hours come from the undated contact page, so they always stand beside a request to call first, and nothing says "open now".
+- Opening hours always stand beside a request to call first, and nothing says "open now".
 - The newest content is the December 2019 newsletter. Everything taken from it carries that date.
-- The Modarom trademark: 2004 in the Romanian history, 2003 in the shorter English one. The Romanian page is used and the English history page says so.
-- The autumn 2013 show: 19 November on one page, 15 November in the description of the evening. 15 November is used, with a note.
-- Certificates from 2003 to 2008 stand only in the history, with a note that none is shown as in force.
+- Certificates from 2003 to 2008 stand only in the history, with their years.
 - People are named only as the company names them: the designer, the coordinator of the jewelry workshop, one graduate whose collection was made there.
-- No caption calls a dress a wedding dress, because the album does not.
+- No caption calls a dress a wedding dress.
 - Elitte Maison (textiles made to order) appears only in newsletters, so it is one dated sentence on the clothing page.
 - Stones and metals in photos are described by colour only.
 - Changed copies in `public/images/`: a white gown turned upright, the shop window and the conference room cropped from the December 2019 newsletter. All other photos are linked.
 - `public/logo.svg` is traced from the company's logo. The mark in front of list items is its open ring.
+
+## Questions for the company
+
+- Was the Modarom trademark registered in 2004 or 2003? The site uses 2004.
+- Was the autumn 2013 show on 15 or 19 November? The site uses 15 November.
+- Which quality certificates are in force?
+- Is Tatiana Ilovici the designer of the current collections, and does Viorica Ganz lead the jewelry workshop?
+- Is there a larger photo of the conference room?
 
 ## For the next site
 
