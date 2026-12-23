@@ -6,7 +6,7 @@ Source: http://www.avpsialomita.ro/ (Romanian only), read on 22 December 2026.
 
 `robots.txt` allows the pages and excludes `/images/`, where all documents, photos, maps and the logo are.
 Nothing under `/images/` was opened. Documents are links for visitors. Automatic checks must not request them.
-Dates of the general meetings are printed on `/index.php/statut/convocatoare`, an open page that is only linked from the menu script; those of the Cocora group on `/index.php/cocora`.
+Dates of the general meetings are printed on `/index.php/statut/convocatoare`; those of the Cocora group on `/index.php/cocora`.
 No photos are used: `public/balta.svg` and `public/semn.svg` are our own drawings, and the colours are ours, not taken from the logo.
 
 ## Original menu and where each item went
@@ -31,24 +31,20 @@ No photos are used: `public/balta.svg` and `public/semn.svg` are our own drawing
 
 Left out: contact form and newsletter form (nothing can be submitted here), the 2020 pandemic notice, except the payment wording, shown with its year.
 
-## Open placeholders
+## Questions for the association
 
-- Current hunting and fishing fees, tariffs and payment deadline
-- Seasons, permit steps and required documents
-- Fishing rules and closed periods as text
-- Opening hours of the office and of the two shops
-- General meetings after April 2024
-- Number of members
-- Logo and photos
-
-## Differences between official pages
-
-- Members: 1430 in total, but 950 hunters and 380 anglers (1330). Shown as "to be confirmed".
-- The fee for 2018 has a deadline of 31.03.2017. Shown as published, with a note.
-- Register number: 25/04.10.1997 on the home page, J.S. 25/1567/1997 on the contact page. Both shown.
-- The Fetești shop is at "Banca Comerciala" on one page and "Bara Comerciala" on another. Only the street and the market are shown.
-- Ground 2 Cegani: the printed subtotal does not match its parts. Subtotals are not shown; the parts add up to the printed total.
-- The page "Bazine" lists six waters, "Organizare" also the Borcea branch, Alionte and the irrigation canals.
+- Current hunting and fishing fees, tariffs and payment deadline?
+- Seasons, permit steps and required documents?
+- Fishing rules and closed periods as text?
+- Opening hours of the office and of the two shops?
+- Dates of the general meetings?
+- Number of members: 1430 in total, or 950 hunters and 380 anglers? Shown as "to be confirmed".
+- Logo and photos?
+- Which payment deadline applies to the fee for 2018? It is shown as published, with a note.
+- Which register number applies: 25/04.10.1997 or J.S. 25/1567/1997? Both are shown.
+- What is the exact address of the Fetești shop? The street and the market are shown.
+- What are the subtotals of ground 2 Cegani? The parts add up to the printed total, and subtotals are not shown.
+- Which waters should be listed? "Bazine" and "Organizare" are both used.
 
 ## For the next site
 
