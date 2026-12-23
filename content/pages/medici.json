@@ -1,0 +1,142 @@
+{
+  "id": 5,
+  "slug": "medici",
+  "title": "Medici",
+  "_status": "published",
+  "hero": {
+    "title": "Medici",
+    "lead": "Sunați înainte de a veni: consultațiile se fac cu programare, iar zilele se pot schimba.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      },
+      {
+        "label": "Sunați {{contact.mobile}}",
+        "href": "tel:{{contact.mobileTel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "practices",
+      "items": [
+        {
+          "title": "Recuperare medicală, fizioterapie, kinetoterapie",
+          "people": [
+            {
+              "name": "Dr. Florica Scarlatescu",
+              "role": "medic specialist"
+            }
+          ],
+          "when": "Cu programare"
+        },
+        {
+          "title": "Cardiologie, EKG, ecografie, Doppler",
+          "people": [
+            {
+              "name": "Dr. Diaconu Catalina",
+              "role": "medic specialist"
+            }
+          ],
+          "when": "Cu programare"
+        },
+        {
+          "title": "Neurologie",
+          "people": [
+            {
+              "name": "Dr. Anda Constantin-Nicolae",
+              "role": "medic specialist"
+            },
+            {
+              "name": "Dr. Elisabeta Nițu",
+              "role": "medic primar"
+            }
+          ],
+          "when": "Cu programare"
+        },
+        {
+          "title": "Pediatrie",
+          "people": [
+            {
+              "name": "Dr. Alina Stoenescu",
+              "role": "medic specialist"
+            }
+          ],
+          "when": "Cu programare"
+        },
+        {
+          "title": "Obstetrică-ginecologie",
+          "people": [
+            {
+              "name": "Dr. Irina Culcea",
+              "role": "medic primar"
+            },
+            {
+              "name": "Dr. Demir Orhan",
+              "role": "medic primar"
+            }
+          ],
+          "when": "Luni, de la ora 13, cu programare"
+        },
+        {
+          "title": "Endocrinologie",
+          "people": [
+            {
+              "name": "Dr. Amalia Ritivoiu",
+              "role": "medic primar"
+            }
+          ],
+          "when": "Sâmbătă, cu programare"
+        },
+        {
+          "title": "Dermatologie",
+          "people": [
+            {
+              "name": "Dr. Tania Mircescu",
+              "role": "medic primar"
+            }
+          ],
+          "when": "Vineri, între orele 8 și 11, cu programare"
+        },
+        {
+          "title": "Igiena alimentației și nutriției",
+          "people": [
+            {
+              "name": "Dr. Florica Scarlatescu",
+              "role": "medic primar"
+            }
+          ],
+          "when": "Cu programare"
+        },
+        {
+          "title": "Medicina muncii",
+          "people": [
+            {
+              "name": "Dr. Alis Plaisanu",
+              "role": "medic primar"
+            }
+          ],
+          "when": "Întrebați la telefon"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Recoltare de analize",
+      "text": [
+        "Miercuri, între orele 8 și 10, în colaborare cu laboratorul MedLife."
+      ],
+      "actions": [
+        {
+          "label": "Lista analizelor",
+          "href": "/servicii/analize"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Medicii centrului Savmed din Vălenii de Munte, pe specialități, cu zilele de consultații."
+  }
+}

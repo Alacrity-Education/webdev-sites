@@ -1,0 +1,42 @@
+{
+  "id": 4,
+  "slug": "servicii/analize",
+  "title": "Analize medicale",
+  "_status": "published",
+  "hero": {
+    "parent": {
+      "label": "Servicii",
+      "href": "/servicii"
+    },
+    "title": "Analize medicale",
+    "lead": "Recoltare miercuri, între orele 8 și 10, de preferat cu programare. Confirmați ziua la telefon. Analizele se fac în colaborare cu laboratorul MedLife.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      },
+      {
+        "label": "Sunați {{contact.mobile}}",
+        "href": "tel:{{contact.mobileTel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "tests",
+      "example": "TSH"
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Înainte de recoltare",
+      "text": [
+        "Întrebați la telefon dacă analiza dorită se recoltează acum, cum vă pregătiți, cât costă și cum primiți rezultatul."
+      ],
+      "missing": "prețuri, pregătirea pentru recoltare și termenul rezultatelor."
+    }
+  ],
+  "meta": {
+    "description": "Lista analizelor recoltate la Savmed, Vălenii de Munte, în colaborare cu MedLife. Recoltare miercuri, 8–10."
+  }
+}

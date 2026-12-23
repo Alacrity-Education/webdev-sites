@@ -1,0 +1,42 @@
+{
+  "id": 6,
+  "slug": "galerie-foto",
+  "title": "Galerie foto",
+  "_status": "published",
+  "hero": {
+    "title": "Galerie foto",
+    "lead": "Recepția, cabinetul, ecograful și paturile de tratament."
+  },
+  "layout": [
+    {
+      "blockType": "photos",
+      "items": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/4"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Servicii",
+          "href": "/servicii"
+        },
+        {
+          "label": "Programări și adresă",
+          "href": "/programari"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Fotografii din centrul medical Savmed, Vălenii de Munte: recepția, cabinetul, ecograful și paturile de tratament."
+  }
+}

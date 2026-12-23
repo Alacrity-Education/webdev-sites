@@ -1,0 +1,140 @@
+{
+  "id": 3,
+  "slug": "servicii/recuperare",
+  "title": "Recuperare și fizioterapie",
+  "_status": "published",
+  "hero": {
+    "parent": {
+      "label": "Servicii",
+      "href": "/servicii"
+    },
+    "title": "Recuperare și fizioterapie",
+    "lead": "Consultații și tratamente de medicină fizică, pentru dureri, inflamații, contracturi musculare și refacerea mobilității articulare.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      },
+      {
+        "label": "Sunați {{contact.mobile}}",
+        "href": "tel:{{contact.mobileTel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "articles",
+      "items": [
+        {
+          "id": "indicatii",
+          "title": "Pentru ce este recomandată",
+          "lists": [
+            {
+              "items": [
+                "Combaterea durerii, a inflamației și a contracturilor musculare"
+              ]
+            },
+            {
+              "items": [
+                "Refacerea mobilității articulare în afecțiuni reumatice, neurologice și posttraumatice: fracturi, contuzii, entorse"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "proceduri",
+          "title": "Proceduri",
+          "lists": [
+            {
+              "title": "Fizioterapie",
+              "items": [
+                "Băi galvanice",
+                "Magnetoterapie",
+                "Electroterapie",
+                "Laserterapie",
+                "Ultrasunet",
+                "Aerosoli",
+                "Aplicații cu parafină",
+                "Masaj"
+              ]
+            },
+            {
+              "title": "Electroterapie",
+              "items": [
+                "Curent diadinamic",
+                "Curent Träbert",
+                "Curent TENS",
+                "Curent interferențial",
+                "Curent cu impulsuri exponențiale",
+                "Galvanizare",
+                "Ionizare",
+                "Stimulare electrică",
+                "Contracție izometrică electrică"
+              ]
+            },
+            {
+              "title": "Kinetoterapie",
+              "items": [
+                "Programe individuale"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tecar",
+          "title": "Terapia TECAR",
+          "text": [
+            "Aparatul TECAR se folosește în baza de tratament, în ședințele de fizioterapie, pentru tratarea durerii și pentru recuperare. El transferă energie electromagnetică de frecvență înaltă către țesut și îl încălzește."
+          ],
+          "lists": [
+            {
+              "title": "Ce urmărește",
+              "items": [
+                "Reducerea durerii",
+                "Relaxarea musculaturii",
+                "Reducerea edemului",
+                "Regenerarea țesuturilor"
+              ]
+            },
+            {
+              "title": "Cele mai frecvente indicații",
+              "items": [
+                "Durere cervicală sau de spate",
+                "Mialgii și spasme musculare",
+                "Relaxare musculară",
+                "Tendinită",
+                "Sindrom de tunel carpian",
+                "Artroze",
+                "Edem posttraumatic"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "decontare",
+          "title": "Decontare prin CAS",
+          "text": [
+            "Centrul lucrează în contract cu Casa de Asigurări de Sănătate Prahova. Consultațiile și tratamentele de recuperare se pot deconta cu bilet de trimitere de la medicul de familie.",
+            "Înainte de prima vizită, întrebați la telefon ce se decontează acum și ce acte aduceți."
+          ]
+        },
+        {
+          "id": "medic",
+          "title": "Medic",
+          "text": [
+            "**Dr. Florica Scarlatescu**, medic specialist recuperare medicală, fizioterapie și kinetoterapie. Consultații cu programare."
+          ],
+          "links": [
+            {
+              "label": "Toți medicii",
+              "href": "/medici"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Fizioterapie, electroterapie, terapie TECAR și kinetoterapie la Savmed, Vălenii de Munte. Decontare prin CAS cu bilet de trimitere."
+  }
+}

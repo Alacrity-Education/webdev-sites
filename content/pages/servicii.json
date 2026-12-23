@@ -1,0 +1,162 @@
+{
+  "id": 2,
+  "slug": "servicii",
+  "title": "Servicii",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii",
+    "lead": "Programările se fac la telefon sau prin e-mail.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      },
+      {
+        "label": "Sunați {{contact.mobile}}",
+        "href": "tel:{{contact.mobileTel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "articles",
+      "jump": true,
+      "items": [
+        {
+          "id": "consultatii",
+          "title": "Consultații de specialitate",
+          "text": [
+            "Medicii și zilele lor de consultații sunt în pagina [Medici](/medici)."
+          ],
+          "lists": [
+            {
+              "items": [
+                "Recuperare, medicină fizică și balneologie",
+                "Cardiologie, cu EKG și ecografie cardiacă",
+                "Neurologie",
+                "Obstetrică-ginecologie, cu ecografie",
+                "Endocrinologie, cu ecografie tiroidiană"
+              ]
+            },
+            {
+              "items": [
+                "Dermatologie",
+                "Igiena alimentației și nutriției",
+                "Pediatrie",
+                "Medicina muncii"
+              ]
+            }
+          ],
+          "after": [
+            "Pentru diabet, nutriție și boli metabolice, reumatologie, psihiatrie, ORL, medicină internă, oncologie medicală și urologie, întrebați la telefon dacă se fac programări."
+          ],
+          "links": [
+            {
+              "label": "Medicii noștri",
+              "href": "/medici"
+            }
+          ]
+        },
+        {
+          "id": "analize",
+          "title": "Analize medicale",
+          "text": [
+            "Recoltăm analize în colaborare cu laboratorul MedLife, miercuri între orele 8 și 10, de preferat cu programare. Testăm rapid glicemia, colesterolul și trigliceridele."
+          ],
+          "links": [
+            {
+              "label": "Lista analizelor",
+              "href": "/servicii/analize"
+            }
+          ]
+        },
+        {
+          "id": "ecografie",
+          "title": "Ecografie, EKG, Doppler vascular",
+          "text": [
+            "Facem ecografii și Doppler 2D, 3D și 4D. Ecografia Doppler vascular arată forma vaselor de sânge, fluxul de sânge, peretele vascular, depunerile de colesterol și scleroza vaselor."
+          ],
+          "lists": [
+            {
+              "items": [
+                "Doppler vascular: artere carotide, venele membrelor",
+                "Ecografie cardiacă și EKG",
+                "Ecografie tiroidiană"
+              ]
+            },
+            {
+              "items": [
+                "Ecografie genitală",
+                "Ecografie de sarcină"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "recuperare",
+          "title": "Recuperare și fizioterapie",
+          "text": [
+            "Consultații de recuperare medicală, fizioterapie cu aparatură, terapie TECAR și programe individuale de kinetoterapie."
+          ],
+          "links": [
+            {
+              "label": "Proceduri și indicații",
+              "href": "/servicii/recuperare"
+            }
+          ]
+        },
+        {
+          "id": "injectii",
+          "title": "Tratamente injectabile",
+          "text": [
+            "Tratamente intramusculare și intravenoase, pe baza recomandării medicului."
+          ]
+        },
+        {
+          "id": "intretinere-corporala",
+          "title": "Întreținere corporală, nutriție și masaj",
+          "lists": [
+            {
+              "title": "Programe de alimentație",
+              "items": [
+                "Evaluarea stării de nutriție",
+                "Stabilirea profilului nutrițional",
+                "Programe personalizate de alimentație"
+              ]
+            },
+            {
+              "title": "Tratamente anticelulitice",
+              "items": [
+                "Împachetări cu parafango",
+                "Împachetări cu parafină",
+                "Împachetări cu ciocolată",
+                "Împachetări cu alge marine",
+                "Kinetoterapie"
+              ]
+            },
+            {
+              "title": "Masaj",
+              "items": [
+                "General terapeutic",
+                "Anticelulitic",
+                "Lombar",
+                "Cervical",
+                "Dorsal",
+                "Membre superioare",
+                "Membre inferioare"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "preturi",
+          "title": "Prețuri",
+          "missing": "prețurile consultațiilor, analizelor și tratamentelor. Până atunci, întrebați la telefon."
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Consultații de specialitate, analize, ecografie, EKG, Doppler vascular, fizioterapie, nutriție și masaj la Savmed, Vălenii de Munte."
+  }
+}
