@@ -25,9 +25,9 @@ The four service pages were a side menu inside "Servicii si expertiza"; here the
 ## Choices
 
 - "SRL" is not on the company's site, so the pages say "Siselec".
-- ISO 9001:2000 appears only inside the placeholder, as a mention on siselec.ro, not as a certificate held.
-- ELECTRICA S.A., ANRE and ARCE are quoted as named on siselec.ro, with a request to ask what applies now.
-- Suppliers and partners are plain text with the date of the site.
+- siselec.ro names ISO 9001:2000, without a certificate number. The pages do not repeat it; the certificate is a placeholder.
+- The distribution company is called ELECTRICA S.A., as there, with an invitation to ask which operator applies. siselec.ro names ARCE for energy balances; the page says only that they are regulated and that the company can be asked about today's duties.
+- Suppliers and partners are plain text, as named there, with a request to phone for the current list. The supplier list ends with "etc." and leaves out Siemens, which the automation page names.
 - The information box about European Union programmes concerned the original website itself and is not carried over.
 - Urgent repairs are listed for medium voltage only, as on the original. No 24-hour service is claimed.
 - No photo is linked: the first screen is a drawing. Photos of the company's own work are a placeholder.
