@@ -106,7 +106,7 @@ a[href^='tel:'] { white-space: nowrap; }
   .hero-home .hero-text { width: 53%; max-width: 38rem; }
   .pipe-drawing { position: absolute; bottom: 0; left: calc(50% - 45rem); width: 90rem; height: 41.25rem; }
 }
-@media (min-width: 1024px) and (max-width: 1279.98px) { .hero-home .hero-text { width: 50%; } .pipe-drawing { left: calc(50% - 50.25rem); } h1 { font-size: 3rem; } }
+@media (min-width: 1024px) and (max-width: 1279.98px) { .hero-home .hero-text { width: 50%; } .pipe-drawing { width: 75.6rem; height: 34.65rem; left: calc(50% - 41.625rem); } h1 { font-size: 3rem; } }
 
 /* Sections */
 .band { padding-block: var(--space); }
@@ -133,7 +133,9 @@ a[href^='tel:'] { white-space: nowrap; }
 .photo figcaption { margin-top: .5rem; color: var(--muted); font-size: 1rem; line-height: 1.4; }
 
 /* Authorities */
-.domains { display: grid; gap: 2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15.5rem), 1fr)); }
+.domains { display: grid; gap: 2rem; }
+@media (min-width: 36rem) { .domains { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 64rem) { .domains { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .domains li { padding-top: 1rem; border-top: 2px solid var(--navy); }
 .domains h3 { font-size: 1.625rem; letter-spacing: -.01em; }
 .domains p { margin-top: .625rem; }

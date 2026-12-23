@@ -23,15 +23,18 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
     </Link>
   ) : (
     <a className={className} href={href}>
-      {children}
-      {/^https?:/.test(href) && (
-        <>
-          <span aria-hidden="true" className="ext">
-            {'\u2060\u00a0↗'}
-          </span>
-          <span className="sr"> (pe alt site)</span>
-        </>
-      )}
+      {/* One element, so that in a button the arrow stays next to the last word. */}
+      <span>
+        {children}
+        {/^https?:/.test(href) && (
+          <>
+            <span aria-hidden="true" className="ext">
+              {'\u2060\u00a0↗'}
+            </span>
+            <span className="sr"> (pe alt site)</span>
+          </>
+        )}
+      </span>
     </a>
   )
 

@@ -35,3 +35,5 @@ Source: https://instal5f.ro/ (Romanian only, small; read in December 2026; its f
 - Logo in `src/components/Logo.tsx`: redrawn by hand over an 8 times enlargement of the mark in the map picture. For a mark of three letters that was quicker and cleaner than tracing.
 - A drawing with a flat area that runs up behind the text needs `clip-path: inset(... -200vw 0)` once it stands under the text on phones: it still runs past the sides, but not up.
 - Structure borrowed from `site/gialextronic` (reader, blocks, plain CSS). The menu fits from 1024 px.
+- In an `inline-flex` button, label and arrow are two items: when the label wraps at 320 px the arrow moves away from it. Put both in one `<span>`.
+- A drawing placed from the middle of the screen was cut at 1024 px although 1280 px was right. Give the range 1024 to 1279 px its own, smaller size.
