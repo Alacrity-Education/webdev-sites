@@ -1,0 +1,91 @@
+{
+  "id": 5,
+  "slug": "cum-comand",
+  "title": "Cum comand?",
+  "_status": "published",
+  "hero": {
+    "title": "Cum comand?",
+    "lead": "Comandați prin e-mail, la telefon sau prin fax."
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "items": [
+        {
+          "title": "Trimiteți comanda",
+          "text": "Prin e-mail la [info@rtscluj.ro](mailto:info@rtscluj.ro), la telefon [0746 684 376](tel:+40746684376) sau prin fax la 0264 582 276."
+        },
+        {
+          "title": "Achitați factura proformă",
+          "text": "RTS emite factura proformă și v-o trimite. O achitați în termen de 5 zile lucrătoare."
+        },
+        {
+          "title": "Primiți materialele prin poștă",
+          "text": "Primiți materialele, factura fiscală, licența de utilizare a testului și contractul în 2 exemplare."
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "id": "comanda",
+      "tone": "pale",
+      "title": "Comanda dumneavoastră"
+    },
+    {
+      "blockType": "columns",
+      "columns": [
+        {
+          "title": "Ce scriu firmele și instituțiile",
+          "list": [
+            "denumirea firmei sau instituției care va efectua plata",
+            "nr. registrul comerțului",
+            "cod fiscal",
+            "nr. cont și banca",
+            "adresa",
+            "adresa de expediție, dacă este alta",
+            "telefon/fax, e-mail",
+            "numele, prenumele și codul numeric personal al persoanei care va lucra cu testele",
+            "universitatea, facultatea absolvită și specializarea acestei persoane; nu este necesară dacă ați comandat doar cărți",
+            "instrumentele (cărți sau teste) pe care doriți să le achiziționați"
+          ]
+        },
+        {
+          "title": "Ce scriu persoanele fizice",
+          "list": [
+            "numele și prenumele",
+            "codul numeric personal",
+            "nr. cont și banca",
+            "adresa",
+            "adresa de expediție, dacă este alta",
+            "telefon/fax, e-mail",
+            "universitatea, facultatea absolvită și specializarea persoanei care va lucra cu testele; nu este necesară dacă ați comandat doar cărți",
+            "instrumentele (cărți sau teste) pe care doriți să le achiziționați"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "sections": [
+        {
+          "title": "Ce faceți cu contractul",
+          "text": [
+            "Contractul este personalizat și semnat, în 2 exemplare, cu obligațiile și îndatoririle ambelor părți. Semnați ambele exemplare și trimiteți unul prin poștă, împreună cu o copie a unuia dintre documentele care atestă pregătirea dumneavoastră în domeniul evaluării psihologice:"
+          ],
+          "list": [
+            "diploma de studii",
+            "foaia matricolă",
+            "un certificat"
+          ],
+          "after": [
+            "Adresa: SC RTS Romanian Psychological Testing Services SRL, Str. Dornei nr. 21, 400171 Cluj-Napoca, județul Cluj."
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Comandați teste psihologice și cărți de la RTS Cluj prin e-mail, telefon sau fax: pași, date necesare, contract și licență."
+  }
+}
