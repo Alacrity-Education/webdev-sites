@@ -42,6 +42,10 @@ Groups, order and labels kept; diacritics added.
 - photos and years of the works
 - company news
 
+## Share picture
+
+`public/og.jpg` (1200 x 630) is a capture of the first screen, named in `src/utilities/siteMetadata.ts` for every page.
+
 ## For the next site
 
 - Banners 1214 px wide look sharp if the content width is the same 1214 px. A flat colour band behind the title, with the photo standing half on it, makes a first screen without stretching them.
