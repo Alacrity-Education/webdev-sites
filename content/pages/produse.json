@@ -1,0 +1,64 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "title": "Materiale absorbante, baraje și kituri de depoluare",
+    "description": "PETROABS, HEGSORB, HEGACID, baraj absorbant și de reținere, filtre, ciorapi, perne, batiste, lavete și kituri: utilizare, dimensiuni și capacitate de absorbție."
+  },
+  "hero": {
+    "title": "Materiale absorbante, baraje și kituri de depoluare",
+    "lead": "Prețul, stocul și ambalarea se confirmă la telefon, înainte de comandă.",
+    "actions": [
+      { "label": "Sunați la 0730 070 814", "href": "tel:+40730070814" }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "situations",
+      "tone": "pale",
+      "title": "Unde este poluarea?",
+      "items": [
+        {
+          "where": "Pe apă, ca să nu se extindă",
+          "links": [
+            { "label": "Baraj absorbant", "href": "/produse#baraj-absorbant" },
+            { "label": "Baraj de reținere", "href": "/produse#baraj-de-retinere" }
+          ]
+        },
+        {
+          "where": "Pe apă, ca să fie recuperată",
+          "links": [
+            { "label": "PETROABS", "href": "/produse#petroabs" },
+            { "label": "HEGSORB", "href": "/produse#hegsorb" },
+            { "label": "Batiste", "href": "/produse#batiste" },
+            { "label": "Perne", "href": "/produse#perna" },
+            { "label": "Ciorap, la poluări mici", "href": "/produse#ciorap" }
+          ]
+        },
+        {
+          "where": "Pe sol",
+          "links": [
+            { "label": "PETROABS", "href": "/produse#petroabs" },
+            { "label": "Batiste", "href": "/produse#batiste" },
+            { "label": "Perne", "href": "/produse#perna" }
+          ]
+        },
+        {
+          "where": "La utilaje și în ateliere",
+          "links": [
+            { "label": "Ciorap", "href": "/produse#ciorap" },
+            { "label": "Perne", "href": "/produse#perna" },
+            { "label": "Batiste", "href": "/produse#batiste" },
+            { "label": "Lavete", "href": "/produse#lavete" },
+            { "label": "PETROABS", "href": "/produse#petroabs" }
+          ]
+        },
+        { "where": "În cămine de canalizare", "links": [{ "label": "Filtre", "href": "/produse#filtre" }] },
+        { "where": "Scurgeri de acizi", "links": [{ "label": "HEGACID", "href": "/produse#hegacid" }] }
+      ]
+    },
+    { "blockType": "products" }
+  ]
+}

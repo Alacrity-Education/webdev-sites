@@ -1,0 +1,23 @@
+{
+  "id": 7,
+  "_status": "published",
+  "slug": "galerie",
+  "title": "Galerie",
+  "meta": { "title": "Galerie foto", "description": "Fotografii Envirotech: baraje și materiale absorbante la lucru, toalete ecologice, lavoare, garduri mobile și vehicule." },
+  "hero": { "title": "Galerie", "lead": "[Produse și intervenții](/galerie#produse) sau [servicii și vehicule](/galerie#servicii)." },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "id": "produse",
+      "title": "Produse",
+      "images": [{ "$ref": "media/101" }, { "$ref": "media/102" }, { "$ref": "media/103" }, { "$ref": "media/104" }, { "$ref": "media/105" }, { "$ref": "media/106" }, { "$ref": "media/107" }, { "$ref": "media/108" }, { "$ref": "media/109" }, { "$ref": "media/110" }, { "$ref": "media/111" }, { "$ref": "media/112" }, { "$ref": "media/113" }]
+    },
+    {
+      "blockType": "gallery",
+      "id": "servicii",
+      "tone": "pale",
+      "title": "Servicii",
+      "images": [{ "$ref": "media/201" }, { "$ref": "media/202" }, { "$ref": "media/203" }, { "$ref": "media/204" }, { "$ref": "media/205" }, { "$ref": "media/206" }, { "$ref": "media/207" }, { "$ref": "media/208" }, { "$ref": "media/209" }, { "$ref": "media/210" }, { "$ref": "media/211" }, { "$ref": "media/212" }]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Serviciile Envirotech Constanța: reconstrucție ecologică, toalete ecologice, lavoare, pisoare, garduri mobile, evenimente, vidanjare, transport de apă potabilă."
+  },
+  "hero": {
+    "title": "Servicii de mediu, închirieri și transport cu cisterne",
+    "lead": "Alegeți serviciul sau sunați direct la numărul potrivit, de la sfârșitul paginii."
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "columns": 3,
+      "title": "Închirieri",
+      "items": [
+        { "title": "Toalete ecologice", "text": "Pentru parcuri, promenade, șantiere, festivaluri, spectacole și mitinguri, cu întreținere.", "href": "/servicii/inchirieri#toalete", "image": { "$ref": "media/209" } },
+        { "title": "Lavoare și pisoare", "text": "Lavoare mobile pentru câte 2 persoane și pisoare mobile pentru câte 4 persoane.", "href": "/servicii/inchirieri#lavoare", "image": { "$ref": "media/202" } },
+        { "title": "Garduri mobile și evenimente", "text": "Perimetru cu garduri și porți, toalete, lavoare, pisoare și apă potabilă.", "href": "/servicii/inchirieri#evenimente", "image": { "$ref": "media/211" } }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "tone": "pale",
+      "columns": 3,
+      "title": "Mediu și cisterne",
+      "items": [
+        { "title": "Vidanjare", "text": "Eliminarea deșeurilor și a apelor uzate, desfundarea rețelelor de canalizare.", "href": "/servicii/vidanjare-si-apa#vidanjare", "image": { "$ref": "media/204" } },
+        { "title": "Transport apă potabilă", "text": "Cisterne izoterme din inox alimentar, de 20–25 mc.", "href": "/servicii/vidanjare-si-apa#apa-potabila", "image": { "$ref": "media/306" } },
+        { "title": "Reconstrucție ecologică", "text": "Terenuri și cursuri de apă poluate cu produse petroliere, deșeuri periculoase, rezervoare.", "href": "/servicii/reconstructie-ecologica", "image": { "$ref": "media/112" } }
+      ]
+    }
+  ]
+}

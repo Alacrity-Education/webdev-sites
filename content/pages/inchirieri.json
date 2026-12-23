@@ -1,0 +1,80 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "servicii/inchirieri",
+  "title": "Toalete ecologice, garduri mobile și evenimente",
+  "meta": {
+    "title": "Închiriere toalete ecologice, lavoare, pisoare și garduri mobile",
+    "description": "Toalete ecologice, lavoare, pisoare și garduri mobile de închiriat pentru șantiere și evenimente. Envirotech, Constanța: 0729 994 604. Toalete în Galați: 0728 182 217."
+  },
+  "hero": {
+    "title": "Toalete ecologice, lavoare și garduri mobile de închiriat",
+    "lead": "Pentru șantiere, festivaluri, parcuri și promenade. Le aducem și le întreținem cu vehiculele noastre.",
+    "image": { "$ref": "media/205" },
+    "actions": [
+      { "label": "Sunați la 0729 994 604", "href": "tel:+40729994604" },
+      { "label": "Galați: 0728 182 217", "href": "tel:+40728182217" }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "feature",
+      "id": "toalete",
+      "tone": "pale",
+      "title": "Toalete ecologice",
+      "text": [
+        "Toaletele portabile sunt potrivite acolo unde nu există toalete fixe: parcuri, promenade, șantiere de construcții, festivaluri, spectacole în aer liber, mitinguri. Nu depind de rețeaua de apă și canalizare a orașului, economisesc apă și scutesc cheltuiala unor racordări costisitoare la conducte.",
+        "Le livrăm cu vehicule proprii, specializate, importate din Germania. Personalul este instruit în normele de sănătate din domeniu, iar obiectele sanitare sunt ținute în stare de funcționare pe toată durata închirierii."
+      ],
+      "list": [
+        "cabine importate din Germania, de la firma Thal, solid ancorate",
+        "ventilație interioară și suport pentru hârtie igienică",
+        "materiale rezistente la spălare și la dezinfectanți",
+        "soluții de dezinfectare biodegradabile, care nu afectează mediul"
+      ],
+      "after": [
+        "Opțional, cabinele pot avea sistem de autocurățire, rezervor de apă și produse dezinfectante și deodorizante.",
+        "Cabinele au avizul sanitar necesar. Îl puteți cere la telefon, odată cu oferta."
+      ],
+      "image": { "$ref": "media/201" }
+    },
+    {
+      "blockType": "feature",
+      "id": "lavoare",
+      "title": "Lavoare",
+      "text": [
+        "Lavoare mobile pentru campinguri, evenimente în aer liber și șantiere. Nu depind de rețeaua de apă și canalizare a orașului."
+      ],
+      "specs": [
+        ["Utilizare", "2 persoane în același timp"],
+        ["Dotare", "dispozitive pentru săpun, prosoape de hârtie și apă, coș de gunoi"]
+      ],
+      "image": { "$ref": "media/202" }
+    },
+    {
+      "blockType": "feature",
+      "id": "pisoare",
+      "tone": "pale",
+      "title": "Pisoare",
+      "text": [
+        "Pisoare mobile, ușor de manevrat, cu podea antiderapantă. La cerere le înconjurăm cu garduri mobile cu plasă de culoare închisă.",
+        "Pentru igienă, la 4 pisoare poate fi amplasat un lavoar."
+      ],
+      "specs": [["Utilizare", "4 persoane în același timp"]],
+      "image": { "$ref": "media/207" }
+    },
+    {
+      "blockType": "feature",
+      "id": "evenimente",
+      "title": "Garduri mobile și evenimente",
+      "text": ["Asigurăm suport logistic pentru organizarea evenimentelor:"],
+      "list": [
+        "delimitarea perimetrului cu garduri mobile și porți individuale de acces",
+        "amplasarea și întreținerea toaletelor ecologice, a lavoarelor și a pisoarelor",
+        "alimentarea rezervoarelor cu apă potabilă, cu cisterna"
+      ],
+      "actions": [{ "label": "Transport apă potabilă", "href": "/servicii/vidanjare-si-apa#apa-potabila" }],
+      "image": { "$ref": "media/211" }
+    }
+  ]
+}
