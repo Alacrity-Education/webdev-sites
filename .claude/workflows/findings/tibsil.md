@@ -20,23 +20,23 @@ The original has no dropdowns: a top bar and a grid "Produsele noastre" under it
 | Prezentare compoziției pereților | Avantaje > `/compozitia-peretilor` |
 | Politica de prelucrare a datelor, English, Facebook | external links in the footer |
 
-English is linked, not copied: its price list differs from the Romanian and Hungarian ones, which agree.
+English is linked, not copied.
 
-## Open placeholders
+## Questions for the company
 
-- The company's logo (we use our own sign and the name in text); photos of two pieces of furniture, Scaun Bella and Pat din lemn Bella.
-- Opening hours and whether visits are possible.
-- How long the promotion lasts and whether prices include VAT.
-- Usual delivery time, advance payment, warranty.
-- U values of the walls; sizes and prices of furniture, pergolas, terraces, attics and the saunas shown only in photos.
+- Can the company send its logo (we use our own sign and the name in text) and photos of Scaun Bella and Pat din lemn Bella?
+- What are the opening hours, and are visits possible?
+- How long does the promotion last, and do prices include VAT?
+- What are the usual delivery time, advance payment and warranty?
+- What are the U values of the walls, and the sizes and prices of furniture, pergolas, terraces, attics and the saunas shown in photos?
+- What are the areas of the Gordius and Ella houses? Gordius: 86 m² and 88 m²; Ella: 53 m² and 38 m². Both are shown, with a note.
+- Is the second fence model a fence or a gate?
+- What do the pairs of figures of hot tub model 2 (1800 / 600 mm) mean?
 
-## Differences between official pages
+## Choices
 
-- Gordius: 86 m² in Promoții, 88 m² in Modele case 3D. Ella: 53 and 38 m². Both are shown, with a note.
 - Building time: 3-4 weeks to the semi-finished stage (Avantaje), a few days or weeks for the wooden parts (De ce). Both are shown with their meaning.
-- Wood: "molid" and "brad" in Romanian, "fenyő" in Hungarian. We write "molid" and "fenyő".
-- The two fences are "Gard din lemn" in Romanian and "Fakapu" (gate) in Hungarian.
-- Hot tub model 2 has pairs of figures without explanation (1800 / 600 mm).
+- Wood: "molid" in Romanian, "fenyő" in Hungarian.
 
 ## For the next site
 
