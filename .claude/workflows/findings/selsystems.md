@@ -1,6 +1,6 @@
 # selsystems
 
-Source: https://selsystems.ro/ (Romanian only), read on 23 December 2026.
+Source: https://selsystems.ro/ (Romanian only).
 
 ## Original menu and where each item went
 
@@ -10,9 +10,9 @@ Source: https://selsystems.ro/ (Romanian only), read on 23 December 2026.
 | despre noi | `/despre-noi` |
 | servicii, 12 services | dropdown "Servicii": `/servicii`, one section for each, in the same order |
 | distributie produse, 11 categories | dropdown "Distribuție produse": `/produse`, one section for each, in the same order, 30 products |
-| suport clienti | `/suport-clienti`: service after installation, by phone and e-mail |
+| suport clienti | `/suport-clienti`: external link to the sign-in page of the clients' area on selsystems.ro, and service after installation |
 | referinte | `/referinte`, all 31 names, sorted into four groups |
-| cariere, with the list of jobs | `/cariere` |
+| cariere | `/cariere`: how to apply; jobs are added when the company confirms them |
 | contact | `/contact` |
 | Prelucrarea datelor cu caracter personal | linked from the footer |
 
@@ -25,14 +25,13 @@ The contact and job forms are replaced by phone and e-mail. The newsletter is no
 - Which products and prices apply now (`/produse`)?
 - What are the service conditions, response time and guarantee (`/suport-clienti`)?
 - What are the year and the installed system for each reference, and may all be named (`/referinte`)?
-- Which jobs are open now (`/cariere`)?
+- Which jobs are open now, with what requirements (`/cariere`)?
 - What are the opening hours (`/contact`)?
-- How many years of experience should be shown?
 
 ## Choices to confirm with the company
 
 - No prices: visitors are asked to phone for model, price and availability.
-- "Din 2002" is used instead of a number of years of experience.
+- The reference list and the product list carry the year 2007.
 - Technical data are copied as published, with diacritics added.
 - Two systems that are named only under "despre noi" (articles in shops, outdoor lighting) are at `/servicii#alte-sisteme`.
 
@@ -44,7 +43,7 @@ The contact and job forms are replaced by phone and e-mail. The newsletter is no
 
 ## For the next site
 
-- When a site has no large photo, one drawing of the company's equipment in the logo colours, plus small drawings in the same shapes for the catalogue, gives pictures to the whole site.
+- One large drawing of the company's equipment in the logo colours, plus small drawings in the same shapes for the catalogue, gives a site one consistent set of pictures.
 - `site-menu.css` fills two columns by rows. To read them downwards, set `grid-auto-flow: column` and a number of rows for each panel (`globals.css`, `.sm-panel[data-long]`).
 - The gate slides open once in 3.4 s; screenshots taken earlier show it half closed. It stands open with reduced motion.
 - `content/globals/catalog.json` feeds both the front page and `/produse`.
