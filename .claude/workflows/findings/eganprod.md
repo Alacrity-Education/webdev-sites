@@ -26,17 +26,18 @@ The home page is new: products, factory, species, source of the snails, contact.
 - Of the nutrition text, only the sentence about composition is kept, attributed to the company. Statements about illnesses are left out.
 - The company describes a quality system based on HACCP. No certificate is published, so the pages never say "certified".
 
-## Where the language versions differ
+## One value per fact, the same in all three languages
 
-| Subject | Romanian and English | French | Shown here |
-| --- | --- | --- | --- |
-| Meat produced | more than 300 t | close to 300 t | more than 300 t, difference stated on the French pages |
-| National ranking | 6th place | ranked 6 times | 6th place, difference stated on the French page |
-| Sorting of meat | by size | by weight | both, on the French page |
-| Storage after freezing | in the freezer | at -18 °C | both |
-| Experience | RO: over 14 years; EN: 14 years | over 14 years | over 14 years, difference stated on the English home and about pages |
-| Name of Helix aspersa | RO: "melcul roman"; EN: "Romanian snail" | petit gris, "escargot roman" | each language's own name |
-| Areas where no snails are bought | RO: polluted; EN: "rainy" | polluted | polluted, in all three languages |
+Meat more than 300 t, shells 100 t, more than 14 years, 6th place: only on the about page, "according to the company".
+Meat is sorted by size, frozen at -22 °C for at least 8 hours and stored at -18 °C. Pages never refer to another language's page.
+Each language uses its own name for Helix aspersa.
+
+## Questions for the firm
+
+- How much meat and how many shells are produced, and in which period?
+- How many years of experience, and since which year?
+- What does the ranking say, and for which year?
+- Is the meat sorted by size or by weight? What is the storage temperature?
 
 ## Open placeholders
 
@@ -44,7 +45,6 @@ The home page is new: products, factory, species, source of the snails, contact.
 - Size grades, shelf life, documents that come with the goods, packing of the snail foam.
 - Certificates and veterinary approvals with dates, tax number, Trade Register number, founding year, year of the ranking.
 - Working hours, sales contact, places, season and prices for live snails.
-- The production figures have no date on the source; the pages say so and ask readers to check with the company.
 
 ## For the next site
 
