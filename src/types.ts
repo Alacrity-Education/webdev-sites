@@ -30,7 +30,7 @@ export type Company = {
   email: string
   map: string
 }
-export type Person = { name: string; role: string; phone: string; offers: string; photo?: Media }
+export type Person = { name: string; role: string; phone: string; offers?: string; photo?: Media }
 export type Category = { key: string; slug: string; label: string; image: Media }
 
 /** v: for sale (de vânzare), i: to let (de închiriat). */

@@ -211,9 +211,11 @@ const Team = async (s: Base) => (
             <a className="phone" href={tel(p.phone)}>
               {tight(p.phone)}
             </a>
-            <A href={p.offers}>
-              Oferte<span className="sr"> {p.name}</span>
-            </A>
+            {p.offers && (
+              <A href={p.offers}>
+                Oferte<span className="sr"> {p.name}</span>
+              </A>
+            )}
           </div>
         </li>
       ))}
