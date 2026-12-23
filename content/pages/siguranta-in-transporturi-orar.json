@@ -1,0 +1,42 @@
+{
+  "id": 4,
+  "slug": "siguranta-in-transporturi/orar",
+  "title": "Orar pentru siguranța transporturilor",
+  "_status": "published",
+  "hero": {
+    "title": "Orar pentru siguranța transporturilor",
+    "lead": "Sunați înainte de a veni, la [{{contact.phone}}](tel:0259415120), ca să confirmați ora."
+  },
+  "layout": [
+    {
+      "blockType": "day",
+      "only": [
+        "probe",
+        "paraclinice",
+        "acte-transport",
+        "comisia"
+      ]
+    },
+    {
+      "blockType": "list",
+      "tone": "pale",
+      "title": "Specialitățile comisiei",
+      "short": true,
+      "text": [
+        "Comisia de examinare medicală a personalului cu atribuții în siguranța transporturilor."
+      ],
+      "items": [
+        "Medicină internă",
+        "Chirurgie generală",
+        "Oftalmologie",
+        "O.R.L.",
+        "Neurologie",
+        "Psihiatrie"
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Orar, siguranța transporturilor",
+    "description": "Orarul comisiei medicale pentru siguranța transporturilor de la Artimed Oradea, al recoltării și al eliberării documentelor."
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": 6,
+  "slug": "servicii",
+  "title": "Servicii",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii",
+    "lead": "Examinări medicale, consultații de specialitate, cursuri de igienă și consultanță."
+  },
+  "layout": [
+    {
+      "blockType": "services",
+      "items": [
+        {
+          "id": "medicina-muncii",
+          "title": "Medicina muncii",
+          "text": "Pentru angajați, la policlinică sau, la cerere, la sediul firmei.",
+          "items": [
+            "Examene la angajare, de adaptare și la reluarea activității",
+            "Examen medical periodic"
+          ],
+          "link": {
+            "label": "Medicina muncii pentru firme",
+            "href": "/medicina-muncii"
+          }
+        },
+        {
+          "id": "siguranta-transporturilor",
+          "title": "Siguranța transporturilor",
+          "text": "Avizul pentru șoferi profesioniști și alte categorii: taxi, vatmani și altele.",
+          "link": {
+            "label": "Cum obțineți avizul",
+            "href": "/siguranta-in-transporturi"
+          }
+        },
+        {
+          "id": "permis-auto",
+          "title": "Permis auto",
+          "items": [
+            "Fișa medicală pentru obținerea permisului de conducere",
+            "Examene pentru șoferi amatori și profesioniști",
+            "Examene pentru deținătorii de permis profesionist, categoriile C, D și E, cu responsabilități în siguranța circulației și a navigației"
+          ]
+        },
+        {
+          "id": "paza",
+          "title": "Agenți de pază, permis de portarmă, adeverințe",
+          "text": "Întrebați la telefon ce acte aduceți.",
+          "items": [
+            "Aviz medical pentru agenți de pază",
+            "Aviz medical pentru permisul de portarmă",
+            "Adeverințe: șomaj, examene"
+          ]
+        },
+        {
+          "id": "carnet-de-sanatate",
+          "title": "Carnet de sănătate",
+          "text": "Examen medical periodic pentru toți lucrătorii din unitățile de producție, distribuție și desfacere a produselor alimentare.",
+          "items": [
+            "Examen clinic",
+            "Analize de laborator: coprobacteriologic, coproparazitologic, RBW"
+          ]
+        },
+        {
+          "id": "consultatii",
+          "title": "Consultații de specialitate",
+          "items": [
+            "Analize de laborator",
+            "Medicină internă",
+            "O.R.L.",
+            "Psihiatrie",
+            "Neurologie",
+            "Alte activități de asistență medicală curativă ambulatorie"
+          ]
+        },
+        {
+          "id": "cursuri",
+          "title": "Cursuri de igienă",
+          "text": "Instruirea personalului privind însușirea noțiunilor fundamentale de igienă. Informații și înscrieri la secretariat, de luni până vineri, între 8:00 și 16:00.",
+          "link": {
+            "label": "Secretariat",
+            "href": "/secretariat"
+          }
+        },
+        {
+          "id": "consultanta",
+          "title": "Consultanță medicală",
+          "items": [
+            "Introducerea și aplicarea sistemului H.A.C.C.P. în unitățile care produc, distribuie sau vând produse alimentare",
+            "Auditul implementării sistemului H.A.C.C.P.",
+            "Consultații de igienă și întocmire de documentații",
+            "Studii privind impactul asupra stării de sănătate",
+            "Managementul și gestiunea serviciilor medicale și ale activităților conexe",
+            "Epidemiologie și vaccinologie",
+            "Educație pentru sănătate și promovarea sănătății",
+            "Consiliere în domeniul medical",
+            "Sociologie și statistică (biostatistică)"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "id": "tarife",
+      "text": "tarifele examinărilor. Până atunci, întrebați la [{{contact.phone}}](tel:0259415120)."
+    }
+  ],
+  "meta": {
+    "description": "Serviciile Policlinicii Artimed din Oradea: medicina muncii, aviz pentru transporturi, permis auto, agenți de pază, carnet de sănătate, consultații, cursuri de igienă, H.A.C.C.P."
+  }
+}

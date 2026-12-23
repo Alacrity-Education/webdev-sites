@@ -1,0 +1,47 @@
+{
+  "id": 9,
+  "slug": "orar",
+  "title": "Orar",
+  "_status": "published",
+  "hero": {
+    "title": "Orar",
+    "lead": "Numerele de ordine se dau de la ora 8:00. Sunați înainte de a veni, la [{{contact.phone}}](tel:0259415120), ca să confirmați ora."
+  },
+  "layout": [
+    {
+      "blockType": "day",
+      "id": "medicina-muncii",
+      "title": "Medicina muncii, analize și permis auto",
+      "only": [
+        "probe",
+        "munca",
+        "auto"
+      ]
+    },
+    {
+      "blockType": "day",
+      "id": "transporturi",
+      "tone": "pale",
+      "title": "Siguranța transporturilor",
+      "only": [
+        "probe",
+        "paraclinice",
+        "acte-transport",
+        "comisia"
+      ]
+    },
+    {
+      "blockType": "day",
+      "id": "secretariat",
+      "title": "Secretariat",
+      "only": [
+        "programari",
+        "acte",
+        "cursuri"
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Orarul Policlinicii Artimed din Oradea: recoltare, medicina muncii, fișa medicală auto, comisia pentru siguranța transporturilor, secretariat."
+  }
+}
