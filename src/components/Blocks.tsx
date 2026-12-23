@@ -194,6 +194,12 @@ const Contact = async (p: Common) => {
           </dd>
         </div>
         <div>
+          <dt>{ui.marketing}</dt>
+          <dd>
+            <a href={tel(c.marketing)}>{tight(c.marketing)}</a>
+          </dd>
+        </div>
+        <div>
           <dt>{ui.email}</dt>
           <dd>
             <a href={`mailto:${c.email}`}>{c.email}</a>

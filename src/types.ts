@@ -47,11 +47,11 @@ export type Site = {
   menuStrings: { nav: string; open: string; close: string; external: string }
   other: { label: string; short: string; aria: string }
   ui: Record<
-    | 'skip' | 'home' | 'homeAria' | 'call' | 'phone' | 'email' | 'fax' | 'address' | 'map' | 'toFill' | 'pages'
+    | 'skip' | 'home' | 'homeAria' | 'call' | 'phone' | 'email' | 'marketing' | 'fax' | 'address' | 'map' | 'toFill' | 'pages'
     | 'level' | 'usable' | 'rentable' | 'parking' | 'spaces' | 'terrace' | 'also' | 'technical' | 'toilets' | 'plan'
     | 'enlarge' | 'fullSize' | 'previous' | 'next' | 'closeViewer' | 'of' | 'levels' | 'mapAlt' | 'external',
     string
   >
   notice: string
 }
-export type Company = { name: string; street: Text; city: Text; phone: string; fax: string; email: string; map: string }
+export type Company = { name: string; street: Text; city: Text; phone: string; marketing: string; fax: string; email: string; map: string }
