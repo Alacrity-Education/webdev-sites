@@ -9,9 +9,8 @@ export const company = {
   serviceMail: 'service@auto-dom.ro',
   /** Telephone and fax of the workshop */
   desk: phone('0265 413 561'),
-  chief: { name: 'Szabo Csaba', phone: phone('0744 502 562'), mail: 'csaba@auto-dom.ro' },
+  chief: { phone: phone('0744 502 562') },
   office: phone('0265 412 833'),
   accountsMail: 'contabilitate@auto-dom.ro',
-  manager: { name: 'Domocos Ioan', mail: 'domokos@auto-dom.ro' },
   map: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Strada Plopilor 19, Luduș, Mureș'),
 }

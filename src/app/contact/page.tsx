@@ -41,17 +41,12 @@ export default function Contact() {
 
       <section className="tint">
         <div className="wrap block">
-          <h2>Persoane și birouri</h2>
+          <h2>Birouri</h2>
           <div className="people">
             <div>
-              <h3>Șef service</h3>
-              <p>{company.chief.name}</p>
-              <p>
+              <h3>Șef service</h3>              <p>
                 <Tel to={company.chief.phone} />
-                <br />
-                <Tel to={company.desk} />
-                <br />
-                <Mail to={company.chief.mail} />
+                <br />                <Tel to={company.desk} />
               </p>
             </div>
             <div>
@@ -63,12 +58,7 @@ export default function Contact() {
               </p>
             </div>
             <div>
-              <h3>Administrator</h3>
-              <p>{company.manager.name}</p>
-              <p>
-                <Tel to={company.office} />
-                <br />
-                <Mail to={company.manager.mail} />
+              <h3>Administrator</h3>              <p>                <Tel to={company.office} />
               </p>
             </div>
           </div>

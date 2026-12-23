@@ -1,5 +1,5 @@
 import React from 'react'
-import { Missing, PageHead, Photo, Tel } from '@/components/Bits'
+import { Missing, NoPhone, PageHead, Photo, Tel } from '@/components/Bits'
 import { company } from '@/site/company'
 import { pageMeta } from '@/site/meta'
 
@@ -56,7 +56,8 @@ export default function Services() {
           <p>
             Partenerii noștri pentru asigurări sunt pe pagina <a href="/parteneri">Parteneri</a>.
           </p>
-          <Missing>telefonul și orele pentru tractare, condițiile de închiriere a mașinilor.</Missing>
+          <NoPhone of="tractare și rent a car" />
+          <Missing>orele pentru tractare și condițiile de închiriere a mașinilor.</Missing>
         </div>
         <Photo name="platforma" />
       </section>

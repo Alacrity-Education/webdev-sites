@@ -1,5 +1,5 @@
 import React from 'react'
-import { Address, Hours, Photo, Tel } from '@/components/Bits'
+import { Address, Hours, NoPhone, Photo, Tel } from '@/components/Bits'
 import { company } from '@/site/company'
 
 export default function Home() {
@@ -70,9 +70,9 @@ export default function Home() {
         <div>
           <h2>Dacă mașina nu mai merge</h2>
           <p>
-            Oferim depanare și tractare auto, precum și mașini de închiriat (rent a car). Sunați la{' '}
-            <Tel to={company.service} />.
+            Oferim depanare și tractare auto, precum și mașini de închiriat (rent a car).
           </p>
+          <NoPhone of="tractare și rent a car" />
           <p>Ne ocupăm și de medierea reparațiilor cu asigurări.</p>
           <p>
             <a href="/servicii#tractare">Tractare, rent a car și asigurări</a>

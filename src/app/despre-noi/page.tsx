@@ -1,6 +1,5 @@
 import React from 'react'
-import { Missing, PageHead, Photo, Tel } from '@/components/Bits'
-import { company } from '@/site/company'
+import { Missing, NoPhone, PageHead, Photo } from '@/components/Bits'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -58,11 +57,8 @@ export default function About() {
           <p>
             Aveți la dispoziție un spațiu de așteptare și un restaurant cu terasă. Pentru cei care rămân peste noapte există
             căsuțe de camping.
-          </p>
-          <p>
-            Pentru locuri și cazare, sunați înainte: <Tel to={company.desk} />.
-          </p>
-          <Missing>numele, programul și telefonul restaurantului și ale campingului.</Missing>
+          </p>          <NoPhone of="restaurant și cazare" />
+          <Missing>numele și programul restaurantului și ale campingului.</Missing>
         </div>
         <Photo name="terasa" />
       </section>

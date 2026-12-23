@@ -32,6 +32,13 @@ export const Missing = ({ children }: { children: React.ReactNode }) => (
   </p>
 )
 
+/** A phone number the firm has yet to give for a service. */
+export const NoPhone = ({ of }: { of: string }) => (
+  <p className="missing">
+    <strong>Telefon:</strong> de completat ({of})
+  </p>
+)
+
 export const Address = () => (
   <address>
     <span className="nb">Str. Plopilor nr. 19</span>, Luduș, <span className="nb">jud. Mureș</span>
