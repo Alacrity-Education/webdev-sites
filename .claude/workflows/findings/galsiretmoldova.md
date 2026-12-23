@@ -11,7 +11,7 @@ and `pns.galsiretmoldova.ro` (2023–2027, the current one). robots.txt allows r
 | Informare: Întâlniri de animare, Alte tipuri de întâlniri | `/intalniri-de-animare` |
 | Informare: Activități de organizare și co-organizare, Instruirea angajaților și bune practici | `/activitati` |
 | Informare: Raport anual de activitate | `/rapoarte-de-activitate` |
-| Informare: Alte informări (no entries), Noutăți | `/informare` |
+| Informare: Alte informări, Noutăți | `/informare` |
 | Strategie: Strategia, Evaluarea, Implicarea comunităților | `/strategia` and its sections |
 | Strategie: Organizarea, Echipa GAL, Decizii | own pages |
 | Planul de finanțare: planul, evaluare și selecție, conflicte de interese | group in Strategie: `/planul-de-finantare`, `/evaluare-si-selectie` |
@@ -20,22 +20,19 @@ and `pns.galsiretmoldova.ro` (2023–2027, the current one). robots.txt allows r
 | Main site 2014–2020: strategie, apeluri, rapoarte, proiecte, informări, QR4ALL | `/arhiva`, links to the official pages |
 | Punți peste 7 sate, gal.afir.ro | external links in Arhivă and Sesiuni |
 | Contact | the yellow button |
-| Main site items without entries on 22.12.2026: Media, Galerie, Prezentare proiect cooperare, Programul de achiziții (under Proiecte), SM 19.3 QR4ALL | no page of their own; QR4ALL points to the project's activity posts |
+| Main site items: Media, Galerie, Prezentare proiect cooperare, Programul de achiziții (under Proiecte), SM 19.3 QR4ALL | no page of their own; QR4ALL points to the project's activity posts |
 
-## Open placeholders ("De completat")
+## Questions for the association ("De completat")
 
-- working days (only the hours are published)
-- meeting calendar and call calendar for 2027
-- evaluation plan and report for the 2023–2027 strategy
-- evaluation procedure and conflict-of-interest rules for 2023–2027 as separate documents
-- launch dates for L708 and FSE1 (calendar: quarter IV 2026)
-- final selection reports for L805 and L809, September 2026 calls
-
-## Where official pages differ (newest used)
-
-- office hours: 8–12 on the current site, 12–16 on the older one
-- share of women and young partners: 27,59% in the page text, 31,03% in the PDF
-- area: 359,09 km² in the strategy, 33.928 ha elsewhere
+- working days?
+- meeting calendar and call calendar for 2027?
+- evaluation plan and report for the 2023–2027 strategy?
+- evaluation procedure and conflict-of-interest rules for 2023–2027?
+- launch dates for L708 and FSE1 (calendar: quarter IV 2026)?
+- final selection reports for L805 and L809, September 2026 calls?
+- office hours: 8–12 or 12–16?
+- share of women and young partners: 27,59% or 31,03%?
+- area: 359,09 km² or 33.928 ha?
 
 ## For the next site
 
@@ -53,7 +50,7 @@ and `pns.galsiretmoldova.ro` (2023–2027, the current one). robots.txt allows r
 
 ## Fixes after the independent check, 22 December 2026
 
-- Office hours: 8:00–12:00 on the 2023–2027 site, 12:00–16:00 on the 2014–2020 site. `/contact` says so (`hoursNote`).
-- Area: 359,09 km² is also the sum of the seven communes. The same official page gives 33.928 ha in its chapter on farmland. Both are on `/teritoriul-gal`.
-- Young people and women among the partners: 27,59% on the page and on page 1 of the PDF, 31,03% in the table on page 4 of the same PDF. Both are on `/componenta-parteneriatului`.
+- Office hours: `/contact` shows both 8:00–12:00 and 12:00–16:00 (`hoursNote`).
+- Area: 359,09 km² is the sum of the seven communes; it and 33.928 ha are both on `/teritoriul-gal`.
+- Young people and women among the partners: both percentages are on `/componenta-parteneriatului`.
 - The home page names the financing plan and the annual report behind its figures.
