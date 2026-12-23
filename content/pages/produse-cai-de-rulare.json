@@ -1,0 +1,133 @@
+{
+  "id": 6,
+  "_status": "published",
+  "slug": "produse/cai-de-rulare",
+  "title": "Căi de rulare",
+  "meta": {
+    "description": "Șine de rulare KSA45 până la KSA120 și sisteme de fixare elastică a căilor de rulare, de la MICRO 92."
+  },
+  "hero": {
+    "title": "Căi de rulare",
+    "crumbs": [
+      {
+        "label": "Produse",
+        "href": "/produse"
+      }
+    ],
+    "view": "rulare",
+    "lead": "Șine de rulare și sisteme de fixare elastică: brida ține șina și permite reglajul lateral.",
+    "actions": [
+      {
+        "label": "Cereți ofertă prin e-mail",
+        "href": "mailto:office@micro92.ro?subject=Cerere%20de%20ofert%C4%83%3A%20c%C4%83i%20de%20rulare"
+      },
+      {
+        "label": "Sunați: 021 260 03 28",
+        "href": "tel:+40212600328"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "rails",
+      "title": "Șine de rulare",
+      "intro": [
+        "Șase profile, de la KSA45 la KSA120, desenate la aceeași scară. Cotele sunt în milimetri."
+      ],
+      "items": [
+        {
+          "name": "KSA45",
+          "head": 45,
+          "web": 24,
+          "height": 55,
+          "foot": 54,
+          "base": 125
+        },
+        {
+          "name": "KSA55",
+          "head": 55,
+          "web": 31,
+          "height": 65,
+          "foot": 66,
+          "base": 150
+        },
+        {
+          "name": "KSA65",
+          "head": 65,
+          "web": 38,
+          "height": 75,
+          "foot": 78,
+          "base": 175
+        },
+        {
+          "name": "KSA75",
+          "head": 75,
+          "web": 45,
+          "height": 85,
+          "foot": 90,
+          "base": 200
+        },
+        {
+          "name": "KSA100",
+          "head": 100,
+          "web": 60,
+          "height": 95,
+          "foot": 100,
+          "base": 200
+        },
+        {
+          "name": "KSA120",
+          "head": 120,
+          "web": 72,
+          "height": 105,
+          "foot": 120,
+          "base": 220
+        }
+      ],
+      "actions": [
+        {
+          "label": "Tabelul cu toate cotele",
+          "href": "/produse/sine-de-rulare"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Sisteme de fixare elastică",
+      "tone": "pale",
+      "text": [
+        "Unsprezece bride, pentru șine cu secțiune mică până la foarte mare, cu reglaj lateral de până la 20 mm, și covorul MARK VII pentru sub șină."
+      ],
+      "actions": [
+        {
+          "label": "Vedeți bridele",
+          "href": "/produse/bride"
+        }
+      ]
+    },
+    {
+      "blockType": "photos",
+      "title": "Imagini",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/17"
+          },
+          "caption": "Șină prinsă cu bride pe fundație"
+        },
+        {
+          "image": {
+            "$ref": "media/16"
+          },
+          "caption": "Șină în pardoseală, între rafturi"
+        },
+        {
+          "image": {
+            "$ref": "media/15"
+          },
+          "caption": "Capătul unei căi de rulare în aer liber"
+        }
+      ]
+    }
+  ]
+}

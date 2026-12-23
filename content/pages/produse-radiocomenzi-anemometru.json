@@ -1,0 +1,189 @@
+{
+  "id": 16,
+  "_status": "published",
+  "slug": "produse/radiocomenzi/anemometru",
+  "title": "Anemometru",
+  "meta": {
+    "description": "Indicator anemometric Itowa pentru macarale: senzor optic 0–30 m/s, avertizare la 50 km/h și alarmă la 70 km/h."
+  },
+  "hero": {
+    "title": "Anemometru",
+    "crumbs": [
+      {
+        "label": "Produse",
+        "href": "/produse"
+      },
+      {
+        "label": "Radiocomenzi și anemometre",
+        "href": "/produse/radiocomenzi"
+      }
+    ],
+    "image": {
+      "$ref": "media/7"
+    },
+    "lead": "Indicator anemometric pentru macarale: avertizează la 50 km/h și dă alarma la 70 km/h.",
+    "actions": [
+      {
+        "label": "Cereți ofertă prin e-mail",
+        "href": "mailto:office@micro92.ro?subject=Cerere%20de%20ofert%C4%83%3A%20Itowa%20Anemometru"
+      },
+      {
+        "label": "Sunați: 021 260 03 28",
+        "href": "tel:+40212600328"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Descriere",
+      "text": [
+        "Când vântul ajunge la 50 km/h, pornește un semnal luminos galben și unul sonor intermitent. La 70 km/h, semnalul luminos este roșu, iar cel sonor este continuu.",
+        "Se montează cu șuruburi, cleme sau magneți permanenți. Suportă căderi de tensiune de până la 15 secunde.",
+        "Se pot ajusta funcția „auto-test” și pragurile de viteză sub 50 și 70 km/h, se poate reseta echipamentul la detectarea vitezei maxime sau se poate anula semnalul sonor. Poate avea senzor extern și ieșire RS485 pentru display, înregistrator și alte periferice.",
+        "Este realizat conform prevederilor „MIE-AEM-2” din reglementările privind instalațiile de ridicat."
+      ]
+    },
+    {
+      "blockType": "specs",
+      "title": "Date tehnice, fișa Itowa",
+      "intro": [
+        "Producătorul poate schimba datele. Cereți fișa actuală înainte de comandă."
+      ],
+      "tone": "pale",
+      "groups": [
+        {
+          "title": "Indicator anemometric",
+          "rows": [
+            [
+              "Senzor",
+              "principiu de măsurare optic\ndomeniu de măsurare 0-30 m/s (0-108 km/h)\nrezoluție 0,06 m/s"
+            ],
+            [
+              "Semnal sonor",
+              "ton dual, 110 dB"
+            ],
+            [
+              "Semnal luminos",
+              "LED-uri cu luminozitate mare\ntriunghi galben de avertizare (55 candele)\ncerc roșu de alarmă (98 candele)"
+            ],
+            [
+              "Frecvență",
+              "pulsează cu 1 Hz (60 de ori pe minut)"
+            ],
+            [
+              "Tensiune de alimentare",
+              "48/115/230/400 Vca, 10 VA"
+            ],
+            [
+              "Temperatura de funcționare",
+              "-20 la +60 °C"
+            ],
+            [
+              "Grad de protecție",
+              "IP 65"
+            ],
+            [
+              "Dimensiuni",
+              "306 x 226 x 170 mm"
+            ],
+            [
+              "Fixare",
+              "plăci din oțel de 4 mm"
+            ],
+            [
+              "Masă",
+              "2,5 kg (cu suport standard)"
+            ],
+            [
+              "Facilități opționale",
+              "fixare cu magneți\nsenzor extern\nieșire RS485\n2 relee de ieșire cu contacte comutabile\nconfigurare praguri de viteză\nsenzor metalic sau senzor încălzit"
+            ]
+          ]
+        },
+        {
+          "title": "Înregistrator de evenimente",
+          "rows": [
+            [
+              "Ieșiri",
+              "3 relee comutabile, 0,6 A-125 Vca (>50 km/h, >70 km/h, indicator „memorie plină”)"
+            ],
+            [
+              "Afișaj LED",
+              ">50 km/h, >70 km/h"
+            ],
+            [
+              "Afișaj LCD",
+              "data, ora, viteza instantanee în km/h\nmesaje de eroare (2x16 caractere)"
+            ],
+            [
+              "Intrări",
+              "8 intrări digitale prin optocuploare\n1 intrare RS485"
+            ],
+            [
+              "Memorie",
+              "64 Mb plug-in, capacitate estimată pentru 10 ani (la 200 de citiri pe zi)"
+            ],
+            [
+              "Alimentare",
+              "48/115/230 Vca"
+            ],
+            [
+              "Temperatura de lucru",
+              "-20 la +60 °C"
+            ],
+            [
+              "Dimensiuni",
+              "160 x 125 x 100 mm"
+            ],
+            [
+              "Montaj și software",
+              "șină DIN\ndriver și software\nmanagement software (database)"
+            ]
+          ]
+        },
+        {
+          "title": "Afișaj",
+          "rows": [
+            [
+              "Ieșiri",
+              "2 relee comutabile, 0,6 A-125 Vca (>50 km/h, >70 km/h)"
+            ],
+            [
+              "Afișaj",
+              "viteza instantanee (până la 250 km/h), comunicație sau mesaje de eroare"
+            ],
+            [
+              "Afișaj LCD",
+              ">50 km/h „Avertizare”; >70 km/h „Alarmă”"
+            ],
+            [
+              "Intrări anemometru",
+              "RS485; mai multe unități pot fi conectate în paralel"
+            ],
+            [
+              "Alimentare",
+              "48/115/230 Vca"
+            ],
+            [
+              "Temperatura de lucru",
+              "-20 la +60 °C"
+            ],
+            [
+              "Dimensiuni",
+              "53 x 93 x 70 mm"
+            ],
+            [
+              "Montaj",
+              "șină DIN (grad de protecție IP20)"
+            ],
+            [
+              "Modificarea gradului de protecție",
+              "IP66 prin montarea unei cutii (130 x 130 x 75 mm)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

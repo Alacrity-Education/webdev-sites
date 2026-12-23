@@ -1,0 +1,193 @@
+{
+  "id": 13,
+  "_status": "published",
+  "slug": "produse/radiocomenzi/beton",
+  "title": "BETON",
+  "meta": {
+    "description": "Radiocomanda Itowa BETON pentru pompe de beton: joystick-uri, 13 sau 21 de comenzi, distanță de operare 200 m."
+  },
+  "hero": {
+    "title": "BETON",
+    "crumbs": [
+      {
+        "label": "Produse",
+        "href": "/produse"
+      },
+      {
+        "label": "Radiocomenzi și anemometre",
+        "href": "/produse/radiocomenzi"
+      }
+    ],
+    "image": {
+      "$ref": "media/4"
+    },
+    "lead": "Radiocomandă concepută special pentru controlul pompelor de beton.",
+    "actions": [
+      {
+        "label": "Cereți ofertă prin e-mail",
+        "href": "mailto:office@micro92.ro?subject=Cerere%20de%20ofert%C4%83%3A%20Itowa%20BETON"
+      },
+      {
+        "label": "Sunați: 021 260 03 28",
+        "href": "tel:+40212600328"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Descriere",
+      "text": [
+        "Se poate folosi la pompe cu control digital sau analogic, cu control proporțional, și la cele electro-hidraulice. Operatorul pompei poate sta în poziția cu cea mai bună vizibilitate.",
+        "Este disponibilă cu joystick-uri cu 2 sau 3 axe duale, digitale, cu o singură treaptă. Există și versiunea analogică, pentru comenzi proporționale. Se pot adăuga butoane fără reținere și butoane basculante cu sau fără reținere.",
+        "Receptorul poate avea și un display LCD care afișează starea sistemului, precum și un port RS-485 pentru conectarea la PLC-uri, roboți, convertizoare de frecvență sau alte echipamente cu port serial.",
+        "Modelul include schimbarea automată a frecvenței de lucru."
+      ]
+    },
+    {
+      "blockType": "specs",
+      "title": "Date tehnice, fișa Itowa",
+      "intro": [
+        "Producătorul poate schimba datele. Cereți fișa actuală înainte de comandă."
+      ],
+      "tone": "pale",
+      "groups": [
+        {
+          "title": "Date generale",
+          "rows": [
+            [
+              "Număr de comenzi",
+              "13/21 + start, stop, hupă"
+            ],
+            [
+              "Timp de răspuns",
+              "<50 ms"
+            ],
+            [
+              "Timp activ de răspuns avarie",
+              "<50 ms"
+            ],
+            [
+              "Timp pasiv de răspuns avarie",
+              "1.900 ms"
+            ],
+            [
+              "Distanță de operare",
+              "200 m"
+            ]
+          ]
+        },
+        {
+          "title": "Emițător",
+          "rows": [
+            [
+              "Frecvența de lucru",
+              "UHF 433,050–434,775 MHz"
+            ],
+            [
+              "Ecart canale",
+              "25 kHz"
+            ],
+            [
+              "Modulație",
+              "FM"
+            ],
+            [
+              "Putere în antenă",
+              "10 mW erp"
+            ],
+            [
+              "Cheie de codare",
+              "FFSK"
+            ],
+            [
+              "Putere absorbită la transmitere",
+              "80 mA"
+            ],
+            [
+              "Putere absorbită în standby",
+              "<800 microA"
+            ],
+            [
+              "Timp de lucru (la 20 °C)",
+              "11 ore + 30 min pe „low battery”"
+            ],
+            [
+              "Tip baterie și capacitate",
+              "Ni-MH 7,2 V; 1.500 mA"
+            ],
+            [
+              "Masă baterie",
+              "200 g"
+            ],
+            [
+              "Temperatura de lucru",
+              "-10 la +55 °C"
+            ],
+            [
+              "Material carcasă",
+              "poliamidă 6-6 armată cu fibră de sticlă"
+            ],
+            [
+              "Masă emițător",
+              "1,8 kg"
+            ],
+            [
+              "Grad de protecție",
+              "IP 65"
+            ],
+            [
+              "Comenzi de operare",
+              "2 joystick-uri dual-axis proporționale și analogice fără trepte sau digitale cu max. 6 trepte (posibil și combinații)"
+            ],
+            [
+              "LED-uri indicatoare",
+              "1 indicator semnal + 1 indicator baterie"
+            ]
+          ]
+        },
+        {
+          "title": "Receptor",
+          "rows": [
+            [
+              "Sensibilitate RF",
+              "0,3 microV la 12 dB S/N"
+            ],
+            [
+              "Ieșire",
+              "digitală prin relee de 5 A la 30 Vcc sau 5 A la 250 Vca, cu sarcină rezistivă\ncomunicație serială RS-485\nanalogică, bipolară: 0-5 V; +/-5 V; 0-10 V; +/-10 V\nanalogică, unipolară: 2/4/6 V; 3/6/9 V; 6/12/18 V"
+            ],
+            [
+              "Tensiune de alimentare",
+              "24 / 12 Vcc; 48 / 115 / 230 Vca"
+            ],
+            [
+              "Afișaj",
+              "LCD, matrice de 2x16"
+            ],
+            [
+              "Consum",
+              "16 relee: 1,5 A la 24 Vcc\n32 relee: 1,8 A la 24 Vcc"
+            ],
+            [
+              "Material carcasă",
+              "poliamidă 6-6 armată 30% cu fibră de sticlă"
+            ],
+            [
+              "Dimensiuni",
+              "16 relee: 255 x 200 x 95 mm\n32 relee: 315 x 235 x 120 mm"
+            ],
+            [
+              "Masă",
+              "2,8 kg"
+            ],
+            [
+              "Grad de protecție",
+              "IP 65"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
