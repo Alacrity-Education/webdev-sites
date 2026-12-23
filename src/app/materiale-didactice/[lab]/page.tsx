@@ -33,7 +33,7 @@ export default async function LabPage({ params }: Args) {
           <Buttons
             actions={[
               { label: 'Cereți o ofertă', href: '/comanda' },
-              ...(l.docs[0] ? [{ label: 'Deschideți catalogul', href: l.docs[0].href }] : []),
+              ...(l.docs[0] ? [{ label: /^Catalog/.test(l.docs[0].label) ? 'Deschideți catalogul' : 'Deschideți oferta', href: l.docs[0].href }] : []),
             ]}
           />
         </div>

@@ -24,7 +24,10 @@ export default function Materials() {
           <ul>
             <li>
               <A href="/christiani">Produse Christiani pe domenii</A>
-              <p>Mecanică, mecatronică, automatizări, auto, energii regenerabile, universitar și academie, pe site-ul producătorului.</p>
+              <p>
+                Mecanică, mecatronică, automatizări, auto, energii regenerabile, universitar și academie, pe{' '}
+                <span className="nowrap">site-ul</span> producătorului.
+              </p>
             </li>
             <li>
               <A href="/comanda">Mobilier școlar</A>

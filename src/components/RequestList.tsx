@@ -55,10 +55,10 @@ export const RequestList: React.FC<{ email: string }> = ({ email }) => {
           </ul>
           <p className="request-total">
             {total > 0 && (
-              <>
+              <span>
                 Total orientativ, fără TVA: <strong>{money(total)}</strong>
                 {known.length < items.length && ', plus produsele cu preț la cerere'}
-              </>
+              </span>
             )}
             <button className="text-button" onClick={clear} type="button">
               Goliți lista
