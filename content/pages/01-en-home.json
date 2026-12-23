@@ -1,0 +1,222 @@
+{
+  "id": 1,
+  "_status": "published",
+  "lang": "en",
+  "slug": "home",
+  "alt": "ro",
+  "title": "Homepage",
+  "meta": {
+    "title": "CompuGraFix | Indoor and outdoor large-format printing, Bucharest",
+    "description": "Indoor and outdoor large-format printing in Bucharest: banners, stickers, panels, mesh, backlits, cutting, welding, transport and installation."
+  },
+  "hero": {
+    "title": "Large-format printing, indoor and outdoor",
+    "lead": "Banners, mesh, stickers, panels and backlits. Printed, cut, welded, delivered and, if needed, installed.",
+    "actions": [
+      {
+        "label": "Ask for a quote",
+        "href": "mailto:office@compugrafix.ro?subject=Request%20for%20a%20quote&body=Product%3A%0D%0ASize%3A%0D%0AQuantity%3A%0D%0AIndoor%20or%20outdoor%3A%0D%0ATransport%20or%20installation%3A%0D%0APhone%3A"
+      },
+      {
+        "label": "See the services",
+        "href": "/services"
+      }
+    ],
+    "measure": [
+      "3.2 m",
+      "print width of our EFI VUTEk GS3200"
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "stages",
+      "title": "From print to installation",
+      "rows": [
+        {
+          "title": "Print",
+          "text": "Indoor and outdoor, with solvent, UV or latex inks. Backlit and white ink too.",
+          "image": {
+            "$ref": "media/2"
+          },
+          "links": [
+            {
+              "label": "Outdoor",
+              "href": "/services#outdoor"
+            },
+            {
+              "label": "Indoor",
+              "href": "/services#indoor"
+            },
+            {
+              "label": "Backlit",
+              "href": "/services#backlit"
+            },
+            {
+              "label": "White ink",
+              "href": "/services#white"
+            }
+          ]
+        },
+        {
+          "title": "Cut and bend",
+          "text": "Cutter plotters and routers for plastics and aluminium. Plexiglass cut by laser and bent with heat.",
+          "image": {
+            "$ref": "media/6"
+          },
+          "links": [
+            {
+              "label": "Cutting and routing",
+              "href": "/services#cutting"
+            },
+            {
+              "label": "Plexiglass",
+              "href": "/services#plexiglass"
+            }
+          ]
+        },
+        {
+          "title": "Weld and finish",
+          "text": "High-frequency welding for large products with long, straight welds. Lamination and automatic eyelets.",
+          "image": {
+            "$ref": "media/7"
+          },
+          "focus": "62% 50%",
+          "links": [
+            {
+              "label": "Welding machine",
+              "href": "/about-us#forsstrom"
+            },
+            {
+              "label": "Equipment",
+              "href": "/about-us#equipment"
+            }
+          ]
+        },
+        {
+          "title": "Deliver and install",
+          "text": "We provide transport and, if necessary, we install the products we have made.",
+          "image": {
+            "$ref": "media/1"
+          },
+          "links": [
+            {
+              "label": "Transport",
+              "href": "/services#transport"
+            },
+            {
+              "label": "Contact",
+              "href": "/contact"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "title": "What you can order",
+      "tone": "pale",
+      "items": [
+        {
+          "label": "Indoor print",
+          "href": "/services#indoor"
+        },
+        {
+          "label": "Indoor sticker print (solvent or UV)",
+          "href": "/services#indoor"
+        },
+        {
+          "label": "Cut stickers, indoor and outdoor",
+          "href": "/services#cutting"
+        },
+        {
+          "label": "Panels, UV printed or with mounted prints",
+          "href": "/services#outdoor"
+        },
+        {
+          "label": "Headers, shelf talkers, hangers",
+          "href": "/services#indoor"
+        },
+        {
+          "label": "Indoor and outdoor banners",
+          "href": "/services#outdoor"
+        },
+        {
+          "label": "Indoor and outdoor backlits",
+          "href": "/services#backlit"
+        },
+        {
+          "label": "Indoor and outdoor mesh",
+          "href": "/services#outdoor"
+        },
+        {
+          "label": "Stickers for indoor and outdoor use",
+          "href": "/services#outdoor"
+        },
+        {
+          "label": "Cut and heat-formed plexiglass",
+          "href": "/services#plexiglass"
+        },
+        {
+          "label": "Printing with white ink",
+          "href": "/services#white"
+        },
+        {
+          "label": "Any type of print on various materials",
+          "href": "/services#materials"
+        }
+      ]
+    },
+    {
+      "blockType": "machines",
+      "title": "Four of the machines",
+      "items": [
+        {
+          "title": "Forsstrom TDW",
+          "text": "High-frequency welding",
+          "image": {
+            "$ref": "media/7"
+          },
+          "href": "/about-us#forsstrom"
+        },
+        {
+          "title": "HP Latex",
+          "text": "Printing with water-based inks",
+          "image": {
+            "$ref": "media/8"
+          },
+          "href": "/about-us#hp-latex"
+        },
+        {
+          "title": "Zünd G3",
+          "text": "Digital cutting and routing",
+          "image": {
+            "$ref": "media/9"
+          },
+          "href": "/about-us#zund"
+        },
+        {
+          "title": "EFI VUTEk GS3200",
+          "text": "UV printing up to 3.2 m wide",
+          "image": {
+            "$ref": "media/10"
+          },
+          "href": "/about-us#vutek"
+        }
+      ],
+      "note": "Machines as presented on [compugrafix.ro](https://compugrafix.ro/), without a date. Phone first if your job depends on one of them."
+    },
+    {
+      "blockType": "offer",
+      "title": "Ask for a quote",
+      "text": "Tell us the product, the size and the quantity, by phone or by e-mail. The e-mail opens with these headings already filled in. There is no published price list."
+    },
+    {
+      "blockType": "contact",
+      "title": "Contact",
+      "link": {
+        "label": "Map and all contact details",
+        "href": "/contact"
+      }
+    }
+  ]
+}

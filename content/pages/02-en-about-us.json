@@ -1,0 +1,122 @@
+{
+  "id": 2,
+  "_status": "published",
+  "lang": "en",
+  "slug": "about-us",
+  "alt": "ro/despre-noi",
+  "title": "About Us",
+  "meta": {
+    "title": null,
+    "description": "CompuGraFix works in advertising production: indoor and outdoor digital printing. Equipment, machines and textile frames."
+  },
+  "hero": {
+    "title": "About CompuGraFix",
+    "lead": "We work in advertising production. Indoor and outdoor digital printing is our game."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "The company",
+      "image": {
+        "$ref": "media/12"
+      },
+      "text": [
+        "We define ourselves as a solution-oriented company. We offer a wide range of digital printing technologies, to fit even demanding requests.",
+        "Our policy is to have strong business relationships with our existing and potential partners."
+      ]
+    },
+    {
+      "blockType": "columns",
+      "tone": "pale",
+      "title": "Equipment",
+      "id": "equipment",
+      "items": [
+        {
+          "title": "Printing",
+          "list": [
+            "indoor and outdoor printers",
+            "solvent, UV or latex inks"
+          ]
+        },
+        {
+          "title": "Finishing",
+          "list": [
+            "laminating machines",
+            "PVC welding robots",
+            "automatic eyelet machines"
+          ]
+        },
+        {
+          "title": "Cutting and bending",
+          "list": [
+            "routers that cut plastics and aluminium",
+            "cutter plotters",
+            "laser cutting and engraving for Vivak, Hips and plexiglass",
+            "linear bending bench for stiplex, forex, Vivak and other plastics"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "machineRows",
+      "title": "Four of the machines",
+      "items": [
+        {
+          "id": "forsstrom",
+          "title": "Forsstrom TDW",
+          "sub": "High-frequency welding",
+          "image": {
+            "$ref": "media/7"
+          },
+          "text": "It moves fast, its welding cycles can be programmed in advance and it can switch to automatic welding. It suits large products with long, straight welds."
+        },
+        {
+          "id": "hp-latex",
+          "title": "HP Latex",
+          "sub": "Large-format printing with water-based inks",
+          "image": {
+            "$ref": "media/8"
+          },
+          "text": "For a wide range of indoor and outdoor prints."
+        },
+        {
+          "id": "zund",
+          "title": "Zünd G3",
+          "sub": "Digital cutting",
+          "image": {
+            "$ref": "media/9"
+          },
+          "text": "A cutting and routing machine with modular tools, for different sizes and materials."
+        },
+        {
+          "id": "vutek",
+          "title": "EFI VUTEk GS3200",
+          "sub": "UV printing, 3.2 m wide",
+          "image": {
+            "$ref": "media/10"
+          },
+          "text": "Flatbed and roll-to-roll printer. Used for exhibition graphics, fine art and point-of-purchase displays, among others."
+        }
+      ],
+      "note": "Machines as presented on [compugrafix.ro](https://compugrafix.ro/), without a date. Phone first if your job depends on one of them."
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "id": "textile-frames",
+      "title": "Textile frames",
+      "image": {
+        "$ref": "media/11"
+      },
+      "text": [
+        "Thin aluminium frames that hold a printed fabric. They have a frameless look and are simple to assemble and to take down.",
+        "They make it faster to show new models, new trends and new products."
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Ask for a quote",
+      "text": "Tell us the product, the size and the quantity, by phone or by e-mail. The e-mail opens with these headings already filled in. There is no published price list."
+    }
+  ]
+}
