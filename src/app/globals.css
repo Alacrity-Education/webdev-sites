@@ -167,7 +167,7 @@ p { text-wrap: pretty; }
   .on-phone { display: inline; }
 }
 
-.notice { display: grid; gap: 1.75rem 3rem; align-items: start; padding: clamp(1rem, 2.5vw, 2rem); border: 1px solid var(--line); }
+.notice { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem 3rem; align-items: start; padding: clamp(1rem, 2.5vw, 2rem); border: 1px solid var(--line); }
 .notice > * { min-width: 0; }
 .notice .stack { font-size: 1.0625rem; }
 @media (min-width: 62rem) { .notice { grid-template-columns: 523px minmax(0, 1fr); } }

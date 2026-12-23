@@ -39,3 +39,5 @@ Six pages in Romanian, plain CSS and typed JSON. The code base comes from `site/
 
 - Check with `ss -ltnp` or ask the system for a free port before `serve.mjs`: a port taken by another site answers normally, and the screenshots then show that site.
 - `**bold**` in `Md.tsx` cannot contain a link. Close the bold before the link.
+- A single-column grid with a photo needs `grid-template-columns: minmax(0, 1fr)`. `min-width: 0` on the children alone let the page grow to 558 px at 320 px when the photo was blocked. Take full screenshots with `PHOTOS=off` at 320 px and compare their width.
+- The menu's 3 px line under the current item needs the same line, transparent, above it. Otherwise the labels stand higher than the phone number and the button.

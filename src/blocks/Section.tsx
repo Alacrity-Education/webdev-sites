@@ -1,5 +1,5 @@
 import React from 'react'
-import { Buttons, Md, Paragraphs } from '@/components/Md'
+import { Buttons, joined, Md, Paragraphs } from '@/components/Md'
 import type { Action } from '@/types'
 
 /** What every section of a content page may have around its own part. */
@@ -22,7 +22,7 @@ export const Section: React.FC<SectionProps & { wide?: boolean; children?: React
   return (
     <section className={tone ? `band ${tone}` : 'band'} id={id}>
       <div className={wide ? 'wrap flow' : 'wrap beside'}>
-        {title && <h2>{title}</h2>}
+        {title && <h2>{joined(title)}</h2>}
         <div className="flow">
           {text && (
             <div className="prose-width stack">

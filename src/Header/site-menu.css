@@ -34,7 +34,7 @@
   .sm-list { display: flex; flex: 1; align-items: stretch; gap: clamp(0.1rem, 0.6vw, 0.6rem); }
   .sm-item { position: relative; display: flex; }
   .sm-cta, .sm-extra { align-self: center; }
-  .sm-top, .sm-plain > a { display: flex; align-items: center; gap: 0.4rem; min-height: 44px; padding: 0 0.6rem; font-weight: 600; white-space: nowrap; border-bottom: 3px solid transparent; }
+  .sm-top, .sm-plain > a { display: flex; align-items: center; gap: 0.4rem; min-height: 44px; padding: 0 0.6rem; font-weight: 600; white-space: nowrap; border-block: 3px solid transparent; }
   .sm-top:focus-visible, .sm-plain > a:focus-visible { outline-offset: -3px; }
   .sm-item:hover > .sm-top, .sm-plain > a:hover, .sm-top[aria-expanded='true'] { color: var(--sm-brand); }
   .sm-item[data-current] > .sm-top, .sm-item[data-current] > a { color: var(--sm-brand); border-bottom-color: currentColor; }
