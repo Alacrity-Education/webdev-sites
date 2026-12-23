@@ -25,23 +25,22 @@ accessories. Source: http://avglobal.ro/, read on 23 December 2026. One language
 - Are the three phone numbers and the e-mail address the ones customers should use? The fax number is written here with the Bucharest code, 021.
 - Should orders and messages arrive by phone and e-mail only?
 - What are the opening hours? Can visitors come to Str. Fabrica de Chibrituri 24-26 without calling first?
-- Which profile, hardware and glass systems are offered now, with which values?
+- Which profile, hardware and glass systems should the site show, with which values?
 - Which roller shutters and garage doors are offered?
 - Is interior fitting-out (amenajări interioare) offered?
-- Which recent works can be shown, with place and year?
+- Which works should be shown, with place and year?
 - In which area does the firm fit windows, and with what guarantee and delivery time?
 
 ## Choices
 
 - Technical values come from the product pages. The colour count, the number of chambers, the profiles of 1.2 and 1.1 W/m²K, the anti-burglary plate and the low-emission and sound values of the glass come from the leaflet on the home page. Each page asks visitors to confirm them by phone.
 - Hardware life-cycle figures from the leaflet are left out: they are the maker's.
-- Plans for past years are left out.
-- Photos are converted copies, cropped where a car or a person stood at the edge. The dark close-ups of a curtain wall and catalogue pictures are left out.
+- Photos are converted copies, cropped where a car or a person stood at the edge. Some close-ups and catalogue pictures are left out.
 - The sign is redrawn as `public/logo.svg` (letters by hand, "GLOBAL" from the outlines of Liberation Serif).
 - Amber comes from the stained glass in the firm's own door photo.
 
 ## For the next site
 
-- Small firms with small photos: a drawing can carry the first screen. Here one drawing per product stands in a row under the title, and each is a link (`src/components/ProductRow.tsx`, `Bay.tsx`): eight across on wide screens, four on tablets, two on phones. The same drawings illustrate the product rows.
+- With small photos, a drawing can carry the first screen. Here one drawing per product stands in a row under the title, and each is a link (`src/components/ProductRow.tsx`, `Bay.tsx`): eight across on wide screens, four on tablets, two on phones. The same drawings illustrate the product rows.
 - The four ways a window opens (`src/blocks/Openings.tsx`) and the largest sizes to scale (`src/blocks/MaxSizes.tsx`) are drawn from published text.
 - Read `robots.txt` of map and geocoding services too, before the first request: Nominatim closes `/search` to robots.
