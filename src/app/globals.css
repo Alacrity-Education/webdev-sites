@@ -18,7 +18,7 @@ html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header) + .5rem);
 body { margin: 0; background: #fff; color: var(--ink); font: 400 1.125rem/1.55 var(--f-sans), Arial, sans-serif; }
 h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
-img { display: block; max-width: 100%; height: auto; }
+img { display: block; max-width: 100%; height: auto; overflow: hidden; overflow-wrap: anywhere; }
 h1, h2, h3 { font-weight: 700; line-height: 1.15; text-wrap: balance; }
 h1 { font-size: clamp(2.125rem, 4vw, 3.25rem); line-height: 1.08; letter-spacing: -.01em; }
 h2 { font-size: clamp(1.625rem, 2.4vw, 2.125rem); color: var(--red); }
@@ -141,11 +141,11 @@ figcaption { margin-top: .5rem; color: var(--grey); font-size: 1rem; line-height
 @media (min-width: 64rem) { .steps { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 
 /* Colour chart */
-.palette { display: grid; gap: 2rem 3rem; grid-template-columns: minmax(0, 1fr); }
+.palette { display: grid; gap: 2rem 2rem; grid-template-columns: minmax(0, 1fr); }
 .palette ul { margin-top: .75rem; }
 .palette li { display: flex; align-items: center; gap: .875rem; padding-block: .375rem; }
 .stick { flex: none; width: 6rem; height: 1.5rem; border-radius: 0 .75rem .75rem 0; }
-@media (min-width: 44rem) { .palette { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 56rem) { .palette { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* Order */
 .order { background: var(--red); color: #fff; padding-block: clamp(2rem, 4vw, 3rem); }
