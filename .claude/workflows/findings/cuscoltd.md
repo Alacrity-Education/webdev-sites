@@ -50,3 +50,16 @@ A bar of six items on top and two lists in the side column. Here the two lists a
 - With a language switch and a phone number in the bar, the English header needed a smaller logo between 1024 and 1160 px.
 - Lists in the side column can differ from page to page: compare them on every page, older ones can name pages that the menu dropped.
 - Text helper `joined` in `Md.tsx` keeps "ISO 9001" and numbers with their unit on one line; table cells need it too.
+
+## Source notes moved off the pages
+
+Pages speak to visitors, so these notes on sources, dates and open points stand here only (official pages read on 23 December 2026).
+
+- `content/pages/certificari.json`
+  - Ultimul certificat publicat acoperă standardele ISO 9001:2015 (calitate) și ISO 14001:2015 (mediu). A fost valabil până la 29 august 2021.
+- `content/pages/en-certifications.json`
+  - The latest published certificate covers ISO 9001:2015 (quality) and ISO 14001:2015 (environment). It was valid until 29 August 2021.
+- `content/pages/en.json`
+  - Our quality management system was certified by CertRom. The latest published certificate, ISO 9001:2015 and ISO 14001:2015, was valid until 29 August 2021; please ask us for the current one.
+- `content/pages/home.json`
+  - Sistemul de management al calității a fost certificat de CertRom. Ultimul certificat publicat, ISO 9001:2015 și ISO 14001:2015, a fost valabil până la 29 august 2021; cereți-ne certificatul în vigoare.
