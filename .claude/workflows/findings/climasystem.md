@@ -1,6 +1,6 @@
 # climasystem
 
-Source: https://climasystem.ro/ (Romanian only), read on 23 December 2026. There is no `robots.txt` (404) and no terms page; the footer has a plain line, "Copyright © 2013 Clima System".
+Source: https://climasystem.ro/ (Romanian only), read on 23 December 2026.
 
 ## Original menu and where each item went
 
@@ -15,21 +15,21 @@ A flat menu of six items, so there are no dropdowns here either. Same order and 
 | CARIERE | `/contact#cariere`, a section with a placeholder for open jobs |
 | CONTACT | `/contact`; the form stays on the official page, linked from every page |
 
-## Open placeholders
+## Questions for the firm
 
-- Permits, certificates, size of the team (`/companie`).
-- Models, prices, warranty (`/produse`).
-- Works carried out, with place, year and photos (`/referinte`).
-- Opening hours, emergency number, area served, current bank account, open jobs (`/contact`).
+- Permits, certificates, size of the team (`/companie`)?
+- Models, prices, warranty (`/produse`)?
+- Works carried out, with place, year and photos (`/referinte`)?
+- Opening hours, emergency number, area served, bank account, open jobs (`/contact`)?
 
 ## Choices to confirm with the company
 
 - The registered office is at Str. Renașterii 56-58, the spare parts depot at 52-58. Both are shown, each with its own label and a request to phone first.
-- The bank account is left out: the page that gives it is from 2013. Contact asks visitors to request the current one.
-- The text about the "EasyStar" system stands under Eurapo, as on the original page. Is it about that manufacturer? The 50% figure is shown only there, under a line that says the texts are the company's own from 2013.
+- The bank account is left out. Contact asks visitors to request it.
+- The text about the "EasyStar" system stands under Eurapo, as on the original page. Is it about that manufacturer? The 50% figure is shown only there.
 - Brands are called only brands: the original does not say dealer or partner.
 - Application areas are not a list of works or clients, so they have their own heading.
-- Clients are headed "de-a lungul timpului", without Bancpost. Their names (alt text) are read from the logos.
+- Clients are headed "de-a lungul timpului". Their names (alt text) are read from the logos.
 - Question for the firm: which clients may be named today?
 - Texts are written with diacritics.
 - The name used here is Clima System, as in the logo and the company details.
@@ -43,4 +43,4 @@ A flat menu of six items, so there are no dropdowns here either. Same order and 
 
 ## Final check
 
-- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
+- Source lines and reading dates were taken off the pages. The sources and open questions are in this file.
