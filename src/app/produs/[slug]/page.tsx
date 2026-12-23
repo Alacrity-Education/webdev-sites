@@ -64,6 +64,7 @@ export default async function ProductPage(args: Args) {
               Preț și disponibilitate la telefon <a href={phone.href}>{phone.label}</a>
             </p>
           </div>
+          {p.specialOrder && <p className="special">Se aduce numai la comandă specială. Cereți termenul și condițiile înainte de a comanda.</p>}
           {!p.text.length && <p>Detaliile tehnice se trimit la cerere.</p>}
           {p.text.length > 0 && (
             <section>

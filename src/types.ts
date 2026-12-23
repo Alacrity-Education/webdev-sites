@@ -42,6 +42,8 @@ export type Product = {
   type: string
   own?: boolean
   model?: string
+  /** Brought only on request: the page asks visitors to check the delivery time first. */
+  specialOrder?: boolean
   official: string
   photos: Media[]
   text: Part[]

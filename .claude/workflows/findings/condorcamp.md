@@ -28,7 +28,8 @@ The four product groups became top-level items, so the bar has seven. Every prod
 - `type` in `content/products/` is a short Romanian name for each article, written for this prototype. The published
   English name and description stay as they are, marked `lang="en"`.
 - Two suits listed only under the whole group stand under "Costume pentru piloți".
-- No prices. The two older offers (2015, 2017) are linked with their end date.
+- No prices: they are confirmed on request.
+- Six vests and flotation sets carry a line saying they come only on special order (`specialOrder` in the product file).
 - Colours: the greens of the logo, traced to SVG from the published picture. The blue is the sky of the first photo.
 - One published gallery picture is not used.
 
@@ -36,6 +37,7 @@ The four product groups became top-level items, so the bar has seven. Every prod
 
 - Are the opening hours, the fax number and the order line 0751 100 174 current?
 - Is the bank account for advance payments current?
+- Which company details (trade register number, tax code) should the site show?
 - Which quality certificate is in force (standard, issuer, validity)?
 - Which articles of the catalogue are still supplied, and is there a current offer?
 - Can you describe the consulting services, the aerial containers, the aircrew rescue parachutes and the spare parts?
