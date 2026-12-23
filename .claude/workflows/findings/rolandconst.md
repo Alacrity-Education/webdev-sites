@@ -42,3 +42,14 @@ The 22 reference galleries are cards on `/referencia-munkalatok`; a card opens a
 - Captions of the step-by-step photos describe what is visible. They are ours.
 - Code started from the `buildeco` branch. New blocks: `Works` (one card per building, photos in a dialog), `Table` (comparison, stacked on phones), `Columns`, `Quote`.
 - With a long `Crawl-delay`, test layouts with local copies of the photos and run `crawl.mjs` once, in the background.
+
+## Source notes taken off the pages
+
+The pages now speak only to visitors. The earlier wording, with the source and date of each fact:
+
+- A VI. típusnál a cég a beépített lakható területet adja meg.
+- A cég honlapján nincs nyitvatartás. Látogatás előtt kérjük, telefonáljon.
+- A cég stabil árat ígér a típusházakra, de az összegek, a műszaki tartalom és a kivitelezési idő nem szerepelnek a honlapján. Kérdezze meg telefonon.
+- A felsorolt helyiségek összege 132,21 m², a megadott hasznos felület 128,9 m². A pontos adatot kérdezze meg a cégtől.
+- Az alapítás éve, a cégjegyzékszám és az adószám nem szerepel a cég honlapján.
+- Az épületek befejezésének éve, mérete és a megrendelők a cég honlapján nem szerepelnek.
