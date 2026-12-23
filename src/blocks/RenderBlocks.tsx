@@ -4,7 +4,7 @@ import { A, joined, Md, Paragraphs } from '@/components/Md'
 import { getGlobal } from '@/data/site'
 import type { Action, Block, Contact, Fact, Group } from '@/types'
 
-const mail = (to: string, subject: string, body: string) => `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+const mail = (to: string, subject: string, body: string) => `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body.replace(/\n/g, '\r\n'))}`
 const request = (c: Contact) => mail(c.email, 'Cerere de ofertă', 'Bună ziua,\n\nMărcile și cantitățile dorite:\nLocalitatea de livrare:\nFirma și telefonul:\n')
 
 const Placeholder: React.FC<{ children: string }> = ({ children }) => <p className="placeholder">{children}</p>

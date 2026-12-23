@@ -26,7 +26,7 @@ The original has no groups, so the menu is flat.
 - Brand groups (spirits and aperitifs, beer, energy drink, coffee) and "Crame" / "Alte companii" are ours; the original has two plain lists. Its brand list ends in "etc.", so the page asks visitors to phone.
 - Brand spellings follow the brands: Ballantine's, Jägermeister, Baileys, Doncafé. Partner names stay as published, with diacritics added.
 - "Sales" is translated as "Vânzări".
-- The staff number (24) is left out: undated. "Companie tânără" is left out for a firm from 1991.
+- The staff number (24) is left out: undated. "Companie tânără" is left out too; the founding year says it.
 - The administrator's personal contact details in the press release are not repeated; only the general phone and e-mail are used.
 - No photo: the header picture of the original includes a bottle with another maker's label, so it is not reused. The first screen is a drawing of a van in evening dress, after the slogan; its collar repeats the logo's arrow.
 - Logo traced from the published picture. The header uses a version with the name beside the arrow, the footer the original arrangement.
