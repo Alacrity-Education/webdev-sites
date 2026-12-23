@@ -38,3 +38,4 @@ seed varieties, packs and prices; history of the firm; photos of the premises, m
 
 - Are the product list, the names and jobs of the team and the years of experience (46 in farming, 12 in distribution) still current? The source pages date from 14 June 2010.
 - Which counties are served today? One page speaks of Oltenia, another lists five counties.
+- What is on offer today? The offer and the counties are dated 2010.

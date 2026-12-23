@@ -4,7 +4,7 @@ import { Picture } from '@/components/Picture'
 import type { Media } from '@/types'
 import { Section, type SectionProps } from './Section'
 
-type Item = { name: string; kind: string; use: string; extra?: string; image: Media }
+type Item = { name: string; kind: string; use: string; image: Media }
 
 /** Products with their photo, never shown larger than the published picture. */
 export const Products: React.FC<SectionProps & { items: Item[]; note?: string }> = ({ items, note, ...section }) => (
@@ -16,9 +16,7 @@ export const Products: React.FC<SectionProps & { items: Item[]; note?: string }>
           <div>
             <h3>{i.name}</h3>
             <p className="kind">{i.kind}</p>
-            <p>{joined(i.use)}</p>
-            {i.extra && <p className="muted">{joined(i.extra)}</p>}
-          </div>
+            <p>{joined(i.use)}</p>          </div>
         </li>
       ))}
     </ul>
