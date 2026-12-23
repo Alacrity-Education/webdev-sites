@@ -1,0 +1,103 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "sticle-cu-picurator",
+  "title": "Sticle cu picurător",
+  "meta": {
+    "description": "Sticle brune cu picurător de 10, 20, 25, 30 și 50 ml, la bax de 88 până la 192 de bucăți, cu dop cu sigiliu sau pulverizator."
+  },
+  "hero": {
+    "title": "Sticle cu picurător",
+    "lead": "Sticle din sticlă brună, fi 18, în cinci mărimi. Livrare din stoc; confirmați stocul și prețul la telefon.",
+    "photo": {
+      "$ref": "media/1"
+    },
+    "actions": [
+      {
+        "label": "Sunați: 0720 531 812",
+        "href": "tel:+40720531812"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:donnygroup@gmail.com?subject=Cerere%20de%20ofert%C4%83%3A%20sticle%20cu%20picur%C4%83tor"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "sizes",
+      "title": "Mărimi și ambalare",
+      "tone": "blue",
+      "items": [
+        {
+          "ml": 10,
+          "box": 192
+        },
+        {
+          "ml": 20,
+          "box": 135
+        },
+        {
+          "ml": 25,
+          "box": 120
+        },
+        {
+          "ml": 30,
+          "box": 115
+        },
+        {
+          "ml": 50,
+          "box": 88
+        }
+      ]
+    },
+    {
+      "blockType": "specs",
+      "groups": [
+        {
+          "title": "Închideri",
+          "rows": [
+            [
+              "Dop",
+              "cu sigiliu și picurător"
+            ],
+            [
+              "Spray",
+              "pulverizator"
+            ]
+          ]
+        },
+        {
+          "title": "Comandă",
+          "rows": [
+            [
+              "Livrare",
+              "din stoc"
+            ],
+            [
+              "Plata",
+              "Bilet la ordin (BO) la 30 de zile sau CEC; discount la plata cash"
+            ],
+            [
+              "Telefon",
+              "[0720 531 812](tel:+40720531812)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "items": [
+        "prețul pe mărimi și comanda minimă la sticle"
+      ]
+    },
+    {
+      "blockType": "products",
+      "title": "Alte produse",
+      "brief": true,
+      "except": "/sticle-cu-picurator",
+      "tone": "pale"
+    }
+  ]
+}
