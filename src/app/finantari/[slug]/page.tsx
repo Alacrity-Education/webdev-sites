@@ -81,7 +81,7 @@ export default async function Page(args: Args) {
       <Section id="conditii" heading="Condiții principale">
         <Prose body={[...bullets(i.conditions), `Plata: ${i.advance.charAt(0).toLowerCase()}${i.advance.slice(1)}`]} />
         <p className="source">
-          Sursa: <a href={SDL}>Strategia de Dezvoltare Locală 2023–2027</a>. Lista completă este în ghidul fiecărui apel.
+          Condițiile sunt din <a href={SDL}>Strategia de Dezvoltare Locală 2023–2027</a>. Lista completă este în ghidul fiecărui apel.
         </p>
       </Section>
       <Section id="sesiuni" heading="Apeluri și documente">

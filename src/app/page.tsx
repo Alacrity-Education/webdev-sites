@@ -5,8 +5,7 @@ import { OpenCalls } from '@/components/CallStatus'
 import { TerritoryMap } from '@/components/TerritoryMap'
 import { A, DocList, tie } from '@/components/ui'
 import { Calendar } from '@/components/views'
-import { CHECKED, euro, getCommunes, getInterventions, getNews, getPages, getProjects } from '@/lib/content'
-import { formatDate } from '@/lib/dates'
+import { euro, getCommunes, getInterventions, getNews, getPages, getProjects } from '@/lib/content'
 import { pageMeta } from '@/lib/meta'
 import { EMAIL, PHONE } from '@/lib/site'
 
@@ -33,7 +32,7 @@ export default async function Home() {
               <OpenCalls calls={calls}>
                 <p className="plate__title">Niciun apel deschis</p>
                 <p>
-                  Situația la {formatDate(CHECKED)}. Următoarele cinci apeluri sunt estimate pentru <b>trimestrul I 2027</b>.
+                  În decembrie 2026, următoarele cinci apeluri sunt estimate pentru <b>trimestrul I 2027</b>.
                 </p>
               </OpenCalls>
               <p className="buttons">
@@ -85,7 +84,7 @@ export default async function Home() {
                 </li>
               ))}
             </ul>
-            <p className="source">Sursa: rapoartele de selecție din 5 și 25 noiembrie 2026.</p>
+            <p className="source">Selectate în noiembrie 2026.</p>
             <p>
               <a href="/rapoarte-evaluare-contestatii">Toate cele nouă proiecte din 2026</a>
             </p>

@@ -1,7 +1,6 @@
 import React from 'react'
 
 import {
-  CHECKED,
   euro,
   getCommunes,
   getInterventions,
@@ -44,7 +43,7 @@ export const Calendar = async ({ compact = false }: { compact?: boolean }) => {
         ])}
       />
       <p className="source">
-        Sursa sumelor: <A href={CALENDAR_2027}>Calendarul estimativ 2027, versiunea 1</A>, {formatDate('2026-12-14')}. Datele se pot modifica.
+        Sumele sunt din <A href={CALENDAR_2027}>Calendarul estimativ 2027, versiunea 1</A>, {formatDate('2026-12-14')}. Datele se pot modifica.
       </p>
     </>
   )
@@ -77,7 +76,7 @@ const Calls = async () => {
   return (
     <>
       <p className="checked">
-        La {formatDate(CHECKED)} nu era deschis niciun apel. Următoarele sunt estimate pentru <a href="/calendar-apeluri">trimestrul I 2027</a>.
+        În decembrie 2026 nu este deschis niciun apel. Următoarele sunt estimate pentru <a href="/calendar-apeluri">trimestrul I 2027</a>.
       </p>
       <ul className="cards">
         {all.map(({ i, s }) => (
@@ -150,10 +149,10 @@ const Projects = async () => {
       <ProjectsTable />
       <p className="source">
         Sumele sunt cele din rapoartele de selecție de mai jos și însumează {euro(total)}.{' '}
-        <A href={REPORT_2026}>Raportul de activitate 2026</A> indică tot nouă proiecte, dar o valoare totală de 591.500 euro. Selecția de către
+        Confirmați totalul la GAL. Selecția de către
         GAL este urmată de verificarea proiectului la AFIR.
       </p>
-      <Missing text="valoarea totală corectă, confirmată de GAL" />
+      <Missing text="valoarea totală a proiectelor, confirmată de GAL" />
     </Section>
   )
 }
@@ -314,7 +313,7 @@ const Partners = () => (
       </div>
     ))}
     <p className="source">
-      Sursa: <A href={REPORT_2026}>Raportul de activitate 2026</A>, 11 decembrie 2026, și <A href={SDL}>SDL 2023–2027</A>.
+      Vedeți și <A href={REPORT_2026}>Raportul de activitate 2026</A> și <A href={SDL}>SDL 2023–2027</A>.
     </p>
   </Section>
 )
@@ -391,8 +390,8 @@ const Steps = () => (
       ))}
     </ol>
     <p className="source">
-      Sursa: anunțurile de apel și <a href="/ghiduri-de-finantare">ghidurile solicitantului</a> publicate în 2026. La fiecare apel, regulile din ghidul acelei
-      sesiuni au prioritate.
+      Pașii sunt după anunțurile și <a href="/ghiduri-de-finantare">ghidurile solicitantului</a> din 2026. La fiecare apel, regulile din ghidul acelei sesiuni au
+      prioritate.
     </p>
   </>
 )
@@ -426,7 +425,7 @@ const Contact = () => (
       <section>
         <h2>Program cu publicul</h2>
         <p>Luni–vineri, 07:00–15:00</p>
-        <p>Pentru întrebări despre apeluri, anunțurile din 2026 indică intervalul 07:00–11:00.</p>
+        <p>Pentru întrebări despre apeluri, intervalul din 2026 este 07:00–11:00.</p>
       </section>
       <section>
         <h2>Sediul social</h2>
@@ -437,7 +436,7 @@ const Contact = () => (
         </p>
       </section>
     </div>
-    <Missing text="adresa exactă a paginii de Facebook „GAL Terasa Brăilei”, menționată pe un afiș din 2026" />
+    <Missing text="adresa paginii de Facebook „GAL Terasa Brăilei”" />
   </>
 )
 

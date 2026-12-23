@@ -57,7 +57,7 @@ export const TerritoryMap = ({ communes }: { communes: Commune[] }) => (
     </ol>
     <figcaption>
       Schiță după{' '}
-      <a href="https://www.galterasabrailei.ro/index.php/leader-2023-2027/sdl-2023-2027">harta publicată de GAL Terasa Brăilei</a>.
+      <a href="https://www.galterasabrailei.ro/index.php/leader-2023-2027/sdl-2023-2027">harta GAL Terasa Brăilei</a>.
     </figcaption>
   </figure>
 )
