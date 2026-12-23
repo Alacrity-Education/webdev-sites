@@ -1,6 +1,6 @@
 # biologtest (sister of bioanaliza)
 
-Official website: https://biologtest.ro/ (read 22 December 2026, Romanian only, no robots.txt, a general copyright line in the footer).
+Official website: https://biologtest.ro/ (read 22 December 2026, Romanian only).
 
 ## Original menu and where each item went
 
@@ -15,24 +15,24 @@ Official website: https://biologtest.ro/ (read 22 December 2026, Romanian only, 
 | Contact | `/contact` |
 | Footer: Politica de confidentialitate, Politica cookies | links in the footer |
 
-## Open placeholders
+## Questions for the laboratory
 
-- The RENAR certificate in force. The published one (LM 264) expired on 29 June 2025.
-- The decision and contract in force with the county health insurance house (the published decision was valid until 13 December 2024), the list of reimbursed tests and the papers needed.
-- Hours for collecting samples and for handing out results; when results are ready.
-- The exact form of the address (see below).
-- Prices are not published; the page says so. Preparation rules are not published; there is no page for them.
+- Which RENAR certificate is in force?
+- Which decision and contract with the county health insurance house are in force, which tests are reimbursed and which papers are needed?
+- Hours for collecting samples and for handing out results; when are results ready?
+- Which form of the address is exact?
+- Prices and preparation rules?
 
 ## Choices to check
 
-- Address: "bl. IAS, nr. 2, ap. 13" on the contact page, "bl. IAS 2, parter, ap. 13" on the two documents from 2022. The second is used, and the contact page says so.
-- Hours: "Program de lucru: zilnic 7:00–21:30" and "Program de lucru cu publicul: 7:00–16:00", closed at weekends and on legal holidays. The public hours are shown; the others are quoted on the contact page.
-- The official list has 92 rows; "Testare HIV" appears twice there and once here, so 91.
-- The annex to the certificate names three secretion exams that the list does not have. `/analize` says so instead of adding them.
-- "Hubi Quan Pro" is listed officially as "automat semiautomat"; here "semiautomat".
+- Is the address "bl. IAS, nr. 2, ap. 13" or "bl. IAS 2, parter, ap. 13"? The second is used, and the contact page says so.
+- Which hours apply: "zilnic 7:00–21:30" or the public hours 7:00–16:00, closed at weekends and on legal holidays? The public hours are shown; the others are quoted on the contact page.
+- `/analize` lists 91 tests; "Testare HIV" is listed once.
+- Are the three secretion exams of the certificate's annex done? `/analize` mentions them.
+- Is "Hubi Quan Pro" automatic or semiautomatic? Here "semiautomat".
 - Names of people are written as published, without added diacritics.
 - The rights text was compared with the model's: same text, so the same extract is used.
-- Two institutions in "Contacte utile" have new addresses (county insurance house, insured status check). The consumer protection website does not answer automated requests; its address is the one the laboratory publishes.
+- The consumer protection website does not answer automated requests; its address is the one the laboratory publishes.
 
 ## Different from the model
 
