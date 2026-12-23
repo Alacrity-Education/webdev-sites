@@ -1,0 +1,42 @@
+{
+  "items": [
+    {
+      "id": "automacara-adk",
+      "name": "Automacara ADK",
+      "image": {
+        "$ref": "media/20"
+      },
+      "boom": 10,
+      "near": {
+        "radius": 3,
+        "load": 10
+      },
+      "far": {
+        "radius": 8,
+        "load": 0.3
+      },
+      "size": "10,25 x 2,5 x 3,6 m",
+      "support": "4500 mm",
+      "axles": 2
+    },
+    {
+      "id": "automacara-hidrom-12t",
+      "name": "Automacara HIDROM 12T",
+      "image": {
+        "$ref": "media/21"
+      },
+      "boom": 18,
+      "near": {
+        "radius": 3,
+        "load": 12.5
+      },
+      "far": {
+        "radius": 15,
+        "load": 0.4
+      },
+      "size": "11,00 x 2,55 x 3,50 m",
+      "support": "4000 mm",
+      "axles": 3
+    }
+  ]
+}
