@@ -24,6 +24,7 @@ The original has a top bar and two side lists, "Produse" and "Servicii". The sid
 | Automatizari | `/produse#automatizari` |
 | Telefonie | `/produse#telefonie` |
 | Servicii (nine entries) | dropdown and `/servicii`, one row each |
+| Optiuni panoul de control | link "Ce găsiți în cont" on `/cum-cumpar` |
 | Harta magazin | the footer |
 | ANPC | footer |
 
