@@ -1,0 +1,94 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Montaj de componente electromecanice și achiziționare de componente, la Ariontec SRL din Mediaș."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "Asamblăm componente electromecanice și, la cerere sau pe cont propriu, achiziționăm componentele."
+  },
+  "layout": [
+    {
+      "blockType": "service",
+      "id": "montaj",
+      "title": "Montaj",
+      "text": [
+        "Ne considerăm un partener de servicii pentru asamblarea rentabilă de componente electromecanice.",
+        "În prezent asamblăm pentru clienți de renume:"
+      ],
+      "items": [
+        "doze electrice de joncțiune",
+        "componente de conectare",
+        "comutatoare cu aplicare în automotive"
+      ],
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Asamblare de piese mici"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Posturi de lucru în hală"
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Hala de producție"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Mese de montaj"
+        }
+      ]
+    },
+    {
+      "blockType": "service",
+      "id": "achizitionare",
+      "tone": "pale",
+      "title": "Achiziționare de componente",
+      "text": [
+        "Serviciile includ și achiziționarea de componente, în special de la furnizori de pe piața românească.",
+        "Cumpărăm la mandatarea clienților sau pe cont propriu."
+      ],
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Rafturi în depozit"
+        }
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Cereți o ofertă",
+      "phone": {
+        "label": "+40 269 841 126",
+        "href": "tel:+40269841126"
+      },
+      "text": [
+        "Sunați-ne sau scrieți-ne ce piese aveți de asamblat și dacă doriți să achiziționăm noi componentele."
+      ],
+      "actions": [
+        {
+          "label": "sales@ariontec.ro",
+          "href": "mailto:sales@ariontec.ro"
+        },
+        {
+          "label": "Toate datele de contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}
