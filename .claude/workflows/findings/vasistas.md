@@ -1,7 +1,7 @@
 # vasistas
 
-Source: https://vasistas.ro/ (Romanian only), read on 22 December 2026. The footer has a plain copyright line, 2009; no terms page.
-`robots.txt` closes `/images` and `/img` to every robot, so nothing from those folders was opened, copied or linked.
+Source: https://vasistas.ro/ (Romanian only).
+Photos in `/images` and `/img` are to be supplied by the company (`robots.txt` closes those folders).
 Photos used here come from `/foto`, which is open. "Alte tipuri de construcții" has text only.
 
 ## Original menu and where each item went
@@ -27,12 +27,11 @@ A flat menu of five items, so this site has no dropdowns either. Same order and 
 
 ## Choices to confirm with the company
 
-- Phone 0348 430 170, taken from the contact page; the front page gives another number. `/contact` says so.
-- Street address: only on the front page and on "Despre noi", not on the contact page.
-- 106 employees in total, while the trades listed add up to 64: both are on the page, marked for confirmation.
-- ISO 9001:2001 and ISO 14001:2005: certified in 2007, not presented as current.
-- Turnover is left out: the original gives it without a year.
-- "Arad" and "Holcim" are both sorting stations; nothing says whether they are one work, so they are listed apart.
+- Is 0348 430 170 the number for customers? It is used everywhere.
+- How many employees does the company have today, in total and by trade? It is a placeholder.
+- ISO 9001:2001 and ISO 14001:2005: shown with their year, 2007. Which certificates are in force today?
+- Turnover is left out. Does the company want to show it, and for which year?
+- Are "Arad" and "Holcim", both sorting stations, one work or two? They are listed apart.
 - Logo redrawn as SVG from the sign on the headquarters.
 
 ## For the next site
