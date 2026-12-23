@@ -63,7 +63,7 @@ const Render: React.FC<{ block: Block; c: Contact; works: Work[] }> = ({ block: 
           <div>
             <ul className="dots">
               <li>Denumirea piesei și codul ei, dacă îl știți.</li>
-              <li>Datele utilajului, ca pe plăcuța alăturată.</li>
+              <li>Datele utilajului: denumire, model, serii.</li>
               <li>Numele și telefonul dumneavoastră.</li>
             </ul>
             <p className="actions">
