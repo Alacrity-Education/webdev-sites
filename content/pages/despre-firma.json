@@ -1,0 +1,64 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "despre-firma",
+  "title": "Despre firmă",
+  "meta": {
+    "description": "Luxcon Carpați, societate cu capital privat înființată în 1991, lucrează în construcții civile și industriale și în amenajări interioare."
+  },
+  "hero": {
+    "title": "Despre firmă",
+    "lead": "Luxcon Carpați a fost înființată în 1991, cu capital privat. Lucrăm în construcții civile și industriale și în amenajări interioare.",
+    "image": {
+      "$ref": "media/11"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "lists",
+      "tone": "pale",
+      "title": "Cine lucrează la construcția dumneavoastră",
+      "groups": [
+        {
+          "title": "Personal tehnic",
+          "items": [
+            "ingineri",
+            "proiectanți",
+            "maiștri"
+          ]
+        },
+        {
+          "title": "Muncitori calificați",
+          "items": [
+            "dulgheri și fierari",
+            "betoniști și zidari",
+            "zugravi",
+            "instalatori"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "De la proiect la finisaje",
+      "text": [
+        "Răspundem de calitatea lucrării în toate etapele: proiectarea, zidăria și fațadele, instalațiile termice și electrice, finisajele interioare.",
+        "Lucrăm după standardele naționale și internaționale în vigoare și respectăm normele de siguranță și calitate în construcții, cerințele de urbanism și de protecție a mediului.",
+        "Suntem o întreprindere mică sau mijlocie, cu capital integral privat."
+      ],
+      "image": {
+        "$ref": "media/12"
+      },
+      "actions": [
+        {
+          "label": "Servicii",
+          "href": "/servicii"
+        },
+        {
+          "label": "Baza materială",
+          "href": "/baza-materiala"
+        }
+      ]
+    }
+  ]
+}
