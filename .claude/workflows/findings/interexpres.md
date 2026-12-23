@@ -24,7 +24,7 @@ excludes several folders, among them `/images/`; no `Crawl-delay`. No terms page
 
 - Three starting years: wholesale parts 1991, retail 1998, road transport 2000. The slogan "din 1991" belongs to the company, not to the transport.
 - Wholesale makes: the services page names ARO, Raba and tractor as mainly domestic makes; the parts page adds Saviem. Contact speaks of cars made in Romania.
-- The pages carry no date. Hours always stand beside a request to phone first; "over 50 suppliers" is only on the parts page, not on the home page.
+- The pages carry no date. Hours always stand beside a request to phone first; no number of suppliers is given.
 
 ## Photos and look
 
@@ -39,3 +39,7 @@ excludes several folders, among them `/images/`; no `Crawl-delay`. No terms page
 - "Transport de marfă și piese auto" reads as if the company transports car parts. With two trades in one title, use two verbs.
 - A global `svg { width: 100% }` also enlarges the arrow in `SiteMenu`, and `menu-test.mjs` does not notice. Limit such rules to your own drawings.
 - "en-gross" breaks after the hyphen on phones: wrap it in a `nowrap` span.
+
+## Questions for the company
+
+- Which makes and suppliers does the parts business have today?

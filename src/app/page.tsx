@@ -48,7 +48,7 @@ export default function Home() {
             <article>
               <div className="stand"><Parts /></div>
               <h3><a href="/piese-auto">Vânzare piese auto</a></h3>
-              <p>Magazin cu piese pentru autoturisme de producție internă și internațională. <span className="nowrap">En-gross</span>, în principal pentru mărci autohtone: ARO, Raba, tractor și altele.</p>
+              <p>Magazin cu piese pentru autoturisme de producție internă și internațională. <span className="nowrap">En-gross</span>, în principal piese pentru ARO, Raba, Saviem, piese de tractor și altele.</p>
               <p className="call">Magazin: <Tel n={shop.phone} /><br />En-gross: <Tel n={wholesale.phone} /></p>
             </article>
           </div>

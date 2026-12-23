@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 const rows = [
   { d: transport, title: 'Transport intern și internațional rutier de marfă', href: '/transport', text: 'Camion complet sau grupaj de mărfuri, la import și la export.', more: 'Detalii despre transport' },
-  { d: wholesale, title: 'Vânzare en-gross de piese de schimb auto', href: '/piese-auto#en-gross', text: 'În principal pentru mărci autohtone: ARO, Raba, tractor și altele.', more: 'Detalii despre en-gross' },
+  { d: wholesale, title: 'Vânzare en-gross de piese de schimb auto', href: '/piese-auto#en-gross', text: 'În principal piese pentru ARO, Raba, Saviem, piese de tractor și altele.', more: 'Detalii despre en-gross' },
   { d: shop, title: 'Vânzare en-detail de piese de schimb auto', href: '/piese-auto#magazin', text: 'Piese pentru autoturisme de fabricație internă și internațională.', more: 'Detalii despre magazin' },
 ]
 
