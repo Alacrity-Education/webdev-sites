@@ -22,14 +22,11 @@ nothing under `/themes` is fetched or linked. Romanian only.
 The original top menu is flat; its side lists on the section pages became the dropdowns. "Utilaje noi" and
 "Utilaje second hand" have one entry each, so they are plain links.
 
-## Dates of the published facts
+## Choices
 
-- Product lists: 5 February 2015. Transport: 24 August 2015. Works: 4 November 2015. Takeuchi: 31 January 2017.
-- Used Mercedes-Benz Atego: 2 February 2017. The price is not shown.
-- Block type A: the list says 160x80x40, the drawing shows a height of 800 mm. The page shows both.
-- Concrete table: the rows "CIFA" and "POMPA" have no column title in the list; here they are read as the way of delivery.
-  Class C6/7,5 has no such rows, so its delivery is marked "întrebați".
-- EU project: planned for 19.12.2024 – 19.12.2026, from the launch communiqué. No page says the new unit is finished.
+- Used Mercedes-Benz Atego: the page asks visitors to phone for price and availability.
+- Concrete table: "CIFA" and "POMPA" are read as the way of delivery; class C6/7,5 is marked "întrebați".
+- EU project: planned for 19.12.2024 – 19.12.2026, from the launch communiqué.
 
 ## Open placeholders
 
@@ -50,19 +47,9 @@ service; used excavators in stock; rates for transport and rental.
 - Logos inside a communiqué or a brochure can be much larger than the ones on the pages. Look at every extracted picture:
   a PDF of a funded project also carries the logos of the agencies.
 
-## Source notes taken off the pages
-
-The pages now speak only to visitors. The earlier wording, with the source and date of each fact:
-
-- * Pentru C6/7,5 lista dă numai Dmax 31,5 mm. Nu spune consistența și nici dacă betonul se livrează cu cifa sau cu pompa: întrebați la telefon.
-- Comunicatul anunță începerea proiectului. Un comunicat despre finalizare nu era publicat pe site-ul oficial la 22 decembrie 2026.
-- Din comunicatul de lansare publicat de firmă.
-- Un singur anunț este publicat, din 2 februarie 2017. Sunați pentru disponibilitate înainte de a veni.
-- Vindem și excavatoare compacte și miniexcavatoare Takeuchi second hand. Pe site-ul oficial nu este publicat acum niciun astfel de utilaj (verificat la 22 decembrie 2026), așa că întrebați la telefon ce este disponibil.
-- [Formularul de pe site-ul oficial](https://tipautoimpex.ro/contact/)
-
 ## Questions for the company
 
 - Is the new concrete unit finished?
 - C6/7,5: which consistency, and is it delivered by mixer or by pump?
-- Block type A 160x80x40: what is its height?
+- Are the product lists, the transport services and the Takeuchi offer up to date?
+- Is the used Mercedes-Benz Atego still for sale?
