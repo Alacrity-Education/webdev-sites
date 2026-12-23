@@ -21,7 +21,7 @@ export default function Contact() {
             <div><dt>Program</dt><dd><Hours /></dd></div>
             <div><dt>Adresă</dt><dd>{ADDRESS.map((l) => <span className="line" key={l}>{l}</span>)}</dd></div>
           </dl>
-          <p>Sunați înainte de a veni, ca să vă dăm indicații de drum.</p>
+          <p>Sunați înainte de a veni.</p>
         </div>
         <div>
           <h2>Aveți marfă de trimis?</h2>

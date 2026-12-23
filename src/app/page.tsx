@@ -4,7 +4,7 @@ import { Air, Road, Sea, Storage } from '@/components/Drawings'
 import { Globe } from '@/components/Globe'
 
 const list = [
-  { id: 'depozitare', title: 'Soluții de depozitare', text: 'Vă ajutăm depozitându-⁠vă bunurile și asigurăm transportul lor.', Art: Storage },
+  { id: 'depozitare', title: 'Soluții de depozitare', text: 'Vă depozităm bunurile și asigurăm transportul lor.', Art: Storage },
   { id: 'maritim', title: 'Transport maritim', text: 'Container complet (FCL) sau doar o parte dintr-un container (LCL).', Art: Sea },
   { id: 'rutier', title: 'Transport rutier', text: 'Livrări definite în timp, numai cu operatori de calitate.', Art: Road },
   { id: 'aerian', title: 'Transport aerian', text: 'De la București la Shanghai și peste tot.', Art: Air },
