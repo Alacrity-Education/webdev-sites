@@ -1,0 +1,102 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Închiriere de tractoare, arături, scarificare, recoltat, transport de cereale, manipulat mărfuri și deszăpezire. Agro Ramian, județul Giurgiu."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Utilaje de închiriat, lucrări agricole, transport de cereale și deszăpezire. Sunați înainte pentru disponibilitate și preț.",
+    "actions": [
+      {
+        "label": "Sunați: 0732 553 588",
+        "href": "tel:+40732553588"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "inchirieri",
+      "title": "Închirieri utilaje agricole",
+      "list": [
+        "Tractor de 160 CP",
+        "Tractor de 95 CP"
+      ],
+      "image": {
+        "$ref": "media/6"
+      },
+      "caption": "Tractor cu încărcător frontal și cupă"
+    },
+    {
+      "blockType": "split",
+      "id": "lucrari",
+      "title": "Lucrări ale solului",
+      "list": [
+        "Arături profesionale cu plug reversibil",
+        "Scarificare de adâncime",
+        "Pregătit pat germinativ cu disc greu"
+      ],
+      "image": {
+        "$ref": "media/1"
+      },
+      "caption": "Arat cu plug reversibil"
+    },
+    {
+      "blockType": "split",
+      "id": "recoltat",
+      "title": "Recoltat cereale",
+      "text": [
+        "Cu echipamente adecvate:"
+      ],
+      "list": [
+        "Platformă pentru recoltat păioase",
+        "Extensie pentru recoltat rapiță",
+        "Header pentru porumb și floarea-soarelui, cu tocător de tulpini",
+        "Tocător"
+      ],
+      "tone": "pale"
+    },
+    {
+      "blockType": "split",
+      "id": "transport",
+      "title": "Transport, încărcat și manipulat",
+      "list": [
+        "Transport cereale cu remorcă basculabilă",
+        "Încărcat și manipulat cereale, precum și alte mărfuri",
+        "Manipulat europaleți"
+      ],
+      "image": {
+        "$ref": "media/4"
+      },
+      "caption": "Furci pentru paleți pe încărcătorul frontal"
+    },
+    {
+      "blockType": "split",
+      "id": "deszapezire",
+      "title": "Lucrări de deszăpezire",
+      "text": [
+        "Sunați înainte pentru disponibilitate: [0732 553 588](tel:+40732553588)."
+      ],
+      "image": {
+        "$ref": "media/5"
+      },
+      "caption": "Zăpadă împinsă cu cupa"
+    },
+    {
+      "blockType": "split",
+      "id": "cereale",
+      "title": "Producție cereale",
+      "text": [
+        "Agro Ramian produce cereale. Pentru ce este disponibil, sunați la [0732 553 588](tel:+40732553588) sau scrieți la [agroramian@yahoo.com](mailto:agroramian@yahoo.com)."
+      ],
+      "tone": "pale",
+      "placeholder": {
+        "title": "culturi, cantități și prețuri",
+        "text": "Firma va adăuga aici cerealele cultivate, prețurile lucrărilor și ale închirierilor, zona în care lucrează și dacă utilajele se închiriază cu mecanizator."
+      }
+    }
+  ]
+}
