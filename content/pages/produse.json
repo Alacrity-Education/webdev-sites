@@ -1,0 +1,145 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Semințe, paste făinoase Jarmi, sărățele, muștar, conserve, folie de aluminiu și saci menajeri, distribuite de TamaZol în Satu Mare și Maramureș."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Pentru sortimentul actual, gramaje și prețuri, sunați înainte la [0361 407 244](tel:+40361407244)."
+  },
+  "layout": [
+    {
+      "blockType": "range",
+      "title": "Alimentare",
+      "items": [
+        {
+          "id": "seminte",
+          "name": "Semințe de floarea soarelui prăjite",
+          "text": "În fotografie: pungă de 45 g.",
+          "wide": true,
+          "photos": [
+            {
+              "image": {
+                "$ref": "media/1"
+              },
+              "zoom": 1.72,
+              "origin": "54% 2%"
+            }
+          ]
+        },
+        {
+          "id": "paste",
+          "name": "Paste făinoase Jarmi",
+          "text": "În fotografie: pătrățele și spirale duble, pungi de 500 g.",
+          "wide": true,
+          "photos": [
+            {
+              "image": {
+                "$ref": "media/2"
+              },
+              "focus": "50% 32%"
+            },
+            {
+              "image": {
+                "$ref": "media/3"
+              },
+              "focus": "50% 32%"
+            }
+          ]
+        },
+        {
+          "id": "saratele",
+          "name": "Sărățele cu cașcaval",
+          "text": "În fotografie: pungă de 100 g, cu usturoi.",
+          "photos": [
+            {
+              "image": {
+                "$ref": "media/4"
+              },
+              "focus": "50% 30%"
+            }
+          ]
+        },
+        {
+          "id": "mustar",
+          "name": "Muștar",
+          "text": "În fotografie: borcan de 280 g și flacon de 490 g.",
+          "photos": [
+            {
+              "image": {
+                "$ref": "media/5"
+              },
+              "focus": "50% 25%"
+            }
+          ]
+        },
+        {
+          "id": "conserve",
+          "name": "Conserve",
+          "text": "În fotografie: cutie de 100 g.",
+          "wide": true,
+          "photos": [
+            {
+              "image": {
+                "$ref": "media/7"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "range",
+      "title": "Pentru casă",
+      "items": [
+        {
+          "id": "folie",
+          "name": "Folie de aluminiu",
+          "text": "În fotografie: role de 20 m și de 10 m.",
+          "photos": [
+            {
+              "image": {
+                "$ref": "media/6"
+              },
+              "focus": "50% 45%"
+            }
+          ]
+        },
+        {
+          "id": "saci-menajeri",
+          "name": "Saci menajeri",
+          "text": "În fotografie: 65 l și 30 l, pachete de 20 de bucăți.",
+          "photos": [
+            {
+              "image": {
+                "$ref": "media/8"
+              },
+              "focus": "50% 45%"
+            }
+          ]
+        }
+      ],
+      "offer": {
+        "title": "Cereți o ofertă",
+        "text": "Spuneți-ne ce produse vă interesează și în ce localitate este unitatea dumneavoastră.",
+        "actions": [
+          {
+            "label": "Sunați: 0361 407 244",
+            "href": "tel:+40361407244"
+          },
+          {
+            "label": "Mobil: 0749 212 102",
+            "href": "tel:+40749212102"
+          },
+          {
+            "label": "office@tamazol.ro",
+            "href": "mailto:office@tamazol.ro"
+          }
+        ]
+      }
+    }
+  ]
+}

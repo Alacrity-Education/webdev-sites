@@ -1,107 +1,59 @@
 {
-  "id": 21,
+  "id": 3,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "TAMAZOL SRL, str. Sighișoara nr. 14, 440062 Satu Mare. Telefon 0361 407 244, mobil 0749 212 102, e-mail office@tamazol.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru oferte și comenzi, sunați sau scrieți-ne.",
+    "actions": [
+      {
+        "label": "Mobil: 0749 212 102",
+        "href": "tel:+40749212102"
+      },
+      {
+        "label": "Scrieți-ne",
+        "href": "mailto:office@tamazol.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "TAMAZOL SRL"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0361 407 244](tel:+40361407244)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0749 212 102](tel:+40749212102)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@tamazol.ro](mailto:office@tamazol.ro)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Sighișoara nr. 14, 440062 Satu Mare, jud. Satu Mare\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada%20Sighi%C8%99oara%2014%2C%20440062%20Satu%20Mare)"
+        },
+        {
+          "label": "Zona de distribuție",
+          "value": "Județele Satu Mare și Maramureș"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul și condițiile de comandă",
+      "text": "Programul de lucru, comanda minimă, zilele de livrare, codul fiscal și numărul de la registrul comerțului."
+    }
+  ]
 }
