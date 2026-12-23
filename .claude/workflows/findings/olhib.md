@@ -1,6 +1,6 @@
 # olhib (OLHIB SRL, bazalt, Racoș)
 
-Source: https://www.olhib.ro/ro/ , read on 22 December 2026. `robots.txt` answers 404, so nothing is refused. The footer has a plain copyright notice, without reuse terms.
+Source: https://www.olhib.ro/ro/ , read on 22 December 2026.
 
 ## Original menu and where each item went
 
@@ -20,20 +20,16 @@ Flat menu, no dropdowns, so ours is flat too.
 | Footer: ANPC | footer |
 | Contact form | link to the form on the official site |
 
-Romanian only: the texts are published in Romanian.
+Romanian only.
 
-The front page only says that certificates in force are asked from the firm. The two published ones, with their dates, are on `/caracteristici-bazalt`.
-
-## Open placeholders
-
-- Opening and loading hours, prices, transport, minimum quantity.
-- Current certificates, railway authorisation and declarations of performance. 
-- Third side of the 8×8 sett and length of the 20×25 kerb; unit of the sett and kerb sizes.
-- Year and products of each reference work; names of the works in the photos.
+The front page asks visitors to request the certificates from the firm. `/caracteristici-bazalt` shows two certificates with their dates.
 
 ## Questions for the firm
 
-- Which certificates and authorisations are in force today?
+- What are the opening and loading hours, prices, transport and minimum quantity?
+- Which certificates, authorisations (also railway) and declarations of performance are in force?
+- What are the third side of the 8×8 sett, the length of the 20×25 kerb and the unit of the sett and kerb sizes?
+- In which year and with which products was each reference work done?
 - Which test report do the basalt values come from?
 - Which work does each photo show?
 
