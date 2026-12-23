@@ -154,7 +154,8 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 /* The other crops */
 .crops { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); }
 .crop { display: grid; grid-template-columns: 7rem minmax(0, 1fr); height: 100%; min-height: 7rem; }
-.crop img { width: 100%; height: 100%; object-fit: cover; }
+.crop-photo { position: relative; overflow: hidden; }
+.crop-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .crop > div { align-self: center; padding: .75rem 1.125rem; }
 .crop p { margin-top: .125rem; font-size: 1rem; line-height: 1.4; }
 .crop:hover { border-color: var(--brand); }
