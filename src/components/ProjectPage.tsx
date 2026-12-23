@@ -6,6 +6,26 @@ import { Gallery } from './Gallery'
 import { Paragraphs } from './Md'
 import { PageHead } from './PageHead'
 
+const levels: [string, string][] = [
+  ['S', 'subsol'],
+  ['D', 'demisol'],
+  ['P', 'parter'],
+  ['E', 'etaj'],
+  ['M', 'mansardă'],
+]
+
+/** Explains only the letters used in this project's "Regim de înălțime". */
+function levelsLegend(facts: NonNullable<Project['facts']>) {
+  const used = facts
+    .flatMap((f) => f.rows)
+    .filter(([k]) => k === 'Regim de înălțime')
+    .flatMap(([, v]) => v.match(/[SDPEM](?![a-zăâîșț])/g) ?? [])
+  return levels
+    .filter(([l]) => used.includes(l))
+    .map(([l, name]) => `${l} ${name}`)
+    .join(', ')
+}
+
 /** The first picture beside the figures and the text, then every other picture and drawing. */
 export async function ProjectPage({ project: p }: { project: Project }) {
   const [all, categories] = await Promise.all([getProjects(), getCategories()])
@@ -40,9 +60,7 @@ export async function ProjectPage({ project: p }: { project: Project }) {
               </div>
             ))}
             {p.facts && (
-              <p className="small">
-                S subsol, D demisol, P parter, E etaj, M mansardă
-              </p>
+              <p className="small">{levelsLegend(p.facts)}</p>
             )}
             <p className="small">
               Anul proiectului și stadiul: <span className="todo">de completat de birou</span>
