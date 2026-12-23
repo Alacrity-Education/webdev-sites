@@ -25,7 +25,7 @@ export const RequestList = () => <ul className="request">{REQUEST.map((r) => <li
 export const CountryMap = () => (
   <svg className="map" viewBox="0 0 1000 531" role="img" aria-label="Contururile celor patru țări: Cehia, Slovacia, Austria și România">
     {COUNTRIES.map((c) => <use key={c.id} href={`/brand/tari.svg#${c.id}`} />)}
-    {COUNTRIES.map((c) => <text key={c.id} x={c.x} y={c.y} aria-hidden="true">{c.name}</text>)}
+    {COUNTRIES.map((c) => <text key={c.id} className={`map-${c.id}`} x={c.x} y={c.y} aria-hidden="true">{c.name}</text>)}
   </svg>
 )
 

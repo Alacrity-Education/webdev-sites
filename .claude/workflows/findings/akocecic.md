@@ -42,3 +42,4 @@ Set `PHONE` and `ADDRESS` in `content/company.ts`; every page then shows them.
 
 - With no photograph, the shapes of the countries or counties served make a first screen. Leave out the places in between: the title fits in the free corner.
 - One SVG file with an `id` per shape serves both the large drawing and the small ones (`<use href="/brand/tari.svg#ro">`).
+- White names inside map shapes disappear where they cross the edge. Check them at 320 and 375 px, enlarged; a long name goes beside its shape, in the shape's colour.

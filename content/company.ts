@@ -11,7 +11,7 @@ export const ADDRESS: string = ''
 /** Outlines in public/brand/tari.svg; x and y place the name on the shared 1000 x 531 drawing. */
 export const COUNTRIES = [
   { id: 'cz', name: 'Cehia', x: 292, y: 112, box: '143 0 317 190' },
-  { id: 'sk', name: 'Slovacia', x: 471, y: 192, box: '355 110 277 141' },
+  { id: 'sk', name: 'Slovacia', x: 463, y: 196, box: '355 110 277 141' },
   { id: 'at', name: 'Austria', x: 262, y: 256, box: '0 146 379 195' },
   { id: 'ro', name: 'România', x: 765, y: 375, box: '516 189 484 342' },
 ] as const

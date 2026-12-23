@@ -99,7 +99,9 @@ main:focus { outline: none; }
 @media (max-width: 760px) {
   .goods, .ask, .footer-top { grid-template-columns: minmax(0, 1fr); }
   .facts > div { grid-template-columns: minmax(0, 1fr); }
-  .map text { font-size: 39px; }
+  .map text { font-size: 46px; }
+  .map .map-at { transform: translate(-18px, 30px); }
+  .map .map-sk { transform: translate(6px, 98px); fill: var(--green); } /* too long for the shape at this size: below it */
   .countries svg { height: 6.5rem; }
   .countries li { font-size: 1.2rem; }
 }
