@@ -55,5 +55,5 @@ The front page leads to three product lines; the lightning-protection part has t
 
 ## For the next site
 
-- `pdfimages` on a company's leaflet gave a product photo larger than any on the website. A flat-colour background can be keyed out; correct the edge pixels for the background colour, or a coloured rim stays.
+- `pdfimages` on a company's leaflet can give a large product photo. A flat-colour background can be keyed out; correct the edge pixels for the background colour, or a coloured rim stays.
 - An ordered list styled with `margin: 0` lost the space under its heading, because `.stack > * + *` has the same weight. Set only `margin-bottom`.
