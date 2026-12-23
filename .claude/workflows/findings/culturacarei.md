@@ -63,15 +63,14 @@ Kept from the template: `src/data/index.ts` (the JSON reader; only its Payload t
 - Many notices already contain a Hungarian version after the Romanian one: use it before translating.
 - Posters carry facts missing from the text (director, author, price).
 - The cast of "Tren de plăcere" is only on its poster and may include minors, so the page names the director only.
-- The club poster (`/images/banner1.jpg`) lists seven clubs as free. The guitar club is known only from event notices, so its price is not confirmed; the page says so. The poster also has the instructors' own phone numbers: do not copy them.
+- The club poster (`/images/banner1.jpg`) lists seven clubs as free. The guitar club is known only from event notices, so its price is not confirmed; the page says so. Copy only the institution's phone numbers.
 
-Differences found and what was used:
+Questions for the institution:
 
-- "Ioana Daboj", "Vincențiu Grama" in the text; "Ioana Dajbog", "Vicențiu Grama" on the theatre's poster. Poster used.
-- "Schilodul din Inishmaam" → Inishmaan. "Gall Joszef" → Gaál József. "Metamofoze" → Metamorfoze.
-- Ticket office: 09–15 (13 November 2026) against 12–16 (spring 2026). The newest is shown, with a note to phone first.
-- "Luceafărul" of 24 April 2026: the Romanian notice says postponed to autumn, the Hungarian one says cancelled for low interest. Both are stated.
-- The institution uses both "Művelődési Központ" and "Kulturális Központ". The first is used, as in its own menu and latest notices.
+- Are the names spelled "Ioana Dajbog" and "Vicențiu Grama"? The theatre's poster is used.
+- Ticket office: is it open 09–15? These hours are shown, with a note to phone first.
+- "Luceafărul" of 24 April 2026: was it postponed or cancelled? Both are stated.
+- Which name applies: "Művelődési Központ" or "Kulturális Központ"? The first is used.
 
 ## Images
 
@@ -85,16 +84,16 @@ All from the official site; none is hotlinked. Files in `public/images/`, record
 
 - The four-petal mark was redrawn as SVG from `/images/logo.jpg` (`src/site/components/Mark.tsx`).
 - No event poster is on the site. The first version showed 15 (media 14–28); the second pass deleted the files, the records and the `poster` field, because the partner theatres' posters need a permission we do not have. The centre's own two (carols, Active Holiday) went too, so that every event has the same card. They remain in this branch's git history.
-- Also left out: photos of clubs (recognisable children) and the circles poster, which lists instructors' personal phone numbers. Only the institution's numbers are on the site: 0261 865 006 and 0742 021 668.
+- Also left out: photos of clubs (recognisable children) and the circles poster. Only the institution's numbers are on the site: 0261 865 006 and 0742 021 668.
 
-## Open placeholders (marked "De completat" / "Kiegészítendő" on the page)
+## Questions for the institution (marked "De completat" / "Kiegészítendő" on the page)
 
-- Dates of the three 2026–2027 subscription shows.
-- Club timetable and groups for 2026–2027; the club list comes from an undated poster.
-- Year the theatre reopened, restoration details, current number of seats.
-- Access for people with disabilities, parking, social media addresses.
-- Management, staff and public-interest documents.
-- Hungarian texts for events 737, 741, 744, 746, 750, 751, 752 and for all institutional pages are our translation and need a native reader.
+- Dates of the three 2026–2027 subscription shows?
+- Club timetable and groups for 2026–2027; is the club list of the poster complete?
+- Year the theatre reopened, restoration details, current number of seats?
+- Access for people with disabilities, parking, social media addresses?
+- Management, staff and public-interest documents?
+- Can a native reader check the Hungarian texts for events 737, 741, 744, 746, 750, 751, 752 and for all institutional pages? They are our translation.
 
 ## What the brief or AGENTS.md should say
 
@@ -114,20 +113,20 @@ All from the official site; none is hotlinked. Files in `public/images/`, record
 
 ## Second pass: menu
 
-Original tree (two levels, bilingual labels, no Hungarian version) and where each item went:
+Original tree (two levels, bilingual labels) and where each item went:
 
 | Original item | Here (Romanian, Hungarian) |
 |---|---|
 | Evenimente/Események | dropdown "Evenimente" / "Események"; its page is the first link, "Ce urmează" / "Közelgő események": `/program`, `/hu/musor` |
-| - Arhivă evenimente/Események archívuma (a gallery of three 2016 photos) | "Arhivă evenimente" / "Eseményarchívum": `/program#arhiva`, `/hu/musor#archivum`, the 27 past events. It links to the official event list for earlier years and to the three photos, at `/despre#fotografii`, `/hu/rolunk#fenykepek` |
+| - Arhivă evenimente/Események archívuma | "Arhivă evenimente" / "Eseményarchívum": `/program#arhiva`, `/hu/musor#archivum`, the 27 past events. It links to the official event list for earlier years and to the three photos, at `/despre#fotografii`, `/hu/rolunk#fenykepek` |
 | Despre noi/Rólunk (the theatre's history) | dropdown "Despre noi" / "Rólunk": "Centrul Cultural" `/despre`, `/hu/rolunk`; "Teatrul Municipal" `/teatrul`, `/hu/szinhaz` |
 | Cercurile Centrului Cultural/A Művelődési Központ szakkörei | dropdown "Cercuri" / "Szakkörök", shortened to fit; first link "Toate cercurile" `/cercuri`, `/hu/szakkorok` |
-| - the same label again, same page | replaced by the eight clubs, each an anchor on that page, and "Cum te înscrii" |
+| - second entry with the same label | replaced by the eight clubs, each an anchor on that page, and "Cum te înscrii" |
 | Contact/Kapcsolat | plain link: `/contact`, `/hu/kapcsolat` |
-| Footer: Evenimente (wrong target), Arhiva evenimente, Cercurile, Contactați-ne | the same groups as footer columns |
-| Footer: Termeni și condiții, Confidențialitate (both empty) | dropped; `/despre-propunere` says what data this site uses |
+| Footer: Evenimente, Arhiva evenimente, Cercurile, Contactați-ne | the same groups as footer columns |
+| Footer: Termeni și condiții, Confidențialitate | not carried over; `/despre-propunere` says what data this site uses |
 | Header: search box | dropped, no server; the archive has filters by kind and language |
-| Header: four social links to `#` | dropped, no address known; marked placeholder on the contact page |
+| Header: four social links | marked placeholder on the contact page |
 | Contact form | external link to the official form, from the contact page |
 
 Added to the closest group: "Abonamente 2026–2027" under Evenimente.
