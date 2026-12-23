@@ -50,7 +50,7 @@ async function Section({ s }: { s: SectionDoc }) {
                 </p>
               </>
             ) : (
-              <p>{s.closed}. Data redeschiderii nu este publicată.</p>
+              <p>{s.closed}. Pentru data redeschiderii, sunați la muzeu.</p>
             )}
           </div>
           <div>
@@ -75,7 +75,7 @@ async function Section({ s }: { s: SectionDoc }) {
       </section>
       <Blocks blocks={s.layout} />
       <p className="wrap source">
-        Sursa: <A href={s.source}>pagina secției pe site-ul oficial</A>, citită pe {m.checked}.
+        Mai multe pe <A href={s.source}>pagina secției, pe site-ul oficial</A>.
       </p>
     </main>
   )

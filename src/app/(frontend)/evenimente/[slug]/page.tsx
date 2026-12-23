@@ -41,7 +41,7 @@ export default async function EventPage({ params }: Args) {
           {e.current && (
             <div>
               <dt>Închidere</dt>
-              <dd>data nu este publicată</dd>
+              <dd>dată de confirmat</dd>
             </div>
           )}
           <div>
@@ -58,7 +58,7 @@ export default async function EventPage({ params }: Args) {
           <div className="content prose">
             <Paragraphs body={e.body!} />
             <p className="small">
-              Sursa: <A href={e.source}>anunțul de pe site-ul oficial</A>
+              Mai multe: <A href={e.source}>anunțul, pe site-ul oficial</A>
             </p>
           </div>
         </div>
