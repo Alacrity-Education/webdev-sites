@@ -1,0 +1,104 @@
+{
+  "id": 8,
+  "_status": "published",
+  "slug": "produse/cariera-balastiera",
+  "title": "Produse de carieră și balastieră",
+  "meta": {
+    "description": "Piatră brută, piatră concasată, cribluri, balast, nisip și sorturi de râu spălate, livrate cu transport inclus. HYDRAS, Arad."
+  },
+  "hero": {
+    "title": "Produse de carieră și balastieră",
+    "lead": "Livrăm cu transport inclus. Sunați înainte pentru disponibilitate și preț."
+  },
+  "layout": [
+    {
+      "blockType": "jump",
+      "label": "Produse",
+      "current": "/produse/cariera-balastiera",
+      "items": [
+        {
+          "label": "Pavaje",
+          "href": "/produse/pavaje"
+        },
+        {
+          "label": "Borduri",
+          "href": "/produse/borduri"
+        },
+        {
+          "label": "Bolțari",
+          "href": "/produse/boltari"
+        },
+        {
+          "label": "Produse de carieră și balastieră",
+          "href": "/produse/cariera-balastiera"
+        },
+        {
+          "label": "Informații tehnice",
+          "href": "/produse/informatii-tehnice"
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "items": [
+        {
+          "name": "Produse de carieră",
+          "image": {
+            "$ref": "media/19"
+          },
+          "rows": [
+            {
+              "label": "Piatră",
+              "value": "piatră brută"
+            },
+            {
+              "label": "Piatră concasată",
+              "value": "25-63, 63-90"
+            },
+            {
+              "label": "Cribluri",
+              "value": "0-4, 4-8, 8-16"
+            }
+          ]
+        },
+        {
+          "name": "Produse de balastieră",
+          "image": {
+            "$ref": "media/20"
+          },
+          "rows": [
+            {
+              "label": "Balast",
+              "value": "balast"
+            },
+            {
+              "label": "Nisip",
+              "value": "nisip"
+            },
+            {
+              "label": "Sorturi",
+              "value": "sorturi de râu spălate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Sunați sau scrieți-ne ce material aveți nevoie, ce cantitate și unde se livrează."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0721 266 911",
+          "href": "tel:+40721266911"
+        },
+        {
+          "label": "office@hydras.ro",
+          "href": "mailto:office@hydras.ro"
+        }
+      ]
+    }
+  ]
+}
