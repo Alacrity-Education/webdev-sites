@@ -32,7 +32,7 @@ export const EventList = ({ rows, lang }: { rows: EventRow[]; lang: Lang }) => {
   return (
     <>
       <h2>{t.upcoming}</h2>
-      {coming.length ? list(coming) : <p className="none">{t.none} {formatDate(CHECKED, lang)}</p>}
+      {coming.length ? list(coming) : <p className="none">{t.none}</p>}
       <h2 className="second">{t.past}</h2>
       {[...new Set(past.map((r) => r.year))].map((y) => (
         <section key={y} aria-label={y}>
