@@ -1,4 +1,5 @@
 import React from 'react'
+import { joined } from '@/components/Md'
 import { Picture } from '@/components/Picture'
 import type { Media } from '@/types'
 import { Section, type SectionProps } from './Section'
@@ -11,7 +12,7 @@ export const Certificates: React.FC<SectionProps & { items: { image: Media; titl
         <li key={image.id}>
           <a href={image.url}>
             <Picture media={image} />
-            <strong>{title}</strong>
+            <strong>{joined(title)}</strong>
             <span>{number}</span>
           </a>
         </li>

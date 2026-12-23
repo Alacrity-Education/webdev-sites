@@ -41,3 +41,5 @@ Source: https://energo-drobeta.ro/ (Romanian only), read on 23 December 2026.
   On a phone the same list becomes rows with the drawing on the left.
 - Take the shading of the drawings from the logo (here: white face, black side), so they need no other colours.
 - A logo with a black part needs a white plate on a black footer.
+- Six menu items and the phone button need 1130 px here, so the bar starts at 1180 px. `menu-test.mjs` does not measure
+  the page at the breakpoint itself: check `scrollWidth` there with a short script.

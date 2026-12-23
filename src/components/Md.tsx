@@ -6,12 +6,14 @@ import type { Action } from '@/types'
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" and "Ioan-ul" after the hyphen; a word joiner keeps short pairs together.
- *  Dates ("22 decembrie") and short references ("Sector 1", "nr. 49") stay on one line. */
+ *  Dates ("22 decembrie"), short references ("nr. 49", "ISO 9001") and "Drobeta-Turnu" stay on one line. */
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
-    .replace(/((?:Sector|nr\.|et\.|ap\.|art\.)) (?=\d)/g, '$1\u00a0')
+    .replace(/((?:Sector|nr\.|et\.|ap\.|art\.|ISO|OHSAS)) (?=\d)/g, '$1\u00a0')
+    .replace(/jud\. (?=\p{L})/gu, 'jud.\u00a0')
+    .replace(/Drobeta-(?=Turnu)/g, 'Drobeta-\u2060')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>
@@ -55,8 +57,8 @@ export const Md: React.FC<{ children: string }> = ({ children }) => {
 
 export const Paragraphs: React.FC<{ text?: string[] }> = ({ text }) => (
   <>
-    {text?.map((p) => (
-      <p key={p}>
+    {text?.map((p, i) => (
+      <p key={i}>
         <Md>{p}</Md>
       </p>
     ))}

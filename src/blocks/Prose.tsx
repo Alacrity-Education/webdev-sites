@@ -20,8 +20,8 @@ export const Prose: React.FC<SectionProps & { text?: string[]; list?: string[]; 
     )}
     {list && (
       <ul className={wide ? 'bullets wide' : 'bullets'}>
-        {list.map((l) => (
-          <li key={l}>
+        {list.map((l, i) => (
+          <li key={i}>
             <Md>{l}</Md>
           </li>
         ))}

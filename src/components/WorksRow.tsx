@@ -10,7 +10,7 @@ export async function WorksRow() {
   const { items, note } = await getGlobal<{ items: Work[]; note: string }>('works')
   return (
     <>
-      <ul className="skyline">
+      <ul aria-label="Lucrări reprezentative" className="skyline">
         {items.map((w) => (
           <li key={w.id} style={{ '--w': w.width } as React.CSSProperties}>
             <a href={`/lucrari-reprezentative#${w.id}`}>
@@ -24,7 +24,7 @@ export async function WorksRow() {
         ))}
       </ul>
       <p className="skyline-note">
-        <span className="wrap">{note}</span>
+        <span className="wrap">Lucrări reprezentative. {note}</span>
       </p>
     </>
   )
