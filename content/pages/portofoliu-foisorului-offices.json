@@ -1,0 +1,85 @@
+{
+  "id": 15,
+  "_status": "published",
+  "slug": "portofoliu/foisorului-offices",
+  "title": "Foișorului Offices",
+  "meta": {
+    "description": "Foișorului Offices: peste 1.000 mp de birouri proiectate și amenajate. Date și fotografii din portofoliul Multipartener Construct."
+  },
+  "hero": {
+    "title": "Foișorului Offices",
+    "lead": "Birouri proiectate și amenajate cu atenție la confort, la eficiență și la compartimentarea spațiilor.",
+    "facts": [
+      {
+        "label": "Suprafață",
+        "value": "Peste 1.000 mp"
+      },
+      {
+        "label": "Rolul nostru",
+        "value": "Proiectare și amenajare"
+      }
+    ],
+    "image": {
+      "$ref": "media/603"
+    },
+    "parent": {
+      "label": "Portofoliu",
+      "href": "/portofoliu"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "album",
+      "title": "Fotografii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/603"
+          },
+          "caption": "Spațiu de birouri"
+        },
+        {
+          "image": {
+            "$ref": "media/601"
+          },
+          "caption": "Coridor"
+        },
+        {
+          "image": {
+            "$ref": "media/602"
+          },
+          "caption": "Grup sanitar"
+        },
+        {
+          "image": {
+            "$ref": "media/604"
+          },
+          "caption": "Birouri vitrate de-a lungul coridorului"
+        },
+        {
+          "image": {
+            "$ref": "media/605"
+          },
+          "caption": "Birouri cu uși din lemn și sticlă"
+        },
+        {
+          "image": {
+            "$ref": "media/606"
+          },
+          "caption": "Birou"
+        }
+      ]
+    },
+    {
+      "blockType": "pager",
+      "prev": {
+        "label": "Vila Predeal",
+        "href": "/portofoliu/vila-predeal"
+      },
+      "next": {
+        "label": "Imobil rezidențial",
+        "href": "/portofoliu/imobil-rezidential"
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": 18,
+  "_status": "published",
+  "slug": "portofoliu/parcare-subterana",
+  "title": "Parcare subterană",
+  "meta": {
+    "description": "Parcare subterană: 200 de locuri pe două niveluri din beton. Date și fotografii din portofoliul Multipartener Construct."
+  },
+  "hero": {
+    "title": "Parcare subterană",
+    "lead": "Parcare rezidențială subterană și supraterană, pe două niveluri din beton.",
+    "facts": [
+      {
+        "label": "Locuri de parcare",
+        "value": "200"
+      },
+      {
+        "label": "Niveluri",
+        "value": "2, din beton"
+      },
+      {
+        "label": "Amplasare",
+        "value": "Subterană și supraterană"
+      }
+    ],
+    "image": {
+      "$ref": "media/902"
+    },
+    "parent": {
+      "label": "Portofoliu",
+      "href": "/portofoliu"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "album",
+      "title": "Fotografii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/902"
+          },
+          "caption": "Intrarea și rampa"
+        },
+        {
+          "image": {
+            "$ref": "media/901"
+          },
+          "caption": "Accesul dintre clădiri"
+        },
+        {
+          "image": {
+            "$ref": "media/903"
+          },
+          "caption": "Nivelul acoperit"
+        },
+        {
+          "image": {
+            "$ref": "media/904"
+          },
+          "caption": "Rampa dintre niveluri"
+        },
+        {
+          "image": {
+            "$ref": "media/905"
+          },
+          "caption": "Rampa acoperită"
+        },
+        {
+          "image": {
+            "$ref": "media/906"
+          },
+          "caption": "Locuri numerotate"
+        },
+        {
+          "image": {
+            "$ref": "media/907"
+          },
+          "caption": "Nivelul de sus, în aer liber"
+        }
+      ]
+    },
+    {
+      "blockType": "pager",
+      "prev": {
+        "label": "Clădire de birouri",
+        "href": "/portofoliu/cladire-birouri"
+      },
+      "next": {
+        "label": "Residence 5",
+        "href": "/portofoliu/residence-5"
+      }
+    }
+  ]
+}

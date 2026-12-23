@@ -1,0 +1,87 @@
+{
+  "id": 17,
+  "_status": "published",
+  "slug": "portofoliu/cladire-birouri",
+  "title": "Clădire de birouri",
+  "meta": {
+    "description": "Clădire de birouri: P + 1, 2.000 mp și parcare în curte. Date și fotografii din portofoliul Multipartener Construct."
+  },
+  "hero": {
+    "title": "Clădire de birouri",
+    "lead": "Clădire de birouri cu parter și un etaj, cu parcare amenajată în curtea interioară.",
+    "facts": [
+      {
+        "label": "Suprafață",
+        "value": "2.000 mp"
+      },
+      {
+        "label": "Parcare",
+        "value": "500 mp, în curtea interioară"
+      },
+      {
+        "label": "Regim de înălțime",
+        "value": "P + 1: parter și un etaj"
+      },
+      {
+        "label": "Rolul nostru",
+        "value": "Toate finisajele și amenajările interioare"
+      }
+    ],
+    "image": {
+      "$ref": "media/801"
+    },
+    "parent": {
+      "label": "Portofoliu",
+      "href": "/portofoliu"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "album",
+      "title": "Fotografii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/801"
+          },
+          "caption": "Clădirea, văzută de la colț"
+        },
+        {
+          "image": {
+            "$ref": "media/802"
+          },
+          "caption": "Fațada dinspre stradă"
+        },
+        {
+          "image": {
+            "$ref": "media/803"
+          },
+          "caption": "Ferestrele în bandă"
+        },
+        {
+          "image": {
+            "$ref": "media/804"
+          },
+          "caption": "Colțul opus"
+        },
+        {
+          "image": {
+            "$ref": "media/805"
+          },
+          "caption": "Clădirea în lungul străzii"
+        }
+      ]
+    },
+    {
+      "blockType": "pager",
+      "prev": {
+        "label": "Imobil rezidențial",
+        "href": "/portofoliu/imobil-rezidential"
+      },
+      "next": {
+        "label": "Parcare subterană",
+        "href": "/portofoliu/parcare-subterana"
+      }
+    }
+  ]
+}

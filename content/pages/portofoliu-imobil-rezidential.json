@@ -1,0 +1,85 @@
+{
+  "id": 16,
+  "_status": "published",
+  "slug": "portofoliu/imobil-rezidential",
+  "title": "Imobil rezidențial",
+  "meta": {
+    "description": "Imobil rezidențial: construit pe 500 mp, proiect în clasa premium. Date și fotografii din portofoliul Multipartener Construct."
+  },
+  "hero": {
+    "title": "Imobil rezidențial",
+    "lead": "Imobil rezidențial construit pe o suprafață de 500 mp. Fiind un proiect în clasa premium, au fost folosite „cele mai inovatoare sisteme de construcție și finisaje”.",
+    "facts": [
+      {
+        "label": "Suprafață",
+        "value": "500 mp"
+      },
+      {
+        "label": "Categorie",
+        "value": "Clasa premium"
+      }
+    ],
+    "image": {
+      "$ref": "media/706"
+    },
+    "parent": {
+      "label": "Portofoliu",
+      "href": "/portofoliu"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "album",
+      "title": "Fotografii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/706"
+          },
+          "caption": "Imobilul, văzut din stradă"
+        },
+        {
+          "image": {
+            "$ref": "media/707"
+          },
+          "caption": "Garajul"
+        },
+        {
+          "image": {
+            "$ref": "media/701"
+          },
+          "caption": "Camera de zi, cu șemineu"
+        },
+        {
+          "image": {
+            "$ref": "media/703"
+          },
+          "caption": "Trecerea spre scară"
+        },
+        {
+          "image": {
+            "$ref": "media/704"
+          },
+          "caption": "Locul de luat masa"
+        },
+        {
+          "image": {
+            "$ref": "media/705"
+          },
+          "caption": "Sufrageria"
+        }
+      ]
+    },
+    {
+      "blockType": "pager",
+      "prev": {
+        "label": "Foișorului Offices",
+        "href": "/portofoliu/foisorului-offices"
+      },
+      "next": {
+        "label": "Clădire de birouri",
+        "href": "/portofoliu/cladire-birouri"
+      }
+    }
+  ]
+}

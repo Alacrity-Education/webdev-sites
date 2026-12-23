@@ -1,0 +1,101 @@
+{
+  "id": 14,
+  "_status": "published",
+  "slug": "portofoliu/vila-predeal",
+  "title": "Vila Predeal",
+  "meta": {
+    "description": "Vila Predeal: 250 mp renovați, cu arhitectura originală păstrată. Date și fotografii din portofoliul Multipartener Construct."
+  },
+  "hero": {
+    "title": "Vila Predeal",
+    "lead": "Proprietate privată renovată și amenajată la interior și la exterior, până la cel mai mic detaliu, cu păstrarea arhitecturii originale.",
+    "facts": [
+      {
+        "label": "Suprafață renovată",
+        "value": "250 mp"
+      },
+      {
+        "label": "Localitate",
+        "value": "Predeal"
+      },
+      {
+        "label": "Rolul nostru",
+        "value": "Renovare, amenajare interioară și exterioară"
+      }
+    ],
+    "image": {
+      "$ref": "media/507"
+    },
+    "parent": {
+      "label": "Portofoliu",
+      "href": "/portofoliu"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "album",
+      "title": "Fotografii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/507"
+          },
+          "caption": "După lucrări"
+        },
+        {
+          "image": {
+            "$ref": "media/501"
+          },
+          "caption": "În timpul lucrărilor: fațada laterală"
+        },
+        {
+          "image": {
+            "$ref": "media/502"
+          },
+          "caption": "În timpul lucrărilor: fațada spre gard"
+        },
+        {
+          "image": {
+            "$ref": "media/503"
+          },
+          "caption": "În timpul lucrărilor: acoperișul"
+        },
+        {
+          "image": {
+            "$ref": "media/504"
+          },
+          "caption": "În timpul lucrărilor: interiorul"
+        },
+        {
+          "image": {
+            "$ref": "media/505"
+          },
+          "caption": "După lucrări: camera de zi"
+        },
+        {
+          "image": {
+            "$ref": "media/506"
+          },
+          "caption": "După lucrări: terasa"
+        },
+        {
+          "image": {
+            "$ref": "media/508"
+          },
+          "caption": "După lucrări: dormitorul"
+        }
+      ]
+    },
+    {
+      "blockType": "pager",
+      "prev": {
+        "label": "Hala Andre",
+        "href": "/portofoliu/hala-andre"
+      },
+      "next": {
+        "label": "Foișorului Offices",
+        "href": "/portofoliu/foisorului-offices"
+      }
+    }
+  ]
+}

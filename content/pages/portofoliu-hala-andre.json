@@ -1,0 +1,93 @@
+{
+  "id": 13,
+  "_status": "published",
+  "slug": "portofoliu/hala-andre",
+  "title": "Hala Andre",
+  "meta": {
+    "description": "Hala Andre: hală de 1.500 mp pentru firma Andre Comp. Date și fotografii din portofoliul Multipartener Construct."
+  },
+  "hero": {
+    "title": "Hala Andre",
+    "lead": "Hală pe structură metalică și de beton, construită pentru firma Andre Comp.",
+    "facts": [
+      {
+        "label": "Suprafață construită",
+        "value": "1.500 mp"
+      },
+      {
+        "label": "Structură",
+        "value": "Metalică și de beton"
+      },
+      {
+        "label": "Folosință",
+        "value": "Producție industrială, depozitare, birouri"
+      },
+      {
+        "label": "Beneficiar",
+        "value": "Andre Comp"
+      }
+    ],
+    "image": {
+      "$ref": "media/403"
+    },
+    "parent": {
+      "label": "Portofoliu",
+      "href": "/portofoliu"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "album",
+      "title": "Fotografii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/403"
+          },
+          "caption": "Hala, spre intrare"
+        },
+        {
+          "image": {
+            "$ref": "media/401"
+          },
+          "caption": "Intrarea"
+        },
+        {
+          "image": {
+            "$ref": "media/402"
+          },
+          "caption": "Spațiul cu stâlpi din beton"
+        },
+        {
+          "image": {
+            "$ref": "media/404"
+          },
+          "caption": "Spațiu cu ferestre interioare"
+        },
+        {
+          "image": {
+            "$ref": "media/405"
+          },
+          "caption": "Zona cu structură metalică"
+        },
+        {
+          "image": {
+            "$ref": "media/406"
+          },
+          "caption": "Pardoseala și iluminatul"
+        }
+      ]
+    },
+    {
+      "blockType": "pager",
+      "prev": {
+        "label": "Foișorului Residence",
+        "href": "/portofoliu/foisorului-residence"
+      },
+      "next": {
+        "label": "Vila Predeal",
+        "href": "/portofoliu/vila-predeal"
+      }
+    }
+  ]
+}

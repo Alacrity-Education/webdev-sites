@@ -1,0 +1,72 @@
+{
+  "id": 11,
+  "_status": "published",
+  "slug": "portofoliu/foisorului-1",
+  "title": "Foișorului 1",
+  "meta": {
+    "description": "Foișorului 1: 50 de apartamente pe strada Foișorului. Date și fotografii din portofoliul Multipartener Construct."
+  },
+  "hero": {
+    "title": "Foișorului 1",
+    "lead": "Ansamblu de locuințe pe strada Foișorului din București, în zona Mall Vitan.",
+    "facts": [
+      {
+        "label": "Apartamente",
+        "value": "50"
+      },
+      {
+        "label": "Zona",
+        "value": "Strada Foișorului, zona Mall Vitan"
+      },
+      {
+        "label": "Rolul nostru",
+        "value": "Constructor și dezvoltator"
+      }
+    ],
+    "image": {
+      "$ref": "media/201"
+    },
+    "parent": {
+      "label": "Portofoliu",
+      "href": "/portofoliu"
+    },
+    "note": "Proiectul a continuat cu [Foișorului Residence](/portofoliu/foisorului-residence), pe aceeași stradă."
+  },
+  "layout": [
+    {
+      "blockType": "album",
+      "title": "Fotografii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/201"
+          },
+          "caption": "Blocul, văzut de la colț"
+        },
+        {
+          "image": {
+            "$ref": "media/202"
+          },
+          "caption": "Fațada laterală și curtea"
+        },
+        {
+          "image": {
+            "$ref": "media/203"
+          },
+          "caption": "Blocul, pe toată lungimea"
+        }
+      ]
+    },
+    {
+      "blockType": "pager",
+      "prev": {
+        "label": "Residence 5",
+        "href": "/portofoliu/residence-5"
+      },
+      "next": {
+        "label": "Foișorului Residence",
+        "href": "/portofoliu/foisorului-residence"
+      }
+    }
+  ]
+}
