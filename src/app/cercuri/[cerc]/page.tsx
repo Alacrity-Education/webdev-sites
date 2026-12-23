@@ -82,7 +82,7 @@ export default async function PaginaCerc({ params }: Args) {
             </>
           )}
           <p className="mic">
-            Rezumat după <A href={paginaOficiala(c)}>pagina cercului</A>
+            <A href={paginaOficiala(c)}>Pagina cercului</A>
           </p>
         </div>
         <div className="cerc-lateral">
