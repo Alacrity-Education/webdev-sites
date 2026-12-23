@@ -20,9 +20,9 @@ The map on the contact page became a link to a map search for the address.
 - Works carry no year and are headed "Lucrări de referință".
 - The scope of works ("Ce am executat") is the one published for each group. Bucharest West Logistic Park has only a name, so it has no scope.
 - FTTB, FTTH, Cu and FO are explained in a few words for visitors who are not from the trade.
-- The name is set as text: no logo is published. The favicon is only an "N".
+- The name is set as text: there was no logo file to use. The favicon is only an "N".
 - Colours: dark olive and orange, both present on the company's pages. Orange is used only for the cable and small marks.
-- The one photograph is a cropped copy in `public/images/` (its address is `http://` only).
+- The one photograph is a cropped copy in `public/images/`.
 
 ## Placeholders on the pages
 
