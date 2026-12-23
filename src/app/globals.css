@@ -208,6 +208,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .facts > div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 1.5rem; padding-block: .5625rem; border-bottom: 1px solid var(--line); }
 .facts dt { color: var(--muted); }
 .facts dd { font-weight: 600; }
+@media (max-width: 359.98px) { .facts > div { grid-template-columns: minmax(0, 1fr); } }
 .names { display: flex; flex-wrap: wrap; gap: .5rem; }
 .names li { padding: .375rem .875rem; background: var(--pale); border-radius: .5rem; font-weight: 600; }
 .area { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem clamp(2rem, 4vw, 4rem); align-items: center; }

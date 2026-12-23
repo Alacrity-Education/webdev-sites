@@ -8,8 +8,8 @@ import type { Block, Contact, DeviceGroup, Fact, Titled, Unit } from '@/types'
 const Dots: React.FC<{ list?: string[] }> = ({ list }) =>
   list ? (
     <ul className="dots">
-      {list.map((l) => (
-        <li key={l}>
+      {list.map((l, i) => (
+        <li key={i}>
           <Md>{l}</Md>
         </li>
       ))}
