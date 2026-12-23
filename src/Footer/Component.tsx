@@ -31,10 +31,13 @@ export async function Footer() {
                 .filter((u) => u.phones[0] !== site.phone)
                 .map((u) => (
                   <li key={u.id}>
-                    <span>{u.name.replace(/^(Restaurantul|Pensiunea) /, '')}</span> <Tel number={u.phones[0]!} />
+                    <span>
+                      {u.name.replace(/^(Restaurantul|Pensiunea) /, '')}
+                    </span> <Tel number={u.phones[0]!} />
                   </li>
                 ))}
             </ul>
+            <p>Kaviar și Zori de Zi: numere publicate în 2009–2010.</p>
             <p>
               <Mail address={site.email} />
             </p>

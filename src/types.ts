@@ -33,7 +33,7 @@ export type Unit = {
   email: string
   /** Date of the details, and what to check. */
   note: string
-}
+  }
 export type Site = {
   name: string
   /** The organisation's own website. */
