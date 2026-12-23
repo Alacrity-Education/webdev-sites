@@ -7,11 +7,10 @@ import { OFFICIAL_URL } from '@/utilities/siteMetadata'
 /** The address, then the same links as the menu. */
 export async function Footer() {
   const [f, nav, c] = await Promise.all([
-    getGlobal<{ notice: string; more: { label: string; href: string }[] }>('footer'),
+    getGlobal<{ notice: string }>('footer'),
     getGlobal<Nav>('header'),
     getCompany(),
   ])
-  const links = [...nav.items.map((i) => ({ label: i.label, href: i.href! })), ...f.more]
   return (
     <footer className="site-footer">
       <div className="wrap">
@@ -41,9 +40,9 @@ export async function Footer() {
           <nav aria-label="Meniu în subsol">
             <h2>Pagini</h2>
             <ul>
-              {links.map((l) => (
+              {nav.items.map((l) => (
                 <li key={l.href}>
-                  <A href={l.href}>{l.label}</A>
+                  <A href={l.href!}>{l.label}</A>
                 </li>
               ))}
             </ul>

@@ -113,8 +113,7 @@ export function SiteMenu({
       )}
     </a>
   )
-  // A link to a #section counts only when no item, and not the header button, links to the
-  // page itself, so /colectii marks "Colecții" and not the group that points at one part of it.
+  // Two items lead to sections of the home page, so a link to a #section never marks an item.
   const at = (l: MenuLink) => {
     const h = clean(l.href)
     // A home page (/ or /hu) starts every address, so only the exact address counts.
@@ -123,9 +122,7 @@ export function SiteMenu({
   }
   const all = (item: MenuItem) => [...links(item), ...(item.href ? [item as MenuLink] : [])]
   const page = (l: MenuLink) => at(l) && !l.href.includes('#')
-  const whole = (!!cta && page(cta)) || items.some((i) => all(i).some(page))
-  const inside = (item: MenuItem) =>
-    all(item).some((l) => at(l) && !(whole && l.href.includes('#')))
+  const inside = (item: MenuItem) => all(item).some(page)
 
   return (
     <nav

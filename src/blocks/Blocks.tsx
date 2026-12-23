@@ -36,9 +36,10 @@ export const Opening: React.FC<{
 )
 
 /** Three columns with a title and a line of text. */
-export const Fields: React.FC<
-  SectionProps & { items: { title: string; text: string }[] }
-> = ({ items, ...section }) => (
+export const Fields: React.FC<SectionProps & { items: { title: string; text: string }[] }> = ({
+  items,
+  ...section
+}) => (
   <Section {...section}>
     <ul className="fields">
       {items.map((i) => (
@@ -85,27 +86,31 @@ export const Steps: React.FC<SectionProps & { steps: string[] }> = ({ steps, ...
 /** Titles on the left, text or a list on the right. */
 export const Rows: React.FC<
   SectionProps & { items: { id?: string; title: string; text?: string[]; list?: string[] }[] }
-> = ({ items, ...section }) => (
-  <Section {...section}>
-    <div className="rows">
-      {items.map((i) => (
-        <div id={i.id} key={i.title}>
-          <h3>{i.title}</h3>
-          <div className="stack">
-            <Paragraphs text={i.text} />
-            {i.list && (
-              <ul className="bullets">
-                {i.list.map((x) => (
-                  <li key={x}>{x}</li>
-                ))}
-              </ul>
-            )}
+> = ({ items, ...section }) => {
+  // Without a section title the row titles come right under the page's h1.
+  const H = section.title ? 'h3' : 'h2'
+  return (
+    <Section {...section}>
+      <div className="rows">
+        {items.map((i) => (
+          <div id={i.id} key={i.title}>
+            <H>{i.title}</H>
+            <div className="stack">
+              <Paragraphs text={i.text} />
+              {i.list && (
+                <ul className="bullets">
+                  {i.list.map((x) => (
+                    <li key={x}>{x}</li>
+                  ))}
+                </ul>
+              )}
+            </div>
           </div>
-        </div>
-      ))}
-    </div>
-  </Section>
-)
+        ))}
+      </div>
+    </Section>
+  )
+}
 
 export const Text: React.FC<SectionProps & { body: string[] }> = ({ body, title, ...section }) => (
   <Section {...section}>
@@ -190,6 +195,9 @@ export async function ContactDetails({
             </div>
           ))}
         </dl>
+        <p className="source">
+          <Md>{c.source}</Md>
+        </p>
       </div>
     </section>
   )

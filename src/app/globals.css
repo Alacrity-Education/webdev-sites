@@ -238,7 +238,7 @@ p {
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
-@media (min-width: 1200px) {
+@media (min-width: 1280px) {
   .site-header .sm-list {
     gap: 0.25rem;
   }
@@ -249,7 +249,7 @@ p {
     margin-left: 0.75rem;
   }
 }
-@media (max-width: 1199.98px) {
+@media (max-width: 1279.98px) {
   :root {
     --header: 4.25rem;
   }
@@ -273,6 +273,15 @@ p {
   .brand-name {
     padding-left: 0.75rem;
     font-size: 1.0625rem;
+  }
+}
+
+@media (max-width: 21rem) {
+  .brand-mark {
+    width: 4.25rem;
+  }
+  .brand-name {
+    font-size: 1rem;
   }
 }
 
@@ -441,6 +450,11 @@ p {
 .rows .stack {
   max-width: 44rem;
 }
+.rows :is(h2, h3) {
+  font-size: 1.3125rem;
+  letter-spacing: 0;
+  color: var(--ink);
+}
 .rows > div {
   padding-block: 1.5rem;
   border-top: 1px solid var(--line);
@@ -485,6 +499,9 @@ p {
 }
 .contact h2 {
   margin-bottom: 1rem;
+}
+.facts + .source {
+  margin-top: 1rem;
 }
 .contact h2.second {
   margin-top: 2.75rem;
