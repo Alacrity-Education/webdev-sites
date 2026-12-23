@@ -1,7 +1,7 @@
 # carmitaclassic (CARMITA CLASSIC SRL, brand Green Natural Oil, Alba Iulia, Alba)
 
-Source: https://carmitaclassic.ro/, read on 23 December 2026. robots.txt has no rules. No terms page, no copyright
-notice and no "we have moved" notice. `www.uleivegetalpur.ro` is the firm's second address, with the same content.
+Source: https://carmitaclassic.ro/, read on 23 December 2026. robots.txt has no rules; no ban
+on reuse was found. `www.uleivegetalpur.ro` is the firm's second address, with the same content.
 
 ## Original menu and where each item went
 
@@ -33,26 +33,27 @@ notice and no "we have moved" notice. `www.uleivegetalpur.ro` is the firm's seco
 
 - 86 packs are grouped in 59 products. Each pack keeps its own price and its own link to the firm's shop.
 - Prices, promotions and delivery charges are dated 23 December 2026, with a request to phone first.
-- Only composition, making, use and storage are shown. Health effects are left out; the firm's warnings
-  (parsley, poppy, mustard, clove and thyme oil, poppy seed and apricot kernel powder) are all kept, also on the promotions page.
-- The street address comes from product labels, not from the contact page, so it is shown as such.
-- Products without a photo of their own get a drawn label with their name. The plain unlabelled bottle is not used.
+- Only composition, making, use and storage are shown, without health effects. All warnings of the firm
+  (parsley, poppy, mustard, clove and thyme oil, poppy seed and apricot kernel powder) are kept, also on the promotions page.
+- The street address comes from the product labels and carries a request to phone first.
+- Products without a photo get a drawn label with their name.
 - Colours: the dark green and lime of the seal. The arch is the frame of the firm's labels, in the colour each label has.
-- Copies in `public/images/`: the seal, five jars and one flour bag in two sizes, the share image. The rest is linked.
+- Copies in `public/images/`: the seal, five jars in two sizes, the share image, the top of nine flour labels (`-eticheta`: seal,
+  weight, name) and five small photos of packs (`-mic`). `"fit": "contain"` in a media file shows the whole picture. The rest is linked.
 
 ## Questions for the firm
 
 - Is the address on the labels open to customers?
 - Is "Semințe de cânepă pisate" sold as crushed seeds or as flour? Is "Cătină deshidratată" made of seeds or of fruit?
-- The freezer test says a pure oil thickens; the sesame oil page says that oil does not harden in the cold. Is this right?
+- Is sesame oil the only exception in the freezer test? The page names it.
 - Does the caution about cyanates on the apricot kernel powder also apply to the apricot kernel butter?
-- Are the three promotions still running?
+- Which promotions are running?
+- Can the firm send photos of the flour packs?
 
 ## For the next site
 
 - Data in one file: `content/globals/catalog.json` feeds the shelves, the plant index, the search, the recommended
   products and the promotions, so a price is written once.
 - A shop with many packs reads better grouped by product, with one row per pack.
-- Food shops often mix warnings into long health texts. Search every product text for "contraindic", "nu este indicat",
-  "nu se consumă", "prudență" and "cantități mari" before you shorten it.
-- Enlarge the labels before choosing a big photo: small print on them can carry health claims.
+- Search every product text for "contraindic", "nu este indicat", "nu se consumă", "prudență" and "cantități mari" before you shorten it, so that no warning is lost.
+- Enlarge label pictures before you use them and read the small print. Show the top of the label or a small copy.
