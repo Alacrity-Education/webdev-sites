@@ -1,0 +1,101 @@
+{
+  "id": 2,
+  "slug": "oftalmologie",
+  "title": "Oftalmologie",
+  "_status": "published",
+  "hero": {
+    "title": "Oftalmologie",
+    "lead": "Consultații și investigații, urmărirea glaucomului și a copiilor cu strabism.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "articles",
+      "items": [
+        {
+          "id": "consultatie",
+          "title": "Consultație complexă oftalmologică și optometrică",
+          "list": [
+            "Determinarea acuității vizuale",
+            "Determinarea computerizată a dioptriei (autorefractometrie, „dioptron”)",
+            "Măsurarea computerizată a tensiunii oculare, cu jet de aer (tonometrie noncontact)",
+            "Biomicroscopie",
+            "Examinarea fundului de ochi: oftalmoscopie directă și indirectă, biomicroscopia fundului de ochi",
+            "Prescripție de ochelari, cu foropter și trusă de lentile",
+            "Adaptarea lentilelor de contact: de vedere, terapeutice, cosmetice"
+          ]
+        },
+        {
+          "id": "investigatii",
+          "title": "Investigații suplimentare",
+          "text": [
+            "Se fac dacă sunt necesare."
+          ],
+          "list": [
+            "Determinarea computerizată a câmpului vizual (perimetrie computerizată)",
+            "Gonioscopie",
+            "Skiascopie: măsurarea dioptriei la copiii mici"
+          ]
+        },
+        {
+          "id": "glaucom",
+          "title": "Centru privat de glaucom",
+          "text": [
+            "Pacienții cu glaucom sunt luați în evidență și chemați la controale periodice. Centrul lucrează în contract cu Casa de Asigurări de Sănătate și eliberează rețetă gratuită; întrebați la telefon care sunt condițiile acum."
+          ],
+          "facts": [
+            {
+              "label": "Lunar",
+              "text": "Se determină tensiunea oculară și se prescriu picăturile antiglaucomatoase."
+            },
+            {
+              "label": "La 3 luni",
+              "text": "Examen al fundului de ochi."
+            },
+            {
+              "label": "La 6–12 luni",
+              "text": "Perimetrie computerizată, bilanț general, rediscutarea schemei terapeutice și a indicației de tratament laser sau chirurgical."
+            }
+          ],
+          "links": [
+            {
+              "label": "Ce este glaucomul",
+              "href": "/info-pacient#glaucom"
+            },
+            {
+              "label": "Chirurgia glaucomului",
+              "href": "/chirurgie-oculara#glaucom"
+            }
+          ]
+        },
+        {
+          "id": "strabism",
+          "title": "Copii cu strabism și ambliopie (ochi leneș)",
+          "list": [
+            "Determinarea cauzei strabismului",
+            "Determinarea dioptriei și prescripția ochelarilor de corecție",
+            "Reabilitarea funcției vizuale: terapie prin ocluzie, prescripție de prisme"
+          ],
+          "links": [
+            {
+              "label": "Chirurgia strabismului",
+              "href": "/chirurgie-oculara#strabism"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "programul cabinetului de oftalmologie și tarifele consultațiilor."
+    }
+  ],
+  "meta": {
+    "description": "Consultație oftalmologică și optometrică, perimetrie computerizată, centru privat de glaucom, copii cu strabism și ambliopie. Ocularius, Craiova."
+  }
+}

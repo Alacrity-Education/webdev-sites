@@ -1,0 +1,70 @@
+{
+  "id": 5,
+  "slug": "pediatrie",
+  "title": "Pediatrie",
+  "_status": "published",
+  "hero": {
+    "title": "Pediatrie",
+    "lead": "Consultații de pediatrie generală, cu Dr. Dumitra Ștefănescu-Dima, medic primar pediatru.",
+    "actions": [
+      {
+        "label": "Sunați {{contact.phone}}",
+        "href": "tel:{{contact.tel}}"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Consultații",
+      "items": [
+        {
+          "label": "Copii 0–16 ani",
+          "text": "Consultație de pediatrie"
+        },
+        {
+          "label": "Sugari",
+          "text": "Consultație profilactică"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Programul cabinetului de pediatrie, de confirmat la telefon",
+      "text": [
+        "Orele de mai jos sunt numai ale cabinetului de pediatrie. Sunați înainte de a veni."
+      ],
+      "items": [
+        {
+          "label": "Luni–vineri",
+          "text": "9:00–13:00"
+        },
+        {
+          "label": "Marți și vineri",
+          "text": "și 15:30–17:30"
+        },
+        {
+          "label": "Urgențe pediatrie",
+          "text": "[0745 52 79 57](tel:0745527957)"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Vederea copiilor",
+      "text": [
+        "Dioptria la copiii mici, strabismul și ochiul leneș se urmăresc la cabinetul de oftalmologie."
+      ],
+      "actions": [
+        {
+          "label": "Copii cu strabism și ambliopie",
+          "href": "/oftalmologie#strabism"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Cabinet de pediatrie la Ocularius, Craiova: consultații pentru copii de la 0 la 16 ani și consultații profilactice pentru sugari."
+  }
+}
