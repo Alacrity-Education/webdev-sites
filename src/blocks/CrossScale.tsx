@@ -1,4 +1,5 @@
 import React from 'react'
+import { joined } from '@/components/Md'
 import { Section, type SectionProps } from './Section'
 
 const TALLEST = 4
@@ -36,7 +37,7 @@ export const CrossScale: React.FC<SectionProps & { heights: number[]; person: nu
           om de {person.toLocaleString('ro-RO')}&nbsp;m
         </li>
       </ul>
-      <figcaption>{note}</figcaption>
+      <figcaption>{joined(note)}</figcaption>
     </figure>
   </Section>
 )

@@ -2,6 +2,7 @@
 
 import React, { useRef, useState } from 'react'
 import type { Photo } from '@/types'
+import { joined } from './Md'
 
 /** Square crops that open enlarged in a <dialog>, with buttons, arrow keys and Escape. */
 export function Gallery({ photos }: { photos: Photo[] }) {
@@ -26,7 +27,7 @@ export function Gallery({ photos }: { photos: Photo[] }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img alt={p.image.alt} decoding="async" height={p.image.height} loading="lazy" sizes="(min-width: 64rem) 18rem, (min-width: 40rem) 30vw, 45vw" src={p.image.url} srcSet={p.image.srcSet} style={p.focus ? { objectPosition: p.focus } : undefined} width={p.image.width} />
             </button>
-            {p.caption && <p>{p.caption}</p>}
+            {p.caption && <p>{joined(p.caption)}</p>}
           </li>
         ))}
       </ul>
@@ -45,7 +46,7 @@ export function Gallery({ photos }: { photos: Photo[] }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img alt={current.image.alt} height={current.image.height} key={current.image.id} sizes="64rem" src={current.image.url} srcSet={current.image.srcSet} width={current.image.width} />
             <figcaption aria-live="polite">
-              {current.caption ?? current.image.alt} <span className="muted">({at! + 1} din {photos.length})</span>
+              {joined(current.caption ?? current.image.alt)} <span className="muted">({at! + 1} din {photos.length})</span>
             </figcaption>
           </figure>
         )}

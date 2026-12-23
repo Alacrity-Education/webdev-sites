@@ -38,7 +38,7 @@ The privacy policy is about the company's own forms. This site has none, so it h
 
 - Prices, lead times, transport and guarantee (`/cere-oferta`)?
 - Which hours apply to visits to the showroom?
-- Is there a mobile or WhatsApp number to publish?
+- Is 0740 217 299 the right WhatsApp number (`/contact`, `/cere-oferta`)?
 - In which years did you take part in the trade fairs?
 - Which alloy are the statues cast in?
 
