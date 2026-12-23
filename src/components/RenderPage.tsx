@@ -16,7 +16,7 @@ export async function RenderPage({ page }: { page: Page }) {
           <div className="wrap">
             <div>
               <h2>Cereți o ofertă gratuită</h2>
-              <p>Înainte de comandă confirmăm seriile, culorile și termenul disponibile acum.</p>
+              <p>Înainte de comandă confirmăm seriile, culorile și termenul disponibile acum, precum și condițiile de garanție.</p>
             </div>
             <Buttons
               actions={[

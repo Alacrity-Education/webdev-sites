@@ -36,7 +36,7 @@ Code started from `site/oneplast` (sections, gallery, contact); texts, figures, 
 
 - Which opening hours apply, and can customers visit Bd. Basarabia nr. 250 without an appointment?
 - In which sector is it, and is it also the registered seat?
-- Which profile series, brands and colours are offered today, and which are in stock?
+- Which profile series, brands and colours should the site show, and which are in stock?
 - What guarantee applies to aluminium work?
 - How many rows of gaskets and which Uf does Eurofutur have?
 - What is the frame width of Reynaers CS 59?
