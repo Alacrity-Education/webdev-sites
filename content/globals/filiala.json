@@ -125,20 +125,18 @@
       ]
     }
   },
-  "holidayNote": "Programul obișnuit se reia luni, 11 ianuarie 2027. Sursa: [anunțul filialei din 14.12.2026](https://oammrbv.ro/anunturi/programul-de-lucru-al-filialei-oamgmamr-brasov-in-perioada-24122026-08012027-550). Anunțul nu spune dacă audiențele de joi se țin în această perioadă; întrebați la telefon.",
+  "holidayNote": "Programul obișnuit se reia luni, 11 ianuarie 2027. [Anunțul din 14.12.2026](https://oammrbv.ro/anunturi/programul-de-lucru-al-filialei-oamgmamr-brasov-in-perioada-24122026-08012027-550). Pentru audiențele de joi din această perioadă întrebați la telefon.",
   "audience": "Joi, 15:30–16:30",
   "accounts": [
     {
       "use": "Cotizație și taxa de înscriere",
       "iban": "RO80 BTRL RONC RT03 3587 7401",
-      "details": "Banca Transilvania. Beneficiar: OAMGMAMR Filiala Brașov, CIF 14193351. Pentru înscriere, scrieți pe documentul de plată „TAXA INSCRIERE”.",
-      "source": "Sursa: pagina Contact, pagina despre certificatul de membru și anunțul pentru avizul 2027"
+      "details": "Banca Transilvania. Beneficiar: OAMGMAMR Filiala Brașov, CIF 14193351. Pentru înscriere, scrieți pe documentul de plată „TAXA INSCRIERE”."
     },
     {
       "use": "Examenul de grad principal",
       "iban": "RO68 BREL 0002 0015 7427 0100",
-      "details": "Libra Internet Bank. Beneficiar: OAMGMAMR FILIALA BRASOV, CIF 14193351. Contul sesiunii 2026, încheiată; pentru o sesiune nouă, verificați anunțul ei.",
-      "source": "Sursa: anunțul din 01.07.2026"
+      "details": "Libra Internet Bank. Beneficiar: OAMGMAMR FILIALA BRASOV, CIF 14193351. Contul sesiunii 2026, încheiată; pentru o sesiune nouă, verificați anunțul ei."
     }
   ],
   "aviz": {
@@ -177,7 +175,7 @@
         "Achitată la zi, în contul {{accounts.0.iban}}, Banca Transilvania. [Cotizație, taxe și conturi](/cotizatie)"
       ],
       [
-        "Sursa",
+        "Documente",
         "[Anunțul filialei din 01.10.2026](https://oammrbv.ro/anunturi/avizul-anual-de-libera-practica-pentru-autorizarea-exercitarii-profesiei-de-asistent-medical-generalist-moasa-si-asistent-medical-pentru-anul-2027-533) și [ghidul sintetic]({{pages.guide}})"
       ]
     ],
@@ -195,7 +193,7 @@
           "Certificat de sănătate fizică și psihică, numai dacă exercitați profesia după vârsta de 65 de ani.",
           "Certificatul de membru, în original, pentru a fi schimbat."
         ],
-        "note": "documentul cerut de la angajator. Anunțul numește extrasul din REGES, iar cererea-tip păstrează denumirea REVISAL."
+        "note": "documentul cerut de la angajator. Întrebați ce fel de extras se cere: din REGES sau din REVISAL."
       },
       {
         "id": "independent",
@@ -224,7 +222,7 @@
           "Dovada cotizației la zi.",
           "Certificatul de membru, în original, pentru a fi schimbat."
         ],
-        "note": "perioada asigurării. Anunțul cere acoperirea contractului de voluntariat, iar [procedura națională]({{law.hg25}}) din 2023 cere o poliță valabilă pentru anul calendaristic al avizului."
+        "note": "perioada asigurării. Vi se poate cere o poliță valabilă pentru anul calendaristic al avizului ([procedura națională]({{law.hg25}}) din 2023)."
       }
     ]
   },
@@ -275,7 +273,7 @@
     ]
   },
   "leadership": {
-    "intro": "Între ședințele Consiliului Județean, activitatea filialei este coordonată de Biroul Consiliului Județean. Componența este cea de pe pagina oficială, citită la {{checkedText}}. Pagina nu spune de când este valabilă.",
+    "intro": "Între ședințele Consiliului Județean, activitatea filialei este coordonată de Biroul Consiliului Județean. Componența la {{checkedText}}.",
     "roles": [
       [
         "Președinte",
@@ -351,8 +349,7 @@
         "Stoica Eugen",
         "Spitalul Clinic Județean de Urgență Brașov"
       ]
-    ],
-    "source": "Sursa: [Structură organizatorică](https://oammrbv.ro/despre-noi/structura-organizatorica)."
+    ]
   },
   "forms": {
     "aviz": {
