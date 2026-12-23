@@ -5,7 +5,7 @@ import { CallButton, Confirm, Gap, Mail, PageHead, Picture } from '@/components/
 
 export const metadata: Metadata = {
   title: 'Rent a car',
-  description: 'Închirieri auto Kargo Express: Dacia Logan, Ford Tourneo Connect, Mercedes A Class, Opel Astra și Skoda Octavia. Ridicare de la sediu sau livrare la adresă.',
+  description: 'Închirieri auto Kargo Express: Dacia Logan, Ford Tourneo Connect, Mercedes A Class, Opel Astra și Skoda Octavia. Ridicare de la sediul firmei sau livrare la sediul clientului.',
 }
 
 export default function RentACar() {
@@ -32,7 +32,7 @@ export default function RentACar() {
             <h2>Unde primiți mașina</h2>
             <ul>
               <li>La sediul firmei, cu ridicare imediată</li>
-              <li>La adresa dumneavoastră, după comunicarea adresei</li>
+              <li>La sediul dumneavoastră, după comunicarea adresei</li>
               <li>Pick-up de la aeroporturi interne sau internaționale</li>
             </ul>
           </section>

@@ -39,3 +39,5 @@ The original menu is flat. Order and labels are kept.
 - Map of destination countries: Natural Earth `ne_50m_admin_0_map_units` (public domain, has England apart from the rest of the United Kingdom), simplified to one 41 KB SVG with three flat colours. The country names stand beside it as a list, so nothing shrinks on phones.
 - Photos of 720 px stay sharp enough when the first screen is split: the photo takes 55% of the width, a flat colour the rest.
 - A list of an odd number of cards leaves an empty cell; the "to be supplied" note can fill it.
+- Compare each alternative text with its photo, enlarged: a colour and a count were wrong.
+- A page-head motif sized by the height of the band, not by its width, looks the same on short and tall heads.

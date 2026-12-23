@@ -8,7 +8,7 @@ const p = (n: string, height: number, alt: string, focus?: string): Photo => ({
 export const photos = {
   convoy: p('cae1', 540, 'Patru autoutilitare Kargo Express pe un drum în curbă, între livezi', '78% 60%'),
   convoyFront: p('3899', 540, 'Două camionete cu prelată, o furgonetă și o autofurgonetă Kargo Express pe un drum de țară'),
-  courier: p('6826', 540, 'Autofurgonetă albă cu inscripția Kargo Express', '50% 62%'),
+  courier: p('6826', 540, 'Autofurgonetă gri cu inscripția Kargo Express', '50% 62%'),
   truck: p('accc', 478, 'Camion MAN roșu, cu prelată'),
   vans: p('e18f', 540, 'Autoutilitare Kargo Express parcate în rând, lângă un camion roșu', '50% 60%'),
   minibus: p('785d', 480, 'Microbuz Mercedes Sprinter alb cu sigla Kargo Express'),
@@ -57,7 +57,7 @@ export const albums: { year: string; photos: Photo[] }[] = [
       p('2fcb', 480, 'Autocar Setra alb'),
       p('21b0', 480, 'Autocare Setra parcate în rând'),
       p('dae0', 480, 'Interiorul unui autocar cu televizor'),
-      p('9904', 540, 'Cinci autoturisme Dacia Logan albe'),
+      p('9904', 540, 'Autoturisme Dacia Logan albe, parcate în rând'),
       p('8ca3', 480, 'Autoturisme Dacia Logan văzute din spate'),
     ],
   },

@@ -34,7 +34,7 @@ export default function Fleet() {
         </table>
       </section>
       <div className="wrap section-tail">
-        <div className="grid"><Picture photo={photos.vans} /><Picture photo={photos.truck} /><Picture photo={photos.minibuses} /></div>
+        <div className="grid trio"><Picture photo={photos.vans} /><Picture photo={photos.truck} /><Picture photo={photos.minibuses} /></div>
         <p className="more"><a href="/galerie-foto">Toate fotografiile</a></p>
       </div>
     </>
