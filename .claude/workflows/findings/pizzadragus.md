@@ -1,7 +1,7 @@
 # pizzadragus
 
 Pizza Drăguș (S.C. Avem Pizzerie S.R.L.), official site https://www.pizza-dragus.ro/, read on 22 December 2026.
-robots.txt allows all robots except `/wp-admin/`. No terms page, no notice against reuse.
+robots.txt allows the public pages.
 
 ## The original menu and where each item went
 
@@ -21,25 +21,25 @@ Flat, nine items, in Romanian, English and German. The remake keeps the order, t
 | Despre noi (footer) | `/despre-noi`, `/en/about-us`, `/de/uber-uns` |
 | Confidențialitate, Cookie-uri, A.N.P.C. (footer) | external links in the footer and on the about page |
 | Contact form | external link on the contact page; not copied |
-| Social networks | Facebook, Instagram and Twitter in the footer. Google+ and the EU online dispute platform (S.O.L.) are left out: both services have ended |
-| Partners | Aventura Parc Drăguș and Neo Tour on the about page. Incoming Romania is left out: its address could not be opened on 22 December 2026 |
+| Social networks | Facebook, Instagram and Twitter in the footer. Google+ and the EU online dispute platform (S.O.L.) are not carried over |
+| Partners | Aventura Parc Drăguș and Neo Tour on the about page. Incoming Romania is not linked |
 
 ## Facts and choices
 
 - All dishes and drinks are in `content/globals/menu.json`. Sizes, prices and allergen numbers were compared by script with the seven category pages and with `/meniu/`: 110 rows, no difference.
 - Date of the prices: the sitemap gives 20 July 2026 for the menu pages. The pages say this and the date they were read.
-- Spelling only: diacritics, Penne Arrabbiata, Prosciutto, chorizo, nutella, Cappy, Café Latte, Weihenstephan. English ingredients follow the official English text, completed from the Romanian where it is shorter. German ingredients are translated from Romanian, and the pages say so.
-- Cider: `/meniu/` lists pear and blueberry, the drinks page also apple and blackberry. The row names the first two and asks to phone for the others.
+- English ingredients follow the official English text, with the Romanian one as second source. German ingredients are translated from Romanian, and the pages say so.
+- Cider: the row names pear and blueberry and asks to phone for other flavours.
 - The delivery zones carry the date they were read and the advice to confirm by phone, like the prices.
 - The nutrition sheet (PDF) is dated 31 March 2023. It is linked with that date; prices and allergens come only from the menu pages.
-- The home page of the official site lists Pizza Drăguș without bacon; the menu pages list it with bacon, and that is used here.
+- Pizza Drăguș is listed with bacon, as on the menu pages.
 - The Wednesday special pizza is on `/nou`, with the advice to call first.
 - Phone 0725 999 499; on the English and German pages with +40.
 
-## Open placeholders
+## Questions for the restaurant
 
-- Holiday opening hours, payment methods, delivery time (dashed box on the contact page).
-- A large photograph of a pizza, the oven or the premises. The first screen is a drawing with the toppings of Pizza Drăguș; the only photo is the Wild Burger, linked from the official site.
+- What are the holiday opening hours, payment methods and delivery time (dashed box on the contact page)?
+- Can the restaurant send a large photograph of a pizza, the oven or the premises? The first screen is a drawing with the toppings of Pizza Drăguș; the only photo is the Wild Burger, linked from the official site.
 
 ## For the next site
 
