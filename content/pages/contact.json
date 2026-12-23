@@ -1,107 +1,64 @@
 {
-  "id": 21,
+  "id": 6,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Multipla: str. Arcașilor nr. 64, Galați, telefon 0336 802 840, e-mail multipla@galati.rdsnet.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru cereri de oferte vă stăm la dispoziție telefonic sau pe e-mail.",
+    "actions": [
+      {
+        "label": "Sunați: 0336 802 840",
+        "href": "tel:+40336802840"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:multipla@galati.rdsnet.ro?subject=Cerere%20de%20ofert%C4%83"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0336 802 840](tel:+40336802840)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0744 392 795](tel:+40744392795)\n[0741 421 843](tel:+40741421843)"
+        },
+        {
+          "label": "Fax",
+          "value": "0336 802 839"
+        },
+        {
+          "label": "E-mail",
+          "value": "[multipla@galati.rdsnet.ro](mailto:multipla@galati.rdsnet.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Arcașilor nr. 64, Galați\n[Căutați adresa în Google Maps](https://www.google.com/maps/search/?api=1&query=Strada%20Arca%C8%99ilor%2064%2C%20Gala%C8%9Bi)"
+        },
+        {
+          "label": "Sediu de lucru (2010)",
+          "value": "DN 26 Galați – Tecuci, km 2\nSunați înainte de a veni."
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J17/709/2001"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Până atunci, stabiliți vizita la [0336 802 840](tel:+40336802840)."
+    }
+  ]
 }
