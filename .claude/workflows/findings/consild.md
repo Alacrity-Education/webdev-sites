@@ -1,6 +1,6 @@
 # consild (CONSILD SRL, structural design, Bucharest)
 
-Official site: https://consild.ro/, read on 23 December 2026. Romanian. Black from the logo, concrete grey,
+Official site: https://consild.ro/. Romanian. Black from the logo, concrete grey,
 one yellow; Jost, close to the capitals of the logo. First screen: the firm's photograph of the stadium, with a
 white panel that goes down in steps, like the beams under the stands.
 
@@ -21,7 +21,7 @@ Flat, so this one is flat too. Same labels and order.
 - Works after 2015? (placeholder on `/proiecte`)
 - Who coordinates design now, and who are the technical experts and verifiers?
 - Years for Lukoil CFB Cazan, the hall in Mizil and the works listed without a year?
-- When were the Balotești baths and the Foișor hospital completed? Shown as "din 2011" and "din 2012".
+- When were the Balotești baths and the Foișor hospital completed? Shown with the years 2011 and 2012.
 - Is the reading right that the firm's part at the Lia Manoliu stadium was the reinforced concrete, without the
   suspended roof? Both the project page and the list are written that way here.
 - Should the direct numbers of the two coordinating engineers be shown on `/contact`? Only the office line is shown now.
