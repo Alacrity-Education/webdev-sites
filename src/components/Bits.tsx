@@ -94,9 +94,9 @@ export const StreetMap = ({ l }: { l: Lang }) => (
       <img src="/images/strada-primaverii.svg" width={1200} height={753} loading="lazy" alt={tr(l, 'Hartă: blocul St6 de pe Strada Primăverii, între Strada Farului și Strada Făgetului', 'Map: building St6 on Strada Primăverii, between Strada Farului and Strada Făgetului')} />
       <div aria-hidden="true">
         <span className="port" style={at(64.5, 38)}>Orion Logistics</span>
-        <span style={{ ...at(44.2, 14), rotate: '80deg' }}>Str. Primăverii</span>
+        <span style={{ ...at(44.2, 20), rotate: '80deg' }}>Str. Primăverii</span>
         <span style={{ ...at(28, 83), rotate: '-48deg' }}>Str. Farului</span>
-        <span style={{ ...at(83, 93.5), rotate: '-31deg' }}>Str. Făgetului</span>
+        <span className="far" style={{ ...at(83, 93.5), rotate: '-31deg' }}>Str. Făgetului</span>
       </div>
     </div>
     <Credit l={l} />

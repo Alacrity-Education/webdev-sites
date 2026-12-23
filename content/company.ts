@@ -13,8 +13,8 @@ export const ACCOUNTS = [
   ['EUR', 'RO12 BTRL EURC RT02 1661 7001'],
 ] as const
 export const OFFICE = {
-  ro: ['Str. Primăverii nr. 6, bl. St6, sp. com. 10', '900654 Constanța, România'],
-  en: ['Str. Primăverii 6, building St6, unit 10', '900654 Constanța, Romania'],
+  ro: ['Str. Primăverii nr. 6, bl. St6, sp. com. 10', '900654 Constanța, România'],
+  en: ['Str. Primăverii 6, building St6, unit 10', '900654 Constanța, Romania'],
 }
 export const REGISTERED = {
   ro: 'Str. Constantin Brătescu nr. 3 bis, et. I, cam. 1, 900670 Constanța',
