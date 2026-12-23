@@ -1,0 +1,57 @@
+{
+  "id": 8,
+  "lang": "en",
+  "slug": "about-us",
+  "other": "/despre-noi",
+  "title": "About us",
+  "_status": "published",
+  "hero": {
+    "title": "About us",
+    "lead": "Bon Steel is a team of engineers specialized in the design of steel structures, oriented towards developing optimal and sustainable structural systems that satisfy the technical and aesthetic demands of a demanding, continuously changing market.",
+    "work": {
+      "$ref": "works/8"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "rows",
+      "items": [
+        {
+          "title": "Analysis to the Eurocodes",
+          "text": [
+            "To respond in the best way to our clients’ requirements, we have implemented the high-end software platform from Nemetschek. We use SCIA Engineer to obtain the most optimal structure, designed according to the Eurocodes."
+          ]
+        },
+        {
+          "title": "3D model, using the BIM concept",
+          "text": [
+            "We use the BIM concept to create a detailed 3D model of the building. Real 3D design is meant to enhance efficiency and precision."
+          ]
+        },
+        {
+          "title": "Drawings and material lists",
+          "text": [
+            "The result is a 3D model of the structure, dynamic and rich in data. From it we generate drawings and material lists, with full control over the data throughout the development of the project."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "drawings",
+      "tone": "pale",
+      "title": "From the model to the drawing",
+      "work": {
+        "$ref": "works/1"
+      },
+      "actions": [
+        {
+          "label": "See the portfolio",
+          "href": "/en/portfolio"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "A team of engineers in Timișoara, Romania, specialized in the design of steel structures. Analysis in SCIA Engineer to the Eurocodes and 3D models using the BIM concept."
+  }
+}

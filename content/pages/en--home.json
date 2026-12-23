@@ -1,0 +1,114 @@
+{
+  "id": 7,
+  "lang": "en",
+  "slug": "",
+  "other": "/",
+  "title": "Home",
+  "_status": "published",
+  "hero": {
+    "title": "We design steel, concrete and wood structures",
+    "lead": "We are a team of structural engineers in Timișoara, Romania. We provide the execution project for the structural system, from analysis to support on the worksite.",
+    "work": {
+      "$ref": "works/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "types",
+      "title": "What we do",
+      "text": [
+        "We design structures for civil, industrial and agricultural buildings, and also special structures, like tanks and steel platforms."
+      ],
+      "items": [
+        {
+          "kind": "steel",
+          "title": "Steel structures"
+        },
+        {
+          "kind": "concrete",
+          "title": "Reinforced concrete structures"
+        },
+        {
+          "kind": "timber",
+          "title": "Wood structures"
+        }
+      ],
+      "actions": [
+        {
+          "label": "All services",
+          "href": "/en/services"
+        }
+      ]
+    },
+    {
+      "blockType": "works",
+      "tone": "pale",
+      "title": "From our portfolio",
+      "works": [
+        {
+          "$ref": "works/3"
+        },
+        {
+          "$ref": "works/12"
+        },
+        {
+          "$ref": "works/16"
+        },
+        {
+          "$ref": "works/7"
+        },
+        {
+          "$ref": "works/10"
+        },
+        {
+          "$ref": "works/9"
+        }
+      ],
+      "actions": [
+        {
+          "label": "See all 17 projects",
+          "href": "/en/portfolio"
+        }
+      ]
+    },
+    {
+      "blockType": "steps",
+      "title": "How we work",
+      "items": [
+        {
+          "title": "Analysis",
+          "text": "We analyse the structure in SCIA Engineer, according to the Eurocodes."
+        },
+        {
+          "title": "3D model",
+          "text": "We create a detailed 3D model of the building, using the BIM concept."
+        },
+        {
+          "title": "Drawings and files",
+          "text": "From the model we generate drawings and material lists. We add data for the automated machines that shape steel elements and reinforcement bars."
+        },
+        {
+          "title": "Worksite",
+          "text": "We provide technical assistance and support the worksite team."
+        }
+      ]
+    },
+    {
+      "blockType": "funding",
+      "title": "Project co-financed by the European Union",
+      "text": [
+        "“Dezvoltarea activității de proiectare structuri pentru construcții”, SMIS code 130927. Completed, as announced in October 2020."
+      ],
+      "actions": [
+        {
+          "label": "Read the press release (in Romanian)",
+          "href": "/anunt-de-presa"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Bon Steel, structural engineering design in Timișoara",
+    "description": "Bon Steel designs steel, reinforced concrete and wood structures for civil, industrial and agricultural buildings. Timișoara, Romania, phone +40 744 387 853."
+  }
+}

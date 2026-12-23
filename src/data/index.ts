@@ -1,15 +1,13 @@
 /**
  * The site's content, read from the JSON files in content/.
  *
- * Same calls as Payload's client (find, findByID, findGlobal, count), so the
- * components are unchanged from the CMS version of this site. Server only: do
- * not import it from a 'use client' component.
+ * Calls: find, findByID, findGlobal, count. The typed shortcuts the pages use
+ * are in src/data/site.ts. Server only: do not import it from a 'use client'
+ * component.
  *
  * Relations are stored as {"$ref": "media/12"} and filled in up to `depth`
- * levels, like Payload does; past that they become the bare id.
+ * levels; past that they become the bare id.
  */
-import type { Config } from '@/payload-types'
-import type { PayloadSDK } from '@payloadcms/sdk'
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -19,10 +17,7 @@ type Where = Record<string, unknown>
 const ROOT = path.join(process.cwd(), 'content')
 
 /** What a link to one of these carries, instead of the whole linked page. */
-const SUMMARY: Record<string, string[]> = {
-  pages: ['id', 'title', 'slug'],
-  posts: ['id', 'title', 'slug', 'categories', 'meta'],
-}
+const SUMMARY: Record<string, string[]> = {}
 
 const readJSON = (file: string) => {
   try {
@@ -154,4 +149,4 @@ export const data = {
   findGlobal: async (args: { slug: string; depth?: number }) =>
     reader().resolve(readJSON(path.join(ROOT, 'globals', `${args.slug}.json`)), args.depth ?? 2),
   count: async (args: FindArgs) => ({ totalDocs: query(args).docs.length }),
-} as unknown as PayloadSDK<Config>
+}

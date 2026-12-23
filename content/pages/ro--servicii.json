@@ -1,0 +1,57 @@
+{
+  "id": 3,
+  "lang": "ro",
+  "slug": "servicii",
+  "other": "/en/services",
+  "title": "Servicii",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii",
+    "lead": "Oferim servicii de proiectare pentru construcții civile, industriale și agricole, precum și pentru construcții speciale, rezervoare și platforme metalice.",
+    "work": {
+      "$ref": "works/3"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "types",
+      "title": "Tipuri de structuri de rezistență",
+      "items": [
+        {
+          "kind": "steel",
+          "title": "Structuri metalice"
+        },
+        {
+          "kind": "concrete",
+          "title": "Structuri din beton armat"
+        },
+        {
+          "kind": "timber",
+          "title": "Structuri din lemn"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "tone": "pale",
+      "title": "Uzinare, montaj și șantier",
+      "items": [
+        {
+          "title": "Fișiere pentru uzinare și montaj",
+          "text": [
+            "Pentru o bună organizare a procesului de uzinare și montaj a structurii de rezistență oferim, în completarea desenelor clasice, fișiere specifice mașinilor de debitat și fasonat în mod automat."
+          ]
+        },
+        {
+          "title": "Asistență tehnică pe șantier",
+          "text": [
+            "Asistența tehnică și urmărirea pe șantier a lucrărilor este o componentă inseparabilă a activității de proiectare. Inginerii Bon Steel asigură urmărirea lucrărilor de execuție, în vederea realizării nivelului calitativ prevăzut în proiect și în normele tehnice în vigoare."
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Proiectare de structuri metalice, din beton armat și din lemn, fișiere pentru mașinile de debitat și fasonat, asistență tehnică și urmărirea lucrărilor pe șantier."
+  }
+}

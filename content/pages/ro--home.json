@@ -1,0 +1,114 @@
+{
+  "id": 1,
+  "lang": "ro",
+  "slug": "",
+  "other": "/en",
+  "title": "Acasă",
+  "_status": "published",
+  "hero": {
+    "title": "Proiectăm structuri din metal, beton armat și lemn",
+    "lead": "Suntem o echipă de ingineri din Timișoara. Facem proiectul de execuție al structurii de rezistență, de la calcul până la urmărirea lucrărilor pe șantier.",
+    "work": {
+      "$ref": "works/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "types",
+      "title": "Ce facem",
+      "text": [
+        "Proiectăm construcții civile, industriale și agricole, precum și construcții speciale, rezervoare și platforme metalice."
+      ],
+      "items": [
+        {
+          "kind": "steel",
+          "title": "Structuri metalice"
+        },
+        {
+          "kind": "concrete",
+          "title": "Structuri din beton armat"
+        },
+        {
+          "kind": "timber",
+          "title": "Structuri din lemn"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate serviciile",
+          "href": "/servicii"
+        }
+      ]
+    },
+    {
+      "blockType": "works",
+      "tone": "pale",
+      "title": "Din portofoliu",
+      "works": [
+        {
+          "$ref": "works/3"
+        },
+        {
+          "$ref": "works/12"
+        },
+        {
+          "$ref": "works/16"
+        },
+        {
+          "$ref": "works/7"
+        },
+        {
+          "$ref": "works/10"
+        },
+        {
+          "$ref": "works/9"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Vedeți toate cele 17 proiecte",
+          "href": "/portofoliu"
+        }
+      ]
+    },
+    {
+      "blockType": "steps",
+      "title": "Cum lucrăm",
+      "items": [
+        {
+          "title": "Calculul",
+          "text": "Calculăm structura în SCIA Engineer, conform normelor Eurocode."
+        },
+        {
+          "title": "Modelul 3D",
+          "text": "Construim modelul 3D al clădirii, folosind conceptul BIM."
+        },
+        {
+          "title": "Desenele și fișierele",
+          "text": "Din model generăm desenele de execuție și listele de materiale. Le completăm cu fișiere pentru mașinile de debitat și fasonat automat."
+        },
+        {
+          "title": "Șantierul",
+          "text": "Asigurăm asistența tehnică și urmărirea lucrărilor de execuție."
+        }
+      ]
+    },
+    {
+      "blockType": "funding",
+      "title": "Proiect cofinanțat din fonduri europene",
+      "text": [
+        "„Dezvoltarea activității de proiectare structuri pentru construcții”, cod SMIS 130927. Proiect finalizat, conform anunțului din octombrie 2020."
+      ],
+      "actions": [
+        {
+          "label": "Citiți anunțul de presă",
+          "href": "/anunt-de-presa"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Bon Steel, proiectare structuri de rezistență în Timișoara",
+    "description": "Bon Steel proiectează structuri de rezistență din metal, beton armat și lemn pentru construcții civile, industriale și agricole. Timișoara, telefon 0744 387 853."
+  }
+}

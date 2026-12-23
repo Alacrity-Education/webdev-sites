@@ -1,0 +1,57 @@
+{
+  "id": 9,
+  "lang": "en",
+  "slug": "services",
+  "other": "/servicii",
+  "title": "Services",
+  "_status": "published",
+  "hero": {
+    "title": "Services",
+    "lead": "We offer structural engineering design services for civil, industrial and agricultural buildings, and also for special structures, like tanks and steel platforms.",
+    "work": {
+      "$ref": "works/3"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "types",
+      "title": "Types of structures",
+      "items": [
+        {
+          "kind": "steel",
+          "title": "Steel structures"
+        },
+        {
+          "kind": "concrete",
+          "title": "Reinforced concrete structures"
+        },
+        {
+          "kind": "timber",
+          "title": "Wood structures"
+        }
+      ]
+    },
+    {
+      "blockType": "rows",
+      "tone": "pale",
+      "title": "Production, erection and worksite",
+      "items": [
+        {
+          "title": "Data for production and erection",
+          "text": [
+            "For a proper organization of the production and the erection processes we offer, in addition to the classical drawings, specific data for automated machines used for the shaping of steel elements and reinforcement bars."
+          ]
+        },
+        {
+          "title": "Technical assistance on the worksite",
+          "text": [
+            "Technical assistance and tracking the worksite is an inseparable component of the design activity. Bon Steel engineers support the worksite team in order to achieve the level of quality foreseen in the project and in the technical standards."
+          ]
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Design of steel, reinforced concrete and wood structures, data for automated machines, technical assistance and support on the worksite."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 2,
+  "lang": "ro",
+  "slug": "despre-noi",
+  "other": "/en/about-us",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Bon Steel este o echipă de ingineri specializați în proiectarea structurilor metalice, orientați spre dezvoltarea unor sisteme structurale optime și durabile, care să îndeplinească cerințele tehnice și estetice ale unei piețe exigente și în continuă schimbare.",
+    "work": {
+      "$ref": "works/8"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "rows",
+      "items": [
+        {
+          "title": "Calcul conform Eurocode",
+          "text": [
+            "Pentru a răspunde în modul cel mai optim clienților noștri, am implementat soluția completă de proiectare asistată de calculator, platforma Nemetschek. Utilizăm programul SCIA Engineer pentru a obține cea mai optimă structură de rezistență conform normelor Eurocode."
+          ]
+        },
+        {
+          "title": "Model 3D după conceptul BIM",
+          "text": [
+            "Folosim conceptul BIM pentru crearea modelului 3D al clădirii. Proiectarea 3D reală este menită să sporească randamentul și precizia."
+          ]
+        },
+        {
+          "title": "Desene și liste de materiale",
+          "text": [
+            "Rezultatul este un model al structurii de rezistență, dinamic și bogat în date. Din el generăm desene de execuție și liste de materiale, cu control total asupra datelor până la finalizarea proiectului."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "drawings",
+      "tone": "pale",
+      "title": "De la model la desenul de execuție",
+      "work": {
+        "$ref": "works/1"
+      },
+      "actions": [
+        {
+          "label": "Vedeți portofoliul",
+          "href": "/portofoliu"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Echipă de ingineri din Timișoara, specializată în proiectarea structurilor metalice. Calcul în SCIA Engineer conform Eurocode și modele 3D după conceptul BIM."
+  }
+}
