@@ -36,3 +36,7 @@ The original menu is flat, so this one is flat too.
 - Map: `api.openstreetmap.org/api/0.6/map.json?bbox=...` gives a small area when Overpass does not answer. Streets are in `public/harta.svg`; the names are in the component, in the site's font.
 - In a definition list with a label of two lines, put all lines of the value in one `dd`. Several `dd` leave a gap after the first.
 - Structure borrowed from `site/instal5f` (reader, blocks, plain CSS). Five short menu items fit from 1024 px.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
