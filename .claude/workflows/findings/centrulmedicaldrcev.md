@@ -46,3 +46,5 @@ Centrul Medical Dr. Cev, Lugoj: private outpatient clinic with its own laborator
 - `src/data/site.ts`: a link to a page or section that does not exist fails the build and names it.
 - The centre of the clinic's embedded map is not the house itself, so the map shows the street without a marker. Zoom in and read the street names before trusting such coordinates.
 - A photo with other companies' leaflets at one edge can be linked and cropped with CSS (`object-position`), without a copy.
+- A long flat dropdown (12 doctors) read across its two columns. `data-flat` with `--rows` in `SiteMenu.tsx` and `site-menu.css` makes it read down the first column, then the second.
+- The gallery publishes no captions: rooms are described by what is visible, not by specialty.

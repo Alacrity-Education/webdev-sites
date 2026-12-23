@@ -177,7 +177,9 @@ export function SiteMenu({
                   <path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2" />
                 </svg>
               </button>
-              <ul id={`${id}-${i}`} className="sm-panel" data-panel={i} data-long={links(item).length > 8 || undefined} hidden={open !== i}>
+              <ul id={`${id}-${i}`} className="sm-panel" data-panel={i} data-long={links(item).length > 8 || undefined}
+                data-flat={!item.children.some((c) => 'children' in c) || undefined}
+                style={{ '--rows': Math.ceil(item.children.length / 2) } as React.CSSProperties} hidden={open !== i}>
                 {item.children.map((c) =>
                   'children' in c ? (
                     <li key={c.label} className="sm-group">
