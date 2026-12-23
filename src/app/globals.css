@@ -66,6 +66,7 @@ a[href^='tel:'] { white-space: nowrap; }
 
 /* First screens */
 .hero { padding-block: clamp(2.25rem, 5vw, 4rem) 0; }
+.hero:last-child { padding-bottom: var(--space); }
 .hero .lead { margin-top: .875rem; }
 .hero .actions { margin-top: 1.75rem; }
 .hero-home { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem; padding-bottom: var(--space); }
