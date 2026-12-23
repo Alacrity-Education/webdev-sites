@@ -50,3 +50,9 @@ sheep farm. Source: http://www.rogera.ro/ (read on 23 December 2026).
 - A drawn first screen needs a second, narrower crop for phones: `peisaj-ingust.svg` is the same drawing with another `viewBox`.
   Look at the widths between phone and tablet too: a fixed height cut the top off the square crop from 420 to 767 px, so it
   is now used only below 480 px, where it is shown whole.
+
+## Questions for the company
+
+- How much land is leased for feed: 315 ha (used here) or 300 ha?
+- Are the farm figures and clients current? The newest year in the source text is 2007.
+- Which certificates and permits are in force?
