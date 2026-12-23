@@ -106,7 +106,7 @@ export default async function PaginaCerc({ params }: Args) {
           {!c.descriere.length && (
             <p>
               <Lipsa>
-                prezentarea cercului. Site-ul oficial nu are încă un text despre el; întreabă la secretariat sau
+                prezentarea cercului. Întreabă la secretariat sau
                 profesorul coordonator.
               </Lipsa>
             </p>
@@ -121,7 +121,7 @@ export default async function PaginaCerc({ params }: Args) {
           {c.nota && <p>{c.nota}</p>}
           {c.descriere.length > 0 && c.sursa && (
             <p className="mic">
-              Rezumat după <a href={c.sursa}>prezentarea cercului de pe site-ul oficial</a>.
+              <a href={c.sursa}>Prezentarea cercului, pe site-ul oficial</a>
             </p>
           )}
         </div>
@@ -150,7 +150,7 @@ export default async function PaginaCerc({ params }: Args) {
               {c.varsta ? (
                 <span className="majuscula">{c.varsta}</span>
               ) : (
-                'Oferta 2026–2027 nu precizează vârsta. Întreabă profesorul coordonator.'
+                'Întreabă profesorul coordonator pentru ce vârstă este cercul.'
               )}
             </dd>
           </div>

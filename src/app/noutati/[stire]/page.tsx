@@ -44,7 +44,7 @@ export default async function PaginaStire({ params }: Args) {
             </p>
           ))}
           <p className="mic">
-            Rezumat după <a href={s.sursa}>textul publicat pe site-ul oficial</a>.
+            <a href={s.sursa}>Anunțul complet, pe site-ul oficial</a>
           </p>
         </div>
       </div>

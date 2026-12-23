@@ -39,7 +39,7 @@ export const PaginaLoc: React.FC<{ loc: Loc }> = ({ loc }) => {
             <Link href={`/profesori#${loc.id}`}>Profesorii din {loc.nume}</Link>
           </p>
           <p>
-            <A href={loc.sursa}>Pagina oficială, cu un film</A>
+            <A href={loc.sursa}>Un film despre club, pe site-ul oficial</A>
           </p>
         </div>
       </section>
