@@ -1,7 +1,7 @@
 # roofarchitecture
 
 Roof Architecture, architecture and urban planning office, Bucharest.
-Source: https://roofarchitecture.ro/ (read 23 December 2026).
+Source: https://roofarchitecture.ro/.
 
 ## Original menu and where each item went
 
@@ -16,7 +16,7 @@ Source: https://roofarchitecture.ro/ (read 23 December 2026).
 | Contact | `/contact`, the highlighted button |
 | the quick contact form | a link from `/contact` to the form on the official site |
 
-All 42 works are listed. The 32 with pictures have a page; the other 10 stand under "Alte lucrări" in their category.
+All 42 works are listed. 30 have a page with pictures; the other 12 stand under "Alte lucrări" in their category.
 
 ## Open placeholders
 
@@ -27,10 +27,9 @@ All 42 works are listed. The 32 with pictures have a page; the other 10 stand un
 
 - Which opening hours apply, and is a visit by appointment only?
 - Year, area, stage and a short description of each project? Which ones are built?
-- Pictures for the ten works that have none?
+- Which pictures may be shown for the works under "Alte lucrări"?
 - Current university positions and studies of the two architects?
-- Larger photographs, and a vector file of the logo?
-- Is "Obor Rezidence" the spelling the complex uses?
+- Photographs of finished works, and a vector file of the logo?
 - Is there a general e-mail address for the office?
 
 ## Choices
@@ -40,7 +39,7 @@ All 42 works are listed. The 32 with pictures have a page; the other 10 stand un
 - Each card and project page says whether its pictures are renders, photographs or a plan, because most works are shown as renders.
 - The panel with the nine categories runs down its columns, like the footer.
 - "Regim de înălțime" spells out the abbreviation in the title (P+1+M: parter, etaj și mansardă).
-- Left out: one street picture with advertising on a bus and one salon picture with people at a table.
+- The university positions carry the year 2012.
 - All photos are linked; the only pictures in git are the icon and the share image, both drawn here.
 
 ## For the next site

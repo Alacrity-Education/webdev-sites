@@ -62,7 +62,7 @@ export async function Portfolio() {
                   <ul>
                     {listed.map((p) => (
                       <li key={p.slug}>
-                        <span>{joined(p.title)}</span> <span>{p.place}</span>
+                        <span>{joined(p.title)}</span> {p.place && <span>{p.place}</span>}
                       </li>
                     ))}
                   </ul>
