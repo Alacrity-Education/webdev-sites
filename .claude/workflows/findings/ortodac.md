@@ -39,3 +39,4 @@ No page of the source has a date.
 - When all photos share one backdrop, a crop that must grow taller can be filled from another photo's empty area.
 - Text used as a React `key` ends up in the built page. Markdown in a key shows up in the `](` search although the page is right; use the index.
 - Port 4731 was in use by another site and the screenshots were of that site. Ask the system for a free port.
+- A photo viewer needs `html:has(dialog[open]) { overflow: hidden }`, or the page scrolls behind it. "Înapoi" reads as "go back": use "Anterior" and "Următor".

@@ -88,10 +88,10 @@ export const ModelGrid: React.FC<{ models: Model[]; email: string; phone: string
               </ul>
               <div className="viewer-buttons">
                 <button onClick={() => step(-1)} type="button">
-                  Înapoi
+                  Anterior
                 </button>
                 <button onClick={() => step(1)} type="button">
-                  Înainte
+                  Următor
                 </button>
                 <button onClick={() => dialog.current?.close()} type="button">
                   Închide
