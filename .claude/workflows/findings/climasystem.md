@@ -29,7 +29,8 @@ A flat menu of six items, so there are no dropdowns here either. Same order and 
 - The text about the "EasyStar" system stands under Eurapo, as on the original page. Is it about that manufacturer? The 50% figure is shown only there, under a line that says the texts are the company's own from 2013.
 - Brands are called only brands: the original does not say dealer or partner.
 - Application areas are not a list of works or clients, so they have their own heading.
-- The names under the client logos (alt text) are read from the logos.
+- Clients are headed "de-a lungul timpului", without Bancpost. Their names (alt text) are read from the logos.
+- Question for the firm: which clients may be named today?
 - Texts are written with diacritics.
 - The name used here is Clima System, as in the logo and the company details.
 - The logo is redrawn as SVG, without the small line of text under the name; that line is the title of the home page.
