@@ -1,6 +1,6 @@
 # medisscenter
 
-Official website: https://medisscenter.ro/ (read 23 December 2026, Romanian only).
+Source: https://medisscenter.ro/. Romanian only.
 Dialysis centre with one address, 14 stations and a nephrology practice.
 
 ## Original menu and where each item went
@@ -18,28 +18,30 @@ Dialysis centre with one address, 14 stations and a nephrology practice.
 
 The original shows the patient pages as a column at the left of the text. The patient pages here do the same.
 
-## Open placeholders
+## Questions for the firm
 
-- Area covered by the patient transport and how a trip is arranged (home page).
-- How a patient of another centre asks for temporary dialysis (Pacientul nostru).
-- The table with protein portions that the food guide refers to (Ghid alimentar).
+- Which area does the patient transport cover, how is a trip arranged, and with which vehicles?
+- How does a patient of another centre ask for temporary dialysis?
+- Can you send the table with protein portions for the food guide?
+- Which nephrologists consult, and on which days and hours?
+- Is 0233 660 610 a phone, a fax or both?
+- What is the current status of the accreditation?
+- Which order do you follow for access to treatment?
 
-## Choices to check with the centre
+## Choices
 
-- Nephrologists: the first page gives the practice hours under Dr. Sergiu Costin, the staff page lists only Petrariu Ioana. Both are shown on `/personal`.
-- 0233 660 610 is "Fax birouri" on the first page, a phone on the staff page and "Tel/Fax" in the documents. Shown as phone and fax.
-- The hours have no date, so visitors are asked to phone first. Sunday is not mentioned.
-- "Pacientul nostru" cites Order 1718/2004, the legislation page Order 1834/2023. Each is shown where the centre cites it.
-- Satisfaction questionnaire: the form headed Mediss Center (B.7.2) is the one linked here.
-- The food guide names two medicines for high potassium. The names are left out, with "ask your nephrologist".
-- Left out: figures from 2008 on dialysis patients, an undated transplant survival figure, old phone numbers of monasteries and museums, the bank account.
-- Financial page: budget 8.942.040 lei for both years, as published; the amounts from September 2026 on are to be added.
-- Accreditation is quoted as shown: "unitate aflată în proces de acreditare". It has no date.
-- anmcs.gov.ro and anpc.ro refuse automated requests, so those two links were not checked.
+- Transport: the home page says that it is included and to ask by phone how it is done. The rights page gives the full right in the centre's own words.
+- Both doctors are shown on `/personal`.
+- The number of the order is not given for access to treatment.
+- The food guide asks patients to check medicines for high potassium with their nephrologist.
+- The satisfaction form B.7.2 is the one linked.
+- Financial page: the amounts from September 2026 on are to be added.
+- Hours are shown with a request to phone first.
+- anmcs.gov.ro and anpc.ro are linked but were not opened by our tools.
 
 ## For the next site
 
-- The photo of the building is a GIF. Blurring the colour channels more than the lightness in Lab removes the dots and keeps the edges; the copies are in `public/images/`.
+- For a photo saved as GIF, blur the colour channels more than the lightness in Lab: the edges stay sharp. The copies are in `public/images/`.
 - Logo and emblem are traced from the published JPG files: threshold the thin serif letters separately (80%) from the thick script (62%).
 - `Week.tsx` shows alternating treatment days as squares, with the days written out in the label.
 - `RenderBlocks.tsx` puts the pages of a menu group beside the text automatically (`getGroup`).
