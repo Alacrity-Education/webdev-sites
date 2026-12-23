@@ -88,7 +88,8 @@ a:hover { text-decoration-thickness: 2px; }
 .board:hover span, .board:focus-visible span { background: var(--brand-dark); }
 .board:hover span, .board:focus-visible span { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 2px; }
 @media (min-width: 60rem) {
-  .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 58%); }
+  /* The text column grows with the side margin, or the title breaks inside a word above 1500 px. */
+  .hero { grid-template-columns: max(42%, calc((100vw - 74rem) / 2 + 31rem)) minmax(0, 1fr); }
   .hero-text { align-self: end; padding: 3rem clamp(2rem, 3.5vw, 3.5rem) 0 max(1.25rem, (100vw - 74rem) / 2); }
   .hero-photo { order: 0; aspect-ratio: auto; height: 100%; min-height: clamp(26rem, 40vw, 42rem); }
   .signpost { padding-bottom: 3.5rem; }

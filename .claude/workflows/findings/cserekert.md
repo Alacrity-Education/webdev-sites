@@ -31,6 +31,8 @@ Romanian and English keep their own menus. Programme pages without a translation
 - Prices in Romanian and English are those of the Hungarian pages, which are newer. Each page gives its source and date (`Last-Modified`).
 - Room price 40 euro (January 2026), not 200 RON (January 2025). Restaurant 100 places (Hungarian, 2025), not 120.
 - New Year dates from `prog0.htm` (September 2026), not from the older list.
+- Conference bookings: 0740 587 017, from the Romanian conference page; the Hungarian page names no number.
+- The Praid salt mine stands on the original list of sights. It is left out: whether it can be visited has to be confirmed first.
 - Two houses named in the list but without data are left out of the table.
 - The logo is a signpost that really stands on the roof. It is traced from the published GIFs, and the four boards on the home page repeat it.
 
@@ -45,4 +47,7 @@ Restaurant opening hours; check-in and check-out; parking, wifi, pets, payment; 
 - Strip HTML comments before extracting text, so that only what visitors see is copied.
 - Three languages: one flat `content/pages/` with `lang`, `key` (same page in another language) and `parent` (nearest one) is
   simpler than `{hu, ro, en}` objects when the languages have different pages. See `src/data/site.ts`.
+- A first screen split "42 % text, 58 % photo", with the text aligned to the page margin, leaves less room for the title the wider
+  the screen gets: from 1500 px it broke inside a word. No page overflowed, so the tools passed. Look at the title at 1600, 1920 and 2560 px.
+- A dropdown with groups of uneven length: give each group its grid column (`site-menu.css`), and open it once at 1280 x 500.
 - `src/components/EventTime.tsx`: "starts in n days", "running", "ended", in Romanian time, in three languages.
