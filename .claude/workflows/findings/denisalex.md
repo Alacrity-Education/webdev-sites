@@ -1,7 +1,7 @@
 # denisalex
 
 DENISALEX SRL, funeral home in Timișoara. Official site: https://www.denisalex.ro/ (Romanian and English, both rebuilt here).
-Read on 22 December 2026. robots.txt allows reading; no terms page or copyright notice.
+Read on 22 December 2026. robots.txt allows reading.
 
 ## Original menu and where each item went
 
@@ -19,23 +19,23 @@ Addresses are the same as on the official site, in both languages (`content/rout
 | Contact | same |
 | Politica de confidențialitate (outside the menu) | link to the official page, in the footer and on Contact |
 
-## Placeholders for the company
+## Questions for the company
 
-- Prices of services, coffins, monuments; burial places available.
-- Office hours; which office answers each landline.
-- Tax number, registered office; standard and validity of the certificate.
-- Amount of the burial aid.
-- Whether the company still holds the concession of Cimitirul Stuparilor: its page dates from 24 February 2012.
-- A photo of the refrigerated lid: the official page has only a Flash gallery, so the page has none.
+- Prices of services, coffins, monuments; burial places available?
+- Office hours; which office answers each landline?
+- Tax number, registered office; standard and validity of the certificate?
+- Amount of the burial aid?
+- Does the company still hold the concession of Cimitirul Stuparilor?
+- A photo of the refrigerated lid?
 
 ## Sources
 
 - Phones, addresses and e-mail: sidebar shown on every official page.
-- Every page names its official page and the day that page was last changed (from the WordPress page list).
-- Document lists date from 2011. They carry a note to confirm by phone.
-- The Calea Șagului cemetery page is the newest (October 2024): the company no longer holds that concession.
-- Wake rooms: the Romanian list names Stuparilor and Calea Șagului; the page of the Eroilor funeral home (2014) and the English list add the rooms there. All three places are shown.
-- Calea Șagului funeral home: the English page also lists televisions, a mini bar, a DVD service and a smoking reception. The Romanian page, changed on the same day, does not; only what both list is shown. The English page alone says the refrigerated lid is free with a room.
+- Every page names its official page.
+- The document lists carry a note to confirm by phone.
+- The company no longer holds the concession of the Calea Șagului cemetery.
+- Wake rooms: all three places are shown (Stuparilor, Calea Șagului, Eroilor). Is that right?
+- Calea Șagului funeral home: are there televisions, a mini bar, a DVD service and a smoking reception, and is the refrigerated lid free with a room? Only what both language pages list is shown.
 
 ## Useful for the next site
 
