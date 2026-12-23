@@ -53,7 +53,7 @@ export default function Page() {
             <h2>ITP</h2>
             <p>Inspecția tehnică periodică se face într-⁠o hală construită special, dotată și verificată metrologic de Registrul Auto Român.</p>
             <p>Facem ITP la toate tipurile de mașini, <strong>mai puțin la cele cu GPL</strong>. Nu facem ITP la motorete și motociclete.</p>
-            <p>Sunați înainte, ca să aflați programul, prețul și actele necesare.</p>
+            <p>Sunați înainte, ca să aflați programul, prețul, actele necesare și ce vehicule sunt primite.</p>
             <Gap>programul și tarifele stației ITP.</Gap>
           </div>
           <Reach dept={depts.itp} />

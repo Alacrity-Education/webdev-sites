@@ -9,7 +9,7 @@ export const telHref = (n: string) => `tel:+4${n.replaceAll(' ', '')}`
 export const Tel = ({ n }: { n: string }) => <a className="tel" href={telHref(n)}>{hard(n)}</a>
 export const Mail = ({ to = EMAIL }: { to?: string }) => <a className="mail" href={`mailto:${to}`}>{to}</a>
 export const CallButton = ({ n, line }: { n: string; line?: boolean }) => (
-  <a className={line ? 'btn btn-line' : 'btn'} href={telHref(n)}>Sună la {hard(n)}</a>
+  <a className={line ? 'btn btn-line' : 'btn'} href={telHref(n)}>Sunați la {hard(n)}</a>
 )
 
 /** Something the company still has to supply. */

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 
-import { depts, DIRECTOR, LEGAL, MAP, STREET, TOWN } from '@content/company'
+import { depts, LEGAL, MAP, STREET, TOWN } from '@content/company'
 import { Gap, Head, Mail, Reach } from '@/components/Bits'
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export default function Page() {
           </div>
           <Reach dept={depts.transport} /><Reach dept={depts.service} /><Reach dept={depts.admin} /><Reach dept={depts.paint} /><Reach dept={depts.itp} />
         </div>
-        <p className="note">Director transport: {DIRECTOR}. Pentru combustibil, construcții și închirieri de utilaje, sunați la administrație.</p>
+        <Gap>numărul pentru comenzi de combustibil, construcții și închirieri de utilaje.</Gap>
         <Gap>programul de lucru al biroului, al service-ului și al stației ITP.</Gap>
       </div>
     </>

@@ -19,8 +19,8 @@ export default function Page() {
           <p>Cisternele au rezervoare mari și respectă normele europene de siguranță și de poluare. Comanda ajunge la destinație rapid, economic și sigur.</p>
           <h2>Stația mobilă</h2>
           <p>Avem și o stație mobilă de distribuție a carburanților în Frătăuți, județul Suceava.</p>
-          <p>Sunați înainte, ca să aflați prețul zilei, cantitatea minimă și dacă stația este deschisă.</p>
-          <Gap>telefonul pentru comenzi de combustibil, adresa exactă și programul stației mobile.</Gap>
+          <p>Confirmați la telefon dacă serviciul mai funcționează, prețul zilei și cantitatea minimă.</p>
+          <Gap>numărul pentru comenzi, adresa exactă și programul stației mobile.</Gap>
         </div>
         <div className="own-size"><Picture photo={photos.fuel} /></div>
       </div>

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 
-import { depts, DIRECTOR } from '@content/company'
+import { depts } from '@content/company'
 import { photos } from '@content/photos'
 import { Gap, Head, Mail, Picture, Reach } from '@/components/Bits'
 
@@ -27,7 +27,7 @@ export default function Page() {
         lead="Oricare ar fi destinația, căutăm cea mai bună soluție pentru cererea dumneavoastră. Interesul nostru pentru client începe de la primul contact telefonic."
         aside={<Reach dept={depts.transport} />}
       >
-        <p className="buttons"><a className="btn" href="/precomanda">Cere o ofertă de transport</a></p>
+        <p className="buttons"><a className="btn" href="/precomanda">Cereți o ofertă de transport</a></p>
       </Head>
       <div className="wrap section two">
         <section className="prose">
@@ -61,7 +61,7 @@ export default function Page() {
         </section>
         <section className="prose">
           <h2>Cu cine vorbiți</h2>
-          <p>Director transport: <strong>{DIRECTOR}</strong>, la numerele de transport din această pagină.</p>
+          <p>Sunați la numerele de transport din această pagină.</p>
           <Gap>numărul actual de camioane și tipurile de marfă acceptate.</Gap>
         </section>
       </div>

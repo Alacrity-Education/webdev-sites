@@ -17,7 +17,7 @@ export default function Page() {
         lead="Primiți un răspuns în maximum 48 de ore, cu disponibilitatea, prețul și condițiile de plată."
         aside={<Reach dept={depts.transport} />}
       >
-        <p className="buttons"><a className="btn" href={ORDER_FORM}>Completează formularul <span aria-hidden="true">↗</span></a> <a className="btn btn-line" href={orderMail}>Scrie pe e-mail</a></p>
+        <p className="buttons"><a className="btn" href={ORDER_FORM}>Completați formularul <span aria-hidden="true">↗</span></a> <a className="btn btn-line" href={orderMail}>Scrie pe e-mail</a></p>
       </Head>
       <div className="wrap section two">
         <div className="prose">

@@ -12,7 +12,7 @@ export default function Page() {
   return (
     <>
       <Head title="Cariere la Labirint Com" lead="La noi este mereu nevoie de oameni noi.">
-        <p className="buttons"><a className="btn" href={`mailto:${EMAIL}?subject=CV`}>Trimite CV-⁠ul pe e-mail</a></p>
+        <p className="buttons"><a className="btn" href={`mailto:${EMAIL}?subject=CV`}>Trimiteți CV-⁠ul pe e-mail</a></p>
       </Head>
       <div className="wrap section">
         <div className="two">

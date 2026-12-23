@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 
 import { ADMIN, depts, TRANSPORT_LAND, TRANSPORT_MOBILE } from '@content/company'
 import { photos, type Photo } from '@content/photos'
-import { CallButton, Picture, Tel } from '@/components/Bits'
+import { CallButton, Mail, Picture, Tel } from '@/components/Bits'
 import { OrderDetails } from '@/components/Order'
 
 const rows: { title: string; href: string; photo: Photo; text: string; links?: [string, string][]; call: ReactNode }[] = [
@@ -20,13 +20,13 @@ const rows: { title: string; href: string; photo: Photo; text: string; links?: [
   {
     title: 'Distribuție combustibil', href: '/distributie-combustibil', photo: photos.fuel,
     text: 'Livrăm carburanți auto en-gros, cu cisternele noastre.',
-    call: <span>Administrație <Tel n={ADMIN} /></span>,
+    call: <Mail />,
   },
   {
     title: 'Construcții', href: '/constructii', photo: photos.dozer,
     text: 'Case la roșu sau la cheie, hale și spații industriale, drumuri și poduri, materiale și închirieri de utilaje.',
     links: [['Civile', '/constructii#civile'], ['Industriale', '/constructii#industriale'], ['Drumuri și poduri', '/constructii#drumuri-poduri'], ['Materiale', '/constructii#materiale'], ['Utilaje', '/constructii#utilaje']],
-    call: <span>Administrație <Tel n={ADMIN} /></span>,
+    call: <Mail />,
   },
 ]
 
@@ -37,7 +37,7 @@ export default function Home() {
         <div className="hero-text">
           <h1>Transport de marfă în România și în Europa</h1>
           <p className="lead">Suntem în Frătăuții Vechi, județul Suceava. Pe lângă transport, avem service pentru mașini mici și camioane, vopsitorie și stație ITP.</p>
-          <p className="buttons"><a className="btn" href="/precomanda">Cere o ofertă de transport</a> <CallButton n={TRANSPORT_MOBILE} line /></p>
+          <p className="buttons"><a className="btn" href="/precomanda">Cereți o ofertă de transport</a> <CallButton n={TRANSPORT_MOBILE} line /></p>
         </div>
         <img className="maze" src="/brand/labirint.svg" width={720} height={520} alt="Desen: un camion roșu care și-a găsit drumul printr-un labirint" />
       </div>
@@ -64,7 +64,7 @@ export default function Home() {
           <div>
             <h2>Precomandă transport</h2>
             <p>Trimiteți datele încărcăturii și primiți un răspuns în maximum 48 de ore, cu disponibilitatea, prețul și condițiile de plată.</p>
-            <p className="buttons"><a className="btn btn-white" href="/precomanda">Trimite o precomandă</a></p>
+            <p className="buttons"><a className="btn btn-white" href="/precomanda">Trimiteți o precomandă</a></p>
           </div>
           <OrderDetails />
         </div>

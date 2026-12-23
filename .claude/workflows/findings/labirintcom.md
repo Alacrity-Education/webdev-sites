@@ -44,3 +44,9 @@ phone for fuel, construction and equipment rental (the pages give the administra
 - Long menu groups read well side by side: `grid-auto-flow: column` with `grid-auto-columns: max-content` on `.sm-panel[data-long]`. The panel moves itself inside the screen.
 - A generated drawing made from the company's name can replace a first photo when all originals are thumbnails.
 - In the phone list, indent the links of a group inside a group: on one level, the item after the group looks like part of it (here fuel under Service).
+
+## Questions for the company
+
+- Which phone number takes orders for fuel, construction work and equipment rental?
+- Are the mobile fuel station, the ITP station, construction and equipment rental still running, and which vehicles does the ITP accept?
+- Who runs the transport department today? The page gives the numbers only.

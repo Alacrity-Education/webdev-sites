@@ -7,7 +7,6 @@ export const LEGAL = 'SC Labirint Com SRL'
 export const STREET = 'Strada Principală nr. 50'
 export const TOWN = '727255 Frătăuții Vechi, județul Suceava'
 export const EMAIL = 'labirintcom@labirintcom.ro'
-export const DIRECTOR = 'Minodor Popa'
 export const MAP = 'https://www.google.com/maps/search/?api=1&query=Fr%C4%83t%C4%83u%C8%9Bii%20Vechi%2C%20Suceava'
 
 export type Dept = { name: string; phones: { n: string; kind: string }[]; email: string }
@@ -20,7 +19,6 @@ export const depts = {
   service: { name: 'Piese auto și service', phones: [land('0230 411 626')], email: 'service@labirintcom.ro' },
   paint: { name: 'Vopsitorie', phones: [{ n: ADMIN, kind: 'Telefon' }], email: 'vopsitorie@labirintcom.ro' },
   itp: { name: 'ITP', phones: [{ n: ADMIN, kind: 'Telefon' }], email: 'service@labirintcom.ro' },
-  admin: { name: 'Administrație', phones: [land(ADMIN)], email: 'contabilitate@labirintcom.ro' },
-  // Fuel and construction have no phone of their own.
-  office: { name: 'Pentru comenzi și oferte', phones: [{ n: ADMIN, kind: 'Administrație' }], email: EMAIL },
+  admin: { name: 'Administrație', phones: [land(ADMIN)], email: 'contabilitate@labirintcom.ro' },  // Fuel, construction and equipment rental: the phone for orders is still to come from the company.
+  office: { name: 'Pentru comenzi și oferte', phones: [], email: EMAIL },
 } satisfies Record<string, Dept>

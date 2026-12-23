@@ -38,7 +38,7 @@ main:focus { outline: none; }
 .intro { margin-top: 0.9rem; }
 .note { max-width: 46rem; margin-top: 1.75rem; }
 .gap { border: 2px dashed #7d838b; background: #fff; padding: 0.85rem 1.1rem; max-width: 44rem; }
-.note + .gap { margin-top: 1.25rem; }
+.note + .gap, .gap + .gap, div + .gap { margin-top: 1.25rem; }
 .prose > * + * { margin-top: 0.9rem; }
 .prose > * + h2 { margin-top: 2.25rem; }
 .prose > * + h3 { margin-top: 1.6rem; }

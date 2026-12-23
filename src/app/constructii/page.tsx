@@ -67,8 +67,8 @@ export default function Page() {
         <div className="prose">
           <h2>Închirieri de utilaje</h2>
           <ul className="cols"><li>excavatoare</li><li>buldoexcavatoare</li><li>încărcătoare frontale</li><li>mini-încărcătoare</li><li>compactoare</li><li>vibrocompactoare</li><li>motocompresoare</li><li>grupuri electrogene</li><li>mașini de sudat polietilenă</li><li>buldozere</li><li>repartizatoare de mixturi</li><li>macarale</li><li>automacarale</li></ul>
-          <p>Sunați înainte, ca să aflați ce utilaje sunt disponibile și la ce tarif.</p>
-          <Gap>telefonul pentru construcții și pentru închirieri. Numărul din pagină este al administrației.</Gap>
+          <p>Întrebați ce utilaje sunt disponibile și la ce tarif.</p>
+          <Gap>numărul pentru comenzi, la construcții și la închirieri de utilaje.</Gap>
         </div>
         <Shots items={[photos.roller, photos.backhoe, photos.loader, photos.excavator, photos.redBackhoe, photos.mini].map((photo) => ({ photo }))} />
       </section>
