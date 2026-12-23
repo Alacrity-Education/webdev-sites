@@ -53,7 +53,7 @@ export async function Footer() {
             ))}
         </div>
         <p className="footer-notice">
-          {f.notice} <A href={OFFICIAL_URL}>{OFFICIAL_URL}</A>
+          {f.notice} <A href={OFFICIAL_URL}>{OFFICIAL_URL.replace(/^https?:\/\/|\/$/g, '')}</A>
         </p>
       </div>
     </footer>
