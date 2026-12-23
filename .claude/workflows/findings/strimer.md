@@ -25,7 +25,7 @@ The original menu is flat, but its home page leads to more services by tiles. Th
 | Verificări prize de pământ | `/instalatii-electrice` |
 | Închiriere / vânzare nacelă | `/alte-servicii#nacela` |
 
-Cookie and privacy pages describe the original website and are not carried over.
+Cookie and privacy pages describe the original website and are not carried over. The page of partner links (web directories and blogs, reached from the page footer) does not help a customer and is not carried over either.
 
 ## Open placeholders
 
@@ -52,4 +52,6 @@ Cookie and privacy pages describe the original website and are not carried over.
 - Slim base from `amperproiect`; new blocks here: `Cells` (services as cells of a solar panel), `Model` (key data, the rest in `<details>`), `Table` (rows become lists on phones), `Steps`, `Offers`.
 - ImageMagick: a mask with `-composite` blurred the whole picture. Cover a number plate by shrinking and enlarging a crop, then look at the result.
 - Camera data (`identify -format '%[EXIF:DateTimeOriginal]'`) often dates undated photos.
+- Bold titles need a line height of at least 1.16: below that the comma of ț touches the circumflex of î on the next line.
+- A 404 page made of the first screen alone needs its own space above the footer.
 - Drawings and product pictures under 400 px look best at their own size beside the title.

@@ -22,8 +22,8 @@ h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
 ul, ol { list-style: none; }
 img { display: block; max-width: 100%; height: auto; background: var(--pale); }
 svg { display: block; }
-h1, h2, h3 { font-weight: 800; line-height: 1.12; text-wrap: balance; }
-h1 { font-size: clamp(2.125rem, 4.2vw, 3.75rem); line-height: 1.06; letter-spacing: -.022em; }
+h1, h2, h3 { font-weight: 800; line-height: 1.18; text-wrap: balance; }
+h1 { font-size: clamp(2.125rem, 4.2vw, 3.75rem); line-height: 1.16; letter-spacing: -.022em; } /* lower values let the comma of ț touch the circumflex of î */
 h2 { font-size: clamp(1.625rem, 2.7vw, 2.375rem); letter-spacing: -.015em; }
 h3 { font-size: 1.25rem; line-height: 1.3; font-weight: 700; }
 p { text-wrap: pretty; }
@@ -83,6 +83,8 @@ a[href^='tel:'] { white-space: nowrap; }
 .hero-home figcaption { position: absolute; left: 0; bottom: 0; margin: 0; padding: .375rem .75rem; background: var(--navy); color: #fff; }
 .hero-home .btn-line:hover { background: var(--navy); }
 .hero-page { display: grid; gap: 2rem 4rem; padding: clamp(2.25rem, 5vw, 4.5rem) var(--side) 0; }
+/* The page that was not found has nothing after its first screen. */
+.hero-page:last-child { padding-bottom: var(--space); }
 .hero-page .hero-text { max-width: 44rem; min-width: 0; }
 .hero-page img { border-radius: var(--radius); }
 .hero-page img[src*='panda'] { background: none; }
