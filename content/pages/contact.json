@@ -1,107 +1,84 @@
 {
-  "id": 21,
+  "id": 8,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Siselec: Strada Moldovei nr. 4, 500205 Brașov, telefon 0268 406 137 și 0268 406 138, e-mail info@siselec.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru oferte și întrebări, sunați sau scrieți un e-mail.",
+    "actions": [
+      {
+        "label": "Sunați: 0268 406 137",
+        "href": "tel:+40268406137"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:info@siselec.ro?subject=Info%20SISELEC"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0268 406 137](tel:+40268406137)\n[0268 406 138](tel:+40268406138)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[info@siselec.ro](mailto:info@siselec.ro?subject=Info%20SISELEC)"
+        },
+        {
+          "label": "Persoană de contact",
+          "value": "Marius Buhociu"
+        },
+        {
+          "label": "Adresă",
+          "value": "Strada Moldovei nr. 4, 500205 Brașov, România\n[Căutați adresa pe Google Maps](https://www.google.com/maps/search/?api=1&query=Strada+Moldovei+4,+500205+Bra%C8%99ov)"
+        }
+      ],
+      "note": "Date preluate de pe siselec.ro, site datat 2008, citit în decembrie 2026. Vă rugăm să sunați înainte de a veni la sediu."
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "program și date de firmă",
+      "text": "Programul de lucru, zona în care se execută lucrări, denumirea juridică, CUI și numărul de la Registrul Comerțului."
+    },
+    {
+      "blockType": "services",
+      "tone": "pale",
+      "title": "Servicii și expertiză",
+      "items": [
+        {
+          "symbol": "lamp",
+          "name": "Instalații electrice",
+          "text": "Joasă și medie tensiune: proiectare, execuție, modernizări, revizii și service.",
+          "href": "/servicii/instalatii-electrice"
+        },
+        {
+          "symbol": "motor",
+          "name": "Automatizări industriale",
+          "text": "Automate programabile, monitorizare și control, acționări electrice.",
+          "href": "/servicii/automatizari-industriale"
+        },
+        {
+          "symbol": "board",
+          "name": "Tablouri electrice",
+          "text": "Unicat sau serie mică: rezidențiale, comerciale și industriale.",
+          "href": "/servicii/tablouri-electrice"
+        },
+        {
+          "symbol": "meter",
+          "name": "Expertize și bilanțuri energetice",
+          "text": "Analiza instalației și optimizarea consumului electric.",
+          "href": "/servicii/expertize-bilanturi-energetice"
+        }
+      ]
+    }
+  ]
 }
