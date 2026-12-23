@@ -185,7 +185,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .compare td { font-variant-numeric: tabular-nums; }
 .profile-drawing { width: 6.875rem; height: auto; }
 .glass-drawing { width: 6rem; height: auto; }
-.compare tbody th svg { vertical-align: middle; margin-right: 1.25rem; }
+.compare tbody th svg { flex: none; vertical-align: middle; margin-right: 1.25rem; }
 @media (max-width: 63.99rem) {
   .compare thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .compare, .compare :is(tbody, tr, th, td) { display: block; }
