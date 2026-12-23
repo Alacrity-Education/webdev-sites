@@ -1,12 +1,11 @@
 import React from 'react'
-import { Missing, Out, Tel } from '@/components/Bits'
-import { pages } from '@/site/company'
+import { Missing, Tel } from '@/components/Bits'
 import { pageMeta } from '@/site/meta'
 import { intervals } from '@/site/services'
 
 export const metadata = pageMeta(
   'Inspecție tehnică periodică (ITP) | Denafel, Slatina',
-  'La cât timp se face ITP, pe categorii de vehicule, după pagina firmei Denafel din Slatina. Telefon 0728 072 840.',
+  'La cât timp se face ITP, pe categorii de vehicule. Stația ITP Denafel, Slatina. Telefon 0728 072 840.',
 )
 
 export default function Itp() {
@@ -21,8 +20,7 @@ export default function Itp() {
         <div>
           <h2>La cât timp se face ITP</h2>
           <p className="notice">
-            Intervalele sunt cele de pe <Out href={pages.itp}>pagina ITP a firmei</Out>, care nu are dată (citită la 22 decembrie 2026).
-            Regulile pot fi altele acum: confirmați la <Tel /> înainte să vă bazați pe ele.
+            Regulile se pot schimba: confirmați intervalul la <Tel /> înainte să vă bazați pe el.
           </p>
           {intervals.map((g) => (
             <table key={g.title}>
@@ -60,18 +58,11 @@ export default function Itp() {
           <p>Sunați ca să aflați programul și ce acte aduceți.</p>
           <Tel className="big" />
           <Missing>programul stației, tariful ITP și categoriile de vehicule primite.</Missing>
-          <h2>Pe site-⁠ul firmei</h2>
-          <ul className="links">
-            <li>
-              <Out href={pages.papers}>Acte necesare ITP</Out>
-            </li>
-            <li>
-              <Out href={pages.validity}>Verifică valabilitatea ITP</Out>
-            </li>
-            <li>
-              <Out href={pages.law}>Legislație ITP</Out>
-            </li>
-          </ul>
+          <h2 id="acte">Acte, valabilitate și legislație</h2>
+          <p>
+            Întrebați la telefon ce acte aduceți și cum verificați până când este valabilă inspecția. Despre acte, valabilitate și
+            legislație puteți citi și pe www.denafel.ro.
+          </p>
         </aside>
       </section>
     </>

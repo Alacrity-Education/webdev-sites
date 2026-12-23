@@ -1,6 +1,6 @@
 # denafel
 
-Source: https://www.denafel.ro/, read on 22 December 2026: page header and footer, `?page_id=7` (ITP), `?page_id=8` (tachographs), `?page_id=9` (contact). Romanian only.
+Source: the website of the firm, www.denafel.ro (Romanian): the pages about ITP, tachographs, wheel alignment and contact.
 
 ## Original menu and where each item went
 
@@ -8,14 +8,12 @@ Source: https://www.denafel.ro/, read on 22 December 2026: page header and foote
 | --- | --- |
 | Acasa | `/` |
 | Inspectie Tehnica Periodica (group with its own page) | Dropdown; its own page is `/itp`, first in the panel |
-| - Legislatie ITP | External link, `?page_id=23` |
-| - Acte necesare ITP | External link, `?page_id=24` |
-| - Verifica Valabilitatea ITP | External link, `?page_id=26` |
+| - Legislatie ITP, Acte necesare ITP, Verifica Valabilitatea ITP | `/itp#acte`, "Acte, valabilitate și legislație" |
 | Tahografe | `/tahografe` |
-| Reglat directii | `/#reglat-directii`: the vehicle types and the advice come from `?page_id=57`, which is not linked |
-| Contact | `/contact`, with a link to the firm's own form |
+| Reglat directii | `/#reglat-directii` |
+| Contact | `/contact` |
 
-`?page_id=23`, `24`, `26` and `57` were read on 23 December 2026. The first three are linked.
+The site names the domain of the firm as plain text.
 
 ## Open placeholders
 
@@ -23,14 +21,14 @@ Source: https://www.denafel.ro/, read on 22 December 2026: page header and foote
 - Vehicle classes accepted for ITP.
 - Price for wheel alignment.
 - Tachograph brands.
-- The exact point on the map: the written address is Str. Constructorului nr. 3, the firm's map shows Bulevardul Constructorilor. The written address is used, and the map link is labelled as a search.
-- A photo of the station. None on the pages read shows the firm, so there are no photos here.
+- The exact point on the map for Str. Constructorului nr. 3. The map link is labelled as a search.
+- A photo of the station.
+- The list of documents for ITP, to show on `/itp#acte`.
 
 ## Choices
 
-- The ITP intervals come from an undated page. `/itp` says so and asks visitors to confirm by phone. They are not on the home page.
-- The authorisation by Registrul Auto Român is shown only on `/tahografe`, where the firm states it, with a link to its page.
-- "La cele mai bune prețuri" is left out.
+- `/itp` asks visitors to confirm the intervals by phone. They are not on the home page. Question for the firm: are they current?
+- The authorisation by Registrul Auto Român is shown only on `/tahografe`, with a request to ask for the current authorisation.
 - `public/diagrama.svg` is our own drawing of an analogue tachograph chart: speed, activity and distance over 24 hours. The trace is made up.
 - Blue and grey come from the firm's website. The name is set in Raleway, as there; the rest is Barlow.
 

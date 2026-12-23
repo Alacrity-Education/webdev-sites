@@ -1,6 +1,5 @@
 import React from 'react'
-import { Address, Chart, MapLink, Missing, Out, Tel } from '@/components/Bits'
-import { pages } from '@/site/company'
+import { Address, Chart, MapLink, Missing, Tel } from '@/components/Bits'
 
 export default function Home() {
   return (
@@ -30,10 +29,7 @@ export default function Home() {
               <a href="/itp">Intervalele ITP</a>
             </li>
             <li>
-              <Out href={pages.papers}>Acte necesare ITP</Out>
-            </li>
-            <li>
-              <Out href={pages.validity}>Verifică valabilitatea ITP</Out>
+              <a href="/itp#acte">Acte, valabilitate și legislație</a>
             </li>
           </ul>
         </div>

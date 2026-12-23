@@ -1,6 +1,6 @@
 import React from 'react'
-import { Chart, Missing, Out, Tel } from '@/components/Bits'
-import { company, pages } from '@/site/company'
+import { Chart, Missing, Tel } from '@/components/Bits'
+import { company } from '@/site/company'
 import { pageMeta } from '@/site/meta'
 import { groups } from '@/site/services'
 
@@ -15,9 +15,8 @@ export default function Tachographs() {
       <div className="wrap head">
         <h1>Tahografe</h1>
         <p>
-          Montăm, verificăm, reparăm și calibrăm tahografe analogice și digitale. {company.legal} este autorizată de Registrul Auto Român,
-          după cum scrie pe <Out href={pages.tachographs}>pagina firmei despre tahografe</Out> (pagină fără dată;
-          cereți autorizația în vigoare).
+          Montăm, verificăm, reparăm și calibrăm tahografe analogice și digitale. {company.legal} este autorizată de Registrul Auto Român;
+          pentru autorizația în vigoare, întrebați la telefon.
         </p>
         <div className="buttons">
           <Tel className="button">Sunați: </Tel>

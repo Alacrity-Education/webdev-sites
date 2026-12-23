@@ -1,6 +1,6 @@
 import React from 'react'
 import { Address, MapLink, Missing, Out, Tel } from '@/components/Bits'
-import { company, pages } from '@/site/company'
+import { company } from '@/site/company'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -40,10 +40,6 @@ export default function Contact() {
             ))}
             <dt>Fax</dt>
             <dd className="nb">{company.fax.show}</dd>
-            <dt>Mesaj online</dt>
-            <dd>
-              <Out href={pages.contact}>Formularul de pe site-⁠ul firmei</Out>
-            </dd>
             <dt>Facebook</dt>
             <dd>
               <Out href={company.facebook}>Pagina firmei</Out>

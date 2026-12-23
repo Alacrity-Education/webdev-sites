@@ -1,5 +1,4 @@
 import type { MenuItem } from '@/components/SiteMenu'
-import { pages } from './company'
 
 /** The firm's own menu: same items, same order, same group. */
 export const menu: MenuItem[] = [
@@ -8,9 +7,7 @@ export const menu: MenuItem[] = [
     label: 'Inspecție tehnică periodică',
     children: [
       { label: 'La cât timp se face ITP', href: '/itp' },
-      { label: 'Legislație ITP', href: pages.law, external: true },
-      { label: 'Acte necesare ITP', href: pages.papers, external: true },
-      { label: 'Verifică valabilitatea ITP', href: pages.validity, external: true },
+      { label: 'Acte, valabilitate și legislație', href: '/itp#acte' },
     ],
   },
   { label: 'Tahografe', href: '/tahografe' },

@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from 'next'
 import { Barlow, Raleway } from 'next/font/google'
 import React from 'react'
-import { Address, MapLink, Out, Tel } from '@/components/Bits'
+import { Address, MapLink, Tel } from '@/components/Bits'
 import { SiteMenu } from '@/components/SiteMenu'
-import { company, official, pages } from '@/site/company'
+import { company } from '@/site/company'
 import { menu } from '@/site/menu'
 import { pageMeta } from '@/site/meta'
 import './globals.css'
@@ -105,13 +105,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
                   <a href="/itp">La cât timp se face ITP</a>
                 </li>
                 <li>
-                  <Out href={pages.law}>Legislație ITP</Out>
-                </li>
-                <li>
-                  <Out href={pages.papers}>Acte necesare ITP</Out>
-                </li>
-                <li>
-                  <Out href={pages.validity}>Verifică valabilitatea ITP</Out>
+                  <a href="/itp#acte">Acte, valabilitate și legislație</a>
                 </li>
               </ul>
             </div>
@@ -119,7 +113,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <div className="wrap note">
             <p>
               Propunere de redesign realizată de Alacrity. Site neoficial; site-⁠ul oficial:{' '}
-              <a href={official}>www.denafel.ro</a>
+              www.denafel.ro
             </p>
           </div>
         </footer>

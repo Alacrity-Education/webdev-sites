@@ -1,4 +1,4 @@
-/** "Servicii" at https://www.denafel.ro/?page_id=8: every item of the firm's list, in groups. Undated page. */
+/** Every item of the firm's list of services, in groups. */
 export const groups: { title: string; items: string[] }[] = [
   {
     title: 'Tahografe și limitatoare de viteză',
@@ -31,7 +31,7 @@ export const groups: { title: string; items: string[] }[] = [
     items: ['Bandă reflectorizantă albă și galbenă', 'Echipament ADR', 'Accesorii diverse'],
   },
 ]
-/** The intervals at https://www.denafel.ro/?page_id=7, in the firm's order within each group. Undated page. */
+/** The intervals, in the firm's order within each group. */
 export const intervals: { title: string; rows: { what: string; every: string; note?: boolean }[] }[] = [
   {
     title: 'Transport de persoane',
