@@ -160,10 +160,6 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .uvalues .bar { width: auto; padding-right: 0; }
 .bar span { display: block; height: 1rem; background: var(--foam); border: 1px solid var(--foam-edge); }
 .bare .bar span { background: var(--muted); border-color: var(--muted); }
-.compare { max-width: 46rem; }
-.compare li + li { margin-top: 1.125rem; }
-.layer { display: block; height: 1.75rem; margin-top: .25rem; background: #c9c4c2; border: 1px solid var(--muted); }
-.foam .layer { background: var(--foam); border-color: var(--foam-edge); }
 
 /* Gallery */
 .gallery { display: grid; gap: 2rem 1.5rem; grid-template-columns: minmax(0, 1fr); }

@@ -24,18 +24,25 @@ A flat bar of six items. "Produse" and "Aplicatii" lead to list pages, so they b
 
 ## Choices to confirm with the company
 
-- Conductivity of the foam is published with three values: 0,023 (declared at 10 °C), 0,025 (comparison with other materials) and 0,028 (U tables). Each is shown with its own table.
-- Closed cells: "up to 95%" is used; another line says 98%.
+- Conductivity of the foam: 0,023 (declared at 10 °C) in the technical data, 0,028 with the U tables.
+- Closed cells: "up to 95%" is used.
 - U values are published in W/(mK); shown in W/(m²·K), the usual unit of U. Heat loss of a wall: "kw" is shown as kWh.
-- Attic floor table: 120 mm and 140 mm both have 0,22, copied as published. The two walls with an air layer have the same description but different values without insulation (1,28 and 1,51).
+- 
 - The interior and the plastered exterior wall have no U table; both pages carry a placeholder.
 - Epoxy and polyurethane floors stand only in the cost list; they are named on `/despre-companie` with a link to it.
-- The comparison with other materials leaves out the foam concrete line, whose figures do not match.
+- No comparison of thickness with other materials.
 - Left out: the supplier's ISO certificates (no date), "fireproof" and the remark about allergies. They need current documents.
-- The cost list has no date; it is under a heading that says so, with a request to phone.
+- The price list says that it was published years ago, with a request to ask for today's price.
 - "Hidroqartz" is spelled "Hidroquartz".
 - The second domain printed on the contact page is not linked.
 - No photo is presented as a work of the company: the source gives no place or date.
+
+## Questions for the firm
+
+- What is U at 180 mm for the roof insulated on the rafters, and at 140 mm for the attic floor? These two rows are left out.
+- Which conductivity applies to the foam used today, and what thickness replaces other materials?
+- What are today's prices, and do they include VAT?
+- Two walls with an air layer have the same description but U of 1,28 and 1,51 without insulation: what differs?
 
 ## For the next site
 

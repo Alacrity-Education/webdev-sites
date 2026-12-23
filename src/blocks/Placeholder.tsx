@@ -5,7 +5,7 @@ import { Md } from '@/components/Md'
 export const Placeholder: React.FC<{ title: string; text: string }> = ({ title, text }) => (
   <div className="wrap placeholder-wrap">
     <aside className="placeholder">
-      <strong>De completat: {title}</strong>
+      <strong>De completat de firmă: {title}</strong>
       <p>
         <Md>{text}</Md>
       </p>

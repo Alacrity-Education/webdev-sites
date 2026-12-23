@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Block } from '@/types'
-import { Compare, Related, UValues } from './Bars'
+import { Related, UValues } from './Bars'
 import { ContactBand } from './ContactBand'
 import { Facts } from './Facts'
 import { Gallery } from './Gallery'
@@ -11,9 +11,7 @@ import { Prose } from './Prose'
 
 /** `blockType` in content/pages/*.json → component. The other fields are the component's props. */
 const BLOCKS = {
-  catalog: Catalog,
-  compare: Compare,
-  contact: ContactBand,
+  catalog: Catalog,  contact: ContactBand,
   facts: Facts,
   gallery: Gallery,
   groups: Groups,

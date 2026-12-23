@@ -44,27 +44,6 @@ export const UValues: React.FC<SectionProps & { base: string; tables: { title?: 
   </Section>
 )
 
-type Layer = { label: string; value: string; n: number; note: string }
-
-/** Thickness of other materials beside 3 cm of foam, drawn to scale. */
-export const Compare: React.FC<SectionProps & { base: Layer; items: Layer[] }> = ({ base, items, ...section }) => {
-  const max = Math.max(...items.map((i) => i.n))
-  return (
-    <Section {...section}>
-      <ul className="compare">
-        {[base, ...items].map((l, i) => (
-          <li className={i ? undefined : 'foam'} key={l.label}>
-            <p>
-              <strong>{l.value}</strong> {l.label} <span className="note">({l.note})</span>
-            </p>
-            <span aria-hidden="true" className="layer" style={{ width: `${(l.n / max) * 100}%` }} />
-          </li>
-        ))}
-      </ul>
-    </Section>
-  )
-}
-
 export const Related: React.FC<SectionProps & { items: { label: string; href: string }[] }> = ({ items, ...section }) => (
   <Section {...section}>
     <ul className="bullets bullets-2">
