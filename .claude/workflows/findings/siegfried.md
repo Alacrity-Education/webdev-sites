@@ -36,3 +36,7 @@ The original menu has no groups, so there are no dropdowns.
 - One line that runs through a grid of drawings: one SVG per cell with `overflow: visible`, the line longer than the cell, and `overflow-x: clip` on the band. Line ends needed only on narrow screens are hidden by CSS.
 - `:target` does not follow the client-side navigation of `next/link`. Use a plain `<a>` for links to a section that should be marked.
 - `serve.mjs` on a busy port shows another site: ask the system for a free port.
+
+## Questions for the company
+
+- Which quality certificate is in force? The text names ISO 9001:2008.

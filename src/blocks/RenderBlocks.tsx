@@ -48,7 +48,7 @@ const Render: React.FC<Props> = ({ block: b, c, ranges, row }) => {
           <section>
             <h2>Puncte de lucru</h2>
             <Places map places={c.places} />
-            <p className="muted">Programul nu este publicat. Sunați înainte de a veni.</p>
+            <p className="muted">Sunați înainte de a veni.</p>
           </section>
         </div>
       )
