@@ -1,0 +1,176 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Prima pagină",
+  "hero": {
+    "title": "Laboratoare de radiologie „la cheie”",
+    "lead": "Furnizăm, montăm, verificăm și reparăm aparatură röntgen pentru diagnostic și terapie, de uz uman și veterinar.",
+    "actions": [
+      {
+        "label": "Vedeți produsele",
+        "href": "/produse"
+      },
+      {
+        "label": "Service și reparații",
+        "href": "/servicii/servicii-oferite"
+      }
+    ],
+    "caption": {
+      "label": "IoRT-50, unitate mobilă de radioterapie Womed",
+      "href": "/produse/iort-50"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "units",
+      "title": "Cinci echipamente pentru radioterapie, de la 50 la 300 kV",
+      "items": [
+        {
+          "name": "IoRT-50",
+          "kv": 50,
+          "kind": "Superficială și intraoperatorie",
+          "href": "/produse/iort-50",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "name": "T-105",
+          "kv": 100,
+          "kind": "Superficială",
+          "href": "/produse/t-105",
+          "image": {
+            "$ref": "media/41"
+          }
+        },
+        {
+          "name": "T-160",
+          "kv": 150,
+          "kind": "Superficială și semi-profundă",
+          "href": "/produse/t-160",
+          "image": {
+            "$ref": "media/31"
+          }
+        },
+        {
+          "name": "T-200",
+          "kv": 200,
+          "kind": "Superficială, semi-profundă și profundă",
+          "href": "/produse/t-200",
+          "image": {
+            "$ref": "media/21"
+          }
+        },
+        {
+          "name": "T-300",
+          "kv": 300,
+          "kind": "Superficială, semi-profundă și profundă",
+          "href": "/produse/t-300",
+          "image": {
+            "$ref": "media/11"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "steps",
+      "tone": "pale",
+      "title": "De la alegerea aparatului la verificarea periodică",
+      "text": "Suntem alături de clienții noștri pe toată durata de funcționare a laboratorului.",
+      "items": [
+        {
+          "title": "Alegerea instalației",
+          "text": "Identificăm aparatul care servește cel mai bine obiectivele dumneavoastră, pentru diagnostic sau terapie."
+        },
+        {
+          "title": "Proiectarea laboratorului",
+          "text": "Evaluăm spațiul și întocmim planurile, cu calculul ecranelor de radioprotecție."
+        },
+        {
+          "title": "Autorizarea",
+          "text": "Un expert acreditat de nivel 3 avizează planurile, iar noi vă asistăm în relația cu autoritățile."
+        },
+        {
+          "title": "Montajul",
+          "text": "Montăm instalația, o punem în funcțiune și vă instruim personalul."
+        },
+        {
+          "title": "Verificarea",
+          "text": "Facem verificarea tehnică periodică și verificarea ecranelor de radioprotecție."
+        }
+      ],
+      "link": {
+        "label": "Cum lucrăm la un laborator „la cheie”",
+        "href": "/servicii"
+      }
+    },
+    {
+      "blockType": "finder",
+      "title": "Aveți deja un aparat? Căutați-l în lista de service",
+      "text": "Lista cuprinde instalații fixe și mobile, de mamografie, dentare, de terapie și de osteodensitometrie.",
+      "aside": {
+        "title": "Reparații la cerere",
+        "text": [
+          "Intervenim în cel mult **24 de ore** până la 50 km și în cel mult **48 de ore** în restul țării, față de sediul din București sau de centrele noastre regionale.",
+          "Confirmați termenul la telefon. Țineți la îndemână Autorizația de Utilizare emisă de CNCAN."
+        ],
+        "link": {
+          "label": "Toate serviciile de service",
+          "href": "/servicii/servicii-oferite"
+        }
+      }
+    },
+    {
+      "blockType": "columns",
+      "tone": "pale",
+      "title": "Tot de la Radiomed",
+      "columns": [
+        {
+          "title": "Diagnostic",
+          "text": [
+            "Instalații röntgen fixe sau mobile, analogice sau digitale, pentru medicină umană, veterinară și stomatologie."
+          ],
+          "link": {
+            "label": "Ce furnizăm",
+            "href": "/produse"
+          }
+        },
+        {
+          "title": "Cabinete veterinare",
+          "text": [
+            "Aparatură, proiectarea laboratorului, montaj și verificări periodice."
+          ],
+          "link": {
+            "label": "Pentru cabinete veterinare",
+            "href": "/produse/cabinete-veterinare"
+          }
+        },
+        {
+          "title": "Radioprotecție",
+          "text": [
+            "Placări cu plumb, geamuri, paravane, uși, șorțuri, gulere, mănuși și ochelari."
+          ],
+          "link": {
+            "label": "Produse de radioprotecție",
+            "href": "/produse/radioprotectie"
+          }
+        },
+        {
+          "title": "Accesorii și mobilier",
+          "text": [
+            "Mese de operație și de examinare, paturi, targi, cărucioare și dulapuri."
+          ],
+          "link": {
+            "label": "Lista completă",
+            "href": "/produse/accesorii-mobilier"
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Radiomed, aparatură de radiologie medicală, București",
+    "description": "Radiomed furnizează, montează și verifică instalații röntgen pentru diagnostic și terapie, de uz uman și veterinar. București, 021 745 05 05."
+  },
+  "_status": "published"
+}

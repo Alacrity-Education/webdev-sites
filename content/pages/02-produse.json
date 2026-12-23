@@ -1,0 +1,125 @@
+{
+  "id": 2,
+  "slug": "produse",
+  "title": "Produse",
+  "hero": {
+    "title": "Produse",
+    "lead": "Aparatură röntgen pentru diagnostic și terapie, echipamente de radioprotecție, accesorii și mobilier. Prețurile se dau la cerere."
+  },
+  "layout": [
+    {
+      "blockType": "units",
+      "title": "Radioterapie cu ortovoltaj",
+      "items": [
+        {
+          "name": "IoRT-50",
+          "kv": 50,
+          "kind": "Superficială și intraoperatorie",
+          "href": "/produse/iort-50",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "name": "T-105",
+          "kv": 100,
+          "kind": "Superficială",
+          "href": "/produse/t-105",
+          "image": {
+            "$ref": "media/41"
+          }
+        },
+        {
+          "name": "T-160",
+          "kv": 150,
+          "kind": "Superficială și semi-profundă",
+          "href": "/produse/t-160",
+          "image": {
+            "$ref": "media/31"
+          }
+        },
+        {
+          "name": "T-200",
+          "kv": 200,
+          "kind": "Superficială, semi-profundă și profundă",
+          "href": "/produse/t-200",
+          "image": {
+            "$ref": "media/21"
+          }
+        },
+        {
+          "name": "T-300",
+          "kv": 300,
+          "kind": "Superficială, semi-profundă și profundă",
+          "href": "/produse/t-300",
+          "image": {
+            "$ref": "media/11"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "title": "Pe categorii",
+      "items": [
+        {
+          "label": "Echipamente cu ortovoltaj",
+          "text": "Comparația celor cinci modele și indicațiile de tratament.",
+          "href": "/produse/ortovoltaj"
+        },
+        {
+          "label": "Sisteme de poziționare",
+          "text": "Măști termoplastice, perne, plăci și băi de apă.",
+          "href": "/produse/pozitionare"
+        },
+        {
+          "label": "Radioprotecție",
+          "text": "Ecrane pentru cameră și echipamente pentru personal și pacienți.",
+          "href": "/produse/radioprotectie"
+        },
+        {
+          "label": "Cabinete veterinare",
+          "text": "Instalații fixe sau mobile, analogice sau digitale.",
+          "href": "/produse/cabinete-veterinare"
+        },
+        {
+          "label": "Accesorii și mobilier",
+          "text": "Mese, paturi, targi, scaune, cărucioare, dulapuri.",
+          "href": "/produse/accesorii-mobilier"
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "tone": "pale",
+      "id": "diagnostic",
+      "columns": [
+        {
+          "title": "Diagnostic și alte produse",
+          "text": [
+            "Oferta noastră comercială mai cuprinde categoriile de mai jos. Pentru modele, configurații și prețuri, sunați sau scrieți-ne."
+          ],
+          "list": [
+            "instalații röntgen pentru diagnostic medical uman, fixe sau mobile, analogice sau digitale",
+            "instalații röntgen pentru diagnostic medical veterinar, fixe sau mobile, analogice sau digitale",
+            "instalații röntgen pentru diagnostic stomatologic, analogice sau digitale",
+            "accesorii și consumabile",
+            "instrumente de măsură și control"
+          ]
+        },
+        {
+          "title": "Recuperare medicală",
+          "id": "recuperare",
+          "text": [
+            "Suntem autorizați să comercializăm, să punem în funcțiune, să întreținem și să reparăm mijloace ajutătoare pentru persoane cu dizabilități și echipamente de kinetoterapie."
+          ],
+          "placeholder": "lista produselor de recuperare medicală. Până atunci, sunați pentru ofertă."
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Echipamente de radioterapie, instalații röntgen pentru diagnostic uman, veterinar și stomatologic, radioprotecție, accesorii și mobilier."
+  },
+  "_status": "published"
+}

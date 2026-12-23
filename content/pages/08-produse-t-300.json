@@ -1,0 +1,177 @@
+{
+  "id": 8,
+  "slug": "produse/t-300",
+  "title": "T-300",
+  "crumbs": [
+    {
+      "label": "Produse",
+      "href": "/produse"
+    },
+    {
+      "label": "Echipamente cu ortovoltaj",
+      "href": "/produse/ortovoltaj"
+    }
+  ],
+  "hero": {
+    "title": "T-300",
+    "lead": "Echipament pentru terapie convențională cu raze X, cu prindere în tavan.",
+    "image": {
+      "$ref": "media/11"
+    },
+    "actions": [
+      {
+        "label": "Cereți ofertă",
+        "href": "mailto:office@radiomed.ro?subject=T-300%3A%20cerere%20de%20ofert%C4%83"
+      },
+      {
+        "label": "Broșura în engleză (PDF)",
+        "href": "http://radiomed.ro/Brosuri/Brosura%20T-300_EN.pdf"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "spec",
+      "title": "Date tehnice",
+      "items": [
+        {
+          "label": "Înaltă tensiune maximă",
+          "value": "300 kV"
+        },
+        {
+          "label": "Curent maxim în tub",
+          "value": "30 mA"
+        },
+        {
+          "label": "Putere maximă",
+          "value": "3000 W"
+        },
+        {
+          "label": "Răcire cu două circuite",
+          "value": "apă-ulei"
+        },
+        {
+          "label": "Energii selectabile",
+          "value": "20"
+        },
+        {
+          "label": "Aplicatori, cel mult",
+          "value": "14"
+        },
+        {
+          "label": "Distanța focar-piele",
+          "value": "20–50 cm"
+        },
+        {
+          "label": "Rețea 1~PEN 230 V AC",
+          "value": "35 AT"
+        },
+        {
+          "label": "Spațiu necesar",
+          "value": "cameră de tratament 20 m² și cameră adiacentă, distinctă, pentru control"
+        },
+        {
+          "label": "Variante de montare",
+          "value": "suspendare de tavan, cu deplasare 3D"
+        }
+      ],
+      "text": [
+        "Unitatea este destinată terapiei ortovoltaice profunde și semi-profunde, însă este adecvată și tratamentului superficial cu raze X.",
+        "Sistemul de 300 kV cu prindere în tavan este o instalație puternică, dar ușor de manevrat datorită mișcării 3D motorizate.",
+        "Sistemul de verificare integrat, Rad-Control II, monitorizează în permanență fiecare parametru implicat în acordarea tratamentului și efectuează automat o serie de teste de verificare la fiecare pornire a aparatului. Software-ul este intuitiv și permite importul și exportul datelor în diferite formate, precum ASCII, DICOM, ARIA, CSV.",
+        "Sistemul de filtre multiple este prevăzut cu un dispozitiv pentru schimbarea automată a acestora. Echipamentul include un set de 7 aplicatori circulari sau rectangulari, codificați distinctiv și configurați de client, ce pot fi asociați mai multor tensiuni. Corpul aplicatorului, ecranat și complet transparent, și calota transparentă cu cruce oferă o precizie avansată a poziționării."
+      ]
+    },
+    {
+      "blockType": "columns",
+      "tone": "pale",
+      "columns": [
+        {
+          "title": "Interblocări de siguranță",
+          "list": [
+            "monitorizare permanentă a procesului înaintea și în timpul tratamentului",
+            "calitate fascicul",
+            "filtru și aplicator",
+            "tensiune tub și curent",
+            "cronometru de rezervă",
+            "monitorizare răcire",
+            "monitorizare închidere ușă",
+            "monitorizare rețea de alimentare"
+          ]
+        },
+        {
+          "title": "Panou de control",
+          "list": [
+            "întrerupător cu cheie pentru dezactivarea unității",
+            "întrerupător de urgență",
+            "semnale luminoase: „pregătit” și „radiații”"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "title": "T-300 în imagini",
+      "items": [
+        {
+          "$ref": "media/12"
+        },
+        {
+          "$ref": "media/13"
+        },
+        {
+          "$ref": "media/14"
+        },
+        {
+          "$ref": "media/15"
+        }
+      ]
+    },
+    {
+      "blockType": "others",
+      "title": "Celelalte echipamente",
+      "items": [
+        {
+          "name": "IoRT-50",
+          "kv": 50,
+          "kind": "Superficială și intraoperatorie",
+          "href": "/produse/iort-50",
+          "image": {
+            "$ref": "media/1"
+          }
+        },
+        {
+          "name": "T-105",
+          "kv": 100,
+          "kind": "Superficială",
+          "href": "/produse/t-105",
+          "image": {
+            "$ref": "media/41"
+          }
+        },
+        {
+          "name": "T-160",
+          "kv": 150,
+          "kind": "Superficială și semi-profundă",
+          "href": "/produse/t-160",
+          "image": {
+            "$ref": "media/31"
+          }
+        },
+        {
+          "name": "T-200",
+          "kv": 200,
+          "kind": "Superficială, semi-profundă și profundă",
+          "href": "/produse/t-200",
+          "image": {
+            "$ref": "media/21"
+          }
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "T-300: echipament de 300 kV pentru terapie convențională cu raze X, cu prindere în tavan. Date tehnice și broșură."
+  },
+  "_status": "published"
+}
