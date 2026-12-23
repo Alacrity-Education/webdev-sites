@@ -176,7 +176,7 @@ h2 + .intro { margin-top: .5rem; }
 .lost { min-height: 50vh; }
 .split { display: grid; gap: 1.75rem; }
 .split > div { min-width: 0; }
-.split img { max-width: min(100%, 34rem); width: 100%; justify-self: end; }
+.split img { max-width: min(100%, 34rem); justify-self: end; }
 .pale .split img { mix-blend-mode: multiply; }
 .split :is(p, .dots), .narrow :is(p, .dots) { margin-top: 1rem; max-width: 42rem; }
 .split > div > p:first-child { margin-top: 0; }

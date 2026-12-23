@@ -32,7 +32,7 @@ export default async function StockPage({ params }: Args) {
     <div className="section machine">
       <div className="wrap">
         <p className="crumbs">
-          <Link href="/utilaje-pe-stoc">Utilaje pe stoc</Link> <span aria-hidden="true">/</span> <Link href={`/utilaje-pe-stoc#${c.slug}`}>{c.label}</Link>
+          <Link href="/utilaje-pe-stoc">Utilaje prezentate</Link> <span aria-hidden="true">/</span> <Link href={`/utilaje-pe-stoc#${c.slug}`}>{c.label}</Link>
         </p>
         <div className="machine-top">
           <div className={first!.width < 600 ? 'gallery small' : 'gallery'}>
@@ -51,7 +51,7 @@ export default async function StockPage({ params }: Args) {
             <h1>{joined(s.name)}</h1>
             <p className="lead">{joined(s.fact)}</p>
             <div className="ask">
-              <p>Sunați înainte, ca să confirmați disponibilitatea și prețul.</p>
+              <p>Întrebați ce este pe stoc și la ce preț, înainte de drum.</p>
               <p>
                 <strong>Sediu central:</strong> <Phones department={0} />
               </p>

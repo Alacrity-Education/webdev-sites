@@ -73,7 +73,7 @@ export default async function Home() {
             ))}
           </ul>
           <p className="more">
-            <Link href="/utilaje-pe-stoc">Toate utilajele pe stoc</Link>
+            <Link href="/utilaje-pe-stoc">Toate utilajele prezentate</Link>
           </p>
         </div>
       </section>

@@ -6,8 +6,8 @@ import { pageMetadata } from '@/utilities/siteMetadata'
 
 export const metadata = pageMetadata({
   slug: 'utilaje-pe-stoc',
-  title: 'Utilaje pe stoc',
-  meta: { description: 'Tractoare, pluguri, cultivatoare, semănători, mașini de erbicidat, distribuitoare de îngrășăminte și cisterne la Agro Universal, Carei. Confirmați telefonic disponibilitatea.' },
+  title: 'Utilaje prezentate',
+  meta: { description: 'Tractoare, pluguri, cultivatoare, semănători, mașini de erbicidat, distribuitoare de îngrășăminte și cisterne la Agro Universal, Carei. Întrebați ce este pe stoc.' },
 })
 
 export default async function Stock() {
@@ -19,8 +19,8 @@ export default async function Stock() {
     <>
       <PageHead
         hero={{
-          title: 'Utilaje pe stoc',
-          lead: 'Sunați înainte de drum, ca să confirmați disponibilitatea și prețul. Pentru anumite tipuri de utilaje acordăm și finanțare.',
+          title: 'Utilaje prezentate',
+          lead: 'Întrebați ce este pe stoc și la ce preț, înainte de drum. Pentru anumite tipuri de utilaje acordăm și finanțare.',
         }}
       />
       <div className="section">

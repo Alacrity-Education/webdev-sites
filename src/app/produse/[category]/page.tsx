@@ -96,8 +96,8 @@ export default async function CategoryPage(args: Args) {
               ))}
               {inStock.length > 0 && (
                 <li>
-                  <a className="chip-stock" href="#pe-stoc">
-                    Pe stoc ({inStock.length})
+                  <a className="chip-stock" href="#prezentate">
+                    Utilaje prezentate ({inStock.length})
                   </a>
                 </li>
               )}
@@ -121,9 +121,9 @@ export default async function CategoryPage(args: Args) {
             </section>
           ))}
           {inStock.length > 0 && (
-            <section className="maker" id="pe-stoc">
-              <h2>Pe stoc din această categorie</h2>
-              <p className="intro">Sunați înainte, ca să confirmați disponibilitatea.</p>
+            <section className="maker" id="prezentate">
+              <h2>Utilaje prezentate din această categorie</h2>
+              <p className="intro">Întrebați ce este pe stoc, înainte de drum.</p>
               <ul className="stock-grid">
                 {inStock.map((s) => (
                   <StockCard item={s} key={s.slug} level="h3" />
