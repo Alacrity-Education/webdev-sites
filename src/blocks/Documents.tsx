@@ -7,7 +7,7 @@ import { Section, type SectionProps } from './Section'
 
 type Props = SectionProps & { items: { image: PhotoData; full: string; title: string; text: string[] }[]; placeholder?: PlaceholderProps }
 
-/** Licence and certificates: the scan, with what it says and until when written out below. */
+/** Authorisations: the scan, with what it says written out below. */
 export const Documents: React.FC<Props> = ({ items, placeholder, ...section }) => (
   <Section {...section}>
     <ul className="documents">

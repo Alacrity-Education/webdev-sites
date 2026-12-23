@@ -220,7 +220,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .filter button:hover { background: var(--pale); }
 .filter button[aria-pressed='true'] { background: var(--blue); color: #fff; }
 
-/* Licence and certificates */
+/* Authorisations */
 .documents { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem 1.75rem; }
 .documents a { display: grid; place-items: center; height: 15rem; padding: .75rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
 .documents a:hover { border-color: var(--blue); }
