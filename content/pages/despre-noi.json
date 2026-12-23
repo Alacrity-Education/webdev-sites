@@ -1,0 +1,83 @@
+{
+  "id": 12,
+  "_status": "published",
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "meta": {
+    "description": "Tehnoland S.R.L., înființată la sfârșitul anului 1999, reprezintă firmele germane CLAAS, LEMKEN și AMAZONE: consiliere, service și piese originale."
+  },
+  "hero": {
+    "title": "Despre Tehnoland",
+    "lead": "Firma a fost înființată la sfârșitul anului 1999 și are ca activitate de bază reprezentarea firmelor germane CLAAS, LEMKEN și AMAZONE."
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "title": "Trei lucruri care contează",
+      "intro": [
+        "De la înființare, firma are în vedere trei aspecte fără de care, spune ea, nu este posibilă prezența pe piața mașinilor agricole."
+      ],
+      "items": [
+        {
+          "title": "Consiliere",
+          "text": "La achiziția de mașini și utilaje.",
+          "link": {
+            "label": "Vânzări",
+            "href": "/vanzari"
+          }
+        },
+        {
+          "title": "Service",
+          "text": "În garanție, după garanție și iarna, în atelier.",
+          "link": {
+            "label": "Service",
+            "href": "/service"
+          }
+        },
+        {
+          "title": "Piese originale",
+          "text": "Aprovizionare înainte de campanie și în timpul ei.",
+          "link": {
+            "label": "Piese de schimb",
+            "href": "/piese-de-schimb"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Mesajul firmei",
+      "text": [
+        "„Resursele pentru depășirea stadiului de astăzi și accederea la stadiul de mâine le găsim în însăși motivația cu care am plecat la drum în anul 1999 și pe care nu am pierdut-o pe parcurs, și anume credința în lucrul bine făcut și mulțumirea că cel care te-a ales să-i fii partener nu regretă acest lucru.”",
+        "„[…] vă invităm să ne cunoașteți așa cum suntem cu adevărat.”",
+        "**Marian Ciutacu și Liviu Coleasa**"
+      ],
+      "note": "Sursa: [pagina de pe site-ul oficial](https://www.tehnoland.ro/despre-noi), modificată ultima dată la 17 februarie 2015."
+    },
+    {
+      "blockType": "columns",
+      "id": "noutati",
+      "title": "Noutăți",
+      "items": [
+        {
+          "title": "Vânzătorul activ",
+          "text": "Din 2014, comenzile de piese se preiau și se livrează la client, în curte.",
+          "link": {
+            "label": "Citiți despre vânzătorul activ",
+            "href": "/piese-de-schimb#noutati"
+          }
+        },
+        {
+          "title": "Inspecții de iarnă",
+          "text": "Inspecții tehnice gratuite în perioada de iarnă, cu rabaturi la piese. Sunați ca să aflați dacă sunt valabile acum.",
+          "link": {
+            "label": "Citiți despre inspecții",
+            "href": "/service#noutati"
+          }
+        }
+      ],
+      "note": "Noutăți de pe site-ul oficial, din [decembrie 2014](https://www.tehnoland.ro/despre-noi/noutati) și [februarie 2015](https://www.tehnoland.ro/service/noutati)."
+    }
+  ]
+}

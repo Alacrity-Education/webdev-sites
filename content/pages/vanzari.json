@@ -1,0 +1,90 @@
+{
+  "id": 10,
+  "_status": "published",
+  "slug": "vanzari",
+  "title": "Vânzări",
+  "meta": {
+    "description": "Consiliere la cumpărarea utilajelor agricole, echipa de vânzări și finanțare prin credit sau leasing la Tehnoland, Urziceni."
+  },
+  "hero": {
+    "title": "Vânzări",
+    "lead": "Consilierea este primul contact al fermierului cu echipa Tehnoland.",
+    "actions": [
+      {
+        "label": "Sunați: 0243 254 465",
+        "href": "tel:+40243254465"
+      },
+      {
+        "label": "Vedeți utilajele",
+        "href": "/utilaje"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Consiliere la cumpărare",
+      "text": [
+        "O gamă bine echilibrată de mașini și utilaje asigură lucrări agricole corecte și o încărcare optimă a utilajelor. Vânzătorii vă ajută să o alegeți pe cea potrivită fermei dumneavoastră."
+      ],
+      "note": "Sursa: [pagina de pe site-ul oficial](https://www.tehnoland.ro/vanzari-2), modificată ultima dată la 17 februarie 2015."
+    },
+    {
+      "blockType": "prose",
+      "id": "finantari",
+      "tone": "pale",
+      "title": "Finanțări: credit sau leasing",
+      "text": [
+        "Tehnoland anunță o colaborare de lungă durată cu trei instituții de finanțare nebancară:"
+      ],
+      "list": [
+        "Deutsche Leasing",
+        "BNP Paribas",
+        "IKB Leasing"
+      ],
+      "after": [
+        "Avantajele prezentate de firmă: dobânzi avantajoase, rate flexibile, garantare numai cu utilajele cumpărate și analiză rapidă a cererii."
+      ],
+      "note": "Sursa: [pagina de pe site-ul oficial](https://www.tehnoland.ro/vanzari-2/finantari), modificată ultima dată la 5 decembrie 2014. Partenerii și condițiile se pot schimba: sunați înainte."
+    },
+    {
+      "blockType": "team",
+      "id": "echipa",
+      "title": "Echipa de vânzări",
+      "items": [
+        {
+          "name": "Liviu Coleasa",
+          "role": "Vânzător"
+        },
+        {
+          "name": "Flavius Nicolau",
+          "role": "Vânzător"
+        }
+      ],
+      "note": "Sursa: [pagina de pe site-ul oficial](https://www.tehnoland.ro/vanzari-2/echipa-vanzari), modificată ultima dată la 5 decembrie 2014. Pentru oferte, sunați la [0243 254 465](tel:+40243254465)."
+    },
+    {
+      "blockType": "columns",
+      "tone": "pale",
+      "title": "Mai departe",
+      "items": [
+        {
+          "title": "Promoții",
+          "text": "Prețurile promoționale publicate de firmă, cu data lor.",
+          "link": {
+            "label": "Promoții",
+            "href": "/vanzari/promotii"
+          }
+        },
+        {
+          "title": "Second hand",
+          "text": "Utilaje folosite, de la clienți care cumpără mașini noi.",
+          "link": {
+            "label": "Utilaje second hand",
+            "href": "/utilaje/second-hand"
+          }
+        }
+      ]
+    }
+  ]
+}
