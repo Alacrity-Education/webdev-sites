@@ -1,0 +1,157 @@
+{
+  "id": 2,
+  "lang": "en",
+  "key": "home",
+  "slug": "home",
+  "title": "Home",
+  "_status": "published",
+  "hero": {
+    "title": "Consultancy and project management for public institutions and companies",
+    "lead": "SMART Integration is a consultancy company in Bucharest, established in 2010. We deliver integrated technical assistance, consultancy and project management services.",
+    "front": true,
+    "actions": [
+      {
+        "label": "Request an offer",
+        "href": "mailto:contact@smartintegration.ro?subject=Request%20for%20an%20offer&body=Name%3A%0D%0AInstitution%20or%20company%3A%0D%0APhone%3A%0D%0AMessage%3A"
+      },
+      {
+        "label": "See the projects",
+        "href": "/en/portfolio"
+      }
+    ],
+    "photo": {
+      "$ref": "media/1"
+    },
+    "photoAlt": "A trainer speaks to participants seated at tables arranged in a U shape",
+    "caption": "Training for the staff of the Ministry of Internal Affairs, 2014"
+  },
+  "layout": [
+    {
+      "blockType": "audiences",
+      "title": "Who we work for",
+      "items": [
+        {
+          "label": "Public institutions",
+          "text": "Support for reform, institutional capacity and EU-funded projects.",
+          "points": [
+            "Needs analysis and strategic planning",
+            "Project evaluation and monitoring",
+            "Guides, methodologies and working procedures",
+            "Training and events"
+          ],
+          "link": {
+            "label": "Technical assistance",
+            "href": "/en/expertise#technical-assistance"
+          }
+        },
+        {
+          "label": "Companies",
+          "text": "Identifying and implementing funded projects suited to the company’s field.",
+          "points": [
+            "Eligibility analysis of the project idea",
+            "Preparing the funding application",
+            "Assistance during evaluation and contracting",
+            "Consultancy in project management"
+          ],
+          "link": {
+            "label": "Business development",
+            "href": "/en/expertise#business-development"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "picked",
+      "title": "From the portfolio",
+      "tone": "pale",
+      "ids": [
+        "zero-birocratie",
+        "ghid-expertiza",
+        "evaluare-pndr",
+        "por-axe-1-11",
+        "master-plan-transport"
+      ],
+      "actions": [
+        {
+          "label": "All projects",
+          "href": "/en/portfolio"
+        }
+      ]
+    },
+    {
+      "blockType": "domains",
+      "title": "Expertise",
+      "items": [
+        {
+          "label": "Technical assistance",
+          "href": "/en/expertise#technical-assistance",
+          "text": "Needs analysis, project evaluation and monitoring, guides and training for institutions."
+        },
+        {
+          "label": "Communication and event planning",
+          "href": "/en/expertise#communication",
+          "text": "Information strategies, conferences, training, promotional materials."
+        },
+        {
+          "label": "Business development consultancy",
+          "href": "/en/expertise#business-development",
+          "text": "From eligibility and the funding application to the final reports."
+        },
+        {
+          "label": "Studies and strategies",
+          "href": "/en/expertise#studies",
+          "text": "Feasibility, impact, market, cost-benefit and legislative analysis."
+        },
+        {
+          "label": "Sustainable development",
+          "href": "/en/expertise#sustainable-development",
+          "text": "Territorial planning, urban and regional development, cross-border cooperation."
+        },
+        {
+          "label": "IT&C",
+          "href": "/en/expertise#it-c",
+          "text": "System implementation, risks, web and mobile applications, ERP and CRM."
+        }
+      ]
+    },
+    {
+      "blockType": "news",
+      "title": "News",
+      "tone": "pale",
+      "items": [
+        {
+          "date": "20 August 2025",
+          "label": "Procurement of training services",
+          "href": "https://smartintegration.ro/news/achizitie-servicii-de-instruire/",
+          "text": "Procurement notice, in Romanian. The deadline for offers was 25 August 2025."
+        },
+        {
+          "date": "7 August 2025",
+          "label": "Procurement of software licences",
+          "href": "https://smartintegration.ro/news/achizitie-de-licentete-software/",
+          "text": "Procurement notice, in Romanian. The deadline for offers was 12 August 2025."
+        },
+        {
+          "date": "2 August 2024",
+          "label": "Press release “PNRR: Fonduri pentru România modernă și reformată!”",
+          "href": "https://smartintegration.ro/articles/comunicat-de-presa-pnrr-fonduri-pentru-romania-moderna-si-reformata/",
+          "text": "The company’s own digitalisation project, funded through the National Recovery and Resilience Plan. In Romanian."
+        }
+      ],
+      "actions": [
+        {
+          "label": "All news",
+          "href": "/en/news"
+        }
+      ]
+    },
+    {
+      "blockType": "band",
+      "title": "Tell us about your project"
+    }
+  ],
+  "meta": {
+    "title": "SMART Integration: consultancy, technical assistance and project management",
+    "description": "Consultancy company in Bucharest, established in 2010: technical assistance, consultancy and project management for public institutions and companies. Phone +40 720 072 253."
+  }
+}
