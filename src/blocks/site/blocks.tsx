@@ -17,7 +17,7 @@ export const HomeHero: React.FC<{ title: string; lead: string; links: LinkItem[]
           <div>
             <input id="nume" name="nume" type="search" autoComplete="off" />
             <button className="button" type="submit">
-              Caută
+              Căutați
             </button>
           </div>
         </form>

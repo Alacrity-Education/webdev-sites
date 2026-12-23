@@ -37,7 +37,10 @@ Romanian only, like the original.
 - The CAA rates are those for 2024, and are labelled so.
 - The lawyers' list was read on 22 December 2026. Names keep the published spelling; street and town names got their diacritics. The joint office is listed apart from the persons.
 - The page gives the date of the legal aid register and of the list of special curators.
-- Address: str. Flacăra 14.
+- One form of the address everywhere: str. Flacăra nr. 14, bloc B28, scara 1, etaj 1, ap. 7.
+- First names follow the order of the lawyers' list on every page.
+- The amount at letter f¹) of the fees decision is left to a call to the secretariat.
+- Visitors are addressed with "dumneavoastră".
 - The seal is redrawn, simplified, from the letterhead of the decisions. The first screen has a drawing.
 
 ## Questions for the bar
@@ -45,8 +48,9 @@ Romanian only, like the original.
 Opening hours; how citizens ask for legal aid; request forms; the next exam session and the 2026 results; results of the
 2026 assembly; CAA branch leadership; CAA rates for 2025 and 2026; the total monthly amount for trainees?
 
+- In which order should first names be written?
 - Is the leadership table of the Conducere page current?
-- Which amount applies at letter f¹) of the fees decision? Both values are shown.
+- Which amount applies at letter f¹) of the fees decision?
 
 ## For the next site
 

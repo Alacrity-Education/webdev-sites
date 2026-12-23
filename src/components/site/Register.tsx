@@ -39,11 +39,11 @@ const Entry: React.FC<{ p: Lawyer }> = ({ p }) => (
     <p className="lawyer__phones">
       {p.phones.map((t) =>
         t.href ? (
-          <a key={t.label} href={t.href} aria-label={`Sună la ${t.label}, ${p.name}`}>
+          <a key={t.label} href={t.href} aria-label={`Sunați la ${t.label}, ${p.name}`}>
             {t.label}
           </a>
         ) : (
-          <span key={t.label}>{t.label} (număr incomplet în tablou)</span>
+          <span key={t.label}>{t.label}</span>
         ),
       )}
     </p>
@@ -86,7 +86,7 @@ export const Register: React.FC<{ people: Lawyer[]; firms: Lawyer[] }> = ({ peop
       <p className="small search__count" role="status">
         {shown.length
           ? `Avocați afișați: ${shown.length} din ${people.length}`
-          : 'Niciun avocat găsit. Încearcă numai numele de familie.'}
+          : 'Niciun avocat găsit. Încercați numai numele de familie.'}
       </p>
       <ul>
         {shown.map((p) => (

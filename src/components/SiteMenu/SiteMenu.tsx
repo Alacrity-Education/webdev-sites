@@ -21,7 +21,7 @@ export function SiteMenu({
   items,
   cta,
   extra,
-  strings = { nav: 'Meniu principal', open: 'Meniu', close: 'Închide', external: 'pe alt site' },
+  strings = { nav: 'Meniu principal', open: 'Meniu', close: 'Închideți', external: 'pe alt site' },
 }: {
   items: MenuItem[]
   cta?: MenuLink

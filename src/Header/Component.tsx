@@ -10,7 +10,7 @@ export async function Header() {
   return (
     <header className="site-header">
       <a className="skip" href="#continut">
-        Sari la conținut
+        Săriți la conținut
       </a>
       <div className="wrap site-header__bar">
         <Link href="/" className="site-header__logo" aria-label="Baroul Călărași, pagina principală">
