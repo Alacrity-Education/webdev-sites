@@ -25,7 +25,7 @@ const Section: React.FC<Base & { children?: React.ReactNode }> = ({ title, text,
 
 /** The activities, each with a photo, or a drawing where there is none. */
 type Tile = { title: string; href: string; image?: Media; drawing?: string }
-const Tiles: React.FC<Base & { items: Tile[] }> = ({ items, ...s }) => (
+const Tiles: React.FC<Base & { items: Tile[]; note?: string }> = ({ items, note, ...s }) => (
   <Section {...s}>
     <ul className="tiles">
       {items.map((i) => (
@@ -37,6 +37,7 @@ const Tiles: React.FC<Base & { items: Tile[] }> = ({ items, ...s }) => (
         </li>
       ))}
     </ul>
+    {note && <p className="source">{joined(note)}</p>}
   </Section>
 )
 

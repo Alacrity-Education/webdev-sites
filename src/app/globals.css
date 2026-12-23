@@ -71,6 +71,8 @@ strong { font-weight: 600; }
 @media (max-width: 24.99rem) { .brand-sa { display: none; } }
 @media (max-width: 21rem) { .brand { font-size: 1rem; } .site-header .sm-burger { min-width: 5.75rem; gap: .375rem; } }
 
+.site-header .sm-cta a[aria-current] { box-shadow: inset 0 -4px 0 var(--ink); }
+
 /* Whom to call */
 .lines li { border-top: 2px solid var(--ink); }
 .lines a { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .125rem 1.25rem; padding-block: .875rem; text-decoration: none; }
@@ -179,8 +181,9 @@ strong { font-weight: 600; }
 .viewer-buttons { display: flex; flex-wrap: wrap; gap: .5rem; }
 .viewer .btn { min-height: 2.75rem; padding: .25rem .875rem; font-size: 1rem; }
 
+.rows a, .site-footer a { display: inline-block; padding-block: .25rem; }
 .rows { max-width: 54rem; }
-.rows > div { display: grid; grid-template-columns: minmax(0, 1fr); gap: .125rem 1.5rem; padding-block: .75rem; border-top: 1px solid var(--line); }
+.rows > div { display: grid; align-items: baseline; grid-template-columns: minmax(0, 1fr); gap: .125rem 1.5rem; padding-block: .75rem; border-top: 1px solid var(--line); }
 .rows > div:last-child { border-bottom: 1px solid var(--line); }
 .rows dt { color: var(--muted); }
 .rows dd { font-weight: 500; overflow-wrap: anywhere; }
