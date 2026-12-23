@@ -57,18 +57,16 @@ export const Cabinets = async ({ missing, ...section }: SectionProps & { missing
 /** Front page: sampling and the doctors in short. */
 export const Visit = async ({ actions, ...section }: SectionProps & { actions?: Action[] }) => {
   const { sampling, people } = await getStaff()
-  const rows = people.filter((p) => p.short && (p.week || p.hours))
+  const rows = people.filter((p) => p.week || p.hours)
   return (
     <Section {...section}>
       <div className="visit">
         <div className="sampling">
           <h3>Recoltare de analize</h3>
           <p className="big">{sampling[0]}</p>
-          <p>luni–vineri, cu programare la telefon</p>
+          <p>{joined('luni–vineri, cu programare la telefon')}</p>
         </div>
-        <FactList items={rows.map((p) => ({ label: p.name, text: `${p.short}: ${weekOr(p.week, p.hours)}` }))} />
-      </div>
-      <div className="after">
+        <FactList items={rows.map((p) => ({ label: p.name, text: p.short ? `${p.short}: ${weekOr(p.week, p.hours)}` : weekOr(p.week, p.hours) }))} />
         <Buttons actions={actions} outlined />
       </div>
     </Section>

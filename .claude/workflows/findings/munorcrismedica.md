@@ -40,3 +40,4 @@ The original menu is flat, so this one is too, with the same order and labels.
 - No photo here is wider than 600 px. A title across the page with the photo joined to a flat list of services below fills the first screen without stretching it.
 - `content/globals/people.json` holds names, roles, portraits and hours once; the home page, the table, Despre noi and Medici all read from it, so they cannot disagree.
 - `Schedule` in `src/blocks/Staff.tsx`: a table by weekday that becomes a list with days grouped ("luni, miercuri 8:00–13:00") on phones.
+- `joined()` in `src/components/Md.tsx` keeps "luni–vineri" together and a day on the line of its hours; without it phones broke the range in two.

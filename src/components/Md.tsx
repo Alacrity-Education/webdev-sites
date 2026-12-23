@@ -11,7 +11,7 @@ const UNITS = 'ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembr
 /** Browsers break "într-o" and "Ioan-ul" after the hyphen; a word joiner keeps short pairs together.
     A number stays on one line with its month or unit, and so do hours such as 8:00–13:00. */
 export const joined = (s: string) =>
-  s.replace(/nr\. (?=\d)/g, 'nr.\u00a0').replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060').replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060').replace(new RegExp(`(\\d) (?=(?:${UNITS})(?!\\p{L}))`, 'gu'), '$1\u00a0')
+  s.replace(/nr\. (?=\d)/g, 'nr.\u00a0').replace(/(\d|\p{L})–(?=[\d\p{L}])/gu, '$1\u2060–\u2060').replace(/(luni|marți|miercuri|joi|vineri) (?=\d)/gi, '$1\u00a0').replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060').replace(new RegExp(`(\\d) (?=(?:${UNITS})(?!\\p{L}))`, 'gu'), '$1\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>

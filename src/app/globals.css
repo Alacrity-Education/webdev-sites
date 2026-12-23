@@ -70,7 +70,7 @@ p { text-wrap: pretty; }
 @media (max-width: 47.99rem) { .header-phone-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
 @media (max-width: 30rem) { :root { --header: 4.75rem; } .brand { flex: 0 1 auto; min-width: 0; gap: .375rem; } .brand-text { min-width: 0; } .header-row { gap: .25rem; } .brand .mark { width: 40px; height: 40px; } .brand strong { font-size: 1.125rem; } .brand-text span { font-size: .875rem; white-space: normal; } }
 @media (max-width: 25.5rem) { .brand strong { white-space: normal; line-height: 1.15; } .brand-text > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } }
-@media (max-width: 23rem) { .sm-burger { min-width: 5.75rem; } }
+@media (max-width: 23rem) { .sm-burger { min-width: 5.75rem; } .brand .mark { width: 32px; height: 32px; } .brand strong { font-size: 1.0625rem; } }
 
 /* First screen: the title across the page, then a photo joined to the list of services. */
 .front h1 { max-width: 48rem; }
@@ -147,7 +147,8 @@ p { text-wrap: pretty; }
 .sampling { padding: 1.5rem; background: var(--brand); color: #fff; }
 .sampling h3 { color: #fff; }
 .sampling .big { margin-block: .5rem .25rem; font-size: clamp(2rem, 3.4vw, 2.75rem); line-height: 1.15; }
-@media (min-width: 56rem) { .visit { grid-template-columns: minmax(0, 21rem) minmax(0, 1fr); } }
+/* On wide screens the button stands under the green box, beside the list. */
+@media (min-width: 56rem) { .visit { grid-template: auto 1fr / minmax(0, 21rem) minmax(0, 1fr); row-gap: 1.5rem; } .visit > .facts { grid-column: 2; grid-row: 1 / 3; } }
 
 .director { display: grid; gap: 1.75rem clamp(2rem, 5vw, 4.5rem); align-items: center; }
 .director > * { min-width: 0; }
