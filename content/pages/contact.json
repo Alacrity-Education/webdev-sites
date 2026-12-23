@@ -1,107 +1,89 @@
 {
-  "id": 21,
+  "id": 8,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Air Systems: birouri în București, Sector 2, depozit în Pantelimon, telefoane și e-mail."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru oferte și întrebări tehnice, sunați la birouri sau scrieți-ne. Depozitul are telefoanele lui.",
+    "actions": [
+      {
+        "label": "Sunați: 021 205 53 37",
+        "href": "tel:+40212055337"
+      },
+      {
+        "label": "office@airsystems.ro",
+        "href": "mailto:office@airsystems.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "places",
+      "title": "Adrese și telefoane",
+      "items": [
+        {
+          "title": "Birouri",
+          "what": "Punct de lucru și adresă de corespondență",
+          "lines": [
+            "Str. Maior Ionescu Atanase nr. 21, Sector 2, 021841 București",
+            "[021 205 53 37](tel:+40212055337), [021 205 53 38](tel:+40212055338)",
+            "[office@airsystems.ro](mailto:office@airsystems.ro)",
+            "[Harta birourilor (imagine)](https://www.airsystems.ro/assets/air-systems-office.png)"
+          ]
+        },
+        {
+          "title": "Depozit",
+          "what": "Sunați înainte să veniți",
+          "lines": [
+            "Str. Grigore Ghica nr. 46-48, Pantelimon, Ilfov",
+            "[0744 501 521](tel:+40744501521), [0741 018 724](tel:+40741018724)",
+            "[Harta depozitului (imagine)](https://www.airsystems.ro/assets/air-systems--depozit.png)"
+          ]
+        },
+        {
+          "title": "Sediu social",
+          "what": "Datele firmei",
+          "lines": [
+            "Str. Baba Novac nr. 21, bl. G11, ap. 1, Sector 3, 031626 București",
+            "S.C. AIR SYSTEMS S.R.L.",
+            "CUI RO356688",
+            "J40/20127/1992"
+          ]
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Orele birourilor și ale depozitului. Sunați înainte să veniți."
+    },
+    {
+      "blockType": "prose",
+      "title": "Formular și Facebook",
+      "tone": "pale",
+      "photo": {
+        "image": {
+          "$ref": "media/88"
+        }
+      },
+      "text": [
+        "Preferați un formular? Îl găsiți pe airsystems.ro.",
+        "Noutăți găsiți și pe pagina noastră de Facebook."
+      ],
+      "actions": [
+        {
+          "label": "Formularul de contact",
+          "href": "https://www.airsystems.ro/contact.html"
+        },
+        {
+          "label": "Facebook",
+          "href": "https://www.facebook.com/airsystems.ro"
+        }
+      ]
+    }
+  ]
 }

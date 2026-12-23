@@ -1,0 +1,48 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Catalogul Air Systems: grile, anemostate, ventilatoare, centrale de tratare aer, filtre, umidificare, automatizare și altele, cu fișe tehnice în PDF."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Alegeți tipul de echipament sau căutați direct numele modelului. Cele mai multe modele au fișa tehnică în PDF."
+  },
+  "layout": [
+    {
+      "blockType": "search",
+      "title": "Căutați un model",
+      "hint": "Numele modelului sau felul produsului, de exemplu VAUBAN, KAOLYX sau desfumare"
+    },
+    {
+      "blockType": "catalog",
+      "tiles": true
+    },
+    {
+      "blockType": "prose",
+      "title": "Înainte de comandă",
+      "text": [
+        "Fotografiile sunt de prezentare. Datele tehnice vin de la producători și se pot schimba. Pentru datele tehnice importante pentru dumneavoastră, vă rugăm să ne consultați."
+      ]
+    },
+    {
+      "blockType": "band",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Spuneți-ne modelul sau aplicația, cantitatea și termenul."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 021 205 53 37",
+          "href": "tel:+40212055337"
+        },
+        {
+          "label": "Scrieți la office@airsystems.ro",
+          "href": "mailto:office@airsystems.ro?subject=Cerere%20de%20ofert%C4%83"
+        }
+      ]
+    }
+  ]
+}
