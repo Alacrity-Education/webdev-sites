@@ -1,107 +1,89 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Adresa, telefonul, faxul, e-mailul și datele firmei SC KODAGRO SRL din Gănești, județul Mureș."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru produse și sămânță, sunați ori scrieți firmei.",
+    "actions": [
+      {
+        "label": "Sunați: 0371 147 467",
+        "href": "tel:+40371147467"
+      },
+      {
+        "label": "office@kodagro.ro",
+        "href": "mailto:office@kodagro.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Unde ne găsiți",
+      "items": [
+        {
+          "label": "Adresă",
+          "value": "Str. Principală nr. 290, Gănești, jud. Mureș\n[Căutați adresa în Google Maps](https://www.google.com/maps/search/?api=1&query=Strada%20Principal%C4%83%20290%2C%20G%C4%83ne%C8%99ti%2C%20Mure%C8%99)"
+        },
+        {
+          "label": "Telefon fix",
+          "value": "[0371 147 467](tel:+40371147467)"
+        },
+        {
+          "label": "Fax",
+          "value": "0372 254 948"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@kodagro.ro](mailto:office@kodagro.ro)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact de pe site-ul oficial](https://kodagro.ro/contact-kodagro-ganesti.html)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "program și telefon mobil",
+      "text": "Firma nu publică un program de lucru sau un număr de mobil. Sunați înainte să veniți."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "comenzi și prețuri",
+      "text": "Soiurile de sămânță, ambalarea, prețurile, cantitățile minime și livrarea nu apar pe site-ul oficial."
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "SC KODAGRO SRL"
+        },
+        {
+          "label": "Nr. de înregistrare",
+          "value": "J26/53/2006"
+        },
+        {
+          "label": "CUI",
+          "value": "RO18292056"
+        },
+        {
+          "label": "Cont bancar",
+          "value": "RO37 RZBR 0000 0600 0749 9961\nRaiffeisen Târnăveni"
+        },
+        {
+          "label": "Administrator",
+          "value": "Kósa Belenyesi Alpár"
+        }
+      ],
+      "note": "Date din pagina de contact a site-ului oficial, modificată ultima dată la 2 august 2021. Confirmați contul la telefon înainte de o plată."
+    }
+  ]
 }

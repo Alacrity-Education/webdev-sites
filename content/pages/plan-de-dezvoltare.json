@@ -1,0 +1,122 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "plan-de-dezvoltare",
+  "title": "Plan de dezvoltare",
+  "meta": {
+    "description": "Obiectivele generale și strategice ale KODAGRO SRL și evoluția suprafețelor exploatate între 2006 și 2012, cu previziunea pentru 2013."
+  },
+  "hero": {
+    "title": "Plan de dezvoltare",
+    "lead": "Obiectivele pe care și le-a propus firma, așa cum le-a publicat în 2012."
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Obiective generale",
+      "image": {
+        "$ref": "media/5"
+      },
+      "list": [
+        "Dezvoltarea societății prin luarea în arendă și cumpărarea de noi suprafețe de teren agricol",
+        "Îmbunătățirea continuă a bazei tehnico-materiale",
+        "Folosirea unor tehnologii prietenoase cu mediul"
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Obiective strategice",
+      "list": [
+        "Atragerea unei suprafețe cât mai mari de teren, lucrată la parametri optimi, cu utilaje moderne de mare eficiență",
+        "Creșterea permanentă a suprafețelor exploatate, corelat cu capacitățile de producție",
+        "Introducerea unor culturi noi, pentru o rotație mai bună și o eficiență economică mai mare",
+        "Accesarea de noi fonduri și programe europene, pentru îmbunătățirea fluxului tehnologic",
+        "Amenajarea depozitelor existente și cumpărarea unor silozuri verticale, pentru o capacitate de stocare mai mare"
+      ]
+    },
+    {
+      "blockType": "chart",
+      "id": "suprafete",
+      "tone": "pale",
+      "title": "Evoluția suprafețelor exploatate",
+      "intro": [
+        "Hectare lucrate de SC KODAGRO SRL în fiecare an."
+      ],
+      "unit": "ha",
+      "items": [
+        {
+          "year": "2006",
+          "value": 62
+        },
+        {
+          "year": "2007",
+          "value": 128
+        },
+        {
+          "year": "2008",
+          "value": 302
+        },
+        {
+          "year": "2009",
+          "value": 357
+        },
+        {
+          "year": "2010",
+          "value": 439
+        },
+        {
+          "year": "2011",
+          "value": 610
+        },
+        {
+          "year": "2012",
+          "value": 730
+        },
+        {
+          "year": "2013",
+          "value": 850,
+          "forecast": true
+        }
+      ],
+      "note": "Cifrele sunt din graficul publicat de firmă în 2012; pentru 2013 era doar o previziune. [Tabelul culturilor](/prezentare) are totaluri puțin mai mici: 597 ha în 2011 și 722,35 ha în 2012."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "stadiul planului",
+      "text": "Ce s-a realizat din 2012 până azi: suprafețe, depozite, silozuri."
+    },
+    {
+      "blockType": "project",
+      "title": "Finanțare europeană în 2022",
+      "text": [
+        "Un proiect cofinanțat din Fondul European de Dezvoltare Regională a sprijinit activitatea economică a firmei, cu un grant de 593.748 lei."
+      ],
+      "logos": {
+        "$ref": "media/51"
+      },
+      "actions": [
+        {
+          "label": "Detalii despre proiect",
+          "href": "/proiect-european"
+        }
+      ]
+    },
+    {
+      "blockType": "call",
+      "title": "Întrebați de produsele din acest an",
+      "text": [
+        "Ferma este în Gănești, județul Mureș, pe Str. Principală nr. 290."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0371 147 467",
+          "href": "tel:+40371147467"
+        },
+        {
+          "label": "office@kodagro.ro",
+          "href": "mailto:office@kodagro.ro"
+        }
+      ]
+    }
+  ]
+}
