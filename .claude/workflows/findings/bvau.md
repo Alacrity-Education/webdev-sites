@@ -20,22 +20,19 @@ Source: https://www.bvau.ro, read on 22 December 2026. Base: the code of `site/b
 | Home page only: Întreabă bibliotecarul, Voluntariat, Fotografia ta | `/intreaba-bibliotecarul`, `/voluntariat`, `/fotografia-ta`, linked from the footer and from related pages |
 | Home page only: InfoGHID, Blog de memorie locală, social networks | links in the footer |
 
-## Open placeholders
+## Questions for the library
 
-- Hours for Christmas and New Year.
-- Reopening date of the central building.
-- Photos of the two branches.
-- Tariffs for 2027.
-- Where donations, volunteer applications and bibliography interviews are received while the central building is closed.
-
-## Where official sources differ
-
-- Services at the central building: some pages describe them as available; the hours page, the December 2026 notice and the 2025 report say it is closed. The newer ones are used.
-- First collection: 3,000–3,500, 5,200, 5,958 and 6,000 volumes. The page says which source gives 5,958 (11 November 2026).
-- Funding of the building works: PNRR (Romanian page and 2025 report); the English page names another programme. PNRR is used.
-- Axis Libri publishing house: 2009 in the history page, 2010 in the 2025 report. Both are shown.
-- The CARP workshop: heading 29 October, text 27 November. The text is used and the event page says so.
-- Internet: the borrowing page says free; the 2026 tariffs say one hour free, then 2.50 lei. The tariffs are used.
+- Hours for Christmas and New Year?
+- Reopening date of the central building?
+- Photos of the two branches?
+- Tariffs for 2027?
+- Where are donations, volunteer applications and bibliography interviews received while the central building is closed?
+- Which services of the central building are available now? The site follows the hours page and the December 2026 notice: it is closed.
+- How many volumes did the first collection have: 3,000–3,500, 5,200, 5,958 or 6,000? The page says which source gives 5,958 (11 November 2026).
+- Which programmes fund the building works? PNRR is used.
+- Was the Axis Libri publishing house founded in 2009 or 2010? Both are shown.
+- Is the CARP workshop on 29 October or 27 November? The event page gives 27 November and says so.
+- Is the internet free, or one hour free and then 2.50 lei? The 2026 tariffs are used.
 
 ## Dates to maintain
 
