@@ -35,7 +35,7 @@ export const Rails: React.FC<SectionProps & { items: Rail[]; actions?: Action[] 
             <g className="r-num" textAnchor="middle">
               <text y={-r.height - 13}>{r.head}</text>
               <text y="25">{r.base}</text>
-              <text x="134" y={-r.height / 2 + 4}>
+              <text textAnchor="start" x="126" y={-r.height / 2 + 4}>
                 {r.height}
               </text>
             </g>
