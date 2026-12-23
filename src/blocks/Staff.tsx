@@ -1,14 +1,13 @@
 import React from 'react'
-import { A } from '@/components/Md'
 import { Picture } from '@/components/Picture'
-import { getGlobal, getLab } from '@/data/site'
+import { getGlobal } from '@/data/site'
 import type { Media, Staff } from '@/types'
-import { Missing, Section, type SectionProps, Source } from './Section'
+import { Missing, Section, type SectionProps } from './Section'
 
 /** Names and titles exactly as the laboratory publishes them. `of` names the department in staff.json. */
 export const StaffBlock: React.FC<SectionProps & { of: string; image?: Media }> = async ({ of, image, ...section }) => {
-  const [all, { checked }] = await Promise.all([getGlobal<Staff>('staff'), getLab()])
-  const { people = [], note, source } = all[of] ?? {}
+  const all = await getGlobal<Staff>('staff')
+  const { people = [], note } = all[of] ?? {}
   if (!people.length)
     return (
       <Section {...section}>
@@ -29,11 +28,6 @@ export const StaffBlock: React.FC<SectionProps & { of: string; image?: Media }> 
         {image && <Picture className="cutout" media={image} />}
       </div>
       {note && <p className="after">{note}</p>}
-      {source && (
-        <Source>
-          Lista de pe <A href={source}>pagina oficială</A>, citită la {checked}.
-        </Source>
-      )}
     </Section>
   )
 }

@@ -8,7 +8,7 @@ const capital = (s: string) => s[0]!.toUpperCase() + s.slice(1)
 
 const Hours: React.FC<{ doctor: Doctor; day: number | null }> = ({ doctor, day }) => {
   const hours = doctor.hours.filter((h) => day === null || h.days.includes(day))
-  if (!hours.length) return <span className="none">Program nepublicat</span>
+  if (!hours.length) return <span className="none">Sunați pentru program</span>
   return hours.map((h) => (
     <span className="line" key={h.from}>
       {day === null && <>{capital(daysText(h.days))} </>}

@@ -1,8 +1,7 @@
 import Link from 'next/link'
 import React from 'react'
-import { A } from '@/components/Md'
 import { Schedule } from '@/components/Schedule'
-import { getGlobal, getLab } from '@/data/site'
+import { getGlobal } from '@/data/site'
 import type { Specialties, Tests } from '@/types'
 import { daysText } from '@/utilities/days'
 import { count } from '@/utilities/text'
@@ -10,33 +9,30 @@ import { Section, type SectionProps, Source } from './Section'
 
 /** The doctors' timetable (content/globals/specialties.json). */
 export const SpecialtiesBlock: React.FC<SectionProps> = async (section) => {
-  const [{ items = [], source }, { checked }] = await Promise.all([getGlobal<Specialties>('specialties'), getLab()])
+  const { items = [] } = await getGlobal<Specialties>('specialties')
   return (
     <Section {...section}>
       <Schedule items={items} />
-      <Source>
-        Medicii și orele de pe <A href={source!}>pagina oficială „Specialități”</A>, citită la {checked}.
-      </Source>
     </Section>
   )
 }
 
 /** Front page: the doctors' practices and the laboratory, side by side. */
 export const Offer: React.FC = async () => {
-  const [t, s, { checked }] = await Promise.all([getGlobal<Tests>('tests'), getGlobal<Specialties>('specialties'), getLab()])
+  const [t, s] = await Promise.all([getGlobal<Tests>('tests'), getGlobal<Specialties>('specialties')])
   const groups = t.groups ?? []
   return (
     <Section>
       <div className="offer">
         <div className="offer-side">
           <h2>Cabinete medicale</h2>
-          <p>Medici de specialitate și zilele de consultație publicate.</p>
+          <p>Medici de specialitate și zilele lor de consultație.</p>
           <ul className="offer-list">
             {(s.items ?? []).map((x) => (
               <li key={x.name}>
                 <strong>{x.name}</strong>
                 <span>
-                  {daysText([...new Set(x.doctors.flatMap((d) => d.hours.flatMap((h) => h.days)))].sort()) || 'program nepublicat'}
+                  {daysText([...new Set(x.doctors.flatMap((d) => d.hours.flatMap((h) => h.days)))].sort()) || 'sunați pentru program'}
                 </span>
               </li>
             ))}
@@ -71,7 +67,7 @@ export const Offer: React.FC = async () => {
         </div>
       </div>
       <Source>
-        Sursa: paginile oficiale <A href={s.source!}>Specialități</A> și <A href={t.source!}>Analize</A>, citite la {checked}. Programul medicilor nu are dată; sunați înainte de a veni.
+        Programul medicilor se poate schimba. Sunați înainte de a veni.
       </Source>
     </Section>
   )
