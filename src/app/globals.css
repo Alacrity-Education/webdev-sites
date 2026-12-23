@@ -72,6 +72,8 @@ img, svg { display: block; max-width: 100%; }
 .head-art { flex: none; width: min(34%, 320px); height: auto; }
 .head-art .hose { width: 760px; margin-left: calc(320px - 750px); height: auto; margin-block: -0.5rem; }
 div.head-art { display: flex; justify-content: flex-end; }
+/* On tablets the whole nozzle stays inside its column, clear of the text */
+@media (min-width: 700.02px) and (max-width: 1099.98px) { .head-art .hose { flex: none; width: 200%; margin-left: 0; } }
 @media (max-width: 700px) {
   .head .head-row { flex-direction: column-reverse; align-items: flex-start; }
   img.head-art { width: 170px; }

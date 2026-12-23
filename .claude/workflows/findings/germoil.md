@@ -19,7 +19,8 @@ The menu is flat because the original is flat.
 ## Content choices
 
 - Only the general phone/fax and the general e-mail are shown.
-- Operator and brand names are listed as published, with the date of reading and a request to phone first.
+- Operator and brand names are listed as published, with the date of reading, the only year shown there (2007, in the footer) and a request
+  to phone first.
 - "Un partener inteligent!" is the firm's own slogan, from its page header.
 - Names used: "Germoil Impex" (text) and "Germoil SRL" (footer), both as published.
 - No photos: those on the original are general pictures, none shows the firm. The drawings are our own.
@@ -38,3 +39,4 @@ The menu is flat because the original is flat.
 - A small logo of straight letters is quicker to redraw by coordinates, with rounded corners made by a script, than to trace.
 - `SiteMenu` marks an item that points at a section of the home page as current on the home page when no item
   links to the home page itself. This copy never marks such items.
+- A drawing that is wider than its column needs a check at 768 px: the nozzle touched the lead text only between 700 and 1100 px.
