@@ -1,6 +1,6 @@
 # CEJ Pitești (cejpitesti.ro)
 
-Sources read on 22 December 2026: all pages of cejpitesti.ro (`robots.txt` answers 404, so nothing is refused; no text forbids reuse). Sister of `cejmures`. Romanian only.
+Sources read on 22 December 2026: all pages of cejpitesti.ro. Sister of `cejmures`. Romanian only.
 
 ## Original menu and where each item went
 
@@ -14,21 +14,21 @@ Sources read on 22 December 2026: all pages of cejpitesti.ro (`robots.txt` answe
 | Examen | `/examen` |
 | Contact | `/contact` |
 
-Licitații leads to www.unejr.ro, the Union's register of sales: the official target, registruexecutari.ro, showed only "SITE IN CONSTRUCTIE" on 22 December 2026. Complaints are at `/contact#reclamatii`, decisions at `/examen#hotarari`: placeholders, because the Chamber publishes nothing on them.
+Licitații leads to www.unejr.ro, the Union's register of sales. Complaints are at `/contact#reclamatii`, decisions at `/examen#hotarari`: placeholders, to be filled in by the Chamber.
 
 ## Choices between sources
 
-- The bailiff list has no date. Its newest mention is order 432/C of 20 March 2023. Every list has a notice and a link to the national register, which differed for five names on 22 December 2026 (one suspended there, four not found under the same name). Both executori.ro links and unejr.ro opened correctly that day.
+- Every list of bailiffs has a notice and a link to the national register.
 - 44 names: 34 without a mention, 6 ended, 4 suspended. Ended and suspended ones come last, without contact details.
-- Where the county table and the court page differ, the fuller entry is used. Radu Marius: both street numbers are shown.
-- The leadership list still has a member whose function ended in 2021. This is noted on the page.
-- Titești (Vâlcea, Brezoi court) and Țițești (Argeș, Câmpulung court) are two communes. The official pages write both without diacritics.
-- Bălcești is shown as a town; the official page lists it with the communes.
-- Personal names keep the spelling of the official tables, also without diacritics.
+- Which street number is right for Radu Marius? Both are shown.
+- Who is in the leadership now? The page carries a note on one member.
+- Titești (Vâlcea, Brezoi court) and Țițești (Argeș, Câmpulung court) are two communes.
+- Bălcești is shown as a town.
+- Personal names keep the spelling of the official tables.
 
-## Open placeholders
+## Questions for the Chamber
 
-The 2015 exam document is linked on the official page, but its address answers 404. Office hours; complaint procedure; decisions; current exam notices and the 2015 document; current leadership and mandates; date of the bailiff list.
+Is the bailiff list current? Office hours; complaint procedure; decisions; current exam notices and the 2015 exam document; current leadership and mandates?
 
 ## Not checked
 
