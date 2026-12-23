@@ -1,6 +1,6 @@
 # tipocar
 
-Read on 23 December 2026. No `robots.txt` (404), no terms page, no copyright notice. Romanian only, five pages.
+Read on 23 December 2026. Romanian only, five pages.
 Components started from `eurotag` (same trade); layout, colours, font, pictures and order of the pages are different.
 
 ## Original menu and where each item went
@@ -16,28 +16,28 @@ Components started from `eurotag` (same trade); layout, colours, font, pictures 
 The four product groups (Publicitate, Birou și firmă, Cărți și școală, Evenimente și localuri) are ours; the original has two unnamed columns.
 The lists on the pages are read from `content/globals/header.json`, so they cannot differ from the menu.
 
-## Open placeholders
+## Questions for the company
 
-- Opening hours.
-- Prices and execution times (the company gives them by offer).
-- CUI and trade register number.
-- Photos for brochures, magazines, letterheads, invitations, files and graduation leaflets, without names of pupils or classes.
-- A photograph of printed books without personal names, for the front page.
+- What are the opening hours?
+- What are the prices and execution times? The company gives them by offer.
+- What are the CUI and trade register number?
+- Can the company send photos of brochures, magazines, letterheads, invitations, files and graduation leaflets, without names of pupils or classes?
+- Can it send a photograph of printed books without personal names, for the front page?
+- Is there an address in the town of Satu Mare?
 
-## Facts and dates
+## Facts
 
-- The page about the company is from July 2026; contact is from 2015; products and services from 2012 (`last-modified`).
 - Free transport over 80 lei, only in Satu Mare and Carei, comes from the contact page, so it always asks visitors to phone.
-- One e-mail address differs between the product and the contact page; the contact page is newer and is the one used.
-- Pens and lighters appear only in the offer for 2016, and the page says so.
-- The header says "Satu Mare", the registered address is in Carei. No address in the town of Satu Mare is published, so none is shown.
+- The e-mail address of the contact page is used.
+- Pens and lighters come from the offer for 2016, and the page says so.
+- The address shown is the registered one, in Carei.
 - The picture of a printing press in the original header is not presented as the company's equipment.
 - The list under "Comenzi și oferte" and the headings in the e-mail are ours.
 
 ## For the next site
 
 - Smaller copies of the large photos are in git. Printed samples are cropped or covered so that no personal name and no child in a photograph appears.
-- Look at printed samples at the largest size that is served: graduation leaflets, book covers, posters and business cards carry names, so choose the ones without.
+- Look at printed samples at the largest size that is served and choose the ones without names.
 - The brochures picture shows brands of other companies, so it is not used.
 - A logo with several touching colours is quicker to draw by hand over a 12-times enlargement than to trace.
 - The photo on the first screen has a pure white background, so it stands on the coloured band without a frame.
