@@ -21,7 +21,7 @@ its own workshop and about printing on eight category pages. `/produse` has the 
 
 ## Content choices
 
-- 197 products with 219 linked pictures; diacritics added, model names, codes, sizes and standards kept as published.
+- 197 products; 223 linked pictures (218 from the catalogue, 5 group drawings); diacritics added, model names, codes, sizes and standards kept as published.
 - Order of the text: a product's name and code stand at the end of its block in the source, at the top here.
 - Two products carry a visible note asking for confirmation: helmet 116-F9 (EN 352 given for a helmet) and boots 43-IT ("joasă tensiune" beside IT values).
 - Left out: lines on the earplug container that belong to the rain capes, the maker's name under the alcohol tester, two claims about its use by authorities, and one sign picture.

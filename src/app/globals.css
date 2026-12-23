@@ -115,7 +115,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .page-head .wrap { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; }
 .page-head .wrap > div { padding-block: 2.25rem; min-width: 0; }
 .page-head .lead { margin-top: 0.75rem; max-width: 46rem; }
-.page-head .pic { width: min(38%, 420px); mix-blend-mode: multiply; clip-path: inset(10% 1.6% 1.8%); margin-bottom: -4px; }
+.page-head .pic { width: min(38%, 420px); clip-path: inset(10% 1.6% 1.8%); margin-bottom: -4px; }
 .crumbs ol { display: flex; flex-wrap: wrap; margin-bottom: 0.6rem; }
 .crumbs li + li::before { content: '/'; margin-inline: 0.5rem; color: var(--muted); }
 .crumbs a { display: inline-block; padding-block: 0.25rem; }
