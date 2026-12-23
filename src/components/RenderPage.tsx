@@ -5,8 +5,8 @@ import { Hero } from './Hero'
 import { A } from './Md'
 
 const TEXT = {
-  ro: 'Sunați pentru confirmare înainte să vă bazați pe un detaliu. Pagina corespunzătoare de pe site-ul oficial:',
-  en: 'Please phone to confirm before you rely on a detail. The matching page on the official website:',
+  ro: 'Sunați pentru confirmare înainte să vă bazați pe un detaliu. Pe site-ul firmei:',
+  en: 'Please phone to confirm before you rely on a detail. On the company website:',
 }
 
 export const RenderPage: React.FC<{ page: Page; home?: boolean }> = ({ page, home }) => (
