@@ -41,7 +41,7 @@ p { text-wrap: pretty; }
 .stack > .actions { margin-top: 1.625rem; }
 
 /* The offer for December 2026: see the script in layout.tsx */
-[data-offer='over'] .offer-on, html:not([data-offer='over']) .offer-over { display: none; }
+[data-offer='over'] .offer-on, html:not([data-offer='over']) .offer-over { display: none !important; }
 
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; }
 .btn, .viewer button { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .5rem 1.375rem; border: 2px solid var(--blue); border-radius: var(--radius); background: var(--blue); color: #fff; font: inherit; font-weight: 600; line-height: 1.25; text-align: center; text-decoration: none; cursor: pointer; }
@@ -58,7 +58,6 @@ p { text-wrap: pretty; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--blue); --sm-button: var(--blue); --sm-button-ink: #fff; --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); }
 .sm-burger { min-width: 6.5rem; justify-content: flex-end; }
 @media (min-width: 1280px) {
-  .site-header .wrap { width: min(100% - 2 * var(--gutter), 90rem); }
   .header-phone { order: 2; }
   .site-header .sm-top, .site-header .sm-plain > a { min-height: calc(var(--header) - 1px); padding-inline: .5rem; }
   .site-header .sm { font-size: 1.0625rem; }
@@ -66,7 +65,8 @@ p { text-wrap: pretty; }
 @media (min-width: 1280px) and (max-width: 1439.98px) { .brand img { width: 13rem; } .site-header .sm { font-size: 1rem; } }
 @media (max-width: 40rem) {
   :root { --header: 4.25rem; }
-  .brand img { width: 11rem; }
+  /* Only the loop with the name: the slogan would be too small to read. */
+  .brand img { width: 7.75rem; aspect-ratio: 224 / 86; object-fit: cover; object-position: left; }
   .header-phone-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 }
 
