@@ -1,6 +1,6 @@
 # casaromaneasca
 
-Source: https://casa-romaneasca.ro/ (Romanian only), read on 22 December 2026. No robots.txt, no notice against reuse in the footer or in the general rules of April 2026. Seven pages plus PDF leaflets.
+Source: https://casa-romaneasca.ro/ (Romanian only), read on 22 December 2026. Seven pages plus PDF leaflets.
 
 ## Original menu and where each item went
 
@@ -21,19 +21,16 @@ Seven items, no groups, so the menu here is flat too. Same order, with diacritic
 
 Grouped: the four offers for 2, 3, 4 and 5 nights are one section with one table, with all four leaflets linked.
 
-## Open placeholders
+## Questions for the owner
 
-Room rates for 2027; room sizes and what sets Premium, Deluxe and Executive apart; date of the pool entry prices;
-photos of the indoor pool and saunas; prices for event halls and wedding menus; events after 2 January 2027.
-
-## Which source was used where official pages differ
-
-- Parking: the rules of April 2026 (free, subject to availability); the older page text gives a number of places.
-- Cancellation: 48 hours or 14 days in the rules, 7 days in the package leaflets. All three are shown, each with its source.
-- Free children: up to 6 years for rooms, "până la 7 ani" for the pools. Shown as published, each in its place.
-- Terrace: the home page gives daily hours for restaurant and terraces; the rules of April 2026 mention an operating period without dates. The terrace page says so and asks visitors to phone first.
-- Pool entry prices are published without saying how long a ticket is valid, so the table does not say "per day".
-- Restaurant phone: labelled "Restaurant" on all pages except the booking form.
+- Room rates for 2027; room sizes and what sets Premium, Deluxe and Executive apart; date of the pool entry prices?
+- Photos of the indoor pool and saunas; prices for event halls and wedding menus; events after 2 January 2027?
+- How many parking places are there? The rules of April 2026 are used (free, subject to availability).
+- Is cancellation 48 hours, 14 days or 7 days? All three are shown, each with its source.
+- Up to which age are children free? Rooms and pools are shown each as published.
+- What are the terrace hours and season? The terrace page asks visitors to phone first.
+- How long is a pool ticket valid? The table does not say "per day".
+- Is the number labelled "Restaurant" the restaurant's? It is shown so.
 
 ## Useful for the next site
 
