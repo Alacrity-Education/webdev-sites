@@ -1,16 +1,11 @@
 'use client'
 import Link from 'next/link'
 import React, { useState } from 'react'
+import { plain } from '@/utilities/plain'
 
-type Item = { name: string; label: string; lead: string; href: string }
+/** `words`: what the description adds to the search, already in plain form. */
+type Item = { name: string; label: string; lead: string; words: string; href: string }
 type Group = { title: string; href: string; products: Item[] }
-
-/** Lower case, without diacritics, so "rugina" finds "rugină". */
-const plain = (s: string) =>
-  s
-    .normalize('NFD')
-    .replace(/\p{M}/gu, '')
-    .toLowerCase()
 
 /** Every product, under its category, with a search box that narrows the list. */
 export const Catalogue: React.FC<{ groups: Group[] }> = ({ groups }) => {
@@ -20,7 +15,7 @@ export const Catalogue: React.FC<{ groups: Group[] }> = ({ groups }) => {
     .map((g) => ({
       ...g,
       products: g.products.filter((p) => {
-        const text = plain(`${p.name} ${p.label} ${p.lead} ${g.title}`)
+        const text = plain(`${p.name} ${p.label} ${p.lead} ${g.title}`) + ' ' + p.words
         return words.every((w) => text.includes(w))
       }),
     }))

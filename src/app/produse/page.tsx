@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { Catalogue } from '@/components/Catalogue'
 import { Hero } from '@/components/Hero'
 import { categoryHref, getCategories, productHref } from '@/data/site'
+import { wordsOf } from '@/utilities/plain'
 import { metadataFor } from '@/utilities/siteMetadata'
 
 export const metadata: Metadata = metadataFor(
@@ -14,7 +15,13 @@ export default async function Products() {
   const groups = (await getCategories()).map((c) => ({
     title: c.title,
     href: categoryHref(c),
-    products: c.products.map(({ name, label, lead, slug }) => ({ name, label, lead, href: productHref(c, { slug }) })),
+    products: c.products.map(({ name, label, lead, body, slug }) => ({
+      name,
+      label,
+      lead,
+      words: wordsOf(body.flat().join(' ')),
+      href: productHref(c, { slug }),
+    })),
   }))
   const total = groups.reduce((n, g) => n + g.products.length, 0)
   return (
