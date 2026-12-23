@@ -15,6 +15,7 @@ Built on 23 December 2026 for https://www.hermescontact.ro/ (Romanian only).
 | Contact | `/contact`, the highlighted button; the form is linked |
 | Tur Virtual (side column) | link in the Galerie foto dropdown and at the top of that page |
 | Știri (side column) | `/stiri`; each notice and the archive are links |
+| Documentație PSI (side column) | footer, "Linkuri utile": link to the company's home page |
 | Linkuri utile (side column) | footer |
 
 ## Questions for the company
@@ -33,7 +34,7 @@ Built on 23 December 2026 for https://www.hermescontact.ro/ (Romanian only).
 - Tariffs: the same for each of the three services, so one table by area and one by flat. "Fără TVA" stands in the heading, the transport fee above the tables.
 - "Din 1992" instead of a number of years.
 - The gallery leaves out photos with other companies' names or close views of people.
-- Portfolio: the clients and the companies that started in the building are two separate lists, as published.
+- Portfolio: the clients and the companies that started in the building are two separate lists, headed "din lista publicată de firmă".
 - The notice about dividends keeps the cash desk's place, hours and the documents needed.
 - Colours: the black of the logo and the company's pale yellow; steel blue only for links. Fonts: Sofia Sans, with the condensed cut for headings, close to the company's lettering.
 - `public/logo.svg` is traced from the largest published copy. `public/lines.svg` holds its speed lines, used beside the title of the home page and as list marks.
