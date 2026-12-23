@@ -1,6 +1,6 @@
 # smarbox
 
-Source: https://smarbox.ro/ (read on 23 December 2026). Very small site in Romanian, 5 pages, none dated.
+Source: https://smarbox.ro/ (read on 23 December 2026). 5 pages, in Romanian.
 
 ## Original menu and where each item went
 
@@ -9,7 +9,7 @@ Source: https://smarbox.ro/ (read on 23 December 2026). Very small site in Roman
 | Smarbox (home) | Smarbox `/` |
 | Ambalaje Carton | Ambalaje carton `/ambalaje-carton`: the nine boxes, the construction drawings, the advantages |
 | Contact | Contact `/contact` |
-| "Cere o ofertă de preț!" button | The button in the menu, to `/contact#oferta` |
+| "Cere o ofertă de preț!" button, here in the formal "Cereți" | The button in the menu, to `/contact#oferta` |
 | Livrare (linked from a badge on the home page) | Livrare `/livrare`, now also in the menu |
 | Cutii de transport (linked from the home page and the footer) | Section `/ambalaje-carton#cutii-de-transport`, also in the footer |
 | Facebook | Footer |
@@ -22,18 +22,18 @@ The request form is replaced by phone and an e-mail that already has the form's 
 - The nine photo captions are the original ones. One picture has two names (Cutii Autoformare on the home page,
   Cutii Arhiva Mare on Ambalaje Carton): we use the home page. Two of our captions add what the picture shows ("și mâner", "și capac").
 - The three groups on `/ambalaje-carton` (transport, autoformare, arhivare) are ours, made from the captions.
-- The courier's name and the 5500 localities stand on an undated page. They appear only on `/livrare`, with that note.
-- J40/10552/2002 is a registration number. The site does not say when the company started, so neither do we.
+- Question for the company: which courier delivers now, and to how many localities? `/livrare` names the one the company announced and asks visitors to check.
+- Question for the company: when was it founded? J40/10552/2002 is a registration number and is not used as a founding year.
 - The bank account is not repeated, only linked.
 - Two generic pictures on the transport page, the courier's picture and the map picture are not used.
 
 ## Placeholders
 
 - Opening hours.
-- Registered office (only the work point is published).
+- Registered office.
 - Delivery time, current courier, collection from the work point.
-- Prices and standard sizes: the site has none, and the page says so.
-- Larger product photos: the originals are about 300 x 180 px each.
+- Prices and standard sizes.
+- Larger product photos.
 
 ## For the next site
 
