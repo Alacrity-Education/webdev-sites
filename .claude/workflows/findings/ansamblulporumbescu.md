@@ -1,7 +1,7 @@
 # ansamblulporumbescu
 
 Ansamblul Artistic „Ciprian Porumbescu”, Suceava. Official site: https://ansamblulciprianporumbescu.ro.
-Parent institution, with the current announcements: https://centrulculturalbucovina.ro. Read on 22 December 2026.
+Parent institution: https://centrulculturalbucovina.ro. Read on 22 December 2026.
 `robots.txt` on both allows reading.
 
 ## Original menu and where each item went
@@ -20,23 +20,23 @@ Parent institution, with the current announcements: https://centrulculturalbucov
 | Galerie > Ansamblul printre amintiri | `/foto#printre-amintiri`: the ensemble's own archive photos and posters |
 | Contact | `/contact` |
 
-## Open placeholders
+## Questions for the ensemble
 
-- The ensemble's current director or artistic lead.
-- Current members: names and photos are those published in 2020.
-- Puppet theatre: show titles, ages, schedule, bookings.
-- Upcoming shows, tickets, and a contact person for invitations.
-- Dates, places and photos for Paștele în Bucovina, Întâlniri bucovinene, Crăciun în Bucovina, Festivalul „Obiceiuri de iarnă”.
-- Track list of the second CD of the 2009 album; year of „Varietăți muzicale”.
-- Portraits of five earlier artists.
+- Who is the current director or artistic lead?
+- Who are the current members? Names and photos are those published in 2020.
+- Puppet theatre: show titles, ages, schedule, bookings?
+- Upcoming shows, tickets, and a contact person for invitations?
+- Dates, places and photos for Paștele în Bucovina, Întâlniri bucovinene, Crăciun în Bucovina, Festivalul „Obiceiuri de iarnă”?
+- Track list of the second CD of the 2009 album; year of „Varietăți muzicale”?
+- Portraits of five earlier artists?
+- Is the founding year 1954? The page also has a 1983 quote with 1953.
+- How many albums has Sorin Filip? The page gives 11 (biography) and 9 (list).
 
 ## Choices between sources
 
-- Founding year: 1954 (history and anniversaries). A 1983 quote gives 1953; the page says so.
 - Manager of Centrul Cultural „Bucovina”: Călin Brăteanu, from the parent site, October 2026.
 - Leonard Raicu is listed with the instrumentalists, as clarinettist.
-- Titles of the 2017 albums follow the printed sleeve, which has the diacritics. Track 19 of part I keeps the title of the recording.
-- Sorin Filip: the biography says 11 albums, the list has 9; the page says both.
+- Titles of the 2017 albums follow the printed sleeve. Track 19 of part I keeps the title of the recording.
 - Leave out: birth dates, family details, and the photos in which children can be recognised.
 
 ## For the next site
