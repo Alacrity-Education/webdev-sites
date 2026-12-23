@@ -14,28 +14,32 @@ Source: https://monteoruspa.ro/ (read on 22 December 2026). Romanian only.
 | Oferte Speciale: Monte Mare, CNPAS, Oferte Speciale, Oferte de Sezon | `/oferte-speciale` with `#monte-mare`, `#recuperare`, `#cnpas` and a seasonal note |
 | Contact: Cum ne găsiți, Întrebări | `/contact`, `/contact/cum-ne-gasiti`, `/contact/intrebari` |
 | Contact: Impresii | Link in the Contact menu to the form on the official site |
-| Contact: Carte de oaspeți | Not brought over: the page has only its title |
+| Contact: Carte de oaspeți | Not brought over |
 | Rezervări online (box on the contact and rates pages) | `/rezervari` links to the form on the official site |
 | Anunțuri pentru acționari | `/actionari`, linked in the footer; documents open on the official site |
 | Politica de confidențialitate (PDF), Plan risipă alimentară (PDF) | Footer links |
 
 Added: `/rezervari`, which gathers the phones, the cancellation rule and what to ask. Booking stays as it is today: phone, e-mail and the official form.
 
-## Choices where official pages differ
+## Choices
 
-- Address: Aleea Ștrandului nr. 3 (documents of 2026 and the Recuperare 10 poster) is used for Hotel Monteoru everywhere; its own page still says 292, explained on `/contact`. Montana (292 bis) and AquA (293) keep the numbers of their pages.
-- Tax code RO 1174552, as in the food waste plan (PDF made on 31 March 2026).
-- Recuperare 10, 800 lei: the poster file dates from 5 June 2024 (`Last-Modified`). The price is only on `/oferte-speciale`, with that year. The poster prints 0741 205 040 for bookings, the AquA page 0238 755 306: both are shown, to be confirmed by the resort.
+- Address: Aleea Ștrandului nr. 3 (documents of 2026 and the Recuperare 10 poster) is used for Hotel Monteoru. Montana (292 bis) and AquA (293) keep the numbers of their pages.
+- Tax code RO 1174552, from the food waste plan.
+- Recuperare 10, 800 lei: the price is only on `/oferte-speciale`, with the year 2024. Two booking phones are shown, 0741 205 040 and 0238 755 306, to be confirmed by the resort.
 - Monte Mare prices are those of the 2026 poster.
-- Hotel Monteoru: rate periods III and IV overlap (15–24 September). Shown as published, with a note.
-- Peripheral neurological conditions are in both the indications and the contraindications. Both are shown, with advice to ask the doctor.
-- Wi-Fi in rooms: pages differ, so the text sends guests to the reception.
+- Hotel Monteoru rates are shown as published.
+- Wi-Fi in rooms: the text sends guests to the reception.
 
-## Open placeholders
+## Questions for the resort
 
-Rates and packages for 2027; check-in and check-out times; what "12.00 a.m." means in the cancellation rule; pool ticket price,
-season and hours; prices for Camping Adventura and Bungalow Paradis; restaurant hours; Sunday and holiday hours of the
-treatment centre; the doctor's name; a confirmed list of contraindications; bus times from Buzău.
+- What are the rates and packages for 2027, and the check-in and check-out times?
+- Until what hour can a booking be cancelled?
+- What are the pool ticket price, season and hours, and the prices for Camping Adventura and Bungalow Paradis?
+- What are the restaurant hours, and the Sunday and holiday hours of the treatment centre?
+- Who is the doctor, and what is the confirmed list of indications and contraindications?
+- What are the bus times from Buzău?
+- What is the street number of Hotel Monteoru, and which phone takes bookings?
+- Which are the dates of rate periods III and IV of Hotel Monteoru?
 
 ## For the next site
 
