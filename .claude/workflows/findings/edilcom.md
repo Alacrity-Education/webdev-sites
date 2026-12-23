@@ -29,7 +29,7 @@ Romanian, 13 pages. Source: the firm's own website, edilcom.ro, read on 23 Decem
 ## Questions for the firm
 
 - Which opening hours apply?
-- What are the elasticity modulus of FIBRI and MULTI and its unit, and the density of MULTI?
+- What are the elasticity modulus of FIBRI and MULTI and its unit?
 - How many people work at the firm today, and which countries does it export to?
 - Which europubele and waste containers are supplied, and in which models?
 - Which technical data apply to each geotextile?
