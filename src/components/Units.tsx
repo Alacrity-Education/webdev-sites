@@ -34,7 +34,7 @@ const LevelPlan: React.FC<{ level: Level; open: (m: Media) => (e: React.MouseEve
                 <dd>{tight(u.usable)}</dd>
               </div>
               <div>
-                <dt>Preț pe m² construit</dt>
+                <dt>Preț pe m² construit, 2017</dt>
                 <dd>{tight(u.price)}</dd>
               </div>
             </dl>

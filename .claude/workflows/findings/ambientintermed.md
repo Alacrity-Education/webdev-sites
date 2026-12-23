@@ -28,20 +28,20 @@ Built on 23 December 2026 for https://www.ambient-intermed.ro/ (Romanian only). 
 ## Questions for the company
 
 - Which properties are for sale or to let today, and at what price?
-- Which flats in the Kamsas building are still available, at what price, and at what stage is the building?
+- Which flats in the Kamsas building are for sale, at what price, and at what stage is the building?
 - Which instalment and discount terms apply now?
 - Which flats are on the third floor?
 - Which fees and commissions apply now?
 - Which phone number should visitors use for adverts?
 - How many buildings has the company completed so far?
-- Do you still buy flats, studios and farm land directly?
+- Do you buy flats, studios and farm land directly?
 
 ## Choices
 
-- Listings show 41 adverts, all from 2017, each with its date, code, price and "negociabil" where the advert has it, under a heading with the year and a request to phone.
-- The number of rooms of the Kamsas flats comes from the floor plans. Prices per square metre stand under "Prețuri de la începutul construcției", with a request to phone.
-- "Peste 20 de imobile construite" carries the year of its page, 2016.
-- The four construction photos have no caption with a place: the company names none.
+- Listings show 41 adverts, each with its date, code, price and "negociabil" where the advert has it, under a heading with the year and a request to phone.
+- The number of rooms of the Kamsas flats comes from the floor plans. The offer and its prices per square metre stand under headings with the year 2017, with the discount condition and a request to phone.
+- "Peste 20 de imobile construite" is shown with a year.
+- The four construction photos have captions without a place.
 - "Transport" means moving furniture, as in the company's list of services.
 - `public/logo.svg` is redrawn from the company's logo. The drawing on the home page is our own: one folded line and red slanted marks, both taken from the logo. No photo is copied; all are linked.
 - Code base: `site/wolkerinvest`, with new blocks, colours and first screen.
