@@ -1,0 +1,55 @@
+{
+  "id": 5,
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Serviciile HIGITI: transport gratuit, punere în funcțiune, instruire, garanție, service, închiriere, echipamente second-hand și consultanță tehnică."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "De la alegerea echipamentului până la întreținerea lui. Confirmați condițiile la [0264 449 619](tel:+40264449619)."
+  },
+  "layout": [
+    {
+      "blockType": "services",
+      "photo": {
+        "$ref": "media/4"
+      },
+      "items": [
+        {
+          "title": "Transport gratuit",
+          "text": "Echipamentele sunt aduse gratuit la fața locului."
+        },
+        {
+          "title": "Punere în funcțiune și instruire",
+          "text": "Echipamentul este pornit la dumneavoastră, iar personalul învață să îl folosească."
+        },
+        {
+          "title": "Garanție la fața locului"
+        },
+        {
+          "title": "Service la fața locului",
+          "text": "Periodic, pe bază de contract, sau prin intervenții.",
+          "link": {
+            "label": "Despre service",
+            "href": "/service"
+          }
+        },
+        {
+          "title": "Închiriere de echipamente"
+        },
+        {
+          "title": "Echipamente second-hand recondiționate"
+        },
+        {
+          "title": "Consultanță tehnică"
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "tone": "brand",
+      "title": "Cereți o ofertă"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": 4,
+  "slug": "service",
+  "title": "Service",
+  "meta": {
+    "description": "Service la fața locului pentru echipamente de curățenie, pe bază de contract sau prin intervenții, și piese de schimb pentru mai multe mărci."
+  },
+  "hero": {
+    "title": "Service la fața locului",
+    "lead": "Periodic, pe bază de contract, sau prin intervenții.",
+    "photo": {
+      "$ref": "media/3"
+    },
+    "actions": [
+      {
+        "label": "Sunați: 0264 449 619",
+        "href": "tel:+40264449619"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "columns": [
+        {
+          "title": "Contract periodic",
+          "text": [
+            "Service periodic, la fața locului. Cereți condițiile contractului la telefon."
+          ]
+        },
+        {
+          "title": "Intervenții",
+          "text": [
+            "Când un echipament se oprește, sunați și spuneți marca, modelul și defectul."
+          ]
+        },
+        {
+          "title": "Garanție",
+          "text": [
+            "Garanția se asigură la fața locului. Durata și condițiile se confirmă la cumpărare."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "lines",
+      "tone": "pale",
+      "title": "Piese de schimb și consumabile",
+      "text": "HIGITI oferă piese și consumabile pentru echipamente ale acestor mărci:",
+      "items": [
+        {
+          "label": "GANSOW"
+        },
+        {
+          "label": "IPC"
+        },
+        {
+          "label": "HAKO"
+        },
+        {
+          "label": "ALTO"
+        },
+        {
+          "label": "COMAC"
+        },
+        {
+          "label": "FIORENTINI"
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "tone": "brand",
+      "title": "Cereți o ofertă"
+    }
+  ]
+}

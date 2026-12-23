@@ -1,0 +1,111 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "HIGITI, tehnologii pentru curățenie industrială, Cluj-Napoca",
+    "description": "HIGITI SRL din Cluj-Napoca vinde, închiriază și întreține mașini, cărucioare și ustensile profesionale de curățenie."
+  },
+  "hero": {
+    "title": "Tehnologii pentru curățenie industrială",
+    "lead": "Mașini, cărucioare, mopuri și detergenți profesionali, cu punere în funcțiune și service la fața locului.",
+    "photo": {
+      "$ref": "media/1"
+    },
+    "actions": [
+      {
+        "label": "Vedeți produsele",
+        "href": "/produse"
+      },
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact#cerere"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "tone": "pale",
+      "columns": [
+        {
+          "title": "Cumpărați sau închiriați",
+          "text": [
+            "Echipamente profesionale, echipamente second-hand recondiționate și închiriere. Pentru alegere, cereți consultanță tehnică."
+          ],
+          "link": {
+            "label": "Toate serviciile",
+            "href": "/servicii"
+          }
+        },
+        {
+          "title": "Primiți echipamentul pregătit",
+          "text": [
+            "Transportul la fața locului este gratuit. HIGITI pune echipamentul în funcțiune și vă instruiește personalul."
+          ],
+          "link": {
+            "label": "Întrebați de livrare",
+            "href": "/contact"
+          }
+        },
+        {
+          "title": "Îl păstrați în funcțiune",
+          "text": [
+            "Garanție și service la fața locului, periodic pe bază de contract sau prin intervenții. Piese de schimb pentru mai multe mărci."
+          ],
+          "link": {
+            "label": "Despre service",
+            "href": "/service"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "categories",
+      "title": "Cărucioare, mopuri și ustensile TTS",
+      "text": "Alegeți o categorie sau [căutați după codul articolului](/produse)."
+    },
+    {
+      "blockType": "lines",
+      "title": "Mașini și aspiratoare",
+      "photo": {
+        "$ref": "media/2"
+      },
+      "items": [
+        {
+          "label": "Mașini de spălat pavimente",
+          "brands": [
+            "NILFISK-ADVANCE"
+          ]
+        },
+        {
+          "label": "Mașini de măturat, inclusiv pentru domeniul public",
+          "brands": [
+            "NILFISK"
+          ]
+        },
+        {
+          "label": "Aspiratoare profesionale și industriale",
+          "brands": [
+            "NILFISK",
+            "TRON"
+          ]
+        },
+        {
+          "label": "Curățătoare de mochetă",
+          "brands": [
+            "SANTOEMMA"
+          ]
+        },
+        {
+          "label": "Echipamente de spălat cu presiune înaltă"
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "tone": "brand",
+      "title": "Cereți o ofertă"
+    }
+  ]
+}

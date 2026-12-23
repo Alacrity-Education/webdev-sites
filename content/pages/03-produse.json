@@ -1,0 +1,106 @@
+{
+  "id": 3,
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Produsele HIGITI: cărucioare, mopuri, coșuri și ustensile TTS cu coduri și dimensiuni, mașini de curățat, detergenți și piese de schimb."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Căutați după nume sau după cod, apoi adăugați articolele într-o cerere de ofertă. Prețurile și disponibilitatea se confirmă la [0264 449 619](tel:+40264449619)."
+  },
+  "layout": [
+    {
+      "blockType": "lines",
+      "tone": "pale",
+      "title": "Mașini și aspiratoare",
+      "photo": {
+        "$ref": "media/2"
+      },
+      "pick": true,
+      "items": [
+        {
+          "id": "masini-de-spalat",
+          "label": "Mașini de spălat pavimente",
+          "brands": [
+            "NILFISK-ADVANCE"
+          ]
+        },
+        {
+          "id": "masini-de-maturat",
+          "label": "Mașini de măturat, inclusiv pentru domeniul public",
+          "brands": [
+            "NILFISK"
+          ]
+        },
+        {
+          "id": "aspiratoare",
+          "label": "Aspiratoare profesionale și industriale",
+          "brands": [
+            "NILFISK",
+            "TRON"
+          ]
+        },
+        {
+          "id": "curatatoare-de-mocheta",
+          "label": "Curățătoare de mochetă",
+          "brands": [
+            "SANTOEMMA"
+          ]
+        },
+        {
+          "id": "presiune-inalta",
+          "label": "Echipamente de spălat cu presiune înaltă"
+        }
+      ],
+      "text": "Pentru alegerea modelului, cereți consultanță tehnică la telefon."
+    },
+    {
+      "blockType": "lines",
+      "title": "Detergenți, consumabile și piese",
+      "pick": true,
+      "items": [
+        {
+          "id": "detergenti",
+          "label": "Detergenți",
+          "brands": [
+            "BULS",
+            "TANA"
+          ]
+        },
+        {
+          "id": "pad-uri",
+          "label": "Pad-uri"
+        },
+        {
+          "id": "consumabile-igienice",
+          "label": "Consumabile igienice"
+        },
+        {
+          "id": "ustensile-unger",
+          "label": "Ustensile pentru curățenie",
+          "brands": [
+            "UNGER"
+          ]
+        },
+        {
+          "id": "piese-de-schimb",
+          "label": "Piese de schimb și consumabile pentru echipamente",
+          "brands": [
+            "GANSOW",
+            "IPC",
+            "HAKO",
+            "ALTO",
+            "COMAC",
+            "FIORENTINI"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "tone": "brand",
+      "title": "Cereți o ofertă"
+    }
+  ]
+}
