@@ -1,107 +1,78 @@
 {
-  "id": 21,
+  "id": 8,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "contact",
+  "other": "/en/contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Metalsil Prod: telefon 0743 166 422, office@metalsilprod.ro, str. Carierei nr. 127, Brașov."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați-ne sau scrieți-ne pentru oferte, produse și termene de livrare.",
+    "actions": [
+      {
+        "label": "Sunați la 0743 166 422",
+        "href": "tel:+40743166422"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@metalsilprod.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon mobil",
+          "value": "[0743 166 422](tel:+40743166422)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@metalsilprod.ro](mailto:office@metalsilprod.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "S.C. METALSIL PROD S.R.L.\nStr. Carierei nr. 127, 500052 Brașov\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Strada+Carierei+127%2C+Bra%C8%99ov)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele la care se răspunde la telefon și se primesc vizite. Sunați înainte de a veni."
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "id": "oferta",
+      "title": "Cum cereți o ofertă",
+      "text": [
+        "Spuneți-ne la telefon sau pe e-mail:"
+      ],
+      "list": [
+        "ce produs vă trebuie: tuburi sau inele din alamă;",
+        "dimensiunile și cantitatea;",
+        "cerințele pentru compoziția aliajului, dacă aveți;",
+        "localitatea și un număr de telefon."
+      ],
+      "actions": [
+        {
+          "label": "Formularul de contact al firmei",
+          "href": "http://www.metalsilprod.ro/ro/contact/"
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Lucrați cu noi",
+      "text": [
+        "Puteți trimite CV-ul prin [formularul firmei](http://www.metalsilprod.ro/ro/depunere-cv/)."
+      ]
+    }
+  ]
 }
