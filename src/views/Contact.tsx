@@ -15,6 +15,7 @@ export const Contact = ({ lang }: { lang: 'ro' | 'hu' }) => {
         <div>
           <dl className="details">
             <div><dt>{t.phone}</dt><dd className="big">{company.phones.map((p) => <a key={p.href} className="line" href={p.href}>{p.label}</a>)}</dd></div>
+            <div><dt>{t.mobile}</dt><dd className="big"><a href={company.mobile.href}>{company.mobile.label}</a></dd></div>
             <div><dt>{t.email}</dt><dd className="big"><a href={`mailto:${company.email}`}>{company.email}</a></dd></div>
             <div><dt>{t.address}</dt><dd className="big">{company.address[lang].map((l) => <span key={l} className="line">{l}</span>)}</dd></div>
             <div><dt>{t.hours}</dt><dd>{t.hoursText}</dd></div>

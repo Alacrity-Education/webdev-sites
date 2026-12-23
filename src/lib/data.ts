@@ -33,6 +33,7 @@ export const company = read<{
   name: string
   legalName: string
   phones: [Link, Link]
+  mobile: Link
   email: string
   address: Record<Lang, string[]>
   map: string
@@ -41,6 +42,7 @@ export const company = read<{
 
 export const menu = (lang: Lang) => read<Record<Lang, { items: MenuItem[] }>>('globals/header.json')[lang].items
 
-/** Both numbers; in English with the country code. */
-export const phones = (lang: Lang) =>
-  company.phones.map((p) => ({ ...p, label: lang === 'en' ? p.label.replace(/^0/, '+40\u00a0') : p.label })) as [Link, Link]
+/** In English with the country code. */
+const inLang = (p: Link, lang: Lang): Link => ({ ...p, label: lang === 'en' ? p.label.replace(/^0/, '+40\u00a0') : p.label })
+export const phones = (lang: Lang) => company.phones.map((p) => inLang(p, lang)) as [Link, Link]
+export const mobile = (lang: Lang) => inLang(company.mobile, lang)

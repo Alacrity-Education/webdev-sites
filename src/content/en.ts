@@ -1,7 +1,7 @@
 import type { Texts } from '.'
 import { ro } from './ro'
 
-/** English has one page: the original offers only its "About us" text in English. */
+/** English has one page. */
 export const en: Pick<Texts, 'ui' | 'meta'> = {
   ui: {
     skip: 'Skip to content',
@@ -31,7 +31,7 @@ export const english = {
   about: [
     'ARIX IMPEX, situated in Sfântu Gheorghe, Covasna County, Romania, was founded in 1994. The capital is entirely private. The company has its own vehicles and occupies an area of 3,000 square metres.',
     'In the beginning, it sold only materials for installations and heating systems, especially pipes. It has followed the needs of the market, continually widened its range of products and services, and developed partnerships with companies in Romania and abroad.',
-    'Today it offers its clients, who come from several counties, a wide range of products, retail and wholesale: water, gas and central heating installations, steelwork and metal wares.',
+    'It offers its clients, who come from several counties, a wide range of products, retail and wholesale: water, gas and central heating installations, steelwork and metal wares.',
   ],
   certificate: 'In 2003 the company was certified to ISO 9001:2000 by SRAC (certificate no. 1335), valid until 20 June 2006. Please ask by phone about current certificates.',
   missionTitle: 'Our mission',
@@ -39,6 +39,7 @@ export const english = {
   products: 'Products',
   productsLink: 'See the full list, in Romanian',
   productsNote: 'Each group opens the Romanian product list.',
+  mobile: 'mobile',
   contact: 'Contact',
   hours: 'Opening hours: to be completed by the company. Please call first.',
 }

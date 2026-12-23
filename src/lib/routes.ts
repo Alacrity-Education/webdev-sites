@@ -3,7 +3,7 @@ export type PageKey = 'home' | 'about' | 'products' | 'contact'
 export const LANGS: Lang[] = ['ro', 'hu', 'en']
 export const LANG_NAMES: Record<Lang, string> = { ro: 'Română', hu: 'Magyar', en: 'English' }
 
-/** Every address of the site. English has one page, as the original has only the "About us" text in English. */
+/** Every address of the site. English has one page. */
 export const PATHS: Record<Lang, Partial<Record<PageKey, string>> & { home: string }> = {
   ro: { home: '/', about: '/despre-noi', products: '/produse', contact: '/contact' },
   hu: { home: '/hu', about: '/hu/rolunk', products: '/hu/termekek', contact: '/hu/kapcsolat' },

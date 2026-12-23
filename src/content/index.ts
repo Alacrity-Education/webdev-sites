@@ -26,6 +26,7 @@ export type Texts = {
     title: string
     lead: string
     phone: string
+    mobile: string
     email: string
     address: string
     hours: string

@@ -28,7 +28,7 @@ export const ro: Texts = {
     lead: 'Arix Impex vinde materiale de instalații și de construcții, cu amănuntul și cu ridicata. Sunați înainte să veniți, ca să aflați stocul și prețul.',
     all: 'Vedeți toate produsele',
     rack: 'Ce găsiți la noi',
-    yard: { title: '3000 mp și mașini proprii', text: 'Firma a fost înființată în 1994 și a început cu țevi pentru apă și gaz. În prezent vinde și materiale pentru încălzire centrală și produse din oțel, pe o suprafață de 3000 mp, și are parc auto propriu.', link: 'Citiți despre noi' },
+    yard: { title: '3000 mp și mașini proprii', text: 'Firma a fost înființată în 1994 și a început cu țevi pentru apă și gaz. Firma vinde și materiale pentru încălzire centrală și produse din oțel, pe o suprafață de 3000 mp, și are parc auto propriu.', link: 'Citiți despre noi' },
     brands: {
       title: 'Mărci',
       items: [
@@ -47,7 +47,7 @@ export const ro: Texts = {
     text: [
       'S.C. ARIX IMPEX S.R.L., cu sediul în municipiul Sfântu Gheorghe, Str. Lunca Oltului, județul Covasna, a fost înființată în anul 1994, cu capital integral privat.',
       'Societatea și-a început activitatea cu vânzarea materialelor de instalații, în special țevi pentru instalații de apă și gaz. A urmat tendința pieței, și-a diversificat continuu gama de produse și servicii și a legat relații de afaceri cu mai multe societăți din țară și din străinătate.',
-      'În prezent oferă o gamă largă de produse pentru instalații de apă, gaz și încălzire centrală, precum și produse din oțel. Clienții vin din mai multe județe și pot cumpăra cu amănuntul sau cu ridicata.',
+      'Firma oferă o gamă largă de produse pentru instalații de apă, gaz și încălzire centrală, precum și produse din oțel. Clienții vin din mai multe județe și pot cumpăra cu amănuntul sau cu ridicata.',
     ],
     mission: { title: 'Misiunea noastră', quote: 'Satisfacerea necesității clienților, la un nivel calitativ ridicat, în modul cel mai profitabil pentru ambele părți.' },
     facts: [
@@ -80,6 +80,7 @@ export const ro: Texts = {
     title: 'Contact',
     lead: 'Cel mai repede aflați la telefon dacă un produs este pe stoc și cât costă.',
     phone: 'Telefon și fax',
+    mobile: 'Mobil',
     email: 'E-mail',
     address: 'Adresa',
     hours: 'Program',

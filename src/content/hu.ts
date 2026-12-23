@@ -28,7 +28,7 @@ export const hu: Texts = {
     lead: 'Az Arix Impex építkezési, épületgépészeti és acélárukat forgalmaz, kis- és nagykereskedelemben. Indulás előtt hívjon minket, és kérdezze meg a készletet és az árat.',
     all: 'Az összes termék',
     rack: 'Mit talál nálunk',
-    yard: { title: '3000 m² és saját járművek', text: 'Cégünk 1994-ben alakult, és eleinte kizárólag acélcsöveket forgalmazott. Ma 3000 m²-es telephelyünkön víz-, gáz- és fűtésszerelési anyagokat és acélipari termékeket is árulunk, és saját járműveink vannak.', link: 'Bővebben rólunk' },
+    yard: { title: '3000 m² és saját járművek', text: 'Cégünk 1994-ben alakult, és eleinte kizárólag acélcsöveket forgalmazott. 3000 m²-es telephelyünkön víz-, gáz- és fűtésszerelési anyagokat és acélipari termékeket is árulunk, és saját járműveink vannak.', link: 'Bővebben rólunk' },
     brands: {
       title: 'Márkák',
       items: [
@@ -47,7 +47,7 @@ export const hu: Texts = {
     text: [
       'Cégünk, az S.C. ARIX IMPEX S.R.L., 1994-ben alakult Sepsiszentgyörgyön, teljes egészében magántulajdonban levő kereskedelmi társaságként.',
       'Tevékenységünk kezdetben kizárólag acélcsövek forgalmazására korlátozódott. A piaci igények elemzése alapján folyamatosan bővítettük a forgalmazott termékek skáláját, és jól működő üzleti kapcsolatokat létesítettünk hazai és külföldi cégekkel.',
-      'Jelenleg 3000 m²-es telephelyünkről nagy választékban forgalmazunk víz-, gáz- és fűtésrendszerhez szükséges szerelési anyagokat, valamint acélipari termékeket. Vevőink több megyéből jönnek, és kis- vagy nagykereskedelemben vásárolhatnak.',
+      '3000 m²-es telephelyünkről nagy választékban forgalmazunk víz-, gáz- és fűtésrendszerhez szükséges szerelési anyagokat, valamint acélipari termékeket. Vevőink több megyéből jönnek, és kis- vagy nagykereskedelemben vásárolhatnak.',
     ],
     mission: { title: 'Küldetésünk', quote: 'A vevő igényeinek minél magasabb szinten történő kielégítése, nyereséggel az ő és magunk számára egyaránt.' },
     facts: [
@@ -80,6 +80,7 @@ export const hu: Texts = {
     title: 'Kapcsolat',
     lead: 'Telefonon tudja meg a leggyorsabban, hogy egy termék készleten van-e, és mennyibe kerül.',
     phone: 'Telefon és fax',
+    mobile: 'Mobil',
     email: 'E-mail',
     address: 'Cím',
     hours: 'Nyitvatartás',

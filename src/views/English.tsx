@@ -1,7 +1,7 @@
 import { Photo } from '@/components/Photo'
 import { StreetMap } from '@/components/StreetMap'
 import { english as t } from '@/content/en'
-import { company, phones, photo } from '@/lib/data'
+import { company, mobile, phones, photo } from '@/lib/data'
 import { PATHS } from '@/lib/routes'
 import { Hero } from './Hero'
 
@@ -42,6 +42,9 @@ export const English = () => (
               {p.label}
             </a>
           ))}
+          <a className="line" href={mobile('en').href}>
+            {mobile('en').label} ({t.mobile})
+          </a>
         </p>
         <p className="big">
           <a href={`mailto:${company.email}`}>{company.email}</a>
