@@ -42,3 +42,7 @@ One page with five sections behind a flat menu. Labels and order kept, diacritic
 - A large flat background picture of the old site can be the first screen: trace each colour separately with `potrace`, and give the lower layer a thin stroke of its own colour so that no gap shows between the layers.
 - The text sits between the wings from 1088 px up. There the text position, the drawing and the height all use `vw`, so they keep together at every width.
 - With `<use href="file.svg#id">`, use a `<g>` and set the `viewBox` on the outer `<svg>`. A `<symbol>` with its own `viewBox` was drawn out of place, and `fill` on the root of the file does not reach the drawing.
+
+## Final check
+
+- `public/_redirects` is deleted: the publisher does not accept redirect rules. Old addresses are not forwarded.
