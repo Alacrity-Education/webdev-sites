@@ -25,7 +25,7 @@ export const Sign = ({ station, as: As = 'h2' }: { station: Station; as?: 'h2' |
   </As>
 )
 
-/** A fact the firm has not published. */
+/** Something the firm still has to supply. */
 export const Missing = ({ children }: { children: React.ReactNode }) => (
   <p className="missing">
     <strong>De completat de firmă:</strong> {children}

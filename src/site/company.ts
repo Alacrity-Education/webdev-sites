@@ -1,6 +1,6 @@
 import type { Hours } from './dates'
 
-/** Facts from https://mvauto.ro/, read on 23 December 2026. */
+/** Facts from https://mvauto.ro/. */
 export type Phone = { show: string; href: string; who: string }
 const phone = (show: string, who: string): Phone => ({ show, who, href: `tel:+4${show.replace(/\D/g, '')}` })
 const map = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`
@@ -8,7 +8,7 @@ const map = (q: string) => `https://www.google.com/maps/search/?api=1&query=${en
 export const official = 'https://mvauto.ro/'
 export const email = 'msivauto@yahoo.com'
 
-/** The same at both stations. Nothing is published for Sunday. */
+/** The same at both stations. On Sundays visitors are asked to phone. */
 const hours: Hours = {
   week: [...Array(5).fill(['08:00', '20:00']), ['08:00', '14:00'], null],
   special: { periods: [] },

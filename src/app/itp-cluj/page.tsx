@@ -36,8 +36,8 @@ export default function Itp() {
       <h2 id="respinsa">Dacă mașina este respinsă</h2>
       <p>
         Aveți dreptul ca în <span className="nb">30 de zile</span>, după efectuarea reparațiilor necesare, să vă prezentați la o
-        re-{'⁠'}verificare a sistemelor reparate, la aceeași stație ITP. Revenirile sunt gratuite; confirmați la telefon
-        când vă programați din nou.
+        re-{'⁠'}verificare a sistemelor reparate, la aceeași stație ITP. Revenirea este gratuită sau la preț redus,
+        întrebați la telefon.
       </p>
     </Page>
   )

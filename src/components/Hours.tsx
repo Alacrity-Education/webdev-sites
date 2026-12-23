@@ -1,18 +1,20 @@
 'use client'
 import React from 'react'
-import { openStatus, todayInWeek, type Hours as H } from '@/site/dates'
+import { openStatus, todayInWeek, weekday, type Hours as H } from '@/site/dates'
 import { useNow } from '@/site/useNow'
 
-/** Whether the station is open now. Empty until the page runs in the browser. */
+/** Whether the station is open now. On Sundays, and when the next opening is not today or tomorrow, it names no opening day.
+ *  Empty until the page runs in the browser. */
 export function Status({ hours }: { hours: H }) {
   const now = useNow()
-  const s = now && openStatus(now, hours)
+  const s = now && (weekday(now.ymd) === 6 ? { open: false, label: 'Duminică', detail: 'sunați înainte' } : openStatus(now, hours))
+  const detail = s && !/^deschidem (?!azi|mâine)/.test(s.detail) ? s.detail : ''
   return (
     <p className="status" data-open={s?.open || undefined}>
       {s ? (
         <>
           <strong>{s.label}</strong>
-          {s.detail && <>, {s.detail.replace(/la (?=\d)/, 'la\u00a0')}</>}
+          {detail && <>, {detail.replace(/la (?=\d)/, 'la\u00a0')}</>}
         </>
       ) : (
         <>&nbsp;</>

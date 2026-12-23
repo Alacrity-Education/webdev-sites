@@ -16,9 +16,8 @@ export default function Prices() {
       <p>TVA inclus. Confirmați tariful pentru mașina dumneavoastră la telefon, când vă programați.</p>
       <h2>Revenirile</h2>
       <p>
-        Revenirile sunt gratuite. Dacă mașina este respinsă, aveți dreptul ca în <span className="nb">30 de zile</span>, după
+        Revenirea este gratuită sau la preț redus, întrebați la telefon. Dacă mașina este respinsă, aveți dreptul ca în <span className="nb">30 de zile</span>, după
         reparații, să reveniți la aceeași stație pentru <a href="/itp-cluj#respinsa">re-{'⁠'}verificarea sistemelor reparate</a>.
-        Confirmați la telefon când vă programați din nou.
       </p>
       <Missing>tariful pentru fiecare tip de vehicul, data de la care este valabil și modalitățile de plată.</Missing>
     </Page>
