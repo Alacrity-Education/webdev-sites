@@ -22,15 +22,15 @@ The original is one page with section headings and three links in the footer. Th
 
 - Hours: Monday to Friday 12-20, weekend closed. Every place that shows them asks visitors to phone first. There is no "open now"; on legal holidays the text asks to phone.
 - Question for the clinic: are these hours current?
-- The point on the map comes from the clinic's own map; OpenStreetMap has number 35 within about 20 m of it.
+- The point on the map comes from the clinic's own map.
 - Question for the clinic: is "citoscopie" or "cistoscopie" meant in the list of endoscopies?
 - Phone numbers are grouped as the clinic writes them.
 - The site uses the clinic's name, not the company name CANIVET SRL.
 
-## Placeholders on the pages
+## Questions for the clinic (pages still to be filled)
 
 Doctors, prices, animals treated, how to book, out-of-hours arrangements, what intensive care and ophthalmology cover,
-grooming prices and duration, current stock and brands, holiday hours, a photo of the entrance, public transport, parking.
+grooming prices and duration, current stock and brands, holiday hours, a photo of the entrance, public transport, parking?
 
 ## For the next site
 
