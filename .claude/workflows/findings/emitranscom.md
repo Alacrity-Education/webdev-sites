@@ -1,6 +1,6 @@
 # emitranscom
 
-Source: https://emitranscom.ro/ (Romanian and English). Read on 23 December 2026.
+Source: https://emitranscom.ro/ (Romanian and English).
 Both photos are linked from the company's site, 800 x 600 px.
 
 ## Original menu and where each item went
@@ -24,10 +24,10 @@ A flat menu of five items in two languages, so this site has no dropdowns. Same 
 ## Questions for the company
 
 - Which metal ceiling products or services do you offer?
-- Which certificates are in force today?
-- What are the opening hours, and are the address, phone numbers and e-mail address current?
+- Which certificates should be shown?
+- What are the opening hours, and which address, phone numbers and e-mail address should be shown?
 - In which counties do you work?
-- Which machines can be rented today?
+- Which machines can be rented?
 - Which works may be shown, with place, year and photos?
 - Is there a logo?
 
