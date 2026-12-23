@@ -1,107 +1,80 @@
 {
-  "id": 21,
+  "id": 13,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "ELINSTAL SRL, str. Grivița nr. 253, Călărași. Telefon 0726 344 229, 0721 217 755, 0242 334 600. E-mail office@elinstal.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați înainte de a veni la sediu, ca să ne găsiți.",
+    "actions": [
+      {
+        "label": "Sunați: 0726 344 229",
+        "href": "tel:+40726344229"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@elinstal.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "Telefon, e-mail și adresă",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0726 344 229](tel:+40726344229)\n[0721 217 755](tel:+40721217755)\n[0242 334 600](tel:+40242334600)"
+        },
+        {
+          "label": "Fax",
+          "value": "0242 334 600"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@elinstal.ro](mailto:office@elinstal.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Grivița nr. 253, Călărași, 910020\n[Căutați strada Grivița pe hartă](https://www.openstreetmap.org/search?query=Strada%20Grivi%C8%9Ba%2C%20C%C4%83l%C4%83ra%C8%99i)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "Program de lucru",
+      "text": "zilele și orele în care sediul este deschis. Sunați la [0726 344 229](tel:+40726344229) înainte de a veni."
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Date pentru facturare",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "SC ELINSTAL SRL"
+        },
+        {
+          "label": "Cod fiscal",
+          "value": "RO 15826826"
+        },
+        {
+          "label": "Registrul comerțului",
+          "value": "J51/499/2003"
+        },
+        {
+          "label": "Cont",
+          "value": "RO10 BRDE 120S V037 5194 1200"
+        },
+        {
+          "label": "Banca",
+          "value": "BRD GSC Călărași"
+        }
+      ],
+      "note": "Confirmați contul la telefon înainte de plată."
+    }
+  ]
 }
