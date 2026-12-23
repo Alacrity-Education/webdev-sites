@@ -1,8 +1,6 @@
 # psident
 
-Dental clinic in Bacău. Source: http://psident.ro/, read on 23 December 2026. Romanian only.
-The official site is one page, last changed in June 2010, so the site is small: a front page,
-three specialties and contact.
+Dental clinic in Bacău. Source: http://psident.ro/. Romanian only. A front page, three specialties and contact.
 
 ## Original menu and where each item went
 
@@ -20,19 +18,22 @@ Four tiles, no groups and no dropdowns, so the menu here is flat, in the same or
 "Acasă" was added. The treatments on the specialty pages are the ones in the clinic's list of services;
 nothing was added to them.
 
-## Open placeholders
+## Questions for the firm
 
-- Doctors: names, specialties, photos.
-- Opening hours and e-mail address.
-- Prices, stages of treatment and materials; list of cosmetic treatments; advice before and after surgery.
-- Photos of the clinic: the site uses drawings; marked under "Echipa medici".
+- Which phone number should be shown?
+- Doctors: names, specialties, photographs?
+- Opening hours and e-mail address?
+- Which treatments are offered now? Prices, stages, materials?
+- Advice before and after surgery?
+- Can you send photographs of the clinic?
 
-## Decisions
+## Choices
 
-- Phone: 0234 is used. The clinic writes 0234-542212 in the banner of its page, and it is the code for Bacău and of the fax; the contact lines of the same page have 0231. "Contact" asks the clinic to confirm the number.
-- The information is from 2010. This stands beside the services and the contact details, with a request to phone first.
-- The sentences about results in the text on cosmetic dentistry were left out.
+- Phone: 0234 542 212, from the banner of the page, with the area code of Bacău.
+- The date of the details, 2010, stands once on each page, with a request to phone first.
+- The text on cosmetic dentistry is shortened to whom it is for.
 - The map link searches for the address, and its label says so.
+- The site uses drawings.
 
 ## For the next site
 
