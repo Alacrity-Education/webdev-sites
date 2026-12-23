@@ -50,7 +50,7 @@ export async function Footer({ lang }: { lang: Lang }) {
           <address>
             <Logo white />
             {c.address.map((l) => (
-              <p key={l}>{l}</p>
+              <p key={l}>{lang === 'en' ? l.replace('județul Ilfov', 'Ilfov county, Romania') : l}</p>
             ))}
             <p>
               {t.mobile} <a href={c.mobile.href}>{c.mobile.label}</a>
