@@ -16,7 +16,9 @@ Source: https://abctranserv.ro/ (Romanian, read on 23 December 2026). The pages 
 | Footer "Produse" (Pietris, Balast, Nisip, Piatra concasata, Piatra sparta) | Same group in the footer, each linked to its row on `/produse` |
 | Footer "Servicii transport" | Same group in the footer; the two aggregate entries share `/servicii#agregate` |
 | Footer "Galerie: Camioane" | `/servicii#camioane` |
-| Footer "Balastiere", "Locatie" | Left out: no page behind them |
+| Footer "Balastiere", "Locatie" | Not brought over as entries: no text or photos of their own. The address is on `/contact` |
+| Footer of the inner pages: "Parc auto" | Placeholder "flota" on `/servicii` |
+| Footer of the inner pages: "Beton", "Transport international" | Not claimed here, see below |
 
 The original menu is flat, so this one is too.
 
@@ -32,13 +34,14 @@ The original menu is flat, so this one is too.
 
 - Sizes: the products page and the home page differ for "mărgăritar" (7–16 or 3–7 mm) and "pietriș" (16–31 or 7–16 mm). The products page is used, because it is the full list. "Piatră spartă 0–63 mm" and "criblură" stand only on the home page.
 - Experience: "peste 10 ani" in the home page description, "mai mult de 15 ani" on the company page. The second is used, with the year 2012.
+- "Refuz" on the products page is "refuz de ciur" on the home page; the full name is used.
 - International transport and concrete appear only as footer words or keywords, without any text. Not claimed here.
 - The map link is an address search; there is no confirmed point.
 - The Facebook page linked on the original was not checked and is not linked.
 
 ## Notes for the next site
 
-- No photo is wider than 460 px. The first screen is therefore a drawing: the river sorts to scale, on the road from the logo. `content/globals/sorts.json` holds each drawing's size in millimetres and `--mm` in `globals.css` sets the scale, so all stones stay in proportion.
+- The linked photos are 460 px wide. The first screen is therefore a drawing: the river sorts to scale, on the road from the logo. `content/globals/sorts.json` holds each drawing's size in millimetres and `--mm` in `globals.css` sets the scale, so all stones stay in proportion.
 - Photos are shown at 460 px at most and called illustrative, because they show truck makers' vehicles.
 - The logo is redrawn from the published 250 px picture; petrol blue comes from the sky of the first photo.
 - Six short items and the phone button fit from 1120 px.

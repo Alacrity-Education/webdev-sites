@@ -153,7 +153,7 @@ figcaption { margin-top: .625rem; color: var(--grey); font-size: .9375rem; line-
 .gallery img { width: 100%; aspect-ratio: 1; object-fit: cover; }
 .gallery button:hover img { opacity: .88; }
 .gallery p { margin-top: .5rem; font-size: 1rem; line-height: 1.4; }
-@media (min-width: 60rem) { .gallery { grid-template-columns: repeat(3, minmax(0, 25rem)); gap: 1.75rem 1.5rem; } }
+@media (min-width: 44rem) { .gallery { grid-template-columns: repeat(3, minmax(0, 25rem)); gap: 1.75rem 1.5rem; } }
 .lightbox { width: min(100vw - 1.5rem, 54rem); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 1rem; border: 0; color: var(--ink); }
 .lightbox::backdrop { background: rgb(30 30 32 / .88); }
 .lightbox img { width: auto; max-height: calc(100dvh - 13rem); margin-inline: auto; object-fit: contain; }
