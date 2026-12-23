@@ -43,6 +43,6 @@ The original is a single page without a menu.
 
 ## For the next site
 
-- Without photos, one object drawn once as separate parts (`src/drawings/index.tsx`) gives the first screen, the inner pages, the favicon and the share image.
+- Without photos, one object drawn once as separate parts (`src/drawings/index.tsx`) gives the first screen, the inner pages, the favicon and the share image. The share image is the first screen itself, photographed at 1200 by 630 without the header.
 - `src/blocks/Topics.tsx` (heading left, text right, short names set large) suits short texts. `align-items: baseline` lines the heading up with small or large text.
 - `src/blocks/Request.tsx` opens an e-mail with the fields to fill in; phone and e-mail come from `content/globals/company.json`.
