@@ -17,7 +17,7 @@ const BLOCKS = {
 } as unknown as Record<string, React.ComponentType<Record<string, unknown> & { ui: Ui; contact: Contact }>>
 
 export async function RenderBlocks({ blocks, lang }: { blocks: Block[]; lang: Lang }) {
-  const [ui, contact] = await Promise.all([getUi(lang), getContact()])
+  const [ui, contact] = await Promise.all([getUi(lang), getContact(lang)])
   return (
     <>
       {blocks.map(({ blockType, ...props }, i) => {

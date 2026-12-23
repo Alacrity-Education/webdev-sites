@@ -16,7 +16,11 @@ export const versions = async (key: string) => {
   return LANGS.map((lang) => ({ lang, href: pathOf(pages.find((p) => p.lang === lang)!) }))
 }
 
-export const getContact = async () => (await data.findGlobal({ slug: 'contact' })) as Contact
+/** Outside the Romanian pages the numbers carry the country code. */
+export const getContact = async (lang: Lang): Promise<Contact> => {
+  const c = (await data.findGlobal({ slug: 'contact' })) as Contact
+  return lang === 'ro' ? c : { ...c, phone: c.phoneIntl, fax: c.faxIntl }
+}
 export const getUi = async (lang: Lang) => (await data.findGlobal({ slug: lang })) as Ui
 
 export const photo = (ref: PhotoRef, ui: Ui): Photo => {

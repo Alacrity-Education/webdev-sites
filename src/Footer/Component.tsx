@@ -17,7 +17,7 @@ export const Footer: React.FC<{ ui: Ui; contact: Contact }> = ({ ui, contact: c 
             <p>{t.slogan}</p>
             <p>
               <strong>{t.address}</strong>
-              {joined(c.street)}, {c.town}
+              {joined(c.street)}, {c.town}, {t.country}
             </p>
             <p>
               <strong>{t.phone}</strong>

@@ -154,14 +154,14 @@ export const ContactDetails: React.FC<Site & Head & { labels: { cui: string; reg
     <Section {...head}>
       <FactList
         items={[
-          { label: t.phone!, value: <a href={c.phoneHref}>{c.phoneIntl}</a> },
+          { label: t.phone!, value: <a href={c.phoneHref}>{c.phone}</a> },
           { label: t.fax!, value: <a href={c.faxHref}>{c.fax}</a> },
           { label: t.email!, value: <a href={`mailto:${c.email}`}>{c.email}</a> },
           {
             label: t.address!,
             value: (
               <>
-                {c.company}, {joined(c.street)}, {c.town}
+                {c.company}, {joined(c.street)}, {c.town}, {t.country}
                 <br />
                 <Ext href={c.map} note={t.external!}>
                   {t.mapLink}

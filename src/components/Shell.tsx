@@ -8,7 +8,7 @@ import '@/app/globals.css'
 
 /** The whole document around a page, in the page's language. */
 export async function Shell({ lang, pageKey, children }: { lang: Lang; pageKey: string; children: React.ReactNode }) {
-  const [ui, contact, langs] = await Promise.all([getUi(lang), getContact(), versions(pageKey)])
+  const [ui, contact, langs] = await Promise.all([getUi(lang), getContact(lang), versions(pageKey)])
   return (
     <html className={sans.variable} lang={lang}>
       <body>

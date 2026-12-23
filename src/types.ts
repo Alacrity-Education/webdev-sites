@@ -15,6 +15,7 @@ export type Contact = {
   phoneIntl: string
   phoneHref: string
   fax: string
+  faxIntl: string
   faxHref: string
   email: string
   street: string
@@ -29,7 +30,7 @@ export type Ui = {
   menu: { label: string; href?: string; children?: { label: string; href: string }[] }[]
   strings: Record<
     | 'skip' | 'home' | 'nav' | 'open' | 'close' | 'external' | 'languages' | 'call' | 'write' | 'phone' | 'fax' | 'email' | 'address' | 'mapLink'
-    | 'slogan' | 'notice' | 'missing' | 'offerTitle' | 'offerText' | 'mailSubject' | 'zoom' | 'photo' | 'prev' | 'next' | 'of',
+    | 'slogan' | 'country' | 'notice' | 'missing' | 'offerTitle' | 'offerText' | 'mailSubject' | 'zoom' | 'photo' | 'prev' | 'next' | 'of',
     string
   >
   /** The questions already written in the offer e-mail. */
