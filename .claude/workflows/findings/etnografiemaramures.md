@@ -1,6 +1,6 @@
 # etnografiemaramures: findings
 
-Site: https://etnografiemaramures.webdev.alacrity.ro, branch `site/etnografiemaramures`. Official site: https://etnografie-maramures.ro (the `www` and `http` addresses redirect there), read on 22 December 2026. Romanian only: the original offers automatic translation, not a second version.
+Site: https://etnografiemaramures.webdev.alacrity.ro, branch `site/etnografiemaramures`. Official site: https://etnografie-maramures.ro (the `www` and `http` addresses redirect there), read on 22 December 2026. Romanian only.
 
 ## Where things are
 
@@ -37,25 +37,22 @@ Site: https://etnografiemaramures.webdev.alacrity.ro, branch `site/etnografiemar
 | Visitors' impressions | left out: handwritten pages that may carry names |
 | Contact page | `/informatii-utile#contact` |
 
-## Open placeholders
+## Questions for the museum
 
-- Holiday hours 2026–2027; the day the season changes (April and October are in both); prices for 2026 and 2027.
-- Public transport, parking, wheelchair access, length of a visit.
-- When the pavilion building reopens; photos of the ceramics exhibition.
-- Upcoming events (none published on 22 December 2026).
-- Photos: Crucea de răspântie, Fierăria Giulești, Oloinița Larga, Complexul de mori. Descriptions: Crucea de răspântie, Complexul de mori, Găbănașul Tămaia, Troița Centenar. Date of Casa Danciu.
-
-## Official pages that disagree
-
-- Opening days. "Informații utile" (August 2025) says every day, and in winter 8:00–16:00 on weekdays. The site footer and the posters of August 2025, October 2025 and February 2026 say Tuesday–Sunday, 10–18 and 9–16; the December 2025 poster says 8–16. The site uses the February 2026 poster and the footer.
-- The pavilion building is announced as closed for restoration, but the concert of 21 December 2026 was announced inside it.
-- Date in the title and date in the text differ for Casa Săcel, Casa Hovrila, Casa Școală Șomcuta Mare, Casa Firiza, Cotețul Ungureni and Găbănașul Costeni. Găbănașul Ungureni comes from Cupșeni in its text. The dimensions given for Șura Lăpuș look too small and are left out. Each page shows a box about it.
+- Holiday hours 2026–2027; the day the season changes (April and October are in both); prices for 2026 and 2027?
+- Public transport, parking, wheelchair access, length of a visit?
+- When does the pavilion building reopen; photos of the ceramics exhibition?
+- Upcoming events?
+- Photos: Crucea de răspântie, Fierăria Giulești, Oloinița Larga, Complexul de mori. Descriptions: Crucea de răspântie, Complexul de mori, Găbănașul Tămaia, Troița Centenar. Date of Casa Danciu?
+- Opening days and hours: every day, or Tuesday–Sunday 10–18 and 9–16 (in winter 8:00–16:00)? The site uses the February 2026 poster and the footer.
+- Was the concert of 21 December 2026 held in the pavilion building?
+- Which dates are right for Casa Săcel, Casa Hovrila, Casa Școală Șomcuta Mare, Casa Firiza, Cotețul Ungureni and Găbănașul Costeni? Does Găbănașul Ungureni come from Cupșeni? What are the dimensions of Șura Lăpuș? Each page shows a box about it.
 
 ## For the next site
 
 - The official lists show one page at a time. Ask `/wp-json/wp/v2/categories` for the real number of posts, and `/wp-json/tribe/events/v1/events?start_date=…` for the whole calendar.
-- Give the date of an undated service fact: card payment is known from an announcement of June 2020.
-- Look at the small print of posters: these carried newer opening hours than the information page.
+- State service facts with their date: card payment is known from an announcement of June 2020.
+- Look at the small print of posters: opening hours can be there.
 - WordPress sites often publish `/wp-json/wp/v2/`: a few requests give every page, project and photo size.
 - The original already has a 510 × 382 version of each photo. Cards use it (`thumb` in `content/media/`), pages use the full one, so nothing had to be copied.
 - Normalise titles read from the API with NFKC before comparing or sorting them.
