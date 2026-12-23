@@ -3,7 +3,8 @@
  * `*` after a time: printed bold there, meaning the run goes via Foieni – Urziceni – Carei.
  */
 export type Direction = { from: string; to: string; times: string[]; note?: string }
-export type Table = { days: string; directions: [Direction, Direction]; notes?: string[] }
+/** `year`: only for the pictures whose upload date is known (January 2022). */
+export type Table = { days: string; year?: 2022; directions: [Direction, Direction]; notes?: string[] }
 export type Line = { id: string; name: string; days: string; tables: Table[]; note?: string }
 
 const LOOP = '* Cursa merge pe traseul Foieni – Urziceni – Carei.'
@@ -16,6 +17,7 @@ export const lines: Line[] = [
     tables: [
       {
         days: 'Luni–duminică, spre Tășnad',
+        year: 2022,
         directions: [
           { from: 'Satu Mare', to: 'Tășnad', times: ['06:30', '07:30', '08:30', '09:30', '10:30', '11:30', '12:30', '13:30', '14:30', '15:30', '16:30', '17:30', '18:30', '19:30', '20:30'], note: 'Cursa de la 20:30 circulă doar până la Carei.' },
           { from: 'Carei', to: 'Tășnad', times: ['06:00', '07:05', '08:15', '09:15', '10:15', '11:15', '12:15', '13:15', '14:15', '15:15', '16:15', '17:15', '18:15', '19:15', '20:15'] },
@@ -23,6 +25,7 @@ export const lines: Line[] = [
       },
       {
         days: 'Luni–duminică, spre Satu Mare',
+        year: 2022,
         directions: [
           { from: 'Tășnad', to: 'Satu Mare', times: ['06:00', '07:00', '08:00', '09:00', '10:00', '11:00', '12:00', '13:00', '14:00', '15:00', '16:00', '17:00', '18:00', '19:00', '20:00'] },
           { from: 'Carei', to: 'Satu Mare', times: ['06:40', '07:40', '08:40', '09:40', '10:40', '11:40', '12:40', '13:40', '14:40', '15:40', '16:40', '17:40', '18:40', '19:40', '20:40'] },
@@ -38,6 +41,7 @@ export const lines: Line[] = [
     tables: [
       {
         days: 'Luni–vineri, Urziceni',
+        year: 2022,
         directions: [
           { from: 'Carei', to: 'Urziceni', times: ['06:10*', '07:20', '08:25', '12:30', '15:30', '16:30*'] },
           { from: 'Urziceni', to: 'Carei', times: ['06:30*', '07:30', '08:40', '12:50', '15:50', '16:50*'] },
@@ -46,6 +50,7 @@ export const lines: Line[] = [
       },
       {
         days: 'Luni și vineri, Urziceni Pădure',
+        year: 2022,
         directions: [
           { from: 'Carei', to: 'Urziceni Pădure', times: ['07:05*', '12:30'] },
           { from: 'Urziceni Pădure', to: 'Carei', times: ['07:20*', '12:45'] },
@@ -107,6 +112,7 @@ export const lines: Line[] = [
       },
       {
         days: 'Sâmbătă și duminică, Satu Mare și Săcășeni',
+        year: 2022,
         directions: [
           { from: 'Satu Mare', to: 'Săcășeni', times: ['06:30', '14:30', '15:30', '16:30'] },
           { from: 'Săcășeni', to: 'Satu Mare', times: ['05:40', '06:40', '07:40', '15:50', '16:50', '17:50'] },

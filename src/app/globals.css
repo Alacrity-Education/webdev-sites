@@ -48,6 +48,8 @@ main:focus { outline: none; }
 .btn-line:hover { background: var(--purple); border-color: var(--purple); color: #fff; }
 .gap { border: 2px dashed #8a7bb0; background: #fff; padding: 0.85rem 1.1rem; border-radius: 3px; max-width: 42rem; }
 .warn { border: 2px solid var(--yellow); background: #fffbe6; padding: 0.8rem 1.1rem; border-radius: 3px; max-width: 46rem; }
+.routes .warn { margin-block: 1rem 1.25rem; }
+.program > .warn { grid-column: 1 / -1; margin: 0; }
 
 /* header */
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }

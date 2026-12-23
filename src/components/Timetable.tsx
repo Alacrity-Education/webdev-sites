@@ -19,6 +19,7 @@ export const LineTimes = ({ line }: { line: Line }) => (
     {line.tables.map((t) => (
       <div className="table" key={t.days}>
         <h3>{t.days}</h3>
+        <p className="small">{t.year ? `Orar din ${t.year}` : 'Orar publicat de firmă'}</p>
         <div className="directions">{t.directions.map((d) => <Times key={d.from + d.to} d={d} />)}</div>
         {t.notes?.map((n) => <p className="small" key={n}>{n}</p>)}
       </div>
@@ -26,9 +27,9 @@ export const LineTimes = ({ line }: { line: Line }) => (
   </section>
 )
 
-/** Every line with the days it runs, linking to its times. */
-export const LineList = ({ base = '' }: { base?: string }) => (
+/** Every line with the days it runs. On /program it links to the times; elsewhere `page` leads to the top of that page, where the request to phone stands. */
+export const LineList = ({ page }: { page?: string }) => (
   <ul className="lines">
-    {lines.map((l) => <li key={l.id}><a href={`${base}#${l.id}`}><strong>{l.name}</strong><span>{l.days}</span></a></li>)}
+    {lines.map((l) => <li key={l.id}><a href={page ?? `#${l.id}`}><strong>{l.name}</strong><span>{l.days}</span></a></li>)}
   </ul>
 )

@@ -21,13 +21,13 @@ Five pages, Romanian only, flat menu. robots.txt allows reading; no terms page.
 
 ## Decisions
 
-- Timetable date: five of the nine pictures carry an upload stamp of January 2022, the other four none. The page says 2022 and asks visitors to phone first.
-- Carei – Berveni: the weekend table is headed "Sâmbătă", its file name also says Sunday. Shown as Saturday, with a request to phone about Sunday.
-- Tășnad – Săcășeni: one table is for every day, a second for Saturday and Sunday with Satu Mare instead of Tășnad. Both are shown, with a request to phone about weekends.
-- Sărăuad and Chegea are in the name of the line, but no times are published for them.
+- Timetable date: "Orar din 2022" stands only under the tables whose picture was uploaded in January 2022 (`year` in `content/lines.ts`); the other four say "Orar publicat de firmă". The request to phone stands above the times, and the links of the home page lead to the top of that page. Question: from which date is each timetable valid?
+- Carei – Berveni: the weekend table is shown as Saturday. Question: does the line run on Sunday too?
+- Tășnad – Săcășeni: both published tables are shown. Question: which one is valid on Saturday and Sunday?
+- Question: at what times does the line stop in Sărăuad and Chegea?
 - Runs printed in bold go via Foieni – Urziceni – Carei; here they have an asterisk.
-- The home page has seat ranges only for minibuses (14–30) and coaches (50–68), so the photos do not name a seat count.
-- Three exterior photos of the grey coach show another operator's livery and are left out; its interior is shown.
+- Seat ranges are given only for minibuses (14–30) and coaches (50–68). Question: how many seats has each vehicle in the photos?
+- Three exterior photos of the grey coach are left out, because the name of another operator can be read on them; its interior is shown.
 - The press release names a contact person; that part is left out.
 - The Facebook address was not opened. The original home page sends visitors there for prices and the timetable, so Program does too.
 

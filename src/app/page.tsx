@@ -27,8 +27,8 @@ export default function Home() {
         <div className="wrap section routes">
           <div>
             <h2>Curse regulate</h2>
-            <LineList base="/program" />
             <PhoneFirst />
+            <LineList page="/program" />
           </div>
           <Network />
         </div>
