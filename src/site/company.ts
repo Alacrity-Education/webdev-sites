@@ -11,9 +11,8 @@ export const phones = {
   service: phone('0753 109 374'),
   serviceMobile: [phone('0753 109 323'), phone('0753 109 321')],
   serviceFax: phone('0263 235 629'),
-  shop: phone('0744 954 155'),
-  shopMobile: [phone('0753 109 312'), phone('0744 626 750')],
-  shopFax: phone('0263 231 757'),
+  shop: phone('0744 954 155'),  /** Published without a department */
+  others: [phone('0753 109 312'), phone('0744 626 750'), phone('0263 231 757')],
 }
 export const emails = { office: 'office@automarc.ro', shop: 'magazin@automarc.ro', service: 'service@automarc.ro' }
 

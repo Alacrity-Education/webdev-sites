@@ -48,18 +48,19 @@ export default function About() {
             <Address of="shop" />
             <p>
               <Tel className="big" to={phones.shop} />
-            </p>
-            <p>
-              Mobil: <Tel to={phones.shopMobile[0]} />, <Tel to={phones.shopMobile[1]} />
-            </p>
-            <p>
-              Telefon și fax: <Tel to={phones.shopFax} />
-            </p>
-            <p>
+            </p>            <p>
               <Mail to={emails.shop} />
-            </p>
-          </div>
+            </p>          </div>
         </div>
+        <h3 className="after">Telefoane</h3>
+        <p>
+          {phones.others.map((p, i) => (
+            <React.Fragment key={p.href}>
+              {i > 0 && ', '}
+              <Tel to={p} />
+            </React.Fragment>
+          ))}
+        </p>
       </section>
       <section className="tint">
         <div className="wrap">
