@@ -6,6 +6,7 @@ import { ProductRows } from '@/components/ProductRows'
 import { getCatalog, getGlobal, getSections } from '@/data/site'
 import type { Block, Contact, Group, ListInfo, Maker } from '@/types'
 import { formatDate } from '@/utilities/dates'
+import { CONFIRM_LOT } from '@/utilities/format'
 
 /** The product groups of the menu, each with its pictures. */
 export async function Groups() {
@@ -41,7 +42,7 @@ async function Offers() {
         <a className="btn btn-line" href="/produse/oferte">
           Toate ofertele
         </a>
-        <span className="muted">Prețuri în lei, cu TVA, la {joined(formatDate(date))}. Confirmați prețul și stocul la comandă.</span>
+        <span className="muted">Prețuri în lei, cu TVA, la {joined(formatDate(date))}. Confirmați prețul și stocul la comandă. {CONFIRM_LOT}</span>
       </p>
     </>
   )

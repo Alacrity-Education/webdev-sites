@@ -35,7 +35,7 @@ gathered in four dropdowns. The same groups, with the tiles' own pictures, are o
 - A model that is also in the clearance list at its own price has two pages that link to each other.
 - `content/globals/list.json` holds the date of the list and the holiday closure (19 December 2026 to 10 January 2027).
   The notice on every page and "open now" on the contact block follow it.
-- Suture pages and the clearance page ask visitors to confirm the use-by date of the lot before ordering (`asksLot` in `src/utilities/format.ts`).
+- Suture pages, the clearance page and the offers on the home page ask visitors to confirm the use-by date of the lot before ordering (`asksLot` in `src/utilities/format.ts`).
 - Products without stock offer a question by e-mail (`orderMail`) instead of an order.
 - The billing data ask visitors to request the Treasury account by phone or e-mail.
 - Pictures are linked. The tiles carry a frame and a caption, so only a part of each is shown, by CSS (`crop` in `content/media`).
