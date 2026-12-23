@@ -1,107 +1,59 @@
 {
-  "id": 21,
+  "id": 4,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact SC MOLDO TECH SRL: telefon 0742 105 977, e-mail moldotech@gmail.com, Str. George Coșbuc nr. 17, ap. 1, Târgu Mureș."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, spuneți ce lucrare aveți și unde se află clădirea. Sunați înainte de a veni la adresă.",
+    "actions": [
+      {
+        "label": "Sunați: 0742 105 977",
+        "href": "tel:+40742105977"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:moldotech@gmail.com"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "SC MOLDO TECH SRL"
+        },
+        {
+          "label": "Administrator",
+          "value": "Moldovan Nicolae"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0742 105 977](tel:+40742105977)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[moldotech@gmail.com](mailto:moldotech@gmail.com)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. George Coșbuc nr. 17, ap. 1, Târgu Mureș\n[Căutați adresa pe hartă](https://www.openstreetmap.org/search?query=Strada%20George%20Co%C8%99buc%2017%2C%20T%C3%A2rgu%20Mure%C8%99)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "program și date de facturare",
+      "text": "Firma trebuie să trimită programul de lucru, codul fiscal, numărul de la registrul comerțului și zona în care lucrează."
+    },
+    {
+      "blockType": "source",
+      "text": "Date de pe [moldotech.ro](https://moldotech.ro/), citite la 23 decembrie 2026."
+    }
+  ]
 }
