@@ -10,10 +10,13 @@ const plain = (s: string) =>
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
 
+/** Without the ending, so "fațadă" also finds "fațade". */
+const stem = (w: string) => (w.length > 4 ? w.replace(/[aeiou]+$/, '') : w)
+
 /** The price list by chapters, with a search that ignores diacritics and accepts the words in any order. */
 export function PriceList({ chapters }: { chapters: Chapter[] }) {
   const [query, setQuery] = useState('')
-  const words = plain(query).split(/\s+/).filter(Boolean)
+  const words = plain(query).split(/\s+/).filter(Boolean).map(stem)
   const shown = chapters
     .map((c) => ({ ...c, rows: c.rows.filter((r) => words.every((w) => plain(`${c.title} ${r[0]}`).includes(w))) }))
     .filter((c) => c.rows.length)

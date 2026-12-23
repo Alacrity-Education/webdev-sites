@@ -70,6 +70,7 @@ a[href^='tel:'] { white-space: nowrap; }
   .brand .logo { width: 9.5rem; }
   .sm-burger { min-width: 5.75rem; }
 }
+@media (max-width: 21.98rem) { .header-row { gap: .375rem; } .brand .logo { width: 8.25rem; } }
 
 /* First screens */
 .hero .lead { margin-top: 1rem; }
@@ -86,7 +87,7 @@ a[href^='tel:'] { white-space: nowrap; }
 @media (min-width: 56rem) {
   .hero-home { height: clamp(31rem, 47vw, 40rem); overflow: hidden; }
   .hero-photo { position: absolute; inset: 0; height: calc(100% - 3rem); aspect-ratio: auto; }
-  .hero-sheet { position: absolute; inset: 0; height: auto; margin: 0; clip-path: polygon(0 calc(100% - 3.5rem), 34% calc(100% - 3.5rem), calc(34% + 17rem) 4.5rem, 100% 4.5rem, 100% 100%, 0 100%); }
+  .hero-sheet { position: absolute; inset: 0; height: auto; margin: 0; clip-path: polygon(0 calc(100% - 3.5rem), 30% calc(100% - 3.5rem), 49% 4.5rem, 100% 4.5rem, 100% 100%, 0 100%); }
   .hero-home .wrap { position: relative; height: 100%; padding: 0; }
   .hero-home .hero-text { position: absolute; right: 0; top: 4.5rem; bottom: 1rem; display: flex; flex-direction: column; justify-content: center; width: min(50%, 36rem); }
   .hero-caption { position: absolute; left: 0; bottom: 1.0625rem; margin: 0; }
@@ -116,7 +117,7 @@ figcaption { margin-top: .625rem; font-size: 1rem; line-height: 1.45; }
 .offer ul li { padding-block: .375rem; line-height: 1.4; }
 .offer ul li + li { border-top: 1px solid var(--line); }
 @media (min-width: 38rem) { .offer { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 64rem) { .offer { grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); } }
+@media (min-width: 64rem) { .offer { grid-template-columns: repeat(auto-fit, minmax(12.5rem, 1fr)); } }
 
 /* Lists of short links */
 .index { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 2.5rem; }
