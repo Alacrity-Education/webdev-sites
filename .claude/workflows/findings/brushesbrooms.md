@@ -10,9 +10,10 @@ Brooms, Bihor county. Official site: https://brushesbrooms.ro/ (Romanian only), 
 | Produse | `/produse`, first link in the Produse dropdown |
 | Maturi (left column): Mari, Mici, Industriale, Decorative | Same four in the Produse dropdown: `/produse#mari`, `#mici`, `#industriale`, `#decorative` |
 | Catalog | `/catalog`: price list, with a request written as an e-mail |
-| Parteneri | `/despre-noi#parteneri`, linked from the footer |
+| Parteneri | Same item in the menu: `/despre-noi#parteneri` |
 | Contact | `/contact`, the highlighted button |
-| Informatii Tehnice (left column) | Footer link to the official page, marked as external |
+| Informatii Tehnice (left column): Lucrul in Spatii restranse, Kitul de Salvare, Kitul de Salvare Avansat | Footer group with links to the three official pages, marked as external |
+| Informatii Tehnice: Rezistenta, Informatii | Not carried over; see the last question below |
 | Product search | Left out: all 12 products are on one page |
 | News | Left out: no current item |
 

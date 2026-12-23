@@ -18,7 +18,7 @@ const List: React.FC<{ links: MenuLink[] }> = ({ links }) => (
 /** The company, then the same groups as the menu. */
 export async function Footer() {
   const [f, nav, c] = await Promise.all([
-    getGlobal<{ notice: string; extra: MenuLink[] }>('footer'),
+    getGlobal<{ notice: string; technical: { label: string; children: MenuLink[] } }>('footer'),
     getGlobal<Nav>('header'),
     getCompany(),
   ])
@@ -45,7 +45,11 @@ export async function Footer() {
             ))}
           <nav aria-label="Alte pagini">
             <h2>Firma</h2>
-            <List links={[...(nav.items.filter((i) => !i.children) as MenuLink[]), nav.cta, ...f.extra]} />
+            <List links={[...(nav.items.filter((i) => !i.children) as MenuLink[]), nav.cta]} />
+          </nav>
+          <nav aria-label={f.technical.label}>
+            <h2>{f.technical.label}</h2>
+            <List links={f.technical.children} />
           </nav>
         </div>
         <p className="footer-notice">
