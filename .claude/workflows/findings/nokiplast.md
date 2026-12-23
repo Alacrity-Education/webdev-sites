@@ -1,6 +1,6 @@
 # nokiplast
 
-Redesign proposal for NOKIPLAST SRL, Salonta: PVC windows and doors from GEALAN profiles.
+Prototype for NOKIPLAST SRL, Salonta: PVC windows and doors from GEALAN profiles.
 Source: https://nokiplast.ro/, read on 22 December 2026. Romanian and Hungarian here; the original also has English, Dutch and Italian, linked in the footer.
 
 ## Original menu and where each item went
@@ -11,26 +11,26 @@ Source: https://nokiplast.ro/, read on 22 December 2026. Romanian and Hungarian 
 | Produse, with a side list: Linear, S9000, Roto NX, Sticlă | `/produse` and a page each. The menu group also has the two pages linked only from pictures: S 8000 IQ and Winkhaus |
 | Noutăți, with a side list: IKD, STV, acrylcolor, KUBUS, SMOOVIO | `/noutati` with a section each; `/noutati/acrylcolor` also holds the colour chart |
 | Cere Ofertă | `/cere-oferta`; the form is linked, not copied. The e-mail link opens with the requested points already written |
-| Referințe | `/referinte`, sorted by kind of building; the Romanian and Hungarian galleries differ and are shown together |
+| Referințe | `/referinte`, sorted by kind of building; the Romanian and Hungarian galleries are shown together |
 | Contact | `/contact` |
 | Protecția datelor cu caracter personal | footer link to the official page |
-| Certificaat (Dutch only) | not copied: certificates of the profile maker, with validity dates from 2020 to 2022 |
+| Certificaat (Dutch only) | not copied: certificates of the profile maker |
 
-## To be supplied by the firm
+## Questions for the firm
 
-- opening hours of the workplace
-- whether it measures, fits and delivers, where, how fast, and its own guarantee
-- valid certificates of the products
-- whether S 8000 IQ is still made (the product page now presents GEALAN-LINEAR in its place)
-- which hardware is standard: Winkhaus Active Pilot or Roto NX. Both are published; the pages tell visitors to ask
-- place and year of the reference works
+- What are the opening hours of the workplace?
+- Does the firm measure, fit and deliver, where, how fast, and with which guarantee?
+- Can it send the certificates of the products and its ISO 9001 certificate with its date?
+- Is S 8000 IQ offered?
+- Which hardware is standard: Winkhaus Active Pilot or Roto NX? The pages tell visitors to ask.
+- In which place and year were the reference works done?
 
 ## Choices
 
-- Only published facts: fitting is not mentioned on the official pages, so it is not claimed here.
+- Fitting is not claimed.
 - The registered seat (Piața Democrației nr. 6) comes from the data protection page; visitors are sent to the workplace (str. Iosif Vulcan 20A).
-- The home page text mentions an ISO 9001 standard; it is left out until the firm supplies the certificate and its date.
-- Uf 0.92 of S 9000 is a development target of the profile maker, and is written so. The Uf 0.88 of KUBUS stands only on the Hungarian page, so it is only on ours.
+- ISO 9001 is left out until the firm sends the certificate.
+- Uf 0.92 of S 9000 is a development target of the profile maker, and is written so. The Uf 0.88 of KUBUS is on the Hungarian page, as on the original.
 - Two gallery photos with vehicles in the foreground are left out. Pictures with children are not used.
 - All photos are linked. The logo is traced in two colourings: that of the sign on the building, and white for the footer.
 - Window drawings are our own (`src/components/Drawing.tsx`): sash lines meet at the handle, a triangle tilts, an arrow slides.
