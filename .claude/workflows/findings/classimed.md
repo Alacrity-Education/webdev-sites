@@ -1,7 +1,7 @@
 # classimed
 
 Source: https://classimed.ro/ (read on 23 December 2026). One page in Romanian, no menu, plus one PDF announcement.
-No robots.txt (404), no terms page. Base: the messystech skeleton (Next static export, plain CSS, `SiteMenu`).
+No robots.txt (404), no terms page; the footer has the usual "Toate drepturile rezervate" line, without a ban on reuse. Base: the messystech skeleton (Next static export, plain CSS, `SiteMenu`).
 
 ## Original content and where each item went
 

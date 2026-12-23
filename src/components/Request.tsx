@@ -12,7 +12,7 @@ export const Request: React.FC<{ email: string; children: React.ReactNode }> = (
   }
   // The browser may bring ticks back after "Back" or a reload.
   useEffect(read, [])
-  const body = ['Bună ziua,', '', 'Vă rog o ofertă pentru:', ...items.map((i) => `- ${i}`), '', 'Cantități și detalii: ', '', 'Nume: ', 'Unitatea medicală: ', 'Telefon: '].join('\n')
+  const body = ['Bună ziua,', '', 'Vă rog să îmi trimiteți o ofertă pentru:', ...items.map((i) => `- ${i}`), '', 'Cantități și detalii: ', '', 'Nume: ', 'Unitatea medicală: ', 'Telefon: '].join('\n')
   const n = items.length
   return (
     <form onChange={read} onReset={() => setTimeout(read)} onSubmit={(e) => e.preventDefault()} ref={form}>
@@ -20,7 +20,7 @@ export const Request: React.FC<{ email: string; children: React.ReactNode }> = (
       <div aria-live="polite" className="request" hidden={!n}>
         <p>
           <strong>{n === 1 ? 'O poziție aleasă' : `${n}${n % 100 > 19 || n % 100 === 0 ? ' de' : ''} poziții alese`}</strong>
-          {copied && <span> Lista este copiată.</span>}
+          {copied && <span>. Lista este copiată. Trimiteți-o la {email}.</span>}
         </p>
         <div>
           <a className="btn" href={`mailto:${email}?subject=${encodeURIComponent('Cerere de ofertă')}&body=${encodeURIComponent(body.replace(/\n/g, '\r\n'))}`}>

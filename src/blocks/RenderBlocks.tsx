@@ -163,6 +163,7 @@ const Render: React.FC<{ block: Block; c: Contact; groups: Group[] }> = ({ block
                   <br />
                 </React.Fragment>
               ))}
+              Fax: {c.fax}
             </p>
             <p>
               <A className="more" href={c.map}>
@@ -173,7 +174,6 @@ const Render: React.FC<{ block: Block; c: Contact; groups: Group[] }> = ({ block
           <div className="prose">
             <h2>Program</h2>
             <Placeholder>programul de lucru. Sunați înainte de a veni.</Placeholder>
-            <p>Fax: {c.fax}</p>
           </div>
         </div>
       )
