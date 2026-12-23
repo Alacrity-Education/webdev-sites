@@ -1,6 +1,6 @@
 # nordtel
 
-Prototype for SC Nord-Tel Construcții SRL, București. Source: http://nord-tel.ro/ (Romanian only, four pages, read on 23 December 2026).
+Prototype for SC Nord-Tel Construcții SRL, București. Source: http://nord-tel.ro/ (Romanian only, four pages).
 
 ## Original menu and where it went
 
@@ -17,10 +17,10 @@ The map on the contact page became a link to a map search for the address.
 
 ## Decisions
 
-- Works carry no year and are headed "Lucrări de referință".
-- The scope of works ("Ce am executat") is the one published for each group. Bucharest West Logistic Park has only a name, so it has no scope.
+- Works are headed "Lucrări de referință".
+- The scope of works ("Ce am executat") is the one published for each group.
 - FTTB, FTTH, Cu and FO are explained in a few words for visitors who are not from the trade.
-- The name is set as text: there was no logo file to use. The favicon is only an "N".
+- The name is set as text. The favicon is an "N".
 - Colours: dark olive and orange, both present on the company's pages. Orange is used only for the cable and small marks.
 - The one photograph is a cropped copy in `public/images/`.
 
@@ -36,10 +36,9 @@ The map on the contact page became a link to a map search for the address.
 - Which certificates and authorisations are in force (type, number, validity)?
 - What are the opening hours, and are faults taken outside them?
 - Which works should be shown, with which years, beneficiaries and photographs?
-- Which equipment is in use now?
+- Which equipment is in use?
 - What is the street number of the site yard in str. Mărului?
-- Should the building names be written Willbrok and Swan Office?
-- What does "echipamente SR" stand for, for visitors?
+- How should the building names and the abbreviation "echipamente SR" be written for visitors?
 - In which area does the firm take on works?
 
 ## For the next site
