@@ -47,3 +47,30 @@ The notice about the EU project is one line on the front page, with a link to th
 - A Romanian phone button ("Sunați la ...") is wider than the English one: measure the bar in both languages. `menu-test.mjs` passes when the button is inside the screen but past the margin.
 - Set `PHOTOS=off` once when photos are cropped by a box: the grey box and the alternative text should stay readable.
 - `site-menu.css` pads the phone list by a fixed 1.25rem. Use the page's own gutter there, so that the list lines up with the logo at every width.
+
+## Source notes taken off the pages
+
+The pages now speak only to visitors. The earlier wording, with the source and date of each fact:
+
+- CONSTRUCT-BM are, după cum scrie pe site-ul său, peste 18 ani de experiență. Timp de 8 ani a executat lucrări în Italia, Franța și alte țări din Uniunea Europeană, sub emblema **Construzioni Edili di Buraciuc Marin**.
+- CONSTRUCT-BM has, according to its own site, over 18 years of experience. For 8 of them it worked in Italy, France and other countries of the European Union, under the name **Construzioni Edili di Buraciuc Marin**.
+- Datele provin de pe [pagina de contact a firmei](https://www.construct-bm.ro/contact.php), citită la 22 decembrie 2026.
+- Denumirile sunt cele de pe site-ul firmei, care nu spune la ce lucrare a fost făcută fiecare fotografie.
+- Lista de pe site-ul firmei nu are dată. Întrebați la telefon ce utilaj este liber în perioada dumneavoastră.
+- Lista de pe site-ul firmei nu le menționează.
+- Site-ul firmei nu le publică. Sunați înainte de a veni.
+- Site-ul firmei nu le publică. Întrebați la telefon: [0746 78 38 92](tel:+40746783892).
+- Text and photos come from [the company’s own site](https://www.construct-bm.ro/building.html), read on 22 December 2026. The site does not say at which work each photo was taken.
+- Text and photos come from [the company’s own site](https://www.construct-bm.ro/en-index.html), read on 22 December 2026. The figure of 18 years appears there without a date.
+- Text and photos come from [the company’s own site](https://www.construct-bm.ro/rentals.html), read on 22 December 2026.
+- Text and photos come from [the company’s own site](https://www.construct-bm.ro/works.html), read on 22 December 2026. Luciana and Folleli are spelled as on the company’s site.
+- Textele și fotografiile provin de pe [site-ul firmei](https://www.construct-bm.ro/), citit la 22 decembrie 2026. Cifra de 18 ani apare acolo fără dată.
+- Textele și fotografiile provin de pe [site-ul firmei](https://www.construct-bm.ro/constructii.html), citit la 22 decembrie 2026. Site-ul nu spune la ce lucrare a fost făcută fiecare fotografie.
+- Textele și fotografiile provin de pe [site-ul firmei](https://www.construct-bm.ro/inchirieri.html), citit la 22 decembrie 2026.
+- Textele și fotografiile provin de pe [site-ul firmei](https://www.construct-bm.ro/portofoliu.html), citit la 22 decembrie 2026. Denumirile Luciana și Folleli sunt scrise ca pe site-ul firmei.
+- The company’s site does not publish them. Please ask by phone: [+40 746 78 38 92](tel:+40746783892).
+- The company’s site does not publish them. Please call before you come.
+- The details come from [the company’s contact page](https://www.construct-bm.ro/en-contact.php), read on 22 December 2026.
+- The list on the company’s site does not mention them.
+- The list on the company’s site has no date. Please ask by phone what is free in the period you need. This is the full list from the Romanian page.
+- The titles are those on the company’s site, which does not say at which work each photo was taken.
