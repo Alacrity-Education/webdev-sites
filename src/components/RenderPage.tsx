@@ -17,7 +17,7 @@ export const RenderPage: React.FC<{ page: Page; home?: boolean }> = ({ page, hom
             <A href={s.href}>{s.label}</A>
           </React.Fragment>
         ))}{' '}
-        on the official website, read on 23{'\u00a0'}December 2026. The web pages there carry no date, so please confirm by phone before you rely on a detail.
+        on the official website, read on 23{'\u00a0'}December 2026. The pages themselves do not say when they were last updated, so please confirm by phone before you rely on a detail.
       </p>
     )}
   </>

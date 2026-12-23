@@ -56,7 +56,9 @@ a[href^='tel:'] { white-space: nowrap; }
 .brand .logo { width: 5.5rem; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--blue-text); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); }
 .site-header .sm-burger { min-width: 6rem; justify-content: flex-end; }
-@media (min-width: 1280px) { .site-header .sm-cta { margin-left: .75rem; } }
+.site-header .sm-cta a[aria-current] { background: #005a90; }
+/* The line under the current item is 3px: the same above keeps the labels level with the button. */
+@media (min-width: 1280px) { .site-header .sm-cta { margin-left: .75rem; } .site-header .sm-plain > a { border-top: 3px solid transparent; } }
 
 /* First screens */
 .hero { padding-block: clamp(2rem, 4vw, 3.5rem); }
