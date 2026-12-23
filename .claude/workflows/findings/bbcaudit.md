@@ -23,6 +23,7 @@ The original menu is flat and exists in Romanian and English, so this one is fla
 - Every fact comes from the official page of the same name. The English text is the firm's own, with small edits.
 - The portfolio figures cover the firm's first 9 years. They carry that period in the heading and are not on the home page.
 - First screen: our own drawing. The three slanted bars of the logo become papers standing in its disc. The slanted bar also marks the lists.
+- One share picture for each language, `public/bbc-audit-share-<lang>.png`, with the drawing and the font of the site.
 - The logo is redrawn as shapes from the published one. Charcoal is the main colour, the red of the firm's menu the accent.
 - The membership badge is linked from the official site, at its natural size. There are no photos.
 

@@ -32,7 +32,7 @@ export const pageMetadata = async (page: Page): Promise<Metadata> => {
       title: full,
       description,
       url: path,
-      images: ['/bbc-audit-share.png'],
+      images: [`/bbc-audit-share-${lang}.png`],
     },
   }
 }
