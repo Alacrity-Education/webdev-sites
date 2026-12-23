@@ -41,7 +41,10 @@ export default function Service() {
             La aceeași adresă se face și <a href="/itp">inspecția tehnică periodică</a>.
           </p>
         </div>
-        <Photo name="side" />
+        <figure>
+          <Photo name="side" />
+          <figcaption>Clădirea, în ianuarie 2014</figcaption>
+        </figure>
       </section>
       <section className="tint">
         <div className="wrap">

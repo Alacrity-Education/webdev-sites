@@ -59,7 +59,7 @@ figcaption { margin-top: 0.5rem; font-size: 1rem; color: var(--soft); }
 .split { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.25rem; align-items: start; }
 .split > *, .where > *, .three > * { min-width: 0; }
 .split > div:not(.buttons) > * + *, .three > div > * + * { margin-top: 1rem; }
-.split > div > * + h2 { margin-top: 2.25rem; }
+.split > div:not(.buttons) > * + h2 { margin-top: 2.25rem; }
 .split > img, .split > figure > img { width: 100%; }
 .split .buttons { margin-top: 1.6rem; }
 .after { margin-top: 1.75rem; }

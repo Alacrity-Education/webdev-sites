@@ -50,7 +50,7 @@ export default function About() {
               <Tel className="big" to={phones.shop} />
             </p>
             <p>
-              Mobil: <Tel to={phones.shopMobile} />
+              Mobil: <Tel to={phones.shopMobile[0]} />, <Tel to={phones.shopMobile[1]} />
             </p>
             <p>
               Telefon și fax: <Tel to={phones.shopFax} />
