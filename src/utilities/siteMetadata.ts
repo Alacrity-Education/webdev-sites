@@ -1,8 +1,9 @@
 import type { Metadata } from 'next'
 import { getPairs, pathOf } from '@/data/site'
+import type { Lang } from '@/i18n'
 import type { Page } from '@/types'
 
-export const SITE_NAME = 'Interaudit București'
+export const SITE_NAMES: Record<Lang, string> = { ro: 'Interaudit București', en: 'Interaudit Bucharest' }
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
 
 export const baseMetadata: Metadata = {
@@ -17,7 +18,7 @@ export const pageMetadata = async (page: Page): Promise<Metadata> => {
   const { lang, slug, title, meta } = page
   const path = pathOf(page)
   const other = (await getPairs())[path]!
-  const full = slug === 'home' ? meta.title! : `${meta.title ?? title} | ${SITE_NAME}`
+  const full = slug === 'home' ? meta.title! : `${meta.title ?? title} | ${SITE_NAMES[lang]}`
   const { description } = meta
   return {
     ...baseMetadata,
@@ -26,7 +27,7 @@ export const pageMetadata = async (page: Page): Promise<Metadata> => {
     alternates: { canonical: path, languages: lang === 'ro' ? { ro: path, en: other } : { ro: other, en: path } },
     openGraph: {
       type: 'website',
-      siteName: SITE_NAME,
+      siteName: SITE_NAMES[lang],
       locale: lang === 'ro' ? 'ro_RO' : 'en_GB',
       title: full,
       description,

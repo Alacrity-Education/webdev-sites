@@ -1,11 +1,11 @@
 import type { Metadata } from 'next'
 import { Hero } from '@/components/Hero'
 import { Shell } from '@/components/Shell'
-import { baseMetadata, SITE_NAME } from '@/utilities/siteMetadata'
+import { baseMetadata, SITE_NAMES } from '@/utilities/siteMetadata'
 
 export const metadata: Metadata = {
   ...baseMetadata,
-  title: `Pagina nu a fost găsită | ${SITE_NAME}`,
+  title: `Pagina nu a fost găsită | ${SITE_NAMES.ro}`,
   description: 'Adresa nu există pe acest site.',
 }
 
