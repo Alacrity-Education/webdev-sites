@@ -1,0 +1,476 @@
+:root {
+  --blue: #0a5499; /* the logo's blue */
+  --deep: #083f74;
+  --ink: #181a1c; /* the logo's letters */
+  --soft: #50575d;
+  --line: #d3d9dd;
+  --primer: #e6eaec; /* the grey of an unpainted panel */
+  --amber: #e5a51f;
+  --header: 81px;
+  --gap: clamp(2.75rem, 6vw, 5.25rem);
+  --side: max(1.25rem, (100vw - 72rem) / 2);
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-padding-top: var(--header);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  font:
+    400 1.125rem/1.6 var(--font),
+    system-ui,
+    sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+img,
+svg {
+  display: block;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+h1,
+h2 {
+  line-height: 1.12;
+  text-wrap: balance;
+  font-weight: 750;
+  font-stretch: 112%;
+}
+h1 {
+  font-size: clamp(2.3rem, 1.4rem + 3.6vw, 4.25rem);
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-size: clamp(1.6rem, 1.4rem + 0.9vw, 2.15rem);
+  letter-spacing: -0.01em;
+  color: var(--blue);
+}
+address {
+  font-style: normal;
+  font-size: 1.25rem;
+}
+:where(a:not(.sm a)) {
+  color: var(--blue);
+  text-underline-offset: 0.18em;
+}
+a:hover {
+  text-decoration-thickness: 2px;
+}
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+main:focus {
+  outline: none;
+}
+main p {
+  max-width: 58ch;
+}
+.nb {
+  white-space: nowrap;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 100;
+  background: #fff;
+  padding: 0.75rem 1rem;
+}
+.skip:focus {
+  top: 0.5rem;
+}
+.wrap {
+  margin-inline: var(--side);
+}
+
+/* header */
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+}
+.bar {
+  display: flex;
+  align-items: stretch;
+  gap: 1rem;
+  min-height: 80px;
+}
+.logo {
+  align-self: center;
+  flex: none;
+  margin-right: auto;
+}
+.logo img {
+  width: 154px;
+}
+.call {
+  align-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 44px;
+  height: 44px;
+  background: var(--blue);
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.call .number {
+  display: none;
+}
+.top .sm {
+  --sm-ink: var(--ink);
+  --sm-brand: var(--blue);
+  --sm-tint: var(--primer);
+  --sm-line: var(--line);
+}
+.sm-burger {
+  min-width: 6.4rem;
+  justify-content: flex-end;
+}
+
+/* fresh paint: blue areas end in the passes of a spray gun */
+.edge {
+  color: var(--blue);
+  height: 100%;
+  width: clamp(48px, 7vw, 104px);
+}
+.hero {
+  background: var(--primer);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.hero-text {
+  background: var(--blue);
+  color: #fff;
+  padding: clamp(2.5rem, 7vw, 5.5rem) 1.25rem clamp(1.75rem, 5vw, 5.5rem) var(--side);
+}
+.hero-text > * + * {
+  margin-top: 1.4rem;
+}
+.hero-text p {
+  font-size: 1.3125rem;
+  line-height: 1.45;
+  max-width: 32ch;
+}
+.hero-art {
+  position: relative;
+  overflow: clip;
+  min-width: 0;
+  min-height: 15.5rem;
+}
+.hero-art .edge {
+  position: absolute;
+  z-index: 1;
+  inset: 0 auto 0 -1px;
+}
+.hero-art img {
+  position: absolute;
+  left: clamp(14px, 2vw, 30px);
+  bottom: 0;
+  width: calc(100% - 2.5rem);
+  height: 96%;
+  object-fit: contain;
+  object-position: left bottom;
+}
+.head {
+  background: var(--primer);
+}
+.head-text {
+  position: relative;
+  background: var(--blue);
+  color: #fff;
+  width: min(82%, 50rem + var(--side));
+  padding: clamp(2rem, 4.5vw, 3.5rem) 1rem clamp(2rem, 4.5vw, 3.5rem) var(--side);
+  min-width: 0;
+}
+.head h1 {
+  font-size: clamp(2rem, 1.5rem + 2.2vw, 3.25rem);
+}
+.head p {
+  font-size: 1.25rem;
+  margin-top: 0.75rem;
+}
+.head .edge {
+  position: absolute;
+  inset: 0 auto 0 calc(100% - 1px);
+}
+
+.button {
+  display: inline-block;
+  background: var(--blue);
+  color: #fff;
+  border: 2px solid var(--blue);
+  border-radius: 6px;
+  padding: 0.7rem 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.button:hover {
+  background: var(--deep);
+  border-color: var(--deep);
+}
+.button.plain {
+  background: transparent;
+  color: var(--blue);
+}
+.button.plain:hover {
+  background: var(--blue);
+  color: #fff;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.hero .button {
+  background: #fff;
+  color: var(--blue);
+  border-color: #fff;
+}
+.hero .button.plain {
+  background: transparent;
+  color: #fff;
+}
+.hero .button:hover {
+  background: var(--deep);
+  color: #fff;
+}
+.hero :focus-visible {
+  outline-color: #fff;
+}
+.more {
+  display: inline-block;
+  font-weight: 650;
+  padding-block: 0.3rem;
+}
+.big {
+  display: inline-block;
+  font-size: clamp(1.9rem, 1.5rem + 1.6vw, 2.6rem);
+  line-height: 1.2;
+  font-weight: 750;
+  font-stretch: 112%;
+  text-decoration: none;
+}
+.big:hover {
+  text-decoration: underline;
+}
+
+/* sections */
+.tint {
+  background: var(--primer);
+}
+.block,
+.about,
+.where,
+.split,
+.cards {
+  padding-block: var(--gap);
+}
+.block > * + *,
+.about > div > * + *,
+.split > * > * + *,
+.where > div > * + * {
+  margin-top: 1rem;
+}
+.about,
+.where,
+.split,
+.cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem 4rem;
+}
+.about > *,
+.where > *,
+.split > *,
+.cards > * {
+  min-width: 0;
+}
+.lead {
+  font-size: 1.375rem;
+  line-height: 1.5;
+}
+.names {
+  font-size: clamp(1.4rem, 1.1rem + 1.4vw, 2rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+.names li {
+  padding-block: 0.8em;
+  border-top: 2px solid #c3cbd1;
+}
+.names li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+.names + .more {
+  margin-top: 0.4rem;
+}
+.cards {
+  gap: 2.5rem;
+}
+.cards img {
+  width: 100%;
+  max-width: 22.5rem;
+}
+.cards h2 {
+  margin-top: 1.25rem;
+  font-size: 1.5rem;
+}
+.split {
+  gap: 2.5rem 4rem;
+}
+.strong {
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+.strong + address {
+  margin-top: 0;
+}
+.missing {
+  border: 2px dashed #7d878f;
+  border-radius: 6px;
+  background: #fff;
+  padding: 0.8rem 1rem;
+  max-width: 40rem;
+}
+
+footer {
+  background: var(--ink);
+  color: #fff;
+}
+footer a {
+  color: #fff;
+  text-decoration-color: #8f999f;
+}
+.cols {
+  display: grid;
+  gap: 2rem;
+  padding-block: 3rem 2.25rem;
+}
+.cols > * {
+  min-width: 0;
+}
+.cols address {
+  font-size: inherit;
+}
+.cols h2 {
+  color: #fff;
+  font-size: 1.1875rem;
+  letter-spacing: 0;
+  margin-bottom: 0.6rem;
+}
+.cols li {
+  padding-block: 0.2rem;
+}
+.cols address + p {
+  margin-top: 0.5rem;
+}
+.note {
+  border-top: 1px solid #4b5156;
+  padding-block: 1.25rem;
+  font-size: 1rem;
+}
+
+@media (max-width: 359.98px) {
+  .bar {
+    gap: 0.6rem;
+  }
+  .logo img {
+    width: 118px;
+  }
+}
+@media (max-height: 480px) {
+  .top {
+    position: relative;
+  }
+  :root {
+    --header: 0px;
+  }
+}
+@media (min-width: 500px) and (max-width: 859.98px) {
+  .call {
+    padding-inline: 1rem;
+  }
+  .call .number {
+    display: inline;
+    white-space: nowrap;
+  }
+}
+@media (min-width: 600px) {
+  .cols {
+    grid-template-columns: repeat(3, minmax(0, auto));
+    justify-content: space-between;
+  }
+}
+@media (max-width: 859.98px) {
+  .top .sm {
+    align-self: center;
+  }
+}
+@media (min-width: 700px) {
+  .hero {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    min-height: min(38rem, 100vh - var(--header), 62vw);
+  }
+  .hero-text {
+    align-content: center;
+    padding-right: 1rem;
+  }
+}
+@media (min-width: 720px) {
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .split {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 860px) {
+  .call {
+    display: none;
+  }
+  .top .sm-list {
+    gap: 1rem;
+  }
+  .sm-cta {
+    margin-left: 0.75rem;
+  }
+  .about {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+  .where {
+    grid-template-columns: calc((100% - 4rem) / 3) minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
