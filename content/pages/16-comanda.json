@@ -1,0 +1,60 @@
+{
+  "id": 16,
+  "slug": "comanda",
+  "title": "Cerere de ofertă și comandă",
+  "_status": "published",
+  "hero": {
+    "title": "Cerere de ofertă",
+    "lead": "Alegeți echipamentele din listele de prețuri sau descrieți pe scurt laboratorul pe care îl pregătiți."
+  },
+  "layout": [
+    {
+      "blockType": "request",
+      "title": "Echipamentele alese"
+    },
+    {
+      "blockType": "reach",
+      "title": "Sau vorbiți cu noi",
+      "tone": "pale"
+    },
+    {
+      "blockType": "timeline",
+      "title": "Termeni și condiții",
+      "id": "conditii",
+      "intro": "Confirmați condițiile în vigoare la comandă.",
+      "items": [
+        {
+          "when": "Comandă",
+          "text": "Prin e-mail, la didactic@teraimpex.ro, sau prin fax, la 0369 408 948."
+        },
+        {
+          "when": "Anulare",
+          "text": "În maximum 2 zile de la plasarea comenzii, doar în scris, prin e-mail sau fax."
+        },
+        {
+          "when": "Termen",
+          "text": "Produsele de la promoții: 2 zile lucrătoare. Restul produselor: între 20 și 40 de zile lucrătoare."
+        },
+        {
+          "when": "Livrare",
+          "text": "Prin firmă de curierat rapid."
+        },
+        {
+          "when": "Transport",
+          "text": "Gratuit pentru comenzi de peste 5000 RON. Sub 5000 RON se plătește la destinație."
+        },
+        {
+          "when": "Plată",
+          "text": "Ramburs, la primirea produselor, sau prin virament bancar, în avans."
+        },
+        {
+          "when": "Retur",
+          "text": "În maximum 24 de ore de la primirea produselor, doar în scris, prin e-mail sau fax."
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Cereți o ofertă de la Tera Impex. Cum comandați, cum anulați, livrare, transport, plată și retur."
+  }
+}
