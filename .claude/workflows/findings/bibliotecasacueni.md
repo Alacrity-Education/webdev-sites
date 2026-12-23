@@ -8,7 +8,7 @@ because the library writes most posts in both languages.
 
 - `robots.txt` allows everything except `/search` (labels, blog search, "older posts") and `/share-widget`. The feed `/feeds/posts/default?alt=json` gives all 293 posts.
 - Second blog of the library: https://ofertebibliotecasacueni.blogspot.com, 34 posts, 2015 to November 2021.
-- The TOP 10 lists, hours and e-mail address are only in pictures (posters, a photo of the door). They were read from the images.
+- The TOP 10 lists, hours and e-mail address are in pictures (posters, a photo of the door). They were read from the images.
 
 ## Original menu and where each item went
 
@@ -24,22 +24,20 @@ because the library writes most posts in both languages.
 
 New pages made from facts scattered in posts: Despre bibliotecă, Pentru cititori, Un an la bibliotecă, Program și contact.
 
-## Where sources differ
+## Questions for the library
 
-- Hours: 8–16 on working days, on the door (2021) and in a post of 25 October 2022. This is the most recent statement, shown with its year. The holiday notices are all from 2021 and are not shown.
-- Return to the theatre: 4 June 2021 in one post, "the second week of June" in another. The site says June 2021.
-- Library of the year: a 2015 article says 2010; the library's own post of 2018 says it received the trophy and title in 2011 for its work in 2010. The library's version is used.
-- A 2024 post about the reading marathon gives an address on Str. Stadionului. The text describes the organiser, the Harghita county library, so it is not used as this library's address.
+- Which hours apply? 8–16 on working days is shown, with its year.
+- When was the return to the theatre? The site says June 2021.
+- In which year did the library receive the Library of the year title? The library's own post is used (received in 2011 for 2010).
+- Street address, map, phone, Facebook page, holiday hours, step-free access?
+- Are the hours and the e-mail address of the photo contest poster current?
+- Joining: documents, minimum age, fee, number of books, loan period, extension?
+- How to book a class visit and the group size?
+- Upcoming activities?
+- Online catalogue, number of books and readers, current team?
+- Full list of partners and projects?
 
-## Open placeholders
-
-- Street address, map, phone, Facebook page, holiday hours, step-free access.
-- Confirmation of the hours and of the e-mail address (on the poster of the photo contest, post of 20 April 2021).
-- Joining: documents, minimum age, fee, number of books, loan period, extension.
-- How to book a class visit and the group size.
-- Upcoming activities.
-- Online catalogue, number of books and readers, current team.
-- Full list of partners and projects.
+The address on Str. Stadionului in the 2024 post about the reading marathon describes the organiser, the Harghita county library.
 
 ## For the next site
 
@@ -48,6 +46,6 @@ New pages made from facts scattered in posts: Despre bibliotecă, Pentru cititor
 - `keepDates()` in `src/lib/i18n.ts` keeps "8 septembrie" and "május 29" on one line.
 - Two languages on the plain-CSS kit: `src/components/Document.tsx` (one root layout per language), `src/components/views.tsx` (the routes of both languages are four lines each), `src/lib/i18n.ts` (fixed words), `getPairs()` in `src/data/index.ts` (language switch, checked at build time).
 - Blogger photos have two address forms: `/s0/name.jpg` and `...=s0`. Both accept a width and WebP: `/w700-rw/` and `=w700-rw`. See `src/components/Img.tsx`.
-- Drawings on exhibition walls carry children's names. At full size they can be read, so check photos of displays at full size, not as thumbnails. Loan records and labels under frames too.
+- Check photos of displays at full size, not as thumbnails: children's drawings, loan records and labels under frames can carry names.
 - The logo was traced from a 2022 poster, one colour at a time, with `potrace`.
 - Check that the preview port is free before testing: `serve.mjs` stops silently when it is taken, and the tests then run on another site.
