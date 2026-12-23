@@ -30,6 +30,7 @@ One page with five sections behind a flat menu. Labels and order kept, diacritic
 - The two ListaFirme diplomas are shown with their full limits: small enterprises, Timiș county, field 80, year 2010.
 - Kept, to be confirmed: coaching of managers by former SRI and SPP colonels.
 - Left out: "among the first companies in Romania" to offer anti-theft training (no date, no source), and the photo of the home page, which shows a public building without saying which.
+- The OpenStreetMap link on `/contact` opens a street search. That address refuses robots, so it was not requested: open it once by hand.
 
 ## Pictures
 

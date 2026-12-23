@@ -164,8 +164,6 @@ a[href^='tel:'] { white-space: nowrap; }
 .band:has(+ .placeholder-wrap) { padding-bottom: 2.5rem; }
 .tone-pale + .placeholder-wrap { padding-top: 2.5rem; }
 .placeholder { max-width: 46rem; padding: 1rem 1.25rem; border: 2px dashed var(--muted); }
-.placeholder-wrap:has(+ .source) { padding-bottom: 1.5rem; }
-.source { padding-bottom: var(--space); }
 /* The "not found" page has only a title */
 main > .hero:last-child { padding-bottom: var(--space); }
 

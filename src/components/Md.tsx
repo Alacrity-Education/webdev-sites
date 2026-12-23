@@ -12,6 +12,7 @@ export const joined = (s: string) =>
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/((?:Sector|Legea|Legii|nr\.|et\.|ap\.|art\.)) (?=\d)/g, '$1\u00a0')
+    .replace(/județul Timiș/g, 'județul\u00a0Timiș')
     .replace(/e-mail/g, 'e-\u2060mail')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
