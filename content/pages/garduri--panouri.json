@@ -1,0 +1,286 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "garduri/panouri",
+  "title": "Garduri cu panouri",
+  "meta": {
+    "description": "Garduri din panouri sudate, bordurate sau drepte, zincate termic sau plastifiate în culori RAL: Dirickx Axis și Van Merksteijn. Dimensiuni, ochiuri, înălțimi și fișe tehnice."
+  },
+  "hero": {
+    "parent": {
+      "label": "Garduri",
+      "href": "/garduri"
+    },
+    "title": "Garduri cu panouri",
+    "lead": "Panouri din plasă sudată și stâlpi, zincate termic sau plastifiate. Se fac în două forme: bordurate și drepte.",
+    "image": {
+      "$ref": "media/7"
+    },
+    "caption": "Gard zincat V2D",
+    "actions": [
+      {
+        "label": "Comparați panourile",
+        "href": "#dimensiuni"
+      },
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "panelTypes",
+      "tone": "pale",
+      "title": "Bordurat sau drept",
+      "kinds": [
+        {
+          "title": "Panou bordurat (V3D)",
+          "bent": true,
+          "alt": "Desen: panou bordurat văzut din față și din profil, cu două îndoituri și ochiuri de 200 mm înălțime",
+          "text": [
+            "Are îndoituri orizontale care îl rigidizează. Fiecare rând are o singură sârmă orizontală.",
+            "Modele: Dirickx AXIS S, AXIS C; Van Merksteijn 5 mm."
+          ]
+        },
+        {
+          "title": "Panou drept (V2D)",
+          "alt": "Desen: panou drept văzut din față și din profil, cu perechi de sârme orizontale la 200 mm",
+          "text": [
+            "Este plan și are sârme orizontale duble, de 6 sau 8 mm.",
+            "Modele: Dirickx AXIS D, AXIS DR; Van Merksteijn 6/5/6 și 8/6/8."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "table",
+      "id": "dimensiuni",
+      "title": "Dimensiuni",
+      "caption": "Date din fișele tehnice ale producătorilor, cu anul fișei",
+      "columns": [
+        "Panou",
+        "Formă",
+        "Sârmă",
+        "Ochiuri",
+        "Înălțimi",
+        "Fișa tehnică"
+      ],
+      "rows": [
+        [
+          "Dirickx AXIS S",
+          "bordurat",
+          "4 mm",
+          "100 × 55 mm",
+          "0,60–1,90 m",
+          "[2013](https://www.autonomconstruct.ro/docs/fise-tehnice-dirickx/Fisa%20panou%20Dirickx%20AXIS%20S.pdf)"
+        ],
+        [
+          "Dirickx AXIS C",
+          "bordurat",
+          "5 mm",
+          "200 × 55 mm",
+          "0,60–3,00 m",
+          "[2014](https://www.autonomconstruct.ro/docs/fise-tehnice-dirickx/Fisa%20panou%20Dirickx%20AXIS%20C.pdf)"
+        ],
+        [
+          "Van Merksteijn 5 mm",
+          "bordurat",
+          "5 mm",
+          "200 × 50 mm",
+          "0,83–2,43 m",
+          "[2013](https://www.autonomconstruct.ro/docs/fise-tehnice-vanmerksteijn/Fisa%20panou%20bordurat%205mm.pdf)"
+        ],
+        [
+          "Dirickx AXIS D",
+          "drept",
+          "orizontal 6 mm, vertical 5 mm",
+          "200 × 50 mm",
+          "0,60–3,00 m",
+          "[2008](https://www.autonomconstruct.ro/docs/fise-tehnice-dirickx/Fisa%20panou%20Dirickx%20AXIS%20D.pdf)"
+        ],
+        [
+          "Van Merksteijn 6/5/6",
+          "drept",
+          "orizontal 6 mm, vertical 5 mm",
+          "200 × 50 mm",
+          "0,63–2,43 m",
+          "[2013](https://www.autonomconstruct.ro/docs/fise-tehnice-vanmerksteijn/Fisa%20panou%20drept%206-5-6mm.pdf)"
+        ],
+        [
+          "Dirickx AXIS DR",
+          "drept",
+          "orizontal 8 mm, vertical 6 mm",
+          "200 × 50 mm",
+          "0,60–3,00 m",
+          "[2008](https://www.autonomconstruct.ro/docs/fise-tehnice-dirickx/Fisa%20panou%20Dirickx%20AXIS%20DR.pdf)"
+        ],
+        [
+          "Van Merksteijn 8/6/8",
+          "drept",
+          "orizontal 8 mm, vertical 6 mm",
+          "200 × 50 mm",
+          "0,63–2,43 m",
+          "[2013](https://www.autonomconstruct.ro/docs/fise-tehnice-vanmerksteijn/Fisa%20panou%20drept%208-6-8mm.pdf)"
+        ]
+      ],
+      "note": "Înainte de comandă, confirmați cu noi modelele și dimensiunile disponibile.",
+      "actions": [
+        {
+          "label": "Toate fișele și desenele",
+          "href": "/garduri/fise-tehnice"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "id": "zincat",
+      "title": "Gard cu panou zincat",
+      "intro": [
+        "Panouri și stâlpi Van Merksteijn, zincate termic. Producătorul dă o garanție de 5–10 ani."
+      ],
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Gard zincat V3D, Timișoara"
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          },
+          "caption": "Gard zincat V2D"
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "Gard zincat V3D"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Gard zincat V3D cu soclu ECO"
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Gard zincat V3D cu soclu"
+        },
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Clemă Van Merksteijn"
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Soclu prefabricat Premium"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "id": "plastifiat-van-merksteijn",
+      "title": "Gard cu panou plastifiat Van Merksteijn",
+      "intro": [
+        "Culori standard în fișele din 2013: RAL 6005, 6009, 7016 și 9005. Alte culori se fac la cerere."
+      ],
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/8"
+          },
+          "caption": "Gard cu panou plastifiat și soclu de beton prefabricat"
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          },
+          "caption": "Gard cu panou plastifiat V3D"
+        },
+        {
+          "image": {
+            "$ref": "media/11"
+          },
+          "caption": "Gard cu panou plastifiat"
+        },
+        {
+          "image": {
+            "$ref": "media/12"
+          },
+          "caption": "Panou verde RAL 6005"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "id": "plastifiat-dirickx",
+      "title": "Gard cu panou plastifiat Dirickx",
+      "intro": [
+        "Panouri bordurate sau drepte și stâlpi cu design unic, plastifiate în orice culoare RAL. Producătorul dă o garanție de 10 ani."
+      ],
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/13"
+          },
+          "caption": "Panouri Dirickx, Sfântu Gheorghe"
+        },
+        {
+          "image": {
+            "$ref": "media/15"
+          },
+          "caption": "Panouri Dirickx, Baia Mare"
+        },
+        {
+          "image": {
+            "$ref": "media/18"
+          },
+          "caption": "Panouri Dirickx, Avrig, județul Sibiu"
+        },
+        {
+          "image": {
+            "$ref": "media/16"
+          },
+          "caption": "Panouri Axis C cu stâlpi Axis"
+        },
+        {
+          "image": {
+            "$ref": "media/14"
+          },
+          "caption": "Sistem de gard Dirickx"
+        },
+        {
+          "image": {
+            "$ref": "media/19"
+          },
+          "caption": "Panouri Dirickx"
+        },
+        {
+          "image": {
+            "$ref": "media/20"
+          },
+          "caption": "Sistem de gard Dirickx"
+        },
+        {
+          "image": {
+            "$ref": "media/17"
+          },
+          "caption": "Panou de gard Dirickx"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Catalogul Dirickx în română",
+          "href": "https://www.autonomconstruct.ro/pdf/dirickx_catalog.pdf"
+        }
+      ]
+    }
+  ]
+}

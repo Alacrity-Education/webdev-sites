@@ -1,0 +1,95 @@
+{
+  "id": 10,
+  "_status": "published",
+  "slug": "furnizori",
+  "title": "Furnizori",
+  "meta": {
+    "description": "Producătorii reprezentați de Autonom Construct Oradea: Dirickx și Van Merksteijn pentru garduri și porți, VMZINC pentru titan-zinc."
+  },
+  "hero": {
+    "title": "Furnizori",
+    "lead": "Reprezentăm firme de renume: Dirickx și Van Merksteijn pentru garduri și porți, VMZINC pentru titan-zinc."
+  },
+  "layout": [
+    {
+      "blockType": "suppliers",
+      "items": [
+        {
+          "name": "Dirickx",
+          "id": "dirickx",
+          "logo": {
+            "$ref": "media/83"
+          },
+          "text": [
+            "Producătorul francez Dirickx este specialistul sistemelor de împrejmuiri în categoria „premium”. Face panouri de gard bordurate sau drepte și stâlpi cu design unic, plastifiate în orice culoare RAL, cu o garanție de 10 ani.",
+            "Produce și plasă de gard în role, plasă împletită, sârmă lamată tip NATO, porți automate culisante și batante plastifiate.",
+            "Site: [www.dirickx.com](http://www.dirickx.com)"
+          ],
+          "actions": [
+            {
+              "label": "Panouri Dirickx",
+              "href": "/garduri/panouri#plastifiat-dirickx"
+            },
+            {
+              "label": "Porți Dirickx",
+              "href": "/garduri/porti#dirickx"
+            },
+            {
+              "label": "Catalog, PDF",
+              "href": "https://www.autonomconstruct.ro/pdf/dirickx_catalog.pdf"
+            }
+          ]
+        },
+        {
+          "name": "Van Merksteijn",
+          "id": "van-merksteijn",
+          "logo": {
+            "$ref": "media/84"
+          },
+          "text": [
+            "Producător olandez de panouri de gard bordurate sau drepte și stâlpi, zincate termic sau plastifiate, cu o garanție de 5–10 ani.",
+            "Produce și garduri mobile pentru organizare de șantier, sârmă lamată tip NATO, plasă de gard în role, porți automate culisante și batante zincate sau plastifiate."
+          ],
+          "actions": [
+            {
+              "label": "Panouri Van Merksteijn",
+              "href": "/garduri/panouri#zincat"
+            },
+            {
+              "label": "Porți Van Merksteijn",
+              "href": "/garduri/porti#van-merksteijn"
+            }
+          ]
+        },
+        {
+          "name": "VMZINC",
+          "id": "vmzinc",
+          "logo": {
+            "$ref": "media/85"
+          },
+          "text": [
+            "Marcă de titan-zinc laminat pentru acoperișuri, fațade, jgheaburi și burlane.",
+            "Site: [www.vmzinc.com](http://www.vmzinc.com)"
+          ],
+          "actions": [
+            {
+              "label": "Titan-zinc",
+              "href": "/titanzinc"
+            },
+            {
+              "label": "Catalog și instrucțiuni",
+              "href": "/titanzinc#documente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Garanția",
+      "text": [
+        "Garanția este dată de fiecare producător. Cereți-ne condițiile și certificatul valabile la data comenzii."
+      ]
+    }
+  ]
+}

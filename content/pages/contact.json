@@ -1,107 +1,75 @@
 {
-  "id": 21,
+  "id": 11,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "meta": {
+    "description": "Autonom Construct SRL, Str. Roșiorilor nr. 18/9, Oradea. Telefon și fax 0259 410 989, office@autonomconstruct.ro."
   },
+  "hero": {
+    "title": "Contact",
+    "lead": "Sunați sau scrieți-ne pentru prețuri, oferte și informații tehnice.",
+    "actions": [
+      {
+        "label": "Sunați: 0259 410 989",
+        "href": "tel:+40259410989"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@autonomconstruct.ro"
+      }
+    ]
+  },
+  "noContactBand": true,
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "title": "AUTONOM CONSTRUCT SRL",
+      "items": [
+        {
+          "label": "Telefon și fax",
+          "value": "[0259 410 989](tel:+40259410989)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@autonomconstruct.ro](mailto:office@autonomconstruct.ro)"
+        },
+        {
+          "label": "Persoane de contact",
+          "value": "Orbán Péter: [0723 605 780](tel:+40723605780), [+36 30 950 4701](tel:+36309504701)\nSzatmári Judit: [0723 604 799](tel:+40723604799)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Roșiorilor nr. 18/9, 410213 Oradea, județul Bihor\n[Căutați strada pe hartă](https://www.openstreetmap.org/search?query=Strada%20Ro%C8%99iorilor%2C%20Oradea)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Trimiteți un mesaj prin formularul firmei](https://www.autonomconstruct.ro/contact.php)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "prose",
+      "title": "Când cereți o ofertă",
+      "text": [
+        "Ne ajută să știm:"
+      ],
+      "list": [
+        "ce împrejmuiți sau ce acoperiți și unde este lucrarea",
+        "tipul de gard sau de tablă, dacă l-ați ales",
+        "lungimea și înălțimea gardului, culoarea, numărul de porți și lățimea lor",
+        "dacă doriți și montaj"
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele în care se poate suna sau veni la sediu. Până atunci, sunați înainte de a veni."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "datele de identificare ale firmei",
+      "text": "Codul fiscal și numărul de la registrul comerțului."
+    }
+  ]
 }
