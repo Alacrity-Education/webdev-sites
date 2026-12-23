@@ -42,19 +42,6 @@ export const Contact: React.FC<SectionProps & { full?: boolean }> = async ({ ful
   )
 }
 
-export const People: React.FC<SectionProps & { items: { name: string; role: string }[] }> = ({ items, ...section }) => (
-  <Section {...section}>
-    <ul className="people">
-      {items.map(({ name, role }) => (
-        <li key={name}>
-          <h3>{name}</h3>
-          <p>{role}</p>
-        </li>
-      ))}
-    </ul>
-  </Section>
-)
-
 type Event = { date: string; label: string; text?: string }
 
 export const Timeline: React.FC<SectionProps & { items: Event[] }> = ({ items, ...section }) => (

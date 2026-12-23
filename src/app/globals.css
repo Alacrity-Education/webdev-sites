@@ -141,12 +141,10 @@ p { text-wrap: pretty; }
 .tags { display: flex; flex-wrap: wrap; gap: .625rem; max-width: 46rem; margin-top: 1rem; }
 .tags li { padding: .3125rem .875rem; border-radius: var(--radius); background: var(--pale); }
 
-.partners, .people { max-width: 44rem; border-top: 1px solid var(--line); }
+.partners { max-width: 44rem; border-top: 1px solid var(--line); }
 .partners li { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding-block: .75rem; border-bottom: 1px solid var(--line); }
 .partners span { min-width: 0; }
 .partners img { flex: none; mix-blend-mode: multiply; }
-.people li { display: grid; gap: .125rem 2rem; align-items: baseline; padding-block: .875rem; border-bottom: 1px solid var(--line); }
-@media (min-width: 36rem) { .people li { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* The way through the maze, straightened: it ends in the dot of the logo */
 .timeline { max-width: 44rem; }

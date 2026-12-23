@@ -1,6 +1,6 @@
 import React from 'react'
 import type { Block } from '@/types'
-import { Contact, People, Testimonials, Timeline } from './Firm'
+import { Contact, Testimonials, Timeline } from './Firm'
 import { List, Partners, Questions, Services, Tags } from './Lists'
 import { Section } from './Section'
 
@@ -9,7 +9,6 @@ const BLOCKS: Record<string, unknown> = {
   contact: Contact,
   list: List,
   partners: Partners,
-  people: People,
   questions: Questions,
   services: Services,
   tags: Tags,

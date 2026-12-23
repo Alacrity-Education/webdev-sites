@@ -21,11 +21,11 @@ The original menu is flat, so this one is flat too, in the same order.
 - The first screen is a drawing, so no photo is used. The CECCAR emblem and the Saga logo are linked at natural size.
 - The logo is redrawn as shapes, with the name as text.
 - The official home page says "tu", the inner pages "dvs.". This site says "tu" everywhere.
-- Texts and client quotes are written with diacritics; their words are unchanged. The quotes carry no date. "Rantrop & Straton" is written Rentrop & Straton. Names of people are as published.
-- Dates: the inner pages date from September 2009, the home page from November 2011. The partners page gives the year, the other pages ask visitors to phone for current services and prices.
-- Violeta Butiseaca is "șef contabil" on the about page and "manager clienți" on the contact page. The contact page is newer, so its title is used.
+- Texts and client quotes are written with diacritics; their words are unchanged. The quotes are dated 2011, the year of the home page. "Rantrop & Straton" is written Rentrop & Straton. Names of people are as published.
+- Dates: the inner pages date from September 2009, the home page from November 2011. The partners page gives the year in its headings.
+- The team of 2009 is not named; the current one is an open question.
 - Only the general phone number and e-mail are shown. The mobile numbers listed beside staff names are left out.
-- CECCAR membership is given from April 2004, as in the firm's own list of events.
+- CECCAR membership: the page says when the firm joined, April 2004, not that it is a member now.
 - The firm says "revizie și expertiză contabilă". It does not say "audit", so neither do we.
 - The address opens a map search, not a confirmed point.
 
