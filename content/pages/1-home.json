@@ -1,0 +1,85 @@
+{
+  "id": 1,
+  "_status": "published",
+  "lang": "ro",
+  "slug": "home",
+  "twin": "en",
+  "title": "Acasă",
+  "meta": {
+    "title": "Imaculat Lukoserv | Pliculețe personalizate și produse alimentare, Timișoara",
+    "description": "Pliculețe personalizate de zahăr, sare, piper și cafea. Paste făinoase, snacks, condimente și alte produse alimentare ambalate la Timișoara."
+  },
+  "hero": {
+    "title": "Zahăr, sare, piper și cafea în pliculețe personalizate",
+    "lead": "Imaculat Lukoserv, din Timișoara, produce și ambalează produse alimentare și pliculețe pentru hoteluri, restaurante și cantine.",
+    "actions": [
+      {
+        "label": "Vedeți pliculețele",
+        "href": "/servicii"
+      },
+      {
+        "label": "Vedeți produsele",
+        "href": "/produse"
+      }
+    ],
+    "image": {
+      "url": "/images/rand-pliculete.webp",
+      "width": 1125,
+      "height": 339,
+      "alt": "Pliculețe lungi de zahăr tipărite cu numele unor hoteluri, cafenele și firme, așezate în rând"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "split",
+      "title": "Pentru hoteluri, restaurante și cantine",
+      "text": [
+        "Pe lângă produsele alimentare, ambalăm:"
+      ],
+      "list": [
+        "zahăr",
+        "condimente",
+        "paletine",
+        "scobitori",
+        "tacâmuri de unică folosință"
+      ],
+      "after": [
+        "Pliculețele pot fi personalizate, pentru o mai bună imagine a dumneavoastră."
+      ],
+      "image": {
+        "url": "/images/pliculete-sare-piper.webp",
+        "width": 551,
+        "height": 234,
+        "alt": "Pliculețe mici de sare și piper, tipărite pentru restaurante și pizzerii"
+      },
+      "actions": [
+        {
+          "label": "Pliculețe personalizate",
+          "href": "/servicii"
+        }
+      ]
+    },
+    {
+      "blockType": "groups",
+      "title": "Produse alimentare",
+      "tone": "pale",
+      "intro": [
+        "În pungi mici, la kilogram sau vrac."
+      ]
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "title": "Ambalare și comercializare de produse alimentare",
+      "text": [
+        "S.C. Imaculat-Lukoserv S.R.L. are sediul în Timișoara. Obiectul principal de activitate este producerea și ambalarea unei game cât mai diversificate de produse alimentare: paste făinoase, snacks-uri, chips-uri, pelete din cartofi și produse bazate pe zahăr, precum și ambalarea de condimente."
+      ],
+      "image": {
+        "url": "/images/pachet.webp",
+        "width": 360,
+        "height": 204,
+        "alt": "Desen: pachet alimentar cu sigla Imaculat Lukoserv"
+      }
+    }
+  ]
+}
