@@ -7,14 +7,16 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3
 export const OFFICIAL_URL = 'https://portages.ro/'
 
 const SHARE_IMAGE = `${OFFICIAL_URL}uploaded_files/Catalog/e32675e2-2d89-46e1-b06c-fce8a400599b.jpg`
+const shareImage = { url: SHARE_IMAGE, width: 1600, height: 1200, alt: 'Două uși de garaj cu aspect de lemn' }
 
-/** Defaults for every page. */
+/** Defaults for every page; the 404 page has only these. */
 export const baseMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_NAME,
   // An unofficial prototype under a real company's name: never indexed.
   robots: { index: false, follow: false },
   icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }] },
+  openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', images: [shareImage] },
 }
 
 export const pageMetadata = (page: Page): Metadata => {
@@ -33,7 +35,7 @@ export const pageMetadata = (page: Page): Metadata => {
       title,
       description,
       url: path,
-      images: [{ url: SHARE_IMAGE, width: 1600, height: 1200, alt: 'Două uși de garaj cu aspect de lemn' }],
+      images: [shareImage],
     },
   }
 }
