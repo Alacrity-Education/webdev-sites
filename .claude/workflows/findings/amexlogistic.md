@@ -1,7 +1,7 @@
 # amexlogistic
 
 Amex Logistic, Bragadiru (Ilfov): road, sea and air freight, storage.
-Source: https://amexlogistic.ro/, read on 23 December 2026. Romanian only.
+Source: amexlogistic.ro. Romanian only.
 
 ## Original menu and where each item went
 
@@ -16,12 +16,12 @@ Source: https://amexlogistic.ro/, read on 23 December 2026. Romanian only.
 | Contact | `/contact` |
 | "Obtine o cotatie" button | `/cotatie`, the highlighted button |
 
-The four services share one page, in the original order: together they make one screen or two of text.
+The four services share one page, in the original order.
 
 ## Sources
 
 - Phone, e-mail, address, opening hours: header, Contact, "Obține o cotație".
-- Service texts: home page and the four service pages, shortened.
+- Service texts: one plain line for each service; the firm is asked to describe its own work in the "De completat" box.
 - The list on `/cotatie`: the fields of the firm's quote form. The button opens an e-mail with the same fields. There is no form here.
 - "Ilfov" was added to the address: Bragadiru is a town in Ilfov.
 
@@ -40,7 +40,7 @@ The four services share one page, in the original order: together they make one 
 - Where is the warehouse, how large is it and in what conditions are goods kept?
 - Which routes and countries do you serve regularly, by road, sea and air?
 - Which types of goods do you accept? Do you offer customs formalities and cargo insurance?
-- Do you use your own vehicles, partner carriers, or both?
+- How do you work for each service: own vehicles or partner carriers, routes, delivery times?
 - Which opening hours and reply time apply now? Which positions are open?
 - Is there a general e-mail address for quote requests?
 - Do you have your own photographs of the warehouse, vehicles or team?

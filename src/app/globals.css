@@ -139,10 +139,6 @@ main:focus { outline: none; }
 .service .drawing { width: 100%; border-bottom: 2px solid var(--ink); }
 .service h2 { margin-bottom: 1rem; }
 .service p + p { margin-top: 0.9rem; }
-.terms { margin: 1.25rem 0; max-width: 62ch; }
-.terms > div { display: grid; grid-template-columns: 4rem minmax(0, 1fr); padding: 0.6rem 0; border-top: 1px solid var(--line); }
-.terms > div:last-child { border-bottom: 1px solid var(--line); }
-.terms dt { font-weight: 800; }
 @media (max-width: 799.98px) { .service { grid-template-columns: minmax(0, 1fr); } .service .drawing { max-width: 360px; } }
 
 .fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }

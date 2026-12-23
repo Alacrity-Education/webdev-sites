@@ -4,10 +4,10 @@ import { Air, Road, Sea, Storage } from '@/components/Drawings'
 import { Globe } from '@/components/Globe'
 
 const list = [
-  { id: 'depozitare', title: 'Soluții de depozitare', text: 'Vă depozităm bunurile și asigurăm transportul lor.', Art: Storage },
-  { id: 'maritim', title: 'Transport maritim', text: 'Container complet (FCL) sau doar o parte dintr-un container (LCL).', Art: Sea },
-  { id: 'rutier', title: 'Transport rutier', text: 'Livrări definite în timp, numai cu operatori de calitate.', Art: Road },
-  { id: 'aerian', title: 'Transport aerian', text: 'De la București la Shanghai și peste tot.', Art: Air },
+  { id: 'depozitare', title: 'Soluții de depozitare', text: 'Depozitarea bunurilor dvs. și transportul lor mai departe.', Art: Storage },
+  { id: 'maritim', title: 'Transport maritim', text: 'Container complet (FCL) sau o parte dintr-un container (LCL).', Art: Sea },
+  { id: 'rutier', title: 'Transport rutier', text: 'Transport de marfă pe șosea. Confirmați destinația la telefon.', Art: Road },
+  { id: 'aerian', title: 'Transport aerian', text: 'Transport de marfă cu avionul. Confirmați destinația la telefon.', Art: Air },
 ]
 
 export default function Home() {
@@ -44,7 +44,7 @@ export default function Home() {
             <li><h3>Ne trimiteți datele</h3><p>Ce marfă aveți, cât cântărește, de unde pleacă și unde ajunge. <a href="/cotatie">Vezi lista completă</a>.</p></li>
             <li><h3>Primiți cotația</h3><p>Răspundem în termen de 24 de ore, de luni până vineri.</p></li>
             <li><h3>Preluăm marfa</h3><p>Colectăm expedierea de la locația dvs.</p></li>
-            <li><h3>O urmărim până la livrare</h3><p>Indiferent de mărimea transportului, îl ducem acolo unde trebuie.</p></li>
+            <li><h3>O urmărim până la livrare</h3></li>
           </ol>
         </div>
       </section>

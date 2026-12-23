@@ -19,28 +19,20 @@ const Service = ({ id, title, art, children }: { id: string; title: string; art:
 export default function Services() {
   return (
     <>
-      <PageHead title="Servicii" lead="Livrăm oriunde în Europa și în SUA. Cu o singură rezervare, colectăm expedierea de la locația dvs. și o urmărim până la livrare." />
+      <PageHead title="Servicii" lead="Livrăm oriunde în Europa și în SUA. Confirmați destinația la telefon. Cu o singură rezervare, colectăm expedierea de la locația dvs. și o urmărim până la livrare." />
       <div className="wrap services">
         <Service id="depozitare" title="Soluții de depozitare" art={<Storage />}>
-          <p>Vă depozităm bunurile și asigurăm transportul lor mai departe, rutier, maritim sau aerian.</p>
-          <p>Dacă apelați prima dată la un astfel de serviciu, vă ghidăm să alegeți soluția potrivită pentru marfa dvs.</p>
+          <p>Vă depozităm bunurile și asigurăm transportul lor mai departe.</p>
           <Gap>adresa depozitului, suprafața și condițiile de păstrare a mărfii.</Gap>
         </Service>
         <Service id="maritim" title="Transport maritim" art={<Sea />}>
-          <p>Relațiile noastre pe termen lung cu liniile de transport maritim vă dau acces la transportatori din toată lumea, care acoperă porturile majore.</p>
-          <dl className="terms">
-            <div><dt>FCL</dt><dd>Încărcare completă: containerul întreg este pentru marfa dvs.</dd></div>
-            <div><dt>LCL</dt><dd>Încărcare mai mică decât un container, pentru cantități reduse.</dd></div>
-          </dl>
-          <p>Ne ocupăm și de gestionarea încărcăturii, de încărcare și de transferul de proiecte. Oferim navlosire parțială sau completă.</p>
+          <p>Transport maritim de marfă, în container complet (FCL) sau într-o parte dintr-un container (LCL).</p>
         </Service>
         <Service id="rutier" title="Transport rutier" art={<Road />}>
-          <p>Folosim numai operatori de calitate. Pentru dvs. înseamnă mai multă flexibilitate și livrări definite în timp.</p>
-          <p>Avem experiență în managementul și planificarea transporturilor. Urmărim drumul și reacționăm la vreme rea, la trafic intens și la preluări sau descărcări suplimentare.</p>
+          <p>Transport de marfă pe șosea. Confirmați destinația la telefon.</p>
         </Service>
         <Service id="aerian" title="Transport aerian" art={<Air />}>
-          <p>În transportul aerian, capacitatea și cererea se pot schimba cât ai clipi, așa că este esențial să aveți un partener care să ofere stabilitate.</p>
-          <p>Alegeți serviciul care se potrivește cel mai bine nevoilor dvs., de la București la Shanghai și peste tot.</p>
+          <p>Transport de marfă cu avionul. Confirmați destinația la telefon.</p>
         </Service>
       </div>
       <section className="band">
@@ -48,7 +40,7 @@ export default function Services() {
           <h2>Cereți o cotație</h2>
           <p>Spuneți-ne ce marfă aveți, de unde pleacă și unde trebuie să ajungă.</p>
           <p className="buttons"><a className="btn" href="/cotatie">Obține o cotație</a><Call /></p>
-          <Gap>rutele regulate, tipurile de marfă acceptate, formalitățile vamale și asigurarea mărfii.</Gap>
+          <Gap>cum lucrați la transportul maritim, rutier și aerian (rute regulate, vehicule proprii sau parteneri, termene), tipurile de marfă acceptate, formalitățile vamale și asigurarea mărfii.</Gap>
         </div>
       </section>
     </>
