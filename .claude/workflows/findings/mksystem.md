@@ -4,7 +4,7 @@ Redesign prototype for MK SYSTEM SRL (M&K System), roofing materials and works, 
 
 ## Pictures
 
-`robots.txt` leaves the pages open but closes `/images/`, `/cache/` and `/templates/`, where every photo, the logo and the stylesheet are. Nothing there was opened, linked or copied. All drawings are ours (`src/drawings/`), the name is live text and the colours are our choice. The photo gallery is one link to the company's own Referințe page.
+`robots.txt` leaves the pages open but closes `/images/`, `/cache/` and `/templates/`, where every photo, the logo and the stylesheet are. Nothing there was opened, linked or copied. All drawings are ours (`src/drawings/`), the name is live text and the colours are our choice. The photo gallery is one link to the company's own Referințe page; the metal tile, halls and sheet metal pages each link to the company's page with photos of the models.
 
 ## Original menu and where each item went
 
@@ -37,6 +37,6 @@ Redesign prototype for MK SYSTEM SRL (M&K System), roofing materials and works, 
 ## Notes
 
 - Code started from `geoconstruct` (page reader, sections, menu, footer) and `autonomconstruct` (`Table`). New: `drawings/Scene` (house and hall with product names), `drawings/index`, blocks `Profiles` and `Columns`.
-- `Profiles` draws gutters and pipes to one scale from their published sizes. The light beams have only a range of heights, so their sections are not to scale.
+- `Profiles` draws gutters and pipes to one scale from their published sizes. The depth of the rectangular gutter is not published, so the page calls the drawings orientative. The light beams have only a range of heights, so their sections are not to scale.
 - Below 1152 px the names in the scene become lists under the ground line. `preserveAspectRatio="xMidYMax slice"` with a flatter CSS `aspect-ratio` cuts off the empty sky without a second drawing.
 - An SVG that shows only a drawing needs its text outside, in HTML: names over the scene keep their size at every width.
