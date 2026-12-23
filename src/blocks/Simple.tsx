@@ -113,7 +113,7 @@ export const People: React.FC<SectionProps & { people: Person[] }> = ({ people, 
   </Section>
 )
 
-/** Months down, years across. An empty cell is an amount that is not published yet. */
+/** Months down, years across. A month without an amount has an empty cell. */
 export const Budget: React.FC<SectionProps & { years: string[]; rows: [string, ...string[]][]; total: string[]; totalLabel: string; caption: string }> = ({ years, rows, total, totalLabel, caption, ...section }) => (
   <Section {...section}>
     <table className="budget">
