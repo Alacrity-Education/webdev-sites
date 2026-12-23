@@ -10,9 +10,9 @@ const sizes = (p: Product) => (p.sizes ?? []).flatMap((s) => (s.l.length ? s.l.m
 
 /** Visitors also look for an engine or a fuel: "Honda", "diesel". */
 const engine = (p: Product) =>
-  [...(p.specs ?? []), ...(p.table?.rows ?? [])]
+  [...p.key, ...(p.specs ?? []), ...(p.table?.rows ?? [])]
     .filter(([k]) => /^(motor|tip motor|carburant|alimentare)/i.test(k!))
-    .flatMap((row) => row.slice(1))
+    .flat()
     .join(' ')
 
 /** What the product search reads: one short entry per product. */
