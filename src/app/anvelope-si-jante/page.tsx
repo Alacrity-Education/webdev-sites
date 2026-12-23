@@ -50,7 +50,7 @@ export default function Page() {
             <li>Jante din aliaj</li>
           </ul>
           <h2>Garanție</h2>
-          <p>Firma anunță: „pentru toate anvelopele asigurăm 3 ani garanție”. Cereți condițiile la cumpărare.</p>
+          <p>„Pentru toate anvelopele asigurăm 3 ani garanție.” Cereți condițiile la cumpărare.</p>
         </div>
       </div>
       <section className="tint">
@@ -63,7 +63,7 @@ export default function Page() {
             <li>Roluit jante tablă</li>
             <li>Presiune cu azot</li>
           </ul>
-          <p>Firma anunță și montarea și demontarea roților, precum și servicii de vulcanizare.</p>
+          <p>Facem și montarea și demontarea roților, precum și servicii de vulcanizare.</p>
           <Missing>prețurile pentru aceste lucrări. Până atunci, întrebați la telefon.</Missing>
           <p>
             După schimbarea anvelopelor, firma recomandă <a href="/geometrie-roti">verificarea geometriei roților</a>.

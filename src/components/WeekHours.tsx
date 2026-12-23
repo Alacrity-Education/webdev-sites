@@ -12,7 +12,7 @@ export function WeekHours({ hours, name }: { hours: Hours; name: string }) {
   const row = today ? Math.max(0, today.row - 4) : -1
   return (
     <table className="week">
-      <caption>Program, conform site-{'⁠'}ului firmei</caption>
+      <caption>Program</caption>
       <thead className="sr">
         <tr>
           <th scope="col">Ziua</th>

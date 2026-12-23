@@ -33,10 +33,10 @@ export default function Home() {
       <section className="wrap block split">
         <div>
           <h2>Ce se lucrează la fiecare adresă</h2>
-          <p>Lista este cea publicată de firmă pentru fiecare punct de lucru.</p>
+          
           <p>
-            Firma mai anunță montarea și demontarea roților, servicii de vulcanizare și{' '}
-            <a href="/preturi#atelier">diagnoză auto multimarcă</a>, fără să spună la care adresă. Întrebați la telefon.
+            Mai facem montarea și demontarea roților, servicii de vulcanizare și{' '}
+            <a href="/preturi#atelier">diagnoză auto multimarcă</a>. Întrebați la telefon la care adresă.
           </p>
         </div>
         <ServiceTable />

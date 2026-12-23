@@ -6,7 +6,6 @@ const phone = (show: string): Phone => ({ show, href: `tel:+4${show.replace(/\D/
 const map = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`
 
 export const official = 'https://autovariant.ro/'
-export const read = '23 decembrie 2026'
 
 export type Point = {
   id: string

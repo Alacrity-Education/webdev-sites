@@ -12,7 +12,7 @@ export default function Page() {
   return (
     <>
       <PageHead title="Contact">
-        <p>Programul este cel publicat de firmă, fără dată. Sunați înainte să veniți, mai ales de sărbători.</p>
+        <p>Sunați înainte să veniți, mai ales de sărbători.</p>
       </PageHead>
       <div className="wrap block two">
         {points.map((p) => (
@@ -35,9 +35,7 @@ export default function Page() {
                   <li key={s}>{s}</li>
                 ))}
               </ul>
-              {p.id === 'petricani' && (
-                <p className="source">În textul de prezentare al firmei, numărul apare și ca 24 B.</p>
-              )}
+              
             </PointCard>
           </section>
         ))}

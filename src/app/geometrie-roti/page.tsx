@@ -140,7 +140,7 @@ export default function Page() {
       </section>
       <div className="wrap after">
         <p className="source">
-        Explicațiile sunt cele de pe site-{'⁠'}ul firmei. În desene, unghiurile sunt mărite ca să se vadă.
+        În desene, unghiurile sunt mărite ca să se vadă.
       </p>
       </div>
     </>

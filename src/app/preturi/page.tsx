@@ -6,7 +6,7 @@ import { geometry, labour, workshop } from '@/site/prices'
 
 export const metadata = pageMeta(
   'Prețuri',
-  'Prețurile publicate de Auto Variant pentru geometria roților, diagnoză și manopera la mecanică. Sunați înainte pentru prețul de azi.',
+  'Prețurile Auto Variant pentru geometria roților, diagnoză și manopera la mecanică. Sunați înainte pentru prețul de azi.',
 )
 
 export default function Page() {
@@ -38,7 +38,7 @@ export default function Page() {
       <section className="tint" id="manopera">
         <div className="wrap block">
           <h2>Manoperă mecanică, schimb de piese</h2>
-          <p>Coloana „Buc.” arată numărul de bucăți, așa cum apare în lista firmei; „–” înseamnă că lista nu îl precizează.</p>
+          <p>Coloana „Buc.” arată numărul de bucăți.</p>
           <div className="labour">
             {labour.map((g) => (
               <table className="prices" key={g.title}>

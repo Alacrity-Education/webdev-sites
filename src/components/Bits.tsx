@@ -1,6 +1,6 @@
 import React from 'react'
 import { WeekHours } from '@/components/WeekHours'
-import { read, type Phone, type Point } from '@/site/company'
+import { type Phone, type Point } from '@/site/company'
 import type { Price } from '@/site/prices'
 
 export const Tel = ({ to, className, children }: { to: Phone; className?: string; children?: React.ReactNode }) => (
@@ -72,8 +72,7 @@ export const PriceList = ({ items, caption, label }: { items: Price[]; caption: 
 
 export const PriceNote = ({ children }: { children?: React.ReactNode }) => (
   <p className="source">
-    {children} Prețuri de pe autovariant.ro, citite la <span className="nb">{read}</span>; pagina nu spune de când sunt
-    valabile. Sunați înainte, pentru prețul de azi.
+    {children} Sunați înainte, pentru prețul de azi.
   </p>
 )
 
