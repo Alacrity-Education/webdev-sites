@@ -58,7 +58,7 @@ export default async function MachinePage(args: Args) {
                 ...(m.pdf ? [{ label: 'Prospectul (PDF)', href: m.pdf.url }] : []),
               ]}
             />
-            {m.pdf && <p className="note">{joined(`Prospectul este în ${m.pdf.lang}, ${m.pdf.size}, pe site-ul oficial.`)}</p>}
+            {m.pdf && <p className="note">{joined(`Prospectul este în ${m.pdf.lang}, ${m.pdf.size}.`)}</p>}
           </div>
         </div>
         <div className="prose">
@@ -73,7 +73,7 @@ export default async function MachinePage(args: Args) {
           )}
         </div>
         <p className="note">
-          <Md>{`Descrierea și cifrele sunt din [pagina utilajului de pe site-ul oficial](${m.source}), modificată ultima dată la ${m.modified}. Pentru modelele disponibile acum și pentru prețuri, sunați la firmă.`}</Md>
+          <Md>{`Pentru modelele disponibile acum și pentru prețuri, sunați la firmă. Pe site-ul firmei: [pagina utilajului](${m.source}).`}</Md>
         </p>
         {more.length > 0 && (
           <ul aria-label={`Fotografii ${m.name}`} className="gallery">

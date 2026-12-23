@@ -45,3 +45,10 @@ second-hand list, current promotions. To confirm by the company: team, finance p
 - Coordinates in a contact map can be the generic centre of the town. Compare them with the town's before linking to them.
 - WordPress keeps a `-360x240` copy of every main photo; as a second `srcset` entry it makes long product lists light.
 - Some product photos have a white margin inside the file and look too narrow in a grid. Choose another one as the first picture.
+
+- One event photo was left out: it shows flags of other exhibitors.
+
+## Questions for the company
+
+- Are the team, the finance partners, the machines (February 2014) and the service conditions (December 2014 and February 2015) still current?
+- Which events are planned?
