@@ -135,8 +135,8 @@ select { appearance: none; padding-right: 2.25rem; background: #fff url("data:im
 .card h2, .card h3 { margin-bottom: .375rem; font-size: 1.25rem; font-stretch: 90%; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; }
 .card h2 a, .card h3 a { display: block; text-decoration-color: transparent; }
 .card h2 a:hover, .card h3 a:hover { text-decoration-color: currentColor; }
-.card-photo { display: grid; place-items: center; aspect-ratio: 3 / 2; margin-bottom: .75rem; background: var(--pale); overflow: hidden; }
-.card-photo img { width: 100%; height: 100%; object-fit: cover; }
+.card-photo { display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; aspect-ratio: 3 / 2; margin-bottom: .75rem; background: var(--pale); overflow: hidden; }
+.card-photo img { width: 100%; min-width: 0; height: 100%; object-fit: cover; }
 .card-photo svg { height: 60%; color: var(--yellow); }
 .card-price { margin-top: auto; padding-top: .5rem; font-size: 1.4375rem; font-weight: 750; font-stretch: 88%; font-variant-numeric: tabular-nums; }
 .card-price span, .big span { display: block; font-size: 1rem; font-weight: 400; font-stretch: 100%; }

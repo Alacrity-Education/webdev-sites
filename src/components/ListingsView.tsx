@@ -19,11 +19,17 @@ export const ListingsView: React.FC<{ all: Listing[]; deal?: Deal; kind: string 
   const saved = useSaved().length
 
   useEffect(() => {
-    const read = () => setF(readFilters(window.location.search))
+    const read = () => {
+      const next = readFilters(window.location.search)
+      // A zone or room count that this list does not offer would hide everything with no visible reason.
+      if (!all.some((o) => o.z === next.zona)) next.zona = ''
+      if (!roomChoices(kind)?.some(([v]) => v === next.camere)) next.camere = ''
+      setF(next)
+    }
     read()
     window.addEventListener('popstate', read)
     return () => window.removeEventListener('popstate', read)
-  }, [])
+  }, [all, kind])
   const change = (next: Filters) => {
     setF(next)
     setShown(STEP)
