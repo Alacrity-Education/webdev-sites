@@ -1,6 +1,6 @@
 # micro92 (MICRO 92, București)
 
-Source: http://micro92.ro/. The pages here are in Romanian; `/contact` links to the English contact page.
+Source: http://micro92.ro/. The pages here are in Romanian.
 
 ## Original menu and where each item went
 
