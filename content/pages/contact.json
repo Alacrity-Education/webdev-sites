@@ -1,107 +1,53 @@
 {
-  "id": 21,
+  "id": 16,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact DanidoTerm: Valea Seacă nr. 270, județul Satu Mare, telefon 0745 432 676 și 0766 452 221, e-mail office@danidoterm.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Sunați-ne sau scrieți-ne. Telefonați înainte să veniți, ca să ne găsiți la sediu."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
+      "blockType": "contact"
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Zilele și orele la care se poate suna sau veni și dacă există o expoziție cu produse."
+    },
+    {
+      "blockType": "order",
+      "id": "oferta",
+      "title": "Cereți o ofertă",
+      "tone": "pale",
+      "intro": [
+        "Scrieți-ne pe e-mail. Mesajul se deschide cu punctele de mai jos, gata de completat."
+      ],
+      "list": [
+        "numele și localitatea",
+        "telefonul și cum preferați să vă răspundem: e-mail, telefon fix sau mobil",
+        "ce doriți: ferestre, uși, uși de garaj sau accesorii",
+        "modelul și culoarea, dacă le-ați ales",
+        "dimensiunile, dacă le aveți; altfel măsurăm noi"
+      ],
+      "subject": "Cerere ofertă",
+      "body": [
+        "Nume:",
+        "Localitate:",
+        "Telefon:",
+        "Prefer răspuns prin (e-mail / telefon fix / mobil):",
+        "Ce doresc:",
+        "Model și culoare:",
+        "Dimensiuni (lățime x înălțime):"
+      ],
       "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
+        "label": "Formularul de pe danidoterm.ro",
+        "href": "https://danidoterm.ro/contact.html"
       }
     }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+  ]
 }

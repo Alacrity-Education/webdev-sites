@@ -1,0 +1,102 @@
+{
+  "id": 14,
+  "_status": "published",
+  "slug": "galerie",
+  "title": "Galerie",
+  "meta": {
+    "description": "Fotografii DanidoTerm: ferestre cu imitație de lemn, uși cu vitralii și uși de garaj."
+  },
+  "hero": {
+    "title": "Galerie",
+    "lead": "Ferestre, uși cu vitralii și uși de garaj. Atingeți o fotografie ca să o măriți."
+  },
+  "layout": [
+    {
+      "blockType": "album",
+      "title": "Ferestre",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/50"
+          },
+          "caption": "Imitație de lemn, maro"
+        },
+        {
+          "image": {
+            "$ref": "media/39"
+          },
+          "caption": "Imitație de lemn, stejar"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "title": "Uși și ferestre cu vitralii",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/40"
+          },
+          "caption": "Model 07"
+        },
+        {
+          "image": {
+            "$ref": "media/48"
+          },
+          "caption": "Model 21"
+        },
+        {
+          "image": {
+            "$ref": "media/46"
+          },
+          "caption": "Model 18"
+        },
+        {
+          "image": {
+            "$ref": "media/41"
+          },
+          "caption": "Model 03"
+        }
+      ],
+      "actions": [
+        {
+          "label": "Toate vitraliile",
+          "href": "/vitralii"
+        }
+      ]
+    },
+    {
+      "blockType": "album",
+      "title": "Uși de garaj",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/113"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/42"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/115"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "label": "Despre ușile de garaj",
+          "href": "/usi-garaj"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "lucrările din fotografii",
+      "text": "Localitatea și anul fiecărei lucrări."
+    }
+  ],
+  "offer": true
+}
