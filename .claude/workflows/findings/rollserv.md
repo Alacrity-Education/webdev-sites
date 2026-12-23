@@ -31,7 +31,7 @@ Source: https://www.rollserv.ro/, read on 23 December 2026. Romanian only. Struc
 - Thursday: the contact page closes at 16:00, the home page at 16:30. The earlier time is shown, with a request to phone first.
 - The address is in Gura Câlnăului, so the pages say "județul Buzău", not "Buzău".
 - The parts list is from September 2015. It is shown with that date and without prices.
-- The hydrographics text and its phone number are from June 2016 and appear only in the dated journal entry.
+- The hydrographics text and its phone number are from June 2016 and appear only in the dated journal entry; the services page links to it with its date, and the home page does not mention it.
 - Names of employees and the partner network in the header are not shown: their date is unknown.
 - "camioane și semiremorci" is a separate line in the list of works, so it is not tied to repairs or bodywork.
 - Colours: the blue and orange of the firm's website. The dashed road line under the name is the motif, and it returns as the road under the vehicles.

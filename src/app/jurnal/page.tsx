@@ -1,5 +1,5 @@
 import React from 'react'
-import { PageHead } from '@/components/Bits'
+import { PageHead, Tel } from '@/components/Bits'
 import { pageMeta } from '@/site/meta'
 
 export const metadata = pageMeta(
@@ -34,10 +34,11 @@ export default function Journal() {
             </p>
             <p>Folosim materiale din Germania și lac Glasurit.</p>
             <p>
-              Comenzi, conform articolului din 2016:{' '}
+              Comenzi, la data articolului:{' '}
               <a className="nb" href="tel:+40756202445">
                 0756 202 445
               </a>
+              . Pentru condițiile de acum, sunați la <Tel />.
             </p>
           </div>
         </article>

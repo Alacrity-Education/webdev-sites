@@ -32,7 +32,7 @@ export default function Services() {
           <p>Reparațiile și piesele de schimb au garanție conform legislației în vigoare.</p>
           <p>
             <a className="more" href="/jurnal#distributie-bmw">
-              Din jurnal: înlocuirea distribuției la BMW X3
+              Din jurnal, martie 2015: înlocuirea distribuției la BMW X3
             </a>
           </p>
         </Row>
@@ -45,12 +45,8 @@ export default function Services() {
         <Row id="vopsitorie" title="Vopsitorie">
           <p>Oferim servicii profesionale de vopsitorie auto.</p>
           <p>
-            Recondiționăm elemente auto prin vopsire normală sau prin hidrotransfer, cu modele precum carbon, metal, lemn sau
-            camuflaj.
-          </p>
-          <p>
             <a className="more" href="/jurnal#hidrotransfer">
-              Cum folosim hidrotransferul
+              Din jurnal, iunie 2016: vopsire prin hidrotransfer
             </a>
           </p>
         </Row>

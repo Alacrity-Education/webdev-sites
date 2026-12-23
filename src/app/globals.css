@@ -97,7 +97,7 @@ main p, .dots { max-width: 62ch; }
 
 /* inner pages */
 .head { background: var(--tint); padding-block: clamp(2rem, 5vw, 3.75rem); }
-.head p { font-size: 1.3125rem; margin-top: 0.8rem; }
+.head p { font-size: 1.3125rem; text-wrap: pretty; margin-top: 0.8rem; }
 .big { font-size: 1.75rem; font-weight: 800; }
 .rows { padding-bottom: clamp(2rem, 5vw, 4rem); }
 .row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; padding-block: clamp(1.75rem, 4vw, 2.75rem); }
@@ -115,7 +115,7 @@ footer a { color: #fff; text-decoration-color: #93a6c9; }
 .cols { display: grid; gap: 2rem; padding-block: 2.75rem 2rem; font-size: 1.0625rem; }
 .cols > * { min-width: 0; }
 .cols h2 { color: #fff; font-size: 1.25rem; letter-spacing: 0; margin-bottom: 0.6rem; }
-.cols li a { display: inline-block; padding-block: 0.2rem; }
+.cols li a, .cols ul + a { display: inline-block; padding-block: 0.2rem; }
 .note { border-top: 1px solid #56699099; padding-block: 1.25rem; font-size: 1rem; }
 
 @media (max-width: 359.98px) { .bar { gap: 0.5rem; } .logo { font-size: 1.5rem; } }

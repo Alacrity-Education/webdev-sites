@@ -17,7 +17,7 @@ export const services: Service[] = [
     id: 'vopsitorie',
     title: 'Vopsitorie',
     href: '/servicii#vopsitorie',
-    short: 'Vopsitorie auto și recondiționarea pieselor prin hidrotransfer.',
+    short: 'Servicii profesionale de vopsitorie auto.',
   },
   {
     id: 'itp',
