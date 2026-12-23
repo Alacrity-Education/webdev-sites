@@ -1,78 +1,174 @@
-import React, { Fragment } from 'react'
+import React from 'react'
+import { A, Buttons, joined, Paragraphs } from '@/components/Md'
+import { Picture } from '@/components/Picture'
+import { GroupTiles } from '@/components/Products'
+import { RequestList } from '@/components/RequestList'
+import { Search } from '@/components/Search'
+import { getGlobal } from '@/data/site'
+import type { Block, Contact, Shot } from '@/types'
 
-import type { Page } from '@/payload-types'
+export const Shots: React.FC<{ items: Shot[] }> = ({ items }) => (
+  <ul className="shots">
+    {items.map((s) => (
+      <li key={s.image.id}>
+        <Picture media={s.image} />
+        {s.label && <span>{s.href ? <A href={s.href}>{s.label}</A> : s.label}</span>}
+      </li>
+    ))}
+  </ul>
+)
 
-import { ArchiveBlock } from '@/blocks/ArchiveBlock/Component'
-import { CallToActionBlock } from '@/blocks/CallToAction/Component'
-import { ContentBlock } from '@/blocks/Content/Component'
-import { FormBlock } from '@/blocks/Form/Component'
-import { MediaBlock } from '@/blocks/MediaBlock/Component'
-import { CarouselLogoBlock } from '@/blocks/CarouselLogoBlock/Component'
-import { GalleryBlock } from '@/blocks/GalleryBlock/Component'
-import { CardBlock } from './CardBlock/Component'
-import { Timeline } from '@/blocks/Timeline/Component'
-import { StatsBlock } from '@/blocks/StatsBlock/Component'
-import { PersonCardBlock } from '@/blocks/PersonCardBlock/Component'
-import ContactMap from '@/blocks/Form/Map'
-import { MapBlockComponent } from '@/blocks/Map/Component'
-import { ContactBlockComponent } from '@/blocks/Contact/Component'
+export const ContactLines: React.FC<{ c: Contact }> = ({ c }) => (
+  <dl className="contact-lines">
+    <div>
+      <dt>Telefon mobil</dt>
+      <dd>
+        {c.phones.map((p) => (
+          <a className="big" href={p.href} key={p.href}>
+            {p.label}
+          </a>
+        ))}
+      </dd>
+    </div>
+    <div>
+      <dt>E-mail</dt>
+      <dd>
+        <a href={`mailto:${c.email}`}>{c.email}</a>
+      </dd>
+    </div>
+    <div>
+      <dt>Adresă</dt>
+      <dd>
+        {c.address.map((l) => (
+          <React.Fragment key={l}>
+            {joined(l)}
+            <br />
+          </React.Fragment>
+        ))}
+        <A href={c.map}>Căutați adresa pe hartă</A>
+        <small>Programul de lucru nu este publicat. Sunați înainte de a veni.</small>
+      </dd>
+    </div>
+  </dl>
+)
 
-const blockComponents = {
-  archive: ArchiveBlock,
-  content: ContentBlock,
-  cta: CallToActionBlock,
-  formBlock: FormBlock,
-  mediaBlock: MediaBlock,
-  carouselLogoBlock: CarouselLogoBlock,
-  galleryBlock: GalleryBlock,
-  cardBlock: CardBlock,
-  timeline: Timeline,
-  statsBlock: StatsBlock,
-  personCardBlock: PersonCardBlock,
-  mapBlock: MapBlockComponent,
-  contactBlock: ContactBlockComponent,
+const Body: React.FC<{ block: Block; contact: Contact }> = ({ block: b, contact }) => {
+  switch (b.blockType) {
+    case 'workshop':
+      return (
+        <>
+          <div className="prose">
+            <Paragraphs text={b.text} />
+          </div>
+          <Shots items={b.items} />
+          <div className="columns">
+            {b.columns.map((c) => (
+              <div key={c.title}>
+                <h3>{c.title}</h3>
+                <Paragraphs text={c.text} />
+                {c.list && (
+                  <ul className="dots">
+                    {c.list.map((l) => (
+                      <li key={l}>{l}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ))}
+          </div>
+          {b.link && <Buttons actions={[b.link]} />}
+        </>
+      )
+    case 'products':
+      return (
+        <>
+          {b.text && (
+            <div className="prose">
+              <Paragraphs text={[b.text]} />
+            </div>
+          )}
+          <Search phone={contact.phones[0]!.label} />
+          <GroupTiles />
+        </>
+      )
+    case 'clients':
+      return (
+        <>
+          <div className="prose">
+            <Paragraphs text={[b.text]} />
+          </div>
+          <ul className="names">
+            {b.items.map((i) => (
+              <li key={i}>{joined(i)}</li>
+            ))}
+          </ul>
+          {b.after && <p className="muted">{b.after}</p>}
+          {b.link && (
+            <p>
+              <A href={b.link.href}>{b.link.label}</A>
+            </p>
+          )}
+        </>
+      )
+    case 'text':
+      return (
+        <div className="prose">
+          <Paragraphs text={b.text} />
+          {b.list && (
+            <ul className="dots">
+              {b.list.map((l) => (
+                <li key={l}>{joined(l)}</li>
+              ))}
+            </ul>
+          )}
+          {b.after && <p className="muted">{b.after}</p>}
+        </div>
+      )
+    case 'photos':
+      return (
+        <>
+          <div className="prose">
+            <Paragraphs text={b.text} />
+          </div>
+          <Shots items={b.items} />
+        </>
+      )
+    case 'placeholders':
+      return (
+        <div className="todo">
+          {b.text && <p>{b.text}</p>}
+          <ul>
+            {b.items.map((i) => (
+              <li key={i}>{i}</li>
+            ))}
+          </ul>
+        </div>
+      )
+    case 'order':
+    case 'contact':
+      return (
+        <>
+          <ContactLines c={contact} />
+          {b.blockType === 'order' && <Buttons actions={[{ label: 'Pregătiți o listă de produse', href: '/comenzi' }]} />}
+        </>
+      )
+    case 'request':
+      return <RequestList email={contact.email} />
+  }
 }
 
-export const RenderBlocks: React.FC<{
-  blocks: Page['layout'][0][]
-}> = (props) => {
-  const { blocks } = props
-
-  const hasBlocks = blocks && Array.isArray(blocks) && blocks.length > 0
-
-  if (hasBlocks) {
-    return (
-      <Fragment>
-        {blocks.map((block, index) => {
-          const { blockType } = block
-
-          if (blockType && blockType in blockComponents) {
-            const Block = blockComponents[blockType]
-
-            if (Block) {
-              // Special handling for FormBlock to include map component
-              if (blockType === 'formBlock') {
-                return (
-                  <div className="my-16" key={index}>
-                    {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                    <FormBlock {...block} disableInnerContainer mapComponent={ContactMap} />
-                  </div>
-                )
-              }
-
-              return (
-                <div className="my-16" key={index}>
-                  {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                  <Block {...block} disableInnerContainer />
-                </div>
-              )
-            }
-          }
-          return null
-        })}
-      </Fragment>
-    )
-  }
-
-  return null
+export async function RenderBlocks({ blocks }: { blocks: Block[] }) {
+  const contact = await getGlobal<Contact>('contact')
+  return (
+    <>
+      {blocks.map((b, i) => (
+        <section className={`block block-${b.blockType}`} data-tone={b.tone} id={b.blockType === 'request' ? 'lista' : undefined} key={i}>
+          <div className="wrap">
+            {b.title && <h2>{joined(b.title)}</h2>}
+            <Body block={b} contact={contact} />
+          </div>
+        </section>
+      ))}
+    </>
+  )
 }
