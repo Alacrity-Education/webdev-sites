@@ -1,0 +1,56 @@
+{
+  "id": 2,
+  "slug": "curs-valutar",
+  "title": "Curs valutar",
+  "_status": "published",
+  "hero": {
+    "title": "Curs valutar",
+    "lead": "Cursurile fluctuează în funcție de cotațiile valutare online. Sună pentru cursul de azi.",
+    "actions": [
+      {
+        "label": "Sună: 0728 172 555",
+        "href": "tel:0728 172 555"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "rates",
+      "text": [
+        "Curs în lei, valabil pentru sume mai mari de 500 de euro sau echivalentul, în limita disponibilității."
+      ],
+      "after": "Curs valutar negociabil!",
+      "actions": [
+        {
+          "label": "Cursul la zi și istoricul",
+          "href": "https://www.tresor-exchange.ro/exchange/curs-valutar/"
+        }
+      ]
+    },
+    {
+      "blockType": "list",
+      "tone": "pale",
+      "title": "Alte valute",
+      "text": [
+        "Pentru valutele de mai jos, sună ca să afli cursul și dacă sunt disponibile."
+      ],
+      "columns": true,
+      "items": [
+        "Dolar canadian (CAD)",
+        "Coroană daneză (DKK)",
+        "Coroană norvegiană (NOK)",
+        "Coroană suedeză (SEK)",
+        "Coroană cehă (CZK)",
+        "Dolar australian (AUD)",
+        "Zlot polonez (PLN)"
+      ]
+    },
+    {
+      "blockType": "counters",
+      "title": "Unde schimbi"
+    }
+  ],
+  "meta": {
+    "description": "Cursul Tresor Exchange din Arad pentru euro, dolar, liră sterlină, franc elvețian și forint, cu data ultimei actualizări și telefoanele punctelor de lucru."
+  }
+}
