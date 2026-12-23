@@ -108,7 +108,6 @@ export default function Page() {
               </li>
             ))}
           </ul>
-          <p className="source">Fotografii de pe site-ul firmei.</p>
         </div>
       </section>
 

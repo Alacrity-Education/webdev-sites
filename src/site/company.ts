@@ -1,6 +1,5 @@
 /** Facts from https://www.mirfo.ro/, 22 December 2026. */
 export const official = 'https://www.mirfo.ro/'
-export const readOn = '22 decembrie 2026'
 export const company = {
   name: 'Mirfo S.R.L.',
   tagline: 'Utilaje de balastieră și carieră',

@@ -1,5 +1,5 @@
 import React from 'react'
-import { company, readOn } from '@/site/company'
+import { company } from '@/site/company'
 import { photos, type PhotoId } from '@/site/photos'
 
 export const Tel = ({ className, children }: { className?: string; children?: React.ReactNode }) => (
@@ -35,9 +35,7 @@ export const MapLink = () => (
 )
 
 export const ContactNote = () => (
-  <p className="source">
-    Sursa: site-ul firmei, {readOn}. Sunați înainte să veniți.
-  </p>
+  <p className="source">Sunați înainte să veniți.</p>
 )
 
 export const Photo = ({ id, first, size = [600, 400] }: { id: PhotoId; first?: boolean; size?: [number, number] }) => (
