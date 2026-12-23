@@ -25,7 +25,7 @@ Source: https://crisserv.ro/ (read on 23 December 2026). Romanian only.
 - No photos. `robots.txt` keeps `/images/` closed to robots, so no file from there was opened or linked; the name is set as text.
 - Product lists as data in `content/products/`, all 109 printing and 118 stationery items. They are grouped by use, and abbreviations are written out where the meaning is certain.
 - The lists can be ticked; the choice opens as an e-mail or is copied. Nothing is sent from the page.
-- The ISCIR authorisations have their year in the heading and a request to ask for the current ones.
+- The ISCIR authorisations have their year in the heading and a request to ask for the current ones; so has `/rsvti`. Courses and the school in Târnava are told as of 2013.
 - Code skeleton from `site/agrimex`; menu from `parts/`.
 
 ## Open placeholders
