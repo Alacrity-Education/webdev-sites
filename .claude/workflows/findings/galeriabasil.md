@@ -26,12 +26,12 @@ The original is one column, always open, in this order. The labels and the order
 - Events: dates of those without a year, upcoming events. News: date and details of the team building offer.
 - Contact: opening hours, legal name and registration, social pages.
 
-## Differences between official pages
+## Questions for the gallery
 
-- Address: the Contact page gives Bd. Pache Protopopescu nr. 20, used everywhere. The page description and material from 2005 and 2008 give two older addresses. One of them (article of August 2005, poster of February 2008) is named once on the events page, so past events are not taken for the present address.
-- Ages overlap as published: 4–11 hobby, 7–15 intensive, over 15 adults.
-- Architecture is published as a course title and as two summer school courses. Admission to a university is not mentioned, so the site does not claim it.
-- The newest dated text is from 2016. Courses, summer school, camps and team building have no date, so each asks the visitor to phone first.
+- Is Bd. Pache Protopopescu nr. 20 the only address today? An earlier one is named once on the events page, with past events.
+- Ages are 4–11 hobby, 7–15 intensive, over 15 adults. Is this still right?
+- Does the architecture course prepare for admission to a university? The site does not claim it.
+- Are the courses, summer school, camps and team building offered this year, and when? Each asks the visitor to phone first.
 
 ## Choices
 
@@ -39,7 +39,7 @@ The original is one column, always open, in this order. The labels and the order
 - Three press articles are linked on the official site, not copied. The two short press quotes are the ones the gallery shows on its first page.
 - Photos are resized or cropped copies in `public/images/`. The photos of classes and camps show children: two were cropped to hands and work only (`3-pictura-pe-sevalet`, `4-arhitectura`), the rest are not used.
 - The wordmark is traced from the header picture (`public/wordmark.svg`), black on white and white on black. The gold is that of the original page panel; for text on white it is darkened to `#6f5820`.
-- "Parterul" and "Mansarda" come from the names of the photo files; the page itself has no captions.
+- "Parterul" and "Mansarda" come from the names of the photo files.
 - Motif: the gold panel hanging over the lower edge of a photo, as on the original.
 
 ## For the next site
