@@ -29,6 +29,8 @@ Order and labels are kept. Project pages: `/portofoliu/<same slug as the origina
 - Colours from the logo: red `#bf1d2e`, near-black `#221f1f`. The logo is redrawn as SVG. Motif: its four-pane window, used
   for the first screen (photo, title and red pane, with white bars between) and for the list marks.
 - Photos are resized WebP copies in `public/images/`, a selection of 4 to 9 per work.
+- The photos of `/portofoliu/reabilitare-si-extindere-casa-iasi` are cropped by a strip with the printed date.
+- The Bucium houses are dated 2017–2018, after the site photos; the menu keeps the original label.
 - Floor plans are cropped to the drawing; the areas are in one table on the page.
 - Works planned for completion in 2017 and 2018 are shown with "planificată pentru".
 - The ISO 9001 certificate is shown with its period, 2018–2021, and visitors are asked to request the current one.
@@ -47,7 +49,7 @@ Order and labels are kept. Project pages: `/portofoliu/<same slug as the origina
 ## Questions for the firm
 
 - What are the opening hours, and is Str. Decebal nr. 89, Negrești the address for customers?
-- Which houses at Bucium are available now, at what price, and which areas apply?
+- Are any of the houses at Bucium still for sale, at what price, and which areas apply?
 - Which ISO certificate and which authorisations (categories A, B, C) are in force now?
 - When were the houses at Valea Adâncă and Rediu finished?
 - Years for FabLab, the Goruni mansard, the Nicolina house, the CUG retaining wall and the metal stairs?
