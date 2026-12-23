@@ -15,15 +15,15 @@ Source: the website of the firm, www.denafel.ro (Romanian): the pages about ITP,
 
 The site names the domain of the firm as plain text.
 
-## Open placeholders
+## Questions for the firm
 
-- Opening hours and prices.
-- Vehicle classes accepted for ITP.
-- Price for wheel alignment.
-- Tachograph brands.
-- The exact point on the map for Str. Constructorului nr. 3. The map link is labelled as a search.
-- A photo of the station.
-- The list of documents for ITP, to show on `/itp#acte`.
+- Opening hours and prices?
+- Vehicle classes accepted for ITP?
+- Price for wheel alignment?
+- Tachograph brands?
+- The exact point on the map for Str. Constructorului nr. 3? The map link is labelled as a search.
+- A photo of the station?
+- The list of documents for ITP, to show on `/itp#acte`?
 
 ## Choices
 
