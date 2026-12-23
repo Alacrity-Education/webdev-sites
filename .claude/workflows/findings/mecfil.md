@@ -23,7 +23,7 @@ The button "Cere ofertă" leads to `/contact#oferta`: the company takes requests
 ## Open placeholders
 
 - Opening hours (`/contact`).
-- The certificate in force (`/certificari`).
+- The current certification (`/certificari`).
 
 ## Questions for the company
 

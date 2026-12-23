@@ -153,6 +153,7 @@ figcaption { margin-top: .625rem; font-size: .9375rem; line-height: 1.4; color: 
   .machines tbody tr:last-child { border-bottom: 1px solid var(--line); }
   .machines tbody :is(th, td), .machines tbody tr:last-child > * { padding: 0; border: 0; }
   .machines tbody th { flex: 0 0 100%; }
+  .machines tr:has(td:nth-child(2):empty) th { flex: 1 1 0; }
   .machines td:last-child { margin-left: auto; }
   .machines [data-unit]::after { content: '\a0' attr(data-unit); }
 }
