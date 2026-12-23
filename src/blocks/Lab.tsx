@@ -2,7 +2,7 @@ import React from 'react'
 import { CaseList } from '@/components/CaseList'
 import { DiplomaGrid } from '@/components/DiplomaGrid'
 import { MapFrame } from '@/components/MapFrame'
-import { A, joined, Md } from '@/components/Md'
+import { A, joined, Md, Paragraphs } from '@/components/Md'
 import { Photo } from '@/components/Photo'
 import { TeethRow } from '@/components/TeethRow'
 import { getCases, getCompany, getGlobal } from '@/data/site'
@@ -16,8 +16,8 @@ export const Times: React.FC<SectionProps & { list?: string[] }> = async ({ list
     <Section {...section}>
       {list && (
         <ol className="steps">
-          {list.map((l) => (
-            <li key={l}>
+          {list.map((l, i) => (
+            <li key={i}>
               <Md>{l}</Md>
             </li>
           ))}
@@ -64,8 +64,8 @@ export const Prices: React.FC<SectionProps & { notes: string[] }> = async ({ not
         </table>
       ))}
       <ul className="bullets">
-        {notes.map((n) => (
-          <li key={n}>
+        {notes.map((n, i) => (
+          <li key={i}>
             <Md>{n}</Md>
           </li>
         ))}
@@ -99,13 +99,23 @@ export const Makes: React.FC<{ title: string; items: string[]; photo: ShownPhoto
   </section>
 )
 
-export const Story: React.FC<SectionProps & { photo: ShownPhoto }> = ({ photo, ...section }) => (
-  <>
-    <div className="wrap">
-      <Photo className="wide-photo" eager photo={photo} />
+export const Story: React.FC<{ photo: ShownPhoto; text: string[]; missing: string; source: string }> = ({ photo, text, missing, source }) => (
+  <section className="band">
+    <div className="wrap story">
+      <Photo eager photo={photo} />
+      <div className="flow">
+        <div className="stack">
+          <Paragraphs text={text} />
+        </div>
+        <p className="placeholder">
+          <strong>De completat:</strong> {missing}
+        </p>
+        <p className="source">
+          <Md>{source}</Md>
+        </p>
+      </div>
     </div>
-    <Section {...section} />
-  </>
+  </section>
 )
 
 /** A few cases on the front page: the last photo of each. */

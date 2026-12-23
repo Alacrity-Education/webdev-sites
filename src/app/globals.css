@@ -58,7 +58,7 @@ a[href^='tel:'] { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .brand { flex: none; margin-right: auto; }
 .brand img { width: auto; height: 3.375rem; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--brand); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); font-size: 1.0625rem; }
-.sm-burger { min-width: 6.25rem; }
+.sm-burger { min-width: 6.25rem; justify-content: flex-end; }
 
 /* The upper arch, as numbered on the order sheet; the teeth of the case are red */
 .teeth { --off: #c4cfde; display: flex; gap: 3px; width: 100%; max-width: 25rem; }
@@ -78,9 +78,9 @@ a[href^='tel:'] { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .photo { display: block; min-width: 0; overflow: hidden; border-radius: var(--radius); background: var(--deep); }
 .photo img { width: 100%; }
 .photo-gone { display: grid; place-items: center; aspect-ratio: 1200 / 678; padding: 1rem; background: var(--pale); color: var(--muted); font-size: 1rem; line-height: 1.4; text-align: center; }
-.wide-photo { aspect-ratio: 855 / 399; }
-.wide-photo img { height: 100%; object-fit: cover; }
-@media (min-width: 48rem) { .wide-photo { max-height: 27rem; aspect-ratio: 5 / 2; } }
+.story { display: grid; gap: 1.75rem 4rem; align-items: start; }
+.story > * { min-width: 0; }
+@media (min-width: 62rem) { .story { grid-template-columns: minmax(0, 46rem) minmax(0, 1fr); } .story > .photo { order: 1; margin-top: .5rem; } }
 figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; }
 
 /* First screen: one case, in front of black */
@@ -212,5 +212,6 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; }
 @media (min-width: 44rem) { .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 62rem) { .footer-top { grid-template-columns: 14rem minmax(0, 1fr) 17rem; } }
 
+@media (max-width: 22.5rem) { .teeth { gap: 2px; } .teeth b { font-size: .8125rem; } }
 @media (max-width: 30rem) { :root { --header: 4.5rem; } .brand img { height: 2.875rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
