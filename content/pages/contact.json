@@ -1,107 +1,64 @@
 {
-  "id": 21,
+  "id": 16,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
-  "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+  "meta": {
+    "description": "Contact GeoConstruct: str. Avram Iancu (E60) nr. 266, Florești, județul Cluj, telefon 0264 266 265, office@geoconstruct.ro."
   },
+  "hero": {
+    "title": "Contact",
+    "lead": "Sunați înainte de a veni: programul de mai jos este cel de pe site-ul firmei, unde nu are dată.",
+    "actions": [
+      {
+        "label": "Sunați: 0264 266 265",
+        "href": "tel:+40264266265"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@geoconstruct.ro"
+      }
+    ]
+  },
+  "noContactBand": true,
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon și fax",
+          "value": "[0264 266 265](tel:+40264266265)"
+        },
+        {
+          "label": "Mobil",
+          "value": "[0745 431 606](tel:+40745431606)\n[0752 196 925](tel:+40752196925)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@geoconstruct.ro](mailto:office@geoconstruct.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Avram Iancu (E60) nr. 266, Florești, județul Cluj\n[Harta publicată de firmă](https://www.google.com/maps/d/viewer?mid=1yJVkSJMeK6Mbs7vYYFwqRLclbAddkrC1)"
+        },
+        {
+          "label": "Program",
+          "value": "Luni–vineri, 8:30–16:30"
+        },
+        {
+          "label": "Firma",
+          "value": "S.C. GEO CONSTRUCT S.R.L."
+        },
+        {
+          "label": "Facebook",
+          "value": "[GeoConstruct Lindab](https://www.facebook.com/pages/GeoConstruct-Lindab/235766416542996)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "date de confirmat",
+      "text": "Codul fiscal și numărul de la Registrul Comerțului nu sunt pe site-ul firmei. Catalogul din 2013 mai arată un punct de lucru în Cluj-Napoca, str. Kelemen Lajos nr. 2, care nu apare pe pagina de contact."
+    }
+  ]
 }
