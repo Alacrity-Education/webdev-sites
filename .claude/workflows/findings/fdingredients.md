@@ -39,6 +39,8 @@ Left out: the promotion of July 2013 (ended).
 
 ## For the next site
 
+- Pages in American spelling: let the search accept "flavour" and "colour" as well.
+- After adding diacritics by script, list every word that occurs both with and without them, and read each in context.
 - A catalogue with repeated blocks: parse the original HTML once into typed pieces (heading, list, label and text), then check it
   word by word against the source with the diacritics removed.
 - Diacritics for a long text: list its distinct words (about 1300 here), write the corrected ones once, and treat the words that

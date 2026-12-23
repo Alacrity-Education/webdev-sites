@@ -12,6 +12,8 @@ const plain = (s: string) =>
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
+    // The English pages are in American spelling; "flavour" and "colouring" must find them too.
+    .replace(/\b(flav|col)our/g, '$1or')
 // The last vowels go, so "enzima" also finds "enzime" and "colorant" finds "coloranți".
 const stem = (w: string) => (w.length > 4 ? w.replace(/[aeiu]+$/, '') : w)
 
