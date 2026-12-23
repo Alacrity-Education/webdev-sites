@@ -44,7 +44,7 @@ Source: https://www.romservice.ro/ (Romanian, read on 23 December 2026).
 
 ## Notes for the next site
 
-- The logo was a 401 px JPG. Its letters are close to Libre Franklin Black Italic, so each letter was fitted from the font to the traced outline and the arc redrawn as curves: sharper than a trace.
+- The logo is redrawn: its letters are close to Libre Franklin Black Italic, so each letter was fitted from the font to the traced outline and the arc redrawn as curves: sharper than a trace.
 - The first screen is a drawing (`public/pistol.svg`): a spray gun whose paint is the arc of the logo. It stands on the lower edge, cropped from the left on phones.
 - `src/data/catalog.ts` and `src/components/CatalogPage.tsx` build all catalogue pages from one JSON file. `src/app/cautare.json/route.ts` exports the search list as a static file, loaded only on the search page.
 - `SiteMenu.tsx` got an optional `href` for a heading inside a panel, for groups with a page of their own.
