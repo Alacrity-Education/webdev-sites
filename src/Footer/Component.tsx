@@ -33,7 +33,7 @@ export async function Footer() {
             {c.address.map((l) => (
               <p key={l}>{joined(l)}</p>
             ))}
-            <p>{c.hours}</p>
+            <p>{c.hours} (sunați înainte)</p>
             <p className="footer-direct">
               <a href={c.phone.href}>{c.phone.label}</a>
               {', '}

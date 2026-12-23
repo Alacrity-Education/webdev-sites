@@ -42,6 +42,7 @@ Source: https://oneplast.ro/ and https://calculator.oneplast.ro/, read on 23 Dec
 - All figures of the systems are in `content/globals/systems.json`: cards, comparison and product pages read the same values.
 - What class A and class B mean comes from the two profile certificates.
 - Certificates are shown with their dates, as documents of the profile maker, with a request to ask for the current ones.
+- One 6 Plus leads to the phone and the offer request: the calculator lists Klass 400 and Klass 600.
 - "Largest producer" claims are left out.
 - The official address in the footer is plain text, as asked in the brief.
 

@@ -52,7 +52,7 @@ export type Page = {
   title: string
   hero: Hero
   layout: Block[]
-  /** Ends with the short invitation to use the calculator or call. */
-  ask?: boolean
+  /** Ends with the short invitation to use the calculator or call; "phone" for a system the calculator does not offer. */
+  ask?: boolean | 'phone'
   meta: { title?: string; description: string }
 }
