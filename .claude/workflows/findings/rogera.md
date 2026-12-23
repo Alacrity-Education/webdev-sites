@@ -1,6 +1,6 @@
 # rogera
 
-Redesign prototype for S.C. ROGERA S.R.L., Chișoda, Timiș county: vegetation clearance, sanitation, pest control and a
+Prototype for S.C. ROGERA S.R.L., Chișoda, Timiș county: vegetation clearance, sanitation, pest control and a
 sheep farm. Source: http://www.rogera.ro/ (read on 23 December 2026).
 
 ## Original menu and where each item went
@@ -18,28 +18,21 @@ sheep farm. Source: http://www.rogera.ro/ (read on 23 December 2026).
 
 - The order of the menu is taken from the HTML (Contact comes first there and Prima pagina last) and read as floated
   right. It was not checked in a browser.
-- The original translates only the farm page and the contact labels into English and French, so each language here is one
-  page: farm, a short list of services, contact. Italian has only translated labels and was left out, as was the empty
-  "Noutati / Evenimente" page, which the menu does not list.
+- English and French are one page each: farm, a short list of services, contact. Italian and "Noutati / Evenimente" are not carried over.
 
-## Open placeholders
+## Pictures
 
-- Photos of the farm and of the work, and the logo: they are in folders that robots.txt closes to all robots, so they were
-  not opened. The drawings are ours; pages link to the company's galleries. The name in the header is plain text over
-  three stripes in the colours of the company's site icon.
-- Opening hours, mobile number, tax code and Trade Register number.
-- Prices, area served for new clients, current certificates with their dates.
-- What sanitation covers; the farm's current offer (breeds, weights, quantities, terms).
+- Photos of the farm and of the work, and the logo, are in folders that robots.txt closes to all robots, so they were not opened. The drawings are ours; pages link to the company's galleries. The name in the header is plain text over three stripes in the colours of the company's site icon.
 
-## Facts settled between pages
+## Sources used
 
-- Leased land: 300 ha and 315 ha on the same page. Both are shown; the table uses 315 ha, which has a breakdown.
-- Phase 2 daily gain: the Romanian and French texts have no unit, the English one says grams.
-- 22 m² for 40 head is published as 0.57 m² per head. Shown as the company's figure.
-- Founding year, founder, series per year, sectors, machinery, and export years appear only on the English and French versions.
-- Transport licence: "AAR" in English, "ARR" with an explanation in French. ARR is used.
+- Leased land: both figures are shown; the table uses 315 ha, which has a breakdown.
+- Phase 2 daily gain: in grams, as on the English page.
+- Space per head in the shed: shown as the company's figure.
+- Founding year, founder, series per year, sectors, machinery and export years: the English and French versions.
+- Transport licence: ARR.
 - Brand names are written as their makers write them: Swingfog, CLAAS.
-- No page is dated and 2007 is the newest year in the text, so the pages carry the year and ask visitors to phone first.
+- The pages carry the year of the figures and ask visitors to phone first.
 
 ## Notes for the next site
 
@@ -54,6 +47,10 @@ sheep farm. Source: http://www.rogera.ro/ (read on 23 December 2026).
 ## Questions for the company
 
 - How much land is leased for feed: 315 ha (used here) or 300 ha?
-- Are the farm figures and clients current? The newest year in the source text is 2007.
-- Which certificates and permits are in force?
-- Services, permits and clients are dated 2009 (footer year of the source pages); the farm figures are dated around 2007. Which are current?
+- Which farm figures and clients are current?
+- Which certificates and permits are in force, with their dates?
+- Which services should the site show, and what does sanitation cover?
+- What are the opening hours, mobile number, tax code and Trade Register number?
+- What are the prices and the area served for new clients?
+- What does the farm offer now (breeds, weights, quantities, terms)?
+- What is the space per head in the sheep shed?
