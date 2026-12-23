@@ -17,7 +17,7 @@
     {
       "blockType": "rates",
       "title": "Tarife pe kilometru",
-      "source": "Copiate de pe [pagina de transport a firmei]({{official.transport}}), actualizată în august 2022 și citită la {{checked}}."
+      "source": "Tarife din august 2022. Sunați pentru prețul de azi."
     },
     {
       "blockType": "facts",
@@ -25,7 +25,7 @@
       "tone": "pale",
       "title": "De întrebat când sunați",
       "text": [
-        "Pagina firmei dă doar tariful pe kilometru. Restul costului se află la telefon."
+        "Tariful este pe kilometru. Restul costului se află la telefon."
       ],
       "items": [
         {
@@ -42,7 +42,7 @@
         },
         {
           "label": "Programul",
-          "text": "Dacă transportul se poate face la ora de care aveți nevoie. Orele publicate în 2022 pentru telefoane sunt {{hours}}."
+          "text": "Dacă transportul se poate face la ora de care aveți nevoie. La telefon se răspunde {{hours}} (program din 2022)."
         }
       ],
       "missing": "condițiile de tarifare și programul dispeceratului."
@@ -57,15 +57,14 @@
       "text": [
         "Din 2010, divizia de transport dializă duce pacienții dializați și materialele necesare pentru dializa peritoneală, pe uscat și pe apă, în mai multe județe ale țării."
       ],
-      "missing": "lista județelor, condițiile și modul de decontare.",
-      "source": "Din pagina [Despre noi]({{official.about}}) a firmei."
+      "missing": "lista județelor, condițiile și modul de decontare."
     },
     {
       "blockType": "text",
       "id": "naval",
       "title": "Transport naval",
       "text": [
-        "Firma anunță transport sanitar neasistat și pe apă. În antetul din 2022 al site-ului ei se vede, într-o fotografie mică, o ambarcațiune cu echipaj. Pentru trasee, porturi și preț, sunați la [{{contact.dispatch}}](tel:{{contact.dispatch}})."
+        "Facem transport sanitar neasistat și pe apă. Pentru trasee, porturi și preț, sunați la [{{contact.dispatch}}](tel:{{contact.dispatch}})."
       ],
       "missing": "datele ambarcațiunii, zona, tariful și o fotografie mai mare."
     },
@@ -74,7 +73,7 @@
       "tone": "pale",
       "title": "Ambulanțe și mașini ale firmei",
       "text": [
-        "Fotografii publicate de firmă, cele mai multe din 2014 și 2015. Mașinile de azi pot fi altele, iar numerele de telefon scrise pe ele pot fi vechi: sunați la [{{contact.dispatch}}](tel:{{contact.dispatch}})."
+        "Fotografii mai vechi, cele mai multe din 2014 și 2015. Sunați la [{{contact.dispatch}}](tel:{{contact.dispatch}})."
       ],
       "items": [
         {

@@ -9,10 +9,10 @@ import { Section } from './Section'
 
 /** Everything the contact page and the 2022 banner of the official site publish. The two main numbers are in the band above. */
 export const Contact = async () => {
-  const [{ contact, address, official, checked, company, map, hours }, photo] = await Promise.all([getFirm(), data.findByID({ collection: 'media', id: 2 })])
+  const [{ contact, address, official, company, map, hours }, photo] = await Promise.all([getFirm(), data.findByID({ collection: 'media', id: 2 })])
   return (
     <>
-      <Section missing="programul dispeceratului în afara orelor publicate și datele firmei (CUI, registrul comerțului).">
+      <Section missing="programul dispeceratului în afara acestor ore și datele firmei (CUI, registrul comerțului).">
         <div className="contact">
           <dl className="facts">
             <div>
@@ -32,24 +32,24 @@ export const Contact = async () => {
                 <br />
                 <a href={`mailto:${contact.email2}`}>{contact.email2}</a>
                 <p className="note">
-                  Antetul site-ului mai dă <a href={`mailto:${contact.tulcea}`}>{contact.tulcea}</a> și <a href={`mailto:${contact.alexandria}`}>{contact.alexandria}</a>, fără o adresă poștală în aceste orașe.
+                  Tulcea și Alexandria: <a href={`mailto:${contact.tulcea}`}>{contact.tulcea}</a> și <a href={`mailto:${contact.alexandria}`}>{contact.alexandria}</a>.
                 </p>
               </dd>
             </div>
             <div>
               <dt>Program</dt>
-              <dd>Pagina de contact a firmei dă aceste ore pentru telefoane: {joined(hours)}. Pagina este actualizată în august 2022 și nu spune dacă dispeceratul răspunde și în afara lor.</dd>
+              <dd>Telefoane: {joined(hours)} (program din august 2022).</dd>
             </div>
             <div>
               <dt>Alt număr</dt>
               <dd>
-                <a href={tel(contact.sign)}>{contact.sign}</a>, scris pe panoul sediului și pe ambulanțe în fotografiile din 2022. Nu apare pe pagina de contact.
+                <a href={tel(contact.sign)}>{contact.sign}</a>
               </dd>
             </div>
             <div>
               <dt>Mesaj scris</dt>
               <dd>
-                <A href={official.contact}>Formularul de pe site-ul firmei</A>
+                <A href={official.contact}>Formularul de pe multiactive.ro</A>
               </dd>
             </div>
             <div>
@@ -64,9 +64,7 @@ export const Contact = async () => {
             <figcaption>{(photo as Media).caption}</figcaption>
           </figure>
         </div>
-        <p className="source">
-          Date de pe <A href={official.contact}>pagina de contact</A> și din antetul site-ului firmei, citite la {checked}.
-        </p>
+        
       </Section>
     </>
   )

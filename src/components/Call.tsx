@@ -33,7 +33,7 @@ export const CallPanel = async () => {
       <p className="call-more">
         Telefon: <a href={tel(contact.phone)}>{contact.phone}</a>
         <br />
-        Ore pentru telefoane, publicate în 2022: <span className="line-sm">{hours}</span>
+        Program la telefon, din 2022: <span className="line-sm">{hours}</span>
       </p>
       <p className="call-112">
         Pentru asistență publică de urgență, sunați <a href="tel:112">112</a>.
