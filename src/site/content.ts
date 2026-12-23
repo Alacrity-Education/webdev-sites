@@ -52,7 +52,7 @@ const fondPage = (f: Fond, all: Fond[]): PageDoc => {
           row('Neproductivă cinegetic', f.unproductive),
           ['Total', ha(f.total), '100%'],
         ],
-        note: 'Sursa: fișa fondului de pe site-ul oficial. Procentele sunt rotunjite.',
+        note: 'Procentele sunt rotunjite.',
       },
       {
         blockType: 'links',
