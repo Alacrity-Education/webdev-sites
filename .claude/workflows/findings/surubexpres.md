@@ -1,6 +1,6 @@
 # surubexpres
 
-Source: https://surub-expres.ro/ (read on 23 December 2026). Very small site in Romanian, 5 pages.
+Source: https://surub-expres.ro/ (read on 23 December 2026). Site in Romanian, 5 pages.
 
 ## Original menu and where each item went
 
@@ -8,7 +8,7 @@ Source: https://surub-expres.ro/ (read on 23 December 2026). Very small site in 
 | --- | --- |
 | ACASA | Acasă `/`: partners, the three product groups of the banner, about, contact |
 | PREZENTARE | Prezentare `/prezentare` |
-| SERVICII, PROIECTE | One menu item to a section, `/prezentare#servicii-si-proiecte`: the company has not published their content yet |
+| SERVICII, PROIECTE | One menu item to a section, `/prezentare#servicii-si-proiecte`; the company will supply the content |
 | CONTACT (with a message form) | Contact `/contact`; the form is replaced by a message with the same fields (the sender's address comes from the e-mail program) that opens in the visitor's e-mail program |
 | "CERTIFICARI" on the home page | Section "Certificare" on `/prezentare`, with both dates |
 | "MAGAZIN ONLINE" box | Placeholder on `/produse`: the address is to be confirmed |
@@ -19,9 +19,9 @@ The original menu has no groups, so there are no dropdowns.
 ## Content choices
 
 - The three groups (Elemente de asamblare, Discuri, Scule) are the labels of the original banner.
-- The text names Bossard, PreciTool, Unior and Granit Abrasive; the row of logos has Elektrozubehör and no Unior. All five are shown, Unior in plain type, and `/produse` says which stand where.
-- No partner is tied to a product group: the site does not say who makes what.
-- The registered office is only in the certificate issued on 20.10.2014. It is shown with that source everywhere.
+- Five partners are shown: Bossard, PreciTool, Granit Abrasive and Elektrozubehör with their logos, Unior in plain type.
+- Partners are listed on their own, not under a product group.
+- The address comes from the certificate of 20.10.2014 and is shown with that year and a request to phone first.
 - Photos: three crops of the company's own banner and tool picture, with the grey background removed. The logo strip is linked and shown in parts.
 - The logo is redrawn as SVG strokes. The screw on the home page is our own drawing after the one in the logo.
 
@@ -42,5 +42,8 @@ The original menu has no groups, so there are no dropdowns.
 
 ## Questions for the company
 
-- Is Sacoșu Turcesc nr. 68 (from the certificate of 20 October 2014) still the registered office?
-- Which partners are current? The text names four; Elektrozubehör appears with its logo only.
+- Is Sacoșu Turcesc nr. 68 the registered office?
+- Which partners should the list show, and which products come from each?
+- What should the page say about services and projects?
+- Which certificate is in force: number, validity?
+- What is the address of the online shop?
