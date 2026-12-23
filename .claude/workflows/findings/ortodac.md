@@ -1,7 +1,6 @@
 # ortodac
 
 Source: https://ortodac.ro/ (robots.txt allows everything; no terms page and no reuse notice). Read on 22 December 2026.
-No page of the source has a date.
 
 ## Original menu and where each item went
 
@@ -20,12 +19,17 @@ No page of the source has a date.
 ## Open placeholders
 
 - Opening hours for Satu Mare and Halmeu.
-- Price of the women's models. The men's price (500,00 €, with tax) is undated and shown with a request to phone.
+- Price of the women's models. The men's price (500,00 €, with tax) is shown with a request to phone.
 - Delivery time, delivery cost, delivery outside Romania.
 - Length of the warranty and the warranty form.
 - Explanation in words of the six measurements.
 - Own photos of F0012 and B0010.
-- Nothing is published about the company's history, team or workshop, so there is no "about" page.
+- Text about the company's history, team and workshop, for an "about" page.
+
+## Questions for the firm
+
+- Is 500,00 € still the price of every men's model?
+- Which rule applies today to signing and stamping invoices, and which payment documents does a customer receive?
 
 ## Images
 

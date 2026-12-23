@@ -41,7 +41,7 @@ export const Contact = async ({ todo }: { todo: string }) => {
             </div>
           </dl>
           <p>
-            Dacă preferați un formular de mesaj, îl găsiți pe <A href={c.source}>pagina oficială de contact</A>.
+            Dacă preferați un formular de mesaj, îl găsiți pe <A href={c.source}>pagina de contact de pe ortodac.ro</A>.
           </p>
         </div>
         <div className="stack">
