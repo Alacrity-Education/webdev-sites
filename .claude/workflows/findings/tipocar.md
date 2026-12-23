@@ -21,7 +21,8 @@ The lists on the pages are read from `content/globals/header.json`, so they cann
 - Opening hours.
 - Prices and execution times (the company gives them by offer).
 - CUI and trade register number.
-- Photos for brochures, magazines, letterheads, invitations and files.
+- Photos for brochures, magazines, letterheads, invitations, files and graduation leaflets, without names of pupils or classes.
+- A photograph of printed books without personal names, for the front page.
 
 ## Facts and dates
 
@@ -35,8 +36,8 @@ The lists on the pages are read from `content/globals/header.json`, so they cann
 
 ## For the next site
 
-- Smaller copies of the large photos are in git. Some are cropped, to leave out names and phone numbers of private persons on printed samples.
-- Look at printed samples at the largest size that is served: a graduation leaflet listed a whole school class by name, so only the covers are shown.
+- Smaller copies of the large photos are in git. Printed samples are cropped or covered so that no personal name and no child in a photograph appears.
+- Look at printed samples at the largest size that is served: graduation leaflets, book covers, posters and business cards carry names, so choose the ones without.
 - The brochures picture shows brands of other companies, so it is not used.
 - A logo with several touching colours is quicker to draw by hand over a 12-times enlargement than to trace.
 - The photo on the first screen has a pure white background, so it stands on the coloured band without a frame.
