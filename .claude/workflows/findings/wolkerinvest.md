@@ -20,7 +20,7 @@ The original menu is flat.
 
 - Which house types are offered now, how many are available, and at what stage are they?
 - From which date is the starting price of 130.000 euro, and what does it include?
-- Does the usable area of 155 m² include the terraces?
+- What does the usable area of 155 m² include?
 - How large is the plot of each house, and which finishes and utilities are included?
 - Does the company also offer estate agency services (sale, purchase, rental), and where?
 - Which hours apply now for calls and visits?
@@ -28,7 +28,7 @@ The original menu is flat.
 
 ## Choices
 
-- The price stands with a request to call for the current one, on the home page too.
+- The price is marked as published by the company, with a request to call for the current one, on the home page too.
 - Room areas and heights come from the company's two floor plans, both linked under the tables.
 - "CT" on the plan is written "Cameră tehnică (CT)".
 - Photo dates are those of the files; where only the month of publication is known, the text says "publicate în".

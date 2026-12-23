@@ -24,7 +24,7 @@ export async function Footer() {
               {c.email}
             </a>
             <address>
-              Șantier: {tight(c.street)},
+              Adresa proiectului: {tight(c.street)},
               <br />
               {c.city}
             </address>

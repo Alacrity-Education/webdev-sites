@@ -143,7 +143,7 @@ const Ask = async ({ title, text }: { title: string; text: string }) => {
           <p>
             <a href={`mailto:${c.email}`}>{c.email}</a>
             <br />
-            Șantier: {tight(c.street)}, {c.city}
+            Adresa proiectului: {tight(c.street)}, {c.city}
           </p>
         </div>
       </div>
@@ -162,7 +162,7 @@ const Contact = async () => {
             <a className="phone big" href={tel(c.phone)}>
               {tight(c.phone)}
             </a>
-            {c.hours}. Sună înainte de a veni pe șantier.
+            {c.hours}. Sună înainte de a veni.
           </dd>
         </div>
         <div>
@@ -180,7 +180,7 @@ const Contact = async () => {
           </dd>
         </div>
         <div>
-          <dt>Adresa șantierului</dt>
+          <dt>Adresa proiectului</dt>
           <dd>
             {tight(c.street)}, {c.city}
             <br />
