@@ -17,11 +17,7 @@ export default function Page() {
         <div className="prose">
           <p>Confirmați prețul la <Tel /> înainte de a trimite.</p>
           <p>Pentru clienții cu contract, indexul de combustibil este afișat în contul de client.</p>
-          <p>Coletele mai lungi de 2 m se tarifează suplimentar cu 15 kg pentru fiecare metru liniar.</p>
-          <p>
-            Condițiile generale din 2024 limitează coletele la <span className="nowrap">50 × 70 × 120 cm</span> și{' '}
-            <span className="nowrap">31,5 kg</span>. Pentru orice depășește aceste limite, sunați înainte.
-          </p>
+          <p>Coletele mai lungi de 2 m se tarifează suplimentar cu 15 kg pentru fiecare metru liniar.</p>          <p>Pentru colete peste <span className="nowrap">50 × 70 × 120 cm</span> sau <span className="nowrap">31,5 kg</span>, sunați înainte de a trimite.</p>
         </div>
       </section>
       <section className="tint">
@@ -32,7 +28,7 @@ export default function Page() {
             <p className="formula">lungime × lățime × înălțime{' '}<span className="nowrap">: 6000</span></p>
           </div>
           <div className="prose">
-            <h3>Exemplu calculat de noi</h3>
+            <h3>Exemplu de calcul</h3>
             <p>Un colet de <span className="nowrap">40 × 30 × 30 cm</span> cântărește 4 kg.</p>
             <dl className="lines">
               <div><dt>Volumetric</dt><dd>36.000 : 6000 = 6 kg</dd></div>

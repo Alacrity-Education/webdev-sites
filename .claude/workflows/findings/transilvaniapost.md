@@ -46,6 +46,7 @@ The original menu is one flat column of six items, without groups. Same labels a
 
 ## Questions for the company
 
+- Which parcels over 50 × 70 × 120 cm or 31.5 kg are accepted, and at what price?
 - Which delivery times apply: Prima Oră, 24 and 48, or Express 12, 24 and 36 of the general terms of 30 October 2024?
 - Is București served? The terms include it, the map does not.
 - What is the schedule on 1, 6 and 7 January 2027?

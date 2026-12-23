@@ -33,7 +33,7 @@ export default function Page() {
             <div><dt>Colete</dt><dd>cel mult 50 × 70 × 120 cm</dd></div>
             <div><dt>Greutate</dt><dd>cel mult 31,5 kg</dd></div>
           </dl>
-          <p>Pagina de tarife are un preț și pentru colete mai lungi de 2 m. Dacă depășiți limitele de mai sus, sunați înainte la <Tel />.</p>
+          <p>Pentru colete peste <span className="nowrap">50 × 70 × 120 cm</span> sau <span className="nowrap">31,5 kg</span>, sunați înainte de a trimite la <Tel />.</p>
         </Row>
         <Row title="Ce nu se poate trimite">
           <p>Bunuri al căror transport este interzis de lege, de exemplu substanțe explozive, toxice, inflamabile sau psihotrope, droguri, arme ori părți ale lor, muniții.</p>

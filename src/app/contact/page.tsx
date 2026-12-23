@@ -20,7 +20,7 @@ export default function Page() {
       </Head>
       <section className="wrap section">
         <Branches level={2} />
-        <Gap>Ora până la care se poate comanda o ridicare în aceeași zi; dacă se lucrează sâmbăta; adresa din Sibiu, oraș pentru care firma anunță angajări.</Gap>
+        <Gap>Ora până la care se poate comanda o ridicare în aceeași zi; dacă se lucrează sâmbăta; adresa din Sibiu.</Gap>
       </section>
       <div className="tint"><HolidaySchedule /></div>
       <section className="wrap section two">
