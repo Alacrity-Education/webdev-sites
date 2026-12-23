@@ -19,6 +19,12 @@ const range = (lang: Lang, g: Group, key: 'kg' | 'm3') => {
   const [lo, hi] = [all[0], all.at(-1)!]
   return lo === hi ? num(lang, lo) : `${num(lang, lo)}${DASH}${num(lang, hi)}`
 }
+/** "7,20–9,70", or nothing if all vehicles of the group have the same load space. */
+const lengths = (lang: Lang, g: Group) => {
+  const all = g.vehicles.map((x) => x.l[0]).sort((a, b) => a - b)
+  const [lo, hi] = [all[0], all.at(-1)!]
+  return lo === hi ? undefined : `${metres(lang, lo)}${DASH}${metres(lang, hi)}`
+}
 const dims = (lang: Lang, x: Vehicle) => {
   const l = x.l.map((n) => metres(lang, n)).join(' + ')
   return `${x.l.length > 1 ? `(${l})` : l} × ${metres(lang, x.w)} × ${metres(lang, x.h)} m`
@@ -63,7 +69,7 @@ function Home({ lang }: P) {
                   <span><b>{range(lang, g, 'kg')}</b> kg</span>
                   <span><b>{range(lang, g, 'm3')}</b> m³</span>
                 </span>
-                <Truck group={g} lang={lang} />
+                <Truck group={g} lang={lang} lengths={lengths(lang, g)} />
               </a>
             </li>
           ))}

@@ -105,7 +105,7 @@ export const en: Text = {
   },
   team: {
     title: 'Team',
-    lead: 'The people in the office who organise the transports. You can reach them on the company’s numbers.',
+    lead: 'The people in the office who organise the transports. The list is from 2024; you can reach them on the company’s numbers.',
     people: [
       ['Kiss Zsigmond Csaba', 'managing director'],
       ['ing. Kiss Kálmán', 'transport coordinator'],

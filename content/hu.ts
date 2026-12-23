@@ -106,7 +106,7 @@ export const hu: Text = {
   },
   team: {
     title: 'Csapat',
-    lead: 'Az irodában ők szervezik a fuvarokat. A cég telefonszámain érhetők el.',
+    lead: 'Az irodában ők szervezik a fuvarokat. A lista 2024-es; a cég telefonszámain érhetők el.',
     people: [
       ['Kiss Zsigmond Csaba', 'ügyvezető igazgató'],
       ['ing. Kiss Kálmán', 'szállításvezető'],

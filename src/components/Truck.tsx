@@ -19,7 +19,8 @@ const Box = ({ x, l, top, bottom, label }: { x: number; l: number; top: number; 
   </g>
 )
 
-export function Truck({ group, lang }: { group: Group; lang: Lang }) {
+/** `lengths`: the shortest and the longest load space of the group, where the drawing stands for all its vehicles. */
+export function Truck({ group, lang, lengths }: { group: Group; lang: Lang; lengths?: string }) {
   const v = drawnVehicle(group)
   const { shape } = group
   const cabTop = shape === 'semi' || shape === 'tandem' ? 3.75 : shape === 'truck' ? 2.95 : 2.45
@@ -40,7 +41,7 @@ export function Truck({ group, lang }: { group: Group; lang: Lang }) {
     : shape === 'tandem' ? [1.2, end - 1.5]
     : [1.2, end - 2.1]
   return (
-    <svg className="truck" viewBox={`0 0 ${WIDTH} ${height.toFixed(2)}`} role="img" aria-label={T[lang].drawing(T[lang].groups[group.id].name, v.l.map((n) => metres(lang, n)).join(' + '))}>
+    <svg className="truck" viewBox={`0 0 ${WIDTH} ${height.toFixed(2)}`} role="img" aria-label={T[lang].drawing(T[lang].groups[group.id].name, lengths ?? v.l.map((n) => metres(lang, n)).join(' + '))}>
       <rect x={0.3} y={bottom + 0.15} width={(shape === 'semi' ? 5.9 : end) - 0.3} height={0.22} className="t-dark" />
       <path className="t-cab" d={shape === 'van'
         ? `M0.1 ${ground - 0.35}V${ground - 1.15}L0.75 ${ground - 1.4}L1.3 ${c}H1.95V${ground - 0.35}Z`
@@ -48,7 +49,7 @@ export function Truck({ group, lang }: { group: Group; lang: Lang }) {
       <path className="t-glass" d={shape === 'van'
         ? `M0.98 ${ground - 1.45}L1.36 ${c + 0.2}H1.75V${ground - 1.45}Z`
         : `M0.62 ${ground - 1.65}L0.72 ${ground - 2.55}H1.6V${ground - 1.65}Z`} />
-      <Box x={x0} l={l} top={top} bottom={bottom} label={label(l)} />
+      <Box x={x0} l={l} top={top} bottom={bottom} label={lengths ? `${lengths} m` : label(l)} />
       {l2 && (
         <>
           <rect x={end} y={bottom + 0.15} width={0.8} height={0.14} className="t-dark" />

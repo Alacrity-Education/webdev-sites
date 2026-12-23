@@ -105,7 +105,7 @@ export const ro = {
   },
   team: {
     title: 'Echipă',
-    lead: 'Oamenii din birou care organizează transporturile. Îi găsiți la numerele firmei.',
+    lead: 'Oamenii din birou care organizează transporturile. Lista este din 2024; îi găsiți la numerele firmei.',
     people: [
       ['Kiss Zsigmond Csaba', 'administrator'],
       ['ing. Kiss Kálmán', 'coordonator transport'],

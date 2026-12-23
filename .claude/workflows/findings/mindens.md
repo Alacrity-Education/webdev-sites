@@ -1,6 +1,6 @@
 # mindens
 
-Redesign prototype for MINDEN-S S.R.L., road haulage, Odorheiu Secuiesc. Read on 23 December 2026.
+Redesign prototype for MINDEN-S S.R.L., road haulage, Odorheiu Secuiesc. 
 
 ## Sources
 
@@ -29,6 +29,8 @@ Hungarian pages are under `/hu`, English pages under `/en`. All addresses are in
 
 ## Decisions
 
+- On the home page a drawing that stands for several trucks shows the shortest and the longest load space of its group; on `/parc-auto` it shows one named truck.
+- The office team carries the year of its list, 2024.
 - The trucks are SVG side views in metres, drawn from the published load space sizes (`src/components/Truck.tsx`). Cabs and wheels are schematic. All drawings share one viewBox width, so they share one scale at every screen size.
 - The vehicle list uses the Romanian page. Vehicles are grouped here by payload.
 - Two photos are cropped and resized copies (`HR54MIN.jpg`, `HR08MON.jpg`), the logo is a smaller copy; the others are linked. Photos with another company's lettering were left out; `HR08MON.jpg` is cropped below the dealer's name on the sun visor.
