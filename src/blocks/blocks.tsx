@@ -180,7 +180,7 @@ export const Work: React.FC<
                 <tr key={first}>
                   <th scope="row">{first}</th>
                   {rest.map((v, i) => (
-                    <td key={i}>{v}</td>
+                    <td key={i}>{joined(v)}</td>
                   ))}
                 </tr>
               ))}

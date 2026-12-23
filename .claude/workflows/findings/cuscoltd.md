@@ -25,6 +25,7 @@ A bar of six items on top and two lists in the side column. Here the two lists a
 | Contact | `/contact` | `/en/contact` |
 | Announcement on the home page (EU project) | `/certificari#proiect`, linked from the home page and the footer | `/en/certifications#project` |
 | Proiectare; Elemente de caroserie si ambarcatiuni nautice | links to the official pages, under dies; only the certificates page still lists them | same |
+| Merger notice of 2016 (PDF) | not brought over: old corporate notice, not in the menu | same |
 
 ## Open placeholders
 
@@ -48,3 +49,4 @@ A bar of six items on top and two lists in the side column. Here the two lists a
 - Map labels as HTML over an SVG file stay readable on phones; `Contact` places them in percent.
 - With a language switch and a phone number in the bar, the English header needed a smaller logo between 1024 and 1160 px.
 - Lists in the side column can differ from page to page: compare them on every page, older ones can name pages that the menu dropped.
+- Text helper `joined` in `Md.tsx` keeps "ISO 9001" and numbers with their unit on one line; table cells need it too.

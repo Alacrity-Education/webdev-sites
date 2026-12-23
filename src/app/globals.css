@@ -62,7 +62,7 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
 @media (max-width: 400px) { .brand .logo { width: 7.75rem; } }
 
 /* Front page, first screen: the logo at full size */
-.home-hero { padding-block: clamp(1rem, 2vw, 1.75rem) var(--space); overflow: clip; }
+.home-hero { padding-block: clamp(1rem, 2vw, 1.75rem) clamp(0rem, 1vw, 1rem); overflow: clip; }
 .home-hero .wrap { position: relative; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; }
 .home-hero .wrap::before { content: ''; position: absolute; inset: 0 24% 0 calc(-1 * var(--gutter) - 50vw); background: var(--cyan); }
 .home-hero-text { position: relative; z-index: 2; display: grid; gap: 1.5rem; padding: clamp(2.5rem, 5vw, 5rem) clamp(1.5rem, 4vw, 4rem) clamp(2.5rem, 5vw, 5rem) 0; }
