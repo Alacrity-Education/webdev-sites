@@ -1,7 +1,7 @@
 # radiomed
 
-Source: http://radiomed.ro/ (read on 23 December 2026), its five product brochures and its service offer (PDF, July 2019).
-Romanian only. No robots.txt, terms page or copyright notice.
+Source: http://radiomed.ro/, its five product brochures and its service offer (PDF, July 2019).
+Romanian only.
 
 ## Original menu and where each item went
 
@@ -28,8 +28,8 @@ Romanian only. No robots.txt, terms page or copyright notice.
 - Values missing for a unit are marked "la cerere". Manufacturer and IoRT-50 mains supply come from the brochures.
 - Unit pages and the comparison ask visitors to request current data before planning a room.
 - What stands only in the service offer is shown on `/servicii` and `/produse` under its date, July 2019.
-- Legislation links lead to the institutions' present pages.
-- The list of serviced devices is data (`content/globals/devices.json`, 119 lines) with a search that ignores diacritics, spaces and hyphens. Spelling of a few makers' names was normalised (Storz, Healthcare, Castellini, Messtechnik).
+- Legislation links lead to the institutions' own pages.
+- The list of serviced devices is data (`content/globals/devices.json`, 119 lines) with a search that ignores diacritics, spaces and hyphens.
 - The county map is drawn from Natural Earth (public domain).
 - Partners are listed by name, without links.
 - Repair times and minimum room sizes stand beside a request to confirm by phone.
@@ -40,7 +40,8 @@ Romanian only. No robots.txt, terms page or copyright notice.
 - Addresses and phone numbers of the regional centres.
 - Medical rehabilitation products; veterinary X-ray models.
 - IoRT-50: number of applicators and room size, shown as "la cerere"; data for spherical applicators.
-- ISO certificate numbers and validity: visitors are asked to request the current ones.
+- ISO certificates: `/despre-noi` gives the April 2022 issue date, "din prezentarea firmei", and asks visitors to request the ones in force.
+- Mounting of T-160: visitors are asked to phone.
 
 ## Questions for the firm
 
@@ -48,11 +49,11 @@ Romanian only. No robots.txt, terms page or copyright notice.
 - Which regional centres are active, and which counties does each serve?
 - Which diagnostic, veterinary and rehabilitation products should be shown, with which models?
 - Which ISO certificates are in force (number, issuer, validity)?
-- Which norms should the consultancy page name today?
-- What are the maximum tube current and focus-skin distances of T-105, and the maximum voltage of T-160?
-- Is T-160 mounted on the floor, on the ceiling, or both?
+- Which norms should the consultancy page name?
+- Which technical data should the pages of T-105 and T-160 show?
+- Which mounting is supplied with T-160?
 - Which treatment room sizes should be shown for T-200 and T-300?
-- Which services of the July 2019 offer are available now?
+- Which services should be listed on `/servicii`?
 - Is there a mobile number customers should use?
 
 ## For the next site
