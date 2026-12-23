@@ -23,7 +23,7 @@ The original has a flat top bar and a side list of materials and products with s
 | Pereti Cortina | `/produse/pereti-cortina` |
 | Plase Insecte / Tantari, ten types | `/produse/plase-insecte`, a table and a section each |
 | Rulouri Exterioare / Rolete, three types | `/produse/rulouri-exterioare` |
-| Usi: sticla, MDF, pliante | `/produse/usi`, with the PVC and aluminium doors first |
+| Usi: sticla, MDF, pliante | `/produse/usi`, with the PVC and aluminium doors first, also in the menu |
 | Informatii Utile: Condensul, Glosar Termeni | menu group: `/informatii-utile/condensul`, `/informatii-utile/glosar` |
 
 ## To be supplied by the firm
@@ -41,6 +41,8 @@ The original has a flat top bar and a side list of materials and products with s
 - Can it send the suppliers' certificates that are valid today?
 - In which places and years were the projects done? Photos have no captions here.
 - Which photo shows the Dacia showroom?
+- Which brands may appear on the showroom signs in photos: is Schüco still one of them?
+- Is the glazed terrace shown for curtain walls made of PVC or aluminium?
 
 ## Choices
 
