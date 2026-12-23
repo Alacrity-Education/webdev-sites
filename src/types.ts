@@ -1,4 +1,4 @@
-export type Media = { id: number; alt: string; url: string; width: number; height: number; srcSet?: string; /** CSS object-position for cropped photos. */ focus?: string }
+export type Media = { id: number; alt: string; url: string; width: number; height: number; srcSet?: string; /** CSS object-position for cropped photos. */ focus?: string; /** Shows the whole picture instead of filling the frame. */ fit?: 'contain' }
 export type Action = { label: string; href: string }
 export type Hero = {
   title: string

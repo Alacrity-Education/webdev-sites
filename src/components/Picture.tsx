@@ -21,7 +21,7 @@ export const Picture: React.FC<{ media: Media; className?: string; priority?: bo
     sizes={media.srcSet ? (sizes ?? '100vw') : undefined}
     src={media.url}
     srcSet={media.srcSet}
-    style={focus || zoom ? { objectPosition: focus, scale: zoom } : undefined}
+    style={focus || zoom || media.fit ? { objectPosition: focus, scale: zoom, objectFit: media.fit, padding: media.fit && '.5rem' } : undefined}
     width={media.width}
   />
 )
