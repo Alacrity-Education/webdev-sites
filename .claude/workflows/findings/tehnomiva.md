@@ -1,7 +1,6 @@
 # tehnomiva
 
-Prototype for S.C. TEHNOMIVA SERV S.R.L., Tîrgu Neamț. Source: https://tehnomiva.ro/ (read 23 December 2026).
-Its `robots.txt` closes only `/cgi-bin/` and `/tmp/`. No terms page and no copyright notice.
+Prototype for S.C. TEHNOMIVA SERV S.R.L., Tîrgu Neamț. Source: https://tehnomiva.ro/.
 
 ## Original menu and where it went
 
@@ -20,9 +19,9 @@ Flat, four items, kept in the same order with the same labels.
 - Area served: the description of the home page.
 - Period of the ApaServ agreement (13.06.2012 – 13.06.2014), tax number and trade register number: the document in the gallery, dated June 2012. They are shown with that date and a request to phone.
 - Ten of the eleven gallery pictures are linked. The document is given as text only.
-- Captions describe what is visible, because the source names no place.
+- Captions describe what is visible.
 - The company writes "Tîrgu Neamț"; the spelling is kept.
-- There is no drawn logo. The name is set in Raleway and the text in Merriweather Sans, the two families the company uses.
+- The name is set in Raleway and the text in Merriweather Sans, the two families the company uses.
 - Colours come from the company's photographs: pipe orange and the green of the woods.
 
 ## Placeholder
@@ -35,9 +34,9 @@ Flat, four items, kept in the same order with the same labels.
 - What are the working hours?
 - Which photograph belongs to which work, and from which year?
 - Which works are the most recent?
-- Which counties are served today?
+- Which counties are served?
 - Which company details (tax number, register number, address) should be shown?
-- Is the fax still in use?
+- Should the fax number be shown?
 
 ## Notes for the next site
 
