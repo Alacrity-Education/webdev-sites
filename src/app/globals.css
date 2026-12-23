@@ -125,6 +125,8 @@ p { text-wrap: pretty; }
 
 .about { display: grid; gap: 2rem clamp(2rem, 6vw, 5rem); }
 .about > * { min-width: 0; }
+/* On phones the heading comes first, so the menu link lands on it. */
+@media (max-width: 43.99rem) { .about > img { order: 1; } }
 .about .flow > * + * { margin-top: 1.25rem; }
 @media (min-width: 44rem) { .about { grid-template-columns: 255px minmax(0, 1fr); align-items: start; } }
 

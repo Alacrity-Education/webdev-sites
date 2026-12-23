@@ -6,13 +6,14 @@ import { tel } from '@/utilities/phone'
 /** Text from the content files: **bold** and [link](address). Nothing else. */
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
-/** Keeps together what a line must not split: "a-ți", "2-3 luni", "nr. 20", "17 iunie". */
+/** Keeps together what a line must not split: "a-ți", "2-3 luni", "nr. 20", "551067 Mediaș". */
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\p{N})-(?=\p{N})/gu, '$1-\u2060')
     .replace(/(nr\.|bl\.|sc\.|ap\.|\d) (?=[\dF]|luni|de angajați)/g, '$1\u00a0')
     .replace(/jud\. /g, 'jud.\u00a0')
+    .replace(/\b(\d{6}) (?=\p{Lu})/gu, '$1\u00a0')
     .replace(/\be-(?=mail)/gi, '$&\u2060')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */

@@ -16,6 +16,7 @@ The original menu is flat, so this one is flat too, in the same order.
 | Servicii, Materiale nucleare | `/materiale-nucleare` |
 | Link-uri (Link-uri Utile, on the home page) | section on the home page `/#link-uri` |
 | Contact | `/contact` (header button) |
+| RO / EN | Romanian only; the English texts are an open question below |
 
 ## Choices
 
@@ -38,6 +39,7 @@ The original menu is flat, so this one is flat too, in the same order.
 - Opening hours, tax code and trade register number?
 - Which address should I.T.M. lead to?
 - Own photographs?
+- Is an English version wanted, and with which texts?
 
 ## For the next site
 
