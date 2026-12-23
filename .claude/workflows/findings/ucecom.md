@@ -1,6 +1,6 @@
 # UCECOM (ucecom.ro)
 
-Sources read on 22 December 2026: ucecom.ro (its `robots.txt` answers 404, so nothing is refused; no terms page; footer "Copyright © Ucecom") and viatacm.ro (robots.txt allows all).
+Sources read on 22 December 2026: ucecom.ro and viatacm.ro (its robots.txt allows all).
 
 ## Original menu and where each item went
 
@@ -22,27 +22,32 @@ Sources read on 22 December 2026: ucecom.ro (its `robots.txt` answers 404, so no
 | Portofoliu: Tehnico-Economic, Politici comerciale, Relatii institutionale, Programe | one page each, with their sub-menus as sections |
 | Asocieri / parteneriate: Interne, Externe | `/parteneri#interne`, `/parteneri#externe`, under Despre UCECOM |
 
-"Formare și servicii" is new in the menu: the facts were only in the yearbook and in a picture. "Informatii utile" has no content, so it has no link.
+"Formare și servicii" is new in the menu: the facts come from the yearbook and a picture. "Informatii utile" is not carried over.
 
-## Choices between sources
+## Sources used
 
-- Entities: yearbook 2026 (updated 28 October 2026) says 401 = 367 + 34. The structure chart says 397. Both are shown on `/structura`, with their sources; everywhere else 401.
-- People: about 5,500 (yearbook and presentation). viatacm.ro says 6,500.
-- Schools: the yearbook lists 11 units: a college, nine technological high schools and an adult centre in Brăila. The presentation says a college and ten high schools. The yearbook is used.
-- Adults trained: 1,309 graduates in 2025/2026 (yearbook); the presentation says about 1,150 a year.
-- Gazette e-mail: the one on viatacm.ro, not the older one in the yearbook.
-- National Council substitutes: the list of May 2026 names 30, the Congress decision of 14 May 2026 sets 31. Both are on `/organe-de-conducere`. The same decision sets the size of the Comisia de cenzori (3 members, 1 substitute); the names are in its annex 5, which was not found.
-- Members: the PDF of 10 September 2026 (78). An older page lists 82.
+- Entities: 401 = 367 + 34, from the yearbook 2026 (updated 28 October 2026). `/structura` also shows the figure of the structure chart, with its source.
+- People: about 5,500 (yearbook and presentation).
+- Schools: the 11 units of the yearbook.
+- Adults trained: 1,309 graduates in 2025/2026 (yearbook).
+- Gazette e-mail: the one on viatacm.ro.
+- National Council substitutes: the list of May 2026 and the Congress decision of 14 May 2026 are both on `/organe-de-conducere`. The decision sets the Comisia de cenzori at 3 members and 1 substitute.
+- Members: the PDF of 10 September 2026 (78).
 
-## Open placeholders
+## Questions for UCECOM
 
-Office hours; membership fee and application form; members of the Comisia de cenzori; university admission terms; course list, dates and prices; the bulletin archive for 2021. News on the official home page has no date. One council member has no function in the official list.
+- How many entities, people, school units and members are there now?
+- How many substitutes does the National Council have: 30 or 31?
+- Who are the members of the Comisia de cenzori?
+- What are the office hours, the membership fee and the application form?
+- What are the university admission terms, the course list, dates and prices?
+- Can UCECOM send the bulletin archive for 2021, the dates of the news and the function of each council member?
 
 ## Left out on purpose
 
 - Member e-mail addresses (they are in the linked PDF).
 - Texts and photos of viatacm.ro: its terms reserve reproduction. Only titles, dates and links are used.
-- The e-mail for institutional relations is printed incomplete in the source, so only the telephone is shown.
+- For institutional relations only the telephone is shown.
 
 ## For the next site
 
