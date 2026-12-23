@@ -32,7 +32,7 @@ The original menu is flat, without groups, so this one is flat too, with the sam
 
 - ISO certificates in force (the published ones run to July 2022 and July 2023); number and date of the ANRM certificate.
 - Number of rigs of each type, derrick floor height of the CABOT 900.
-- Works since August 2020; client recommendations.
+- Works since August 2020.
 - Office hours.
 
 ## Left out on purpose
@@ -54,4 +54,5 @@ The original menu is flat, without groups, so this one is flat too, with the sam
 
 - Which address is right for visits: Str. Evreilor Martiri nr. 4 (contact page) or Str. Câmpului nr. 15, 540175 (documents of 2019 and 2020)? The page shows the first and asks visitors to confirm by phone.
 - Which depth can be reached: 1,500 m or 4,500 m?
-- Is the figure of about 100 employees current?
+- How many permanent employees are there today? No figure is shown.
+- Are there client recommendations to show?
