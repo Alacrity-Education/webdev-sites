@@ -62,7 +62,7 @@ export default function Services() {
           <Picture photo={photos.workshop} />
         </div>
         <div>
-          <p>Am început prin a ne repara singuri camioanele. Astăzi service-ul primește și vehiculele altor firme.</p>
+          <p>Am început prin a ne repara singuri camioanele. Cu timpul, am deschis service-ul și pentru alte firme.</p>
           <ul>
             <li>diagnostic și reparații rapide</li>
             <li>reparații și întreținere multi-marcă, pentru autotractoare și semiremorci</li>

@@ -3,7 +3,7 @@ import { Order, OrderButtons, Picture } from '@/components/Bits'
 import { Coverage } from '@/components/Coverage'
 
 const cargo = [
-  ['Marfă generală', 'pe camioane cu prelată sau mega'],
+  ['Marfă generală', 'inclusiv confecții'],
   ['Frigorific', 'pentru marfă la temperatură controlată'],
   ['Agabaritic', 'pentru încărcături cu dimensiuni depășite'],
   ['ADR', 'pentru mărfuri periculoase'],

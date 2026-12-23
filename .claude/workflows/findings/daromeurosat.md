@@ -22,7 +22,7 @@ Flat, five items, one language.
 - The source has no dates except "2014". Insurance (100.000 EUR), GPS, routes and vehicle types are shown with a request to phone first.
 - "Over 10 years of experience" is left out because it is undated.
 - The fleet page speaks of 24-tonne trucks used mostly for clothing; the home and transport pages list refrigerated, mega, curtain-sided, oversize and ADR. Both are shown, neither as a total.
-- The transport page names another company ("Semiramis") in two sentences. The name is not used.
+- Two sentences of the transport page use another company name. It is not used here.
 - The site gives a street and number without a town. The brief says Pitești, Argeș; the pages do not state it, so there is no map link.
 - The site never writes the legal form (SRL); the name is shown as "Darom Eurosat".
 - One-line explanations of the freight types are general definitions, not the company's text.
