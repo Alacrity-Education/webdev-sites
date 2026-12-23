@@ -1,7 +1,7 @@
 # smprodesk
 
-Source: https://smprodesk.ro/ (Romanian only), read on 22 December 2026. The footer has a plain rights line; no terms page.
-`robots.txt` closes `/imagini/` to every robot. All photos and the logo are there, so none was opened, copied or linked.
+Source: https://smprodesk.ro/ (Romanian only).
+The photos and the logo are to be supplied by the company (`robots.txt` closes `/imagini/`).
 
 ## Original menu and where each item went
 
@@ -23,16 +23,15 @@ Source: https://smprodesk.ro/ (Romanian only), read on 22 December 2026. The foo
 
 ## Choices to confirm with the company
 
-- The original has no diacritics. They were added everywhere except in the three names of the management.
-- "Strada Intr. Dusului" is written Intrarea Dușului, as on OpenStreetMap.
-- 521 is published as "Candele masa...", in the plural; written here in the singular like the others.
-- 310 "Icoane 10/13" and 324 "Icoane 20/24" have no unit, so none is given here.
-- "Over 12 years of experience" comes from an undated text; the page says so. It is not on the front page.
-- Colours: the dark green, beige and orange of the original style sheet, because the logo could not be opened.
+- How are the names of the three managers written with diacritics?
+- The street is written Intrarea Dușului, as on OpenStreetMap.
+- Are the sizes of 310 "Icoane 10/13" and 324 "Icoane 20/24" in centimetres?
+- "Over 12 years of experience": how many years should the page give today? It is not on the front page.
+- Colours: dark green, beige and orange, as on the company's pages.
 
 ## For the next site
 
-- When the photo folder is closed, one family of drawings can carry the site: a large one on the first screen, one per product group. Say on every page with product drawings that they are drawings, and link to the real photos.
+- Without photos, one family of drawings can carry the site: a large one on the first screen, one per product group. Say on every page with product drawings that they are drawings, and link to the real photos.
 - A section without top padding needs `scroll-margin-top`, or a menu link leaves its heading flush under the sticky header.
 - A church goods site: avoid drawing saints or faces. A cross in a frame is enough.
 - Commissioner has a flare axis (`axes: ['FLAR']`) and all Romanian letters: headings and text from one family.
