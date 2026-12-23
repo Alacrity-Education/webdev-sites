@@ -29,7 +29,16 @@ export function Models({ models, rows, contact, level = 3 }: { models: Model[]; 
       >
         <span className="sr">Măriți imaginea: </span>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img alt={m.image.alt} decoding="async" height={m.image.height} loading="lazy" src={m.image.url} width={m.image.width} />
+        <img
+          alt={m.image.alt}
+          className={!rows && !m.focus ? 'whole' : undefined}
+          decoding="async"
+          height={m.image.height}
+          loading="lazy"
+          src={m.image.url}
+          style={m.focus ? { objectPosition: m.focus } : undefined}
+          width={m.image.width}
+        />
       </a>
       <Name>{joined(m.name)}</Name>
       <p className="seen">În imagine: {m.seen}.</p>

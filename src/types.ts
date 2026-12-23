@@ -11,6 +11,9 @@ export type Model = {
   /** What the picture shows. */
   seen: string
   image: Media
+  /** The part to keep where the picture is cropped: on the cards of the canopies, which have much white around them, and on the front page.
+   *  A canopy without it is shown whole. */
+  focus?: string
   official: string
 }
 export type Offer = { title: string; text: string; lines: string[]; photo: string }

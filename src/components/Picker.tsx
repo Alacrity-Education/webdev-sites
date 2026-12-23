@@ -65,7 +65,7 @@ export function Picker({ models, contact, start, children }: { models: Model[]; 
       </div>
       <figure>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img alt={model.image.alt} fetchPriority="high" height={model.image.height} src={model.image.url} width={model.image.width} />
+        <img alt={model.image.alt} fetchPriority="high" height={model.image.height} src={model.image.url} style={model.focus ? { objectPosition: model.focus } : undefined} width={model.image.width} />
         <figcaption aria-live="polite">{model.name}</figcaption>
       </figure>
       {warm && (
