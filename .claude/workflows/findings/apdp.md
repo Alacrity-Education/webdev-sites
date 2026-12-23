@@ -29,30 +29,27 @@ Read on 22 December 2026. 17 pages in Romanian, 9 in English. Plain CSS, own blo
 New pages, from facts in official documents: `/activitati/congres`, `/activitati/premii`, `/despre-noi/membri`.
 The English pages follow the English menu of the original. Awards, training, certification and membership are sections there; long lists stay in Romanian and are marked so.
 
-## Where official pages disagree
+## Questions for the association
 
-- President: Liliana Horga (decision of 12 April 2024, board page, decision of 27 March 2026). The privacy policy and the 2023 subscription form name earlier presidents. The newest is used.
-- Programme: the page shows 2025; the 2026 programme is annex 1 of the decision of 27 March 2026. The newest is used.
-- Muntenia branch: Vălenii de Munte on the branches page, Bd. Dinicu Golescu 38, Bucharest in the decision of 2024. The branches page is used; the other is mentioned under the list.
-- Bucharest branch: Bd. Iuliu Maniu 401A on the branches page, Calea Griviței 148 for certification files. Both are shown where they belong, with a request to check first.
-- Congress history: the congress website and the 2026 circular differ on the first two editions and on the closing day of editions XI and XVI. The website is used, with a note.
-- Aims: the English page lists other aims than the Romanian one. Both versions here follow the Romanian page.
-- Hotel of the 2026 congress: Kronwell in the programme, Cromwell in the decision of 2025. Kronwell is used.
-
-## Placeholders
-
-- Enrolment form, statute, admission conditions. (The fee is published: 120 lei individuals, 60 lei students, decision of 4 April 2025; 2,000 lei per collective unit, budget for 2026.)
-- Text of the 2026 congress resolution and number of participants.
-- Programme for 2027 and date of the next General Assembly.
-- Regulation of the awards.
-- Subscription price for 2026 and 2027 (the form gives 324 lei, dated 2023). Magazine issues after 2021.
-- Current rules and fees for certification. Current course calendar.
-- Telephone numbers of the branches, town of the Dobrogea branch, office hours.
+- Who is the president? Liliana Horga is shown.
+- Which programme applies? The 2026 one (annex 1 of the decision of 27 March 2026) is the newest.
+- Which address is right for the Muntenia branch? Vălenii de Munte (branches page) is used; Bd. Dinicu Golescu 38 is mentioned under the list.
+- Are Bd. Iuliu Maniu 401A (Bucharest branch) and Calea Griviței 148 (certification files) both right? Both are shown, with a request to check first.
+- Dates of the first two congress editions and closing day of editions XI and XVI? The congress website is used, with a note.
+- Which aims should the English page list? Both versions here follow the Romanian page.
+- Is the hotel of the 2026 congress Kronwell? It is used.
+- Enrolment form, statute, admission conditions? (The fee is published: 120 lei individuals, 60 lei students, decision of 4 April 2025; 2,000 lei per collective unit, budget for 2026.)
+- Text of the 2026 congress resolution and number of participants?
+- Programme for 2027 and date of the next General Assembly?
+- Regulation of the awards?
+- Subscription price for 2026 and 2027; latest magazine issues?
+- Current rules and fees for certification; current course calendar?
+- Telephone numbers of the branches, town of the Dobrogea branch, office hours?
 
 ## For the next site
 
-- Before calling a fact missing, read every page and annex of the scanned decisions. `pdftoppm -r 200 -gray` and `tesseract` are enough to search them; the membership fee was found this way.
-- Awards, the programme and the election results were only in scanned PDFs: read as pictures.
+- Read every page and annex of the scanned decisions. `pdftoppm -r 200 -gray` and `tesseract` are enough to search them; the membership fee is in one.
+- Awards, the programme and the election results are in scanned PDFs: read them as pictures.
 - Two languages with one shared `Shell.tsx`, route groups `(ro)` and `(en)`, and `global-not-found.tsx`. Each page file has `other`, the address of its pair; the language switch reads all pairs.
 - Interface words inside shared blocks come from the small client component `T` (reads the address), so server blocks need no language argument.
 - PDF names with brackets are written with `%28` and `%29`, so links in rich text do not break.
