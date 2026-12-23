@@ -19,25 +19,24 @@ The original has a flat menu. Each property page has its own row of tabs; those 
 
 The bar leaves out "RAMS" because the logo beside it says it. The names in the headings keep it.
 
-## Open placeholders
+## Questions for the company
 
-- Offices: rent, service charges, areas free now, parking terms.
-- Halls: the list of free halls with area, height and rent.
-- Flats: prices, which flats are left, price of storage boxes and parking places; nearest metro station for the Tineretului block.
-- Fitness: opening hours, aerobic timetable, tariffs valid now, instructors.
-- Mogoșoaia project: address, areas, stage, what is for sale.
-- Company: office hours, trade register number, tax ID.
+- Offices: rent, service charges, areas free now, parking terms?
+- Halls: which halls are free, with area, height and rent?
+- Flats: prices, which flats are left, price of storage boxes and parking places, and the nearest metro station of the Tineretului block?
+- Fitness: opening hours, aerobic timetable, tariffs, instructors? In which building is the hall?
+- Mogoșoaia project: address, areas, stage, what is for sale?
+- Company: office hours, trade register number, tax ID?
+- Which tenants may be named, and how many flats have been handed over?
+- Do bus lines 102 and 104 serve the whole address? They are listed for the industrial park.
 
 ## Choices
 
-- Which areas are free today, which tenants may be named, which tariffs are valid, and how many flats have been handed over? These figures are marked "(fără dată)", with a request to phone. The free office area stands only at the floor plans.
+- Figures about free areas, tariffs and flats carry a request to phone. The free office area stands only at the floor plans.
 - General number: 021 255 36 45. The Tineretului page uses only 0742 394 248, as the company asks, also in its header (`phone` in the page file).
-- Which metro station is nearest to the Tineretului block? It is a placeholder.
-- Do bus lines 102 and 104 serve the whole address? They are listed for the industrial park.
-- In which building is the fitness hall? The site gives the street address.
 - Two studio ranges stand on the Tineretului page: 47,80–50,80 m² for sale, and 40,75–48,29 m² from splitting a two-room flat. The site keeps both and says which is which.
 - Two-room flats are named by area.
-- The fitness instructor and his mobile number are left out, as are promises about results.
+- The fitness page names no instructor and promises no results.
 - Two pictures of the office building are drawings from the project; the captions say so.
 - Changed copies in `public/images/`: two halls and a view from above, each cut from a file with three pictures under each other, and a smaller basement plan. All other photos and plans are linked.
 - `public/logo.svg` is traced and redrawn from the company's logo. The lime square behind photos and before list items comes from it.
