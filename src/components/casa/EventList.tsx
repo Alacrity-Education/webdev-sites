@@ -47,7 +47,7 @@ export const UpcomingEvents: React.FC<Props & { facebook: string }> = ({
     <div className="box">
       <h3>Niciun eveniment viitor anunțat</h3>
       <p>
-        Așa arăta site-ul oficial la 22 decembrie 2026. Întreabă la telefon sau urmărește{' '}
+        Întreabă la telefon sau urmărește{' '}
         <A href={facebook}>pagina de Facebook</A> a Casei de Cultură.
       </p>
     </div>
