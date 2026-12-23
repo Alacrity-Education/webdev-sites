@@ -20,5 +20,10 @@ export const Hero: React.FC<{ hero: HeroData; lang: Lang; home?: boolean }> = ({
         <Picture image={hero.image} priority />
       </div>
     )}
+    {hero.image?.caption && (
+      <div className="hero-note">
+        <p className="wrap">{hero.image.caption}</p>
+      </div>
+    )}
   </section>
 )

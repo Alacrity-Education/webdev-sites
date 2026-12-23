@@ -1,6 +1,6 @@
 export type Lang = 'ro' | 'en'
 export type Text = Record<Lang, string>
-export type Image = { url: string; width: number; height: number; alt: string }
+export type Image = { url: string; width: number; height: number; alt: string; caption?: string }
 export type Action = { label: string; href: string }
 export type Hero = { title: string; lead?: string; image?: Image; actions?: Action[] }
 export type Block = { blockType: string } & Record<string, unknown>

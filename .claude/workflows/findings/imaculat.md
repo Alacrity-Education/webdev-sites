@@ -1,6 +1,6 @@
 # imaculat (Imaculat Lukoserv, Timișoara)
 
-Redesign prototype. Official site: https://imaculat.ro/, read on 23 December 2026. No `robots.txt`, no terms page.
+Redesign prototype. Official site: https://imaculat.ro/.
 Two languages, as on the official site: Romanian at `/`, English at `/en`. Page skeleton borrowed from `site/nelsonprod`.
 
 ## Original menu and where each item went
@@ -33,20 +33,20 @@ Not carried over: the sound button, the web designer's credit and the second, cl
 
 ## Decisions
 
-- The names printed on the sachets are examples. They are not listed as clients anywhere.
+- The names printed on the sachets are examples. They are not listed as clients anywhere; "Siglele aparțin firmelor respective" stands beside every picture that shows them, and the share picture is our own drawing with blank sachets.
 - The brands on the packs are not explained on the pages.
-- The product range carries a request to confirm size and price by phone.
+- The product range carries the year 2007 and a request to confirm size and price by phone.
 - Colours: the lime of the logo for the first screen, the orange ground of the company's drawings for the footer.
 
 ## Questions for the company
 
-- Are the phone numbers, the e-mail address and the product list up to date?
+- Which phone numbers, e-mail address and products should be shown?
 - Which sachet weights are available for sugar, salt, pepper and coffee?
-- Is ketchup in personalised sachets still offered?
+- Should ketchup in personalised sachets be shown?
 - What type is the pastry flour?
 - Which brands should be named beside the products?
 - What do the stirrers, toothpicks and cutlery sets look like, and what are they made of?
-- Are there larger photos of the sachets and packs, and photos of the teas?
+- Which photos of the sachets, packs and teas may be shown?
 - Which companies agree to be shown as examples of printed sachets?
 
 ## For the next site

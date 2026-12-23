@@ -72,6 +72,9 @@ a[href^='tel:'] { white-space: nowrap; }
 .hero-home h1 { max-width: 17em; }
 .hero-row { margin-top: clamp(1.75rem, 3.5vw, 3rem); }
 .hero-row img { width: 100%; }
+.hero-note { padding-block: .75rem; background: #fff; }
+.hero-note, .shot-note { color: var(--muted); font-size: 1rem; }
+.shot-note { margin-top: .75rem; }
 /* On phones the row is drawn larger than the screen and runs out at the right. */
 @media (max-width: 47.99rem) { .hero-row img { width: 44rem; max-width: none; } }
 

@@ -18,6 +18,7 @@ export const Split: React.FC<Props> = ({ lang, title, id, text, list, after, ima
       </div>
       <div className="split-shot">
         <Picture image={image} />
+        {image.caption && <p className="shot-note">{image.caption}</p>}
       </div>
     </div>
   </section>
