@@ -28,7 +28,7 @@ One page with five sections behind a flat menu. Labels and order kept, diacritic
 - The three certificates (ISO 9001:2008, ISO 14001:2004, OHSAS 18001:2007) were valid until 24 April 2014 and are shown with that date. The certification mark above them is left out.
 - The scope printed on the certificates includes transport of valuables and bodyguards. The services page of the original does not, so these stand only on `/certificari`, as the scope of the certificates.
 - The two ListaFirme diplomas are shown with their full limits: small enterprises, Timiș county, field 80, year 2010.
-- Kept, to be confirmed: coaching of managers by former SRI and SPP colonels.
+- Left out until confirmed: who coaches the managers.
 - Left out: "among the first companies in Romania" to offer anti-theft training (no date, no source), and the photo of the home page, which shows a public building without saying which.
 - The OpenStreetMap link on `/contact` opens a street search. That address refuses robots, so it was not requested: open it once by hand.
 
