@@ -21,18 +21,17 @@ Source: https://www.med-elite.ro/, read on 22 December 2026. Romanian only.
 - Treatment texts are the clinic's own sentences, shortened to what the procedure is, for whom, how it goes and what follows.
   Left out: results, satisfaction, comparisons, guarantees, study results, medicine brand names.
 - "Pe scurt" on a treatment page only repeats figures from the same page of the official site.
-- DERMAPEN appears only in an undated notice on the official home page: shown under Anti Aging with a request to phone first.
-- The age of the clinic is not stated: the official text gives an undated number of years.
+- DERMAPEN comes from a notice on the official home page: shown under Anti Aging with a request to phone first.
+- The age of the clinic is not stated.
 - The bank account is left to the official contact page.
 - Map: house number 149 from OpenStreetMap; it agrees with the centre of the clinic's own map link.
 
-## Placeholders
+## Questions for the clinic
 
-- Logo and brand colours: `robots.txt` keeps `/images/`, `/css/` and `/uploads/` from robots, so nothing there was opened.
-  The name is set in text and the colour is a proposal.
-- Photos of the clinic, with consent to use them.
-- Specialisation and presentation of each doctor.
-- Opening hours by day, price of a consultation.
+- Can the clinic send its logo and brand colours? `robots.txt` keeps `/images/`, `/css/` and `/uploads/` from robots, so nothing there was opened; the name is set in text and the colour is a proposal.
+- Can it send photos of the clinic, with consent to use them?
+- What are the specialisation and presentation of each doctor?
+- What are the opening hours by day and the price of a consultation?
 
 ## For the next site
 
