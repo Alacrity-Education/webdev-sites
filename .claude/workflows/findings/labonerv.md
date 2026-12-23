@@ -16,7 +16,7 @@ Official website: https://labonerv.ro/ (read 23 December 2026, Romanian only). M
 | Angajați | `/laborator#angajati` |
 | Contact | `/contact` |
 | Rezultate online | `/rezultate`, the highlighted button; opens the laboratory's results service |
-| Altele: Manual de recoltare | `/pregatire` (rules from the page "Pregătirea pacientului") |
+| Altele: Manual de recoltare | `/pregatire` (rules from the page "Pregătirea pacientului"); the 2008 presentation is linked at `/pregatire#manual` |
 | Altele: Despre analizele medicale | `/despre-analize`: 64 names, each linked to its explanation on the official site |
 | Altele: Laboratoare subcontractate | `/analize#subcontractate` |
 
