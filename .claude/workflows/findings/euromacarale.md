@@ -1,6 +1,6 @@
 # euromacarale
 
-Redesign proposal for S.C. EUROMACARALE S.R.L.: hire of mobile cranes with operators.
+Redesign of S.C. EUROMACARALE S.R.L.: hire of mobile cranes with operators.
 Source: http://euromacarale.ro/, read on 23 December 2026. Romanian only, five pages.
 
 ## Original menu and where each item went
@@ -16,20 +16,20 @@ The original menu is flat, so this one is too. Same order and labels.
 | Contact | `/contact` |
 | Phone numbers beside every page | header button, home page section "Sunați pentru o macara", footer |
 
-## To be supplied by the firm
+## Questions for the firm
 
-- address and map (also marked in the footer), opening hours, company number (CUI, trade register)
-- full list of cranes, hire prices, minimum hire time, transport terms
-- list of the "auto" and other construction machines for hire
-- place and date of the photos
-- founding year, certificates
+- Address and map (also marked in the footer), opening hours, company number (CUI, trade register)?
+- Full list of cranes, hire prices, minimum hire time, transport terms?
+- List of the "auto" and other construction machines for hire?
+- Place and date of the photos?
+- Founding year, certificates?
+- Which cranes up to 100 tonnes are available? The pages give the data of the 10 t and 12.5 t cranes and ask visitors to call.
 
 ## Choices
 
-- The firm writes of cranes "up to 100 tonnes" but publishes data for two, of 10 t and 12.5 t. The pages say both and ask visitors to call.
-- "Over 20 years of experience" is undated on the official site. It is quoted, not recalculated.
-- Photo 3 of the gallery shows another company's name on the crane, so it is left out: 18 of 19 are shown.
-- The crane pictures in the original header and beside the welcome text show models that are not in the firm's list. They are not used.
+- "Over 20 years of experience" is quoted, not recalculated.
+- 18 of the 19 gallery photos are shown.
+- The crane pictures in the original header and beside the welcome text are not used.
 - All photos are changed copies: grey frame cropped, converted to webp. They are about 140 px wide and shown at about that size.
 - Captions say only what can be seen.
 - The logo is redrawn in one colour from measured points of the published picture (128 px), the two words in Zilla Slab.
@@ -43,21 +43,7 @@ The original menu is flat, so this one is too. Same order and labels.
 
 ## Source notes taken off the pages
 
-The pages now speak only to visitors. The earlier wording, with the source and date of each fact:
-
-- Automacara HIDROM 12T, după datele de pe site-ul oficial, citit la 23 decembrie 2026. Schemă orientativă, cu brațul și razele la scară; nu ține loc de diagrama de sarcini.
-- Date tehnice sunt publicate numai pentru [două automacarale](/utilaje), de 10 t și de 12,5 t. Pentru sarcini mai mari, întrebați la telefon ce este disponibil.
-- Datele de contact sunt cele de pe site-ul oficial, citit la 23 decembrie 2026.
-- Datele sunt cele de pe site-ul oficial, citit la 23 decembrie 2026. Paginile de acolo nu au dată.
-- Euromacarale închiriază auto și utilaje de construcții. În prezentarea de pe site-ul oficial, care nu are dată, firma scrie că are o experiență de peste 20 de ani și colaborări tradiționale cu firme de construcții din București.
-- Firma scrie că este specializată în macarale cu capacități de ridicare până la 100 de tone, dar publică date tehnice numai pentru cele două de mai jos. Sunați înainte de a planifica lucrarea, ca să aflați ce este disponibil.
-- Firma scrie că închiriază „auto și utilaje de construcții”, dar publică date numai pentru [două automacarale](/utilaje). Lipsesc și locul și data fotografiilor.
-- Fotografii publicate de firmă pe site-ul oficial. Acolo nu au text, așa că descrierile de aici spun numai ce se vede.
-- Fotografiile sunt preluate de pe site-ul oficial, citit la 23 decembrie 2026.
-- Lipsesc codul unic de înregistrare și numărul de la Registrul Comerțului.
-- Schemă orientativă, cu brațul și razele la scară, desenată după datele publicate de firmă. Nu ține loc de diagrama de sarcini a macaralei.
-- Site-ul oficial nu precizează anul înființării și nu publică certificate.
-- Site-ul oficial nu publică adresa firmei. Întrebați la telefon.
-- Site-ul oficial nu publică orele la care răspunde firma.
-- Site-ul oficial nu publică tarife, durata minimă de închiriere sau condițiile de transport.
-- Textul și datele sunt preluate de pe site-ul oficial, citit la 23 decembrie 2026. Paginile de acolo nu au dată; sunați pentru confirmare.
+- Automacara HIDROM 12T: schemă orientativă, desenată după datele publicate de firmă, cu brațul și razele la scară; nu ține loc de diagrama de sarcini.
+- Datele tehnice sunt cele ale [două automacarale](/utilaje), de 10 t și de 12,5 t. Pentru sarcini mai mari, întrebați la telefon ce este disponibil.
+- Textele și datele de contact sunt cele de pe site-ul oficial, citit la 23 decembrie 2026; sunați pentru confirmare.
+- Fotografiile sunt preluate de pe site-ul oficial; descrierile spun numai ce se vede.
