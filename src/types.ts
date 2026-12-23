@@ -32,7 +32,7 @@ export type Clinic = {
   city: string
   official: { url: string; label: string; contact: string }
   /** One number in each field. {{contact.tel}}, the dial form, is worked out in src/data/site.ts. */
-  contact: { phone: string; phones: string[]; fax: string; email: string }
+  contact: { phone: string; phones: string[]; fax: string; email: string; facebook: string }
   address: string[]
   hours: Record<'centru' | 'recoltare' | 'farmacie', NamedHours>
   /** Colours, written as CSS variables on <html>. */
@@ -44,7 +44,7 @@ export type Slot = { days: number[]; from: string; to: string }
 /** `status`: "appointment" = only by appointment; "confirm" = the published hours need a phone call first. No hours: visitors are asked to call. */
 export type Doctor = { name: string; title?: string; skills?: string; status?: 'appointment' | 'confirm'; hours: Slot[] }
 /** content/globals/specialties.json. `href`: the speciality has its own page; otherwise it is a section of its group's page. */
-export type Specialty = { id: string; name: string; href?: string; text?: string; list?: string[]; missing?: string; doctors: Doctor[] }
+export type Specialty = { id: string; name: string; href?: string; text?: string; list?: string[]; missing?: string; /** Everyday words for the search. */ words?: string; doctors: Doctor[] }
 export type SpecialtyGroup = { id: string; title: string; href: string; items: Specialty[] }
 export type Specialties = { groups: SpecialtyGroup[] }
 

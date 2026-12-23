@@ -63,9 +63,7 @@ export const Visit: React.FC<SectionProps & { full?: boolean }> = async ({ full,
           <p>
             <a href={`mailto:${c.contact.email}`}>{c.contact.email}</a>
           </p>
-          {full && (
-            <Paragraphs text={[`[Formularul de contact al centrului](${c.official.contact})`]} />
-          )}
+          {full && <Paragraphs text={[`[Formularul de contact al centrului](${c.official.contact})`, `Pe Facebook: ${c.contact.facebook}`]} />}
         </div>
         <WeekHours hours={c.hours.centru} />
       </div>

@@ -71,7 +71,7 @@ export const ScheduleBlock: React.FC<SectionProps> = async (section) => {
       orNobody(s.doctors).map((d) => ({
         specialty: s.name,
         href: specialtyHref(g, s),
-        words: [s.name, s.text, ...(s.list ?? []), d.name, d.title, d.skills].join(' '),
+        words: [s.name, s.words, s.text, ...(s.list ?? []), d.name, d.title, d.skills].join(' '),
         doctor: d,
       })),
     ),

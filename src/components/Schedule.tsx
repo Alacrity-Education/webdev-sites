@@ -30,7 +30,7 @@ export const Schedule: React.FC<{ rows: Row[] }> = ({ rows }) => {
         </fieldset>
       </form>
       <p aria-live="polite" className="result-count">
-        {shown.length ? count(shown.length, 'medic sau cabinet', 'medici și cabinete') + (day === null ? '' : `, ${DAYS[day]}`) : 'Niciun rezultat. Încercați alt cuvânt sau altă zi.'}
+        {shown.length ? count(shown.length, 'medic sau cabinet', 'medici și cabinete') + (day === null ? '' : `, ${DAYS[day]}`) : 'Niciun rezultat. Încercați alt cuvânt sau altă zi. Programul laboratorului și al farmaciei este mai jos pe pagină.'}
       </p>
       <ul className="schedule">
         {shown.map((r) => (

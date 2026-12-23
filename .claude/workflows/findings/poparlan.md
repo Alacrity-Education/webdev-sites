@@ -43,6 +43,7 @@ The original is one flat list of 15 items. They are grouped here, in the same or
 - Dermatology, internal medicine and bone density are not in "Program cabinete" with hours, only on their own pages. They are marked "Confirmați ziua la telefon", and the front page shows no days for them (`"status": "confirm"` in `specialties.json`).
 - Sample collection hours (Mon-Fri 7-11) are on the laboratory page only.
 - Psychiatry, pneumology and pediatrics are on the sign in the reception photo. The first two have no page, so they are left out.
+- E-mail: the front page of the official site gives one address after "email:" and another after "facebook:". The one after "email:" is used; the other belongs to the Facebook account, which is named on the contact page without a link, because the site gives none. The GDPR note has a third address, for data protection only.
 - The official "Nutritie" and "Apifitoterapie, Homeopatie, Nutritie, Ayurvedica, Mezoterapie" are one entry, "Nutriție și homeopatie". "Reumatologie" and "Recuperare" are one entry, because the official page is one.
 - One dentist appears with two family names; "Program cabinete" is followed.
 - The family name is written Popârlan everywhere, as on the clinic's sign. The other names are written as published, without added diacritics.
