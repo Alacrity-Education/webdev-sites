@@ -1,6 +1,6 @@
 # gialextronic
 
-Source: https://gialextronic.ro/ (Romanian only, five pages, read in December 2026; pages last changed in February 2015).
+Source: https://gialextronic.ro/ (Romanian only, five pages, read in December 2026).
 
 ## Menu
 
@@ -23,9 +23,15 @@ The original menu is flat, so this one is too. Same labels, same order.
 
 - Design is not described as covered by the attestation: the firm lists only execution and testing there.
 - "Toate zonele din Galați" is the firm's own wording for the area it covers. No 24-hour service is claimed.
-- Clients are listed as text, with the date of the page, without links.
+- Clients are listed as text, without links, headed "de-a lungul timpului"; ELECTRICA MUNTENIA NORD is left out.
 - Photos of the company cars are left out: number plates are readable.
-- Every page that gives contact data or services says to confirm by phone, with the date of the source.
+- Pages that give contact data or services ask visitors to confirm by phone.
+- No year is given for the ANRE attestation or the client list.
+
+## Questions for the firm
+
+- Which ANRE attestation is in force, with number and validity?
+- Which clients may be named today?
 
 ## For the next site
 
@@ -34,6 +40,10 @@ The original menu is flat, so this one is too. Same labels, same order.
 - `public/images/electrician-tablou.webp` is a crop of `image/poza03.jpg`; all other photos are linked.
 - Logo in `src/components/Logo.tsx`: arc redrawn, letters from Liberation Sans outlines, coloured by CSS.
 - The menu fits from 1024 px with five short items and the phone button.
+
+## Share picture
+
+`public/og.jpg` (1200 x 630) is a capture of the first screen, named in `src/utilities/siteMetadata.ts` for every page.
 
 ## Final check
 
