@@ -62,7 +62,11 @@ p { text-wrap: pretty; }
 .sm-burger { min-width: 6.25rem; }
 .header-phone { display: flex; align-items: center; min-height: 44px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .header-phone:hover { text-decoration: underline; text-underline-offset: .2em; }
-@media (min-width: 1200px) { .header-phone { padding-inline: .5rem .75rem; } }
+@media (min-width: 1200px) {
+  .header-phone { padding-inline: .5rem .75rem; }
+  /* As thick as the line under the current page, so the labels sit level with the phone number. */
+  .site-header .sm-plain > a { border-top: 3px solid transparent; }
+}
 
 /* First screen */
 .hero { overflow: hidden; background: var(--brand); color: #fff; }

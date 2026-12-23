@@ -14,6 +14,6 @@ export const pageMetadata = ({ slug, title, meta }: Page): Metadata => {
     title: full,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title: full, description, url: path, images: ['/og.png'] },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title: full, description, url: path, images: ['/share.png'] },
   }
 }

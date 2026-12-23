@@ -19,7 +19,7 @@ The home page has two panels, Exchange and Amanet. Each opens a section with its
 | Amanet: SERVICII | `/servicii` |
 | TRESOR - SHOP | External link in the menu and the footer |
 | Politica cookies, Politica de confidențialitate | External links in the footer |
-| Facebook | Footer and contact page |
+| Icons in the top bar | Facebook: footer and contact page. The other icons are not carried over |
 
 ## Sources
 
@@ -37,6 +37,7 @@ The home page has two panels, Exchange and Amanet. Each opens a section with its
 - Rates are written with a decimal comma: "5.295 lei" would read as thousands in Romanian.
 - 0728 172 555 is in the header because it is listed at all four counters.
 - The logo is traced from the published one (`public/logo.svg`).
+- The share picture is `public/share.png`; its text repeats the first screen of the front page.
 - No photographs are used and no employees are named.
 - The counter near farmacia Sinapis opens a map search; the other three use the firm's own map links.
 
