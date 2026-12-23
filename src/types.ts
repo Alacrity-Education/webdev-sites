@@ -32,7 +32,8 @@ export type Plot = {
   /** m² */
   area: number
   /** €/m² */
-  price: number
+  /** €/m² from the list of plots; without it: "Preț la telefon" */
+  price?: number
   kind: 'industrial' | 'residential'
   use: string
   useEs: string

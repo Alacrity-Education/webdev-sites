@@ -38,12 +38,16 @@ export const PlotList = async ({ lang = 'ro' }: { lang?: Lang }) => {
                   </p>
                   <p className="plot-use">{lang === 'es' ? p.useEs : p.use}</p>
                   <p className="plot-area">{num(p.area)}&nbsp;m²</p>
-                  <p className="plot-price">
-                    {num(p.price)}&nbsp;€/m²
-                    <span>
-                      {t.total} {num(Math.round(p.price * p.area * 100) / 100)}&nbsp;€
-                    </span>
-                  </p>
+                  {p.price ? (
+                    <p className="plot-price">
+                      {num(p.price)}&nbsp;€/m²
+                      <span>
+                        {t.total} {num(Math.round(p.price * p.area * 100) / 100)}&nbsp;€
+                      </span>
+                    </p>
+                  ) : (
+                    <p className="plot-price">{t.ask}</p>
+                  )}
                 </li>
               ))}
           </ul>
@@ -90,7 +94,7 @@ const PlotCard: React.FC<{ plot: Plot }> = ({ plot: p }) => (
         </div>
         <div>
           <dt>Preț</dt>
-          <dd>{num(p.price)}&nbsp;€/m²</dd>
+          <dd>{p.price ? <>{num(p.price)}&nbsp;€/m²</> : 'la telefon'}</dd>
         </div>
       </dl>
     </div>

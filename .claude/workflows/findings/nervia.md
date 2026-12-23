@@ -26,17 +26,16 @@ The original bar is flat; land is grouped by county on a map of Romania on its h
 - Office hours, and who answers questions about land?
 - Which clients may be named, and is the list current?
 - Is the distribution of SCM equipment still active?
-- Current land register extracts for the plots, and the register number for Gilău and Biharia?
-- Is there a newer data sheet for each plot, and one for Baciu?
+- Current land register extracts for the plots?
 
 Placeholder on the site: office hours and contact person (`/contact`).
 
 ## Choices
 
-- Status and prices come from the list of all plots; every price carries its date (home page, `/terenuri`, plot pages, `/es`) and a request to phone first.
+- Status and prices come from the list of all plots, with a request to confirm by phone (home page, `/terenuri`, plot pages, `/es`). A plot without `price` shows "Preț la telefon".
 - Land register extracts are not linked. The register number stands in the technical data.
 - The nine plots are in `content/plots/`, one file each. The menu, the map, both lists and the plot pages read them, so a sold plot is removed in one place. The word "nouă" in the home page, `/terenuri` and `/es` is typed by hand.
-- The logo and the red `#be1e2d` come from the vector logo in the company's 2021 brochure. The brochure's font, Sen, draws ș with a cedilla, so the site uses Albert Sans.
+- The logo and the red `#be1e2d` come from the vector logo in the company's 2021 brochure. The site uses Albert Sans.
 - All photos are linked. Nothing is copied.
 
 ## For the next site

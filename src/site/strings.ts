@@ -30,13 +30,13 @@ export const num = (n: number) => {
 export const T = {
   ro: {
     start: 'Nervia, pagina de început', call: 'Sunați ', skip: 'Sari la conținut', elsewhere: ' (pe alt site)', pages: 'Pagini', address: 'Adresă', phone: 'Telefon',
-    list: 'Terenuri de vânzare', use: 'Destinație', area: 'Suprafață', price: 'Preț', total: 'Total', county: 'județul',
+    list: 'Terenuri de vânzare', use: 'Destinație', area: 'Suprafață', price: 'Preț', ask: 'Preț la telefon', total: 'Total', county: 'județul',
     industrial: 'Industrial și logistic', residential: 'Rezidențial', scale: 'Pătratele roșii arată suprafețele la aceeași scară.',
     plots: (n: number) => (n === 1 ? '1 teren' : `${n} terenuri`), map: 'Harta județelor cu terenuri de vânzare', find: 'Căutați adresa pe hartă',
   },
   es: {
     start: 'Nervia, inicio', call: 'Llamar ', skip: 'Ir al contenido', elsewhere: ' (en otro sitio)', pages: 'Páginas', address: 'Dirección', phone: 'Teléfono',
-    list: 'Terrenos en venta', use: 'Uso', area: 'Superficie', price: 'Precio', total: 'Total', county: 'distrito de',
+    list: 'Terrenos en venta', use: 'Uso', area: 'Superficie', price: 'Precio', ask: 'Precio por teléfono', total: 'Total', county: 'distrito de',
     industrial: 'Industrial y logístico', residential: 'Residencial', scale: 'Los cuadrados rojos muestran las superficies a la misma escala.',
     plots: (n: number) => (n === 1 ? '1 terreno' : `${n} terrenos`), map: 'Mapa de los distritos con terrenos en venta', find: 'Buscar la dirección en el mapa',
   },

@@ -56,14 +56,16 @@ export const RenderPlot = async ({ plot: p }: { plot: Plot }) => {
                 </div>
                 <div>
                   <dt>Preț</dt>
-                  <dd>{num(p.price)}&nbsp;€/m²</dd>
+                  <dd>{p.price ? <>{num(p.price)}&nbsp;€/m²</> : 'la telefon'}</dd>
                 </div>
-                <div>
-                  <dt>Total</dt>
-                  <dd>{num(Math.round(p.price * p.area * 100) / 100)}&nbsp;€</dd>
-                </div>
+                {p.price && (
+                  <div>
+                    <dt>Total</dt>
+                    <dd>{num(Math.round(p.price * p.area * 100) / 100)}&nbsp;€</dd>
+                  </div>
+                )}
               </dl>
-              <p className="confirm">Preț la 23 decembrie 2026. Sunați înainte: prețul și disponibilitatea se confirmă la telefon.</p>
+              <p className="confirm">{p.price ? 'Preț din lista de terenuri Nervia. Confirmați la telefon.' : 'Sunați pentru preț.'} Întrebați și dacă terenul este disponibil.</p>
               <Buttons
                 actions={[
                   { label: `Sunați la ${c.phone}`, href: tel(c.phone) },
@@ -101,7 +103,7 @@ export const RenderPlot = async ({ plot: p }: { plot: Plot }) => {
                       </li>
                     ))}
                   </ul>
-                  <p className="source">Prețul din fișă poate fi diferit. Confirmați-l la telefon.</p>
+                  <p className="source">Cereți prețul la telefon.</p>
                 </>
               )}
             </div>
