@@ -62,7 +62,7 @@ export const ChristmasProgramme: React.FC<{
       {image && (
         <figure>
           <Photo image={image} />
-          {page && <figcaption>Afișul programului, de pe site-ul centrului.</figcaption>}
+          {page && <figcaption>Afișul programului</figcaption>}
         </figure>
       )}
     </div>
