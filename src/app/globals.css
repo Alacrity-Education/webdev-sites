@@ -53,7 +53,7 @@ strong { font-weight: 700; }
 .header-row { display: flex; align-items: center; gap: clamp(.375rem, 1.6vw, 1.5rem); min-height: var(--header); }
 .brand { display: flex; align-items: center; gap: .75rem; margin-right: auto; color: var(--navy); font-size: 1.125rem; font-weight: 800; line-height: 1.1; letter-spacing: -.01em; text-decoration: none; }
 .brand img { flex: none; width: 4.625rem; }
-.header-phone { display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--navy); font-weight: 700; text-decoration: none; white-space: nowrap; }
+.header-phone { display: flex; align-items: center; justify-content: center; gap: .375rem; min-width: 44px; min-height: 44px; color: var(--navy); font-weight: 700; text-decoration: none; white-space: nowrap; }
 .header-phone .icon { width: 1.375rem; height: 1.375rem; }
 .header-phone:hover { text-decoration: underline; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--green); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: 0; font-size: 1rem; }
@@ -108,6 +108,8 @@ strong { font-weight: 700; }
 .head-text { align-self: center; min-width: 0; padding: clamp(1.75rem, 5vw, 4.5rem) clamp(1.125rem, 4vw, 4rem); }
 .head-text .lead { max-width: 40rem; margin-top: .75rem; }
 .head-text .actions { margin-top: 1.5rem; }
+/* The 404 page has no tile: its text lines up with the logo. */
+.head-text:only-child { width: min(100% - 2 * var(--gutter), 80rem); margin-inline: auto; padding-inline: 0; }
 .head h1 { font-size: clamp(1.875rem, 4vw, 3.25rem); overflow-wrap: anywhere; }
 @media (max-width: 34rem) { .head { flex-direction: column; } .head-tile { width: 100%; height: 5.5rem; place-items: center start; padding-left: var(--gutter); } }
 
@@ -153,13 +155,16 @@ strong { font-weight: 700; }
 .slab > span { line-height: calc(var(--h) - 2px); }
 .slab-one { align-content: center; background: var(--c); }
 .slab-one > span { line-height: 1.25; }
-.slab-area { font-weight: 500; font-size: 1rem; }
+.slab-area { font-weight: 500; font-size: 1rem; white-space: nowrap; }
 .slab:hover { --c: #b2d0c3; }
 .slab[aria-selected='true'] { --c: var(--green); color: #fff; }
 .slab-below { --c: #d3dae4; }
 .slab-below:hover { --c: #bcc6d4; }
 .slab:not(.slab-below) + .slab-below { margin-top: 6px; box-shadow: 0 -6px 0 var(--ink); }
 .slab:focus-visible { z-index: 1; }
+@media (max-width: 30rem) { .slab { padding-inline: .5rem; } }
+@media (max-width: 24rem) { .slab { font-size: .9375rem; letter-spacing: -.02em; } .slab-area { font-size: .875rem; } }
+@media (max-width: 21rem) { .slab { padding-inline: .375rem; gap: 0 .25rem; font-size: .875rem; } }
 .level[hidden] { display: none; }
 .level { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem 2rem; align-items: start; }
 .level-plan { display: block; max-width: 30.3125rem; }
@@ -173,7 +178,7 @@ strong { font-weight: 700; }
 .areas { width: 100%; border-collapse: collapse; }
 .areas th, .areas td { padding: .75rem 1rem .75rem 0; border-bottom: 1px solid var(--line); text-align: left; font-variant-numeric: tabular-nums; }
 .areas thead th { color: var(--muted); font-weight: 500; border-bottom: 2px solid var(--ink); }
-.areas tbody th { color: var(--navy); font-weight: 700; }
+.areas tbody th { color: var(--navy); font-weight: 700; white-space: nowrap; }
 @media (max-width: 47.98rem) {
   .areas thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .areas, .areas tbody, .areas tr, .areas th, .areas td { display: block; }
@@ -214,6 +219,8 @@ strong { font-weight: 700; }
 /* Map: fixed scale, cropped around the building on small screens */
 .map > div { display: flex; justify-content: center; height: clamp(22rem, 56vw, 40rem); overflow: hidden; background: #f3f6f9; }
 .map svg { flex: none; align-self: center; width: max(100%, 75rem); height: auto; }
+/* The name plate reaches further left than right: on a phone the map moves so that all of it shows. */
+@media (max-width: 30rem) { .map svg { translate: 2rem; } }
 .map-names { font: 600 17px var(--f-sans), Arial, sans-serif; fill: #434c60; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 4px; }
 .map-pin path { fill: var(--ink); }
 .map-pin text { fill: #fff; font: 700 22px var(--f-sans), Arial, sans-serif; text-anchor: middle; }
@@ -242,4 +249,5 @@ strong { font-weight: 700; }
 .site-footer li a:hover { text-decoration-color: currentColor; }
 .footer-pages { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
 .footer-notice { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+@media (min-width: 48rem) and (max-width: 63.98rem) { .footer-pages { flex-direction: column; } }
 @media (min-width: 48rem) { .footer-grid { grid-template-columns: auto auto minmax(0, 1fr); } }
