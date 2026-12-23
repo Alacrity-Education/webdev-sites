@@ -1,6 +1,6 @@
 # savmed
 
-Official website: https://savmed.ro/ (read 23 December 2026, Romanian only, a plain copyright line in the footer).
+Source: https://savmed.ro/. Romanian only.
 A medical centre with one address in Vălenii de Munte: consultations, sample taking, ultrasound, physiotherapy, massage. Appointments by phone or e-mail.
 
 ## Original menu and where each item went
@@ -20,28 +20,24 @@ A medical centre with one address in Vălenii de Munte: consultations, sample ta
 
 The original menu is flat, so this one is too, with the same order and labels.
 
-## Open placeholders
+## Questions for the firm
 
-- Prices of consultations, tests and treatments.
-- Days for recovery, cardiology, neurology, pediatrics, nutrition and occupational medicine ("Cu programare" or "Întrebați la telefon" for now).
-- Opening hours on Sundays and legal holidays. On legal holidays the page says that the hours may differ.
-- How to prepare for sample taking, when and how results are given.
+- Prices of consultations, tests and treatments?
+- Which physicians consult now, on which days and hours?
+- Opening hours, sample-taking day, MedLife collaboration and insurance contract in force?
+- Does "Luni, de la ora 13" apply to both gynaecologists?
+- Are diabetes, rheumatology, psychiatry, ENT, internal medicine, oncology and urology consultations available?
+- Opening hours on Sundays and legal holidays?
+- How to prepare for sample taking, when and how are results given?
 
-## Questions for the centre
+## Choices
 
-- Are the opening hours, sample-taking day, list of physicians, MedLife collaboration and insurance contract still current? They carry no date, so the pages ask visitors to phone first.
-- Does "Luni, de la ora 13" apply to both gynaecologists? It is shown for the speciality.
-- Are diabetes, rheumatology, psychiatry, ENT, internal medicine, oncology and urology consultations available? They are listed as services, without a physician, so visitors are asked to phone.
-- Spelling of the physicians' names: kept as the centre writes them.
-- Dr. Scarlatescu is shown as "medic specialist" in recovery and "medic primar" in nutrition, as published.
-
-## Choices to check
-
-- The photos are 350 px wide, so they are never shown larger. The first screen uses the sign of the centre, redrawn as SVG (`src/components/Sign.tsx`): two ellipses for each loop and a cross with rounded ends.
-- The four pictures of the TECAR device were left out: they show another company's mark.
-- "Curent Teas" is written TENS. Abbreviations in the list of tests are spelled out where the meaning is certain.
-- "Diabet, nutritie si boli metabolice" is a speciality without a physician, while nutrition has one. The page asks visitors to phone only about diabetes and metabolic diseases.
-- The centre's superlatives and the words "new" and "from this month" were left out.
+- The request to confirm doctor, day and hour stands above each list.
+- Names and titles are kept as the centre writes them.
+- The first screen uses the sign of the centre, redrawn as SVG (`src/components/Sign.tsx`): two ellipses for each loop and a cross with rounded ends.
+- Photos are shown at up to 350 px.
+- Abbreviations in the list of tests are spelled out where the meaning is certain.
+- The dark red stays here; medclass has a light footer.
 
 ## For the next site
 
