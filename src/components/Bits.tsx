@@ -1,5 +1,5 @@
 import React from 'react'
-import { company, itpHours, priceColumns, prices, readOn, serviceHours, type Phone } from '@/site/company'
+import { company, itpHours, priceColumns, prices, serviceHours, type Phone } from '@/site/company'
 
 export const Tel = ({ to, className, children }: { to: Phone; className?: string; children?: React.ReactNode }) => (
   <a className={className} href={to.href}>
@@ -89,6 +89,6 @@ export const Prices = ({ short }: { short?: boolean }) => {
 }
 export const PricesNote = () => (
   <p className="source">
-    Tarife afișate în {readOn}. Confirmați tariful la telefon.
+    Tarifele se pot schimba. Confirmați tariful la telefon.
   </p>
 )
