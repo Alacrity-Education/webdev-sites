@@ -60,7 +60,7 @@ export function Parts({ lang }: { lang: Lang }) {
               <thead><tr><th>{x('Baterie', 'Akkumulátor')}</th><th className="num">{x('Preț cu TVA', 'Ár ÁFÁ-val')}</th></tr></thead>
               <tbody>{terra.map((b) => <tr key={b.name + b.ah}><td>{b.name} 12 V, {b.ah} Ah</td><td className="num">{b.lei[lang]} {x('lei', 'lej')}</td></tr>)}</tbody>
             </table>
-            <p className="small">{x('Prețuri afișate în decembrie 2026. Confirmați-le la telefon.', '2026 decemberében látható árak. Kérjük, telefonon erősíttesse meg.')}</p>
+            <p className="small">{x('Prețurile se pot schimba. Confirmați-le la telefon.', 'Az árak változhatnak. Kérjük, telefonon erősíttesse meg.')}</p>
             <p><Out lang={lang} to={SHOP + x('ro/Piese-de-schimb/0/Baterii-Rombat-6', 'hu/Cserealkatreszek/0/Rombat-akk--6')}>{x('Fișele bateriilor pe site-⁠ul oficial', 'Az akkumulátorok adatlapjai a hivatalos oldalon')}</Out></p>
           </section>
           <Gap lang={lang}>{x('programul magazinului.', 'az üzlet nyitvatartása.')}</Gap>
@@ -112,7 +112,7 @@ export function Gear({ lang }: { lang: Lang }) {
             <thead><tr><th>{x('Model', 'Modell')}</th><th className="num">{x('Preț cu TVA', 'Ár ÁFÁ-val')}</th></tr></thead>
             <tbody>{atvTyres.map((t) => <tr key={t.name}><td>{t.name}</td><td className="num">{euro(lang, t.eur)}</td></tr>)}</tbody>
           </table>
-          <p className="small">{x('Șase dintre modele, cu prețuri din decembrie 2026.', 'Hat modell a kínálatból, 2026. decemberi árakkal.')}</p>
+          <p className="small">{x('Șase dintre modele. Prețurile se pot schimba: întrebați la magazin.', 'Hat modell a kínálatból. Az árak változhatnak: érdeklődjön az üzletben.')}</p>
           <Gap lang={lang}>{x('echipamentul pentru pilot.', 'a ruházat.')}</Gap>
         </div>
         <ShopBox lang={lang} atv />
@@ -191,7 +191,7 @@ export function Credit({ lang }: { lang: Lang }) {
           <dl className="specs">{rows.map(([a, b]) => <div key={a}><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
           <p>{x('Ratele pentru aceste modele:', 'A két modell havi részletei:')}</p>
           <ul>{withRates.map((v) => <li key={v.id}><a href={href(v.cat, lang, v.slug)}>{v.brand} {v.name}</a>: {x(`de la ${euro(lang, v.monthly!)} pe lună`, `havi ${euro(lang, v.monthly!)}-tól`)}</li>)}</ul>
-          <p className="small">{x('Condiții afișate în decembrie 2026. Dobânda și comisioanele se pot schimba: cereți oferta actuală înainte să semnați.', '2026 decemberében közölt feltételek. A kamat és a díjak változhatnak: aláírás előtt kérjen friss ajánlatot.')}</p>
+          <p className="small">{x('Dobânda și comisioanele se pot schimba: cereți oferta actuală înainte să semnați.', 'A kamat és a díjak változhatnak: aláírás előtt kérjen friss ajánlatot.')}</p>
           <h2>TBI Pay</h2>
           <p>{x('Se poate plăti în rate și prin TBI Pay.', 'TBI Pay részletfizetés is igénybe vehető.')}</p>
           <Gap lang={lang}>{x('condițiile TBI Pay: dobândă, perioadă, acte necesare.', 'a TBI Pay feltételei: kamat, futamidő, szükséges iratok.')}</Gap>

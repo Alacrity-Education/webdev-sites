@@ -2,7 +2,7 @@ import { fullName, byCategory, type Category, type Price, type Vehicle } from '@
 import { Head, Gap, Out, Tel } from '@/components/Bits'
 import { longDate } from '@/site/dates'
 import { NAMES } from '@/site/names'
-import { href, pick, READ, type Lang } from '@/site/routes'
+import { href, pick, type Lang } from '@/site/routes'
 
 const NB = '\u00a0'
 export const euro = (lang: Lang, n: number) =>
@@ -24,8 +24,8 @@ export function PriceNote({ lang }: { lang: Lang }) {
   return (
     <p className="note">
       {pick(lang)(
-        <>Prețuri din {READ.ro}. Întrebați la <Tel to="atv" /> ce este pe stoc și care este prețul de azi.</>,
-        <>Az árak 2026. decemberiek. A készletről és a mai árról érdeklődjön a <Tel to="atv" /> számon.</>,
+        <>Prețurile se pot schimba. Întrebați la <Tel to="atv" /> ce este pe stoc și care este prețul de azi.</>,
+        <>Az árak változhatnak. A készletről és a mai árról érdeklődjön a <Tel to="atv" /> számon.</>,
       )}
     </p>
   )
@@ -164,7 +164,7 @@ export function Detail({ lang, v }: { lang: Lang; v: Vehicle }) {
           <p className="call">
             {x('Cereți o ofertă', 'Kérjen ajánlatot')}<Tel to={v.brand === 'Indian' ? 'indian' : 'atv'} className="big" />
           </p>
-          <p className="small">{x(`${v.promo ? 'Prețuri' : 'Preț'} din ${READ.ro}. Întrebați ce este pe stoc.`, `2026. decemberi ár. A készletről érdeklődjön.`)}</p>
+          <p className="small">{x('Prețul se poate schimba. Întrebați ce este pe stoc.', 'Az ár változhat. A készletről érdeklődjön.')}</p>
         </div>
         <div className="vehicle-specs">
           <h2>{x('Date tehnice', 'Műszaki adatok')}</h2>
