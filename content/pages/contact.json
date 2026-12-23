@@ -1,107 +1,65 @@
 {
-  "id": 21,
+  "id": 16,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Eco Horticultura: Str. Atomiștilor nr. 127-135, Măgurele, județul Ilfov, telefon 0744 370 290 și 021 777 30 72, office@eco-horticultura.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Sunați sau scrieți pentru o lucrare, un proiect ori o plantă."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Mobil",
+          "value": "[0744 370 290](tel:+40744370290)"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[021 777 30 72](tel:+40217773072)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@eco-horticultura.ro](mailto:office@eco-horticultura.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Atomiștilor nr. 127-135, Măgurele, județul Ilfov"
+        },
+        {
+          "label": "Hartă",
+          "value": "[Căutați Strada Atomiștilor, Măgurele, pe OpenStreetMap](https://www.openstreetmap.org/search?query=Strada%20Atomi%C8%99tilor%2C%20M%C4%83gurele). Harta arată strada, nu numărul."
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Firma nu publică programul. Sunați înainte să veniți."
+    },
+    {
+      "blockType": "placeholder",
+      "title": "datele firmei",
+      "text": "Codul fiscal, numărul din registrul comerțului și contul nu sunt pe site-ul firmei."
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Ce ajută la o primă discuție",
+      "list": [
+        "localitatea și suprafața",
+        "lucrarea sau produsul dorit",
+        "dacă aveți deja un proiect",
+        "câteva fotografii ale locului, prin e-mail"
+      ]
+    },
+    {
+      "blockType": "source",
+      "text": "Datele de contact sunt cele de pe [pagina Contact a firmei](https://eco-horticultura.ro/contact.html), citită la 23 decembrie 2026."
+    }
+  ]
 }
