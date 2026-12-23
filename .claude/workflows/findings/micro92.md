@@ -26,7 +26,7 @@ Source: http://micro92.ro/, read on 23 December 2026. Romanian only.
 - Rail profiles are drawn from the published dimensions, all at one scale. The table holds the figures.
 - Radio control data come from the Itowa sheets published by the company. Sheets with a print date carry it in the heading. The ISO mark on the sheets belongs to Itowa and is not shown.
 - Photographs are cropped or converted copies. Small ones are shown close to their own size.
-- The supplier list carries its date (May 2010), the client list its year (2008).
+- The supplier list carries its date (May 2010), the client list its year (2008): the dates of the published files.
 - Only the general phone, fax and e-mail address are shown.
 - ISCIR: the company helps obtain operating permits; the site does not say that it holds one.
 

@@ -204,7 +204,7 @@ img.hero-art { aspect-ratio: 5 / 4; margin-bottom: 1.5rem; border-radius: var(--
 /* Rail profiles, all at one scale */
 .rails { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.5rem; }
 .rails svg { display: block; width: 100%; height: auto; overflow: visible; }
-.rails strong { display: block; width: 88.5%; margin-top: .25rem; text-align: center; color: var(--navy); font-weight: 800; }
+.rails strong { display: block; width: 85%; margin-top: .25rem; text-align: center; color: var(--navy); font-weight: 800; }
 .r-shape { fill: var(--navy); }
 .r-dim { fill: none; stroke: #7c8cb0; stroke-width: 1; }
 .r-num { fill: var(--ink); font-size: 13px; font-weight: 600; }
@@ -218,6 +218,7 @@ img.hero-art { aspect-ratio: 5 / 4; margin-bottom: 1.5rem; border-radius: var(--
 .specs dt { color: var(--muted); }
 .specs dd { grid-column: 2; font-weight: 500; font-variant-numeric: tabular-nums; }
 @media (max-width: 27.99rem) { .specs dl > div { grid-template-columns: minmax(0, 9rem) minmax(0, 1fr); } }
+@media (max-width: 24rem) { .specs dl > div { grid-template-columns: minmax(0, 1fr); } .specs dd { grid-column: 1; } }
 @media (min-width: 60rem) { .specs { columns: 2; column-gap: 4rem; display: block; } .specs > section { break-inside: avoid; margin-bottom: 2.5rem; } }
 
 .feature { display: grid; gap: 2rem clamp(2rem, 6vw, 6rem); grid-template-columns: minmax(0, 1fr); align-items: center; }

@@ -25,7 +25,7 @@ export const Rails: React.FC<SectionProps & { items: Rail[]; actions?: Action[] 
     <ul className="rails">
       {items.map((r) => (
         <li key={r.name}>
-          <svg aria-label={`${r.name}: cap ${r.head} mm, înălțime ${r.height} mm, talpă ${r.base} mm`} role="img" viewBox="-116 -128 262 158">
+          <svg aria-label={`${r.name}: cap ${r.head} mm, înălțime ${r.height} mm, talpă ${r.base} mm`} role="img" viewBox="-114 -128 268 158">
             <path className="r-shape" d={outline(r)} />
             <g className="r-dim">
               <path d={`M${-r.head / 2} ${-r.height - 4}v-8M${r.head / 2} ${-r.height - 4}v-8M${-r.head / 2} ${-r.height - 9}h${r.head}`} />
