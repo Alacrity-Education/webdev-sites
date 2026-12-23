@@ -12,7 +12,7 @@ A flat menu of six items, so there are no dropdowns here either. Same order and 
 | COMPANIE | `/companie` |
 | PRODUSE | `/produse` |
 | REFERINTE | `/referinte`: the client logos from the original home page, and a placeholder for works |
-| CARIERE (no text on the original) | `/contact#cariere`, linked from the footer |
+| CARIERE | `/contact#cariere`, a section with a placeholder for open jobs |
 | CONTACT | `/contact`; the form stays on the official page, linked from every page |
 
 ## Open placeholders
@@ -30,8 +30,8 @@ A flat menu of six items, so there are no dropdowns here either. Same order and 
 - Brands are called only brands: the original does not say dealer or partner.
 - Application areas are not a list of works or clients, so they have their own heading.
 - The names under the client logos (alt text) are read from the logos.
-- Spelling put right: "exhipamente" to echipamente, "Inclazie" to Încălzire. Diacritics added throughout.
-- The page title of the original says "Clima Systems"; everything else says Clima System, used here.
+- Texts are written with diacritics.
+- The name used here is Clima System, as in the logo and the company details.
 - The logo is redrawn as SVG, without the small line of text under the name; that line is the title of the home page.
 
 ## For the next site

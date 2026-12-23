@@ -61,6 +61,8 @@ a:is([href^='tel:'], [href^='mailto:']) { white-space: nowrap; }
   .sm-list { gap: clamp(.1rem, 1vw, 1rem); }
   .sm-cta { margin-left: .75rem; }
 }
+/* Six items and the button need the room of the larger logo. */
+@media (max-width: 1140px) { .brand .logo { width: 10rem; } }
 @media (max-width: 1023.98px) { :root { --header: 4.75rem; } .brand .logo { width: 10.5rem; } }
 @media (max-width: 420px) { .header-row { gap: .5rem; } .brand .logo { width: clamp(7.5rem, 40vw, 10rem); } }
 
