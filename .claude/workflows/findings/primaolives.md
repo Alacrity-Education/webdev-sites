@@ -1,7 +1,7 @@
 # primaolives: Prima Olives (Regele Măslinei), olives, preserves and halva (Afumați, Ilfov)
 
-Source: https://primaolives.ro/, read on 23 December 2026. No `robots.txt` (404), no terms page, no notice of a move.
-The footer reads "Sc prima olives srl © Copyright 2013"; it does not mention reuse.
+Source: https://primaolives.ro/, read on 23 December 2026. `robots.txt` answers 404.
+The footer has a copyright line; no ban on reuse was found.
 
 ## Original menu and where each item went
 
@@ -17,7 +17,7 @@ The menu is flat, so it stays flat, with the same order and labels. A Romanian a
 | Contact / Contact | `/contact`, `/en/contact` |
 | Strip of product thumbnails under every page | the product pages |
 
-The original has English text on About Us and Contact only. The other English pages are translated here from the Romanian products.
+About Us and Contact use the English text of the source. The other English pages are translated here from the Romanian products.
 
 ## How it is built
 
@@ -28,13 +28,14 @@ The original has English text on About Us and Contact only. The other English pa
 
 ## Choices about facts
 
-- The site's files date from March and May 2013, so the pages call the range "our 2013 catalogue" and ask visitors to call for what is available.
-- The Romanian text says the main activity is selling food products. Pack labels name a producer in Turkey for some products. The pages therefore say "we sell", never "we make".
-- The own-brand partners and the Romanian shop chains appear only in the English text; both languages show them here, dated 2013. The customers abroad (AldiGross, Italy, Spain) come from the same pages and carry the same date.
-- "Import Grecia" is shown only for the 12 kg Kalamata tin, where the firm prints it.
-- Catalogue spellings corrected: "Giantts" to Giants, "Jalapena" to Jalapeño, and Romanian letters added.
-- The photo of the firm's trucks is not used: the lettering shows phone numbers and an address form that differ from the contact page. The label of the 5 kg barrel also shows a second phone number. The contact page wins.
-- The catalogue file shows two jars of dried tomatoes in oil, the product page one. One is listed.
+- The range is called "our 2013 catalogue", with a request to call for what is available.
+- The pages say "we sell", as in the firm's own text, never "we make": pack labels name a producer.
+- Own-brand partners, shop chains and customers abroad stand in both languages, dated 2013.
+- "Import Grecia" is shown for the 12 kg Kalamata tin, where the firm prints it.
+- Names are written Giants and Jalapeño, with Romanian letters.
+- Phone numbers and address are those of the contact page. The photo of the trucks is not used, because lettering in a photo cannot be updated.
+- Halva: 3 kg blocks and 200 g packs; the 200 g is read from the label in the pictures.
+- One jar of dried tomatoes in oil is listed, as on the product page.
 
 ## Open placeholders
 
@@ -42,11 +43,19 @@ The original has English text on About Us and Contact only. The other English pa
 - Minimum order, delivery, payment
 - Tax number and trade register number
 - Net quantity of dried tomatoes in oil and mixed pickles
-- Prices (none are published), and the current range
+- Prices and the current range
 - The shops and own-brand partners of today
-- A large, current photograph of the firm, its warehouse or its stand
+- A large photograph of the firm, its warehouse or its stand
+
+## Questions for the firm
+
+- Which products are in the range now, and are the 200 g halva packs available?
+- Which shops and own-brand partners may the page name?
+- Which phone numbers and address should customers use?
+- Who makes the products, and in which country?
+- How many kinds of dried tomatoes in oil are there?
 
 ## For the next site
 
-- Cut-out PNGs of single packs can be set side by side on one line, with heights in the packs' real proportions. That makes a good first picture for a firm that has no large photographs.
+- Cut-out PNGs of single packs can be set side by side on one line, with heights in the packs' real proportions: a good first picture without a large photograph.
 - A pack photographed at an angle has two base lines. A table top drawn behind the packs, starting higher than their feet, keeps it from floating.
