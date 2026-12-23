@@ -34,7 +34,7 @@ export default function Gallery() {
         <h2>Clădirea și drumul</h2>
         <Grid names={outside} />
         <p className="source">
-          Pe clădire apare alt număr de tractări decât cel de pe site-ul firmei. Pentru tractări, folosiți numărul de pe site:{' '}
+          Pe clădire apare alt număr de tractări. Folosiți numărul de aici:{' '}
           <a className="nb" href={company.towing.href}>{company.towing.show}</a>.
         </p>
       </section>

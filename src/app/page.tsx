@@ -109,7 +109,7 @@ export default function Home() {
           <div>
             <h2>Piese</h2>
             <p>
-              Atelierul vinde și piese. Listele publicate, din mai 2012, sunt pentru Volvo FH 12 și Volvo FL 618, cu denumire
+              Atelierul vinde și piese. Listele, din mai 2012, sunt pentru Volvo FH 12 și Volvo FL 618, cu denumire
               și cod, fără prețuri. Pentru preț și stoc, sunați.
             </p>
             <a className="button plain" href="/vanzari-piese">

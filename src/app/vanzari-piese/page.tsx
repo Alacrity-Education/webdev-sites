@@ -15,7 +15,7 @@ export default function Parts() {
     <>
       <PageHead title="Vânzări piese">
         <p>
-          Listele de mai jos sunt cele publicate de firmă în mai 2012, pentru Volvo FH 12 și Volvo FL 618. Nu conțin prețuri.
+          Listele de mai jos sunt din mai 2012, pentru Volvo FH 12 și Volvo FL 618. Nu conțin prețuri.
           Pentru preț, stoc sau alte piese, sunați și spuneți codul.
         </p>
         <Tel className="button" to={company.office}>

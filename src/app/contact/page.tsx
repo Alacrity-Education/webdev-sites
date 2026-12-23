@@ -46,7 +46,7 @@ export default function Contact() {
       <section className="tint" id="cariere">
         <div className="wrap block">
           <h2>Cariere</h2>
-          <p>Pe site-ul firmei sunt anunțate trei posturi:</p>
+          <p>Trei posturi anunțate:</p>
           <ul className="dots">
             <li>1 mecanic auto</li>
             <li>1 tinichigiu auto</li>

@@ -78,7 +78,7 @@ export default function Service() {
             ))}
           </ul>
           <p>
-            Firma arată pe site-ul ei că a fost aleasă furnizor de servicii și reparații de Volvo România, Mercedes, DAF, MAN,
+            Am fost aleși furnizor de servicii și reparații de Volvo România, Mercedes, DAF, MAN,
             Renault, Scania, Iveco și alți producători.
           </p>
         </div>
@@ -116,7 +116,7 @@ export default function Service() {
       <section className="wrap split block" id="asigurare">
         <div>
           <h2>Reparații pe asigurare</h2>
-          <p>Firma arată că lucrează cu toate societățile de asigurare din România, ca vehiculul să stea cât mai puțin în reparație.</p>
+          <p>Lucrăm cu toate societățile de asigurare din România, ca vehiculul să stea cât mai puțin în reparație.</p>
           <p>Discuția dintre asigurător și furnizorul de piese o poartă atelierul, nu clientul.</p>
           <p>Înainte să veniți, confirmați la telefon pentru asigurătorul dvs.</p>
         </div>
@@ -127,12 +127,8 @@ export default function Service() {
         <div className="wrap block">
           <h2>Echipa și garanția</h2>
           <p>
-            Firma se prezintă ca service autorizat de autocamioane și autoturisme. Echipa are 25 de specialiști în
+            Suntem service autorizat de autocamioane și autoturisme. Echipa are 25 de specialiști în
             centrări, redresări de cabine și șasiuri și vopsitorie. Fiecare reparație este însoțită de un certificat de garanție.
-          </p>
-          <p className="source">
-            Sursa: prima pagină a <a href="https://www.automobileviena.ro/">site-ului oficial</a>, citită la 22 decembrie 2026.
-            Pagina nu spune din ce an este numărul de angajați.
           </p>
         </div>
       </section>

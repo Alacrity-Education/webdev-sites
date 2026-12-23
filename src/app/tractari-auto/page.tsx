@@ -29,7 +29,7 @@ export default function Towing() {
             </figure>
             <figure>
               <Photo name="indicator-a3" sizes="(min-width: 900px) 560px, 100vw" />
-              <figcaption>Indicator spre autostrada A3, din galeria firmei, 2012. Locul exact nu este precizat.</figcaption>
+              <figcaption>Indicator spre autostrada A3, 2012.</figcaption>
             </figure>
           </div>
         </div>
