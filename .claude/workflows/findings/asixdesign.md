@@ -12,7 +12,7 @@ with a slanted top.
 | Who we are > General information | `/who-we-are#general-information` |
 | Who we are > Office profile | `/who-we-are#office-profile` (services, fields of work, mission, values) |
 | Who we are > Team | `/who-we-are#team` (composition only, no names) |
-| Our Projects > Projects info | `/projects`, as "All projects". The page itself shows no project list at the date of reading; see the placeholders |
+| Our Projects > Projects info | `/projects`, as "All projects". |
 | Our Projects > Projects by Categories > 9 categories | `/projects#health` and so on, same names and order |
 | Contact | `/contact` |
 
@@ -30,8 +30,9 @@ Six projects with several pictures have a page under `/projects/`. The others op
 - Only what the official site shows today is used. Older copies of its pages hold a dated project list and
   figures per project: ask the office before adding them.
 - "Propunere" in the captions of the official home page is kept as "proposal"; feasibility studies are named as such.
-- The fax number appears in three forms; the complete one is used.
-- The address is shown as published (Bucharest 3, postal code 024043). The office should confirm the sector.
+- Fax: the complete form is used. Ask the office to confirm it.
+- The address is shown with the postal code and without the sector. Question for the office: which sector?
+- The team block carries the year 2014 in its heading.
 - A mobile number on the company data page is left out; the landline is on every page.
 - One residential rendering with another company's mark is left out.
 - The Romanian Academy stands on the official home page and in no category, so it opens `/projects`.
@@ -45,4 +46,4 @@ Six projects with several pictures have a page under `/projects/`. The others op
 
 ## Final check
 
-- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
+- Working notes were taken off the pages.

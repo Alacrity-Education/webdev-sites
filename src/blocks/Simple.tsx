@@ -196,7 +196,7 @@ export async function ContactDetails({ map, services }: { map: string; services:
         <div>
           <dt>Opening hours</dt>
           <dd className="more">
-            <span className="todo">To be supplied by the office</span> Please phone before you
+            <span className="todo">To be supplied by the office.</span> Please phone before you
             visit.
           </dd>
         </div>
