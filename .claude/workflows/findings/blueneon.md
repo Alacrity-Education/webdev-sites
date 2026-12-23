@@ -4,7 +4,7 @@ Water-treatment chemicals and equipment. Read on 23 December 2026. Language: Rom
 
 ## Sources
 
-- www.blueneon.ro: front page with five logos, and the sections `/anios/` and `/amoeba/`.
+- www.blueneon.ro: front page with the logos of the sections, and `/anios/`.
 - www.fineamin.ro: the firm's site for FINEAMIN and Helawax products.
 - www.pompadozare.ro: the firm's site for dosing pumps and instruments.
 - www.fotonplus.ro belongs to FOTON PLUS SRL. It is only linked: nothing on this site comes from it.
@@ -26,19 +26,18 @@ Water-treatment chemicals and equipment. Read on 23 December 2026. Language: Rom
 | Pompe de dozare: solenoid (eight ranges), stepper, motor | `/pompe-dozatoare`, every model linked to its page |
 | Sisteme complete, Instrumente, Debitmetre, Sonde, Accesorii | `/echipamente` |
 | ANIOS (tile) | `/dezinfectanti-anios` |
-| AMOEBA (tile) | `/biocid-amoeba` |
 | FOTON PLUS (tile) | "Energie FOTON PLUS", external link |
 | Contact (every section) | `/contact` |
 
 ## Decisions
 
-- The menu follows the order of the five logos on the front page: FINEAMIN, ANIOS, AMOEBA, FOTON PLUS, dosing pumps.
+- The menu follows the order of the logos on the front page: FINEAMIN, ANIOS, FOTON PLUS, dosing pumps.
 - Colours: the blue and greys of the firm's molecule logo, redrawn as flat vectors in `src/components/Logo.tsx`.
 - Motif: atom and bond. One pipe with round nodes joins the six drawings (`src/components/StationArt.tsx`) and closes the first screen of the inner pages.
-- Product photos are linked from pompadozare.ro at 400 px. The photo of the drums is a lighter, converted copy.
+- Product photos are linked from pompadozare.ro at 400 px.
 - Pump ranges are shown under their own names; the makers are listed in a separate section.
 - Flow and pressure by series carry the year of their page (2014) in the heading.
-- ISO certificates: only the year they were issued, with a request to ask for the current ones.
+- Certificates: visitors are asked to request the ones in force.
 - No names of staff; company phone and e-mail only.
 
 ## Placeholders
@@ -48,10 +47,11 @@ Water-treatment chemicals and equipment. Read on 23 December 2026. Language: Rom
 
 ## Questions for the firm
 
-- Which address should visitors use, and is there one for deliveries?
+- Which address should the website show? It shows Str. Ioan Slavici nr. 8 now. Is there another one for visitors or deliveries?
 - What are the opening hours?
 - Which certificates are in force?
-- Which ANIOS and Amoéba products are supplied now?
+- Which ANIOS products are supplied now?
+- Ce produse biocide sunt disponibile în prezent?
 - Which references may be shown, and are there newer ones?
 - Which delivery conditions apply now to pumps and equipment?
 - Are there photos of the firm's own work, team or premises?

@@ -5,7 +5,6 @@ import { Call } from './Call'
 import { Catalogue } from './Catalogue'
 import { Facts } from './Facts'
 import { Links } from './Links'
-import { Pair } from './Pair'
 import { Placeholder } from './Placeholder'
 import { Points } from './Points'
 import { Prose } from './Prose'
@@ -19,7 +18,6 @@ const BLOCKS = {
   catalogue: Catalogue,
   facts: Facts,
   links: Links,
-  pair: Pair,
   placeholder: Placeholder,
   points: Points,
   prose: Prose,
