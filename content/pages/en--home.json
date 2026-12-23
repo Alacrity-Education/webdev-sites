@@ -1,0 +1,226 @@
+{
+  "id": 8,
+  "_status": "published",
+  "lang": "en",
+  "key": "home",
+  "title": "Home",
+  "hero": {
+    "title": "Your off-road expert",
+    "lead": "Guided tours in the Carpathian Mountains, around Brașov: enduro, ATV and snowmobile. We are based in Râșnov.",
+    "image": {
+      "$ref": "media/47"
+    },
+    "focus": "46% 100%",
+    "actions": [
+      {
+        "label": "Call: +40 720 170 332",
+        "href": "tel:+40720170332"
+      },
+      {
+        "label": "Compare the tours",
+        "href": "/en#compare"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "tours",
+      "title": "Off-road tours",
+      "items": [
+        {
+          "title": "Enduro",
+          "href": "/en/enduro",
+          "facts": "50–150 km a day",
+          "text": "Fast gravel roads, forest paths and alpine areas, from beginners to professionals.",
+          "image": {
+            "$ref": "media/11"
+          },
+          "focus": "20% 100%"
+        },
+        {
+          "title": "ATV",
+          "href": "/en/atv",
+          "facts": "50–150 km a day",
+          "text": "Through forests, river beds, alpine pastures and mountain paths, with or without experience.",
+          "image": {
+            "$ref": "media/21"
+          },
+          "focus": "50% 100%"
+        },
+        {
+          "title": "Snowmobile",
+          "href": "/en/snowmobile",
+          "facts": "50–80 km a day",
+          "text": "On the snowy paths of mountain villages, through fir forests and along the ridges."
+        }
+      ]
+    },
+    {
+      "blockType": "compare",
+      "id": "compare",
+      "title": "What each tour includes",
+      "text": "The distance per day depends on the difficulty of the route and on what you want; for snowmobiles, also on the snow and the weather.",
+      "heads": [
+        "Enduro",
+        "ATV",
+        "Snowmobile"
+      ],
+      "rows": [
+        {
+          "label": "Route per day",
+          "cells": [
+            "50–150 km",
+            "50–150 km",
+            "50–80 km"
+          ]
+        },
+        {
+          "label": "For whom",
+          "cells": [
+            "beginners to professionals",
+            "beginners and experienced riders",
+            "–"
+          ]
+        },
+        {
+          "label": "Vehicle",
+          "cells": [
+            "rental motorcycle or your own",
+            "rental ATV or your own",
+            "rental snowmobile"
+          ]
+        },
+        {
+          "label": "Lunch on the route",
+          "cells": [
+            "at mountain chalets or outdoors",
+            "at chalets, guest houses or outdoors",
+            "–"
+          ]
+        },
+        {
+          "label": "Support van",
+          "cells": [
+            "every day",
+            "–",
+            "–"
+          ]
+        },
+        {
+          "label": "Washing, maintenance, repairs",
+          "cells": [
+            "in the company’s workshop",
+            "in the company’s workshop",
+            "–"
+          ]
+        },
+        {
+          "label": "Bucharest airport–Brașov transfer",
+          "cells": [
+            "both ways",
+            "both ways",
+            "both ways"
+          ]
+        },
+        {
+          "label": "Accommodation",
+          "cells": [
+            "tourist complex or guest house, to your budget",
+            "tourist complex or guest house, to your budget",
+            "tourist complex or guest house, to your budget"
+          ]
+        },
+        {
+          "label": "English-speaking guide",
+          "cells": [
+            "yes",
+            "yes",
+            "yes"
+          ]
+        }
+      ],
+      "note": "Source: the [Enduro](https://moto-land.ro/index.php?page=enduro&lang=en), [ATV](https://moto-land.ro/index.php?page=atv&lang=en) and [Snowmobile](https://moto-land.ro/index.php?page=snowmobile&lang=en) pages of the company’s website, read on 22 December 2026. A dash (–) means the page says nothing about it. Prices are not published: please call before you book."
+    },
+    {
+      "blockType": "split",
+      "title": "Who takes you on the trail",
+      "text": [
+        "Motoland has worked in off-road since 2003 and has run enduro tours since 2007. Everyone on the team rides enduro, and one of the guides, Romeo Duicu, finished the Dakar Rally in 2009.",
+        "The guides speak English."
+      ],
+      "image": {
+        "$ref": "media/20"
+      },
+      "actions": [
+        {
+          "label": "About us",
+          "href": "/en/about-us"
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "id": "parts",
+      "title": "Parts, service and race assistance",
+      "items": [
+        {
+          "title": "Parts and accessories",
+          "text": [
+            "A wide range of off-road, motocross and enduro products, new and used motorcycles, original and aftermarket parts."
+          ]
+        },
+        {
+          "title": "Motorcycle service",
+          "text": [
+            "The company started in 2003 as a showroom and motorcycle workshop exclusively for off-road. During the tours, motorcycles and ATVs are washed, maintained and repaired in its own workshop.",
+            "For a repair outside a tour, please call first."
+          ]
+        },
+        {
+          "title": "Race assistance",
+          "text": [
+            "Race assistance at off-road events, all year round."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "strip",
+      "title": "On the trail",
+      "images": [
+        {
+          "$ref": "media/45"
+        },
+        {
+          "$ref": "media/37"
+        },
+        {
+          "$ref": "media/23"
+        },
+        {
+          "$ref": "media/39"
+        }
+      ],
+      "action": {
+        "label": "See all photos",
+        "href": "/en/gallery"
+      }
+    },
+    {
+      "blockType": "contact",
+      "title": "You’ll find us here",
+      "text": "For a tour, a part or a repair, call or send an e-mail.",
+      "mapNote": "The map shows Strada Ioan Slavici in Râșnov. The position of number 4 is approximate.",
+      "mapLink": "See the street in Google Maps",
+      "mail": {
+        "subject": "Message from the website",
+        "body": "Hello,\n\n\n\nPhone:\n"
+      },
+      "facebook": "Motoland Romania"
+    }
+  ],
+  "meta": {
+    "title": "Motoland Romania | Enduro, ATV and snowmobile tours in Râșnov, Brașov",
+    "description": "Guided off-road tours in the Carpathian Mountains: enduro, ATV and snowmobile. Parts, motorcycle service and race assistance. Râșnov, Brașov county."
+  }
+}

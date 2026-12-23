@@ -1,0 +1,82 @@
+{
+  "id": 2,
+  "_status": "published",
+  "lang": "ro",
+  "key": "about",
+  "title": "Despre noi",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Off-road din 2003, tururi enduro în Carpați din 2007.",
+    "image": {
+      "$ref": "media/8"
+    },
+    "focus": "50% 80%"
+  },
+  "layout": [
+    {
+      "blockType": "years",
+      "title": "Pe scurt",
+      "items": [
+        {
+          "year": "2003",
+          "text": "Se înființează compania: showroom și service moto exclusiv pentru off-road."
+        },
+        {
+          "year": "2007",
+          "text": "Încep tururile enduro în Munții Carpați, mai mult ca un hobby."
+        },
+        {
+          "year": "2009",
+          "text": "Ghidul Romeo Duicu termină Raliul Dakar."
+        },
+        {
+          "year": "2010–2012",
+          "text": "Romeo Duicu este mecanic al echipei VECTRA RACING la Dakar, în Argentina și Chile."
+        }
+      ],
+      "note": "Sursa: pagina [Despre noi](https://moto-land.ro/index.php?page=about&lang=ro) a firmei; anii 2010–2012 apar numai în [versiunea franceză](https://moto-land.ro/index.php?page=about&lang=fr)."
+    },
+    {
+      "blockType": "split",
+      "title": "Echipa",
+      "text": [
+        "Toți membrii echipei sunt enduriști împătimiți și practică acest sport până la cel mai înalt nivel.",
+        "Unul dintre ghizi, **Romeo Duicu**, are numeroase participări la curse interne și internaționale, printre care Red Bull Romaniacs, Raliul Faraonilor și Raliul Dakar."
+      ],
+      "image": {
+        "$ref": "media/7"
+      },
+      "focus": "40% 80%"
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "title": "Unde mergem",
+      "text": [
+        "Brașovul este în Transilvania, în centrul țării, înconjurat de Munții Carpați.",
+        "Traseele sunt variate din punct de vedere tehnic, de la nivel de începători până la nivel profi: poteci prin păduri dese de brazi, pășuni alpine, lacuri de munte și creste, până la altitudini de 2000 de metri."
+      ],
+      "image": {
+        "$ref": "media/42"
+      },
+      "actions": [
+        {
+          "label": "Vezi tururile",
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "De completat de Motoland",
+      "text": "Aceste informații nu apar pe site-ul firmei:",
+      "items": [
+        "numele legal al firmei și codul fiscal",
+        "fotografii cu echipa, showroom-ul și service-ul"
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Motoland Romania: firmă de off-road din 2003, tururi enduro în Carpați din 2007."
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": 16,
+  "_status": "published",
+  "lang": "fr",
+  "key": "about",
+  "title": "À propos de nous",
+  "hero": {
+    "title": "À propos de nous",
+    "lead": "Off-road depuis 2003, tours enduro dans les Carpates depuis 2007.",
+    "image": {
+      "$ref": "media/8"
+    },
+    "focus": "50% 80%"
+  },
+  "layout": [
+    {
+      "blockType": "years",
+      "title": "En bref",
+      "items": [
+        {
+          "year": "2003",
+          "text": "Création de la société : showroom et atelier moto exclusivement off-road."
+        },
+        {
+          "year": "2007",
+          "text": "Début des tours enduro dans les Carpates, plus qu’un hobby."
+        },
+        {
+          "year": "2009",
+          "text": "Le guide Romeo Duicu termine le Rallye Dakar."
+        },
+        {
+          "year": "2010–2012",
+          "text": "Romeo Duicu est mécanicien de l’équipe VECTRA RACING au Dakar, en Argentine et au Chili."
+        }
+      ],
+      "note": "Source : la page [Quant à nous](https://moto-land.ro/index.php?page=about&lang=fr) du site de la société."
+    },
+    {
+      "blockType": "split",
+      "title": "L’équipe",
+      "text": [
+        "Tous les membres de l’équipe sont des enduristes fervents et pratiquent ce sport jusqu’au plus haut niveau.",
+        "L’un des guides, **Romeo Duicu**, a participé à de nombreuses courses nationales et internationales, dont Red Bull Romaniacs, le Rallye des Pharaons et le Rallye Dakar."
+      ],
+      "image": {
+        "$ref": "media/7"
+      },
+      "focus": "40% 80%"
+    },
+    {
+      "blockType": "split",
+      "flip": true,
+      "title": "Où nous roulons",
+      "text": [
+        "Brașov se trouve en Transylvanie, au cœur du pays, entourée par les Carpates.",
+        "Les tracés sont très variés techniquement, du niveau débutant au niveau professionnel : sentiers dans d’épaisses forêts de sapins, pâturages alpins, lacs de montagne et crêtes, jusqu’à 2000 mètres d’altitude."
+      ],
+      "image": {
+        "$ref": "media/42"
+      },
+      "actions": [
+        {
+          "label": "Voir les tours",
+          "href": "/fr"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "À compléter par Motoland",
+      "text": "Ces informations ne figurent pas sur le site de la société :",
+      "items": [
+        "le nom légal de la société et son numéro fiscal",
+        "des photos de l’équipe, du showroom et de l’atelier"
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Motoland Romania : société off-road depuis 2003, tours enduro dans les Carpates depuis 2007."
+  }
+}

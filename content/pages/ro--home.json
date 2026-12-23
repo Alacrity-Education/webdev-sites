@@ -1,0 +1,226 @@
+{
+  "id": 1,
+  "_status": "published",
+  "lang": "ro",
+  "key": "home",
+  "title": "Acasă",
+  "hero": {
+    "title": "Expertul tău off-road",
+    "lead": "Tururi cu ghid în Munții Carpați, din zona Brașovului: enduro, ATV și snowmobile. Sediul este în Râșnov.",
+    "image": {
+      "$ref": "media/47"
+    },
+    "focus": "46% 100%",
+    "actions": [
+      {
+        "label": "Sună: 0720 170 332",
+        "href": "tel:+40720170332"
+      },
+      {
+        "label": "Compară tururile",
+        "href": "/#compara"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "tours",
+      "title": "Tururi off-road",
+      "items": [
+        {
+          "title": "Enduro",
+          "href": "/enduro",
+          "facts": "50–150 km pe zi",
+          "text": "Drumuri rapide de macadam, poteci de pădure și zone alpine, de la începători la profesioniști.",
+          "image": {
+            "$ref": "media/11"
+          },
+          "focus": "20% 100%"
+        },
+        {
+          "title": "ATV",
+          "href": "/atv",
+          "facts": "50–150 km pe zi",
+          "text": "Prin păduri, albii de râuri, pășuni alpine și cărări de munte, cu sau fără experiență.",
+          "image": {
+            "$ref": "media/21"
+          },
+          "focus": "50% 100%"
+        },
+        {
+          "title": "Snowmobile",
+          "href": "/snowmobile",
+          "facts": "50–80 km pe zi",
+          "text": "Pe potecile înzăpezite ale satelor de munte, prin păduri de brazi și pe creste."
+        }
+      ]
+    },
+    {
+      "blockType": "compare",
+      "id": "compara",
+      "title": "Ce cuprinde fiecare tur",
+      "text": "Distanța pe zi depinde de dificultatea traseului și de ce vrei tu; la snowmobile contează și zăpada și vremea.",
+      "heads": [
+        "Enduro",
+        "ATV",
+        "Snowmobile"
+      ],
+      "rows": [
+        {
+          "label": "Traseu pe zi",
+          "cells": [
+            "50–150 km",
+            "50–150 km",
+            "50–80 km"
+          ]
+        },
+        {
+          "label": "Pentru cine",
+          "cells": [
+            "începători până la profesioniști",
+            "începători și experimentați",
+            "–"
+          ]
+        },
+        {
+          "label": "Vehicul",
+          "cells": [
+            "motocicletă închiriată sau a ta",
+            "ATV închiriat sau al tău",
+            "snowmobil închiriat"
+          ]
+        },
+        {
+          "label": "Prânz pe traseu",
+          "cells": [
+            "la cabane sau în aer liber",
+            "la cabane, pensiuni sau în aer liber",
+            "–"
+          ]
+        },
+        {
+          "label": "Dubă de intervenție",
+          "cells": [
+            "în fiecare zi",
+            "–",
+            "–"
+          ]
+        },
+        {
+          "label": "Spălare, întreținere, reparații",
+          "cells": [
+            "în service-ul firmei",
+            "în service-ul firmei",
+            "–"
+          ]
+        },
+        {
+          "label": "Transfer aeroport București–Brașov",
+          "cells": [
+            "dus-întors",
+            "dus-întors",
+            "dus-întors"
+          ]
+        },
+        {
+          "label": "Cazare",
+          "cells": [
+            "complex turistic sau pensiune, după buget",
+            "complex turistic sau pensiune, după buget",
+            "complex turistic sau pensiune, după buget"
+          ]
+        },
+        {
+          "label": "Ghid vorbitor de engleză",
+          "cells": [
+            "da",
+            "da",
+            "da"
+          ]
+        }
+      ],
+      "note": "Sursa: paginile [Enduro](https://moto-land.ro/index.php?page=enduro&lang=ro), [ATV](https://moto-land.ro/index.php?page=atv&lang=ro) și [Snowmobile](https://moto-land.ro/index.php?page=snowmobile&lang=ro) de pe site-ul firmei, citite la 22 decembrie 2026. Linia (–) înseamnă că pagina nu spune nimic despre acel lucru. Prețurile nu sunt publicate: sună înainte de rezervare."
+    },
+    {
+      "blockType": "split",
+      "title": "Cine te duce pe traseu",
+      "text": [
+        "Motoland lucrează în off-road din 2003 și organizează tururi enduro din 2007. Toți membrii echipei sunt enduriști, iar unul dintre ghizi, Romeo Duicu, a terminat Raliul Dakar în 2009.",
+        "Ghizii vorbesc engleza."
+      ],
+      "image": {
+        "$ref": "media/20"
+      },
+      "actions": [
+        {
+          "label": "Despre noi",
+          "href": "/despre-noi"
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "id": "piese",
+      "title": "Piese, service și asistență la curse",
+      "items": [
+        {
+          "title": "Piese și accesorii",
+          "text": [
+            "O gamă largă de produse off-road, motocross și enduro, motociclete noi și second-hand, piese de schimb originale și aftermarket."
+          ]
+        },
+        {
+          "title": "Service moto",
+          "text": [
+            "Firma a pornit în 2003 ca showroom și service moto exclusiv pentru off-road. În timpul tururilor, motocicletele și ATV-urile se spală, se întrețin și se repară în service-ul propriu.",
+            "Pentru o reparație în afara unui tur, sună înainte."
+          ]
+        },
+        {
+          "title": "Asistență la curse",
+          "text": [
+            "Asistență la evenimentele off-road, pe tot parcursul anului."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "strip",
+      "title": "De pe traseu",
+      "images": [
+        {
+          "$ref": "media/45"
+        },
+        {
+          "$ref": "media/37"
+        },
+        {
+          "$ref": "media/23"
+        },
+        {
+          "$ref": "media/39"
+        }
+      ],
+      "action": {
+        "label": "Vezi toate fotografiile",
+        "href": "/galerie"
+      }
+    },
+    {
+      "blockType": "contact",
+      "title": "Aici ne găsești",
+      "text": "Pentru un tur, o piesă sau o reparație, sună sau scrie un e-mail.",
+      "mapNote": "Harta arată Strada Ioan Slavici din Râșnov. Locul numărului 4 este aproximativ.",
+      "mapLink": "Vezi strada în Google Maps",
+      "mail": {
+        "subject": "Mesaj de pe site",
+        "body": "Bună ziua,\n\n\n\nTelefon:\n"
+      },
+      "facebook": "Motoland Romania"
+    }
+  ],
+  "meta": {
+    "title": "Motoland Romania | Tururi enduro, ATV și snowmobile în Râșnov, Brașov",
+    "description": "Tururi off-road cu ghid în Munții Carpați: enduro, ATV și snowmobile. Piese, service moto și asistență la curse. Râșnov, județul Brașov."
+  }
+}

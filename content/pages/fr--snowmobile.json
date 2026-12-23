@@ -1,0 +1,74 @@
+{
+  "id": 19,
+  "_status": "published",
+  "lang": "fr",
+  "key": "snowmobile",
+  "title": "Motoneige",
+  "hero": {
+    "title": "Tours en motoneige",
+    "lead": "Pour ceux qui aiment la neige et l’adrénaline : jusqu’aux endroits sauvages que seule la motoneige atteint.",
+    "drawing": true,
+    "actions": [
+      {
+        "label": "Appeler : +40 720 170 332",
+        "href": "tel:+40720170332"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Une journée sur le tracé",
+      "items": [
+        {
+          "label": "Distance",
+          "value": "50–80 km"
+        },
+        {
+          "label": "Selon",
+          "value": "le niveau de difficulté, la qualité de la neige et la météo"
+        },
+        {
+          "label": "Terrain",
+          "value": "sentiers enneigés des villages de montagne, forêts de sapins, crêtes des Carpates"
+        }
+      ]
+    },
+    {
+      "blockType": "list",
+      "title": "Services",
+      "items": [
+        "location de motoneiges",
+        "transfert aéroport de Bucarest–Brașov et retour",
+        "hébergement en complexe touristique ou pension, selon votre budget",
+        "guide avec plus de 5 ans d’expérience dans le domaine, qui parle très bien l’anglais"
+      ],
+      "note": "Source : la [page de la société](https://moto-land.ro/index.php?page=snowmobile&lang=fr). Le texte n’est pas daté et le site porte l’année 2013 : appelez pour savoir si les tours ont lieu cet hiver et quel est l’état de la neige."
+    },
+    {
+      "blockType": "ask",
+      "title": "Envie d’un tour en motoneige ?",
+      "text": "Indiquez vos dates, le nombre de personnes et si vous avez déjà conduit une motoneige.",
+      "mail": {
+        "subject": "Demande : tour en motoneige",
+        "body": "Bonjour,\n\nJe suis intéressé(e) par un tour en motoneige.\n\nDates :\nNombre de personnes :\nExpérience de la motoneige :\nHébergement, budget approximatif :\nTransfert depuis l’aéroport de Bucarest (oui / non) :\nTéléphone :\n"
+      }
+    },
+    {
+      "blockType": "placeholder",
+      "title": "À compléter par Motoland",
+      "text": "Ces informations ne figurent pas sur le site de la société. En attendant, demandez par téléphone :",
+      "items": [
+        "les prix et ce qu’ils comprennent",
+        "la durée du tour et le programme par jour",
+        "la saison et la taille des groupes",
+        "l’âge minimum, le permis et l’équipement nécessaires",
+        "les conditions de réservation et d’annulation",
+        "des photos des tours en motoneige"
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Tours en motoneige dans les Carpates, 50–80 km par jour, avec un guide parlant anglais. Location de motoneiges."
+  }
+}
