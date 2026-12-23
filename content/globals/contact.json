@@ -1,0 +1,146 @@
+{
+  "name": "Copyland Service",
+  "shops": [
+    {
+      "id": "republicii",
+      "name": "Republicii",
+      "address": "Strada Republicii 49, Brașov",
+      "phone": {
+        "label": "0268 410 929",
+        "href": "tel:+40268410929"
+      },
+      "hours": [
+        [
+          "Luni–vineri",
+          "08:30–19:30"
+        ],
+        [
+          "Sâmbătă",
+          "10:00–14:00"
+        ],
+        [
+          "Duminică",
+          "închis"
+        ]
+      ],
+      "route": {
+        "label": "Traseu în Google Maps",
+        "href": "https://www.google.com/maps/dir/?api=1&destination=Strada%20Republicii%2049%2C%20Bra%C8%99ov"
+      },
+      "map": {
+        "src": "/harta-republicii-49.svg",
+        "alt": "Hartă: Strada Republicii 49, aproape de intersecția cu Strada Politehnicii și Strada Mihail Sadoveanu",
+        "pin": [
+          59.3,
+          49.8
+        ],
+        "pinLabel": "Nr. 49",
+        "labels": [
+          {
+            "text": "Bulevardul Eroilor",
+            "x": 60,
+            "y": 19
+          },
+          {
+            "text": "Strada Republicii",
+            "x": 33,
+            "y": 70
+          },
+          {
+            "text": "Piața Sfatului",
+            "x": 17,
+            "y": 92
+          },
+          {
+            "text": "Strada Mureșenilor",
+            "x": 19,
+            "y": 31,
+            "wide": true
+          },
+          {
+            "text": "Strada Nicolae Bălcescu",
+            "x": 81,
+            "y": 77,
+            "wide": true
+          }
+        ]
+      },
+      "mapNote": "Locul este marcat aproximativ."
+    },
+    {
+      "id": "calea-bucuresti",
+      "name": "Calea București",
+      "address": "Calea București 53, Brașov",
+      "phone": {
+        "label": "0268 315 203",
+        "href": "tel:+40268315203"
+      },
+      "hours": [
+        [
+          "Luni–vineri",
+          "08:30–20:00"
+        ],
+        [
+          "Sâmbătă",
+          "10:00–14:00"
+        ],
+        [
+          "Duminică",
+          "închis"
+        ]
+      ],
+      "route": {
+        "label": "Traseu în Google Maps",
+        "href": "https://www.google.com/maps/dir/?api=1&destination=Calea%20Bucure%C8%99ti%2053%2C%20Bra%C8%99ov"
+      },
+      "map": {
+        "src": "/harta-calea-bucuresti-53.svg",
+        "alt": "Hartă: Calea București 53, după sensul giratoriu cu Strada Carpaților, spre Strada Târnavei",
+        "pin": [
+          50.5,
+          54.4
+        ],
+        "pinLabel": "Nr. 53",
+        "labels": [
+          {
+            "text": "Calea București",
+            "x": 64,
+            "y": 86
+          },
+          {
+            "text": "Strada Carpaților",
+            "x": 20,
+            "y": 70
+          },
+          {
+            "text": "Strada Traian",
+            "x": 64,
+            "y": 27
+          },
+          {
+            "text": "Strada Târnavei",
+            "x": 78,
+            "y": 52,
+            "wide": true
+          }
+        ]
+      }
+    }
+  ],
+  "hoursNote": "Program publicat în 2010. Sunați înainte de drum.",
+  "email": "copylandservice@gmail.com",
+  "service": {
+    "title": "Service și închiriere copiatoare",
+    "phones": [
+      {
+        "label": "0723 382 586",
+        "href": "tel:+40723382586"
+      },
+      {
+        "label": "0762 666 110",
+        "href": "tel:+40762666110"
+      }
+    ]
+  },
+  "careers": "office@copylandservice.ro"
+}

@@ -1,0 +1,87 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "reparatii",
+  "title": "Reparații și întreținere",
+  "meta": {
+    "description": "Instalare, depanare și întreținere pentru copiatoare, imprimante, multifuncționale, plottere și faxuri în Brașov. Contracte de mentenanță Copyland Service."
+  },
+  "hero": {
+    "title": "Reparații și întreținere",
+    "lead": "Instalăm, depanăm și întreținem echipamente de printare și copiere.",
+    "media": {
+      "$ref": "media/3"
+    },
+    "actions": [
+      {
+        "label": "Sunați la 0723 382 586",
+        "href": "tel:+40723382586"
+      },
+      {
+        "label": "Contract de mentenanță",
+        "href": "#mentenanta"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "items": [
+        {
+          "title": "Ce reparăm",
+          "list": [
+            "Copiatoare monocrom și color",
+            "Imprimante laser monocrom și color",
+            "Imprimante cu cerneală",
+            "Multifuncționale monocrom și color",
+            "Plottere",
+            "Faxuri",
+            "Calculatoare și rețele"
+          ]
+        },
+        {
+          "title": "Ce mărci",
+          "text": [
+            "Lucrăm la echipamentele tuturor producătorilor: Hewlett Packard, Lexmark, Xerox, Canon, Brother și alții."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "columns",
+      "id": "mentenanta",
+      "tone": "pale",
+      "items": [
+        {
+          "title": "Contract de mentenanță",
+          "text": [
+            "Reparăm și întreținem periodic echipamentele, ca să țină mai mult. Contractul include și asistență tehnică."
+          ]
+        },
+        {
+          "title": "Închiriere copiatoare",
+          "text": [
+            "Închiriem și copiatoare. Pentru modele și condiții, sunați la departamentul de service."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "service"
+    },
+    {
+      "blockType": "placeholders",
+      "tone": "pale",
+      "items": [
+        {
+          "title": "condițiile contractului de mentenanță",
+          "text": "Durată, vizite incluse, timp de răspuns și preț."
+        },
+        {
+          "title": "condițiile de închiriere",
+          "text": "Modele disponibile, perioadă și preț."
+        }
+      ]
+    }
+  ]
+}

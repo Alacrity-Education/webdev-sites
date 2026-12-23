@@ -1,0 +1,62 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse de vânzare",
+  "meta": {
+    "description": "Copiatoare, imprimante, scanere, multifuncționale, consumabile, papetărie și birotică de la Copyland Service Brașov. Stoc și prețuri la telefon."
+  },
+  "hero": {
+    "title": "Produse de vânzare",
+    "lead": "Echipamente de birou, consumabile și papetărie, pentru firmă sau pentru acasă.",
+    "media": {
+      "$ref": "media/4"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "items": [
+        {
+          "id": "echipamente",
+          "title": "Echipamente de birou",
+          "list": [
+            "Copiatoare",
+            "Imprimante",
+            "Scanere",
+            "Multifuncționale"
+          ]
+        },
+        {
+          "id": "consumabile",
+          "title": "Consumabile",
+          "text": [
+            "Distribuim toate mărcile de consumabile: HP, Canon, Lexmark, Xerox, Toshiba și altele.",
+            "Un cartuș gol se poate și [reîncărca](/refill)."
+          ]
+        },
+        {
+          "id": "papetarie",
+          "title": "Papetărie și birotică",
+          "text": [
+            "Distribuim papetărie și birotică. Spuneți-ne la telefon ce vă trebuie."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "phones",
+      "tone": "pale",
+      "title": "Întrebați de stoc și preț"
+    },
+    {
+      "blockType": "placeholders",
+      "items": [
+        {
+          "title": "lista de produse",
+          "text": "Modele, prețuri și stoc pentru echipamente, consumabile și papetărie, plus condițiile de livrare."
+        }
+      ]
+    }
+  ]
+}

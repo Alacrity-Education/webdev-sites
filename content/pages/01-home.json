@@ -1,0 +1,111 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Copyland Service Brașov: copiere, print, refill cartușe",
+    "description": "Centre de copiere în Brașov, pe Strada Republicii 49 și pe Calea București 53: print și multiplicare, reîncărcare cartușe, reparații copiatoare."
+  },
+  "hero": {
+    "title": "Copiere și print în Brașov",
+    "lead": "Printăm pe formate A5, A4, A3 și A3+, pe hârtie, plastic sau autocolant. Vă așteptăm în două centre.",
+    "media": {
+      "$ref": "media/1"
+    },
+    "actions": [
+      {
+        "label": "Adrese și telefoane",
+        "href": "/contact"
+      },
+      {
+        "label": "Ce printăm",
+        "href": "/print"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "shops",
+      "title": "Alegeți centrul mai aproape de dumneavoastră"
+    },
+    {
+      "blockType": "links",
+      "tone": "pale",
+      "title": "Print și multiplicare",
+      "text": "Alb-negru sau color, de la o pagină scanată la mape de prezentare.",
+      "items": [
+        {
+          "label": "Multiplicări alb-negru",
+          "href": "/print#multiplicari"
+        },
+        {
+          "label": "Printuri alb-negru",
+          "href": "/print#printuri"
+        },
+        {
+          "label": "Multiplicări și printuri color",
+          "href": "/print#color"
+        },
+        {
+          "label": "Copiuțe",
+          "href": "/print#copiute"
+        },
+        {
+          "label": "Îndosariere și plastifiere",
+          "href": "/print#indosariere"
+        },
+        {
+          "label": "Scanare și fax",
+          "href": "/print#scanare"
+        },
+        {
+          "label": "Tehnoredactare",
+          "href": "/print#tehnoredactare"
+        },
+        {
+          "label": "Prelucrare grafică",
+          "href": "/print#grafica"
+        },
+        {
+          "label": "Materiale promoționale",
+          "href": "/print#promotionale"
+        },
+        {
+          "label": "Mape de prezentare",
+          "href": "/print#mape"
+        }
+      ]
+    },
+    {
+      "blockType": "cards",
+      "title": "Cartușe, reparații și produse",
+      "items": [
+        {
+          "title": "Refill cartușe",
+          "text": "Reîncărcăm cartușe cu cerneală sau laser, din 2005.",
+          "media": {
+            "$ref": "media/2"
+          },
+          "href": "/refill"
+        },
+        {
+          "title": "Reparații și întreținere",
+          "text": "Instalăm, depanăm și întreținem copiatoare, imprimante, multifuncționale, plottere și faxuri.",
+          "media": {
+            "$ref": "media/3"
+          },
+          "href": "/reparatii"
+        },
+        {
+          "title": "Echipamente, consumabile, papetărie",
+          "text": "Vindem copiatoare, imprimante, scanere și multifuncționale, plus ce vă trebuie la birou.",
+          "media": {
+            "$ref": "media/4"
+          },
+          "href": "/produse"
+        }
+      ]
+    }
+  ]
+}

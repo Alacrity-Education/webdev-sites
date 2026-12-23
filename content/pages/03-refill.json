@@ -1,0 +1,131 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "refill",
+  "title": "Refill cartușe",
+  "meta": {
+    "description": "Reîncărcare cartușe cu cerneală sau laser la Copyland Service Brașov: tarife din 2010, răspunsuri despre curățare, garanție și cartușe vechi."
+  },
+  "hero": {
+    "title": "Refill cartușe",
+    "lead": "Reîncărcăm în Brașov, din 2005, cartușe cu cerneală sau laser.",
+    "media": {
+      "$ref": "media/2"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "prices",
+      "id": "tarife",
+      "title": "Tarife din 2010, cartușe cu cerneală",
+      "text": "Prețurile sunt cele publicate în 2010 și poate s-au schimbat. Sunați pentru tariful de azi:",
+      "media": {
+        "$ref": "media/6"
+      },
+      "groups": [
+        {
+          "id": "cerneala",
+          "tables": [
+            {
+              "rows": [
+                [
+                  "Cartuș negru, sub 25 ml",
+                  "10 lei"
+                ],
+                [
+                  "Cartuș negru, peste 25 ml",
+                  "20 lei"
+                ],
+                [
+                  "Cartuș color, 3 culori",
+                  "15 lei"
+                ],
+                [
+                  "Cartuș color, o culoare",
+                  "10 lei"
+                ],
+                [
+                  "Curățare și desfundare, opțional",
+                  "5 lei"
+                ]
+              ]
+            }
+          ],
+          "note": "Curățarea nu este necesară de fiecare dată. Pentru cartușe laser, prețul se cere la telefon."
+        }
+      ]
+    },
+    {
+      "blockType": "faq",
+      "tone": "pale",
+      "title": "Cartușe cu cerneală",
+      "items": [
+        {
+          "q": "Ce cartușe pot fi reîncărcate?",
+          "a": [
+            "Toate cartușele pot fi reîncărcate. Cele mai potrivite sunt cele care au circuitul de imprimare pe ele."
+          ]
+        },
+        {
+          "q": "De câte ori se poate reîncărca un cartuș?",
+          "a": [
+            "Depinde de cartuș și de cum a fost folosit. Cel mai des se înfundă, pentru că cerneala se cristalizează înăuntru, și trebuie desfundat. Dacă i s-a întrerupt circuitul, trebuie înlocuit."
+          ]
+        },
+        {
+          "q": "Cum îl fac să țină mai mult?",
+          "a": [
+            "Nu îl lăsați să se usuce. Reîncărcați-l când vă apropiați de numărul de pagini indicat de producător.",
+            "Un cartuș nefolosit se ține într-o punguță, la 10–20 °C, cu capul de scriere protejat."
+          ]
+        },
+        {
+          "q": "Vreau cartușe noi. Aveți?",
+          "a": [
+            "Da, vă ajutăm și cu cartușe noi. [Vedeți consumabilele](/produse#consumabile)."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "faq",
+      "title": "Cartușe laser",
+      "items": [
+        {
+          "q": "Cum se reîncarcă un cartuș laser?",
+          "a": [
+            "Îl demontăm complet, curățăm toate piesele și le schimbăm pe cele uzate. Îl umplem cu toner nou, îl reasamblăm și îl verificăm. Îl montați apoi după instrucțiunile producătorului."
+          ]
+        },
+        {
+          "q": "De câte ori se poate umple?",
+          "a": [
+            "De 2–4 ori, în funcție de model. Apoi se schimbă cilindrul și lama de ștergere. La fiecare reumplere vă spunem în ce stare este."
+          ]
+        },
+        {
+          "q": "Primesc garanție?",
+          "a": [
+            "Da. Dacă aveți probleme cu un cartuș reumplut, îl aduceți înapoi și remediem defectul. Întrebați la predare cât durează garanția."
+          ]
+        },
+        {
+          "q": "Ce fac cu un cartuș pe care vreau să îl arunc?",
+          "a": [
+            "Lăsați-l la noi. O parte dintre cartușe se pot recicla sau refolosi."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholders",
+      "tone": "pale",
+      "items": [
+        {
+          "title": "prețurile la cartușe laser",
+          "text": "Tarif pe model de cartuș, cu data lui. Până atunci, sunați la unul dintre centre."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "print",
+  "title": "Print și multiplicare",
+  "meta": {
+    "description": "Print și copii alb-negru sau color, îndosariere, plastifiere, scanare, tehnoredactare și materiale promoționale la Copyland Service Brașov. Tarife din 2010."
+  },
+  "hero": {
+    "title": "Print și multiplicare",
+    "lead": "Formate A5, A4, A3 și A3+, pe hârtie, plastic sau autocolant."
+  },
+  "layout": [
+    {
+      "blockType": "prices",
+      "id": "tarife",
+      "title": "Tarife din 2010",
+      "text": "Prețurile sunt cele publicate în 2010 și poate s-au schimbat. Sunați pentru tariful de azi:",
+      "media": {
+        "$ref": "media/5"
+      },
+      "groups": [
+        {
+          "id": "multiplicari",
+          "title": "Multiplicări alb-negru",
+          "tables": [
+            {
+              "rows": [
+                [
+                  "Copie alb-negru, preț de pornire",
+                  "0,06 lei/pag."
+                ],
+                [
+                  "Cursuri pentru studenți, față",
+                  "0,06 lei"
+                ],
+                [
+                  "Cursuri pentru studenți, față-verso",
+                  "0,09 lei"
+                ]
+              ]
+            }
+          ],
+          "note": "Prețuri pentru A4. O pagină A3 costă cât două pagini A4."
+        },
+        {
+          "id": "printuri",
+          "title": "Printuri alb-negru",
+          "tables": [
+            {
+              "cols": [
+                "Cantitate",
+                "Față",
+                "Față-verso"
+              ],
+              "rows": [
+                [
+                  "1–100",
+                  "0,10 lei",
+                  "0,20 lei"
+                ],
+                [
+                  "101–200",
+                  "0,09 lei",
+                  "0,18 lei"
+                ],
+                [
+                  "201–700",
+                  "0,08 lei",
+                  "0,16 lei"
+                ],
+                [
+                  "701–3000",
+                  "0,07 lei",
+                  "0,14 lei"
+                ],
+                [
+                  "peste 3000",
+                  "0,06 lei",
+                  "0,09 lei"
+                ]
+              ]
+            }
+          ],
+          "note": "Prețuri pentru A4. O pagină A3 costă cât două pagini A4."
+        },
+        {
+          "id": "color",
+          "title": "Multiplicări și printuri color",
+          "tables": [
+            {
+              "cols": [
+                "Cantitate",
+                "A4, față"
+              ],
+              "rows": [
+                [
+                  "1–10",
+                  "1,00 lei"
+                ],
+                [
+                  "11–40",
+                  "0,90 lei"
+                ],
+                [
+                  "41–50",
+                  "0,85 lei"
+                ],
+                [
+                  "51–100",
+                  "0,80 lei"
+                ],
+                [
+                  "peste 100",
+                  "0,70 lei"
+                ],
+                [
+                  "Alb-negru pe color",
+                  "0,35 lei"
+                ]
+              ]
+            }
+          ],
+          "note": "Față-verso costă dublu. O pagină A3 costă cât două pagini A4."
+        },
+        {
+          "id": "copiute",
+          "title": "Copiuțe",
+          "tables": [
+            {
+              "rows": [
+                [
+                  "2 pe pagină",
+                  "0,12 lei"
+                ],
+                [
+                  "4 pe pagină",
+                  "0,24 lei"
+                ],
+                [
+                  "8 pe pagină",
+                  "0,48 lei"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "indosariere",
+          "title": "Îndosariere și plastifiere",
+          "tables": [
+            {
+              "caption": "Îndosariere",
+              "rows": [
+                [
+                  "Îndosariere cu spiră de plastic",
+                  "0,03 lei/filă"
+                ],
+                [
+                  "Copertă transparentă sau carton",
+                  "0,60 lei/buc."
+                ]
+              ]
+            },
+            {
+              "caption": "Plastifiere",
+              "rows": [
+                [
+                  "A4, 1–50 bucăți",
+                  "1,20 lei/buc."
+                ],
+                [
+                  "A4, peste 50 de bucăți",
+                  "1,00 lei/buc."
+                ],
+                [
+                  "A3, 1–25 bucăți",
+                  "2,40 lei/buc."
+                ],
+                [
+                  "A3, peste 25 de bucăți",
+                  "2,00 lei/buc."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scanare",
+          "title": "Scanare și fax",
+          "tables": [
+            {
+              "caption": "Scanare",
+              "rows": [
+                [
+                  "A4 față, alb-negru",
+                  "0,50 lei"
+                ],
+                [
+                  "A4 față, color",
+                  "1,00 leu"
+                ],
+                [
+                  "OCR (Word), fără prelucrare",
+                  "1,00 leu/pag."
+                ],
+                [
+                  "OCR cu corectare și paginare, pe comandă",
+                  "5 lei/pag."
+                ]
+              ]
+            },
+            {
+              "caption": "Fax",
+              "rows": [
+                [
+                  "Trimitere în județ",
+                  "0,80 lei/pag."
+                ],
+                [
+                  "Trimitere în țară",
+                  "1,00 leu/pag."
+                ],
+                [
+                  "Trimitere în străinătate",
+                  "3,00 lei/pag."
+                ],
+                [
+                  "Recepționare",
+                  "0,60 lei/pag."
+                ]
+              ]
+            }
+          ],
+          "note": "Scanăm în format JPG, TIFF sau PDF."
+        },
+        {
+          "id": "tehnoredactare",
+          "title": "Tehnoredactare",
+          "text": [
+            "Nu se face pe loc. Pagina standard: Arial sau Times New Roman de 12, spațiere 1,5, margini de 2 cm și cotor de 3 cm."
+          ],
+          "tables": [
+            {
+              "rows": [
+                [
+                  "Text",
+                  "5 lei/pag."
+                ],
+                [
+                  "Tabele",
+                  "7,5 lei/pag."
+                ],
+                [
+                  "PowerPoint, pagină statică",
+                  "5 lei"
+                ],
+                [
+                  "PowerPoint, pagină dinamică",
+                  "10 lei"
+                ],
+                [
+                  "Excel, repaginare pentru print",
+                  "2 lei/pag."
+                ],
+                [
+                  "Excel, prelucrare",
+                  "5 lei/pag."
+                ]
+              ]
+            }
+          ],
+          "after": [
+            "**Publisher:** nu edităm în Publisher. Fișierele dumneavoastră le verificăm împreună înainte de print; dacă trebuie corectate, editarea costă 1–5 lei pe pagină.",
+            "**AutoCAD (DWG):** le printăm, dar nu le edităm. Prețul depinde de acoperire și îl stabiliți cu operatorul."
+          ]
+        },
+        {
+          "id": "grafica",
+          "title": "Prelucrare grafică",
+          "tables": [
+            {
+              "rows": [
+                [
+                  "Prelucrare grafică",
+                  "50 lei/oră"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "promotionale",
+          "title": "Materiale promoționale",
+          "tables": [
+            {
+              "caption": "Cărți de vizită alb-negru, preț pe bucată",
+              "cols": [
+                "Bucăți",
+                "Față",
+                "Față-verso"
+              ],
+              "rows": [
+                [
+                  "sub 200",
+                  "0,13 lei",
+                  "0,21 lei"
+                ],
+                [
+                  "200–500",
+                  "0,12 lei",
+                  "0,18 lei"
+                ],
+                [
+                  "peste 500",
+                  "0,11 lei",
+                  "0,15 lei"
+                ]
+              ]
+            },
+            {
+              "caption": "Cărți de vizită color, preț pe bucată",
+              "cols": [
+                "Bucăți",
+                "Față",
+                "Față-verso"
+              ],
+              "rows": [
+                [
+                  "sub 200",
+                  "0,21 lei",
+                  "0,32 lei"
+                ],
+                [
+                  "200–500",
+                  "0,18 lei",
+                  "0,27 lei"
+                ],
+                [
+                  "peste 500",
+                  "0,14 lei",
+                  "0,22 lei"
+                ]
+              ]
+            },
+            {
+              "caption": "Coli cu antet",
+              "cols": [
+                "Pagini",
+                "Preț"
+              ],
+              "rows": [
+                [
+                  "până la 99",
+                  "0,35 lei"
+                ],
+                [
+                  "100–499",
+                  "0,30 lei"
+                ],
+                [
+                  "500–999",
+                  "0,25 lei"
+                ],
+                [
+                  "peste 1000",
+                  "0,23 lei"
+                ]
+              ]
+            }
+          ],
+          "after": [
+            "Colile cu antet se printează laser, pe hârtie de 80 g/mp, cu acoperire de culoare de cel mult 10%.",
+            "**Afișe și postere:** tipar policromie pe o față, pe carton dublu cretat de 150 sau 250 g/mp. Prețul se cere la telefon.",
+            "**Pliante:** color sau alb-negru, pe hârtie de 100–160 g/mp, albă, mată sau lucioasă. Prețul se cere la telefon."
+          ]
+        },
+        {
+          "id": "mape",
+          "title": "Mape de prezentare",
+          "text": [
+            "Mape personalizate pentru oferte, contracte, proiecte, cărți de vizită și CD-uri. Le printăm pe carton gros de 300 g/mp, alb, mat sau lucios, cu imagini, logouri, elemente grafice sau text.",
+            "Prețul se cere la telefon."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholders",
+      "tone": "pale",
+      "items": [
+        {
+          "title": "tarifele actuale",
+          "text": "Lista de prețuri valabilă acum, cu data ei."
+        },
+        {
+          "title": "trimiterea fișierelor",
+          "text": "Cum primim fișierele pentru print. Până atunci, întrebați la telefon."
+        }
+      ]
+    }
+  ]
+}
