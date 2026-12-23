@@ -24,22 +24,22 @@ Official website: https://comanaparc.wixsite.com/parc-comana (Romanian only). Re
 | Tour offers page (outside the menu) | `/tururi-ghidate` |
 | Declarations of assets, CV, individual guides' leaflets, competition results | Links to the official pages; these files are about individual people |
 
-## Open placeholders
+## Questions for the park
 
-- Length and duration of the trails Crucea de piatră and Poiana Brigadierului; the course of Poiana Brigadierului.
-- Length, duration and description of Poteca Gurbanului, which is on the tourist map but not in the table of trails.
-- Present state of the trails, parking, toilets.
-- Names for three posts: legal adviser, environmental education, biologist.
-- Current partners of the park; description and period of the Green management project.
-- Group and school camp prices; booking terms for tours.
-- Which public desk hours are valid. The home page version is shown (Mon–Thu 10–16, Fri 10–13); the FAQ says 10–15 and 10–12.
-- Which of the two fees (50 and 250 lei) for collecting plants and animals applies to whom.
-- Bus operators and timetable; whether trains run to Comana now.
-- Photo authors.
+- Length and duration of the trails Crucea de piatră and Poiana Brigadierului; the course of Poiana Brigadierului?
+- Length, duration and description of Poteca Gurbanului?
+- Present state of the trails, parking, toilets?
+- Names for three posts: legal adviser, environmental education, biologist?
+- Current partners of the park; description and period of the Green management project?
+- Group and school camp prices; booking terms for tours?
+- Which public desk hours are valid? The home page version is shown (Mon–Thu 10–16, Fri 10–13).
+- Which of the two fees (50 and 250 lei) for collecting plants and animals applies to whom?
+- Bus operators and timetable; do trains run to Comana now?
+- Photo authors?
 
 ## Choices between official sources
 
-- Visit fee: the March 2025 list (10 lei per person per week on land, 20 lei per day on water), not the older amounts on other pages.
+- Visit fee: the March 2025 list (10 lei per person per week on land, 20 lei per day on water).
 - Species counts: home page. Area: 24,963 ha, from the management plan.
 - RANGER budget: the closing press release (2015), not the launch one (2012).
 - Bank account: the one on the payment page. Its check digits are valid.
@@ -58,5 +58,4 @@ Official website: https://comanaparc.wixsite.com/parc-comana (Romanian only). Re
 
 ## Fixes after the independent check, 22 December 2026
 
-- Visit fee on land: the PDF list of March 2025 says 10 lei a week, the official FAQ 10 lei a day. `/tarife`, `/intrebari-frecvente` and the home page name the list and give the other figure; `/plata-bilet` names the list.
-- The home page gave the office hours without the note that `/contact` had. It now has both versions.
+- Is the visit fee on land 10 lei a week or 10 lei a day? `/tarife`, `/intrebari-frecvente` and the home page name the list of March 2025 and give the other figure; `/plata-bilet` names the list.
