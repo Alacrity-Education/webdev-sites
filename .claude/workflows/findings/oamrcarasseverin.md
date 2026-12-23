@@ -1,7 +1,6 @@
 # oamrcarasseverin: OAMGMAMR Filiala Caraș-Severin
 
-Source: https://oamgmamr-cs.ro/, read on 22 December 2026. There is no `robots.txt` (404). The terms page is a data
-protection notice and does not limit reuse; the footer has a plain copyright line. Romanian only.
+Source: https://oamgmamr-cs.ro/, read on 22 December 2026. Romanian only.
 Built from the finished model of a sister branch: same code, own facts, colours, drawing, type and menu.
 
 ## Original menu and where each item went
@@ -21,12 +20,12 @@ Built from the finished model of a sister branch: same code, own facts, colours,
 New pages from the notices and decisions the branch publishes: `/cotizatie`, `/formulare`, `/duplicat-certificat`, `/parafa`,
 `/recunoastere-calificari` (UE, status certificate, states outside the UE), `/reatestare`.
 
-## Where official pages differ
+## Sources used
 
-- Suspension: the branch page (undated) and Hotărârea 29/2017 differ on when it takes effect, unemployment and sick leave. The decision is used; the differences are listed on the page.
-- Insurance: the branch page has a shorter list than Hotărârea 20/2023. Hotărârea 37/2024 is used.
-- Dues: Hotărârea 34/2018 replaced the sums of Hotărârea 31/2017 and matches the branch page. Hotărârea 21/2019 removed the fees for the duplicate and for the courses for infirmiere; this branch does not publish it, so it is linked from the Brașov branch.
-- Stamp certificate: the 2024 notice gives Monday to Thursday 10–14, the contact page Tuesday and Thursday 10–13. Both are quoted.
+- Suspension: Hotărârea 29/2017.
+- Insurance: Hotărârea 37/2024.
+- Dues: Hotărârea 34/2018, which matches the branch page. Hotărârea 21/2019 (fees for the duplicate and for the courses for infirmiere) is linked from the Brașov branch.
+- Stamp certificate: the 2024 notice (Monday to Thursday 10–14) and the contact page (Tuesday and Thursday 10–13) are both quoted.
 
 ## National sums: `content/globals/norme.json`
 
@@ -40,19 +39,19 @@ everywhere or nowhere. Pages use `{{norme.sums.join}}`, `{{norme.text.courses}}`
 - European professional card: 200 lei to the national Order (25/2020), only after the Order asks for payment.
 - Courses: free since 2020, at most 50 lei in the exceptions of 30/2019. Exam 2026: 150 lei to the branch, national notice of 30.06.2026.
 - Insurance: 37/2024 replaces 20/2023. Laboratories of units with beds are in the 10 000 euro group; independent laboratories are not named.
-- The branch still publishes 20/2023, with laboratories at 4000 euro. Said on `/aviz-anual`.
 - The 100 lei of the notice of 02.03.2026 are for Romanian titles used abroad.
 
-## Open placeholders
+## Questions for the branch
 
-- Licence 2027: last date, fee, duration. The collection procedure is quoted from the 2023 notice and labelled so.
-- Holiday schedule: none published by 22.12.2026. The note hides itself after 8 January 2027 (`holiday` in `filiala.json`).
-- Transfer: request, documents, duration. Status certificate: request, documents, duration. Duplicate: request form, duration.
-- Address for checking credits. Courses with physical presence; exam 2027; reattestation committee; current term of the council.
-- A photo of the office. The home page has a drawing made from the road in the logo.
+- Licence 2027: what are the last date, fee and duration? The collection procedure is quoted from the 2023 notice and labelled so.
+- What are the holiday hours? The note hides itself after 8 January 2027 (`holiday` in `filiala.json`).
+- Which are the hours for the stamp certificate?
+- Transfer: request, documents, duration? Status certificate: request, documents, duration? Duplicate: request form, duration?
+- At which address are credits checked? Are there courses with physical presence, when is the 2027 exam, who is on the reattestation committee and what is the term of the council?
+- Can the branch send a photo of the office? The home page has a drawing made from the road in the logo.
 
 ## For the next site
 
-- `holiday` in `filiala.json` covers days for which the branch announced nothing: no „deschis acum” is shown then.
+- `holiday` in `filiala.json` covers days with unknown hours: no „deschis acum” is shown then.
 - Seven menu items and a long branch name need 1360 px before the bar fits.
 - For the small logo, redrawing the cross and road as one path gave a cleaner result than tracing 120 px.
