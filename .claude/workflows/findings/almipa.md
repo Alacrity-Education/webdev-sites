@@ -4,7 +4,7 @@ Source: https://almipa.ro/ (Romanian only: ten pages and one PDF; read on 23 Dec
 
 ## Menu
 
-Same groups and order, with diacritics.
+Same groups and order.
 
 | Original | Here |
 | --- | --- |
@@ -33,8 +33,8 @@ Same groups and order, with diacritics.
 - What does the in-site service cover, where, and how fast?
 - When can customers phone and bring equipment to the workshop?
 - May photo captions name the power plant and the power of the machine?
-- Are there larger originals of the photographs?
-- Is "ø480" for bearings in millimetres?
+- Which photographs may be shown at a large size?
+- Up to which diameter are bearings made?
 
 ## Choices
 
@@ -46,7 +46,7 @@ Same groups and order, with diacritics.
 
 ## For the next site
 
-- Most original photographs are 480 x 360. A round crop of about 390 px inside a drawn ring gives a large first screen without enlarging them (`src/components/Stator.tsx`).
+- A round crop of a photograph inside a drawn ring gives a large first screen (`src/components/Stator.tsx`).
 - The ring is a stator seen from its end: 48 slots in groups of four, three colours for the three phases. Pages without a photograph show part of it; the text column must end where the ring begins, so check 768 and 1024 px.
 - The logo is traced with `potrace` from the published PNG and drawn in `currentColor`.
 - The dark header needs `--sm-bg` as dark as the bar, and light `--sm-ink` and `--sm-brand`.
