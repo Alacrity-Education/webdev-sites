@@ -475,12 +475,11 @@ export const ActivityList: React.FC<{
   title: string
   intro?: string
   items: Activity[]
-  checked: string
   links?: LinkItem[]
   tint?: boolean
-}> = ({ id, title, intro, items, checked, links, tint }) => (
+}> = ({ id, title, intro, items, links, tint }) => (
   <Section id={id} intro={intro} tint={tint} title={title}>
-    <Activities checked={checked} items={items} />
+    <Activities items={items} />
     <Actions links={links} />
   </Section>
 )

@@ -26,13 +26,13 @@ export type Activity = {
 }
 
 /** Announced activities; each one disappears by itself after its last day. */
-export const Activities: React.FC<{ items: Activity[]; checked: string }> = ({ items, checked }) => {
+export const Activities: React.FC<{ items: Activity[] }> = ({ items }) => {
   const now = useNow()
   const next = now ? items.filter((a) => (a.end ?? a.start) >= now.ymd) : items
   if (!next.length)
     return (
       <p>
-        Activitățile verificate la {checked} au trecut. Programul la zi este pe paginile filialelor.
+        Activitățile anunțate aici au trecut. Programul la zi este pe paginile filialelor.
       </p>
     )
   return (
