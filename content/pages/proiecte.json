@@ -1,0 +1,62 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "proiecte",
+  "title": "Proiecte",
+  "meta": {
+    "description": "Proiecte executate de Stil Euro Construct în Arad, Pâncota și Sânnicolau Mare: hale, un complex comercial, o fabrică de vin și silozuri."
+  },
+  "hero": {
+    "title": "Proiecte",
+    "lead": "Șase lucrări din [Arad](#arad), [Pâncota](#pancota) și [Sânnicolau Mare](#sannicolau-mare)."
+  },
+  "layout": [
+    {
+      "blockType": "projects",
+      "title": "Arad",
+      "id": "arad",
+      "town": "Arad"
+    },
+    {
+      "blockType": "projects",
+      "title": "Pâncota",
+      "id": "pancota",
+      "town": "Pâncota"
+    },
+    {
+      "blockType": "projects",
+      "title": "Sânnicolau Mare",
+      "id": "sannicolau-mare",
+      "town": "Sânnicolau Mare"
+    },
+    {
+      "blockType": "placeholder",
+      "title": "anul lucrărilor",
+      "text": "Anul în care a fost terminat fiecare proiect."
+    },
+    {
+      "blockType": "call",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Spuneți-ne la telefon sau pe e-mail ce aveți de construit și unde."
+      ],
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "0257 228 021",
+          "href": "tel:+40257228021"
+        },
+        {
+          "label": "Mobil",
+          "value": "0746 079 977",
+          "href": "tel:+40746079977"
+        },
+        {
+          "label": "E-mail",
+          "value": "office@stileuroconstruct.ro",
+          "href": "mailto:office@stileuroconstruct.ro"
+        }
+      ]
+    }
+  ]
+}
