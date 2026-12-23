@@ -91,9 +91,6 @@ export const Rates = async ({ actions, lang, ...section }: Props & { actions?: A
           <p>
             <Text lang={lang}>{rates.note}</Text>
           </p>
-          <p className="small">
-            <Text lang={lang}>{rates.source}</Text>
-          </p>
           <Buttons actions={[...(actions ?? []), { label: `${t.call} ${number}`, href: tel(number) }]} lang={lang} />
         </div>
       </div>

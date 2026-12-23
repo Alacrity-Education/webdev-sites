@@ -44,7 +44,6 @@ export type Site = {
 export type Offer = {
   rates: {
     currency: string
-    source: string
     note: string
     rows: { name: string; price: number }[]
   }
