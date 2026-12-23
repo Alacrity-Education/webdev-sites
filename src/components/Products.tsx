@@ -79,8 +79,8 @@ export const Sections: React.FC<{ group: Group; contact: Contact }> = ({ group, 
       {group.sections.map((s) => (
         <section className="section" id={s.id} key={s.id}>
           <h2>{s.title}</h2>
-          {s.text?.map((t) => (
-            <p className="section-text" key={t}>
+          {s.text?.map((t, i) => (
+            <p className="section-text" key={i}>
               <Md>{t}</Md>
             </p>
           ))}
@@ -90,8 +90,8 @@ export const Sections: React.FC<{ group: Group; contact: Contact }> = ({ group, 
               {s.columns.map((c) => (
                 <div key={c.title}>
                   <h3>{c.title}</h3>
-                  {c.text.map((t) => (
-                    <p key={t}>
+                  {c.text.map((t, i) => (
+                    <p key={i}>
                       <Md>{t}</Md>
                     </p>
                   ))}
