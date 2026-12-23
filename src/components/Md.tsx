@@ -6,12 +6,14 @@ import type { Action } from '@/types'
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 const nbsp = ' '
-/** Keeps "într-o", phone numbers, "nr. 51/A" and "31,5 mm" on one line. */
+/** Keeps "într-o", phone numbers, "nr. 51/A", "jud. Bihor" and "31,5 mm" on one line. */
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-⁠')
     .replace(/(0\d{3}) (\d{3}) (\d{3})/g, `$1${nbsp}$2${nbsp}$3`)
     .replace(/((?:nr\.|CF|DN)) (?=\d)/g, `$1${nbsp}`)
+    .replace(/(jud\.) (?=\p{Lu})/gu, `$1${nbsp}`)
+    .replace(/ x (?=\d)/g, `${nbsp}x${nbsp}`)
     .replace(/(\d) (?=(?:mm|km|MW|MWh|de ani)(?!\p{L}))/gu, `$1${nbsp}`)
 
 /** A link. Addresses on other sites get an arrow and a hidden note, in the language of the page (globals.css). */
