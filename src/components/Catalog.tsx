@@ -42,7 +42,7 @@ export const Catalog: React.FC<{ groups: Group[]; number: string; phone: Action 
               {g.parts.map((p) => (
                 <div key={p.name}>
                   <dt>{p.name}</dt>
-                  <dd>{p.brands ?? <span className="muted">marca nu este publicată</span>}</dd>
+                  <dd>{p.brands ?? <span className="muted">întrebați-ne</span>}</dd>
                 </div>
               ))}
             </dl>

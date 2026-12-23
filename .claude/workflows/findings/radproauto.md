@@ -42,3 +42,8 @@ Source: https://www.radproauto.ro/ (read on 23 December 2026). Small site in Rom
 - An offer without prices: a `wa.me` link with the name and code already written replaces a form.
 - `next/font` reads its options literally: a shared object with `...` stops the build.
 - A small badge: trace only the lettering, draw the straight and curved shapes by hand over an enlarged copy, and give the letters a white outline with `paint-order="stroke"`.
+
+## Questions for the company
+
+- Are all offers on the home page still available? They were read on 23 December 2026.
+- Is the legal name Rad Proauto SRL or Radpro Auto SRL?
