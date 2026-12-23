@@ -12,6 +12,7 @@ export const joined = (s: string) =>
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d{3,4}) (?=\d{3}(?!\d))/g, '$1\u00a0')
     .replace(/((?:nr\.|bl\.|sc\.|ap\.)) (?=[\dB])/g, '$1\u00a0')
+    .replace(/județul (?=\p{Lu})/gu, 'județul\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>
