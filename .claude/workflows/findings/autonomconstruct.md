@@ -47,3 +47,5 @@ The original has two large buttons (Garduri, Titanzinc) and three tabs (Despre n
 - The year of a sheet is the one printed on it (small type on the edge or in the corner); the date inside the PDF file is often later.
 - Two sheets (AXIS C, AXIS S) have their text as outlines: look at them, `pdftotext` returns nothing.
 - Code started from the `geoconstruct` branch. New blocks: `Table` (rows become lists on phones), `PanelTypes` (bent and straight panel drawn in millimetres), `Drawings` (DWG and PDF side by side), `Suppliers`, `Zinc`.
+
+The gate photo with another company's lorry (`industriale1.jpg`, Cluj-Napoca) is not used; the About page shows `industriale2.jpg` instead.
