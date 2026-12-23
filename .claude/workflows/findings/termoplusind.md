@@ -1,7 +1,7 @@
 # termoplusind
 
 Redesign prototype for TERMOPLUS IND SRL (TermoPlus+), heating, water and gas fittings shop, Miercurea Ciuc, Harghita county.
-Source: https://termoplusind.ro/ (Hungarian by default, Romanian with `?nyelv=ro`; read on 22 and 23 December 2026).
+Source: https://termoplusind.ro/. Hungarian by default, Romanian with `?nyelv=ro`.
 
 ## Original menu and where each item went
 
@@ -10,32 +10,28 @@ Source: https://termoplusind.ro/ (Hungarian by default, Romanian with `?nyelv=ro
 | Kezdőlap / Home | `/`, `/ro` |
 | Rólunk / Despre noi | `/rolunk`, `/ro/despre-noi` |
 | Termékek / Produse, and the side list of 13 product groups | Dropdown with "all products" first, then the 13 groups in the same order: `/termekek/<group>`, `/ro/produse/<group>`. The side list stays on the product pages from 1120 px |
-| Subgroups (47) and products (54 entries, two of them empty repeats) | Sections and entries on the page of their group, each with its own `#address`; all of them are in the search on `/termekek` |
+| Subgroups and products | Sections and entries on the page of their group, each with its own `#address`; all of them are in the search on `/termekek` |
 | Szolgáltatások / Servicii | `/szolgaltatasok`, `/ro/servicii` |
 | Kapcsolat / Contact | `/kapcsolat`, `/ro/contact` |
 | GDPR, Sütihasználat / Cookie-uri (footer) | Links to the official pages |
 | Brand logo column | Home page and about page |
 
-## To be completed by the company
+## Questions for the company
 
-- Photos of the shop, the team and the installations.
-- Holiday hours, and whether the shop is closed on Sundays.
-- Current price of the Atlantic F117 convectors. The published prices carry no date, so the table is called "orientative" and asks visitors to phone.
-- Area of the free delivery, delivery times, service fees.
-- Tax code and trade register number.
-- Range for the subgroups that have only a name: Saunier Duval and Ferroli gas boilers, stoves, bathroom radiators, submersible and domestic water pumps, tank in tank and stainless coil tanks, underfloor heating with water, all pipes, all sanitary ware.
+- Photos of the shop, the team and the installations?
+- Holiday hours; is the shop closed on Sundays?
+- Current price of the Atlantic F117 convectors?
+- Area of the free delivery, delivery times, service fees?
+- Tax code and trade register number?
+- Which products are in the subgroups that show only a name (Saunier Duval and Ferroli gas boilers, stoves, bathroom radiators, submersible and domestic water pumps, tank in tank and stainless coil tanks, underfloor heating with water, pipes, sanitary ware)?
+- Technical data to confirm: Calpak glass and insulation, Austria Email working pressure, Ferroli Clan N output per element, efficiency of Vitodens, output of Ecofilm, Woody, Viadrus and Sárkány boilers?
 
-## Choices and differences between the two languages
+## Choices
 
-- Founding year 2002 stands only in Romanian; free delivery and "the oldest shop" only in Hungarian; service during and after warranty only in Romanian. Both languages here have all of it, except that each keeps its own sentence about how long or well known the shop is.
-- Where the two versions of a product give different figures, the figure is left out: Calpak glass thickness and insulation, Austria Email working pressure, Ferroli Clan N output per element, efficiency of Vitodens, output of Ecofilm.
-- Woody wood boiler: the Hungarian data are for a "Hőterm Carbon", so its table is not shown.
-- Viadrus: the output row of the Romanian table is unclear, so the page gives the Hungarian range, 20 to 50 kW.
-- Sárkány: the two languages name the second output row differently (coal, maximum); only the nominal output is shown.
-- Warranty periods and percentages of saving from the product texts are left out: no date and mostly the manufacturers' words.
-- Iron pipes: Hungarian says iron, Romanian says cast iron; each page keeps its word. The photo carries another company's mark, so the entry has none.
-- Termofarc FI-NSP has no photo; the brand logo stands there.
-- Spelling was tidied (solare, pardoseală, gazeificare, ș and ț).
+- Both languages give the same facts: founded in 2002, "one of the best known" shops, free delivery, service during and after warranty.
+- The Atlantic prices are called "orientative", with a request to phone.
+- Warranty periods and percentages of saving are left to the offer.
+- Termofarc FI-NSP shows the brand logo.
 
 ## Design
 
@@ -52,4 +48,3 @@ Source: https://termoplusind.ro/ (Hungarian by default, Romanian with `?nyelv=ro
 - A map with labels can be enlarged around its point on phones with a wider inner box and a negative margin.
 - Search keywords count for a whole product group. Use only words true of every product in it: "kondenzációs" on the gas boilers also returned boilers that are not condensing.
 - `minmax(min-content, 2fr)` in label and value rows keeps "2070 × 1070 × 95" inside a 320 px screen; test with the tables open.
-- The official home page opens in Romanian with `?nyelv=ro`; its other pages do not take the language from the address.
