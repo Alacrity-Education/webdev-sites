@@ -10,7 +10,7 @@ import type { Diplomas, Offer, ShownPhoto } from '@/types'
 import { Section, type SectionProps } from './Section'
 
 /** Delivery times of the milling centre, after the steps for sending a file. */
-export const Times: React.FC<SectionProps & { list?: string[] }> = async ({ list, ...section }) => {
+export const Times: React.FC<SectionProps & { list?: string[]; note: string }> = async ({ list, note, ...section }) => {
   const { times } = await getGlobal<Offer>('offer')
   return (
     <Section {...section}>
@@ -23,6 +23,9 @@ export const Times: React.FC<SectionProps & { list?: string[] }> = async ({ list
           ))}
         </ol>
       )}
+      <p>
+        <Md>{note}</Md>
+      </p>
       <dl className="times">
         {times.map((t) => (
           <div key={t.what}>
@@ -240,7 +243,7 @@ export const Reach: React.FC<{ title: string }> = ({ title }) => (
   </section>
 )
 
-/** Everything from the official contact page. Its form stays there. */
+/** Contact details, with a link to the form on the official site. */
 export const Contact: React.FC = async () => {
   const { official } = await getCompany()
   return (

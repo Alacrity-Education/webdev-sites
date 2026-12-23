@@ -104,7 +104,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; }
   .hero > .wrap { display: flex; align-items: center; min-height: min(41rem, calc(100svh - var(--header))); }
   .hero .hero-text { width: min(32rem, 41%); padding-block: 3rem; }
   .hero-photo { position: absolute; inset: 0 0 0 auto; width: min(58%, 54rem); }
-  .hero-photo img { height: 100%; object-fit: cover; object-position: max(-20.5rem, 100%) 50%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 16%); mask-image: linear-gradient(90deg, transparent, #000 16%); }
+  .hero-photo img { height: 100%; object-fit: cover; object-position: 15% 50%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 16%); mask-image: linear-gradient(90deg, transparent, #000 16%); }
 }
 
 .page-head { padding-block: clamp(2rem, 4.5vw, 3.75rem) clamp(1.5rem, 3vw, 2.5rem); }

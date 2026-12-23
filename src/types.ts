@@ -18,8 +18,6 @@ export type Company = {
   kind: string
   city: string
   official: { url: string; label: string; contact: string }
-  /** When the official pages were last read. */
-  checked: string
   phones: string[]
   email: string
   /** Receives the STL files. */
