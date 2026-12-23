@@ -141,8 +141,6 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
 .placeholder-wrap:has(+ .placeholder-wrap) { padding-bottom: 1rem; }
 .tone-pale + .placeholder-wrap { padding-top: var(--space); }
 .placeholder { max-width: 42rem; padding: 1rem 1.25rem; border: 2px dashed var(--muted); }
-.source { padding-bottom: var(--space); color: var(--muted); font-size: .9375rem; }
-.placeholder-wrap:has(+ .source), .band:has(+ .source) { padding-bottom: 1.5rem; }
 /* The "not found" page has only a title */
 main > .hero:last-child { padding-bottom: var(--space); }
 

@@ -5,7 +5,6 @@ import { Photos } from './Photos'
 import { Placeholder } from './Placeholder'
 import { Prose } from './Prose'
 import { Quantities } from './Quantities'
-import { Source } from './Source'
 import { Split } from './Split'
 import { Types } from './Types'
 import { Works } from './Works'
@@ -17,7 +16,6 @@ const BLOCKS = {
   placeholder: Placeholder,
   prose: Prose,
   quantities: Quantities,
-  source: Source,
   split: Split,
   types: Types,
   works: Works,
