@@ -2,11 +2,11 @@ import React from 'react'
 import { A, joined } from '@/components/Md'
 import { getContact } from '@/data/site'
 
-/** Head office and the two showrooms: address, phone, map. Navy on the front page, plain on the contact page. */
-export async function Places({ title, tone, note }: { title: string; tone?: 'navy'; note?: string }) {
+/** Head office and the two showrooms: address, phone, map. Pale green on the front page, plain on the contact page. */
+export async function Places({ title, tone, note }: { title: string; tone?: 'wall'; note?: string }) {
   const { places, email } = await getContact()
   return (
-    <section className={`places${tone ? ' places-navy' : ' band'}`} id="adrese">
+    <section className={`places${tone ? ' places-wall' : ' band'}`} id="adrese">
       <div className="wrap">
         <h2>{title}</h2>
         <ul>

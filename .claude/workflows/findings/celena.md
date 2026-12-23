@@ -44,3 +44,7 @@ Only the logo and the three partner logos come from `/image/`, which is open. Th
 - The first screen repeats the arched window of the firm's logo.
 - Read `robots.txt` for closed folders before the first page is opened in a browser: a page load also requests its pictures.
 - Join phone numbers written inside a sentence too, not only those in lists: they broke over two lines at 320 and 375 px.
+
+## Questions for the company
+
+- Which other products are made today, besides those with their own page? What are the aluminium systems?
