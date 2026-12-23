@@ -2,7 +2,7 @@
 
 Source: https://vasistas.ro/ (Romanian only).
 Photos in `/images` and `/img` are to be supplied by the company (`robots.txt` closes those folders).
-Photos used here come from `/foto`, which is open. "Alte tipuri de construcții" has text only.
+Photos used here come from `/foto`, which is open. "Alte tipuri de construcții" is a text section.
 
 ## Original menu and where each item went
 
@@ -18,20 +18,21 @@ A flat menu of five items, so this site has no dropdowns either. Same order and 
 
 "Construcții vile" and "Alte tipuri de construcții" from the original front page are sections of the front page here too.
 
-## Open placeholders
+## Questions for the company
 
-- Opening hours, e-mail address, postal code (`/contact`).
-- Year, place, area and client of each work (`/portofoliu`).
-- Today's equipment and suppliers (`/dotari`).
-- Today's number of employees, and certificates in force (`/despre-noi`).
+- What are the opening hours, e-mail address and postal code (`/contact`)?
+- What are the year, place, area and client of each work (`/portofoliu`)?
+- Which equipment and suppliers does the company have today (`/dotari`)?
+- How many employees does the company have today, in total and by trade? It is a placeholder.
+- Which certificates are in force today?
+- Is 0348 430 170 the number for customers? It is used everywhere.
+- Should turnover be shown, and for which year?
+- Are "Arad" and "Holcim", both sorting stations, one work or two?
 
 ## Choices to confirm with the company
 
-- Is 0348 430 170 the number for customers? It is used everywhere.
-- How many employees does the company have today, in total and by trade? It is a placeholder.
-- ISO 9001:2001 and ISO 14001:2005: shown with their year, 2007. Which certificates are in force today?
-- Turnover is left out. Does the company want to show it, and for which year?
-- Are "Arad" and "Holcim", both sorting stations, one work or two? They are listed apart.
+- ISO 9001:2001 and ISO 14001:2005 are shown with their year, 2007.
+- "Arad" and "Holcim" are listed apart.
 - Logo redrawn as SVG from the sign on the headquarters.
 
 ## For the next site
