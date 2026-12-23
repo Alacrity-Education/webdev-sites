@@ -1,7 +1,7 @@
 # andreasconsulting
 
 Prototype for ANDREAS CONSULTING SRL, accounting services, Târnăveni, Mureș county.
-Source: https://andreasconsulting.ro/ (read 23 December 2026). Language: Romanian only.
+Source: https://andreasconsulting.ro/. Language: Romanian only.
 
 ## Original menu and where each item went
 
@@ -18,12 +18,12 @@ The original menu has no groups, so this one has none. Same order.
 
 - Address: `index.php?id=contact`.
 - Activity: heading of the front page. The question under our front page title is also from there.
-- Company name: from the project brief; it matches the domain.
+- Company name: from the project brief.
 - Greens and slate: the colours of the original website.
 
 ## Decisions
 
-- Three pages, with only what is published. No photo and no map drawing.
+- Three pages. No photo and no map drawing.
 - The abacus on the front page, the small mark beside the name and the share image are our own drawings. The "Compania" section says that the mark is provisional.
 - Code structure from `site/docontab`, with its lists, quotes and timeline removed.
 
