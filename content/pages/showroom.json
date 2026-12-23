@@ -1,0 +1,78 @@
+{
+  "id": 13,
+  "_status": "published",
+  "slug": "showroom",
+  "title": "Showroom",
+  "meta": {
+    "title": "Showroom",
+    "description": "Showroomul Arcom Gealan: Str. Nerva Traian nr. 16, Sector 3, București. Telefon +40 21 326 20 02, program orientativ și fotografii."
+  },
+  "hero": {
+    "title": "Showroom",
+    "lead": "Str. Nerva Traian nr. 16, Sector 3, București. Aici puteți vedea mostre de ferestre și uși.",
+    "image": {
+      "$ref": "media/2"
+    },
+    "caption": "Intrarea în showroom",
+    "actions": [
+      {
+        "label": "+40 21 326 20 02",
+        "href": "tel:+40213262002"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "places",
+      "only": "showroom",
+      "tone": "pale",
+      "title": "Adresă și program"
+    },
+    {
+      "blockType": "album",
+      "title": "Fotografii din showroom",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "Mostre de ferestre"
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Mostre de uși și ferestre"
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          },
+          "caption": "Masa de discuții"
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Vitrina"
+        },
+        {
+          "image": {
+            "$ref": "media/7"
+          },
+          "caption": "Placa fotografiată cu programul"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "programul actual",
+      "text": "Programul de mai sus vine dintr-o fotografie fără dată. Firma trebuie să confirme orele de azi și zilele de sărbătoare."
+    },
+    {
+      "blockType": "source",
+      "text": "Sursa: [pagina „Showroom”](https://arcom-gealan.ro/showroom_termopane_gealan.html), citită la 23 decembrie 2026."
+    }
+  ],
+  "offer": true
+}

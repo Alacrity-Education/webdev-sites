@@ -1,0 +1,96 @@
+{
+  "id": 17,
+  "_status": "published",
+  "slug": "cerere-de-oferta",
+  "title": "Cerere de ofertă",
+  "meta": {
+    "title": "Cerere de ofertă",
+    "description": "Cum cereți o ofertă de la Arcom Gealan: formularul firmei, e-mail sau telefon, și ce dimensiuni și date pregătiți pentru ferestre și uși."
+  },
+  "hero": {
+    "title": "Cerere de ofertă",
+    "lead": "Completați formularul de pe site-ul firmei sau trimiteți aceleași date prin e-mail. Puteți și să sunați.",
+    "actions": [
+      {
+        "label": "Formularul firmei",
+        "href": "https://arcom-gealan.ro/cerere_de_oferta.php"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@arcom-gealan.ro?subject=Cerere%20de%20ofert%C4%83&body=Bun%C4%83%20ziua%2C%0D%0A%0D%0ADoresc%20o%20ofert%C4%83%20pentru%20t%C3%A2mpl%C4%83rie%20PVC.%0D%0A%0D%0ANume%3A%0D%0ATelefon%3A%0D%0AAdresa%20lucr%C4%83rii%3A%0D%0A%0D%0AProfil%20%283%20sau%205%20camere%29%3A%0D%0ACuloare%20%28alb%20sau%20color%29%3A%0D%0A%0D%0ATip%20fereastr%C4%83%20sau%20u%C8%99%C4%83%3A%0D%0ADimensiuni%20%C3%AEn%20mm%3A%0D%0ANum%C4%83r%20de%20buc%C4%83%C8%9Bi%3A%0D%0ATip%20de%20sticl%C4%83%20%28Clar%2C%20LowE%2C%20Planiterm%2C%20Ornament%29%3A%0D%0ADeschidere%20%28simpl%C4%83%20sau%20dubl%C4%83%29%3A%0D%0A%0D%0AObserva%C8%9Bii%3A"
+      },
+      {
+        "label": "+40 21 316 76 77",
+        "href": "tel:+40213167677"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Ce pregătiți",
+      "list": [
+        "1. Numele, telefonul și adresa de e-mail; în formular sunt obligatorii.",
+        "2. Tipul de profil, cu 3 sau 5 camere, alb sau color.",
+        "3. Tipul ferestrei sau al ușii, din desenele de mai jos.",
+        "4. Dimensiunile în milimetri și numărul de bucăți.",
+        "5. Sticla: Clar, LowE, Planiterm sau Ornament.",
+        "6. Deschiderea fiecărui canat mobil: simplă sau dublă."
+      ],
+      "note": "Formularul nu are variante pentru profilele cu 6 și 7 camere. Dacă le doriți, scrieți la observații."
+    },
+    {
+      "blockType": "windowTypes",
+      "title": "Tipuri de ferestre și uși",
+      "intro": [
+        "Literele sunt cele din formular: notați dimensiunea fiecăreia. Liniile oblice arată canatul care se deschide."
+      ],
+      "items": [
+        {
+          "title": "Canat fix",
+          "leaves": "f"
+        },
+        {
+          "title": "Canat mobil",
+          "leaves": "r"
+        },
+        {
+          "title": "2 canaturi: 1 fix, 1 mobil",
+          "leaves": "fl"
+        },
+        {
+          "title": "2 canaturi mobile",
+          "leaves": "rl"
+        },
+        {
+          "title": "3 canaturi: 2 mobile, 1 fix",
+          "leaves": "rfl"
+        },
+        {
+          "title": "3 canaturi: 1 mobil, 2 fixe",
+          "leaves": "flf"
+        },
+        {
+          "title": "Ușă de balcon cu traversă",
+          "leaves": "l",
+          "door": true
+        },
+        {
+          "title": "Ușă de exterior pentru trafic intens",
+          "leaves": "l",
+          "door": true
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "termen de răspuns, măsurători și plată",
+      "text": "Site-ul oficial nu spune în cât timp vine oferta, dacă măsurătorile sunt gratuite și cum se plătește. Întrebați la telefon."
+    },
+    {
+      "blockType": "source",
+      "text": "Sursa: [pagina „Cerere de ofertă”](https://arcom-gealan.ro/cerere_de_oferta.php), citită la 23 decembrie 2026."
+    }
+  ]
+}
