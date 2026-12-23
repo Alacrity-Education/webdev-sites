@@ -16,20 +16,13 @@ export async function RenderPage({ page }: { page: Page }) {
           <div className="wrap">
             <div>
               <h2>Cât costă fereastra dumneavoastră?</h2>
-              <p>{page.ask === 'phone' ? 'Pentru acest sistem, prețul se cere la telefon sau pe e-mail.' : 'Configurați-o în calculator sau sunați-ne pentru o ofertă.'}</p>
+              <p>Întrebați prețul la telefon sau cereți o ofertă pe e-mail.</p>
             </div>
             <Buttons
-              actions={
-                page.ask === 'phone'
-                  ? [
-                      { label: `Sunați ${c.phone.label}`, href: c.phone.href },
-                      { label: 'Cereți o ofertă', href: '/contact#oferta' },
-                    ]
-                  : [
-                      { label: 'Calculator prețuri', href: c.calculator },
-                      { label: c.phone.label, href: c.phone.href },
-                    ]
-              }
+              actions={[
+                { label: `Sunați ${c.phone.label}`, href: c.phone.href },
+                { label: 'Cereți o ofertă', href: '/contact#oferta' },
+              ]}
             />
           </div>
         </section>

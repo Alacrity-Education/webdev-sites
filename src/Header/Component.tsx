@@ -26,7 +26,7 @@ export async function Header() {
           </svg>
         </a>
         <SiteMenu
-          cta={{ label: 'Calculator prețuri', href: c.calculator, external: true }}
+          cta={{ label: 'Întrebați prețul la telefon', href: c.phone.href }}
           extra={
             <a className="bar-phone" href={c.phone.href}>
               {c.phone.label}

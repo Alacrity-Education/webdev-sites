@@ -82,7 +82,7 @@ export const Paragraphs: React.FC<{ text?: string[]; list?: string[] }> = ({ tex
   </>
 )
 
-/** Only the first button that leads to an action (calculator, form, phone) is filled. Links to pages here are outlined. */
+/** Only the first button that leads to an action (phone, e-mail) is filled. Links to pages here are outlined. */
 export const Buttons: React.FC<{ actions?: Action[] }> = ({ actions }) =>
   actions?.length ? (
     <p className="actions">

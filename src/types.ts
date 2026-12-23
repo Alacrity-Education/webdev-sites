@@ -23,7 +23,6 @@ export type Contact = {
   register: string
   vat: string
   mapLink: string
-  calculator: string
 }
 /** One window system. Everything the site says about it comes from here: cards, comparison and its own page. */
 export type System = {
@@ -52,7 +51,7 @@ export type Page = {
   title: string
   hero: Hero
   layout: Block[]
-  /** Ends with the short invitation to use the calculator or call; "phone" for a system the calculator does not offer. */
-  ask?: boolean | 'phone'
+  /** Ends with the short invitation to call or ask for an offer. */
+  ask?: boolean
   meta: { title?: string; description: string }
 }

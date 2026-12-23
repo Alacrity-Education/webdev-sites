@@ -16,7 +16,7 @@ Source: https://oneplast.ro/ and https://calculator.oneplast.ro/, read on 23 Dec
 | Certificari | `/certificari`; the three documents are named, on request |
 | Cariere | `/cariere`; the page with the CV form is named in plain text |
 | Contact | `/contact`; the page with the form is named in plain text |
-| Calculator Prețuri | the highlighted button, linked and not copied |
+| Calculator Prețuri | the highlighted button asks visitors to phone for the price |
 | Politica de confidentialitate | no form here collects data, so there is no link |
 | Blog | left out |
 
@@ -25,7 +25,6 @@ Source: https://oneplast.ro/ and https://calculator.oneplast.ro/, read on 23 Dec
 - Where can customers visit: str. Uzinei nr. 65, or another address?
 - Which hardware is standard, and which brands can be chosen?
 - Up to which thickness of glass does each system go?
-- Is One 6 Plus also offered through the calculator?
 - Which certificates are in force, for the profiles and for the finished windows?
 - Which colours are available, with names and samples?
 - Which jobs are open?
@@ -42,7 +41,7 @@ Source: https://oneplast.ro/ and https://calculator.oneplast.ro/, read on 23 Dec
 - All figures of the systems are in `content/globals/systems.json`: cards, comparison and product pages read the same values.
 - What class A and class B mean comes from the two profile certificates.
 - Certificates are shown with their dates, as documents of the profile maker, with a request to ask for the current ones.
-- One 6 Plus leads to the phone and the offer request: the calculator lists Klass 400 and Klass 600.
+- Every system leads to the phone and the offer request for its price.
 - The official address is plain text on every page and no document or photo links to it. Photos are shown from their address there.
 
 ## For the next site
