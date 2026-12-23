@@ -1,7 +1,7 @@
 # galvaleasiretului: Asociația GAL Valea Siretului de Sus
 
 Official site: https://home.valeasiretuluidesus.ro. Read in December 2026, at most one request per second.
-Language: Romanian only, like the original. Active in 2024–2026: notices up to 21 December 2026.
+Language: Romanian only, like the original.
 
 ## Original menu and where each item went
 
@@ -21,28 +21,23 @@ The highlighted button is "Sesiuni active".
 Not separate entries here: Istoric, Solicită consultanță, Rapoarte de contestații (arhivă), Galerie foto (arhivă), Anexe 01/2A. Proiecte finalizate is a placeholder on `/proiecte`.
 The intervention pages link to the official "Ghid" and "Anexe" pages, not to the VSS title pages.
 
-## Placeholders still open
+## Questions for the association
 
-- Current organigram, members of the Consiliul Director, duties of each expert.
-- Opening and closing dates of the VSS 7 call.
-- Schedule of the animation meetings for the next quarter.
-- List and photos of finished 2023–2027 projects.
-- Recent photos of meetings, projects and the office.
-- Town hall website addresses for Bălușeni, Cristești, Liteni and Răchiți. The known address for Bălușeni did not open on 22 December 2026.
-- The next calls for VSS 2, VSS 5 and VSS 6 are in the calendar, without a notice yet.
-
-## Official documents that differ, and what is shown
-
-| Fact | Shown | Also found |
-| --- | --- | --- |
-| Population and area | 65.644, 926 km² (strategy, July 2025) | 66.282, 923,44 km²; 52.868 on the 2012 pages |
-| Members | 58 (strategy, July 2025) | 61 on the members page |
-| VSS 3, maximum per project | 30.000 euro (call notice, December 2026) | 60.000 euro in the strategy and in the guide |
-| Hours | 9–15, public 9–13 (July 2026) | 8–16 |
-| E-mail | office@ on the organisation's own domain (official footer) | the official footer also prints a gmail.ro address; the VSS 7 guide and invitation of December 2026 use the same name at gmail.com and call it the only channel for project sheets. `/fse` and `/interventii/vss-7` print that address with the guide's name and date |
-| Address | Centrul Cultural Mihai Eminescu, Vorona | Str. Principală nr. 380, in the VSS 7 guide |
-| Projects 2014–2020 | 42 (table) | 43 in the text; the stated total value is not the sum of the rows, so no total is shown |
-| President | not named; Voicu Murariu appears as legal representative (July 2026) | another person signs as president of the board in spring 2026 |
+- Current organigram, members of the Consiliul Director, duties of each expert?
+- Opening and closing dates of the VSS 7 call?
+- Schedule of the animation meetings for the next quarter?
+- List and photos of finished 2023–2027 projects?
+- Recent photos of meetings, projects and the office?
+- Town hall website addresses for Bălușeni, Cristești, Liteni and Răchiți?
+- When do the VSS 2, VSS 5 and VSS 6 calls of the calendar open?
+- Population and area: 65.644 and 926 km² are shown (strategy, July 2025). Right?
+- Members: 58 (strategy, July 2025) is shown. Right?
+- VSS 3, maximum per project: 30.000 or 60.000 euro? The call notice of December 2026 is shown.
+- Hours: 9–15, public 9–13 (July 2026) are shown. Right?
+- Which e-mail address should receive project sheets? `/fse` and `/interventii/vss-7` print the one named in the VSS 7 guide of December 2026, with the guide's name and date.
+- Address: is it Centrul Cultural Mihai Eminescu, Vorona, or Str. Principală nr. 380?
+- Projects 2014–2020: 42 or 43, and what is the total value? No total is shown.
+- Who is the president? Voicu Murariu appears as legal representative (July 2026).
 
 ## How it is built
 
