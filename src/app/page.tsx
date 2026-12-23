@@ -2,14 +2,10 @@ import { photos } from '@content/photos'
 import { Order, OrderButtons, Picture } from '@/components/Bits'
 import { Coverage } from '@/components/Coverage'
 
-const cargo = [
-  ['Marfă generală', 'inclusiv confecții'],
+const cargo = [  ['Confecții', 'marfa pentru care ne folosim cel mai des camioanele'],
   ['Frigorific', 'pentru marfă la temperatură controlată'],
   ['Agabaritic', 'pentru încărcături cu dimensiuni depășite'],
-  ['ADR', 'pentru mărfuri periculoase'],
-  ['Grupaje', 'mai multe încărcături într-⁠un singur camion'],
-  ['Transport expres', 'pentru marfa urgentă'],
-]
+  ['ADR', 'pentru mărfuri periculoase'],]
 
 export default function Home() {
   return (
@@ -44,7 +40,7 @@ export default function Home() {
           <ul className="rings">
             <li>
               <a className="ring" href="/servicii#transport">Transport rutier de marfă</a>
-              <p>Intern și internațional, cu grupaje și transport expres.</p>
+              <p>Intern și internațional, cu camioanele noastre.</p>
             </li>
             <li>
               <a className="ring" href="/servicii#logistica">Logistică și manipulare</a>

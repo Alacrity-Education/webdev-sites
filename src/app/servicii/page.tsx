@@ -31,13 +31,10 @@ export default function Services() {
           <h3>Transport internațional</h3>
           <p>Transportăm în Uniunea Europeană și în toată Europa, după convenția CMR. La cerere mergem și în țări precum Uzbekistan, Iran sau Irak.</p>
           <h3>Tipuri de transport</h3>
-          <ul>
-            <li>marfă generală</li>
+          <ul>            <li>confecții</li>
             <li>frigorific</li>
             <li>agabaritic</li>
-            <li>ADR (mărfuri periculoase)</li>
-            <li>grupaje și transport expres</li>
-          </ul>
+            <li>ADR (mărfuri periculoase)</li>          </ul>
           <h3>Asigurarea mărfii</h3>
           <p>Transporturile sunt asigurate la 100.000 EUR, iar valoarea se poate suplimenta. Confirmați suma la telefon, la <Tel n={PHONE} />.</p>
         </div>

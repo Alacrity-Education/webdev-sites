@@ -13,7 +13,8 @@ const sans = Overpass({ subsets: ['latin', 'latin-ext'], variable: '--font-sans'
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
   title: { default: 'Darom Eurosat: transport rutier de marfă', template: '%s | Darom Eurosat' },
-  description: 'Darom Eurosat: transport rutier de marfă în România și în toată Europa, depozit de 350 mp și service pentru autotractoare și semiremorci.',
+  description: 'Darom Eurosat: transport rutier de marfă în România și în toată Europa, depozit de 350 mp și service pentru autotractoare și semiremorci.',  // An unofficial prototype under a real company's name: never indexed.
+  robots: { index: false, follow: false },
   icons: { icon: '/brand/favicon.svg' },
   openGraph: {
     locale: 'ro_RO', type: 'website', siteName: 'Darom Eurosat',

@@ -32,7 +32,7 @@ export default function About() {
       <section className="section wrap split">
         <h2>Cu ce transportăm</h2>
         <div>
-          <p>Avem camioane proprii pentru marfă generală, frigorifică, agabaritică sau ADR, inclusiv mega și cu prelată. <a href="/parc-auto">Vedeți parcul auto</a>.</p>
+          <p>Avem camioane proprii: frigorifice, mega, cu prelată, pentru transport agabaritic și ADR. <a href="/parc-auto">Vedeți parcul auto</a>.</p>
           <p>Pe lângă transport, avem un <a href="/servicii#logistica">depozit de 350 mp</a> și un <a href="/servicii#service">service pentru autotractoare și semiremorci</a>.</p>
         </div>
       </section>

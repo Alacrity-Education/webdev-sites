@@ -28,7 +28,7 @@ export default function Fleet() {
             <li>pentru transport agabaritic</li>
             <li>pentru mărfuri ADR</li>
           </ul>
-          <p>Le folosim pentru orice fel de transport, dar mai ales pentru confecții. Sunați înainte ca să aflați ce camion este liber.</p>
+          <p>Le folosim mai ales pentru confecții. Sunați înainte ca să aflați ce camion este liber.</p>
           <Gap>numărul de vehicule, modelele și dimensiunile de încărcare.</Gap>
         </div>
       </section>
