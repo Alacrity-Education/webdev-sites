@@ -1,107 +1,59 @@
 {
-  "id": 21,
+  "id": 6,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Paradox Service: telefon 0233 219 775 și 0752 197 797, e-mail office@paradoxservice.ro, Str. Unirii nr. 7, 610064 Piatra Neamț."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, spuneți ce clădire aveți de protejat și unde se află. Sunați înainte de a veni la adresă.",
+    "actions": [
+      {
+        "label": "Sunați: 0233 219 775",
+        "href": "tel:+40233219775"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@paradoxservice.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "SC ParadoxService SRL"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0233 219 775](tel:+40233219775)\n[0752 197 797](tel:+40752197797)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@paradoxservice.ro](mailto:office@paradoxservice.ro)"
+        },
+        {
+          "label": "Adresa",
+          "value": "Str. Unirii nr. 7, 610064 Piatra Neamț, județul Neamț\n[Vedeți clădirea pe hartă](https://www.openstreetmap.org/way/286407036)"
+        },
+        {
+          "label": "Date de înregistrare",
+          "value": "Cod unic 8752726\nNr. de ordine în registrul comerțului J27/616/1996"
+        },
+        {
+          "label": "Facebook",
+          "value": "[ParadoxService](https://www.facebook.com/ParadoxService)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru",
+      "text": "Aici vor apărea zilele și orele în care firma primește vizitatori și răspunde la telefon."
+    }
+  ]
 }
