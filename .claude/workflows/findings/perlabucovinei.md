@@ -1,11 +1,10 @@
 # perlabucovinei
 
-Redesign proposal for Pensiunea Perla Bucovinei, Voroneț, Gura Humorului, https://perlabucovinei.ro/. Romanian. Ten pages.
+Prototype for Pensiunea Perla Bucovinei, Voroneț, Gura Humorului, https://perlabucovinei.ro/. Romanian. Ten pages.
 Sister of `hotelmaxim`: same code, own menu, colours, font (Cabin) and first screen (cream, title across the top, photo 39 at its own size, text in a narrow column).
 
 ## What was read, 22 December 2026
 
-There is no `robots.txt` file and no terms page; the footer has a plain copyright line.
 Read: home, Locatie, Servicii, Tarife, Galerie, Obiective, Contact, Rezervari, Carte de oaspeti, the three offers (PDF) and the presentation of the POR project (PDF).
 
 ## Original menu and where each item went
@@ -27,32 +26,36 @@ Read: home, Locatie, Servicii, Tarife, Galerie, Obiective, Contact, Rezervari, C
 
 The original menu has no groups, so this one is flat too.
 
-## Open placeholders (dashed boxes on the pages)
+## Questions for the pension (dashed boxes on the pages)
 
-1. Restaurant opening hours and the menu with prices.
-2. Cancellation and payment terms for ordinary stays.
-
-Not published either, and said in the text: the date of the rate table, rates for 23–31 December, prices of the transfer and of the guided tour.
+1. What are the restaurant opening hours and the menu with prices?
+2. Which cancellation and payment terms apply to ordinary stays?
+3. From what date is the rate table, what are the rates for 23–31 December, and what do the transfer and the guided tour cost?
+4. How many rooms and places are there?
+5. Is there a double bed in the living room of the apartment?
+6. What is the size of the indoor pool at Ariniș?
+7. Does the pension read the e-mail address?
+8. Can the pension send full photos of the dishes of photos 54 to 56?
 
 ## Choices to know
 
-- Capacity: the home page says 10 rooms, the rates page 12 double rooms and one apartment (30 places). The rates page is used. Ask the firm.
-- Apartment: the Christmas offer lists a double bed in the living room, the New Year one does not. `/tarife` says so.
-- Voroneț monastery is 300 m away according to the autumn 2026 offer; the location page says "in the immediate vicinity".
-- Distances: the text of the location page gives one range for the painted monasteries, its table gives one figure for each. The table is used.
-- Prices and hours from the undated rates page carry a request to phone first on every page that repeats them.
-- The indoor pool at Ariniș has two different sizes in the sources, so its size is left out.
-- E-mail: on the official pages the address stands only in a script. It is on `/contact` and in the footer, not offered for booking. Ask the firm whether they read it.
-- Dish photos 54 to 56 are 868 x 327 banners that cut the plates, so they are not shown. Ask for the full photos.
+- Capacity: 12 double rooms and one apartment (30 places), from the rates page.
+- Apartment: `/tarife` says what each offer lists.
+- Voroneț monastery: 300 m, from the autumn 2026 offer.
+- Distances come from the table of the location page.
+- Prices and hours from the rates page carry a request to phone first on every page that repeats them.
+- The size of the indoor pool at Ariniș is not given.
+- The e-mail address is on `/contact` and in the footer, not offered for booking.
+- Dish photos 54 to 56 are not shown.
 - Four stars: stated by the pension on its pages, in its logo and in its offers.
-- The logo is traced from the published file. Its small third line is left out because it cannot be read at this size.
+- The logo is traced from the published file, without its small third line.
 - `og.jpg` uses photo 39, which carries no photographer's credit. Photos with a credit are never cropped at that edge in a file of ours.
 
 ## Dated offers
 
 - Data: `offers` in `content/globals/offer.json` (`from`, `to`, `due`, `fixed` for packages with one arrival day). State: `src/lib/offers.ts`. Cards and labels: `src/components/OfferStatus.tsx`. Blocks: `offers` and `offerDetails`.
 - The browser works out "starts on", "last day", "running" and "ended", in Romanian time; ended offers move last. Tested on 22, 23, 25 and 28 December and on 1 and 6 January.
-- After 2 January 2027 all three have ended. Look for new offers before a presentation after that day.
+- After 2 January 2027 all three have ended: look for new offers then.
 
 ## For the next site
 
