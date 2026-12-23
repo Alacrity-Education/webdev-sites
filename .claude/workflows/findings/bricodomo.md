@@ -20,27 +20,27 @@ Source: https://www.bricodomo.ro/ (Romanian, read on 22 December 2026).
 | Box "Oferte promotionale" | Placeholder on `/materiale` |
 | Search | Left out: 14 pages, all in the menu |
 
-## Open placeholders
+## Questions for the company
 
-- Prices and offers.
-- Delivery area, cost and times.
+- Prices and offers?
+- Delivery area, cost and times?
 - Sunday and holiday hours. Are the hours the same at both depots? The site asks visitors to phone first.
-- Tax code, trade register number, payment methods.
-- Assortment for steel, gypsum board, OSB, sealants and tools; whether parquet is sold.
+- Tax code, trade register number, payment methods?
+- Assortment for steel, gypsum board, OSB, sealants and tools; is parquet sold?
 
 ## Sources and choices
 
-- Quantities per square metre and per pallet come from the two producer documents the company publishes: Xella Ytong "Date tehnice", edition 1/2011, and the Wienerberger Porotherm catalogue, May 2011. Both are dated on the page.
+- Quantities per square metre and per pallet come from the two producer documents the company publishes: Xella Ytong "Date tehnice", and the Wienerberger Porotherm catalogue. Both are dated on the page.
 - For Porotherm, which thermal and acoustic values are right? The site shows none and asks for the current data sheet.
-- Dates of the opening (16 June 2011) and of the Baumit presentation (25 March 2013) stand on the album pages, not on the gallery page.
+- Dates of the opening and of the Baumit presentation stand on the album pages.
 - Boulevard or street "Nicolae Iorga": the site uses "B-dul", the form in the company's side list and footer.
 - The VELUX sentence ("de peste 15 ani distribuitor autorizat") is attributed to the company. Question: is it still valid?
 - Question: which producers from the list are still in stock?
 
 ## Notes for the next site
 
-- Read each album page, not only the gallery index: the dates of the photos were there.
-- Look inside linked producer documents. Here they held a full table that the web page has only in part.
+- Read each album page, not only the gallery index: the dates of the photos are there.
+- Look inside linked producer documents. They can hold a full table.
 - The photos are 800 x 600, so they stand beside text and never across the page.
 - The logo is redrawn: the mark as geometry, the letters fitted to the published picture. The bracket of the mark frames the first photo.
 - The map is drawn from OpenStreetMap data (`public/harta.svg`); the names are HTML labels, so they keep their size on phones. The pins use the coordinates published by the company.
