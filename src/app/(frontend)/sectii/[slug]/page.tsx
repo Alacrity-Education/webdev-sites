@@ -91,7 +91,7 @@ export default async function UnitPage({ params }: Args) {
               <Paragraphs body={u.body} />
               <Actions links={u.links} />
               <p className="source">
-                Sursa: <a href={u.source}>pagina secției pe site-ul oficial</a>
+                Mai multe: <a href={u.source}>pagina secției, pe site-ul oficial</a>
               </p>
             </div>
             {u.photo && (

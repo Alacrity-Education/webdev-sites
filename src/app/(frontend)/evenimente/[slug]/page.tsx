@@ -50,7 +50,7 @@ export default async function EventPage({ params }: Args) {
           <Paragraphs body={e.body!} />
           <Actions links={e.links} />
           <p className="source">
-            Sursa: <a href={e.source}>anunțul de pe site-ul oficial</a>
+            Mai multe: <a href={e.source}>anunțul, pe site-ul oficial</a>
           </p>
         </div>
       </section>

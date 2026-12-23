@@ -21,7 +21,7 @@ export const Hours: React.FC<{ unit: Unit; short?: boolean }> = ({ unit, short }
       <OpenNow hours={unit.hours} short={short} callFirst={!!unit.note} />
     </>
   ) : (
-    <span className="todo-inline">Program nepublicat. Sunați înainte.</span>
+    <span className="todo-inline">Sunați înainte de vizită.</span>
   )
 
 async function Seat() {
