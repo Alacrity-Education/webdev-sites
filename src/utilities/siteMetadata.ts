@@ -1,34 +1,38 @@
-/**
- * Site-wide metadata defaults.
- *
- * Kept in one module because the same name previously appeared as a literal in
- * six places — the SEO plugin, the OG defaults, generateMeta and three page
- * titles — which is how they drifted out of sync in the first place.
- */
+import type { Metadata } from 'next'
+import type { Lang } from '@/types'
 
-export const SITE_NAME = 'Alacrity Education'
+export const SITE_NAME = 'Reacto'
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
+/** The company's own site, linked from the footer of every page. */
+export const OFFICIAL_URL = 'https://reacto.ro/'
 
-export const SITE_TAGLINE = 'Chaotic curiosity, rigorous engineering'
+/** Defaults for every page. */
+export const baseMetadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: SITE_NAME,
+  // An unofficial prototype under a real company's name: never indexed.
+  robots: { index: false, follow: false },
+  icons: { icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }] },
+}
 
-/** Used where there is no document of its own to name. */
-export const SITE_TITLE = `${SITE_NAME} | ${SITE_TAGLINE}`
+export const path = (slug: string) => (slug === 'home' ? '/' : `/${slug}`)
 
-/**
- * Social card image, relative to the site root. The navbar mark doubles as the
- * social image; it is square rather than the 1200x630 the platforms prefer, so
- * cards render it small rather than full-bleed.
- */
-export const SITE_OG_IMAGE = '/logo.png'
-
-/**
- * Titles a page. A document gets `Its Title | Alacrity Education` rather than
- * the full tagline appended, which would run past what search results show.
- */
-export const titleFor = (docTitle?: string | null): string => {
-  if (!docTitle) return SITE_TITLE
-  // SEO titles written in the CMS often carry the brand already
-  // ("About Us | Alacrity Education"); appending it again doubles it.
-  return docTitle.toLowerCase().includes(SITE_NAME.toLowerCase())
-    ? docTitle
-    : `${docTitle} | ${SITE_NAME}`
+/** `slug` and `pair` are addresses without the first slash; "home" is the Romanian front page. */
+export const metadataFor = (m: { lang: Lang; slug: string; pair: string; title: string; whole?: boolean; description: string }): Metadata => {
+  const title = m.whole ? m.title : `${m.title} | ${SITE_NAME}`
+  const [ro, hu] = m.lang === 'ro' ? [m.slug, m.pair] : [m.pair, m.slug]
+  return {
+    title,
+    description: m.description,
+    alternates: { canonical: path(m.slug), languages: { ro: path(ro), hu: path(hu) } },
+    openGraph: {
+      type: 'website',
+      siteName: SITE_NAME,
+      locale: m.lang === 'ro' ? 'ro_RO' : 'hu_HU',
+      title,
+      description: m.description,
+      url: path(m.slug),
+      images: [{ url: '/reacto-atelier.jpg', width: 1200, height: 630, alt: m.lang === 'ro' ? 'Atelierul de croitorie Reacto' : 'A Reacto varrodája' }],
+    },
+  }
 }

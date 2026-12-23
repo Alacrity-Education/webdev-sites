@@ -1,0 +1,125 @@
+{
+  "id": 2,
+  "lang": "hu",
+  "slug": "hu",
+  "pair": "home",
+  "title": "Kezdőlap",
+  "_status": "published",
+  "meta": {
+    "title": "Reacto | Munkaruha Székelyudvarhelyről",
+    "description": "Reacto, Székelyudvarhely: munkaruha saját varrodából, munkavédelmi eszközök, székek és irodaszerek. Kérjen ajánlatot."
+  },
+  "hero": {
+    "title": "Munkaruha a saját varrodánkból",
+    "lead": "A székelyudvarhelyi Reacto saját szabászattal és varrodával készít munkaruhát, egyedi méretezéssel is. Kínálatunkban munkavédelmi eszközök, székek és irodaszerek is vannak.",
+    "actions": [
+      {
+        "label": "Munkaruhák",
+        "href": "/hu/munkaruha"
+      },
+      {
+        "label": "Ajánlatot kérek",
+        "href": "/hu/kapcsolat#ajanlat"
+      }
+    ],
+    "photo": {
+      "$ref": "media/1"
+    },
+    "caption": "A Reacto varrodája"
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "title": "Nálunk készült modellek",
+      "ids": [
+        "pantalon-cu-pieptar",
+        "geaca-de-iarna-impermeabila-cu-gluga",
+        "vesta-vatuita-impermeabila-cu-banda-reflectorizanta",
+        "halat"
+      ],
+      "actions": [
+        {
+          "label": "Minden munkaruha",
+          "href": "/hu/munkaruha"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Az Ön cégének emblémájával",
+      "text": [
+        "A ruhákra szitanyomással, akár több színben, vagy hímzéssel kerül fel a cég emblémája vagy neve."
+      ],
+      "list": [
+        "Egyedi méretezéssel is dolgozunk.",
+        "A logót e-mailben is elküldheti.",
+        "A szállítási határidő, a fizetés és a szállítás megbeszélhető."
+      ],
+      "actions": [
+        {
+          "label": "Így rendelhet",
+          "href": "/hu/munkaruha#rendeles"
+        }
+      ],
+      "photo": {
+        "$ref": "media/7"
+      }
+    },
+    {
+      "blockType": "categories",
+      "title": "Munkavédelem",
+      "last": {
+        "label": "Keresés kód vagy név szerint",
+        "href": "/hu/munkavedelem#kereses"
+      },
+      "photos": {
+        "casti": "1101",
+        "antifoane": "1114",
+        "manusi": "2208",
+        "masti": "8810",
+        "ochelari": "1002",
+        "incaltaminte": "5802",
+        "imbracaminte": "4661"
+      }
+    },
+    {
+      "blockType": "pair",
+      "title": "Irodába, iskolába, otthonra",
+      "items": [
+        {
+          "title": "Székek",
+          "text": "Tárgyalószékek, forgószékek és igazgatói székek.",
+          "href": "/hu/szekek",
+          "photo": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "title": "Irodaszerek",
+          "text": "Papíráru, iratrendezők, írószerek, irodai gépek.",
+          "href": "/hu/irodaszerek",
+          "photo": {
+            "$ref": "media/6"
+          }
+        },
+        {
+          "title": "Iskolaszerek és játékok",
+          "text": "Iskolaszerek, játékok és társasjátékok.",
+          "href": "/hu/irodaszerek#iskolaszerek",
+          "photo": {
+            "$ref": "media/5"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "place",
+      "title": "Látogasson el a bemutatóterembe",
+      "text": "A 400 négyzetméteres székelyudvarhelyi bemutatóteremben a tevékenységünk minden ágából talál termékeket.",
+      "photo": {
+        "$ref": "media/2"
+      }
+    }
+  ]
+}

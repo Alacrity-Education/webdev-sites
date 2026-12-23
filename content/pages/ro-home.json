@@ -1,0 +1,125 @@
+{
+  "id": 1,
+  "lang": "ro",
+  "slug": "home",
+  "pair": "hu",
+  "title": "Acasă",
+  "_status": "published",
+  "meta": {
+    "title": "Reacto | Haine de protecție din Odorheiu Secuiesc",
+    "description": "Reacto, Odorheiu Secuiesc: haine de protecție produse în atelierul propriu, echipamente de protecție, scaune și papetărie. Cereți o ofertă."
+  },
+  "hero": {
+    "title": "Haine de lucru cusute în atelierul nostru",
+    "lead": "Reacto, din Odorheiu Secuiesc, produce haine de protecție după modelul dumneavoastră sau după modele standard. Tot la noi găsiți echipamente de protecție, scaune și papetărie.",
+    "actions": [
+      {
+        "label": "Vedeți hainele",
+        "href": "/haine-de-protectie"
+      },
+      {
+        "label": "Cereți o ofertă",
+        "href": "/contact#oferta"
+      }
+    ],
+    "photo": {
+      "$ref": "media/1"
+    },
+    "caption": "Atelierul de croitorie Reacto"
+  },
+  "layout": [
+    {
+      "blockType": "cards",
+      "title": "Modele făcute la noi",
+      "ids": [
+        "pantalon-cu-pieptar",
+        "geaca-de-iarna-impermeabila-cu-gluga",
+        "vesta-vatuita-impermeabila-cu-banda-reflectorizanta",
+        "halat"
+      ],
+      "actions": [
+        {
+          "label": "Toate hainele de protecție",
+          "href": "/haine-de-protectie"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Cu emblema firmei dumneavoastră",
+      "text": [
+        "Punem pe haine emblema sau numele firmei, prin serigrafie, în una sau mai multe culori, ori prin broderie."
+      ],
+      "list": [
+        "Lucrăm și la dimensiuni individuale.",
+        "Ne puteți trimite logo-ul pe e-mail.",
+        "Termenul de livrare, plata și transportul se negociază."
+      ],
+      "actions": [
+        {
+          "label": "Cum comandați",
+          "href": "/haine-de-protectie#comanda"
+        }
+      ],
+      "photo": {
+        "$ref": "media/7"
+      }
+    },
+    {
+      "blockType": "categories",
+      "title": "Echipamente de protecție",
+      "last": {
+        "label": "Căutați după cod sau nume",
+        "href": "/echipamente-de-protectie#cautare"
+      },
+      "photos": {
+        "casti": "1101",
+        "antifoane": "1114",
+        "manusi": "2208",
+        "masti": "8810",
+        "ochelari": "1002",
+        "incaltaminte": "5802",
+        "imbracaminte": "4661"
+      }
+    },
+    {
+      "blockType": "pair",
+      "title": "Pentru birou, școală și acasă",
+      "items": [
+        {
+          "title": "Scaune",
+          "text": "De vizitator, ergonomice și manageriale.",
+          "href": "/scaune",
+          "photo": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "title": "Papetărie și birotică",
+          "text": "Hârtie, bibliorafturi, instrumente de scris, aparate de birou.",
+          "href": "/papetarie-si-birotica",
+          "photo": {
+            "$ref": "media/6"
+          }
+        },
+        {
+          "title": "Rechizite și jucării",
+          "text": "Rechizite școlare, jucării și jocuri de societate.",
+          "href": "/papetarie-si-birotica#rechizite",
+          "photo": {
+            "$ref": "media/5"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "place",
+      "title": "Vizitați showroomul",
+      "text": "În showroomul de 400 mp din Odorheiu Secuiesc găsiți produse din toate domeniile noastre.",
+      "photo": {
+        "$ref": "media/2"
+      }
+    }
+  ]
+}

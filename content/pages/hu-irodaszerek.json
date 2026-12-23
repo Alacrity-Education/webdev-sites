@@ -1,0 +1,86 @@
+{
+  "id": 10,
+  "lang": "hu",
+  "slug": "hu/irodaszerek",
+  "pair": "papetarie-si-birotica",
+  "title": "Irodaszerek",
+  "_status": "published",
+  "meta": {
+    "description": "Irodaszerek a székelyudvarhelyi Reacto kínálatában: papíráru, iratrendezők, írószerek, iskolaszerek és játékok."
+  },
+  "hero": {
+    "title": "Irodaszerek",
+    "lead": "Minden, amire az irodában szükség lehet, a házhozszállítás pedig nincs értékhatárhoz kötve.",
+    "photo": {
+      "$ref": "media/6"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Amit nálunk megtalál",
+      "columns": true,
+      "list": [
+        "papíráru, füzetek, borítékok, határidőnaplók",
+        "fénymásoló-, író-, fotó- és színes papír",
+        "kartonok és nyomtatványok",
+        "iratrendezők, dossziék, mappák, dobozok",
+        "írószerek",
+        "fénymásolók és faxok",
+        "számítógépek, monitorok és kiegészítők"
+      ]
+    },
+    {
+      "blockType": "steps",
+      "tone": "pale",
+      "title": "Ajánlat az Ön cégére szabva",
+      "items": [
+        {
+          "title": "Elmegyünk Önhöz",
+          "text": "Értékesítési tanácsadónk felkeresi a cég székhelyén."
+        },
+        {
+          "title": "Együtt választunk",
+          "text": "Átnézzük a beszerzés mennyiségét, a megfelelő termékeket és márkákat."
+        },
+        {
+          "title": "Megbeszéljük a feltételeket",
+          "text": "Egyeztetjük a fizetési és szállítási határidőt."
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "iskolaszerek",
+      "title": "Iskolaszerek és játékok",
+      "text": [
+        "Iskolaszereket, játékokat és társasjátékokat is árulunk. Megtalálja őket a Berde Mózes utca 46. szám alatti bemutatóteremben."
+      ],
+      "photo": {
+        "$ref": "media/5"
+      }
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Márkák",
+      "text": [
+        "3M, A4Tech, Bic, Canon, Centropen, Elba, Epson, Esselte, Geha, Global Notes, GPV, HP, InkTec, Koh-i-Noor, Kores, Leitz, Lexmark, Logitech, Pagina, Paper Mate, Parker, Pax, Pelikan, Rocada, Rolodex, Rotring, Schneider, Sony, TDK, Tesa, Verbatim, Xerox.",
+        "Kérdezze meg, mely márkák vannak most készleten. A termékekről az [rtc.ro](https://www.rtc.ro/) oldalon is talál részleteket."
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Kérjen ajánlatot irodaszerekre",
+      "text": [
+        "Küldje el a termékek listáját és a mennyiségeket, vagy kérje a tanácsadó látogatását."
+      ],
+      "subject": "Ajánlatkérés: irodaszerek",
+      "fields": [
+        "Termékek és mennyiségek",
+        "Kérem a tanácsadó látogatását (igen / nem)",
+        "Cégem és telefonszámom"
+      ]
+    }
+  ]
+}

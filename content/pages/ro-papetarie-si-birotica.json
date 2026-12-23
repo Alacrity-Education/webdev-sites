@@ -1,0 +1,86 @@
+{
+  "id": 9,
+  "lang": "ro",
+  "slug": "papetarie-si-birotica",
+  "pair": "hu/irodaszerek",
+  "title": "Papetărie și birotică",
+  "_status": "published",
+  "meta": {
+    "description": "Papetărie și birotică de la Reacto, Odorheiu Secuiesc: hârtie, bibliorafturi, instrumente de scris, rechizite școlare și jucării."
+  },
+  "hero": {
+    "title": "Papetărie și birotică",
+    "lead": "Distribuim papetărie și birotică la prețuri de importator, cu reduceri în funcție de cantitate.",
+    "photo": {
+      "$ref": "media/6"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "title": "Ce găsiți",
+      "columns": true,
+      "list": [
+        "produse din hârtie, caiete, plicuri, agende",
+        "hârtie pentru copiator, de scris, foto și color",
+        "cartoane și tipizate",
+        "bibliorafturi, dosare, mape, cutii",
+        "instrumente de scris",
+        "copiatoare și faxuri",
+        "calculatoare, monitoare și accesorii"
+      ]
+    },
+    {
+      "blockType": "steps",
+      "tone": "pale",
+      "title": "O ofertă făcută pentru firma dumneavoastră",
+      "items": [
+        {
+          "title": "Venim la dumneavoastră",
+          "text": "Consultantul nostru de vânzări se deplasează la sediul firmei."
+        },
+        {
+          "title": "Alegem împreună",
+          "text": "Analizăm volumul de achiziții și combinația potrivită de produse și mărci."
+        },
+        {
+          "title": "Stabilim condițiile",
+          "text": "Convenim termenele de plată și de livrare. Livrarea la domiciliu nu depinde de valoarea comenzii."
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "rechizite",
+      "title": "Rechizite școlare și jucării",
+      "text": [
+        "Vindem și rechizite școlare, jucării și jocuri de societate. Le găsiți în showroomul din strada Berde Mózes nr. 46."
+      ],
+      "photo": {
+        "$ref": "media/5"
+      }
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "Mărci",
+      "text": [
+        "3M, A4Tech, Bic, Canon, Centropen, Elba, Epson, Esselte, Geha, Global Notes, GPV, HP, InkTec, Koh-i-Noor, Kores, Leitz, Lexmark, Logitech, Pagina, Paper Mate, Parker, Pax, Pelikan, Rocada, Rolodex, Rotring, Schneider, Sony, TDK, Tesa, Verbatim, Xerox.",
+        "Întrebați-ne ce mărci sunt acum în stoc. Detalii despre produse găsiți și pe [rtc.ro](https://www.rtc.ro/)."
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă de papetărie",
+      "text": [
+        "Trimiteți lista de produse și cantitățile sau cereți o vizită a consultantului."
+      ],
+      "subject": "Cerere de ofertă: papetărie și birotică",
+      "fields": [
+        "Produse și cantități",
+        "Doresc o vizită a consultantului (da / nu)",
+        "Firma și telefonul meu"
+      ]
+    }
+  ]
+}
