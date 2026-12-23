@@ -65,17 +65,17 @@ The original has nine top-level items; here there are seven, in the same order, 
 | Raport de activitate, Consultări cu copiii | official pages 20 and 70 |
 | Anunțuri | `/noutati` ("Noutăți și anunțuri"), which links to the official announcements |
 | **Concerte** | `/concerte` |
-| **Festivaluri** (page and three children) | "Toate festivalurile" and one section per festival. The three official child pages are empty, ours are not. Festivalul Muzicii de Divertisment and Săptămâna Tiberius were added: the original describes them only in the page text |
+| **Festivaluri** (page and three children) | "Toate festivalurile" and one section per festival. Festivalul Muzicii de Divertisment and Săptămâna Tiberius were added from the page text |
 | **Concerte educative** | `/concerte-educative` |
 | **Galerie**: Foto, Video, Audio | `/galerie`, `#video`, `#audio` |
 | **Informații de interes public** | group "Informații publice" (Hungarian "Közérdekű adatok"), first entry `/informatii-publice` |
 | Legislație, Structura, Regulamente, Carieră, Rapoarte Legea 544, Buletin, Declarații de avere | official pages 37, 16, 18, 17, 68, 69, 11 |
 | Asigurarea accesului, Buget, Achiziții publice, Protecția datelor, each with third-level children | one section each on `/informatii-publice`, where every child is a link to its official page |
 | **Contact**: Coordonate, Relații cu presa, Petiții | `/contact`, `/contact#presa`, official page 46 |
-| Program de funcționare, Program de audiențe | merged into `/contact#program`: both official pages are under construction |
+| Program de funcționare, Program de audiențe | merged into `/contact#program` |
 | **Integritate instituțională** and its seven children | headed group in "Informații publice", linking to official pages 41 and 47 to 53 |
 
-Dropped: the second "Buget" (same label and address as its parent), the empty parent page 39 of data protection (its three children are linked), the English link (under construction), the search box (no server), the top bar duplicate of Contact. The social links are in the footer.
+Dropped: the second "Buget", parent page 39 of data protection (its three children are linked), the English link, the search box (no server), the top bar duplicate of Contact. The social links are in the footer.
 
 - `SiteMenu.tsx` differs from the shared component in one point: when a page appears in several groups (tickets under Filarmonica, contact under both), only one group is marked current, and a direct link wins over a link to a section.
 - Between 1024 and 1279 px the bar shows only the other language, not both; Hungarian labels need this to fit at 1024 px.
@@ -92,17 +92,17 @@ Dropped: the second "Buget" (same label and address as its parent), the empty pa
 ## Reading the official site
 
 - The programme is one month per page: `/main/getConcerts/1/<unix timestamp>`. Follow the previous and next links instead of building timestamps.
-- Hungarian is switched by `/main/hu`, which sets a cookie; fetch it with a cookie jar, then fetch the same pages again. The English link has no content.
+- Hungarian is switched by `/main/hu`, which sets a cookie; fetch it with a cookie jar, then fetch the same pages again.
 - A concert row can carry a class (`<li class="open">`). Splitting on a plain `<li>` merged the 22 December concert into the previous one and marked the wrong concert as cancelled. Count the rows against the page after parsing.
 - The price decision (Mureș County Council no. 94, 30 July 2026) is a scanned PDF with no text layer; the table was read by eye.
 - The printed programme (PDF) is often fuller than the web page. The 23 December works come from it.
 - Pages 1, 4, 6, 7, 15 and 28 under `/main/getPage/` hold conductors, choir, orchestra, quartet, the building and the photo gallery.
 
-Spelling corrected from the source, for the owner to confirm: Moses Hogan; "Sus la 'naltul cerului"; "vechi ardelenești"; "A-dúr"; the swapped Romanian and Hungarian titles of "Muntele / A hegy"; the festival year on 27 October (2025 to 2026); "Târgu Mureș" for "Tîrgu Mureș". Some Hungarian instrument names, and Hungarian text for prices, visiting rules and public information, are translations made for this proposal and need a native check.
+Questions for the owner: are these forms right? Moses Hogan; "Sus la 'naltul cerului"; "vechi ardelenești"; "A-dúr"; the Romanian and Hungarian titles of "Muntele / A hegy"; the festival year 2026 on 27 October; "Târgu Mureș". Some Hungarian instrument names, and Hungarian text for prices, visiting rules and public information, are translations made for this prototype and need a native check.
 
 ## Images
 
-- Every photo is from the official site; its source page is the `source` field in `content/images.json`. Posters in `public/images/afise/` are from the monthly programme pages. The logo in `public/brand/sigla.png` is the mark in the official page header, only 28 x 81 px.
+- Every photo is from the official site; its source page is the `source` field in `content/images.json`. Posters in `public/images/afise/` are from the monthly programme pages. The logo in `public/brand/sigla.png` is the mark in the official page header, 28 x 81 px.
 - Left out: gallery sets whose metadata names a photographer or studio (Vienna 2024, 26 September 2022), the Germany tour (credit unclear), school concert photos (children), and the 11 December 2026 poster (a child figure).
 - Check the metadata before using a gallery photo: `magick identify -format '%[EXIF:Artist] | %[EXIF:Copyright]\n' <file>`.
 
@@ -145,12 +145,12 @@ How to check faster:
 - If `cf auth whoami` says "Not logged in", `ship` still commits and pushes; send the pushed commit id to the publisher on the other account and watch `/webdev-build.txt` for it.
 - Several agents share the preview browser and the scratchpad: open a tab with `reuseExistingTab: false`, pass its `tabId` on every call, and keep files in a folder named after the site.
 
-## Open placeholders
+## Questions for the institution
 
-- Works of the 11 December educational concerts and of the cancelled 22 December concert.
-- Parking and public transport; how a school class books.
-- Secretariat hours and audience hours (the official pages are under construction).
-- Dates and programme of the next "Tiberius" chamber music festival.
-- Full Hungarian "about" text (under development on the official site).
-- February 2027 programme; posters for 13 to 29 January 2027.
-- Larger or vector logo; confirmation of photo rights.
+- Works of the 11 December educational concerts and of the cancelled 22 December concert?
+- Parking and public transport; how does a school class book?
+- Secretariat hours and audience hours?
+- Dates and programme of the next "Tiberius" chamber music festival?
+- Full Hungarian "about" text?
+- February 2027 programme; posters for 13 to 29 January 2027?
+- Larger or vector logo; confirmation of photo rights?
