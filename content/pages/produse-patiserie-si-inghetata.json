@@ -1,0 +1,103 @@
+{
+  "id": 5,
+  "_status": "published",
+  "slug": "produse/patiserie-si-inghetata",
+  "title": "Patiserie și înghețată",
+  "meta": {
+    "description": "Prăjitură cu bezea și înghețată Natanael în nouă sortimente la Băcănia Nouă, Iași."
+  },
+  "hero": {
+    "title": "Patiserie și înghețată",
+    "parent": {
+      "label": "Produse",
+      "href": "/produse"
+    },
+    "lead": "Prăjitură cu bezea și înghețată Natanael."
+  },
+  "layout": [
+    {
+      "blockType": "notice",
+      "text": "Produsele de aici sunt o selecție din anii 2013–2015. Sunați înainte să veniți, ca să aflați ce este azi în magazin.",
+      "actions": [
+        {
+          "label": "Sunați: 0788 218 681",
+          "href": "tel:+40788218681"
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "id": "patiserie",
+      "title": "Patiserie",
+      "items": [
+        {
+          "name": "Prăjitură cu bezea",
+          "image": {
+            "$ref": "media/40"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "id": "inghetata",
+      "title": "Înghețată Natanael",
+      "items": [
+        {
+          "name": "Cu ciocolată și mentă",
+          "image": {
+            "$ref": "media/60"
+          }
+        },
+        {
+          "name": "Cu căpșuni în pectină",
+          "image": {
+            "$ref": "media/61"
+          }
+        },
+        {
+          "name": "Cu pastă aromatizantă pepene galben",
+          "image": {
+            "$ref": "media/62"
+          }
+        },
+        {
+          "name": "Cu vișine în pectină",
+          "image": {
+            "$ref": "media/63"
+          }
+        },
+        {
+          "name": "Cu cacao naturală",
+          "image": {
+            "$ref": "media/64"
+          }
+        },
+        {
+          "name": "Cu aromă de vanilie",
+          "image": {
+            "$ref": "media/65"
+          }
+        },
+        {
+          "name": "Cu caramel",
+          "image": {
+            "$ref": "media/66"
+          }
+        },
+        {
+          "name": "Cu aromă de cafea",
+          "image": {
+            "$ref": "media/67"
+          }
+        },
+        {
+          "name": "Cu fructe de pădure în pectină",
+          "image": {
+            "$ref": "media/68"
+          }
+        }
+      ]
+    }
+  ]
+}

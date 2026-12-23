@@ -1,0 +1,182 @@
+{
+  "id": 6,
+  "_status": "published",
+  "slug": "produse/vin",
+  "title": "Vin",
+  "meta": {
+    "description": "Vin vrac și la sticlă Budureasca, Caloian Cabernet Sauvignon și Merlot de la Crama Oprișor, la Băcănia Nouă, Iași."
+  },
+  "hero": {
+    "title": "Vin",
+    "parent": {
+      "label": "Produse",
+      "href": "/produse"
+    },
+    "lead": "Budureasca vrac și la sticlă, Caloian de la Crama Oprișor.",
+    "jump": [
+      {
+        "label": "Vrac",
+        "href": "#vrac"
+      },
+      {
+        "label": "Sticlă",
+        "href": "#sticla"
+      },
+      {
+        "label": "Caloian",
+        "href": "#caloian"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "notice",
+      "text": "Produsele de aici sunt o selecție din anii 2013–2015. Sunați înainte să veniți, ca să aflați ce este azi în magazin.",
+      "actions": [
+        {
+          "label": "Sunați: 0788 218 681",
+          "href": "tel:+40788218681"
+        }
+      ]
+    },
+    {
+      "blockType": "winelist",
+      "id": "vrac",
+      "title": "Vrac: Budureasca",
+      "head": [
+        "Vin de masă",
+        "Gust",
+        "Soi"
+      ],
+      "rows": [
+        [
+          "Alb",
+          "sec",
+          "Sauvignon Blanc"
+        ],
+        [
+          "Alb",
+          "demisec",
+          "Sauvignon Blanc"
+        ],
+        [
+          "Alb",
+          "demisec",
+          "Fetească Regală"
+        ],
+        [
+          "Rose",
+          "",
+          ""
+        ],
+        [
+          "Roșu",
+          "sec",
+          "Merlot"
+        ],
+        [
+          "Roșu",
+          "demisec",
+          "Merlot"
+        ]
+      ]
+    },
+    {
+      "blockType": "products",
+      "id": "sticla",
+      "title": "Sticlă: Budureasca",
+      "wide": true,
+      "items": [
+        {
+          "name": "Budureasca, Dealu Mare",
+          "image": {
+            "$ref": "media/50"
+          },
+          "text": "Shiraz, Chardonnay, Rose, Pinot Noir și Fume, toate seci"
+        }
+      ]
+    },
+    {
+      "blockType": "bottles",
+      "id": "caloian",
+      "title": "Sticlă: Caloian, recolta 2013",
+      "intro": [
+        "Crama Oprișor. Întrebați la telefon ce recoltă este acum pe raft."
+      ],
+      "items": [
+        {
+          "name": "Caloian Cabernet Sauvignon",
+          "image": {
+            "$ref": "media/51"
+          },
+          "facts": [
+            {
+              "label": "Soi",
+              "value": "Cabernet Sauvignon"
+            },
+            {
+              "label": "Culoare și gust",
+              "value": "Roșu, sec"
+            },
+            {
+              "label": "An de recoltă",
+              "value": "2013"
+            },
+            {
+              "label": "Tărie alcoolică",
+              "value": "13,5 % vol."
+            },
+            {
+              "label": "Volum",
+              "value": "75 cl"
+            },
+            {
+              "label": "Podgorie",
+              "value": "Golul (Plaiurile) Drâncei, Dealurile Olteniei IG"
+            },
+            {
+              "label": "Regiune viticolă",
+              "value": "Dealurile Munteniei și Olteniei"
+            }
+          ]
+        },
+        {
+          "name": "Caloian Merlot",
+          "image": {
+            "$ref": "media/52"
+          },
+          "facts": [
+            {
+              "label": "Soi",
+              "value": "Merlot"
+            },
+            {
+              "label": "Culoare și gust",
+              "value": "Roșu, sec"
+            },
+            {
+              "label": "An de recoltă",
+              "value": "2013"
+            },
+            {
+              "label": "Tărie alcoolică",
+              "value": "14,0 % vol."
+            },
+            {
+              "label": "Volum",
+              "value": "75 cl"
+            },
+            {
+              "label": "Podgorie",
+              "value": "Golul (Plaiurile) Drâncei, Dealurile Olteniei IG"
+            },
+            {
+              "label": "Regiune viticolă",
+              "value": "Dealurile Munteniei și Olteniei"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

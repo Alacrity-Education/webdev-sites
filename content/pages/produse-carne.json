@@ -1,0 +1,230 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "produse/carne",
+  "title": "Carne",
+  "meta": {
+    "description": "Afumături din porc, vită și pasăre, specialități, cârnați și salamuri la Băcănia Nouă, Strada Păcurari 126, Iași."
+  },
+  "hero": {
+    "title": "Carne",
+    "parent": {
+      "label": "Produse",
+      "href": "/produse"
+    },
+    "lead": "Preparate de la producători mici din zona Moldovei și a Bucovinei.",
+    "jump": [
+      {
+        "label": "Afumături",
+        "href": "#afumaturi"
+      },
+      {
+        "label": "Specialități",
+        "href": "#specialitati"
+      },
+      {
+        "label": "Cârnați și tocătură",
+        "href": "#carnati-si-tocatura"
+      },
+      {
+        "label": "Salamuri",
+        "href": "#salamuri"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "notice",
+      "text": "Produsele de aici sunt o selecție din anii 2013–2015. Sunați înainte să veniți, ca să aflați ce este azi în magazin.",
+      "actions": [
+        {
+          "label": "Sunați: 0788 218 681",
+          "href": "tel:+40788218681"
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "id": "afumaturi",
+      "title": "Afumături",
+      "sets": [
+        {
+          "title": "Porc",
+          "items": [
+            {
+              "name": "Kaizer",
+              "image": {
+                "$ref": "media/23"
+              }
+            },
+            {
+              "name": "Mușchi file",
+              "image": {
+                "$ref": "media/24"
+              }
+            },
+            {
+              "name": "Mușchi Montana",
+              "image": {
+                "$ref": "media/25"
+              }
+            },
+            {
+              "name": "Pastramă",
+              "image": {
+                "$ref": "media/26"
+              }
+            },
+            {
+              "name": "Jambon",
+              "image": {
+                "$ref": "media/27"
+              }
+            }
+          ],
+          "also": [
+            "Ceafă afumată",
+            "Mușchi țigănesc"
+          ]
+        },
+        {
+          "title": "Vită",
+          "items": [
+            {
+              "name": "Pastramă de vițel",
+              "image": {
+                "$ref": "media/28"
+              }
+            }
+          ]
+        },
+        {
+          "title": "Pasăre",
+          "items": [
+            {
+              "name": "Pastramă de curcan",
+              "image": {
+                "$ref": "media/29"
+              }
+            },
+            {
+              "name": "Ruladă de pui",
+              "image": {
+                "$ref": "media/30"
+              }
+            }
+          ],
+          "also": [
+            "Pui afumat"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "id": "specialitati",
+      "title": "Specialități",
+      "items": [
+        {
+          "name": "Tobă de casă",
+          "image": {
+            "$ref": "media/10"
+          }
+        },
+        {
+          "name": "Drob",
+          "image": {
+            "$ref": "media/11"
+          }
+        },
+        {
+          "name": "Leber de casă",
+          "image": {
+            "$ref": "media/12"
+          }
+        },
+        {
+          "name": "Crenvurști groși",
+          "image": {
+            "$ref": "media/13"
+          }
+        },
+        {
+          "name": "Parizer",
+          "image": {
+            "$ref": "media/14"
+          }
+        },
+        {
+          "name": "Tobă afumată",
+          "image": {
+            "$ref": "media/15"
+          }
+        }
+      ],
+      "also": [
+        "Șuncă presată"
+      ]
+    },
+    {
+      "blockType": "products",
+      "id": "carnati-si-tocatura",
+      "title": "Cârnați și tocătură",
+      "items": [
+        {
+          "name": "Cârnați de casă",
+          "image": {
+            "$ref": "media/16"
+          }
+        },
+        {
+          "name": "Cabanos",
+          "image": {
+            "$ref": "media/17"
+          }
+        }
+      ],
+      "also": [
+        "Patricieni",
+        "Mici"
+      ]
+    },
+    {
+      "blockType": "products",
+      "id": "salamuri",
+      "title": "Salamuri",
+      "items": [
+        {
+          "name": "Salam moldovenesc",
+          "image": {
+            "$ref": "media/18"
+          }
+        },
+        {
+          "name": "Salam de casă condimentat",
+          "image": {
+            "$ref": "media/19"
+          }
+        },
+        {
+          "name": "Salam Poiana",
+          "image": {
+            "$ref": "media/20"
+          }
+        },
+        {
+          "name": "Salam Milano",
+          "image": {
+            "$ref": "media/21"
+          }
+        },
+        {
+          "name": "Salam Napoli",
+          "image": {
+            "$ref": "media/22"
+          }
+        }
+      ]
+    }
+  ]
+}

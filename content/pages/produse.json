@@ -1,0 +1,271 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Categoriile Băcăniei Noi din Iași: carne, brânzeturi, pește, măsline, condimente, patiserie și înghețată, delicatese, sucuri, bere și vin."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Zece categorii, de la afumături la vin.",
+    "jump": [
+      {
+        "label": "Carne",
+        "href": "#carne"
+      },
+      {
+        "label": "Brânzeturi și lactate",
+        "href": "#branzeturi-si-lactate"
+      },
+      {
+        "label": "Pește",
+        "href": "#peste"
+      },
+      {
+        "label": "Măsline",
+        "href": "#masline"
+      },
+      {
+        "label": "Condimente",
+        "href": "#condimente"
+      },
+      {
+        "label": "Patiserie și înghețată",
+        "href": "#patiserie-si-inghetata"
+      },
+      {
+        "label": "Delicatese",
+        "href": "#delicatese"
+      },
+      {
+        "label": "Sucuri",
+        "href": "#sucuri"
+      },
+      {
+        "label": "Bere",
+        "href": "#bere"
+      },
+      {
+        "label": "Vin",
+        "href": "#vin"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "notice",
+      "text": "Produsele de aici sunt o selecție din anii 2013–2015. Sunați înainte să veniți, ca să aflați ce este azi în magazin.",
+      "actions": [
+        {
+          "label": "Sunați: 0788 218 681",
+          "href": "tel:+40788218681"
+        }
+      ]
+    },
+    {
+      "blockType": "groups",
+      "items": [
+        {
+          "id": "carne",
+          "title": "Carne",
+          "href": "/produse/carne",
+          "link": "Toate preparatele din carne",
+          "items": [
+            {
+              "name": "Afumături",
+              "image": {
+                "$ref": "media/27"
+              },
+              "text": "Porc, vită, pasăre",
+              "href": "/produse/carne#afumaturi"
+            },
+            {
+              "name": "Specialități",
+              "image": {
+                "$ref": "media/11"
+              },
+              "text": "Tobă, drob, leber, parizer",
+              "href": "/produse/carne#specialitati"
+            },
+            {
+              "name": "Cârnați și tocătură",
+              "image": {
+                "$ref": "media/16"
+              },
+              "text": "Cârnați de casă, cabanos, mici",
+              "href": "/produse/carne#carnati-si-tocatura"
+            },
+            {
+              "name": "Salamuri",
+              "image": {
+                "$ref": "media/21"
+              },
+              "text": "Moldovenesc, Poiana, Milano, Napoli",
+              "href": "/produse/carne#salamuri"
+            }
+          ]
+        },
+        {
+          "id": "branzeturi-si-lactate",
+          "title": "Brânzeturi și lactate",
+          "subs": [
+            "Brânză",
+            "Lactate"
+          ]
+        },
+        {
+          "id": "peste",
+          "title": "Pește",
+          "subs": [
+            "Congelat",
+            "Afumat",
+            "Marinat",
+            "Salată de icre"
+          ]
+        },
+        {
+          "id": "masline",
+          "title": "Măsline",
+          "subs": [
+            "Măsline",
+            "Ulei",
+            "Pastă"
+          ]
+        },
+        {
+          "id": "condimente",
+          "title": "Condimente",
+          "subs": [
+            "Ambalate",
+            "Vrac",
+            "Uleiuri"
+          ],
+          "items": [
+            {
+              "name": "Condimente vrac",
+              "image": {
+                "$ref": "media/1"
+              }
+            }
+          ]
+        },
+        {
+          "id": "patiserie-si-inghetata",
+          "title": "Patiserie și înghețată",
+          "href": "/produse/patiserie-si-inghetata",
+          "link": "Prăjitura și sortimentele de înghețată",
+          "subs": [
+            "Patiserie",
+            "Dulcețuri",
+            "Înghețată"
+          ],
+          "items": [
+            {
+              "name": "Prăjitură cu bezea",
+              "image": {
+                "$ref": "media/40"
+              },
+              "href": "/produse/patiserie-si-inghetata#patiserie"
+            },
+            {
+              "name": "Înghețată Natanael",
+              "image": {
+                "$ref": "media/63"
+              },
+              "href": "/produse/patiserie-si-inghetata#inghetata"
+            }
+          ]
+        },
+        {
+          "id": "delicatese",
+          "title": "Delicatese",
+          "subs": [
+            "Cafea",
+            "Sosuri",
+            "Oțet",
+            "Pateu",
+            "Muștar",
+            "Ceai",
+            "Altele"
+          ],
+          "items": [
+            {
+              "name": "Muștar",
+              "image": {
+                "$ref": "media/41"
+              },
+              "text": "Beaufor, 200 g: cu nuci, tarhon, piper verde, ierburi de Provence sau roșii"
+            },
+            {
+              "name": "Ceai Twinings",
+              "image": {
+                "$ref": "media/42"
+              },
+              "text": "Chai, Earl Grey, English Breakfast, Darjeeling, Traditional Afternoon"
+            }
+          ]
+        },
+        {
+          "id": "sucuri",
+          "title": "Sucuri",
+          "subs": [
+            "Bio",
+            "Naturale"
+          ]
+        },
+        {
+          "id": "bere",
+          "title": "Bere",
+          "subs": [
+            "Beri artizanale românești",
+            "Beri belgiene trapiste"
+          ],
+          "items": [
+            {
+              "name": "Bere belgiană",
+              "image": {
+                "$ref": "media/2"
+              },
+              "text": "Palm, St. Louis, Brigand, Blanche de Namur, Duvel"
+            }
+          ]
+        },
+        {
+          "id": "vin",
+          "title": "Vin",
+          "href": "/produse/vin",
+          "link": "Toate vinurile",
+          "subs": [
+            "Vrac",
+            "Sticlă"
+          ],
+          "items": [
+            {
+              "name": "Budureasca",
+              "image": {
+                "$ref": "media/50"
+              },
+              "text": "La sticlă și vrac",
+              "href": "/produse/vin"
+            },
+            {
+              "name": "Caloian",
+              "image": {
+                "$ref": "media/52"
+              },
+              "text": "Crama Oprișor",
+              "href": "/produse/vin#caloian",
+              "fit": "contain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "prețuri, ingrediente și alergeni",
+      "text": "Până la publicarea lor, întrebați la telefon: [0788 218 681](tel:+40788218681)."
+    }
+  ]
+}
