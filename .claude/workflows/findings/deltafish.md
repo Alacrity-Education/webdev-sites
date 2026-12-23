@@ -1,6 +1,6 @@
 # deltafish (DELTA FISH SRL, Tulcea, județul Tulcea)
 
-Source: https://www.deltafish.ro/, read on 23 December 2026. `robots.txt` allows the pages used. No terms page.
+Source: https://www.deltafish.ro/.
 
 ## Original menu and where each item went
 
@@ -17,7 +17,7 @@ The original menu is flat, with six items. It is kept in the same order.
 
 ## Decisions
 
-- The latest price list is from autumn 2018. Its period is in the heading, with a request to phone first, on the home page too.
+- The price list is from autumn 2018. Its period is in the heading, with a request to phone first, on the home page too.
 - 0723 543 612 is the main number. 0240 532 158 is labelled "Telefon și fax". 0730 081 471 comes from the 2018 offer and the e-mail address from a 2013 notice; both carry their year.
 - The registered office is in Tulcea and the nursery in Enisala. They are always shown as two addresses.
 - No species names in photo captions.
@@ -27,11 +27,11 @@ The original menu is flat, with six items. It is kept in the same order.
 
 ## Questions for the firm
 
-- Which species and ages are for sale now, at what price and from what quantity?
+- Which species and ages are for sale, at what price and from what quantity?
 - Is fish delivered, or only collected from the nursery?
 - What are the working hours, and how does one reach the nursery? What is its exact point on the map?
-- Which phone numbers and e-mail address should customers use now?
-- Which authorisations are in force, and until when?
+- Which phone numbers and e-mail address should customers use?
+- Which authorisations should be shown, and until when are they valid?
 - Who should be named for the project and for sales?
 
 ## For the next site
