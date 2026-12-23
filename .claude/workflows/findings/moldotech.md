@@ -16,15 +16,18 @@ A flat menu of ten items. The seven services are grouped under "Servicii", in th
 | Supraveghere video | `/servicii#video` |
 | Control acces si pontaj | `/servicii#acces` |
 | Detectie incendiu | `/servicii#incendiu` |
-| Portofoliu | `/servicii#portofoliu` |
+| Portofoliu | not shown until there are works (see the questions) |
 | Contact | `/contact` |
 
 ## Open placeholders
 
 - Descriptions and authorisations for the six services other than Casa inteligentă (`/servicii`).
-- Works: name, place, year, photos (`/servicii#portofoliu`).
 - Opening hours, tax code, trade register number, area served (`/contact`).
 - The company's logo. The valve sign in the header is redrawn from the site's icon; to be confirmed by the company.
+
+## Questions for the firm
+
+- Which works can be shown: name, place, year, photos? They would bring back the menu item "Portofoliu".
 
 ## Choices to confirm with the company
 
