@@ -158,7 +158,8 @@ figcaption { margin-top: .625rem; font-size: 1.0625rem; line-height: 1.4; color:
 .data :is(th, td):last-child { padding-right: 0; }
 .cols-2 :is(th, td):last-child { text-align: right; }
 .cols-2 td { font-variant-numeric: tabular-nums; }
-@media (min-width: 24rem) { .cols-2 td { white-space: nowrap; } }
+.cols-2 td { white-space: nowrap; }
+@media (max-width: 23.99rem) { [id="percutie"] .cols-2 td { white-space: normal; } }
 .tone-ground .data :is(th, td) { border-color: rgb(255 255 255 / .28); }
 .tone-ground .data thead th { color: var(--on-ground); }
 .tone-ground .cols-4 tbody :is(td:nth-child(3), td:nth-child(4)) { font-size: 1.375rem; line-height: 1.3; }
