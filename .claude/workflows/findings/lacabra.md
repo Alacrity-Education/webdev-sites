@@ -37,10 +37,13 @@ Not carried over: Estadísticas, the banner of another organisation, and the pag
 - First screen: the nine covers of the magazine on a shelf, each a link to its number. No large photo is published.
 - Colours: brown from the goat's head, yellow-green from the bar of the site, red only for the name. Font: Cabin.
 - The goat's head is redrawn as SVG from the cover of the recipe book (`src/components/Logo.tsx`).
-- Photos are converted copies in `public/images/`: the originals are only on `http://`. Covers are drawn from page 1 of the PDFs. The herd on the front page is from number 1 of the magazine, whose text may be reproduced with the source named.
+- Photos are converted copies in `public/images/`: the originals are only on `http://`. Covers are drawn from page 1 of the PDFs. The herd on the front page is from number 1 of the magazine and is credited to it. The note that allows reproduction with the source named is printed in numbers 5 to 9.
 - PDFs stay on the official site and are linked. All 43 were requested once and open.
 - Texts of the period are in the past tense with the year; services carry a request to phone first.
 - The health statements about goat milk are not repeated; the articles on that subject are linked under their own titles.
+
+- Installations are ordered at jgonzalez@lacabra.org, the address published for them; the phone is given as CabraWorld's.
+- The contact page names the head office of 2006 by city and sector only, and asks visitors to phone for the current address.
 
 ## For the next site
 
