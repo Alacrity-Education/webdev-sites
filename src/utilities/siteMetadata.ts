@@ -4,7 +4,6 @@ import type { Lang } from '@/types'
 export const SITE_NAME = 'Reacto'
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
 /** The company's own site, linked from the footer of every page. */
-export const OFFICIAL_URL = 'https://reacto.ro/'
 
 /** Defaults for every page. */
 export const baseMetadata: Metadata = {

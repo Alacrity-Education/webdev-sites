@@ -1,7 +1,7 @@
 # Reacto (site/reacto)
 
 Maker of protective clothing and supplier of protective equipment, chairs and stationery in Odorheiu Secuiesc, Harghita.
-Official site: https://reacto.ro/, in Romanian and Hungarian, read on 23 December 2026. `robots.txt` allows it with `Crawl-delay: 10`.
+Official site: https://reacto.ro/, in Romanian and Hungarian.
 
 ## Original menu and where each item went
 
@@ -19,9 +19,9 @@ Official site: https://reacto.ro/, in Romanian and Hungarian, read on 23 Decembe
 
 ## Questions for the company
 
-- Which phone numbers and e-mail addresses apply now, for Romanian and for Hungarian customers?
-- What are the current prices, minimum order, delivery times and delivery costs?
-- Which products are still sold, and which one is on promotion now?
+- Which phone numbers and e-mail addresses apply, for Romanian and for Hungarian customers?
+- What are the prices, minimum order, delivery times and delivery costs?
+- Which products are sold, and which one is on promotion?
 - Which warranty applies to chairs 1080 MEK and 1080 MEK LX?
 - What is the share of cotton in the 230 g/m² fabric?
 - What are the measures of chairs Taurus NL and Taurus CL, and can you send your own photos of them?
@@ -29,7 +29,7 @@ Official site: https://reacto.ro/, in Romanian and Hungarian, read on 23 Decembe
 - Is chair Stilo T upholstered in fabric, leather or both?
 - Is mask 8913 sold as FFP1 only, or also as FFP2?
 - Is the shop in Rákoczi street open, and with what hours?
-- Are declarations of conformity available for the equipment, and under which current standards?
+- Are declarations of conformity available for the equipment, and under which standards?
 - What are the holiday hours?
 
 ## Choices
@@ -37,17 +37,18 @@ Official site: https://reacto.ro/, in Romanian and Hungarian, read on 23 Decembe
 - `content/catalogs/products.json` holds all 153 products in both languages: shared code, category, norms and measures, and the descriptions of each language version. Pages for categories and products are drawn from it by `src/components/RenderAddress.tsx`.
 - Each language shows the office contact that the company publishes for that language.
 - Prices are left out; every product has a request for an offer by e-mail or phone.
-- Where a measure is open, the page says "La cerere" or leaves the row out. For shoe and glove sizes the range common to both languages is shown.
+- Where a measure is open, the page says "La cerere" or leaves the row out. Sizes are the ones published for each language.
 - The filters inside a category (type of shoe, type of glove) come from the product descriptions.
 - Six products without a category stand in the one that fits: 5700 with shoes, 4677 with clothing, 2235, 2266, 2288 and 2294 with gloves. The beard cover 4720 is with the caps.
 - Two chairs (Taurus NL and Taurus CL) have no photo.
-- Logo redrawn from the published 227 px file; the grey letters are darker so that they can be read on white. The brush line under the logo is the only motif. `public/reacto-atelier.jpg` (share picture) is a crop of the workshop photo with the logo.
+- Logo redrawn from the published file; the grey letters are darker. The brush line under the logo is the only motif. `public/reacto-atelier.jpg` (share picture) is a crop of the workshop photo with the logo.
 - All other photos are linked.
-- `norms` in `products.json` is printed in both languages, so it holds only the norm numbers; remarks belong in the `specs` of each language.
+- `norms` in `products.json` is printed in both languages, so it holds only the norm numbers, written as in the company's catalogue; remarks belong in the `specs` of each language. Pages with earlier editions carry the year of the catalogue.
+- Partners are named "after the company's website". The official address in the footer is plain text.
 
 ## For the next site
 
 - Two languages with one address table: the page is found first, then header, footer and language link are drawn around it (`Shell.tsx`), so the link leads to the same page without sending a table to the browser.
-- With a long `Crawl-delay`, fetch the photos once in the background with `politeFetch` and put them in the cache of the test tools: 160 photos took half an hour, and all later tests need no request.
-- Print the photos on a contact sheet before linking them: supplier photos can carry the address of another shop.
+- With 160 linked photos, fetch the photos once in the background with `politeFetch` and put them in the cache of the test tools: 160 photos took half an hour, and all later tests need no request.
+- Print the photos on a contact sheet before linking them.
 - Potrace on a small two-colour logo: split it by saturation, enlarge 12 times, trace each colour.

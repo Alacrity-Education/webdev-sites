@@ -9,6 +9,9 @@ import { Bullets, Buttons, joined } from './Md'
 import { mailTo } from './mail'
 import { ProductCard } from './ProductCard'
 
+/** Editions of the time of the catalogue: they are shown with its year. */
+const OLD = /EN (ISO )?(340|345|347|420|471|20346)|2004/
+
 export async function ProductPage({ product: p, lang }: { product: Product; lang: Lang }) {
   const t = T[lang]
   const [c, all] = await Promise.all([getCompany(lang), getProducts()])
@@ -20,7 +23,7 @@ export async function ProductPage({ product: p, lang }: { product: Product; lang
     [t.kind, chair ? kindLabel(lang, p) : p.kind && !cat ? kindLabel(lang, p) : undefined],
     [t.cls, p.cls],
     [t.sizes, p[lang].sizes === '?' ? t.ask : p[lang].sizes],
-    [t.norms, p.norms?.join('\n')],
+    [p.norms?.some((n) => OLD.test(n)) ? t.normsOld : t.norms, p.norms?.join('\n')],
     [t.back, cm(p.dims?.back)],
     [t.seat, cm(p.dims?.seat)],
     [t.height, cm(p.dims?.height)],

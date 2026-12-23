@@ -6,7 +6,6 @@ import type { Nav } from '@/Header/Component'
 import type { MenuItem, MenuLink } from '@/Header/SiteMenu'
 import type { Lang } from '@/types'
 import { T } from '@/utilities/labels'
-import { OFFICIAL_URL } from '@/utilities/siteMetadata'
 
 /** The same groups as the menu: each dropdown as its own list, single pages together. */
 export async function Footer({ lang }: { lang: Lang }) {
@@ -64,10 +63,7 @@ export async function Footer({ lang }: { lang: Lang }) {
           ))}
         </div>
         <p className="footer-notice">
-          {t.officialNotice}{' '}
-          <A href={OFFICIAL_URL} lang={lang}>
-            reacto.ro
-          </A>
+          {t.officialNotice} reacto.ro
         </p>
       </div>
     </footer>
