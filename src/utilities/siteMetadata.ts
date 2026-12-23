@@ -5,8 +5,8 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3
 /** The company's own site, linked from the footer of every page. */
 export const OFFICIAL_URL = 'https://naturasan.ro/'
 
-/** The picture shown when a link to the site is shared (public/og.jpg). */
-const shareImage = { url: '/og.jpg', width: 1200, height: 630, alt: 'Sigla Naturasan și produse din catalog pe un raft' }
+/** The picture shown when a link to the site is shared (public/distribuire.jpg). */
+const shareImage = { url: '/distribuire.jpg', width: 1200, height: 630, alt: 'Sigla Naturasan și trei produse din catalog' }
 
 /** Defaults for every page. */
 export const baseMetadata: Metadata = {

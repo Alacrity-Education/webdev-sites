@@ -12,22 +12,62 @@
     "lead": "Naturasan este importator direct Saratoga și Facco Giuseppe, Italia, cu depozit în comuna Vama, județul Suceava.",
     "actions": [
       {
-        "label": "Sunați: 0756 066 810",
-        "href": "tel:+40756066810"
+        "label": "Vedeți produsele",
+        "href": "#produse"
       },
       {
-        "label": "Cum ajungeți la depozit",
-        "href": "/contact#harta"
+        "label": "Sunați: 0756 066 810",
+        "href": "tel:+40756066810"
       }
     ]
   },
   "layout": [
     {
-      "blockType": "shelf"
-    },
-    {
-      "blockType": "order",
-      "title": "Cum cumpărați? Foarte simplu"
+      "blockType": "uses",
+      "id": "produse",
+      "title": "Ce aveți de făcut?",
+      "intro": [
+        "Gama este cea din catalogul din 2007. Sunați pentru produsele disponibile acum."
+      ],
+      "groups": [
+        {
+          "title": "Foc, casă și grădină",
+          "picture": "igienizare-biologica",
+          "categories": [
+            "produse-pentru-foc",
+            "igienizare-biologica",
+            "combaterea-daunatorilor",
+            "cresterea-miraculoasa"
+          ]
+        },
+        {
+          "title": "Vopsit și finisat",
+          "picture": "finisaj-pentru-constructii",
+          "categories": [
+            "vopsele-speciale",
+            "finisaj-pentru-constructii",
+            "baie-si-suprafete-emailate"
+          ]
+        },
+        {
+          "title": "Etanșat și lipit",
+          "picture": "benzi-adezive",
+          "categories": [
+            "silicoane-sigilante",
+            "spume-poliuretanice",
+            "cleiuri-si-adezivi",
+            "benzi-adezive"
+          ]
+        },
+        {
+          "title": "Atelier",
+          "picture": "discuri-abrazive-sauro",
+          "categories": [
+            "produse-chimice-speciale",
+            "discuri-abrazive-sauro"
+          ]
+        }
+      ]
     },
     {
       "blockType": "suppliers",
@@ -52,7 +92,12 @@
       "action": {
         "label": "Despre Naturasan",
         "href": "/despre-noi"
-      }
+      },
+      "tone": "pale"
+    },
+    {
+      "blockType": "visit",
+      "title": "Cum cumpărați"
     }
   ]
 }
