@@ -18,17 +18,17 @@ The original menu has no groups.
 | Rapoarte | `/rapoarte`, linking to the official PDF and Word documents |
 | Contact | `/contact` |
 
-## Open placeholders
+## Questions for the foundation
 
-- IBAN and a form 230 with the foundation's details.
-- Contact for victims of domestic violence outside working hours, and how admission works.
-- Who can apply for a service, with what documents.
-- Services for older people: confirm whether they are offered and to whom.
-- Reports before 2025.
+- IBAN and a form 230 with the foundation's details?
+- Contact for victims of domestic violence outside working hours, and how does admission work?
+- Who can apply for a service, with what documents?
+- Are services for older people offered, and to whom?
+- Reports of earlier years?
 
 ## Choices
 
-- Figures come from the 2025 report. It gives 12 people a month at the recovery centre; the project description gives 15. The page names both.
+- How many people does the recovery centre serve a month: 12 (2025 report) or 15 (project description)? The page names both.
 - The photos in the gallery show children, so the six used here are crops without faces, kept in `public/images/`.
 - The recovery centre shelters victims of violence, so its page has no picture of the building and no address of its own.
 - The report is linked on the official site, not copied.
