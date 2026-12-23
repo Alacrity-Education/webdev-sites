@@ -22,15 +22,18 @@ export const Hero: React.FC<{ hero: HeroData; home?: boolean }> = ({ hero, home 
   if (home)
     return (
       <section className="hero hero-home">
-        <div className="wrap">{text}</div>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          alt="Desen: o cameră frigorifică, o vitrină cu rafturi și o vitrină de servire, sub un aparat de aer condiționat."
-          className="shop"
-          height={390}
-          src="/magazin.svg"
-          width={1440}
-        />
+        <div className="wrap">{text}</div>        {/* Below 900 px only whole pieces of the wall: the cold room and the cabinet. */}
+        <picture>
+          <source height={390} media="(max-width: 899.98px)" srcSet="/magazin-telefon.svg" width={925} />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            alt="Desen: echipamentele frigorifice ale unui magazin, așezate pe aceeași linie de podea."
+            className="shop"
+            height={390}
+            src="/magazin.svg"
+            width={1440}
+          />
+        </picture>
       </section>
     )
   const [width, height] = hero.drawing ? SIZE[hero.drawing] : [0, 0]
