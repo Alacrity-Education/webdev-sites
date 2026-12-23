@@ -63,7 +63,7 @@ export const RenderPlot = async ({ plot: p }: { plot: Plot }) => {
                   <dd>{num(Math.round(p.price * p.area * 100) / 100)}&nbsp;€</dd>
                 </div>
               </dl>
-              <p className="confirm">Sunați înainte: prețul și disponibilitatea se confirmă la telefon.</p>
+              <p className="confirm">Preț la 23 decembrie 2026. Sunați înainte: prețul și disponibilitatea se confirmă la telefon.</p>
               <Buttons
                 actions={[
                   { label: `Sunați la ${c.phone}`, href: tel(c.phone) },
