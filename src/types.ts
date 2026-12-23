@@ -4,8 +4,8 @@ export type Hero = {
   title: string
   lead?: string
   image?: Media
-  /** CSS object-position for the cropped photo. */
-  focus?: string
+  /** Machines standing side by side, each at its own size at most. */
+  products?: Media[]
   actions?: Action[]
 }
 export type Block = { blockType: string } & Record<string, unknown>

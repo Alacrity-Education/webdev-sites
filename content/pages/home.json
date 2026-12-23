@@ -10,10 +10,17 @@
   "hero": {
     "title": "Cafea Lavazza și espresoare în folosință gratuită",
     "lead": "Pentru birouri, cafenele și restaurante. Aducem espresorul, îl întreținem și îl reparăm.",
-    "image": {
-      "$ref": "media/73"
-    },
-    "focus": "30% 100%",
+    "products": [
+      {
+        "$ref": "media/3"
+      },
+      {
+        "$ref": "media/11"
+      },
+      {
+        "$ref": "media/21"
+      }
+    ],
     "actions": [
       {
         "label": "Sunați: 0756 566 656",
@@ -40,7 +47,7 @@
           "text": "Espresoare cu capsule sau cu boabe, cafea, livrare, mentenanță și service, după nevoile biroului.",
           "href": "/pentru-office",
           "image": {
-            "$ref": "media/74"
+            "$ref": "media/49"
           },
           "photo": true
         },
@@ -49,7 +56,7 @@
           "text": "Espresoare tradiționale și automate, cafea boabe și accesorii de servire pentru cafenele, restaurante, baruri și cluburi.",
           "href": "/pentru-horeca",
           "image": {
-            "$ref": "media/75"
+            "$ref": "media/24"
           },
           "photo": true
         },
@@ -58,15 +65,14 @@
           "text": "Abonament cu espresor închiriat, service și 50 de capsule: 100 lei pe lună, TVA inclus. În București și Ilfov; confirmați oferta la telefon.",
           "href": "/pentru-acasa",
           "image": {
-            "$ref": "media/76"
+            "$ref": "media/37"
           },
-          "photo": true,
-          "focus": "96% 50%"
+          "photo": true
         }
       ]
     },
     {
-      "blockType": "split",
+      "blockType": "prose",
       "id": "comodat",
       "title": "Ce înseamnă comodat",
       "text": [
@@ -78,9 +84,6 @@
         "fără taxe pentru piese de schimb sau reparație, în afară de distrugere intenționată",
         "cât timp aparatul este în service, primiți altul în schimb"
       ],
-      "image": {
-        "$ref": "media/77"
-      },
       "actions": [
         {
           "label": "Vedeți serviciile",

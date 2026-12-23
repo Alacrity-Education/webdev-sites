@@ -3,10 +3,10 @@ import type { Hero as HeroData } from '@/types'
 import { Buttons, joined, Md } from './Md'
 import { Picture } from './Picture'
 
-/** First screen: a blue panel beside a photo, or a plain pale bar when the page has no photo. */
+/** First screen: a blue panel beside machines of the range, or a plain pale bar. */
 export const Hero: React.FC<{ hero: HeroData; children?: React.ReactNode }> = ({ hero, children }) => (
-  <section className={`hero ${hero.image ? 'hero-photo' : 'hero-bar'}`}>
-    <div className={hero.image ? 'hero-text' : 'wrap hero-text'}>
+  <section className={`hero ${hero.products ? 'hero-photo' : 'hero-bar'}`}>
+    <div className={hero.products ? 'hero-text' : 'wrap hero-text'}>
       {children}
       <h1>{joined(hero.title)}</h1>
       {hero.lead && (
@@ -16,6 +16,14 @@ export const Hero: React.FC<{ hero: HeroData; children?: React.ReactNode }> = ({
       )}
       <Buttons actions={hero.actions} />
     </div>
-    {hero.image && <Picture focus={hero.focus} media={hero.image} priority />}
+    {hero.products && (
+      <ul className="hero-products">
+        {hero.products.map((m) => (
+          <li key={m.id}>
+            <Picture media={m} priority />
+          </li>
+        ))}
+      </ul>
+    )}
   </section>
 )

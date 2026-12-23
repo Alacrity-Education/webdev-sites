@@ -25,7 +25,7 @@ The coffees have no page each: the text of every item is on the page of its rang
 
 - Main task on the home page: choose a machine by the number of coffees a day. The figures are the published "in comodat: de la N cafele". Lavazza Firma has them per month; they are not converted.
 - Orders open the phone or an e-mail that already names the product. The official contact form is linked.
-- All photos are linked; only the icon and the share picture are ours. Colours from the logo (blue, brown); motif: the steam over the "o".
+- The first screens show machines of the range on white, no places. All photos are linked; only the icon and the share picture are ours. Colours from the logo (blue, brown); motif: the steam over the "o".
 - The package price and the opening hours stand beside a request to phone first.
 
 ## Technical notes
@@ -48,5 +48,6 @@ The coffees have no page each: the text of every item is on the page of its rang
 - In which towns do you deliver directly, and in which by courier?
 - How is Lavazza Gold Selection beans packed now?
 - Which opening hours and which service hours apply?
-- Is the exact model name Kaffit X580?
+- Please confirm the model name Kaffit X580.
+- Which certification marks do the coffees carry now?
 - Is there an online shop that the site should link to?
