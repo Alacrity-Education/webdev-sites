@@ -1,6 +1,6 @@
 # tresorexchange
 
-Currency exchange and pawn shop in Arad. Official site: https://www.tresor-exchange.ro/, read on 23 December 2026.
+Currency exchange and pawn shop in Arad. Official site: https://www.tresor-exchange.ro/.
 Six pages, Romanian only, plain CSS and typed JSON. Code base from `site/docontab`; blocks, drawing and style are new.
 
 ## Original menu and where each item went
@@ -34,7 +34,7 @@ The home page has two panels, Exchange and Amanet. Each opens a section with its
 - Red panel for exchange and black and gold panel for pawn, as visitors know them.
 - Every price list carries its date in the heading, with the phone number for today's price. To update: `content/globals/prices.json`.
 - No "open now" mark: the hours are to be confirmed.
-- Rates are written with a decimal comma: "5.295 lei" would read as thousands in Romanian.
+- Rates are written with a decimal comma.
 - 0728 172 555 is in the header because it is listed at all four counters.
 - The logo is traced from the published one (`public/logo.svg`).
 - The share picture is `public/share.png`; its text repeats the first screen of the front page.
@@ -48,7 +48,7 @@ The home page has two panels, Exchange and Amanet. Each opens a section with its
 - Does the price per gram of gold apply to a loan, to a purchase, or to both?
 - Which gold carats are accepted for pawn, and which are bought?
 - What are the commission and the loan period?
-- Which currencies are traded today?
+- Which currencies should be listed?
 - At which counters are electronics, appliances and cars accepted?
 - Full company name, CUI and exchange authorisation?
 - Photographs of the counters and of the jewellery?
