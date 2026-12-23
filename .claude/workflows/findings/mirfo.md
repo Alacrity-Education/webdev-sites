@@ -1,6 +1,6 @@
 # mirfo
 
-Prototype for MIRFO SRL, Comănești (https://www.mirfo.ro/), read on 22 December 2026.
+Prototype for MIRFO SRL, Comănești (https://www.mirfo.ro/).
 
 ## Original menu and where each item went
 
@@ -14,15 +14,13 @@ The menu is one flat row without groups, so ours is flat too. Labels and order a
 | Service | `/service.html` | `/service` |
 | Contact | `/contact.html` | `/contact` |
 
-There are no other pages, documents or forms.
-
 ## Sources and choices
 
-- The only date on the site is "© 2010" in the footer. The pages say so beside the contact details and beside "peste 10 ani".
+- "Peste 10 ani" is dated 2010. How many years of experience should the page give today?
 - The crusher brands are the firm's "câteva exemple de utilaje". They are shown as a table by brand and type, with a note that they do not show a partnership.
-- Contact persons are named as on the official contact page; for their mobile numbers we link there.
-- The map link opens the area shown on the official contact page, which has no marker.
-- The photos are not captioned on the site. Ours say only what is visible: no places, clients or projects.
+- Contact persons are named with their roles; the link to the official contact page gives their mobile numbers.
+- The map link opens the industrial area. Where exactly is the entrance?
+- Photo captions say what is visible. Which works, places and clients may be named?
 - The logo is redrawn as SVG after the published one (letters, stripes, the two red rules). The small crusher picture in it is left out.
 - `public/mirfo-og.jpg` is the only changed photo: the first picture with the logo, for sharing. All others are linked.
 
