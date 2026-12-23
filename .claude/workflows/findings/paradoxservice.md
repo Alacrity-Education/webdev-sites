@@ -40,3 +40,4 @@ A flat menu of five items, kept in order, with "Servicii" added for what the hom
 - Pictures with a label set in them: crop the part without the label and show it at its own small size.
 - Scans of certificates: linked image beside a list of issuer, scope and dates (`src/blocks/Documents.tsx`), so nobody has to read the scan on a phone.
 - Two buttons and a long wordmark do not fit at 320 px; `menu-test.mjs` passes all the same. Measure `scrollWidth` at 320 px.
+- Measure the last button of the bar against the page's right margin, not against the screen: at 1080 px it stuck out 30 px and no tool reported it. The bar now starts at 1160 px. Also measure just above every small breakpoint (421 px here).

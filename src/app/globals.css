@@ -60,13 +60,13 @@ a[href^='tel:'] { white-space: nowrap; }
 .sm-burger { min-width: 6.25rem; }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius); background: var(--red); color: #fff; }
 .call:hover { background: var(--red-dark); }
-@media (min-width: 1080px) {
+@media (min-width: 1160px) {
   .call { display: none; }
   .sm-list { gap: clamp(0rem, .8vw, .75rem); }
   .sm-cta { margin-left: .75rem; }
 }
-@media (max-width: 420px) { .header-row { gap: .375rem; } .logo { font-size: 1.125rem; } }
-@media (max-width: 350px) { .header-row { gap: .25rem; } .logo { font-size: 1rem; } .call { width: 2.5rem; } .sm-burger { min-width: 5.875rem; gap: .4rem; } }
+@media (max-width: 479.98px) { .header-row { gap: .375rem; } .logo { font-size: 1.125rem; } }
+@media (max-width: 359.98px) { .header-row { gap: .25rem; } .logo { font-size: .9375rem; } .call { width: 2.5rem; } .sm-burger { min-width: 5.875rem; gap: .4rem; } }
 
 /* Top of the inner pages */
 .hero { padding-block: clamp(2.25rem, 5vw, 4rem) 0; }

@@ -2,7 +2,7 @@
    The header around it needs `position: relative` (or sticky) and a solid background.
    The row with the logo and this menu needs `display: flex` and a `min-height`, but no padding above
    or below: the menu buttons then fill the bar and panels open under it, not over the button beside them.
-   Breakpoint: 1280 px suits 6 or 7 items. Up to four short ones fit from 1024 px (here six items fit from 1080 px); long names may need
+   Breakpoint: 1280 px suits 6 or 7 items. Up to four short ones fit from 1024 px (here six items fit from 1160 px); long names may need
    1320 px. Change it in both @media rules and wherever the site's own header CSS repeats it. */
 .sm {
   --sm-ink: #1b1b1b;
@@ -28,7 +28,7 @@
 .sm-cta a { display: inline-block; background: var(--sm-button); color: var(--sm-button-ink); font-weight: 600; padding: 0.6rem 1.1rem; border-radius: var(--sm-radius); }
 .sm-cta a:hover { text-decoration: underline; }
 
-@media (min-width: 1080px) {
+@media (min-width: 1160px) {
   .sm { display: flex; align-self: stretch; }
   .sm-burger { display: none; }
   .sm-list { display: flex; flex: 1; align-items: stretch; gap: clamp(0.1rem, 0.6vw, 0.6rem); }
@@ -48,7 +48,7 @@
   .sm-group-title { padding: 0.6rem 0.75rem 0.2rem; font-size: 0.875em; }
 }
 
-@media (max-width: 1079.98px) {
+@media (max-width: 1159.98px) {
   .sm-burger { display: flex; align-items: center; gap: 0.6rem; min-height: 44px; padding: 0 0.25rem; font-weight: 600 !important; }
   .sm-bars { width: 22px; height: 16px; background: linear-gradient(currentColor 0 0) 0 0 / 100% 2px, linear-gradient(currentColor 0 0) 0 50% / 100% 2px, linear-gradient(currentColor 0 0) 0 100% / 100% 2px; background-repeat: no-repeat; }
   .sm-list { display: none; position: absolute; z-index: 60; inset: 100% 0 auto; max-height: calc(100dvh - 100%); overflow-y: auto; overscroll-behavior: contain; background: var(--sm-bg); border-top: 1px solid var(--sm-line); box-shadow: 0 16px 28px rgb(0 0 0 / 0.16); padding: 0.25rem 1.25rem 1.5rem !important; }
