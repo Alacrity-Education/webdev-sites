@@ -9,8 +9,8 @@ export const MAIL = 'careimcd@yahoo.com'
 
 const map = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`
 export const PLACES = [
-  { label: 'Punct de lucru', street: 'Calea Armatei Române nr. 10', town: 'Carei', map: map('Calea Armatei Române 10, Carei, Satu Mare') },
-  { label: 'Adresa', street: 'Str. Vasile Lupu nr. 6/7', town: 'Satu Mare', map: map('Strada Vasile Lupu 6, Satu Mare') },
+  { label: 'Punct de lucru', street: 'Calea Armatei Române nr. 10', town: 'Carei', map: map('Calea Armatei Române 10, Carei, Satu Mare') },
+  { label: 'Adresa', street: 'Str. Vasile Lupu nr. 6/7', town: 'Satu Mare', map: map('Strada Vasile Lupu 6, Satu Mare') },
 ]
 
 export const MINIBUS_SEATS = '14–30'

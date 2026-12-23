@@ -30,7 +30,7 @@ export const coach: Photo = p20
 export const seats: Photo = p4
 
 export const fleet: { title: string; photos: Photo[] }[] = [
-  { title: 'Alb, cu sigla mare pe lateral', photos: [p1, p2, p3, p4, p5] },
+  { title: 'Vehicul alb, cu sigla pe lateral', photos: [p1, p2, p3, p4, p5] },
   { title: 'Microbuz alb, cu scaune crem și albastre', photos: [p10, p11, p12, p13] },
   { title: 'Microbuz alb, cu tetiere roșii și portocalii', photos: [p14, p15, p16, p17, p18] },
   { title: 'Autocar alb-albastru', photos: [p20, p21, p22, p23] },

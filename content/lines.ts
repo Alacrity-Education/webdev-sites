@@ -33,8 +33,8 @@ export const lines: Line[] = [
   {
     id: 'carei-urziceni',
     name: 'Carei – Urziceni – Urziceni Pădure',
-    days: 'luni–vineri',
-    note: 'Sâmbăta și duminica nu circulă.',
+    days: 'luni–vineri; Urziceni Pădure doar luni și vineri',
+    note: 'Spre Urziceni Pădure, cursele circulă doar lunea și vinerea. Sâmbăta și duminica nu circulă.',
     tables: [
       {
         days: 'Luni–vineri, Urziceni',

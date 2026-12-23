@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 import { lines } from '@content/lines'
 
-import { Gap, PageHead, PhoneFirst } from '@/components/Bits'
+import { Facebook, Gap, PageHead, PhoneFirst } from '@/components/Bits'
 import { LineList, LineTimes } from '@/components/Timetable'
 
 export const metadata: Metadata = {
@@ -19,7 +19,7 @@ export default function Program() {
         <div>
           <PhoneFirst />
           {lines.map((l) => <LineTimes key={l.id} line={l} />)}
-          <Gap>prețurile biletelor, adresele stațiilor și programul de sărbători. Până atunci, întrebați la telefon.</Gap>
+          <Gap>prețurile biletelor, adresele stațiilor și programul de sărbători. Până atunci, întrebați la telefon sau vedeți <Facebook />.</Gap>
         </div>
       </div>
     </>

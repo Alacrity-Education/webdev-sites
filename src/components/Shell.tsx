@@ -15,7 +15,7 @@ export function Shell({ children }: { children: ReactNode }) {
           <a className="brand" href="/">
             <img src="/brand/mcdaniels-logo.webp" width={562} height={141} alt="Mc Daniels, transport persoane: prima pagină" />
           </a>
-          <a className="call" href={tel(PHONE)} aria-label={`Sună la ${PHONE}`}>
+          <a className="call" href={tel(PHONE)} aria-label={`Sunați la ${PHONE}`}>
             <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" /></svg>
           </a>
           <SiteMenu items={menu} cta={{ label: solid(PHONE), href: tel(PHONE) }} />

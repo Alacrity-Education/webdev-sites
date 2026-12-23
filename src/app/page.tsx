@@ -18,7 +18,7 @@ export default function Home() {
           <p className="lead">Curse regulate în județul Satu Mare. Microbuze și autocare pentru grupuri, evenimente și excursii.</p>
         </div>
         <div className="intro-call">
-          <p className="buttons"><CallButton /> <a className="btn btn-line" href="/program">Vezi programul curselor</a></p>
+          <p className="buttons"><CallButton /> <a className="btn btn-line" href="/program">Vedeți programul curselor</a></p>
           <p className="small">Telefon: {PHONE_HOURS}</p>
         </div>
       </div>

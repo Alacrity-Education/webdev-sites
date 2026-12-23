@@ -7,7 +7,7 @@ export const tel = (n: string) => `tel:+4${n.replaceAll(' ', '')}`
 export const solid = (n: string) => n.replaceAll(' ', ' ')
 
 export const Tel = ({ n = PHONE }: { n?: string }) => <a className="tel" href={tel(n)}>{solid(n)}</a>
-export const CallButton = () => <a className="btn" href={tel(PHONE)}>Sună la {solid(PHONE)}</a>
+export const CallButton = () => <a className="btn" href={tel(PHONE)}>Sunați la {solid(PHONE)}</a>
 export const Mail = () => <a className="mail" href={`mailto:${MAIL}`}>{MAIL}</a>
 export const Facebook = ({ children = 'pagina de Facebook' }: { children?: ReactNode }) => <a href={FACEBOOK}>{children}</a>
 
@@ -54,6 +54,6 @@ export const PhoneFirst = () => (
 const body = 'Bună ziua,\n\nAș dori o ofertă pentru transport ocazional.\n\nData și ora plecării:\nLocul plecării:\nDestinația:\nData și ora întoarcerii:\nNumărul de persoane:\nTelefon:\n'
 export const OfferMail = () => (
   <a className="btn btn-line" href={`mailto:${MAIL}?subject=${encodeURIComponent('Cerere de ofertă: transport ocazional')}&body=${encodeURIComponent(body)}`}>
-    Cere ofertă prin e-mail
+    Cereți ofertă prin e-mail
   </a>
 )

@@ -29,7 +29,7 @@ Five pages, Romanian only, flat menu. robots.txt allows reading; no terms page.
 - The home page has seat ranges only for minibuses (14–30) and coaches (50–68), so the photos do not name a seat count.
 - Three exterior photos of the grey coach show another operator's livery and are left out; its interior is shown.
 - The press release names a contact person; that part is left out.
-- The Facebook address was not opened.
+- The Facebook address was not opened. The original home page sends visitors there for prices and the timetable, so Program does too.
 
 ## For the next site
 
