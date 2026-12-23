@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import { CLUB, CLUB_EMAIL, LEGAL, MAP, MOBILE, MOBILE_2, PHONE, STREET, TOWN } from '@content/company'
-import { CallButton, Ext, Head, Mail, Source, Tel } from '@/components/Bits'
+import { CallButton, Dated, Ext, Head, Mail, Tel } from '@/components/Bits'
 import { Week, WeekNotes } from '@/components/Program'
 
 export const metadata: Metadata = {
@@ -26,7 +26,7 @@ export default function Page() {
             <div><dt>Parcare</dt><dd>40 de locuri</dd></div>
             <div><dt>Firmă</dt><dd>{LEGAL}<br />CUI 15520974<br />J2003000836275</dd></div>
           </dl>
-          <p className="note">Conturile bancare ale firmei sunt pe <Ext to="contact.html">pagina de contact oficială</Ext>.</p>
+          <p className="note"><Ext to="contact.html">Conturile bancare ale firmei</Ext></p>
           <h2 className="gap-above">Clubul sportiv</h2>
           <dl className="lines">
             <div><dt>Nume</dt><dd>{CLUB}<br />CUI 30881573</dd></div>
@@ -34,13 +34,12 @@ export default function Page() {
             <div><dt>Mobil</dt><dd><Tel n={MOBILE} /><br /><Tel n={MOBILE_2} /></dd></div>
             <div><dt>E-mail</dt><dd><Mail to={CLUB_EMAIL} /></dd></div>
           </dl>
-          <Source page="contact.html">Numărul locurilor de parcare este de pe prima pagină a site-ului oficial.</Source>
-        </div>
+          </div>
         <div>
           <h2>Program</h2>
           <Week />
           <WeekNotes />
-          <Source />
+          <Dated what="Program" call />
         </div>
       </section>
     </>

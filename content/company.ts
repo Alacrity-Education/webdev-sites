@@ -1,21 +1,7 @@
 /** Contact data as published on delmadi.ro/contact.html and on its home page, read on 23 December 2026. */
 export const OFFICIAL = 'https://www.delmadi.ro/'
-export const READ = '23 decembrie 2026'
-/** Last change of each official page, as its server reports it. The pages print no date. */
-export const PAGE_DATES: Record<string, string> = {
-  '': '5 noiembrie 2026',
-  'contact.html': '19 mai 2025',
-  'aquagym.html': '15 ianuarie 2026',
-  'initiere.html': '17 septembrie 2023',
-  'echipa.html': '17 septembrie 2023',
-  'index-1.html': '29 mai 2024',
-  'recuperare.html': '16 iunie 2021',
-  'cantonamente.html': '29 iulie 2020',
-  'competitii.html': '16 iunie 2021',
-  'servicii-hotel.pdf': '13 mai 2024',
-  'regulament-complex.pdf': '31 iulie 2022',
-  'reguli-de-folosire-saune.pdf': '29 iulie 2020',
-}
+/** Last change of the official page with the hours and prices. */
+export const PRICE_DATE = '5 noiembrie 2026'
 export const NAME = 'Complex Sportiv Delmadi'
 export const LEGAL = 'SC DELMADI SRL'
 export const STREET = 'Str. Cuejdi nr. 2'

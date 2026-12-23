@@ -3,7 +3,7 @@ import type { Metadata } from 'next'
 import { MOBILE, MOBILE_2 } from '@content/company'
 import { photos } from '@content/photos'
 import { fitness, gear, lessons } from '@content/prices'
-import { CallButton, Gap, Head, Prices, PriceSource, Source, Tel } from '@/components/Bits'
+import { CallButton, Dated, Gap, Head, Prices, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Cursuri de înot pentru copii și adulți',
@@ -27,8 +27,7 @@ export default function Page() {
             <li><h3>Craul și spate</h3><p>Mișcările de bază ale celor două procedee și coordonarea brațelor și a picioarelor cu respirația.</p></li>
           </ol>
           <p>După calitățile fizice ale cursanților se face prima selecție pentru performanță.</p>
-          <Source page="initiere.html" />
-        </div>
+          </div>
         <div className="prose">
           <h2>Înscrieri</h2>
           <p className="big-tel"><Tel n={MOBILE} /><br /><Tel n={MOBILE_2} /></p>
@@ -54,10 +53,10 @@ export default function Page() {
             <div id="fitness">
               <h2>Fitness-aerobic și Tabata</h2>
               <Prices items={fitness} />
-              <p className="note">Zilele și orele nu sunt publicate. Întrebați la recepție.</p>
+              <p className="note">Pentru zile și ore, întrebați la recepție.</p>
             </div>
           </div>
-          <div className="wide"><PriceSource /></div>
+          <div className="wide"><Dated what="Tarife" call /></div>
         </div>
       </section>
 
@@ -69,8 +68,7 @@ export default function Page() {
         </p>
         <p><a href="/competitii">Competiții și rezultate</a></p>
         <Gap>Grupa de performanță: antrenamente, condiții de intrare și antrenori.</Gap>
-        <Source page="index-1.html">Cele două cupe sunt pe prima pagină a site-ului oficial.</Source>
-      </section>
+        </section>
     </>
   )
 }

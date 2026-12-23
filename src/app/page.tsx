@@ -1,7 +1,7 @@
 import { MAP, STREET, TOWN } from '@content/company'
 import { photos } from '@content/photos'
 import { price, type Price } from '@content/prices'
-import { CallButton, Ext, Mail, Picture, Prices, PriceSource, Reception } from '@/components/Bits'
+import { CallButton, Ext, Mail, Picture, Dated, Prices, Reception } from '@/components/Bits'
 import { Today, Week, WeekNotes } from '@/components/Program'
 
 const pick = (id: string, label: string, note?: string): Price => ({ label, note, lei: price(id).lei })
@@ -39,7 +39,7 @@ export default function Home() {
       </div>
 
       <section className="wrap section two" id="program">
-        <div className="wide"><PriceSource /></div>
+        <div className="wide"><Dated call /></div>
         <div>
           <h2>Program</h2>
           <Week />

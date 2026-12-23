@@ -10,7 +10,7 @@ notice about reuse. The club has a second website, csdelmadi.ro, whose `robots.t
 | Home | "Acasă" group: `/`, `/tarife`, `/tarife#regulament`, `/despre-noi` |
 | Home > Echipa Delmadi | `/despre-noi#echipa` |
 | Cursuri > Initiere copii si adulti | `/cursuri` |
-| Cursuri > Performanta | `/cursuri#performanta` (the original page has no text yet) |
+| Cursuri > Performanta | `/cursuri#performanta` |
 | Cursuri > Aquagym | `/aquagym` |
 | Recuperare medicala | `/recuperare-medicala` |
 | Competitii | `/competitii`; the pages for 2015 to 2019 are linked |
@@ -21,12 +21,13 @@ notice about reuse. The club has a second website, csdelmadi.ro, whose `robots.t
 | Side column: rules, about, form 230, privacy | `/tarife#regulament`, `/despre-noi` |
 | Side column: results until 2022 | link to the official home page from `/competitii` |
 
-## Which source was used where official pages differ
+## Questions for the complex
 
-- Hours and prices come from the home page, last changed on 5 November 2026 (server date; the page prints none).
-- The hotel PDF (May 2024) has 245 and 195 lei and later closing hours. The home page has 320 and 270 lei.
-- The aquagym page (January 2026) has 385 and 460 lei. The home page has 410 and 485 lei.
-- The entry for pensioners, pupils and students (100 lei) is higher than the adult entry (95 lei). Both are shown as published.
+- Hours and prices are those of the home page, dated 5 November 2026 on the site. Are they current for aquagym (410 and 485 lei) and the hotel (320 and 270 lei)?
+- What does each hotel price include, and is it for a room?
+- How does the 100 lei entry for pensioners, pupils and students apply, beside the 95 lei adult entry? Both are shown.
+- Can people who cannot swim join aquagym, and in which pool? Until then `/aquagym` and `/tarife#regulament` ask them to speak to the reception first.
+- Is the jacuzzi included in the adult entry?
 
 ## Open placeholders
 
@@ -48,4 +49,4 @@ notice about reuse. The club has a second website, csdelmadi.ro, whose `robots.t
   blurring it, thresholding it and tracing it with `potrace` gave a clean SVG of 4 KB.
 - `Today` in `src/components/Program.tsx` shows the hours of today, or of tomorrow after closing. Between 20 December and 8 January it adds
   that holiday hours are not published. It never says "open now", because the published hours carry no date.
-- The server sends `Last-Modified` for every page and PDF. On a site that prints no dates, this tells which of two prices is newer.
+- The server sends `Last-Modified` for every page and PDF. It gives a date for hours and prices that carry none.

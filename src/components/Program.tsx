@@ -1,6 +1,6 @@
 'use client'
 
-import { MOBILE, PHONE } from '@content/company'
+import { PHONE } from '@content/company'
 import { pool, sauna } from '@content/hours'
 import { addDays, DAYS, dayNumber, dayOn, monthName, todayInWeek, weekday, type DayHours, type Now } from '@/site/dates'
 import { useNow } from '@/site/useNow'
@@ -45,7 +45,7 @@ export function Today() {
       )}
       <p>
         {!holiday && day.hours && <>Bazin, agrement. {Array.isArray(s) && <>Saune: <span className="nowrap">{span(s)}</span>. </>}</>}
-        {winterBreak(ymd) || holiday ? 'Programul de sărbători nu este publicat. ' : ''}
+        {winterBreak(ymd) || holiday ? 'De sărbători, programul poate fi altul. ' : ''}
         Sunați înainte: <Tel n={PHONE} />
       </p>
     </div>
@@ -68,7 +68,7 @@ export function Week() {
             <tr key={d} data-today={(here && mark.usual) || undefined}>
               <th scope="row">{cap(d)}{here && <span className="mark"> {mark.usual ? 'azi' : 'azi, sărbătoare: sunați'}</span>}</th>
               <td>{span(pool.week[i]!)}</td>
-              <td>{s === 'nepublicat' ? <><span aria-hidden="true">–</span><span className="hidden">nepublicat</span></> : span(s)}</td>
+              <td>{s === 'nepublicat' ? <><span aria-hidden="true">–</span><span className="hidden">întrebați la recepție</span></> : span(s)}</td>
             </tr>
           )
         })}
@@ -78,8 +78,5 @@ export function Week() {
 }
 
 export const WeekNotes = () => (
-  <p className="note">
-    Marți și joi nu apar în programul saunelor. Programul pentru sărbătorile legale nu este publicat. Înainte de vizită, sunați la{' '}
-    <Tel n={PHONE} /> sau <Tel n={MOBILE} />.
-  </p>
+  <p className="note">Pentru saune marți și joi și pentru programul de sărbători, întrebați la recepție.</p>
 )

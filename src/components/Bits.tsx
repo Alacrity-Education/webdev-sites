@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 
-import { EMAIL, MOBILE, OFFICIAL, PAGE_DATES, PHONE, READ } from '@content/company'
+import { EMAIL, MOBILE, OFFICIAL, PHONE, PRICE_DATE } from '@content/company'
 import type { Photo } from '@content/photos'
 import type { Price } from '@content/prices'
 
@@ -16,27 +16,21 @@ export const CallButton = ({ n = PHONE, children = 'Sunați la' }: { n?: string;
 /** A page or document on the official site. */
 export const Ext = ({ to, children }: { to: string; children: ReactNode }) => (
   <a href={to.startsWith('http') ? to : OFFICIAL + to}>
-    {children}<span aria-hidden="true">{'\u00a0'}↗</span><span className="hidden"> ({to.startsWith('http') ? 'pe alt site' : 'pe site-ul oficial'})</span>
+    {children}<span aria-hidden="true">{'\u00a0'}↗</span><span className="hidden"> ({to.startsWith('http') ? 'pe alt site' : 'pe delmadi.ro'})</span>
   </a>
 )
 
-/** Something the official site does not publish. */
+/** Something the complex still has to supply. */
 export const Gap = ({ children }: { children: ReactNode }) => (
   <div className="gap"><strong>De completat de complex.</strong> {children}</div>
 )
 
-/** Where hours, prices and figures come from, and from when. */
-export const Source = ({ page = '', children }: { page?: string; children?: ReactNode }) => (
+/** The date of the opening hours, the prices or both. `call` adds the request to phone, once on a page. */
+export const Dated = ({ what, call }: { what?: 'Program' | 'Tarife'; call?: boolean }) => (
   <p className="source">
-    {children}{children ? ' ' : ''}Sursa: <a href={OFFICIAL + page}>{page ? `delmadi.ro/${page}` : 'delmadi.ro, prima pagină'}</a>,
-    modificată la <span className="nowrap">{PAGE_DATES[page]}</span>, citită la <span className="nowrap">{READ}</span>.
+    {what ?? 'Program și tarife'} din <span className="nowrap">{PRICE_DATE}</span>{what !== 'Program' && ', în lei'}.
+    {call && <>{' '}Înainte de vizită, confirmați la recepție: <Reception />.</>}
   </p>
-)
-/** For the opening hours and the price list, which share one official page. */
-export const PriceSource = () => (
-  <Source>
-    Programul și tarifele nu au o dată proprie pe site-ul oficial. Sumele sunt în lei. Înainte de vizită, sunați la <Reception />.
-  </Source>
 )
 
 export const Picture = ({ photo, eager }: { photo: Photo; eager?: boolean }) => (

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 import { CLUB, CLUB_EMAIL, MOBILE } from '@content/company'
 import { photos } from '@content/photos'
-import { Ext, Head, Mail, Picture, Source, Tel } from '@/components/Bits'
+import { Ext, Head, Mail, Picture, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Despre noi și echipa Delmadi',
@@ -31,8 +31,7 @@ export default function Page() {
             <li>promovarea sportului, indiferent de vârstă</li>
           </ul>
         </div>
-        <div className="wide"><Source page="index-1.html" /></div>
-      </section>
+        </section>
 
       <section className="band" id="echipa">
         <div className="wrap section">
@@ -41,8 +40,7 @@ export default function Page() {
             <div className="person"><Picture photo={photos.adrian} /><div><h3>Adrian Zaharia</h3><p>Profesor, antrenor maestru</p><p><Ext to="zaharia-adrian.html">Diplome</Ext></p></div></div>
             <div className="person"><div><h3>Marinela Zaharia</h3><p>Instructor acvatic și aquagym</p><p><Ext to="zaharia-marinela.html">Diplome</Ext></p></div></div>
           </div>
-          <Source page="echipa.html" />
-        </div>
+          </div>
       </section>
 
       <section className="wrap section two">
@@ -56,8 +54,7 @@ export default function Page() {
           </dl>
           <p><Ext to="230-2026.png">Formularul completat cu datele clubului</Ext></p>
           <p className="note">
-            Formularul publicat este pentru veniturile din 2025 și are bifată opțiunea pentru doi ani. Pentru anul următor, cereți la recepție formularul nou. Contul este cel de pe{' '}
-            <Ext to="contact.html">pagina de contact</Ext> a site-ului oficial.
+            Formularul este pentru veniturile din 2025 și are bifată opțiunea pentru doi ani. Pentru anul următor, cereți la recepție formularul nou.
           </p>
         </div>
         <div className="prose">

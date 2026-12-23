@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import { photos } from '@content/photos'
-import { CallButton, Ext, Gap, Head, Source } from '@/components/Bits'
+import { CallButton, Ext, Gap, Head } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Cantonamente',
@@ -33,8 +33,7 @@ export default function Page() {
               </li>
             ))}
           </ul>
-          <Source page="cantonamente.html">Edipsos și Durău sunt numite pe prima pagină a site-ului oficial.</Source>
-        </div>
+          </div>
         <div className="prose">
           <h2>Un cantonament la Piatra Neamț</h2>
           <p>Complexul are:</p>
@@ -45,7 +44,7 @@ export default function Page() {
             <li>teren de fotbal și sală de închiriat</li>
           </ul>
           <p><a href="/tarife">Tarife</a> și <a href="/spa-si-hotel#hotel">hotel</a></p>
-          <Gap>Dacă primește echipe în cantonament, cu ce tarife de grup și cu câte culoare rezervate. Site-ul oficial nu publică o ofertă.</Gap>
+          <Gap>Dacă primește echipe în cantonament, cu ce tarife de grup și cu câte culoare rezervate.</Gap>
         </div>
       </section>
     </>

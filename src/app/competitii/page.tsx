@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
-import { READ } from '@content/company'
-import { Ext, Head, Source } from '@/components/Bits'
+import { MOBILE } from '@content/company'
+import { Ext, Head, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = {
   title: 'Competiții de înot',
@@ -19,7 +19,7 @@ export default function Page() {
   return (
     <>
       <Head title="Competiții" lead="Club Sportiv Delmadi organizează la Piatra Neamț Cupa Delmadi și Cupa Moș Delmadi.">
-        <p className="notice">La <span className="nowrap">{READ}</span>, pe site-ul oficial nu era anunțat niciun concurs viitor.</p>
+        <p className="notice">Pentru datele următoarelor concursuri, sunați la <Tel n={MOBILE} />.</p>
       </Head>
       <section className="wrap section">
         <h2>Ultimele ediții</h2>
@@ -35,14 +35,13 @@ export default function Page() {
             </li>
           ))}
         </ul>
-        <Source />
-      </section>
+        </section>
       <section className="band">
         <div className="wrap section prose">
           <h2>Arhivă</h2>
           <p>Concursurile la care a participat clubul, pe ani:</p>
           <p className="docs">{[2019, 2018, 2017, 2016, 2015].map((y) => <Ext key={y} to={`competitii-${y}.html`}>{y}</Ext>)}</p>
-          <p>Celelalte rezultate, până în 2022, sunt în coloana din stânga de pe <Ext to="">prima pagină a site-ului oficial</Ext>.</p>
+          <p>Celelalte rezultate, până în 2022: <Ext to="">delmadi.ro</Ext>.</p>
         </div>
       </section>
     </>
