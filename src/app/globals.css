@@ -52,11 +52,17 @@ a[href^='tel:'], .nowrap { white-space: nowrap; font-variant-numeric: tabular-nu
 .header-phone small { display: block; font-size: 0.875rem; font-weight: 450; color: var(--soft); }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--ink); --sm-tint: var(--tint); --sm-line: var(--line); --sm-button: var(--accent); --sm-button-ink: var(--ink); --sm-radius: 2px; font-size: 1rem; }
 .site-header .sm-cta a { white-space: nowrap; font-weight: 700; }
-@media (min-width: 1280px) {
+@media (min-width: 1360px) {
   .header-phone { order: 2; }
   .site-header :is(.sm-item:hover > .sm-top, .sm-plain > a:hover, .sm-top[aria-expanded='true'], .sm-item[data-current] > *) { border-bottom-color: var(--accent); }
 }
-@media (max-width: 1279.98px) { .site-header .sm-burger { min-width: 6.25rem; height: 100%; justify-content: flex-end; } }
+@media (max-width: 1359.98px) { .site-header .sm-burger { min-width: 6.25rem; height: 100%; justify-content: flex-end; } }
+@media (max-width: 23rem) {
+  .site-header .wrap { width: calc(100% - 1.5rem); }
+  .site-header .logo { font-size: 1rem; gap: 0.5rem; }
+  .site-header .logo img { width: 2.6rem; height: 2.6rem; }
+  .site-header .sm-burger { min-width: 5.75rem; gap: 0.4rem; }
+}
 @media (max-width: 40rem) {
   :root { --bar: 4.5rem; }
   .logo { gap: 0.6rem; font-size: 1.0625rem; }
@@ -140,6 +146,7 @@ a[href^='tel:'], .nowrap { white-space: nowrap; font-variant-numeric: tabular-nu
   .prices-wide tbody tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-block: 0.7rem; border-bottom: 1px solid var(--line); }
   .prices-wide tbody :is(th, td) { padding: 0; border: 0; text-align: left; }
   .prices-wide tbody th { grid-column: 1 / -1; font-weight: 700; }
+  .prices-wide td { display: flex; flex-direction: column; justify-content: space-between; }
   .prices-wide td::before { content: attr(data-label); display: block; font-size: 0.9375rem; font-weight: 450; color: var(--soft); white-space: normal; }
 }
 
