@@ -1,0 +1,33 @@
+{
+  "id": 4,
+  "slug": "profile",
+  "title": "Profile de sănătate",
+  "_status": "published",
+  "hero": {
+    "title": "Profile de sănătate",
+    "lead": "Ce analize conține fiecare profil."
+  },
+  "layout": [
+    {
+      "blockType": "profiles"
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "title": "Preț și programare",
+      "text": [
+        "Pentru preț și pregătirea pentru recoltare, sunați la [{{contact.phone}}](tel:{{contact.tel}})."
+      ],
+      "actions": [
+        {
+          "label": "Program de recoltare",
+          "href": "/contact#program"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Profile de sănătate",
+    "description": "Cele 21 de profile de sănătate de la Biomedica Nova, Sighetu Marmației, cu analizele din fiecare: general, sarcină, tiroidă, anemie, diabet și altele."
+  }
+}

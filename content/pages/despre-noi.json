@@ -1,0 +1,105 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Laboratorul Biomedica Nova",
+  "_status": "published",
+  "hero": {
+    "title": "Laboratorul Biomedica Nova",
+    "lead": "Suntem unul dintre principalii furnizori de analize medicale din județul Maramureș."
+  },
+  "layout": [
+    {
+      "blockType": "photo",
+      "title": "Pentru pacienții noștri",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/3"
+        }
+      ],
+      "text": [
+        "Prioritatea noastră este orientarea către pacient. Dorim să satisfacem pe deplin solicitările și așteptările dumneavoastră, cu calitate, promptitudine și seriozitate.",
+        "Vă punem la dispoziție peste 300 de analize medicale, din domeniile:"
+      ],
+      "list": [
+        "Hematologie",
+        "Imunohematologie",
+        "Biochimie",
+        "Imunologie-serologie",
+        "Microbiologie",
+        "Parazitologie",
+        "Dozări hormonale"
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Gratuit sau la cerere",
+      "items": [
+        {
+          "label": "Gratuit",
+          "text": "Analize în contract cu C.A.S. Maramureș. Ce acte aduceți aflați la [{{contact.phone}}](tel:{{contact.tel}})."
+        },
+        {
+          "label": "La cerere",
+          "text": "Analize la cererea dumneavoastră. Prețul îl aflați la telefon."
+        },
+        {
+          "label": "Programe naționale",
+          "text": "Analize în cadrul diferitelor programe naționale de sănătate."
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "id": "acreditare",
+      "title": "Acreditare",
+      "text": [
+        "Laboratorul a obținut acreditarea RENAR, după standardul SR EN ISO 15189:2007, în ianuarie 2009. Standardul atestă cerințe particulare de calitate și competență pentru laboratoarele de analize medicale.",
+        "Pentru certificatul în vigoare, întrebați laboratorul la [{{contact.phone}}](tel:{{contact.tel}})."
+      ],
+      "actions": [
+        {
+          "label": "Certificări",
+          "href": "/certificari"
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "tone": "pale",
+      "id": "control-extern",
+      "title": "Control extern de calitate",
+      "text": [
+        "Ne comparăm rezultatele cu ale altor laboratoare, prin mai multe scheme de intercomparare, în contract cu furnizori de control extern precum:"
+      ],
+      "list": [
+        "Labquality Finlanda",
+        "RoEqalm",
+        "Hematrom",
+        "Calilab"
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "noutati",
+      "title": "Noutăți",
+      "items": [
+        {
+          "label": "2011: Ruscova",
+          "text": "Am deschis un [punct de lucru în comuna Ruscova](/contact#ruscova) și am cumpărat aparatură nouă, pentru o gamă mai mare de analize."
+        },
+        {
+          "label": "Sistem informatic",
+          "text": "Analizoarele automate comunică în ambele sensuri cu sistemul informatic central al laboratorului. Așa, datele se transferă rapid, iar informațiile medicale și personale sunt protejate."
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Despre noi",
+    "description": "Despre laboratorul Biomedica Nova din Sighetu Marmației: domenii de analize, contract cu C.A.S. Maramureș, acreditare, control extern de calitate și noutăți."
+  }
+}

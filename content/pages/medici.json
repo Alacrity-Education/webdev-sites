@@ -1,0 +1,51 @@
+{
+  "id": 5,
+  "slug": "medici",
+  "title": "Pentru medici",
+  "_status": "published",
+  "hero": {
+    "title": "Pentru medici",
+    "lead": "Rezultatele pacienților dumneavoastră, online, după activarea unui cont."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "id": "rezultate",
+      "title": "Rezultate analize online",
+      "items": [
+        {
+          "label": "Cont",
+          "text": "Cereți activarea contului printr-un e-mail la [laborator@biomedica-nova.ro](mailto:laborator@biomedica-nova.ro) sau [info@biomedica-nova.ro](mailto:info@biomedica-nova.ro)."
+        },
+        {
+          "label": "Autentificare",
+          "text": "Cu codul de parafă și parola primită de la laborator."
+        },
+        {
+          "label": "ICMed",
+          "text": "Rezultatele se pot vedea și în rețeaua [ICMed](https://www.icmed.ro/)."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Deschideți rezultatele",
+          "href": "https://biomedica-nova.ro/medici.php?categorie=rezultate-analize"
+        }
+      ]
+    },
+    {
+      "blockType": "questionnaires",
+      "which": "medici",
+      "tone": "pale",
+      "id": "chestionar",
+      "title": "Chestionar satisfacție",
+      "text": [
+        "Cinci întrebări despre colaborarea cu laboratorul:"
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Pentru medici",
+    "description": "Pentru medici: cum activați contul pentru rezultatele online de la Biomedica Nova și chestionarul de satisfacție."
+  }
+}

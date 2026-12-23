@@ -1,0 +1,42 @@
+{
+  "id": 3,
+  "slug": "analize",
+  "title": "Lista analizelor",
+  "_status": "published",
+  "hero": {
+    "title": "Lista analizelor",
+    "lead": "Căutați după nume sau alegeți o grupă."
+  },
+  "layout": [
+    {
+      "blockType": "tests"
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Bine de știut",
+      "items": [
+        {
+          "label": "Nu găsiți analiza?",
+          "text": "Laboratorul face peste 300 de analize. Întrebați la [{{contact.phone}}](tel:{{contact.tel}})."
+        },
+        {
+          "label": "Mai multe analize odată",
+          "text": "Vedeți [profilele de sănătate](/profile), grupate după situație."
+        },
+        {
+          "label": "Când recoltăm",
+          "text": "Orele diferă pentru biochimie și hematologie, respectiv microbiologie. Vedeți [programul](/contact#program)."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "prețurile, pregătirea pentru recoltare și actele pentru analizele gratuite. Până atunci, întrebați la [{{contact.phone}}](tel:{{contact.tel}})."
+    }
+  ],
+  "meta": {
+    "title": "Lista analizelor",
+    "description": "Lista analizelor de la Biomedica Nova, Sighetu Marmației: hematologie, biochimie, markeri, serologie și microbiologie, cu căutare după nume."
+  }
+}

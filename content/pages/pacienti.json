@@ -1,0 +1,51 @@
+{
+  "id": 6,
+  "slug": "pacienti",
+  "title": "Pentru pacienți",
+  "_status": "published",
+  "hero": {
+    "title": "Pentru pacienți",
+    "lead": "Rezultatele analizelor, online sau la laborator."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "id": "rezultate",
+      "title": "Rezultate analize online",
+      "items": [
+        {
+          "label": "Când sunt gata",
+          "text": "În ziua efectuării analizelor, începând cu ora 17:00. Unele analize durează mai multe zile, de exemplu cele de microbiologie."
+        },
+        {
+          "label": "De ce aveți nevoie",
+          "text": "De CNP și de codul unic al cererii de analize. Codul îl primiți de la laborator, la cerere."
+        },
+        {
+          "label": "La laborator",
+          "text": "Rezultatele se ridică din str. Constructorului nr. 4/1, luni–vineri 16:00–19:00. Sunați înainte la [{{contact.phone}}](tel:{{contact.tel}})."
+        }
+      ],
+      "actions": [
+        {
+          "label": "Deschideți rezultatele",
+          "href": "https://biomedica-nova.ro/pacienti.php?categorie=rezultate-analize"
+        }
+      ]
+    },
+    {
+      "blockType": "questionnaires",
+      "which": "pacienti",
+      "tone": "pale",
+      "id": "chestionar",
+      "title": "Chestionar satisfacție",
+      "text": [
+        "În semestrul I 2025, gradul de satisfacție al pacienților a fost de 95%. Spuneți-ne și dumneavoastră părerea, în cinci întrebări:"
+      ]
+    }
+  ],
+  "meta": {
+    "title": "Pentru pacienți",
+    "description": "Pentru pacienți: când și cum vedeți online rezultatele analizelor de la Biomedica Nova, programul de ridicare și chestionarul de satisfacție."
+  }
+}

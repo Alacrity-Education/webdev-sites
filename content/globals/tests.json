@@ -1,0 +1,438 @@
+{
+  "source": "https://biomedica-nova.ro/analize.php",
+  "example": "glicemie",
+  "groups": [
+    {
+      "id": "hematologie",
+      "name": "Hematologie",
+      "tests": [
+        {
+          "name": "Determinarea factorului Rh"
+        },
+        {
+          "name": "Fibrinogen"
+        },
+        {
+          "name": "Frotiu sangvin"
+        },
+        {
+          "name": "Grup sanguin OAB (Beth Vincent, Simonin)",
+          "also": "grupa sanguină AB0"
+        },
+        {
+          "name": "Hemograma cu formulă leucocitară, Hb, Ht, indici",
+          "also": "hemoleucogramă trombocite"
+        },
+        {
+          "name": "Hemograma cu formulă leucocitară, Hb, Ht, indici și reticulocite",
+          "also": "hemoleucogramă trombocite"
+        },
+        {
+          "name": "Timp de protrombină Quick",
+          "also": "INR"
+        },
+        {
+          "name": "Timp de sângerare"
+        },
+        {
+          "name": "Timp de coagulare"
+        },
+        {
+          "name": "Timp de tromboplastină parțial activat cu caolin (PTT)",
+          "also": "APTT"
+        },
+        {
+          "name": "Viteza de sedimentare a hematiilor (VSH)"
+        },
+        {
+          "name": "Numărătoare reticulocite"
+        }
+      ]
+    },
+    {
+      "id": "biochimie",
+      "name": "Biochimie",
+      "tests": [
+        {
+          "name": "Acid uric seric"
+        },
+        {
+          "name": "Acid uric urinar"
+        },
+        {
+          "name": "Alaninaminotransferaza (GPT/ALAT/ALT)",
+          "also": "TGP"
+        },
+        {
+          "name": "Albumina serică"
+        },
+        {
+          "name": "Amilaza serică"
+        },
+        {
+          "name": "Amilaza urinară"
+        },
+        {
+          "name": "Aspartataminotransferaza (GOT/ASAT/AST)",
+          "also": "TGO"
+        },
+        {
+          "name": "Bicarbonat (ECO2)"
+        },
+        {
+          "name": "Bilirubina directă"
+        },
+        {
+          "name": "Bilirubina indirectă"
+        },
+        {
+          "name": "Bilirubina totală"
+        },
+        {
+          "name": "Calciu ionic"
+        },
+        {
+          "name": "Calciu seric"
+        },
+        {
+          "name": "Calciu urinar"
+        },
+        {
+          "name": "Clearance creatinină"
+        },
+        {
+          "name": "Clor seric"
+        },
+        {
+          "name": "Clor urinar"
+        },
+        {
+          "name": "Coeficientul de saturație al transferinei"
+        },
+        {
+          "name": "Colesterol HDL"
+        },
+        {
+          "name": "Colesterol LDL"
+        },
+        {
+          "name": "Colesterol total"
+        },
+        {
+          "name": "Creatinina serică"
+        },
+        {
+          "name": "Creatinina urinară (24 ore)"
+        },
+        {
+          "name": "Electroforeza proteinelor serice"
+        },
+        {
+          "name": "Fosfataza alcalină"
+        },
+        {
+          "name": "Fosfor seric"
+        },
+        {
+          "name": "Gama-glutamiltransferaza (Glutamiltranspeptidaza)",
+          "also": "GGT"
+        },
+        {
+          "name": "Glucoza serică",
+          "also": "glicemie"
+        },
+        {
+          "name": "Glucoza urinară"
+        },
+        {
+          "name": "Hemoglobina glicozilată (HbA1c)"
+        },
+        {
+          "name": "Hemoragii oculte în fecale"
+        },
+        {
+          "name": "IgE (imunoglobulina IgE)"
+        },
+        {
+          "name": "Lactat dehidrogenaza (LDH)"
+        },
+        {
+          "name": "Lipide totale serice"
+        },
+        {
+          "name": "Magneziu seric"
+        },
+        {
+          "name": "Magneziu urinar"
+        },
+        {
+          "name": "Microalbuminurie"
+        },
+        {
+          "name": "Potasiu seric"
+        },
+        {
+          "name": "Potasiu urinar"
+        },
+        {
+          "name": "Proba de digestie"
+        },
+        {
+          "name": "Profil lipidic (Colesterol total, Trigliceride, HDL-Colesterol)"
+        },
+        {
+          "name": "Proteina C reactivă (CRP)",
+          "also": "PCR"
+        },
+        {
+          "name": "Proteine totale serice"
+        },
+        {
+          "name": "Screening diabet gestațional (1h, 50g)"
+        },
+        {
+          "name": "Sideremie",
+          "also": "fier seric"
+        },
+        {
+          "name": "Sodiu seric"
+        },
+        {
+          "name": "Sodiu urinar"
+        },
+        {
+          "name": "Test de toleranță la glucoză de 3h (100g)"
+        },
+        {
+          "name": "Test de toleranță la glucoză per os (75g glucoză, 120 min)"
+        },
+        {
+          "name": "Transferina"
+        },
+        {
+          "name": "Trigliceride"
+        },
+        {
+          "name": "Uree serică"
+        },
+        {
+          "name": "Uree urinară"
+        },
+        {
+          "name": "Urină: biochimie + sediment",
+          "also": "sumar examen de urină"
+        }
+      ]
+    },
+    {
+      "id": "markeri-endocrini",
+      "name": "Markeri endocrini",
+      "tests": [
+        {
+          "name": "Cortizol"
+        },
+        {
+          "name": "Estradiol"
+        },
+        {
+          "name": "FSH (hormon foliculostimulant)"
+        },
+        {
+          "name": "FT3 (Triiodotironina liberă)"
+        },
+        {
+          "name": "FT4 (Tiroxina liberă)"
+        },
+        {
+          "name": "LH (hormon luteinizant)"
+        },
+        {
+          "name": "Progesteron"
+        },
+        {
+          "name": "Prolactina"
+        },
+        {
+          "name": "Testosteron"
+        },
+        {
+          "name": "TSH (hormon de stimulare tiroidiană)"
+        }
+      ]
+    },
+    {
+      "id": "markeri-tumorali",
+      "name": "Markeri tumorali",
+      "tests": [
+        {
+          "name": "PSA (antigen specific prostatic) cantitativ, chemiluminiscență"
+        }
+      ]
+    },
+    {
+      "id": "markeri-virali",
+      "name": "Markeri virali",
+      "tests": [
+        {
+          "name": "Antigen HBs (screening)",
+          "also": "hepatita B"
+        },
+        {
+          "name": "Anti-HBc"
+        },
+        {
+          "name": "Anti-HBc IgM"
+        },
+        {
+          "name": "Anti-HBs cantitativ"
+        },
+        {
+          "name": "Anti-HCV (screening)",
+          "also": "hepatita C"
+        },
+        {
+          "name": "Anti-HCV (confirmare Elisa)",
+          "also": "hepatita C"
+        },
+        {
+          "name": "Anti-HIV 1+2"
+        },
+        {
+          "name": "Antigen HBs (confirmare Elisa)",
+          "also": "hepatita B"
+        }
+      ]
+    },
+    {
+      "id": "markeri-anemie",
+      "name": "Markeri anemie",
+      "tests": [
+        {
+          "name": "Feritina"
+        }
+      ]
+    },
+    {
+      "id": "markeri-ososi",
+      "name": "Markeri osoși",
+      "tests": [
+        {
+          "name": "PTH (Parathormon intact)"
+        }
+      ]
+    },
+    {
+      "id": "markeri-boli-autoimune",
+      "name": "Markeri boli autoimune",
+      "tests": [
+        {
+          "name": "Anti-TG (anti-tiroglobulină)"
+        },
+        {
+          "name": "Anti-TPO (anti-tiroidperoxidază)"
+        },
+        {
+          "name": "Factor reumatoid (cantitativ)"
+        }
+      ]
+    },
+    {
+      "id": "serologie-boli-infectioase",
+      "name": "Serologie boli infecțioase",
+      "tests": [
+        {
+          "name": "Antistreptolizina O (ASLO cantitativ)"
+        },
+        {
+          "name": "CMV IgM (citomegalovirus IgM)"
+        },
+        {
+          "name": "CMV IgG (citomegalovirus IgG)"
+        },
+        {
+          "name": "Anticorpi Helicobacter pylori"
+        },
+        {
+          "name": "RPR/VDRL",
+          "also": "sifilis"
+        },
+        {
+          "name": "Toxoplasma gondii anticorpi IgM"
+        },
+        {
+          "name": "Toxoplasma gondii anticorpi IgG"
+        },
+        {
+          "name": "TPHA (anticorpi Treponema pallidum)",
+          "also": "sifilis"
+        }
+      ]
+    },
+    {
+      "id": "microbiologie",
+      "name": "Microbiologie",
+      "tests": [
+        {
+          "name": "Antigen Helicobacter pylori (din materii fecale)"
+        },
+        {
+          "name": "Coprocultura (cu antibiogramă după caz)"
+        },
+        {
+          "name": "Cultura secreții vaginale (cu antibiogramă după caz)"
+        },
+        {
+          "name": "Cultura exsudat faringian (cu antibiogramă după caz)"
+        },
+        {
+          "name": "Cultura secreție uretrală (cu antibiogramă după caz)"
+        },
+        {
+          "name": "Cultura și identificare fungi (cu antifungigramă după caz)"
+        },
+        {
+          "name": "Cultura alte produse biologice (cu antibiogramă după caz)"
+        },
+        {
+          "name": "Cultura produs provenit din colecție purulentă cu antibiogramă"
+        },
+        {
+          "name": "Cultura secreție auriculară (cu antibiogramă după caz)"
+        },
+        {
+          "name": "Cultura secreție nazală (cu antibiogramă după caz)"
+        },
+        {
+          "name": "Cultura secreție oculară (cu antibiogramă după caz)"
+        },
+        {
+          "name": "Cultura secreție genitală pentru Streptococ grup B cu antibiogramă"
+        },
+        {
+          "name": "Examen digestie"
+        },
+        {
+          "name": "Examen coproparazitologic"
+        },
+        {
+          "name": "Examen microscopic pe frotiu (preparat proaspăt și/sau colorat)"
+        },
+        {
+          "name": "Examen microscopic direct micologic"
+        },
+        {
+          "name": "Spermograma"
+        },
+        {
+          "name": "Spermocultura (cu antibiogramă după caz)"
+        },
+        {
+          "name": "Urocultura (cu antibiogramă după caz)"
+        },
+        {
+          "name": "Cultura spută (cu antibiogramă după caz) + frotiu"
+        }
+      ]
+    }
+  ]
+}
