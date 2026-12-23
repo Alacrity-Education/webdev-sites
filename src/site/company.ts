@@ -1,4 +1,4 @@
-/** Facts from https://cibatex.ro/ (all three pages), read on 23 December 2026. The pages carry no dates. */
+/** Facts from https://cibatex.ro/ (all three pages), read on 23 December 2026. */
 export const official = 'https://cibatex.ro/'
 export const company = {
   legal: 'CIBATEX SRL',

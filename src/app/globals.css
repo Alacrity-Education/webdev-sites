@@ -276,7 +276,7 @@ main p {
 }
 .big {
   display: inline-block;
-  font-size: clamp(1.9rem, 1.5rem + 1.6vw, 2.6rem);
+  font-size: clamp(1.9rem, 0.9rem + 2.2vw, 2.6rem);
   line-height: 1.2;
   font-weight: 750;
   font-stretch: 112%;
@@ -370,9 +370,16 @@ footer {
   background: var(--ink);
   color: #fff;
 }
+footer li a {
+  display: inline-block;
+  padding-block: 0.1rem;
+}
 footer a {
   color: #fff;
   text-decoration-color: #8f999f;
+}
+footer :focus-visible {
+  outline-color: #fff;
 }
 .cols {
   display: grid;
@@ -392,7 +399,7 @@ footer a {
   margin-bottom: 0.6rem;
 }
 .cols li {
-  padding-block: 0.2rem;
+  padding-block: 0.1rem;
 }
 .cols address + p {
   margin-top: 0.5rem;

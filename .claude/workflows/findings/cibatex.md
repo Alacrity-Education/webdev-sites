@@ -31,3 +31,5 @@ The site frame (layout, menu, small components) follows imaxim; the text, drawin
 - An inline SVG without a size takes the height of its `viewBox` ratio inside a flex row. Position it absolutely when it only decorates an edge.
 - A firm with three short pages needs three pages here too. Drawings of the services fill the place of missing photos without claiming anything.
 - Public Overpass servers did not answer on that day; plan the map early, or do without it.
+- A focus outline in the text colour disappears on a dark footer. Give the footer its own `:focus-visible` colour, and tab through the whole page once.
+- A large phone number that does not wrap can pass the screen edge just above the breakpoint where its columns start. Measure `scrollWidth` at that exact width.
