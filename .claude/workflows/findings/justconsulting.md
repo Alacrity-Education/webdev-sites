@@ -45,6 +45,7 @@ The right-hand product menu became the dropdown, in the same order.
 - Which of the listed models can be ordered now?
 - Is there a current quality certificate, and until when is it valid?
 - What are the opening hours?
+- What are the technical data of the Beretta 150-2V and 55-2V rotary heads, and the diameters the PRT 168 chuck takes?
 - Which e-mail address should receive offer requests? The site uses office@ for the button and shows both on `/contact`.
 - Which T57 version was supplied to Terra Tehno Foraj and to Rustrans?
 - Is there a version of the logo in vector format?

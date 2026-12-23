@@ -233,6 +233,8 @@ a[href^='tel:'] { white-space: nowrap; }
   .table.cols-2 :is(th, td)::before { content: none; }
   :is(.cols-4, .cols-many) tr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .cols-many td:nth-child(5) { grid-column: span 2; }
+  .heads .cols-many td:nth-child(5) { grid-column: auto; }
+  .heads .table td[data-label^='Cuplu'] { grid-column: 1 / -1; order: 1; }
 }
 
 /* Calculator */
