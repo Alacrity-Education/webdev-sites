@@ -1,107 +1,89 @@
 {
-  "id": 21,
+  "id": 7,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Adresa, telefonul și e-mailul firmei. LERA SRL, Dumbrava Roșie, județul Neamț, telefon 0233 234 250."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați înainte de vizită, pentru program și indicații de drum.",
+    "actions": [
+      {
+        "label": "Sunați: 0233 234 250",
+        "href": "tel:+40233234250"
+      },
+      {
+        "label": "lera@lera.ro",
+        "href": "mailto:lera@lera.ro?subject=Cerere%20de%20ofert%C4%83"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0233 234 250](tel:+40233234250)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[lera@lera.ro](mailto:lera@lera.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Strămuțați nr. 11\nDumbrava Roșie, județul Neamț"
+        },
+        {
+          "label": "Conducere",
+          "value": "Ing. Sorin Lecusescu, director general\nIng. Doina Lecusescu, director economic"
+        },
+        {
+          "label": "Date de înregistrare",
+          "value": "LERA SRL\nReg. Com. J27-301/1991\nCIF RO 2004920\nCapital social 100.200 lei"
+        },
+        {
+          "label": "Facebook",
+          "value": "[Balustrade LERA](https://www.facebook.com/pages/BALUSTRADE-INOX-LERA-SRL/115027175194984)\n[Debitare cu jet de apă LERA](https://www.facebook.com/Debitare-jet-de-apa-LERA-193182478112644/)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul de lucru și punctul pe hartă",
+      "text": "Orele la care puteți veni la sediu și locul exact al intrării. Până atunci, sunați la [0233 234 250](tel:+40233234250)."
+    },
+    {
+      "blockType": "facts",
+      "title": "Protecția consumatorilor",
+      "intro": [
+        "Verificați datele pe site-ul autorității înainte de a trimite o reclamație."
+      ],
+      "items": [
+        {
+          "label": "Autoritate",
+          "value": "Comisariatul Județean pentru Protecția Consumatorilor Neamț"
+        },
+        {
+          "label": "Adresă",
+          "value": "Piatra Neamț, str. Alecu Russo nr. 12 bis, cod 610126"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "Telefon [0233 217 090](tel:+40233217090)\nFax 0233 219 810"
+        },
+        {
+          "label": "E-mail",
+          "value": "[reclamatii.neamt@opc.ro](mailto:reclamatii.neamt@opc.ro)"
+        },
+        {
+          "label": "Site",
+          "value": "[www.anpc.ro](https://www.anpc.ro/)"
+        }
+      ]
+    }
+  ]
 }
