@@ -1,0 +1,80 @@
+{
+  "id": 21,
+  "_status": "published",
+  "slug": "galerie",
+  "title": "Galerie proiecte",
+  "meta": {
+    "description": "Fotografii cu spumă poliuretanică și membrane pulverizate și desene cu straturile unei clădiri izolate."
+  },
+  "hero": {
+    "title": "Galerie proiecte",
+    "lead": "Cum arată materialele pe acoperiș, între căpriori și în perete."
+  },
+  "layout": [
+    {
+      "blockType": "gallery",
+      "title": "Fotografii",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/1"
+          },
+          "caption": "Spumă pulverizată între căpriori, din interior. Scândurile fără spumă urmează să fie acoperite."
+        },
+        {
+          "image": {
+            "$ref": "media/2"
+          },
+          "caption": "Strat continuu de spumă pe un acoperiș plan și pe parapet."
+        },
+        {
+          "image": {
+            "$ref": "media/3"
+          },
+          "caption": "Secțiune printr-un strat de spumă rigidă aplicat pe lemn."
+        },
+        {
+          "image": {
+            "$ref": "media/5"
+          },
+          "caption": "Acoperiș plan acoperit cu un strat portocaliu."
+        },
+        {
+          "image": {
+            "$ref": "media/6"
+          },
+          "caption": "Spumă între montanții unui perete de lemn."
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "tone": "pale",
+      "title": "Desene",
+      "items": [
+        {
+          "image": {
+            "$ref": "media/8"
+          },
+          "caption": "Spuma, desenată cu galben, sub țigle, între căpriori și în pereți."
+        },
+        {
+          "image": {
+            "$ref": "media/9"
+          },
+          "caption": "Pereți, terasă și hală din tablă ondulată, cu straturile desfăcute."
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "lucrări realizate",
+      "text": "Locul, anul și suprafața fiecărei lucrări se adaugă de firmă. Întrebați la telefon ce lucrări asemănătoare cu a dumneavoastră a făcut firma."
+    },
+    {
+      "blockType": "contact",
+      "title": "Cereți o ofertă",
+      "text": "Spuneți ce vreți să izolați (acoperiș, perete, pardoseală, rezervor), câți metri pătrați are suprafața și în ce localitate se află."
+    }
+  ]
+}

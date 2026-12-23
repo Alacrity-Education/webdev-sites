@@ -1,0 +1,87 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Elastopor H, Elastocoat C și Insonorizant: materiale de termoizolație, hidroizolație și izolație fonică aplicate prin pulverizare. Costuri orientative pe metru pătrat."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Un material pentru căldură, unul pentru apă și unul pentru zgomot. Toate se aplică prin pulverizare."
+  },
+  "layout": [
+    {
+      "blockType": "materials",
+      "items": [
+        {
+          "kind": "Termoizolație",
+          "title": "Elastopor H",
+          "text": "Spumă poliuretanică rigidă, cu celule închise în proporție de până la 95%. Se formează la fața locului, din două componente lichide.",
+          "href": "/produse/elastopor-h",
+          "image": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "kind": "Hidroizolație",
+          "title": "Elastocoat C",
+          "text": "Elastomer de poliuree, pulverizat la înaltă presiune. Formează o membrană continuă, rezistentă la apă, la intemperii și la abraziune.",
+          "href": "/produse/elastocoat-c",
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "kind": "Izolație fonică",
+          "title": "Insonorizant",
+          "text": "Spumă poliuretanică cu celule deschise. Se aplică la fel ca spuma cu celule închise.",
+          "href": "/produse/insonorizant",
+          "image": {
+            "$ref": "media/6"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "id": "costuri",
+      "tone": "pale",
+      "title": "Costuri orientative pe m², listă fără dată",
+      "intro": [
+        "Lista nu are dată și nu spune dacă TVA este inclus. **Sunați pentru prețul de azi**: [0268 420 766](tel:+40268420766)."
+      ],
+      "items": [
+        {
+          "label": "Izolație mansardă",
+          "value": "8–20 euro"
+        },
+        {
+          "label": "Termo-hidroizolație",
+          "value": "15–40 euro"
+        },
+        {
+          "label": "Hidroizolație",
+          "value": "12–50 euro"
+        },
+        {
+          "label": "Hidroquartz",
+          "value": "28–50 euro"
+        },
+        {
+          "label": "Pardoseli epoxidice",
+          "value": "9–40 euro"
+        },
+        {
+          "label": "Pardoseli poliuretanice",
+          "value": "12–50 euro"
+        }
+      ]
+    },
+    {
+      "blockType": "contact",
+      "title": "Cereți o ofertă",
+      "text": "Spuneți ce vreți să izolați (acoperiș, perete, pardoseală, rezervor), câți metri pătrați are suprafața și în ce localitate se află."
+    }
+  ]
+}
