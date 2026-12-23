@@ -20,7 +20,7 @@ robots.txt closes `/adrese/`: nothing there was read or linked.
 | Apostilă, Arhivă, Relații cu publicul, Evidența succesiuni | `/apostila`, `/arhiva`, `/relatii-cu-publicul`, `/succesiuni` |
 | Examen notar stagiar, definitivat, schimbare sediu, admitere | `/examene`, newest documents, older ones external |
 | Modificări activitate notarială | `/activitate-notariala` |
-| Citații notariale | external link on `/activitate-notariala#citatii` (personal data, not copied) |
+| Citații notariale | external link on `/activitate-notariala#citatii` (not copied) |
 | Cadrul legal, Legislație | `/legislatie` |
 | Statut UNNPR, UINL, Casa de Asigurări, Codul deontologic | `/legislatie#statute`, external |
 | Ziua porților deschise, Alte informații | `/informatii-publice` |
@@ -31,29 +31,25 @@ robots.txt closes `/adrese/`: nothing there was read or linked.
 | Contact: Sediu, Birouri notariale, Camere notariale | dropdown: `/contact`, `/birouri-notariale`, `/contact#camere` |
 | (new) | `/tarife` and `/acte-necesare`, gathered from the service pages |
 
-## Where official pages disagree
+## Questions for the chamber
 
-- Seat and number of notaries: the contact page (Curtea Domnească 6, 81 notaries in 2026) is used, not the older page of the map of chambers.
-- Anexa 24: 21 lei and the account on the current service page; Decision 6/2015 has 20 lei and another account. The decision is used only for the county, the original certificate and the earliest day.
-- The undated list of offices has 82 names, the contact page says 81. Only 81 is stated.
-- Stănciulescu-Olarean is listed under Rădăuți and Siret with different telephones: shown once, under Siret, with both. The same for Sehlanec in Negostina.
-- Trușești: "Clim Irina-Mihaela" in the list, "Bărculeț Irina-Mihaela" in summonses of 2025. The list is used.
-- Rotaru Raul Gabriel: Vatra Dornei on the council page, Suceava in the list of offices. Each page keeps its own.
-- No offices are listed for Verești and Broșteni, so they are left out.
-
-## Placeholders
-
-- How inheritances are assigned between notaries; Anexa 24 for Botoșani county.
+- Seat and number of notaries: Curtea Domnească 6 and 81 notaries, from the contact page, are used. Right?
+- Anexa 24: is the fee 21 lei, into the account of the current service page? Decision 6/2015 is used only for the county, the original certificate and the earliest day.
+- Which telephones apply to Stănciulescu-Olarean and Sehlanec? Each is shown once, with both.
+- Trușești: "Clim Irina-Mihaela" or "Bărculeț Irina-Mihaela"? The first is used.
+- Rotaru Raul Gabriel: Vatra Dornei or Suceava? Each page keeps its own.
+- Are there offices in Verești and Broșteni?
+- How are inheritances assigned between notaries; Anexa 24 for Botoșani county?
 - Documents for sale, donation, power of attorney, inheritance, divorce: linked to the pages of the national union.
-- Duty roster; opening hours of the notary offices; telephones of a few offices or branches.
-- Fee norms in force: the chamber has only the text of 2011.
-- Diacritics in names; term of the council; dates of the next exams; open days after 2023; list of states newer than 2017.
+- Duty roster; opening hours of the notary offices; telephones of a few offices or branches?
+- Which fee norms are in force?
+- Diacritics in names; term of the council; dates of the next exams; latest open days; current list of states?
 
 ## For the next site
 
 - The national union (uniuneanotarilor.ro) explains competence, documents and fees. Its register forbids automated extraction: link it, do not query it.
-- Names were published without diacritics. Only spellings found on the chamber's own pages were restored; the page says so.
+- Only spellings found on the chamber's own pages have diacritics restored; the page says so.
 - An OpenStreetMap search for a town's name can return the county or a river: check the coordinates.
 - Labels on an SVG map stay readable on phones only if the font grows below 600 px; dark text on a pale map may cross borders.
-- The contact page has no opening hours: they are on the service pages, so both are named as sources.
+- Opening hours are on the service pages, so both are named as sources.
 - A `<caption>` needs `display: block` when a table is stacked on phones, and no later rule may set it back: otherwise it wraps after every word.
