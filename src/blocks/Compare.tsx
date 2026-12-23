@@ -12,8 +12,8 @@ const ro = (n: number) => String(n).replace('.', ',')
 export async function Compare({ actions, ...section }: SectionProps & { actions?: Action[] }) {
   const { items } = await getGlobal<{ items: Crane[] }>('cranes')
   const rows: [string, (c: Crane) => string][] = [
-    ['Sarcină maximă', (c) => `${ro(c.near.load)} t la rază ${c.near.radius} m`],
-    ['La raza maximă', (c) => `${ro(c.far.load)} t la rază ${c.far.radius} m`],
+    ['Sarcină maximă', (c) => `${ro(c.near.load)} t la raza de ${c.near.radius} m`],
+    ['Sarcină la raza maximă', (c) => `${ro(c.far.load)} t la raza de ${c.far.radius} m`],
     ['Lungime braț', (c) => `${c.boom} m`],
     ['Gabarit, L x l x h', (c) => c.size],
   ]
