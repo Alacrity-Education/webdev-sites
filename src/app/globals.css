@@ -74,6 +74,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .bullets li::before { content: ''; position: absolute; left: 0; top: .5em; width: .75rem; height: .55rem; background: var(--lime); border-radius: 2px; }
 .note { font-size: 1rem; color: var(--grey); }
 * + .note { margin-top: 1.75rem; }
+.split .note { margin-top: .9rem; }
 
 .cards { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); }
 .card { display: block; height: 100%; padding: 1.25rem 1.25rem 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; color: var(--ink); text-decoration: none; }

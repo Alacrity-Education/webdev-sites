@@ -31,7 +31,7 @@ and the side list is kept on the page. Each had one paragraph, so they are secti
 ## Where the official pages differ
 
 - "4-6 culori și lăcuire" (Produse) and "utilaj flexografic cu 6+1 culori" (Tehnologie). Each is shown with its own subject;
-  the Tehnologie page here mentions both.
+  the Tehnologie page and the home page here mention both, with a link to the source.
 - No page has a date, so technical data carry a request to confirm by phone, and nothing is called new.
 - Superlatives and price comparisons were left out.
 

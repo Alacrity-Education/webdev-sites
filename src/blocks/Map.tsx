@@ -17,7 +17,7 @@ export const Map: React.FC<SectionProps> = (section) => (
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img alt="Hartă: strada Crinului din Reghin, la sud-vest de Piața Petru Maior, lângă strada Mihai Viteazul" height={626} loading="lazy" src="/map-reghin.svg" width={1000} />
         {LABELS.map((l) => (
-          <span aria-hidden="true" className={`map-label${l.wide ? ' map-wide' : ''}`} key={l.text} style={{ left: `${l.x}%`, top: `${l.y}%` }}>
+          <span aria-hidden="true" className={`map-label${l.wide ? ' map-wide' : ''}`} key={l.text} style={{ left: `min(${l.x}%, 100% - 3.5rem)`, top: `${l.y}%` }}>
             {l.text}
           </span>
         ))}

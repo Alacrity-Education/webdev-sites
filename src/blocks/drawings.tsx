@@ -45,7 +45,7 @@ export const SampleDrawing: React.FC = () => (
 /** How a preprinted label works: as delivered, then with the buyer's own data. */
 export const PreprintedDrawing: React.FC = () => (
   <div className="steps">
-    {['Cum o primiți: culorile și logo-ul sunt tipărite, zona de date e goală.', 'Ce adăugați: data, ora, lotul sau alte date care se schimbă.'].map((text, i) => (
+    {['Cum o primiți: culorile și logo-ul sunt tipărite, zona de date e goală.', 'Ce adăugați: data, ora sau alte informații care se schimbă.'].map((text, i) => (
       <figure key={text}>
         <svg aria-hidden="true" viewBox="0 0 300 200">
           <rect fill="#fff" height="196" rx="14" stroke="var(--line)" strokeWidth="2" width="296" x="2" y="2" />
