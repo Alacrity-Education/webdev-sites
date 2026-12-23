@@ -24,7 +24,7 @@ const SHAPES = {
   usi: (
     <>
       <path className="d-leaf" d="M34 14h52v94H34z" />
-      <path className="d-frame" d="M30 108V10h60v98" />
+      <path className="d-frame" d="M30 102V10h60v92" />
       <path className="d-line" d="M43 23h34v32H43zM43 65h34v34H43z" />
       <path className="d-cord" d="M80 60h-8" />
       <path className="d-sill" d="M10 108h100" />

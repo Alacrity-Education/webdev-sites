@@ -28,8 +28,9 @@ The original menu is flat, so this one is flat too.
 ## To confirm with the company
 
 - The address. The site gives Str. Mioriței 153, Botiz (used here); the certificates of 2013 give Str. Anghel Saligny 69 B, Satu Mare. Also the postal code 440183.
-- The ISO 9001:2008 certificate was valid until 25 July 2016. The page says so and asks visitors to request the current one.
-- What each brand supplies. The original shows the 14 marks without a heading; the heading here is ours.
+- The ISO 9001:2008 certificate was valid until 25 July 2016. The page says so and asks visitors to inquire about the current situation. Whether a newer certificate exists is not known.
+- Production in PVC and in aluminium: the source is the scope of that certificate, plus the menu and the fitting text.
+- What each brand supplies. The original shows the 14 marks without a heading; the heading here is ours. The marks linked to the makers' own websites; here they are not links.
 - The drawing on `/montaj` is ours. The list of materials is the company's; where each one sits in the drawing is general practice.
 - The undated statement about being first in its sector was left out.
 - The building in the photo: the source does not name it, so it has no caption.
