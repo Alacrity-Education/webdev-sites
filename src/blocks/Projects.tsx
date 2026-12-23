@@ -9,7 +9,7 @@ import { Section, type SectionProps } from './Section'
 export const toCard = (p: Project): Card => ({
   slug: p.slug,
   title: p.title,
-  when: `${p.place ? `${p.place}, ` : ''}publicat pe ${formatDate(p.date)}`,
+  when: `${p.place ? `${p.place}, ` : ''}${formatDate(p.date)}`,
   materials: p.materials,
   kind: p.kind,
   image: { url: p.photos[0]!.image.url, width: p.photos[0]!.image.width, height: p.photos[0]!.image.height },

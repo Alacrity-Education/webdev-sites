@@ -13,7 +13,7 @@ export const Quotes: React.FC<SectionProps & { items: { text: string; name: stri
             <strong>{q.name}</strong>, {q.role}
           </p>
           <p>
-            <A className="more" href={q.href}>{`Sursa: lignaprod.ro`}</A>
+            <A className="more" href={q.href}>{`Vezi pe lignaprod.ro`}</A>
           </p>
         </li>
       ))}
