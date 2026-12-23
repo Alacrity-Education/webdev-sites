@@ -19,7 +19,7 @@ Two menus: a top bar with five items and a side list of products. Here they are 
 | Tablouri automatizări și control industrial | `/produsele-noastre#automatizari` |
 | Photo galleries linked from the list of works | sections of `/lucrari-de-referinta`, linked from the same names in the list |
 
-The gallery of Forum 3 holds a picture of the building only, so the name stays in the list without a link.
+Forum 3 stands in the list without a link.
 
 ## Which source was used
 
@@ -40,17 +40,14 @@ The gallery of Forum 3 holds a picture of the building only, so the name stays i
 - What are the opening hours in Chiajna, and can visitors come without an appointment?
 - What should a customer send for an offer, and how soon is the answer given?
 - In which years were the works carried out, and which of them should be shown first?
-- Which enclosure systems and sizes are offered now? In which unit are the sizes?
-- Is "Retail Acardia Militari" the right spelling?
+- Which enclosure systems and sizes are offered now?
 - Which telephone and fax numbers are in use?
-- Are there larger originals of the photographs?
 
 ## Notes for the next site
 
-- The photographs are small (about 204 x 152 px) and have a frame inside the file. They stay linked: `crop` in `content/media/*.json`
+- Each photograph has its own crop. They stay linked: `crop` in `content/media/*.json`
   gives the part to show, and `src/components/Picture.tsx` places the picture behind a frame of that shape. No copies in git.
-- The frames were found by a script that looks for long green lines, so every crop has its own numbers.
-- Small photographs look sharp in rows of one height (`PhotoRow`), close to their own size, better than in large cards.
+- Photographs stand in rows of one height (`PhotoRow`).
 - The first screen is a drawing in HTML and CSS: the published enclosure heights, to scale, each in the shape of the company's mark.
   The heights are in `content/pages/home.json`.
 - The logo is redrawn as paths: the shapes measured on the published picture, the letters set in the nearest free typefaces.
