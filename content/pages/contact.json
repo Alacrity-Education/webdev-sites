@@ -1,107 +1,72 @@
 {
-  "id": 21,
+  "id": 8,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru birouri, săli și servicii DDD. Comenzile DDD se fac de luni până joi, între 8:00 și 16:00.",
+    "actions": [
+      {
+        "label": "0262 226 214",
+        "href": "tel:+40262226214"
+      },
+      {
+        "label": "Scrieți-ne",
+        "href": "mailto:office@hermescontact.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
+      "blockType": "contact"
+    },
+    {
+      "blockType": "details",
+      "tone": "pale",
+      "title": "Cereri de ofertă, reclamații, sugestii",
+      "text": [
+        "Le puteți trimite prin e-mail la [office@hermescontact.ro](mailto:office@hermescontact.ro) sau prin formularul firmei. Scrieți numele, telefonul și mesajul."
+      ],
+      "actions": [
+        {
+          "label": "Deschideți formularul",
+          "href": "https://www.hermescontact.ro/?m=hermes+contact+baia+mare&id=6"
+        }
+      ]
+    },
+    {
+      "blockType": "details",
+      "title": "Datele firmei",
+      "rows": [
+        {
+          "label": "Denumire",
+          "text": "Hermes Contact SA"
+        },
+        {
+          "label": "Nr. registrul comerțului",
+          "text": "J1992000546246"
+        },
+        {
+          "label": "CUI",
+          "text": "RO 2952415"
+        },
+        {
+          "label": "Capital social",
+          "text": "670.890 lei"
+        },
+        {
+          "label": "Sediu",
+          "text": "Bd. Unirii nr. 16, 430232 Baia Mare, România"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "text": "programul biroului pentru închirieri."
     }
   ],
   "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
-    },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    "description": "Hermes Contact SA, Bd. Unirii nr. 16, Baia Mare. Telefon 0262 226 214, mobil 0736 777 736, e-mail office@hermescontact.ro."
+  }
 }

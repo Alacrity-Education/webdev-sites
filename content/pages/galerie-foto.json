@@ -1,0 +1,172 @@
+{
+  "id": 6,
+  "slug": "galerie-foto",
+  "title": "Galerie foto",
+  "_status": "published",
+  "hero": {
+    "title": "Galerie foto",
+    "lead": "Clădirea, birourile, sălile și spațiile comune.",
+    "actions": [
+      {
+        "label": "Tur virtual",
+        "href": "https://www.hermescontact.ro/tur_virtual/tur.html"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "jump",
+      "items": [
+        {
+          "label": "Clădirea",
+          "href": "#cladirea"
+        },
+        {
+          "label": "Spații de birouri",
+          "href": "#birouri"
+        },
+        {
+          "label": "Săli",
+          "href": "#sali"
+        },
+        {
+          "label": "Utilități",
+          "href": "#utilitati"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "cladirea",
+      "title": "Clădirea Hermes Contact",
+      "tall": true,
+      "images": [
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/5"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "birouri",
+      "tone": "pale",
+      "title": "Spații de birouri",
+      "images": [
+        {
+          "$ref": "media/21"
+        },
+        {
+          "$ref": "media/22"
+        },
+        {
+          "$ref": "media/23"
+        },
+        {
+          "$ref": "media/24"
+        },
+        {
+          "$ref": "media/25"
+        },
+        {
+          "$ref": "media/26"
+        },
+        {
+          "$ref": "media/27"
+        }
+      ],
+      "note": "Mobilierul și amenajarea diferă de la un birou la altul."
+    },
+    {
+      "blockType": "gallery",
+      "id": "sali",
+      "title": "Săli de curs și de conferință",
+      "images": [
+        {
+          "$ref": "media/41"
+        },
+        {
+          "$ref": "media/42"
+        },
+        {
+          "$ref": "media/43"
+        },
+        {
+          "$ref": "media/44"
+        },
+        {
+          "$ref": "media/45"
+        },
+        {
+          "$ref": "media/46"
+        },
+        {
+          "$ref": "media/47"
+        },
+        {
+          "$ref": "media/48"
+        },
+        {
+          "$ref": "media/49"
+        },
+        {
+          "$ref": "media/50"
+        },
+        {
+          "$ref": "media/51"
+        }
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "utilitati",
+      "tone": "pale",
+      "title": "Utilități",
+      "images": [
+        {
+          "$ref": "media/61"
+        },
+        {
+          "$ref": "media/62"
+        },
+        {
+          "$ref": "media/63"
+        },
+        {
+          "$ref": "media/64"
+        }
+      ]
+    },
+    {
+      "blockType": "ask",
+      "title": "Întrebați de un birou sau de o sală",
+      "text": "Vă spunem ce este liber și în ce condiții."
+    }
+  ],
+  "meta": {
+    "description": "Fotografii din Centrul de Afaceri Hermes Contact din Baia Mare: clădirea, birourile, sălile de curs și de conferință, spațiile comune."
+  }
+}
