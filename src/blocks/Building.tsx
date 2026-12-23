@@ -36,9 +36,19 @@ export function Building({ items, label, pick, children }: { items: Item[]; labe
     document.querySelectorAll('[data-system]').forEach((r) => r.toggleAttribute('data-on', r.getAttribute('data-system') === String(on)))
   }, [on])
 
+  /** The numbers are too small and too close for a finger, so a tap counts for the nearest one. */
+  const nearest = (e: React.MouseEvent<HTMLDivElement>) => {
+    const box = e.currentTarget.getBoundingClientRect()
+    const x = ((e.clientX - box.left) / box.width) * W
+    const y = ((e.clientY - box.top) / box.height) * H
+    const far = (i: Item) => Math.min(...i.at.map(([a, b]) => Math.hypot(a - x, b - y)))
+    const best = items.reduce((a, b) => (far(b) < far(a) ? b : a))
+    if (far(best) < 60) setOn(best.n)
+  }
+
   return (
     <div aria-label={label} className="building" role="group">
-      <div className="house">
+      <div className="house" onClick={nearest}>
         {children}
         <div aria-hidden="true">
           {items.flatMap((i) =>
@@ -47,7 +57,6 @@ export function Building({ items, label, pick, children }: { items: Item[]; labe
                 className="spot"
                 data-on={i.n === on || undefined}
                 key={`${i.n}-${k}`}
-                onClick={() => setOn(i.n)}
                 onPointerEnter={(e) => e.pointerType === 'mouse' && setOn(i.n)}
                 style={{ left: `${(x / W) * 100}%`, top: `${(y / H) * 100}%` }}
                 tabIndex={-1}

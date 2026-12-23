@@ -46,7 +46,7 @@ Seven items in one row, in the same order here. The side list "Servicii oferite"
 ## For the next site
 
 - A drawing that must stay whole at every width and still run to the edges: `preserveAspectRatio="… meet"`, shapes drawn far beyond the `viewBox`, `overflow: visible` and `clip-path: inset(0)`.
-- `Building.tsx`: spots over a numbered picture, linked with the rows of a list. The list holds the same text, so the spots are hidden from keyboards and screen readers.
+- `Building.tsx`: spots over a numbered picture, linked with the rows of a list. The list holds the same text, so the spots are hidden from keyboards and screen readers. A tap anywhere on the picture picks the nearest number, because the numbers are only 14 px wide on a phone.
 - One JSON file with both languages for each repeated item (`services.json`, `systems.json`, `projects.json`), and pages made from it.
 - `src/app/(ro)`, `src/app/(en)/en/[[...slug]]` and `global-not-found.tsx`, all using `Shell.tsx`.
 - The code comes from `scorpionsecurity`; blocks, colours, font and order are new. No text or picture was taken over.
