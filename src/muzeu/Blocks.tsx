@@ -68,7 +68,7 @@ async function Visit() {
           <br />
           {m.hours.closed}
         </p>
-        <p className="note">Valabil înainte de închidere. Programul de după redeschidere nu este publicat.</p>
+        <p className="note">Valabil înainte de închidere. Întrebați la telefon programul de după redeschidere.</p>
       </div>
       <div>
         <h2>Întrebări</h2>
@@ -106,8 +106,8 @@ async function Fees() {
         </ul>
       </details>
       <p className="note">
-        Tarife aprobate prin <A href={m.feesSource}>Hotărârea Consiliului Județean Cluj nr. 163/2022</A>,
-        verificate pe {m.checked}. După redeschidere se pot schimba.
+        Tarife din 2022, aprobate prin <A href={m.feesSource}>Hotărârea Consiliului Județean Cluj nr. 163/2022</A>.
+        După redeschidere se pot schimba.
       </p>
     </>
   )
@@ -224,7 +224,7 @@ const render = (b: Block) => {
                 {f.label}
                 {f.source && (
                   <small>
-                    Sursa: <A href={f.source.href}>{f.source.label}</A>
+                    <A href={f.source.href}>{f.source.label}</A>
                   </small>
                 )}
               </dt>

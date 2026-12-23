@@ -40,7 +40,7 @@ export const EventPage: React.FC<{ event: EventDoc }> = ({ event: e }) => (
           <h2 className="sr-only">Pe larg</h2>
           <Paragraphs body={e.body!} />
           <p className="note">
-            Rezumat după <A href={e.source}>textul complet de pe site-ul oficial</A>.
+            <A href={e.source}>Textul complet, pe site-ul oficial</A>
           </p>
         </div>
       </div>
