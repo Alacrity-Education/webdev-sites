@@ -6,10 +6,12 @@ import type { Action } from '@/types'
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
 /** Browsers break "într-o" and "alege-ți" after the hyphen; a word joiner keeps short pairs together.
- *  Dates ("22 decembrie") and short references ("nr. 11", "ap. 16") stay on one line. */
+ *  Ranges and units ("0,4 – 3 mm"), dates ("22 decembrie") and short references ("nr. 11", "ap. 16") stay on one line. */
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/(\d) – (?=\d)/g, '$1\u00a0–\u00a0')
+    .replace(/(\d) (?=(?:mm|cm|kg|m|ml)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/((?:DIN|sc\.|nr\.|et\.|ap\.|art\.)) (?=[\dA-Z])/g, '$1\u00a0')
 

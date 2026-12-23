@@ -52,3 +52,11 @@ Opening hours; delivery (area, cost, terms); the Rheinzink list of parts.
 - `PartFinder.tsx` filters the parts by colour, shape, width and downpipe, and writes the ticked ones into an e-mail.
 - `Profile.tsx` draws gutter sections to scale from the DIN EN 612 table.
 - Wordmark traced from the price lists. Changed photos (resized): ids 1 to 8. All others are linked.
+
+## For the next site
+
+- Commissioner draws the degree sign as an underlined ring that reads as "º". `globals.css` takes that one sign from the system
+  with an `@font-face` limited to `unicode-range: U+B0`.
+- Pages made of absolutely positioned boxes: render the saved file, collect the text with its coordinates, and join sizes and
+  codes on the same line. Compare a sample with the screenshot and with the PDF catalogue.
+- A product photo on pure white can cross the first screen without a frame: `clip-path` cuts its end cleanly.
