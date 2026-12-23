@@ -6,8 +6,8 @@ Site: https://migl.webdev.alacrity.ro, branch `site/migl`. Source: https://migl.
 
 - The menu is a page of its own, made of pictures: read the labels from the pictures and the addresses from the links.
 - The text here uses ș and ț with comma below.
-- All 157 menu links answer. Several pages hold only "În lucru": they are named as placeholders here instead of being linked.
-- Current prices and hours are also in a scanned county council decision (PDF, pages 37 and 38). Look at the scan: it has one free-entry rule that the Servicii page does not list.
+- Some menu items are named as placeholders here instead of being linked.
+- Current prices and hours are also in a scanned county council decision (PDF, pages 37 and 38). Read the scan, including its free-entry rules.
 
 ## Original menu and where each item went
 
@@ -33,29 +33,36 @@ Site: https://migl.webdev.alacrity.ro, branch `site/migl`. Source: https://migl.
 | Proiect Costache Negri, Proiecte AFCN, Proiecte I.N.C. | `/proiecte` |
 | Agenda, 2009–2020 | `/evenimente`, "Agenda muzeului" |
 | Secții, 7 items | Secții, same names and order |
-| Expoziții | Expoziții: the current ones first, then the old archive as a link |
+| Expoziții | Expoziții: the current ones first, then the archive as a link |
 | Colecții, 15 items | Colecții, same order, one page each |
 | Servicii | The highlighted button, Program și bilete |
 | Revista Danubius, Editura | Despre noi > Publicații, external links |
 | Declarații avere – interese | `/interes-public#declaratii` |
 
-## Differences between official pages, and what was used
+## Sources used
 
-- Season dates: most pages say 1 April – 25 October and 28 October – March; the decision says April–October and November–March. The first is used. For 26 and 27 October the site claims nothing.
-- Casa Colecțiilor: the 2025 reopening release says Monday to Friday. Every current page says Wednesday to Sunday, which is used. The number is 64 (one event page says 68).
-- Free entry on the last Sunday of the month is only in the decision. It is listed, with a link to it.
-- Hortensia Papadat-Bengescu event: 3 December in the header, 5 December in the text and on the poster. 5 December is used.
-- Ambient cotidian opening: 25 August in the text, 26 August in the header and on the poster. 26 August is used.
-- Head of the museum: the older pages and the 2023 organisation chart say "Director"; the newest signed announcement (July 2026) says "Manager", which is used. That announcement writes the first names as Dragoș-Cristian; most pages write Cristian-Dragoș, which is kept.
-- The photographers' name is written both Makșay and Maksay. The 2026 pages use Maksay, so this site does too.
-- Annex of Casa Cuza Vodă: 2003 on the section page, 2004 on the 2009 history page. 2003 is used.
-- Older section pages give other phone numbers for Suhurlui and Ivești. The Contact page is used.
-- "Arheologia de la înălțime" is still in the list of current exhibitions, but its own page gives 11–13 June 2026. It is shown as past.
-- The 18 December 2026 festival had only its announcement online when read, so its page speaks of the announced programme.
+- Season dates: 1 April – 25 October and 28 October – March, as on most pages. For 26 and 27 October the site claims nothing.
+- Casa Colecțiilor: Wednesday to Sunday, number 64.
+- Free entry on the last Sunday of the month: from the county council decision, listed with a link to it.
+- Hortensia Papadat-Bengescu event: 5 December. Ambient cotidian opening: 26 August.
+- Head of the museum: "Manager", as in the announcement of July 2026.
+- Photographers' name: Maksay, as on the 2026 pages.
+- Annex of Casa Cuza Vodă: 2003, from the section page.
+- Phone numbers for Suhurlui and Ivești: the Contact page.
+- "Arheologia de la înălțime" (11–13 June 2026) is shown as past.
+- The page of the 18 December 2026 festival speaks of the announced programme.
 
-## Open placeholders
+## Questions for the museum
 
-Opening on 25–26 December and 1–2 January, and on 26–27 October; end dates of the temporary exhibitions; guided visits, wheelchair access and parking; who Paul Păltănea was and when the museum took his name; management team and audience hours; programmes and strategies; the year's education programme and booking contact; how to file an information request or a petition; how to donate an object today; the state of works at Casa „Costache Negri”; what follows at Domnească 25; a description of the stamp collection.
+- Is the museum open on 25–26 December, 1–2 January and 26–27 October?
+- When do the temporary exhibitions end?
+- How are guided visits booked, and is there wheelchair access and parking?
+- Who was Paul Păltănea, and when did the museum take his name?
+- Who is in the management team, and what are the audience hours? Which programmes and strategies should be shown?
+- What is this year's education programme, and who takes bookings?
+- How does one file an information request or a petition, and how can one donate an object?
+- What is the state of the works at Casa „Costache Negri”, and what follows at Domnească 25?
+- How should the stamp collection be described?
 
 ## Where to change what
 
@@ -87,4 +94,3 @@ Opening on 25–26 December and 1–2 January, and on 26–27 October; end dates
 ## Fixes after the independent check, 22 December 2026
 
 - The card (`Card` in `src/site/ui.tsx`) sent an empty `alt` although every media file has a description. It now uses that description. The picture is outside the link, so link names did not change. Only the coat of arms keeps `alt=""`.
-- `/despre-noi/organizare` says that the July 2026 announcement writes "Dragoș-Cristian" and most other pages "Cristian-Dragoș".
