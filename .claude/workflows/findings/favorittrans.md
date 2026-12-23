@@ -38,6 +38,8 @@ arrival times there, days on which the office is open, number of vehicles, year 
 - The slogan says "ieftin" (cheap) in Romanian and "gyorsan" (quickly) in Hungarian. Kept as in each language.
 - Equipment (air conditioning, WC and so on) is published for the fleet as a whole, so no single vehicle claims it.
 
+- House numbers on the Hungarian pages are printed as "11 szám"; written here as "11. szám".
+
 ## For the next site
 
 - Own small app: `src/views/` has one component per page for both languages, `src/lib/i18n.ts` holds all addresses, one root layout per language.

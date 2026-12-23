@@ -16,14 +16,19 @@ export const MOBILE_2: Phone = { n: '0758 050 971', hours: '8–16', kind: { hu:
 export const PHONES = [MOBILE, MOBILE_2, LANDLINE]
 
 export const OFFICE: Both<{ street: string; hint: string; town: string; county: string }> = {
-  hu: { street: 'Nicolae Bălcescu utca 11 szám', hint: 'a Maros Szálloda mellett', town: '535500 Gyergyószentmiklós', county: 'Hargita megye' },
+  hu: { street: 'Nicolae Bălcescu utca 11.\u00a0szám', hint: 'a Maros Szálloda mellett', town: '535500 Gyergyószentmiklós', county: 'Hargita megye' },
   ro: { street: 'Str. Nicolae Bălcescu nr. 11', hint: 'lângă Hotelul Mureș', town: '535500 Gheorgheni', county: 'Jud. Harghita' },
 }
 export const SEAT: Both<{ street: string; town: string; county: string }> = {
-  hu: { street: 'Bernád utca 26 szám', town: '537250 Gyergyóremete', county: 'Hargita megye' },
+  hu: { street: 'Bernád utca 26.\u00a0szám', town: '537250 Gyergyóremete', county: 'Hargita megye' },
   ro: { street: 'Str. Bernád nr. 26', town: '537250 Remetea', county: 'Jud. Harghita' },
 }
 export const MAP = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Strada Nicolae Bălcescu 11, 535500 Gheorgheni')
+
+export const VISIT: Both = {
+  hu: 'Hívjon, mielőtt az irodába jön.',
+  ro: 'Sunați înainte de a veni la birou.',
+}
 
 /** Opens the visitor's own mail program with the questions an offer depends on. */
 export const OFFER_MAIL: Both = {

@@ -1,4 +1,4 @@
-import { LANDLINE, MOBILE, OFFICE } from '@content/company'
+import { LANDLINE, MOBILE, OFFICE, VISIT } from '@content/company'
 import { BUDAPEST, CIUC, DAYS } from '@content/timetables'
 import { PageHead, Tel, TelHu } from '@/components/Bits'
 import { PATHS, type Lang } from '@/lib/i18n'
@@ -62,7 +62,7 @@ export function Timetables({ lang }: { lang: Lang }) {
             return (
               <div key={r.from.hu}>
                 <table>
-                  <caption>{r.from[lang]} <span>{r.stop[lang]}</span></caption>
+                  <caption>{r.from[lang]} <span className="nowrap">({r.stop[lang]})</span></caption>
                   <thead><tr><th scope="col">{c.day}</th><th scope="col">{c.time}</th>{phones && <th scope="col">{c.phone}</th>}</tr></thead>
                   <tbody>
                     {r.departures.map((d) => (
@@ -105,7 +105,7 @@ export function Timetables({ lang }: { lang: Lang }) {
       <section className="section tint">
         <div className="wrap">
           <h2>{c.tickets}</h2>
-          <p>{c.ticketsText} <strong>{OFFICE[lang].street}</strong> ({OFFICE[lang].hint}), {OFFICE[lang].town}.</p>
+          <p>{c.ticketsText} <strong>{OFFICE[lang].street}</strong> ({OFFICE[lang].hint}), {OFFICE[lang].town}. {VISIT[lang]}</p>
           <p>{c.pass}</p>
           <p className="more"><a href={PATHS.contact[lang]}>{c.contact}</a></p>
         </div>

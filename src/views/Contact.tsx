@@ -1,4 +1,4 @@
-import { EMAIL_GROUPS, FACEBOOK, MAP, OFFICE, PHONES, SEAT } from '@content/company'
+import { EMAIL_GROUPS, FACEBOOK, MAP, OFFICE, PHONES, SEAT, VISIT } from '@content/company'
 import { Actions, Mail, PageHead, Tel } from '@/components/Bits'
 import { T, type Lang } from '@/lib/i18n'
 
@@ -52,6 +52,7 @@ export function Contact({ lang }: { lang: Lang }) {
         <section>
           <h2>{c.office}</h2>
           <address>{OFFICE[lang].street}<br />({OFFICE[lang].hint})<br />{OFFICE[lang].town}<br />{OFFICE[lang].county}</address>
+          <p>{VISIT[lang]}</p>
           <p><a href={MAP}>{c.map}{ext}</a></p>
         </section>
         <section>

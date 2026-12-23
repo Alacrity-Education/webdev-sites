@@ -44,7 +44,7 @@ export const Document = ({ lang, children }: { lang: Lang; children: ReactNode }
             <ul>
               {PHONES.map((p) => <li key={p.n}><Tel phone={p} /></li>)}
               <li><Mail /></li>
-              <li><a href={FACEBOOK}>Facebook</a></li>
+              <li><a href={FACEBOOK}>Facebook<span aria-hidden="true"> ↗</span><span className="sr"> ({t.menu.external})</span></a></li>
             </ul>
             <nav aria-label={t.footerMenu}>
               <ul>{items.map((i) => <li key={i.href}><a href={i.href}>{i.label}</a></li>)}</ul>

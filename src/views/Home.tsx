@@ -1,4 +1,4 @@
-import { MOBILE, OFFICE, PHONES } from '@content/company'
+import { MOBILE, OFFICE, PHONES, VISIT } from '@content/company'
 import { FLEET } from '@content/fleet'
 import { photo } from '@content/photos'
 import { SERVICES } from '@content/services'
@@ -10,7 +10,7 @@ import { PATHS, type Lang } from '@/lib/i18n'
 const C = {
   hu: {
     h1: 'Autóbuszbérlés egyszerűen és gyorsan',
-    lead: 'Bel- és külföldi személyszállítás az Ön igényei szerint, 16–50 férőhelyes járművekkel.',
+    lead: 'Bel- és külföldi személyszállítás az Ön igényei szerint, 16\u2060–\u206050 férőhelyes járművekkel.',
     fleet: 'Járművek 16\u2011tól 50 férőhelyig',
     fleetNote: 'Egy jel egy férőhely.',
     fleetMore: 'A járműpark képei és felszereltsége',
@@ -147,6 +147,7 @@ export function Home({ lang }: { lang: Lang }) {
             <ul className="phones">
               {PHONES.map((p) => <li key={p.n}><Tel phone={p} /> <span className="nowrap">{p.hours} {c.hour}</span></li>)}
             </ul>
+            <p>{VISIT[lang]}</p>
             <p><Mail /></p>
           </div>
         </div>

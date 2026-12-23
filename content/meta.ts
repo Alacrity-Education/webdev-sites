@@ -18,7 +18,7 @@ export const META: Record<PageKey, Both<{ title: string; description: string }>>
     ro: { title: 'Curse regulate', description: 'Plecările curselor Gheorgheni – Borș – Budapesta și Remetea – Gheorgheni – Miercurea Ciuc.' },
   },
   contact: {
-    hu: { title: 'Elérhetőség', description: 'Autóbuszbérlés, jegy- és bérletvásárlás: Nicolae Bălcescu utca 11 szám, Gyergyószentmiklós, a Maros Szálloda mellett.' },
+    hu: { title: 'Elérhetőség', description: 'Autóbuszbérlés, jegy- és bérletvásárlás: Nicolae Bălcescu utca 11. szám, Gyergyószentmiklós, a Maros Szálloda mellett.' },
     ro: { title: 'Contact', description: 'Închiriere autobuze, bilete și abonamente: Str. Nicolae Bălcescu nr. 11, Gheorgheni, lângă Hotelul Mureș.' },
   },
 }
