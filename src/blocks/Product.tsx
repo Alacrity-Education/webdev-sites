@@ -1,7 +1,7 @@
 import React from 'react'
 import { type Fact, FactList } from '@/components/FactList'
 import { Gallery } from '@/components/Gallery'
-import { A, joined, Md, Paragraphs } from '@/components/Md'
+import { joined, Md, Paragraphs } from '@/components/Md'
 import type { Media } from '@/types'
 import { EMAIL } from '@/utilities/siteMetadata'
 import { Section, type SectionProps } from './Section'
@@ -11,24 +11,21 @@ type Item = {
   id?: string
   text?: string[]
   facts?: Fact[]
-  /** Under the technical data: how binding it is, or the published price. */
+  /** Under the technical data: how binding it is. */
   note?: string
-  /** The product's page on agatex.ro, if it has an order button there. */
-  order?: string
   photos: Media[]
 }
 
-/** An e-mail with the product's name in the subject, or the order button of the company's own site. */
-const Offer: React.FC<{ title: string; order?: string }> = ({ title, order }) => (
+/** An e-mail with the product's name in the subject. */
+const Offer: React.FC<{ title: string }> = ({ title }) => (
   <p className="offer">
     <a className="btn btn-line" href={`mailto:${EMAIL}?subject=${encodeURIComponent(`Cerere de ofertă: ${title}`)}`}>
       Cere ofertă pe e-mail<span className="sr">: {title}</span>
     </a>
-    {order && <A className="more" href={order}>Comandă pe agatex.ro</A>}
   </p>
 )
 
-const Info: React.FC<Item> = ({ title, text, facts, note, order }) => (
+const Info: React.FC<Item> = ({ title, text, facts, note }) => (
   <>
     <h2>{joined(title)}</h2>
     <Paragraphs text={text} />
@@ -38,7 +35,7 @@ const Info: React.FC<Item> = ({ title, text, facts, note, order }) => (
         <Md>{note}</Md>
       </p>
     )}
-    <Offer order={order} title={title} />
+    <Offer title={title} />
   </>
 )
 

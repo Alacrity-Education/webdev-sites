@@ -3,8 +3,8 @@ import type { Metadata } from 'next'
 export const SITE_NAME = 'AGATEX Timișoara'
 export const EMAIL = 'office@agatex.ro'
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
-/** The company's own site, linked from the footer of every page. */
-export const OFFICIAL_URL = 'https://agatex.ro/'
+/** The company's own site, named in the footer of every page. */
+export const OFFICIAL_DOMAIN = 'agatex.ro'
 
 /** Defaults for every page. */
 export const baseMetadata: Metadata = {
@@ -23,6 +23,6 @@ export const pageMetadata = (page: { slug: string; title: string; meta: { title?
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path, images: [{ url: `${OFFICIAL_URL}file/gallery/102_scara_interior_124_1.jpg`, width: 850, height: 565 }] },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path, images: [{ url: `https://${OFFICIAL_DOMAIN}/file/gallery/102_scara_interior_124_1.jpg`, width: 850, height: 565 }] },
   }
 }

@@ -5,7 +5,7 @@ import { getGlobal } from '@/data/site'
 import type { Nav } from '@/Header/Component'
 import type { MenuGroup } from '@/Header/SiteMenu'
 import type { Action } from '@/types'
-import { OFFICIAL_URL } from '@/utilities/siteMetadata'
+import { OFFICIAL_DOMAIN } from '@/utilities/siteMetadata'
 
 type FooterData = { name: string; address: string[]; company: string; links: Action[]; notice: string }
 
@@ -42,7 +42,7 @@ export async function Footer() {
           <Links links={[...single, ...f.links]} title={f.company} />
         </div>
         <p className="footer-notice">
-          {f.notice} <a href={OFFICIAL_URL}>{OFFICIAL_URL.replace(/^https:\/\/|\/$/g, '')}</a>
+          {f.notice} {OFFICIAL_DOMAIN}
         </p>
       </div>
     </footer>
