@@ -26,7 +26,7 @@ A page about generators that is only in the sitemap, not in the menu (last chang
 - Rental range 22–550 kVA from the main site. The rental site has a table of 12–500 kVA (2021): linked, not copied.
 - Second-hand range and models from the second-hand site (July 2025), shown with that month and a request to phone.
 - Rental conditions and options come from the rental site (2021).
-- Opening hours and the technical service number come from the generator site's contact page (2021); shown with "phone first".
+- Opening hours, telephone assistance (24 hours a day, contact page only) and the technical service number come from the generator site's contact page (2021); the hours are shown with "phone first".
 - The voltage of the ten exported transformers is left out: the unit in the published title needs confirmation.
 - "Photovoltaic modules", as in the project's own equipment list, not "cells" as in its title.
 - The place names of the refineries are spelled as published. The site does not describe the company's part in the Aba substation, so the page gives only its name.
@@ -48,3 +48,4 @@ A page about generators that is only in the sitemap, not in the menu (last chang
 - Two languages: one content file per page and language with a shared `key`; `getTwins()` gives the language switch its table.
 - `src/components/Shell.tsx` holds the whole document, so both root layouts and `global-not-found.tsx` share it.
 - A title in the sky of a wide photo works only from about 1200 px; below that the title stands above the photo.
+- `a[href^='tel:'] { white-space: nowrap }` also stops a button such as "Technical service: +40 ..." from wrapping, which widened the page at 320 px. Let the button wrap and join the digits with non-breaking spaces.
