@@ -1,0 +1,142 @@
+{
+  "id": 3,
+  "slug": "servicii",
+  "title": "Servicii și tarife",
+  "_status": "published",
+  "hero": {
+    "title": "Servicii și tarife",
+    "lead": "Servicii medicale contra cost, pentru persoane fizice și juridice. Pentru a rezerva un serviciu sau un abonament, sunați sau scrieți-ne.",
+    "jump": [
+      {
+        "label": "Transport sanitar",
+        "href": "#transport"
+      },
+      {
+        "label": "Abonamente",
+        "href": "#abonamente"
+      },
+      {
+        "label": "Evenimente",
+        "href": "#evenimente"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "id": "transport",
+      "one": true,
+      "title": "Transport sanitar asistat sau neasistat",
+      "items": [
+        "Transport de urgență la spital, cu asigurarea măsurilor de prim ajutor și susținerea funcțiilor vitale atunci când este necesar",
+        "Transport programat la și de la spital, în Cluj sau în alte localități din țară",
+        "Transport asistat medical în țară și în străinătate (supraveghere și asistență medicală)",
+        "Transport asistat medical la și de la aeroport",
+        "Investigații paraclinice (laborator, CT, RMN, ecografii specifice etc.)",
+        "Control medical periodic la spital",
+        "Consult de specialitate la cabinete private",
+        "Transportul urgențelor medico-chirurgicale",
+        "Transportul bolnavilor cu boli infecto-contagioase",
+        "Transportul la spital, pentru internare sau investigații, al persoanelor nedeplasabile: asigurații de orice vârstă cu insuficiență cardiacă clasa IV NYHA, insuficiență motorie a zonei inferioare a aparatului locomotor din orice cauză, bolnavi în fază terminală, numai la recomandarea medicului de familie sau a medicului de specialitate din ambulatoriul de specialitate",
+        "Transportul asiguraților dializați în vederea dializei, de la și la domiciliu",
+        "Externarea bolnavilor cu fracturi ale membrelor inferioare imobilizate în aparate gipsate, ale centurii pelviene sau ale coloanei vertebrale și a bolnavilor cu deficit neurologic major. Asigurații care nu pot fi transportați la externare cu mijloace convenționale pot fi transportați inclusiv în alt județ sau în altă țară, cu avizul casei de asigurări",
+        "Programarea deplasării unui bolnav dintr-o localitate în alta"
+      ]
+    },
+    {
+      "blockType": "prices",
+      "title": "Tarife pentru transport",
+      "ask": "Tarifele se confirmă la telefon înainte de comandă: [0728 129 171](tel:0728129171).",
+      "rows": [
+        {
+          "label": "Transport neasistat",
+          "price": "80 lei",
+          "detail": "pentru primii 10 km, apoi 1,85 lei/km peste 10 km"
+        },
+        {
+          "label": "Transport asistat cu medic",
+          "price": "120 lei/oră"
+        },
+        {
+          "label": "Transport asistat cu asistent",
+          "price": "80 lei/oră"
+        },
+        {
+          "label": "Transport asistat cu medic și asistent",
+          "price": "200 lei/oră"
+        }
+      ],
+      "after": [
+        "În cazul deplasărilor în străinătate, clientul suportă contravaloarea taxelor de drum."
+      ]
+    },
+    {
+      "blockType": "list",
+      "tone": "pale",
+      "id": "abonamente",
+      "one": true,
+      "title": "Abonamente pentru consultații",
+      "lead": "Abonamentele includ:",
+      "items": [
+        "deplasarea echipajului specializat cu o ambulanță la domiciliul sau sediul dumneavoastră",
+        "consultul medical",
+        "tratamentul de urgență pentru stabilizarea stării de sănătate a pacientului",
+        "deplasarea pacientului până la cea mai potrivită Unitate de Primiri Urgențe, pentru internare, în caz de nevoie",
+        "monitorizarea evoluției stării de sănătate pe parcursul internării și după aceasta"
+      ]
+    },
+    {
+      "blockType": "prices",
+      "tone": "pale",
+      "title": "Tarife pentru abonamente",
+      "ask": "Tarifele se confirmă la telefon înainte de comandă: [0728 129 171](tel:0728129171).",
+      "rows": [
+        {
+          "label": "Persoane fizice",
+          "price": "30 lei/lună",
+          "detail": "Sunt incluse trei intervenții gratuite pe an."
+        },
+        {
+          "label": "Persoane juridice",
+          "price": "200 lei/lună",
+          "detail": "Este inclusă o intervenție pe lună la sediul indicat de beneficiar. În afara județului Cluj se achită și transportul: 1,85 lei/km."
+        },
+        {
+          "label": "Partenerii firmei de pază și protecție Scutul Negru",
+          "price": "50 lei/lună",
+          "detail": "Este inclusă o intervenție la sediul indicat de beneficiar. În afara județului Cluj se achită și transportul: 1,85 lei/km."
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "evenimente",
+      "title": "Asistență medicală la evenimente",
+      "image": {
+        "$ref": "media/6"
+      },
+      "text": [
+        "Asistență medicală de urgență la competiții sportive, manifestări culturale, simpozioane și alte evenimente cu adunări în masă."
+      ]
+    },
+    {
+      "blockType": "prices",
+      "title": "Tarif pentru evenimente",
+      "ask": "Tarifele se confirmă la telefon înainte de comandă: [0728 129 171](tel:0728129171).",
+      "rows": [
+        {
+          "label": "Ambulanță B1 cu medic, asistent și ambulanțier",
+          "price": "160 lei/oră",
+          "detail": "Se achită suplimentar medicamentația și consumabilele folosite în cazul intervenției."
+        }
+      ]
+    },
+    {
+      "blockType": "contact",
+      "title": "Rezervați un serviciu sau un abonament"
+    }
+  ],
+  "meta": {
+    "description": "Transport sanitar asistat sau neasistat, abonamente pentru consultații la domiciliu sau la sediu și asistență medicală la evenimente, cu tarifele fiecărui serviciu."
+  }
+}
