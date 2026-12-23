@@ -47,7 +47,7 @@ export default async function EventPage({ params }: Args) {
           <div className="prose">
             <Paras items={event.body} />
             <p className="source">
-              Sursa: <A href={event.source}>anunțul de pe site-ul bibliotecii</A>
+              Mai multe în <A href={event.source}>anunțul de pe site-ul bibliotecii</A>
             </p>
           </div>
         </div>
