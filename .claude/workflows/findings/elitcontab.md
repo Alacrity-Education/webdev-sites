@@ -25,6 +25,7 @@ The original menu is flat, so this one is flat too, in the same order.
 - The sentence about funding programmes "running now" is left out, because it has no date.
 - Certificates are the firm's own published emblems, linked, with a note that they carry no date.
 - The address opens a map search, not a confirmed point.
+- The home page names the source of each list, because its services and questions come from inner pages of the official site.
 - No photographs are published, so the first screen is our own drawing of an account book. The double line under a final total is the one motif.
 
 ## Open placeholders
