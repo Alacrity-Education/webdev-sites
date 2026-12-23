@@ -7,8 +7,7 @@ export const metadata: Metadata = {
   description: 'Finalizarea proiectului „Investiții productive pentru redresarea economică a Doral Steel S.R.L.”, 31.12.2023.',
 }
 
-const PDF = 'https://doralsteel.ro/wp-content/uploads/2024/05/Anun%C8%9B-finalizare-proiect-Doral-Steel-cu-furnizori.pdf'
-/** Word for word from the company's press release, spelling included. */
+/** The press release word for word, spelling included, without the contact person's details at its end. */
 const contracts = [
   ['Furnizare cilindru compactor', 'BOMAG', '542.355,00'],
   ['Excavator pe senile', 'UTIROM INVEST KFT', '798.238,00'],
@@ -50,7 +49,6 @@ export default function Page() {
           <tbody>{contracts.map(([type, firm, value]) => <tr key={type}><td>{type}</td><td>{firm}</td><td>{value}</td></tr>)}</tbody>
         </table>
         <p><strong>Proiect co-finanțat din Fondul European de Dezvoltare Regională prin Programul Operațional Competitivitate 2014-2020</strong></p>
-        <p className="more"><a href={PDF}>Comunicatul în PDF (163 KB)</a></p>
       </article>
     </>
   )

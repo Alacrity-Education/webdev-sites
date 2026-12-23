@@ -28,7 +28,7 @@ Order and labels are kept, with diacritics. The footer repeats both groups.
 - Texts of `/servicii` and `/rute` are the company's own, with diacritics added. The lines on heavy equipment come from the titles of the home page slider.
 - Address: from the press release of 31 December 2023. Hours are shown with a request to phone.
 - The list of what to write in a request (`REQUEST` in `content/company.ts`) is our proposal, not a company rule.
-- The press release is copied word for word, spelling included, with the table of contracts and the three logos from its PDF.
+- The press release is copied word for word, spelling included, with the table of contracts and the three logos from its PDF. The contact person's own phone and e-mail at its end are left out: the site shows the general contacts only. The PDF is not linked, because the page holds the rest of its text.
 - The roles in the team are translated from English.
 - Photos are linked from the company's website, with the 768 px copies in `srcset`. Used: the crate, the mobile crane, the excavator.
 - The logo was traced from the published 1600 px file, one layer for each colour. Orange is used only for flat areas, with dark text on it.
