@@ -1,7 +1,6 @@
 # obada
 
 Source: https://www.obada-transmontana.ro/ (Romanian only), read on 22 December 2026. `robots.txt` allows the public pages.
-The footer has a general "all rights reserved" line; the terms page is about transport and does not limit reuse.
 Built on the model of `romdantrans`: the search by town, the menu and the footer come from there.
 
 ## Original menu and where each item went
@@ -22,20 +21,23 @@ The original menu has no dropdowns. "Transport" got one because the six routes h
 
 ## Routes
 
-- `content/routes.json` holds the stops of the official routes page in its order; `raw` is the printed name, `town` and `place` are the same name with diacritics.
-- Horezu – Timișoara prints every stop from Orșova to Belinț twice; it is shown once.
-- The return of Craiova – Timișoara leaves out three stops; the page says so.
+- `content/routes.json` holds the stops of the official routes page in its order; `raw` is the printed name, `town` and `place` are the names shown.
+- Horezu – Timișoara: each stop from Orșova to Belinț is shown once.
+- The return of Craiova – Timișoara is shown with its own stops.
 - `content/stations.ts` holds the departure places, each with its source and date, and the destinations that the bus stations list without a stop list. The search answers for those too.
 
-## Open placeholders
+## Questions for the company
 
-Departure and arrival times, days of operation, ticket prices, which phone number takes bookings and when, hours and prices of the car service,
-room prices, a direct phone for the restaurant and guest house, current menu prices, current size of the fleet, prices of occasional trips.
+- What are the departure and arrival times, days of operation and ticket prices, and which phone number takes bookings, and when?
+- What are the hours and prices of the car service, the room prices and the current menu prices?
+- Is there a direct phone for the restaurant and guest house?
+- How large is the fleet, and what do occasional trips cost?
+- Does the return of Craiova – Timișoara stop at the same places as the way out?
 
 ## Left out on purpose
 
-- Times of another operator's coaches through Horezu, from a notice of 2013. The news page only says that the notice exists.
-- Names of employees, the bank account, old ISO certificates.
+- Times of another operator's coaches through Horezu.
+- Names of employees, the bank account, ISO certificates.
 - Pictures that do not clearly show the company's own places (service, one restaurant interior).
 
 ## Photos
@@ -45,6 +47,6 @@ The other photos are linked and shown no larger than their files (225 to 270 px)
 
 ## For the next site
 
-- When a company publishes routes without times, the model still works: search by stop, show the departure place with its date, and put the phone number where the time would be.
+- For routes without times the model still works: search by stop, show the departure place with its date, and put the phone number where the time would be.
 - A source line must name every page its facts come from: the addresses on the contact page come from three pages.
-- A price from an undated page is shown with a request to phone first, or left out everywhere; not both on one site.
+- A price is shown with a request to phone first, or left out everywhere; not both on one site.
