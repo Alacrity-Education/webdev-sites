@@ -1,0 +1,76 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "quick-bind",
+  "title": "Quick-Bind",
+  "meta": {
+    "title": "Quick-Bind: sizes and packing",
+    "description": "Quick-Bind clamps for reinforcing bars: types, dimensions, weight per 1,000 and packing per roll, carton and pallet."
+  },
+  "hero": {
+    "title": "Quick-Bind",
+    "lead": "The Quick-Bind is a precision steel clamp that secures together overlapping steel bars for reinforced concrete with just two safe hand movements.",
+    "image": {
+      "$ref": "media/2"
+    },
+    "actions": [
+      {
+        "label": "Order now",
+        "href": "/contact#order"
+      },
+      {
+        "label": "Sizes and packing",
+        "href": "#sizes"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "title": "What it does for your plant",
+      "items": [
+        {
+          "title": "Safer, cleaner, easier",
+          "text": "Replaces the tedious steel wire process, eliminating risks of injury and allowing for a clean workplace."
+        },
+        {
+          "title": "Saves time and energy",
+          "text": "It is a simple two-handed process requiring no additional tools. Just take the Quick-Bind from the carton strip and hook it to the steel bars."
+        },
+        {
+          "title": "Highly precise",
+          "text": "Diameter, elasticity and clamping force to meet the most stringent technical requirements."
+        }
+      ]
+    },
+    {
+      "blockType": "sizes",
+      "id": "sizes",
+      "title": "Sizes and packing",
+      "text": "Choose the dimensions of your two bars to see only the matching versions. Please confirm the version and the packing quantities with us when you order."
+    },
+    {
+      "blockType": "use",
+      "title": "Used in precast concrete",
+      "text": [
+        "The Quick-Bind is used in precast reinforced concrete, simplifying the process and greatly increasing the efficiency of the plant while ensuring that the reinforced concrete meets the most stringent requirements.",
+        "It comes on carton strips for absolute ease of use."
+      ],
+      "image": {
+        "$ref": "media/3"
+      },
+      "plain": true,
+      "actions": [
+        {
+          "label": "How it works",
+          "href": "/how-it-works"
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "title": "Order the Quick-Bind",
+      "text": "Contact us to discuss the details of the order, pricing and transportation."
+    }
+  ]
+}

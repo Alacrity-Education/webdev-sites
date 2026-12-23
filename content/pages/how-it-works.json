@@ -1,0 +1,54 @@
+{
+  "id": 3,
+  "_status": "published",
+  "slug": "how-it-works",
+  "title": "How it works",
+  "meta": {
+    "description": "How to order the Quick-Bind and how to fit it: contact, order and contract, delivery in Europe, and the two hooking movements."
+  },
+  "hero": {
+    "title": "How it works",
+    "lead": "Four steps, from the first call to the bound reinforcement."
+  },
+  "layout": [
+    {
+      "blockType": "steps",
+      "steps": [
+        {
+          "title": "Contact us",
+          "text": "Contact us to discuss the details of the order, pricing and transportation.",
+          "actions": [
+            {
+              "label": "Contact",
+              "href": "/contact"
+            },
+            {
+              "label": "Sizes and packing",
+              "href": "/quick-bind#sizes"
+            }
+          ]
+        },
+        {
+          "title": "Place the order",
+          "text": "Place the order and sign the contract."
+        },
+        {
+          "title": "Receive the Quick-Binds",
+          "text": "Receive the Quick-Binds anywhere in Europe promptly. They come on carton strips for absolute ease of use."
+        },
+        {
+          "title": "Hook each bind",
+          "text": "Hook each bind to the reinforcement bar, then pass it above the overlapping bar and hook it again to the reinforcement bar.",
+          "image": {
+            "$ref": "media/1"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "title": "Order the Quick-Bind",
+      "text": "Contact us to discuss the details of the order, pricing and transportation."
+    }
+  ]
+}
