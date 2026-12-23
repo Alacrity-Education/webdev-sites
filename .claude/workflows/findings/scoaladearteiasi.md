@@ -39,7 +39,7 @@ Shapes that worked:
 
 ## Added by the check
 
-- **Names inside posters.** The exhibition poster (media 33) printed a student's full name in large type although the text beside it left it out. Look at each poster at full size, not at the thumbnail. The first crop still left a first name, because the exhibition's title contains it: check titles, alt text and signatures too. The picture now shows only the drawings and the card has a generic title.
+- **Names inside posters.** Look at each poster at full size, not at the thumbnail, and check titles, alt text and signatures for pupils' names. Media 33 shows only the drawings and the card has a generic title.
 - **Cropped posters.** `object-fit: cover` in a fixed frame cut the last lines of posters on the home page. `.card-image.is-poster` shows them whole (`contain`, on a pale mat).
 - **Contrast over photographs.** axe-core (in the repository's `node_modules`) passes every page here but does not measure text over pictures. Hide the text, screenshot its box and compare the pixels with the text colour. Three class names in the first version were at 3.4 to 4.1:1.
 - **Open menu at 375 px.** When a wrapping flex header has only a `min-height` on the container, its first row shrinks as the menu opens and the logo touches the top edge. The `min-height` belongs on the row's own items (`.brand`).
@@ -61,7 +61,7 @@ Shapes that worked:
 
 ### Original menu and where each item went
 
-Read on 22 December 2026. One level, eight items; the bar shows a "three dots" button that holds the items that do not fit (Transparență, Contact, sometimes Noutăți).
+Read on 22 December 2026. One level, eight items; some stand under a "three dots" button (Transparență, Contact, sometimes Noutăți).
 
 | Original item | Here |
 | --- | --- |
@@ -79,8 +79,6 @@ Read on 22 December 2026. One level, eight items; the bar shows a "three dots" b
 | Footer: Home, Specializări, Profesori, Înscriere, Transparență, Contact | the same addresses as above |
 | Footer: Articole | dropped: same address as Transparență |
 
-Teachers' phone numbers are on the official class pages, not on the official teachers page; the links on `/profesori` and `/inscriere` pointed to the wrong one and were corrected.
-
 ### Style
 
 - One family (Sofia Sans; the extra condensed cut is gone), navy headings and footer, red only for buttons and active links, white and one pale tint for the bands.
@@ -90,35 +88,34 @@ Teachers' phone numbers are on the official class pages, not on the official tea
 ## What the brief or AGENTS.md should say
 
 - `public/_redirects` sends `/ro/*` and `/en/*` to the home page. Every new site should delete it.
-- Check who and what is in the source's documents as well as its photos: posters and result lists carry students' names.
-- Say whether teachers' published mobile numbers count as personal data. Here they were left out and the official page is linked.
+- Check posters and documents for pupils' names, as well as photos.
 
 ## Source notes
 
-- The official site answered ordinary slow requests; nothing was refused. Test schedules, criteria and contest results exist there only as scanned images, so they were read by eye.
+- Test schedules, criteria and contest results are scanned images: read them by eye.
 - Images are full resolution: remove the `-300x200` suffix from a thumbnail's address.
-- Page addresses there do not match their topics: `/services/coregrafie/` is folk singing, `/services/sculptura/` is choreography, `/services/percutie/` is mass-media, `/services/canoto/` is pop singing. Each class file has the right one in `source`.
-- Contradictions in the source: founded 1954 (history) or 1956 (presentation); first-year enrolment ran from 31 August to 11 September 2026, while files and the fee were taken from 1 to 12 September (both are shown); the 2026 test schedule prints the year 2025 beside each time, although it was issued on 7 September 2026 for 2026-2027 (explained on `/inscriere`); street written "Sturza" on the contact page and "Sturdza" on the letterhead (letterhead used); the piano teacher has two surnames, "Oana Popa" on the teachers page and the 2026 poster (used) and another on the class page.
-- Spelling normalised from the history text: Nelly Miricioiu, Corina Chiriacescu-Gavriș.
-- Left out on purpose: candidates' and prize-winners' names, teachers' mobile numbers and portraits, the bank account, the 2021 contract template.
+- Take each class page's address from `source` in the class file, not from its topic.
+- Enrolment 2026: both periods are shown (31 August to 11 September; files and fee 1 to 12 September).
+- Street "Sturdza", as on the letterhead. The piano teacher is "Oana Popa", as on the teachers page and the 2026 poster.
+- Not used: names of candidates and prize-winners, portraits of teachers, the bank account, the contract template. Only the school's contacts are shown.
 
 ## Image sources
 
 Every file in `content/media/` has a `source` field with the page it came from, all on scoaladearteiasi.ro.
 
 - 1-24: the class pages under `/services/`. Number 12 (stage backdrop) and 13 (gala stage) are cropped so that no person is visible; 19 is cropped to remove a person at the edge.
-- 25: the entrance, from the home page. It exists only at 269x279 px, so it is shown at that size.
+- 25: the entrance, from the home page. It is 269x279 px and is shown at that size.
 - 30-35: event posters, from the news posts. Number 31 is cropped to remove the participants' names, 33 to the drawings alone, without title, name or signature.
 - Logo: traced from `SIGLA.jpeg` on `/inscriere/`.
 - Not used: stock pictures (home page slider, `1-jazz.jpg`, `1-arta-decorativa.jpg`, `scoala-de-arte-3.jpg`, trumpet and saxophone thumbnails) and every photo with recognisable students.
 
-## Open placeholders
+## Questions for the school
 
-- Enrolment calendar for 2027-2028.
-- Upcoming events: the newest post on the official site was from 21 September 2026.
-- Founding year, 1954 or 1956.
-- Biography of Titel Popovici and the year the school took his name.
-- Teachers for choreography and for painting, graphics and iconography; whether these two and mass-media take new students (none is in the 2026 test schedule).
-- Mass-media course content.
-- Secretariat hours and access information (transport, parking, step-free access).
-- A larger photograph of the building.
+- What is the enrolment calendar for 2027-2028?
+- Which events are coming up?
+- In which year was the school founded: 1954 or 1956?
+- Can the school send a biography of Titel Popovici and the year it took his name?
+- Who teaches choreography and painting, graphics and iconography, and do these and mass-media take new students?
+- What is the content of the mass-media course?
+- What are the secretariat hours, and how does one get there (transport, parking, step-free access)?
+- Can the school send a larger photograph of the building?
