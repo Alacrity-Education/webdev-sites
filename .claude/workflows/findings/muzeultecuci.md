@@ -28,28 +28,26 @@ The original has ten items and no groups. The four year items became one group, 
 | Colours, type, layout | `src/app/globals.css` |
 | Blocks, page header, cards | `src/muzeu/Blocks.tsx`, `src/muzeu/ui.tsx`; shapes in `src/muzeu/types.ts` |
 
-## Open placeholders
+## Questions for the museum
 
-- Hours on public holidays. On those days "open now" asks the visitor to call.
-- Closing date of the exhibition „În semn de onoare”, the December 2026 exhibit of the month, upcoming events: none published on 22 December 2026.
-- Guided tours, step-free access, parking.
-- Description of the rooms of the permanent exhibitions.
-- Photographs of the EGO car and of the Dionysos jug.
-- Contact persons by subject; budget and cultural plan after 2022; how to join the programmes; calendar for August to December.
-- The file of the brochure „Centenarul marilor victorii”: its card links to the post.
+- What are the hours on public holidays? On those days "open now" asks the visitor to call.
+- When does the exhibition „În semn de onoare” close, what is the December 2026 exhibit of the month, and which events are coming up?
+- Are there guided tours, step-free access and parking?
+- How should the rooms of the permanent exhibitions be described?
+- Can the museum send photographs of the EGO car and of the Dionysos jug, and the file of the brochure „Centenarul marilor victorii”? Its card links to the post.
+- Who are the contact persons by subject, what are the budget and cultural plan, how does one join the programmes, and what is the calendar?
+- In which year was the EGO car donated, on which day did Teodor Cincu die, and on which day did the town council decide to found the museum?
 
-## Differences between official pages
+## Sources used
 
-- 2025: 50 events in total, but the kinds listed add up to 49. The total is not shown here.
-- The earlier comparison period is called both 2015–2019 and 2015–2020. Not shown here.
-- EGO car: donated on 25 April 1985 in one article, in 1986 in another. The exact date is used. The film is „Restul e tăcere” in the press and „Și totul e tăcere” on the history page; the press title is used.
-- Restoration: 2007–2013 on the history page; a press article links the renewal with 2015. The history page is used.
-- Mihail Dimitriu: court clerk („grefier”) in the article about Solomon, secretary of the bar in the 1941 article. The first is used.
-- Teodor Cincu's death: 4 June 1941 in the 2026 calendar, 5 June 1941 in an article from 2022. The newer page is used.
-- The town council's decision to found the museum: 3 August 1934 on the history page, 4 August in a press release from 2024. The history page quotes the decision's number, so it is used.
-- Movila Călugărița: the article counts four graves, one of them double; the poster shown on the same page says five. The article is used.
-- Museum's present name: on the council's agenda in August 2014, in use from 2015. Both are on the history page.
-- The clay bear from Mândrești was an exhibit of the month, but belongs to the village school's collection.
+- The 2025 total of events and the earlier comparison period are not shown.
+- EGO car: the date 25 April 1985; the film „Restul e tăcere”, the title used in the press.
+- Restoration: 2007–2013, from the history page.
+- Mihail Dimitriu: "grefier", from the article about Solomon.
+- Teodor Cincu's death: 4 June 1941, from the 2026 calendar.
+- The town council's decision to found the museum: 3 August 1934, from the history page, which quotes its number.
+- Movila Călugărița: the article.
+- The clay bear from Mândrești belongs to the village school's collection.
 
 ## For the next site
 
@@ -58,10 +56,9 @@ The original has ten items and no groups. The four year items became one group, 
 - Category pages list 15 posts each, at `/category/<name>/page/2/`. Titles there are enough for a complete archive page. Normalise them with NFKC first: some use mathematical bold letters.
 - Hours that change by season: `dates.ts` here has `seasons` instead of one week.
 - Changed copies in git: `public/images/fatada-alb.webp` (the museum's line drawing, in white), `public/images/social.webp`, `public/favicon.ico`, `public/apple-touch-icon.png`.
-- Most photos of school activities show children, so those activities are links without a picture. Some posts name pupils: read the text before reusing it.
+- Activities with photos of children are links without a picture. Read a post before reusing its text: no pupils' names.
 
 ## Fixes after the independent check, 22 December 2026
 
-- Titles copied from the official site on `/presa` and `/activitate/2015-2020` had ş and ţ with a cedilla. They now have ș and ț; addresses are unchanged.
+- Titles on `/presa` and `/activitate/2015-2020` are written with ș and ț (comma below); addresses are unchanged.
 - "Peste 58.000 de piese" links to the museum's article of 15 December 2026.
-- Teodor Cincu's death (4 or 5 June 1941) and the founding decision (3 or 4 August 1934): the page now names the source used and the one that differs.
