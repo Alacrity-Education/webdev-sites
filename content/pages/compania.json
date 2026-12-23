@@ -1,0 +1,66 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "compania",
+  "title": "Compania",
+  "meta": {
+    "description": "Betmobil, companie privată românească înființată în 2007, oferă servicii de pompare a betonului în București și județul Ilfov."
+  },
+  "hero": {
+    "title": "Compania",
+    "lead": "Betmobil este o companie privată, românească, din domeniul construcțiilor. Oferă servicii de pompare a betonului, chiar și în zone greu accesibile.",
+    "image": {
+      "$ref": "media/6"
+    },
+    "focus": "30% 40%"
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Pe scurt",
+      "items": [
+        {
+          "label": "Înființare",
+          "value": "2007, pentru pomparea betonului în București și județul Ilfov"
+        },
+        {
+          "label": "Parc de utilaje",
+          "value": "5 pompe staționare de beton și 5 autoutilitare\nSunați pentru disponibilitate"
+        },
+        {
+          "label": "Echipamente",
+          "value": "Pompe Putzmeister"
+        },
+        {
+          "label": "Echipă",
+          "value": "Specialiști alocați fiecărui proiect\nEchipe de lucru din câte 2 persoane: pompagiu și manipulant coloană"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "title": "De ce suntem aleși",
+      "image": {
+        "$ref": "media/5"
+      },
+      "focus": "60% 50%",
+      "list": [
+        "Oferim servicii și soluții personalizate",
+        "Suntem flexibili și avem în echipă profesioniști în domeniu",
+        "Răspundem nevoilor clienților prin servicii de calitate în domeniul betoanelor",
+        "Suntem recunoscuți pentru experiența și seriozitatea cu care abordăm fiecare proiect"
+      ],
+      "actions": [
+        {
+          "label": "Vedeți serviciile",
+          "href": "/servicii"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    }
+  ]
+}

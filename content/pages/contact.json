@@ -1,107 +1,57 @@
 {
-  "id": 21,
+  "id": 9,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Betmobil: tel. 0722 60 42 84, tel./fax 021 335 79 47, office@betmobil.ro, Cuțitul de Argint 64, sector 4, București."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați pentru preț, disponibilitate și programarea lucrării.",
+    "actions": [
+      {
+        "label": "Sunați: 0722 60 42 84",
+        "href": "tel:+40722604284"
+      },
+      {
+        "label": "Formular pentru ofertă de preț",
+        "href": "https://www.betmobil.ro/oferta-financiara-cerere.html"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0722 60 42 84](tel:+40722604284)"
+        },
+        {
+          "label": "Telefon/fax",
+          "value": "[021 335 79 47](tel:+40213357947)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@betmobil.ro](mailto:office@betmobil.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "Cuțitul de Argint 64, sector 4, București\n[Vedeți adresa pe hartă](https://www.openstreetmap.org/?mlat=44.40949&mlon=26.09547#map=18/44.40949/26.09547)"
+        },
+        {
+          "label": "Zona de lucru",
+          "value": "București și județul Ilfov, pentru închirierea pompelor și a vibratoarelor de beton"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "program și date de identificare",
+      "text": "Programul de lucru, codul poștal, codul fiscal și numărul de la Registrul Comerțului. Sunați înainte de a veni la sediu."
+    }
+  ]
 }
