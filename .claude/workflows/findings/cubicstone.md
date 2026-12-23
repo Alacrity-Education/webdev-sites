@@ -17,12 +17,12 @@ The menu is flat, so this one is too. Same order and labels in both languages.
 | HU / RO | same page in the other language |
 | EU project press release (image on the home page) | one line with a link in the footer |
 
-## Placeholders, on the contact page
+## Questions for the firm (contact page)
 
-- Opening hours.
-- Delivery terms. The prices include loading only.
-- Whether the company also lays the stone.
-- The unit of the prices (also on the price pages).
+- Opening hours?
+- Delivery terms? The prices include loading only.
+- Does the company also lay the stone?
+- What is the unit of the prices (also on the price pages)?
 
 ## Choices
 
