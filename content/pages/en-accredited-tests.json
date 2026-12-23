@@ -1,0 +1,179 @@
+{
+  "id": 6,
+  "lang": "en",
+  "key": "tests",
+  "slug": "accredited-tests",
+  "title": "Accredited tests",
+  "_status": "published",
+  "hero": {
+    "title": "Accredited tests",
+    "lead": "The list in Annex no. 1 to accreditation certificate no. LI 305, issued on 4 June 2026."
+  },
+  "layout": [
+    {
+      "blockType": "tests",
+      "title": "A. Tests carried out in the laboratory",
+      "groups": [
+        {
+          "title": "Physical tests",
+          "tests": [
+            {
+              "nr": 1,
+              "id": "density",
+              "name": "Determination of density",
+              "methods": [
+                "a) Pycnometer method",
+                "b) Immersed body method"
+              ],
+              "materials": [
+                "Paints and varnishes (method a)",
+                "Vulcanized or thermoplastic rubber (method b)"
+              ],
+              "references": [
+                "SR EN ISO 1183-1:2020, method A 2019",
+                "SR EN ISO 2811-1:2023",
+                "ISO 2781:2024",
+                "PL-L 06"
+              ]
+            },
+            {
+              "nr": 2,
+              "id": "thickness",
+              "name": "Determination of thickness",
+              "materials": [
+                "Plastics. Film and sheeting",
+                "Non-magnetic coatings",
+                "Paints and varnishes"
+              ],
+              "references": [
+                "SR ISO 4593:1998",
+                "SR EN ISO 2178:2016",
+                "SR EN ISO 2808:2020, Methods 2; 4B; 7C; 13A",
+                "PL-L 27"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Physico-mechanical methods",
+          "tests": [
+            {
+              "nr": 3,
+              "id": "hardness",
+              "name": "Determination of hardness (Shore A, D)",
+              "materials": [
+                "Plastics and ebonite",
+                "Vulcanized or thermoplastic rubber"
+              ],
+              "references": [
+                "SR EN ISO 868:2003",
+                "SR ISO 48-4:2022",
+                "PL-L 28"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Burning tests",
+          "tests": [
+            {
+              "nr": 4,
+              "id": "fire-retardancy",
+              "name": "Determination of fire-retardant effectiveness",
+              "materials": [
+                "Fire-retardant products applied to wood, plywood, particle boards, wood fibre boards"
+              ],
+              "references": [
+                "SR 652:2009",
+                "PL-L 42"
+              ]
+            },
+            {
+              "nr": 5,
+              "id": "flame-spread",
+              "name": "Burning behaviour. Determination of flame spread properties of vertically oriented specimens",
+              "materials": [
+                "Textile materials"
+              ],
+              "references": [
+                "SR EN ISO 6941:2004",
+                "PL-L 51"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "tests",
+      "id": "on-site",
+      "title": "B. Tests carried out on site",
+      "groups": [
+        {
+          "title": "Physical tests",
+          "tests": [
+            {
+              "nr": 6,
+              "id": "thickness-on-site",
+              "name": "Determination of thickness",
+              "materials": [
+                "Plastics. Film and sheeting",
+                "Non-magnetic coatings",
+                "Paints and varnishes"
+              ],
+              "references": [
+                "SR ISO 4593:1998",
+                "SR EN ISO 2178:2016",
+                "SR EN ISO 2808:2020, Methods 2; 4B; 7C; 13A",
+                "PL-L 27"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Physico-mechanical methods",
+          "tests": [
+            {
+              "nr": 7,
+              "id": "hardness-on-site",
+              "name": "Determination of hardness (Shore A, D)",
+              "materials": [
+                "Plastics and ebonite",
+                "Vulcanized or thermoplastic rubber"
+              ],
+              "references": [
+                "SR EN ISO 868:2003",
+                "SR ISO 48-4:2022",
+                "PL-L 28"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Order a test",
+      "tone": "pale",
+      "photo": {
+        "$ref": "media/2"
+      },
+      "text": [
+        "Tell us what material or product you have, which test you need and whether it is done in the laboratory or on site. For details call the laboratory: [0748 296 542](tel:0748296542)."
+      ],
+      "actions": [
+        {
+          "label": "Ask for an offer by e-mail",
+          "href": "mailto:office@omnitestlaborator.ro?subject=Request%20for%20a%20testing%20offer&body=Company%3A%0D%0AMaterial%20or%20product%3A%0D%0ATest%3A%0D%0AIn%20the%20laboratory%20or%20on%20site%3A%0D%0AContact%20person%20and%20phone%3A"
+        },
+        {
+          "label": "See the original annex",
+          "href": "/en/certificates#annex"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "The five tests accredited by RENAR in the laboratory and the two on site, with the materials and standards of each, from the annex of 4 June 2026."
+  }
+}

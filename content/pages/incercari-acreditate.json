@@ -1,0 +1,179 @@
+{
+  "id": 2,
+  "lang": "ro",
+  "key": "tests",
+  "slug": "incercari-acreditate",
+  "title": "Încercări acreditate",
+  "_status": "published",
+  "hero": {
+    "title": "Încercări acreditate",
+    "lead": "Lista din Anexa nr. 1 la certificatul de acreditare nr. LI 305, emisă la 4 iunie 2026."
+  },
+  "layout": [
+    {
+      "blockType": "tests",
+      "title": "A. Încercări efectuate în laborator",
+      "groups": [
+        {
+          "title": "Încercări fizice",
+          "tests": [
+            {
+              "nr": 1,
+              "id": "densitate",
+              "name": "Determinarea densității",
+              "methods": [
+                "a) Metoda cu picnometru",
+                "b) Metoda cu corp scufundat"
+              ],
+              "materials": [
+                "Vopsele și lacuri (metoda a)",
+                "Cauciuc vulcanizat sau termoplastic (metoda b)"
+              ],
+              "references": [
+                "SR EN ISO 1183-1:2020, metoda A 2019",
+                "SR EN ISO 2811-1:2023",
+                "ISO 2781:2024",
+                "PL-L 06"
+              ]
+            },
+            {
+              "nr": 2,
+              "id": "grosime",
+              "name": "Determinarea grosimii",
+              "materials": [
+                "Materiale plastice. Film și folie",
+                "Acoperiri nemagnetice",
+                "Vopsele și lacuri"
+              ],
+              "references": [
+                "SR ISO 4593:1998",
+                "SR EN ISO 2178:2016",
+                "SR EN ISO 2808:2020, Metodele 2; 4B; 7C; 13A",
+                "PL-L 27"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Metode fizico-mecanice",
+          "tests": [
+            {
+              "nr": 3,
+              "id": "duritate",
+              "name": "Determinarea durității (duritate Shore A, D)",
+              "materials": [
+                "Materiale plastice și ebonită",
+                "Cauciuc vulcanizat sau termoplastic"
+              ],
+              "references": [
+                "SR EN ISO 868:2003",
+                "SR ISO 48-4:2022",
+                "PL-L 28"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Încercări de ardere",
+          "tests": [
+            {
+              "nr": 4,
+              "id": "ignifugare",
+              "name": "Determinarea eficacității ignifugării",
+              "materials": [
+                "Produse ignifuge aplicate pe lemn, placaj, plăci de așchii de lemn, plăci de fibre de lemn"
+              ],
+              "references": [
+                "SR 652:2009",
+                "PL-L 42"
+              ]
+            },
+            {
+              "nr": 5,
+              "id": "propagarea-flacarii",
+              "name": "Comportarea la foc. Determinarea proprietăților de propagare a flăcării pe epruvete orientate vertical",
+              "materials": [
+                "Materiale textile"
+              ],
+              "references": [
+                "SR EN ISO 6941:2004",
+                "PL-L 51"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "tests",
+      "id": "in-situ",
+      "title": "B. Încercări efectuate in situ",
+      "groups": [
+        {
+          "title": "Încercări fizice",
+          "tests": [
+            {
+              "nr": 6,
+              "id": "grosime-in-situ",
+              "name": "Determinarea grosimii",
+              "materials": [
+                "Materiale plastice. Film și folie",
+                "Acoperiri nemagnetice",
+                "Vopsele și lacuri"
+              ],
+              "references": [
+                "SR ISO 4593:1998",
+                "SR EN ISO 2178:2016",
+                "SR EN ISO 2808:2020, Metodele 2; 4B; 7C; 13A",
+                "PL-L 27"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Metode fizico-mecanice",
+          "tests": [
+            {
+              "nr": 7,
+              "id": "duritate-in-situ",
+              "name": "Determinarea durității (duritate Shore A, D)",
+              "materials": [
+                "Materiale plastice și ebonită",
+                "Cauciuc vulcanizat sau termoplastic"
+              ],
+              "references": [
+                "SR EN ISO 868:2003",
+                "SR ISO 48-4:2022",
+                "PL-L 28"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "text",
+      "title": "Comandați o încercare",
+      "tone": "pale",
+      "photo": {
+        "$ref": "media/2"
+      },
+      "text": [
+        "Scrieți-ne ce material sau produs aveți, ce încercare vă trebuie și dacă se face în laborator sau in situ. Pentru detalii sunați la laborator: [0748 296 542](tel:0748296542)."
+      ],
+      "actions": [
+        {
+          "label": "Cereți o ofertă prin e-mail",
+          "href": "mailto:office@omnitestlaborator.ro?subject=Cerere%20de%20ofert%C4%83%20pentru%20%C3%AEncerc%C4%83ri&body=Firma%3A%0D%0AMaterialul%20sau%20produsul%3A%0D%0A%C3%8Encercarea%3A%0D%0A%C3%8En%20laborator%20sau%20in%20situ%3A%0D%0APersoana%20de%20contact%20%C8%99i%20telefonul%3A"
+        },
+        {
+          "label": "Vedeți anexa originală",
+          "href": "/certificari#anexa"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "description": "Cele cinci încercări acreditate RENAR în laborator și cele două in situ, cu materialele și standardele fiecăreia, după anexa din 4 iunie 2026."
+  }
+}
