@@ -1,0 +1,88 @@
+{
+  "id": 3,
+  "slug": "charter-flights",
+  "title": "Charter Flights",
+  "_status": "published",
+  "meta": {
+    "description": "Charter a business jet, an airliner, a helicopter or an ambulance flight, in Europe and worldwide. 24-hour phone: +40 745 065 569."
+  },
+  "hero": {
+    "title": "Charter Flights",
+    "lead": "An airliner, a light, mid-size or heavy jet, a helicopter or an ambulance flight: tell us where you are going and we find the aircraft.",
+    "photo": {
+      "$ref": "media/5"
+    },
+    "actions": [
+      {
+        "label": "Call +40 745 065 569",
+        "href": "tel:+40745065569"
+      },
+      {
+        "label": "E-mail a charter request",
+        "href": "mailto:office@generalaviation.ro?subject=Charter%20request&body=Hello%2C%0D%0A%0D%0AFrom%3A%20%0D%0ATo%3A%20%0D%0ADate%20and%20time%3A%20%0D%0AReturn%20date%3A%20%0D%0APassengers%3A%20%0D%0A%0D%0AName%2C%20company%20and%20phone%3A%20"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "title": "What you can charter",
+      "intro": [
+        "Our long-term partnerships with executive and commercial airlines give you a wide choice of aircraft, to fly in Europe and worldwide."
+      ],
+      "items": [
+        {
+          "title": "Business jets",
+          "text": "VIP jets, available 24/7.",
+          "list": [
+            "Light jets",
+            "Mid-size jets",
+            "Heavy jets"
+          ]
+        },
+        {
+          "title": "Commercial aircraft",
+          "list": [
+            "Airbus A320 family",
+            "Boeing 737 family",
+            "Fokker 100",
+            "BAe 146",
+            "Saab 2000",
+            "ATR 42/72"
+          ]
+        },
+        {
+          "title": "Special flights",
+          "list": [
+            "Helicopters",
+            "Ambulance flights"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "How we work for you",
+      "tone": "pale",
+      "text": [
+        "We use our contacts to find you the best options on the market, with great attention to detail and at the right price.",
+        "Our aim is to give you freedom and flexibility, security and safety, first-class comfort and good value for your money."
+      ]
+    },
+    {
+      "blockType": "enquiry",
+      "title": "Ask for a charter offer",
+      "text": [
+        "Send us the route, the dates and the number of passengers. For an urgent flight, please call."
+      ],
+      "subject": "Charter request",
+      "fields": [
+        "From",
+        "To",
+        "Date and time",
+        "Return date",
+        "Passengers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": 2,
+  "slug": "flight-support",
+  "title": "Flight Support",
+  "_status": "published",
+  "meta": {
+    "description": "Flight planning, NOTAM, weather, slots and permits, fuel at five Romanian airports, aircraft maintenance and ground services at all Romanian airports."
+  },
+  "hero": {
+    "title": "Flight Support",
+    "lead": "Planning, permits, fuel, maintenance and ground services for your flight.",
+    "photo": {
+      "$ref": "media/4"
+    },
+    "actions": [
+      {
+        "label": "Call +40 745 065 569",
+        "href": "tel:+40745065569"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "prose",
+      "id": "dispatch",
+      "title": "Flight dispatch",
+      "wide": true,
+      "text": [
+        "Our operational control centre (OCC) works 24/7. Its flight dispatchers are fully qualified, hold ICAO licences and have worldwide flight planning experience."
+      ],
+      "list": [
+        "Computer-optimised flight planning",
+        "Worldwide weather data",
+        "Complete NOTAM information",
+        "ATC filing coordination",
+        "Flight watch and flight following",
+        "Significant weather and de-icing alerts",
+        "Route analysis, test plans and trip planning",
+        "Overflight and landing authorisations, where required"
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "slots",
+      "title": "Slots and PPR",
+      "text": [
+        "Through our worldwide contacts we obtain suitable airport slots and prior permissions (PPR) for the times you request."
+      ]
+    },
+    {
+      "blockType": "airports",
+      "id": "fuel",
+      "title": "Fuel",
+      "tone": "pale",
+      "intro": [
+        "We have fuel arrangements at these airports in Romania. Please confirm by phone when you plan the flight."
+      ]
+    },
+    {
+      "blockType": "columns",
+      "items": [
+        {
+          "title": "Maintenance services",
+          "id": "maintenance",
+          "text": "From AOG assistance to line maintenance and major inspections, with on-time return to service and detailed control of the maintenance budget. Aircraft types:",
+          "list": [
+            "Cessna",
+            "Bombardier Challenger",
+            "Boeing 737 and 737 NG",
+            "Airbus A320 series"
+          ]
+        },
+        {
+          "title": "Ground support",
+          "id": "ground-support",
+          "text": "Provided through our network and partners at all Romanian airports, at negotiated prices:",
+          "list": [
+            "Ground handling",
+            "Catering",
+            "Ground transport for crew and passengers",
+            "Accommodation, on request"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "credit",
+      "title": "Credit facilities",
+      "text": [
+        "Credit is available for all services. A disbursement rate of 9% of the amount due is charged; please confirm the current rate by phone."
+      ]
+    },
+    {
+      "blockType": "enquiry",
+      "title": "Request flight support",
+      "text": [
+        "Call at any hour, or send us the aircraft, the route and the services you need."
+      ],
+      "subject": "Flight support request",
+      "fields": [
+        "Aircraft type and registration",
+        "Route",
+        "Date and time (UTC)",
+        "Services needed"
+      ]
+    }
+  ]
+}

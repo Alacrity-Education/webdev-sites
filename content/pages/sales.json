@@ -1,0 +1,77 @@
+{
+  "id": 5,
+  "slug": "sales",
+  "title": "Aircraft Sales",
+  "_status": "published",
+  "meta": {
+    "title": "Aircraft sales and purchases",
+    "description": "Help with selling or buying airliners, business jets, propeller aircraft and helicopters."
+  },
+  "hero": {
+    "title": "Aircraft Sales",
+    "lead": "We help you sell or buy an aircraft, from ultra-light jets to long-range heavy jets.",
+    "photo": {
+      "$ref": "media/3"
+    },
+    "actions": [
+      {
+        "label": "Call +40 745 065 569",
+        "href": "tel:+40745065569"
+      },
+      {
+        "label": "E-mail us about an aircraft",
+        "href": "mailto:office@generalaviation.ro?subject=Aircraft%20sale%20or%20purchase&body=Hello%2C%0D%0A%0D%0ABuying%20or%20selling%3A%20%0D%0AAircraft%20type%3A%20%0D%0AYear%20and%20hours%3A%20%0D%0A%0D%0AName%2C%20company%20and%20phone%3A%20"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "items": [
+        {
+          "title": "Selling your aircraft",
+          "text": "Our commercial team guides you and finds potential buyers, so you can sell at the right price in the market."
+        },
+        {
+          "title": "Buying an aircraft",
+          "text": "We search through our global network, then help with inspections, finance and registration. See [aircraft acquisition](/consultancy#acquisition)."
+        },
+        {
+          "title": "Aircraft we deal in",
+          "list": [
+            "Airliners",
+            "Business jets",
+            "Propeller aircraft",
+            "Helicopters"
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Aircraft offered in August 2012",
+      "tone": "pale",
+      "text": [
+        "These descriptions are from 2012. Please call us to ask which aircraft are for sale now."
+      ],
+      "list": [
+        "[Cessna Citation C560 XL (PDF)](https://www.generalaviation.ro/aicrafts/C560%20XLaircraft%20description%20form_Aug%202012_.pdf)",
+        "[Bombardier CL-604 (PDF)](https://www.generalaviation.ro/aicrafts/CL604%20aircraft%20description%20form_Aug%202012_.pdf)",
+        "[Cessna Citation XLS (PDF)](https://www.generalaviation.ro/aicrafts/XLS%20aircraft%20description%20form_Aug2012_.pdf)"
+      ]
+    },
+    {
+      "blockType": "enquiry",
+      "title": "Selling or looking for an aircraft?",
+      "text": [
+        "Send us the type, the year and the hours, or tell us what you are looking for."
+      ],
+      "subject": "Aircraft sale or purchase",
+      "fields": [
+        "Buying or selling",
+        "Aircraft type",
+        "Year and hours"
+      ]
+    }
+  ]
+}
