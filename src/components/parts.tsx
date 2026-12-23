@@ -85,7 +85,7 @@ export const Todo = ({ lang, children }: PageProps & { children: ReactNode }) =>
   </p>
 )
 
-/** Where the facts come from. Nothing on the firm's pages is dated. */
+/** The request to call before ordering. */
 export const Source = ({ lang }: PageProps) => (
   <p className="source">
     {lang === 'ro' ? (
@@ -130,7 +130,7 @@ export const ContactBand = ({ lang }: PageProps) => {
           </div>
           <div>
             <dt>
-              {sales.role[lang]}: {sales.name}
+              {sales.role[lang]}
             </dt>
             <dd>
               <a className="nw" href={`tel:${sales.tel}`}>

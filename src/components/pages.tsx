@@ -113,15 +113,11 @@ const Facts = ({ lang }: PageProps) => (
           ['1993', 'înființarea societății, cu capital privat'],
           ['iulie 1994', 'începutul producției, cu umplere manuală'],
           ['peste 1200 t/an', 'producția atinsă în 2007'],
-          ['cca. 6000 kg/zi', 'capacitatea de producție'],
-          ['65', 'numărul mediu de salariați'],
         ]
       : [
           ['1993', 'the private company is founded'],
           ['July 1994', 'production begins, with filling by hand'],
           ['over 1200 t/year', 'production reached in 2007'],
-          ['about 6000 kg/day', 'stated production capacity'],
-          ['65', 'stated average number of employees'],
         ]
     ).map(([a, b]) => (
       <div key={a}>
@@ -191,9 +187,6 @@ const About = ({ lang }: PageProps) => {
             <h2>{ro ? 'Calitate' : 'Quality'}</h2>
             <p>{ro ? 'Sisteme de calitate implementate în fabrică. Pentru certificatele în vigoare, sunați-ne.' : 'Quality systems implemented in the factory. Please ask us for the certificates in force.'}</p>
             <ul className="list">
-              <li>
-                <strong>ISO 9001:2000</strong>, {ro ? 'acordat de' : 'awarded by'} DEKRA Certification GmbH, Stuttgart
-              </li>
               <li>
                 <strong>HACCP</strong>, {ro ? 'acordat de' : 'awarded by'} DEKRA-ITS Certification Services Kft.,{' '}
                 {ro ? 'Budapesta' : 'Budapest'}
@@ -367,7 +360,6 @@ const Horeca = ({ lang }: PageProps) => {
               <img alt={ro ? `Cupa ${c.name}` : `${c.name} sundae`} height="242" loading="lazy" src={`/images/horeca/${c.img}.webp`} width="246" />
               <h3>{c.name}</h3>
               <p>{c[lang]}</p>
-              {c.check && <p className="todo">{c.check[lang]}</p>}
             </li>
           ))}
         </ul>
@@ -412,7 +404,7 @@ const Horeca = ({ lang }: PageProps) => {
           <Todo lang={lang}>
             {ro ? 'condițiile în care firma oferă lăzi și vitrine, zona de livrare și comanda minimă.' : 'the terms on which the company provides freezers and displays, the delivery area and the minimum order.'}
           </Todo>
-          <p>{ro ? 'Întrebați la vânzări:' : 'Ask the sales contact:'} {site.people[0].name}, <a className="nw" href={`tel:${site.people[0].tel}`}>{site.people[0].text}</a>.</p>
+          <p>{ro ? 'Întrebați la vânzări:' : 'Ask sales:'} <a className="nw" href={`tel:${site.people[0].tel}`}>{site.people[0].text}</a>.</p>
           <Source lang={lang} />
         </div>
       </section>
@@ -471,7 +463,6 @@ const Contact = ({ lang }: PageProps) => {
             {site.people.map((p) => (
               <li key={p.tel}>
                 <span>{p.role[lang]}</span>
-                <strong>{p.name}</strong>
                 <a className="nw" href={`tel:${p.tel}`}>
                   {p.text}
                 </a>
@@ -538,8 +529,8 @@ export const PAGES: Record<string, { Body: ComponentType<PageProps>; meta: Meta 
   contact: {
     Body: Contact,
     meta: {
-      ro: { title: 'Contact', description: 'Telefon, e-mail, adresă și persoane de contact la fabrica de înghețată ATI-CREAM din Târnovița, comuna Brădești, Harghita.' },
-      en: { title: 'Contact', description: 'Phone, e-mail, address and contact persons at the ATI-CREAM ice cream factory in Târnovița, Brădești, Harghita county.' },
+      ro: { title: 'Contact', description: 'Telefon, e-mail, adresă și numere directe la fabrica de înghețată ATI-CREAM din Târnovița, comuna Brădești, Harghita.' },
+      en: { title: 'Contact', description: 'Phone, e-mail, address and direct numbers at the ATI-CREAM ice cream factory in Târnovița, Brădești, Harghita county.' },
     },
   },
 }

@@ -17,7 +17,7 @@ export type Product = {
   maker?: string
 }
 export type Category = { key: string; name: Text; title: Text; lead: Text; alt: Text; w: number; h: number; items: Product[] }
-export type Cup = Text & { name: string; img: string; check?: Text }
+export type Cup = Text & { name: string; img: string }
 
 export { site }
 export const CUPS = cups as Cup[]
