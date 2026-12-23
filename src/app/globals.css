@@ -1,0 +1,173 @@
+:root {
+  --amber: #d8942c; /* "CARGO" in the logo: flat areas, never text on white */
+  --graphite: #222629; /* the ground the logo stands on */
+  --soft: #555b60;
+  --line: #d9dbdc;
+  --tint: #f5f4f1;
+  --link: #81500a; /* the amber, dark enough for text on white */
+  --bar: 80px;
+  /* vehicles */
+  --v-body: var(--graphite);
+  --v-box: #fff;
+  --v-glass: var(--amber);
+  --v-ground: var(--amber);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: calc(var(--bar) + 1rem); -webkit-text-size-adjust: 100%; }
+body { margin: 0; font: 500 1.125rem/1.6 var(--font-sans), system-ui, sans-serif; color: var(--graphite); background: #fff; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+ul { padding: 0; list-style: none; }
+img, svg { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 1.5rem + 3.2vw, 4.25rem); font-weight: 800; letter-spacing: -0.025em; }
+h2 { font-size: clamp(1.65rem, 1.4rem + 1vw, 2.35rem); font-weight: 800; letter-spacing: -0.015em; }
+h3 { font-size: 1.375rem; font-weight: 700; }
+:where(a:not(.sm a)) { color: var(--link); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+:where(a:not(.sm a)):hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--graphite); outline-offset: 2px; border-radius: 3px; }
+main:focus { outline: none; }
+.wrap { width: min(100% - 2.5rem, 1200px); margin-inline: auto; }
+.section { padding-block: clamp(2.75rem, 6vw, 5rem); }
+.tint { background: var(--tint); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: -999px; z-index: 99; background: #fff; padding: 0.75rem 1rem; }
+.skip:focus { left: 1rem; top: 1rem; }
+.tel, .nw { white-space: nowrap; }
+.mail { overflow-wrap: anywhere; }
+.lead { font-size: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem); line-height: 1.45; max-width: 40rem; text-wrap: pretty; }
+.go { font-weight: 700; }
+.buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0.5rem 1.5rem; background: var(--graphite); color: #fff; border: 2px solid var(--graphite); border-radius: 4px; font-weight: 700; text-decoration: none; }
+.btn:hover { text-decoration: underline; }
+.btn-line { background: transparent; color: var(--graphite); }
+.gap { border: 2px dashed #85898c; padding: 0.9rem 1.1rem; border-radius: 4px; max-width: 44rem; }
+.prose { max-width: 42rem; }
+.prose > * + * { margin-top: 0.9rem; }
+.prose > * + h3 { margin-top: 1.5rem; }
+.facts { border-top: 1px solid var(--line); }
+.facts > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 0.1rem 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
+.facts dt { color: var(--soft); }
+.facts dd { font-weight: 700; }
+
+/* header: the logo is drawn for a dark ground, so the bar is graphite */
+.site-header { position: sticky; top: 0; z-index: 50; background: var(--graphite); color: #fff; }
+.site-header :focus-visible, .site-footer :focus-visible { outline-color: var(--amber); }
+.header-row { display: flex; align-items: center; gap: 1.5rem; min-height: var(--bar); }
+.brand { flex: none; margin-right: auto; }
+.brand img { width: 226px; }
+.sm { --sm-ink: #fff; --sm-brand: var(--amber); --sm-bg: var(--graphite); --sm-tint: #33383c; --sm-line: #43494e; --sm-radius: 4px; }
+@media (min-width: 900px) { .sm-plain > a { border-top: 3px solid transparent; } }
+.sm-burger { min-width: 6.2rem; justify-content: flex-end; }
+.call { flex: none; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 46px; padding: 0 1.1rem; background: var(--amber); color: var(--graphite); border-radius: 4px; font-weight: 700; text-decoration: none; white-space: nowrap; }
+.call:hover { text-decoration: underline; }
+
+/* vehicles */
+.vehicle { width: 100%; overflow: hidden; }
+.v-body, .v-tyre { fill: var(--v-body); }
+.v-box { fill: var(--v-box); }
+.v-glass, .v-lamp { fill: var(--v-glass); }
+.v-gap { fill: var(--v-ground); }
+.v-hub { fill: var(--v-ground); }
+.v-inside { fill: var(--graphite); }
+.v-load { fill: var(--amber); }
+.v-wood { fill: #fff; }
+.v-line { fill: none; stroke: var(--graphite); stroke-width: 1.5; opacity: 0.45; }
+.v-seam { fill: none; stroke: var(--v-ground); stroke-width: 1.5; }
+.v-sign { fill: var(--amber); stroke: var(--graphite); stroke-width: 4; }
+.v-flake { fill: none; stroke: var(--graphite); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+
+/* first screen: a convoy at one scale; each vehicle is the way to its service */
+.hero { background: var(--amber); }
+.hero-text { padding-block: clamp(2.5rem, 5.2vw, 5rem) clamp(2.5rem, 5vw, 4.75rem); }
+.hero h1 { max-width: 52rem; }
+.hero .lead { margin-top: 1.1rem; }
+.hero .buttons { margin-top: 1.75rem; }
+.convoy a { color: inherit; text-decoration: none; }
+.plate strong { display: block; font-size: 1.5rem; font-weight: 800; line-height: 1.2; text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.plate > span { display: block; line-height: 1.35; margin-top: 0.3rem; }
+.convoy a:hover strong { color: var(--amber); }
+
+.versus { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem 5rem; margin-top: 2rem; }
+.versus > div { display: grid; grid-template-rows: subgrid; grid-row: span 4; gap: 0.75rem; }
+.special { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 3rem; margin-top: 1.75rem; }
+.special p { margin-top: 0.5rem; }
+.special a { color: inherit; text-decoration-color: var(--amber); text-decoration-thickness: 2px; }
+
+.ask { background: var(--amber); }
+.ask-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0.5rem 3rem; padding-block: clamp(2.25rem, 4.5vw, 3.75rem); }
+.ask .buttons { grid-area: 1 / 2 / span 2; }
+
+/* inner pages */
+.page-head { background: var(--amber); }
+.page-head .wrap { padding-block: clamp(2rem, 4.5vw, 3.75rem); }
+.page-head h1 { font-size: clamp(2.2rem, 1.6rem + 2.4vw, 3.5rem); }
+.page-head .lead { margin-top: 0.6rem; }
+.services { padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+.service { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.75rem 4.5rem; align-items: start; }
+.service + .service, .service + .gap { margin-top: clamp(3rem, 6vw, 5rem); }
+.scene { --v-box: var(--amber); --v-glass: #fff; --v-ground: #fff; border-bottom: 4px solid var(--graphite); }
+.scene .v-load { fill: #fff; }
+.scene .v-wood { fill: var(--amber); }
+.scene .v-sign { fill: #fff; }
+/* the same scale as each other: 668 units fill the column */
+.scene .vehicle-expres { width: 38.3%; }
+.scene .vehicle-adr { width: 46.1%; }
+.contact .gap { margin-top: 2.25rem; }
+.contact .facts { max-width: 52rem; }
+.contact .facts > div { grid-template-columns: 14rem minmax(0, 1fr); }
+.contact .big { align-items: baseline; }
+.contact .big dd { font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.25rem); font-weight: 800; line-height: 1.25; }
+
+/* footer */
+.site-footer { background: var(--graphite); color: #fff; padding-block: 3rem 1.5rem; }
+.site-footer a { color: #fff; }
+.footer-logo { width: 210px; }
+.footer-top { display: grid; grid-template-columns: 1.5fr 1.2fr 0.7fr; gap: 2rem 3rem; }
+.footer-top address { font-style: normal; margin-top: 1.1rem; }
+.footer-top dl div { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1rem; padding: 0.15rem 0; }
+.footer-top dt { color: #c3c7ca; }
+.footer-top li a { display: inline-block; padding-block: 0.15rem; }
+.disclaimer { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid #4b5156; font-size: 1rem; }
+
+@media (min-width: 900px) {
+  /* columns in the vehicles' own lengths, so all four keep one scale */
+  .convoy { display: grid; grid-template-columns: 256fr 668fr 308fr 668fr; column-gap: clamp(1.25rem, 2.6vw, 2.75rem); padding-inline: max(1.25rem, calc((100% - 1200px) / 2)) max(1.25rem, calc((100% - 1200px) / 2 - 12rem)); background: linear-gradient(var(--graphite) 0 0) 0 100% / 100% 7.75rem no-repeat; }
+  .convoy a { display: grid; grid-template-rows: auto 7.75rem; align-content: end; height: 100%; }
+  .plate { padding-top: 1.4rem; color: #fff; }
+  .convoy :focus-visible { outline-color: #fff; outline-offset: 4px; }
+}
+@media (min-width: 900px) and (max-width: 1150px) { .plate > span { font-size: 1rem; } }
+@media (max-width: 899.98px) {
+  .header-row { gap: 1rem; }
+  .sm { order: 3; }
+  .convoy { --v-body: #fff; --v-box: var(--amber); --v-glass: var(--graphite); --v-ground: var(--graphite); background: var(--graphite); color: #fff; padding: 0.5rem max(1.25rem, calc((100% - 1200px) / 2)); }
+  .convoy .v-load { fill: #fff; }
+  .convoy .v-wood { fill: var(--amber); }
+  .convoy .v-sign { fill: #fff; }
+  .convoy li + li { border-top: 1px solid #4b5156; }
+  .convoy a { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem; align-items: center; min-height: 6.5rem; padding-block: 1rem; }
+  .convoy .plate { order: -1; }
+  .convoy .vehicle-expres { width: 38.3%; }
+  .convoy .vehicle-adr { width: 46.1%; }
+  .convoy :focus-visible { outline-color: var(--amber); }
+  .service, .ask-row { grid-template-columns: minmax(0, 1fr); }
+  .scene { max-width: 30rem; }
+  .ask .buttons { grid-area: auto; margin-top: 1rem; }
+  .versus { gap: 2.5rem 2.5rem; }
+  .special { grid-template-columns: minmax(0, 1fr); }
+  .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .versus, .footer-top { grid-template-columns: minmax(0, 1fr); }
+  .versus > div { grid-template-rows: none; grid-row: auto; }
+}
+@media (max-width: 560px) {
+  :root { --bar: 68px; }
+  .brand img { width: 158px; }
+  .call { width: 44px; min-height: 44px; padding: 0; }
+  .call span { display: none; }
+  .facts > div, .contact .facts > div { grid-template-columns: minmax(0, 1fr); }
+  .buttons .btn { flex: 1 1 auto; }
+}
+@media (max-width: 350px) { .header-row { gap: 0.5rem; } .brand img { width: 128px; } }
+@media print { .site-header, .ask { display: none; } }
