@@ -27,12 +27,15 @@ Sursa: https://pacificstore.ro/ (paginile interioare actualizate la 19 iunie 201
 - Promo → `/promo`
 - Contact → `/contact`
 
+Celelalte patru adrese web pe care le menționează firma (piscine-familiale.ro, baie-bucatarie.ro, cazi-baie.ro, hidromasaj-cazi.ro) nu sunt legate: nu s-au putut deschide la 23 decembrie 2026.
+
 ## Surse care nu se potrivesc între ele
 
 - Adrese: pagina de contact are București (Bd. Timișoara 104 A), Bacău, Iași, Cluj, Timișoara. „Despre noi” are București (Hrisovului 2A), Bacău, Iași (alt telefon), Piatra Neamț. Folosită: pagina de contact; diferențele sunt la `/contact#de-confirmat`.
 - Cada SYM: 3.700 euro pe Promo (iunie), 3.400 euro pe prima pagină (aprilie). Ambele sunt pe `/promo`.
 - Sisteme de hidromasaj: 9 sau 10. Folosit: 10, câte sunt descrise.
 - Minipiscina Rodos: „185.00 lei” în listă, 18.500 RON în fișă. Santorini încastrabilă: două dimensiuni în aceeași fișă.
+- Căzile din acril cu preț au hidromasajul în dotarea din fișă; cele fără preț sunt simple. Scris la `/produse/cazi-acril`, ca prețurile să nu fie citite ca preț de cadă simplă.
 - Carlita, 1.850 lei: arătat ca publicat, cu cererea de a fi confirmat.
 - Căzile Acrylic Stone din prima listă au „cm” lângă valori în milimetri.
 
@@ -42,6 +45,8 @@ Denumirea completă, codul fiscal, sediul social; zilele de program și magazine
 
 ## Pentru următorul site
 
+- Când doar unele modele au preț, citiți în fișe ce include prețul și scrieți-l lângă listă.
+- „Toate cele 21 **de** modele”: de la 20 în sus se pune „de”.
 - Fotografii mici (cel mult 600 px): prima pagină are o suprafață plină de culoare, iar fotografia stă peste valul din siglă.
 - `Shapes.tsx`: contururi de căzi la aceeași scară, ca alegere după formă. Bun pentru orice produs ales după gabarit.
 - `Cards.tsx` cu `more`: câteva exemple cu fotografie, apoi lista completă pliată.
