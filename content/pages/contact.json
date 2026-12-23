@@ -1,107 +1,102 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Clima System, Str. Renașterii nr. 56-58, București, Sector 1. Telefon 021 224 29 46, fax 021 224 29 04, office@climasystem.ro."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Sunați sau scrieți pentru oferte, montaj, service și piese de schimb.",
+    "actions": [
+      {
+        "label": "Sunați: 021 224 29 46",
+        "href": "tel:+40212242946"
+      },
+      {
+        "label": "office@climasystem.ro",
+        "href": "mailto:office@climasystem.ro"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "id": "date",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[021 224 29 46](tel:+40212242946)"
+        },
+        {
+          "label": "Fax",
+          "value": "021 224 29 04"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@climasystem.ro](mailto:office@climasystem.ro)"
+        },
+        {
+          "label": "Sediu social",
+          "value": "Str. Renașterii nr. 56-58, București, Sector 1\n[Căutați adresa pe Google Maps](https://www.google.com/maps/search/?api=1&query=Strada+Rena%C8%99terii+56-58%2C+Bucure%C8%99ti)"
+        },
+        {
+          "label": "Depozit de piese de schimb",
+          "value": "Str. Renașterii 52-58\nSunați înainte de a veni."
+        },
+        {
+          "label": "Formular de contact",
+          "value": "[Formularul de pe site-ul oficial](https://climasystem.ro/Contact.html)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "program, urgențe și zona deservită",
+      "text": "Site-ul oficial nu publică programul de lucru, un număr pentru intervenții urgente sau zona în care lucrează firma. Până atunci, întrebați la telefon."
+    },
+    {
+      "blockType": "facts",
+      "id": "firma",
+      "tone": "pale",
+      "title": "Datele firmei",
+      "items": [
+        {
+          "label": "Denumire",
+          "value": "CLIMA SYSTEM SRL"
+        },
+        {
+          "label": "CIF",
+          "value": "RO366100"
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J40/8856/16.08.1991"
+        },
+        {
+          "label": "Cont bancar",
+          "value": "De completat: contul actual. Cereți-l firmei înainte de plată."
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "id": "cariere",
+      "title": "Cariere",
+      "text": [
+        "Pentru întrebări despre locuri de muncă, scrieți la [office@climasystem.ro](mailto:office@climasystem.ro)."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "posturi disponibile",
+      "text": "Pagina „Cariere” de pe site-ul oficial nu avea anunțuri la 23 decembrie 2026."
+    },
+    {
+      "blockType": "source",
+      "text": "Surse: [Contact](https://climasystem.ro/Contact.html), [Companie](https://climasystem.ro/Companie.html), [Cariere](https://climasystem.ro/Cariere.html), citite la 23 decembrie 2026. Paginile oficiale poartă mențiunea „Copyright 2013”, așa că sunați pentru a confirma informațiile."
+    }
+  ]
 }
