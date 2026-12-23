@@ -1,5 +1,5 @@
 import React from 'react'
-import { Buttons, Md } from '@/components/Md'
+import { A, Buttons, Md } from '@/components/Md'
 import { getPharmacy } from '@/data/site'
 import type { Action } from '@/types'
 import { tel } from '@/utilities/phone'
@@ -65,12 +65,9 @@ export const Visit: React.FC<SectionProps & { note: string; actions?: Action[]; 
             ))}
           </address>
           <p className="after">
-            <a href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${p.address.join(', ')}, România`)}`}>
+            <A href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${p.address.join(', ')}, România`)}`}>
               Traseu pe Google Maps
-              <span aria-hidden="true" className="ext">
-                {'⁠ ↗'}
-              </span>
-            </a>
+            </A>
           </p>
           <p className="after">
             E-mail: <a href={`mailto:${p.email}`}>{p.email}</a>
