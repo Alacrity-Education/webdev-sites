@@ -29,6 +29,7 @@ robots.txt allows reading; no terms page.
 - Ranges without published models stand under "La cerere", with the words of the group and partner pages.
 - Labels of the data sheets follow the document that opens. Month and year are those printed in the document.
 - Differentials of the VNS pressure switches are in mbar, as in the linked data sheet.
+- The limit for VNS111 near −1 bar comes from the footnote of the same data sheet.
 - The home page is ordered like a control loop: measuring, control, supervision. "Pornind de la aplicație" repeats only uses named on the product pages.
 - Logo redrawn as SVG strokes from the published picture. The title on the first screen steps to the right like the logo.
 - Photos are linked at their own size; no copies in git.

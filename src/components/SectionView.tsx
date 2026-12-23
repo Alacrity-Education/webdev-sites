@@ -68,7 +68,10 @@ export const SectionView: React.FC<{ s: Section }> = ({ s }) => (
     {s.gallery && (
       <div className="gallery">
         {s.gallery.map((g) => (
-          <Picture key={g.id} media={g} />
+          <figure key={g.id}>
+            <Picture decorative media={g} />
+            <figcaption>{g.alt}</figcaption>
+          </figure>
         ))}
       </div>
     )}
