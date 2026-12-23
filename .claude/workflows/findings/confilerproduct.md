@@ -1,6 +1,6 @@
 # confilerproduct: CON FILER PRODUCT SRL, limestone filler
 
-Source: https://confilerproduct.ro/ (read 23 December 2026). Language: Romanian only. No terms page; footer "CON FILER (c) 2012".
+Source: https://confilerproduct.ro/ (read 23 December 2026). Language: Romanian only. No terms page.
 
 ## Original menu and where each item went
 
@@ -21,11 +21,11 @@ The contact form is replaced by phone and e-mail links.
 
 ## Questions for the company
 
-- Current certificate and data sheet. The published certificate (ICECON CERT, 2012) was valid until 3 May 2015, and the page says so.
-- Capacity: 14 t/h on one page, at most 200 t in 24 hours on another. Both are shown under their own names. Has the capacity changed after the EU project?
+- Can the company send its current certificate and data sheet? The page names the ICECON CERT certificate of 2012 with its validity, 3 May 2015.
+- Capacity: 14 t/h and at most 200 t in 24 hours are shown under their own names. Has the capacity changed after the EU project?
 - Are the hours (Monday to Friday, 08:00 to 16:00) still right, and do they apply to loading at Căteasca?
-- Status of the EU project: the end date, 27 August 2026, has passed. The page gives the dates only.
-- The project notice on `/fonduri-europene` is the official text word for word, in the same order and under the same titles, with only the missing diacritics added. Do not shorten it.
+- Has the EU project (end date 27 August 2026) been completed? The page gives the dates only.
+- The project notice on `/fonduri-europene` is the official text word for word, in the same order and under the same titles, with diacritics added. Do not shorten it.
 
 ## Open placeholders
 
@@ -35,9 +35,9 @@ Data sheet and current certificate, particle size of the micronised filler, mini
 
 - Diacritics were added to the texts. "Căteasca" is spelled as in the certificate.
 - "CaCO₃ > 95%" describes the limestone that goes in, so the pages give it for the stone, not for the filler.
-- Production figures have no date, so the pages ask visitors to confirm quantities by phone.
+- The pages ask visitors to confirm quantities by phone. Question: from which year are the production figures?
 - The test report may be copied only in full with the laboratory's consent, so it is linked and its values are not shown.
-- Left out: the activity code, the number of employees the ISO statement about the machines and the planned HACCP programme (undated statements), the sentence about cements with limestone filler, and three photos that do not seem to show the plant (a quarry blast and two wheel loaders).
+- Left out: the activity code, the number of employees the ISO statement about the machines and the planned HACCP programme, the sentence about cements with limestone filler, and three photos (a quarry blast and two wheel loaders). Question: were they taken at the plant?
 - The three logos of the EU project were cropped from the picture on the original project page.
 
 ## For the next site
