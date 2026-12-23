@@ -11,7 +11,7 @@ The menu is flat, with four sections of one page. Labels and order are kept.
 | --- | --- |
 | Intro (`#top`) | `/` |
 | Servicii (`#servicii`) | `/servicii`, with `#expres`, `#grupaj`, `#adr`, `#frigorific` |
-| Evenimente (`#evenimente`) | link in the footer to that section of the official site |
+| Evenimente (`#evenimente`) | link in the footer, between Servicii and Contact, to that section of the official site |
 | Contact (`#contact`) | `/contact`; the message form is linked, not copied |
 | LinkedIn icon | link in the footer (not requested, so unchecked) |
 

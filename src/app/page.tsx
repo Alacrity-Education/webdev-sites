@@ -61,7 +61,7 @@ export default function Page() {
           <div className="special">
             <div>
               <h3><a href="/servicii#adr">Mărfuri periculoase (ADR)</a></h3>
-              <p>Transport rutier și grupaj, cu vehicule de la 1,5 la 20 de tone.</p>
+              <p>Transport rutier și grupaj, cu capacități de la 1,5 la 20 de tone.</p>
             </div>
             <div>
               <h3><a href="/servicii#frigorific">Frigorific cu congelare</a></h3>

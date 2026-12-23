@@ -11,7 +11,7 @@ export const Call = () => <a className="btn" href={telHref(MOBILE)}>Sunați la {
 export const Write = () => <a className="btn btn-line" href={`mailto:${EMAIL}`}>Scrieți un e⁠-⁠mail</a>
 
 /** Marks a link that leaves this site. */
-export const Ext = () => <><span aria-hidden="true"> ↗</span><span className="sr"> (pe alt site)</span></>
+export const Ext = () => <><span aria-hidden="true">{'\u00a0↗'}</span><span className="sr"> (pe alt site)</span></>
 
 /** Something the company has not published. */
 export const Gap = ({ children }: { children: ReactNode }) => (

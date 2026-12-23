@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react'
+import { Fragment, type ReactNode } from 'react'
 
 import { ADDRESS, FAX, LEGAL, LINKEDIN, MOBILE, NEWS, OFFICIAL } from '@content/company'
 import { menu } from '@/site/menu'
@@ -34,8 +34,13 @@ export function Shell({ children }: { children: ReactNode }) {
           </dl>
           <nav aria-label="Meniul din subsol">
             <ul>
-              {menu.map((l) => <li key={l.label}><a href={l.href}>{l.label}</a></li>)}
-              <li><a href={NEWS}>Evenimente<Ext /></a></li>
+              {menu.map((l) => (
+                <Fragment key={l.label}>
+                  {/* the order of the official menu: Evenimente stands before Contact */}
+                  {l.label === 'Contact' && <li><a href={NEWS}>Evenimente<Ext /></a></li>}
+                  <li><a href={l.href}>{l.label}</a></li>
+                </Fragment>
+              ))}
               <li><a href={LINKEDIN}>LinkedIn<Ext /></a></li>
             </ul>
           </nav>
