@@ -31,7 +31,7 @@ export default function Page() {
               {company.name}
               <Address />
               <MapLink />
-              <p className="source">Harta arată zona, nu intrarea exactă.</p>
+              <p className="source">Harta arată zona industrială. Pentru intrare, întrebați la telefon.</p>
             </dd>
             <dt>Persoane de contact</dt>
             {company.contacts.map((c) => (

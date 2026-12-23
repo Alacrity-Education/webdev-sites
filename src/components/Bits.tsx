@@ -15,7 +15,7 @@ export const Mail = ({ className, subject, children }: { className?: string; sub
   </a>
 )
 
-/** A fact the company has not published. */
+/** Something the company still has to supply. */
 export const Missing = ({ children }: { children: React.ReactNode }) => (
   <p className="missing">
     <strong>De completat de firmă:</strong> {children}
@@ -36,7 +36,7 @@ export const MapLink = () => (
 
 export const ContactNote = () => (
   <p className="source">
-    Date preluate la {readOn} de pe site-ul firmei, marcat {'©\u00a02010'}. Verificați-le la telefon înainte să veniți.
+    Sursa: site-ul firmei, {readOn}. Sunați înainte să veniți.
   </p>
 )
 

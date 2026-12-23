@@ -1,4 +1,4 @@
-/** Facts from https://www.mirfo.ro/ (all five pages), read on 22 December 2026. The footer there says "© 2010". */
+/** Facts from https://www.mirfo.ro/, 22 December 2026. */
 export const official = 'https://www.mirfo.ro/'
 export const readOn = '22 decembrie 2026'
 export const company = {
@@ -9,11 +9,11 @@ export const company = {
   street: 'Str. Crinului nr. 15',
   town: '605200 Comănești, județul Bacău',
   area: 'Zona industrială Comănești',
-  /** The centre and zoom of the map on https://www.mirfo.ro/contact.html; it has no marker. */
+  /** The centre and zoom of the map on https://www.mirfo.ro/contact.html. */
   map: 'https://www.google.com/maps/@46.413955,26.463404,15z',
   contacts: [
-    { role: 'Service Manager', name: 'Laurențiu Zaharia' },
-    { role: 'General Manager', name: 'Zoltan Olti-Pasca' },
+    { role: 'responsabil service', name: 'Laurențiu Zaharia' },
+    { role: 'director general', name: 'Zoltan Olti-Pasca' },
   ],
 }
 

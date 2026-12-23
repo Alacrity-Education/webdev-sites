@@ -63,8 +63,8 @@ export default function Page() {
             </tbody>
           </table>
           <p className="source">
-            „Cu impact” înseamnă cu ax vertical sau orizontal. Lista cuprinde numai exemplele date de firmă pe site-ul ei. Mărcile
-            aparțin producătorilor și nu arată un parteneriat. Dacă utilajul dumneavoastră lipsește din listă, întrebați.
+            „Cu impact” înseamnă cu ax vertical sau orizontal. Lista cuprinde exemple; dacă utilajul dumneavoastră nu este în ea,
+            întrebați. Mărcile aparțin producătorilor și nu arată un parteneriat.
           </p>
         </div>
         <div>

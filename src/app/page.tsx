@@ -76,7 +76,7 @@ export default function Home() {
             peste 10 ani în domeniul utilajelor pentru balastieră și carieră. Firma lucrează cu sprijinul mai multor firme
             de renume internațional.
           </p>
-          <p className="source">După prezentarea de pe site-ul firmei, marcat {'©\u00a02010'}.</p>
+          <p className="source">După prezentarea firmei, {'©\u00a02010'}.</p>
         </div>
         <figure>
           <Photo id="1" />

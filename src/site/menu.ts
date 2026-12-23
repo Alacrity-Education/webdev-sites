@@ -1,6 +1,6 @@
 import type { MenuItem } from '@/components/SiteMenu'
 
-/** The order and labels of the menu on https://www.mirfo.ro/, which has no groups. */
+/** The order and labels of the menu on https://www.mirfo.ro/. */
 export const menu: (MenuItem & { href: string })[] = [
   { label: 'Prima pagină', href: '/' },
   { label: 'Utilaje și echipamente', href: '/utilaje-si-echipamente' },

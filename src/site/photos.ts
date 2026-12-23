@@ -1,4 +1,4 @@
-/** Photos on https://www.mirfo.ro/, linked. The site names no place or client, so the texts say only what is visible. */
+/** Photos on https://www.mirfo.ro/, linked. The texts say what is visible. */
 export const photos = {
   '0': 'Stație cu un ciur albastru pe o platformă înaltă și benzi transportoare',
   '1': 'Model 3D al unei stații cu benzi transportoare și cinci grămezi de material',
