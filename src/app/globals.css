@@ -91,7 +91,7 @@ a[href^='tel:'] { white-space: nowrap; }
   .hero-home-grid { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); align-items: center; }
   .hero-home .frame { position: relative; align-self: stretch; aspect-ratio: auto; min-height: clamp(25rem, 31vw, 34rem); }
   .hero-home .frame img { position: absolute; inset: 0; object-position: 35% 50%; }
-  .hero-home .hero-text { max-width: 40rem; padding: 2.5rem var(--gutter) 2.5rem clamp(2rem, 4vw, 4rem); }
+  .hero-home .hero-text { padding: 2.5rem max(var(--gutter), (100vw - 76rem) / 2) 2.5rem clamp(2rem, 4vw, 4rem); }
   .hero-home h1 { font-size: clamp(2.25rem, 3.7vw, 3.5rem); }
 }
 

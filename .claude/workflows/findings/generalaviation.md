@@ -25,7 +25,7 @@ The original menu is flat, so this one is flat too.
 
 ## Changes to the text
 
-- Shortened, with typing errors corrected. Left out: "on time, every time", "maximum right price", and maintenance that "exceeds" manufacturers' standards.
+- Shortened and lightly edited. Left out: "on time, every time", "maximum right price", and maintenance that "exceeds" manufacturers' standards.
 - The address is written with "Șos." and Romanian letters; the fax number is grouped as +40 21 232 0764.
 
 ## Pictures
