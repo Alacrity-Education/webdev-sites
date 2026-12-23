@@ -30,7 +30,7 @@ export const Building: React.FC = () => (
       <path className="b-floor2" d="M70 170H830V350H70z" />
       {/* walls, slab, ground */}
       <path className="b-wall" d="M50 150h800v20h-800z M60 170h10v390h-10z M70 350h770v16h-770z M830 170h10v30h-10z M830 320h10v124h-10z M578 170h10v62h-10z M578 292h10v58h-10z M300 366h10v194h-10z M456 366h10v194h-10z" />
-      <path className="b-ground" d="M0 560H900V600H0z" />
+      <path className="b-ground" d="M-900 560H1800V600.8H-900z" />
       {/* window of the upper right room */}
       <path className="b-glass" d="M831 200H839V320H831z" />
 

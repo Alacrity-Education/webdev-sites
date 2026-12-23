@@ -1,7 +1,7 @@
-import { getPages } from '@/data/site'
-import type { Model } from '@/types'
+import { getGlobal, getPages } from '@/data/site'
+import type { Group, Model } from '@/types'
 
-/** The list the product search reads: name, place in the catalogue, page, data sheet. */
+/** The list the product search reads: name, place in the catalogue, page, data sheet, note, and what each page holds. */
 export const dynamic = 'force-static'
 
 export async function GET() {
@@ -18,9 +18,11 @@ export async function GET() {
         const key = `${page.slug} ${m.name}`
         if (seen.has(key)) continue
         seen.add(key)
-        rows.push([m.name, title && title !== page.title ? `${page.title}: ${title}` : page.title, `/${page.slug}${block.id ? `#${block.id}` : ''}`, pdf])
+        rows.push([m.name, title && title !== page.title ? `${page.title}: ${title}` : page.title, `/${page.slug}${block.id ? `#${block.id}` : ''}`, pdf, m.note ?? ''])
       }
     }
   }
-  return Response.json(rows)
+  const { groups } = await getGlobal<{ groups: Group[] }>('catalog')
+  const what = Object.fromEntries(groups.flatMap((g) => g.items.map((i) => [`/produse/${i.slug}`, i.what])))
+  return Response.json({ rows, what })
 }

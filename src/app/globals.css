@@ -83,7 +83,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .hero-home { overflow: hidden; }
 .hero-home .hero-text { padding: 2.25rem var(--gutter) 1.5rem; }
 .building { position: relative; }
-.building svg { width: 100%; height: auto; }
+.building svg { width: 100%; height: auto; overflow: visible; }
 .b-room { fill: #fff; }
 .b-floor2 { fill: #f6f9fe; }
 .b-wall { fill: var(--navy); }
@@ -109,24 +109,25 @@ a[href^='tel:'] { white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .b-air { animation: none; } }
 .b-dots circle { fill: var(--navy); stroke: #fff; stroke-width: 3; }
 .b-dots text { fill: #fff; font-size: 26px; font-weight: 700; }
-.b-labels { counter-reset: part; }
+.b-labels { position: relative; counter-reset: part; }
 .b-labels a { font-weight: 600; text-decoration: none; }
 /* Phones and tablets: numbers on the drawing, the names in a list under it, on the ground. */
-@media (max-width: 67.98rem) {
+@media (max-width: 74.98rem) {
   .building svg { max-width: 44rem; margin-inline: auto; }
-  .b-labels { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 1rem; padding: .25rem var(--gutter) 1.5rem; background: var(--navy); }
+  .b-labels { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 1rem; margin-top: -1px; padding: .25rem var(--gutter) 1.5rem; background: var(--navy); }
   .b-labels a { display: flex; align-items: center; gap: .5rem; min-height: 2.75rem; line-height: 1.2; color: #fff; }
   .b-labels li { counter-increment: part; }
   .b-labels a::before { content: counter(part); flex: none; min-width: 1.375rem; color: #a9c9ef; font-variant-numeric: tabular-nums; }
   .b-labels a:focus-visible { outline-color: #fff; }
 }
-@media (min-width: 40rem) and (max-width: 67.98rem) { .b-labels { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (min-width: 68rem) {
+@media (min-width: 40rem) and (max-width: 74.98rem) { .b-labels { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 75rem) {
   .hero-home { display: grid; grid-template-columns: minmax(0, 24.5rem) minmax(0, 1fr); gap: clamp(1rem, 3vw, 3rem); padding-inline: var(--edge); align-items: end; background: linear-gradient(var(--navy) 0 0) 0 100% / 100% 2.25rem no-repeat var(--sky); }
   .hero-home .hero-text { align-self: center; padding: 2rem 0 4rem; }
   .hero-home h1 { font-size: 3.125rem; }
   .building { width: 100%; max-width: 54rem; justify-self: end; margin-top: 1.5rem; }
   .b-dots { display: none; }
+  .b-labels { position: static; }
   .b-labels li { position: absolute; left: var(--x); top: var(--y); translate: -50% -50%; }
   .b-labels a { display: block; padding: .3125rem .6875rem; border-radius: 2rem; background: var(--blue); color: #fff; font-size: .9375rem; line-height: 1.25; white-space: nowrap; }
   .b-labels a:hover { background: var(--navy); }
