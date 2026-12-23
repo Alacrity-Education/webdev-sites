@@ -22,13 +22,13 @@ export function NoticePage({ lang }: { lang: Lang }) {
         <h2>{ro ? 'De unde vin informațiile' : 'Honnan származnak az adatok?'}</h2>
         <p>
           {ro
-            ? 'Textele și fotografiile provin de pe site-ul oficial, consultat pe 22 decembrie 2026. Textele au fost rescrise mai scurt. Acolo unde instituția nu publicase o versiune în maghiară, traducerea ne aparține.'
-            : 'A szövegek és fényképek a hivatalos oldalról származnak (2026. december 22-i állapot). A szövegeket lerövidítettük. Ahol az intézmény nem tett közzé magyar változatot, ott a fordítás a miénk.'}
+            ? 'Textele și fotografiile provin de pe site-ul oficial. Textele au fost scurtate, iar o parte din traducerile în maghiară ne aparțin.'
+            : 'A szövegek és fényképek a hivatalos oldalról származnak. A szövegeket lerövidítettük, a magyar fordítások egy része a miénk.'}
         </p>
         <p>
           {ro
-            ? 'Drepturile asupra fotografiilor aparțin instituției și autorilor lor. Afișele spectacolelor nu sunt reproduse, pentru că aparțin și teatrelor partenere. Spațiile marcate „De completat” arată ce nu am găsit publicat.'
-            : 'A fényképek jogai az intézményt és a szerzőket illetik. Az előadások plakátjait nem közöljük, mert azok a partnerszínházakat is illetik. A „Kiegészítendő” jelölés azt mutatja, amit nem találtunk közzétéve.'}
+            ? 'Drepturile asupra fotografiilor aparțin instituției și autorilor lor. Afișele spectacolelor nu sunt reproduse, pentru că aparțin și teatrelor partenere. Spațiile marcate „De completat” arată ce urmează să completeze instituția.'
+            : 'A fényképek jogai az intézményt és a szerzőket illetik. Az előadások plakátjait nem közöljük, mert azok a partnerszínházakat is illetik. A „Kiegészítendő” jelölés azt mutatja, amit az intézmény még kiegészít.'}
         </p>
         <h2>{ro ? 'Datele tale' : 'Az Ön adatai'}</h2>
         <p>

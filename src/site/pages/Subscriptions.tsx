@@ -68,8 +68,8 @@ export function SubscriptionsPage({ lang }: { lang: Lang }) {
           <p className="todo">
             <strong>{ro ? 'De completat:' : 'Kiegészítendő:'}</strong>{' '}
             {ro
-              ? 'datele celor trei spectacole, încă nepublicate.'
-              : 'a három előadás időpontja, amelyet még nem tettek közzé.'}
+              ? 'datele celor trei spectacole.'
+              : 'a három előadás időpontja.'}
           </p>
         </div>
       </section>
@@ -77,8 +77,8 @@ export function SubscriptionsPage({ lang }: { lang: Lang }) {
         <h2>{ro ? 'Abonamente din stagiunea trecută' : 'A tavalyi évad bérletei'}</h2>
         <p className="intro">
           {ro
-            ? 'În 2025–2026 au existat și abonamente în limba maghiară. Ofertele în maghiară pentru stagiunea nouă nu sunt încă publicate.'
-            : 'A 2025–2026-os évadban magyar nyelvű bérletek is voltak. Az új évad magyar nyelvű ajánlatait még nem tették közzé.'}
+            ? 'În 2025–2026 au existat și abonamente în limba maghiară. Pentru stagiunea nouă, întreabă la telefon.'
+            : 'A 2025–2026-os évadban magyar nyelvű bérletek is voltak. Az új évad ajánlatairól telefonon érdeklődhet.'}
         </p>
         <ul className="rows">
           <li>

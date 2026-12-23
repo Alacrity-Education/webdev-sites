@@ -6,8 +6,8 @@ export const HOURS: Two = {
   hu: 'hétfő–péntek, 09.00–15.00',
 }
 export const HOURS_NOTE: Two = {
-  ro: 'Program anunțat la 13 noiembrie 2026, pentru vânzarea abonamentelor. Anunțurile din primăvara lui 2026 indicau 12.00–16.00, așa că sună înainte de drum.',
-  hu: 'A 2026. november 13-i, bérletárusításról szóló közlemény szerint. A 2026 tavaszi közlemények 12.00–16.00 órát jelöltek meg, ezért indulás előtt érdemes telefonálni.',
+  ro: 'Program din 13 noiembrie 2026, pentru vânzarea abonamentelor. Sună înainte de drum.',
+  hu: '2026. november 13-i nyitvatartás, a bérletárusításhoz. Indulás előtt érdemes telefonálni.',
 }
 export const SHOWS: { title: string; gloss?: string; by: Two; dir: string }[] = [
   {

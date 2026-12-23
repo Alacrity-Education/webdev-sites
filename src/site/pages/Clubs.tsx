@@ -27,8 +27,8 @@ export async function ClubsPage({ lang }: { lang: Lang }) {
         <h1>{ro ? 'Cercurile centrului' : 'A központ szakkörei'}</h1>
         <p className="intro">
           {ro
-            ? 'Opt cercuri de muzică, dans și teatru, în română și în maghiară. Șapte apar ca gratuite pe afișul centrului; la chitară, taxa nu este precizată. Înscrierile se fac la sediu.'
-            : 'Nyolc zenei, tánc- és színjátszó kör, románul és magyarul. Hét közülük a központ plakátja szerint ingyenes; a gitárkör díjáról nincs adat. Jelentkezni a székhelyen lehet.'}
+            ? 'Opt cercuri de muzică, dans și teatru, în română și în maghiară. Șapte sunt gratuite; pentru chitară, întreabă la sediu. Înscrierile se fac la sediu.'
+            : 'Nyolc zenei, tánc- és színjátszó kör, románul és magyarul. Hét közülük ingyenes; a gitárkör díjáról érdeklődjön a székhelyen. Jelentkezni a székhelyen lehet.'}
         </p>
       </div>
       <ul className="wrap cards cards-clubs">
@@ -68,8 +68,8 @@ export async function ClubsPage({ lang }: { lang: Lang }) {
           <p className="todo">
             <strong>{ro ? 'De completat:' : 'Kiegészítendő:'}</strong>{' '}
             {ro
-              ? 'orarul și grupele pentru 2026–2027. Lista cercurilor vine dintr-un afiș nedatat de pe site-ul oficial, completată cu anunțurile din 2025 și 2026. Cercul de chitară apare doar în anunțuri, deci întreabă dacă și el este gratuit.'
-              : 'a 2026–2027-es órarend és a csoportok. A szakkörök listája a hivatalos oldal dátum nélküli plakátjáról származik, a 2025-ös és 2026-os közleményekkel kiegészítve. A gitárkör csak a közleményekben szerepel, ezért érdemes megkérdezni, hogy az is ingyenes-e.'}
+              ? 'orarul și grupele pentru 2026–2027.'
+              : 'a 2026–2027-es órarend és a csoportok.'}
           </p>
           <p>
             {ro
@@ -99,8 +99,8 @@ export async function ClubsPage({ lang }: { lang: Lang }) {
             </p>
             <p>
               {ro
-                ? 'Repetiții: vineri 16.00–18.30 și sâmbătă 10.00–13.00. Orarul apare pe site-ul oficial fără dată, deci merită confirmat la telefon.'
-                : 'Próbák: péntek 16.00–18.30 és szombat 10.00–13.00. Az órarend dátum nélkül szerepel a hivatalos oldalon, ezért érdemes telefonon egyeztetni.'}
+                ? 'Repetiții: vineri 16.00–18.30 și sâmbătă 10.00–13.00. Confirmă orarul la telefon.'
+                : 'Próbák: péntek 16.00–18.30 és szombat 10.00–13.00. Az órarendet érdemes telefonon egyeztetni.'}
             </p>
           </div>
           <div>

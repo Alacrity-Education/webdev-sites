@@ -58,8 +58,8 @@ export async function ProgramPage({ lang }: { lang: Lang }) {
         )}
         <p>
           {ro
-            ? 'În stagiunea 2026–2027 mai vin trei spectacole pe bază de abonament, ale căror date nu sunt încă publicate. '
-            : 'A 2026–2027-es évadban még három bérletes előadás várható, amelyek időpontját még nem tették közzé. '}
+            ? 'În stagiunea 2026–2027 mai vin trei spectacole pe bază de abonament, ale căror date urmează. '
+            : 'A 2026–2027-es évadban még három bérletes előadás várható, amelyek időpontja később derül ki. '}
           <Link href={ROUTES.subscriptions[lang]}>
             {ro ? 'Vezi abonamentele' : 'A bérletekről'}
           </Link>

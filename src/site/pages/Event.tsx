@@ -82,8 +82,8 @@ export async function EventPage({ lang, slug }: { lang: Lang; slug: string }) {
               {e.price
                 ? e.price[lang]
                 : ro
-                  ? 'nu este publicat în anunț'
-                  : 'a közlemény nem tartalmazza'}
+                  ? 'întreabă la telefon'
+                  : 'telefonon érdeklődhet'}
             </dd>
             <dt>{ro ? 'Prezintă' : 'Bemutatja'}</dt>
             <dd>{e.by[lang]}</dd>
@@ -146,7 +146,7 @@ export async function EventPage({ lang, slug }: { lang: Lang; slug: string }) {
             </Until>
           )}
           <p className="source">
-            {ro ? 'Sursa: anunțul publicat pe ' : 'Forrás: a közlemény közzétéve: '}
+            {ro ? 'Anunț din ' : 'Közlemény: '}
             {fmtDay(e.published, lang)}
             {ro ? ', pe ' : ', '}
             <Ext href={`${OFFICIAL}evenimente.html`} lang={lang}>

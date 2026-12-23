@@ -45,8 +45,8 @@ export async function AboutPage({ lang }: { lang: Lang }) {
           {ro ? 'În decembrie 2025, concertul ' : '2025 decemberében a '}
           <Link href={eventPath('castelanii-timeless')[lang]}>Castelanii Timeless</Link>
           {ro
-            ? ' a adus patru generații de „castelani” pe aceeași scenă. Potrivit site-ului oficial, instituția este frecventată de peste 300 de tineri.'
-            : ' koncert négy generációt hozott össze egy színpadon. A hivatalos oldal szerint az intézményt több mint 300 fiatal látogatja.'}
+            ? ' a adus patru generații de „castelani” pe aceeași scenă. Centrul este frecventat de peste 300 de tineri.'
+            : ' koncert négy generációt hozott össze egy színpadon. Az intézményt több mint 300 fiatal látogatja.'}
         </p>
         <p>
           <Link className="btn" href={ROUTES.clubs[lang]}>
@@ -59,8 +59,8 @@ export async function AboutPage({ lang }: { lang: Lang }) {
           <h2>{ro ? 'Fotografii din 2016' : 'Fényképek 2016-ból'}</h2>
           <p className="intro">
             {ro
-              ? 'Cele trei fotografii din galeria site-ului oficial, publicate în martie 2016.'
-              : 'A hivatalos oldal galériájának három fényképe, amelyek 2016 márciusában jelentek meg.'}
+              ? 'Trei fotografii din martie 2016.'
+              : 'Három fénykép 2016 márciusából.'}
           </p>
           <div className="photos">
             <figure>
