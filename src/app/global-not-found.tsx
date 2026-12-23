@@ -15,7 +15,7 @@ export default function NotFound() {
     <Root lang="ro">
       <Header lang="ro" />
       <main id="content">
-        <section className="head head-plain">
+        <section className="head">
           <div className="head-text">
             <h1>Pagina nu a fost găsită</h1>
             <p className="lead">

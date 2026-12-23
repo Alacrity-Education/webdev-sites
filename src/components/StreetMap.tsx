@@ -4,12 +4,11 @@ import React from 'react'
 const NAMES: [string, number, number, number][] = [
   ['Strada Maria Rosetti', 1040, 313, 0],
   ['Strada C. A. Rosetti', 535, 455, -26],
-  ['Strada Jean Louis Calderon', 474, 748, 78],
+  ['Strada Jean Louis Calderon', 470, 715, 78],
   ['Strada Vasile Lascăr', 1186, 503, -67],
   ['Strada Ion Luca Caragiale', 573, 305, 60],
   ['Strada Sfântul Spiridon', 858, 478, 90],
   ['Strada Thomas Masaryk', 858, 607, 0],
-  ['Strada Nicolae Filipescu', 55, 760, 80],
   ['Strada Tudor Arghezi', 122, 676, 75],
   ['Strada Schitul Dârvari', 893, 210, -80],
   ['Strada Batiștei', 985, 852, -14],
@@ -30,8 +29,8 @@ export const StreetMap: React.FC<{ label: string }> = ({ label }) => (
           ))}
         </g>
         <g className="map-pin">
-          <path d="M742 440 726 412H590v-52h304v52H758z" />
-          <text x="742" y="393">
+          <path d="M742 474 726 502H540v52h304v-52H758z" />
+          <text x="692" y="535">
             Maria Rosetti Tower
           </text>
         </g>

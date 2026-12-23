@@ -55,7 +55,7 @@ export const Tower: React.FC<{ levels: TowerLevel[]; start: string; label: strin
           <button
             aria-controls={l.id}
             aria-selected={at === l.id}
-            className={l.below ? 'slab slab-below' : 'slab'}
+            className={`slab${l.storeys === 1 ? ' slab-one' : ''}${l.below ? ' slab-below' : ''}`}
             id={`tab-${l.id}`}
             key={l.id}
             onClick={() => setAt(l.id)}
@@ -93,7 +93,7 @@ export const Tower: React.FC<{ levels: TowerLevel[]; start: string; label: strin
           </div>
         ))}
         <noscript>
-          <style>{'.level[hidden]{display:grid!important}'}</style>
+          <style>{'.level[hidden]{display:grid!important}.level{margin-bottom:1.5rem}'}</style>
         </noscript>
       </div>
       {viewer.dialog}
