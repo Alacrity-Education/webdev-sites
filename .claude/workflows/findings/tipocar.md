@@ -21,7 +21,7 @@ The lists on the pages are read from `content/globals/header.json`, so they cann
 - Opening hours.
 - Prices and execution times (the company gives them by offer).
 - CUI and trade register number.
-- Photos for magazines, letterheads, invitations and files.
+- Photos for brochures, magazines, letterheads, invitations and files.
 
 ## Facts and dates
 
@@ -36,6 +36,8 @@ The lists on the pages are read from `content/globals/header.json`, so they cann
 ## For the next site
 
 - Smaller copies of the large photos are in git. Some are cropped, to leave out names and phone numbers of private persons on printed samples.
+- Look at printed samples at the largest size that is served: a graduation leaflet listed a whole school class by name, so only the covers are shown.
+- The brochures picture shows brands of other companies, so it is not used.
 - A logo with several touching colours is quicker to draw by hand over a 12-times enlargement than to trace.
 - The photo on the first screen has a pure white background, so it stands on the coloured band without a frame.
 - `Formats.tsx` draws the largest size of each process to one scale, with an A4 sheet for comparison. Useful for any print shop that publishes sizes.
