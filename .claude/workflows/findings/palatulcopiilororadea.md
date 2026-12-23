@@ -1,6 +1,6 @@
 # palatulcopiilororadea: findings
 
-Source: https://www.palatulcopiilororadea.ro, read on 22 December 2026. There are no robots rules. No notice of a move to another website.
+Source: https://www.palatulcopiilororadea.ro, read on 22 December 2026.
 
 ## Original menu
 
@@ -20,31 +20,30 @@ New menu: Cercuri (dropdown: all circles, then the four areas), Istoric, Orar, D
 | Contact | `/contact` |
 | Ultimele noutăți | the home page and `/noutati` (school year 2026-2027 only; older ones by link) |
 | Enrolment news item | `/inscriere` |
-| Construcții electronice (Salonta) | left out: no teacher, and not in the 2026-2027 offer or timetable |
+| Construcții electronice (Salonta) | not carried over: not in the 2026-2027 offer or timetable |
 
-## Where official pages disagree, and what is used
+## Sources used
 
-| Subject | Values | Used |
-| --- | --- | --- |
-| Director | contact page: Marcu Marius-Constantin; documents of October 2026: Paula Georgiana Pițigoi | Pițigoi |
-| Phone | site and internal rules: 0259 464 558; form and letterhead: 0259 411 548, with 464 558 as fax | both, 464 558 first |
-| Number of circles | home page: 23; development project: 47 with the clubs; offer 2026-2027: 23 + 21 | 23 + 21 |
-| Ages | development project: 5-18; rules 2026-2027: 5-19; dance in Salonta: 4-18 | 5-19 as the usual range, with the Salonta exception beside it |
-| Teachers | circle pages and timetable differ for Cenaclu literar, Electrotehnică, Judo and Sport (Aleșd) | timetable no. 694 of 21 October 2026 |
-| Dans popular, prof. Negrău | poster: some groups start at 18:30; timetable: 18:00 | timetable |
-| Marghita | offer: Grafică; timetable: Pictură | Grafică, with a note |
-| Folk groups | the names differ between posters and circle pages | names left out |
+- Director: Paula Georgiana Pițigoi, from the documents of October 2026.
+- Phone: 0259 464 558 first, then 0259 411 548.
+- Number of circles: 23 + 21, from the 2026-2027 offer.
+- Ages: 5-19 as the usual range, with the Salonta exception (4-18, dance) beside it.
+- Teachers: timetable no. 694 of 21 October 2026.
+- Dans popular, prof. Negrău: the hours of the timetable.
+- Marghita: Grafică, with a note.
+- The names of the folk groups are not used.
+- Selection notes come from the 2026-2027 posters.
 
-## Open placeholders
+## Questions for the palace
 
-- Enrolment period for 2027-2028.
-- Programme during school holidays.
-- Phone of the club in Beiuș.
-- Director's audience hours (the published ones belong to the previous director).
-- Address of the Facebook page (posters mention the page, without an address).
-- Dates of the 2026-2027 competitions.
-- A description of the Muzică populară circle (Ștei): its official page describes dancing, so only one sentence of it is used.
-- Not marked on the page: photos of rooms and activities without recognisable children, for most circles. Selection notes come from the 2026-2027 posters.
+- What is the enrolment period for 2027-2028?
+- What is the programme during school holidays?
+- What is the phone number of the club in Beiuș?
+- What are the director's audience hours?
+- What is the address of the Facebook page?
+- What are the dates of the 2026-2027 competitions?
+- How should the Muzică populară circle (Ștei) be described?
+- Can the palace send photos of rooms and activities without recognisable children?
 
 ## What to change for what
 
@@ -59,7 +58,7 @@ New menu: Cercuri (dropdown: all circles, then the four areas), Istoric, Orar, D
 
 ## For the next site
 
-- **Do not link posters or contest rules before looking at them.** On circle pages many posters list admitted pupils by name, and scanned rules can carry a teacher's mobile number, which a text search does not find. Link the circle's page instead.
+- **Look at posters and contest rules before linking them.** Where in doubt, link the circle's page instead.
 - **CSS layers and `site-menu.css`:** the menu's stylesheet is not in a layer, so `--sm-*` colours set inside `@layer` lose. Set them outside the layers.
 - **A dropdown with four titled groups** works better as a grid with one column per group (end of `globals.css`) than with `columns`.
 - **Make the desktop menu buttons as tall as the bar** (`min-height` on `.sm-top`). At the default 44 px a panel opens inside a taller bar and covers the lower part of the button beside it; `menu-test.mjs` passes all the same.
