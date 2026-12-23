@@ -1,0 +1,57 @@
+{
+  "id": 10,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "meta": {
+    "title": "Despre noi",
+    "description": "AGATEX Timișoara, societate pe acțiuni cu capital privat, produce și vinde articole din lemn, metal și mase plastice."
+  },
+  "hero": {
+    "title": "Despre AGATEX",
+    "lead": "AGATEX Timișoara este o societate comercială pe acțiuni, cu capital privat, specializată în producția și comercializarea articolelor din lemn, metal și mase plastice."
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Trei sectoare de producție",
+      "items": [
+        {
+          "label": "Lemn masiv",
+          "value": "După tehnologie și licență germană: semifabricate pentru industria mobilei, elemente de mobilă, mic mobilier și alte produse la cerere.\n[Produse din lemn](/lemn)"
+        },
+        {
+          "label": "Metal",
+          "value": "Mobilier metalic, componente pentru mobilier și construcții metalice pentru scări, balustrade, porți și garduri, vopsite în câmp electrostatic.\n[Produse din metal](/metal)"
+        },
+        {
+          "label": "Mase plastice",
+          "value": "Țevi și fitinguri din PVC, găleți și cutii, rafturi modulare și umerașe, prin injecție și extrudare.\n[Mase plastice](/mase-plastice)"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "small": true,
+      "tone": "pale",
+      "title": "Unde ne găsiți",
+      "text": [
+        "Sediul este în Timișoara, str. Stan Vidrighin nr. 18.",
+        "Număr de înregistrare la Registrul Comerțului: J/35/178/1991."
+      ],
+      "image": {
+        "$ref": "media/114"
+      },
+      "actions": [
+        {
+          "label": "Contact",
+          "href": "/contact"
+        },
+        {
+          "label": "Linia de producție",
+          "href": "/linia-de-productie"
+        }
+      ]
+    }
+  ]
+}
