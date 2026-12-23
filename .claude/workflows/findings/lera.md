@@ -33,7 +33,7 @@ The consumer protection office from the home page is on `/contact`.
 - "OL" (the company's word for steel) stays in the menu and photo names; titles say "oțel (OL) vopsit".
 - The directors are named as on the contact page; only the general phone number is shown.
 - "NOU!" beside the water jet has no date and was left out.
-- The diplomas are for the 1999 to 2002 editions; heading and captions give the year.
+- The diplomas photographed one by one are for the 1999 to 2002 editions; the photo of the wall also shows Topul Firmelor 2003. Heading and captions give the years.
 - Prices, delivery times and warranty terms are not published; the pages ask visitors to phone.
 
 ## For the next site

@@ -105,6 +105,7 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
 .back { margin-bottom: .75rem; }
 .head + .jet-wrap { padding-top: clamp(1.75rem, 3vw, 2.5rem); }
 .head + .band { padding-top: clamp(1.75rem, 3vw, 2.5rem); }
+.head:last-child { padding-bottom: var(--space); }
 
 /* Sections */
 .band { padding-block: var(--space); }
