@@ -36,7 +36,7 @@ Started from `casadeculturafagaras`: `blockType` in `content/pages/` maps to `sr
 | Menu | `content/globals/header.json` |
 
 Style: red from the façade, near-white, Archivo. The motif is the façade's vertical slats: in the logo, on events without a photo and
-above the footer. The institution publishes no logo; `public/sigla.svg` is ours, a roof over slats.
+above the footer. `public/sigla.svg` is ours, a roof over slats.
 
 `public/harta.svg` is drawn from OpenStreetMap data (`api.openstreetmap.org/api/0.6/map?bbox=…`); its labels are in `src/blocks/casa/Visit.tsx`.
 
@@ -53,27 +53,22 @@ house's own „Someșana”; the captions say so.
 | Calendar of 2024 | the mayor's report for 2024, pages 19–20 |
 | Zilele Năsăudului 2025, „De Ispas la Năsăud”, the director | Consiliul Local decision of 11 April 2025 |
 
-## Where the official pages disagree
+## Questions for the house
 
-| Subject | Sources | Here |
-| --- | --- | --- |
-| Head of the house | "manager Nistor Ionuț" (2023 post), "director Nistor Ioan" (council decision, 2025) | the 2025 one, with a placeholder |
-| Death of Nicolae Drăganu | 1938 (list), 18 December 1939 (his biography) | 1939 |
-| Age of the Maial | 138th edition (2023), "over 152 years" (report for 2024) | edition numbers only, with their year |
-| Book launch of Ștefan Ghioc, 2024 | "1 September", but listed after 6 September | 1 September |
-| Elie Miron Cristea as prime minister | "1927–1939" in his biography, which also has him regent in 1927–1930 | no years |
-
-## Open placeholders
-
-- Opening hours, where tickets are sold, prices.
-- Hall: seats, equipment, hire.
-- Upcoming events; the rest of 2025 and all of 2026; the date of „De Ispas la Năsăud” in 2025.
-- Clubs and courses that are open now, with fees and enrolment.
-- Ansamblul „Someșana”: photos, leader, rehearsals, enrolment.
-- Current director and team.
-- Budget, activity report and Law 544/2001 information.
-- The year of Balul Majoratului (the post says only "19 aprilie").
-- Dumitru Protase: the official page gives only the year of birth; confirm that it is current.
+- Who is the head of the house: "manager Nistor Ionuț" or "director Nistor Ioan"? The 2025 decision is used, with a placeholder.
+- When did Nicolae Drăganu die? 1939 is shown.
+- How old is the Maial? Only edition numbers are shown, with their year.
+- Was the book launch of Ștefan Ghioc on 1 September 2024? 1 September is shown.
+- In which years was Elie Miron Cristea prime minister? No years are shown.
+- Opening hours, where tickets are sold, prices?
+- Hall: seats, equipment, hire?
+- Upcoming events; the rest of 2025 and all of 2026; the date of „De Ispas la Năsăud” in 2025?
+- Clubs and courses that are open now, with fees and enrolment?
+- Ansamblul „Someșana”: photos, leader, rehearsals, enrolment?
+- Current director and team?
+- Budget, activity report and Law 544/2001 information?
+- The year of Balul Majoratului („19 aprilie”)?
+- Is the entry on Dumitru Protase current?
 
 ## For the next site
 
