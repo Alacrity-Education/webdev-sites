@@ -1,7 +1,7 @@
 # railingdesign
 
 Redesign prototype for Railing Design SRL, distributor of Q-railing glass and stainless balustrade systems, București.
-Source: https://www.railingdesign.ro/ (Romanian, read on 22 December 2026).
+Source: https://www.railingdesign.ro/ (Romanian).
 
 ## Original menu and where each item went
 
@@ -29,18 +29,18 @@ Source: https://www.railingdesign.ro/ (Romanian, read on 22 December 2026).
 
 ## Choices to confirm with the company
 
-- Product 6915: the Romanian text says floor fixing, the maker's name says Fascia Mount (side). Products 0561, 51/52, 4752 and 0754: a dimension in the description differs from the table. These cards carry a note.
-- The newest catalogue is titled 2017/2018 on the site, while its cover says 2018/2019. We use the cover.
+- Product 6915: is it fixed to the floor or to the side? Product 0561: which height? Products 51/52, 4752 and 0754: which glass thickness? These cards ask customers to confirm before ordering.
+- Is the newest catalogue the 2018/2019 edition, as on its cover? The site calls it that.
 - "Partener exclusiv" is quoted as the company's own words, only on `/despre-noi`.
-- Works abroad: the site does not say what part the company had in them, and `/portofoliu` says so.
+- Works abroad: what part did the company have in them? `/portofoliu` presents them as examples of Q-railing systems.
 - Social links are left out until the company confirms its current pages.
 
 ## Notes
 
 - Products are one file each in `content/products/`; the `products` block shows a category, the `finder` block searches them all.
 - Next's router does not update `:target` when a link leads to a `#section`. Links with `#` are plain `<a>` here, so the chosen product is marked.
-- "Cereți ofertă" opens an e-mail with the product name and code, because the company takes requests by e-mail only. Text in `src/utilities/offer.ts`.
-- The host serves smaller copies: `/files/reference/348x348/`, `/files/galery/640x480/`, `/files/product/348x348/` (really 256 px). Originals are 1000 px wide, so no photo runs across the page.
+- "Cereți ofertă" opens an e-mail with the product name and code, because the company takes requests by e-mail. Text in `src/utilities/offer.ts`.
+- Smaller copies of the photos: `/files/reference/348x348/`, `/files/galery/640x480/`, `/files/product/348x348/` (really 256 px). Originals are 1000 px wide, so no photo runs across the page.
 - The photos carry the company's watermark at the bottom left. Cards and the first picture keep the upper part of the photo.
 - The logo is redrawn: "railing" traced from the enlarged picture, the thin letters and the handrail drawn as lines. The handrail frames the home page photo and is used nowhere else.
 - A menu group can now have its own page (`href` on the group), drawn as a linked title. A group without children is a linked title too.
