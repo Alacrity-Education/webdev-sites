@@ -98,7 +98,7 @@ a[href^='tel:'] { white-space: nowrap; }
 
 /* Sections */
 .band { padding-block: var(--space); }
-.band:not(.tone-pale) + .band:not(.tone-pale), .placeholder-wrap + .band:not(.tone-pale) { padding-top: 0; }
+.band:not(.tone-pale) + .band:not(.tone-pale), .placeholder-wrap + .band:not(.tone-pale), .hero-plain + .band:not(.tone-pale) { padding-top: 0; scroll-margin-top: 1.5rem; }
 .tone-pale { background: var(--pale); }
 .stack > * + * { margin-top: 1.75rem; }
 .section-head { max-width: 45rem; min-width: 0; }

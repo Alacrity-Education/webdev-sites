@@ -5,11 +5,12 @@ import type { Action } from '@/types'
 /** Text from the content files: **bold** and [link](address). Nothing else. */
 const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 
-/** Browsers break "într-o" and "Ioan-ul" after the hyphen; a word joiner keeps short pairs together.
+/** Browsers break "într-o", "Ioan-ul" and "a 31-a zi" after the hyphen; a word joiner keeps short pairs together.
  *  Dates ("22 decembrie"), short references ("nr. 2"), standards ("ISO 9001") and the company's name stay on one line. */
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/(\d)-a (?=zi)/g, '$1-\u2060a\u00a0')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/SAFI-(?=STAR)/g, 'SAFI-\u2060')
     .replace(/ (?=– )/g, '\u00a0')

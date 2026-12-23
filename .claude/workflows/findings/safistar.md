@@ -49,6 +49,7 @@ Works and authorisations (home), new reports (`/rapoarte`), opening hours and th
 - No photographs are used. The first screen uses the motif of the logo: a line that carries a flame and breaks into lightning. The flame is traced with `potrace` from the drawing in the website's footer; the lightning is an inline SVG whose last line simply continues past the right edge of the screen.
 - Straight letters of a small logo are quicker to draw by hand on the traced outline; only the round letters and the slogan are traced.
 - `Table.tsx` stacks tables with three columns on phones. `Steps.tsx` shows numbered steps for two kinds of customers.
+- `Md.tsx` also keeps "a 31-a zi" on one line; in narrow table columns it broke after the hyphen.
 - Read scanned documents as pictures with `pdftoppm`.
 
 ## Share picture
