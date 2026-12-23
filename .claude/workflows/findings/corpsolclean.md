@@ -38,3 +38,8 @@ The original menu is flat; order and labels are kept. Its German, Hungarian and 
 - `public/fatada.svg`: a facade where the clean part is the half-oval of the logo. `public/servicii.svg`: one symbol per service, used with `<use href>`.
 - Code started from the `ecofresh` branch. New blocks: `Services`, `Figures`, `Names`, `Contact`.
 - Seven short labels, a phone button and a short name fit in one bar from 1140 px.
+
+## Questions for the company
+
+- From which year are the areas maintained (30,000 and 10,000 square metres) and the list of partners? The source pages were read on 23 December 2026.
+- Which certificates are in force? The names on the source page are ISO 9001/2008, ISO 14001/2005 and OHSAS 18001.
