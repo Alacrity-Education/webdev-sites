@@ -10,7 +10,7 @@ Source: https://emsar.ro/ (read on 23 December 2026). Small static site in Roman
 | Home | Acasă `/` |
 | Despre noi | `/despre-noi` |
 | Produse | Produse (dropdown), "Toate produsele" `/produse`: every product on one page, with a filter |
-| Catalog on-line | link to the same external address |
+| Catalog on-line | left out for now; see the questions |
 | Contact | `/contact`, with the service company at `/contact#service` |
 | Sticlarie de laborator (two pages: uz general, gradata si cotata) | `/produse/sticlarie`, three sections |
 | Material filtrant | `/produse/material-filtrant` |
@@ -52,6 +52,7 @@ New page: `/cerere-oferta`, the ticked products as an e-mail from the visitor's 
 - Which phone numbers and e-mail addresses are in use?
 - Which brands are distributed now?
 - Which reagents and which disposables are supplied?
+- At which address can the on-line catalogue be opened?
 
 ## For the next site
 
