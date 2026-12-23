@@ -96,7 +96,7 @@ main .btn-line:hover { background: var(--teal-deep); color: #fff; }
 .band { padding-block: var(--space); }
 .band-first { padding-top: .5rem; }
 .hero:not(.hero-home) + .band:not([class*='tone-']) { padding-top: clamp(1rem, 2vw, 1.5rem); }
-.band:not([class*='tone-']) + .band:not([class*='tone-'], .offer) { padding-top: 0; }
+.band:not([class*='tone-'], .offer) + .band:not([class*='tone-'], .offer) { padding-top: 0; }
 .tone-pale { background: var(--pale); }
 .stack > * + * { margin-top: 1.75rem; }
 .section-head { max-width: 46rem; }
@@ -114,11 +114,13 @@ main .btn-line:hover { background: var(--teal-deep); color: #fff; }
 /* Product cards: the one card of the site */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr)); gap: 1.75rem 1rem; }
 @media (min-width: 700px) { .cards { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 2.25rem 1.5rem; } }
-/* Four or fewer cards share the width of four. */
+/* Up to four cards, or eight, stand in rows of four. */
+.band h2 + .cards { margin-top: 1.5rem; }
 @media (min-width: 900px) { .cards[data-few] { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .card { position: relative; min-width: 0; }
 .card-photo { display: block; padding: .75rem; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; margin-bottom: .75rem; }
 .card-photo img { width: 100%; height: clamp(10rem, 22vw, 15rem); object-fit: contain; }
+.no-photo { display: grid; place-items: center; height: clamp(10rem, 22vw, 15rem); color: var(--muted); text-align: center; }
 .card :is(h2, h3) { font-size: 1.0625rem; font-weight: 600; line-height: 1.35; letter-spacing: 0; color: var(--ink); overflow-wrap: break-word; hyphens: manual; }
 .card a { text-decoration: none; }
 .card a::after { content: ''; position: absolute; inset: 0; }
@@ -142,6 +144,7 @@ main .btn-line:hover { background: var(--teal-deep); color: #fff; }
 .chips button:hover { border-color: var(--teal); color: var(--teal-deep); }
 .chips button[aria-pressed='true'] { border-color: var(--teal); background: var(--teal); color: #fff; }
 .count { min-height: 1.6em; margin: 1rem 0; color: var(--muted); }
+.count:empty { min-height: 0; margin: 0; }
 .others { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
 .others a { display: inline-block; padding-block: .5rem; color: var(--teal-deep); }
 

@@ -26,7 +26,7 @@ export async function Cards({ ids, group, kind, actions, ...section }: Props) {
   // Under a heading that already names the kind, the card does not repeat it.
   return (
     <Section {...section}>
-      <ul className="cards" data-few={items.length <= 4 || undefined}>
+      <ul className="cards" data-few={items.length <= 4 || items.length === 8 || undefined}>
         {items.map((p) => (
           <ProductCard card={{ ...toCard(section.lang, p), ...(kind && { sub: undefined }) }} h={section.title ? 'h3' : 'h2'} key={p.id} />
         ))}

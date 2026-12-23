@@ -37,8 +37,12 @@ export async function ProductPage({ product: p, lang }: { product: Product; lang
       <section className="band item">
         <div className="wrap item-grid">
           <div className="item-photo">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img alt={fullName(lang, p)} height={p.image.height} src={p.image.url} width={p.image.width} />
+            {p.image ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img alt={fullName(lang, p)} height={p.image.height} src={p.image.url} width={p.image.width} />
+            ) : (
+              <span className="no-photo">{t.noPhoto}</span>
+            )}
           </div>
           <div className="item-text">
             <Crumbs items={[{ label: g[lang], href: g[`${lang}Base`] }, ...(cat ? [{ label: cat[lang], href: catHref(lang, cat.id) }] : [])]} lang={lang} />

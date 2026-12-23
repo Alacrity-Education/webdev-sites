@@ -12,7 +12,7 @@ export async function Categories({ photos, last, ...section }: SectionProps & { 
       <ul className="cats">
         {CATS.map((c) => {
           const p = all.find((x) => x.id === photos[c.id])
-          if (!p) throw new Error(`content/pages: no photo for category "${c.id}"`)
+          if (!p?.image) throw new Error(`content/pages: no photo for category "${c.id}"`)
           return (
             <li key={c.id}>
               <a href={catHref(section.lang, c.id)}>

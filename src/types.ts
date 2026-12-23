@@ -30,7 +30,8 @@ export type Product = {
   norms?: string[]
   /** Chairs, in cm, as text: back width, seat depth, total height. Load in kg, warranty in months. */
   dims?: { back?: string; seat?: string; height?: string; load?: string; warranty?: string }
-  image: { url: string; width: number; height: number }
+  /** Left out when there is no photo of the company's own to show. */
+  image?: { url: string; width: number; height: number }
   ro: Text
   hu: Text
 }
