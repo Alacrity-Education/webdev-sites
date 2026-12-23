@@ -1,1008 +1,250 @@
 {
-  "id": 1,
-  "enableHighlightButton": false,
-  "enableHighlightBanner": false,
-  "highlightBanner": {
-    "bannerText": null
-  },
-  "highlightButton": {
-    "link": {
-      "type": "custom",
-      "newTab": null,
-      "reference": {
-        "relationTo": "pages",
-        "value": {
-          "$ref": "pages/1"
-        }
+ "items": [
+  {
+   "label": "Piloți militari",
+   "children": [
+    {
+     "label": "Toate echipamentele pentru piloți",
+     "href": "/echipamente-piloti"
+    },
+    {
+     "label": "Echipament standard pentru piloți",
+     "children": [
+      {
+       "label": "Combinezon NOMEX",
+       "href": "/echipamente-piloti#combinezon-nomex"
       },
-      "url": "https://donate.alacrity.ro",
-      "label": "Donate",
-      "appearance": "primary"
+      {
+       "label": "Șosete Nomex",
+       "href": "/echipamente-piloti#sosete-nomex"
+      },
+      {
+       "label": "Ghete zbor",
+       "href": "/echipamente-piloti#ghete-zbor"
+      },
+      {
+       "label": "Mănuși zbor",
+       "href": "/echipamente-piloti#manusi-zbor"
+      },
+      {
+       "label": "Lenjerie NOMEX",
+       "href": "/echipamente-piloti#lenjerie-nomex"
+      }
+     ]
+    },
+    {
+     "label": "Echipament de protecție pentru piloți",
+     "children": [
+      {
+       "label": "Pantaloni anti-G",
+       "href": "/echipamente-piloti#pantaloni-anti-g"
+      }
+     ]
+    },
+    {
+     "label": "Echipament de salvare și recuperare piloți",
+     "children": [
+      {
+       "label": "Veste de salvare pentru echipaj avion și elicopter",
+       "href": "/echipamente-piloti#veste-de-salvare"
+      },
+      {
+       "label": "Costume de imersiune",
+       "href": "/echipamente-piloti#costume-de-imersiune"
+      },
+      {
+       "label": "Plută de salvare și supraviețuire pentru elicopter și avion de transport",
+       "href": "/echipamente-piloti#pluta-echipaj"
+      },
+      {
+       "label": "Plută de salvare",
+       "href": "/echipamente-piloti#pluta-pilot"
+      },
+      {
+       "label": "Kit de supraviețuire pentru piloți",
+       "href": "/echipamente-piloti#kit-supravietuire"
+      }
+     ]
     }
+   ]
   },
-  "navItems": [
+  {
+   "label": "Salvare și recuperare",
+   "children": [
     {
-      "id": "6acfa7829bddb5f15a3b047c",
-      "itemType": "link",
-      "label": null,
-      "appearance": "default",
-      "columns": [],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": "Home",
-        "appearance": "default"
-      }
+     "label": "Toate echipamentele de salvare și recuperare",
+     "href": "/salvare-si-recuperare"
     },
     {
-      "id": "6a948439d2dc770fe20c1a6a",
-      "itemType": "parent",
-      "label": "Learn More",
-      "appearance": "default",
-      "columns": [
-        {
-          "id": "6a948450d2dc770fe20c1a6b",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a948460d2dc770fe20c1a6c",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "About Us",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Learn about what Alacrity Education is and what it does",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/3"
-                  }
-                },
-                "url": null
-              }
-            },
-            {
-              "id": "6a948487d2dc770fe20c1a6d",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Meet the Team",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity is run almost entirely by students and recent graduates who volunteer their time. Here's who's behind the projects.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/5"
-                  }
-                },
-                "url": null
-              }
-            }
-          ]
-        }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "url": null,
-        "label": null,
-        "appearance": "default"
+     "label": "Salvare",
+     "children": [
+      {
+       "label": "Tărgi de salvare și accesorii",
+       "href": "/salvare-si-recuperare/targi"
+      },
+      {
+       "label": "Echipamente de salvare din elicopter",
+       "href": "/salvare-si-recuperare/echipamente-elicopter"
+      },
+      {
+       "label": "Dispozitive de respirat sub apă",
+       "href": "/salvare-si-recuperare/respirat-sub-apa"
+      },
+      {
+       "label": "Veste de salvare",
+       "href": "/salvare-si-recuperare/veste"
+      },
+      {
+       "label": "Diverse echipamente de salvare",
+       "href": "/salvare-si-recuperare/diverse"
+      },
+      {
+       "label": "Unelte și echipamente de salvare",
+       "href": "/salvare-si-recuperare/unelte"
+      },
+      {
+       "label": "Cuțite, multi-tools și clești pentru tăiat cabluri",
+       "href": "/salvare-si-recuperare/cutite"
+      },
+      {
+       "label": "Containere aeriene pentru desant",
+       "href": "/salvare-si-recuperare#containere"
+      },
+      {
+       "label": "Linia vieții cu husă și container",
+       "href": "/salvare-si-recuperare/linia-vietii"
+      },
+      {
+       "label": "Cutii pentru trusa de salvare",
+       "href": "/salvare-si-recuperare/cutii"
+      },
+      {
+       "label": "Coș de salvare",
+       "href": "/salvare-si-recuperare/cos-salvare"
       }
+     ]
     },
     {
-      "id": "6a9484c1d2dc770fe20c1a71",
-      "itemType": "parent",
-      "label": "Projects",
-      "appearance": "default",
-      "columns": [
-        {
-          "id": "6a9484c1d2dc770fe20c1a72",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a9484c1d2dc770fe20c1a74",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity Education Center for Culture and Technology",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Click here to learn more about the first open access lab in Romania",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/19"
-                  }
-                },
-                "url": null
-              }
-            }
-          ]
-        },
-        {
-          "id": "6a9484c1d2dc770fe20c1a75",
-          "heading": "",
-          "links": [
-            {
-              "id": "6a9484c1d2dc770fe20c1a76",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Alacrity AirBox V2",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Open-source air quality measurement framework. ",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/13"
-                  }
-                },
-                "url": null
-              }
-            },
-            {
-              "id": "6a9484c1d2dc770fe20c1a77",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "SPINSPINSPIN",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Compact no-compromise ESC build",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://wiki.alacrity.ro/en/Projects/spinspinspin"
-              }
-            }
-          ]
-        }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": null,
-        "appearance": "default"
+     "label": "Protecție salvator",
+     "children": [
+      {
+       "label": "Costume pentru piloți",
+       "href": "/salvare-si-recuperare/costume"
+      },
+      {
+       "label": "Echipamente impermeabile",
+       "href": "/salvare-si-recuperare/impermeabile"
+      },
+      {
+       "label": "Lenjerie termică",
+       "href": "/salvare-si-recuperare/lenjerie-termica"
+      },
+      {
+       "label": "Protecție cap și ochi salvator",
+       "href": "/salvare-si-recuperare/cap-si-ochi"
+      },
+      {
+       "label": "Mănuși salvator",
+       "href": "/salvare-si-recuperare/manusi"
       }
+     ]
     },
     {
-      "id": "6accb6dd789753224d08b33b",
-      "itemType": "parent",
-      "label": "Events",
-      "appearance": "default",
-      "columns": [
-        {
-          "id": "6accb6f3789753224d08b33c",
-          "heading": "Latest Events",
-          "links": [
-            {
-              "id": "6accb716789753224d08b33e",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h3",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "EcoCrafting",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Recycle ceramics into glazes",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "url": null
-              }
-            },
-            {
-              "id": "6accb6f8789753224d08b33d",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "AirBox Bootcamp ",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Our full fledged STEAM-intensive engineering bootcamp",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "reference",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/14"
-                  }
-                },
-                "url": null
-              }
-            }
-          ]
-        }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": null,
-        "appearance": "default"
+     "label": "Semnalizare",
+     "children": [
+      {
+       "label": "Lumini stroboscopice și lanterne pentru semnalizare",
+       "href": "/salvare-si-recuperare/lumini"
+      },
+      {
+       "label": "EPIRB / PLB, fluiere, oglinzi și diverse echipamente de semnalizare",
+       "href": "/salvare-si-recuperare/radiobalize"
       }
+     ]
     },
     {
-      "id": "6a9af127c6cc1fcf30ec49d0",
-      "itemType": "parent",
-      "label": "Contribute",
-      "appearance": "default",
-      "columns": [
-        {
-          "id": "6a9af147c6cc1fcf30ec49d1",
-          "heading": "As an Individual",
-          "links": [
-            {
-              "id": "6a9af163c6cc1fcf30ec49d2",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Become a Partner",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Contact us and help with your skills from any domain or culture (be a Speaker, Mentor, etc.).",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?contact"
-              }
-            },
-            {
-              "id": "6accb806789753224d08b342",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Donate directly.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "One time or recurring donations though our donation partner.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=personal&where=ro&method=direct_donation"
-              }
-            },
-            {
-              "id": "6accb8c0789753224d08b344",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Redirect 3.5%",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "If you are from Romania, you can redirect 3.5% from taxes free of charge to support any NGO.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": true,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/23"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=personal&where=ro"
-              }
-            }
-          ]
-        },
-        {
-          "id": "6a9af170c6cc1fcf30ec49d3",
-          "heading": "As a Company",
-          "links": [
-            {
-              "id": "6a9af170c6cc1fcf30ec49d4",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Support us with infrastructure",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Help us build the open education and research infrastructure",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=sponsorship_contract"
-              }
-            },
-            {
-              "id": "6accb8b5789753224d08b343",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Donate directly",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Through our partner on the donate.alacrity.ro website",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/1"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=bank_transfer"
-              }
-            },
-            {
-              "id": "6accb915789753224d08b345",
-              "content": {
-                "root": {
-                  "type": "root",
-                  "format": "",
-                  "indent": 0,
-                  "version": 1,
-                  "children": [
-                    {
-                      "tag": "h2",
-                      "type": "heading",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "Redirect up to 20%",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null
-                    },
-                    {
-                      "type": "paragraph",
-                      "format": "",
-                      "indent": 0,
-                      "version": 1,
-                      "children": [
-                        {
-                          "mode": "normal",
-                          "text": "As a company in Romania you can redirect up to 20% of taxes on profit totally free of charge.",
-                          "type": "text",
-                          "style": "",
-                          "detail": 0,
-                          "format": 0,
-                          "version": 1
-                        }
-                      ],
-                      "direction": null,
-                      "textStyle": "",
-                      "textFormat": 0
-                    }
-                  ],
-                  "direction": null
-                }
-              },
-              "link": {
-                "type": "custom",
-                "newTab": null,
-                "reference": {
-                  "relationTo": "pages",
-                  "value": {
-                    "$ref": "pages/21"
-                  }
-                },
-                "url": "https://donate.alacrity.ro/?who=company&where=ro&method=form177"
-              }
-            }
-          ]
-        }
-      ],
-      "link": {
-        "type": "reference",
-        "newTab": null,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": null,
-        "label": "Contribute",
-        "appearance": "default"
+     "label": "Mentenanță",
+     "children": [
+      {
+       "label": "Hamuri și centuri de siguranță",
+       "href": "/salvare-si-recuperare/hamuri"
+      },
+      {
+       "label": "Cilindri CO2 și kituri de armare",
+       "href": "/salvare-si-recuperare/co2"
+      },
+      {
+       "label": "Articole de mentenanță",
+       "href": "/salvare-si-recuperare/articole"
+      },
+      {
+       "label": "Carabine din oțel inoxidabil",
+       "href": "/salvare-si-recuperare/carabine"
       }
-    },
-    {
-      "id": "6a9484d5d2dc770fe20c1a7f",
-      "itemType": "link",
-      "label": null,
-      "appearance": "default",
-      "columns": [],
-      "link": {
-        "type": "custom",
-        "newTab": true,
-        "reference": {
-          "relationTo": "pages",
-          "value": {
-            "$ref": "pages/1"
-          }
-        },
-        "url": "https://blog.alacrity.ro",
-        "label": "Blog",
-        "appearance": "default"
-      }
+     ]
     }
-  ],
-  "updatedAt": "2026-11-07T12:56:29.508Z",
-  "createdAt": "2026-08-30T19:30:19.300Z",
-  "globalType": "header"
+   ]
+  },
+  {
+   "label": "Parașute",
+   "children": [
+    {
+     "label": "Toate parașutele",
+     "href": "/parasute"
+    },
+    {
+     "label": "Parașute pentru personal",
+     "href": "/parasute#personal"
+    },
+    {
+     "label": "Parașute pentru scaun de catapultare",
+     "href": "/parasute#scaun-de-catapultare"
+    },
+    {
+     "label": "Parașute pentru frânare avioane",
+     "href": "/parasute#franare-avioane"
+    },
+    {
+     "label": "Parașute pentru load master",
+     "href": "/parasute#load-master"
+    },
+    {
+     "label": "Parașute pentru cargo",
+     "href": "/parasute#cargo"
+    },
+    {
+     "label": "Parașute pentru proiectile de iluminat",
+     "href": "/parasute#proiectile-de-iluminat"
+    },
+    {
+     "label": "Parașute pentru salvare echipaj avion și elicopter",
+     "href": "/parasute#salvare-echipaj"
+    },
+    {
+     "label": "Piese de schimb",
+     "href": "/parasute#piese-de-schimb"
+    }
+   ]
+  },
+  {
+   "label": "Consultanță",
+   "href": "/consultanta"
+  },
+  {
+   "label": "Ofertă și comenzi",
+   "href": "/oferta-si-comenzi"
+  },
+  {
+   "label": "Galerie foto",
+   "href": "/galerie-foto"
+  },
+  {
+   "label": "Contact",
+   "href": "/contact"
+  }
+ ],
+ "cta": {
+  "label": "Cerere de ofertă",
+  "href": "/cerere-de-oferta"
+ }
 }
