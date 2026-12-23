@@ -1,7 +1,6 @@
 # daghemana
 
-Source: https://daghemana.ro/ (Romanian only), read on 23 December 2026. There is no `robots.txt` (404), no terms page and no notice of a move;
-the footer says only "© Daghemana". The site has five pages and none carries a date.
+Source: https://daghemana.ro/ (Romanian only), read on 23 December 2026. There is no `robots.txt` (404) and no terms page.
 Built from scratch with a few pages and plain CSS, on the file layout of `obada`.
 
 ## Original menu and where each item went
@@ -19,9 +18,8 @@ The original menu is flat, so this one is too. The footer repeats it. Web direct
 ## Facts
 
 - `content/company.ts` holds the address, phones, capacities and the timetable; both pages that show the timetable use it.
-- "Dus" and "Întors" are the printed column names. The page does not say which end each column leaves from, and ours says so.
-- The three phone numbers have no published role. The first one listed is the main button.
-- Town names in the original page titles are search words, not routes.
+- "Dus" and "Întors" are the printed column names. Question: from which end does each column leave?
+- The first of the three phone numbers is the main button. Question: what is each number for?
 
 ## Open placeholders
 
@@ -30,13 +28,13 @@ number of vehicles today, what each phone number is for.
 
 ## Left out on purpose
 
-- The undated plan to buy more vehicles.
-- Freight: only the tagline inside the logo mentions it.
+- The plan to buy more vehicles. Question: how many vehicles are there today?
+- Freight. Question: does the company carry freight now?
 - Two photos with a person at the wheel, one with a private car beside the vehicle, and near duplicates.
 
 ## Photos
 
-All linked from the official site (80 to 330 KB). The only changed copy is the share image `public/images/og-autocar.jpg`; the favicon is traced from the logo.
+Linked from the official site (80 to 330 KB). Changed copies in `public/images/`: the share image and two interiors cropped at the right edge, so that only the vehicle itself is seen. The favicon is traced from the logo.
 Years come from the photo data; the 2021 ones are the date of the published file. The only photo of the station is 256 px wide and is shown at that size.
 
 ## For the next site
@@ -48,4 +46,4 @@ Years come from the photo data; the 2021 ones are the date of the published file
 
 ## Photos left out
 
-- Two photos of a coach with the livery of another coach company ("Madrazo"). Ask for photos of coaches in the company's own colours.
+- Photos in which the name of another company can be read on a vehicle or a wall. Question: can the company send photos of its coaches in its own colours?
