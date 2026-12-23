@@ -36,3 +36,4 @@ Code structure taken from `site/idealconcept`; the look, home page order, text a
 
 - WordPress lists show 250 × 175 px crops. The full photo is often in another folder, so take its address from the product page, not by removing `-250x175`.
 - Photo grids of furniture: show the whole photo when its corners are white or it is upright or very wide (`whole` in `content/media`), otherwise fill the frame. Chairs need upright frames (`tall`).
+- Sizes such as "140/200 × 90 × 76 cm" joined with unbreakable spaces widened the page at 320 to 375 px. Leave one normal space in long ones, and measure `scrollWidth` on every page at 320 px.
