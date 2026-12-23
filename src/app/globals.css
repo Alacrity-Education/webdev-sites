@@ -95,7 +95,6 @@ main { flex: 1 0 auto; }
 .st-sign rect { fill: var(--red); }
 .st-sign text { fill: #fff; font-size: 30px; font-weight: 700; }
 .st-trailer { fill: var(--deep); }
-.st-load { fill: #fff; font-size: 92px; font-weight: 800; letter-spacing: -.02em; }
 .st-cab { fill: var(--green); }
 .st-cab-glass { fill: #cfe6ee; }
 .st-cab-line { fill: none; stroke: var(--deep); stroke-opacity: .45; stroke-width: 3; }
@@ -119,7 +118,8 @@ h2 + p { margin-top: .75rem; }
 .photos + .note { margin-top: 1.75rem; max-width: 42rem; }
 .band .actions { margin-top: 1.5rem; }
 @media (min-width: 40rem) { .photos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 60rem) { .photos { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 60rem) { .photos:has(> :nth-child(4):last-child) { max-width: 50rem; } }
+@media (min-width: 60rem) { .photos:not(:has(> :nth-child(4):last-child)) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 40rem) and (max-width: 59.99rem) { .photos:has(> :nth-child(3):last-child) > :last-child { display: none; } }
 
 .rows { margin-top: 1.5rem; border-bottom: 1px solid var(--line); }

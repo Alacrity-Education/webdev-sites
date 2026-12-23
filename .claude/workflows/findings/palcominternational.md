@@ -9,8 +9,8 @@ A flat menu of five items, so it stays flat here.
 | Original item | Here |
 | --- | --- |
 | Prima Pagina | `/`, "Prima pagină" |
-| Inchirieri Spatii Comerciale | `/inchirieri-spatii-comerciale`, with all six photos |
-| Transport de marfuri | `/transport-de-marfuri`, with its photo |
+| Inchirieri Spatii Comerciale | `/inchirieri-spatii-comerciale`, with four of the six photos |
+| Transport de marfuri | `/transport-de-marfuri`, as text |
 | Contact | `/contact`, the highlighted button; the same details stand on the home page |
 | Harta site | the list of pages in the footer, under the same heading |
 
@@ -22,14 +22,13 @@ A flat menu of five items, so it stays flat here.
 
 ## Choices
 
-- The source carries the year 2010. The photos, the 20-tonne figure and the routes stand beside that year and a request to phone.
-- The contact details stand beside the same year and the date they were read (`note` of the `contact` block).
-- The source gives no addresses for the photographed spaces, so the pages say so. Captions describe only what is visible.
+- The photos, the 20-tonne figure and the routes are from 2010: the year and a request to phone stand before them. Question: which lorries and routes does the company have today?
+- Question: at which addresses are the photographed spaces? Captions describe only what is visible.
 - Str. Republicii nr. 45 is the contact address, not presented as a space for rent. The map link opens the point that OpenStreetMap has for this number.
 - The subjects and fields of the contact form became three e-mail links that open a message with the subject and the questions already in it (`Contact` in `src/components/Blocks.tsx`).
-- The only lorry photo carries another company's name ("5 Star"), so it is not shown. Ask for a photo of one of the company's own lorries.
+- Photos in which another company's name can be read are left out (a lorry, a restaurant, a shop door) or cropped (two shop fronts, copies in `public/images/`). Question: can the company send a photo of one of its own lorries?
 - `public/logo.svg` is the figure of the company's logo, redrawn. The name beside it is set in the site's typeface.
-- The photos are linked and are shown at about their own size, 380 px, three in a row.
+- Two photos are linked, two are cropped copies; they are shown at about their own size, 380 px.
 - The first screen is a drawing (`src/components/Street.tsx`): the tiled eave, small canopies and shop windows come from the company's photos. The eave returns under the title of each inner page.
 
 ## For the next site

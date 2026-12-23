@@ -2,7 +2,7 @@ import React from 'react'
 
 /**
  * The first screen's drawing: the ground floor of a block, with the tiled eave, the shop windows and the
- * small canopies seen in the company's photos, and a 20-tonne lorry in the street.
+ * small canopies seen in the company's photos, and a lorry in the street.
  */
 const Win: React.FC<{ x: number; w: number }> = ({ x, w }) => {
   const c = w / 3
@@ -39,7 +39,7 @@ const Wheel: React.FC<{ x: number }> = ({ x }) => (
 export const Street: React.FC = () => (
   <div className="street">
     <svg
-      aria-label="Desen: spații comerciale la parterul unui bloc, cu anunțul „De închiriat” în vitrină, și un camion de 20 de tone pe stradă"
+      aria-label="Desen: spații comerciale la parterul unui bloc, cu anunțul „De închiriat” în vitrină, și un camion pe stradă"
       role="img"
       viewBox="0 0 1600 420"
     >
@@ -80,9 +80,6 @@ export const Street: React.FC = () => (
       </g>
       <g className="st-truck">
         <rect className="st-trailer" height="196" rx="4" width="600" x="924" y="136" />
-        <text className="st-load" x="962" y="262">
-          20 t
-        </text>
         <rect className="st-chassis" height="16" width="650" x="870" y="334" />
         <path className="st-cab" d="M786 352V252L804 166Q808 150 826 150H908V352Z" />
         <path className="st-cab-glass" d="M808 246 821 178Q823 172 830 172H872V246Z" />
