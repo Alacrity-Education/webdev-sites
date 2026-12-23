@@ -16,6 +16,8 @@ Source: https://siselec.ro/ (Romanian only, footer dated 2008, read in December 
 
 The four service pages were a side menu inside "Servicii si expertiza"; here they are its dropdown.
 
+The "Parteneri" sections of the electrical and automation pages each name three companies, as on the original; the lists differ.
+
 ## Open placeholders
 
 - ANRE attestation and quality certificate: type or edition, number, validity (`/despre-noi`).
