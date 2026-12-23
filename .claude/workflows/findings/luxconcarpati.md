@@ -9,7 +9,7 @@ Redesign prototype for LUXCON CARPATI SRL, construction company, Domnești, Ilfo
 | prima pagina | `/` (logo, footer) |
 | despre firma | `/despre-firma` |
 | servicii | `/servicii`, first in the dropdown "Servicii" |
-| produse | "Produse" in the bar, leading to the section `/servicii#produse`: the original page repeats one paragraph under "case", "proiectare" and "constructii industriale", so it is one section with links to those three pages |
+| produse | "Produse" in the bar, leading to the section `/servicii#produse`, one section with links to three pages |
 | portofoliu | `/portofoliu`, all 28 photos, grouped by what they show |
 | baza materiala | `/baza-materiala` |
 | contact | `/contact` |
@@ -21,19 +21,17 @@ The left column of the original (constructii civile, constructii industriale, co
 - Opening hours (`/contact`).
 - Place, year and scope of each work (`/portofoliu`).
 
-## Questions for the firm
+## Questions for the company
 
-- Rental prices and conditions; the page asks visitors to phone.
-- Founding year 1991 (home page) and registry number J23/2020/2004: both are shown as published.
-- The equipment list (Baza materială) and the rental list differ, for example two compressor models. They stay on separate pages. Neither has a date.
-- A phone number painted on a truck in one photo differs from the contact page. The contact page wins and the photo is not used.
+- Which rental prices and conditions apply?
+- Which founding year and registry number should be shown?
+- Which equipment is in use, and which is for hire?
 
 ## Notes
 
-- Left out: a sentence on the finishing page that names another company; the generic drawings and renders on the design page, except the floor plan; photos where a product brand is the largest thing in view or a foreign number plate is readable.
+- The floor plan is the only drawing used from the design page.
 - Director and head of the design department are shown by name, as on the contact page, without their personal e-mail addresses.
-- All photos are 640x480 and linked. The globe of the logo solves the first screen: the photo stands in the band where the logo has the name, so it never has to be wider than about 700 px. The clip path is in `src/components/Globe.tsx`, in fractions of the photo's box.
+- All photos are linked. The globe of the logo solves the first screen: the photo stands in the band where the logo has the name, so it never has to be wider than about 700 px. The clip path is in `src/components/Globe.tsx`, in fractions of the photo's box.
 - The arc of the same band is the top edge of the footer. No other motif.
-- Some photos carry a camera date (2010, 2011). On the home page only photos without one are used.
 - Code started from the `arnold` branch. New blocks: `Cards`, `Lists`, `Specs`; `RenderPage` adds the list of services beside pages under `servicii/`.
 - Use `:where()` for the "no double padding between white sections" rule, otherwise a nested layout cannot override it.
