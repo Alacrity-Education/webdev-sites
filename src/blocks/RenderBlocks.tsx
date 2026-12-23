@@ -3,7 +3,7 @@ import { Show } from '@/components/Show'
 import type { Block } from '@/types'
 import { today } from '@/utilities/site'
 import { Hero } from './Hero'
-import { Contacts, Courses, Facts, Gallery, Gap, Menus, Notice, Pair, Prices, Rates, Reach, Split, Steps, Words } from './Simple'
+import { Contacts, Courses, Facts, Gallery, Gap, Lists, Menus, Notice, Pair, Prices, Rates, Reach, Split, Steps, Words } from './Simple'
 
 type AnyBlock = (props: never) => React.ReactNode | Promise<React.ReactNode>
 
@@ -15,6 +15,7 @@ const BLOCKS: Record<string, AnyBlock> = {
   gallery: Gallery,
   gap: Gap,
   hero: Hero,
+  lists: Lists,
   menus: Menus,
   notice: Notice,
   pair: Pair,

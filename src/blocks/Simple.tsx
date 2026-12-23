@@ -163,6 +163,24 @@ export const Courses = async ({ menus: ids, courses, note, ...section }: Section
   )
 }
 
+/** Names in groups, without prices. */
+export const Lists = ({ groups, ...section }: SectionProps & { groups: { title: string; items: string[] }[] }) => (
+  <Section {...section}>
+    <div className="courses">
+      {groups.map((g) => (
+        <div key={g.title}>
+          <h3>{g.title}</h3>
+          <ul>
+            {g.items.map((i) => (
+              <li key={i}>{i}</li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </Section>
+)
+
 /** A price list in groups. The first cell of a row is the name, the others are prices under `columns`. */
 export const Prices = ({ columns, groups, unit, ...section }: SectionProps & { columns: string[]; unit: string; groups: { title: string; rows: string[][] }[] }) => (
   <Section {...section}>
