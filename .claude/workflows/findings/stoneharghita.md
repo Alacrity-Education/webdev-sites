@@ -20,29 +20,29 @@ The menu is flat in every language, so this one is too.
 | Facebook box (footer) | link in the footer and on the contact page |
 
 - The original English menu has the two "About" items the other way round. Here all languages use the same order.
-- German is left out: the original has photos in it, but no text.
+- German is not carried over.
 
-## Placeholders
+## Questions for the company
 
-- Contact page: opening hours, delivery, whether the company lays the stone, current prices, tax and trade register numbers.
-- Products: unit of the cobble and kerb sizes, sizes of the mixed cut stone, everything about river stone and sliced brick except the name and photos.
-- References: place and year of the work.
+- Contact page: what are the opening hours, delivery, current prices, tax and trade register numbers, and does the company lay the stone?
+- Products: what are the unit of the cobble and kerb sizes and the sizes of the mixed cut stone, and what else should be said about river stone and sliced brick?
+- References: what are the place and year of the work?
+- What is the length of the cut stone?
 
-## Sources that differ
+## Sources used
 
-- Length of the cut stone: 10–30 cm on the product pages, 10–50 cm on the Romanian offer poster. The products page uses 10–30; the offer page shows both.
-- The only price (70–90 RON per m²) is from an autumn promotion dated 2017. It is on the offer page only, with its year and a request to phone first.
-- Cobble and kerb sizes are published only on the Hungarian product page, without a unit. They are copied that way.
-- Cobble colours: "brown to greyish green" in all three languages. The Hungarian source page gives four colours.
-- Retaining walls and the frost-resistant adhesive for cut stone, and reusing cobbles, are not in the Romanian text. They come from the Hungarian and English pages.
-- "SRL" does not appear on the site; the Hungarian pages say "kft", the same legal form.
+- Length of the cut stone: the products page uses 10–30 cm, from the product pages; the offer page also shows the 10–50 cm of the offer poster.
+- The price of 70–90 RON per m² (autumn promotion 2017) is on the offer page only, with its year and a request to phone first.
+- Cobble and kerb sizes are copied from the Hungarian product page.
+- Cobble colours: "brown to greyish green" in all three languages.
+- Retaining walls, the frost-resistant adhesive for cut stone and reusing cobbles come from the Hungarian and English pages.
 
 ## Choices
 
 - Large photos and the viewer link to the company's files. Grids use our 720 px WebP copies in `public/images/`, named after the photo, because the originals are 400 to 800 KB each.
 - Some photos carry the company's logo or a frame. Clean versions were used where they exist.
 - The references page shows every different view from the official gallery, plus product photos. Colour variants, near-duplicates and one collage are left out.
-- Photos have no captions on the official site, so the alt texts describe only what is seen.
+- The alt texts describe only what is seen.
 - The four stones on the home page are drawn, not samples; the text says so.
 
 ## For the next site
@@ -53,22 +53,11 @@ The menu is flat in every language, so this one is too.
 
 ## Source notes moved off the pages
 
-Pages speak to visitors, so these notes on sources, dates and open points stand here only (official pages read on 23 December 2026).
+Pages speak to visitors, so these notes on sources stand here only (official pages read on 23 December 2026).
 
-- `content/pages/en/offer.json`
-  - The offer published by the company is from 2017. Call first to learn today's price.
-  - 10–50 cm on the poster, 10–30 cm on the product page
-  - The poster does not say whether the price includes VAT or how long it was valid. Confirm the price and the length by phone.
 - `content/pages/en/products.json`
   - Cut, rough and hewn andesite, river stone and sliced brick. The sizes are those published by the company.
-- `content/pages/hu/akcio.json`
-  - 10–50 cm a román plakáton, 10–30 cm a termék oldalán
-  - A plakát nem írja, hogy az ár tartalmazza-e az áfát, és azt sem, meddig volt érvényes. Az árat és a hosszúságot egyeztesse telefonon.
 - `content/pages/ro/home.json`
   - Firma dă aceste culori pentru piatra tăiată, de placat, asortată și de alei. Piatra cubică variază între maroniu și gri verzui.
-- `content/pages/ro/oferte.json`
-  - Oferta publicată de firmă este din 2017. Sunați înainte ca să aflați prețul de azi.
-  - 10–50 cm pe afiș, 10–30 cm pe pagina produsului
-  - Afișul nu spune dacă prețul include TVA și nici până când a fost valabil. Confirmați prețul și lungimea la telefon.
 - `content/pages/ro/produse.json`
   - Andezit tăiat, brut sau cioplit, piatră de râu și cărămidă feliată. Dimensiunile sunt cele publicate de firmă.
