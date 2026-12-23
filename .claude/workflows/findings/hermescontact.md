@@ -32,6 +32,9 @@ Built on 23 December 2026 for https://www.hermescontact.ro/ (Romanian only).
 - Offices carry the date of their notice and a request to phone first, on the home page too.
 - Tariffs: the same for each of the three services, so one table by area and one by flat. "Fără TVA" stands in the heading, the transport fee above the tables.
 - "Din 1992" instead of a number of years.
+- The gallery leaves out photos with other companies' names or close views of people.
+- Portfolio: the clients and the companies that started in the building are two separate lists, as published.
+- The notice about dividends keeps the cash desk's place, hours and the documents needed.
 - Colours: the black of the logo and the company's pale yellow; steel blue only for links. Fonts: Sofia Sans, with the condensed cut for headings, close to the company's lettering.
 - `public/logo.svg` is traced from the largest published copy. `public/lines.svg` holds its speed lines, used beside the title of the home page and as list marks.
 - Changed copies in `public/images/`: the main photo of the building (large file, lower edge cropped) and nine photos of the building with their black margins cropped. All other photos are linked.
