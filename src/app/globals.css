@@ -155,6 +155,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .table :is(th, td) { padding: .6875rem 1rem .6875rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
 .table thead th { color: var(--muted); font-weight: 600; border-bottom: 2px solid var(--green); }
 .table tbody th { font-weight: 650; }
+@media (min-width: 56rem) { .table tbody th { white-space: nowrap; } }
 [data-tone='pale'] :is(.table :is(th, td), .specs, .specs > div) { border-color: #c6d5ba; }
 @media (max-width: 55.98rem) {
   .table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -220,6 +221,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .products .specs { border-top: 0; }
 .products .specs > div:first-child { padding-top: 0; }
 .prices { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.5rem 2.5rem; }
+@media (min-width: 62rem) { .prices:has(> :nth-child(6):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .prices li { padding-top: .875rem; border-top: 3px solid var(--green); }
 .prices .price { margin-block: .25rem; }
 

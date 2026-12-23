@@ -36,6 +36,7 @@ Source: https://www.ultrafactor.ro/ (read on 23 December 2026). Romanian only, a
 
 - Technical data come from the page of each model. The comparison table uses the same figures, so the two always agree.
 - Prices are those of the home page and the promotions page, shown with a request to confirm by phone.
+- Manuals that were opened and are in English say so in the link. The manuals of T20, ZX420 and ZX1000i were not opened.
 - Stock is shown as the company marks it, always with "confirmați la telefon".
 - The 76 label sizes are in `content/globals/sizes.json`. The size finder draws the chosen label at scale and puts it in the request.
 - Copies in git: two ribbon photos (resized), the plant label and the ribbon table photos (borders cropped), the AG2000 photo (sticker covered), the logo (traced). All other photos are linked.
@@ -43,7 +44,8 @@ Source: https://www.ultrafactor.ro/ (read on 23 December 2026). Romanian only, a
 
 ## Questions for the firm
 
-- Which prices apply now, and until when? The site shows GS220, EZ DT2, the AWB printer and the printer for sacks.
+- Which prices apply now, and until when? The site shows GS220, EZ DT2, G300, the AWB printer, the printer for sacks and the ZX1200i + GS220 package.
+- Is the G300 offer valid for the GE300 too?
 - Which scanner, terminal and Zebra models can be ordered today?
 - Printing speed and memory of EZ DT2, GE300, EZ2250i and ZX1200i: which figures should be shown?
 - How many characters does the price marker 2112 print, and does the EZ6200+ come with Ethernet?
@@ -60,3 +62,4 @@ Source: https://www.ultrafactor.ro/ (read on 23 December 2026). Romanian only, a
 - Joining "a × b" with no-break spaces is right for numbers only; with words the line cannot break and widens the page.
 - A logo whose letters fade from dark to light: compare each pixel with the expected grey of its column, then trace.
 - A loop that runs `identify` or `curl` inside `while read` needs its list on another file descriptor (`<&3`), or the command eats the list.
+- Compare the price list with the whole promotions page: packages stand below the first offer. Look inside each PDF before naming its link: a file can be a data sheet, or in another language.
