@@ -1,0 +1,93 @@
+{
+  "id": 1,
+  "slug": "home",
+  "title": "Home",
+  "meta": {
+    "title": "Cerurim | Bike rims and wheels, Deva, Romania",
+    "description": "Cerurim makes alloy bicycle rims and builds wheels in Deva, Romania. Seven rims for wheels from 14 to 29 inches. Phone +40 254 546 187."
+  },
+  "hero": {
+    "title": "Bike rims and wheels, made in Deva",
+    "lead": "We produce alloy rims and build wheels for bicycle manufacturing in Romania, Germany and Northern Europe.",
+    "actions": [
+      {
+        "label": "See the seven rims",
+        "href": "/rims"
+      },
+      {
+        "label": "Ask for an offer",
+        "href": "/contact"
+      }
+    ],
+    "image": {
+      "$ref": "media/1"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "profiles",
+      "title": "Seven rims, drawn to the same scale",
+      "text": "Choose a cross-section to see its sizes, weights and spoke holes."
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Finished for your bicycles",
+      "image": {
+        "$ref": "media/9"
+      },
+      "text": [
+        "Every rim is powder coated and pin jointed. Depending on the model, you can add:"
+      ],
+      "list": [
+        "Single stainless steel eyelets",
+        "Angular drilling for boost hubs and electric motor hubs",
+        "Custom decals with your logo, on all rims"
+      ],
+      "link": {
+        "label": "How our rims are made",
+        "href": "/technical"
+      }
+    },
+    {
+      "blockType": "columns",
+      "columns": [
+        {
+          "title": "Wheel building",
+          "text": [
+            "Our wheel building facility works with automatic lacing and truing machines."
+          ],
+          "link": {
+            "label": "Our machines",
+            "href": "/our-story#mission"
+          }
+        },
+        {
+          "title": "Quality",
+          "text": [
+            "An independent organisation has certified that our production process complies with the ISO 9001 standard. Ask us for the current certificate."
+          ],
+          "link": {
+            "label": "Quality at Cerurim",
+            "href": "/quality"
+          }
+        },
+        {
+          "title": "Delivery in Europe",
+          "text": [
+            "Deva is in western Romania, a 3 hour drive from the Hungarian border. This makes delivery to other European countries fast and easy."
+          ],
+          "link": {
+            "label": "Where we are",
+            "href": "/contact"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "order",
+      "tone": "pale",
+      "title": "Ask for an offer"
+    }
+  ]
+}

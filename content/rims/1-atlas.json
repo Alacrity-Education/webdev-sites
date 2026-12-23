@@ -1,0 +1,51 @@
+{
+  "id": 1,
+  "code": "D02",
+  "name": "ATLAS",
+  "slug": "atlas",
+  "sizes": [
+    {
+      "wheel": 28,
+      "size": "622 × 18",
+      "grams": 610
+    },
+    {
+      "wheel": 26,
+      "size": "559 × 18",
+      "grams": 545
+    },
+    {
+      "wheel": 24,
+      "size": "507 × 18",
+      "grams": 500
+    },
+    {
+      "wheel": 20,
+      "size": "406 × 18",
+      "grams": 415
+    }
+  ],
+  "profile": {
+    "height": 24,
+    "inner": 18,
+    "outer": 25
+  },
+  "holes": [
+    24,
+    28,
+    32,
+    36
+  ],
+  "tyre": "25–44 mm",
+  "brake": "V-brake",
+  "options": [
+    "Single eyelet",
+    "custom decals"
+  ],
+  "wheels": {
+    "$ref": "media/2"
+  },
+  "section": {
+    "$ref": "media/3"
+  }
+}
