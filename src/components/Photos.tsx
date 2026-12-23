@@ -1,0 +1,82 @@
+'use client'
+import React, { useEffect, useRef, useState } from 'react'
+import { UI } from '@/i18n'
+import type { Media } from '@/types'
+import { Picture } from './ui'
+
+const t = UI.ro
+
+/** A grid of photos. Each opens in a dialog with previous and next; without JavaScript it is a plain link. */
+export const Photos: React.FC<{ images: Media[] }> = ({ images }) => {
+  const [at, setAt] = useState<number | null>(null)
+  const dialog = useRef<HTMLDialogElement>(null)
+  const open = at !== null
+  useEffect(() => {
+    if (open) dialog.current?.showModal()
+  }, [open])
+  const step = (n: number) => setAt((i) => (i === null ? i : (i + n + images.length) % images.length))
+  const m = at === null ? null : images[at]!
+
+  return (
+    <>
+      <ul className="photos">
+        {images.map((p, i) => (
+          <li key={p.id}>
+            <a
+              href={p.url}
+              onClick={(e) => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey) return
+                e.preventDefault()
+                setAt(i)
+              }}
+            >
+              <Picture media={p} />
+              <span className="sr"> ({t.photo})</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      {m && (
+        <dialog
+          aria-label={m.alt}
+          className="viewer"
+          onClick={(e) => e.target === e.currentTarget && dialog.current?.close()}
+          onClose={() => setAt(null)}
+          onKeyDown={(e) => {
+            if (e.key === 'ArrowLeft') step(-1)
+            if (e.key === 'ArrowRight') step(1)
+          }}
+          ref={dialog}
+        >
+          <div className="viewer-box">
+            <span className="picture viewer-photo">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img alt={m.alt} height={m.height} key={m.id} src={m.url} width={m.width} />
+            </span>
+            <div className="viewer-bar">
+              <p aria-live="polite">
+                {m.alt}{' '}
+                <span className="viewer-count">
+                  {at! + 1} {t.of} {images.length}
+                </span>
+              </p>
+              {images.length > 1 && (
+                <>
+                  <button onClick={() => step(-1)} type="button">
+                    {t.prev}
+                  </button>
+                  <button onClick={() => step(1)} type="button">
+                    {t.next}
+                  </button>
+                </>
+              )}
+              <button onClick={() => dialog.current?.close()} type="button">
+                {t.close}
+              </button>
+            </div>
+          </div>
+        </dialog>
+      )}
+    </>
+  )
+}

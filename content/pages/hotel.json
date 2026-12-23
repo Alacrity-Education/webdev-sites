@@ -1,0 +1,141 @@
+{
+  "id": "hotel",
+  "_status": "published",
+  "slug": "hotel",
+  "title": "Hotel Est ***",
+  "description": "Hotel Est, trei stele, Șos. Pantelimon nr. 23, București: 63 de camere, mic dejun bufet inclus, Wi-Fi gratuit, sală de conferințe pentru 10 persoane.",
+  "lead": "Hotel de trei stele deschis în 2005, pe Șoseaua Pantelimon nr. 23. Un punct bun de plecare pentru afaceri și excursii în București.",
+  "layout": [
+    {
+      "blockType": "split",
+      "id": "camere",
+      "image": {
+        "$ref": "media/3"
+      },
+      "title": "În fiecare cameră",
+      "list": [
+        "Wi-Fi gratuit",
+        "aer condiționat",
+        "cablu TV",
+        "minibar",
+        "birou de lucru"
+      ],
+      "actions": [
+        {
+          "label": "Tarifele camerelor",
+          "href": "page:tarife"
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "title": "63 de camere",
+      "items": [
+        {
+          "value": "15",
+          "label": "matrimoniale"
+        },
+        {
+          "value": "17",
+          "label": "cu pat king-size"
+        },
+        {
+          "value": "29",
+          "label": "twin, cu două paturi"
+        },
+        {
+          "value": "2",
+          "label": "apartamente"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "tint",
+      "id": "facilitati",
+      "flip": true,
+      "image": {
+        "$ref": "media/4"
+      },
+      "title": "Facilități",
+      "list": [
+        "mic dejun bufet inclus în preț: gustări reci și calde, legume, cafea, ceai și suc natural",
+        "Wi-Fi gratuit în tot hotelul",
+        "room service",
+        "spălătorie pentru hainele oaspeților",
+        "seif pentru obiecte de valoare",
+        "acces facil pentru persoane cu dizabilități"
+      ]
+    },
+    {
+      "blockType": "split",
+      "id": "conferinte",
+      "image": {
+        "$ref": "media/10"
+      },
+      "title": "Sala de conferințe",
+      "body": [
+        "Pentru întâlniri de afaceri, interviuri sau prezentări cu până la 10 participanți."
+      ]
+    },
+    {
+      "blockType": "words",
+      "title": "Ce puteți vedea în București",
+      "list": [
+        "Arena Națională",
+        "Centrul Istoric",
+        "Muzeul Țăranului Român",
+        "Arcul de Triumf",
+        "Palatul Parlamentului",
+        "Palatul Victoria"
+      ]
+    },
+    {
+      "blockType": "gallery",
+      "id": "galerie",
+      "title": "Galerie foto",
+      "images": [
+        {
+          "$ref": "media/1"
+        },
+        {
+          "$ref": "media/6"
+        },
+        {
+          "$ref": "media/4"
+        },
+        {
+          "$ref": "media/2"
+        },
+        {
+          "$ref": "media/3"
+        },
+        {
+          "$ref": "media/7"
+        },
+        {
+          "$ref": "media/8"
+        },
+        {
+          "$ref": "media/9"
+        },
+        {
+          "$ref": "media/10"
+        },
+        {
+          "$ref": "media/5"
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "text": "orele de sosire și de plecare, formele de plată, condițiile de anulare, parcarea și regulile pentru animale."
+    },
+    {
+      "blockType": "reach",
+      "unit": "hotel",
+      "title": "Rezervări la Hotel Est",
+      "text": "Sunați sau scrieți la rezervari@hotelest.ro. Spuneți perioada, tipul camerei și câte persoane veniți."
+    }
+  ]
+}

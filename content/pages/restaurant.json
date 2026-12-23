@@ -1,0 +1,93 @@
+{
+  "id": "restaurant",
+  "_status": "published",
+  "slug": "restaurant",
+  "title": "Restaurant Est ****",
+  "description": "Restaurant Est, Șos. Morarilor nr. 1, București: nunți, botezuri, aniversări, parastase și evenimente de firmă, 3 saloane, până la 200 de locuri.",
+  "lead": "Trei saloane pe Șoseaua Morarilor nr. 1, pentru evenimente cu până la 200 de locuri. Deschis în 2008.",
+  "layout": [
+    {
+      "blockType": "facts",
+      "items": [
+        {
+          "value": "200",
+          "label": "de locuri, cel mult, la un eveniment"
+        },
+        {
+          "value": "3",
+          "label": "saloane"
+        },
+        {
+          "value": "0 lei",
+          "label": "chirie, taxă de dop și taxă de parcare"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "image": {
+        "$ref": "media/11"
+      },
+      "title": "Evenimente",
+      "list": [
+        "nunți și botezuri",
+        "aniversări și majorate",
+        "ceremonii și parastase",
+        "baluri, banchete și cine festive",
+        "întâlniri de afaceri, conferințe și petreceri de firmă"
+      ],
+      "actions": [
+        {
+          "label": "Meniuri și prețuri",
+          "href": "page:meniuri"
+        },
+        {
+          "label": "Galerie foto",
+          "href": "page:galerie"
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "tint",
+      "flip": true,
+      "image": {
+        "$ref": "media/14"
+      },
+      "title": "Ce este inclus",
+      "list": [
+        "aranjamentul standard al sălii intră în prețul meniului de nuntă și botez: huse de scaune, fețe de masă, naproane și aranjament central pentru mese",
+        "consultanță pentru culorile sălii",
+        "ajutor la alegerea meniului",
+        "servicii complete de catering"
+      ],
+      "note": "Restaurantul nu cere un număr minim de persoane."
+    },
+    {
+      "blockType": "split",
+      "image": {
+        "$ref": "media/26"
+      },
+      "title": "Bucătăria",
+      "body": [
+        "Preparate și băuturi tradiționale românești și internaționale. Chiflele se fac după rețeta casei."
+      ],
+      "actions": [
+        {
+          "label": "Ce cuprinde fiecare meniu",
+          "href": "page:meniuri"
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "text": "programul restaurantului și dacă se poate mânca aici și în afara evenimentelor; capacitatea fiecărui salon."
+    },
+    {
+      "blockType": "reach",
+      "unit": "restaurant",
+      "title": "Rezervați data evenimentului",
+      "text": "Sunați pentru data dorită, numărul de invitați și meniu. Avansul se stabilește în funcție de numărul de persoane."
+    }
+  ]
+}

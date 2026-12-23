@@ -1,0 +1,57 @@
+{
+  "id": "tarife",
+  "_status": "published",
+  "slug": "hotel/tarife",
+  "title": "Tarife și oferte la Hotel Est",
+  "description": "Tarifele Hotel Est valabile din 1 ianuarie 2026: single 290 lei, double și twin 320 lei, apartament 440 lei pe noapte, cu mic dejun și TVA incluse.",
+  "lead": "Prețurile sunt pentru o cameră pe noapte, cu micul dejun inclus.",
+  "layout": [
+    {
+      "blockType": "rates",
+      "title": "Tarife pe noapte",
+      "image": {
+        "$ref": "media/2"
+      }
+    },
+    {
+      "blockType": "pair",
+      "id": "oferte",
+      "tone": "tint",
+      "title": "Oferte, publicate în iunie 2021",
+      "text": "Sunați la [0728 874 896](tel:+40728874896) pentru confirmare înainte de a rezerva la unul dintre aceste prețuri.",
+      "items": [
+        {
+          "title": "Cazare long-stay",
+          "body": [
+            "Reducere de 15% din prețul cazării pentru cel puțin 10 nopți consecutive.",
+            "Este valabilă pentru toate tipurile de camere. Micul dejun și TVA sunt incluse."
+          ]
+        },
+        {
+          "title": "Evenimente la Arena Națională",
+          "body": [
+            "Ofertă pentru camere single și double, la meciuri și concerte: 1, 2 sau 3 nopți, dacă este inclusă ziua evenimentului.",
+            "Prezentați la recepție biletul de intrare. Micul dejun și TVA sunt incluse."
+          ]
+        },
+        {
+          "title": "Târguri și expoziții",
+          "body": [
+            "Ofertă pentru camere single și double, pentru vizitatori și expozanți, pe perioada târgurilor și expozițiilor din București."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "gap",
+      "tone": "tint",
+      "text": "prețurile ofertelor pentru Arena Națională și pentru târguri."
+    },
+    {
+      "blockType": "reach",
+      "unit": "hotel",
+      "title": "Rezervări la Hotel Est",
+      "text": "Sunați sau scrieți la rezervari@hotelest.ro. Spuneți perioada, tipul camerei și câte persoane veniți."
+    }
+  ]
+}
