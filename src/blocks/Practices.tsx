@@ -1,14 +1,14 @@
 import Link from 'next/link'
 import React from 'react'
-import { A, Md } from '@/components/Md'
-import { getGlobal, getLab } from '@/data/site'
+import { Md } from '@/components/Md'
+import { getGlobal } from '@/data/site'
 import type { Practices } from '@/types'
 import { tel } from '@/utilities/phone'
-import { Section, type SectionProps, Source } from './Section'
+import { Section, type SectionProps } from './Section'
 
 /** The medical practices from practices.json. `short`: only their names, each a link to its place on the page `href`. */
 export const PracticesBlock: React.FC<SectionProps & { short?: boolean; href?: string }> = async ({ short, href = '', ...section }) => {
-  const [{ items = [], source }, { checked }] = await Promise.all([getGlobal<Practices>('practices'), getLab()])
+  const { items = [] } = await getGlobal<Practices>('practices')
   if (short)
     return (
       <Section {...section}>
@@ -51,11 +51,6 @@ export const PracticesBlock: React.FC<SectionProps & { short?: boolean; href?: s
           </li>
         ))}
       </ul>
-      {source && (
-        <Source>
-          Lista de pe <A href={source}>pagina oficială</A>, citită la {checked}.
-        </Source>
-      )}
     </Section>
   )
 }
