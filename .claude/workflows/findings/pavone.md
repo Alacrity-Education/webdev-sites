@@ -37,13 +37,13 @@ Source: http://pavone.ro/ (Romanian only, read on 23 December 2026).
 
 ## Choices
 
-- No photos. All pictures are our own drawings in `public/desene`. Those of flanges and fittings show only the type of part, and the page says so.
+- No photos: `robots.txt` keeps `/images/` closed to robots, so none were opened, linked or copied. All pictures are our own drawings in `public/desene`. Those of flanges and fittings show only the type of part, and the page says so.
 - Names of valves are the company's, with Romanian diacritics added. The groups follow the word in the name (sertar, sferă, ventil, reținere, clapă fluture, cep).
 - The commercial terms stand under a request to phone first.
 - Colours: peacock blue-green, after the name, with brass. No red, which two finished sites of this trade use.
 
 ## Notes for the next site
 
-- `src/blocks/Picker.tsx`, `src/components/OfferBar.tsx`, `src/utilities/offerList.ts`: visitors tick products on any page and get one e-mail with the list. No server; the list stays in the browser tab. Useful for any trader without prices online.
+- `src/blocks/Picker.tsx`, `src/components/OfferBar.tsx`, `src/utilities/offerList.ts`: visitors tick products on any page and get one e-mail with the list. No server; the list stays in the browser tab. Over about 1900 characters the e-mail link would fail in some mail programs, so a long list is copied for pasting instead. Useful for any trader without prices online.
 - The drawing across the home page is one wide SVG, centred and cut at the edges. Its labels are HTML links placed from the middle with `calc()`, so they stay on the parts at every width.
 - `menu-test.mjs` passes when the bar runs past the content column. Compare the right edge of the last button with the row at 1280 and 1440 px.

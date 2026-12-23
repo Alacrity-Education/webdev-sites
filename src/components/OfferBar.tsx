@@ -8,6 +8,11 @@ export function OfferBar({ email }: { email: string }) {
   const list = useOfferList()
   const [copied, setCopied] = useState('')
   if (!list.length) return null
+  const copy = (said: string) =>
+    navigator.clipboard.writeText(text).then(
+      () => setCopied(said),
+      () => setCopied('Lista nu a putut fi copiată.'),
+    )
   const text = [
     'Bună ziua,',
     '',
@@ -17,6 +22,9 @@ export function OfferBar({ email }: { email: string }) {
     'Locul livrării: ',
     'Telefonul meu: ',
   ].join('\r\n')
+  const mail = (body: string) => `mailto:${email}?subject=${encodeURIComponent('Cerere de ofertă')}&body=${encodeURIComponent(body)}`
+  // Some mail programs cut or refuse addresses over about 2000 characters: a long list is copied instead, to be pasted.
+  const long = mail(text).length > 1900
   return (
     <aside aria-label="Lista pentru ofertă" className="offer-bar">
       <div className="wrap">
@@ -31,23 +39,22 @@ export function OfferBar({ email }: { email: string }) {
           </ul>
         </details>
         <p className="actions">
-          <a className="btn" href={`mailto:${email}?subject=${encodeURIComponent('Cerere de ofertă')}&body=${encodeURIComponent(text)}`}>
+          <a
+            className="btn"
+            href={mail(long ? '[Lipiți aici lista de produse]' : text)}
+            onClick={() => long && void copy('Lista a fost copiată. Lipiți-o în e-mail.')}
+          >
             Trimiteți pe e-mail
           </a>
           <button
             className="btn btn-line"
-            onClick={() =>
-              navigator.clipboard.writeText(text).then(
-                () => setCopied('Lista a fost copiată.'),
-                () => setCopied('Lista nu a putut fi copiată.'),
-              )
-            }
+            onClick={() => void copy('Lista a fost copiată.')}
             type="button"
           >
             Copiați lista
           </button>
           <button className="btn btn-line" onClick={empty} type="button">
-            Goliți
+            Goliți lista
           </button>
         </p>
         <p aria-live="polite" className="offer-said">
