@@ -1,78 +1,115 @@
-import React, { Fragment } from 'react'
+import React from 'react'
+import { A, Buttons, joined, Md, Paragraphs } from '@/components/Md'
+import { getGlobal } from '@/data/site'
+import type { Block, Contact, Fact, Range } from '@/types'
 
-import type { Page } from '@/payload-types'
+/** Something the company's own site does not publish. */
+const Placeholder: React.FC<{ children: string }> = ({ children }) => (
+  <p className="placeholder">
+    <strong>De completat:</strong> {joined(children)}
+  </p>
+)
 
-import { ArchiveBlock } from '@/blocks/ArchiveBlock/Component'
-import { CallToActionBlock } from '@/blocks/CallToAction/Component'
-import { ContentBlock } from '@/blocks/Content/Component'
-import { FormBlock } from '@/blocks/Form/Component'
-import { MediaBlock } from '@/blocks/MediaBlock/Component'
-import { CarouselLogoBlock } from '@/blocks/CarouselLogoBlock/Component'
-import { GalleryBlock } from '@/blocks/GalleryBlock/Component'
-import { CardBlock } from './CardBlock/Component'
-import { Timeline } from '@/blocks/Timeline/Component'
-import { StatsBlock } from '@/blocks/StatsBlock/Component'
-import { PersonCardBlock } from '@/blocks/PersonCardBlock/Component'
-import ContactMap from '@/blocks/Form/Map'
-import { MapBlockComponent } from '@/blocks/Map/Component'
-import { ContactBlockComponent } from '@/blocks/Contact/Component'
+const Ranges: React.FC<{ ranges: Range[] }> = ({ ranges }) => (
+  <div className="ranges">
+    {ranges.map((r) => (
+      <section key={r.title}>
+        <img alt="" height={180} loading="lazy" src={r.art} width={320} />
+        <h2>{r.title}</h2>
+        <p>{joined(r.text)}</p>
+        <ul className="names">
+          {r.list.map((n) => (
+            <li key={n}>{n}</li>
+          ))}
+        </ul>
+        <p className="more">
+          <A href={r.link.href}>{r.link.label}</A>
+        </p>
+      </section>
+    ))}
+  </div>
+)
 
-const blockComponents = {
-  archive: ArchiveBlock,
-  content: ContentBlock,
-  cta: CallToActionBlock,
-  formBlock: FormBlock,
-  mediaBlock: MediaBlock,
-  carouselLogoBlock: CarouselLogoBlock,
-  galleryBlock: GalleryBlock,
-  cardBlock: CardBlock,
-  timeline: Timeline,
-  statsBlock: StatsBlock,
-  personCardBlock: PersonCardBlock,
-  mapBlock: MapBlockComponent,
-  contactBlock: ContactBlockComponent,
+const Facts: React.FC<{ items: Fact[] }> = ({ items }) => (
+  <dl className="facts">
+    {items.map((f) => (
+      <div key={f.label}>
+        <dt>{f.label}</dt>
+        <dd className={f.missing ? 'missing' : undefined}>{joined(f.value)}</dd>
+      </div>
+    ))}
+  </dl>
+)
+
+/** Phone and e-mail, large. */
+const Reach: React.FC<{ c: Contact }> = ({ c }) => (
+  <div className="reach">
+    <p>
+      <span>Telefon / fax</span>
+      <a href={c.phone.href}>{c.phone.label}</a>
+    </p>
+    <p>
+      <span>E-mail</span>
+      <a href={`mailto:${c.email}`}>{c.email}</a>
+    </p>
+  </div>
+)
+
+const draw = (b: Block, c: Contact) => {
+  switch (b.blockType) {
+    case 'ranges':
+      return (
+        <>
+          <Ranges ranges={b.ranges} />
+          <p className="note">{joined(b.note)}</p>
+        </>
+      )
+    case 'names':
+      return (
+        <>
+          <Paragraphs text={b.text} />
+          <ul className="names names-big">
+            {b.list.map((n) => (
+              <li key={n}>{n}</li>
+            ))}
+          </ul>
+          {b.note && (
+            <p className="note">
+              <Md>{b.note}</Md>
+            </p>
+          )}
+        </>
+      )
+    case 'text':
+      return (
+        <>
+          <Paragraphs text={b.text} />
+          {b.placeholder && <Placeholder>{b.placeholder}</Placeholder>}
+          <Buttons actions={b.actions} />
+        </>
+      )
+    case 'facts':
+      return <Facts items={b.items} />
+    case 'reach':
+      return <Reach c={c} />
+    case 'band':
+      return (
+        <>
+          <p className="slogan">{c.slogan}</p>
+          <Reach c={c} />
+        </>
+      )
+  }
 }
 
-export const RenderBlocks: React.FC<{
-  blocks: Page['layout'][0][]
-}> = (props) => {
-  const { blocks } = props
-
-  const hasBlocks = blocks && Array.isArray(blocks) && blocks.length > 0
-
-  if (hasBlocks) {
-    return (
-      <Fragment>
-        {blocks.map((block, index) => {
-          const { blockType } = block
-
-          if (blockType && blockType in blockComponents) {
-            const Block = blockComponents[blockType]
-
-            if (Block) {
-              // Special handling for FormBlock to include map component
-              if (blockType === 'formBlock') {
-                return (
-                  <div className="my-16" key={index}>
-                    {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                    <FormBlock {...block} disableInnerContainer mapComponent={ContactMap} />
-                  </div>
-                )
-              }
-
-              return (
-                <div className="my-16" key={index}>
-                  {/* @ts-expect-error there may be some mismatch between the expected types here */}
-                  <Block {...block} disableInnerContainer />
-                </div>
-              )
-            }
-          }
-          return null
-        })}
-      </Fragment>
-    )
-  }
-
-  return null
+export async function RenderBlocks({ blocks }: { blocks: Block[] }) {
+  const c = await getGlobal<Contact>('contact')
+  return blocks.map((b, i) => (
+    <section className={`band ${b.blockType === 'band' ? 'orange' : (b.tone ?? '')}`} id={b.anchor} key={i}>
+      <div className="wrap">
+        {b.title && <h2>{joined(b.title)}</h2>}
+        {draw(b, c)}
+      </div>
+    </section>
+  ))
 }
