@@ -34,7 +34,7 @@ export function Pic({ name, sizes, eager, className, alt, ground }: { name: stri
   )
 }
 
-/** Something the company has not published yet. */
+/** Something the company is to supply. */
 export const Gap = ({ children }: { children: ReactNode }) => <p className="gap"><strong>De completat de firmă:</strong> {children}</p>
 
 export function Cards({ slugs, heading: H = 'h2' }: { slugs: string[]; heading?: 'h2' | 'h3' }) {

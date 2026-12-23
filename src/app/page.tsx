@@ -70,7 +70,7 @@ export default function Home() {
         <div className="wrap two">
           <div>
             <h2><a href="/oferte-speciale">Oferte speciale</a></h2>
-            <p>{OFFERS.length} modele de sicrie sunt la ofertă specială. Întrebați la telefon ce preț au azi.</p>
+            <p>{OFFERS.length} modele sunt trecute la oferte speciale. Întrebați dacă oferta mai este valabilă.</p>
           </div>
           <div>
             <h2><a href="/lichidari-stoc">Lichidări de stoc</a></h2>

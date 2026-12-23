@@ -40,7 +40,7 @@ export default async function ProductPage({ params }: Props) {
           {p.text.map((t) => <p key={t}>{t}</p>)}
           {p.facts.length > 0 && <dl className="facts">{p.facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
           {p.kind === 'sicriu' && p.facts.length === 0 && p.text.length === 1 && <p>Pentru lemn și culori, întrebați la telefon.</p>}
-          {OFFERS.includes(slug) && <p>La <a href="/oferte-speciale">oferte speciale</a>{CLEARANCE.includes(slug) && <> și la <a href="/lichidari-stoc">lichidări de stoc</a></>}.</p>}
+          {OFFERS.includes(slug) && <p>La <a href="/oferte-speciale">oferte speciale</a>{CLEARANCE.includes(slug) && <> și la <a href="/lichidari-stoc">lichidări de stoc</a></>}. Întrebați dacă oferta mai este valabilă.</p>}
           {p.see && <p>Catalogul are și <a href={`/${p.see}`}>{product(p.see).name}</a>, alt model.</p>}
           <div className="ask">
             <p><strong>Preț și dimensiuni la telefon.</strong> Spuneți numele modelului: {p.name}</p>

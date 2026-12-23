@@ -1,5 +1,5 @@
 /**
- * The catalogue as published on http://rianacom.ro/, photos on white first, unnamed colours last.
+ * The catalogue of http://rianacom.ro/, photos on white first.
  * No prices: the current ones are given by phone. Names keep the firm's spelling.
  */
 export type Product = {
@@ -13,7 +13,7 @@ export type Product = {
   text: string[]
   facts: [label: string, value: string][]
   photos: string[]
-  /** Another listing that can be confused with this one. */
+  /** Another model with a similar name. */
   see?: string
   /** Photos on a white background are shown whole on cards; the others fill the frame. */
   cut?: boolean
@@ -44,7 +44,7 @@ export const COFFINS: Product[] = [
   },
   {
     slug: 'sicriu-kupola-stejar', name: 'Sicriu Kupola Stejar', source: '/sicriu-kupola-stejar/7.htm', kind: 'sicriu',
-    short: 'Marca Kupola Stejar.', text: [EQUIPPED, 'Modelul se numește și „Sicriu Kupola”.'],
+    short: 'Marca Kupola Stejar.', text: [EQUIPPED, 'În catalog este și „Sicriu Kupola”. Întrebați la telefon care este diferența.'],
     facts: [['Marcă', 'Kupola Stejar']], photos: ['kupola-stejar-1', 'kupola-stejar-2'], cut: true,
   },
   {
