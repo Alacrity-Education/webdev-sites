@@ -16,7 +16,7 @@ export const Parts: React.FC<{ items: Part[]; lang: Lang }> = ({ items, lang }) 
           <li key={key}>
             <button aria-pressed={on} className="part" onClick={() => toggle(key)} type="button">
               <span>
-                <b>{code}</b>
+                <b>{code.replace(/(\d) (?=(?:ML|mm|m)\b)/g, '$1\u00a0')}</b>
                 <small>{what ? what : brand}</small>
               </span>
               <svg aria-hidden="true" height="18" viewBox="0 0 18 18" width="18">
