@@ -121,29 +121,20 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: .9375rem; line
 .service-aer { --pipe: var(--air); }
 .service h2 { font-size: clamp(1.375rem, 2vw, 1.75rem); }
 .service-body > * + * { margin-top: .75rem; }
-.service figure img { width: 100%; max-width: 34.25rem; border-radius: var(--radius); }
-@media (min-width: 48rem) { .service { grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); padding: 2rem 0 1rem 2rem; } .service figure { grid-column: 2; } }
-@media (min-width: 68rem) { .service:has(figure) { grid-template-columns: minmax(0, 17rem) minmax(0, 1fr) minmax(0, 25rem); } .service figure { grid-column: 3; } }
+@media (min-width: 48rem) { .service { grid-template-columns: minmax(0, 17rem) minmax(0, 1fr); padding: 2rem 0 1rem 2rem; } }
 
 /* Numbered lists */
-.steps-photo { display: grid; gap: 2rem clamp(2rem, 5vw, 4.5rem); grid-template-columns: minmax(0, 1fr); align-items: center; }
-.steps-photo > * { min-width: 0; }
 .steps-body > * + * { margin-top: 1rem; }
 .steps-body > .actions { margin-top: 1.75rem; }
 .steps-body > p { max-width: 45rem; }
-.steps-photo img { width: 100%; max-width: 34.5rem; border-radius: var(--radius); }
 .steps { counter-reset: s; max-width: 48rem; border-bottom: 1px solid var(--line); }
 .steps li { counter-increment: s; display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); padding-block: .75rem; border-top: 1px solid var(--line); font-size: 1.125rem; line-height: 1.4; }
 .steps li::before { content: counter(s); color: var(--red); font-weight: 700; }
-@media (min-width: 60rem) { .steps-photo figure { order: -1; } .steps-photo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
-
-/* Photograph beside text. The company's pictures are small, so they are never stretched. */
-.photo-text { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); }
-.photo-text > * { min-width: 0; }
-.photo-text-body { max-width: 48rem; }
-.photo-text-body > * + * { margin-top: 1rem; }
-.photo-text figure { max-width: 60rem; }
-.photo-text figure img { width: 100%; min-height: 11rem; object-fit: cover; border-radius: var(--radius); background: var(--line); }
+@media (min-width: 60rem) {
+  .steps-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); max-width: none; margin-top: 2rem; border: 0; }
+  .steps-row li { position: relative; display: block; padding: 1.5rem 1.5rem 0 0; border: 0; border-top: .5rem solid var(--red); }
+  .steps-row li::before { display: block; margin-bottom: .25rem; font-size: 1.75rem; line-height: 1.1; }
+}
 
 /* Lists */
 .lists { display: grid; gap: 2rem clamp(2rem, 5vw, 4.5rem); grid-template-columns: minmax(0, 1fr); }

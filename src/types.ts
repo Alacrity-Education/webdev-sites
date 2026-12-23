@@ -1,4 +1,3 @@
-export type Media = { id: number; alt: string; url: string; width: number; height: number }
 export type Action = { label: string; href: string }
 /** Colour of a kind of installation: the same on the home page drawing and on the services page. */
 export type Pipe = 'gaz' | 'incalzire' | 'sanitare' | 'apa' | 'aer'

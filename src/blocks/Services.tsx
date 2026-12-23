@@ -1,9 +1,8 @@
 import React from 'react'
 import { joined, Md, Paragraphs } from '@/components/Md'
-import { Picture } from '@/components/Picture'
-import type { Media, Pipe } from '@/types'
+import type { Pipe } from '@/types'
 
-type Service = { id: string; pipe: Pipe; title: string; text?: string[]; items?: string[]; media?: Media; caption?: string }
+type Service = { id: string; pipe: Pipe; title: string; text?: string[]; items?: string[] }
 
 /** One row for each kind of installation, on the pipe that stands for it on the home page. */
 export const Services: React.FC<{ items: Service[] }> = ({ items }) => (
@@ -24,12 +23,6 @@ export const Services: React.FC<{ items: Service[] }> = ({ items }) => (
               </ul>
             )}
           </div>
-          {s.media && (
-            <figure>
-              <Picture media={s.media} />
-              {s.caption && <figcaption>{joined(s.caption)}</figcaption>}
-            </figure>
-          )}
         </article>
       ))}
     </div>

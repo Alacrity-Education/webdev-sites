@@ -3,7 +3,6 @@ import type { Block } from '@/types'
 import { ContactBand } from './ContactBand'
 import { Facts } from './Facts'
 import { Lists } from './Lists'
-import { PhotoText } from './PhotoText'
 import { Placeholder } from './Placeholder'
 import { Services } from './Services'
 import { Steps } from './Steps'
@@ -13,7 +12,6 @@ const BLOCKS = {
   contactBand: ContactBand,
   facts: Facts,
   lists: Lists,
-  photoText: PhotoText,
   placeholder: Placeholder,
   services: Services,
   steps: Steps,
