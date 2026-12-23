@@ -222,4 +222,5 @@ main > .tone-pale:last-child { padding-bottom: calc(var(--space) + 3.5rem); }
 .footer-notice { margin-top: 2.25rem; padding-top: 1.25rem; border-top: 1px solid rgb(0 0 0 / .35); }
 .footer-notice a { text-decoration-color: currentColor; }
 @media (min-width: 34rem) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 64rem) { .footer-grid { grid-template-columns: minmax(0, 1.3fr) auto auto auto; gap: 2rem 3.5rem; } }
+@media (min-width: 48rem) and (max-width: 73.98rem) { .footer-grid { grid-template-columns: repeat(3, auto); justify-content: space-between; } .footer-grid address { grid-column: 1 / -1; } }
+@media (min-width: 74rem) { .footer-grid { grid-template-columns: minmax(0, 1.3fr) auto auto auto; gap: 2rem 3.5rem; } }
