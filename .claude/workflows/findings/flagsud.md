@@ -1,7 +1,7 @@
 # flagsud
 
 Asociația Grup Local Dobrogea Sud (FLAG Dobrogea Sud), Agigea, județul Constanța. Official address: `flagsud.ro`.
-No robots.txt (404) and no notice of a move. Checked 22.12.2026.
+Checked 22.12.2026.
 
 ## Menu: original → here
 
@@ -22,26 +22,23 @@ No robots.txt (404) and no notice of a move. Checked 22.12.2026.
 
 The yellow button leads to `/apeluri`.
 
-## Open placeholders ("De completat")
+## Questions for the association ("De completat")
 
-- selection result, approved text and call calendar for the 2025-2029 strategy
-- contracted and completed projects
-- names of the vice-president and secretary; the approved ROF
-- full current member list
-- address and hours at which visitors are received now
-- acts for the 2021-2027 programme
-- guide and annexes for Măsura 3, version 3; the documents of eleven announcements from 2013-2014
-
-## Where official pages differ
-
-- territory: five localities in the announcement of 30.05.2025 (used), four without Eforie in the presentation, map and 2017-2023 strategy
-- members: the convocations of 16.07.2025 list seven, without Comuna Agigea; the members page lists five, with it. Both are shown
-- address: str. Bujorului 11 everywhere; the 2025 meetings were called at a provisional seat, str. Nicolae Titulescu 1
-- the mobile number 0724 442 851 and the public hours are on `https://flagsud.ro/contact.php`
-- hours: 8-16 for the public, 12-20 and 16-20 for staff, on the same page
-- fax: 0241 738 178 (used) on the contact page and documents, 0241 738 172 on one page
-- session 3: the interim list names SC LMC Impex SRL, the final one "SC Impex Impex SRL", same SMIS code
-- session 8, Măsura 2: only the calendar gives its period, without hours
+- selection result, approved text and call calendar for the 2025-2029 strategy?
+- contracted and completed projects?
+- names of the vice-president and secretary; the approved ROF?
+- full current member list?
+- address and hours at which visitors are received now?
+- acts for the 2021-2027 programme?
+- guide and annexes for Măsura 3, version 3; the documents of eleven announcements from 2013-2014?
+- territory: five localities (announcement of 30.05.2025, used) or four without Eforie?
+- members: five with Comuna Agigea, or seven without it? Both are shown
+- address: is it str. Bujorului 11? The 2025 meetings were called at str. Nicolae Titulescu 1
+- are the mobile number 0724 442 851 and the public hours of `https://flagsud.ro/contact.php` right?
+- hours: 8-16 for the public, 12-20 and 16-20 for staff?
+- fax: 0241 738 178 (used) or 0241 738 172?
+- session 3: "SC LMC Impex SRL" or "SC Impex Impex SRL"?
+- session 8, Măsura 2: what are the hours of the period in the calendar?
 
 ## For the next site
 
