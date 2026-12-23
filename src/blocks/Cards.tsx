@@ -7,7 +7,7 @@ import { Section, type SectionProps } from './Section'
 type Card = { title: string; text: string; id?: string; image?: Media; link?: Action }
 
 /** The one card style of the site: a white sheet with a title, a sentence, and sometimes a picture and a link.
- *  The pictures are small on the official site, so they are never shown larger than that. */
+ *  The pictures are shown at their own size. */
 export const Cards: React.FC<SectionProps & { items: Card[]; note?: string; actions?: Action[] }> = ({ items, note, actions, ...section }) => {
   // Without a heading above them, the cards follow the page title directly.
   const Heading = section.title ? 'h3' : 'h2'
