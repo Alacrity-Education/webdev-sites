@@ -29,6 +29,7 @@ starts with the tiles and then keeps the header items in their order. All eight 
 - Prices come from the shop's product list; the products date from October 2019, so the heading says 2019.
 - Dish photos are 225 to 300 px wide, so no box shows them much larger.
 - `PriceList` (new): categories with links, photo, dishes in two columns, one column on phones.
+- The online cart asks for products of at least 30 lei, so the order pages say it next to the free delivery.
 - Bold text in the content files cannot contain a link: `Md` prints the brackets.
 
 ## Placeholders
@@ -42,7 +43,7 @@ starts with the tiles and then keeps the header items in their order. All eight 
 ## Questions for the company
 
 - Which prices and which delivery hours apply now, and on which days?
-- What happens with orders under 30 lei?
+- Can orders under 30 lei be placed by phone, and is there a delivery fee for them?
 - Which Facebook page should be linked?
 - May the wordmark be used without the line under it?
 - Which photos of your own events, dishes, equipment and room can be used?

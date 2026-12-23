@@ -113,6 +113,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .banner { padding-block: var(--space); }
 .band + .banner { padding-top: 0; }
 .banner img { width: 100%; }
+.banner .note { margin-top: 1rem; }
 
 /* One card: a photo tile with its text under it. */
 .cards { display: grid; gap: 2rem 1.5rem; grid-template-columns: minmax(0, 1fr); }

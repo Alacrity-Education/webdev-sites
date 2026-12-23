@@ -7,7 +7,7 @@ import { Section, type SectionProps } from './Section'
 type Item = { title: string; href: string; text: string; image: Media; label?: string }
 
 /** The services, each a round-cornered photo that leads to its page. `label` is a short remark such as "În curând". */
-export const Catalog: React.FC<SectionProps & { items: Item[] }> = ({ items, ...section }) => (
+export const Catalog: React.FC<SectionProps & { items: Item[]; note?: string }> = ({ items, note, ...section }) => (
   <Section {...section}>
     <ul className="cards">
       {items.map((i) => (
@@ -23,5 +23,6 @@ export const Catalog: React.FC<SectionProps & { items: Item[] }> = ({ items, ...
         </li>
       ))}
     </ul>
+    {note && <p className="note">{joined(note)}</p>}
   </Section>
 )
