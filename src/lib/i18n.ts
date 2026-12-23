@@ -48,9 +48,9 @@ export const T = {
     floor: 'Unde',
     eventAt: (date: string, time: string) => `${date}, ora ${time.replace(':', '.')}`,
     details: 'Anunțul bibliotecii',
-    published: (date: string) => `Publicat de bibliotecă la ${date}`,
+    published: (date: string) => `Publicat la ${date}`,
     allNews: 'Toate noutățile',
-    original: 'Articolul pe site-ul bibliotecii',
+    original: 'Articolul pe site-ul oficial',
     catalog: {
       name: 'Căutare în catalogul online',
       label: 'Caută în catalogul online',
@@ -86,7 +86,7 @@ export const T = {
     floor: 'Hol',
     eventAt: (date: string, time: string) => `${date} ${time}`,
     details: 'A könyvtár meghívója',
-    published: (date: string) => `A könyvtár közzétette: ${date}`,
+    published: (date: string) => `Közzétéve: ${date}`,
     allNews: 'Minden hír',
     original: 'A cikk a könyvtár honlapján',
     catalog: {
