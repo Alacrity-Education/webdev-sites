@@ -23,7 +23,6 @@ The message form stays where it is: the contact page links to it.
 - Which compartments are free now, at what rent, and which part is for sale, at what price?
 - What office area belongs to each compartment?
 - Office hours?
-- Which figure is the total floor area of the building? The site shows the built area, approx. 16.000 m².
 - Which tram and bus lines serve gates 3 and 4 today?
 - Does the racking in the interior photos stay in the space?
 
@@ -32,7 +31,7 @@ The message form stays where it is: the contact page links to it.
 - The hall plan (`src/components/Plan.tsx`) follows the published ground-floor plan: 15 bays, two rows. Visitors choose compartments; the total area and the names go into an e-mail. It promises nothing about availability.
 - The section drawing (`src/components/Profile.tsx`) uses the four published heights. Upwards it is to scale, sideways it is not.
 - All photos, plans and maps are linked. `public/og.jpg` is the only changed copy (photo cropped beside the name). The cube of the logo is redrawn as SVG.
-- Two gallery pictures are computer images of the project; they stand in a group of their own that says so.
+- The gallery holds photographs only.
 - The map link searches for the street address of Gate 3; the hall itself is inside the platform.
 
 ## For the next site
