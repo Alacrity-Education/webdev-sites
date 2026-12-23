@@ -73,7 +73,9 @@ a[href^='mailto:'] { overflow-wrap: anywhere; }
   .hero-photo { min-height: 20rem; }
   /* The photo takes the height of the text, not its own. */
   .hero > img, .hero-home > img { aspect-ratio: auto; height: 0; min-height: 100%; }
-  .hero-home { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); min-height: 34rem; }
+  /* A small banner: shown whole, not much larger than its own file. */
+  .hero-home { min-height: 26rem; }
+  .hero-home > img { align-self: center; width: calc(100% - 2.5rem); max-width: 40rem; height: auto; min-height: 0; aspect-ratio: auto; border-radius: var(--radius, .5rem); }
 }
 
 /* Sections */

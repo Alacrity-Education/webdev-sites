@@ -35,8 +35,8 @@ const PriceTable: React.FC<Table & { label?: string }> = ({ caption, cols, rows,
   </table>
 )
 
-/** A price list. With several groups, an index of them stays beside the list, as on the company's own page. */
-export const Prices: React.FC<SectionProps & { text: string; media: Media; groups: Group[] }> = ({ text, media, groups, title, ...section }) => (
+/** A price list; its year stands in every heading, because links lead straight to one group. With several groups, an index of them stays beside the list, as on the company's own page. */
+export const Prices: React.FC<SectionProps & { text: string; year: number; media: Media; groups: Group[] }> = ({ text, year, media, groups, title, ...section }) => (
   <Section {...section} title={title}>
     <p>
       <Md>{text}</Md>
@@ -60,7 +60,7 @@ export const Prices: React.FC<SectionProps & { text: string; media: Media; group
       <div>
         {groups.map((g) => (
           <section className="price-group" id={g.id} key={g.id}>
-            {g.title && <h3>{joined(g.title)}</h3>}
+            {g.title && <h3>{joined(g.tables ? `${g.title} (prețuri din ${year})` : g.title)}</h3>}
             <Paragraphs text={g.text} />
             {g.tables?.map((t, i) => (
               <PriceTable key={i} label={g.title ?? title} {...t} />

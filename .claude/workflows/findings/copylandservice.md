@@ -17,12 +17,11 @@ The pages carry the server date 8 November 2010 and the pictures 10 June 2010, s
 | contact | `/contact` |
 | footer: copiatoare, imprimante, scannere, multifuncționale, consumabile | `/produse#echipamente`, `/produse#consumabile` |
 
-## Where official pages differ
+## Questions for the company
 
-- Calea București 53, opening time on working days: 08:30 in the timetable on every page, 8:00 under the enlarged map. Used: 08:30.
-- "Strada Republicii" in the page description, "Bulevardul Republicii" on the map. Used: Strada Republicii, as on OpenStreetMap.
-- The repairs page and the contact page give different service contacts. Used: the numbers under "Service și închiriere copiatoare" on the contact page.
-- The name is written "Copy Land Service" and "Copyland Service". Used: the second, as in the logo and the page title.
+- Calea București 53: opening at 08:30 on working days (used), or at 8:00?
+- Service contacts: the numbers under "Service și închiriere copiatoare" are used. Are they the current ones?
+- Is the name "Copyland Service" (used, as in the logo) or "Copy Land Service"? Is the company hiring?
 
 ## Open placeholders
 

@@ -19,8 +19,6 @@ export type Contact = {
   hoursNote: string
   email: string
   service: { title: string; phones: Action[] }
-  /** address for job applications */
-  careers: string
 }
 export type Block = { blockType: string } & Record<string, unknown>
 export type Page = {
