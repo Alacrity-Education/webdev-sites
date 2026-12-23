@@ -1,0 +1,81 @@
+{
+  "id": 14,
+  "_status": "published",
+  "slug": "contact",
+  "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Contact Daceli SRL, Brașov: telefon 0741 963 909, e-mail office@daceli.ro."
+  },
+  "hero": {
+    "title": "Contact",
+    "lead": "Pentru oferte și service, sunați sau scrieți-ne.",
+    "actions": [
+      {
+        "label": "Sunați: 0741 963 909",
+        "href": "tel:+40741963909"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@daceli.ro"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "facts",
+      "title": "Date de contact",
+      "items": [
+        {
+          "label": "Firma",
+          "value": "Daceli SRL, Brașov"
+        },
+        {
+          "label": "Telefon",
+          "value": "[0741 963 909](tel:+40741963909)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@daceli.ro](mailto:office@daceli.ro)"
+        },
+        {
+          "label": "Mesaj scris",
+          "value": "[Formularul de contact Daceli](https://daceli.ro/contact.php)"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "adresa și programul",
+      "text": "Adresa sediului din Brașov și programul de lucru. Stabiliți vizita la telefon: [0741 963 909](tel:+40741963909)."
+    },
+    {
+      "blockType": "people",
+      "title": "Echipa",
+      "tone": "pale",
+      "items": [
+        {
+          "name": "ing. Liviu Donisa",
+          "image": {
+            "$ref": "media/103"
+          }
+        },
+        {
+          "name": "ing. Cezar Sefcenco",
+          "image": {
+            "$ref": "media/104"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "prose",
+      "title": "Pentru o ofertă, spuneți-ne",
+      "list": [
+        "ce utilaj sau ce lucrare vă interesează;",
+        "ce cultură aveți și pe ce suprafață;",
+        "pentru irigații, de unde luați apa."
+      ]
+    }
+  ]
+}
