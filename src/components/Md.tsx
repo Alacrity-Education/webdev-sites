@@ -13,6 +13,7 @@ export const joined = (s: string) =>
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/(nr\.|str\.) (?=\S)/gi, '$1\u00a0')
     .replace(/(\d) (?=kW)/g, '$1\u00a0')
+    .replace('EN ISO ', 'EN\u00a0ISO\u00a0')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>

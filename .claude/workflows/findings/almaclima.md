@@ -24,6 +24,7 @@ The original has two flat menus: six pages at the left and four picture buttons 
 - Each kind of system lists the works in which it was installed, with the equipment named in the portfolio. No other description was written.
 - The works are called "din arhiva firmei", with an invitation to ask about recent ones. No years are given.
 - Certificates: the end of validity is in the heading (TÜV 30.08.2010, ISCIR 11.10.2011). The ISCIR document is given as text only.
+- "Climatizare (termice)" at Peugeot is listed under both kinds of systems, with the VRV units.
 - Partners are a list of names. The six that also appear in the portfolio come first, with the equipment installed.
 - Staff numbers and quantities are left out: they carry no date.
 - Photos with recognisable people are not used.
@@ -45,3 +46,5 @@ The original has two flat menus: six pages at the left and four picture buttons 
 - Is the list of partners current?
 - How many people work in the company now?
 - Are there larger photos and a vector version of the logo?
+- Is there a photo of a sanitary installation (hydrophore, water pipes)? The one used shows pipes and pumps in a boiler room.
+- Was the certification for fire safety installations obtained?
