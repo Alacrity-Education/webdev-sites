@@ -9,7 +9,7 @@ The original has two menus: a bar at the top and a permanent column on the left,
 | Original | Here |
 | --- | --- |
 | Acasă (bar and column) | Logo → `/`; its long text is on `/muzeul` and `/muzeul/colectia`; the holiday programme is on `/` and `/vizitare` |
-| Evenimente → Evenimente (years 2004–2026) | Evenimente → `/evenimente` (2026), `/arhiva-evenimente` (2020–2025, links to the official pages). The pages for 2004–2019 are not filled in yet |
+| Evenimente → Evenimente (years 2004–2026) | Evenimente → `/evenimente` (2026), `/arhiva-evenimente` (2020–2025, links to the official pages). |
 | Evenimente → Cataloage (2003–2026) | Evenimente → `/cataloage`, 136 PDFs as links |
 | Artiști de la A la Z (eight pages) | Same label → `/artisti`, one page with a filter |
 | Program | Vizitare → `/vizitare#program` |
@@ -32,36 +32,35 @@ The original has two menus: a bar at the top and a permanent column on the left,
 | A page, an event | `content/pages/<slug with / as -->.json`, `content/events/<date>-<slug>.json` |
 | Colours, type, layout | `src/app/globals.css` |
 
-## Open placeholders
+## Questions for the museum
 
-- Closing date of the exhibition „co_locuiri”.
-- A working phone number for the exhibition venue: the published one is suspended for now.
-- Step-free access, parking, public transport, guided tours and group booking, last entry, hours on public holidays outside the winter list.
-- Description of the permanent exhibition; works by each artist in the list.
-- State of the works and opening date of the new building.
-- Next KineDok edition, next „Camil Ressu” biennial, catalogues for 2025, events for 2004–2019.
-- No upcoming event was published on 22 December 2026; the front page says so with the date.
+- When does the exhibition „co_locuiri” close?
+- Which phone number should be given for the exhibition venue?
+- Is there step-free access, parking and public transport, how are guided tours and groups booked, when is last entry, and what are the hours on public holidays outside the winter list?
+- How should the permanent exhibition be described, and which works should be shown for each artist?
+- What is the state of the works, and when does the new building open?
+- When are the next KineDok edition and the next „Camil Ressu” biennial? Can the museum send the catalogues for 2025 and the events for 2004–2019?
+- Which events are planned next?
+- What is the rate for events with 30 to 60 people?
 
-## Differences between official pages
+## Sources used
 
-- Closing time: 16.30 on the „Program” page, 17.00 on the Ianchelevici poster (summer 2026). The „Program” page is used and `/vizitare` says so.
-- Prices are headed „2025”. They are the newest published and are labelled that way. No rate is given for events with 30 to 60 people.
-- The holiday list says only open or closed. „Open now” does not invent hours for those days.
-- Str. Eroilor 6 is the curators' office on „Contact” and an administrative space on the front page. „Contact” is used.
-- The front-page text is signed by the former director. The staff page names an interim manager, who is used here.
-- The declarations page lists two deputy economic directors, the staff page one. The staff page is used.
-- End dates of three exhibitions (Radu, Coman, Cocoș) and Meridianul Brâncuși are only on the posters or invitations.
-- The biennial's opening hour differs within the same page, so it is left out.
-- Two first names with swapped letters in the official artist list are written correctly here (Marius, Gheorghe).
-- Six names appear twice in the official artist list; here once each (794 names).
+- Closing time: the „Program” page.
+- Prices are labelled „2025”, as their heading says.
+- For the days of the holiday list, „open now” gives no hours.
+- Address: the one on „Contact”.
+- Manager and deputy economic director: the staff page.
+- End dates of the exhibitions Radu, Coman, Cocoș and Meridianul Brâncuși come from the posters and invitations.
+- The opening hour of the biennial is not shown.
+- The artist list has 794 names, each once.
 
 ## For the next site
 
 - Placeholder boxes must accept links too: one printed the link as raw `[text](address)`. Search the built pages for `](`.
 - A weekly table that marks „azi” must follow the holiday list, like „open now”.
 - `Picture` in `src/mav/ui.tsx` takes `crop: [left, top, width, height]` from the media file and shows only that part of a linked picture. It removes baked-in margins and text on posters without a copy in git.
-- Posters often hold the dates that the page text leaves out. Look at each one.
-- `dates.ts` here knows days that are open without published hours, and legal holidays with nothing published.
+- Posters often hold dates. Look at each one.
+- `dates.ts` here knows days that are open with unknown hours, and legal holidays with an unknown state.
 - To run the test tools without loading the original site's photos, start the browser with `--host-resolver-rules=MAP <host> 127.0.0.1`.
 - `public/images/harta-bloc-v3b.svg` is drawn from OpenStreetMap data. OSM still has the museum's old street address, but its point is on the right building.
 - Changed copy in git: `public/images/distribuire.jpg` (share image, cropped and enlarged from a gallery photo).
