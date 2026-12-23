@@ -1,7 +1,7 @@
 # oamrtimis: OAMGMAMR Filiala Timiș
 
-Source: https://www.oammr-timis.ro/, read on 22 December 2026. `robots.txt` closes only `/contact/confirmare.html`.
-No terms page; the footer has a plain copyright line. Romanian only.
+Source: https://www.oammr-timis.ro/, read on 22 December 2026. `robots.txt` allows the pages used.
+Romanian only.
 
 ## A sister site for another branch
 
@@ -45,30 +45,32 @@ and every `missing` block.
 | Contact | `/contact` |
 | Recunoaștere calificări; Certificat de status profesional | same names, group „Certificate” |
 | Galerie foto | `/galerie-foto` |
-| Calendar (date picker without events) | left out |
+| Calendar (date picker) | not carried over |
 
 The menu keeps the label „Evenimente”; its page is titled „Evenimente și anunțuri”.
 
-New pages: `/aviz-anual` (first in the group Informații and the highlighted button; from the notice of 13.10.2026) and `/transfer` (only a form exists).
+New pages: `/aviz-anual` (first in the group Informații and the highlighted button; from the notice of 13.10.2026) and `/transfer`.
 
-## Where official pages differ
+## Sources used
 
-- Dues: the branch page has fixed sums of 10 lei, Hotărârea 31/2017 has 1% of the minimum wage. Both are shown.
-- ReviSal report: the 2027 notice exempts those who do not work in hospitals, the 2026 notice those who do. The wording and the 2027 form are both quoted.
-- Volunteers: the 2027 list asks for a contract valid for 2026. Quoted.
-- Electronic recognition documents: the home page names ROePAS, the inner page PCUe. The home page version is used and the other is mentioned.
-- Hours: 9–16 for the public, 10–16 for licences. Both are shown under their own names.
+- Dues: the page shows the sums of the branch page and Hotărârea 31/2017.
+- ReviSal report: the wording of the 2027 notice and the 2027 form are both quoted.
+- Volunteers: the 2027 list is quoted.
+- Electronic recognition documents: the version of the home page (ROePAS); PCUe is mentioned.
+- Hours: 9–16 for the public, 10–16 for licences, each under its own name.
 
-## Open placeholders
+## Questions for the branch
 
-- Whether e-mails sent during the closure (23.12.2026–12.01.2027) count from the day they are sent.
-- Transfer: documents, fee, duration, arriving members.
-- Duplicate: request form, account, duration. Membership and status certificates: duration.
-- Recognition: request form, lists for midwives and other specialities, duration.
-- Exam 2027: dates, fee, topics. Courses 2027: list (behind a login). Reattestation: committee dates, file.
-- Current term of the council; the official page gives only the 2021 elections.
+- Do e-mails sent during the closure (23.12.2026–12.01.2027) count from the day they are sent?
+- What are the dues today, and who is exempt from the ReviSal report?
+- For which year must the volunteers' contracts be valid?
+- Transfer: documents, fee, duration, arriving members?
+- Duplicate: request form, account, duration? How long do membership and status certificates take?
+- Recognition: which request form, which lists for midwives and other specialities, and how long?
+- Exam 2027: dates, fee, topics? Which courses are held in 2027, and what are the reattestation committee dates and file?
+- What is the current term of the council?
 
 ## For the next site
 
 - Notices have `date` and `validUntil`; the browser moves them from valid to past. The closure hides itself after its last day.
-- `openStatus` in `dates.ts` says „deschidem” for the next day after a closure. Here the text is „următoarea zi obișnuită de program”, because the branch did not announce a reopening day.
+- `openStatus` in `dates.ts` says „deschidem” for the next day after a closure. Here the text is „următoarea zi obișnuită de program”, because the reopening day is unknown.
