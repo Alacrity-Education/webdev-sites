@@ -24,16 +24,17 @@ The original home page opens two sections, each with its own menu.
 
 ## Questions for the firm
 
-- Which transport services and vehicles are offered now? How many vehicles?
-- Which paving, kerb and block products can be ordered now, from which manufacturer, and at what price? Does the SENINI distributorship apply today?
+- Which transport services and vehicles should be shown, and how many vehicles?
+- Which paving, kerb and block products can be ordered, from which manufacturer, and at what price? Should the SENINI distributorship be shown?
 - Which phone number should customers call first?
-- Year of each work, and newer photos of works?
+- Year of each work, and which photos of works should be shown?
 - Units of the dimensions of the Verona and Venezia models?
 - Results of the project with SMIS code 17812?
 
 ## Decisions
 
 - The product data come from the SENINI catalogue cards and data sheets of March 2011; the year stands in each heading, with a request to phone first.
+- Transport and quarry products carry the year 2011 and a request to confirm by phone.
 - Bank accounts are not shown: a customer does not need them to ask for an offer.
 - The administrator's name is shown as on the firm's contact page; only the general e-mail address is used.
 - The transport page and the home page use the truck of the logo instead of a photo.
