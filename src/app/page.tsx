@@ -1,5 +1,5 @@
 import { places, services } from '@content/company'
-import { Buttons, Offer, Picture } from '@/components/Bits'
+import { Buttons, Offer, Picture, Tel } from '@/components/Bits'
 import { Digger, Tipper } from '@/components/Drawings'
 
 export default function Home() {
@@ -28,7 +28,7 @@ export default function Home() {
             </li>
           ))}
         </ul>
-        <p className="more">Închiriem și mijloace auto, utilaje și echipamente pentru construcții. <a href="/servicii#inchirieri">Detalii despre închirieri</a></p>
+        <p className="more">Pentru închirieri de utilaje, întrebați la <Tel />.</p>
       </section>
 
       <section className="band section">

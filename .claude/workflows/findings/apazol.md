@@ -57,3 +57,7 @@ The original menu is flat, so this one is too. Same order and labels.
 
 - Drawings that must line up with a full-width band: give all of them one CSS unit (`--u`) and size everything with `calc(n * var(--u))`.
 - With small photos only, a list with the photo at its natural size beside each title looks better than enlarged cards.
+
+## Questions for the company
+
+- Is equipment rented out, and which? The pages only ask visitors to phone.

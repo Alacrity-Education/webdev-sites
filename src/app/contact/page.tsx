@@ -15,11 +15,11 @@ export default function Contact() {
       <section className="wrap section two">
         <div>
           <h2>Apazol Trans SRL</h2>
-          <p>Transport, agregate, excavații, închirieri</p>
+          <p>Transport, agregate, excavații</p>
           <dl className="facts">
             <div><dt>Telefon / fax</dt><dd><Tel /></dd></div>
             <div><dt>E-mail</dt><dd><Mail /></dd></div>
-            <div><dt>Adresă</dt><dd>{STREET}, {TOWN}, {COUNTY}<br /><a href={MAP}>Caută adresa pe hartă</a></dd></div>
+            <div><dt>Adresă</dt><dd>{STREET}, {TOWN}, {COUNTY}<br /><a href={MAP}>Căutați adresa pe hartă</a></dd></div>
             <div><dt>Facebook</dt><dd><a href={FACEBOOK}>Pagina Apazol Trans</a></dd></div>
             <div><dt>CUI</dt><dd>RO 9179725</dd></div>
             <div><dt>Registrul Comerțului</dt><dd>J29/191/1997</dd></div>
