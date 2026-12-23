@@ -12,6 +12,7 @@ export const joined = (s: string) =>
     .replace(/ × /g, '\u00a0×\u00a0')
     .replace(/(0\d{2,3}) (\d{3}) (\d{2,3})(?: (\d{2}))?(?!\d)/g, (n) => n.replace(/ /g, '\u00a0'))
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/\be-mail/gi, (m) => m.replace('-', '-\u2060'))
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/((?:Sector|sector|nr\.)) (?=\d)/g, '$1\u00a0')
 
