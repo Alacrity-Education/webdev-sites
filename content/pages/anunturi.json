@@ -1,0 +1,33 @@
+{
+  "id": 6,
+  "slug": "anunturi",
+  "title": "Anunțuri",
+  "_status": "published",
+  "hero": { "title": "Anunțuri" },
+  "layout": [
+    {
+      "blockType": "hours",
+      "id": "program",
+      "title": "Program de lucru",
+      "note": "Sunați înainte de vizită, mai ales de sărbători: [0234 317 430](tel:0234317430)."
+    },
+    {
+      "blockType": "text",
+      "id": "retete",
+      "tone": "pale",
+      "title": "Eliberare de rețete",
+      "text": ["Eliberăm rețete compensate."]
+    },
+    {
+      "blockType": "text",
+      "id": "diabet",
+      "title": "Medicamente compensate pentru diabetici",
+      "text": ["Eliberăm rețete pentru boli cronice, inclusiv diabet. Sunați înainte, ca să aflați dacă medicamentul este în stoc."],
+      "actions": [
+        { "label": "Lista de prețuri și stoc", "href": "https://apoteca.ro/produse/lista.php" },
+        { "label": "Despre rețete", "href": "/produse-si-servicii#retete" }
+      ]
+    }
+  ],
+  "meta": { "description": "Anunțurile farmaciei Apoteca din Onești: programul de lucru, rețete compensate, medicamente pentru diabetici. Telefon 0234 317 430." }
+}

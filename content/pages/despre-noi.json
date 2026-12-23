@@ -1,0 +1,47 @@
+{
+  "id": 2,
+  "slug": "despre-noi",
+  "title": "Despre noi",
+  "_status": "published",
+  "hero": {
+    "title": "Despre noi",
+    "lead": "Apoteca a fost înființată în Onești, în 1991, după decizia de privatizare a unităților care vindeau cu amănuntul produse medicamentoase."
+  },
+  "layout": [
+    {
+      "blockType": "timeline",
+      "title": "Istoric",
+      "items": [
+        { "year": "1991", "text": "Se înființează Apoteca, în Onești, județul Bacău." },
+        { "year": "2004", "text": "Compania trece în rândul societăților de tip IMM." },
+        { "year": "2005", "text": "La începutul anului se deschide un nou punct de lucru în satul Dumbrava, comuna Gura Văii, județul Bacău." },
+        { "year": "2006", "text": "Oferta de produse se poate consulta pe internet, cu prețuri și disponibilitate în stoc. [Vedeți lista](https://apoteca.ro/produse/lista.php)" },
+        { "year": "2008", "text": "Din 1 octombrie, farmacia are un dermoanalizator, care determină principalii parametri ai pielii." }
+      ]
+    },
+    {
+      "blockType": "list",
+      "tone": "pale",
+      "title": "Ce urmărim",
+      "text": ["Încă de la început am vrut să venim în întâmpinarea cerințelor clienților noștri prin:"],
+      "items": [
+        "o gamă largă de produse, asigurată continuu",
+        "promovarea celor mai noi produse din domeniu",
+        "consiliere profesională pentru clienți",
+        "servicii de calitate",
+        "servicii cât mai diverse"
+      ]
+    },
+    {
+      "blockType": "photo",
+      "title": "Echipa",
+      "text": [
+        "Echipa Apoteca reunește angajați specializați în farmacie, management, informatică și comunicare.",
+        "Compania susține pregătirea profesională permanentă a angajaților, ca aceștia să fie în pas cu tendințele din domeniu și să răspundă eficient cerințelor clienților și furnizorilor."
+      ],
+      "image": { "$ref": "media/1" },
+      "actions": [{ "label": "Posturi vacante", "href": "/posturi-vacante" }]
+    }
+  ],
+  "meta": { "description": "Istoricul farmaciei Apoteca din Onești, înființată în 1991, obiectivele și echipa. Telefon 0234 317 430." }
+}

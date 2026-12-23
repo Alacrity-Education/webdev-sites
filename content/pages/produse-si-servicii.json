@@ -1,0 +1,101 @@
+{
+  "id": 3,
+  "slug": "produse-si-servicii",
+  "title": "Produse și servicii",
+  "_status": "published",
+  "hero": {
+    "title": "Produse și servicii",
+    "lead": "Produse indigene și de import, preparate în laboratorul propriu, rețete compensate și gratuite, măsurători în farmacie."
+  },
+  "layout": [
+    {
+      "blockType": "list",
+      "id": "produse",
+      "title": "O gamă bogată de produse",
+      "items": [
+        "Medicamente cu prescripție",
+        "Medicamente fără prescripție (OTC)",
+        "Produse parafarmaceutice",
+        "Suplimente nutritive",
+        "Produse naturiste",
+        "Cosmetice",
+        "Dermocosmetice",
+        "Produse pentru copilași și mămici",
+        "Tehnică medicală"
+      ],
+      "actions": [{ "label": "Prețuri și disponibilitate în stoc", "href": "https://apoteca.ro/produse/lista.php" }]
+    },
+    {
+      "blockType": "text",
+      "id": "retete",
+      "tone": "pale",
+      "title": "Rețete și laborator",
+      "text": [
+        "**Rețete compensate și gratuite.** Le eliberăm în baza contractului cu Casa Județeană de Asigurări de Sănătate Bacău. Eliberăm și rețete pentru boli cronice, inclusiv diabet.",
+        "**Laborator propriu.** Aici preparăm rețete magistrale și elaborări conform farmacopeei în vigoare.",
+        "Sunați înainte, ca să aflați dacă medicamentul de pe rețetă este în stoc."
+      ],
+      "actions": [{ "label": "Sunați 0234 317 430", "href": "tel:0234 317 430" }]
+    },
+    {
+      "blockType": "measure",
+      "id": "analiza-pielii",
+      "title": "Analiza pielii",
+      "text": [
+        "Dermoanalizatorul din farmacie determină rapid principalii parametri ai pielii. Fiecare rezultat este comparat cu valorile normale de referință, așa că îl puteți interpreta ușor."
+      ],
+      "listTitle": "Parametrii măsurați",
+      "items": [
+        { "label": "Hidratarea", "text": "prin măsurarea capacității de absorbție a apei pe care o conține pielea" },
+        { "label": "Elasticitatea", "text": "prin măsurarea deformării pielii prin sucțiune aplicată" },
+        { "label": "Melanina", "text": "prin citire fotometrică bazată pe două lungimi de undă diferite" },
+        { "label": "Sebumul", "text": "prin citirea fotometrică a unei benzi absorbante" },
+        { "label": "pH-ul", "text": "prin aplicarea electrodului dublu celular" },
+        { "label": "Temperatura", "text": "prin termorezistență la platină" },
+        { "label": "Fototipul", "text": "capacitatea fiecărui tip de piele de a se expune la soare, exprimată în minute" }
+      ],
+      "programsTitle": "Programe și prețuri de confirmat la telefon",
+      "ask": "Sunați la [0234 317 430](tel:0234317430) înainte să veniți, pentru prețul actual.",
+      "programs": [
+        { "name": "Față", "includes": "hidratare, sebum, pH, elasticitate", "price": "5 RON" },
+        { "name": "Mâini", "includes": "hidratare, sebum, pH", "price": "5 RON" },
+        { "name": "Scalp", "includes": "sebum, pH", "price": "5 RON" },
+        { "name": "Corp", "includes": "hidratare, sebum, pH, elasticitate, temperatură", "price": "5 RON" },
+        { "name": "Soare", "includes": "melanină", "price": "3 RON" }
+      ],
+      "after": [
+        "După aflarea rezultatelor vă punem la dispoziție catalogul nostru de produse cosmetice, grupate după categoriile de rezultate ale aparatului. Astfel puteți alege produsele care se potrivesc cel mai bine pielii dumneavoastră."
+      ]
+    },
+    {
+      "blockType": "measure",
+      "id": "cantare",
+      "tone": "pale",
+      "title": "Cântare",
+      "text": [
+        "**Cântarul multifuncțional CORAZON.** Vă puteți măsura tensiunea, greutatea, înălțimea, ritmul cardiac și indicele de grăsime corporală. La final, aparatul generează un raport în care rezultatele sunt comparate cu intervalele normale ale valorilor de referință.",
+        "**Cântarul pentru bebeluși.** Vă puteți cântări gratuit copilașul. Cântarul este conceput special pentru măsurarea cu acuratețe a greutății copiilor, între 0 și 20 kg."
+      ],
+      "programsTitle": "Programele cântarului CORAZON și prețuri de confirmat la telefon",
+      "ask": "Sunați la [0234 317 430](tel:0234317430) înainte să veniți, pentru prețul actual.",
+      "programs": [
+        { "name": "De bază", "includes": "înălțimea, greutatea, indicele de grăsime corporală", "price": "1 RON" },
+        { "name": "Complet", "includes": "înălțimea, greutatea, indicele de grăsime corporală, tensiunea, ritmul cardiac", "price": "2 RON" }
+      ]
+    },
+    {
+      "blockType": "text",
+      "id": "livrare",
+      "title": "Livrare la domiciliu",
+      "text": ["Vă aducem acasă produsele dorite. Sunați pentru detalii."],
+      "actions": [
+        { "label": "Sunați 0234 317 430", "href": "tel:0234 317 430" },
+        { "label": "Toate numerele de telefon", "href": "/contact" }
+      ]
+    },
+    { "blockType": "placeholder", "text": "zona în care se livrează, costul și programul livrărilor." }
+  ],
+  "meta": {
+    "description": "Farmacia Apoteca din Onești: medicamente, produse naturiste și cosmetice, rețete compensate, laborator propriu, analiza pielii, cântare, livrare la domiciliu."
+  }
+}
