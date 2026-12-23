@@ -1,0 +1,63 @@
+{
+  "id": 4,
+  "_status": "published",
+  "slug": "contact",
+  "title": "Contact",
+  "meta": {
+    "description": "Contact Scala Events: telefon 0740 250 360, e-mail office@scalaevents.ro, Facebook."
+  },
+  "hero": {
+    "title": "Contact",
+    "lead": "Pentru o ofertă, sunați sau scrieți-ne ce eveniment pregătiți și ce servicii vă interesează.",
+    "actions": [
+      {
+        "label": "Sunați: 0740 250 360",
+        "href": "tel:+40740250360"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:office@scalaevents.ro?subject=Cerere%20de%20ofert%C4%83"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "contactData",
+      "items": [
+        {
+          "label": "Mobil",
+          "value": "[0740 250 360](tel:+40740250360)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@scalaevents.ro](mailto:office@scalaevents.ro)"
+        },
+        {
+          "label": "Facebook",
+          "value": "[facebook.com/scalabucharest](https://www.facebook.com/scalabucharest)"
+        },
+        {
+          "label": "Formular",
+          "value": "[Formularul de contact de pe site-ul oficial](https://scalaevents.ro/contact)"
+        },
+        {
+          "label": "Adresă",
+          "value": "De completat: adresa nu este publicată pe site-ul oficial"
+        },
+        {
+          "label": "Program",
+          "value": "De completat: orele la care răspundeți la telefon"
+        }
+      ],
+      "photo": {
+        "image": {
+          "$ref": "media/31"
+        }
+      }
+    },
+    {
+      "blockType": "source",
+      "text": "Date de contact publicate pe [scalaevents.ro](https://scalaevents.ro/contact), citite la 23 decembrie 2026."
+    }
+  ]
+}

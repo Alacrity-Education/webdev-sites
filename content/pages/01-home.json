@@ -1,0 +1,158 @@
+{
+  "id": 1,
+  "_status": "published",
+  "slug": "home",
+  "title": "Acasă",
+  "meta": {
+    "title": "Scala Events: organizare de evenimente",
+    "description": "Scala Events organizează nunți, botezuri, evenimente corporate, baluri de absolvire și lansări de produs. Telefon: 0740 250 360."
+  },
+  "hero": {
+    "title": "Evenimente gândite cu grijă",
+    "lead": "Servicii personalizate și atenție la detalii, de la organizare și decor la catering, muzică și pază.",
+    "actions": [
+      {
+        "label": "Sunați: 0740 250 360",
+        "href": "tel:+40740250360"
+      },
+      {
+        "label": "Vedeți serviciile",
+        "href": "/servicii"
+      }
+    ],
+    "photo": {
+      "image": {
+        "$ref": "media/30"
+      },
+      "focus": "66% 50%"
+    }
+  },
+  "layout": [
+    {
+      "blockType": "intro",
+      "title": "Misiunea noastră",
+      "text": [
+        "Misiunea noastră este să ne asigurăm că fiecare eveniment este produs și gândit cu grijă, astfel încât să fie satisfăcute toate cerințele clienților noștri.",
+        "Scala Events vă pune la dispoziție toate serviciile de care aveți nevoie, iar colaborarea noastră cu diverse locații, în special cu Grădina Floreasca, ne ajută să creăm experiențe unice și de neuitat."
+      ],
+      "listTitle": "Tipuri de evenimente",
+      "list": [
+        "Nuntă",
+        "Botez",
+        "Eveniment corporate",
+        "Bal de absolvire",
+        "Lansare de produs"
+      ]
+    },
+    {
+      "blockType": "serviceRows",
+      "title": "Servicii",
+      "photo": {
+        "image": {
+          "$ref": "media/9"
+        },
+        "focus": "50% 50%"
+      },
+      "items": [
+        {
+          "label": "Organizare evenimente",
+          "href": "/servicii#organizare-evenimente",
+          "text": "Toate detaliile, de la flori la stilul locației"
+        },
+        {
+          "label": "Candy bar",
+          "href": "/servicii#candy-bar",
+          "text": "Dulciuri, prăjituri, macarons și jeleuri"
+        },
+        {
+          "label": "Decorațiuni",
+          "href": "/servicii#decoratiuni",
+          "text": "Flori, lumânări, fețe de masă, instalații de lumini"
+        },
+        {
+          "label": "Sunet, lumini & video",
+          "href": "/servicii#sunet-lumini-video",
+          "text": "DJ, trupe și artiști, lumini și proiecții"
+        },
+        {
+          "label": "Foto video",
+          "href": "/servicii#foto-video",
+          "text": "Portofolii recomandate de fotografi și cameramani"
+        },
+        {
+          "label": "Entertainment",
+          "href": "/servicii#entertainment",
+          "text": "Trupe de coveruri, instrumentiști, magician, dansatori"
+        },
+        {
+          "label": "Food & drinks",
+          "href": "/servicii#food-and-drinks",
+          "text": "Catering adaptat evenimentului, barmani și cocktailuri"
+        },
+        {
+          "label": "Pază",
+          "href": "/servicii#paza",
+          "text": "Personal discret, ziua sau noaptea"
+        }
+      ]
+    },
+    {
+      "blockType": "mosaic",
+      "title": "Din galerie",
+      "photos": [
+        {
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/4"
+          }
+        },
+        {
+          "image": {
+            "$ref": "media/20"
+          }
+        }
+      ],
+      "actions": [
+        {
+          "label": "Vedeți toate cele 20 de fotografii",
+          "href": "/galerie"
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Sunați sau scrieți-ne ce eveniment pregătiți și ce servicii vă interesează."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0740 250 360",
+          "href": "tel:+40740250360"
+        },
+        {
+          "label": "Scrieți un e-mail",
+          "href": "mailto:office@scalaevents.ro?subject=Cerere%20de%20ofert%C4%83"
+        }
+      ],
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0740 250 360](tel:+40740250360)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[office@scalaevents.ro](mailto:office@scalaevents.ro)"
+        },
+        {
+          "label": "Adresă",
+          "value": "De completat de Scala Events"
+        }
+      ]
+    }
+  ]
+}
