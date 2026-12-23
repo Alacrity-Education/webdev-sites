@@ -11,7 +11,7 @@ export const Solar: React.FC = () => (
     role="img"
     viewBox="0 0 640 330"
   >
-    <path className="so-frame" d="M104 226v36M212 226v36M320 226v36M428 226v36M536 226v36" />
+    <path className="so-frame" d="M104 232v30M212 232v30M320 232v30M428 232v30M536 232v30" />
     {Array.from({ length: ROWS * COLS }, (_, i) => {
       const [r, c] = [Math.floor(i / COLS), i % COLS]
       // Narrower towards the back: x runs from the middle, scaled by the row.

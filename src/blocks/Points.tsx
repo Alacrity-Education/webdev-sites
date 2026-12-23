@@ -18,7 +18,7 @@ export const Points: React.FC<Props> = ({ items, photo, actions, note, ...sectio
             <li key={t}>{joined(t)}</li>
           ) : (
             <li key={t.name}>
-              <strong>{joined(t.name)}</strong>
+              <h3>{joined(t.name)}</h3>
               <ul>
                 {t.items.map((s) => (
                   <li key={s}>{joined(s)}</li>

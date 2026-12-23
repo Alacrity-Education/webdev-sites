@@ -16,7 +16,7 @@ export const Press: React.FC<SectionProps & { articles: Article[] }> = ({ articl
             {a.source}
           </p>
           <div>
-            <h3>{joined(a.title)}</h3>
+            <h2>{joined(a.title)}</h2>
             <p>{joined(a.text)}</p>
             <p>
               <A href={a.href}>Citiți fragmentul</A>
