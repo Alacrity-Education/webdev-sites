@@ -13,7 +13,7 @@ Read on 23 December 2026. No `robots.txt` (404), no terms page and no copyright 
 | – Etichete autoadezive pretipărite | `/produse#pretiparite` |
 | – Etichete pentru preț și coduri de bare | `/produse#pret-coduri-bare` |
 | – Design grafic | `/produse#design` |
-| – Ambalaje All construct | `/produse#ambalaje`, with a link to the official page; external site not linked |
+| – Ambalaje All construct | last item of the "Produse" dropdown, marked as external, to that page |
 | Tehnologie | `/tehnologie` |
 | Contact | `/contact`; the contact form is linked on the official site |
 
@@ -26,13 +26,11 @@ and the side list is kept on the page. Each had one paragraph, so they are secti
 - Founding year, CUI, trade register number.
 - Minimum quantity, delivery time, file formats for printing.
 - Model and printing width of the press, possible label sizes.
-- Photos of the company's own labels: the official site does not say who printed the ones it shows.
+- Photos of the company's own labels.
 
-## Where the official pages differ
+## Choices and questions for the company
 
-- "4-6 culori și lăcuire" (Produse) and "utilaj flexografic cu 6+1 culori" (Tehnologie). Each is shown with its own subject;
-  the Tehnologie page and the home page here mention both, with a link to the source.
-- No page has a date, so technical data carry a request to confirm by phone, and nothing is called new.
+- "4-6 culori și lăcuire" stands with the products, the press with 6+1 colours with the technology. Technical data carry a request to phone.
 - Superlatives and price comparisons were left out.
 
 ## For the next site
@@ -45,4 +43,4 @@ and the side list is kept on the page. Each had one paragraph, so they are secti
 
 ## Final check
 
-- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
+- Working notes were taken off the pages.
