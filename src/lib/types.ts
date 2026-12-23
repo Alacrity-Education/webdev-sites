@@ -21,13 +21,12 @@ export type Block =
   | { blockType: 'services'; title: string; items: { title: string; text: string; link: Link }[] }
   | { blockType: 'plate'; title: string; text: string; rows: [string, string][]; action?: Link }
   | { blockType: 'albums'; title: string; text: string; items: Album[] }
-  | { blockType: 'place'; title: string }
+  | { blockType: 'place'; title: string; image?: Media }
   | { blockType: 'head'; title: string; lead: string }
   | { blockType: 'side'; image: Media; lists: { title: string; items: string[] }[] }
   | { blockType: 'photos'; images: Media[]; title?: string; text?: string }
   | { blockType: 'text'; title: string; text: string[] }
   | { blockType: 'ask'; title: string; text: string; album?: Link }
-  | { blockType: 'tour'; id: string; title: string; text: string; image: Media; action: Link; missing: string }
   | { blockType: 'details' }
   | { blockType: 'missing'; title: string; items: string[] }
 

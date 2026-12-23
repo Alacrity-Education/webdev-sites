@@ -12,13 +12,12 @@ The menu is flat and has three items. They keep their labels and order. The serv
 | text and side column: cladding, floors | `/placari-si-pardoseli` |
 | side column: funeral monuments | `/monumente-funerare` |
 | Galerie Foto | `/galerie-foto`, with links to the company's five albums on MyAlbum |
-| Tur Virtual | `/galerie-foto#tur-virtual`: the premises, the album of the two halls, a placeholder for the panorama |
+| Tur Virtual | not in the menu until there is a panorama to show; the album of the two halls is on `/galerie-foto` |
 | Contact | `/contact` (the highlighted button) |
 
 ## Placeholders
 
 - Contact page: how an offer is made, lead times, delivery and fitting, warranty, weekend and holiday hours, tax and registry numbers.
-- Gallery page: the 360° panorama.
 
 ## Choices
 
@@ -38,3 +37,7 @@ The menu is flat and has three items. They keep their labels and order. The serv
 - A collage on a small website can be cut into separate photos. Show them no larger than they are.
 - `src/components/Drawings.tsx` has a simple street sketch: enough to find a place, without a map service.
 - Labels in an SVG that grow on phones can be cut off at its edge, and an overflow test does not see it. Compare each `text` box with its `svg` at 320 and 375 px, and anchor labels near the right edge with `textAnchor="end"`.
+
+## Questions for the company
+
+- Is there a panorama of the workshop to show? The player of the virtual tour did not open on 23 December 2026.

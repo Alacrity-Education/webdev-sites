@@ -140,8 +140,8 @@ main:focus { outline: none; }
 .section + .ask { padding-top: 0; }
 .pale + .ask { padding-top: clamp(2.8rem, 6vw, 4.8rem); }
 
-.tour { display: grid; gap: 1.8rem 3rem; align-items: start; }
-@media (min-width: 700px) { .tour { grid-template-columns: 224px minmax(0, 1fr); } }
+/* The photo of the premises is 224 px wide. */
+.premises { width: 224px; margin-top: 1.4rem; }
 .missing { margin-top: 1.4rem; padding: 1.1rem 1.3rem; border: 2px dashed #8a8a87; background: #fff; }
 .missing h2 { font-size: 1.35rem; }
 

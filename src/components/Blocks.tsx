@@ -106,6 +106,7 @@ const One = ({ b }: { b: Block }) => {
               <p>Lângă sensul giratoriu cu Strada Craiovei (DN65).</p>
               <p>GPS: <span className="nowrap">{company.gps}</span></p>
               <p className="actions"><SmartLink href={company.directions} className="button">Traseu pe Google Maps</SmartLink></p>
+              {b.image && <div className="premises"><Photo media={b.image} /></div>}
             </div>
             <figure>
               <StreetMap />
@@ -156,20 +157,6 @@ const One = ({ b }: { b: Block }) => {
             <p>{joined(b.text)}</p>
             <Actions links={[{ label: `Sunați: ${company.mobiles[0]!.label}`, href: company.mobiles[0]!.href }, { label: 'Scrieți un e-mail', href: `mailto:${company.email}` }]} />
             {b.album && <p><SmartLink href={b.album.href}>{b.album.label}</SmartLink></p>}
-          </div>
-        </section>
-      )
-    case 'tour':
-      return (
-        <section className="section pale" id={b.id}>
-          <div className="wrap tour">
-            <Photo media={b.image} />
-            <div>
-              <h2>{b.title}</h2>
-              <p>{joined(b.text)}</p>
-              <p><SmartLink href={b.action.href}>{b.action.label}</SmartLink></p>
-              <Missing><p><strong>De completat:</strong> {b.missing}</p></Missing>
-            </div>
           </div>
         </section>
       )
