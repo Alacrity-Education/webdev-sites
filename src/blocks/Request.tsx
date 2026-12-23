@@ -10,7 +10,7 @@ export async function Request() {
   return (
     <section className="band band-first">
       <div className="wrap shop">
-        <RequestList email={c.email} whatsapp={c.whatsappHref} />
+        <RequestList email={c.email} />
         <aside className="shop-side ways">
           <h2>La telefon</h2>
           <p>

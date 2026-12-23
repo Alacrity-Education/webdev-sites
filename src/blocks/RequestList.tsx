@@ -4,8 +4,8 @@ import React, { useState } from 'react'
 import { A } from '@/components/Md'
 import { empty, setQuantity, toggle, useOfferList } from '@/utilities/offerList'
 
-/** Writes the request as a message; the visitor sends it from their own WhatsApp or e-mail. Nothing is sent from here. */
-export const RequestList: React.FC<{ email: string; whatsapp: string }> = ({ email, whatsapp }) => {
+/** Writes the request as a message; the visitor sends it from their own e-mail. Nothing is sent from here. */
+export const RequestList: React.FC<{ email: string }> = ({ email }) => {
   const list = useOfferList()
   const [more, setMore] = useState('')
   const [place, setPlace] = useState('')
@@ -84,11 +84,8 @@ export const RequestList: React.FC<{ email: string; whatsapp: string }> = ({ ema
         </label>
       </div>
       <p className="actions">
-        <a className="btn" href={`${whatsapp}?text=${encodeURIComponent(text.join('\n'))}`}>
-          Trimiteți pe WhatsApp
-        </a>
         <a
-          className="btn btn-line"
+          className="btn"
           href={mail + (long ? encodeURIComponent('[Lipiți aici lista de produse]') : body)}
           onClick={() => long && void copy('Lista a fost copiată. Lipiți-o în e-mail.')}
         >

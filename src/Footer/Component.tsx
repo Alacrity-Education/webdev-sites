@@ -30,8 +30,6 @@ export async function Footer() {
             <p>
               Telefon: <A href={c.phoneHref}>{c.phone}</A>
               <br />
-              WhatsApp: <A href={c.whatsappHref}>{c.whatsapp}</A>
-              <br />
               <A href={`mailto:${c.email}`}>{c.email}</A>
             </p>
             <p>

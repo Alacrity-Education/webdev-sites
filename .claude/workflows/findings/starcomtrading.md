@@ -16,7 +16,8 @@ The original menu is flat, so this one is flat too; the category list beside the
 | Contact | `/contact` |
 | Cere ofertă | `/cere-oferta`, the one highlighted button; the company's own form is linked for lists in a file |
 | Contul meu | External link in the footer |
-| Facebook, Instagram, WhatsApp | Contact page and footer |
+| Facebook, Instagram | Contact page and footer |
+| WhatsApp | Left out until the number is confirmed |
 | Politica de cookies, newsletter | Left out: this site sets no cookies and has no server |
 
 ## Questions for the company
@@ -24,14 +25,15 @@ The original menu is flat, so this one is flat too; the category list beside the
 - Which hours apply on legal holidays? The site shows the published week and asks visitors to phone first.
 - Delivery area, cost and minimum order?
 - Payment methods, tax code and trade register number for the contact page?
-- Is 0752 111 335 the right WhatsApp number, and contact@starcomtrading.ro the right address for offers?
+- Which WhatsApp number receives offers? No WhatsApp number is shown until it is confirmed.
+- Is contact@starcomtrading.ro the address for offers?
 - How heavy is the bag of "Șapă de ciment C16"? The site leaves the weight out.
 - Photos of the shop, the yard and the delivery vehicles?
 - Which products should be added for the groups listed under "Mai căutați ceva?" (OSB, mineral wool, membranes, tiles, power tools)?
 
 ## Sources and choices
 
-- Products: the 188 items in the 15 shop categories, joined into 145 where only the size differs. Names are written out in full from the shop's abbreviations. A few items stand in the group that fits their name (pliers under "Clești", rake and hoe under "Unelte de grădină").
+- Products: the 188 items in the 15 shop categories, joined into 145 where only the size differs. Names are written out in full from the shop's abbreviations. Items are grouped by name.
 - No prices and no stock status: both are confirmed by phone.
 - Address, phone, e-mail, hours and map pin: contact page. Company history: "Despre noi" page. The turnover of 2008 stands only in the timeline, with its year.
 - "Mărci din magazin" and "Parteneri" show the six logos of the company's own pages.
@@ -41,7 +43,7 @@ The original menu is flat, so this one is flat too; the category list beside the
 
 ## Notes for the next site
 
-- Code to reuse: `src/utilities/offerList.ts`, `src/components/ProductCard.tsx`, `src/components/OfferBar.tsx` and `src/blocks/RequestList.tsx`: visitors add products to a list, write sizes and quantities, and send the list from their own WhatsApp or e-mail. Nothing is stored on a server.
+- Code to reuse: `src/utilities/offerList.ts`, `src/components/ProductCard.tsx`, `src/components/OfferBar.tsx` and `src/blocks/RequestList.tsx`: visitors add products to a list, write sizes and quantities, and send the list from their own e-mail. Nothing is stored on a server.
 - `content/globals/catalog.json` holds the whole catalogue; `/produse/<id>` needs a page file with the `products` block.
 - `src/blocks/SearchBox.tsx` searches without diacritics.
 - Joining items that differ only by size made the catalogue a quarter shorter and easier to read.

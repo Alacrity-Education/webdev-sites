@@ -4,8 +4,6 @@ export type Action = { label: string; href: string }
 export type Contact = {
   phone: string
   phoneHref: string
-  whatsapp: string
-  whatsappHref: string
   email: string
   street: string
   town: string

@@ -18,7 +18,6 @@ export async function Visit({ full, ...section }: SectionProps & { full?: boolea
           { label: 'Telefon', value: `[${c.phone}](${c.phoneHref})` },
           ...(full
             ? [
-                { label: 'WhatsApp', value: `[${c.whatsapp}](${c.whatsappHref})` },
                 { label: 'E-mail', value: `[${c.email}](mailto:${c.email})` },
                 { label: 'Rețele sociale', value: `[Facebook](${c.facebook})\n[Instagram](${c.instagram})` },
               ]
