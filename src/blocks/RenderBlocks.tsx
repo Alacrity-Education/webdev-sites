@@ -8,7 +8,6 @@ import { Placeholder } from './Placeholder'
 import { Products } from './Products'
 import { Prose } from './Prose'
 import { Split } from './Split'
-import { Stats } from './Stats'
 
 /** `blockType` in content/pages/*.json → component. The other fields are the component's props. */
 const BLOCKS = {
@@ -20,7 +19,6 @@ const BLOCKS = {
   products: Products,
   prose: Prose,
   split: Split,
-  stats: Stats,
 } as unknown as Record<string, React.ComponentType<Record<string, unknown>>>
 
 export const RenderBlocks: React.FC<{ blocks: Block[] }> = ({ blocks }) => (

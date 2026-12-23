@@ -4,7 +4,7 @@ import { Picture } from '@/components/Picture'
 import type { Media } from '@/types'
 import { Section, type SectionProps } from './Section'
 
-/** The company's published photos. They are small files, so they are shown close to their real size. */
+/** The company's published photos. Shown close to their real size. */
 export const Gallery: React.FC<SectionProps & { items: { image: Media; caption: string }[] }> = ({ items, ...section }) => (
   <Section {...section}>
     <ul className="gallery">

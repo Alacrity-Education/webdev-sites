@@ -96,7 +96,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .split figure img { width: 15rem; border-radius: var(--radius); }
 @media (min-width: 56rem) { .split { grid-template-columns: minmax(0, 45rem) auto; } }
 
-/* One card: white, thin line, picture above text. The company's pictures are small files, so each
+/* One card: white, thin line, picture above text. Each picture
    stands close to its real size in the middle of a cream box. */
 .cards, .products { display: grid; gap: 1.25rem; grid-template-columns: minmax(0, 1fr); }
 .card, .products > li, .gallery figure { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; overflow: hidden; text-decoration: none; }
@@ -118,10 +118,6 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 @media (min-width: 52rem) { .cards, .products { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 
 /* Published figures */
-.stats { display: grid; gap: 1.5rem 2rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.stats li { padding-top: .75rem; border-top: 4px solid var(--blue); line-height: 1.35; }
-.stats strong { display: block; color: var(--brand); font-size: clamp(1.625rem, 3vw, 2.375rem); font-weight: 800; line-height: 1.15; }
-@media (min-width: 52rem) { .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* Rows */
 .facts { max-width: 60rem; }
