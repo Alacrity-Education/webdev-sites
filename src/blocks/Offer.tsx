@@ -25,7 +25,7 @@ export async function Offer({ title = 'Cereți o ofertă', text, material }: { t
             ]}
           />
           <p className="offer-form">
-            <Md>{`Sau folosiți [formularul de contact](${c.form}) de pe site-ul oficial.`}</Md>
+            <Md>{`Sau folosiți [formularul de contact](${c.form}) de pe bricodomo.ro.`}</Md>
           </p>
         </div>
       </div>
