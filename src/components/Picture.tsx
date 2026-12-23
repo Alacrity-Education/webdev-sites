@@ -21,7 +21,7 @@ const ratio = (m: Media) => m.ratio ?? m.width / m.height
 export const PhotoRow: React.FC<{ photos: Media[]; lang?: Lang }> = ({ photos, lang }) => (
   <ul className="photo-row">
     {photos.map((m) => (
-      <li key={m.id} style={{ flexGrow: ratio(m), flexBasis: `${ratio(m) * 10}rem`, maxWidth: `${ratio(m) * 26}rem` }}>
+      <li key={m.id} style={{ flexGrow: ratio(m), flexBasis: `${ratio(m) * 10}rem`, maxWidth: `${ratio(m) * 28}rem` }}>
         <Picture lang={lang} media={m} />
       </li>
     ))}

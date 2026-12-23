@@ -21,7 +21,8 @@ The original menu has nine items and no groups. Labels and order are kept; two g
 | Hartă site (footer) | the search covers the same product list |
 | Noutăți (`noutati.php`) | linked from `/distributie#noutati`, with its years in the heading |
 
-English: `/en`, `/en/distribution`, `/en/stock-info`, `/en/offer-request`, `/en/contact`. The language link leads to the same page, or to the home page when there is none.
+English: Services is `/en#services`; Portfolio and Careers are linked from there and open the Romanian pages, because the firm publishes those texts in Romanian only.
+Pages: `/en`, `/en/distribution`, `/en/stock-info`, `/en/offer-request`, `/en/contact`. The language link leads to the same page, or to the home page when there is none.
 
 ## Open placeholders
 
@@ -46,6 +47,7 @@ English: `/en`, `/en/distribution`, `/en/stock-info`, `/en/offer-request`, `/en/
 - Brand names are set in type, without the manufacturers' logos.
 - `public/catalog.json` holds the product list (name, code, group). A result opens the group's page in the firm's catalogue, because the quantity field is there. Lost diacritics were restored in the group names only.
 - A group without products in the list has no link on the brand page.
+- On the home page the three photos stand in the order of the three works below them, each from its own work.
 - Photos are linked. Empty side bars are cut by the browser (`ratio` in `content/media/`), so no changed copies were needed. `public/og.jpg` is the only made picture.
 - Statements about standards carry their edition, with a request to ask for the current certificate.
 
