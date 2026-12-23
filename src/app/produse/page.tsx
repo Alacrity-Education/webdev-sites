@@ -17,7 +17,7 @@ export default async function Products() {
       <div className="band band-first">
         <div className="wrap">
           <Search />
-          <h2>Catalogul TTS</h2>
+          <h2>Catalogul TTS, anii 2007–2009</h2>
           <Categories />
         </div>
       </div>

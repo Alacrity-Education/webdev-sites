@@ -83,7 +83,7 @@ export default async function CategoryPage(args: Args) {
     <>
       <PageHead hero={{ title: c.title, lead: c.lead, photo: c.photo }}>
         <p className="ask">
-          Pentru preț și disponibilitate, sunați la <a href={phones[0]!.href}>{phones[0]!.label}</a>.
+          Catalog TTS din anii 2007–2009. Pentru preț și disponibilitate, sunați la <a href={phones[0]!.href}>{phones[0]!.label}</a>.
         </p>
       </PageHead>
       <div className="wrap category" data-plain={c.sections.length < 2 ? '' : undefined}>
