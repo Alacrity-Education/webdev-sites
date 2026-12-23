@@ -17,27 +17,28 @@ Asociația „Ordinul Cavalerilor de Mediaș”, https://www.ordinulcavalerilord
 | CONTACT | `/contact` |
 
 Home page links: the films are on `/` and `/despre`; Facebook and YouTube are in the footer and in `/linkuri`.
-The two 2018 brochures are not linked, because their last page has personal mobile numbers. Their facts are on
+The two 2018 brochures are not linked. Their facts are on
 `/spectacole`, `/despre` and `/evenimente/2017`.
 
-## Open placeholders
+## Questions for the association
 
-- Association phone; how to join; place and schedule of meetings and workshops.
-- Length, prices and technical needs of each show.
-- What "Vreau să devin cavaler" and "Curs de istorie locală" consisted of.
-- Patrol days and route of the Straja, its members, the meaning of the signs on its shields.
-- Chronicle for 2017–2024 (2017 has one entry, from the brochure), an account of the 2026 edition, events for 2027.
-- Authors of the two texts on the history of Mediaș.
+- Which phone number does the association have, how does one join, and where and when are the meetings and workshops?
+- What are the length, price and technical needs of each show?
+- What did "Vreau să devin cavaler" and "Curs de istorie locală" consist of?
+- On which days and route does the Straja patrol, who are its members, and what do the signs on its shields mean?
+- Can the association send the chronicle for 2017–2024, an account of the 2026 edition and the events for 2027?
+- Who wrote the two texts on the history of Mediaș?
+- Which were the dates of the 2025 competition? The site uses the regulation (1 October – 22 November, two award ceremonies).
+- Which countries are in the international plans? The site uses the list of the home page.
+- On which date was the 2007 Christmas show? The chronicle's date is kept as written.
+- How are the editions of the Suceava festival numbered? The pages keep the numbers as written.
+- What took place in 2025, and on which street was `18-straja-cetatii` taken?
 
-## Facts to confirm
+## Choices
 
-- Competition 2025: the regulation (1 October – 22 November, two award ceremonies) was used, not the press release (1–10 October).
-- International plans: the home page list was used (Bulgaria, Turkey, Croatia, Hungary), not the brochure's.
-- 2007: a Christmas show is dated 19 Brumărel (October) in the chronicle. Kept as written.
-- Suceava festival: numbered VII in 2013, VIII in 2014, XIX in 2015 and XX in 2016. Kept as written.
-- Media partners 2025: the October poster also shows Monitorul de Mediaș, so both are listed.
-- The 2025 rows come from the regulation and the poster; no page says what actually took place.
-- `18-straja-cetatii`: the official page does not name the street, so the caption gives only the year.
+- Media partners 2025: Monitorul de Mediaș, from the October poster, is listed too.
+- The 2025 rows come from the regulation and the poster.
+- The caption of `18-straja-cetatii` gives the year.
 - The legend page is declared fictional by the association. The note is at the top of the page.
 
 ## For the next site
@@ -46,9 +47,5 @@ The two 2018 brochures are not linked, because their last page has personal mobi
 - Group photographs of re-enactors often include children at the edges. `18-straja-cetatii` is cropped for that reason.
 - Chronicles: `content/years/<year>.json` with `{when, place, text}` rows. Old Romanian month names get today's month in brackets, in `Entries`.
 - The logo was redrawn as SVG by hand over an enlarged copy; `potrace` was too rough at 120 px.
-- Pictures published only at 160 px look blurred in a normal gallery: use `"small": true` on the block.
+- Pictures of 160 px look blurred in a normal gallery: use `"small": true` on the block.
 - A ready port can belong to another site: check the page title.
-
-## Fixed after the independent check, 22 December 2026
-
-- Competition 2025: `/evenimente/2025` names the regulation and gives the shorter period of the press release. The home card gives the dates of the regulation.
