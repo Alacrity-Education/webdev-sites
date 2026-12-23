@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
-import { FACEBOOK, PHONE_TOURS, official } from '@content/company'
+import { FACEBOOK, PHONE_TOURS } from '@content/company'
 import { tours } from '@content/tours'
-import { AskByMail, CallButton, Gap, PageHead, Picture, Source, Stops } from '@/components/Bits'
+import { AskByMail, CallButton, Gap, PageHead, Picture, Stops } from '@/components/Bits'
 
 export const metadata: Metadata = { title: 'Excursii', description: 'Cinci trasee de excursie Viltrans, cu opririle lor: mănăstiri vâlcene, Transalpina, Transfăgărășan, Prislop, Sibiu și Alba Iulia. Rezervări la 0747 078 620.' }
 
@@ -31,7 +31,6 @@ export default function Page() {
           ))}
         </div>
         <p>Vezi <a href="/galeriefoto">fotografii din excursiile noastre</a> sau urmărește-ne pe <a href={FACEBOOK}>Facebook</a>.</p>
-        <Source page={official.tours} />
       </div>
     </>
   )

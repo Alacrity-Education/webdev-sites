@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
-import { FACEBOOK, FAX, MAP, NAME, PHONE, PHONE_OFFICE, PHONE_TOURS, STREET, TOWN, official } from '@content/company'
-import { Gap, Mail, PageHead, Source, Tel } from '@/components/Bits'
+import { FACEBOOK, FAX, MAP, NAME, PHONE, PHONE_OFFICE, PHONE_TOURS, STREET, TOWN } from '@content/company'
+import { Gap, Mail, PageHead, Tel } from '@/components/Bits'
 
 export const metadata: Metadata = { title: 'Contact', description: 'Telefoanele Viltrans pentru excursii, curse regulate și închirieri. Strada Henri Coandă nr. 9, Râmnicu Vâlcea, jud. Vâlcea.' }
 
@@ -28,7 +28,6 @@ export default function Page() {
           <div className="prose">
             <h2>E-mail, fax și Facebook</h2>
             <p>E-mail: <Mail /><br />Fax: <span className="nowrap">{FAX}</span><br />Facebook: <a href={FACEBOOK}>facebook.com/viltrans</a></p>
-            <Source page={official.contact} />
           </div>
         </div>
       </section>

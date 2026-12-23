@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
-import { PHONE, official } from '@content/company'
+import { PHONE } from '@content/company'
 import { fleet } from '@content/photos'
-import { AskByMail, CallButton, Gap, PageHead, Picture, Source } from '@/components/Bits'
+import { AskByMail, CallButton, Gap, PageHead, Picture } from '@/components/Bits'
 
 export const metadata: Metadata = { title: 'Închirieri microbuze', description: 'Microbuze Mercedes de 20 de locuri, cu aer condiționat, pentru nunți, botezuri și alte curse organizate. Sună la Viltrans, Râmnicu Vâlcea: 0745 641 805.' }
 
@@ -32,7 +32,6 @@ export default function Page() {
         <div className="wrap section">
           <h2>Microbuzele noastre</h2>
           <ul className="gallery">{fleet.map((p) => <li key={p.id}><Picture photo={p} /></li>)}</ul>
-          <Source page={official.hire} />
         </div>
       </section>
     </>

@@ -50,6 +50,3 @@ export const Stops = ({ stops, label }: { stops: string[]; label: string }) => (
   </ol>
 )
 
-export const Source = ({ page }: { page: { label: string; url: string } }) => (
-  <p className="small">Sursa: <a href={page.url}>viltrans.ro, {page.label}</a></p>
-)

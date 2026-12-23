@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
 
-import { PHONE, official } from '@content/company'
+import { PHONE } from '@content/company'
 import { TIMETABLE_DATE, routes } from '@content/routes'
-import { Gap, PageHead, Source, Stops, Tel } from '@/components/Bits'
+import { Gap, PageHead, Stops, Tel } from '@/components/Bits'
 import { Timetable } from '@/components/Timetable'
 
 export const metadata: Metadata = { title: 'Curse regulate', description: 'Cursele Viltrans Râmnicu Vâlcea – Izvorul Rece și Râmnicu Vâlcea – Obogeni: traseul, orarul din 1 ianuarie 2015 și abonamentele. Confirmare la 0745 641 805.' }
@@ -31,7 +31,6 @@ export default function Page() {
           </div>
           <div className="prose">
             <Gap>orarul în vigoare, prețul biletelor și al abonamentelor, stația de plecare din Râmnicu Vâlcea și orele din stațiile de pe traseu.</Gap>
-            <Source page={official.routes} />
           </div>
         </div>
       </section>

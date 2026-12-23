@@ -1,8 +1,8 @@
-import { PHONE, PHONE_OFFICE, PHONE_TOURS, STREET, TOWN, official } from '@content/company'
+import { PHONE, PHONE_OFFICE, PHONE_TOURS, STREET, TOWN } from '@content/company'
 import { hero, both } from '@content/photos'
 import { TIMETABLE_DATE, routes } from '@content/routes'
 import { tours } from '@content/tours'
-import { CallButton, Mail, Picture, Source, Stops, Tel } from '@/components/Bits'
+import { CallButton, Mail, Picture, Stops, Tel } from '@/components/Bits'
 
 export default function Home() {
   return (
@@ -32,7 +32,6 @@ export default function Home() {
           ))}
         </ul>
         <p>Datele, prețurile și locul plecării le afli la telefon: <Tel n={PHONE_TOURS} />.</p>
-        <Source page={official.tours} />
       </section>
 
       <section className="band">
@@ -40,7 +39,7 @@ export default function Home() {
           <Picture photo={both} className="photo" />
           <div className="prose">
             <h2>Microbuze de închiriat</h2>
-            <p>Microbuze Mercedes de 20 de locuri, cu aer condiționat, pentru nunți, botezuri și alte curse organizate.</p>
+            <p>Microbuze Mercedes de 20 de locuri, cu aer condiționat, pentru nunți, botezuri și alte curse organizate. Întreabă la telefon ce microbuz este disponibil.</p>
             <p className="buttons"><CallButton n={PHONE} /> <a className="btn btn-line" href="/inchirieri">Detalii și fotografii</a></p>
           </div>
         </div>

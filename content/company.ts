@@ -14,12 +14,3 @@ export const MAIL = 'office.viltrans@gmail.com'
 export const FACEBOOK = 'https://www.facebook.com/viltrans'
 export const FACEBOOK_PHOTOS = 'https://www.facebook.com/viltrans/photos'
 export const MAP = 'https://www.google.com/maps/search/?api=1&query=Strada+Henri+Coand%C4%83+9%2C+R%C3%A2mnicu+V%C3%A2lcea'
-
-export const official = {
-  home: { label: 'Acasă', url: `${OFFICIAL}index.html` },
-  tours: { label: 'Excursii', url: `${OFFICIAL}excursii.html` },
-  routes: { label: 'Curse regulate', url: `${OFFICIAL}curse.html` },
-  hire: { label: 'Închirieri microbuze', url: `${OFFICIAL}inchirieri.html` },
-  gallery: { label: 'Galerie foto', url: `${OFFICIAL}galeriefoto.html` },
-  contact: { label: 'Contact', url: `${OFFICIAL}contact.html` },
-}
