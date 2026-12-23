@@ -1,18 +1,18 @@
 # scoaladeartecluj
 
 Școala Populară de Arte „Tudor Jarda” Cluj-Napoca, under Consiliul Județean Cluj. Source read on 22 December 2026:
-https://www.scoaladearte.ro/ (`robots.txt` allows everything except `/wp-admin/`). Romanian only.
+https://www.scoaladearte.ro/ (`robots.txt` allows the public pages). Romanian only.
 
 ## Original menu and where each item went
 
 | Original | Here |
 | --- | --- |
 | Top strip: Revista ARTE | Școala de Arte ▸ `/revista-arte` |
-| Top strip: ORAR | Școala de Arte ▸ `/an-educational#orar` (placeholder) |
-| Top strip: CASERIE ONLINE | Înscriere ▸ Taxe și plată, `/inscriere#taxe` and `#plata` (placeholder) |
+| Top strip: ORAR | Școala de Arte ▸ `/an-educational#orar` (to be filled in) |
+| Top strip: CASERIE ONLINE | Înscriere ▸ Taxe și plată, `/inscriere#taxe` and `#plata` (to be filled in) |
 | Top strip: CONCURS – Posturi vacante | Informații publice ▸ `/informatii-publice#posturi` |
 | Top strip: PARTENERI | Școala de Arte ▸ `/parteneri` |
-| Top strip: OLD SITE | Not carried over: it is the previous version of the site, on another domain |
+| Top strip: OLD SITE | Not carried over |
 | ȘCOALA DE ARTE | `/`, and `/despre` for the history |
 | ▸ Structură an educațional | `/an-educational` |
 | ▸ Examene – programări ▸ 7 items | `/examene`, one row each, linked to the official page. 6 are in the menu; Ani intermediari 2021–2022 is only on the page |
@@ -26,27 +26,24 @@ https://www.scoaladearte.ro/ (`robots.txt` allows everything except `/wp-admin/`
 | INFORMAȚII PUBLICE ▸ 11 items | `/informatii-publice`, one section each, documents linked |
 | CONTACT | `/contact` |
 
-## Placeholders on the pages
+## Questions for the school (placeholders on the pages)
 
-- Next enrolment session and aptitude test date; enrolment for asistență artistică in semester II.
-- Course timetable, minimum ages, hours per week where the syllabus gives none.
-- Address of the online cashier, opening hours of the secretariat and cashier, public transport.
-- The school's WhatsApp number: the official site has a chat button with a mobile number, left out until the school confirms it is not a personal one.
-- Syllabus for caval and fluier, violă, and a two-year syllabus for inițiere fanfară.
-- Teacher for contrabas, violă, violoncel, jazz, inițiere corală, inițiere fanfară, dans clasic, dans modern, dans de societate and instructor coregraf.
-- What the aptitude test asks for at retorică and inițiere corală.
-- Events in 2027; budgets for 2025 and 2026; an ISO certificate valid today (the published one ran until 28.11.2022).
-- Photos for three people: one has none, one file carries another name, one shows two people.
+- When are the next enrolment session and aptitude test, and the enrolment for asistență artistică in semester II?
+- What are the course timetable, the minimum ages and the hours per week?
+- What are the address of the online cashier, the opening hours of the secretariat and cashier, and the public transport?
+- What is the school's WhatsApp number?
+- Can the school send the syllabus for caval and fluier, violă, and a two-year syllabus for inițiere fanfară?
+- Who teaches contrabas, violă, violoncel, jazz, inițiere corală, inițiere fanfară, dans clasic, dans modern, dans de societate and instructor coregraf?
+- What does the aptitude test ask for at retorică and inițiere corală?
+- What are the events in 2027 and the budgets for 2025 and 2026, and which ISO certificate is in force?
+- Can the school send portraits for three members of staff?
+- How many years do Dans clasic and Inițiere fanfară last, and what is the fee of asistență artistică?
 
-## Where official pages differ
+## Sources used
 
-The 2026–2027 enrolment regulation (August 2026) is used everywhere.
-
-- Dans clasic: 5 years in the regulation and syllabus, 2 on the home page, whose list is for 2024–2025. Inițiere fanfară: 2 years in the regulation, 3 in the syllabus and on the home page.
-- Asistență artistică: one semester, 650 lei for every course in the regulation; the home page has two other values.
-- Phone: 0364 736 694 (regulation, 2026–2027 structure, December press releases). Some November and December 2026 releases still print 0264 592 576.
-- E-mail: scoaladeartecluj@yahoo.com is the one in every recent document.
-- Fees and rules on the terms page are from an earlier year and are not used.
+- The 2026–2027 enrolment regulation (August 2026), everywhere.
+- Phone: 0364 736 694 (regulation, 2026–2027 structure, December press releases).
+- E-mail: scoaladeartecluj@yahoo.com, as in the recent documents.
 
 ## Images
 
@@ -57,8 +54,8 @@ The 2026–2027 enrolment regulation (August 2026) is used everywhere.
 
 ## For the next site
 
-- Look inside the organisation's own magazine or brochure PDFs. This one had the only photos of the building and halls, and its history. `pdfimages -list` shows the sizes; `pdfimages -png` converts CMYK photos correctly, `-j` does not.
-- Press releases often have what the event page lacks: hour, place, free entry, opening hours of an exhibition. The hours of the winter exhibition are in the release about a later event.
+- Look inside the organisation's own magazine or brochure PDFs. This one holds photos of the building and halls, and its history. `pdfimages -list` shows the sizes; `pdfimages -png` converts CMYK photos correctly, `-j` does not.
+- Read the press releases too: hour, place, free entry, opening hours of an exhibition. The hours of the winter exhibition are in the release about a later event.
 - Some WordPress PDF viewers put the file's address in the link as base64 (`tnc_pvfw=`).
 - The IBAN really ends in XXXX: the control digits are right.
 - `src/site/Events.tsx`: an exhibition with its own opening periods, "open now" and "ended" worked out in Romanian time.
