@@ -55,7 +55,7 @@ export const Photos: React.FC<SectionProps & { items: Media[] }> = ({ items, ...
 )
 
 /** Photos under one heading for each floor. */
-export const Gallery: React.FC<{ groups: { id: string; title: string; items: Media[] }[]; source: string }> = ({ groups, source }) => (
+export const Gallery: React.FC<{ groups: { id: string; title: string; items: Media[] }[]; source?: string }> = ({ groups, source }) => (
   <Section>
     {groups.map((g) => (
       <section className="floor-photos" id={g.id} key={g.id}>
@@ -63,15 +63,13 @@ export const Gallery: React.FC<{ groups: { id: string; title: string; items: Med
         <Figures items={g.items} />
       </section>
     ))}
-    <Source>
-      <Md>{source}</Md>
-    </Source>
+    {source && (<Source><Md>{source}</Md></Source>)}
   </Section>
 )
 
 type Step = { date: string; title: string; text: string[] }
 
-export const Timeline: React.FC<{ items: Step[]; image: Media; source: string }> = ({ items, image, source }) => (
+export const Timeline: React.FC<{ items: Step[]; image: Media; source?: string }> = ({ items, image, source }) => (
   <Section>
     <div className="history">
       <ol className="timeline">
@@ -90,8 +88,6 @@ export const Timeline: React.FC<{ items: Step[]; image: Media; source: string }>
         <figcaption>{image.caption}</figcaption>
       </figure>
     </div>
-    <Source>
-      <Md>{source}</Md>
-    </Source>
+    {source && (<Source><Md>{source}</Md></Source>)}
   </Section>
 )

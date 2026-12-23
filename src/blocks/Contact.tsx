@@ -7,7 +7,7 @@ import { Section, type SectionProps, Source } from './Section'
 
 /** Phone, e-mail, address. No hours are published for the building, so visitors are asked to phone first. */
 export const Contact: React.FC<SectionProps & { short?: boolean }> = async ({ short, ...section }) => {
-  const { contact, address, official, checked, fullName, company } = await getClinic()
+  const { contact, address, official, fullName, company } = await getClinic()
   return (
     <Section {...section}>
       <dl className="facts">
@@ -41,7 +41,7 @@ export const Contact: React.FC<SectionProps & { short?: boolean }> = async ({ sh
         </div>
         <div>
           <dt>Program</dt>
-          <dd>Clinica publică programul cabinetelor, nu și ora la care se deschide clădirea. <A href="/servicii">Vedeți programul cabinetelor</A> și sunați înainte de a veni.</dd>
+          <dd><A href="/servicii">Vedeți programul cabinetelor</A> și sunați înainte de a veni.</dd>
         </div>
         {!short && (
           <div>
@@ -52,7 +52,7 @@ export const Contact: React.FC<SectionProps & { short?: boolean }> = async ({ sh
       </dl>
       {!short && (
         <Source>
-          Din <A href={official.contact}>pagina de contact</A> a clinicii, citită la {checked}. Acolo găsiți și formularul prin care îi puteți scrie; clinica anunță că răspunde în cel mult 24 de ore, în limita posibilităților.
+          Ne puteți scrie și prin <A href={official.contact}>formularul de pe medclass.ro</A>. Răspundem în cel mult 24 de ore, în limita posibilităților.
         </Source>
       )}
     </Section>

@@ -22,8 +22,8 @@
         "$ref": "media/6"
       },
       "text": [
-        "Laboratorul este la parter. Clinica menționează un contract cu CAS Neamț pentru analize; întrebați la telefon ce se decontează acum și ce acte aduceți.",
-        "În [lista de servicii](https://medclass.ro/servicii.html), clinica trimite pentru laborator la Prolife Diagnostics Roman. Întrebați la telefon cine lucrează analizele și dacă se face cea de care aveți nevoie."
+        "Laboratorul este la parter. Lucrează în contract cu CAS Neamț; întrebați la telefon ce se decontează acum și ce acte aduceți.",
+        "Întrebați la telefon dacă analiza de care aveți nevoie se lucrează aici sau la Prolife Diagnostics Roman."
       ],
       "missing": "cine administrează acum laboratorul, lista analizelor, prețurile, orele de recoltare și felul în care se primesc rezultatele."
     },
@@ -58,7 +58,7 @@
           ]
         }
       ],
-      "source": "Din [lista de servicii](https://medclass.ro/servicii.html) a clinicii, citită la {{checked}}. Clinica nu publică prețuri și nici descrierea explorărilor."
+      "source": "Prețurile și condițiile fiecărei explorări le aflați la telefon."
     },
     {
       "blockType": "placeholder",
@@ -72,8 +72,8 @@
       "title": "Îngrijiri la domiciliu",
       "tone": "pale",
       "text": [
-        "Pe site-ul clinicii, serviciul de îngrijiri la domiciliu apare lângă o listă cu ecografie abdominală și pelviană, spirometrie, audiometrie, electrocardiografie și recoltare de analize pentru persoane netransportabile.",
-        "Numai recoltarea este legată clar de cei care nu se pot deplasa. Întrebați la telefon care dintre celelalte se fac acasă."
+        "Clinica oferă îngrijiri la domiciliu și recoltare de analize pentru persoane netransportabile.",
+        "Întrebați la telefon ce investigații se mai pot face acasă."
       ],
       "actions": [
         {
@@ -81,8 +81,7 @@
           "href": "tel:{{contact.tel}}"
         }
       ],
-      "missing": "zona în care se deplasează echipa, condițiile și prețul.",
-      "source": "Din [prima pagină](https://medclass.ro/) a site-ului clinicii, citită la {{checked}}."
+      "missing": "zona în care se deplasează echipa, condițiile și prețul."
     }
   ],
   "meta": {

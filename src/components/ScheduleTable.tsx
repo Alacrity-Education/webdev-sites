@@ -86,7 +86,7 @@ export const WeekTable: React.FC<{ cabinets: Cabinet[] }> = ({ cabinets }) => {
                     (h, i) =>
                       (day === null || day === i) && (
                         <td className={h ? 'hours' : 'none'} data-day={DAYS[i]} key={i}>
-                          {h ?? <span className="sr">nu e program publicat</span>}
+                          {h ?? <span className="sr">fără program</span>}
                         </td>
                       ),
                   )}
