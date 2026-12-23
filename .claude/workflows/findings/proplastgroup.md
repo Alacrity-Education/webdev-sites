@@ -25,8 +25,8 @@ Source: https://www.proplastgroup.ro/, all 13 pages, read on 23 December 2026. R
 
 ## Questions for the owner
 
-- Which Rehau profiles and which aluminium and wood systems are offered today?
-- Which figures apply today: Uf of Geneo, air tightness class of Synego 80?
+- Which Rehau profiles and which aluminium and wood systems should the site show?
+- Which Uf and air-tightness figures should the site show?
 - Within which town is transport free, and what does it cost elsewhere?
 - Do the sliding systems and the exterior horizontal blinds have their own technical sheets?
 - Is there a guarantee to show, and a usual delivery time?
