@@ -11,7 +11,7 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: calc(var(--bar) + 1.5rem); -webkit-text-size-adjust: 100%; }
-body { margin: 0; color: var(--ink); background: #fff; font: 400 1.0625rem/1.6 var(--f-sans), system-ui, sans-serif; overflow-wrap: break-word; }
+body { display: flex; flex-direction: column; min-height: 100vh; margin: 0; color: var(--ink); background: #fff; font: 400 1.0625rem/1.6 var(--f-sans), system-ui, sans-serif; overflow-wrap: break-word; }
 h1, h2, h3, p, ul, dl, dd, figure { margin: 0; }
 h1, h2, h3 { color: var(--brown); text-wrap: balance; }
 h1, h2 { font-stretch: 116%; font-weight: 700; line-height: 1.12; letter-spacing: -0.01em; }
@@ -106,8 +106,8 @@ address span { display: block; }
 figure img { width: 100%; background: var(--board); }
 figcaption { margin-top: 0.6rem; color: var(--muted); font-size: 0.9375rem; }
 
-/* Footer */
-.site-footer { color: #f6ead8; background: var(--brown); }
+/* Footer: it fills the rest of the window on short pages */
+.site-footer { flex: 1 0 auto; color: #f6ead8; background: var(--brown); }
 .site-footer a { color: #fff; }
 .site-footer :focus-visible { outline-color: #fff; }
 .site-footer .muted { color: #e2cda9; }

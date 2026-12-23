@@ -33,6 +33,7 @@ The request form is replaced by phone and an e-mail that already has the form's 
 - Registered office (only the work point is published).
 - Delivery time, current courier, collection from the work point.
 - Prices and standard sizes: the site has none, and the page says so.
+- Larger product photos: the originals are about 300 x 180 px each.
 
 ## For the next site
 
