@@ -20,21 +20,21 @@ The original menu is flat, so this one is flat too, in the same order.
 - First screen: our own drawing of a maze, after the firm's line "labirintul taxelor" and the maze in its banner. Turned 45 degrees, its left corner is the chevron and dot of the logo. It is a real maze and the route is its real solution. The home page's first question became the title.
 - The first screen is a drawing, so no photo is used. The CECCAR emblem and the Saga logo are linked at natural size.
 - The logo is redrawn as shapes, with the name as text.
-- The official home page says "tu", the inner pages "dvs.". This site says "tu" everywhere.
-- Texts and client quotes are written with diacritics; their words are unchanged. The quotes are dated 2011, the year of the home page. "Rantrop & Straton" is written Rentrop & Straton. Names of people are as published.
-- Dates: the inner pages date from September 2009, the home page from November 2011. The partners page gives the year in its headings.
-- The team of 2009 is not named; the current one is an open question.
+- This site says "tu" everywhere.
+- Texts and client quotes are written with diacritics; their words are unchanged. Names of people are as published.
+- The partners page gives the year in its headings.
+- No team is named.
 - Only the general phone number and e-mail are shown. The mobile numbers listed beside staff names are left out.
 - CECCAR membership: the page says when the firm joined, April 2004, not that it is a member now.
 - The firm says "revizie și expertiză contabilă". It does not say "audit", so neither do we.
 - The address opens a map search, not a confirmed point.
 
-## Open placeholders
+## Questions for the firm
 
-- Opening hours
-- Current team, photographs of the team and office
-- To confirm: current services, clients, suppliers and CECCAR membership
-- Prices: the firm publishes only how they are set
+- Opening hours?
+- Current team, photographs of the team and office?
+- Current services, clients, suppliers and CECCAR membership?
+- Prices? The page says how they are set.
 
 ## For the next site
 
