@@ -1,107 +1,68 @@
 {
-  "id": 21,
+  "id": 12,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "title": "Contact",
+    "description": "Turbonef, Str. Căzănești nr. 200, Râmnicu Vâlcea. Telefon 0250 737 654, e-mail contact@turbonef.ro, luni–vineri 07:00–15:00."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
+    "title": "Contact",
+    "lead": "Sunați înainte de vizită, ca să știți ce clopote sunt în showroom.",
+    "image": {
+      "$ref": "media/4"
     },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "focus": "60% 40%",
+    "actions": [
+      {
+        "label": "Sunați: 0250 737 654",
+        "href": "tel:+40250737654"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:contact@turbonef.ro"
+      }
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0250 737 654](tel:+40250737654)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[contact@turbonef.ro](mailto:contact@turbonef.ro)"
+        },
+        {
+          "label": "Program",
+          "value": "Luni–vineri, 07:00–15:00\nSunați înainte de vizită."
+        },
+        {
+          "label": "Adresă",
+          "value": "Str. Căzănești nr. 200, 240002 Râmnicu Vâlcea, județul Vâlcea\n[Turbonef pe Google Maps](https://www.google.com/maps/search/?api=1&query=Turbonef%20S.R.L.%2C%20R%C3%A2mnicu%20V%C3%A2lcea)"
+        },
+        {
+          "label": "Oficiul poștal",
+          "value": "O.P.R.M. – Buleta"
+        },
+        {
+          "label": "Date fiscale",
+          "value": "S.C. TURBONEF S.R.L.\nCIF RO 2989481\nReg. com. J38/64/1993"
+        },
+        {
+          "label": "Rețele sociale",
+          "value": "[Facebook](https://www.facebook.com/Turbonef)\n[Instagram](https://www.instagram.com/turbonef.ro/)"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": "Spuneți-ne ce vă trebuie: clopot, cruce, candelabru, statuie sau altă piesă turnată. Răspundem la telefon și prin e-mail."
+    }
+  ]
 }
