@@ -1,6 +1,6 @@
 # mksystem
 
-Redesign prototype for MK SYSTEM SRL (M&K System), roofing materials and works, Satu Mare. Source: https://mksystem.ro/ (Romanian only), read on 23 December 2026. No terms page, a plain copyright line in the footer, no notice of a move.
+Redesign prototype for MK SYSTEM SRL (M&K System), roofing materials and works, Satu Mare. Source: https://mksystem.ro/ (Romanian only), read on 23 December 2026. No terms page.
 
 ## Pictures
 
@@ -15,7 +15,7 @@ Redesign prototype for MK SYSTEM SRL (M&K System), roofing materials and works, 
 | Referinte (gallery) | `/referinte`: named works, link to the gallery |
 | Servicii (Depozit, Montaj) | `/servicii`, sections `#depozit` and `#montaj` |
 | Contact | `/contact`; form and mobile numbers linked on the official page |
-| Promotii (five tiles) | `/promotii`: Lindab and Velux. Fakro, Tegola and Panouri have no text, so they are left out |
+| Promotii (five tiles) | `/promotii`: Lindab and Velux. Fakro, Tegola and Panouri are left out. Question: what are their offers? |
 
 ## Open placeholders
 
@@ -25,18 +25,18 @@ Redesign prototype for MK SYSTEM SRL (M&K System), roofing materials and works, 
 - Years and conditions of the Tegola guarantee; conditions of the 30-year guarantee for the Lindab gutters.
 - Dates of the promotions; area covered by free measuring and free transport.
 
-## Sources that differ
+## Questions for the company
 
-- "str." Lucian Blaga on the contact page, "B-dul" on the warehouse page. The contact page is used.
-- "M&K System" in the text, "MK SYSTEM SRL" as the company name.
-- Prima 35/40 is described both as a low and as a high profile: the height is left out here.
-- Prima, Goodlock, Maxima and Smart have no maker in the text. They stand under "Alte modele", not under Lindab.
-- The named works stand on the metal tile page. The gallery has no captions, so no photo is tied to a building.
-- The site has no fencing products.
+- Is the warehouse on "str." or on "B-dul" Lucian Blaga? The contact page is used.
+- How should the name be written: "M&K System" or "MK SYSTEM"?
+- What is the profile height of Prima 35/40? It is left out here.
+- Who makes Prima, Goodlock, Maxima and Smart? They stand under "Alte modele".
+- Which building is in each gallery photo? The named works stand on the metal tile page.
+- Does the company sell fencing products?
 
 ## Notes
 
 - Code started from `geoconstruct` (page reader, sections, menu, footer) and `autonomconstruct` (`Table`). New: `drawings/Scene` (house and hall with product names), `drawings/index`, blocks `Profiles` and `Columns`.
-- `Profiles` draws gutters and pipes to one scale from their published sizes. The depth of the rectangular gutter is not published, so the page calls the drawings orientative. The light beams have only a range of heights, so their sections are not to scale.
+- `Profiles` draws gutters and pipes to one scale from their published sizes. The page calls the drawings orientative. Question: how deep is the rectangular gutter? The light beams have only a range of heights, so their sections are not to scale.
 - Below 1152 px the names in the scene become lists under the ground line. `preserveAspectRatio="xMidYMax slice"` with a flatter CSS `aspect-ratio` cuts off the empty sky without a second drawing.
 - An SVG that shows only a drawing needs its text outside, in HTML: names over the scene keep their size at every width.
