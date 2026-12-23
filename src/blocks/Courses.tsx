@@ -6,7 +6,7 @@ import type { Media } from '@/types'
 
 type Item = { title: string; href: string; text: string; image: Media; focus?: string }
 
-/** The products, one course each between navy flanges; the photos step sideways like the blocks of the logo. */
+/** The products, one course each between navy flanges. */
 export const Courses: React.FC<{ title: string; items: Item[] }> = ({ title, items }) => (
   <section className="courses">
     <div className="wrap">

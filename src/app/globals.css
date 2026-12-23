@@ -88,9 +88,8 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
   .course > img { width: 100%; margin: 0; }
   .hero-home .course { grid-template-columns: minmax(0, 1fr) minmax(0, 52%); }
   .hero-home .course > img { height: 100%; min-height: 24rem; }
-  .block { grid-template-columns: auto auto auto; justify-content: space-between; gap: 1.5rem; width: 88%; margin-left: 6%; padding: 1.375rem 1.75rem; }
+  .block { grid-template-columns: auto auto auto; justify-content: space-between; gap: 1.5rem; padding: 1.375rem 1.75rem; }
 }
-@media (min-width: 64rem) { .block { width: 66%; margin-left: 16%; } }
 
 /* The products, one course each */
 .courses { padding-top: var(--space); }
@@ -105,10 +104,6 @@ figcaption { margin-top: .5rem; font-size: .9375rem; line-height: 1.4; color: va
   .courses li .wrap { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 1.5rem; align-items: center; }
   .courses li img { grid-column: 1 / span 5; width: 100%; margin: 0; aspect-ratio: 3 / 2; }
   .courses li .wrap > div { grid-column: 6 / -1; padding-left: clamp(.5rem, 2vw, 2rem); max-width: 40rem; }
-  .courses li:nth-child(2) img { grid-column: 4 / span 5; }
-  .courses li:nth-child(2) .wrap > div { grid-column: 9 / -1; }
-  .courses li:nth-child(3) img { grid-column: 2 / span 5; }
-  .courses li:nth-child(3) .wrap > div { grid-column: 7 / -1; }
 }
 
 /* Sections */

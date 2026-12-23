@@ -33,7 +33,7 @@ Source: https://florisconstruct.ro/ (Romanian only; no `robots.txt`, no terms pa
 
 - Photos are linked and have no place in the alt text: the source gives no captions.
 - No photo that shows another company's sign is used.
-- Logo redrawn as SVG from the published one. Its beam (blocks between navy flanges) is the layout of the first screen and of the product list.
+- Logo redrawn as SVG from the published one. Its navy flanges frame the first screen and the product list; photos and text keep one common left edge.
 - The offer form is not copied.
 
 ## For the next site

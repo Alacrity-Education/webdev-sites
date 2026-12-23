@@ -45,7 +45,7 @@ export function Gallery({ photos }: { photos: Photo[] }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img alt={current.image.alt} height={current.image.height} key={current.image.id} src={current.image.url} width={current.image.width} />
             <figcaption aria-live="polite">
-              {current.caption ?? current.image.alt} <span className="muted">({at! + 1} din {photos.length})</span>
+              {current.caption ?? current.image.alt} <span className="muted">{`(${at! + 1}\u00a0din\u00a0${photos.length})`}</span>
             </figcaption>
           </figure>
         )}
