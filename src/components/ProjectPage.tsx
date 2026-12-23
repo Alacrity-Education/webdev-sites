@@ -48,12 +48,6 @@ export async function ProjectPage({ project: p }: { project: Project }) {
               <span className="todo">To be supplied by the office</span>
             </dd>
           </div>
-          <div>
-            <dt>Published as</dt>
-            <dd>
-              “{p.published}”, <A href={p.source}>official website</A>
-            </dd>
-          </div>
         </dl>
       </section>
       <section aria-label="Pictures" className="wrap gallery">

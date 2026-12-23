@@ -42,3 +42,7 @@ Six projects with several pictures have a page under `/projects/`. The others op
   either link to a page or open in a dialog. Set `--h` so that the rows come out full.
 - `crop` in a media file hides black side bars of a linked picture with CSS, without a changed copy.
 - Copies in `public/images/` are smaller versions of pictures of about 1 MB and more.
+
+## Final check
+
+- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.

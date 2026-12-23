@@ -99,13 +99,11 @@ export async function CompanyData({
   rows,
   certificates,
   certificatesNote,
-  source,
   ...section
 }: SectionProps & {
   rows: [string, string][]
   certificates: string[]
   certificatesNote: string
-  source: string
 }) {
   const c = await getCompany()
   return (
@@ -157,9 +155,6 @@ export async function CompanyData({
           <p>{certificatesNote}</p>
         </div>
       </div>
-      <p className="source">
-        <Md>{source}</Md>
-      </p>
     </Section>
   )
 }
@@ -215,10 +210,6 @@ export async function ContactDetails({ map, services }: { map: string; services:
         </ul>
         <p>
           For an offer, phone or write to <a href={`mailto:${c.email}`}>{c.email}</a>.
-        </p>
-        <p className="source">
-          Contact details and services as on the <A href={c.source}>official website</A>, read on 22
-          December 2026.
         </p>
       </div>
     </section>
