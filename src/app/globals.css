@@ -79,6 +79,8 @@ a[href^='tel:']:not(.btn) { white-space: nowrap; }
 .hero .lead { margin-top: 1rem; }
 .hero .actions { margin-top: 1.75rem; }
 .hero-text { max-width: 46rem; min-width: 0; }
+/* A heading that follows buttons needs a full section's distance. */
+.hero:not(.hero-home):has(.actions) { padding-bottom: var(--space); }
 .hero-home { padding-bottom: 0; }
 .facade { width: 100%; margin-top: 2.25rem; aspect-ratio: 5 / 4; object-fit: cover; object-position: 100% 100%; }
 @media (min-width: 40rem) { .facade { aspect-ratio: 2 / 1; object-position: 50% 60%; } }
