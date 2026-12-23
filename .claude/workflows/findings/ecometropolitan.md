@@ -22,21 +22,22 @@ New page `/informatii-publice`, from the bulletin.
 
 ## Where the facts are
 
-- `content/loturi.json`: contract areas, towns, tariffs. Operator and contracts from decisions 7, 8, 9 of 27.11.2026; towns by zone from the feasibility study of 25.02.2019; tariffs from decisions 4, 5, 6 of 19.02.2026. Decisions 8 and 9 of 27.11.2026 also give the collection part per person for 2027; decision 7 does not. The study's table for zone 4 does not list Gherla itself; the association's zone map does.
+- `content/loturi.json`: contract areas, towns, tariffs. Operator and contracts from decisions 7, 8, 9 of 27.11.2026; towns by zone from the feasibility study of 25.02.2019; tariffs from decisions 4, 5, 6 of 19.02.2026. Decisions 8 and 9 of 27.11.2026 also give the collection part per person for 2027. Gherla is placed by the association's zone map.
 - `content/hotarari.json`: number, date and shortened title, each read from the decision itself.
 - Dates of announcements come from the linked PDF when the page has none.
 
-## Differences between official sources, and what we used
+## Questions for the association
 
-- Bin colours: the older page has grey for mixed waste and black for garden waste; the 2026 guide has brown and black. The guide is used.
-- Decision 1 of 2025: 25.01 in the list, 28.01 in the document. The document is used.
-- Bank account: the Contact page and the November 2026 letterheads differ. Both are shown, marked to be confirmed.
-- Mobile number: the Contact page and the bulletin agree on 0770 247 631; letterheads have another. The first is used.
-- The date in the title of the 2019 convocation is the date it was issued; the meeting was on 16.07.2019.
-
-## Open placeholders
-
-Collection days and the operator's local phone per town; sorting guides outside Cluj-Napoca; which towns pay by tariff and which by tax; bill reduction per town; answer deadline for complaints; who holds the audiences; the director's name; current table of representatives; current state of the S.M.I.D. facilities; a strategy in force; decisions 3/2017 and 8/2021; the valid bank account.
+- Are the bins for mixed waste brown and those for garden waste black? The 2026 guide is used.
+- Is decision 1 of 2025 dated 25.01 or 28.01? The document is used.
+- Which bank account applies? Both are shown, marked to be confirmed.
+- Is 0770 247 631 the mobile number? It is used.
+- Was the 2019 meeting on 16.07.2019?
+- Collection days and the operator's local phone per town; sorting guides outside Cluj-Napoca?
+- Which towns pay by tariff and which by tax; bill reduction per town?
+- Answer deadline for complaints; who holds the audiences; the director's name?
+- Current table of representatives; current state of the S.M.I.D. facilities; which strategy is in force?
+- Decisions 3/2017 and 8/2021?
 
 ## For the next site
 
