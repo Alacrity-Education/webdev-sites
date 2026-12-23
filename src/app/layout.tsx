@@ -11,10 +11,10 @@ const sans = Sofia_Sans({ subsets: ['latin', 'latin-ext'], style: ['normal', 'it
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
-  title: { default: 'Tyrael Spedition: transport la timp, oriunde!', template: '%s | Tyrael Spedition' },
+  title: { default: 'Tyrael Spedition: transport la timp!', template: '%s | Tyrael Spedition' },
   description: 'Transport național și internațional: mărfuri generale, utilaje agricole, autovehicule, transporturi specializate în construcții. Telefon 0748 170 707.',
   icons: { icon: '/brand/favicon.svg' },
-  openGraph: { type: 'website', locale: 'ro_RO', siteName: 'Tyrael Spedition', images: [{ url: '/brand/share.png', width: 1200, height: 630 }] },
+  openGraph: { type: 'website', locale: 'ro_RO', siteName: 'Tyrael Spedition', images: [{ url: '/brand/share-2.png', width: 1200, height: 630 }] },
 }
 export const viewport: Viewport = { themeColor: '#e56506' }
 

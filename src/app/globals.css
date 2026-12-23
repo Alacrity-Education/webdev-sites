@@ -55,11 +55,10 @@ main:focus { outline: none; }
 .hero { background: var(--orange); overflow: hidden; }
 .hero-in { position: relative; min-height: clamp(30rem, 44vw, 41rem); }
 .hero-text { position: relative; z-index: 1; padding-block: clamp(2.5rem, 4.5vw, 4.5rem) 2.25rem; }
-.steps { color: #fff; font-size: clamp(3.4rem, 7.6vw, 7.25rem); font-weight: 900; line-height: 0.95; letter-spacing: -0.025em; }
+.steps { color: #fff; font-size: clamp(3.4rem, 8.6vw, 8.25rem); font-weight: 900; line-height: 0.95; letter-spacing: -0.025em; }
 .steps span { display: block; white-space: pre; }
 .steps span:nth-child(2) { margin-left: 0.55em; }
-.steps span:nth-child(3) { margin-left: 1.1em; }
-.hero-lead { margin-top: 1.5rem; max-width: 21rem; font-size: 1.375rem; line-height: 1.35; font-weight: 600; }
+.hero-lead { margin-top: 1.5rem; max-width: 21rem; text-wrap: balance; font-size: 1.375rem; line-height: 1.35; font-weight: 600; }
 .hero .buttons { margin-top: 1.5rem; flex-direction: column; align-items: flex-start; }
 .trailer { position: absolute; bottom: 0; right: calc((100vw - min(100vw - 2.5rem, 1240px)) / -2); width: min(64vw, 62rem); height: auto; display: block; }
 .on-deck { animation: load 0.35s ease-out; }
@@ -110,7 +109,7 @@ main:focus { outline: none; }
   .hero-in { min-height: 0; }
   .sm { align-self: center; }
   .hero-text { padding-block: 2.25rem 0; }
-  .steps { font-size: clamp(3.1rem, 13.5vw, 7rem); }
+  .steps { font-size: clamp(3.1rem, 16vw, 8rem); }
   .hero-lead { max-width: 30rem; }
   .hero .buttons { flex-direction: row; }
   .trailer { position: relative; right: auto; width: calc(100% + 1.25rem); margin-top: 2rem; }

@@ -17,7 +17,7 @@ opening (1 April 2015) stands on Contact with its date and a request to phone fi
 ## Sources
 
 - Phones, e-mail: `contact.php`, `servicii.php`. Fiscal code, trade register number: `contact.php`.
-- Kinds of transport, coverage, the text about the company: home page. Slogan: page title and home page.
+- Kinds of transport, coverage, the text about the company: home page. Slogan ("transport la timp!"): page title.
 
 ## Open placeholders and questions for the owner
 
@@ -32,7 +32,7 @@ opening (1 April 2015) stands on Contact with its date and a request to phone fi
 
 - No photos: all pictures are our own drawings (`src/components/Loads.tsx`). Own vehicle photos can replace them.
 - The logo is reset as paths from Liberation Sans Bold Italic, with the grey lettering, the step between the two lines and the orange bar of the original.
-- First screen: a trailer whose load changes with the four kinds of transport. The choice also sets the subject of the offer e-mail.
+- First screen: a trailer whose load changes with the four kinds of transport. Once a visitor chooses one, it also sets the subject of the offer e-mail; before that the subject is general.
 - Offers go through phone and `mailto:` with a short prefilled list (what, from where, to where, when). No form.
 
 ## For the next site

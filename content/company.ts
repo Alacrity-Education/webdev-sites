@@ -7,7 +7,7 @@ export const LEGAL = { name: 'Tyrael Spedition SRL', vat: 'RO27862296', register
 
 export type LoadId = 'marfuri-generale' | 'utilaje-agricole' | 'autovehicule' | 'constructii'
 export const services: { id: LoadId; name: string; short: string; about: string; subject: string }[] = [
-  { id: 'marfuri-generale', name: 'Mărfuri generale', short: 'Mărfuri generale', about: 'Pe transportul de mărfuri generale se axează compania noastră.', subject: 'Cerere de ofertă: mărfuri generale' },
+  { id: 'marfuri-generale', name: 'Mărfuri generale', short: 'Mărfuri generale', about: 'Compania noastră se axează în general pe transportul de mărfuri generale.', subject: 'Cerere de ofertă: mărfuri generale' },
   { id: 'utilaje-agricole', name: 'Utilaje agricole', short: 'Utilaje agricole', about: 'Efectuăm și transporturi de utilaje agricole.', subject: 'Cerere de ofertă: utilaje agricole' },
   { id: 'autovehicule', name: 'Autovehicule', short: 'Autovehicule', about: 'Efectuăm și transporturi de autovehicule.', subject: 'Cerere de ofertă: autovehicule' },
   { id: 'constructii', name: 'Construcții și alte domenii', short: 'Construcții', about: 'Efectuăm transporturi specializate în construcții sau în diferite domenii.', subject: 'Cerere de ofertă: construcții' },
