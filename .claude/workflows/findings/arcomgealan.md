@@ -39,7 +39,8 @@ New: `/produse`, an overview of the side list.
 
 ## Choices
 
-- Fitting is stated because the firm's own certificate 4818 C names manufacture and fitting.
+- Fitting is stated because the firm's own certificate 4818 C names manufacture and fitting, and the last answer on its information page speaks of professional fitting.
+- "Partener autorizat GEALAN" comes from the header picture of the original pages.
 - "Universitatea Politehnica" is the only named photo set: the folder of those photos carries that name.
 - Captions in the factory describe what is visible; the original has none.
 - S 3000 is called "S 3000 IQ" in the page titles and "S 3000" in the menu and text. The menu's name is used.

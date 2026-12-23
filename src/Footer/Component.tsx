@@ -9,11 +9,11 @@ import { OFFICIAL_URL } from '@/utilities/siteMetadata'
 
 const Links: React.FC<{ title: string; links: Action[] }> = ({ title, links }) => (
   <nav aria-label={title}>
-    <h2>{title}</h2>
+    <h2>{joined(title)}</h2>
     <ul>
       {links.map((l) => (
         <li key={l.href}>
-          <A href={l.href}>{l.label}</A>
+          <A href={l.href}>{joined(l.label)}</A>
         </li>
       ))}
     </ul>
