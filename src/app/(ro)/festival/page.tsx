@@ -75,7 +75,7 @@ export default async function Festival() {
           <Pic photo={street} sizes="(min-width: 768px) 50vw, 90vw" />
           <div>
             <h2>Ediția următoare</h2>
-            <Todo>datele ediției din 2027. Nu erau publicate la 22 decembrie 2026.</Todo>
+            <Todo>datele ediției din 2027.</Todo>
             <h2>Cum a început</h2>
             <p>
               Festivalul a pornit în 2006, cu deviza „joacă-te și învață”, și a fost gândit pentru comunitatea din Alba. În

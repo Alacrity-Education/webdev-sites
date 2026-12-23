@@ -64,8 +64,8 @@ export default async function Home() {
       </Section>
       <Section title="“Stories” International Theatre Festival">
         <p>
-          The theatre organises the festival in Alba Iulia. The 19th edition was scheduled for 16–22 May 2026. Dates for 2027
-          had not been published on 22 December 2026.
+          The theatre organises the festival in Alba Iulia. The 19th edition was scheduled for 16–22 May 2026. For the 2027
+          dates, see the festival website.
         </p>
         <p>
           <Ext href={FITAB} lang="en">

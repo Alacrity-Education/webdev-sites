@@ -58,12 +58,11 @@ export default async function Groups() {
           </div>
         </div>
         <p>
-          În 2025, prin Caravana cu Păpuși, teatrul a raportat 47 de spectacole și 46 de lecții (
+          În 2025, prin Caravana cu Păpuși, teatrul a avut 47 de spectacole și 46 de lecții (
           <Ext href={`${OFFICIAL}informari-legislatie/`}>raportul de activitate pe 2025</Ext>).
         </p>
       </Section>
       <Section title="Spectacole care se pot juca și în aer liber">
-        <p>După prezentările în engleză de pe site-{'\u2060'}ul teatrului:</p>
         <ul className="list">
           {outdoor.map((s) => (
             <li key={s.slug}>
@@ -74,11 +73,10 @@ export default async function Groups() {
       </Section>
       <Section title="Cum faceți o programare" tint>
         <Todo>
-          pașii de rezervare pentru grupuri, prețul de grup, numărul minim de copii și persoana de contact. Teatrul nu
-          le publică.
+          pașii de rezervare pentru grupuri, prețul de grup, numărul minim de copii și persoana de contact.
         </Todo>
         <p>
-          Până la confirmarea teatrului, propunem compartimentul Marketing Cultural:{' '}
+          Până atunci, întrebați la compartimentul Marketing Cultural:{' '}
           <a href={PHONES[0]!.href}>{PHONES[0]!.label}</a>, <a href={PHONES[1]!.href}>{PHONES[1]!.label}</a>,{' '}
           <a href={`mailto:${EMAIL_MARKETING}`}>{EMAIL_MARKETING}</a>. E util să spuneți vârsta și numărul copiilor,
           localitatea și câteva zile potrivite.

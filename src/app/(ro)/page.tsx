@@ -63,7 +63,7 @@ export default async function Home() {
       </Section>
 
       <Section title="Când jucăm" tint>
-        <Upcoming events={program.events} checked={program.checked} />
+        <Upcoming events={program.events} />
         <h3>Ultimele date din program</h3>
         <Past events={program.events} limit={3} />
         <p className="more">
@@ -78,7 +78,7 @@ export default async function Home() {
           <Fact title="Adulți">35 de lei</Fact>
         </dl>
         <p>
-          Prețuri publicate de teatru în ianuarie 2026. Biletele se cumpără online, pe Eventim, sau la casieria teatrului, cu numerar, de luni până vineri între 9:00 și 14:00.{' '}
+          Prețuri din ianuarie 2026. Biletele se cumpără online, pe Eventim, sau la casieria teatrului, cu numerar, de luni până vineri între 9:00 și 14:00.{' '}
           <a href="/bilete">Reduceri, gratuități și reguli</a>.
         </p>
         <p className="buttons">
@@ -112,7 +112,7 @@ export default async function Home() {
             <h2>Festivalul Internațional de Teatru „Povești”</h2>
             <p>
               Ediția a XIX-⁠a a fost programată între 16 și 22 mai 2026, la Alba Iulia, cu spectacole pentru copii, tineri
-              și adulți. Datele ediției din 2027 nu erau publicate la 22 decembrie 2026.
+              și adulți. Datele ediției din 2027 apar pe site-ul festivalului.
             </p>
             <p className="buttons">
               <a className="btn yellow" href="/festival">
@@ -133,8 +133,7 @@ export default async function Home() {
           a organizat 196 de evenimente, cu 22.568 de beneficiari.
         </p>
         <p className="note">
-          Surse: <Ext href={`${OFFICIAL}prezentare/`}>prezentarea teatrului</Ext> și{' '}
-          <Ext href={REPORT_2025}>raportul de activitate pe 2025</Ext> (PDF, 80 MB).
+          <Ext href={REPORT_2025}>Raportul de activitate pe 2025</Ext> (PDF, 80 MB)
         </p>
         <p className="more">
           <a href="/prezentare">Cunoaște teatrul</a>

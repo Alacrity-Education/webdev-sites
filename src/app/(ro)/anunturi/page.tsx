@@ -31,7 +31,7 @@ export default function News() {
   return (
     <>
       <PageHead title="Anunțuri">
-        <p>Cele mai recente anunțuri de angajare, promovare și achiziții, citite la 22 decembrie 2026.</p>
+        <p>Cele mai recente anunțuri de angajare, promovare și achiziții.</p>
       </PageHead>
       <Section>
         {NEWS.map(([id, title, items]) => (

@@ -8,12 +8,12 @@ import { Past, Upcoming } from '@/site/Program'
 export const metadata = pageMeta('/program', 'Program', 'Programul spectacolelor Teatrului de Păpuși „Prichindel” Alba Iulia: date, ore și locuri.')
 
 export default async function Programme() {
-  const { events, checked } = await getProgram()
+  const { events } = await getProgram()
   return (
     <>
       <PageHead title="Program" />
       <Section title="Urmează">
-        <Upcoming events={events} checked={checked} />
+        <Upcoming events={events} />
         <p>
           Datele noi apar în <Ext href={`${OFFICIAL}evenimente/`}>calendarul teatrului</Ext> și pe{' '}
           <Ext href={FACEBOOK}>Facebook</Ext>. Programul poate suferi modificări.

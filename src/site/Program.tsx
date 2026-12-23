@@ -49,13 +49,13 @@ const months = (events: Event[]) => [...new Set(events.map((e) => e.date.slice(0
 
 /** What comes next, or a plain statement that nothing is published. Worked out in the
  *  browser, so the page does not go stale. */
-export function Upcoming({ events, checked, level = 3 }: { events: Event[]; checked: string; level?: 3 | 4 }) {
+export function Upcoming({ events, level = 3 }: { events: Event[]; level?: 3 | 4 }) {
   const now = useNow()
   const next = events.filter((e) => ahead(e, now))
   if (next.length) return <List events={next} level={level} />
   return (
     <p className="notice">
-      Nicio reprezentație viitoare nu era publicată la {formatDate(checked)}, când am citit programul teatrului.
+      Reprezentațiile viitoare nu sunt anunțate încă. Sunați la teatru sau urmăriți calendarul.
     </p>
   )
 }

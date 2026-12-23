@@ -19,7 +19,7 @@ export const ShowCard = ({ show, level = 2, lang = 'ro' }: { show: CardShow; lev
       <p>
         <span className="age">{en ? ageEn(show) : ageRo(show)}</span>{' '}
         <span className="mins">
-          {show.minutes ? `${show.minutes}${'\u00a0'}min` : en ? 'running time not published' : 'durată nepublicată'}
+          {show.minutes ? `${show.minutes}${'\u00a0'}min` : en ? 'ask for the running time' : 'întreabă durata'}
         </span>
       </p>
     </article>

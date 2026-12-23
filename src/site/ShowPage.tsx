@@ -40,11 +40,10 @@ export const Photos = ({ show }: { show: Show }) =>
     </ul>
   ) : null
 
-export function ShowPage({ show, near, events, checked }: {
+export function ShowPage({ show, near, events }: {
   show: Show
   near: Show[]
   events: Event[]
-  checked: string
 }) {
   const mine = events.filter((e) => e.show === show.slug)
   return (
@@ -86,7 +85,7 @@ export function ShowPage({ show, near, events, checked }: {
                 </div>
               )}
             </dl>
-            {show.text ? <Text items={show.text} /> : <Todo>prezentarea spectacolului, pe care teatrul nu o publică încă.</Todo>}
+            {show.text ? <Text items={show.text} /> : <Todo>prezentarea spectacolului.</Todo>}
             {show.textBy && <p className="signed">{show.textBy}</p>}
             <p className="buttons">
               <Ext className="btn" href={TICKETS}>
@@ -98,7 +97,7 @@ export function ShowPage({ show, near, events, checked }: {
             </p>
 
             <h2>Când se joacă</h2>
-            <Upcoming events={mine} checked={checked} />
+            <Upcoming events={mine} />
             {mine.length > 0 && (
               <details>
                 <summary>Date din toamna anului 2026</summary>
@@ -140,13 +139,7 @@ export function ShowPage({ show, near, events, checked }: {
             )}
             {show.note && <p className="note">{show.note}</p>}
             <p className="note">
-              Sursa: <Ext href={show.source}>pagina spectacolului pe site-{'\u2060'}ul teatrului</Ext>
-              {show.fromEnglish && show.en && (
-                <>
-                  ; {show.fromEnglish}, din <Ext href={show.en.source}>pagina în engleză</Ext>
-                </>
-              )}
-              .
+              <Ext href={show.source}>Spectacolul, pe site-{'\u2060'}ul teatrului</Ext>
             </p>
           </div>
         </div>

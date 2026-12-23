@@ -74,7 +74,7 @@ export default async function Page(props: Props) {
                 </div>
               )}
             </dl>
-            {en.text ? <Text items={en.text} /> : <p>The theatre has not published a description of this performance in English.</p>}
+            {en.text ? <Text items={en.text} /> : <p>A description in English is not available yet.</p>}
             {en.textBy && <p className="signed">{en.textBy}</p>}
             <p className="buttons">
               <Ext className="btn" href={TICKETS} lang="en">

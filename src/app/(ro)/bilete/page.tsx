@@ -34,8 +34,8 @@ export default function Tickets() {
         </ul>
         <p>Aceste bilete se iau numai de la casieria teatrului, nu și online.</p>
         <p className="note">
-          Prețuri publicate în ianuarie 2026 și folosite și la spectacolele din octombrie 2026. Sursa:{' '}
-          <Ext href={`${OFFICIAL}informatii-utile-pentru-public/`}>informații utile pentru public</Ext>.
+          Prețuri din ianuarie 2026, folosite și la spectacolele din octombrie 2026.{' '}
+          <Ext href={`${OFFICIAL}informatii-utile-pentru-public/`}>Informații utile pentru public</Ext>
         </p>
       </Section>
       <Section title="De unde cumperi" tint>
@@ -53,8 +53,8 @@ export default function Tickets() {
           </Fact>
         </dl>
         <Todo>
-          dacă se pot rezerva locuri prin telefon sau e-mail și programul casieriei de sărbători. Teatrul publică doar
-          cumpărarea biletelor. Pentru întrebări: <a href={PHONES[0]!.href}>{PHONES[0]!.label}</a>,{' '}
+          dacă se pot rezerva locuri prin telefon sau e-mail și programul casieriei de sărbători.
+          Pentru întrebări: <a href={PHONES[0]!.href}>{PHONES[0]!.label}</a>,{' '}
           <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.
         </Todo>
       </Section>

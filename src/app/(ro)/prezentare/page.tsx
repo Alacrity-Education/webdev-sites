@@ -53,8 +53,7 @@ export default async function About() {
           <Fact title="135 de locuri">fixe în sala teatrului, plus 20 mobile</Fact>
         </dl>
         <p className="note">
-          Surse: <Ext href={`${OFFICIAL}prezentare/`}>prezentarea teatrului</Ext> și{' '}
-          <Ext href={REPORT_2025}>raportul de activitate pe 2025</Ext> (PDF, 80 MB).
+          <Ext href={REPORT_2025}>Raportul de activitate pe 2025</Ext> (PDF, 80 MB)
         </p>
       </Section>
       <Section title="Programe și proiecte" tint>

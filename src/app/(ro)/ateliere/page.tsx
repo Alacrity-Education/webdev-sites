@@ -21,7 +21,7 @@ export default async function Workshops() {
           <Pic photo={photo} sizes="(min-width: 768px) 50vw, 90vw" />
           <div>
             <h2>Ediția următoare</h2>
-            <Todo>datele, vârstele și costul atelierelor din 2027. Nu erau publicate la 22 decembrie 2026.</Todo>
+            <Todo>datele, vârstele și costul atelierelor din 2027.</Todo>
             <p>
               Întrebări: <a href={PHONES[0]!.href}>{PHONES[0]!.label}</a> sau <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.
             </p>
@@ -44,7 +44,7 @@ export default async function Workshops() {
         </dl>
         <p>Înscrierile s-au făcut prin e-mail, în ordinea sosirii, și s-au încheiat la 23 ianuarie 2026.</p>
         <p className="note">
-          Sursa: <Ext href={`${OFFICIAL}wp-content/uploads/2026/01/Afis_Workshop-2026.jpg`}>afișul atelierelor din 2026</Ext>.
+          <Ext href={`${OFFICIAL}wp-content/uploads/2026/01/Afis_Workshop-2026.jpg`}>Afișul atelierelor din 2026</Ext>
         </p>
       </Section>
     </>

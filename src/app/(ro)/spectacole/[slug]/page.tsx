@@ -28,5 +28,5 @@ export const generateMetadata = async (props: Props) => {
 export default async function Page(props: Props) {
   const { show, shows } = await find(props)
   const program = await getProgram()
-  return <ShowPage show={show} near={near(show, shows)} events={program.events} checked={program.checked} />
+  return <ShowPage show={show} near={near(show, shows)} events={program.events} />
 }
