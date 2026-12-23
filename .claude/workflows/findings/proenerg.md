@@ -21,6 +21,7 @@ The front page leads to three product lines; the lightning-protection part has t
 | Referințe | `/referinte` |
 | Contact | `/contact`; the form is linked |
 | Impress | `/contact#date-firma` |
+| Newsletter sign-up (link on the contact page) | not carried over; see the questions |
 | Calcul de risc (banner) | external link in the group "Proiectanți" |
 
 ## Sources
@@ -49,6 +50,7 @@ The front page leads to three product lines; the lightning-protection part has t
 - Which Prevectron models are sold now, with what warranty? Does the 48-hour delivery apply?
 - Which light fittings are made?
 - When are the offices open?
+- Should the site offer a newsletter sign-up?
 - Which works after 2014 can be shown?
 
 ## For the next site

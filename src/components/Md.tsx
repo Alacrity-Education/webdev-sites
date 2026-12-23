@@ -10,6 +10,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/(\d)-(?=lea|a(?!\p{L}))/gu, '$1-\u2060')
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/(et\.) (?=I)/g, '$1\u00a0')
     .replace(/((?:nr\.|et\.|Bl\.|ISO|Prevectron|TS|3S|3TS)) (?=\d)/g, '$1\u00a0')
