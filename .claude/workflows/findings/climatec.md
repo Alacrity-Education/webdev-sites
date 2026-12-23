@@ -19,10 +19,9 @@ The original menu is flat, so this one is too. Same labels and order.
 ## Choices
 
 - Photos are linked. Captions follow the names of the photo files and the list of works. Photos with people, number plates or other firms' signs are left out.
-- The originals are 600 px wide, so no photo is shown much larger than that.
+- Photos are not enlarged.
 - The equipment on `/produse` is the list of suppliers, sorted by use.
-- "Muzeul Municipiului", "Patinoarul Moghioroș", "Hotel Amzei" and the Baba Novac branch stand once in the list of works.
-- ISO 9001 comes from the text in the picture at the top of the original home page (`images/flash.jpg`). It carries its year, 2006, in the heading, and visitors are asked to request the certificate and authorisations in force.
+- ISO 9001 comes from the banner of the original home page (`images/flash.jpg`). It is told in the past tense, with its year, 2006, in the heading, and visitors are asked to request the certificate and authorisations in force.
 - The home page opens with black on the logo's cyan. White on that cyan is hard to read; black gives a contrast of about 9 to 1.
 - `public/og.jpg` is a capture of the first screen.
 
@@ -38,6 +37,6 @@ The original menu is flat, so this one is too. Same labels and order.
 ## For the next site
 
 - The motif is the house of the logo: `.house-cut` in `src/app/globals.css` cuts the photo with `clip-path`, so the linked file stays unchanged.
-- The logo exists only inside a picture: its shapes are redrawn as polygons and its letters traced with `potrace` from a 12 times enlargement, one mask for each colour.
+- The logo's shapes are redrawn as polygons and its letters traced with `potrace` from a 12 times enlargement, one mask for each colour.
 - `src/blocks/Kinds.tsx`, `Steps.tsx`, `Brands.tsx`, `Gallery.tsx` and `Jump.tsx` are small and hold no text of their own.
 - Six short menu items and a button fit from 1100 px.
