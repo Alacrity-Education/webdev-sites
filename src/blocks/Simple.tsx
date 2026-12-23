@@ -139,7 +139,7 @@ export const Budget: React.FC<SectionProps & { years: string[]; rows: [string, .
           <tr key={month}>
             <th scope="row">{month}</th>
             {amounts.map((a, i) => (
-              <td key={i}>{a || <span className="none">nepublicat</span>}</td>
+              <td key={i}>{a || <span className="none">–</span>}</td>
             ))}
           </tr>
         ))}
