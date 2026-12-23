@@ -7,7 +7,7 @@ import { Section } from './Section'
 
 /** All models of one kind, then the company's drawing that explains the measures. */
 export async function Catalog({ catalog }: { catalog: CatalogData }) {
-  const { email, checked } = await getCompany()
+  const { email } = await getCompany()
   const { legend } = catalog
   return (
     <>
@@ -17,7 +17,7 @@ export async function Catalog({ catalog }: { catalog: CatalogData }) {
         </p>
         <Models catalog={{ one: catalog.one, filter: catalog.filter, models: catalog.models }} email={email} />
         <p className="source">
-          Fișele sunt cele de pe <A href={catalog.source}>misorf.ro</A>, pagină actualizată în {catalog.updated} și citită la {checked}. Întrebați la
+          Fișele sunt din {catalog.updated}: <A href={catalog.source}>catalogul, pe misorf.ro</A>. Întrebați la
           telefon sau pe e-mail dacă modelul se mai produce.
         </p>
       </Section>
