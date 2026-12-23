@@ -14,6 +14,7 @@ Official website: https://biomedica-nova.ro/ (read 23 December 2026, Romanian on
 | Aparatura | `/aparatura`, under Despre noi in the menu |
 | Certificari | `/certificari`, under Despre noi in the menu; each certificate opens on the official site |
 | Contact | `/contact`, with the hours and all working points |
+| Personal data notice (opens on the home page) | `/pacienti#date-personale`, a short version; the full text opens on the official site |
 
 The eight top items became six: Aparatură and Certificări moved under Despre noi.
 
