@@ -73,8 +73,8 @@ p { text-wrap: pretty; }
 .hero .actions { margin-top: 2.125rem; }
 .hero .hero-text { padding-block: clamp(2.5rem, 6vw, 5rem); }
 .drawing { width: 100%; height: auto; }
-@media (max-width: 55.99rem) { .hero .hero-text { padding-bottom: 1rem; } .drawing { max-width: 26rem; } }
-@media (min-width: 56rem) {
+@media (max-width: 43.99rem) { .hero .hero-text { padding-bottom: 1rem; } .drawing { max-width: 26rem; } }
+@media (min-width: 44rem) {
   .hero > .wrap { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 3rem; align-items: center; min-height: min(37rem, calc(100svh - var(--header) - 3rem)); }
   .drawing { align-self: end; }
 }
@@ -173,4 +173,5 @@ main { flex: 1 0 auto; }
 @media (min-width: 62rem) { .footer-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, 1.2fr); } }
 
 @media (max-width: 30rem) { :root { --header: 4.5rem; } .brand img { width: 11.5rem; } }
+@media (max-width: 22rem) { .brand img { width: 10rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
