@@ -38,3 +38,20 @@ Source: https://pergole-aluminiu.ro/, read on 23 December 2026. Romanian only, a
 - Pictures of at most 640 px: rows at equal height (`flex: ratio 1 0` on each card) show them uncropped, side by side, close to their real size.
 - `display: contents` on the text column lets the picture sit between the title and the choice on phones.
 - A copy button beside a `mailto:` link helps visitors without an e-mail program.
+
+## Source notes moved off the pages
+
+Pages speak to visitors, so these notes on sources, dates and open points stand here only (official pages read on 23 December 2026).
+
+- `content/pages/contact.json`
+  - Pe site-ul firmei sunt publicate numai adresa de e-mail și adresa web.
+  - Datele sunt cele de pe pagina [Contact](https://pergole-aluminiu.ro/contact/) a firmei, citită pe 23 decembrie 2026.
+- `content/pages/copertine-aluminiu.json`
+  - Firma nu le publică pe site. Cereți-le prin e-mail pentru modelul ales.
+  - Modelele și imaginile sunt cele publicate de firmă pe paginile [Copertine aluminiu moderne](https://pergole-aluminiu.ro/copertine-aluminiu-moderne.html) și [Copertine aluminiu clasice](https://pergole-aluminiu.ro/copertine-aluminiu-clasice.html), citite pe 23 decembrie 2026.
+- `content/pages/despre-noi.json`
+  - Textul este cel de pe pagina [Despre noi](https://pergole-aluminiu.ro/despre-noi/) a firmei, citită pe 23 decembrie 2026.
+- `content/pages/home.json`
+  - După paginile firmei, citite pe 23 decembrie 2026: [Despre noi](https://pergole-aluminiu.ro/despre-noi/), [Pergole aluminiu moderne](https://pergole-aluminiu.ro/pergole-aluminiu-moderne.html), [Pergole aluminiu clasice](https://pergole-aluminiu.ro/pergole-aluminiu-clasice.html), [Copertine aluminiu moderne](https://pergole-aluminiu.ro/copertine-aluminiu-moderne.html), [Copertine aluminiu clasice](https://pergole-aluminiu.ro/copertine-aluminiu-clasice.html).
+- `content/pages/pergole-aluminiu.json`
+  - Modelele și imaginile sunt cele publicate de firmă pe paginile [Pergole aluminiu moderne](https://pergole-aluminiu.ro/pergole-aluminiu-moderne.html) și [Pergole aluminiu clasice](https://pergole-aluminiu.ro/pergole-aluminiu-clasice.html), citite pe 23 decembrie 2026.
