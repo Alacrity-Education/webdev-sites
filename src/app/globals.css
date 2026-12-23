@@ -50,18 +50,21 @@ a[href^='tel:'] { white-space: nowrap; }
 .site-header { position: sticky; top: 0; z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
 .header-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: var(--header); }
 .brand { flex: none; }
-.brand .logo { width: 17.25rem; }
+.brand .logo { width: 16.25rem; }
 .site-header .sm { --sm-ink: var(--ink); --sm-brand: var(--green); --sm-bg: #fff; --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: .5rem; }
 .sm-cta a { white-space: nowrap; }
 .sm-cta a:hover { background: var(--green-deep); text-decoration: none !important; }
 .sm-burger { min-width: 6.75rem; justify-content: flex-end; }
-@media (min-width: 1120px) {
+@media (min-width: 1280px) {
   .sm-cta { margin-left: .5rem; }
   .sm-item:has([data-panel]) .sm-panel { min-width: 11rem; }
 }
 @media (max-width: 47.99rem) {
   :root { --header: 4.5rem; }
   .brand .logo { width: 10.5rem; }
+}
+@media (max-width: 22rem) {
+  .brand .logo { width: 9.25rem; }
 }
 
 /* First screen: words on white at the left, the photo runs off the right edge */
@@ -84,7 +87,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .goods { display: grid; gap: 1.5rem; margin-top: clamp(2.25rem, 5vw, 3.75rem); }
 .goods li { display: flex; align-items: center; gap: 1.125rem; min-width: 0; }
 .goods h3 { font-size: clamp(1.375rem, 2vw, 1.625rem); color: var(--ink); }
-.ring { flex: none; width: 5.5rem; height: 5.5rem; overflow: visible; }
+.ring { flex: none; width: clamp(4.25rem, 7.5vw, 5.5rem); height: auto; overflow: visible; }
 .ring-edge { fill: none; stroke: var(--brown); stroke-width: 13.5; }
 .ring-leaf { fill: var(--leaf); stroke: var(--brown); stroke-width: 2.25; stroke-linejoin: round; }
 .note { max-width: 44rem; margin-top: clamp(2rem, 4vw, 3rem); color: var(--muted); }
@@ -96,7 +99,9 @@ a[href^='tel:'] { white-space: nowrap; }
 @media (min-width: 48rem) {
   .split { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
   .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .goods { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .goods { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+  .goods li { gap: .75rem; }
+  .goods h3 { font-size: clamp(1.0625rem, 2vw, 1.625rem); }
 }
 
 /* Contact: one flat green area */
