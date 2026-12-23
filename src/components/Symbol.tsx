@@ -45,7 +45,7 @@ const SHAPES: Record<SymbolName, React.ReactNode> = {
 }
 
 export const Symbol: React.FC<{ name: SymbolName }> = ({ name }) => (
-  <svg aria-hidden="true" className="symbol" height="72" viewBox="0 0 72 72" width="72">
+  <svg aria-hidden="true" className={`symbol symbol-${name}`} height="72" viewBox="0 0 72 72" width="72">
     {SHAPES[name]}
   </svg>
 )

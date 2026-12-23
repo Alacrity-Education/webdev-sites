@@ -28,6 +28,7 @@ The original menu is flat, so this one is too, with the same labels and order.
 
 - The logo is 121 x 85 px. Tracing it gave wobbly curves; drawing the arcs as SVG ellipse arcs fitted to the measured edges was cleaner. Lettering: Goblin One, stretched, as paths.
 - `src/components/Symbol.tsx` and `src/blocks/Line.tsx` draw the services as a single-line diagram: horizontal from 960 px, vertical below.
+  On phones the transformer and connection symbols are turned with CSS so the conductor runs through them.
 - Photos are 600 px wide, so the first screen puts one beside the title and none is shown larger.
 - Menu breakpoint: 960 px (`site-menu.css` and `globals.css`).
 - In zsh write `"${ref}:path"` in `git show`; `$ref:src` is read as a modifier.

@@ -95,7 +95,12 @@ a[href^='tel:'] { white-space: nowrap; }
 .line li::before { content: ''; position: absolute; background: var(--brand); }
 @media (max-width: 59.98rem) {
   .line .wire-end, .services .wire-end { display: none; }
-  .line li:not(:last-child)::before { left: 33px; width: 6px; top: 78px; bottom: 6px; }
+  /* One unbroken conductor behind the symbols, from the lower edge of each to the upper edge of the next */
+  .line { isolation: isolate; }
+  .line li::before { left: 33px; width: 6px; top: 62px; bottom: -8px; z-index: -1; }
+  .line li:first-child::before { top: 69px; }
+  .line li:nth-last-child(2)::before { bottom: -12px; }
+  .line .symbol-post, .line .symbol-bransament { transform: rotate(-90deg); transform-origin: 36px 34px; }
   .line li:last-child::before { content: none; }
 }
 @media (min-width: 60rem) {
