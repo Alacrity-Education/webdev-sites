@@ -21,7 +21,7 @@ export default function Contact() {
           <div><dt>Facebook</dt><dd><a href={FACEBOOK}>Pagina Copil Trans</a></dd></div>
         </dl>
         <Source page={official.contact} />
-        <Gap>adresa sediului, programul în care se răspunde la telefon, datele de înregistrare ale firmei.</Gap>
+        <Gap>adresa sediului, programul în care se răspunde la telefon, datele de înregistrare ale firmei, numărul licenței de transport.</Gap>
       </div>
     </>
   )

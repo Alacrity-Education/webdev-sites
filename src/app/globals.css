@@ -67,9 +67,10 @@ main:focus { outline: none; }
 .hero { background: var(--red); color: #fff; }
 .hero h1 { color: #fff; }
 .hero :focus-visible { outline-color: #fff; }
-.hero-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: end; gap: clamp(1.5rem, 4vw, 4rem); padding-top: clamp(2rem, 4vw, 3.5rem); }
+.hero-row { display: grid; grid-template-columns: 43% 49%; align-items: end; /* wheels stand between the stars */ padding-top: clamp(2rem, 4vw, 3.5rem); }
 .hero-text { padding-bottom: clamp(2rem, 4vw, 3.5rem); }
 .hero-text > * + * { margin-top: 1.25rem; }
+.hero .lead { max-width: 19em; }
 .van { width: 100%; position: relative; z-index: 1; margin-bottom: -4px; }
 .road { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 10px solid var(--ink); padding-inline: max(1.25rem, 50vw - 560px); }
 .road li { text-align: center; font-weight: 800; font-size: clamp(0.9rem, 0.75rem + 0.6vw, 1.25rem); line-height: 1.2; color: var(--ink); }
@@ -148,7 +149,7 @@ main:focus { outline: none; }
   .footer-top { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
-  .hero-row { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .hero-row { grid-template-columns: minmax(0, 1fr); }
   .hero-text { padding-bottom: 1.5rem; }
   .van { width: 80%; max-width: 440px; margin-inline: auto; } /* wheels stand between the stars */
   .offers section { grid-template-columns: minmax(0, 1fr); }
