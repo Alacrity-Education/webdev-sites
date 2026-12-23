@@ -62,6 +62,7 @@ a[href^='tel:'] { white-space: nowrap; }
 .site-header .sm-plain > a { font-weight: 700; }
 @media (min-width: 1280px) { .site-header .sm-plain > a { border-top: 3px solid transparent; } }
 .sm-cta a { white-space: nowrap; font-weight: 700; }
+.site-header .sm-cta a[aria-current] { background: var(--green-deep); text-decoration: underline; text-underline-offset: .3em; text-decoration-thickness: 2px; }
 .sm-burger { min-width: 6.25rem; }
 .sm-extra .lang { display: inline-flex; align-items: center; min-height: 44px; padding-inline: .5rem; font-weight: 700; text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px; }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius); background: var(--green); color: #fff; }

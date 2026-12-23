@@ -10,6 +10,7 @@ const TOKEN = /\*\*(.+?)\*\*|\[([^\]]+)\]\(([^)\s]+)\)/g
 export const joined = (s: string) =>
   s
     .replace(/(\p{L}{1,4})-(?=\p{L}{1,3}(?!\p{L}))/gu, '$1-\u2060')
+    .replace(/Caraș-Severin/g, 'Caraș-\u2060Severin')
     .replace(/(nr\.|no\.) (?=\d)/g, '$1\u00a0')
     .replace(/(\d) (?=(?:m³|m|km)(?!\p{L}))/gu, '$1\u00a0')
 
