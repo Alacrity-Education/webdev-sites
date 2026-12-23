@@ -10,7 +10,7 @@ Source: https://bestcopiers.ro/, read on 23 December 2026. One page with section
 | despre noi (company, partners) | `/despre-noi` |
 | servicii (eight services) | `/servicii`, same order |
 | solutii (four product groups, sales, rental) | `/solutii`; rental is `/solutii#inchiriere` |
-| Contact (address, phones, message form) | `/contact`; the form became an e-mail with name, phone and message to fill in |
+| Contact (address, phones, message form), Facebook button | `/contact`, with a link to the Facebook page; the form became an e-mail with name, phone and message to fill in |
 
 ## Choices
 
@@ -19,7 +19,7 @@ Source: https://bestcopiers.ro/, read on 23 December 2026. One page with section
 - Colours are those of the logo. The logo was redrawn as SVG: the mark by hand, the letters traced with `potrace`.
 - Pictures are linked from the company's site and never shown larger than published (146 and 190 px wide).
 - Home starts from the visitor's need (broken, empty cartridge, new machine, short use), then products, then the address.
-- Diacritics were added to the texts. The mobile numbers are shown without the network names.
+- The mobile numbers are shown without the network names.
 - The map link opens the point marked on the company's own map.
 
 ## Open placeholders
@@ -36,6 +36,7 @@ Source: https://bestcopiers.ro/, read on 23 December 2026. One page with section
 ## Questions for the company
 
 - What are the opening hours?
+- Is https://www.facebook.com/bestcopiers the page to link?
 - Which partnerships and dealerships are current?
 - Are rental, buy back and cartridge refills offered today, for which models and at what prices?
 - Which area does service at the client's premises cover?
