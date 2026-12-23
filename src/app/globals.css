@@ -168,6 +168,7 @@ strong { font-weight: 700; }
 
 .placeholder-wrap { padding-bottom: var(--space); }
 .placeholder { max-width: 42rem; padding: 1rem 1.25rem; border: 2px dashed var(--muted); }
+.prose > * + .facts { margin-top: 1.5rem; }
 .service > .placeholder, .prose > .placeholder { margin-top: 1.75rem; }
 main > .hero:last-child { flex: 1; }
 
