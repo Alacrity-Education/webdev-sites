@@ -64,7 +64,7 @@ a[href^='tel:']:not(.btn) { white-space: nowrap; }
 .header-row { display: flex; align-items: center; gap: .5rem 1rem; min-height: var(--header); }
 .brand { flex: none; margin-right: auto; text-decoration: none; }
 .site-header .sm { --sm-ink: var(--deep); --sm-brand: var(--blue); --sm-tint: var(--pale); --sm-line: var(--line); --sm-radius: var(--radius); --sm-button: var(--orange); --sm-button-ink: #1a2238; }
-.sm-burger { min-width: 6.25rem; }
+.sm .sm-burger { min-width: 6.25rem; justify-content: flex-end; padding-right: 0; }
 .sm-cta a { white-space: nowrap; }
 .call { flex: none; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: var(--radius); background: var(--orange); color: #1a2238; }
 @media (max-width: 419.98px) {

@@ -45,7 +45,7 @@ export const Contact: React.FC = async () => {
       </dl>
       <div className="form-card">
         <h2>Ne puteți scrie și prin formular</h2>
-        <p>Formularul firmei cere numele, telefonul, adresa de e-mail, subiectul și mesajul.</p>
+        <p>Formularul cere numele, telefonul, adresa de e-mail, subiectul și mesajul.</p>
         <p>Pentru o estimare, spuneți ce spațiu aveți, ce suprafață are și cât de des doriți curățenie.</p>
         <p className="actions">
           <A className="btn" href={c.form}>
