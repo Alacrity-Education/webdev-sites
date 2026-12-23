@@ -1,107 +1,77 @@
 {
-  "id": 21,
+  "id": 5,
+  "_status": "published",
+  "slug": "contact",
   "title": "Contact",
+  "meta": {
+    "description": "Contact Topgaz: Bulevardul Unirii nr. 69, bl. 71, Focșani, județul Vrancea. Telefon și fax 0237 224 035, e-mail topgaz2002@yahoo.com."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
+    "title": "Contact",
+    "lead": "Pentru o ofertă, sunați sau scrieți-ne numele, adresa lucrării, un număr de telefon și ce aveți nevoie.",
+    "actions": [
+      {
+        "label": "Sunați: 0237 224 035",
+        "href": "tel:+40237224035"
+      },
+      {
+        "label": "Scrieți un e-mail",
+        "href": "mailto:topgaz2002@yahoo.com"
       }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    ]
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
+      "blockType": "office",
+      "title": "S.C. TOPGAZ S.R.L.",
+      "photo": {
+        "$ref": "media/10"
       },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "facts": [
+        {
+          "label": "Adresă",
+          "value": "Bulevardul Unirii nr. 69, bl. 71\nFocșani, județul Vrancea"
+        },
+        {
+          "label": "Telefon și fax",
+          "value": "[0237 224 035](tel:+40237224035)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[topgaz2002@yahoo.com](mailto:topgaz2002@yahoo.com)"
+        },
+        {
+          "label": "Registrul Comerțului",
+          "value": "J39/473/30.10.2002"
+        },
+        {
+          "label": "Cod fiscal",
+          "value": "R 14976175"
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "Program",
+      "text": "zilele și orele în care biroul este deschis. Până atunci, sunați înainte de a veni."
+    },
+    {
+      "blockType": "plan",
+      "id": "plan",
+      "tone": "pale",
+      "title": "Planul zonei",
+      "text": [
+        "Biroul este lângă blocul 71, spre strada Republicii, la intersecția cu Bulevardul Unirii."
+      ],
+      "photo": {
+        "$ref": "media/11"
+      },
+      "actions": [
+        {
+          "label": "Căutați adresa pe Google Maps",
+          "href": "https://www.google.com/maps/search/?api=1&query=Bulevardul+Unirii+69%2C+Foc%C8%99ani"
+        }
+      ]
+    }
+  ]
 }

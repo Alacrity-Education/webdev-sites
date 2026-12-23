@@ -1,0 +1,82 @@
+{
+  "id": 2,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Serviciile Topgaz din Focșani: instalații și echipamente de alimentare cu gaze, branșamente, instalații termice și de încălzire, montaj și service de centrale termice."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "Gaze și căldură, de la proiect la execuție."
+  },
+  "layout": [
+    {
+      "blockType": "service",
+      "id": "instalatii",
+      "title": "Instalații",
+      "lead": "Alimentare cu gaze",
+      "items": [
+        "Instalații și echipamente de alimentare cu gaze",
+        "Proiectare de instalații de gaze",
+        "Execuție de instalații de gaze",
+        "Branșamente"
+      ],
+      "image": {
+        "$ref": "media/8"
+      },
+      "actions": [
+        {
+          "label": "Actele pentru gaze",
+          "href": "/documente"
+        }
+      ]
+    },
+    {
+      "blockType": "service",
+      "id": "proiectare",
+      "title": "Proiectare",
+      "lead": "Încălzire și centrale termice",
+      "items": [
+        "Proiectare de instalații termice",
+        "Execuție de instalații termice",
+        "Instalații de încălzire",
+        "Montaj de centrale termice",
+        "Service de centrale termice"
+      ],
+      "image": {
+        "$ref": "media/1"
+      },
+      "actions": [
+        {
+          "label": "Proiecte realizate",
+          "href": "/proiecte"
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "tone": "pale",
+      "title": "Cum cereți o ofertă",
+      "text": [
+        "Sunați la [0237 224 035](tel:+40237224035) sau scrieți la [topgaz2002@yahoo.com](mailto:topgaz2002@yahoo.com).",
+        "În mesaj treceți numele, adresa lucrării, un număr de telefon și ce aveți nevoie."
+      ],
+      "actions": [
+        {
+          "label": "Sunați: 0237 224 035",
+          "href": "tel:+40237224035"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "Autorizații și zonă de lucru",
+      "text": "autorizațiile firmei, cu număr și valabilitate, localitățile în care lucrează și mărcile de centrale pentru care face service."
+    }
+  ]
+}
