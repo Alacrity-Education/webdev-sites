@@ -12,7 +12,7 @@ const directions = (s: Shop) => `https://www.google.com/maps/dir/?api=1&destinat
 
 /** The four shops: address, hours, phone, directions. The hours carry no date, so every use of them asks people to phone first. */
 export const Shops: React.FC<SectionProps & { map?: string }> = async ({ map, ...section }) => {
-  const { read, source, shops } = await getGlobal<Data>('shops')
+  const { shops } = await getGlobal<Data>('shops')
   return (
     <Section {...section}>
       <ul className="shops">
@@ -40,11 +40,11 @@ export const Shops: React.FC<SectionProps & { map?: string }> = async ({ map, ..
         ))}
       </ul>
       <p className="note">
-        <Md>{`**Sunați înainte de a veni.** Programul este cel de pe [pagina de contact Eco Fresh](${source}), citită la ${read}. Pagina nu spune de când este valabil; cel mai nou anunț de acolo este din august 2025. Un program pentru sărbători nu este publicat.`}</Md>
+        <Md>{'**Sunați înainte de a veni.** Program afișat în decembrie 2026; se poate schimba, mai ales de sărbători.'}</Md>
         {map && (
           <>
             {' '}
-            <A href={map}>Harta publicată de Eco Fresh</A>
+            <A href={map}>Harta punctelor de lucru</A>
           </>
         )}
       </p>

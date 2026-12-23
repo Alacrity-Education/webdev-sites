@@ -6,7 +6,7 @@ export const Quote: React.FC<{ text: string; href: string }> = ({ text, href }) 
   <figure className="wrap quote">
     <blockquote cite={href}>„{joined(text)}”</blockquote>
     <figcaption>
-      Eco Fresh, <A href={href}>pagina serviciului</A>
+      Eco Fresh, <A href={href}>serviciul pe site-ul oficial</A>
     </figcaption>
   </figure>
 )
