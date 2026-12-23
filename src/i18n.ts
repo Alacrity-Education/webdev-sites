@@ -18,7 +18,7 @@ export const UI = {
     mapLink: 'Deschide punctul GPS în Google Maps',
     room: 'Camera',
     now: 'acum',
-    ratesOver: 'Perioadele publicate s-au încheiat. Cereți tariful la telefon.',
+    ratesOver: 'Perioadele de mai jos s-au încheiat. Cereți tariful la telefon.',
     gap: 'De completat:',
     notFound: 'Pagina nu a fost găsită',
     notFoundText: 'Adresa nu există sau s-a schimbat (eroarea 404).',
