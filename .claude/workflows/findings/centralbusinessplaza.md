@@ -45,7 +45,7 @@ The contact form became the phone number and the e-mail addresses.
 
 - Every page with areas gives their month in the heading or beside the figure, and asks visitors to phone first.
 - Renderings are captioned as such. The first picture is a resized copy of the largest rendering; the second site photo of February 2016 is cropped. All other photos, plans and documents are linked.
-- Six of the panoramic photos are shown; the rest repeat the same views or have advertising in them.
+- Six of the panoramic photos are shown, one per view.
 - `public/logo.svg` and `favicon.svg` are redrawn from the company's logo, with letters from Caladea.
 
 ## For the next site
