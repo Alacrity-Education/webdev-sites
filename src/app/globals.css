@@ -59,6 +59,7 @@ address { font-style: normal; }
 .hero { overflow: hidden; background: var(--ink); color: var(--paper); padding-block: clamp(2.5rem, 5vw, 4.5rem) 2rem; }
 .hero .button:not(.button-line) { background: var(--paper); color: var(--ink); border-color: var(--paper); }
 .hero-text { display: grid; gap: 1.5rem 4rem; }
+.hero .next { margin-top: 0.75rem; }
 .hero .buttons { margin-top: 1.5rem; }
 .rack { --hang: 23rem; display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); align-items: start; list-style: none; padding: 0; margin-top: clamp(2.5rem, 4vw, 3.5rem); }
 .rack li { position: relative; }
@@ -77,12 +78,10 @@ address { font-style: normal; }
 .tag-name { position: relative; writing-mode: vertical-rl; white-space: nowrap; font-size: 1.375rem; font-weight: 600; letter-spacing: 0.04em; line-height: 1; margin-top: 1rem; }
 .rack a:hover .tag-name { text-decoration: underline; text-underline-offset: 0.3em; }
 .legend { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; margin-top: 1.75rem; }
-.legend p { margin-left: auto; }
 .key { display: inline-flex; align-items: center; gap: 0.6rem; }
 .key::before { content: ''; width: 0.8rem; height: 1.2rem; border: 1.5px solid var(--paper); }
 .key-agent::before { background: var(--paper); }
 @media (min-width: 1100px) { .hero-text { grid-template-columns: 1.25fr 1fr; align-items: end; } }
-@media (max-width: 899.98px) { .legend p { margin-left: 0; width: 100%; } }
 @media (max-width: 480px) { .hero h1 { font-size: 8vw; } } /* two full lines */
 @media (max-width: 1100px) { .tag-name { font-size: 1.125rem; } .rack { --hang: 19rem; } }
 @media (max-width: 767.98px) {

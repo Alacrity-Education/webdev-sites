@@ -24,7 +24,7 @@ export async function generateMetadata(args: Args): Promise<Metadata> {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url, images: ['/og.jpg'] },
+    openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url, images: ['/caucci-share.jpg'] },
   }
 }
 

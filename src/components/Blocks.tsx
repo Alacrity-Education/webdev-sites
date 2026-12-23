@@ -67,6 +67,7 @@ const Rack: React.FC<{ block: Of<'rack'>; brands: Brand[]; phone: string }> = ({
       <h1>{block.title}</h1>
       <div>
         <p className="lead">{block.text}</p>
+        <p className="lead next">{withPhone(block.note, phone)}</p>
         <Buttons actions={block.actions} />
       </div>
     </div>
@@ -79,16 +80,15 @@ const Rack: React.FC<{ block: Of<'rack'>; brands: Brand[]; phone: string }> = ({
               <span className={`tag tag-${b.role}`}>
                 <Garment role={b.role} />
                 <span className="tag-name">{b.name}</span>
-                <span className="sr">, {b.role} exclusiv</span>
+                <span className="sr">, {b.role}</span>
               </span>
             </a>
           </li>
         ))}
       </ul>
       <div className="legend">
-        <span aria-hidden="true" className="key key-agent">agent exclusiv</span>
-        <span aria-hidden="true" className="key key-distribuitor">distribuitor exclusiv</span>
-        <p>{withPhone(block.note, phone)}</p>
+        <span aria-hidden="true" className="key key-agent">agent</span>
+        <span aria-hidden="true" className="key key-distribuitor">distribuitor</span>
       </div>
     </div>
   </section>
