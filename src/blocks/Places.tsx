@@ -27,7 +27,7 @@ export async function Places({ only, ...section }: SectionProps & { only?: keyof
                     <A href={p.map}>Caută adresa în Google Maps</A>
                   </span>
                   <span className="line">
-                    <A href={p.officialMap}>Harta de pe site-ul firmei</A>
+                    <A href={p.officialMap}>Vedeți harta</A>
                   </span>
                 </dd>
               </div>
