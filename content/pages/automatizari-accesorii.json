@@ -1,0 +1,74 @@
+{
+  "id": 10,
+  "_status": "published",
+  "slug": "automatizari-accesorii",
+  "title": "Accesorii pentru automatizări",
+  "meta": {
+    "description": "Accesorii pentru automatizări: fotocelule pentru exterior cu autosincronizare și coloane COK pentru fotocelule FK."
+  },
+  "hero": {
+    "trail": [
+      {
+        "label": "Produse",
+        "href": "/produse"
+      },
+      {
+        "label": "Automatizări",
+        "href": "/automatizari"
+      }
+    ],
+    "title": "Accesorii pentru automatizări",
+    "lead": "Fotocelule și coloane pentru ele. Pentru piese de schimb și alte accesorii, sunați-ne.",
+    "actions": [
+      {
+        "label": "Sunați: 0259 393 038",
+        "href": "tel:+40259393038"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "models",
+      "items": [
+        {
+          "id": "fotocelule",
+          "title": "Fotocelule pentru exterior",
+          "purpose": "Cu autosincronizare. Compatibile cu sistemele de automatizare echipate cu relee de contact cu cablu.",
+          "image": {
+            "$ref": "media/59"
+          },
+          "groups": [
+            {
+              "title": "Caracteristici",
+              "list": [
+                "Circuit antiorbire: razele soarelui și alte surse de lumină nu le perturbă",
+                "Instalare simplă și aliniere ușoară, cu LED de semnalizare intermitent",
+                "Cutie din policarbonat gros, rezistentă la șocuri",
+                "O a doua carcasă din plastic protejează componentele electronice"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "coloane-cok",
+          "title": "Coloane COK",
+          "purpose": "Pentru fotocelule FK.",
+          "image": {
+            "$ref": "media/60"
+          },
+          "groups": [
+            {
+              "title": "Caracteristici",
+              "list": [
+                "Se instalează simplu și rapid, cu cuplare ghidată pentru fotocelule",
+                "Structură monobloc rezistentă",
+                "Design coordonat cu cel al fotocelulelor"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "offer": true
+}

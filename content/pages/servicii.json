@@ -1,0 +1,72 @@
+{
+  "id": 12,
+  "_status": "published",
+  "slug": "servicii",
+  "title": "Servicii",
+  "meta": {
+    "description": "Garanție, transport gratuit și montaj pentru ușile de garaj și automatizările Porta Ges din Oradea."
+  },
+  "hero": {
+    "title": "Servicii",
+    "lead": "Garanție pentru produsele cumpărate, transport gratuit și montaj făcut de specialiștii noștri.",
+    "image": {
+      "$ref": "media/18"
+    },
+    "actions": [
+      {
+        "label": "Sunați: 0259 393 038",
+        "href": "tel:+40259393038"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "compare",
+      "tone": "pale",
+      "title": "Garanție",
+      "intro": [
+        "Porta Ges asigură garanție la produsele achiziționate."
+      ],
+      "columns": [
+        "Garanție standard"
+      ],
+      "rows": [
+        {
+          "label": "Uși de garaj rezidențiale",
+          "values": [
+            "3 ani"
+          ]
+        },
+        {
+          "label": "Uși de garaj industriale",
+          "values": [
+            "1 an"
+          ]
+        }
+      ],
+      "note": "Confirmați la telefon condițiile de garanție înainte de comandă."
+    },
+    {
+      "blockType": "prose",
+      "title": "Transport și montaj",
+      "text": [
+        "Transportul este gratuit pentru toate produsele noastre, iar montajul este asigurat de specialiștii noștri. Confirmați la telefon condițiile de transport pentru adresa dumneavoastră."
+      ]
+    },
+    {
+      "blockType": "prose",
+      "tone": "pale",
+      "title": "După montaj",
+      "text": [
+        "Ușa nu mai merge cum trebuie? Oferim asistență, reparații și mentenanță."
+      ],
+      "actions": [
+        {
+          "label": "Mentenanță și service",
+          "href": "/mentenanta-si-service"
+        }
+      ]
+    }
+  ],
+  "offer": true
+}
