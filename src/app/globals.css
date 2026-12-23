@@ -69,11 +69,10 @@ p { text-wrap: pretty; }
 @media (max-width: 30rem) { :root { --header: 4.75rem; } .brand strong { font-size: 1.375rem; } .brand span { font-size: .875rem; } }
 @media (max-width: 27rem) { .header-row { gap: .25rem; } .brand { flex: 0 1 auto; min-width: 0; } .brand span { white-space: normal; font-size: .8125rem; } .sm-burger { min-width: 6rem; } }
 
-/* First screen: a wall in the brand colour, the slogan out of focus, and a pair of glasses. */
+/* First screen: a wall in the brand colour, and the slogan read through a pair of glasses. */
 .glasses { overflow: hidden; background: var(--brand); }
 .glasses svg { width: min(100%, 72rem); height: auto; margin-inline: auto; padding-block: clamp(1rem, 2.5vw, 2rem); overflow: visible; }
-.glasses-words { font-size: 190px; font-weight: 700; }
-.glasses-far { fill: #fff; opacity: .72; }
+.glasses-words { font-weight: 700; }
 .glasses-near { fill: var(--brand); }
 .glasses-frame { fill: none; stroke: var(--ink); stroke-width: 26; stroke-linecap: round; }
 .hero > .wrap, .page-head > .wrap { display: grid; gap: 1.25rem clamp(2rem, 5vw, 4.5rem); }

@@ -1,16 +1,16 @@
 import React from 'react'
 
-/** The clinic's slogan as an eye chart: out of focus on the wall, sharp through the lenses. */
-const WORDS: [text: string, x: number, y: number, width: number][] = [
-  ['CA SĂ', 476, 272, 420],
-  ['VEZI', 1124, 272, 420],
-  ['ȘI SĂ FII', 462, 470, 640],
-  ['VĂZUT', 1138, 470, 560],
+/** The clinic's slogan as an eye chart, read through a pair of glasses. Every letter stays inside a lens. */
+const WORDS: [text: string, x: number, y: number, width: number, size: number][] = [
+  ['CA SĂ', 479, 262, 405, 155],
+  ['VEZI', 1121, 262, 400, 155],
+  ['ȘI SĂ FII', 477, 428, 385, 104],
+  ['VĂZUT', 1123, 428, 385, 120],
 ]
 const Words = () => (
   <g className="glasses-words" textAnchor="middle">
-    {WORDS.map(([text, x, y, width]) => (
-      <text key={text} lengthAdjust="spacingAndGlyphs" textLength={width} x={x} y={y}>
+    {WORDS.map(([text, x, y, width, size]) => (
+      <text fontSize={size} key={text} lengthAdjust="spacingAndGlyphs" textLength={width} x={x} y={y}>
         {text}
       </text>
     ))}
@@ -32,13 +32,7 @@ export const Glasses: React.FC = () => (
         <clipPath id="lenses">
           <Lenses />
         </clipPath>
-        <filter height="130%" id="unfocused" width="110%" x="-5%" y="-15%">
-          <feGaussianBlur stdDeviation="11" />
-        </filter>
       </defs>
-      <g className="glasses-far" filter="url(#unfocused)">
-        <Words />
-      </g>
       <g clipPath="url(#lenses)">
         <rect fill="#fff" height="600" width="1600" />
         <g className="glasses-near">
