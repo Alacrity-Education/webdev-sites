@@ -1,0 +1,158 @@
+{
+  "id": 3,
+  "slug": "produse",
+  "title": "Produse",
+  "meta": {
+    "description": "Piese din poliester armat cu fibră de sticlă: auto, construcții, obiecte sanitare, sport și agrement, domenii publice. Modele și matrițe la comandă."
+  },
+  "hero": {
+    "title": "Produse",
+    "lead": "Repere din P.A.F.S. (poliester armat cu fibră de sticlă). Pentru disponibilitate, dimensiuni și preț, sunați la [0762 699 949](tel:+40762699949)."
+  },
+  "layout": [
+    {
+      "blockType": "catalog",
+      "sections": [
+        {
+          "id": "auto",
+          "title": "Auto",
+          "text": "Elemente de caroserie, suprastructuri, izoterme și piese de interior pentru:",
+          "links": [
+            {
+              "label": "Autoturismul Dacia",
+              "href": "/produse/auto#autoturismul-dacia"
+            },
+            {
+              "label": "Autoutilitare",
+              "href": "/produse/auto#autoutilitare"
+            },
+            {
+              "label": "Autocamioane",
+              "href": "/produse/auto#autocamioane"
+            },
+            {
+              "label": "Autocare și autobuze",
+              "href": "/produse/auto#autocare-si-autobuze"
+            },
+            {
+              "label": "Tractoare",
+              "href": "/produse/auto#tractoare"
+            }
+          ],
+          "images": [
+            {
+              "$ref": "media/13"
+            },
+            {
+              "$ref": "media/16"
+            },
+            {
+              "$ref": "media/18"
+            }
+          ]
+        },
+        {
+          "id": "constructii",
+          "title": "Construcții",
+          "list": [
+            "Plăci ondulate, drepte, cutate, translucide sau colorate",
+            "Luminatoare pentru hale industriale",
+            "Jgheaburi de colectare a apei pluviale",
+            "Tubulatură de scurgere a apei"
+          ],
+          "wide": {
+            "$ref": "media/1"
+          },
+          "images": [
+            {
+              "$ref": "media/4"
+            }
+          ]
+        },
+        {
+          "id": "obiecte-sanitare",
+          "title": "Obiecte sanitare",
+          "list": [
+            "Căzi",
+            "Chiuvete",
+            "Dușuri",
+            "Piscine"
+          ],
+          "missing": "fotografii cu obiecte sanitare."
+        },
+        {
+          "id": "sport-si-agrement",
+          "title": "Sport și agrement",
+          "list": [
+            "Scaune pentru stadioane, săli de spectacol și teatre de vară",
+            "Bărci",
+            "Topogane",
+            "Balansoare",
+            "Panouri de basket",
+            "Mese de tenis"
+          ],
+          "images": [
+            {
+              "$ref": "media/6"
+            },
+            {
+              "$ref": "media/5"
+            },
+            {
+              "$ref": "media/7"
+            },
+            {
+              "$ref": "media/8"
+            }
+          ]
+        },
+        {
+          "id": "domenii-publice",
+          "title": "Domenii publice",
+          "list": [
+            "Chioșcuri pentru presă",
+            "Tonete de interior pentru piețe",
+            "Tonete stradale",
+            "Coșuri pentru gunoi"
+          ],
+          "images": [
+            {
+              "$ref": "media/12"
+            },
+            {
+              "$ref": "media/10"
+            },
+            {
+              "$ref": "media/9"
+            },
+            {
+              "$ref": "media/11"
+            }
+          ]
+        },
+        {
+          "id": "modele-si-matrite",
+          "title": "Modele și matrițe la comandă",
+          "text": "Producem modele și matrițe la comandă pentru orice beneficiar care vrea să producă în serie repere din P.A.F.S. Am executat mastermodele, matrițe și piese pentru cabine, autocare, autobuze și tractoare.",
+          "links": [
+            {
+              "label": "Vedeți lucrările auto",
+              "href": "/produse/auto"
+            }
+          ],
+          "images": [
+            {
+              "$ref": "media/20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "title": "Cereți o ofertă",
+      "text": "Sunați sau scrieți un e-mail. Spuneți ce piesă vă trebuie, la ce folosește, dimensiunile și numărul de bucăți. Dacă aveți un desen sau o fotografie, trimiteți-le.",
+      "tone": "pale"
+    }
+  ]
+}
