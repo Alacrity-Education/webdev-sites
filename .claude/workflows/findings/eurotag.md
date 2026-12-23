@@ -30,8 +30,8 @@ The original menu is flat, so this one is too.
 - "Transport gratuit" and "suport tehnic" are only for contract customers: that footnote stands only in the picture of the sleeve page. They are rows of the table, not steps of the work.
 - The list of materials stands only in the company history, under 2006, so both tables say so.
 - Left out: the comparison with other Romanian printers and "among the best presses in the world".
-- The printers in the picture on "Etichete" are not named on the page, so they are not captioned as Zebra or TSC.
-- The product brands in the picture of bottles are not presented as clients.
+- The printers in the picture on "Etichete" are captioned "Imagine ilustrativă".
+- The bottles carry brands of other companies, so the pictures are captioned "Exemple de ambalaje cu folie sleeve" and the share picture shows the company's own press.
 - The list in "Cereți o ofertă" and the headings in the e-mail are ours.
 
 ## For the next site
@@ -45,4 +45,4 @@ The original menu is flat, so this one is too.
 
 ## Final check
 
-- Source lines, reading dates and remarks about what is or is not published were taken off the pages. Where a detail is old or missing, the page only asks visitors to phone. The sources and open questions are in this file.
+- Working notes were taken off the pages.

@@ -18,5 +18,6 @@ export const Hero: React.FC<{ hero: HeroData; home: boolean }> = ({ hero, home }
       </div>
     </div>
     {hero.media && <Picture className="hero-photo" first media={hero.media} />}
+    {hero.caption && <p className="hero-caption">{hero.caption}</p>}
   </div>
 )

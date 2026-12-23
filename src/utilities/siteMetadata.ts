@@ -31,7 +31,7 @@ export const pageMetadata = (page: Page): Metadata => {
       title,
       description,
       url: path,
-      images: [{ url: '/share.jpg', width: 1200, height: 630 }],
+      images: [{ url: '/eurotag-share.jpg', width: 1200, height: 630 }],
     },
   }
 }

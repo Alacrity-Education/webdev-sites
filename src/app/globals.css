@@ -61,10 +61,12 @@ a[href^='tel:'] { white-space: nowrap; }
 .hero .hero-text { padding-top: clamp(2rem, 5vw, 4rem); }
 .lead { margin-top: 1.1rem; font-size: clamp(1.1rem, 1.7vw, 1.25rem); line-height: 1.55; max-width: 40rem; }
 .hero-photo { width: 100%; max-height: 27rem; object-fit: cover; object-position: 100% 100%; -webkit-mask-image: linear-gradient(#0000, #000 25%); mask-image: linear-gradient(#0000, #000 25%); }
+.hero-caption { position: relative; padding: .5rem var(--gutter, 1.25rem); background: #fff; color: var(--grey); font-size: 1rem; }
 @media (min-width: 56rem) {
   .hero { display: grid; align-items: center; min-height: clamp(27rem, 41vw, 44rem); }
   .hero .hero-text { max-width: 44%; padding-block: 3rem; }
   .hero-photo { position: absolute; right: 0; bottom: 0; width: 54%; height: 100%; max-height: none; object-position: 0 100%; -webkit-mask-image: linear-gradient(90deg, #0000, #000 14%); mask-image: linear-gradient(90deg, #0000, #000 14%); }
+  .hero-caption { position: absolute; right: 0; bottom: 0; }
 }
 
 /* Other pages */
@@ -113,7 +115,7 @@ a[href^='tel:'] { white-space: nowrap; }
 @media (min-width: 48rem) { .specs > div { grid-template-columns: 20rem minmax(0, 1fr); } }
 
 .split { display: grid; gap: 2rem 4rem; grid-template-columns: minmax(0, 1fr); align-items: center; }
-.split > img { width: 100%; max-height: 34rem; object-fit: cover; object-position: 50% 100%; border-radius: var(--radius); background: var(--sky); }
+.split figure > img { width: 100%; max-height: 34rem; object-fit: cover; object-position: 50% 100%; border-radius: var(--radius); background: var(--sky); }
 @media (min-width: 56rem) {
   .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .split-flip > :first-child { order: 2; }
@@ -176,4 +178,5 @@ a[href^='tel:'] { white-space: nowrap; }
 .footer-notice { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #4a6c99; max-width: none; font-size: 1rem; }
 @media (min-width: 40rem) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 64rem) { .footer-grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, .8fr); } }
+.split figcaption { margin-top: .75rem; }
 @media print { .site-header, .hero-photo, .actions { display: none; } }
