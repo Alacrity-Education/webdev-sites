@@ -23,6 +23,7 @@ accessories. Source: http://avglobal.ro/, read on 23 December 2026. One language
 ## Questions for the firm
 
 - Are the three phone numbers and the e-mail address the ones customers should use? The fax number is written here with the Bucharest code, 021.
+- Should orders and messages arrive by phone and e-mail only?
 - What are the opening hours? Can visitors come to Str. Fabrica de Chibrituri 24-26 without calling first?
 - Which profile, hardware and glass systems are offered now, with which values?
 - Which roller shutters and garage doors are offered?
@@ -32,7 +33,7 @@ accessories. Source: http://avglobal.ro/, read on 23 December 2026. One language
 
 ## Choices
 
-- Technical values come from the product pages. The colour count and the low-emission and sound values of the glass come from the leaflet on the home page. Each page asks visitors to confirm them by phone.
+- Technical values come from the product pages. The colour count, the number of chambers, the profiles of 1.2 and 1.1 W/m²K, the anti-burglary plate and the low-emission and sound values of the glass come from the leaflet on the home page. Each page asks visitors to confirm them by phone.
 - Hardware life-cycle figures from the leaflet are left out: they are the maker's.
 - Plans for past years are left out.
 - Photos are converted copies, cropped where a car or a person stood at the edge. The dark close-ups of a curtain wall and catalogue pictures are left out.
