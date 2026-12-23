@@ -23,18 +23,19 @@ The menu is flat (Acasă, Mărci, Showroom, Contact), because the original has n
 
 ## Choices
 
-- The list of brands and the contact details carry no date, so the pages ask visitors to phone first.
-- Six brands are "agent", five are "distribuitor", as the company writes them. Names keep its spelling (BeSILENT, MARILU', AKE, LIZALU).
-- The pages do not say what a brand makes or where it comes from: the company does not say it. "CK" is not spelled out.
+- The pages ask visitors to phone for the current list of brands and before a visit.
+- Six brands are "agent", five are "distribuitor". Headings use these words without "exclusiv". Names keep the company's spelling (BeSILENT, MARILU', AKE, LIZALU).
+- What each brand makes is a question for the company. "CK" is not spelled out.
 - BeSILENT is shown by name, without a link.
 - Italian headings are translated: "Showroom și sediu administrativ", "Sediu social", "Centrală". Otopeni is given with its county, Ilfov.
-- No photos: the company publishes none, and those of the brands belong to others. The first screen is our own drawing, a clothes rail with one garment per brand: filled for agent, outlined for distributor.
+- No photos: those of the brands belong to others. The first screen is our own drawing, a clothes rail with one garment per brand: filled for agent, outlined for distributor. The share picture is a screenshot of it (`public/caucci-share.jpg`): remake it, under a new name, when the heading changes.
 - `public/logo.svg` and `public/favicon.svg` are traced from the company's logo. Black and white are its only colours.
 
 ## Questions for the company
 
-- Which brands are current, and in which role?
-- Are the phone numbers, the fax and the showroom address still right?
+- Which brands are current, in which role, and is the role exclusive?
+- What does each brand make, who does the company sell to, and how is an order placed?
+- Which phone numbers and which showroom address should visitors use?
 
 ## For the next site
 
