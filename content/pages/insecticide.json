@@ -1,0 +1,87 @@
+{
+  "id": 8,
+  "slug": "insecticide",
+  "title": "Insecticide",
+  "_status": "published",
+  "meta": {
+    "description": "Insecticidele General Servexim: Taifun plus, Sanitox și Quick Bait. Substanțe active, doze și locuri de utilizare."
+  },
+  "hero": {
+    "title": "Insecticide",
+    "lead": "Două concentrate împotriva insectelor zburătoare și târâtoare și o momeală pentru muște.",
+    "actions": [
+      {
+        "label": "Cereți ofertă",
+        "href": "#oferta"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "items": [
+        {
+          "title": "Taifun plus",
+          "href": "/taifun-plus",
+          "text": "Pentru locuințe, spații alimentare, birouri și spații industriale. Efect de cel puțin 60 de zile.",
+          "image": {
+            "$ref": "media/8"
+          }
+        },
+        {
+          "title": "Sanitox",
+          "href": "/sanitox",
+          "text": "Insecticid de șoc pentru vegetație, subsoluri de bloc, depozite și spații industriale.",
+          "image": {
+            "$ref": "media/3"
+          }
+        },
+        {
+          "title": "Quick Bait",
+          "href": "/quick-bait",
+          "text": "Granule care se dizolvă în apă, împotriva muștelor din zootehnie și din gospodării.",
+          "image": {
+            "$ref": "media/10"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "facts",
+      "tone": "pale",
+      "title": "Cât produs la 10 L de apă (date din 2015)",
+      "items": [
+        {
+          "label": "Taifun plus",
+          "value": "400 ml pentru gândaci, ploșnițe, purici\n200 ml pentru muște, țânțari"
+        },
+        {
+          "label": "Sanitox",
+          "value": "500 ml pentru gândaci, ploșnițe, purici\n250 ml pentru muște, țânțari"
+        }
+      ],
+      "intro": [
+        "Verificați doza și pe eticheta ambalajului."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "avizele și fișele cu date de securitate",
+      "text": "Le puteți cere la telefon, împreună cu eticheta actuală a produsului."
+    },
+    {
+      "blockType": "offer",
+      "id": "oferta",
+      "title": "Cereți ofertă pentru insecticide",
+      "text": [
+        "Sunați înainte de comandă pentru preț, ambalaje și stoc. Respectați întotdeauna eticheta de pe ambalaj."
+      ],
+      "subject": "Cerere de ofertă: insecticide",
+      "fields": [
+        "Produsul (insecticide)",
+        "Cantitatea",
+        "Localitatea de livrare"
+      ]
+    }
+  ]
+}

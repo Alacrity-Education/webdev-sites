@@ -1,0 +1,98 @@
+{
+  "id": 12,
+  "slug": "non-toxice",
+  "title": "Non-toxice",
+  "_status": "published",
+  "meta": {
+    "description": "Produse non-toxice de la General Servexim: stații SITOrat, adeziv KO Trap, capcane cu lipici și de lemn, X-trap pentru gândaci."
+  },
+  "hero": {
+    "title": "Non-toxice",
+    "lead": "Stații pentru momeală, adeziv și capcane gata de utilizare.",
+    "actions": [
+      {
+        "label": "Cereți ofertă",
+        "href": "#oferta"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "id": "raticide",
+      "title": "Raticide",
+      "items": [
+        {
+          "title": "Stații de intoxicare",
+          "href": "/statii-intoxicare",
+          "text": "SITOrat din plastic și Sitorat C din carton, pentru momeala raticidă.",
+          "image": {
+            "$ref": "media/12"
+          }
+        },
+        {
+          "title": "KO Trap",
+          "href": "/ko-trap",
+          "text": "Adeziv fără otravă pentru capcanele pe care le faceți singuri.",
+          "image": {
+            "$ref": "media/16"
+          }
+        },
+        {
+          "title": "Capcană cu lipici",
+          "href": "/capcana-lipici",
+          "text": "Pentru șoareci și șobolani. Set de 2 capcane de 25 × 13 cm.",
+          "image": {
+            "$ref": "media/17"
+          }
+        },
+        {
+          "title": "Capcană de lemn",
+          "href": "/capcana-de-lemn",
+          "text": "Lipici pe suport de lemn, pentru șobolani. 30 × 24 cm.",
+          "image": {
+            "$ref": "media/18"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "products",
+      "tone": "pale",
+      "id": "insecticide",
+      "title": "Insecticide",
+      "items": [
+        {
+          "title": "X-trap Prison",
+          "href": "/x-trap-prison",
+          "text": "Capcană adezivă cu feromoni pentru gândaci, în formă de „închisoare”.",
+          "image": {
+            "$ref": "media/19"
+          }
+        },
+        {
+          "title": "X-trap",
+          "href": "/x-trap",
+          "text": "Capcane adezive cu feromoni pentru gândaci. Țin cel mult 90 de zile.",
+          "image": {
+            "$ref": "media/20"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "offer",
+      "id": "oferta",
+      "title": "Cereți ofertă pentru produse non-toxice",
+      "text": [
+        "Sunați înainte de comandă pentru preț, ambalaje și stoc. Respectați întotdeauna eticheta de pe ambalaj."
+      ],
+      "subject": "Cerere de ofertă: produse non-toxice",
+      "fields": [
+        "Produsul (produse non-toxice)",
+        "Cantitatea",
+        "Localitatea de livrare"
+      ]
+    }
+  ]
+}

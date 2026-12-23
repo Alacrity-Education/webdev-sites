@@ -1,0 +1,84 @@
+{
+  "id": 19,
+  "slug": "servicii",
+  "title": "Servicii de deratizare și dezinsecție",
+  "_status": "published",
+  "meta": {
+    "description": "Servicii de deratizare și dezinsecție General Servexim. Cum cereți o ofertă: telefon 0744 64 65 56 sau 0728 00 33 80."
+  },
+  "hero": {
+    "title": "Servicii de deratizare și dezinsecție",
+    "lead": "Combatem rozătoarele și insectele. Sunați-ne și vă facem o ofertă.",
+    "actions": [
+      {
+        "label": "Sunați: 0744 64 65 56",
+        "href": "tel:+40744646556"
+      },
+      {
+        "label": "0728 00 33 80",
+        "href": "tel:+40728003380"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "columns",
+      "items": [
+        {
+          "title": "Deratizare",
+          "text": "Combaterea șobolanilor și șoarecilor."
+        },
+        {
+          "title": "Dezinsecție",
+          "text": "Combaterea insectelor."
+        }
+      ]
+    },
+    {
+      "blockType": "split",
+      "tone": "pale",
+      "title": "Ce să ne spuneți la telefon",
+      "text": [
+        "Cu aceste date vă putem răspunde mai repede:"
+      ],
+      "list": [
+        "dăunătorul pe care l-ați văzut și unde",
+        "felul spațiului: locuință, bloc, restaurant, depozit, fabrică",
+        "suprafața, în metri pătrați",
+        "localitatea și când putem ajunge"
+      ],
+      "image": {
+        "$ref": "media/13"
+      },
+      "caption": "Stații SITOrat cu peleți și cu pastă"
+    },
+    {
+      "blockType": "prose",
+      "title": "După tratament",
+      "text": [
+        "Șobolanii nu pot fi eradicați; se poate doar limita populația „sub pragul de dăunare”. De aceea combaterea trebuie continuată cu lucrări de întreținere."
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "zona în care lucrăm, tarifele și programul echipelor",
+      "text": "Întrebați la telefon până le publicăm aici."
+    },
+    {
+      "blockType": "offer",
+      "id": "oferta",
+      "title": "Cereți ofertă pentru servicii",
+      "text": [
+        "Sunați sau trimiteți-ne un e-mail cu datele de mai sus."
+      ],
+      "subject": "Cerere de ofertă: deratizare sau dezinsecție",
+      "fields": [
+        "Serviciul (deratizare, dezinsecție)",
+        "Dăunătorul",
+        "Felul spațiului",
+        "Suprafața",
+        "Localitatea"
+      ]
+    }
+  ]
+}

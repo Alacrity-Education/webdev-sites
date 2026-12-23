@@ -1,107 +1,55 @@
 {
   "id": 21,
+  "slug": "contact",
   "title": "Contact",
+  "_status": "published",
+  "meta": {
+    "description": "Contact General Servexim: telefon 0744 64 65 56 și 0728 00 33 80, e-mail, sediul din Calea Giulești 129, București, punctul de lucru Crevedia."
+  },
   "hero": {
-    "type": "mediumImpact",
-    "richText": {
-      "root": {
-        "type": "root",
-        "format": "",
-        "indent": 0,
-        "version": 1,
-        "children": [
-          {
-            "tag": "h1",
-            "type": "heading",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Let's get in touch",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null
-          },
-          {
-            "type": "paragraph",
-            "format": "",
-            "indent": 0,
-            "version": 1,
-            "children": [
-              {
-                "mode": "normal",
-                "text": "Write us directly at the email below, or use the web form.",
-                "type": "text",
-                "style": "",
-                "detail": 0,
-                "format": 0,
-                "version": 1
-              }
-            ],
-            "direction": null,
-            "textStyle": "",
-            "textFormat": 0
-          }
-        ],
-        "direction": null
-      }
-    },
-    "links": [],
-    "media": null,
-    "imageVariant": "rectangle",
-    "mediaFit": "cover",
-    "imageFit": null
+    "title": "Contact",
+    "lead": "Pentru comenzi, prețuri și servicii, sunați sau scrieți-ne."
   },
   "layout": [
     {
-      "id": "6ac2afe6de8ed8199be85c56",
-      "heading": "Write a message",
-      "form": {
-        "$ref": "forms/2"
-      },
-      "enableIntro": false,
-      "introContent": null,
-      "blockName": null,
-      "blockType": "contactBlock",
-      "map": {
-        "latitude": 44.446,
-        "longitude": 26.094,
-        "zoom": 14,
-        "markerLabel": "Alacrity Education HQ",
-        "markerSubtitle": null,
-        "openInMapsUrl": null
-      },
-      "contactInfo": {
-        "heading": "Contact Us",
-        "phone": "",
-        "phoneLabel": null,
-        "email": "contact@alacrity.ro"
-      }
-    }
-  ],
-  "meta": {
-    "title": "Contact Us | Alacrity Education",
-    "image": {
-      "$ref": "media/43"
+      "blockType": "facts",
+      "items": [
+        {
+          "label": "Telefon",
+          "value": "[0744 64 65 56](tel:+40744646556)\n[0728 00 33 80](tel:+40728003380)"
+        },
+        {
+          "label": "E-mail",
+          "value": "[generalservexim@generalservexim.ro](mailto:generalservexim@generalservexim.ro)\n[generalservexim@gmail.com](mailto:generalservexim@gmail.com)"
+        },
+        {
+          "label": "Sediu",
+          "value": "Calea Giulești 129, sector 6, București\n[Căutați adresa pe hartă](https://www.google.com/maps/search/?api=1&query=Calea+Giulesti+129+Bucuresti)"
+        },
+        {
+          "label": "Punct de lucru",
+          "value": "Crevedia, județul Dâmbovița. Sunați pentru adresa exactă."
+        }
+      ]
     },
-    "description": "Get in touch with Alacrity Education. Email us or use the contact form for questions about our programs, the open lab or partnerships.",
-    "keywords": "contact Alacrity Education, email, partnerships, STEAM programs, open lab access"
-  },
-  "background": {
-    "image": null,
-    "opacity": 10
-  },
-  "publishedAt": "2026-10-13T12:09:30.420Z",
-  "generateSlug": false,
-  "slug": "contact",
-  "updatedAt": "2026-10-13T12:09:30.422Z",
-  "createdAt": "2026-10-04T19:58:07.975Z",
-  "_status": "published"
+    {
+      "blockType": "placeholder",
+      "title": "programul, strada punctului de lucru și datele firmei (CUI, registrul comerțului)",
+      "text": "Sunați înainte să veniți."
+    },
+    {
+      "blockType": "offer",
+      "id": "oferta",
+      "title": "Cereți o ofertă",
+      "text": [
+        "Spuneți-ne produsul și cantitatea sau, pentru servicii, dăunătorul și suprafața."
+      ],
+      "subject": "Cerere de ofertă",
+      "fields": [
+        "Produsul sau serviciul",
+        "Cantitatea sau suprafața",
+        "Localitatea"
+      ]
+    }
+  ]
 }

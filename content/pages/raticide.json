@@ -1,0 +1,104 @@
+{
+  "id": 3,
+  "slug": "raticide",
+  "title": "Raticide",
+  "_status": "published",
+  "meta": {
+    "description": "Raticidele Masterrat de la General Servexim: bloc, momeală de grâu, pastă și peleți cu bromadiolonă 0,005%. Doze, utilizare, ambalaje."
+  },
+  "hero": {
+    "title": "Raticide",
+    "mark": {
+      "$ref": "media/4"
+    },
+    "lead": "Patru forme de momeală pentru combaterea șobolanilor și șoarecilor, toate cu bromadiolonă 0,005%.",
+    "actions": [
+      {
+        "label": "Cereți ofertă",
+        "href": "#oferta"
+      }
+    ]
+  },
+  "layout": [
+    {
+      "blockType": "products",
+      "items": [
+        {
+          "title": "Masterrat bloc",
+          "href": "/masterrat-bloc",
+          "text": "Pe bază de parafină, rezistă în mediu umed. Pentru subsoluri, fabrici, depozite și exterior.",
+          "image": {
+            "$ref": "media/2"
+          }
+        },
+        {
+          "title": "Masterrat momeală",
+          "href": "/masterrat-momeala",
+          "text": "Grâu decorticat. Se pune în stații, 2–5 kg la 1.000 mp.",
+          "image": {
+            "$ref": "media/5"
+          }
+        },
+        {
+          "title": "Masterrat pastă",
+          "href": "/masterrat-pasta",
+          "text": "Pliculețe cu bază alimentară. Potrivită și acolo unde sunt cereale.",
+          "image": {
+            "$ref": "media/6"
+          }
+        },
+        {
+          "title": "Masterrat peleți",
+          "href": "/masterrat-peleti",
+          "text": "Cutie de 350 g, găleți sigilate de 3 kg și 10 kg.",
+          "image": {
+            "$ref": "media/7"
+          }
+        }
+      ]
+    },
+    {
+      "blockType": "pair",
+      "tone": "pale",
+      "items": [
+        {
+          "title": "Cum acționează",
+          "list": [
+            "Bromadiolona este un anticoagulant din generația a doua. O singură doză letală ajunge pentru eliminarea rozătorului.",
+            "Moartea intervine la 3–7 zile de la consum, fără ca rozătorul să facă legătura între momeală și simptome.",
+            "Produsele sunt eficace pentru toate speciile de șobolani și șoareci.",
+            "Antidotul este vitamina K1, aplicată intravenos."
+          ]
+        },
+        {
+          "title": "Cum puneți momeala",
+          "list": [
+            "Folosiți [stații de intoxicare](/statii-intoxicare), 3–5 la 100 mp.",
+            "Verificați stațiile periodic și completați momeala până dispar rozătoarele.",
+            "Unde sunt cereale în spațiu sau în apropiere, alegeți [Masterrat pastă](/masterrat-pasta) sau [KO Trap](/ko-trap).",
+            "Nu folosiți momeala raticidă pentru alte viețuitoare decât rozătoarele."
+          ]
+        }
+      ]
+    },
+    {
+      "blockType": "placeholder",
+      "title": "avizele și fișele cu date de securitate",
+      "text": "Le puteți cere la telefon, împreună cu eticheta actuală a produsului."
+    },
+    {
+      "blockType": "offer",
+      "id": "oferta",
+      "title": "Cereți ofertă pentru Masterrat",
+      "text": [
+        "Sunați înainte de comandă pentru preț, ambalaje și stoc. Respectați întotdeauna eticheta de pe ambalaj."
+      ],
+      "subject": "Cerere de ofertă: Masterrat",
+      "fields": [
+        "Produsul (Masterrat)",
+        "Cantitatea",
+        "Localitatea de livrare"
+      ]
+    }
+  ]
+}
