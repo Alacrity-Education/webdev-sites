@@ -1,0 +1,558 @@
+{
+  "groups": [
+    {
+      "title": {
+        "ro": "Etanșarea trecerilor",
+        "en": "Sealing penetrations"
+      },
+      "text": {
+        "ro": "Golurile din pereți și planșee prin care trec cabluri, conducte și tubulaturi.",
+        "en": "Openings in walls and floor slabs where cables, pipes and ducts pass through."
+      },
+      "keys": [
+        "cabluri",
+        "combi",
+        "protectie",
+        "saci",
+        "conducte"
+      ],
+      "cover": "combi"
+    },
+    {
+      "title": {
+        "ro": "Cabluri și structuri",
+        "en": "Cables and structures"
+      },
+      "text": {
+        "ro": "Vopsele care protejează cablurile electrice, oțelul și lemnul.",
+        "en": "Paints that protect electric cables, steel and timber."
+      },
+      "keys": [
+        "cabluri-electrice",
+        "otel",
+        "lemn"
+      ],
+      "cover": "otel"
+    },
+    {
+      "title": {
+        "ro": "Uși, tubulaturi și pereți",
+        "en": "Doors, ducts and walls"
+      },
+      "text": {
+        "ro": "Închideri și compartimentări rezistente la foc.",
+        "en": "Fire-resistant doors and partitions."
+      },
+      "keys": [
+        "usi",
+        "techrock",
+        "multigips"
+      ],
+      "cover": "usi"
+    }
+  ],
+  "items": [
+    {
+      "key": "cabluri",
+      "slug": {
+        "ro": "servicii/etansare-treceri-cabluri",
+        "en": "en/services/cable-penetrations"
+      },
+      "title": {
+        "ro": "Sistem de etanșare a trecerilor de cabluri",
+        "en": "Sealing system for cable penetrations"
+      },
+      "lead": {
+        "ro": "Închidem golul din jurul cablurilor cu vată minerală, chit și vopsea termospumantă.",
+        "en": "We close the opening around the cables with mineral wool, sealant and intumescent paint."
+      },
+      "image": {
+        "$ref": "media/1"
+      },
+      "facts": {
+        "ro": [
+          {
+            "label": "Materiale",
+            "value": "Vată minerală de înaltă densitate, chit și vopsea termospumantă"
+          },
+          {
+            "label": "Unde se folosește",
+            "value": "În pereți și în planșee"
+          }
+        ],
+        "en": [
+          {
+            "label": "Materials",
+            "value": "High-density mineral wool, sealant and intumescent paint"
+          },
+          {
+            "label": "Where it is used",
+            "value": "In walls and in floor slabs"
+          }
+        ]
+      },
+      "systems": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "key": "combi",
+      "slug": {
+        "ro": "servicii/sistem-combi",
+        "en": "en/services/combi-system"
+      },
+      "title": {
+        "ro": "Sistem Combi",
+        "en": "Combi System"
+      },
+      "lead": {
+        "ro": "Etanșăm în același gol conducte, tubulaturi și cabluri. Fiecare element este tratat după specificul său.",
+        "en": "We seal pipes, ducts and cables in the same opening. Each element is treated according to its type."
+      },
+      "image": {
+        "$ref": "media/2"
+      },
+      "facts": {
+        "ro": [
+          {
+            "label": "Ce poate trece prin același gol",
+            "value": "Conducte metalice\nTubulaturi de ventilație\nȚevi din material plastic\nCabluri electrice"
+          }
+        ],
+        "en": [
+          {
+            "label": "What can pass through the same opening",
+            "value": "Metal pipes\nVentilation ducts\nPlastic pipes\nElectric cables"
+          }
+        ]
+      },
+      "systems": [
+        7,
+        8
+      ]
+    },
+    {
+      "key": "protectie",
+      "slug": {
+        "ro": "servicii/sistem-de-protectie",
+        "en": "en/services/protection-system"
+      },
+      "title": {
+        "ro": "Sistem de protecție",
+        "en": "Protection System"
+      },
+      "lead": {
+        "ro": "Închidem golul cu vată minerală de înaltă densitate și mortar antifoc.",
+        "en": "We close the opening with high-density mineral wool and fire-resistant mortar."
+      },
+      "image": {
+        "$ref": "media/3"
+      },
+      "facts": {
+        "ro": [
+          {
+            "label": "Materiale",
+            "value": "Vată minerală de înaltă densitate și mortar antifoc"
+          },
+          {
+            "label": "Rezistă la",
+            "value": "Sarcină, intemperii, substanțe chimice și radiații"
+          }
+        ],
+        "en": [
+          {
+            "label": "Materials",
+            "value": "High-density mineral wool and fire-resistant mortar"
+          },
+          {
+            "label": "Withstands",
+            "value": "Loads, weathering, chemicals and radiation"
+          }
+        ]
+      },
+      "systems": [
+        3
+      ]
+    },
+    {
+      "key": "saci",
+      "slug": {
+        "ro": "servicii/etansare-cu-saci-antifoc",
+        "en": "en/services/fire-bags"
+      },
+      "title": {
+        "ro": "Etanșarea trecerilor de cablu cu saci antifoc",
+        "en": "Sealing cable penetrations with fire bags"
+      },
+      "lead": {
+        "ro": "Umplem golul din jurul cablurilor cu saci antifoc. Sistemul se desface și se reface ușor.",
+        "en": "We fill the opening around the cables with fire bags. The system is easy to take apart and rebuild."
+      },
+      "image": {
+        "$ref": "media/4"
+      },
+      "facts": {
+        "ro": [
+          {
+            "label": "Când se folosește",
+            "value": "Mai ales în faza de construcție\nÎn zone în care cablurile trebuie înlocuite frecvent"
+          }
+        ],
+        "en": [
+          {
+            "label": "When it is used",
+            "value": "Mainly during construction\nIn areas where cables have to be replaced often"
+          }
+        ]
+      },
+      "systems": [
+        2
+      ]
+    },
+    {
+      "key": "conducte",
+      "slug": {
+        "ro": "servicii/etansare-treceri-conducte",
+        "en": "en/services/pipe-penetrations"
+      },
+      "title": {
+        "ro": "Etanșarea trecerilor de conducte",
+        "en": "Sealing pipe penetrations"
+      },
+      "lead": {
+        "ro": "Montăm manșete de protecție pe conductele combustibile din materiale plastice.",
+        "en": "We fit protective collars on combustible plastic pipes."
+      },
+      "image": {
+        "$ref": "media/5"
+      },
+      "facts": {
+        "ro": [
+          {
+            "label": "Pentru",
+            "value": "Conducte combustibile din materiale plastice"
+          },
+          {
+            "label": "Cum lucrează manșeta",
+            "value": "La izbucnirea unui incendiu, materialul special al manșetei își mărește volumul și strangulează conducta. Golul se închide complet, iar focul nu se mai propagă."
+          }
+        ],
+        "en": [
+          {
+            "label": "For",
+            "value": "Combustible plastic pipes"
+          },
+          {
+            "label": "How the collar works",
+            "value": "When a fire breaks out, the special material of the collar expands and squeezes the pipe. The opening closes completely and the fire stops spreading."
+          }
+        ]
+      },
+      "systems": [
+        1,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "key": "cabluri-electrice",
+      "slug": {
+        "ro": "servicii/protectie-cabluri-electrice",
+        "en": "en/services/electric-cables"
+      },
+      "title": {
+        "ro": "Protecția cablurilor electrice",
+        "en": "Protection of electric cables"
+      },
+      "lead": {
+        "ro": "Acoperim cablurile cu vopsea termospumantă, ca focul să nu se propage pe lungimea lor.",
+        "en": "We coat the cables with intumescent paint, so that fire does not spread along them."
+      },
+      "image": {
+        "$ref": "media/6"
+      },
+      "facts": {
+        "ro": [
+          {
+            "label": "Material",
+            "value": "Vopsea termospumantă"
+          },
+          {
+            "label": "Ce face în incendiu",
+            "value": "Devine o spumă și împiedică propagarea focului pe lungimea cablurilor"
+          }
+        ],
+        "en": [
+          {
+            "label": "Material",
+            "value": "Intumescent paint"
+          },
+          {
+            "label": "What it does in a fire",
+            "value": "It turns into a foam and prevents the fire from spreading along the cables"
+          }
+        ]
+      },
+      "systems": [
+        13,
+        17,
+        21
+      ]
+    },
+    {
+      "key": "otel",
+      "slug": {
+        "ro": "servicii/protectie-structuri-otel",
+        "en": "en/services/steel-structures"
+      },
+      "title": {
+        "ro": "Protecția structurilor din oțel",
+        "en": "Protection of steel structures"
+      },
+      "lead": {
+        "ro": "Vopsim structurile din oțel cu vopsele termospumante, care rezistă între 15 și 150 de minute, în funcție de cerințe.",
+        "en": "We coat steel structures with intumescent paints, which resist between 15 and 150 minutes, depending on the requirements."
+      },
+      "image": {
+        "$ref": "media/7"
+      },
+      "facts": {
+        "ro": [
+          {
+            "label": "De ce trebuie protejat oțelul",
+            "value": "La peste 500 °C, capacitatea portantă a structurilor din oțel se reduce semnificativ"
+          },
+          {
+            "label": "Când lucrează vopseaua",
+            "value": "Începând de la 180–200 °C"
+          },
+          {
+            "label": "Rezistență la foc",
+            "value": "Între 15 și 150 de minute, în funcție de cerințe"
+          }
+        ],
+        "en": [
+          {
+            "label": "Why steel needs protection",
+            "value": "Above 500 °C, the load-bearing capacity of steel structures drops significantly"
+          },
+          {
+            "label": "When the paint starts to work",
+            "value": "From 180–200 °C"
+          },
+          {
+            "label": "Fire resistance",
+            "value": "Between 15 and 150 minutes, depending on the requirements"
+          }
+        ]
+      },
+      "steps": {
+        "ro": [
+          "Structura trebuie să aibă o foarte bună acoperire anticorozivă cu grund.",
+          "Se aplică vopseaua termospumantă, albă, în câte straturi este nevoie.",
+          "Se poate aplica apoi un lac de protecție, colorat în nuanța cerută de beneficiar."
+        ],
+        "en": [
+          "The structure must have a very good anticorrosive primer coat.",
+          "The intumescent paint, which is white, is applied in as many coats as needed.",
+          "A protective lacquer can then be added, in the colour the client asks for."
+        ]
+      },
+      "systems": [
+        14,
+        16
+      ]
+    },
+    {
+      "key": "lemn",
+      "slug": {
+        "ro": "servicii/protectie-structuri-lemn",
+        "en": "en/services/timber-structures"
+      },
+      "title": {
+        "ro": "Protecția structurilor din lemn",
+        "en": "Protection of timber structures"
+      },
+      "lead": {
+        "ro": "Aplicăm vopsele de protecție care întârzie arderea lemnului.",
+        "en": "We apply protective paints that delay the burning of timber."
+      },
+      "image": {
+        "$ref": "media/8"
+      },
+      "facts": {
+        "ro": [
+          {
+            "label": "Material",
+            "value": "Vopsele de protecție pentru lemn"
+          },
+          {
+            "label": "Efect",
+            "value": "Întârzie arderea lemnului"
+          }
+        ],
+        "en": [
+          {
+            "label": "Material",
+            "value": "Protective paints for timber"
+          },
+          {
+            "label": "Effect",
+            "value": "They delay the burning of timber"
+          }
+        ]
+      },
+      "systems": [
+        15
+      ]
+    },
+    {
+      "key": "usi",
+      "slug": {
+        "ro": "servicii/usi-rezistente-la-foc",
+        "en": "en/services/fire-doors"
+      },
+      "title": {
+        "ro": "Uși rezistente la foc",
+        "en": "Fire-resistant doors"
+      },
+      "lead": {
+        "ro": "Montăm uși cu rezistență la foc între 30 și 120 de minute.",
+        "en": "We fit doors with a fire resistance between 30 and 120 minutes."
+      },
+      "image": {
+        "$ref": "media/9"
+      },
+      "facts": {
+        "ro": [
+          {
+            "label": "Tipuri",
+            "value": "Cu un canat, cu două canate sau glisante"
+          },
+          {
+            "label": "Materiale",
+            "value": "Metal, lemn sau aluminiu, pline sau cu sticlă"
+          },
+          {
+            "label": "Rezistență la foc",
+            "value": "Între 30 și 120 de minute"
+          }
+        ],
+        "en": [
+          {
+            "label": "Types",
+            "value": "Single leaf, double leaf or sliding"
+          },
+          {
+            "label": "Materials",
+            "value": "Metal, wood or aluminium, solid or glazed"
+          },
+          {
+            "label": "Fire resistance",
+            "value": "Between 30 and 120 minutes"
+          }
+        ]
+      },
+      "systems": []
+    },
+    {
+      "key": "techrock",
+      "slug": {
+        "ro": "servicii/protectie-tubulatura-ventilatie-techrock-als",
+        "en": "en/services/techrock-als-duct-protection"
+      },
+      "title": {
+        "ro": "Protecție tubulatură de ventilație TECHROCK ALS",
+        "en": "TECHROCK ALS ventilation duct protection"
+      },
+      "lead": {
+        "ro": "Îmbrăcăm tubulatura de ventilație în vată minerală cașerată cu folie de aluminiu.",
+        "en": "We wrap ventilation ducts in mineral wool faced with aluminium foil."
+      },
+      "image": {
+        "$ref": "media/10"
+      },
+      "facts": {
+        "ro": [
+          {
+            "label": "Material",
+            "value": "Vată minerală cașerată cu folie de aluminiu, tip TECHROCK ALS"
+          },
+          {
+            "label": "Rezistență la foc",
+            "value": "RF 30–60 de minute"
+          }
+        ],
+        "en": [
+          {
+            "label": "Material",
+            "value": "Mineral wool faced with aluminium foil, type TECHROCK ALS"
+          },
+          {
+            "label": "Fire resistance",
+            "value": "RF 30–60 minutes"
+          }
+        ]
+      },
+      "systems": [
+        18,
+        20
+      ]
+    },
+    {
+      "key": "multigips",
+      "slug": {
+        "ro": "servicii/pereti-usori-multigips",
+        "en": "en/services/multigips-partition-walls"
+      },
+      "title": {
+        "ro": "Pereți ușori rezistenți la foc MULTIGIPS",
+        "en": "MULTIGIPS light fire-resistant walls"
+      },
+      "lead": {
+        "ro": "Executăm pereți ușori de compartimentare, fără structură de susținere.",
+        "en": "We build light partition walls that need no supporting structure."
+      },
+      "image": {
+        "$ref": "media/11"
+      },
+      "facts": {
+        "ro": [
+          {
+            "label": "Rezistență la foc",
+            "value": "RF 240"
+          },
+          {
+            "label": "Grosime",
+            "value": "8 cm"
+          },
+          {
+            "label": "Structură de susținere",
+            "value": "Nu are nevoie"
+          }
+        ],
+        "en": [
+          {
+            "label": "Fire resistance",
+            "value": "RF 240"
+          },
+          {
+            "label": "Thickness",
+            "value": "8 cm"
+          },
+          {
+            "label": "Supporting structure",
+            "value": "Not needed"
+          }
+        ]
+      },
+      "systems": []
+    }
+  ]
+}
