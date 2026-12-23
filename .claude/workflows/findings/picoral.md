@@ -16,20 +16,21 @@ Romanian only, 13 pages.
 | Harta site | the footer lists every page |
 | Bank accounts on Contact | link to the official contact page, with a request to confirm by phone |
 
-## Open placeholders
+## Questions for the firm
 
-- Opening hours. Prices, minimum order, lead times and delivery area.
-- ISO 9001: number, date and validity of the certificate.
-- Photos of the firm, its warehouse and its deliveries.
-
-## Choices and differences
-
-- Every page ends with a request to check by phone. To confirm with the firm: the pallet capacity (10.000 a month).
-- Sections without a photo of their own have none: a photo with another company's brand is not used.
-- Three years, all kept: founded 1992, active from 2001, cardboard packaging from 2003.
-- Left out: comparisons with other producers' prices, the statement about the European Union, the header collage.
+- What are the opening hours, prices, minimum order, lead times and delivery area?
+- What are the number, date and validity of the ISO 9001 certificate?
+- Can the firm send photos of the firm, its warehouse and its deliveries?
+- What is the pallet capacity a month? The site gives 10.000.
 - Where exactly is Str. Prieteniei nr. 18? A map link can be added when the firm confirms the point.
 - Which dimensions do the crates come in? The page asks for them in the offer request.
+
+## Choices
+
+- Every page ends with a request to check by phone.
+- A photo with another company's brand is not used.
+- Founded 1992, active from 2001, cardboard packaging from 2003.
+- Not used: comparisons with other producers' prices, the statement about the European Union, the header collage.
 - The logo is redrawn from the 121 px original: strokes as curves, lettering traced.
 
 ## For the next site
