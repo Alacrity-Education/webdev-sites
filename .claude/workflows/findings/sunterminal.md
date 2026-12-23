@@ -17,11 +17,9 @@ The original menu is flat, so this one is flat too, with the same order and labe
 
 ## Questions for the company
 
-- Annual production: which year does the 2.700 MWh figure refer to, and what is the current one?
+- Annual production: which year does the 2.700 MWh figure refer to?
 - Which phone number and e-mail addresses apply now?
 - Office hours and contact person?
-- Is there a current version of the licence and its conditions?
-- Are there newer photos of the park and a larger logo file?
 
 ## Choices
 
