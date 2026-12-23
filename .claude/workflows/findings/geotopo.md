@@ -20,10 +20,12 @@ Addresses are the original ones. The always-open side list is kept beside every 
 
 - Opening hours of both offices; number and date of the authorisation; dates and validity of the ISO certificates.
 - Year of each work; current vacancies.
+- Current staff and equipment; whether the class I authorisation is still held.
 
 ## Choices
 
-- Each block names its source page and the month in which that page was last changed.
+- Staff, equipment and works figures: published by the firm by January 2016, the last change of its Companie page (`modified` of the front page is only a later save). The pages say "până în 2016".
+- ISO certificates: editions of the 2000s, since replaced, so the page gives one past-tense sentence without editions.
 - Lists of documents (2013 and 2014) carry a request to phone first. Fees and terms of the cadastre office are left out for the same reason.
 - Indicative prices of the energy certificate are shown with their year.
 - Client names as published; Therme Nord București stands only on the Companie page.
