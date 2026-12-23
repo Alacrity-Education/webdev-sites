@@ -13,7 +13,7 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 5. Test one photo early, from the host that really serves it: it can refuse although the site opens. Read that host's `robots.txt` first.
 6. A menu item is not proof of a page. Many load normally and are empty: fetch each one before linking to it. Take addresses from the links, not from the titles.
 7. Facts are often only in posters or scanned PDFs (dates, opening hours, fees, rules). Look at them (`pdftoppm -r 80 -png file.pdf out`) before calling a fact missing, read scanned decisions to the last annex, then try activity reports, the reports of the parent body (town hall, county council), requests for quotes and job notices: these often give event dates, addresses and new managers. On WordPress, `/wp-json/wp/v2/posts?search=...` and `/wp-json/tribe/events/v1/events` often hold newer facts than the menu pages, if robots.txt allows them.
-8. Official pages contradict each other on prices, hours and founding years. Use the most recent or most specific page, and report the difference.
+8. Official pages contradict each other on prices, hours and founding years. Use the most recent or most specific page, and write the difference in the findings file and your report, not on the page.
 9. An announcement proves a plan, not that the event took place. Write "announced for", unless a report or photos confirm it.
 10. If no upcoming event is published, say so with the date you checked, and show past events with full dates.
 11. Give each site its own subfolder in the scratch folder: agents that share one overwrite each other's files.
@@ -22,14 +22,18 @@ first batch: 11 redesign prototypes for Romanian cultural institutions, December
 ## Faults that independent checks found on finished sites
 
 - The home page said something that an inner page contradicted: an age range, a free course whose fee is unknown, a status that had ended. Read the home page last, against every inner page.
-- Figures without a source. Put the source and date beside every figure on the home page, or leave the figure out.
-- Official sources that contradict each other, settled in silence. Say on the page which source and date you used, or mark it as a gap.
+- Figures without a date. Prices, hours, staff numbers and quantities on the home page need their validity ("from 1 June 2025") or a short request to phone first; leave out figures too old to help a visitor.
+- Research notes as page text. Pages speak to visitors, in the organisation's voice. "The official page does not say", "page read on 22 December", file names, comparisons between two official pages and remarks on their errors or gaps belong in the findings file. On the page write one short line, such as "Confirm by phone before you come", and at most one source link per page. Before the last commit, search the built pages for "site-ul oficial", "pagina oficială", "nu precizează", "nedatat" and "citit" and keep only the footer notice and what a visitor needs.
+- An old timetable or price list with its date only in small print. Put the date in the heading and the request to phone above the table.
+- Events that end while the prototype is online. Every page and language that lists the event must change after the end date, not only the home page. Test with the clock moved past it.
+- Certificates shown as valid after they expired, or for a withdrawn standard (OHSAS 18001 ended in 2021). Give the validity in one neutral sentence, or ask visitors to request the current one.
+- Another company's brand in a photo. Look at every photo you link, enlarged.
 - English left in menus, link labels for screen readers and buttons of a Romanian site. Search the built pages for it.
 - Old hours or holiday hours under a plain "Program" heading. Put the validity in the heading.
 - Map links that open a street search although the address has a number. Say so in the label, or link to a confirmed point.
 - A wrong phone number or date on a secondary page: branches, departments, festivals. Check these against the official page as carefully as the home page.
 - Tables with four or more columns hide figures on a phone. Stack the rows there.
-- Links to other sites that now lead somewhere else. Request every external link and look where it ends.
+- Links to other sites that now lead somewhere else. Request every external link and look where it ends, after reading that host's `robots.txt`; do not request Facebook or other hosts that refuse robots, and list those links as unchecked.
 - Copied titles with cedilla letters (ş, ţ). Write ș and ț.
 - "Today" marked in a weekly table on a legal holiday, while "open now" said closed. Use `todayInWeek` from `dates.ts` for the mark.
 - Markdown left in the text. Search the built pages for `](`.
