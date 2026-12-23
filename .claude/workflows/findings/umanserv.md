@@ -1,6 +1,6 @@
 # umanserv
 
-Official website: https://umanserv.ro/ (read 23 December 2026, Romanian only). Code taken from `saviermedical` and cut down.
+Official website: https://umanserv.ro/ (read 23 December 2026, Romanian only).
 
 ## Original menu and where each item went
 
@@ -10,7 +10,7 @@ Official website: https://umanserv.ro/ (read 23 December 2026, Romanian only). C
 | despre noi | `/despre-noi`: team, vehicles (`#parc-auto`), equipment (`#dotare`) |
 | primul ajutor | `/primul-ajutor` |
 | servicii | `/servicii`, grouped by what a visitor needs; the request form is a link to the official site |
-| sfatul medicului | not in the menu until there is text for it; telephone advice is listed under `/servicii#alte` |
+| sfatul medicului | telephone advice under `/servicii#alte`; a separate page when the firm supplies its text |
 | contact | `/contact`; the contact form is a link to the official site |
 | Home: Parcul auto (slideshow) | `/despre-noi#parc-auto` and `#dotare` |
 | Footer: Politica cookies | link in the footer |
@@ -23,7 +23,7 @@ Official website: https://umanserv.ro/ (read 23 December 2026, Romanian only). C
 - Which laboratory analyses the samples taken at home?
 - Is the dispatch service with medical advice by phone available, and at which hours?
 - What should "Despre noi" say about the firm and the team?
-- Do you want an updated first aid guide, reviewed by the firm's doctors?
+- Which first aid guide, reviewed by the firm's doctors, should be shown?
 - Are there newer and larger photos of the ambulances?
 
 ## Sources

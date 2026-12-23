@@ -91,7 +91,11 @@ export const Links: React.FC<SectionProps & { items: string[]; note?: string }> 
         </li>
       ))}
     </ul>
-    {note && <p className="after">{note}</p>}
+    {note && (
+      <p className="after">
+        <Md>{note}</Md>
+      </p>
+    )}
   </Section>
 )
 
