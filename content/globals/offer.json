@@ -1,0 +1,134 @@
+{
+  "note": "Termenele sunt stabilite în zile lucrătoare, începând cu ziua următoare primirii amprentei și fără a considera ziua de predare a lucrării.",
+  "fixed": {
+    "title": "Lucrări protetice fixe",
+    "groups": [
+      {
+        "title": "Dioxid de zirconiu (Zirkonzahn)",
+        "items": [
+          "[100% dioxid de zirconiu (Prettau Zirconia)](/oferta-de-lucrari#prettau-zirconia)",
+          "[Ceramică pe dioxid de zirconiu](/oferta-de-lucrari#ceramica), inlay, onlay, pinlay",
+          "Richmond cu ceramică",
+          "DCR, RCR"
+        ]
+      },
+      {
+        "title": "Ceramică",
+        "items": [
+          "Metalo-ceramică",
+          "Metalo-ceramică pe implanturi",
+          "Fațete din ceramică"
+        ]
+      },
+      {
+        "title": "Compozit pe schelet din CrNi",
+        "items": [
+          "Fotopolimerizabil [Solidex](/materiale#solidex) (Shofu)",
+          "Termobaropolimerizabil [Chromasit](/materiale#chromasit) (Ivoclar)",
+          "Termobaropolimerizabil [Duropont](/materiale#duropont) (Novodent)"
+        ]
+      }
+    ],
+    "times": [
+      {
+        "label": "1-9 elemente",
+        "parts": [
+          {
+            "label": "schelet",
+            "days": 3
+          },
+          {
+            "label": "material fizionomic",
+            "days": 4
+          }
+        ]
+      },
+      {
+        "label": "peste 9 elemente",
+        "parts": [
+          {
+            "label": "schelet",
+            "days": 4
+          },
+          {
+            "label": "material fizionomic",
+            "days": 5
+          }
+        ]
+      }
+    ]
+  },
+  "short": {
+    "days": 3,
+    "items": [
+      "DCR, RCR din CrNi",
+      "Gutiere pentru albire",
+      "Gutiere pentru bruxism"
+    ]
+  },
+  "staged": [
+    {
+      "id": "combinate-termene",
+      "title": "Lucrări protetice combinate",
+      "items": [
+        "Proteze cu telescoape, coroane conice",
+        "Proteze scheletate cu diverse sisteme de ancorare"
+      ],
+      "stages": [
+        {
+          "label": "Lingura individuală",
+          "days": 1
+        },
+        {
+          "label": "Șablon de ocluzie",
+          "days": 1
+        },
+        {
+          "label": "Probă metal, partea fixă",
+          "days": 3
+        },
+        {
+          "label": "Lucrarea fixă la gata",
+          "days": 4
+        },
+        {
+          "label": "Proba de schelet cu val de ceară",
+          "days": 5
+        },
+        {
+          "label": "Machete dinți",
+          "days": 2
+        },
+        {
+          "label": "Proteza la gata",
+          "days": 2
+        }
+      ]
+    },
+    {
+      "id": "mobile-termene",
+      "title": "Lucrări protetice mobile",
+      "items": [
+        "Proteze acrilice, cu armătură, cu capse"
+      ],
+      "stages": [
+        {
+          "label": "Lingura individuală",
+          "days": 1
+        },
+        {
+          "label": "Șablon de ocluzie",
+          "days": 1
+        },
+        {
+          "label": "Machete dinți",
+          "days": 3
+        },
+        {
+          "label": "Proteza la gata",
+          "days": 3
+        }
+      ]
+    }
+  ]
+}

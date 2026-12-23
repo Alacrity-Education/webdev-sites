@@ -1,34 +1,19 @@
-/**
- * Site-wide metadata defaults.
- *
- * Kept in one module because the same name previously appeared as a literal in
- * six places — the SEO plugin, the OG defaults, generateMeta and three page
- * titles — which is how they drifted out of sync in the first place.
- */
+import type { Metadata } from 'next'
+import company from '../../content/globals/company.json'
+import type { Page } from '@/types'
 
-export const SITE_NAME = 'Alacrity Education'
+export const SITE_NAME = `${company.name} ${company.city}`
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000').replace(/\/+$/, '')
 
-export const SITE_TAGLINE = 'Chaotic curiosity, rigorous engineering'
+/** `path` is the address, `title` the page's own title without the site's name. */
+export const metadataFor = (path: string, title: string, description: string): Metadata => ({
+  title,
+  description,
+  alternates: { canonical: path },
+  openGraph: { type: 'website', siteName: SITE_NAME, locale: 'ro_RO', title, description, url: path, images: ['/og.png'] },
+})
 
-/** Used where there is no document of its own to name. */
-export const SITE_TITLE = `${SITE_NAME} | ${SITE_TAGLINE}`
-
-/**
- * Social card image, relative to the site root. The navbar mark doubles as the
- * social image; it is square rather than the 1200x630 the platforms prefer, so
- * cards render it small rather than full-bleed.
- */
-export const SITE_OG_IMAGE = '/logo.png'
-
-/**
- * Titles a page. A document gets `Its Title | Alacrity Education` rather than
- * the full tagline appended, which would run past what search results show.
- */
-export const titleFor = (docTitle?: string | null): string => {
-  if (!docTitle) return SITE_TITLE
-  // SEO titles written in the CMS often carry the brand already
-  // ("About Us | Alacrity Education"); appending it again doubles it.
-  return docTitle.toLowerCase().includes(SITE_NAME.toLowerCase())
-    ? docTitle
-    : `${docTitle} | ${SITE_NAME}`
-}
+export const pageMetadata = ({ slug, title, meta }: Page): Metadata =>
+  slug === 'home'
+    ? metadataFor('/', meta.title!, meta.description)
+    : metadataFor(`/${slug}`, `${meta.title ?? title} | ${SITE_NAME}`, meta.description)
