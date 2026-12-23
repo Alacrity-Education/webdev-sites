@@ -91,7 +91,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .cable { fill: none; stroke: var(--green); stroke-width: 7; stroke-linecap: round; }
 .scheme-parts { display: flex; flex-wrap: wrap; gap: .125rem 0; margin-bottom: .5rem; font-weight: 700; line-height: 1.4; }
 .scheme-parts li:not(:last-child)::after { content: ''; display: inline-block; width: 1.25rem; height: 3px; margin-inline: .5rem; vertical-align: .25em; background: var(--green); }
-@media (min-width: 62rem) { .scheme [aria-live] { min-height: 7.25rem; } }
+@media (min-width: 62rem) { .scheme [aria-live] { min-height: 5.75rem; } }
 
 /* Sections */
 .band { padding-block: var(--space); }
