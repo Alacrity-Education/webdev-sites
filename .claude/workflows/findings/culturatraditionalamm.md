@@ -11,13 +11,13 @@ Official site: https://cultura-traditionala.ro/ (Romanian only). Facts checked o
 | Despre noi | group; its page is `/despre-noi`, first in the panel |
 | – Informații de interes public | `/informatii-de-interes-public` |
 | – Declarații de avere și de interese | external link to the official page |
-| – Achizitii (empty page) > Program anual | `/achizitii` |
+| – Achizitii > Program anual | `/achizitii` |
 | – Achizitii > Anunturi | `/achizitii#anunturi` |
 | – SNA 2021-2025 | `/informatii-de-interes-public#sna` |
-| Evenimente | group (its own page holds only a heading) |
+| Evenimente | group |
 | – Noutăți | `/noutati` |
 | – Manifestări culturale | `/evenimente`: the 2026 calendar as text |
-| Activitate | group (its own page holds no text) |
+| Activitate | group |
 | – Cercetare, Tele-Cercetare, Conferințe, Fotoetnografica, Târguri, Meșteri populari, Editura Ethnologica, Ansamblul | one page each, same order |
 | Școala Populară de Artă | `/scoala-populara-de-arta` |
 | Memoria Ethnologica | `/memoria-ethnologica` |
@@ -25,23 +25,20 @@ Official site: https://cultura-traditionala.ro/ (Romanian only). Facts checked o
 | Harta mesteri | `/harta-mesterilor`, before Contact |
 | Footer: Politica de confidențialitate | external link in the footer |
 
-## Open placeholders
+## Questions for the centre
 
-- Office hours and public hours of the centre and of the school's secretariat
-- Days and times of the December 2026 events; the 2027 calendar
-- School: current enrolment period, timetable, minimum age, fees; confirmation of the Piața Libertății address
-- Craftspeople: amounts of the registration, card and yearly fees
-- Fairs from 2023 on; research plan after 2020; conferences after 2018; Fotoetnografica after 2016
-- Book prices and how to buy; the journal's archive and rules for authors
-- Ensemble: rehearsals, how to join, recent shows
-
-## Where official pages disagree
-
-- Memoria Ethnologica: B+ (2010) on the journal page, C (2011) on Despre noi. C is shown, as the newer one.
-- School subjects: the current staff list is shown; the 2020 notice has more (for example choir, viola, double bass, engraving).
-- The 2026 calendar names the school opening of October 2026 „anul educațional 2025-2026”. The year is left out here.
-- The school is „de Artă” and „de Arte”. „Școala Populară de Artă” is used.
-- Despre noi also mentions an ensemble „Florile Maramureșului”; the ensemble's own page says „Flori din Maramureș”.
+- Office hours and public hours of the centre and of the school's secretariat?
+- Days and times of the December 2026 events; the 2027 calendar?
+- School: current enrolment period, timetable, minimum age, fees; is the Piața Libertății address right?
+- Craftspeople: amounts of the registration, card and yearly fees?
+- Latest fairs, research plan, conferences and Fotoetnografica editions?
+- Book prices and how to buy; the journal's archive and rules for authors?
+- Ensemble: rehearsals, how to join, recent shows?
+- Memoria Ethnologica: B+ (2010) or C (2011)? C is shown.
+- Which subjects does the school teach now? The current staff list is shown.
+- Which school year opened in October 2026? The year is left out of the 2026 calendar.
+- „Școala Populară de Artă” or „de Arte”? The first is used.
+- Is the ensemble „Florile Maramureșului” or „Flori din Maramureș”?
 
 ## Notes for the next site
 
