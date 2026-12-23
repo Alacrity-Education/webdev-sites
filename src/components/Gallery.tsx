@@ -1,6 +1,7 @@
 'use client'
 
 import React, { useRef, useState } from 'react'
+import { joined } from './Md'
 import type { Photo } from '@/types'
 
 /** Captioned photos that open enlarged in a <dialog>, with buttons, arrow keys and Escape.
@@ -29,7 +30,7 @@ export function Gallery({ photos }: { photos: Photo[] }) {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img alt={p.image.alt} decoding="async" height={p.image.height} loading="lazy" src={p.image.url} width={p.image.width} />
             </a>
-            {p.caption && <p>{p.caption}</p>}
+            {p.caption && <p>{joined(p.caption)}</p>}
           </li>
         ))}
       </ul>
@@ -48,7 +49,7 @@ export function Gallery({ photos }: { photos: Photo[] }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img alt={current.image.alt} height={current.image.height} key={current.image.id} src={current.image.url} width={current.image.width} />
             <figcaption aria-live="polite">
-              {current.caption || current.image.alt}{' '}
+              {joined(current.caption || current.image.alt)}{' '}
               <span className="muted">
                 ({at! + 1} din {photos.length})
               </span>
