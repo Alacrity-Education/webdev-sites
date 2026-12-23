@@ -15,7 +15,17 @@ export const joined = (s: string) =>
     .replace(/(\d) (?=(?:ianuarie|februarie|martie|aprilie|mai|iunie|iulie|august|septembrie|octombrie|noiembrie|decembrie)(?!\p{L}))/gu, '$1\u00a0')
     .replace(/((?:Sector|sector|nr\.|sc\.|ap\.|DN|G|IP|clasa)) (?=\d)/g, '$1\u00a0')
 
-/** A link. Addresses on other sites get an arrow and a hidden note. */
+/** The mark of a link to another site: an arrow, and a note for screen readers. */
+export const Ext: React.FC = () => (
+  <>
+    <span aria-hidden="true" className="ext">
+      {'\u2060\u00a0↗'}
+    </span>
+    <span className="sr"> (pe alt site)</span>
+  </>
+)
+
+/** A link. Addresses on other sites are marked. */
 export const A: React.FC<{ href: string; className?: string; children: React.ReactNode }> = ({ href, className, children }) =>
   href.startsWith('/') ? (
     <Link className={className} href={href}>
@@ -24,14 +34,7 @@ export const A: React.FC<{ href: string; className?: string; children: React.Rea
   ) : (
     <a className={className} href={href}>
       {children}
-      {/^https?:/.test(href) && (
-        <>
-          <span aria-hidden="true" className="ext">
-            {'\u2060\u00a0↗'}
-          </span>
-          <span className="sr"> (pe alt site)</span>
-        </>
-      )}
+      {/^https?:/.test(href) && <Ext />}
     </a>
   )
 

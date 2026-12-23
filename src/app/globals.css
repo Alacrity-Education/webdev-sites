@@ -158,8 +158,8 @@ a[href^='tel:'] { white-space: nowrap; }
 .band-works > .wrap > .cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
 .cards a { display: block; text-decoration: none; font-weight: 600; line-height: 1.35; }
 .cards img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r); background: var(--line); }
-.cards span { display: block; margin-top: .625rem; }
-.cards a:hover span { text-decoration: underline; text-underline-offset: .2em; }
+.cards a > span { display: block; margin-top: .625rem; }
+.cards a:hover > span { text-decoration: underline; text-underline-offset: .2em; }
 @media (max-width: 36rem) {
   .cards, .band-works > .wrap > .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem .875rem; }
   .cards a { font-size: .9375rem; }
@@ -169,12 +169,12 @@ a[href^='tel:'] { white-space: nowrap; }
 
 /* Kinds of parts */
 .parts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr)); gap: .75rem; }
-.parts a { display: grid; grid-template-rows: 1fr auto; height: 100%; border: 1px solid var(--line); border-radius: var(--r); background: #fff; font-weight: 600; line-height: 1.3; text-decoration: none; }
+.parts a { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr auto; height: 100%; border: 1px solid var(--line); border-radius: var(--r); background: #fff; font-weight: 600; line-height: 1.3; text-decoration: none; }
 .parts img { margin: .75rem auto; width: 7rem; height: 7rem; object-fit: contain; }
-.parts span { padding: .625rem .875rem; border-top: 1px solid var(--line); }
+.parts a > span { padding: .625rem .875rem; border-top: 1px solid var(--line); }
 .parts a:hover { border-color: var(--coal); }
-.parts a:hover span { background: var(--yellow); }
-@media (max-width: 30rem) { .parts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.parts a:hover > span { background: var(--yellow); }
+@media (max-width: 30rem) { .parts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .parts a > span { padding-inline: .5rem; } }
 
 .items { border-top: 3px solid var(--coal); }
 .items li { padding-block: 1rem; border-bottom: 1px solid var(--line); }

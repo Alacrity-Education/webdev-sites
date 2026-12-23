@@ -1,6 +1,7 @@
 'use client'
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import type { Model } from '@/types'
+import { Ext } from './Md'
 import { modelHref, plain, searchHref } from '@/utilities/catalog'
 
 /** cautare.json: `m` lists makes with their models, `x` the other pages and products. */
@@ -125,14 +126,14 @@ export const Finder: React.FC<{ inline?: boolean }> = ({ inline }) => {
           <li key={e.h + e.t}>
             <a href={e.h}>
               <strong>{e.t}</strong> <span>{e.k}</span>
+              {!e.h.startsWith('/') && <Ext />}
             </a>
           </li>
         ))}
       </ul>
       <a className="finder-code" href={searchHref(q)}>
         Caută „{q.trim()}” ca denumire sau cod de piesă
-        <span aria-hidden="true"> ↗</span>
-        <span className="sr"> (pe alt site)</span>
+        <Ext />
       </a>
     </div>
   )

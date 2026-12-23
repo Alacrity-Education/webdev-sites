@@ -1,6 +1,6 @@
 import React from 'react'
 import { getGroups, getMakes, makeHref } from '@/data/site'
-import { A } from './Md'
+import { A, Ext } from './Md'
 
 /** The company's catalogue as a register: the kind of machine on the left, its makes on the right. */
 export const Machines: React.FC<{ level?: 'h2' | 'h3' }> = async ({ level: H = 'h3' }) => {
@@ -54,7 +54,10 @@ export const Parts: React.FC = async () => (
           <a href={p.href}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img alt="" decoding="async" height={145} loading="lazy" src={p.photo.url} width={145} />
-            <span>{p.title}</span>
+            <span>
+              {p.title}
+              <Ext />
+            </span>
           </a>
         </li>
       ))}

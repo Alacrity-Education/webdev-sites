@@ -9,6 +9,8 @@ const HOURS: Hours = { week: [...Array(5).fill(['09:00', '17:00']), null, null],
 export const Open: React.FC = () => {
   const now = useNow()
   if (!now) return <span className="open"> </span>
+  // The usual hours are not confirmed around Christmas and New Year.
+  if (now.ymd.slice(5) >= '12-23' || now.ymd.slice(5) <= '01-07') return <span className="open">În perioada sărbătorilor, confirmați programul la telefon.</span>
   const s = openStatus(now, HOURS)
   return (
     <span className="open" data-open={s.open || undefined}>

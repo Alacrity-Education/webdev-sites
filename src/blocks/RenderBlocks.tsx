@@ -1,6 +1,6 @@
 import React from 'react'
 import { Machines, Parts } from '@/components/Machines'
-import { A, joined, Md, Paragraphs } from '@/components/Md'
+import { A, Ext, joined, Md, Paragraphs } from '@/components/Md'
 import { Open } from '@/components/Open'
 import { Picture } from '@/components/Picture'
 import { mailto, Plate } from '@/components/Plate'
@@ -13,7 +13,10 @@ const Cards: React.FC<{ works: Work[] }> = ({ works }) => (
       <li key={w.id}>
         <a href={w.href}>
           <Picture media={w.photo} />
-          <span>{w.title}</span>
+          <span>
+            {w.title}
+            <Ext />
+          </span>
         </a>
       </li>
     ))}

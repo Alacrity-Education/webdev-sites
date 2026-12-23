@@ -11,7 +11,7 @@ export const Ask: React.FC<{ about: string; official: string; models?: boolean }
     <div className="band" data-tone="pale">
       <div className="wrap">
         <h2>Nu găsiți piesa?</h2>
-        <p className="band-text">{models && 'Lista unui model poate fi incompletă sau goală. '}Sunați ori scrieți-ne. Prețul și disponibilitatea se confirmă înainte de comandă.</p>
+        <p className="band-text">{models ? 'Dacă nu apare în lista modelului, sunați' : 'Sunați'} ori scrieți-ne. Întrebați și de preț și disponibilitate.</p>
         <p className="actions">
           <A className="btn btn-dark" href={c.phone.href}>
             Sunați: {c.phone.label}

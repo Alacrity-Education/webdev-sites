@@ -8,7 +8,7 @@ Its working navigation is the "Categorii" column at the left of every page, so o
 | Original | Here |
 | --- | --- |
 | Acasa | `/` |
-| Cataloage | No catalogue is published there now, so no page. See the questions |
+| Cataloage | No page here. See the questions |
 | Cerere oferta | `/cerere-oferta` (highlighted button), with a link to the firm's form |
 | Produse | `/produse` (search box, all makes) and the dropdown |
 | Promotii | External link in the menu (the list and its prices change) |
@@ -17,6 +17,7 @@ Its working navigation is the "Categorii" column at the left of every page, so o
 | Cos de cumparaturi | External link in the footer |
 | Login, Inregistrare | Customer accounts stay on the firm's site; not linked separately |
 | Politica de confidentialitate | External link in the footer |
+| Termeni si conditii | No page here. See the questions |
 | Piese tractor, utilaje constructii, incarcator telescopic, combine | `/produse/<group>`, one page per make with all its series and models |
 | Categorii piese (18) | `/produse/categorii-piese`, also on the home page |
 | Piese prese de balotat (4), uleiuri (9) | `/produse/piese-prese-de-balotat`, `/produse/uleiuri` |
@@ -27,7 +28,9 @@ Its working navigation is the "Categorii" column at the left of every page, so o
 
 - Products and prices are not copied: every model opens its list in the firm's catalogue.
 - Models are those of the 43 make pages. A series title loses the words "Tractor", "Piese" and the make; model names are as published.
-- Some models have no listed parts yet, so each page asks visitors to phone.
+- Under every list there is a request to phone or write for a part that is not in it.
+- From 23 December to 7 January the open/closed line asks visitors to confirm the hours by phone.
+- Every link that leaves for the firm's site is marked with an arrow, on photos and part tiles too.
 - The chisel makes are plain text: parts for them are asked for by phone.
 - Service pictures come from the firm's own resizer (`thumb.php?w=520&h=390&action=zc`). One picture is a cropped copy in `public/images`.
 - The wordmark was rebuilt from Open Sans Bold with tight tracking (-0.06 em), which matches the published picture.
@@ -40,6 +43,7 @@ Its working navigation is the "Categorii" column at the left of every page, so o
 
 - How are parts delivered and paid for, and what warranty do they have?
 - Is the shop open on days between public holidays?
+- Which terms of sale apply?
 - Which e-mail address should customers use first?
 - Which catalogues should be offered for download?
 - Which makes should be listed on the Service page and on the Contact page?
