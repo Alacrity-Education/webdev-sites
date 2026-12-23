@@ -2,11 +2,12 @@ import Link from 'next/link'
 import React from 'react'
 import type { Action, Lang } from '@/types'
 
-/** Keeps telephone numbers, "nr. 125A" and "Cluj-Napoca" on one line. */
+/** Keeps telephone numbers, "nr. 125A", "Fabricii 125" and "Cluj-Napoca" on one line. */
 export const joined = (s: string) =>
   s
     .replace(/(\+40|\d{3,4}) (?=\d{3})/g, '$1\u00a0')
     .replace(/nr\. (?=\d)/g, 'nr.\u00a0')
+    .replace(/Fabricii (?=\d)/g, 'Fabricii\u00a0')
     .replace(/(Cluj|Scrieți|spuneți)-(?=\p{L})/gu, '$1-\u2060')
 
 /** A link. Addresses on other sites get an arrow and a hidden note. */

@@ -40,6 +40,6 @@ The original has no groups, so the menu is flat: three pages per language.
 
 ## For the next site
 
-- `Contact` in `src/blocks/RenderBlocks.tsx`: a map drawn at a fixed scale (1 px = 1 m) behind a window that crops it. The labels are HTML over the picture, so they keep their size on a phone.
+- `Contact` in `src/blocks/RenderBlocks.tsx`: a map drawn at a fixed scale (1 px = 1 m) behind a window that crops it. The labels are HTML over the picture, so they keep their size on a phone. Test the window at every height: on a low one the sheet moves up, or names near the edge are cut.
 - `src/components/Wave.tsx`: a cut between a flat colour and a photograph. The drawing also repeats the colour above the cut, otherwise the straight edge of the photograph shows through.
 - `serve.mjs`: ask the system for a free port and compare the page title before testing.
