@@ -22,7 +22,8 @@ The original menu has four items and no groups, so it stays flat, in the same or
 
 - The two language versions differ slightly. Funeral chapels stand only in the Hungarian list, finishing works only in the Romanian one. Both are shown in both languages.
 - "Külső munkálatok" / "Construcții exterioare" is one of the three main activities, but has no list of its own on the services page. Its items (earthworks, green areas, roads and bridges) come from the list of work phases on the about page.
-- Place names follow each language's own page: Fenyéd is Brădești, Ivó is Izvoare, Keresztúr is Cristuru Secuiesc. The order of the works is that of the Hungarian page.
+- Place names follow each language's own page: Fenyéd is Brădești, Ivó is Izvoare, Keresztúr is Cristuru Secuiesc. The two language versions list the works in different orders; here one order is used for both, and Galambfalva, which has no description, is not first.
+- The two photos of the water network carry a camera date from 2014. It is not used as the year of the work, which stays a placeholder.
 - The map link is a search for the address, and is labelled so.
 - Eight photos have resized copies here; five are linked. Alt texts describe only what is visible.
 - The logo is redrawn as SVG. Its lettering is the free typeface Play, which is also used for the headings. The first photo is cut to the outline of the house in the logo.
