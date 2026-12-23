@@ -81,7 +81,7 @@ figcaption { margin-top: .625rem; color: var(--muted); font-size: 1rem; line-hei
 .hero-home .btn-line { background: transparent; color: #fff; }
 .hero-home .btn-line:hover { background: #fff; color: var(--red); }
 .hero-home figure { position: relative; min-width: 0; }
-.hero-home img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; clip-path: polygon(var(--cut) 0, 100% 0, 100% 100%, 0 100%, 0 var(--cut)); }
+.hero-home img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center top; clip-path: polygon(var(--cut) 0, 100% 0, 100% 100%, 0 100%, 0 var(--cut)); }
 .roof { position: absolute; top: 0; left: calc(var(--cut) * -1); width: calc(var(--cut) * 2); height: var(--cut); }
 @media (max-width: 55.98rem) { .hero-home { overflow: hidden; } }
 @media (min-width: 56rem) {

@@ -15,7 +15,7 @@ export async function RenderPage({ page }: { page: Page }) {
           <div className="wrap">
             <div>
               <h2>Vreți un preț?</h2>
-              <p>Sunați-ne sau scrieți-ne. Întrebați și dacă mai este valabilă plata în 10{'\u00a0'}rate fără dobândă.</p>
+              <p>Sunați-ne sau scrieți-ne. Întrebați la telefon dacă puteți plăti în 10{'\u00a0'}rate fără dobândă.</p>
             </div>
             <p className="actions">
               <a className="btn btn-white" href={phone.href}>
