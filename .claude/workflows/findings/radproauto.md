@@ -29,7 +29,9 @@ Source: https://www.radproauto.ro/ (read on 23 December 2026). Small site in Rom
 
 ## Placeholders
 
+- The registered name: "Rad Proauto" in the text and badge, "Radpro Auto S.R.L." in the footer of the original. The page uses the first and says so.
 - CUI, trade register number, photos of the premises.
+- Opening hours on Sundays and holidays: said on the page, with a request to phone first.
 - Catalogue with codes, warranty and return terms.
 - Open positions.
 

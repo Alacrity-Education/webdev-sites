@@ -1,12 +1,12 @@
 'use client'
 import React, { useState } from 'react'
-import type { Group } from '@/types'
+import type { Action, Group } from '@/types'
 import { whatsapp } from '@/utilities/whatsapp'
 
 const plain = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
 
 /** Every product group with its parts and brands, an index beside them and a search over all three. */
-export const Catalog: React.FC<{ groups: Group[]; number: string }> = ({ groups, number }) => {
+export const Catalog: React.FC<{ groups: Group[]; number: string; phone: Action }> = ({ groups, number, phone }) => {
   const [q, setQ] = useState('')
   const words = plain(q).split(/\s+/).filter(Boolean)
   const shown = groups
@@ -55,7 +55,9 @@ export const Catalog: React.FC<{ groups: Group[]; number: string }> = ({ groups,
         ))}
         {!shown.length && (
           <p className="lead">
-            Nu am găsit „{q.trim()}” în listă. Întrebați la telefon sau pe WhatsApp.
+            Nu am găsit „{q.trim()}” în listă. Sunați la{' '}
+            <a href={phone.href}>{phone.label}</a> sau{' '}
+            <a href={whatsapp(number, `Bună ziua, caut o piesă: ${q.trim()}.\nVehiculul: `)}>întrebați pe WhatsApp</a>.
           </p>
         )}
       </div>

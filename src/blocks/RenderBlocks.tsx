@@ -83,7 +83,7 @@ const Render: React.FC<{ block: Block } & Data> = ({ block: b, c, offers, groups
                   <p className="names">
                     {v.names.map((n, i) => (
                       <React.Fragment key={n}>
-                        <span>
+                        <span className={n.length > 24 ? 'long' : undefined}>
                           {n}
                           {i < v.names.length - 1 ? ',' : <span className="rest"> {v.after}</span>}
                         </span>{' '}
@@ -112,7 +112,7 @@ const Render: React.FC<{ block: Block } & Data> = ({ block: b, c, offers, groups
         </>
       )
     case 'catalog':
-      return <Catalog groups={groups} number={c.whatsapp} />
+      return <Catalog groups={groups} number={c.whatsapp} phone={c.phones[0]!} />
     case 'contact':
       return (
         <>
@@ -158,7 +158,7 @@ const Render: React.FC<{ block: Block } & Data> = ({ block: b, c, offers, groups
         <div className="split">
           <div>
             <h2>{b.title}</h2>
-            <p>Scrieți ce vehicul aveți și ce piesă căutați. Dacă vă grăbiți, sunați la {c.phones[0]!.label}.</p>
+            <p>Scrieți ce vehicul aveți și ce piesă căutați. Dacă vă grăbiți, sunați la <a href={c.phones[0]!.href}>{c.phones[0]!.label}</a>.</p>
           </div>
           <Message email={c.emails[1]!} number={c.whatsapp} />
         </div>
