@@ -34,6 +34,7 @@ Fourteen Romanian pages and one English page. Plain CSS and typed JSON; the read
 - Header number: the one published both on the home page and on the contact page. The four workshop numbers stand together on the extinguisher page.
 - Course conditions carry their date (January 2020) in the heading, the older course list too (May 2012).
 - The list of areas has all 41 counties and Bucharest. It is published for work safety consultancy, risk assessment and PSI, so the pages say it only about those.
+- The captions of the photo gallery hold facts too: room capacities (gallery and course page), equipment of the medical office and services of the psychology office (`/medicina-muncii`).
 - Law texts: grouped by subject, with the year in the heading.
 
 ## Questions for the firm
@@ -46,6 +47,8 @@ Fourteen Romanian pages and one English page. Plain CSS and typed JSON; the read
 - Which medical unit provides the occupational health checks?
 - Which standard is used now for the occupational safety management system?
 - Is the membership of the Romanian Association for Safety and Health at Work current?
+- Which evaluations does the psychology office do now, and is the list of medical equipment current?
+- Which addresses should the useful links have for the Ministry of Labour, ISU București-Ilfov, the national centre for fire safety and civil protection, the Public Health Institute in Bucharest and INID?
 - Larger photos of the workshop and a photo of the building?
 
 ## For the next site
