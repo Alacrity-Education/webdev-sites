@@ -50,9 +50,9 @@ Rebuilt in the second pass from the official site's own menu. Original top level
 | --- | --- |
 | Acasă | the logo |
 | Despre noi | `/despre` |
-| Cluburi > Colaboratori (Hometown, Tazu Dance, Petran Music School) | heading "Colaboratori" with the three club pages; its own page is empty on the original |
+| Cluburi > Colaboratori (Hometown, Tazu Dance, Petran Music School) | heading "Colaboratori" with the three club pages |
 | Cluburi > the other eight clubs, in the original order | heading "Cluburile casei", `/cluburi/<slug>`; "Toate cluburile" added |
-| Evenimente and its past events | `/evenimente` and `/evenimente#<slug>` under "Au avut loc", in the original order; Gaudeamus 2025 added, missing from the original dropdown |
+| Evenimente and its past events | `/evenimente` and `/evenimente#<slug>` under "Au avut loc", in the original order; Gaudeamus 2025 added |
 | Evenimente > Student Invest and Family Start loans | not an event: external link on `/noutati` |
 | Informare publică > Conducerea CCS and its four pages | `/informatii-publice#conducerea-ccs`; audience hours are `/contact#audiente` |
 | Informare publică > Alte informații > Săli and the nine halls | `/sali`, `/sali#<slug>`; also on the home page |
@@ -65,9 +65,9 @@ Rebuilt in the second pass from the official site's own menu. Original top level
 
 Merged or dropped:
 
-- Live: dropped, `live.ccsiasi.ro` did not respond.
-- Legislație, Regulamente, Bugete, Colaboratori: empty container pages on the original, now headings.
-- "Alte informații" and "Acțiuni culturale" hub pages: they only repeat menu entries, so the entries are linked directly.
+- Live: not carried over.
+- Legislație, Regulamente, Bugete, Colaboratori: now headings.
+- "Alte informații" and "Acțiuni culturale": their entries are linked directly.
 - Săli and Tabere studențești moved up one level, before "Alte informații", because a dropdown here has one level.
 - "Despre acest prototip" is ours and is linked only from the footer notice.
 
@@ -82,7 +82,7 @@ Second pass, simplified:
 
 To reuse: `Section` + `Card` in `ui.tsx`, and the rule that two white sections in a row share one padding.
 
-Limits: the building photo is 1440×460 px, the largest published, so it is slightly enlarged on wide screens.
+Limits: the building photo is 1440×460 px, so it is slightly enlarged on wide screens.
 
 ## Traps
 
@@ -96,7 +96,7 @@ Limits: the building photo is 1440×460 px, the largest published, so it is slig
 - **`sizes` for cropped photos.** With `object-fit: cover`, a wide panorama in a tall box is drawn much wider than the box, and `sizes="100vw"` picks a copy that is far too small (the 480 px copy of the building was blurred on phones). `Photo` takes `crop` (the box's width / height) and corrects `sizes`; `HomeHero` sets it by hand.
 - **Screenshots.** No Chromium here; Firefox works: `firefox --headless --no-remote --profile $(mktemp -d) --window-size=375,812 --screenshot out.png <url>`. The window size is the page viewport, so a large height gives a full page. Images with `loading="lazy"` may be blank in such shots; that is the screenshot, not the page. The same happened in full-page Chromium shots; scroll and take viewport shots before calling an image broken.
 - **Local preview of `out/`** needs a server that maps `/cluburi` to `cluburi.html`; plain `python -m http.server` does not. Use port 0 and read the chosen port: common ports are taken on this shared machine.
-- **potrace on a small logo.** Take the largest copy the institution published (here a 1600 px poster, logo about 530 px wide), upscale 10 to 16 times, blur slightly, threshold, then trace. The logo file on the site is only 143 px wide.
+- **potrace on a small logo.** Take the largest copy the institution published (here a 1600 px poster, logo about 530 px wide), upscale 10 to 16 times, blur slightly, threshold, then trace.
 
 ## Reusable parts
 
@@ -105,28 +105,26 @@ Limits: the building photo is 1440×460 px, the largest published, so it is slig
 
 ## Facts to know about the source
 
-- The official site lists no event after "Gaudeamus" 2025, so the events page says that nothing upcoming is announced and dates everything else.
+- The events page says that nothing upcoming is announced and dates everything else.
 - Scanned PDFs hold facts the pages lack: `raport-activitate-2024.pdf` lists 47 cultural actions. Render with `pdftoppm` and read them as images; `pdftotext` returns nothing.
 - Posters sometimes carry the start time that the page text omits ("Epopeea dansului", 19:00).
-- `live.ccsiasi.ro` did not answer. The site address given for the Petran guitar club does not resolve, so it is not linked.
+- The site address of the Petran guitar club is not linked.
 
-Disagreements in the source, and what this site does:
+## Questions for the house
 
-| Subject | Sources | Here |
-| --- | --- | --- |
-| Director | "Conducerea CCS", "Program audiență" and the June and July 2026 notices name three different people | roles and hours only, marked "De completat" |
-| Ministry | the 2024 report and the 2026 letterhead name different ministries | both stated, with their dates |
-| Tazu Dance groups | the timetable and the sign-up form on tazudance.ro give different rooms and hours for the children's groups | days, fees and the adult group only, with a link to the timetable |
-| Sala Aurel Luca | 50 seats in the list, about 53 on its page | both stated |
-| Art East 2024 venue | Grădina Palas on the poster, Palatul Culturii in the text | both stated |
-| 0232 276 240 | phone on the site, fax on the letterhead | both stated |
-| Mărțișoare folclorice | "20 martie", no year | 2024, from the upload folder and the 2024 report |
-| Spelling of names | "Urscahi", "Ionid", "Atonesei", "Ion Petru Culianu" | Ursachi, Ioanid, Antonesei, Ioan Petru Culianu |
+- Who is the director? The site gives roles and hours only, marked "De completat".
+- Which ministry is the house under? Both ministries are stated, with their dates.
+- Which rooms and hours have the Tazu Dance children's groups? The site gives days, fees and the adult group only, with a link to the timetable.
+- How many seats has Sala Aurel Luca: 50 or about 53? Both are stated.
+- Was Art East 2024 in Grădina Palas or in Palatul Culturii? Both are stated.
+- Is 0232 276 240 a phone or a fax number? Both are stated.
+- Which year is „Mărțișoare folclorice” of 20 March? 2024 is used, from the upload folder and the 2024 report.
+- Are these spellings right: Ursachi, Ioanid, Antonesei, Ioan Petru Culianu? They are used.
 
 ## Found by the check
 
-- **Read `/noutati` in full before writing that something is missing.** The first version said the 2026 camp calendar was not published. It is on `https://www.ccsiasi.ro/noutati` with the seat allocation and the application form, all scans (`pdftoppm`, then read as images). The `/tabere-studentesti` page of the official site stops at 2022.
-- **Follow each club's own site before marking its timetable or fees as missing.** `https://tazudance.ro/#orar` and `#abonamente` have both. `theskydance.ro` announces a move to `https://theskyshow.ro/`; its old course pages still show pandemic-era prices, so they were not used.
+- **Read `/noutati` in full.** The 2026 camp calendar is on `https://www.ccsiasi.ro/noutati` with the seat allocation and the application form, all scans (`pdftoppm`, then read as images).
+- **Follow each club's own site** for timetables and fees. `https://tazudance.ro/#orar` and `#abonamente` have both. `theskydance.ro` points to `https://theskyshow.ro/`.
 - **File names with combining accents.** The 2026 application form has `a` + U+0306 in its address. Copy the `href` from the page and keep `%CC%86`; typing `ă` (`%C4%83`) gives a 404.
 - **Overflow, contrast and image check in one go.** Open any page of the site in a browser, then load every page in same-origin iframes at 320, 375, 768 and 1440 px and read `scrollWidth`, `naturalWidth` and computed colours. Start it without awaiting it and poll `window`, because a preview evaluation stops after 15 s. The map label is reported as low contrast because the script does not see the SVG rectangle behind it.
 
@@ -156,19 +154,19 @@ All from the institution's own site, files under `https://www.ccsiasi.ro/wp-cont
 
 Not used: Petran Music School photos (recognisable children), Petran guitarist photo (photographer's mark, unclear credit), Tazu Dance poster (a mobile number on it), Art East poster (model photo). Clubs and events without a usable photo get a blue tile with a drawing from the logo: set `glyph` in the file.
 
-## Open placeholders
+## Questions for the house (pages still to be filled)
 
-- Upcoming events, with dates.
-- Timetable, fees and enrolment periods of each club, except Tazu Dance (timetable and fees are on its own site) and The Sky (course format only).
-- Hall rental fees and conditions; floor area of Sala Aurel Luca.
-- Name of the current director. (The secretariat's hours, Monday to Friday 8:00–16:00, are on the official page `/transparenta/descarca-cerere`; the first version wrongly said they were not published.)
-- 2027 calendar for the student camps (the 2026 one is on the site).
-- Usable photos for Tazu Dance, Clubul de chitară Petran, Petran Music School, Junimea Studențească, and a larger one for Richard Oschanitzky.
+- Upcoming events, with dates?
+- Timetable, fees and enrolment periods of each club, except Tazu Dance (timetable and fees are on its own site) and The Sky (course format only)?
+- Hall rental fees and conditions; floor area of Sala Aurel Luca?
+- Name of the current director? (The secretariat's hours, Monday to Friday 8:00–16:00, are on the official page `/transparenta/descarca-cerere`.)
+- 2027 calendar for the student camps?
+- Photos for Tazu Dance, Clubul de chitară Petran, Petran Music School, Junimea Studențească, and a larger one for Richard Oschanitzky?
 
 ## What the brief or AGENTS.md should have said
 
 - That the template's 404 page is not the one exported (see Traps).
 - Which files outside `content/` still carry Alacrity's name.
 - That `out/` can be checked with Firefox, and that lazy images can be blank in those shots.
-- To check the news page and the clubs' own sites before writing "not published".
+- To check the news page and the clubs' own sites for facts.
 - What to do when the official site announces no current events: here, say so with the date it was checked and show past events with full dates.
