@@ -6,6 +6,7 @@ DOMAIN=webdev.alacrity.ro
 MAX_LOCAL=${WEBDEV_MAX_LOCAL:-5}      # builds at once on this machine, all users together
 MIN_FREE_MB=${WEBDEV_MIN_FREE_MB:-4000} # one build peaks at about 2.3 GB
 SLOTS=/tmp/webdev-builds
+SERVER=${WEBDEV_SERVER:-webdev-server} # private command that puts sites on our server: `publish <site>`, `down <site>`
 
 die() { echo "webdev: $*" >&2; exit 1; }
 say() { echo "webdev: $*" >&2; }
@@ -86,36 +87,15 @@ build_remote() { # waits for the GitHub build of exactly this commit
   [ -f out/index.html ] || die "the GitHub build has no home page"
 }
 
-publish() {
-  local sha=$1 where=$2 stage=.webdev/stage id
-  id="$sha-$(date +%s)"; rm -rf "$stage"; mkdir -p "$stage"
-  printf '%s\n' "$id" > out/webdev-build.txt
-  # A folder of its own, so cf sees only the finished files. Cloudflare creates
-  # the DNS record and certificate for `domains`, and refuses a name that is
-  # already used by something else.
-  cat > "$stage/cloudflare.config.ts" <<C
-export default {
-  worker: {
-    name: "webdev-$SITE",
-    compatibilityDate: "2026-12-01",
-    assets: { htmlHandling: "auto-trailing-slash", notFoundHandling: "404-page" },
-    domains: ["$SITE.$DOMAIN"],
-    workersDev: false,
-    previewUrls: false,
-  },
-};
-C
-  cp -al out "$stage/site"
+need_server() {
+  command -v "$SERVER" > /dev/null || die "this account cannot publish or take sites offline: it has no '$SERVER' command. Nothing was changed. See 'Who can publish' in AGENTS.md"
+}
+publish() { # puts out/ on our own server; the command checks the live address and says why when it refuses
+  local sha=$1
+  printf '%s\n' "$sha-$(date +%s)" > out/webdev-build.txt
   say "publishing to https://$SITE.$DOMAIN"
-  (cd "$stage" && cf deploy site --message "${sha:0:9} built $where" --tag "${sha:0:9}") >&2 || die "cf deploy failed"
-  local i; for ((i = 0; i < 100; i++)); do
-    if [ "$(curl -s -m 10 "https://$SITE.$DOMAIN/webdev-build.txt?$id" || true)" = "$id" ]; then
-      echo "https://$SITE.$DOMAIN"; return
-    fi
-    ((i == 5)) && say "waiting for the address to go live (a new one needs a certificate)"
-    sleep 3
-  done
-  die "published, but https://$SITE.$DOMAIN does not show this version after 5 minutes"
+  "$SERVER" publish "$SITE" >&2 || die "NOT published (the reason is above); the commit is pushed"
+  echo "https://$SITE.$DOMAIN"
 }
 
 cmd_new() {
@@ -138,7 +118,7 @@ cmd_new() {
 cmd_ship() {
   local where=auto msg=""
   for a in "$@"; do case $a in --local) where=local ;; --remote) where=remote ;; --*) die "unknown option $a" ;; *) msg=$a ;; esac; done
-  in_site
+  in_site; need_server
   if [ -n "$(git status --porcelain)" ]; then git add -A; git commit -q -m "${msg:-Update $SITE}"; fi
   git push -q -u origin "HEAD:refs/heads/site/$SITE"
   local sha; sha=$(git rev-parse HEAD)
@@ -146,7 +126,7 @@ cmd_ship() {
   elif take_slot; then where=local; build_local; release_slot
   elif [ "$where" = local ]; then die "no local slot free"
   else where=remote; build_remote; fi
-  publish "$sha" "$where"
+  publish "$sha"
 }
 
 cmd_build() { in_site; until take_slot; do sleep 3; done; build_local; release_slot; echo "$HERE/out"; }
@@ -161,7 +141,7 @@ cmd_status() {
 
 cmd_down() {
   local s=${1:-}; [ -n "$s" ] || die "usage: webdev down <site>"; valid "$s"
-  cf workers delete "webdev-$s" "${@:2}"
+  need_server; "$SERVER" down "$s"
 }
 
 c=${1:-help}; shift || true

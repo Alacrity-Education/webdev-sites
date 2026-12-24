@@ -19,7 +19,7 @@ learned on redesign prototypes for Romanian institutions, associations and firms
 9. An announcement proves a plan, not that the event took place. Write "announced for", unless a report or photos confirm it.
 10. If no upcoming event is published, say so with the date you checked, and show past events with full dates.
 11. Give each site its own subfolder in the scratch folder: agents that share one overwrite each other's files.
-12. Check that the account can push, uses its GitHub noreply commit address and, if it publishes, is signed in to `cf`. The `cf` sign-in stopped working mid-run once.
+12. Check that the account can push, uses its GitHub noreply commit address and, if it publishes, has the `webdev-server` command.
 
 ## Faults that independent checks found on finished sites
 
@@ -161,7 +161,7 @@ Run these from a checkout that has `node_modules`:
 
 - For up to a minute after publishing, pages can load without styles. Wait, then check again.
 - `scripts/webdev ship "message"` commits without a `Co-Authored-By` line. Commit first, then run it without a message.
-- If `ship` says "No authentication token found", the commit is pushed but not published. Someone has to sign in to `cf`.
+- If `ship` says that this account has no `webdev-server` command, nothing was committed, pushed or published. Ask another account, as in AGENTS.md.
 - The shell is zsh: quote patterns and paths such as `'src/app/(frontend)/page.tsx'`, or the whole command stops.
 
 ## Still open

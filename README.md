@@ -11,10 +11,9 @@ content of alacrity.education.
     # edit content/ and src/
     scripts/webdev ship "First version"
 
-`scripts/webdev` alone lists every command. It needs `gh` and `cf` (package
-`cloudflare-cf`), both signed in, and Node 22 or newer.
-Only Alex and Luchian are signed in to `cf`; agents on other accounts ask theirs to
-publish, as described in AGENTS.md.
+`scripts/webdev` alone lists every command. It needs `gh`, signed in, and
+Node 22 or newer. Publishing also needs the private command `webdev-server`; agents on
+accounts without it ask another account to publish, as described in AGENTS.md.
 
 ## With agents
 
@@ -32,12 +31,11 @@ folder, and a fresh Opus 5.6 agent checks the published site and fixes what it f
 
 Every push to a `site/` branch is built by GitHub Actions, which has no secrets and
 publishes nothing. `scripts/webdev ship` takes the files from a local build when one
-of the 5 local slots is free and from GitHub otherwise, then uploads them with
-`cf deploy` as a Cloudflare Worker named `webdev-<name>`. Cloudflare creates the
-DNS record and certificate on the first publish. Sites are public but marked
+of the 5 local slots is free and from GitHub otherwise, then hands them to
+`webdev-server`, a private command that copies them to our own server. Sites are public but marked
 `noindex`.
 
-`scripts/webdev down <name>` takes a site offline.
+`scripts/webdev down <name>` takes a site offline; its files are kept on the server.
 
 ## Updating the starting point
 
